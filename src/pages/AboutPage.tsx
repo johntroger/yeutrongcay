@@ -25,7 +25,13 @@ import {
   HeartHandshake,
   Layers,
   Compass,
-  Scale
+  Scale,
+  GraduationCap,
+  ShoppingBag,
+  FlaskConical,
+  Languages,
+  BookMarked,
+  Network
 } from 'lucide-react';
 import { PlantCategory } from '../types/index.ts';
 import {
@@ -258,6 +264,106 @@ const ABOUT_FAQS: FaqItem[] = [
   }
 ];
 
+interface EcosystemSiteItem {
+  id: string;
+  name: string;
+  domain: string;
+  url: string;
+  roleVi: string;
+  roleEn: string;
+  descVi: string;
+  descEn: string;
+  icon: React.ComponentType<{ className?: string }>;
+  iconBgClass: string;
+}
+
+const VNECONOMICS_ECOSYSTEM_SITES: EcosystemSiteItem[] = [
+  {
+    id: 'vneconomics',
+    name: 'VNEconomics',
+    domain: 'vneconomics.com',
+    url: 'https://vneconomics.com/',
+    roleVi: 'Cổng Tri Thức Trung Tâm',
+    roleEn: 'Core Research Hub',
+    descVi:
+      'Chuyên trang nghiên cứu kinh tế số, chuyển đổi số, tài sản số, trí tuệ nhân tạo (AI), Digital Marketing và nghiên cứu khoa học tại Việt Nam.',
+    descEn:
+      'Central hub for digital economy research, digital transformation, Web3/digital assets, AI, Digital Marketing, and economic science in Vietnam.',
+    icon: Network,
+    iconBgClass: 'bg-forest-50 dark:bg-emerald-950/60 text-forest-800 dark:text-emerald-300 border-forest-200/70 dark:border-emerald-800/60'
+  },
+  {
+    id: 'marketing2student',
+    name: 'Marketing2Student',
+    domain: 'marketing2student.com',
+    url: 'https://marketing2student.com/',
+    roleVi: 'Thư Viện & Thực Chiến Marketing',
+    roleEn: 'Marketing Lab for Students',
+    descVi:
+      'Thư viện tri thức Digital Marketing, AI Marketing và phòng thí nghiệm dự án thực tế giúp sinh viên rèn luyện tư duy đo lường dữ liệu.',
+    descEn:
+      'Digital & AI Marketing knowledge library and practical project lab helping university students master data-driven campaign measurement.',
+    icon: GraduationCap,
+    iconBgClass: 'bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border-sky-200/70 dark:border-sky-800/60'
+  },
+  {
+    id: 'vneconomics-store',
+    name: 'VNEconomics Store',
+    domain: 'store.vneconomics.com',
+    url: 'https://store.vneconomics.com/',
+    roleVi: 'Cửa Hàng Số Chính Thức',
+    roleEn: 'Official Digital Store',
+    descVi:
+      'Nền tảng phân phối tài liệu chuyên ngành, khóa học trực tuyến, ấn phẩm nghiên cứu và bộ công cụ thực hành thuộc hệ sinh thái VNEconomics.',
+    descEn:
+      'Official storefront offering specialized academic materials, online courses, research publications, and practical toolkits across VNEconomics.',
+    icon: ShoppingBag,
+    iconBgClass: 'bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border-amber-200/70 dark:border-amber-800/60'
+  },
+  {
+    id: 'vneconomics-staging-store',
+    name: 'VNEconomics Staging Store',
+    domain: 'staging-store.vneconomics.com',
+    url: 'https://staging-store.vneconomics.com/',
+    roleVi: 'Môi Trường Thử Nghiệm',
+    roleEn: 'Staging & Sandbox Store',
+    descVi:
+      'Không gian thử nghiệm giao diện, luồng thanh toán và tính năng thương mại điện tử mới trước khi phát hành chính thức lên hệ thống.',
+    descEn:
+      'Pre-production staging environment for testing new e-commerce workflows, storefront UX, and digital delivery features.',
+    icon: FlaskConical,
+    iconBgClass: 'bg-purple-50 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 border-purple-200/70 dark:border-purple-800/60'
+  },
+  {
+    id: 'ielts-practice',
+    name: 'IELTS Practice Vietnamese',
+    domain: 'ielts-practice-vietnamese.vercel.app',
+    url: 'https://ielts-practice-vietnamese.vercel.app/',
+    roleVi: 'Luyện Thi IELTS Tích Hợp AI',
+    roleEn: 'AI-Assisted IELTS Practice',
+    descVi:
+      'Ứng dụng luyện thi IELTS và đánh giá kỹ năng tiếng Anh có trợ lý AI phản hồi chi tiết, tối ưu cho lộ trình tự học của người Việt.',
+    descEn:
+      'Interactive IELTS practice and AI-assisted skill evaluation web app tailored for Vietnamese learners.',
+    icon: Languages,
+    iconBgClass: 'bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border-rose-200/70 dark:border-rose-800/60'
+  },
+  {
+    id: 'vnresearch-dictionary',
+    name: 'VNResearch Dictionary',
+    domain: 'vnresearch-dictionary.vercel.app',
+    url: 'https://vnresearch-dictionary.vercel.app/',
+    roleVi: 'Từ Điển Nghiên Cứu Học Thuật',
+    roleEn: 'Academic Research Dictionary',
+    descVi:
+      'Công cụ tra cứu nhanh thuật ngữ nghiên cứu khoa học, từ loại, định nghĩa và từ đồng nghĩa hỗ trợ đọc viết tài liệu học thuật.',
+    descEn:
+      'Fast online dictionary for looking up academic terminology, parts of speech, definitions, and synonyms for research writing.',
+    icon: BookMarked,
+    iconBgClass: 'bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 border-teal-200/70 dark:border-teal-800/60'
+  }
+];
+
 export const AboutPage: React.FC = () => {
   const { t, isEn } = useLanguage();
   const [activeLens, setActiveLens] = useState<SpecimenLens>('monograph');
@@ -345,7 +451,8 @@ export const AboutPage: React.FC = () => {
           areaServed: 'VN',
           sameAs: [
             'https://www.facebook.com/yeutrongcay',
-            'https://www.youtube.com/@yeutrongcay'
+            'https://www.youtube.com/@yeutrongcay',
+            'https://vneconomics.com/'
           ]
         }
       },
@@ -465,6 +572,7 @@ export const AboutPage: React.FC = () => {
                   { href: '#living-toolkit', labelVi: '6 trạm công cụ', labelEn: '6 Live Tools' },
                   { href: '#digital-architecture', labelVi: '5 lớp NFT & Kỹ thuật', labelEn: 'Architecture & NFT' },
                   { href: '#ethical-charter', labelVi: 'Hiến chương bảo tồn', labelEn: 'Ethics Charter' },
+                  { href: '#vneconomics-ecosystem', labelVi: 'Hệ sinh thái VNEconomics', labelEn: 'VNEconomics Ecosystem' },
                   { href: '#about-faq', labelVi: 'Giải đáp thắc mắc', labelEn: 'FAQ' }
                 ].map((anchor) => (
                   <a
@@ -1424,7 +1532,94 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* 7. FAQ Accordion & Closing Invitation */}
+      {/* 7. VNEconomics Ecosystem Directory */}
+      <section
+        id="vneconomics-ecosystem"
+        className="py-16 lg:py-24 bg-white dark:bg-charcoal-900 border-b border-forest-100 dark:border-forest-800/80 scroll-mt-20"
+      >
+        <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div className="max-w-3xl">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-50 dark:bg-forest-900/70 border border-forest-200/80 dark:border-forest-700 text-forest-800 dark:text-emerald-300 text-xs font-semibold mb-3">
+                <Network className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
+                <span>
+                  {isEn
+                    ? 'VNEconomics Digital & Knowledge Network'
+                    : 'Mạng Lưới Tri Thức & Công Nghệ Số VNEconomics'}
+                </span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50">
+                {isEn
+                  ? 'Sister platforms across the VNEconomics ecosystem'
+                  : 'Các nền tảng trong hệ sinh thái VNEconomics'}
+              </h2>
+              <p className="text-sm sm:text-base text-forest-700 dark:text-forest-300 mt-2.5 leading-relaxed">
+                {isEn
+                  ? 'Alongside Yeu Trong Cay in computational urban agriculture, the VNEconomics ecosystem connects digital-economy research, student marketing labs, academic dictionaries, AI language practice, and digital storefronts.'
+                  : 'Song hành cùng Yêu Trồng Cây trong lĩnh vực nông nghiệp số và thực vật bản địa, hệ sinh thái VNEconomics kết nối các cổng nghiên cứu kinh tế số, thư viện thực chiến marketing, từ điển học thuật, luyện thi AI và cửa hàng tri thức số.'}
+              </p>
+            </div>
+
+            <a
+              href="https://vneconomics.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2.5 rounded-2xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-2 transition shrink-0 self-start lg:self-auto"
+            >
+              <span>{isEn ? 'Visit VNEconomics.com' : 'Truy cập VNEconomics.com'}</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {VNECONOMICS_ECOSYSTEM_SITES.map((site) => {
+              const Icon = site.icon;
+              return (
+                <a
+                  key={site.id}
+                  href={site.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group bg-cream-100/70 hover:bg-white dark:bg-charcoal-950 dark:hover:bg-charcoal-800/90 rounded-3xl p-6 border border-forest-100 hover:border-herbal-400 dark:border-forest-800 dark:hover:border-emerald-500 shadow-2xs hover:shadow-md transition flex flex-col justify-between gap-5"
+                >
+                  <div className="space-y-3.5">
+                    <div className="flex items-start justify-between gap-3">
+                      <div
+                        className={`w-11 h-11 rounded-2xl border flex items-center justify-center shrink-0 ${site.iconBgClass}`}
+                      >
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <span className="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white dark:bg-charcoal-900 text-forest-800 dark:text-forest-200 border border-forest-200/70 dark:border-forest-700">
+                        {isEn ? site.roleEn : site.roleVi}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50 group-hover:text-herbal-700 dark:group-hover:text-emerald-400 transition">
+                        {site.name}
+                      </h3>
+                      <p className="font-mono text-xs text-forest-500 dark:text-forest-400 mt-0.5 truncate">
+                        {site.domain}
+                      </p>
+                    </div>
+
+                    <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 leading-relaxed">
+                      {isEn ? site.descEn : site.descVi}
+                    </p>
+                  </div>
+
+                  <div className="pt-3 border-t border-forest-100 dark:border-forest-800/80 flex items-center justify-between text-xs font-bold text-herbal-700 dark:text-emerald-400">
+                    <span>{isEn ? 'Open website' : 'Mở trang web'}</span>
+                    <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </div>
+                </a>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* 8. FAQ Accordion & Closing Invitation */}
       <section id="about-faq" className="py-16 lg:py-24 scroll-mt-20">
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
