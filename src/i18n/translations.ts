@@ -65,6 +65,8 @@ export const translations = {
       clinicFull: 'Bác Sĩ Cây Trồng AI 3s',
       contact: 'Liên Hệ',
       contactFull: 'Liên Hệ & Đóng Góp Tri Thức',
+      about: 'Giới Thiệu',
+      aboutFull: 'Giới Thiệu Về Yêu Trồng Cây',
       web3: 'Web3 Sandbox',
       web3Full: 'Hộ Chiếu Cây Web3 Sandbox',
       myGarden: 'Vườn Của Tôi',
@@ -378,6 +380,7 @@ export const translations = {
       btnClinicStation: 'Khám Phòng Khám Cây Trồng',
       allRightsReserved: 'Bản quyền nội dung thuộc về Dự án Sinh Thái Yêu Trồng Cây. Thiết kế vì một Việt Nam xanh.',
       privacyLink: 'Quy chế & Miễn trừ y tế',
+      aboutLink: 'Giới thiệu dự án',
       contactLink: 'Liên hệ ban biên tập',
     },
     modals: {
@@ -491,6 +494,8 @@ export const translations = {
       clinicFull: 'AI Plant Doctor 3s Clinic',
       contact: 'Contact',
       contactFull: 'Contact & Knowledge Contribution',
+      about: 'About',
+      aboutFull: 'About Yeu Trong Cay',
       web3: 'Web3 Sandbox',
       web3Full: 'Plant Passport Web3 Sandbox',
       myGarden: 'My Garden',
@@ -804,6 +809,7 @@ export const translations = {
       btnClinicStation: 'Visit Plant Doctor Clinic',
       allRightsReserved: 'Content Copyright © Yeu Trong Cay Ecological Project. Designed for a greener future.',
       privacyLink: 'Terms & Medical Disclaimer',
+      aboutLink: 'About Us',
       contactLink: 'Contact Editorial Team',
     },
     modals: {

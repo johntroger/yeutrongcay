@@ -931,9 +931,28 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </div>
                 <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
               </Link>
+              {/* Giới Thiệu Nền Tảng (/about) */}
+              <Link
+                to="/about"
+                onClick={() => setIsMenuOpen(false)}
+                className="p-3 rounded-2xl bg-forest-50/60 hover:bg-forest-100/80 dark:bg-charcoal-800/80 dark:hover:bg-charcoal-700 border border-forest-100 dark:border-forest-700/60 flex items-center justify-between transition group"
+              >
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-9 h-9 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                    <Sparkles className="w-4 h-4 text-white" />
+                  </div>
+                  <div className="min-w-0">
+                    <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 block truncate">
+                      {t('nav.aboutFull')}
+                    </span>
+                    <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
+                      {isEn ? 'Mission, 7 domains & platform architecture' : 'Sứ mệnh, 7 chuyên mục & kiến trúc nền tảng'}
+                    </p>
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
+              </Link>
             </div>
-
-            {/* Bottom Utilities: 2 nút cân đối 50/50 cho Ngôn Ngữ và Giao Diện Sáng/Tối */}
             <div className="pt-2 border-t border-forest-100 dark:border-forest-800 grid grid-cols-2 gap-2">
               <button
                 onClick={toggleLanguage}

@@ -67,7 +67,12 @@ if (!$plant && !empty($slug)) {
 }
 
 // 3. Chuẩn bị tiêu đề, mô tả và ảnh cho thẻ OpenGraph
-if ($monetizationItem) {
+if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') {
+    $pageTitle = 'Giới Thiệu Yêu Trồng Cây | Kho Tri Thức Cây Bản Địa, Bác Sĩ Cây 3s & Nông Nghiệp Số';
+    $cleanDesc = 'Khám phá sứ mệnh, kiến trúc 7 chuyên mục sinh thái, bộ công cụ Bác Sĩ Cây AI 3s, Lịch Nông Vụ 3 Miền, Kinh Tế Vườn và Hộ Chiếu Cây Số minh bạch của Yêu Trồng Cây (yeutrongcay.com).';
+    $pageUrl = "{$baseUrl}/about";
+    $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
+} elseif ($monetizationItem) {
     $pageTitle = htmlspecialchars($monetizationItem['title'] ?? 'Yêu Trồng Cây', ENT_QUOTES, 'UTF-8');
     $cleanDesc = htmlspecialchars($monetizationItem['description'] ?? '', ENT_QUOTES, 'UTF-8');
     $pageUrl = "{$baseUrl}/{$route}";

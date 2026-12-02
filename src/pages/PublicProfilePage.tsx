@@ -56,6 +56,9 @@ const RESERVED_ROUTES = [
   'kiem-tien-tu-vuon',
   'web3-sandbox',
   'lien-he',
+  'about',
+  'gioi-thieu',
+  've-chung-toi',
   'lich-nong-vu',
   'admin'
 ];

@@ -29,6 +29,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
             <p className="text-forest-200/80 leading-relaxed text-xs">
               {t('footer.aboutBrand')}
             </p>
+            <Link
+              to="/about"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition"
+            >
+              <span>{t('footer.aboutLink')}</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </Link>
 
             {/* Official Contact Info */}
             <div className="pt-2 space-y-2 border-t border-forest-900/80 text-xs">
@@ -174,7 +181,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
             {t('footer.allRightsReserved')}
           </p>
 
-          <div className="flex items-center gap-4 text-forest-300 text-xs">
+          <div className="flex flex-wrap items-center justify-center gap-4 text-forest-300 text-xs">
+            <Link
+              to="/about"
+              className="hover:text-white transition underline underline-offset-4"
+            >
+              {t('footer.aboutLink')}
+            </Link>
             {onOpenPrivacy && (
               <button
                 onClick={onOpenPrivacy}

@@ -92,6 +92,12 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/about',
+        'changefreq' => 'monthly',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/lien-he',
         'changefreq' => 'monthly',
         'priority'   => '0.6',
