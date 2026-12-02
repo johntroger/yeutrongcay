@@ -21,7 +21,8 @@ import {
   ChevronDown,
   LogOut,
   Settings,
-  Coins
+  Coins,
+  Home
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -235,19 +236,34 @@ export const Navbar: React.FC<NavbarProps> = ({
       <div className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 relative">
         <div className="flex items-center justify-between h-14 sm:h-16 gap-2 sm:gap-4">
           
-          {/* Official Brand Logo -> Link to Home */}
-          <Link
-            to="/"
-            onClick={() => onModeChange?.('herb')}
-            className="flex items-center cursor-pointer py-1 shrink-0"
-            title={t('common.siteName') + ' - ' + t('common.tagline')}
-          >
-            <img
-              src="/logo.jpg"
-              alt={t('common.siteName') + ' - ' + t('common.tagline')}
-              className="h-9 sm:h-10 md:h-11 w-auto object-contain hover:opacity-95 transition rounded-lg"
-            />
-          </Link>
+          {/* Official Brand Logo & About (/about) Home Icon */}
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <Link
+              to="/"
+              onClick={() => onModeChange?.('herb')}
+              className="flex items-center cursor-pointer py-1 shrink-0"
+              title={t('common.siteName') + ' - ' + t('common.tagline')}
+            >
+              <img
+                src="/logo.jpg"
+                alt={t('common.siteName') + ' - ' + t('common.tagline')}
+                className="h-9 sm:h-10 md:h-11 w-auto object-contain hover:opacity-95 transition rounded-lg"
+              />
+            </Link>
+
+            <Link
+              to="/about"
+              aria-label={t('nav.aboutFull')}
+              title={t('nav.aboutFull')}
+              className={`p-2 rounded-xl border transition shadow-2xs flex items-center justify-center ${
+                location.pathname === '/about'
+                  ? 'bg-forest-900 text-white border-forest-950 dark:bg-emerald-600 dark:border-emerald-500'
+                  : 'bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-800 dark:text-emerald-300 border-forest-200 dark:border-forest-800'
+              }`}
+            >
+              <Home className="w-4 h-4" />
+            </Link>
+          </div>
 
           {/* Desktop Search Bar with Voice & Quick Autocomplete (md+) */}
           <div ref={searchContainerRef} className="hidden md:flex flex-1 max-w-md items-center relative">
@@ -939,7 +955,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <div className="w-9 h-9 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                    <Sparkles className="w-4 h-4 text-white" />
+                    <Home className="w-4 h-4 text-white" />
                   </div>
                   <div className="min-w-0">
                     <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 block truncate">
