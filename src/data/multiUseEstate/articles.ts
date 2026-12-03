@@ -2,6 +2,148 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    id: 'bds-06',
+    slug: 'khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh',
+    pillarId: 'kien-truc-sinh-thai',
+    titleVi: 'Khảo sát hiện trạng đất vườn: 6 nhóm dữ liệu trước khi lập mô hình đa dụng',
+    titleEn: 'Garden Property Site Survey: Six Data Groups Before Planning Mixed Uses',
+    subtitleVi: 'Lập hồ sơ đất, nước, nắng và vận hành để biết cần đo gì, hỏi ai và thử nghiệm ở đâu trước khi đầu tư.',
+    subtitleEn: 'Build a record of soil, water, sunlight and operations to identify what to measure, whom to consult and where to run a small trial.',
+    excerptVi: 'Một khu vườn đẹp chưa đủ để chọn mô hình khai thác. Hướng dẫn lập sơ đồ hiện trạng, kiểm tra nguồn nước, lấy mẫu đất theo vùng và ghi rõ những dữ liệu còn thiếu trước khi thiết kế.',
+    excerptEn: 'An attractive garden is only a starting point. Learn to map existing conditions, document water supply, separate soil sampling zones and record missing evidence before choosing a design.',
+    readTimeMinutes: 10,
+    authorName: 'Ban Biên Tập Yêu Trồng Cây',
+    authorRoleVi: 'Biên tập kiến thức làm vườn & sử dụng đất sinh thái',
+    authorRoleEn: 'Gardening & Ecological Land Use Editorial Team',
+    lastUpdated: '2026-12-03',
+    isFeatured: false,
+    coverImage: '/images/editorial/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh/cover.jpg',
+    coverImageAltVi: 'Tranh minh họa khảo sát vườn với sơ đồ, mẫu đất và thước đo; phía sau là luống rau, cây ăn quả và rãnh nước.',
+    coverImageAltEn: 'Illustration of a garden survey with a site sketch, soil sample and tape measure, overlooking vegetable beds, fruit trees and a drainage swale.',
+    coverImageCaptionVi: 'Ảnh minh họa do AI tạo cho bài viết; không mô tả khu đất hay kết quả khảo sát thực tế.',
+    coverImageCaptionEn: 'AI-generated editorial illustration; it does not depict a real property or actual survey results.',
+    coverImageCredit: 'Yêu Trồng Cây · OpenAI ImageGen',
+    coverImageLicense: 'AI-generated illustration; no third-party stock license claimed',
+    tags: ['Khảo sát đất vườn', 'Hiện trạng khu đất', 'Nguồn nước tưới', 'Lấy mẫu đất', 'Thiết kế vườn sinh thái'],
+    executiveSummaryVi: 'Trước khi lập mô hình đất vườn đa dụng, hãy ghi nhận 6 nhóm dữ liệu: địa hình và thoát nước, nguồn nước, đất trồng, nắng và gió, lối tiếp cận và hạ tầng, nhân lực và chi phí duy trì. Phân biệt số đã đo, thông tin cần xác minh và giả định thiết kế. Hồ sơ này phục vụ sàng lọc kỹ thuật, không thay thế hồ sơ pháp lý hay khảo sát chuyên ngành.',
+    executiveSummaryEn: 'Before planning mixed uses for a garden property, record six data groups: terrain and drainage, water supply, growing soil, sun and wind, access and infrastructure, and labour and maintenance costs. Separate measurements, unverified reports and design assumptions. This record supports technical screening; it does not replace legal checks or specialist surveys.',
+    keyMetrics: [
+      { labelVi: 'Phạm vi ghi chép', labelEn: 'Record scope', value: '6', unit: 'nhóm / groups', noteVi: 'Khung kiểm tra do ban biên tập đề xuất, không phải tiêu chuẩn bắt buộc.', noteEn: 'An editorial checklist, not a mandatory technical standard.' },
+      { labelVi: 'Phương án đối chiếu', labelEn: 'Options to compare', value: '2+', noteVi: 'Gồm phương án giữ cách dùng hiện tại; số lượng là gợi ý của bài.', noteEn: 'Include continued current use; the count is an editorial suggestion.' },
+      { labelVi: 'Mức độ tin cậy dữ liệu', labelEn: 'Evidence categories', value: '3', noteVi: 'Đã đo; cần xác minh; giả định. Đây là cách tổ chức hồ sơ đề xuất.', noteEn: 'Measured, unverified and assumed: a suggested record structure.' },
+      { labelVi: 'Nhật ký dùng chung', labelEn: 'Shared field log', value: '1', noteVi: 'Gắn ảnh, ngày quan sát và người phụ trách từng việc cần kiểm tra.', noteEn: 'Connect photos, observation dates and ownership of follow-up tasks.' },
+    ],
+    comparisonTable: {
+      headersVi: ['Nhóm dữ liệu', 'Cần ghi nhận', 'Khi cần kiểm tra chuyên môn'],
+      headersEn: ['Data group', 'What to record', 'When specialist checks are needed'],
+      rowsVi: [
+        ['Địa hình & thoát nước', 'Điểm cao/thấp tương đối, dấu nước đọng, hướng nước chảy quan sát được.', 'Có sạt trượt, xói lở, taluy hoặc dự định san nền, làm kè.'],
+        ['Nguồn nước', 'Nguồn cấp, lịch mất nước, lưu lượng đo kèm thời điểm, nhu cầu từng hoạt động.', 'Cần đánh giá chất lượng nước, công suất nguồn hoặc thiết kế cấp thoát nước.'],
+        ['Đất trồng', 'Lịch sử sử dụng, vùng đất khác nhau, mã mẫu và kết quả phân tích.', 'Nghi ô nhiễm, đất đắp không rõ nguồn, rễ phát triển bất thường.'],
+        ['Nắng & gió', 'Vùng bóng râm theo thời điểm, hướng gió quan sát và tác động lên cây.', 'Cần thiết kế kết cấu, chắn gió hoặc đánh giá rủi ro cây lớn.'],
+        ['Tiếp cận & hạ tầng', 'Bề rộng thực tế tại điểm hẹp, mặt đường, điện, vị trí tập kết vật tư.', 'Chưa rõ quyền sử dụng lối đi hoặc cần nâng cấp điện, đường.'],
+        ['Vận hành', 'Giờ công, công việc định kỳ, vật tư thay thế, chi phí đưa hàng ra ngoài.', 'Phương án chỉ vận hành được khi có nhân lực hoặc dịch vụ chưa xác nhận.'],
+      ],
+      rowsEn: [
+        ['Terrain & drainage', 'Relative high and low points, ponding marks and observed flow directions.', 'Slope movement, erosion, retaining slopes or proposed earthworks.'],
+        ['Water supply', 'Sources, interruptions, dated flow measurements and demand by activity.', 'Water quality, source capacity or supply and drainage design need assessment.'],
+        ['Growing soil', 'Land-use history, distinct soil zones, sample IDs and laboratory results.', 'Suspected contamination, unknown fill or unusual root development.'],
+        ['Sun & wind', 'Shade at different times, observed wind direction and effects on plants.', 'Structural design, wind protection or large-tree risk requires assessment.'],
+        ['Access & infrastructure', 'Measured bottlenecks, road surface, power and material storage locations.', 'Access rights are unclear or roads and power need upgrading.'],
+        ['Operations', 'Labour time, recurring tasks, replacement materials and outbound transport.', 'The option depends on unconfirmed staff or services.'],
+      ],
+    },
+    deepAnalysisVi: `Bắt đầu bằng câu hỏi khu đất cần làm được việc gì. Một vườn cây ăn quả, một khu nhân giống và một khu vườn có hoạt động đón khách sẽ cần cách tổ chức khác nhau. FAO nhấn mạnh việc đánh giá độ thích hợp phải gắn với mục đích sử dụng cụ thể [1]. Vì vậy, hãy viết ngắn mục tiêu, người trực tiếp vận hành và những điều kiện chưa thể thay đổi trước khi vẽ phối cảnh.
+
+Khung 6 nhóm dưới đây là gợi ý thực hành của ban biên tập, không phải quy trình chứng nhận của FAO. Với mỗi mục, dùng ba nhãn: “đã đo” kèm cách đo và ngày ghi nhận; “cần xác minh” kèm người cung cấp thông tin; “giả định” kèm lý do sử dụng tạm. Cách ghi này giúp một nhận xét như “đất ít ngập” không tự biến thành kết luận thiết kế.
+
+1. Địa hình và đường nước: vẽ trước khi cải tạo. Trên sơ đồ phác, đặt tên cho cổng, cây lớn, rãnh hiện hữu, vùng trũng và nơi có dấu bùn. Chụp ảnh từ các điểm cố định để so sánh giữa những lần ghé vườn. Nếu có thể quan sát sau mưa trong điều kiện an toàn, ghi nơi nước vào, nơi đọng và nơi thoát; không đi xuống dòng chảy hoặc taluy đang bất ổn. Lời kể của người canh tác lâu năm là đầu mối để kiểm tra thêm, cần ghi rõ ai kể và thời điểm nào.
+
+Đừng quyết định đào mương chỉ vì thấy một vũng nước trong một lần ghé. Việc đánh giá đất theo FAO xem xét nhiều yếu tố cùng nhau, như điều kiện rễ, thoát nước và nguy cơ xói mòn [2]. Với khu dốc hoặc công trình thoát nước dự kiến, hãy yêu cầu người có chuyên môn kiểm tra trước khi thay đổi dòng chảy. Sơ đồ đi bộ và ứng dụng bản đồ phổ thông không thay thế khảo sát địa hình, địa chất hay xác định ranh giới.
+
+2. Nguồn nước: phân biệt nguồn đang có với lượng có thể sử dụng. Lập một dòng cho từng nguồn: ai quản lý, dùng vào việc gì, lúc nào thường gián đoạn và dữ liệu nào chưa biết. Một lần đo ở vòi không chứng minh nguồn cấp đủ cho cả mùa khô. Cần đối chiếu điều kiện nguồn và nhu cầu theo mùa của phương án trồng; FAO phân biệt khả năng cấp nước với lượng mưa đơn thuần [2]. Chất lượng nước cho tưới hoặc sinh hoạt phải được xem xét theo mục đích sử dụng, không kết luận bằng màu hay độ trong.
+
+Ví dụ tính thuần túy để tập lập bảng: giả sử đo được 10 lít/phút tại đầu ra trong điều kiện cụ thể, và vận hành tổng cộng 60 phút/ngày, thể tích lý thuyết là 10 × 60 = 600 lít/ngày. Nếu tự giả định nhu cầu 800 lít/ngày, chênh lệch là 200 lít/ngày, trước khi xét tổn thất và biến động nguồn. Đây không phải định mức tưới, phép thử công suất giếng hay khuyến nghị chọn bồn. Hãy thay cả lưu lượng, thời gian và nhu cầu bằng dữ liệu phù hợp khu đất; bồn chứa chỉ hữu ích khi có nguồn để nạp lại.
+
+3. Đất trồng: chia vùng trước khi lấy mẫu. Đánh dấu vùng từng bón phân khác nhau, vùng đất đắp và vùng có lịch sử cây trồng riêng. Penn State hướng dẫn lấy mẫu tách biệt khi loại đất hoặc lịch sử quản lý khác nhau [3]. Trao đổi trước với phòng thử nghiệm về loại phân tích, độ sâu, số điểm, dụng cụ, bảo quản và thông tin cây dự định trồng. Giữ sơ đồ mã mẫu để kết quả có thể quay lại đúng vị trí trên vườn.
+
+Không áp một giá trị pH chung cho toàn bộ cây và hoạt động. Phiếu phân tích phải được diễn giải theo cây, phương pháp thử và điều kiện canh tác. Nếu nghi đất nhiễm bẩn hoặc có nguồn đổ thải cũ, nêu rõ nghi ngờ để được tư vấn phép thử phù hợp; một gói kiểm tra dinh dưỡng chưa đủ để kết luận đất an toàn. Trong hồ sơ, tách thông tin độ phì phục vụ trồng trọt khỏi yêu cầu khảo sát nền móng phục vụ xây dựng.
+
+4. Nắng và gió: ghi thời điểm, không chỉ ghi hướng đất. Tạo các ô ghi chép buổi sáng, giữa ngày và chiều; chụp bóng của cây hoặc công trình hiện hữu cùng ngày quan sát. Ghi riêng gió làm cây nghiêng, cành va quệt hay bề mặt đất khô nhanh. Lịch ghi chép này là cách tổ chức công việc do bài đề xuất. Nếu chưa có dữ liệu mùa khác, đánh dấu khoảng trống thay vì suy ra toàn năm từ một buổi khảo sát.
+
+5. Tiếp cận và hạ tầng: thử bằng công việc thật. Mang kích thước xe hoặc thiết bị dự định sử dụng để đối chiếu điểm hẹp, chỗ quay đầu và nơi dỡ vật tư. Kiểm tra ai có thể hỗ trợ khi máy bơm hoặc điện gặp sự cố. Lối đi hiện đang sử dụng không tự chứng minh quyền tiếp cận hợp pháp: hồ sơ và quyền liên quan phải được xác minh riêng. FAO cũng đưa vị trí và khả năng tiếp cận thị trường vào bối cảnh đánh giá [4]; một khu trồng được cây vẫn có thể bất tiện khi đưa hàng ra ngoài.
+
+6. Vận hành: ghi cả việc vẫn phải làm khi chưa có doanh thu. Thay câu “cuối tuần về chăm” bằng danh sách ai kiểm tra nước, ai thu gom rác, ai thay vật tư và ai xử lý khi người chính vắng mặt. Với mỗi hạng mục, tách khoản làm ban đầu và khoản lặp lại; ghi báo giá có ngày hoặc ghi rõ chưa khảo sát. Cách xem xét cả chi phí cải tạo và duy trì phù hợp với nguyên tắc đánh giá trong FAO [4]. Không dùng bảng này để suy ra lợi nhuận khi chưa có dữ liệu đầu ra.
+
+Chuyển hồ sơ thành quyết định nhỏ có thể kiểm tra. Bài đề xuất so sánh ít nhất hai phương án, trong đó có phương án tiếp tục cách sử dụng hiện tại. Ví dụ: giữ vườn cây hiện hữu với chăm sóc tốt hơn, hoặc thử một khu nhân giống nhỏ trong phạm vi được phép. Với mỗi phương án, ghi điều kiện cần, dữ liệu còn thiếu, người xác minh và tiêu chí dừng. Phần thử nghiệm không nên đòi hỏi san nền hoặc mua thiết bị lớn trước khi biết hạn chế chính.
+
+Hồ sơ bàn giao có thể gói trong một thư mục: sơ đồ hiện trạng, ảnh có ngày, bảng nguồn nước, kết quả đất và danh sách câu hỏi còn mở. Người thiết kế sẽ dễ trao đổi hơn nếu biết chỗ nào là quan sát, chỗ nào là phép đo và chỗ nào mới là giả định. Đích đến của buổi khảo sát đầu tiên là một danh sách việc cần xác minh đủ rõ để chọn bước tiếp theo, không phải bản cam kết khu đất phù hợp mọi mô hình.`,
+    deepAnalysisEn: `Start by defining what the property must support. A fruit garden, a propagation area and a garden with visitor activities require different operating arrangements. FAO treats suitability as relative to a specified land use [1]. Write down the intended activity, the person responsible for daily operations and constraints that cannot currently be changed before drawing a concept plan.
+
+The six groups below are an editorial field checklist, not a FAO certification procedure. Label each entry as measured, with method and date; unverified, with the person who supplied the information; or assumed, with the reason for using it temporarily. This prevents a remark such as “it rarely floods” from silently becoming a design conclusion.
+
+1. Terrain and drainage: map before altering. Give the gate, large trees, existing channels, low areas and visible sediment marks names on a simple sketch. Take photographs from repeatable viewpoints. When post-rain observation is safe, note where water enters, ponds and exits; stay out of moving water and unstable slopes. Long-term growers can offer useful leads, but record who reported an event and when it occurred.
+
+Do not prescribe a new ditch from one puddle seen on one visit. FAO land evaluation considers interacting conditions, including rooting, drainage and erosion risk [2]. Obtain specialist advice before altering drainage on sloping ground or designing drainage works. A walking sketch and a general mapping app do not replace topographic, geotechnical or boundary surveys.
+
+2. Water supply: separate an existing source from usable supply. Give each source a record covering its manager, current purpose, interruptions and missing information. One measurement at a tap does not demonstrate dry-season capacity. Compare seasonal supply with the proposed growing system; FAO distinguishes water availability from rainfall alone [2]. Water quality must be assessed for its intended use; appearance and clarity are insufficient evidence.
+
+Here is an invented arithmetic example for practising the record. Suppose an outlet delivers 10 litres per minute under the measured conditions and runs for a total of 60 minutes per day. The theoretical volume is 10 × 60 = 600 litres per day. With a separately assumed demand of 800 litres per day, the gap is 200 litres per day before losses and source variability. This is neither an irrigation requirement, a well-capacity test nor a tank-sizing recommendation. Replace every input with suitable site evidence. Storage only helps when there is water available to refill it.
+
+3. Growing soil: define sampling zones first. Mark areas with different fertiliser histories, imported fill or distinct cropping histories. Penn State advises separate samples where soil or management history differs [3]. Before collecting anything, ask the receiving laboratory about the analysis, depth, number of sampling points, tools, storage and crop information it needs. Keep a sample-ID map so each result can be traced to its zone.
+
+Avoid prescribing one pH value for every plant and activity. Interpret laboratory results for the intended crop, test method and cultivation conditions. If contamination or past dumping is suspected, explain the concern and ask which additional tests are appropriate; a nutrient panel alone cannot establish safety. Keep fertility testing for planting separate from foundation investigations for structures.
+
+4. Sun and wind: record time as well as orientation. Use morning, midday and afternoon entries to document shadows from existing trees and structures, together with the date. Record wind effects such as leaning plants, rubbing branches or rapidly drying exposed ground. This observation schedule is an editorial organising suggestion. Mark missing seasonal evidence instead of extrapolating a whole year from a single visit.
+
+5. Access and infrastructure: test a real task. Compare the dimensions of the intended delivery vehicle or equipment with narrow points, turning space and unloading areas. Identify who can help if the pump or power fails. An existing track does not itself establish lawful access; documents and relevant rights need separate verification. FAO includes location and access to markets in the evaluation context [4]. A physically productive plot can still be awkward to supply or collect from.
+
+6. Operations: record work that continues before revenue starts. Replace “we will visit at weekends” with named responsibilities for checking water, handling waste, replacing supplies and covering absences. Separate initial expenditure from recurring work, and date quotations or mark them as not yet obtained. Considering improvement and maintenance costs is consistent with FAO evaluation principles [4]. This record cannot establish profitability without evidence about outputs.
+
+Turn the file into a small, testable decision. This article suggests comparing at least two options, including continued current use. Examples could be improving care of the existing orchard or testing a small propagation area within permitted activities. For each option, list prerequisites, missing evidence, the person who will check it and a stopping condition. Avoid a trial that requires major earthworks or equipment purchases before the main limitation is understood.
+
+A useful handover folder contains the existing-condition sketch, dated photographs, water record, soil results and unresolved questions. Designers can work more clearly when they can distinguish observations, measurements and assumptions. The purpose of the first visit is a precise list of follow-up checks and a defensible next step, rather than a promise that the property suits every possible use.`,
+    stepsVi: [
+      { step: 1, title: 'Chốt mục tiêu và chuẩn bị sơ đồ', description: 'Ghi hoạt động dự định làm, người vận hành và giới hạn hiện tại. Chuẩn bị sơ đồ phác, ảnh cũ và danh sách câu hỏi; tách hồ sơ pháp lý cần xác minh riêng.' },
+      { step: 2, title: 'Đi hiện trường và ghi dấu quan sát', description: 'Đặt mã cho các điểm chụp ảnh, vùng trũng, đường vào và nguồn nước. Ghi ngày, điều kiện thời tiết và phân biệt điều tự quan sát với thông tin được kể lại.', caution: 'Không tiếp cận nước lũ, taluy bất ổn hoặc đào gần đường điện, đường ống chưa xác định.' },
+      { step: 3, title: 'Bổ sung phép đo và kế hoạch thử mẫu', description: 'Đo những đại lượng có thể đo an toàn bằng dụng cụ phù hợp. Liên hệ phòng thử nghiệm trước khi lấy mẫu đất hoặc nước và giữ mã mẫu khớp sơ đồ.' },
+      { step: 4, title: 'Lập bảng vận hành và khoảng trống dữ liệu', description: 'Liệt kê việc định kỳ, người phụ trách, vật tư và nguồn hỗ trợ. Đánh dấu dữ liệu đã đo, cần xác minh và giả định; giao người xử lý từng câu hỏi còn mở.' },
+      { step: 5, title: 'So sánh phương án và chọn bước nhỏ', description: 'Đối chiếu cách dùng hiện tại với phương án thay đổi. Chỉ chọn thử nghiệm phù hợp điều kiện đã kiểm tra, có tiêu chí dừng; chuyển vấn đề pháp lý hoặc kỹ thuật vượt khả năng cho người có chuyên môn.' },
+    ],
+    stepsEn: [
+      { step: 1, title: 'Define the purpose and prepare a sketch', description: 'Record intended activities, the operator and existing constraints. Gather a rough plan, older photographs and questions; keep legal verification as a separate task.' },
+      { step: 2, title: 'Walk the site and label observations', description: 'Assign IDs to photo points, low areas, access routes and water sources. Record date and weather, distinguishing direct observations from information reported by others.', caution: 'Stay away from floodwater and unstable slopes, and do not dig near unidentified utilities.' },
+      { step: 3, title: 'Add measurements and plan sample testing', description: 'Measure quantities that can be checked safely with suitable tools. Contact the laboratory before collecting soil or water and link each sample ID to the sketch.' },
+      { step: 4, title: 'Record operations and evidence gaps', description: 'List recurring tasks, responsible people, materials and support services. Label measured, unverified and assumed information, assigning a person to each follow-up question.' },
+      { step: 5, title: 'Compare options and choose a small next step', description: 'Compare continued current use with an alternative. Select a trial consistent with verified conditions and a stopping rule; refer unresolved legal or technical issues to qualified professionals.' },
+    ],
+    legalNoteVi: 'Bài viết cung cấp khung ghi chép khảo sát sơ bộ, không phải tư vấn cho một thửa đất cụ thể. Kết quả quan sát không xác nhận quyền sử dụng đất, quyền lối đi, khả năng xây dựng hoặc được kinh doanh dịch vụ. Trước khi thay đổi mục đích sử dụng, xây dựng, khai thác nước hay đón khách, cần xác minh hồ sơ và yêu cầu hiện hành với cơ quan có thẩm quyền, đồng thời thuê chuyên môn phù hợp khi cần. Các con số trong ví dụ nước chỉ là giả định tính toán.',
+    legalNoteEn: 'This article provides a preliminary recording framework, not advice for a particular parcel. Observations do not establish land or access rights, construction eligibility or permission to operate services. Verify documents and applicable requirements with the competent authorities before changing use, building, extracting water or receiving visitors, and obtain suitable professional advice where needed. The water example uses invented inputs for arithmetic only.',
+    faqsVi: [
+      { question: 'Chỉ khảo sát một buổi có đủ để chọn mô hình không?', answer: 'Một buổi giúp lập danh sách điều cần kiểm tra, nhưng chưa đại diện cho mùa khô, mùa mưa hoặc sự cố hiếm gặp. Hãy ghi rõ phạm vi quan sát và bổ sung dữ liệu còn thiếu trước quyết định khó đảo ngược.' },
+      { question: 'Có thể trộn đất từ mọi góc vườn thành một mẫu không?', answer: 'Không nên gộp các vùng khác biệt về loại đất hoặc lịch sử quản lý chỉ để tiết kiệm mẫu. Hướng dẫn Penn State [3] yêu cầu tách vùng khác biệt; thống nhất cách lấy và gửi mẫu với phòng thử nghiệm tiếp nhận.' },
+      { question: 'Đo nước được 600 lít/ngày có nghĩa là tưới đủ không?', answer: 'Chưa thể kết luận. Cần kiểm tra nhu cầu thực tế, tổn thất, mùa vụ, chất lượng và độ ổn định nguồn. Con số 600 lít trong bài chỉ là kết quả của hai đầu vào giả định, không phải năng lực của khu đất nào.' },
+      { question: 'Sơ đồ hiện trạng có thay cho hồ sơ xin phép không?', answer: 'Không. Đây là tài liệu hỗ trợ trao đổi ban đầu. Hồ sơ pháp lý, khảo sát chuyên ngành và yêu cầu thủ tục phải được xác định riêng cho địa điểm, hoạt động và thời điểm dự kiến triển khai.' },
+    ],
+    faqsEn: [
+      { question: 'Is one site visit enough to choose an operating model?', answer: 'One visit helps identify follow-up questions, but cannot represent dry and wet seasons or rare failures. State the limits of the observations and obtain missing evidence before making difficult-to-reverse decisions.' },
+      { question: 'Can soil from every part of the garden be mixed into one sample?', answer: 'Do not combine areas with different soils or management histories merely to reduce sample numbers. Penn State guidance [3] separates such zones; agree on collection and submission with the receiving laboratory.' },
+      { question: 'Does a measured supply of 600 litres per day mean irrigation is sufficient?', answer: 'Not by itself. Check actual demand, losses, seasonality, quality and source reliability. The 600-litre figure in this article is arithmetic from invented inputs, not the capacity of any property.' },
+      { question: 'Can the existing-condition sketch replace permit documents?', answer: 'No. It supports an initial discussion. Legal records, specialist surveys and procedural requirements must be established separately for the location, activity and intended implementation date.' },
+    ],
+    references: [
+      { title: 'A Framework for Land Evaluation — Chapter 1: The nature and principles of land evaluation', url: 'https://www.fao.org/4/x5310e/x5310e02.htm', source: 'FAO' },
+      { title: 'Guidelines for Land-Use Planning — Step 5: Evaluate land suitability', url: 'https://www.fao.org/4/T0715e/t0715e06.htm', source: 'FAO' },
+      { title: 'Soil Sampling Instructions', url: 'https://agsci.psu.edu/aasl/soil-testing/fertility/soil-sampling-instructions', source: 'Penn State Agricultural Analytical Services Laboratory' },
+      { title: 'A Framework for Land Evaluation — Chapter 4: Land evaluation procedures', url: 'https://www.fao.org/4/x5310e/x5310e05.htm', source: 'FAO' },
+    ],
+    relatedEcosystemLinks: [
+      { labelVi: 'Kiến trúc sinh thái và bố trí các khu chức năng', labelEn: 'Ecological design and functional zones', path: '/bds-da-dung/quy-hoach-permaculture-nha-lap-ghep-agrivoltaics-dung-luat' },
+      { labelVi: 'Chi phí đầu tư, vận hành và thẩm định rủi ro', labelEn: 'Capital, operating costs and due diligence', path: '/bds-da-dung/bai-toan-capex-opex-va-due-diligence-truoc-khi-mua-dat-da-dung' },
+      { labelVi: 'Vườn ươm và nhân giống', labelEn: 'Nursery and propagation', path: '/vuon-uom-nhan-giong' },
+    ],
+  },
+  {
     id: 'bds-01',
     slug: 'dieu-218-luat-dat-dai-2024-su-dung-dat-da-muc-dich',
     pillarId: 'phap-ly-quy-hoach',
