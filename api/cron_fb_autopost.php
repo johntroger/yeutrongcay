@@ -308,7 +308,125 @@ if ($pdo) {
     } catch (\Throwable $e) {}
 }
 
-// 5. THUẬT TOÁN ĐIỀU PHỐI LUÂN PHIÊN (Dynamic Category Round-Robin + LRU)
+// 5. KIỂM TRA CHẾ ĐỘ VIDEO REELS TỪ CLOUDFLARE R2 CHO KHUNG 20:00 TỐI (EVENING SLOT)
+$r2Config  = $config['r2'] ?? [];
+$r2Enabled = ($slot === 'evening')
+    && !empty($r2Config['enabled'])
+    && !empty($r2Config['access_key_id'])
+    && strpos((string)$r2Config['access_key_id'], 'YOUR_') !== 0
+    && !empty($r2Config['secret_access_key'])
+    && strpos((string)$r2Config['secret_access_key'], 'YOUR_') !== 0
+    && !empty($r2Config['public_url']);
+
+if ($r2Enabled && file_exists(__DIR__ . '/r2_reels_helper.php')) {
+    require_once __DIR__ . '/r2_reels_helper.php';
+    $r2Result = r2ListVideos($r2Config);
+
+    if ($r2Result['success'] && !empty($r2Result['videos'])) {
+        $r2PostedFile = $lockDir . '/r2_posted_videos.json';
+        $chosenVideo  = r2PickNextVideo($r2Result['videos'], $r2PostedFile, $pdo);
+
+        if ($chosenVideo) {
+            $videoKey  = $chosenVideo['key'];
+            $videoSlug = r2ExtractSlugFromKey($videoKey);
+            $plantMatch = r2FindMatchingPlant($videoSlug, $allPlants);
+            $matchedSlug = $plantMatch['slug'] ?? $videoSlug;
+
+            $r2PublicBase = rtrim($r2Config['public_url'], '/');
+            $encodedKey   = implode('/', array_map('rawurlencode', explode('/', ltrim($videoKey, '/'))));
+            $videoUrl     = "{$r2PublicBase}/{$encodedKey}";
+            $targetUrl    = $plantMatch ? "{$baseUrl}/cay/{$matchedSlug}" : $baseUrl;
+            $caption      = r2BuildReelCaption($videoSlug, $plantMatch, $baseUrl);
+
+            $fbPostId   = null;
+            $fbResponse = null;
+            $errorMsg   = null;
+            $status     = 'success';
+
+            if (!$enabled || empty($pageId) || empty($pageToken) || strpos($pageToken, 'YOUR_') === 0) {
+                $fbPostId = 'simulated_reel_' . uniqid();
+                $fbResponse = [
+                    'mode'      => 'SIMULATED_REELS',
+                    'video_url' => $videoUrl
+                ];
+            } else {
+                $pub = fbPublishReelFromUrl($pageId, $pageToken, $graphVer, $videoUrl, $caption);
+                $fbPostId   = $pub['fb_post_id'];
+                $fbResponse = $pub['fb_response'];
+                if (!$pub['success']) {
+                    $status   = 'failed';
+                    $errorMsg = $pub['error'];
+                }
+            }
+
+            $now = date('Y-m-d H:i:s');
+            $refSlugDb = substr('r2:' . $videoKey, 0, 191);
+
+            if ($pdo) {
+                try {
+                    $logStmt = $pdo->prepare("
+                        INSERT INTO social_post_logs (posted_date, post_slot, category_slug, ref_slug, target_url, post_angle, fb_post_id, fb_response_json, status, error_message, created_at)
+                        VALUES (:pdate, :slot, :cat, :slug, :url, 1, :fbid, :resp, :st, :err, :now)
+                        ON DUPLICATE KEY UPDATE status = VALUES(status), error_message = VALUES(error_message), fb_post_id = VALUES(fb_post_id)
+                    ");
+                    $logStmt->execute([
+                        ':pdate' => $todayStr,
+                        ':slot'  => $slot,
+                        ':cat'   => 'r2_reels',
+                        ':slug'  => $refSlugDb,
+                        ':url'   => $targetUrl,
+                        ':fbid'  => $fbPostId,
+                        ':resp'  => json_encode($fbResponse, JSON_UNESCAPED_UNICODE),
+                        ':st'    => $status,
+                        ':err'   => $errorMsg,
+                        ':now'   => $now
+                    ]);
+                } catch (\Throwable $e) {}
+            }
+
+            if ($status === 'success') {
+                r2MarkVideoPosted($r2PostedFile, $videoKey, $fbPostId, $matchedSlug);
+
+                $existingLocks = file_exists($lockFile) ? json_decode(@file_get_contents($lockFile), true) : [];
+                if (!is_array($existingLocks)) $existingLocks = [];
+                $existingLocks[$slotKey] = [
+                    'posted_date' => $todayStr,
+                    'slot'        => $slot,
+                    'slot_key'    => $slotKey,
+                    'slug'        => $matchedSlug,
+                    'r2_key'      => $videoKey,
+                    'fb_post_id'  => $fbPostId,
+                    'created_at'  => $now
+                ];
+                @file_put_contents($lockFile, json_encode($existingLocks, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT));
+            }
+
+            echo json_encode([
+                'success'       => ($status === 'success'),
+                'mode'          => 'R2_FACEBOOK_REELS',
+                'config_source' => function_exists('getYtcConfigSource') ? getYtcConfigSource() : 'unknown',
+                'posted_date'   => $todayStr,
+                'post_slot'     => $slot,
+                'slot_label'    => $slotLabel,
+                'server_time'   => $now,
+                'selected_item' => [
+                    'slug'       => $matchedSlug,
+                    'r2_key'     => $videoKey,
+                    'video_url'  => $videoUrl,
+                    'target_url' => $targetUrl,
+                    'total_r2_videos' => count($r2Result['videos'])
+                ],
+                'fb_post_id'      => $fbPostId,
+                'caption_preview' => $caption,
+                'fb_response'     => $fbResponse,
+                'error'           => $errorMsg
+            ], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+            exit;
+        }
+    }
+}
+
+// 5B. THUẬT TOÁN ĐIỀU PHỐI LUÂN PHIÊN BÀI VIẾT WEB (Dynamic Category Round-Robin + LRU)
 $lastPostCategory = '';
 $todaySlugs = [];
 

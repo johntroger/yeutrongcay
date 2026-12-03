@@ -33,5 +33,14 @@ return [
         'graph_version'     => 'v21.0',
         'cron_secret'       => 'ytc_fb_cron_2026_secret_key',
         'base_url'          => 'https://yeutrongcay.com'
+    ],
+    'r2' => [
+        'enabled'           => true,
+        'account_id'        => '4d46e32e5c27ff522ee857308a53e729',
+        'bucket'            => 'yeutrongcay-tiktok',
+        'prefix'            => '',
+        'public_url'        => 'https://pub-28f496e1941c4c8e8506c8d802702dfe.r2.dev',
+        'access_key_id'     => 'YOUR_R2_ACCESS_KEY_ID',
+        'secret_access_key' => 'YOUR_R2_SECRET_ACCESS_KEY'
     ]
 ];
