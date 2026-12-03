@@ -196,12 +196,49 @@ if (file_exists($bdsMetaFile)) {
         foreach ($bdsData as $routeKey => $meta) {
             if ($routeKey === 'bds-da-dung') continue;
             $loc = $baseUrl . '/' . ltrim($routeKey, '/');
+            $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
+                ? $meta['lastmod']
+                : $today;
             echo "  <url>\n";
             echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-            echo "    <lastmod>" . $today . "</lastmod>\n";
+            echo "    <lastmod>" . $lastmod . "</lastmod>\n";
             echo "    <changefreq>weekly</changefreq>\n";
             echo "    <priority>0.8</priority>\n";
             echo "  </url>\n";
+        }
+    }
+}
+
+// Xuất 6 chuyên mục Kinh Tế Xanh và các bài viết chuyên sâu Monetization
+$monetizationMetaFile = __DIR__ . '/monetization_metadata.json';
+if (file_exists($monetizationMetaFile)) {
+    $monetizationData = json_decode(file_get_contents($monetizationMetaFile), true);
+    if (is_array($monetizationData)) {
+        if (!empty($monetizationData['categories']) && is_array($monetizationData['categories'])) {
+            foreach ($monetizationData['categories'] as $catSlug => $meta) {
+                if ($catSlug === 'kiem-tien-tu-vuon') continue;
+                $loc = $baseUrl . '/' . ltrim($catSlug, '/');
+                echo "  <url>\n";
+                echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
+                echo "    <lastmod>" . $today . "</lastmod>\n";
+                echo "    <changefreq>weekly</changefreq>\n";
+                echo "    <priority>0.9</priority>\n";
+                echo "  </url>\n";
+            }
+        }
+        if (!empty($monetizationData['articles']) && is_array($monetizationData['articles'])) {
+            foreach ($monetizationData['articles'] as $routeKey => $meta) {
+                $loc = $baseUrl . '/' . ltrim($routeKey, '/');
+                $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
+                    ? $meta['lastmod']
+                    : $today;
+                echo "  <url>\n";
+                echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
+                echo "    <lastmod>" . $lastmod . "</lastmod>\n";
+                echo "    <changefreq>weekly</changefreq>\n";
+                echo "    <priority>0.8</priority>\n";
+                echo "  </url>\n";
+            }
         }
     }
 }

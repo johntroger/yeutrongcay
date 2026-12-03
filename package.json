@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "generate:metadata": "node scripts/generateMetadata.mjs",
+    "validate:content": "node scripts/validateEditorialContent.mjs",
+    "build": "npm run generate:metadata && tsc && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",

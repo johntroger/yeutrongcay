@@ -85,7 +85,17 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $pageTitle = htmlspecialchars($monetizationItem['title'] ?? 'Yêu Trồng Cây', ENT_QUOTES, 'UTF-8');
     $cleanDesc = htmlspecialchars($monetizationItem['description'] ?? '', ENT_QUOTES, 'UTF-8');
     $pageUrl = "{$baseUrl}/{$route}";
-    $ogImageUrl = htmlspecialchars($monetizationItem['image'] ?? "{$baseUrl}/public/banner-bg-hero.jpg", ENT_QUOTES, 'UTF-8');
+    $rawImage = trim((string)($monetizationItem['image'] ?? ''));
+    if ($rawImage === '') {
+        $resolvedImage = "{$baseUrl}/banner-bg-hero.jpg";
+    } elseif (preg_match('#^https?://#i', $rawImage)) {
+        $resolvedImage = $rawImage;
+    } elseif (strpos($rawImage, '//') === 0) {
+        $resolvedImage = 'https:' . $rawImage;
+    } else {
+        $resolvedImage = $baseUrl . '/' . ltrim($rawImage, '/');
+    }
+    $ogImageUrl = htmlspecialchars($resolvedImage, ENT_QUOTES, 'UTF-8');
 } elseif ($plant) {
     $commonName = htmlspecialchars($plant['common_name'] ?? 'Loài Cây', ENT_QUOTES, 'UTF-8');
     $sciName = htmlspecialchars($plant['scientific_name'] ?? '', ENT_QUOTES, 'UTF-8');

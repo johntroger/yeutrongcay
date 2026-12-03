@@ -53,6 +53,13 @@ export interface EstateInternalLink {
   path: string;
 }
 
+export interface ArticleReference {
+  title: string;
+  url?: string;
+  source?: string;
+  publishedDate?: string;
+}
+
 export interface EstateArticle {
   id: string;
   slug: string;
@@ -70,6 +77,12 @@ export interface EstateArticle {
   lastUpdated: string;
   isFeatured: boolean;
   coverImage: string;
+  coverImageAltVi?: string;
+  coverImageAltEn?: string;
+  coverImageCaptionVi?: string;
+  coverImageCaptionEn?: string;
+  coverImageCredit?: string;
+  coverImageLicense?: string;
   tags: string[];
   executiveSummaryVi: string;
   executiveSummaryEn: string;
@@ -83,5 +96,6 @@ export interface EstateArticle {
   legalNoteEn: string;
   faqsVi: EstateFaqItem[];
   faqsEn: EstateFaqItem[];
+  references?: ArticleReference[];
   relatedEcosystemLinks: EstateInternalLink[];
 }

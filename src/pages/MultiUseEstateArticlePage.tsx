@@ -20,6 +20,9 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useSEO } from '../utils/useSEO.ts';
+import { resolveAbsoluteImageUrl } from '../utils/imageUrl.ts';
+import { ArticleCoverFigure } from '../components/ArticleCoverFigure.tsx';
+import { ArticleReferencesBlock } from '../components/ArticleReferencesBlock.tsx';
 import {
   getEstateArticleBySlug,
   getEstatePillarById,
@@ -95,7 +98,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
         '@type': 'Article',
         headline: isEn ? article.titleEn : article.titleVi,
         description: isEn ? article.excerptEn : article.excerptVi,
-        image: [`https://yeutrongcay.com${article.coverImage}`],
+        image: [resolveAbsoluteImageUrl(article.coverImage)],
         datePublished: article.lastUpdated,
         dateModified: article.lastUpdated,
         author: {
@@ -144,7 +147,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
     description: article ? (isEn ? article.excerptEn : article.excerptVi) : '',
     keywords: article ? article.tags : [],
     canonicalUrl,
-    ogImage: article ? `https://yeutrongcay.com${article.coverImage}` : undefined,
+    ogImage: article ? resolveAbsoluteImageUrl(article.coverImage) : undefined,
     ogType: 'article',
     publishedTime: article?.lastUpdated,
     modifiedTime: article?.lastUpdated,
@@ -258,13 +261,19 @@ export const MultiUseEstateArticlePage: React.FC = () => {
         </header>
 
         {/* Cover Image */}
-        <div className="rounded-3xl overflow-hidden border border-forest-200 dark:border-forest-800 shadow-md max-h-80 sm:max-h-96">
-          <img
-            src={article.coverImage}
-            alt={isEn ? article.titleEn : article.titleVi}
-            className="w-full h-full object-cover"
-          />
-        </div>
+        <ArticleCoverFigure
+          src={article.coverImage}
+          alt={
+            (isEn ? article.coverImageAltEn : article.coverImageAltVi) ||
+            (isEn ? article.titleEn : article.titleVi)
+          }
+          caption={isEn ? article.coverImageCaptionEn : article.coverImageCaptionVi}
+          credit={article.coverImageCredit}
+          license={article.coverImageLicense}
+          isEn={isEn}
+          className="rounded-3xl overflow-hidden border border-forest-200 dark:border-forest-800 shadow-md"
+          imgClassName="w-full max-h-80 sm:max-h-96 object-cover"
+        />
 
         {/* Executive Summary */}
         <section className="rounded-3xl p-5 sm:p-6 bg-teal-50/80 dark:bg-teal-950/30 border border-teal-200 dark:border-teal-800/70 space-y-2">
@@ -456,6 +465,9 @@ export const MultiUseEstateArticlePage: React.FC = () => {
           <ShieldAlert className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
           <p className="leading-relaxed">{isEn ? article.legalNoteEn : article.legalNoteVi}</p>
         </section>
+
+        {/* References */}
+        <ArticleReferencesBlock references={article.references} isEn={isEn} />
 
         {/* Related Articles */}
         {relatedArticles.length > 0 && (

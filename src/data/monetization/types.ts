@@ -17,6 +17,13 @@ export interface CategoryDefinition {
   seoKeywordsEn: string[];
 }
 
+export interface ArticleReference {
+  title: string;
+  url?: string;
+  source?: string;
+  publishedDate?: string;
+}
+
 export interface ArticleMetaSummary {
   id: string;
   slug: string;
@@ -35,6 +42,12 @@ export interface ArticleMetaSummary {
   isPillar: boolean;
   interactiveEngineId?: string;
   coverImage: string;
+  coverImageAltVi?: string;
+  coverImageAltEn?: string;
+  coverImageCaptionVi?: string;
+  coverImageCaptionEn?: string;
+  coverImageCredit?: string;
+  coverImageLicense?: string;
   tags: string[];
   directAnswerSnippetVi: string;
   directAnswerSnippetEn: string;
@@ -98,5 +111,6 @@ export interface ArticleFullContent extends ArticleMetaSummary {
   urbanSafetyNoticeVi?: string;
   urbanSafetyNoticeEn?: string;
   equipmentBOM?: BOMItem[];
+  references?: ArticleReference[];
   relatedArticleSlugs: string[];
 }

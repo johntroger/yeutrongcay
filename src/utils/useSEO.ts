@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { resolveAbsoluteImageUrl } from './imageUrl.ts';
 
 interface SEOProps {
   title: string;
@@ -53,11 +54,13 @@ export function useSEO({
     }
     canonicalLink.setAttribute('href', canonicalUrl);
 
+    const resolvedOgImage = resolveAbsoluteImageUrl(ogImage);
+
     // 4. OpenGraph Tags
     setMetaTag('property', 'og:title', title);
     setMetaTag('property', 'og:description', description);
     setMetaTag('property', 'og:url', canonicalUrl);
-    setMetaTag('property', 'og:image', ogImage);
+    setMetaTag('property', 'og:image', resolvedOgImage);
     setMetaTag('property', 'og:type', ogType);
     setMetaTag('property', 'og:site_name', 'Yêu Trồng Cây');
     setMetaTag('property', 'og:locale', 'vi_VN');
@@ -73,7 +76,7 @@ export function useSEO({
     setMetaTag('name', 'twitter:card', 'summary_large_image');
     setMetaTag('name', 'twitter:title', title);
     setMetaTag('name', 'twitter:description', description);
-    setMetaTag('name', 'twitter:image', ogImage);
+    setMetaTag('name', 'twitter:image', resolvedOgImage);
 
     // 7. Dynamic JSON-LD Structured Data (AEO & GEO Powerhouse)
     const injectedScriptIds: string[] = [];

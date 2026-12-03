@@ -2,6 +2,9 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import { useSEO } from '../../utils/useSEO.ts';
+import { resolveAbsoluteImageUrl } from '../../utils/imageUrl.ts';
+import { ArticleCoverFigure } from '../../components/ArticleCoverFigure.tsx';
+import { ArticleReferencesBlock } from '../../components/ArticleReferencesBlock.tsx';
 import {
   getFullArticle,
   getCategoryBySlug,
@@ -171,7 +174,7 @@ export const MonetizationArticlePage: React.FC = () => {
         '@type': 'Article',
         headline: isEn ? article.titleEn : article.titleVi,
         description: isEn ? article.excerptEn : article.excerptVi,
-        image: [article.coverImage],
+        image: [resolveAbsoluteImageUrl(article.coverImage)],
         datePublished: article.lastUpdated,
         dateModified: article.lastUpdated,
         author: {
@@ -239,7 +242,7 @@ export const MonetizationArticlePage: React.FC = () => {
       : 'Cẩm nang hướng dẫn chuyên sâu nông nghiệp đô thị sinh thái',
     keywords: article ? article.tags : [],
     canonicalUrl,
-    ogImage: article?.coverImage,
+    ogImage: article ? resolveAbsoluteImageUrl(article.coverImage) : undefined,
     ogType: 'article',
     publishedTime: article?.lastUpdated,
     modifiedTime: article?.lastUpdated,
@@ -535,14 +538,19 @@ export const MonetizationArticlePage: React.FC = () => {
           {/* ARTICLE CONTENT (9 COLS) */}
           <main className="lg:col-span-9 space-y-10">
             {/* ARTICLE COVER IMAGE */}
-            <div className="rounded-2xl overflow-hidden shadow-md max-h-[460px] bg-slate-100 dark:bg-slate-800">
-              <img
-                src={article.coverImage}
-                alt={isEn ? article.titleEn : article.titleVi}
-                className="w-full h-full object-cover"
-                loading="eager"
-              />
-            </div>
+            <ArticleCoverFigure
+              src={article.coverImage}
+              alt={
+                (isEn ? article.coverImageAltEn : article.coverImageAltVi) ||
+                (isEn ? article.titleEn : article.titleVi)
+              }
+              caption={isEn ? article.coverImageCaptionEn : article.coverImageCaptionVi}
+              credit={article.coverImageCredit}
+              license={article.coverImageLicense}
+              isEn={isEn}
+              className="rounded-2xl overflow-hidden shadow-md bg-slate-100 dark:bg-slate-800"
+              imgClassName="w-full max-h-[460px] object-cover"
+            />
 
             {/* BLOCK 1: DIRECT ANSWER BOX (AEO OPTIMIZED) */}
             <section
@@ -844,6 +852,9 @@ export const MonetizationArticlePage: React.FC = () => {
                 ))}
               </div>
             </section>
+
+            {/* BLOCK 4.5: REFERENCES */}
+            <ArticleReferencesBlock references={article.references} isEn={isEn} />
 
             {/* BLOCK 5: RELATED FIELD GUIDES (INTERNAL LINK MESH) */}
             {relatedArticles.length > 0 && (

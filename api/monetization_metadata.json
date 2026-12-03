@@ -1,156 +1,185 @@
 {
   "categories": {
+    "kiem-tien-tu-vuon": {
+      "title": "Kinh Tế Xanh & Nông Nghiệp Đô Thị Tuần Hoàn | Yêu Trồng Cây",
+      "description": "Cổng thông tin và bộ công cụ tính toán nông nghiệp đô thị: Vườn ươm nhân giống, chế biến sâu dược liệu, setup ban công, tuần hoàn rác trùn quế, rau mầm 7 ngày và cảm biến IoT.",
+      "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg"
+    },
     "vuon-uom-nhan-giong": {
       "title": "Vườn Ươm & Nhân Giống Vô Tính | Yêu Trồng Cây",
-      "description": "Làm chủ kỹ thuật nhân giống vô tính thực vật: giâm cành, chiết cành, ghép cành và phối trộn giá thể vô trùng 4D. Tạo 60 bầu cây F1 mỗi tháng.",
+      "description": "Chuyên mục làm chủ kỹ thuật nhân giống vô tính thực vật: giâm cành, chiết cành, ghép cành và phối trộn giá thể vô trùng vi sinh. Giúp người làm vườn đô thị tạo ra hàng chục cây giống thuần chủng mỗi tháng với tỷ lệ sống trên 95%.",
       "image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80"
     },
     "che-bien-sau-duoc-lieu": {
       "title": "Chế Biến Sâu & Dược Liệu Thủ Công | Yêu Trồng Cây",
-      "description": "Quy trình chuẩn hóa sản xuất siro ho thảo mộc Brix 63°, trà túi lọc sấy mộc và muối ngâm chân dược liệu tự nhiên không chất bảo quản.",
+      "description": "Quy trình chuẩn hóa sản xuất siro ho thảo mộc, trà túi lọc sấy mộc và muối ngâm chân dược liệu tự nhiên. Ứng dụng nguyên lý cân bằng độ ngọt Brix tự bảo quản và bảo toàn tinh dầu dược tính mà không dùng hóa chất bảo quản.",
       "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=1200&q=80"
     },
     "dich-vu-setup-ban-cong": {
-      "title": "Dịch Vụ Thiết Kế & Thi Công Vườn Ban Công | Yêu Trồng Cây",
-      "description": "Cẩm nang và CAD calculator thiết kế vườn ban công 3 tầng: Tải trọng an toàn <150kg/m², tối ưu DLI và tưới tự chảy không rò rỉ sàn.",
+      "title": "Dịch Vụ Thiết Kế & Thi Công Vườn | Yêu Trồng Cây",
+      "description": "Cung cấp cẩm nang và công cụ tính toán toàn diện cho dịch vụ thiết kế, cải tạo ban công chung cư và nhà phố. Tối ưu tích phân ánh sáng DLI, bảo đảm giới hạn tải trọng kiến trúc < 150kg/m² và hệ thống tưới tự chảy không rò rỉ.",
       "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80"
     },
     "kinh-te-tuan-hoan": {
       "title": "Kinh Tế Tuần Hoàn & Tái Chế Sinh Thái | Yêu Trồng Cây",
-      "description": "Kỹ thuật nuôi trùn quế căn hộ không mùi, ủ men vi sinh Bokashi khử mùi amoniac tuyệt đối và chế tạo than sinh học Biochar cố định carbon.",
+      "description": "Kỹ thuật nuôi trùn quế căn hộ, ủ men vi sinh Bokashi khử mùi amoniac tuyệt đối và chế tạo than sinh học Biochar. Giải pháp không phát thải rác hữu cơ, tự chủ 100% phân bón và thuốc bảo vệ sinh học cho khu vườn đô thị.",
       "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80"
     },
     "canh-tac-sieu-toc": {
-      "title": "Canh Tác Vi Mô & Siêu Thực Phẩm 7 Ngày | Yêu Trồng Cây",
-      "description": "Mô hình nông nghiệp vi mô năng suất cao thu hoạch sau 7 đến 10 ngày. Trồng mầm súp lơ xanh siêu Sulforaphane và nấm sò treo kệ tầng.",
+      "title": "Canh Tác Vi Mô & Siêu Thực Phẩm | Yêu Trồng Cây",
+      "description": "Mô hình nông nghiệp vi mô năng suất cao thu hoạch sau 7 đến 10 ngày. Trồng mầm súp lơ xanh giàu sulforaphane, mầm củ cải đỏ và nấm sò treo kệ tầng. Siêu lợi nhuận, chi phí đầu tư ban đầu thấp, thị trường bán kính 2km ổn định.",
       "image": "https://images.unsplash.com/photo-1557844352-761f2565b576?auto=format&fit=crop&w=1200&q=80"
     },
     "nong-nghiep-thong-minh": {
-      "title": "Nông Nghiệp Thông Minh & Tự Động Hóa IoT | Yêu Trồng Cây",
-      "description": "Ban công số: Tự ráp trạm cảm biến độ ẩm đất dung kháng ESP32, pin mặt trời 20W tự hành và kết nối Bác Sĩ Cây AI chi phí dưới 500k.",
+      "title": "Nông Nghiệp Thông Minh & Tự Động Hóa | Yêu Trồng Cây",
+      "description": "Ứng dụng vi điều khiển ESP32, cảm biến dung kháng chống ăn mòn, năng lượng mặt trời tự hành và thị giác máy tính AI. Giúp khu vườn tự duy trì sự sống ngay cả khi gia chủ vắng nhà cả tuần mà chi phí lắp ráp dưới 500k VNĐ.",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     }
   },
   "articles": {
     "vuon-uom-nhan-giong/nhan-giong-ban-cong-micro-nursery": {
-      "title": "Kỹ Thuật Nhân Giống Vô Tính Tại Gia (Micro-Nursery) | Yêu Trồng Cây",
-      "description": "Nhân giống vi mô tại ban công 2m² đòi hỏi kiểm soát giá thể vô trùng độ thoáng khí trên 25%, EC dưới 0.8 mS/cm và độ ẩm 85-90% trong 5 ngày đầu.",
-      "image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80"
+      "title": "Kỹ Thuật Nhân Giống Vô Tính Tại Gia: Biến 2m² Ban Công Thành Vườn Ươm 60 Bầu Cây F1 Mỗi Tháng | Yêu Trồng Cây",
+      "description": "Hướng dẫn toàn diện biến không gian nhỏ hẹp thành vườn ươm siêu hiệu suất. Tối ưu giá thể Perlite - Peat moss, kiểm soát độ ẩm tán lá và tạo nguồn cây thảo dược giống khỏe mạnh quanh năm.",
+      "image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "vuon-uom-nhan-giong/ky-thuat-giam-canh-dinh-lang-nep": {
-      "title": "Cách Giâm Cành Đinh Lăng Nếp Chuẩn Dược Liệu 100% Bén Rễ | Yêu Trồng Cây",
-      "description": "Chọn cành bánh tẻ màu nâu xám 15-18cm, cắt vát 45 độ sát đốt mắt lá, nhúng tro bếp khử trùng và giâm vào cát xơ dừa sạch tỷ lệ 1:1.",
-      "image": "https://images.unsplash.com/photo-1599685315640-9ceab2f58944?auto=format&fit=crop&w=1200&q=80"
+      "title": "Cách Giâm Cành Đinh Lăng Nếp Chuẩn Dược Liệu: 100% Bén Rễ Sau 14 Ngày | Yêu Trồng Cây",
+      "description": "Bí quyết nhân giống đinh lăng lá nhỏ nếp thơm - vị thuốc quý được ví như nhân sâm người nghèo. Tự tạo 20 bầu giống đinh lăng xanh tốt chỉ từ một bụi cây mẹ duy nhất.",
+      "image": "https://images.unsplash.com/photo-1599685315640-9ceab2f58944?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "vuon-uom-nhan-giong/chiet-canh-oi-le-bonsai-ban-cong": {
-      "title": "Kỹ Thuật Chiết Cành Ổi Lê Đài Loan Trong Bầu Xơ Dừa | Yêu Trồng Cây",
-      "description": "Khoanh bóc dải vỏ 1.5cm, cạo sạch màng tượng tầng cambium chống liền sẹo giả, bó bầu mụn dừa ẩm bọc kín và cắt hạ sau 25-30 ngày.",
-      "image": "https://images.unsplash.com/photo-1544077960-604201fe74bc?auto=format&fit=crop&w=1200&q=80"
+      "title": "Kỹ Thuật Chiết Cành Ổi Lê Đài Loan Trong Bầu Xơ Dừa: Vốn 5k Thu 65k Sau 30 Ngày | Yêu Trồng Cây",
+      "description": "Hướng dẫn chi tiết từng bước chiết cành ổi lê siêu trái ngay trên ban công. Cây giống giữ nguyên phẩm chất ngọt giòn của cây mẹ, cho trái bói ngay sau 4 tháng trồng chậu.",
+      "image": "https://images.unsplash.com/photo-1544077960-604201fe74bc?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "vuon-uom-nhan-giong/giam-canh-huong-thao-rosemary-khong-thoi-goc": {
-      "title": "Bí Quyết Giâm Cành Hương Thảo (Rosemary) Chống Thối Đen Cổ Rễ | Yêu Trồng Cây",
-      "description": "Cắt cành bánh tẻ 8-10cm, tuốt sạch lá 3cm gốc, ngâm nước pha 1 giọt oxy già tạo mụn sẹo sáp trắng 5 ngày trước khi cắm vào đá Perlite ẩm.",
-      "image": "https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?auto=format&fit=crop&w=1200&q=80"
+      "title": "Bí Quyết Giâm Cành Hương Thảo (Rosemary) Chống Thối Đen Cổ Rễ Bách Phát Bách Trúng | Yêu Trồng Cây",
+      "description": "Giải mã nguyên nhân hương thảo giâm cành hay bị đen thân chết yểu và quy trình 2 giai đoạn độc quyền giúp cành rosemary mọng tinh dầu bung rễ tua tủa sau 10 ngày.",
+      "image": "https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "che-bien-sau-duoc-lieu/che-bien-sau-siro-tra-thao-moc": {
-      "title": "Artisanal Herbalism: Chuẩn Hóa Sản Xuất Siro Ho & Trà Thảo Mộc | Yêu Trồng Cây",
-      "description": "Kiểm soát nồng độ chất khô hòa tan ở ngưỡng 62-65° Brix để tự bảo quản tự nhiên không hóa chất, chưng nhiệt độ dưới 80°C bảo tồn Carvacrol.",
-      "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=1200&q=80"
+      "title": "Artisanal Herbalism: Chuẩn Hóa Quy Trình Sản Xuất Siro Ho & Trà Thảo Mộc Đạt Chuẩn Dược Lý | Yêu Trồng Cây",
+      "description": "Cẩm nang tinh hoa biến vườn thảo dược ban công thành các dòng sản phẩm chăm sóc sức khỏe gia đình và kinh doanh nhỏ. Bí quyết nấu siro giữ nguyên tinh dầu không bị biến tính bởi nhiệt độ cao.",
+      "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "che-bien-sau-duoc-lieu/cach-nau-siro-hung-chanh-quat-duong-phen": {
-      "title": "Công Thức Nấu Siro Húng Chanh Quất Đường Phèn Chuẩn Dược | Yêu Trồng Cây",
-      "description": "200g húng chanh, 150g quất bỏ hạt, 250g đường phèn và 1 nhánh gừng nướng. Hấp cách thủy lửa liu riu 45 phút trị ho long đờm cho bé.",
-      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80"
+      "title": "Công Thức Nấu Siro Húng Chanh Quất Đường Phèn Chuẩn Dược Liệu Trị Ho Cho Trẻ Nhỏ | Yêu Trồng Cây",
+      "description": "Chi tiết từng thao tác nấu siro trị ho cho bé từ vườn húng chanh ban công. Vị thơm ngọt dịu bé thích mê, dứt cơn ho đêm và long đờm nhanh chóng mà không cần lạm dụng kháng sinh.",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "che-bien-sau-duoc-lieu/tu-lam-tra-tia-to-sa-chanh-say-lanh": {
-      "title": "Quy Trình Tự Làm Trà Tía Tô Sả Chanh Túi Lọc Sấy Mộc | Yêu Trồng Cây",
-      "description": "Lá tía tô thái sợi 1cm, sả thái lát 1mm, sấy đối lưu dưới 42°C trong 8 tiếng giữ nguyên sắc tố Anthocyanin và đóng túi lọc sợi bắp ngô PLA.",
-      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80"
+      "title": "Quy Trình Tự Làm Trà Tía Tô Sả Chanh Túi Lọc Sấy Mộc Giữ Trọn Dược Tính Tại Nhà | Yêu Trồng Cây",
+      "description": "Hướng dẫn tự chế biến trà túi lọc tía tô sả chanh thanh nhiệt, đẹp da và giải cảm từ vườn nhà. Đóng gói chuyên nghiệp, màu nước hồng tím ruby sang trọng và vị thơm thanh thoát.",
+      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "che-bien-sau-duoc-lieu/muoi-ngam-chan-thao-duoc-dinh-lang-la-lot": {
-      "title": "Tự Làm Muối Khoáng Ngâm Chân Dược Liệu Đinh Lăng Lá Lốt | Yêu Trồng Cây",
-      "description": "Muối biển thô, muối Epsom magie sulfat, bột lá lốt đinh lăng sao vàng hạ thổ và tinh dầu tràm gió giúp ngủ sâu, kích thích huyệt Dũng Tuyền.",
-      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80"
+      "title": "Tự Làm Muối Khoáng Ngâm Chân Dược Liệu Đinh Lăng Lá Lốt Giúp Ngủ Sâu & Giảm Đau Khớp | Yêu Trồng Cây",
+      "description": "Công thức phối trộn muối hạt biển thô, muối Epsom và bột thảo dược lá lốt, đinh lăng, gừng già. Món quà sức khỏe vô giá cho người lớn tuổi hay đau nhức xương khớp và người mất ngủ.",
+      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "dich-vu-setup-ban-cong/dich-vu-setup-tu-thuoc-ban-cong": {
-      "title": "Dịch Vụ Thiết Kế & Thi Công Tủ Thuốc Ban Công Tự Dưỡng | Yêu Trồng Cây",
-      "description": "Mô hình kinh doanh dịch vụ ban công chung cư: Tải trọng ướt an toàn <150kg/m², tối ưu phân tầng tán theo DLI và khay chân đệm EPDM chống thấm.",
-      "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80"
+      "title": "Dịch Vụ Thiết Kế & Thi Công \"Tủ Thuốc Ban Công Tự Dưỡng\": Mô Hình Kinh Doanh Cho Căn Hộ | Yêu Trồng Cây",
+      "description": "Cẩm nang chìa khóa trao tay khởi nghiệp dịch vụ tư vấn và lắp đặt vườn ban công dược liệu. Làm chủ phân tầng sinh thái 3 lớp, chống thấm sàn và cam kết sống 100% cho gia chủ bận rộn.",
+      "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "dich-vu-setup-ban-cong/trong-cay-ban-cong-huong-tay-chiu-nang-gat": {
-      "title": "Giải Pháp Thiết Kế Vườn Thảo Dược Ban Công Hướng Tây Nắng Gắt | Yêu Trồng Cây",
-      "description": "Dùng chậu cách nhiệt có lớp xốp bạc, phủ bổi mùn vỏ thông 3cm giảm bốc hơi 70% và bố trí hàng rào cây lá cứng cản nhiệt.",
-      "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&q=80"
+      "title": "Giải Pháp Thiết Kế Vườn Thảo Dược Cho Ban Công Hướng Tây Nắng Gắt Tầng Cao | Yêu Trồng Cây",
+      "description": "Cách biến ban công hướng Tây từ \"chảo lửa mùa hè\" thành ốc đảo thảo mộc xanh mát rợp bóng. Bí quyết bảo vệ rễ cây không bị luộc chín bởi nhiệt độ bê tông lên tới 48°C.",
+      "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "dich-vu-setup-ban-cong/cong-thuc-tron-dat-trong-rau-ban-cong-3-nam": {
-      "title": "Công Thức Trộn Đất Sống (Living Soil) Ban Công 3 Năm Không Thay Đất | Yêu Trồng Cây",
-      "description": "35% mùn hữu cơ đã xả chát, 35% đá Pumice và Perlite, 20% trấu hun nung chậm và 10% bột đá basalt bổ sung nấm rễ Mycorrhizae.",
-      "image": "https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=1200&q=80"
+      "title": "Công Thức Phối Trộn Đất Sống (Living Soil) Cho Ban Công 3 Năm Không Phải Thay Đất | Yêu Trồng Cây",
+      "description": "Chấm dứt nỗi ám ảnh khuân vác hàng chục bao đất nặng nhọc lên chung cư mỗi vụ trồng. Công thức đất sống tái tạo hữu cơ tự nhiên, càng trồng lâu đất càng phì nhiêu màu mỡ.",
+      "image": "https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "dich-vu-setup-ban-cong/he-thong-tuoi-nho-giot-ban-cong-khong-can-bom": {
-      "title": "Tự Lắp Hệ Thống Tưới Nhỏ Giọt Ban Công Tự Chảy Trọng Lực | Yêu Trồng Cây",
-      "description": "Đặt bình 20L cao 1m tạo áp suất tĩnh 0.1 bar, ống PE 8mm và béc nhỏ giọt xoáy ren điều chỉnh 1-2L/h, an toàn tuyệt đối không lo chập điện.",
-      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80"
+      "title": "Tự Lắp Hệ Thống Tưới Nhỏ Giọt Ban Công Tự Chảy Trọng Lực: Không Cần Bơm Điện | Yêu Trồng Cây",
+      "description": "Hướng dẫn tự chế hệ thống tưới nhỏ giọt tự động cho ban công bằng bình nước kê cao. Hoạt động bền bỉ, không tốn 1 xu tiền điện, không lo chập cháy và giữ ẩm hoàn hảo suốt kỳ nghỉ du lịch 10 ngày.",
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "kinh-te-tuan-hoan/kinh-te-tuan-hoan-nuoi-trun-que-ban-cong": {
-      "title": "Khép Kín Vòng Dinh Dưỡng: Biến Rác Nhà Bếp Thành Phân Trùn Quế | Yêu Trồng Cây",
-      "description": "Cân bằng tỷ lệ C:N 25:1 đến 30:1, phủ bìa carton vụn khử mùi amoniac, thu hoạch 12-15kg phân trùn đen mịn và 5L dịch trà trùn mỗi tháng.",
-      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80"
+      "title": "Khép Kín Vòng Dinh Dưỡng: Biến 100% Rác Thải Nhà Bếp Thành Phân Trùn Quế & Trà Trùn Vi Sinh | Yêu Trồng Cây",
+      "description": "Hướng dẫn toàn diện về kinh tế tuần hoàn quy mô hộ gia đình. Tái chế toàn bộ vỏ rau củ, bã cà phê thành phân trùn quế nguyên chất giàu acid humic và dịch trà trùn vi sinh siêu bổ dưỡng.",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "kinh-te-tuan-hoan/cach-nuoi-trun-que-thung-xop-trong-can-ho": {
-      "title": "Hướng Dẫn Nuôi Trùn Quế Thùng Xốp Trong Căn Hộ Tuyệt Đối Không Hôi | Yêu Trồng Cây",
-      "description": "Khoét lỗ thông hơi dán lưới chống ruồi giấm, đệm 5cm giấy báo ẩm, chôn rác theo góc luân phiên và luôn đậy kín khăn ẩm.",
-      "image": "https://images.unsplash.com/photo-1592417817098-8f3d69109853?auto=format&fit=crop&w=1200&q=80"
+      "title": "Hướng Dẫn Nuôi Trùn Quế Thùng Xốp Trong Căn Hộ Chung Cư Tuyệt Đối Không Có Mùi | Yêu Trồng Cây",
+      "description": "Giải pháp biến rác nhà bếp thành phân bón ngay dưới gầm tủ bếp hoặc góc ban công nhỏ. Không mùi hôi, không ruồi bọ, chi phí tự làm 0 đồng.",
+      "image": "https://images.unsplash.com/photo-1592417817098-8f3d69109853?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "kinh-te-tuan-hoan/u-rac-nha-bep-bang-men-bokashi-khong-hoi": {
-      "title": "Cách Làm Thùng Ủ Rác Nhà Bếp Bokashi Bằng Men Vi Sinh Bản Địa | Yêu Trồng Cây",
-      "description": "Lên men kỵ khí nhờ vi khuẩn Lactic hạ pH dưới 4.0, xử lý được cả cơm thịt cá thừa, xả dịch tưới vàng trong thơm mùi dấm 3 ngày/lần.",
-      "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80"
+      "title": "Cách Tự Làm Thùng Ủ Rác Nhà Bếp Bokashi Bằng Men Vi Sinh Bản Địa Thu Dịch Tưới | Yêu Trồng Cây",
+      "description": "Phương pháp ủ rác hữu cơ phong cách Nhật Bản dành riêng cho nhà phố. Lên men chua thơm dịu như dưa muối, không sinh mùi thối, xử lý được mọi loại thức ăn thừa kể cả dầu mỡ.",
+      "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "kinh-te-tuan-hoan/tu-lam-than-sinh-hoc-biochar-tai-gia": {
-      "title": "Cách Làm & Hoạt Hóa Than Sinh Học (Biochar) Từ Vỏ Trấu và Cành Khô | Yêu Trồng Cây",
-      "description": "Nung yếm khí TLUD không khói, dập nước khi than đỏ hồng và sạc vi sinh trong dịch trùn quế 7 ngày trước khi trộn vào đất trồng.",
-      "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80"
+      "title": "Cách Làm & Hoạt Hóa Than Sinh Học (Biochar) Từ Vỏ Trấu và Cành Cây Khô Cố Định Carbon | Yêu Trồng Cây",
+      "description": "Hướng dẫn chế tạo \"rạn san hô sinh học\" cho đất trồng từ cành cây tỉa bỏ và vỏ trấu. Giữ nước, giữ phân bón vĩnh viễn trong đất hàng trăm năm và khử độc tố kim loại nặng.",
+      "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "canh-tac-sieu-toc/rau-mam-microgreens-nam-an-do-thi": {
-      "title": "Nông Nghiệp Vi Mô Siêu Cao Sản: Khởi Nghiệp Rau Mầm & Nấm Sò 7 Ngày | Yêu Trồng Cây",
-      "description": "Mô hình xoay vòng vốn 7 ngày: 3 ngày ủ tối ép tạ 2kg và 4 ngày đón sáng quang hợp, đạt năng suất 1.2kg mầm súp lơ xanh/khay 1020.",
-      "image": "https://images.unsplash.com/photo-1557844352-761f2565b576?auto=format&fit=crop&w=1200&q=80"
+      "title": "Nông Nghiệp Vi Mô Siêu Cao Sản: Khởi Nghiệp Rau Mầm Dinh Dưỡng & Phôi Nấm Vòng Quay 7 Ngày | Yêu Trồng Cây",
+      "description": "Mô hình nông nghiệp đô thị có tốc độ thu hồi vốn nhanh nhất hiện nay. Tối ưu hóa 1m² kệ ban công để thu hoạch 4-6kg rau mầm siêu sạch và nấm sò tươi ngon mỗi tuần.",
+      "image": "https://images.unsplash.com/photo-1557844352-761f2565b576?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "canh-tac-sieu-toc/cach-trong-rau-mam-sup-lo-xanh-sulforaphane": {
-      "title": "Quy Trình Trồng Mầm Súp Lơ Xanh Siêu Sulforaphane Thu Hoạch 7 Ngày | Yêu Trồng Cây",
-      "description": "Ngâm hạt 4 tiếng nước ấm 45°C, gieo 30g/khay trên xơ dừa ẩm 2cm, đè tạ 2kg trong bóng tối 72 giờ và cắt mầm vào sáng sớm ngày thứ 7.",
-      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80"
+      "title": "Quy Trình Trồng Mầm Súp Lơ Xanh Siêu Sulforaphane Thu Hoạch Chuẩn 7 Ngày | Yêu Trồng Cây",
+      "description": "Chi tiết từng giờ trong chu kỳ 7 ngày biến 30g hạt giống súp lơ thành nửa ký rau mầm dinh dưỡng thượng hạng. Mẹo giữ mầm giòn rụm không bị dập úng.",
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "canh-tac-sieu-toc/trong-nam-so-nam-bao-ngu-ke-ban-cong": {
-      "title": "Kinh Nghiệm Treo 20 Bịch Phôi Nấm Sò Ban Công Thu 2kg/Tuần | Yêu Trồng Cây",
-      "description": "Treo dây dù góc râm mát kín gió, rạch 4 vết chéo 3cm so le, xịt sương ẩm 85% ngày 3 lần và nhổ trọn gốc cụm khi mép nấm phẳng.",
-      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+      "title": "Kinh Nghiệm Treo 20 Bịch Phôi Nấm Sò Tại Ban Công: Thu Hoạch 2kg Nấm Tươi Mỗi Tuần | Yêu Trồng Cây",
+      "description": "Cách biến góc chết ẩm tối ở ban công thành trang trại nấm sò mini. Phôi nấm sinh trưởng thần tốc, bung tán xòe quạt trắng ngần thơm ngon chỉ sau 5 ngày mở nắp.",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "canh-tac-sieu-toc/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km": {
-      "title": "Kế Hoạch Khởi Nghiệp Rau Mầm Ăn Dặm Bán Kính 2km Chung Cư | Yêu Trồng Cây",
-      "description": "Gói thuê bao Subscription giao 2 hộp/tuần giá 60k/tuần, cắt trước khi giao 30 phút, tỷ suất lợi nhuận ròng trên 65%.",
-      "image": "https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=1200&q=80"
+      "title": "Kế Hoạch Khởi Nghiệp Rau Mầm Ăn Dặm: Cung Cấp Cho Cư Dân Bán Kính 2km | Yêu Trồng Cây",
+      "description": "Chiến lược kinh doanh rau mầm vi mô siêu lợi nhuận dành cho các mẹ bỉm sữa và người yêu nông nghiệp đô thị. Tự tạo thu nhập 5-8 triệu/tháng từ 15 khách hàng thân thiết trong cùng khu đô thị.",
+      "image": "https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "nong-nghiep-thong-minh/cam-bien-iot-tu-dong-hoa-ban-cong": {
-      "title": "Nông Nghiệp Số Ban Công: Tự Ráp Trạm Cảm Biến IoT & Năng Lượng Mặt Trời | Yêu Trồng Cây",
-      "description": "ESP32 kết nối Wi-Fi, cảm biến dung kháng v1.2 chống ăn mòn, pin mặt trời 20W và bơm màng 12V, tự động gửi cảnh báo về Telegram.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+      "title": "Nông Nghiệp Số Ban Công: Tự Ráp Hệ Thống Cảm Biến IoT Siêu Rẻ & Tự Động Hóa Vi Khí Hậu | Yêu Trồng Cây",
+      "description": "Biến khu vườn ban công thành hệ sinh thái tự động thông minh với chi phí dưới 500.000đ. Tự động đo độ ẩm đất, kích hoạt bơm nhỏ giọt và báo cáo sức khỏe cây trồng trực tiếp về điện thoại.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "nong-nghiep-thong-minh/tu-che-cam-bien-do-am-dat-esp32": {
-      "title": "Hướng Dẫn Tự Làm Cảm Biến Độ Ẩm Đất ESP32 Dưới 100k Báo Smartphone | Yêu Trồng Cây",
-      "description": "Nối cảm biến dung kháng vào GPIO 34 (ADC1), nạp firmware đọc ADC và kết nối Telegram Bot báo tin nhắn khi đất khô dưới 30%.",
-      "image": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?auto=format&fit=crop&w=1200&q=80"
+      "title": "Hướng Dẫn Tự Làm Cảm Biến Độ Ẩm Đất Dung Kháng ESP32 Chi Phí Dưới 100k Báo Smartphone | Yêu Trồng Cây",
+      "description": "Tự chế tạo thiết bị đo độ ẩm đất thông minh kết nối Wi-Fi trong 30 phút. Nhận thông báo \"Cây Đinh Lăng đang khát nước\" kèm tỷ lệ % độ ẩm ngay trên điện thoại của bạn.",
+      "image": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "nong-nghiep-thong-minh/den-led-quang-hop-full-spectrum-cho-can-ho": {
-      "title": "Cách Chọn Đèn LED Quang Hợp Căn Hộ Thiếu Sáng: Đo PPFD & DLI | Yêu Trồng Cây",
-      "description": "Chip LED toàn phổ 4000K kết hợp đỏ sâu 660nm, treo cách ngọn 35cm đạt PPFD 150-250 µmol/m²/s, hẹn giờ 12-14 giờ/ngày.",
-      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=1200&q=80"
+      "title": "Cách Chọn Đèn LED Quang Hợp Cho Căn Hộ Thiếu Sáng: Đo PPFD & DLI Thực Tế | Yêu Trồng Cây",
+      "description": "Giải pháp cứu cánh cho những ban công hướng Bắc hoặc căn hộ bị tòa nhà chọc trời che khuất ánh sáng. Cách tính toán công suất đèn và số giờ bật để cây phát triển sum suê như ngoài trời.",
+      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     },
     "nong-nghiep-thong-minh/nhan-dien-sau-benh-bang-ai-bac-si-cay": {
-      "title": "Ứng Dụng AI Thị Giác Máy Tính Nhận Diện Sớm Bệnh Lá & Kê Đơn Sinh Học | Yêu Trồng Cây",
-      "description": "Mô hình MobileNetV3 nhận diện chính xác 94% bệnh vàng lá, rệp sáp, nhện đỏ chích hút và đề xuất phác đồ dầu neem nhũ hóa bồ hòn an toàn.",
-      "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=1200&q=80"
+      "title": "Ứng Dụng Thị Giác Máy Tính AI Nhận Diện Sớm Bệnh Vàng Lá, Rệp Sáp & Thiếu Dinh Dưỡng | Yêu Trồng Cây",
+      "description": "Hướng dẫn sử dụng công cụ Bác Sĩ Cây AI của Yêu Trồng Cây để chẩn đoán chính xác bệnh cây chỉ qua 1 bức ảnh chụp điện thoại. Kê đơn thuốc sinh học an toàn không độc hại cho gia đình.",
+      "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
     }
   }
 }
