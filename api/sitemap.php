@@ -92,6 +92,12 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/bds-da-dung',
+        'changefreq' => 'weekly',
+        'priority'   => '0.9',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/about',
         'changefreq' => 'monthly',
         'priority'   => '0.8',
@@ -180,6 +186,24 @@ foreach ($plants as $plant) {
     echo "    <changefreq>weekly</changefreq>\n";
     echo "    <priority>0.8</priority>\n";
     echo "  </url>\n";
+}
+
+// Xuất các bài viết chuyên sâu Bất Động Sản Đa Dụng
+$bdsMetaFile = __DIR__ . '/bds_metadata.json';
+if (file_exists($bdsMetaFile)) {
+    $bdsData = json_decode(file_get_contents($bdsMetaFile), true);
+    if (is_array($bdsData)) {
+        foreach ($bdsData as $routeKey => $meta) {
+            if ($routeKey === 'bds-da-dung') continue;
+            $loc = $baseUrl . '/' . ltrim($routeKey, '/');
+            echo "  <url>\n";
+            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
+            echo "    <lastmod>" . $today . "</lastmod>\n";
+            echo "    <changefreq>weekly</changefreq>\n";
+            echo "    <priority>0.8</priority>\n";
+            echo "  </url>\n";
+        }
+    }
 }
 
 echo '</urlset>' . "\n";

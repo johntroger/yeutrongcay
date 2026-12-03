@@ -22,7 +22,8 @@ import {
   LogOut,
   Settings,
   Coins,
-  Home
+  Home,
+  Landmark
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -428,16 +429,16 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span>{t('nav.clinic')}</span>
             </Link>
 
-            {/* Lịch Nông Vụ Đô Thị 3 Miền (H4) */}
+            {/* Bất Động Sản Đa Dụng (Thay thế Lịch Nông Vụ trên menu chính) */}
             <Link
-              to="/lich-nong-vu"
+              to="/bds-da-dung"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/60 text-teal-900 dark:text-teal-300 flex items-center gap-1.5 border border-teal-200 dark:border-teal-800/60 transition shadow-2xs"
-              title={isEn ? 'Seasonal Urban Farming Calendar' : 'Lịch nông vụ đô thị 3 miền chuẩn tiết khí'}
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/60 text-teal-900 dark:text-teal-300 flex items-center gap-1.5 border border-teal-200 dark:border-teal-800/60 transition shadow-2xs shrink-0"
+              title={t('nav.multiUseEstateFull')}
             >
-              <Calendar className="w-4 h-4 text-teal-600 dark:text-teal-400" />
-              <span>{isEn ? 'Calendar' : 'Lịch Nông Vụ'}</span>
+              <Landmark className="w-4 h-4 text-teal-600 dark:text-teal-400" />
+              <span>{t('nav.multiUseEstate')}</span>
             </Link>
 
             {/* Kinh Tế Xanh (Kiếm Tiền Từ Vườn) */}
@@ -813,6 +814,33 @@ export const Navbar: React.FC<NavbarProps> = ({
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
                       {isEn ? 'Instant vision diagnosis & organic recipes' : 'Chẩn đoán ảnh bệnh & phác đồ hữu cơ H15'}
+                    </p>
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
+              </Link>
+
+              {/* Bất Động Sản Đa Dụng */}
+              <Link
+                to="/bds-da-dung"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setIsMenuOpen(false)}
+                className="p-3 rounded-2xl bg-forest-50/60 hover:bg-forest-100/80 dark:bg-charcoal-800/80 dark:hover:bg-charcoal-700 border border-forest-100 dark:border-forest-700/60 flex items-center justify-between transition group"
+              >
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-9 h-9 rounded-xl bg-teal-700 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                    <Landmark className="w-4 h-4 text-white" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
+                        {t('nav.multiUseEstate')}
+                      </span>
+                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">Chuyên sâu</span>
+                    </div>
+                    <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
+                      {isEn ? 'Multi-purpose land law, eco-farmstay & ROI models' : 'Pháp lý Điều 218, farmstay sinh thái & dòng tiền'}
                     </p>
                   </div>
                 </div>

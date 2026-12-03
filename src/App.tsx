@@ -30,6 +30,8 @@ const PublicProfilePage = lazy(() => import('./pages/PublicProfilePage.tsx').the
 const MonetizationCategoryPage = lazy(() => import('./pages/monetization/MonetizationCategoryPage.tsx').then((m) => ({ default: m.MonetizationCategoryPage })));
 const MyGardenModal = lazy(() => import('./components/MyGardenModal.tsx').then((m) => ({ default: m.MyGardenModal })));
 const MonetizationArticlePage = lazy(() => import('./pages/monetization/MonetizationArticlePage.tsx').then((m) => ({ default: m.MonetizationArticlePage })));
+const MultiUseEstatePage = lazy(() => import('./pages/MultiUseEstatePage.tsx').then((m) => ({ default: m.MultiUseEstatePage })));
+const MultiUseEstateArticlePage = lazy(() => import('./pages/MultiUseEstateArticlePage.tsx').then((m) => ({ default: m.MultiUseEstateArticlePage })));
 
 // Loading fallback chuẩn botanical cho Suspense
 function PageLoadingFallback({ isEn }: { isEn: boolean }) {
@@ -187,6 +189,10 @@ export default function App() {
       document.title = isEn
         ? 'Urban Garden Economics & Monetization | Yeu Trong Cay'
         : 'Kinh Tế Vườn Ban Công & Khởi Nghiệp Xanh | Yêu Trồng Cây';
+    } else if (path === '/bds-da-dung') {
+      document.title = isEn
+        ? 'Multi-Use Ecological Real Estate | Yeu Trong Cay'
+        : 'Bất Động Sản Đa Dụng & Sinh Thái | Yêu Trồng Cây';
     }
 
   }, [location.pathname, isEn]);
@@ -396,6 +402,8 @@ export default function App() {
             <Route path="/trao-doi-cay" element={<SwapPage />} />
             <Route path="/bac-si-cay-trong" element={<ClinicPage />} />
             <Route path="/kiem-tien-tu-vuon" element={<MonetizationPage />} />
+            <Route path="/bds-da-dung" element={<MultiUseEstatePage />} />
+            <Route path="/bds-da-dung/:slug" element={<MultiUseEstateArticlePage />} />
             <Route path="/web3-sandbox" element={<Web3Page />} />
             <Route path="/lien-he" element={<ContactPage />} />
             <Route path="/about" element={<AboutPage />} />

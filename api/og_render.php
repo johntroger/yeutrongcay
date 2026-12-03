@@ -30,6 +30,15 @@ if (!empty($route)) {
             $monetizationItem = $metaData['categories'][$route];
         }
     }
+    if (!$monetizationItem) {
+        $bdsMetaFile = __DIR__ . '/bds_metadata.json';
+        if (file_exists($bdsMetaFile)) {
+            $bdsData = json_decode(file_get_contents($bdsMetaFile), true);
+            if (!empty($bdsData[$route])) {
+                $monetizationItem = $bdsData[$route];
+            }
+        }
+    }
 }
 
 $plant = null;
