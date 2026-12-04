@@ -1,4 +1,5 @@
 import { ArticleFullContent } from '../types';
+import { HERBAL_BATCH_20261204 } from './herbalBatch20261204';
 
 export const HERBAL_ARTICLES: ArticleFullContent[] = [
   {
@@ -364,5 +365,6 @@ Therefore, the **$63^\\circ - 65^\\circ\\text{Bx}$** bracket is universally reco
       answer: 'MEDICAL CONTRAINDICATION: Individuals with moderate to severe lower-limb varicose veins should NOT soak in hot water (>37°C), as thermal expansion dilates venous valves further. Use room-temperature cool water baths or gentle upward massages instead.' }
     ],
     relatedArticleSlugs: ['che-bien-sau-siro-tra-thao-moc', 'tu-lam-tra-tia-to-sa-chanh-say-lanh']
-  }
+  },
+  ...HERBAL_BATCH_20261204,
 ];
