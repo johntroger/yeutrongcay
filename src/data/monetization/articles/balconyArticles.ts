@@ -1,4 +1,5 @@
 import { ArticleFullContent } from '../types';
+import { BALCONY_BATCH_20261204 } from './balconyBatch20261204';
 
 export const BALCONY_ARTICLES: ArticleFullContent[] = [
   {
@@ -335,5 +336,6 @@ Our **"Urban Balcony Living Apothecary"** package addresses these headaches comp
       answer: 'YES, provided the tea is strained through a 100-mesh fine cloth filter prior to pouring to eliminate suspended solids that could foul micro-dripper orifices.' }
     ],
     relatedArticleSlugs: ['dich-vu-setup-tu-thuoc-ban-cong', 'trong-cay-ban-cong-huong-tay-chiu-nang-gat']
-  }
+  },
+  ...BALCONY_BATCH_20261204,
 ];
