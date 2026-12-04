@@ -22,6 +22,7 @@ const MonetizationPage = lazy(() => import('./pages/MonetizationPage.tsx').then(
 const Web3Page = lazy(() => import('./pages/Web3Page.tsx').then((m) => ({ default: m.Web3Page })));
 const ContactPage = lazy(() => import('./pages/ContactPage.tsx').then((m) => ({ default: m.ContactPage })));
 const AboutPage = lazy(() => import('./pages/AboutPage.tsx').then((m) => ({ default: m.AboutPage })));
+const FounderPage = lazy(() => import('./pages/FounderPage.tsx').then((m) => ({ default: m.FounderPage })));
 const GardenPage = lazy(() => import('./pages/GardenPage.tsx').then((m) => ({ default: m.GardenPage })));
 const PlantDetailPage = lazy(() => import('./pages/PlantDetailPage.tsx').then((m) => ({ default: m.PlantDetailPage })));
 const AdminPage = lazy(() => import('./pages/AdminPage.tsx').then((m) => ({ default: m.AdminPage })));
@@ -177,6 +178,10 @@ export default function App() {
       document.title = isEn
         ? 'About Yeu Trong Cay | Native Botanical Archive & Digital Ecology'
         : 'Giới Thiệu Yêu Trồng Cây | Kho Tri Thức Cây Bản Địa & Nông Nghiệp Số';
+    } else if (path === '/founder' || path === '/nha-sang-lap') {
+      document.title = isEn
+        ? 'Tran Thanh Tung, MBA — Founder & Admin | Yeu Trong Cay'
+        : 'ThS. Trần Thanh Tùng — Nhà Sáng Lập & Quản Trị | Yêu Trồng Cây';
     } else if (path === '/web3-sandbox') {
       document.title = isEn
         ? 'Digital Plant Passport Web3 Sandbox | Yeu Trong Cay'
@@ -407,6 +412,8 @@ export default function App() {
             <Route path="/web3-sandbox" element={<Web3Page />} />
             <Route path="/lien-he" element={<ContactPage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/founder" element={<FounderPage />} />
+            <Route path="/nha-sang-lap" element={<Navigate to="/founder" replace />} />
             <Route path="/lich-nong-vu" element={<SeasonalCalendarPage />} />
             <Route path="/admin" element={<AdminPage />} />
 

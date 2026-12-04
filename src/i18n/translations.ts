@@ -385,6 +385,7 @@ export const translations = {
       allRightsReserved: 'Bản quyền nội dung thuộc về Dự án Sinh Thái Yêu Trồng Cây. Thiết kế vì một Việt Nam xanh.',
       privacyLink: 'Quy chế & Miễn trừ y tế',
       aboutLink: 'Giới thiệu dự án',
+      founderLink: 'Nhà sáng lập & Admin',
       contactLink: 'Liên hệ ban biên tập',
     },
     modals: {
@@ -818,6 +819,7 @@ export const translations = {
       allRightsReserved: 'Content Copyright © Yeu Trong Cay Ecological Project. Designed for a greener future.',
       privacyLink: 'Terms & Medical Disclaimer',
       aboutLink: 'About Us',
+      founderLink: 'Founder & Admin',
       contactLink: 'Contact Editorial Team',
     },
     modals: {
