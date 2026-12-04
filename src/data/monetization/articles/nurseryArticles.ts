@@ -1,4 +1,5 @@
 import { ArticleFullContent } from '../types';
+import { NURSERY_BATCH_20261204 } from './nurseryBatch20261204';
 
 export const NURSERY_ARTICLES: ArticleFullContent[] = [
   {
@@ -19,7 +20,7 @@ export const NURSERY_ARTICLES: ArticleFullContent[] = [
     isPillar: true,
     interactiveEngineId: 'substrate-mixer',
     coverImage: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80',
-    tags: ['Nhân giống', 'Giâm cành', 'Vườn ươm đô thị', 'Giá thể vô trùng', 'Micro-Nursery'],
+    tags: ['Bắt đầu vườn ươm', 'Getting started', 'Nhân giống', 'Giâm cành', 'Vườn ươm đô thị', 'Giá thể vô trùng', 'Micro-Nursery'],
     directAnswerSnippetVi: 'Nhân giống vi mô tại ban công 2m² đòi hỏi kiểm soát 3 yếu tố cốt lõi: giá thể vô trùng độ thoáng khí trên 25%, độ dẫn điện EC dưới 0.8 mS/cm để bảo vệ mô phân sinh rễ non, và duy trì độ ẩm không khí 85-90% trong 5 ngày đầu. Với kệ 3 tầng, bạn có thể sản xuất đều đặn 60 bầu ươm F1 chất lượng cao mỗi tháng.',
     directAnswerSnippetEn: 'Balcony micro-nursery on a 2sqm footprint requires 3 core pillars: sterile substrate with aeration porosity over 25%, electrical conductivity EC below 0.8 mS/cm to prevent osmotic shock in nascent root tips, and relative humidity of 85-90% during the first 5 critical days. A 3-tier rack consistently yields 60 premium saplings monthly.',
     scientificData: {
@@ -225,7 +226,7 @@ Our 4D Substrate Framework establishes four protective barriers:
     coverImageCaptionEn: 'AI illustration of ming aralia propagation; not actual trial results or evidence of rooting success.',
     coverImageCredit: 'Yêu Trồng Cây · OpenAI ImageGen',
     coverImageLicense: 'AI-generated editorial illustration',
-    tags: ['Đinh lăng nếp', 'Giâm cành thảo dược', 'Cây thuốc ban công'],
+    tags: ['Nhân giống theo từng cây', 'Plant-by-plant guides', 'Đinh lăng nếp', 'Giâm cành thảo dược', 'Cây thuốc ban công'],
     directAnswerSnippetVi: 'Để giâm cành đinh lăng nếp đạt 100% tỷ lệ sống sau 14 ngày: chọn cành bánh tẻ có vỏ màu nâu xám dài 15-18cm, cắt vát 45 độ sát đốt mắt lá, nhúng đầu cắt vào tro bếp hoai để sát trùng, và cắm vào giá thể cát sạch trộn mụn dừa xả chát tỷ lệ 1:1 trong bóng râm.',
     directAnswerSnippetEn: 'To achieve 100% rooting success with medicinal Polyscias fruticosa in 14 days: select 15-18cm semi-hardwood cuttings with greyish-brown bark, cut at a clean 45-degree angle below a node, seal with wood ash, and plant in a 1:1 clean sand and washed coco coir mix in shaded light.',
     scientificData: {
@@ -288,7 +289,7 @@ Our 4D Substrate Framework establishes four protective barriers:
     coverImageCaptionEn: 'AI illustration of guava air-layering; it does not verify cultivar identity, rooting time or business returns.',
     coverImageCredit: 'Yêu Trồng Cây · OpenAI ImageGen',
     coverImageLicense: 'AI-generated editorial illustration',
-    tags: ['Chiết cành', 'Ổi lê Đài Loan', 'Cây ăn trái ban công', 'Nhân giống vô tính'],
+    tags: ['Nhân giống theo từng cây', 'Plant-by-plant guides', 'Chiết cành', 'Ổi lê Đài Loan', 'Cây ăn trái ban công', 'Nhân giống vô tính'],
     directAnswerSnippetVi: 'Chiết cành ổi lê ban công thành công 100% nhờ 3 bước chuẩn: khoanh bóc dải vỏ 1.5cm rồi dùng sống dao cạo sạch lớp màng tượng tầng cambium trơn trượt để ngăn liền sẹo giả; bó bầu bằng mụn dừa ẩm bọc nylon kín khí; sau 25-30 ngày khi rễ chuyển từ màu trắng sang vàng ngà thì cắt hạ cây.',
     directAnswerSnippetEn: 'Guava air-layering achieves 100% success through 3 vital steps: strip a 1.5cm bark ring and thoroughly scrape off the slippery cambium film to prevent false bridge healing; wrap tightly with moist washed coco peat sealed with plastic; harvest after 25-30 days once white root mass turns golden ivory.',
     scientificData: {
@@ -350,7 +351,7 @@ Our 4D Substrate Framework establishes four protective barriers:
     coverImageCaptionEn: 'AI illustration of rosemary propagation; not an experimental photograph or evidence of survival rates.',
     coverImageCredit: 'Yêu Trồng Cây · OpenAI ImageGen',
     coverImageLicense: 'AI-generated editorial illustration',
-    tags: ['Hương thảo', 'Rosemary', 'Giâm cành thảo mộc', 'Chống thối đen'],
+    tags: ['Nhân giống theo từng cây', 'Plant-by-plant guides', 'Hương thảo', 'Rosemary', 'Giâm cành thảo mộc', 'Chống thối đen'],
     directAnswerSnippetVi: 'Để cành hương thảo không bị thối đen khi giâm: chỉ lấy cành bánh tẻ màu xanh chuyển nâu dài 8-10cm, dùng dao mổ cắt vát không dập vỏ, tuốt sạch lá 3cm phần gốc, ngâm cuống vào cốc nước sạch pha 1 giọt oxy già trong 5 ngày để hình thành mụn sẹo sáp trắng trước khi cắm vào 100% đá Perlite ẩm.',
     directAnswerSnippetEn: 'To prevent black rot in rosemary cuttings: harvest 8-10cm semi-woody stems using an ultra-sharp razor without bruising bark, strip the bottom 3cm of needle leaves, suspend stem tips in filtered water with 1 drop of 3% hydrogen peroxide for 5 days until white callus beads appear, then transfer to 100% damp perlite.',
     scientificData: {
@@ -388,5 +389,6 @@ Our 4D Substrate Framework establishes four protective barriers:
       answer: 'Absolutely NOT. Rosemary foliage requires dry circulating air. Enclosed domes condense water droplets onto needle leaves, provoking instant leaf drop and black mold necrosis within 48 hours.' }
     ],
     relatedArticleSlugs: ['nhan-giong-ban-cong-micro-nursery', 'ky-thuat-giam-canh-dinh-lang-nep']
-  }
+  },
+  ...NURSERY_BATCH_20261204,
 ];
