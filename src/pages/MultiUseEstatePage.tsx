@@ -56,8 +56,8 @@ export const MultiUseEstatePage: React.FC = () => {
       ? 'Multi-Use Ecological Real Estate & Land Law 2024 | Yeu Trong Cay'
       : 'Bất Động Sản Đa Dụng & Sinh Thái (Luật Đất Đai 2024) | Yêu Trồng Cây',
     description: isEn
-      ? 'In-depth research hub on multi-purpose land law (Article 218), herbal farmstay cashflow, permaculture eco-architecture, agroforestry carbon, and CAPEX/OPEX due diligence.'
-      : 'Chuyên trang nghiên cứu Bất động sản đa dụng: Pháp lý Điều 218 Luật Đất đai 2024, mô hình Farmstay dược liệu, kiến trúc Permaculture, kinh tế vườn rừng & thẩm định tài chính.',
+      ? 'Explore multi-purpose land law, operating models, ecological design, agroforestry, finance, customer development, and operating partnerships.'
+      : 'Chuyên trang Bất động sản đa dụng: pháp lý, mô hình khai thác, kiến trúc sinh thái, kinh tế vườn rừng, tài chính, phát triển khách hàng và hợp tác vận hành.',
     canonicalUrl: 'https://yeutrongcay.com/bds-da-dung',
     ogImage: 'https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg',
     ogType: 'website',
@@ -85,8 +85,8 @@ export const MultiUseEstatePage: React.FC = () => {
         '@type': 'CollectionPage',
         name: isEn ? 'Multi-Use Ecological Real Estate Hub' : 'Chuyên Trang Nghiên Cứu Bất Động Sản Đa Dụng',
         description: isEn
-          ? '5 research pillars, validated field studies, legal checker and ROI simulator.'
-          : '5 trụ cột nghiên cứu chuyên sâu, bài phân tích thực chứng và bộ công cụ tra cứu pháp lý & dòng tiền.',
+          ? `${ESTATE_PILLARS.length} research pillars with articles, practical guides, a legal checker and a cashflow simulator.`
+          : `${ESTATE_PILLARS.length} trụ cột nghiên cứu với bài phân tích, hướng dẫn thực hành và công cụ tham khảo pháp lý & dòng tiền.`,
         url: 'https://yeutrongcay.com/bds-da-dung',
       },
     ],
@@ -131,8 +131,8 @@ export const MultiUseEstatePage: React.FC = () => {
 
             <p className="text-sm sm:text-base text-forest-200 max-w-2xl leading-relaxed">
               {isEn
-                ? 'Bridging Article 218 multi-purpose land legality, herbal farmstay economics, permaculture architecture, and agroforestry carbon value — engineered for real-world cashflow.'
-                : 'Hệ thống hóa tri thức chuyên sâu về đất kết hợp đa mục đích (Điều 218), mô hình Farmstay dược liệu, kiến trúc Permaculture tháo lắp, kinh tế vườn rừng và thẩm định CAPEX/OPEX.'}
+                ? 'Explore land law, operating models, ecological design, agroforestry and finance, alongside market research, customer development and operating partnerships.'
+                : 'Hệ thống hóa kiến thức về pháp lý đất đai, mô hình khai thác, kiến trúc sinh thái, kinh tế vườn rừng và tài chính; mở rộng sang thị trường, phát triển khách hàng và hợp tác vận hành.'}
             </p>
 
             <div className="flex flex-wrap gap-3 pt-2">
@@ -141,7 +141,7 @@ export const MultiUseEstatePage: React.FC = () => {
                 className="px-4 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-forest-950 font-bold text-xs sm:text-sm inline-flex items-center gap-2 transition shadow-md"
               >
                 <BookOpen className="w-4 h-4" />
-                <span>{isEn ? 'Read Research Papers' : 'Đọc 5 Bài Nghiên Cứu Nền Tảng'}</span>
+                <span>{isEn ? 'Browse Articles & Guides' : 'Đọc Bài Phân Tích & Hướng Dẫn'}</span>
               </a>
               <a
                 href="#interactive-tools"
@@ -156,7 +156,7 @@ export const MultiUseEstatePage: React.FC = () => {
           {/* Stats Box */}
           <div className="lg:col-span-4 grid grid-cols-2 gap-3">
             <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
-              <p className="text-2xl font-extrabold font-mono text-teal-300">5</p>
+              <p className="text-2xl font-extrabold font-mono text-teal-300">{ESTATE_PILLARS.length}</p>
               <p className="text-xs text-forest-200 mt-1">
                 {isEn ? 'Core Research Pillars' : 'Trụ cột nghiên cứu chuyên sâu'}
               </p>
@@ -194,8 +194,8 @@ export const MultiUseEstatePage: React.FC = () => {
               </h2>
               <p className="text-xs sm:text-sm text-forest-600 dark:text-forest-400 mt-1">
                 {isEn
-                  ? 'Select one of the 5 pillars below to filter research papers.'
-                  : 'Lọc theo 5 trụ cột từ pháp lý đất đa mục đích đến kiến trúc, vườn rừng và dòng tiền.'}
+                  ? `Select one of the ${ESTATE_PILLARS.length} pillars below to filter articles and guides.`
+                  : `Lọc theo ${ESTATE_PILLARS.length} trụ cột về pháp lý, mô hình, kiến trúc, vườn rừng, tài chính, thị trường và vận hành.`}
               </p>
             </div>
 
@@ -211,11 +211,12 @@ export const MultiUseEstatePage: React.FC = () => {
             </div>
           </div>
 
-          {/* 5 Pillar Filter Pills */}
+          {/* Pillar Filter Pills */}
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={() => setSelectedPillar('all')}
+              aria-pressed={selectedPillar === 'all'}
               className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition ${
                 selectedPillar === 'all'
                   ? 'bg-forest-900 text-white border-forest-900 dark:bg-teal-600 dark:border-teal-500'
@@ -229,6 +230,7 @@ export const MultiUseEstatePage: React.FC = () => {
                 key={pillar.id}
                 type="button"
                 onClick={() => setSelectedPillar(pillar.id)}
+                aria-pressed={selectedPillar === pillar.id}
                 className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition ${
                   selectedPillar === pillar.id
                     ? 'bg-teal-700 text-white border-teal-700 dark:bg-teal-600 dark:border-teal-500'
@@ -298,7 +300,11 @@ export const MultiUseEstatePage: React.FC = () => {
             </div>
           ) : (
             <div className="p-10 text-center bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-forest-800 text-sm text-forest-600 dark:text-forest-400">
-              {isEn ? 'No matching research articles found.' : 'Không tìm thấy bài nghiên cứu phù hợp với từ khóa.'}
+              {selectedPillar !== 'all' && !ESTATE_ARTICLES.some((article) => article.pillarId === selectedPillar)
+                ? (isEn
+                  ? 'Articles for this pillar are being prepared. Select another pillar to browse published guides.'
+                  : 'Bài viết cho trụ cột này đang được chuẩn bị. Bạn có thể chọn trụ cột khác để đọc các bài đã đăng.')
+                : (isEn ? 'No matching articles found. Try another keyword or pillar.' : 'Không tìm thấy bài phù hợp. Hãy thử từ khóa hoặc trụ cột khác.')}
             </div>
           )}
         </section>

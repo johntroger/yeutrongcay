@@ -71,4 +71,32 @@ export const ESTATE_PILLARS: EstatePillar[] = [
       'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800',
     accentColor: 'amber',
   },
+  {
+    id: 'thi-truong-khach-hang',
+    titleVi: 'Thị Trường & Phát Triển Khách Hàng',
+    titleEn: 'Market Research & Customer Development',
+    shortTitleVi: 'Thị Trường & Khách Hàng',
+    shortTitleEn: 'Markets & Customers',
+    descriptionVi:
+      'Kiểm chứng nhu cầu, thiết kế sản phẩm trải nghiệm làm vườn, thử nghiệm kênh bán và theo dõi chi phí phục vụ khách hàng.',
+    descriptionEn:
+      'Validate demand, design gardening experiences, test sales channels, and track the cost of serving customers.',
+    badgeColorClass:
+      'bg-violet-50 text-violet-800 border-violet-200 dark:bg-violet-950/60 dark:text-violet-300 dark:border-violet-800',
+    accentColor: 'violet',
+  },
+  {
+    id: 'van-hanh-hop-tac',
+    titleVi: 'Vận Hành & Hợp Tác Khai Thác',
+    titleEn: 'Operations & Operating Partnerships',
+    shortTitleVi: 'Vận Hành & Hợp Tác',
+    shortTitleEn: 'Operations & Partnerships',
+    descriptionVi:
+      'Tổ chức nhân lực, quy trình chăm sóc và bảo trì, quản lý vườn từ xa, phân chia trách nhiệm và phối hợp với đối tác khai thác.',
+    descriptionEn:
+      'Organize staffing, garden care and maintenance, remote management, responsibilities, and coordination with operating partners.',
+    badgeColorClass:
+      'bg-orange-50 text-orange-800 border-orange-200 dark:bg-orange-950/60 dark:text-orange-300 dark:border-orange-800',
+    accentColor: 'orange',
+  },
 ];

@@ -14,7 +14,7 @@ export async function generateMetadataFiles() {
     'bds-da-dung': {
       title: 'Bất Động Sản Đa Dụng & Sinh Thái (Luật Đất Đai 2024) | Yêu Trồng Cây',
       description:
-        'Chuyên trang nghiên cứu Bất động sản đa dụng: Pháp lý Điều 218 Luật Đất đai 2024, mô hình Farmstay dược liệu, kiến trúc Permaculture, kinh tế vườn rừng & thẩm định tài chính.',
+        'Chuyên trang Bất động sản đa dụng: pháp lý, mô hình khai thác, kiến trúc sinh thái, kinh tế vườn rừng, tài chính, phát triển khách hàng và hợp tác vận hành.',
       image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
     },
   };

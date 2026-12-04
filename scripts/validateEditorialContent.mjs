@@ -8,6 +8,8 @@ const VALID_ESTATE_PILLARS = new Set([
   'kien-truc-sinh-thai',
   'kinh-te-vuon-rung',
   'tai-chinh-quan-tri',
+  'thi-truong-khach-hang',
+  'van-hanh-hop-tac',
 ]);
 
 const RISKY_PROFIT_CLAIM_PATTERNS = [

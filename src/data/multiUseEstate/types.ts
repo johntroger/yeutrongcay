@@ -3,7 +3,9 @@ export type EstatePillarId =
   | 'mo-hinh-dong-tien'
   | 'kien-truc-sinh-thai'
   | 'kinh-te-vuon-rung'
-  | 'tai-chinh-quan-tri';
+  | 'tai-chinh-quan-tri'
+  | 'thi-truong-khach-hang'
+  | 'van-hanh-hop-tac';
 
 export interface EstatePillar {
   id: EstatePillarId;
