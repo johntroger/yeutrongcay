@@ -2,6 +2,2290 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    "id": "bds-07",
+    "slug": "phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich",
+    "pillarId": "phap-ly-quy-hoach",
+    "titleVi": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư",
+    "titleEn": "Combined Land Use and Land-Use Conversion: Distinguish Them Before Investing",
+    "subtitleVi": "Bắt đầu từ hồ sơ thửa đất và hoạt động dự kiến; không suy quyền xây dựng từ tên gọi farmstay.",
+    "subtitleEn": "Start with parcel records and proposed activities; a farmstay label does not establish construction rights.",
+    "excerptVi": "Sử dụng đất kết hợp đa mục đích và chuyển mục đích sử dụng đất là hai trường hợp khác nhau. Hãy mô tả việc thực sự định làm, đối chiếu mục đích sử dụng đang có và chuyển câu hỏi pháp lý đến đúng cơ quan tại địa phương. Bài viết giúp chuẩn bị buổi làm việc ban đầu, không xác nhận một thửa đất đủ điều kiện khai thác.",
+    "excerptEn": "Combined land use and land-use conversion are different legal situations. Describe the actual activity, compare it with the recorded purpose, and take precise questions to the competent local authority. This guide prepares an initial discussion; it does not establish eligibility for an individual parcel.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich/cover.jpg",
+    "coverImageAltVi": "Minh họa hai tập hồ sơ và sơ đồ thửa đất trên bàn, phía sau là vườn cây.",
+    "coverImageAltEn": "Illustration of two separate folders and a parcel sketch on a table overlooking an orchard.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Sử dụng đất kết hợp",
+      "Chuyển mục đích sử dụng đất",
+      "Pháp lý đất vườn",
+      "Điều 218"
+    ],
+    "executiveSummaryVi": "Sử dụng đất kết hợp đa mục đích và chuyển mục đích sử dụng đất là hai trường hợp khác nhau. Hãy mô tả việc thực sự định làm, đối chiếu mục đích sử dụng đang có và chuyển câu hỏi pháp lý đến đúng cơ quan tại địa phương. Bài viết giúp chuẩn bị buổi làm việc ban đầu, không xác nhận một thửa đất đủ điều kiện khai thác.",
+    "executiveSummaryEn": "Combined land use and land-use conversion are different legal situations. Describe the actual activity, compare it with the recorded purpose, and take precise questions to the competent local authority. This guide prepares an initial discussion; it does not establish eligibility for an individual parcel.",
+    "keyMetrics": [
+      {
+        "labelVi": "Hai trường hợp cần phân biệt",
+        "labelEn": "Legal situations to distinguish",
+        "value": "2",
+        "noteVi": "Không phải hai tên gọi thay thế cho nhau.",
+        "noteEn": "These are not interchangeable labels."
+      },
+      {
+        "labelVi": "Nhóm hồ sơ ban đầu",
+        "labelEn": "Initial record groups",
+        "value": "3",
+        "noteVi": "Thửa đất, hoạt động dự kiến, câu hỏi cần xác minh; khung biên tập.",
+        "noteEn": "Parcel, proposed activity and unresolved questions; an editorial framework."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Điểm đối chiếu",
+        "Sử dụng kết hợp",
+        "Chuyển mục đích"
+      ],
+      "headersEn": [
+        "Comparison",
+        "Combined use",
+        "Conversion"
+      ],
+      "rowsVi": [
+        [
+          "Câu hỏi đầu tiên",
+          "Hoạt động bổ sung có thuộc cơ chế kết hợp không?",
+          "Hoạt động dự kiến có thuộc trường hợp chuyển mục đích không?"
+        ],
+        [
+          "Căn cứ mở đầu",
+          "Điều 218 và văn bản hướng dẫn, sửa đổi liên quan.",
+          "Điều 121 và quy định, thủ tục tương ứng."
+        ],
+        [
+          "Không được tự suy ra",
+          "Có vườn đang sản xuất là được đón khách, dựng cabin.",
+          "Nằm trong quy hoạch là đã được phép chuyển."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "First question",
+          "Does the added activity fall within the combined-use framework?",
+          "Does the proposal fall within a conversion category?"
+        ],
+        [
+          "Starting point",
+          "Article 218 and relevant implementing amendments.",
+          "Article 121 and the applicable requirements and procedure."
+        ],
+        [
+          "Avoid assuming",
+          "An operating orchard permits visitors or cabins.",
+          "A planning designation already authorizes conversion."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Mô tả hoạt động",
+        "description": "Liệt kê từng việc và công trình liên quan trên sơ đồ hiện trạng."
+      },
+      {
+        "step": 2,
+        "title": "Đối chiếu hồ sơ",
+        "description": "Kiểm tra giấy tờ thửa đất, người sử dụng, mục đích và thời hạn; ghi điểm chưa rõ."
+      },
+      {
+        "step": 3,
+        "title": "Gửi câu hỏi cụ thể",
+        "description": "Hỏi cơ quan có thẩm quyền về cơ chế phù hợp và thủ tục hiện hành tại địa phương."
+      },
+      {
+        "step": 4,
+        "title": "Lưu kết quả và cập nhật phương án",
+        "description": "Điều chỉnh phạm vi đầu tư theo tài liệu đã xác minh, tách phần còn chờ trả lời."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Describe activities",
+        "description": "List each activity and associated structures on the existing-condition sketch."
+      },
+      {
+        "step": 2,
+        "title": "Compare records",
+        "description": "Check parcel records, holder, purpose and term; flag uncertainties."
+      },
+      {
+        "step": 3,
+        "title": "Ask specific questions",
+        "description": "Ask the competent authority about the applicable framework and current local procedure."
+      },
+      {
+        "step": 4,
+        "title": "Record replies and revise",
+        "description": "Revise investment scope using verified documents and keep pending items separate."
+      }
+    ],
+    "deepAnalysisVi": "Một tên gọi kinh doanh không giải quyết được câu hỏi đất đai. Trước khi hỏi “đất này làm farmstay được không”, hãy ghi cụ thể có trồng trọt, bán cây giống, tổ chức lớp học, phục vụ ăn uống hay lưu trú; mỗi việc dùng khu vực nào và có công trình gì. Cùng một khu đất nhưng các phương án hoạt động khác nhau cần được đánh giá riêng.\n\nCăn cứ phân biệt cần đọc trước. Trả lời của Bộ Nông nghiệp và Môi trường đăng trên Báo Chính phủ ngày 23/06/2026 phân biệt việc chuyển mục đích với sử dụng đất kết hợp, đồng thời dẫn Điều 121, Điều 218 và quy định năm 2026 [1]. Hãy lưu đường dẫn văn bản cùng ngày tra cứu; lời quảng cáo “đất đa dụng” không thay cho hồ sơ pháp lý.\n\nLập ba tập hồ sơ làm việc. Tập một ghi số thửa, loại đất, thời hạn, người sử dụng và tài liệu thể hiện quyền sử dụng. Tập hai mô tả từng hoạt động và phạm vi dự kiến trên sơ đồ. Tập ba ghi câu hỏi còn mở, người cần hỏi và tài liệu đã nhận. Đây là cách tổ chức do ban biên tập đề xuất, không phải thành phần hồ sơ hành chính bắt buộc.\n\nKhông dùng quy mô nhỏ để thay thế xác minh. Một bàn hướng dẫn làm vườn khác với khu lưu trú, nhưng việc ít khách, công trình tháo được hoặc chỉ mở cuối tuần chưa đủ để kết luận được phép. Ghi rõ có làm nền, kéo điện, cấp nước, phục vụ ăn uống hay thay đổi lối tiếp cận không; đưa cả các chi tiết này vào câu hỏi gửi cơ quan có thẩm quyền.\n\nTách quyết định kinh doanh khỏi kết luận pháp lý. Có nhu cầu thị trường không làm một phương án trở nên hợp pháp; có hướng giải quyết hồ sơ cũng chưa chứng minh mô hình có lãi. Trong sổ quyết định, ghi hai dòng riêng: “điều kiện pháp lý còn thiếu” và “điều kiện vận hành còn thiếu”. Chỉ đặt mua hạng mục khó đảo ngược sau khi các điểm phụ thuộc chính đã được làm rõ.\n\nBuổi làm việc hữu ích kết thúc bằng câu hỏi rõ hơn. Mang sơ đồ và hỏi hoạt động nào cần thủ tục gì, nơi tiếp nhận hiện tại, tài liệu cần bổ sung và văn bản địa phương đang áp dụng. Ghi ngày, đầu mối và nội dung trả lời; khi có quyết định hoặc văn bản chính thức, lưu bản đầy đủ thay vì chỉ trích một tin nhắn.",
+    "deepAnalysisEn": "A business name does not settle a land question. Before asking whether a parcel can become a farmstay, list cultivation, plant sales, classes, food service or accommodation separately, identifying the area and structures each requires. Different proposals on the same parcel need separate assessment.\n\nRead the distinction first. The ministry response published by the Government newspaper on 23 June 2026 distinguishes conversion from combined use and points to Articles 121 and 218 and the 2026 rules [1]. Save the source and access date; advertising land as “multi-use” is not legal documentation.\n\nPrepare three working folders: parcel identity, purpose, term and land-right records; proposed activities and their locations; and unresolved questions, contacts and replies. This is an editorial organizing method, not a statutory application checklist. Keep statements supplied by sellers separate from verified records.\n\nSmall scale is not a substitute for verification. A teaching table differs from accommodation, but few guests, removable structures or weekend opening alone do not establish permission. Document earthworks, electricity, water, catering and access changes and include them in the questions submitted for review.\n\nSeparate commercial decisions from legal conclusions. Demand does not establish lawfulness, and a possible application route does not establish profitability. Keep separate lists of missing legal and operational conditions. Defer difficult-to-reverse purchases until the main dependencies have been clarified.\n\nAn effective consultation should produce more precise next steps: which procedure applies to each activity, the current receiving office, missing documents and applicable local rules. Record the date, contact and response, retaining complete formal decisions rather than a fragment of a message.",
+    "legalNoteVi": "Thông tin tham khảo được biên tập ngày 04/12/2026 từ các nguồn liệt kê. Cần kiểm tra văn bản còn hiệu lực và thủ tục địa phương tại ngày nộp; bài không xác nhận quyền xây dựng, kinh doanh hoặc chuyển mục đích của bất kỳ thửa đất nào.",
+    "legalNoteEn": "Edited on 4 December 2026 using the listed sources. Check effective legislation and local procedures at submission; this article establishes no parcel-specific construction, business or conversion entitlement.",
+    "faqsVi": [
+      {
+        "question": "Có loại đất ghi trên giấy chứng nhận là “đất đa dụng” không?",
+        "answer": "Không nên dùng tên tiếp thị để suy loại đất. Đối chiếu loại đất và mục đích cụ thể trong hồ sơ chính thức; hỏi cơ quan quản lý khi chưa rõ."
+      },
+      {
+        "question": "Nhà lắp ghép có tự động được phép không?",
+        "answer": "Không thể kết luận từ khả năng tháo dỡ. Cần xác minh đất đai, xây dựng và các yêu cầu liên quan đến hoạt động dự kiến."
+      },
+      {
+        "question": "Bài này áp dụng cho địa phương nào?",
+        "answer": "Đây là hướng dẫn chuẩn bị câu hỏi trong bối cảnh Việt Nam; không kết luận thủ tục của một tỉnh hay thửa đất cụ thể."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is “multi-use estate” itself a recorded land category?",
+        "answer": "Do not infer a land category from a marketing term. Check the actual category and purpose in official records and seek clarification where needed."
+      },
+      {
+        "question": "Are modular cabins automatically permitted?",
+        "answer": "Removability alone cannot establish permission. Verify land, construction and activity-specific requirements."
+      },
+      {
+        "question": "Which locality does this guide cover?",
+        "answer": "It prepares questions in the Vietnamese context; it does not determine the procedure for a particular province or parcel."
+      }
+    ],
+    "references": [
+      {
+        "title": "Điều kiện sử dụng đất kết hợp đa mục đích",
+        "url": "https://baochinhphu.vn/dieu-kien-su-dung-dat-ket-hop-da-muc-dich-102260623145743557.htm",
+        "source": "Báo Điện tử Chính phủ — trả lời của Bộ Nông nghiệp và Môi trường",
+        "publishedDate": "2026-06-23"
+      },
+      {
+        "title": "Nghị định 49/2026/NĐ-CP",
+        "url": "https://vanban.chinhphu.vn/?docid=216860&pageid=27160",
+        "source": "Chính phủ",
+        "publishedDate": "2026-01-31"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Chuẩn bị hồ sơ phương án sử dụng đất kết hợp: cần thu thập những gì?",
+        "labelEn": "Preparing a Combined Land-Use Plan: What Evidence Should You Gather?",
+        "path": "/bds-da-dung/chuan-bi-ho-so-phuong-an-su-dung-dat-ket-hop"
+      },
+      {
+        "labelVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+        "labelEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+        "path": "/bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-08",
+    "slug": "chuan-bi-ho-so-phuong-an-su-dung-dat-ket-hop",
+    "pillarId": "phap-ly-quy-hoach",
+    "titleVi": "Chuẩn bị hồ sơ phương án sử dụng đất kết hợp: cần thu thập những gì?",
+    "titleEn": "Preparing a Combined Land-Use Plan: What Evidence Should You Gather?",
+    "subtitleVi": "Tổ chức tài liệu về người sử dụng, khu đất, hoạt động bổ sung và khả năng khôi phục mục đích chính.",
+    "subtitleEn": "Organize evidence about the holder, parcel, added activities and restoration of the primary use.",
+    "excerptVi": "Một bộ tài liệu làm việc tốt phải nối được giấy tờ thửa đất với vị trí và nội dung hoạt động dự kiến. Bài hướng dẫn tổ chức dữ liệu theo nhóm, quản lý phiên bản sơ đồ và lập danh sách câu hỏi trước khi hoàn thiện hồ sơ theo thủ tục địa phương. Không coi bộ tài liệu này là mẫu đơn nộp sẵn.",
+    "excerptEn": "A useful working file connects parcel records with the location and scope of proposed activities. Organize evidence, control sketch versions and list unresolved questions before preparing the application required locally. This is not a ready-to-file official form.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/chuan-bi-ho-so-phuong-an-su-dung-dat-ket-hop/cover.jpg",
+    "coverImageAltVi": "Minh họa bản đồ thửa đất, thước, bút và các tập tài liệu được sắp xếp trên bàn nhìn ra vườn.",
+    "coverImageAltEn": "Illustration of a parcel map, ruler, pencil and organized folders on a desk overlooking a garden.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Hồ sơ đất kết hợp",
+      "Phương án sử dụng đất",
+      "Quản lý hồ sơ",
+      "Quy hoạch đất vườn"
+    ],
+    "executiveSummaryVi": "Một bộ tài liệu làm việc tốt phải nối được giấy tờ thửa đất với vị trí và nội dung hoạt động dự kiến. Bài hướng dẫn tổ chức dữ liệu theo nhóm, quản lý phiên bản sơ đồ và lập danh sách câu hỏi trước khi hoàn thiện hồ sơ theo thủ tục địa phương. Không coi bộ tài liệu này là mẫu đơn nộp sẵn.",
+    "executiveSummaryEn": "A useful working file connects parcel records with the location and scope of proposed activities. Organize evidence, control sketch versions and list unresolved questions before preparing the application required locally. This is not a ready-to-file official form.",
+    "keyMetrics": [
+      {
+        "labelVi": "Nhóm tài liệu làm việc",
+        "labelEn": "Working record groups",
+        "value": "4",
+        "noteVi": "Nhân thân/quyền sử dụng, hiện trạng, phương án, xác minh; cách tổ chức của bài.",
+        "noteEn": "Holder/rights, existing conditions, proposal and verification; an editorial structure."
+      },
+      {
+        "labelVi": "Sơ đồ đang kiểm soát",
+        "labelEn": "Controlled current sketch",
+        "value": "1",
+        "noteVi": "Mỗi lần trao đổi dùng cùng một phiên bản có ngày và mã.",
+        "noteEn": "Use one dated, versioned current sketch for each discussion."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Nhóm",
+        "Nội dung cần gom",
+        "Điểm tự kiểm"
+      ],
+      "headersEn": [
+        "Group",
+        "What to collect",
+        "Self-check"
+      ],
+      "rowsVi": [
+        [
+          "Người sử dụng & thửa đất",
+          "Giấy tờ, số thửa, diện tích, mục đích, thời hạn.",
+          "Thông tin có khớp giữa các tài liệu không?"
+        ],
+        [
+          "Hiện trạng",
+          "Ảnh có ngày, sơ đồ công trình và đường nước.",
+          "Có phân biệt hiện hữu với dự kiến không?"
+        ],
+        [
+          "Phương án",
+          "Vị trí hoạt động, hạng mục cải tạo, cách hoàn trả.",
+          "Có đủ thông tin để người đọc hiểu phạm vi không?"
+        ],
+        [
+          "Xác minh",
+          "Câu hỏi, nguồn trả lời, yêu cầu bổ sung.",
+          "Có ghi ngày và tình trạng xử lý không?"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Holder & parcel",
+          "Records, parcel number, area, purpose and term.",
+          "Are identifiers consistent across documents?"
+        ],
+        [
+          "Existing conditions",
+          "Dated photos, structures and drainage sketch.",
+          "Are existing and proposed features separated?"
+        ],
+        [
+          "Proposal",
+          "Activity locations, alterations and restoration concept.",
+          "Can another reader understand its scope?"
+        ],
+        [
+          "Verification",
+          "Questions, replies and requested additions.",
+          "Are dates and status recorded?"
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lập danh mục giấy tờ",
+        "description": "Ghi nguồn, ngày và thông tin nhận diện cho từng tài liệu."
+      },
+      {
+        "step": 2,
+        "title": "Chốt bản hiện trạng",
+        "description": "Gắn ảnh và đánh dấu rõ phần chưa xác minh."
+      },
+      {
+        "step": 3,
+        "title": "Viết mô tả từng hoạt động",
+        "description": "Nối vị trí với hạng mục phụ thuộc và phương án kết thúc."
+      },
+      {
+        "step": 4,
+        "title": "Đối chiếu thủ tục địa phương",
+        "description": "Xác minh yêu cầu rồi mới chuẩn hóa bộ hồ sơ nộp."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Inventory records",
+        "description": "Record origin, date and identifiers for each document."
+      },
+      {
+        "step": 2,
+        "title": "Control the existing-condition sketch",
+        "description": "Link photographs and flag unverified features."
+      },
+      {
+        "step": 3,
+        "title": "Describe each activity",
+        "description": "Connect locations to dependencies and shutdown arrangements."
+      },
+      {
+        "step": 4,
+        "title": "Check local procedure",
+        "description": "Verify requirements before finalizing the submission package."
+      }
+    ],
+    "deepAnalysisVi": "Hãy bắt đầu bằng một hồ sơ làm việc dễ kiểm tra, rồi mới chuyển sang hồ sơ hành chính. Hai việc có liên quan nhưng không đồng nhất. Bộ tài liệu nội bộ có thể chứa ảnh, ghi chú và câu hỏi chưa giải quyết; bộ hồ sơ nộp phải theo yêu cầu hiện hành của nơi tiếp nhận. Tự thiết kế một checklist không làm phát sinh quyền sử dụng đất hay bảo đảm được phê duyệt.\n\nĐiểm tựa pháp lý cho nội dung phương án. Khoản 3 Điều 99 trong văn bản hợp nhất được dẫn [1] đề cập người sử dụng, thửa đất chính, phần diện tích kết hợp, công trình, tháo dỡ và khôi phục, biện pháp liên quan cùng sơ đồ/bản đồ. Đây là cơ sở để biết cần chuẩn bị thông tin gì; không phải bằng chứng rằng chỉ cần từng ấy giấy tờ là hồ sơ sẽ hợp lệ.\n\nNhóm một: kiểm tra nhận diện trước khi viết thuyết minh. Tạo bảng ghi tên người sử dụng theo giấy tờ, số thửa, tờ bản đồ nếu có, địa chỉ hiện hành, diện tích và thời hạn. Nếu cách ghi địa chỉ thay đổi hoặc diện tích giữa tài liệu chưa khớp, đưa vào danh sách cần làm rõ. Không tự sửa thông tin pháp lý cho “đẹp hồ sơ”.\n\nNhóm hai: giữ dấu vết hiện trạng. Gắn ảnh với ngày, hướng chụp và vị trí trên sơ đồ; phân biệt nhà, đường, rãnh đã có với hạng mục muốn làm. Đánh dấu vùng chưa đo, ranh chưa xác minh và tài liệu còn thiếu. Bản phác nội bộ dùng để trao đổi, không tự nhận là bản đồ địa chính hoặc bản vẽ chuyên môn đã được kiểm tra.\n\nNhóm ba: mô tả phương án bằng việc có thể đối chiếu. Mỗi hoạt động có vị trí, cách tiếp cận, thời gian dự kiến, hạng mục phụ thuộc và cách xử lý khi dừng. Ví dụ biên tập: thay câu “làm khu trải nghiệm xanh” bằng “hướng dẫn trồng cây tại khu bàn làm việc được đánh dấu; cần xác minh điều kiện đón khách và các hạng mục phục vụ”. Chưa xác minh thì ghi chưa xác minh.\n\nNhóm bốn: quản lý câu hỏi và phiên bản. Đặt mã sơ đồ như PA-01 kèm ngày, lưu bản cũ riêng và ghi điều gì đã thay đổi. Khi hỏi thủ tục, gửi đúng bản đang dùng để tránh trao đổi dựa trên hai diện tích khác nhau. Nội dung nội bộ nên có người phụ trách và trạng thái: đã có tài liệu, chờ xác minh, hoặc không tiếp tục phương án.\n\nTrước khi nộp, xin xác nhận yêu cầu tại địa phương. Nguồn Chính phủ về Nghị định 49/2026/NĐ-CP cho thấy phải chú ý quy định phân cấp và thủ tục [2]. Hãy hỏi nơi tiếp nhận, biểu mẫu, tài liệu chuyên ngành, cách ký và bản điện tử theo trường hợp cụ thể. Bài không đưa thời gian giải quyết hoặc mức phí chung vì chưa xác định địa điểm và hồ sơ thực tế.",
+    "deepAnalysisEn": "Begin with an auditable working file, then translate it into the required application. Internal files may contain photographs, notes and unresolved questions; submitted files must follow the current receiving authority’s requirements. An internal checklist creates neither land rights nor an assurance of approval.\n\nA legal starting point for the plan’s content. Article 99(3) in the listed consolidated text [1] covers the holder, primary parcel, combined-use area, structures, removal/restoration, related safeguards and maps. These topics guide evidence gathering; they do not establish that this alone completes a valid application.\n\nFirst, verify identity before drafting a narrative. Record the holder as documented, parcel and map identifiers where available, current address, area and term. Put address changes or inconsistent areas on a clarification list rather than silently editing legal information for presentation.\n\nSecond, preserve evidence of existing conditions. Link each photograph to a date, viewing direction and sketch location. Separate existing structures, tracks and drains from proposals, marking unmeasured areas and unverified boundaries. An internal sketch is not a cadastral map or an approved professional drawing.\n\nThird, describe observable operations. Give each activity a location, access route, proposed timing, dependencies and shutdown arrangements. Replace a vague “green experience area” with a marked planting-workshop location and a list of visitor and support-facility questions. State unresolved conditions explicitly.\n\nFourth, control questions and versions. Give the sketch an identifier such as PA-01 and a date; archive prior versions and record changes. Use the same version when asking procedural questions so people are not discussing different areas. Assign responsibility and a status: documented, pending verification or abandoned.\n\nBefore submission, confirm local requirements. The official 2026 decree record [2] is a reminder to check the applicable delegation and procedure. Ask about the receiving office, forms, specialist documents, signatures and electronic submission for the actual case. No universal processing time or fee is assumed here.",
+    "legalNoteVi": "Biên tập ngày 04/12/2026; khung tổ chức tài liệu không thay thế quy định về hồ sơ, bản vẽ hoặc tư vấn pháp lý. Phải kiểm tra văn bản và thủ tục địa phương còn hiệu lực trước khi nộp.",
+    "legalNoteEn": "Edited on 4 December 2026. This filing framework does not replace application rules, technical drawings or legal advice. Check effective legislation and local procedures before submission.",
+    "faqsVi": [
+      {
+        "question": "Có thể dùng bài này làm mẫu đơn không?",
+        "answer": "Không. Đây là khung chuẩn bị dữ liệu; biểu mẫu và hồ sơ nộp phải được đối chiếu thủ tục hiện hành."
+      },
+      {
+        "question": "Bản phác tay có đủ không?",
+        "answer": "Có ích để trao đổi ban đầu, nhưng không thay thế bản đồ hoặc hồ sơ kỹ thuật mà thủ tục yêu cầu."
+      },
+      {
+        "question": "Nếu chưa có số đo chính xác thì ghi thế nào?",
+        "answer": "Đánh dấu là ước lượng và giao người xác minh; không trình bày như diện tích đã được xác nhận."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Can this article serve as an application form?",
+        "answer": "No. It organizes evidence; obtain the current required forms and application list."
+      },
+      {
+        "question": "Is a hand sketch sufficient?",
+        "answer": "It can support an initial discussion but cannot replace maps or technical documents required by the procedure."
+      },
+      {
+        "question": "How should uncertain measurements be recorded?",
+        "answer": "Label them as estimates and assign verification; do not present them as certified areas."
+      }
+    ],
+    "references": [
+      {
+        "title": "Văn bản hợp nhất 46/VBHN-BNNMT — Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai, Điều 99",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
+        "source": "Bộ Nông nghiệp và Môi trường"
+      },
+      {
+        "title": "Nghị định 49/2026/NĐ-CP",
+        "url": "https://vanban.chinhphu.vn/?docid=216860&pageid=27160",
+        "source": "Chính phủ",
+        "publishedDate": "2026-01-31"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư",
+        "labelEn": "Combined Land Use and Land-Use Conversion: Distinguish Them Before Investing",
+        "path": "/bds-da-dung/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich"
+      },
+      {
+        "labelVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+        "labelEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+        "path": "/bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon"
+      },
+      {
+        "labelVi": "Thuê người vận hành hay hợp tác khai thác đất vườn? Những điều cần thống nhất",
+        "labelEn": "Hiring a Garden Operator or Sharing Operations: What Must Be Agreed?",
+        "path": "/bds-da-dung/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-09",
+    "slug": "lap-ngan-sach-nuoc-cho-dat-vuon-da-dung",
+    "pillarId": "kien-truc-sinh-thai",
+    "titleVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+    "titleEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+    "subtitleVi": "Chuyển những nhận xét “có giếng, có bồn” thành bảng lượng vào, lượng dùng và phần còn thiếu.",
+    "subtitleEn": "Turn “there is a well and a tank” into a record of inflows, uses and shortfalls.",
+    "excerptVi": "Ngân sách nước phải dùng cùng đơn vị, cùng khoảng thời gian và có dữ liệu theo mùa. Tách nhu cầu cây trồng với vệ sinh, vận hành và hoạt động đón khách; không coi dung tích bồn là năng lực cấp nước. Ví dụ trong bài chỉ minh họa phép tính, không phải định mức tưới hoặc thiết kế hệ thống.",
+    "excerptEn": "Use consistent units, matching time periods and seasonal evidence. Separate crop demand from cleaning, operations and visitor uses, and distinguish tank capacity from reliable supply. The example illustrates arithmetic only; it is not an irrigation standard or system design.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung/cover.jpg",
+    "coverImageAltVi": "Minh họa bồn nước có nắp, đồng hồ trên đường ống tưới và các luống cây trong vườn.",
+    "coverImageAltEn": "Illustration of a covered tank, an irrigation-pipe meter and planted garden beds.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Ngân sách nước",
+      "Nguồn nước tưới",
+      "Mùa khô",
+      "Hạ tầng đất vườn"
+    ],
+    "executiveSummaryVi": "Ngân sách nước phải dùng cùng đơn vị, cùng khoảng thời gian và có dữ liệu theo mùa. Tách nhu cầu cây trồng với vệ sinh, vận hành và hoạt động đón khách; không coi dung tích bồn là năng lực cấp nước. Ví dụ trong bài chỉ minh họa phép tính, không phải định mức tưới hoặc thiết kế hệ thống.",
+    "executiveSummaryEn": "Use consistent units, matching time periods and seasonal evidence. Separate crop demand from cleaning, operations and visitor uses, and distinguish tank capacity from reliable supply. The example illustrates arithmetic only; it is not an irrigation standard or system design.",
+    "keyMetrics": [
+      {
+        "labelVi": "Chu kỳ ghi chép",
+        "labelEn": "Recording period",
+        "value": "1 ngày / day",
+        "noteVi": "Ví dụ dùng ngày; lập thêm bảng mùa khi có dữ liệu.",
+        "noteEn": "The example uses a day; add seasonal records when evidence is available."
+      },
+      {
+        "labelVi": "Quy đổi chiều sâu",
+        "labelEn": "Depth conversion",
+        "value": "1 mm × 1 m² = 1 L",
+        "noteVi": "Quan hệ thể tích hình học, không phải định mức tưới.",
+        "noteEn": "A geometric volume identity, not an irrigation prescription."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Dòng ghi chép",
+        "Đơn vị gợi ý",
+        "Dữ liệu đi kèm"
+      ],
+      "headersEn": [
+        "Record",
+        "Suggested unit",
+        "Supporting evidence"
+      ],
+      "rowsVi": [
+        [
+          "Nguồn cấp thực đo",
+          "Lít/ngày",
+          "Ngày, thời gian đo, điều kiện nguồn và gián đoạn."
+        ],
+        [
+          "Nước tại vùng rễ",
+          "mm/ngày hoặc lít/ngày",
+          "Cây, giai đoạn, diện tích và cách ước tính."
+        ],
+        [
+          "Nước phải cấp",
+          "Lít/ngày",
+          "Phân biệt nhu cầu ròng với tổn thất phân phối."
+        ],
+        [
+          "Tồn bồn",
+          "Lít đầu/cuối ngày",
+          "Lượng vào, dùng, tràn và rò rỉ."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Measured supply",
+          "Litres/day",
+          "Date, measurement duration, source conditions and interruptions."
+        ],
+        [
+          "Root-zone demand",
+          "mm/day or litres/day",
+          "Crop, stage, area and estimation method."
+        ],
+        [
+          "Required delivery",
+          "Litres/day",
+          "Distinguish net demand from distribution losses."
+        ],
+        [
+          "Storage balance",
+          "Opening/closing litres",
+          "Inflows, uses, overflow and leaks."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đặt cùng chu kỳ",
+        "description": "Ghi mọi nguồn và nhu cầu bằng lít/ngày, kèm giờ sử dụng."
+      },
+      {
+        "step": 2,
+        "title": "Đo và đánh dấu độ tin cậy",
+        "description": "Ghi ngày đo, điều kiện và giới hạn; bổ sung dữ liệu mùa."
+      },
+      {
+        "step": 3,
+        "title": "Tính nhu cầu và tồn bồn",
+        "description": "Tách nhu cầu ròng, hiệu suất giả định và các dòng dùng khác."
+      },
+      {
+        "step": 4,
+        "title": "Lập phương án thiếu nước",
+        "description": "Ưu tiên hoạt động, xác minh nguồn thay thế và nhờ chuyên môn thiết kế khi cần."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Choose a common period",
+        "description": "Record supply and demand in litres/day with timing."
+      },
+      {
+        "step": 2,
+        "title": "Measure and label confidence",
+        "description": "Record date, conditions and limitations, adding seasonal evidence."
+      },
+      {
+        "step": 3,
+        "title": "Calculate demand and storage",
+        "description": "Separate net demand, assumed efficiency and other uses."
+      },
+      {
+        "step": 4,
+        "title": "Plan for shortfalls",
+        "description": "Prioritize activities, verify alternative supply and obtain specialist design where needed."
+      }
+    ],
+    "deepAnalysisVi": "Một hệ thống nước cần trả lời hai câu hỏi: có bao nhiêu nước dùng được đúng lúc, và cần bao nhiêu cho từng việc. Đừng cộng lưu lượng đo tại vòi với dung tích bồn như hai nguồn độc lập. Bồn chuyển nước giữa các thời điểm; nếu nguồn không đủ nạp lại, khoảng thiếu sẽ xuất hiện sau một số ngày vận hành.\n\nNhu cầu tưới không bằng lượng mưa thiếu trên một biểu đồ đơn giản. FAO phân biệt nhu cầu cây với phần mưa hữu hiệu giữ lại được cho cây sử dụng [1]. Khi chuẩn bị dữ liệu, ghi cây, giai đoạn phát triển, diện tích, điều kiện đất và thời tiết; nhờ người có chuyên môn chọn cách ước tính phù hợp. Không lấy hệ số ở nơi khác làm giá trị mặc định cho vườn.\n\nVí dụ hoàn toàn giả định để kiểm tra đơn vị. Một vùng trồng 100 m² được giả định cần bổ sung ròng 3 mm/ngày, tương đương 300 lít/ngày tại vùng cần tưới. Nếu tự giả định hiệu suất cấp nước là 75%, lượng phải cấp là 300 / 0,75 = 400 lít/ngày. Cộng thêm 100 lít/ngày giả định cho vệ sinh dụng cụ, tổng ví dụ là 500 lít/ngày. Các đầu vào này không đại diện cây, thiết bị hoặc địa điểm thực tế.\n\nSo sánh nguồn theo cùng chu kỳ. Nếu nguồn giả định chỉ cấp 450 lít/ngày, ví dụ đang thiếu 50 lít/ngày trước khi xét biến động và các tổn thất chưa tính. Tăng bồn không xóa thiếu hụt thường xuyên đó. Hãy thử lại kịch bản ít mưa, mất điện, lưu lượng giảm hoặc lịch dùng nước dồn vào buổi sáng; ghi rõ kịch bản nào đã đo và kịch bản nào chỉ đang giả định.\n\nGhi tồn bồn để phát hiện sai lệch. Công thức làm việc là tồn cuối = tồn đầu + nước vào − nước dùng − các dòng ra khác, với mọi thành phần tính bằng lít trong cùng ngày. Nếu kết quả khác số đo, kiểm tra rò rỉ, tràn, đồng hồ và thời điểm đọc. Không dùng số tồn âm để tiếp tục mô hình như thể hệ thống vẫn cấp đủ.\n\nChất lượng và quyền khai thác là hai dòng kiểm tra riêng. Nước nhìn trong không chứng minh thích hợp để uống, tưới hoặc rửa sản phẩm. Liên hệ phòng thử nghiệm với mục đích sử dụng cụ thể; đồng thời xác minh điều kiện lấy nước, thoát nước và xây dựng hạ tầng tại địa phương. Bài chỉ hướng dẫn sổ cân đối; không chỉ định cỡ bơm, độ sâu giếng hay cách đấu điện.",
+    "deepAnalysisEn": "A water system must answer how much usable water is available when needed and how much each activity requires. Do not add an outlet’s supply and tank capacity as independent sources. Storage shifts availability across time; it cannot sustain a continuing source deficit.\n\nIrrigation demand is not simply missing rainfall on a chart. FAO distinguishes crop water requirements from effective rainfall available to plants [1]. Record crop, stage, area, soil and weather, and obtain an appropriate estimation method. Do not transfer a coefficient from another setting without checking suitability.\n\nInvented unit-check example: assume a 100 m² growing zone needs a net supplement of 3 mm/day, equivalent to 300 litres/day. With an assumed delivery efficiency of 75%, required delivery is 300 / 0.75 = 400 litres/day. Add an invented 100 litres/day for tool cleaning: total illustrative use is 500 litres/day. None of these inputs represents an actual crop, device or site.\n\nCompare supply over the same period. A hypothetical 450-litre daily supply leaves a 50-litre daily deficit before variability and unaccounted losses. A larger tank does not remove that recurring gap. Examine low rainfall, power loss, reduced flow and concentrated morning demand, labeling measured and assumed conditions separately.\n\nTrack storage to expose discrepancies: closing volume equals opening volume plus inflows minus uses and other outflows, all in litres for the same day. A mismatch calls for checking leaks, overflow, meter readings and timing. A negative modeled balance indicates unmet demand rather than physically available water.\n\nQuality and abstraction permissions require separate checks. Clear-looking water does not establish suitability for drinking, irrigation or produce washing. Tell a laboratory the intended use and verify local abstraction, drainage and infrastructure requirements. This guide does not size pumps, prescribe well depth or instruct electrical installation.",
+    "legalNoteVi": "Các lượng nước và hiệu suất trong ví dụ là giả định toán học. Kiểm tra chất lượng nước, quyền khai thác và yêu cầu hạ tầng theo địa điểm; thuê chuyên môn cho thiết kế, điện và công trình.",
+    "legalNoteEn": "All example quantities and efficiencies are invented arithmetic inputs. Verify water quality, abstraction rights and infrastructure requirements locally and use qualified specialists for design, electrical work and structures.",
+    "faqsVi": [
+      {
+        "question": "Bồn lớn có giải quyết nguồn thiếu không?",
+        "answer": "Chỉ bù được chênh lệch thời điểm trong giới hạn lượng nước có thể nạp. Thiếu hụt kéo dài vẫn cần điều chỉnh nguồn hoặc nhu cầu."
+      },
+      {
+        "question": "Dùng 3 mm/ngày cho mọi cây được không?",
+        "answer": "Không. Đó là đầu vào giả định để kiểm tra phép tính; phải thay bằng nhu cầu phù hợp cây, mùa và hiện trường."
+      },
+      {
+        "question": "Có thể gộp nước sinh hoạt với nước tưới không?",
+        "answer": "Phải kiểm tra yêu cầu chất lượng, hệ thống và cách sử dụng riêng; không suy an toàn sinh hoạt từ kết quả chỉ phục vụ tưới."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does a large tank fix inadequate supply?",
+        "answer": "It can buffer timing differences within refill capacity. Persistent deficits require changes to supply or demand."
+      },
+      {
+        "question": "Can every crop use the example’s 3 mm/day?",
+        "answer": "No. It is invented for arithmetic and must be replaced with crop-, season- and site-appropriate estimates."
+      },
+      {
+        "question": "Can domestic and irrigation water be treated as one supply?",
+        "answer": "Check quality requirements, system arrangements and intended uses separately; irrigation suitability does not establish domestic safety."
+      }
+    ],
+    "references": [
+      {
+        "title": "Irrigation Water Management: Irrigation Water Needs — Chapter 4",
+        "url": "https://www.fao.org/4/s2022e/s2022e08.htm",
+        "source": "FAO"
+      },
+      {
+        "title": "A Framework for Land Evaluation — Chapter 1: The nature and principles of land evaluation",
+        "url": "https://www.fao.org/4/x5310e/x5310e02.htm",
+        "source": "FAO"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+        "labelEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+        "path": "/bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon"
+      },
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-10",
+    "slug": "bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon",
+    "pillarId": "kien-truc-sinh-thai",
+    "titleVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+    "titleEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+    "subtitleVi": "Vẽ luồng công việc trước khi chọn vật liệu hoặc trang trí khu vườn.",
+    "subtitleEn": "Map working movements before choosing materials or decorating the garden.",
+    "excerptVi": "Mặt bằng cần phục vụ cả ngày làm vườn bình thường lẫn thời điểm có khách. Hãy vẽ riêng luồng người, vật tư, thu hoạch và rác; tìm điểm giao cắt, kiểm tra khả năng tiếp cận và chạy thử trước khi đầu tư. Sơ đồ minh họa không phải bản thiết kế xây dựng hay chứng nhận an toàn.",
+    "excerptEn": "A layout must serve normal gardening and visitor periods. Map people, supplies, harvests and waste separately, identify crossings, check access and rehearse operations before investing. The conceptual illustration is not a construction drawing or safety certification.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon/cover.jpg",
+    "coverImageAltVi": "Minh họa tổng thể vườn cây với đường đi bộ, đường vận chuyển và khu bàn hướng dẫn tách biệt.",
+    "coverImageAltEn": "Conceptual orchard illustration with separate walking and delivery routes and a teaching-table area.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Mặt bằng đất vườn",
+      "Lối đi trong vườn",
+      "Khu đón khách",
+      "Thiết kế vận hành"
+    ],
+    "executiveSummaryVi": "Mặt bằng cần phục vụ cả ngày làm vườn bình thường lẫn thời điểm có khách. Hãy vẽ riêng luồng người, vật tư, thu hoạch và rác; tìm điểm giao cắt, kiểm tra khả năng tiếp cận và chạy thử trước khi đầu tư. Sơ đồ minh họa không phải bản thiết kế xây dựng hay chứng nhận an toàn.",
+    "executiveSummaryEn": "A layout must serve normal gardening and visitor periods. Map people, supplies, harvests and waste separately, identify crossings, check access and rehearse operations before investing. The conceptual illustration is not a construction drawing or safety certification.",
+    "keyMetrics": [
+      {
+        "labelVi": "Luồng cần vẽ riêng",
+        "labelEn": "Flows to map separately",
+        "value": "4",
+        "noteVi": "Người, vật tư, thu hoạch, rác; khung thực hành của bài.",
+        "noteEn": "People, supplies, harvest and waste; an editorial exercise."
+      },
+      {
+        "labelVi": "Tình huống chạy thử",
+        "labelEn": "Rehearsal scenarios",
+        "value": "3",
+        "noteVi": "Ngày thường, có khách, sự cố; không phải tiêu chuẩn chứng nhận.",
+        "noteEn": "Normal work, visitors and disruption; not a certification standard."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Luồng",
+        "Điểm dễ xung đột",
+        "Việc kiểm tra"
+      ],
+      "headersEn": [
+        "Flow",
+        "Likely conflict",
+        "Check"
+      ],
+      "rowsVi": [
+        [
+          "Khách đi bộ",
+          "Giao với xe vật tư hoặc dụng cụ.",
+          "Tách không gian hoặc lịch; có người kiểm soát."
+        ],
+        [
+          "Vật tư",
+          "Đi qua bàn học và chỗ nghỉ.",
+          "Thử đường dỡ hàng, tập kết và quay đầu."
+        ],
+        [
+          "Thu hoạch",
+          "Đi vòng xa, cắt qua vùng bẩn.",
+          "Kiểm tra chuỗi từ thu hái đến điểm tập kết."
+        ],
+        [
+          "Rác & cây loại",
+          "Gần cây giống sạch hoặc nước.",
+          "Chọn chỗ tập kết theo rủi ro và cách thu gom."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Visitors",
+          "Crossing delivery vehicles or tools.",
+          "Separate space or time with controlled access."
+        ],
+        [
+          "Supplies",
+          "Passing teaching and rest areas.",
+          "Rehearse unloading, staging and turning."
+        ],
+        [
+          "Harvest",
+          "Long detours or dirty-area crossings.",
+          "Trace movement from picking to collection."
+        ],
+        [
+          "Waste & culls",
+          "Near clean stock or water.",
+          "Choose staging based on risk and collection arrangements."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Vẽ hiện trạng",
+        "description": "Đặt cổng, cây, đường nước, kho và khu đang sản xuất lên sơ đồ."
+      },
+      {
+        "step": 2,
+        "title": "Tách bốn luồng",
+        "description": "Vẽ cả chiều đi và chiều về, ghi các giao cắt."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm tra bằng thao tác thật",
+        "description": "Thử xe đẩy, bưng khay và đi theo tuyến khách; ghi trở ngại."
+      },
+      {
+        "step": 4,
+        "title": "Chốt việc ưu tiên",
+        "description": "Xử lý nguy cơ và nhờ chuyên môn kiểm tra hạng mục kỹ thuật."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map existing conditions",
+        "description": "Locate the gate, trees, drainage, stores and production areas."
+      },
+      {
+        "step": 2,
+        "title": "Separate four flows",
+        "description": "Trace outward and return movements and mark crossings."
+      },
+      {
+        "step": 3,
+        "title": "Rehearse real tasks",
+        "description": "Test carts, tray carrying and visitor movement and log obstacles."
+      },
+      {
+        "step": 4,
+        "title": "Prioritize changes",
+        "description": "Address hazards and obtain specialist checks for technical work."
+      }
+    ],
+    "deepAnalysisVi": "Một phối cảnh đẹp chưa cho biết ai phải đi qua đâu khi vườn đang hoạt động. Hãy chọn một ngày làm việc cụ thể: nhập giá thể, tưới, thu hái, đưa sản phẩm ra cổng và dọn cuối buổi. Trên sơ đồ hiện trạng, vẽ đường thực sự đi thay vì đường mong muốn; ghi điểm hẹp, bậc, chỗ trơn, cây lớn và đoạn chưa rõ quyền tiếp cận.\n\nTách bốn luồng bằng màu hoặc nét khác nhau. Luồng người đi từ cổng đến điểm hướng dẫn và ra về; luồng vật tư từ chỗ giao hàng đến nơi sử dụng; luồng thu hoạch từ cây đến tập kết; luồng rác từ nơi phát sinh đến nơi xử lý. Đếm điểm giao nhau để có danh sách cần giải quyết, không dùng số giao cắt như một thang chứng nhận an toàn.\n\nƯu tiên xử lý chỗ khách có thể gặp nguy cơ. Rutgers đề cập tiếp cận, lối ra vào, bãi đỗ và việc giới hạn khu nguy hiểm trong quản lý an toàn nông trại đón khách [1]. Với sơ đồ của mình, đánh dấu nơi có máy, ao, kho dụng cụ, hóa chất hoặc công việc đang diễn ra. Biển nhắc nhở không thay cho việc loại bỏ nguy cơ hoặc kiểm soát tiếp cận.\n\nKhu cây giống cần đường làm việc riêng. Hướng dẫn vệ sinh vườn ươm của Oregon State lưu ý tránh đưa đất và thiết bị từ ngoài đồng vào khu nhân giống [2]. Vì vậy, khi có cả lớp học và sản xuất cây giống, bài đề xuất dùng bàn thực hành riêng và cấp vật liệu theo buổi. Đây là cách tổ chức để thử nghiệm, không phải một kích thước khu cách ly chuẩn.\n\nChạy thử bằng công việc thật trước khi làm đường cố định. Mang xe đẩy đang dùng, khay cây, thùng thu hoạch và nhóm người đóng vai khách; ghi nơi phải lùi, chờ hoặc bưng quá xa. Với người cần hỗ trợ di chuyển, hỏi nhu cầu thực tế và kiểm tra tuyến cùng chuyên môn phù hợp. Không tự công bố đáp ứng tiêu chuẩn tiếp cận chỉ vì đường phẳng trong ảnh.\n\nThử thêm tình huống gián đoạn. Nếu mưa làm một đoạn không dùng được, khách ra bằng tuyến nào? Nếu đang dỡ hàng thì lớp học có bị cắt ngang không? Ai có quyền tạm dừng hoạt động? Bảng xử lý cần nêu người chịu trách nhiệm và điều kiện mở lại. Sau thử, chỉ ưu tiên hạng mục giải quyết được vấn đề đã ghi nhận; thiết kế thoát nước, kết cấu và công trình phải được kiểm tra riêng.",
+    "deepAnalysisEn": "An attractive rendering does not reveal who must move where during work. Choose a real sequence: receive potting media, irrigate, harvest, move produce to the gate and clean up. Trace actual routes, recording bottlenecks, steps, slippery areas, large trees and unverified access rights.\n\nDraw four distinguishable flows: visitors from entrance to activity and exit; supplies from unloading to use; harvest from plants to collection; and waste to handling areas. Crossings create a problem list, not a numerical safety rating. Include return journeys rather than only outbound movement.\n\nPrioritize places where visitors encounter hazards. Rutgers discusses ingress, egress, parking and restricted hazardous areas as part of agritourism safety [1]. Mark machinery, ponds, tool or chemical stores and active work areas. Signage alone does not replace hazard removal or access control.\n\nPropagation needs its own working route. Oregon State nursery guidance cautions against carrying field soil and equipment into propagation areas [2]. This guide therefore proposes a separate teaching bench supplied for each session. It is an operating arrangement to assess, not a prescribed isolation-zone dimension.\n\nRehearse before installing permanent paths. Use the actual cart, trays and harvest containers, with people acting as visitors. Record reversing, waiting and excessive carrying. Consult users with mobility needs and appropriate specialists; a flat-looking path in an illustration cannot establish accessibility compliance.\n\nTest disruptions: an unusable wet path, a delivery during class or a need to stop the event. Identify the responsible person, alternative route and reopening conditions. Prioritize changes tied to observed problems, with separate specialist assessment for drainage, structures and construction.",
+    "legalNoteVi": "Sơ đồ và ví dụ là gợi ý tổ chức công việc, không thay hồ sơ xây dựng, đánh giá an toàn hoặc thủ tục đón khách. Nguồn nước ngoài được dùng cho nguyên tắc vận hành, không thay quy định Việt Nam.",
+    "legalNoteEn": "The sketch and examples organize work; they do not replace construction documents, safety assessment or visitor-operation approvals. Foreign sources inform operating principles, not Vietnamese legal requirements.",
+    "faqsVi": [
+      {
+        "question": "Có bề rộng lối đi chung cho mọi vườn không?",
+        "answer": "Không đưa một mức chung trong bài. Kích thước phụ thuộc cách dùng, phương tiện, người sử dụng và yêu cầu áp dụng."
+      },
+      {
+        "question": "Vườn nhỏ có cần tách luồng không?",
+        "answer": "Vẫn cần nhận diện xung đột. Có thể xem xét tách lịch thay cho làm thêm đường, nhưng phải kiểm soát được việc thực hiện."
+      },
+      {
+        "question": "Ảnh bìa có thể dùng làm bản vẽ thi công không?",
+        "answer": "Không. Ảnh AI chỉ minh họa ý tưởng bố trí, không có tỷ lệ, kích thước hoặc xác nhận kỹ thuật."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is there one path width for every garden?",
+        "answer": "This article prescribes no universal width; dimensions depend on use, equipment, users and applicable requirements."
+      },
+      {
+        "question": "Do small gardens need separated flows?",
+        "answer": "Identify conflicts even on small sites. Time separation may be considered instead of another path if it can be reliably enforced."
+      },
+      {
+        "question": "Can the cover be used as a construction plan?",
+        "answer": "No. The AI image illustrates an idea without scale, dimensions or engineering verification."
+      }
+    ],
+    "references": [
+      {
+        "title": "Managing Liability on Agritourism Farms",
+        "url": "https://extension.rutgers.edu/fs1265",
+        "source": "Rutgers Cooperative Extension"
+      },
+      {
+        "title": "Cultural Control — Nursery sanitation and propagation",
+        "url": "https://horticulture.oregonstate.edu/nursery/nursery/cultural-control",
+        "source": "Oregon State University, Department of Horticulture"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+        "labelEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+        "path": "/bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      },
+      {
+        "labelVi": "Kết hợp vườn ươm, vườn sản xuất và hướng dẫn làm vườn: tổ chức ra sao?",
+        "labelEn": "Combining a Nursery, Production Garden and Gardening Workshops",
+        "path": "/bds-da-dung/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-11",
+    "slug": "vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau",
+    "pillarId": "thi-truong-khach-hang",
+    "titleVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+    "titleEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+    "subtitleVi": "Kiểm tra ai muốn đến, họ trả cho việc gì và một buổi trải nghiệm thực sự tốn bao nhiêu công.",
+    "subtitleEn": "Learn who wants to visit, what they value and how much work one session actually takes.",
+    "excerptVi": "Bắt đầu bằng một trải nghiệm có nội dung rõ và nhóm khách cụ thể. Phỏng vấn, thử quy trình trong phạm vi được phép và ghi cả chi phí phục vụ lẫn lý do không đặt chỗ. Nhu cầu tham quan ban ngày không tự chứng minh nhu cầu lưu trú; một buổi đông khách cũng chưa đủ làm cơ sở xây thêm phòng.",
+    "excerptEn": "Start with a defined experience and audience. Interview potential customers, rehearse within permitted conditions, and record service costs and reasons for not booking. Interest in day visits does not establish accommodation demand, and one busy session does not justify building rooms.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau/cover.jpg",
+    "coverImageAltVi": "Minh họa nhóm người lớn học trồng cây tại bàn làm việc ngoài trời cùng người hướng dẫn trong vườn.",
+    "coverImageAltEn": "Illustration of adults learning to pot plants with a host at an outdoor garden worktable.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Vườn trải nghiệm",
+      "Kiểm chứng nhu cầu",
+      "Khách hàng làm vườn",
+      "Du lịch nông nghiệp"
+    ],
+    "executiveSummaryVi": "Bắt đầu bằng một trải nghiệm có nội dung rõ và nhóm khách cụ thể. Phỏng vấn, thử quy trình trong phạm vi được phép và ghi cả chi phí phục vụ lẫn lý do không đặt chỗ. Nhu cầu tham quan ban ngày không tự chứng minh nhu cầu lưu trú; một buổi đông khách cũng chưa đủ làm cơ sở xây thêm phòng.",
+    "executiveSummaryEn": "Start with a defined experience and audience. Interview potential customers, rehearse within permitted conditions, and record service costs and reasons for not booking. Interest in day visits does not establish accommodation demand, and one busy session does not justify building rooms.",
+    "keyMetrics": [
+      {
+        "labelVi": "Giai đoạn kiểm chứng",
+        "labelEn": "Validation stages",
+        "value": "3",
+        "noteVi": "Phỏng vấn, chạy thử, đối chiếu; quy trình biên tập đề xuất.",
+        "noteEn": "Interviews, rehearsal and review; an editorial process."
+      },
+      {
+        "labelVi": "Khoản cần ghi mỗi buổi",
+        "labelEn": "Session record groups",
+        "value": "4",
+        "noteVi": "Khách, tiền thực thu, chi phí, giờ công.",
+        "noteEn": "Visitors, cash collected, costs and labour hours."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Tín hiệu",
+        "Có thể biết",
+        "Chưa chứng minh"
+      ],
+      "headersEn": [
+        "Signal",
+        "What it can indicate",
+        "What it does not prove"
+      ],
+      "rowsVi": [
+        [
+          "Lượt thích bài",
+          "Thông điệp được chú ý.",
+          "Khách sẽ đến và trả tiền."
+        ],
+        [
+          "Hỏi lịch và đường đi",
+          "Có quan tâm thực tế hơn.",
+          "Đã chấp nhận giá và điều kiện."
+        ],
+        [
+          "Tham dự buổi thử",
+          "Trải nghiệm vận hành được quan sát.",
+          "Có thể lặp lại quanh năm."
+        ],
+        [
+          "Muốn quay lại",
+          "Một lý do để nghiên cứu thêm.",
+          "Cần đầu tư lưu trú ngay."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Social reactions",
+          "A message attracts attention.",
+          "People will travel and pay."
+        ],
+        [
+          "Date and travel inquiries",
+          "More concrete interest.",
+          "Acceptance of price and conditions."
+        ],
+        [
+          "Trial attendance",
+          "Observable operating experience.",
+          "Year-round repeatability."
+        ],
+        [
+          "Interest in returning",
+          "A reason for further research.",
+          "Immediate need for accommodation investment."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chọn nhóm khách",
+        "description": "Viết nhu cầu, kết quả buổi học và phạm vi dịch vụ."
+      },
+      {
+        "step": 2,
+        "title": "Phỏng vấn và quan sát",
+        "description": "Hỏi hành vi đã xảy ra, rào cản và lựa chọn thay thế."
+      },
+      {
+        "step": 3,
+        "title": "Chạy thử có điều kiện",
+        "description": "Chuẩn bị nhân sự, tuyến đi và điều kiện dừng; chỉ nhận khách khi đủ điều kiện."
+      },
+      {
+        "step": 4,
+        "title": "Đối chiếu trước khi mở rộng",
+        "description": "So phản hồi, tiền thực thu, chi phí và giờ công qua các buổi."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Choose an audience",
+        "description": "Define the need, session outcome and service boundaries."
+      },
+      {
+        "step": 2,
+        "title": "Interview and observe",
+        "description": "Ask about past behavior, barriers and alternatives."
+      },
+      {
+        "step": 3,
+        "title": "Rehearse under verified conditions",
+        "description": "Prepare staffing, routes and stopping rules; receive visitors only when eligible."
+      },
+      {
+        "step": 4,
+        "title": "Review before expanding",
+        "description": "Compare feedback, receipts, costs and labour across sessions."
+      }
+    ],
+    "deepAnalysisVi": "Chọn một người đọc trong đầu trước khi chọn dịch vụ. Người mới làm vườn muốn học thay chậu sẽ có nhu cầu khác nhóm đến chụp ảnh hoặc gia đình tìm chỗ nghỉ. Viết một lời hứa cụ thể như “tự hoàn thành một chậu cây và biết chăm trong tuần đầu”; ghi ai phù hợp, cần chuẩn bị gì và điều gì không có trong buổi. Đây là thiết kế thử, chưa phải lời cam kết thương mại.\n\nPhỏng vấn bằng hành vi gần đây. Hỏi lần gần nhất họ đi hoạt động tương tự, mất bao lâu di chuyển, điều gì khiến bỏ cuộc và đã chi cho những khoản nào. Tránh chỉ hỏi “có thích vườn xanh không”. Hướng dẫn lập kế hoạch của SBA đặt nghiên cứu thị trường và cạnh tranh trong quá trình chuẩn bị kinh doanh [1]; bài chuyển nguyên tắc đó thành bộ câu hỏi cho vườn, không dùng dữ liệu Mỹ làm dự báo khách Việt Nam.\n\nThiết kế một buổi có thể ghi nhận đầy đủ. Lập dòng thời gian từ chuẩn bị vật tư, đón khách, hướng dẫn, dọn dẹp đến chăm lại khu vườn. Chạy thử nội bộ trước; khi đủ điều kiện triển khai thực tế mới tổ chức cho khách theo phạm vi đã xác minh. Việc miễn phí hoặc quy mô nhỏ không tự miễn yêu cầu về an toàn, đất đai hoặc kinh doanh.\n\nĐo chi phí phục vụ trước khi nói đến lợi nhuận. Với mỗi buổi, ghi vật liệu đã dùng, phần phải bỏ, thuê ngoài, quảng bá, vệ sinh và toàn bộ giờ công kể cả chuẩn bị. Tách chi phí phát sinh theo khách với chi phí theo buổi. Ghi giá thử, hoàn tiền và khoản thực thu riêng; số người đăng ký khác với số người đến và số người đã thanh toán.\n\nĐặt điều kiện dừng trước khi mời người tham gia. Nếu thời tiết khiến tuyến đi không an toàn, không đủ người hướng dẫn hoặc hoạt động chưa được xác minh pháp lý, hoãn buổi. Nguồn Rutgers nhấn mạnh quản lý nguy cơ cụ thể của nơi đón khách [2]. Sau mỗi lần thử, ghi sự cố và phản hồi thành việc cần sửa có người phụ trách, thay vì chỉ gom lời khen.\n\nĐừng nhảy từ một buổi tham quan sang quyết định xây phòng. Hỏi riêng nhu cầu ở lại, thời điểm, lựa chọn thay thế, chi phí phục vụ và điều kiện pháp lý của lưu trú. Một khách muốn quay lại lớp học chưa chắc muốn ngủ lại. Chỉ mở rộng khi có bằng chứng lặp lại, khả năng vận hành và nguồn lực; tiếp tục hoạt động nhỏ cũng là một phương án hợp lệ để so sánh.",
+    "deepAnalysisEn": "Choose an audience before choosing a service. Beginners learning repotting differ from photography visitors or families seeking rest. Define a specific learning outcome, suitable participants, preparation and exclusions. Treat the first description as a hypothesis to test rather than an established commercial promise.\n\nAsk about recent behavior: their last comparable outing, travel time, reasons for abandoning it and actual spending categories. “Do you like green gardens?” provides little decision evidence. SBA business-planning guidance includes market and competitive research [1]; this guide adapts that principle into garden questions without treating US data as a forecast for Vietnam.\n\nDesign a session that can be fully observed, from material preparation and arrival through teaching, cleanup and subsequent garden care. Rehearse internally first; receive actual visitors only within verified conditions. Free admission or small scale does not automatically remove safety, land or business requirements.\n\nMeasure service costs before discussing profit: consumed materials, waste, outsourced work, promotion, cleaning and all labour, including preparation. Separate per-person and per-session costs. Record trial prices, refunds and actual receipts separately; registration, attendance and paid attendance are different counts.\n\nSet stopping rules before inviting participants: unsafe weather conditions, inadequate supervision or unresolved permissions mean postponement. Rutgers emphasizes site-specific visitor risk management [2]. Turn incidents and feedback into assigned corrective actions rather than collecting praise alone.\n\nDo not leap from a day visit to a room-building decision. Research overnight demand, timing, alternatives, service costs and accommodation requirements separately. A returning workshop customer may not want lodging. Expansion requires repeat evidence, operating capacity and resources; retaining the smaller format remains a legitimate comparison.",
+    "legalNoteVi": "Đây là kế hoạch nghiên cứu nhu cầu, không xác nhận đủ điều kiện đón khách, phục vụ ăn uống hoặc lưu trú. Xác minh pháp lý và an toàn trước khi tổ chức hoạt động thực tế.",
+    "legalNoteEn": "This is a demand-research plan, not authorization for visitors, catering or accommodation. Verify legal and safety conditions before actual events.",
+    "faqsVi": [
+      {
+        "question": "Nhiều lượt thích có đủ để mở cửa không?",
+        "answer": "Chưa. Cần kiểm tra ý định cụ thể, khả năng phục vụ và điều kiện vận hành hợp pháp."
+      },
+      {
+        "question": "Buổi thử miễn phí có đo được giá không?",
+        "answer": "Chủ yếu giúp quan sát quy trình; chưa chứng minh khách chấp nhận giá. Cần nghiên cứu mức trả và phương án thay thế riêng."
+      },
+      {
+        "question": "Có nên xây cabin sau buổi đầu đông khách không?",
+        "answer": "Không lấy một buổi làm bằng chứng đủ. Nhu cầu lưu trú, chi phí và pháp lý phải được đánh giá riêng."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Are many social reactions enough to open?",
+        "answer": "No. Check concrete interest, delivery capacity and lawful operating conditions."
+      },
+      {
+        "question": "Can a free trial establish pricing?",
+        "answer": "It mainly tests operations, not price acceptance. Research willingness to pay and alternatives separately."
+      },
+      {
+        "question": "Should a busy first event trigger cabin construction?",
+        "answer": "One event is insufficient. Evaluate accommodation demand, costs and legal conditions separately."
+      }
+    ],
+    "references": [
+      {
+        "title": "Plan your business",
+        "url": "https://www.sba.gov/counseling/plan-your-business/",
+        "source": "U.S. Small Business Administration"
+      },
+      {
+        "title": "Managing Liability on Agritourism Farms",
+        "url": "https://extension.rutgers.edu/fs1265",
+        "source": "Rutgers Cooperative Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+        "labelEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+        "path": "/bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon"
+      },
+      {
+        "labelVi": "Kết hợp vườn ươm, vườn sản xuất và hướng dẫn làm vườn: tổ chức ra sao?",
+        "labelEn": "Combining a Nursery, Production Garden and Gardening Workshops",
+        "path": "/bds-da-dung/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-12",
+    "slug": "ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon",
+    "pillarId": "mo-hinh-dong-tien",
+    "titleVi": "Kết hợp vườn ươm, vườn sản xuất và hướng dẫn làm vườn: tổ chức ra sao?",
+    "titleEn": "Combining a Nursery, Production Garden and Gardening Workshops",
+    "subtitleVi": "Phân công không gian, vật tư và giờ công để ba hoạt động không cản trở nhau.",
+    "subtitleEn": "Allocate space, materials and labour so the three activities do not obstruct one another.",
+    "excerptVi": "Ba hoạt động có thể chia sẻ nguồn lực nhưng cần tách lịch, dòng vật liệu và sổ theo dõi. Bài đề xuất quản lý cây theo lô, dùng bàn thực hành riêng và tính chi phí từng hoạt động trước khi cộng doanh thu. Không lấy việc đa dạng nguồn thu làm bằng chứng mô hình chắc chắn hiệu quả.",
+    "excerptEn": "The activities can share resources but need distinct schedules, material flows and records. Track plant batches, use a separate teaching bench and cost each activity before adding revenue. Diversified income streams do not by themselves establish a successful business.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon/cover.jpg",
+    "coverImageAltVi": "Minh họa bàn cây giống kê cao, vườn sản xuất và bàn thực hành trồng chậu riêng.",
+    "coverImageAltEn": "Illustration of a raised nursery bench, productive garden and separate potting-workshop table.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Vườn ươm đa dụng",
+      "Mô hình đất vườn",
+      "Lớp học làm vườn",
+      "Chi phí dùng chung"
+    ],
+    "executiveSummaryVi": "Ba hoạt động có thể chia sẻ nguồn lực nhưng cần tách lịch, dòng vật liệu và sổ theo dõi. Bài đề xuất quản lý cây theo lô, dùng bàn thực hành riêng và tính chi phí từng hoạt động trước khi cộng doanh thu. Không lấy việc đa dạng nguồn thu làm bằng chứng mô hình chắc chắn hiệu quả.",
+    "executiveSummaryEn": "The activities can share resources but need distinct schedules, material flows and records. Track plant batches, use a separate teaching bench and cost each activity before adding revenue. Diversified income streams do not by themselves establish a successful business.",
+    "keyMetrics": [
+      {
+        "labelVi": "Hoạt động tách sổ",
+        "labelEn": "Activities recorded separately",
+        "value": "3",
+        "noteVi": "Cây giống, sản xuất, hướng dẫn; không phải ba nguồn lãi được bảo đảm.",
+        "noteEn": "Nursery, production and teaching; not three assured profit sources."
+      },
+      {
+        "labelVi": "Mã theo dõi cây",
+        "labelEn": "Plant tracking identifier",
+        "value": "1",
+        "unit": "mã/lô / ID/batch",
+        "noteVi": "Ghi nguồn, ngày vào và thao tác; cách quản lý đề xuất.",
+        "noteEn": "Record origin, entry date and work performed; a suggested system."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Hoạt động",
+        "Dữ liệu cần tách",
+        "Xung đột cần tránh"
+      ],
+      "headersEn": [
+        "Activity",
+        "Separate records",
+        "Conflict to avoid"
+      ],
+      "rowsVi": [
+        [
+          "Cây giống",
+          "Lô, tồn kho, cây loại, thời gian chăm.",
+          "Đưa vật liệu bẩn vào khu nhân giống."
+        ],
+        [
+          "Vườn sản xuất",
+          "Thu hoạch, hao hụt, công và đầu vào.",
+          "Cắt ngang chăm sóc để phục vụ lớp."
+        ],
+        [
+          "Hướng dẫn",
+          "Người tham gia, vật tư/buổi, chuẩn bị/dọn.",
+          "Bán nhầm tồn kho đã dành cho lớp."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Nursery",
+          "Batch, inventory, culls and care time.",
+          "Contaminated materials entering propagation."
+        ],
+        [
+          "Production",
+          "Harvest, losses, labour and inputs.",
+          "Interrupting crop care for teaching."
+        ],
+        [
+          "Workshops",
+          "Attendance, session supplies, setup/cleanup.",
+          "Selling stock already reserved for classes."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lập lịch và phân vai",
+        "description": "Ghi người chính, người thay và việc không được bỏ."
+      },
+      {
+        "step": 2,
+        "title": "Chia khu và vật liệu",
+        "description": "Tách cây nhập, nhân giống, cây bán và bàn hướng dẫn theo điều kiện thực tế."
+      },
+      {
+        "step": 3,
+        "title": "Ghi lô và chi phí",
+        "description": "Theo dõi tồn, chuyển nội bộ, công và nguyên tắc phân bổ."
+      },
+      {
+        "step": 4,
+        "title": "Thử rồi điều chỉnh",
+        "description": "Đo thời gian, lỗi giao việc và việc chăm cây bị gián đoạn."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Schedule and assign roles",
+        "description": "Name primary and backup staff and non-negotiable tasks."
+      },
+      {
+        "step": 2,
+        "title": "Separate areas and materials",
+        "description": "Distinguish incoming stock, propagation, sales and teaching areas for the site."
+      },
+      {
+        "step": 3,
+        "title": "Record batches and costs",
+        "description": "Track inventory, transfers, labour and allocation rules."
+      },
+      {
+        "step": 4,
+        "title": "Rehearse and adjust",
+        "description": "Measure time, handover errors and interrupted care."
+      }
+    ],
+    "deepAnalysisVi": "Đừng bắt đầu bằng cách cộng ba doanh thu dự kiến. Bắt đầu bằng lịch tuần và người trực tiếp làm: ai tưới cây giống khi đang hướng dẫn khách, ai xử lý thu hoạch khi có đơn cây và ai dọn bàn cuối buổi? Nếu cùng một người phải làm nhiều việc đồng thời, mô hình đang có một giới hạn cần giải quyết trước khi quảng bá thêm hoạt động.\n\nTổ chức cây giống theo lô nhỏ có thể truy lại. Mỗi lô ghi nguồn cây hoặc vật liệu, ngày vào, người xử lý, số đầu kỳ, số chuyển đi và số loại. Lô chưa rõ tình trạng không gộp ngay vào khu đang nhân giống. Oregon State khuyến nghị kiểm tra cây nhập và giữ riêng trước khi nhập với cây đang có [1]; việc kiểm tra không đồng nghĩa đã chứng nhận sạch bệnh.\n\nBàn học không nên trở thành bàn sản xuất đang làm dở. Bài đề xuất chuẩn bị bộ dụng cụ và lượng vật liệu riêng cho buổi hướng dẫn, xác định ai được thao tác ở đâu, và thu gom sau buổi. Không yêu cầu khách tự lấy hom trong khu cây mẹ hoặc chuyển dụng cụ ngoài vườn vào khu nhân giống. Thao tác với hóa chất, thiết bị hoặc cây chưa định danh không đưa vào lớp cơ bản.\n\nTách chi phí trực tiếp và chi phí dùng chung. Chậu cấp cho lớp thuộc buổi học; chậu giữ cây để bán thuộc lô cây. Điện bơm, mặt bằng và giờ quản lý cần một nguyên tắc phân bổ ghi trước, chẳng hạn theo thời gian sử dụng đã ghi nhận. Đây là quy ước nội bộ cần kiểm tra lại; không phải một phương pháp kế toán bắt buộc hay tỷ lệ đúng cho mọi cơ sở.\n\nKhông đếm cùng cây hai lần. Cây chuyển từ khu sản xuất sang bàn bán phải có phiếu chuyển nội bộ; cây dành cho lớp cần được giữ chỗ trong tồn kho. Theo dõi doanh thu từ khách ngoài riêng với chuyển nội bộ, để một cây không tạo doanh thu ở cả hai hoạt động. Ghi giá bán thực thu, giảm giá, cây tặng và cây loại bằng các dòng khác nhau.\n\nThử phối hợp trước khi tăng quy mô. Chọn một lô có thể chăm đủ và một buổi nội bộ để đo tổng thời gian chuẩn bị, hướng dẫn, phục hồi bàn và chăm cây sau đó. Quản lý công việc cần vai trò rõ như nguyên tắc mô tả trách nhiệm của UMN [2]. Nếu lịch tưới hoặc kiểm tra cây bị bỏ, giảm số hoạt động thay vì kéo dài ngày làm mà không ghi công.",
+    "deepAnalysisEn": "Do not begin by adding three projected revenue streams. Start with a weekly schedule and the people doing the work: who waters nursery stock during a class, handles harvest during plant orders and cleans afterward? Simultaneous demands on one person expose a capacity constraint before promotion begins.\n\nUse traceable small batches. Record origin, entry date, handler, opening count, transfers and culls. Do not immediately merge uncertain incoming stock with propagation material. Oregon State recommends inspecting arrivals and keeping them separate before integration [1]; inspection itself is not disease-free certification.\n\nA teaching table should not be an interrupted production bench. Prepare dedicated session materials and tools, define permitted work areas and collect supplies afterward. Do not have visitors take cuttings from mother stock or move field tools into propagation. Exclude chemicals, machinery and unidentified plants from basic sessions.\n\nSeparate direct and shared costs. Workshop pots belong to that session; sale-stock pots belong to the plant batch. Allocate pumping, space and management using a documented basis such as recorded use time. This is an internal convention to review, not a universally correct accounting method or percentage.\n\nDo not count a plant twice. Record internal transfers to the sales area and reserve workshop stock explicitly. Keep external sales separate from internal movements so one plant does not generate revenue in two activities. Distinguish actual receipts, discounts, gifts and culls.\n\nTest coordination before scaling. Use a manageable batch and an internal rehearsal to measure setup, teaching, restoring the bench and subsequent care. Clear roles follow UMN’s job-expectation principle [2]. If watering or inspections are skipped, reduce simultaneous activities instead of silently extending unrecorded labour.",
+    "legalNoteVi": "Khung tổ chức này không xác nhận điều kiện sản xuất, kinh doanh giống cây hoặc tổ chức lớp có khách. Kiểm tra yêu cầu áp dụng cho giống, địa điểm và dịch vụ; không áp luật lao động nước ngoài vào Việt Nam.",
+    "legalNoteEn": "This framework does not establish eligibility for plant-stock production, sales or visitor classes. Check requirements for the stock, site and services; foreign employment rules are not applied to Vietnam.",
+    "faqsVi": [
+      {
+        "question": "Có thể dùng chung mọi dụng cụ không?",
+        "answer": "Cần kiểm soát vệ sinh và tuyến di chuyển. Dụng cụ từ khu ngoài không tự đưa vào khu nhân giống; bàn học có bộ chuẩn bị riêng."
+      },
+      {
+        "question": "Chuyển cây giữa khu có tính doanh thu không?",
+        "answer": "Trong sổ quản trị đề xuất, ghi chuyển nội bộ riêng với tiền khách ngoài trả để tránh cộng trùng. Cách hạch toán chính thức cần tư vấn phù hợp."
+      },
+      {
+        "question": "Nên mở ba hoạt động cùng lúc không?",
+        "answer": "Chỉ sau khi thử đủ năng lực vận hành. Có thể bắt đầu một hoạt động, bổ sung từng phần khi nhân sự và dữ liệu cho phép."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Can all tools be shared?",
+        "answer": "Control hygiene and movement. Field tools should not automatically enter propagation; prepare a separate teaching set."
+      },
+      {
+        "question": "Are internal plant transfers revenue?",
+        "answer": "In this management record, separate transfers from external receipts to avoid double counting; obtain advice for formal accounting."
+      },
+      {
+        "question": "Should all three activities launch together?",
+        "answer": "Only after testing operating capacity. Start with one and add activities as staffing and evidence allow."
+      }
+    ],
+    "references": [
+      {
+        "title": "Cultural Control — Nursery sanitation and propagation",
+        "url": "https://horticulture.oregonstate.edu/nursery/nursery/cultural-control",
+        "source": "Oregon State University, Department of Horticulture"
+      },
+      {
+        "title": "Managing farm employees effectively",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/marketing-farm-products/managing-farm-employees-effectively",
+        "source": "University of Minnesota Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+        "labelEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+        "path": "/bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon"
+      },
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      },
+      {
+        "labelVi": "Thuê người vận hành hay hợp tác khai thác đất vườn? Những điều cần thống nhất",
+        "labelEn": "Hiring a Garden Operator or Sharing Operations: What Must Be Agreed?",
+        "path": "/bds-da-dung/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      },
+      {
+        "labelVi": "Vườn ươm và nhân giống",
+        "labelEn": "Nursery and propagation",
+        "path": "/vuon-uom-nhan-giong"
+      }
+    ]
+  },
+  {
+    "id": "bds-13",
+    "slug": "chon-cay-trong-xen-trong-vuon-cay-lau-nam",
+    "pillarId": "kinh-te-vuon-rung",
+    "titleVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+    "titleEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+    "subtitleVi": "Lập ma trận sàng lọc và thử theo vùng thay vì chọn cây chỉ từ một danh sách trên mạng.",
+    "subtitleEn": "Build a screening matrix and test by zone instead of choosing from an online plant list.",
+    "excerptVi": "Cây trồng xen cần phù hợp cả điều kiện sinh trưởng lẫn lịch vận hành của vườn chính. Ghi ánh sáng, nước, đường chăm sóc và đầu ra; sàng lọc điều kiện không đạt trước khi chấm ưu tiên. Thử ở quy mô chăm được, có vùng đối chiếu và tiêu chí dừng; không suy tăng năng suất chỉ từ số tầng cây.",
+    "excerptEn": "Intercrops must fit growing conditions and the main orchard’s work calendar. Record light, water, access and buyers, eliminate unsuitable options before ranking, and run a manageable trial with a comparison area and stopping rules. More vegetation layers do not establish higher yields.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/chon-cay-trong-xen-trong-vuon-cay-lau-nam/cover.jpg",
+    "coverImageAltVi": "Minh họa vườn cây có múi với một dải trồng thử cây thấp giữa hàng và lối đi phủ vật liệu hữu cơ.",
+    "coverImageAltEn": "Illustration of a citrus orchard with a trial strip of low plants between rows and a mulched access path.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Cây trồng xen",
+      "Vườn cây lâu năm",
+      "Nông lâm kết hợp",
+      "Thử nghiệm vườn"
+    ],
+    "executiveSummaryVi": "Cây trồng xen cần phù hợp cả điều kiện sinh trưởng lẫn lịch vận hành của vườn chính. Ghi ánh sáng, nước, đường chăm sóc và đầu ra; sàng lọc điều kiện không đạt trước khi chấm ưu tiên. Thử ở quy mô chăm được, có vùng đối chiếu và tiêu chí dừng; không suy tăng năng suất chỉ từ số tầng cây.",
+    "executiveSummaryEn": "Intercrops must fit growing conditions and the main orchard’s work calendar. Record light, water, access and buyers, eliminate unsuitable options before ranking, and run a manageable trial with a comparison area and stopping rules. More vegetation layers do not establish higher yields.",
+    "keyMetrics": [
+      {
+        "labelVi": "Nhóm sàng lọc",
+        "labelEn": "Screening groups",
+        "value": "4",
+        "noteVi": "Ánh sáng, nước, công, đầu ra; khung của bài.",
+        "noteEn": "Light, water, labour and buyers; an editorial framework."
+      },
+      {
+        "labelVi": "Phương án đối chiếu",
+        "labelEn": "Comparison options",
+        "value": "2+",
+        "noteVi": "Gồm tiếp tục cách chăm hiện tại.",
+        "noteEn": "Include continued current management."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Yếu tố",
+        "Bằng chứng cần có",
+        "Khi chưa đạt"
+      ],
+      "headersEn": [
+        "Factor",
+        "Evidence needed",
+        "If unresolved"
+      ],
+      "rowsVi": [
+        [
+          "Ánh sáng",
+          "Quan sát theo vùng và thời điểm; yêu cầu cây định trồng.",
+          "Chưa chọn cây chỉ từ chữ chịu bóng."
+        ],
+        [
+          "Nước",
+          "Nhu cầu theo mùa và nguồn có thể cấp.",
+          "Không gộp thêm cây khi cân đối chưa rõ."
+        ],
+        [
+          "Công & tiếp cận",
+          "Lịch chăm, thu hoạch, đường mang vật tư.",
+          "Giảm diện tích hoặc loại phương án cản vườn chính."
+        ],
+        [
+          "Đầu ra",
+          "Người mua, quy cách, lượng nhận và vận chuyển.",
+          "Thử nhu cầu trước khi nhân rộng."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Light",
+          "Observations by zone/time and candidate requirements.",
+          "Do not select on a “shade tolerant” label alone."
+        ],
+        [
+          "Water",
+          "Seasonal demand and deliverable supply.",
+          "Do not add plants with an unresolved water balance."
+        ],
+        [
+          "Labour & access",
+          "Care/harvest calendar and material routes.",
+          "Reduce scope or exclude options obstructing the orchard."
+        ],
+        [
+          "Buyers",
+          "Buyer, specification, volume and transport.",
+          "Test demand before expanding."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chia vùng quan sát",
+        "description": "Ghi nắng, nước, đất và khoảng trống dữ liệu."
+      },
+      {
+        "step": 2,
+        "title": "Sàng lọc ứng viên",
+        "description": "Đối chiếu yêu cầu cây với bằng chứng, loại điều kiện không đạt."
+      },
+      {
+        "step": 3,
+        "title": "Thử có đối chiếu",
+        "description": "Giữ vùng hiện tại, ghi công, đầu vào và lượng thu dùng được."
+      },
+      {
+        "step": 4,
+        "title": "Quyết định theo dữ liệu",
+        "description": "Xem tác động lên cây chính và đầu ra trước khi tăng diện tích."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define observation zones",
+        "description": "Record light, water, soil and evidence gaps."
+      },
+      {
+        "step": 2,
+        "title": "Screen candidates",
+        "description": "Compare requirements with evidence and flag unmet conditions."
+      },
+      {
+        "step": 3,
+        "title": "Run a comparative trial",
+        "description": "Retain current management and record labour, inputs and usable output."
+      },
+      {
+        "step": 4,
+        "title": "Decide from records",
+        "description": "Review main-crop effects and buyers before increasing area."
+      }
+    ],
+    "deepAnalysisVi": "Câu hỏi đầu tiên không phải “cây nào lời nhất dưới tán” mà là vườn còn thiếu dữ liệu gì. Lập sơ đồ các vùng nắng, bán râm và râm theo những thời điểm đã quan sát; ghi mùa còn chưa biết. Tách vùng mới bón, đắp đất hoặc đọng nước. Cùng một tên cây nhưng giống, giai đoạn và mục đích thu hoạch khác nhau có thể cần cách kiểm tra khác nhau.\n\nKiểm tra sự tương thích trước. UMN lưu ý thiết kế trồng xen phải xét mưa, ánh sáng, khoảng cách, thiết bị và cạnh tranh nước, dinh dưỡng giữa các thành phần [1]. Hãy chuyển nguyên tắc này thành câu hỏi cho từng vùng. Nguồn có bối cảnh ngoài Việt Nam; ví dụ loài của tài liệu không tự trở thành khuyến nghị cây cho khí hậu và thị trường địa phương.\n\nLập ma trận nhưng đừng để tổng điểm che điều kiện loại trừ. Mỗi cây ứng viên có dòng yêu cầu cần xác minh, bằng chứng và chi phí thử. Nếu chưa có nước phù hợp hoặc chắn đường thu hoạch cây chính, đánh dấu chưa đạt trước khi chấm những điểm hấp dẫn như đẹp, dễ bán hay nhanh thu. Không có dữ liệu thì ghi chưa biết; không quy đổi thành điểm trung bình cho đủ bảng.\n\nVí dụ sàng lọc không gắn một loài cụ thể. Với vùng A nhiều nắng hơn, vùng B dưới tán dày, hãy so hai ứng viên theo yêu cầu do nguồn chuyên môn cung cấp. Nếu cây X cần điều kiện chưa đo, chưa chọn chỉ vì được giới thiệu giá cao; nếu cây Y ít tốn công hơn nhưng chưa có người mua, thử đầu ra song song. Hai nút thắt khác nhau cần hai việc xác minh khác nhau.\n\nThử trong phần diện tích có thể theo dõi. Giữ một vùng chăm theo cách hiện tại để đối chiếu, ghi đầu vào, giờ công, lượng thu dùng được và ảnh cùng điểm chụp. Điều kiện giữa vùng không hoàn toàn giống nhau thì ghi giới hạn so sánh. Đây là thử nghiệm quản lý của chủ vườn, không tự nhận chứng minh khoa học hoặc suy rộng từ một đợt thu.\n\nĐánh giá cả tác động lên cây chính. Ghi có cản tưới, khó cắt cỏ, phải dời ống hay giảm thời gian chăm cây lâu năm không. Tiêu chí dừng nên gồm thiếu nước chưa xử lý, không đủ công và nguy cơ gây hại cần chuyên môn. Khi chọn cây dược liệu, không biến tên gọi thành cam kết sức khỏe; khi chọn cây lạ, xác minh danh tính và nguy cơ phát tán trước khi đưa vào vườn.",
+    "deepAnalysisEn": "Begin with missing evidence rather than asking which understorey crop is most profitable. Map observed sun, partial shade and shade, marking unobserved seasons. Separate recently fertilized, filled or waterlogged areas. Variety, growth stage and intended product can change the assessment even within one named crop.\n\nCheck compatibility first. UMN highlights rainfall, sunlight, spacing, equipment and competition for water and nutrients in alley-cropping design [1]. Turn these into zone-specific questions. Its overseas species examples are not automatic recommendations for Vietnamese climates or markets.\n\nUse a matrix without allowing scores to hide exclusions. Give each candidate requirements, evidence and trial costs. Unresolved water supply or blocked main-crop access should be flagged before attractive features such as appearance or rapid harvest are ranked. Unknown information stays unknown rather than receiving a convenient middle score.\n\nConsider two unnamed candidates across a sunnier zone A and denser-canopy zone B, using requirements from appropriate technical sources. Candidate X is not selected merely for a claimed high price when its conditions are unmeasured. Candidate Y may need a buyer test despite lower labour demands. Different bottlenecks require different checks.\n\nTrial only an area that can be monitored. Retain a current-management comparison and record inputs, labour, usable harvest and repeat photographs. Note differences between areas that limit interpretation. This is a management trial, not a scientific proof or basis for generalizing from a single harvest.\n\nEvaluate effects on the main crop: obstructed irrigation, harder maintenance, moved pipes or reduced orchard care. Stopping rules should cover unresolved water shortages, inadequate labour and hazards requiring specialist advice. Medicinal labels do not establish health benefits; identify unfamiliar plants and assess spread risks before introduction.",
+    "legalNoteVi": "Bài không chỉ định loài hoặc định mức đầu tư cho mọi địa điểm. Kiểm tra danh tính cây, điều kiện trồng và quy định đất/rừng nếu liên quan; không suy tác dụng chữa bệnh hoặc thu nhập từ mô tả cây.",
+    "legalNoteEn": "No species or investment prescription applies universally. Verify plant identity, growing conditions and relevant land/forest rules; plant descriptions establish neither medical benefits nor income.",
+    "faqsVi": [
+      {
+        "question": "Cây chịu bóng có trồng được dưới mọi tán không?",
+        "answer": "Không. Cần xác minh mức sáng, nước, đất, giống và mục đích trồng phù hợp."
+      },
+      {
+        "question": "Có nên cộng điểm cao để bù thiếu nước không?",
+        "answer": "Không nên. Điều kiện bắt buộc chưa đạt phải được giải quyết trước khi xếp hạng lợi ích."
+      },
+      {
+        "question": "Một vụ tốt có đủ để nhân rộng không?",
+        "answer": "Chưa đại diện biến động mùa hoặc tác động lâu dài. Ghi giới hạn và bổ sung quan sát trước quyết định lớn."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Will a shade-tolerant crop grow under any canopy?",
+        "answer": "No. Check actual light, water, soil, variety and intended use."
+      },
+      {
+        "question": "Can a high score offset unresolved water supply?",
+        "answer": "No. Resolve mandatory conditions before ranking potential benefits."
+      },
+      {
+        "question": "Is one good harvest enough to scale?",
+        "answer": "It does not capture seasonality or long-term effects. Record limitations and add evidence before major commitments."
+      }
+    ],
+    "references": [
+      {
+        "title": "Alley cropping",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agroforestry/alley-cropping",
+        "source": "University of Minnesota Extension"
+      },
+      {
+        "title": "A Framework for Land Evaluation — Chapter 1: The nature and principles of land evaluation",
+        "url": "https://www.fao.org/4/x5310e/x5310e02.htm",
+        "source": "FAO"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+        "labelEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+        "path": "/bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Chuyển vườn đơn canh sang vườn đa tầng theo từng giai đoạn",
+        "labelEn": "Converting a Single-Crop Orchard to a Multi-Layer Garden in Stages",
+        "path": "/bds-da-dung/chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-14",
+    "slug": "chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan",
+    "pillarId": "kinh-te-vuon-rung",
+    "titleVi": "Chuyển vườn đơn canh sang vườn đa tầng theo từng giai đoạn",
+    "titleEn": "Converting a Single-Crop Orchard to a Multi-Layer Garden in Stages",
+    "subtitleVi": "Giữ phần đang vận hành, thử một khu nhỏ và chỉ mở rộng khi dữ liệu cho phép.",
+    "subtitleEn": "Retain functioning production, test a small area and expand only when evidence supports it.",
+    "excerptVi": "Chuyển đổi vườn nên bắt đầu từ mục tiêu và điểm yếu đang có, không từ yêu cầu phải đủ một số tầng tán. Lập đường cơ sở, chọn khu thử, theo dõi công–nước–thu hoạch và xác định cổng quyết định. Giữ phương án tiếp tục chăm vườn hiện tại để so sánh, không ghi thu nhập carbon chưa có cơ sở vào dòng tiền.",
+    "excerptEn": "Start conversion with objectives and existing constraints rather than a target canopy-layer count. Establish a baseline, select a trial area, track labour, water and output, and set decision gates. Keep current management as an alternative and exclude unsupported carbon income from cashflow.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan/cover.jpg",
+    "coverImageAltVi": "Minh họa vườn cây lâu năm được giữ lại với một ô thử nhỏ có cây bụi, cây thấp và vật liệu phủ.",
+    "coverImageAltEn": "Illustration of a retained mature orchard with a small trial plot of shrubs, low plants and mulch.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Vườn đa tầng",
+      "Chuyển đổi vườn",
+      "Nông lâm kết hợp",
+      "Đầu tư theo giai đoạn"
+    ],
+    "executiveSummaryVi": "Chuyển đổi vườn nên bắt đầu từ mục tiêu và điểm yếu đang có, không từ yêu cầu phải đủ một số tầng tán. Lập đường cơ sở, chọn khu thử, theo dõi công–nước–thu hoạch và xác định cổng quyết định. Giữ phương án tiếp tục chăm vườn hiện tại để so sánh, không ghi thu nhập carbon chưa có cơ sở vào dòng tiền.",
+    "executiveSummaryEn": "Start conversion with objectives and existing constraints rather than a target canopy-layer count. Establish a baseline, select a trial area, track labour, water and output, and set decision gates. Keep current management as an alternative and exclude unsupported carbon income from cashflow.",
+    "keyMetrics": [
+      {
+        "labelVi": "Cổng quyết định",
+        "labelEn": "Decision gates",
+        "value": "3",
+        "noteVi": "Trước thử, trước mở rộng, sau chu kỳ theo dõi; đề xuất của bài.",
+        "noteEn": "Before trial, before expansion and after monitoring; an editorial proposal."
+      },
+      {
+        "labelVi": "Phương án giữ lại",
+        "labelEn": "Retained alternative",
+        "value": "1",
+        "noteVi": "Tiếp tục hoặc cải thiện cách chăm vườn hiện tại.",
+        "noteEn": "Continue or improve current orchard management."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Giai đoạn",
+        "Sản phẩm cần có",
+        "Chưa chuyển tiếp khi"
+      ],
+      "headersEn": [
+        "Stage",
+        "Required output",
+        "Do not advance when"
+      ],
+      "rowsVi": [
+        [
+          "Đường cơ sở",
+          "Sổ hiện trạng, công, nước và lượng thu.",
+          "Chưa biết nút thắt đang ở đâu."
+        ],
+        [
+          "Ô thử",
+          "Sơ đồ, cây đã xác minh và lịch chăm.",
+          "Chưa đủ nguồn lực theo dõi."
+        ],
+        [
+          "Đối chiếu",
+          "Kết quả và giới hạn qua kỳ quan sát.",
+          "Chỉ có ảnh đẹp hoặc một lần thu."
+        ],
+        [
+          "Mở rộng có điều kiện",
+          "Ngân sách và trách nhiệm phần tăng thêm.",
+          "Tăng diện tích vượt công hoặc nước."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Baseline",
+          "Current condition, labour, water and output records.",
+          "The existing constraint is unknown."
+        ],
+        [
+          "Trial plot",
+          "Sketch, verified plants and care schedule.",
+          "Monitoring resources are unavailable."
+        ],
+        [
+          "Comparison",
+          "Results and limitations over the observation period.",
+          "Evidence consists only of appearance or one harvest."
+        ],
+        [
+          "Conditional expansion",
+          "Budget and responsibilities for added area.",
+          "The area exceeds labour or water capacity."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chốt mục tiêu và đường cơ sở",
+        "description": "Ghi vấn đề, công, nước, đầu vào và lượng thu hiện tại."
+      },
+      {
+        "step": 2,
+        "title": "Thiết kế ô thử",
+        "description": "Giữ cây chính, xác minh ứng viên và lối chăm sóc."
+      },
+      {
+        "step": 3,
+        "title": "Theo dõi có đối chiếu",
+        "description": "Ghi tác động tốt/xấu, chi phí và giới hạn theo mùa."
+      },
+      {
+        "step": 4,
+        "title": "Mở rộng hoặc dừng",
+        "description": "Ra quyết định theo bằng chứng và nguồn lực phần tăng thêm."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define goals and baseline",
+        "description": "Record constraints, labour, water, inputs and current output."
+      },
+      {
+        "step": 2,
+        "title": "Design a trial plot",
+        "description": "Retain main trees and verify candidates and maintenance access."
+      },
+      {
+        "step": 3,
+        "title": "Monitor with a comparison",
+        "description": "Record benefits, disadvantages, costs and seasonal limitations."
+      },
+      {
+        "step": 4,
+        "title": "Expand or stop",
+        "description": "Decide using evidence and resources for the additional area."
+      }
+    ],
+    "deepAnalysisVi": "Viết lý do chuyển đổi thành vấn đề có thể theo dõi. Ví dụ: đất trống giữa hàng khó quản lý, thu nhập quá tập trung vào một mùa, hoặc công chăm không phù hợp lịch gia đình. Mỗi vấn đề cần một chỉ dấu riêng. Nếu chưa biết vấn đề, thêm tầng cây có thể chỉ tăng việc mà không giải quyết được nhu cầu của người vận hành.\n\nKhông cần xóa vườn cũ để bắt đầu. FAO mô tả thiết kế nông lâm kết hợp theo không gian và thời gian, đồng thời khuyến nghị xem xét cải thiện hệ đang có khi phù hợp [1]. Bài đề xuất giữ phần sản xuất hoạt động được và thử thay đổi có giới hạn. Tài liệu này là nguyên tắc thiết kế; không bảo đảm vườn nào cũng nên chuyển sang cùng một cấu trúc.\n\nGiai đoạn đường cơ sở: ghi trước khi thay. Chọn điểm chụp cố định, lập lịch công và thống kê đầu vào, nước, sản phẩm dùng được cùng cách tiêu thụ. Dữ liệu chưa có đủ mùa thì ghi rõ. Đừng so một ô thử được chăm đặc biệt với một vùng đối chiếu bỏ mặc rồi quy chênh lệch cho “đa tầng”.\n\nGiai đoạn ô thử: chọn kích thước theo năng lực chăm. Vẽ cây giữ lại, vị trí ứng viên và lối vào để tưới, cắt tỉa, thu hoạch; xác minh yêu cầu cây với người có chuyên môn. Chưa đào đắp lớn hoặc chặt cây chỉ để khớp phối cảnh. Chi phí thử phải gồm giống, vật tư, giờ công, phần cây không đạt và việc phục hồi nếu dừng.\n\nGiai đoạn đối chiếu: theo dõi cả mặt bất lợi. Có phát sinh cạnh tranh nước, khó tiếp cận hay dồn lịch thu không? Có phần sản phẩm không bán hoặc không dùng được không? Ghi nguyên nhân khác như thời tiết và thay người chăm để tránh kết luận quá mức. Số tầng tán chỉ mô tả hình thái, không phải thước đo lợi nhuận hoặc chứng nhận hệ sinh thái.\n\nMở rộng qua cổng quyết định. Chỉ thêm diện tích khi phần thử có người chăm, nguồn lực và đầu ra được kiểm tra; ghi lý do tiếp tục, sửa hoặc dừng. Lập lại ngân sách cho phần mở rộng vì chi phí vận chuyển, người thay và thiết bị có thể khác. Giá trị carbon chỉ đưa vào thu dự kiến khi đã có cơ chế, điều kiện và hồ sơ phù hợp; không tự quy cây trồng thành tín chỉ bán được.",
+    "deepAnalysisEn": "Define the problem conversion is meant to address: difficult inter-row management, seasonal dependence or a care schedule incompatible with household time. Give each problem an observable indicator. Adding layers without a defined purpose can add work without meeting the operator’s needs.\n\nStarting does not require clearing the orchard. FAO describes agroforestry design across space and time and considers improving an existing system where suitable [1]. This guide proposes retaining functioning production and limiting initial changes. The principle does not imply every garden needs the same structure.\n\nBaseline stage: record before changing. Establish repeat photo points and log labour, inputs, water, usable output and its destination. Mark missing seasonal observations. Do not compare an intensively cared-for trial with a neglected reference area and attribute all differences to layering.\n\nTrial stage: size the plot to available care capacity. Mark retained trees, candidate locations and access for watering, pruning and harvest, verifying plant requirements. Avoid major earthworks or tree removal simply to match a rendering. Include plants, materials, labour, failures and restoration in the trial budget.\n\nComparison stage: record adverse effects too—water competition, access difficulty, overlapping harvests and unusable or unsold output. Note other causes such as weather and staffing changes. Canopy-layer counts describe structure; they are not a profit measure or ecosystem certification.\n\nExpand through a decision gate only when care, resources and buyers have been checked. Document whether to continue, revise or stop. Re-budget expansion because transport, backup staffing and equipment may change. Include carbon receipts only with an applicable mechanism and documented eligibility; planted trees are not automatically saleable credits.",
+    "legalNoteVi": "Đây là khung thử nghiệm quản lý, không phải hướng dẫn chuyển mục đích đất hoặc khai thác rừng. Việc chặt cây, đào đắp và hoạt động trên đất/rừng cần kiểm tra riêng theo hồ sơ và địa phương.",
+    "legalNoteEn": "This is a management-trial framework, not land-conversion or forest-use authorization. Check tree removal, earthworks and land/forest activities separately for the records and locality.",
+    "faqsVi": [
+      {
+        "question": "Có bắt buộc đủ bốn hoặc năm tầng cây không?",
+        "answer": "Không có mục tiêu số tầng chung trong bài. Chọn cấu trúc theo khu đất, cây và khả năng quản lý."
+      },
+      {
+        "question": "Bao lâu thì kết luận thử nghiệm thành công?",
+        "answer": "Phụ thuộc chu kỳ cây và mục tiêu theo dõi. Không đặt một thời hạn chung thay cho dữ liệu theo mùa."
+      },
+      {
+        "question": "Trồng nhiều cây có ngay thu nhập carbon không?",
+        "answer": "Không. Cần kiểm tra cơ chế, điều kiện dự án, đo đạc và quyền liên quan; bài không dự báo khoản thu này."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Are four or five vegetation layers required?",
+        "answer": "This guide sets no universal layer count. Choose structure for the site, plants and management capacity."
+      },
+      {
+        "question": "How soon can the trial be called successful?",
+        "answer": "It depends on plant cycles and monitoring goals; no universal deadline replaces seasonal evidence."
+      },
+      {
+        "question": "Does planting more trees immediately produce carbon income?",
+        "answer": "No. Check the mechanism, project eligibility, measurement and relevant rights; this guide forecasts no such income."
+      }
+    ],
+    "references": [
+      {
+        "title": "Agroforestry — Sustainable Forest Management Toolbox",
+        "url": "https://www.fao.org/sustainable-forest-management-toolbox/modules/agroforestry/1/en?tabInx=0",
+        "source": "FAO"
+      },
+      {
+        "title": "A Framework for Land Evaluation — Chapter 1: The nature and principles of land evaluation",
+        "url": "https://www.fao.org/4/x5310e/x5310e02.htm",
+        "source": "FAO"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      },
+      {
+        "labelVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+        "labelEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+        "path": "/bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-15",
+    "slug": "lap-bang-dong-tien-12-thang-dat-vuon-da-dung",
+    "pillarId": "tai-chinh-quan-tri",
+    "titleVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+    "titleEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+    "subtitleVi": "Ví dụ mô phỏng bằng triệu đồng, tách đầu tư, vận hành, vốn góp và khoản chưa tính.",
+    "subtitleEn": "An illustrative model in million VND separating investment, operations, owner funding and exclusions.",
+    "excerptVi": "Dòng tiền trả lời có đủ tiền vào đúng thời điểm, khác với lợi nhuận. Ví dụ 12 tháng trong bài dùng toàn bộ số giả định để minh họa tồn đầu kỳ, thu, chi và mức thiếu vốn lớn nhất trước bổ sung. Ghi riêng công chủ vườn chưa trả và chi phí cơ hội; không lấy tiền góp hoặc vay làm doanh thu.",
+    "excerptEn": "Cashflow asks whether cash is available when needed, which differs from profitability. The twelve-month example uses entirely invented inputs to show opening cash, receipts, payments and the largest funding gap before injections. Record unpaid owner labour and opportunity costs separately, and never treat funding or loans as sales.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/lap-bang-dong-tien-12-thang-dat-vuon-da-dung/cover.jpg",
+    "coverImageAltVi": "Minh họa sổ có bảng nhiều cột, máy tính và giỏ nông sản trên bàn nhìn ra vườn.",
+    "coverImageAltEn": "Illustration of a multi-column notebook, calculator and harvest basket overlooking a garden.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Dòng tiền 12 tháng",
+      "Vốn lưu động",
+      "Chi phí chủ vườn",
+      "Tài chính đất vườn"
+    ],
+    "executiveSummaryVi": "Dòng tiền trả lời có đủ tiền vào đúng thời điểm, khác với lợi nhuận. Ví dụ 12 tháng trong bài dùng toàn bộ số giả định để minh họa tồn đầu kỳ, thu, chi và mức thiếu vốn lớn nhất trước bổ sung. Ghi riêng công chủ vườn chưa trả và chi phí cơ hội; không lấy tiền góp hoặc vay làm doanh thu.",
+    "executiveSummaryEn": "Cashflow asks whether cash is available when needed, which differs from profitability. The twelve-month example uses entirely invented inputs to show opening cash, receipts, payments and the largest funding gap before injections. Record unpaid owner labour and opportunity costs separately, and never treat funding or loans as sales.",
+    "keyMetrics": [
+      {
+        "labelVi": "Kỳ mô phỏng",
+        "labelEn": "Illustrative horizon",
+        "value": "12 tháng / months",
+        "noteVi": "Dữ liệu dựng để học tính, không phải dự báo doanh nghiệp.",
+        "noteEn": "Invented data for learning, not a business forecast."
+      },
+      {
+        "labelVi": "Thiếu vốn lũy kế lớn nhất",
+        "labelEn": "Largest cumulative funding gap",
+        "value": "9",
+        "unit": "triệu VND / million VND",
+        "noteVi": "Ví dụ cơ sở, trước bổ sung vốn, chưa có biên dự phòng.",
+        "noteEn": "Base example before funding injections and any reserve margin."
+      },
+      {
+        "labelVi": "Công chủ chưa trả giả định",
+        "labelEn": "Assumed unpaid owner labour",
+        "value": "4",
+        "unit": "triệu VND/tháng / million VND/month",
+        "noteVi": "80 giờ × 50.000 VND; ghi ngoài dòng tiền nếu chưa thực chi.",
+        "noteEn": "80 hours × 50,000 VND; outside cashflow unless paid."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Tháng giả định",
+        "Thu tiền",
+        "Chi vận hành",
+        "Chi đầu tư",
+        "Số dư trước bổ sung vốn"
+      ],
+      "headersEn": [
+        "Illustrative month",
+        "Cash receipts",
+        "Operating payments",
+        "Capital payments",
+        "Balance before funding"
+      ],
+      "rowsVi": [
+        [
+          "T1",
+          "0",
+          "8",
+          "30",
+          "2"
+        ],
+        [
+          "T2",
+          "4",
+          "8",
+          "0",
+          "-2"
+        ],
+        [
+          "T3",
+          "6",
+          "8",
+          "0",
+          "-4"
+        ],
+        [
+          "T4",
+          "8",
+          "9",
+          "0",
+          "-5"
+        ],
+        [
+          "T5",
+          "10",
+          "9",
+          "0",
+          "-4"
+        ],
+        [
+          "T6",
+          "12",
+          "10",
+          "0",
+          "-2"
+        ],
+        [
+          "T7",
+          "6",
+          "9",
+          "0",
+          "-5"
+        ],
+        [
+          "T8",
+          "5",
+          "9",
+          "0",
+          "-9"
+        ],
+        [
+          "T9",
+          "10",
+          "9",
+          "0",
+          "-8"
+        ],
+        [
+          "T10",
+          "12",
+          "10",
+          "0",
+          "-6"
+        ],
+        [
+          "T11",
+          "14",
+          "10",
+          "0",
+          "-2"
+        ],
+        [
+          "T12",
+          "16",
+          "11",
+          "0",
+          "3"
+        ],
+        [
+          "Cả năm",
+          "103",
+          "110",
+          "30",
+          "3 cuối kỳ"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "M1",
+          "0",
+          "8",
+          "30",
+          "2"
+        ],
+        [
+          "M2",
+          "4",
+          "8",
+          "0",
+          "-2"
+        ],
+        [
+          "M3",
+          "6",
+          "8",
+          "0",
+          "-4"
+        ],
+        [
+          "M4",
+          "8",
+          "9",
+          "0",
+          "-5"
+        ],
+        [
+          "M5",
+          "10",
+          "9",
+          "0",
+          "-4"
+        ],
+        [
+          "M6",
+          "12",
+          "10",
+          "0",
+          "-2"
+        ],
+        [
+          "M7",
+          "6",
+          "9",
+          "0",
+          "-5"
+        ],
+        [
+          "M8",
+          "5",
+          "9",
+          "0",
+          "-9"
+        ],
+        [
+          "M9",
+          "10",
+          "9",
+          "0",
+          "-8"
+        ],
+        [
+          "M10",
+          "12",
+          "10",
+          "0",
+          "-6"
+        ],
+        [
+          "M11",
+          "14",
+          "10",
+          "0",
+          "-2"
+        ],
+        [
+          "M12",
+          "16",
+          "11",
+          "0",
+          "3"
+        ],
+        [
+          "Full year",
+          "103",
+          "110",
+          "30",
+          "3 closing"
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đặt quy ước và tồn đầu",
+        "description": "Chọn đơn vị, kỳ tháng và ghi khoản đã/chưa tính."
+      },
+      {
+        "step": 2,
+        "title": "Lập lịch thu chi",
+        "description": "Tách vận hành, đầu tư, tài trợ và nợ theo thời điểm tiền đi."
+      },
+      {
+        "step": 3,
+        "title": "Chạy ba kịch bản",
+        "description": "Thay thu, chi và lịch nhận tiền; tìm số dư thấp nhất."
+      },
+      {
+        "step": 4,
+        "title": "Thêm công chủ và cập nhật",
+        "description": "Ghi công kinh tế riêng; đối chiếu thực tế mỗi kỳ và tính lại."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Set conventions and opening cash",
+        "description": "Choose units and months and list inclusions and exclusions."
+      },
+      {
+        "step": 2,
+        "title": "Schedule receipts and payments",
+        "description": "Separate operations, capital, funding and debt by cash timing."
+      },
+      {
+        "step": 3,
+        "title": "Run three scenarios",
+        "description": "Change receipts, costs and timing and locate the lowest balance."
+      },
+      {
+        "step": 4,
+        "title": "Add owner labour and update",
+        "description": "Record economic labour separately and reconcile actuals each period."
+      }
+    ],
+    "deepAnalysisVi": "Đọc bảng trước bằng quy ước rõ ràng. Toàn bộ số trong bảng là triệu VND, hoàn toàn giả định, không đại diện giá thị trường hoặc một dự án đã vận hành. Tiền đầu T1 là 40; không có vay, lãi vay hay bổ sung vốn trong phép mô phỏng ban đầu. T1–T12 là tháng tương đối của kế hoạch, không khẳng định mùa cao/thấp điểm thực tế ở địa phương nào.\n\nTính theo tiền thực vào và ra. Số dư cuối tháng = số dư đầu + thu tiền − chi vận hành − chi đầu tư + tiền tài trợ vốn − trả nợ nếu có. Wisconsin Extension phân biệt dòng tiền với lợi nhuận: khấu hao không phải khoản chi tiền, còn mua tài sản, nhận vay và trả gốc lại tác động dòng tiền [1]. Ghi dự báo và thực tế ở hai cột để cập nhật được.\n\nBảng cơ sở bộc lộ khoảng thiếu dù cuối năm dương. Ví dụ thu 103, chi vận hành 110 và chi đầu tư 30, nên số dư cuối năm là 40 + 103 − 110 − 30 = 3. Tuy nhiên số dư mô phỏng thấp nhất là −9 ở T8. Đây là cảnh báo chưa đủ nguồn tiền, không phải tiền mặt có thể âm để tiếp tục trả mọi hóa đơn. Muốn mọi tháng không âm cần bổ sung tối thiểu 9 đúng thời điểm trong phạm vi giả định này.\n\nBa kịch bản phải thay đầu vào, không chỉ đổi tên. Nếu mọi khoản thu giảm 20% và giữ nguyên chi, thu năm là 82,4, số dư cuối −17,6 và thiếu lớn nhất 20,6 ở T10. Nếu thu tăng 20%, chi không đổi, thu năm 123,6, cuối năm 23,6 nhưng vẫn thiếu 2 ở T3. Trường hợp tăng thu mà chi không tăng chỉ là phép thử độ nhạy; thực tế phục vụ thêm có thể cần thêm vật liệu, công và thuế. Các mức thiếu chưa gồm biên dự phòng.\n\nCông chủ vườn cần một sổ kinh tế song song. Giả định chủ làm 80 giờ/tháng và tự định giá công 50.000 VND/giờ: 4 triệu/tháng, tức 48 triệu/năm. Nếu chưa thực trả, không trừ lần nữa khỏi tiền mặt; vẫn ghi để đánh giá công sức và so phương án khác. Nếu trả thực tế cho chủ, phải bổ sung vào tháng chi tương ứng rồi tính lại nhu cầu vốn. Không gọi chênh lệch thu–chi vận hành là lợi nhuận ròng.\n\nLiệt kê khoản chưa có trong ví dụ trước khi dùng thật. Bảng giả định vườn đã có quyền sử dụng, không tính mua/thuê đất; chưa tính nghĩa vụ thuế/phí, bảo hiểm, vốn hàng tồn bổ sung, nợ, khấu hao và chi phí cơ hội đất/vốn. Khi lập kế hoạch thực tế phải xác định từng khoản có áp dụng và thay vào đúng sổ, không hiểu chỗ trống là chi phí bằng không. Dự phòng cũng phải gắn với rủi ro cụ thể và khả năng tài trợ, không chọn một tỷ lệ cho đẹp.",
+    "deepAnalysisEn": "Read the conventions first. Every table value is in million VND and entirely invented, representing neither market prices nor an operating project. Opening cash is 40; the initial calculation has no loans, interest or further injections. M1–M12 are relative planning months, not actual local high or low seasons.\n\nUse actual cash timing. Closing cash equals opening cash plus receipts minus operating and capital payments plus funding minus debt repayments where applicable. Wisconsin Extension distinguishes cashflow from profit: depreciation is non-cash, while asset purchases, loan receipts and principal repayments affect cash [1]. Keep forecast and actual figures separate.\n\nThe base case exposes a gap despite positive year-end cash. Receipts total 103, operating payments 110 and capital payments 30: closing cash is 40 + 103 − 110 − 30 = 3. The lowest modeled balance is −9 in M8. This indicates missing funding, not spendable negative cash. At least 9 must arrive in time to avoid a negative balance under these assumptions.\n\nChange inputs for three scenarios. With receipts 20% lower and unchanged payments, annual receipts are 82.4, closing balance −17.6 and the largest gap 20.6 in M10. With receipts 20% higher and unchanged payments, receipts are 123.6 and closing balance 23.6, but M3 still needs 2. Fixed costs in the upside case are a sensitivity assumption; real growth may add materials, labour and tax. Funding gaps exclude a reserve margin.\n\nKeep a parallel economic record for owner labour. An assumed 80 hours/month at a self-selected 50,000 VND/hour equals 4 million/month or 48 million/year. Unpaid labour is not another cash payment, but matters when comparing alternatives. If actually paid, add it to the relevant months and recalculate funding. The operating cash surplus is not net profit.\n\nList exclusions before practical use. The example assumes access to the land and excludes purchase/rent, taxes/fees, insurance, additional inventory funding, debt, depreciation and land/capital opportunity costs. Determine which apply and put them in the appropriate cash or economic record; absence is not evidence of zero cost. Base reserves on identified risks and available funding.",
+    "legalNoteVi": "Mọi số liệu là mô phỏng biên tập, không phải báo giá, dự báo lợi nhuận hay tư vấn đầu tư/thuế. Khi áp dụng cần dữ liệu thực, nghĩa vụ hiện hành và tư vấn chuyên môn phù hợp.",
+    "legalNoteEn": "All figures are editorial simulations, not quotes, return forecasts or investment/tax advice. Use actual evidence, current obligations and appropriate professional advice for an actual project.",
+    "faqsVi": [
+      {
+        "question": "Cuối năm còn tiền nghĩa là có lãi không?",
+        "answer": "Không. Tiền có thể đến từ vốn góp hoặc vay; còn thiếu chi phí kinh tế, khấu hao và các khoản khác."
+      },
+      {
+        "question": "9 triệu có phải mức vốn lưu động khuyến nghị không?",
+        "answer": "Không. Đó chỉ là mức thiếu lớn nhất của bảng giả định, chưa có dự phòng và nhiều khoản thực tế chưa đưa vào."
+      },
+      {
+        "question": "Công chủ chưa trả có trừ khỏi dòng tiền không?",
+        "answer": "Ghi trong sổ đánh giá kinh tế; chỉ ghi chi tiền khi thực trả. Luôn tránh vừa ghi tiền lương đã trả vừa trừ lại cùng công đó."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does year-end cash mean profit?",
+        "answer": "No. Cash can come from funding or borrowing, while economic costs, depreciation and other items may remain."
+      },
+      {
+        "question": "Is 9 million VND a recommended working-capital amount?",
+        "answer": "No. It is only this invented table’s largest gap, without reserves or several real-world costs."
+      },
+      {
+        "question": "Should unpaid owner labour reduce cashflow?",
+        "answer": "Record it for economic appraisal; enter a cash payment only when paid. Avoid counting both paid wages and the same labour again."
+      }
+    ],
+    "references": [
+      {
+        "title": "Cash flow budgeting",
+        "url": "https://farms.extension.wisc.edu/articles/cash-flow-budgeting/",
+        "source": "University of Wisconsin–Madison Division of Extension"
+      },
+      {
+        "title": "Plan your business",
+        "url": "https://www.sba.gov/counseling/plan-your-business/",
+        "source": "U.S. Small Business Administration"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      },
+      {
+        "labelVi": "Kết hợp vườn ươm, vườn sản xuất và hướng dẫn làm vườn: tổ chức ra sao?",
+        "labelEn": "Combining a Nursery, Production Garden and Gardening Workshops",
+        "path": "/bds-da-dung/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon"
+      },
+      {
+        "labelVi": "Thuê người vận hành hay hợp tác khai thác đất vườn? Những điều cần thống nhất",
+        "labelEn": "Hiring a Garden Operator or Sharing Operations: What Must Be Agreed?",
+        "path": "/bds-da-dung/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
+    "id": "bds-16",
+    "slug": "thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon",
+    "pillarId": "van-hanh-hop-tac",
+    "titleVi": "Thuê người vận hành hay hợp tác khai thác đất vườn? Những điều cần thống nhất",
+    "titleEn": "Hiring a Garden Operator or Sharing Operations: What Must Be Agreed?",
+    "subtitleVi": "Làm rõ việc, quyền quyết định, tài sản và cách kết thúc trước khi bàn tỷ lệ chia.",
+    "subtitleEn": "Clarify tasks, decision rights, assets and exit arrangements before discussing a revenue split.",
+    "excerptVi": "Tên gọi hợp tác không thay thế việc xác định quan hệ và nghĩa vụ thực tế. So sánh thuê làm việc với cùng tổ chức khai thác theo vốn, quyền và rủi ro; chuẩn bị bảng công việc, quy tắc ghi nhận tiền, bàn giao tài sản và xử lý khi dừng. Các đề mục là checklist thảo luận, không phải hợp đồng mẫu.",
+    "excerptEn": "A partnership label does not determine the actual relationship or obligations. Compare hired work and shared operations through resources, authority and risk. Prepare task records, money controls, asset handovers and exit arrangements. These are discussion topics, not a contract template.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-04",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon/cover.jpg",
+    "coverImageAltVi": "Minh họa hai người làm vườn trao đổi bảng công việc và sơ đồ vườn tại bàn, có găng tay và dụng cụ.",
+    "coverImageAltEn": "Illustration of two garden operators reviewing a task sheet and garden sketch with gloves and tools nearby.",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết; không mô tả dự án, hồ sơ được phê duyệt hay kết quả thử nghiệm thực tế.",
+    "coverImageCaptionEn": "AI-generated editorial illustration; not a real project, approved document or actual trial result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Vận hành đất vườn",
+      "Hợp tác khai thác",
+      "Bàn giao công việc",
+      "Quản lý vườn từ xa"
+    ],
+    "executiveSummaryVi": "Tên gọi hợp tác không thay thế việc xác định quan hệ và nghĩa vụ thực tế. So sánh thuê làm việc với cùng tổ chức khai thác theo vốn, quyền và rủi ro; chuẩn bị bảng công việc, quy tắc ghi nhận tiền, bàn giao tài sản và xử lý khi dừng. Các đề mục là checklist thảo luận, không phải hợp đồng mẫu.",
+    "executiveSummaryEn": "A partnership label does not determine the actual relationship or obligations. Compare hired work and shared operations through resources, authority and risk. Prepare task records, money controls, asset handovers and exit arrangements. These are discussion topics, not a contract template.",
+    "keyMetrics": [
+      {
+        "labelVi": "Nhóm thỏa thuận",
+        "labelEn": "Agreement topics",
+        "value": "4",
+        "noteVi": "Công việc, quyền, tiền/tài sản, kết thúc; khung thảo luận.",
+        "noteEn": "Tasks, authority, money/assets and exit; a discussion framework."
+      },
+      {
+        "labelVi": "Đầu mối cho từng việc",
+        "labelEn": "Accountable task lead",
+        "value": "1",
+        "noteVi": "Có người thay được chỉ định; không có nghĩa một người làm tất cả.",
+        "noteEn": "Assign a backup; one accountable lead does not mean one person does everything."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Câu hỏi",
+        "Thuê thực hiện công việc",
+        "Cùng tổ chức khai thác"
+      ],
+      "headersEn": [
+        "Question",
+        "Hiring work",
+        "Shared operations"
+      ],
+      "rowsVi": [
+        [
+          "Ai góp gì?",
+          "Ghi công việc, giờ hoặc kết quả và nguồn lực giao dùng.",
+          "Ghi vốn, công, tài sản và quyền được đưa vào."
+        ],
+        [
+          "Ai quyết định?",
+          "Xác định phạm vi tự chủ và việc phải xin ý kiến.",
+          "Xác định cơ chế chấp thuận và xử lý bất đồng."
+        ],
+        [
+          "Tiền được ghi thế nào?",
+          "Ghi khoản trả và chi phí được thanh toán.",
+          "Định nghĩa doanh thu, chi phí, hoàn tiền trước khi chia."
+        ],
+        [
+          "Khi dừng?",
+          "Bàn giao việc, công cụ và khoản còn phải xử lý.",
+          "Kiểm kê tài sản, cây, công nợ và hoạt động còn mở."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Contributions",
+          "Record tasks, time/outcomes and supplied resources.",
+          "Record capital, labour, assets and rights contributed."
+        ],
+        [
+          "Authority",
+          "Define autonomy and matters requiring approval.",
+          "Define approvals and disagreement procedures."
+        ],
+        [
+          "Money records",
+          "Record remuneration and reimbursable costs.",
+          "Define receipts, costs and refunds before distributions."
+        ],
+        [
+          "Exit",
+          "Hand over tasks, tools and outstanding items.",
+          "Inventory assets, plants, balances and open activities."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Viết phạm vi",
+        "description": "Xác định việc cần làm và nguồn lực được giao."
+      },
+      {
+        "step": 2,
+        "title": "Định nghĩa quyền và tiền",
+        "description": "Ghi việc tự quyết, phê duyệt, cách ghi thu/chi và khoản trả."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm kê và đào tạo",
+        "description": "Bàn giao công cụ, cây, đơn hàng và thử thao tác thực tế."
+      },
+      {
+        "step": 4,
+        "title": "Rà soát và chuẩn bị kết thúc",
+        "description": "Đối chiếu định kỳ, sửa kỳ vọng và làm rõ bàn giao khi dừng."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Write the scope",
+        "description": "Identify tasks and supplied resources."
+      },
+      {
+        "step": 2,
+        "title": "Define authority and money",
+        "description": "Record autonomy, approvals, receipts/payments and remuneration."
+      },
+      {
+        "step": 3,
+        "title": "Inventory and train",
+        "description": "Hand over tools, plants and orders and rehearse tasks."
+      },
+      {
+        "step": 4,
+        "title": "Review and prepare exit",
+        "description": "Reconcile regularly, update expectations and clarify exit handover."
+      }
+    ],
+    "deepAnalysisVi": "Đầu tiên, xác định vấn đề đang cần người giải quyết. Chủ vườn thiếu người tưới hằng ngày, thiếu người bán hàng hay muốn một bên tự tổ chức toàn bộ hoạt động? Ba nhu cầu đó khác nhau về phạm vi quyết định và rủi ro. Viết danh sách việc và năng lực cần có trước khi tìm ứng viên hoặc mời hợp tác; tránh dùng tỷ lệ chia doanh thu để che một mô tả công việc chưa rõ.\n\nMô tả việc bằng điều có thể kiểm tra. UMN nhấn mạnh vai trò của kỳ vọng công việc và phản hồi thường xuyên [1]. Bài đề xuất mỗi việc có người chính, người thay, lịch hoặc điều kiện kích hoạt, bằng chứng hoàn thành và trường hợp cần báo ngay. Ví dụ “kiểm tra hệ tưới và ghi bất thường” rõ hơn “chăm vườn tốt”; phương pháp kiểm tra cụ thể phải phù hợp hệ thống thực tế.\n\nTách quyền sử dụng khỏi quyền thay đổi. Được giao mở kho dụng cụ không có nghĩa được bán tài sản, nhận khách, mua nợ hay chặt cây. Lập bảng việc được tự quyết, việc cần chấp thuận và việc không thuộc phạm vi. Với quản lý từ xa, có đầu mối khi mất liên lạc; không giao mật khẩu tài chính hoặc dữ liệu khách hàng rộng hơn nhu cầu công việc.\n\nBàn tiền sau khi đã định nghĩa cách ghi. Nếu chia theo doanh thu, doanh thu là số bán ghi nhận hay tiền đã thu, trước hay sau hoàn tiền? Nếu chia kết quả sau chi phí, chi phí nào được trừ, ai duyệt, xử lý hàng tồn và công chủ ra sao? Bài không đề xuất tỷ lệ chuẩn. Yêu cầu người có chuyên môn xác định quan hệ pháp lý, thuế và nghĩa vụ phù hợp thay vì tự chọn nhãn hợp tác.\n\nBàn giao bằng kiểm kê và thao tác. Chụp tình trạng dụng cụ, ghi cây/lô đang chăm, nguồn nước, lịch hẹn, đơn chưa giao và khoản đã nhận. Cho người mới thực hiện thử rồi đối chiếu cách ghi. Tài liệu định hướng nhân sự của University of Maine coi truyền đạt, cấu trúc quản lý và đào tạo là nội dung cần chuẩn bị [2]; phần luật Mỹ trong nguồn không áp dụng thay luật Việt Nam.\n\nThỏa thuận cách dừng khi mọi người vẫn đang thống nhất. Liệt kê việc cần báo trước và cách chuyển việc theo quan hệ pháp lý áp dụng; người tiếp nhận cây cần chăm, khách đã đặt và vật tư đang về; quyền truy cập cần thu hồi và tài sản cần đối chiếu. Khi tranh chấp, giữ chứng từ và dùng cơ chế đã được tư vấn. Không coi ảnh nhật ký hay tin nhắn ngắn là sự thay thế tự động cho văn bản cần thiết.",
+    "deepAnalysisEn": "First define the actual gap: daily watering, sales support or a party organizing the whole operation. These differ in authority and risk. Write tasks and required capabilities before recruiting or proposing collaboration; a revenue percentage cannot replace a clear scope of work.\n\nDescribe observable work. UMN emphasizes job expectations and regular feedback [1]. For each task, this guide proposes a lead, backup, schedule or trigger, completion evidence and escalation conditions. “Inspect irrigation and record abnormalities” is clearer than “look after the garden well”; the check itself must suit the actual system.\n\nSeparate access from alteration rights. Permission to open a tool store does not imply authority to sell assets, receive visitors, buy on credit or remove trees. Document autonomous, approval-required and excluded decisions. Remote arrangements need an unreachable-owner procedure and proportionate access to finance and customer information.\n\nDiscuss money after defining the records. Does “revenue” mean sales recorded or cash collected, before or after refunds? Which costs, approvals, inventory and owner labour enter a result-sharing calculation? This guide prescribes no standard split. Obtain advice on the actual legal relationship, tax and obligations instead of relying on a chosen label.\n\nHand over through inventory and demonstration: tool condition, plant batches, water sources, appointments, unfulfilled orders and money received. Have the incoming operator demonstrate tasks and records. University of Maine orientation guidance includes communication, management structure and training [2]; its US legal sections do not replace Vietnamese law.\n\nDiscuss exit while agreement is still possible: applicable notice and handover requirements, continued plant care, booked customers, incoming supplies, access revocation and asset reconciliation. Preserve records and use an appropriately advised dispute process. A photo log or short message does not automatically replace required documentation.",
+    "legalNoteVi": "Đây là checklist thảo luận, không phải hợp đồng, tư vấn lao động, thuế hoặc xác nhận quyền cho thuê/hợp tác. Cần kiểm tra hồ sơ đất, quan hệ thực tế và pháp luật Việt Nam hiện hành với chuyên môn phù hợp.",
+    "legalNoteEn": "This is a discussion checklist, not a contract, employment/tax advice or confirmation of leasing/partnership rights. Check land records, the actual relationship and current Vietnamese law with appropriate advisers.",
+    "faqsVi": [
+      {
+        "question": "Có tỷ lệ chia doanh thu chuẩn không?",
+        "answer": "Bài không đưa tỷ lệ chung. Phải xét đóng góp, quyền, chi phí và rủi ro, đồng thời xác định nghĩa vụ pháp lý thực tế."
+      },
+      {
+        "question": "Gọi là cộng tác có tránh nghĩa vụ lao động không?",
+        "answer": "Không suy nghĩa vụ từ tên gọi. Cần chuyên môn xác định theo nội dung và cách thực hiện quan hệ thực tế."
+      },
+      {
+        "question": "Chủ ở xa nên kiểm tra gì?",
+        "answer": "Việc đến hạn, bất thường, thu chi, tài sản và việc chưa có người thay; thống nhất cách báo và kiểm tra thực tế phù hợp."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is there a standard revenue-sharing percentage?",
+        "answer": "No universal split is proposed. Assess contributions, authority, costs and risk and establish actual legal obligations."
+      },
+      {
+        "question": "Does calling someone a collaborator avoid employment duties?",
+        "answer": "Do not infer obligations from a label. Obtain advice based on the substance and operation of the actual relationship."
+      },
+      {
+        "question": "What should a remote owner review?",
+        "answer": "Review due tasks, exceptions, money, assets and uncovered duties, with agreed reporting and appropriate on-site checks."
+      }
+    ],
+    "references": [
+      {
+        "title": "Managing farm employees effectively",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/marketing-farm-products/managing-farm-employees-effectively",
+        "source": "University of Minnesota Extension"
+      },
+      {
+        "title": "Bulletin #1060: Orienting New Farm Employees in Maine",
+        "url": "https://extension.umaine.edu/publications/1060e/",
+        "source": "University of Maine Cooperative Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Kết hợp vườn ươm, vườn sản xuất và hướng dẫn làm vườn: tổ chức ra sao?",
+        "labelEn": "Combining a Nursery, Production Garden and Gardening Workshops",
+        "path": "/bds-da-dung/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      },
+      {
+        "labelVi": "Khảo sát hiện trạng trước khi lập mô hình",
+        "labelEn": "Survey existing conditions before planning",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      }
+    ]
+  },
+  {
     id: 'bds-06',
     slug: 'khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh',
     pillarId: 'kien-truc-sinh-thai',
