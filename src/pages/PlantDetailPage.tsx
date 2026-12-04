@@ -352,7 +352,8 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
         url: 'https://yeutrongcay.com',
         sameAs: [
           'https://www.facebook.com/yeutrongcay',
-          'https://www.youtube.com/@yeutrongcay'
+          'https://www.youtube.com/@yeutrongcay',
+          'https://www.tiktok.com/@yeutrongcay_com'
         ],
         logo: {
           '@type': 'ImageObject',

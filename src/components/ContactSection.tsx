@@ -181,6 +181,27 @@ export const ContactSection: React.FC = () => {
                   </div>
                 </div>
 
+                {/* TikTok Channel */}
+                <div className="flex items-start gap-3.5">
+                  <div className="w-10 h-10 rounded-2xl bg-gray-100 text-gray-900 flex items-center justify-center shrink-0 border border-gray-200">
+                    <svg className="w-4 h-4 text-gray-900" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <span className="block text-gray-500 text-xs">{isEn ? 'TikTok Channel' : 'Kênh TikTok Yêu Trồng Cây'}</span>
+                    <a
+                      href="https://www.tiktok.com/@yeutrongcay_com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-bold text-forest-900 hover:text-gray-900 transition flex items-center gap-1"
+                    >
+                      <span>tiktok.com/@yeutrongcay_com</span>
+                      <ExternalLink className="w-3 h-3 text-gray-600" />
+                    </a>
+                  </div>
+                </div>
+
                 {/* Vùng hoạt động */}
                 <div className="flex items-start gap-3.5">
                   <div className="w-10 h-10 rounded-2xl bg-forest-50 text-herbal-700 flex items-center justify-center shrink-0 border border-forest-100">
