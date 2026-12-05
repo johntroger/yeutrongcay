@@ -78,6 +78,13 @@ export const MONETIZATION_CATEGORIES: CategoryDefinition[] = [
     color: 'blue',
     pillarArticleSlug: 'dich-vu-setup-tu-thuoc-ban-cong',
     interactiveEngineId: 'balcony-solar-stager',
+    subcategories: [
+      { slug: 'khao-sat-an-toan', titleVi: 'Khảo sát & an toàn', titleEn: 'Survey & safety', descriptionVi: 'Ghi nhận hiện trạng, kiểm tra điều kiện và xác định phần cần đánh giá chuyên môn trước khi setup.', descriptionEn: 'Record the site, check conditions and identify where professional assessment is needed before setup.' },
+      { slug: 'thiet-ke-chon-cay', titleVi: 'Thiết kế & chọn cây', titleEn: 'Design & plant selection', descriptionVi: 'Bố trí không gian và chọn cây theo ánh sáng, vi khí hậu và nhu cầu sử dụng.', descriptionEn: 'Plan the space and select plants for light, microclimate and household needs.' },
+      { slug: 'vat-tu-thi-cong', titleVi: 'Vật tư & thi công', titleEn: 'Materials & installation', descriptionVi: 'Chọn chậu, kệ, giá thể và phương án tưới, thu gom nước phù hợp hiện trạng.', descriptionEn: 'Choose pots, racks, growing media, irrigation and runoff arrangements for the site.' },
+      { slug: 'cham-soc-cai-tao', titleVi: 'Chăm sóc & cải tạo', titleEn: 'Care & renovation', descriptionVi: 'Bàn giao cách chăm, theo dõi cây và đánh giá phương án cải tạo vườn cũ.', descriptionEn: 'Hand over care, monitor plants and assess options for renovating an existing garden.' },
+      { slug: 'kinh-doanh-dich-vu', titleVi: 'Kinh doanh dịch vụ', titleEn: 'Service business', descriptionVi: 'Tính đủ chi phí, lập báo giá, xây gói dịch vụ và thử kênh tìm khách.', descriptionEn: 'Account for costs, prepare quotes, define packages and test customer acquisition channels.' },
+    ],
     seoKeywordsVi: [
       'thiết kế vườn ban công chung cư',
       'trồng cây ban công hướng tây',

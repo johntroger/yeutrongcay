@@ -164,6 +164,7 @@ Our **"Urban Balcony Living Apothecary"** package addresses these headaches comp
   {
     id: 'art-balcony-sub1',
     slug: 'trong-cay-ban-cong-huong-tay-chiu-nang-gat',
+    subcategorySlug: 'thiet-ke-chon-cay',
     categorySlug: 'dich-vu-setup-ban-cong',
     titleVi: 'Giải Pháp Thiết Kế Vườn Thảo Dược Cho Ban Công Hướng Tây Nắng Gắt Tầng Cao',
     titleEn: 'Gardening the Scorching West-Facing Balcony: High-Rise Thermal Survival Strategies',
@@ -222,6 +223,7 @@ Our **"Urban Balcony Living Apothecary"** package addresses these headaches comp
   {
     id: 'art-balcony-sub2',
     slug: 'cong-thuc-tron-dat-trong-rau-ban-cong-3-nam',
+    subcategorySlug: 'vat-tu-thi-cong',
     categorySlug: 'dich-vu-setup-ban-cong',
     titleVi: 'Công Thức Phối Trộn Đất Sống (Living Soil) Cho Ban Công 3 Năm Không Phải Thay Đất',
     titleEn: 'Urban Living Soil Recipe: 3-Year Zero-Replacement Balcony Growing Media',
@@ -281,6 +283,7 @@ Our **"Urban Balcony Living Apothecary"** package addresses these headaches comp
   {
     id: 'art-balcony-sub3',
     slug: 'he-thong-tuoi-nho-giot-ban-cong-khong-can-bom',
+    subcategorySlug: 'vat-tu-thi-cong',
     categorySlug: 'dich-vu-setup-ban-cong',
     titleVi: 'Tự Lắp Hệ Thống Tưới Nhỏ Giọt Ban Công Tự Chảy Trọng Lực: Không Cần Bơm Điện',
     titleEn: 'Gravity-Fed Balcony Drip Irrigation: Zero-Electricity Autonomous Watering',

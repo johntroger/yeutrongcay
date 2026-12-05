@@ -1,6 +1,6 @@
 import { ArticleFullContent, ArticleReference, MetricItem } from '../types';
 
-// Editorial groups use existing bilingual tags; grouped navigation is a separate UI task.
+// Explicit subcategory slugs drive the existing topic tabs; bilingual tags remain available.
 const refs: Record<string, ArticleReference> = {
   roof: { title: 'Roof gardens and balconies', source: 'Royal Horticultural Society', url: 'https://www.rhs.org.uk/garden-design/roof-gardens-balconies' },
   wind: { title: 'Greening balconies and roof gardens', source: 'Royal Horticultural Society', url: 'https://www.rhs.org.uk/garden-inspiration/garden-types/balconies-roof-gardens' },
@@ -50,6 +50,7 @@ const safety = {
 export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   guide({
     slug: 'khao-sat-ban-cong-truoc-khi-setup',
+    subcategorySlug: 'khao-sat-an-toan',
     titleVi: 'Khảo sát ban công trước khi nhận setup: phiếu ghi nhận hiện trạng cho người làm dịch vụ',
     titleEn: 'Survey Before a Balcony Setup: A Site Record for Garden Service Providers',
     subtitleVi: 'Chốt điều kiện trồng và phạm vi công việc trước khi mua cây',
@@ -88,6 +89,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'kiem-tra-tai-trong-va-an-toan-ban-cong',
+    subcategorySlug: 'khao-sat-an-toan',
     titleVi: 'Trước khi đặt chậu và kệ: kiểm tra tải trọng, nguy cơ rơi và lối tiếp cận ban công',
     titleEn: 'Before Adding Pots and Racks: Balcony Loads, Falling Hazards and Access',
     subtitleVi: 'Lập bảng khối lượng để hỏi đúng người, không tự kết luận sàn chịu được',
@@ -126,6 +128,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'thiet-ke-ban-cong-nho-2-4m2',
+    subcategorySlug: 'thiet-ke-chon-cay',
     titleVi: 'Thiết kế ban công 2–4 m²: ba phương án cho cây, góc ngồi và giặt phơi',
     titleEn: 'Designing a 2–4 m² Balcony: Three Layouts for Plants, Seating and Laundry',
     subtitleVi: 'Chọn công năng chính rồi mới tính số chậu',
@@ -164,6 +167,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'chon-cay-ban-cong-it-nang',
+    subcategorySlug: 'thiet-ke-chon-cay',
     titleVi: 'Ban công ít nắng nên trồng gì? Chọn cây khi ánh sáng bị tòa nhà che',
     titleEn: 'Plants for a Shaded Balcony: Choosing When Buildings Block Direct Sun',
     subtitleVi: 'Phân biệt không có nắng trực tiếp với góc quá tối để trồng',
@@ -202,6 +206,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'chon-chau-va-ke-ban-cong',
+    subcategorySlug: 'vat-tu-thi-cong',
     titleVi: 'Chọn chậu và kệ ban công: khối lượng, độ bền và khả năng bảo trì',
     titleEn: 'Choosing Balcony Pots and Racks: Mass, Durability and Maintenance',
     subtitleVi: 'So sánh sản phẩm theo thông số thực và cách sử dụng',
@@ -240,6 +245,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'bo-tri-chau-va-thu-gom-nuoc-tuoi',
+    subcategorySlug: 'vat-tu-thi-cong',
     titleVi: 'Bố trí chậu và thu gom nước tưới: giữ đường thoát nước, dễ vệ sinh',
     titleEn: 'Arrange Pots and Manage Water Runoff: Keep Drains Accessible and Cleaning Practical',
     subtitleVi: 'Tách việc quản lý nước tưới khỏi sửa chữa chống thấm',
@@ -278,6 +284,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'ban-giao-vuon-ban-cong-30-ngay',
+    subcategorySlug: 'cham-soc-cai-tao',
     titleVi: 'Bàn giao vườn ban công: lịch chăm sóc 30 ngày đầu và mẫu nghiệm thu',
     titleEn: 'Balcony Garden Handover: A First-30-Days Care Plan and Acceptance Record',
     subtitleVi: 'Dạy người chăm thực hiện được thay vì chỉ gửi danh sách cây',
@@ -316,6 +323,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'cai-tao-ban-cong-cay-suy-nuoc-dong',
+    subcategorySlug: 'cham-soc-cai-tao',
     titleVi: 'Cải tạo ban công cây suy, đất bí và nước đọng: giữ, thay hay làm lại?',
     titleEn: 'Renovating a Declining Balcony Garden: Keep, Replace or Start Again?',
     subtitleVi: 'Tìm nguyên nhân trước khi bán thêm cây và vật tư',
@@ -354,6 +362,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'lap-bao-gia-setup-ban-cong',
+    subcategorySlug: 'kinh-doanh-dich-vu',
     titleVi: 'Lập báo giá setup ban công: tính đủ vật tư, nhân công, vận chuyển và hậu mãi',
     titleEn: 'Quoting a Balcony Setup: Materials, Labour, Transport and Aftercare',
     subtitleVi: 'Một công trình giả định để phân biệt doanh thu, chi phí và phần còn lại',
@@ -392,6 +401,7 @@ export const BALCONY_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'khoi-dau-dich-vu-setup-ban-cong',
+    subcategorySlug: 'kinh-doanh-dich-vu',
     titleVi: 'Bắt đầu dịch vụ setup ban công quy mô nhỏ: xây gói và tìm khách đầu tiên',
     titleEn: 'Starting a Small Balcony Garden Service: Packages and First Customers',
     subtitleVi: 'Thử phạm vi làm được, đo chi phí tìm khách và kiểm tra năng lực hậu mãi',
