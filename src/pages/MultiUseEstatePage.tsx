@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Home,
@@ -26,10 +26,14 @@ import {
   MultiUseRoiCalculatorWidget,
 } from '../components/multiUseEstate/index.ts';
 
+const ARTICLES_PER_PAGE = 9;
+
 export const MultiUseEstatePage: React.FC = () => {
   const { t, isEn } = useLanguage();
   const [selectedPillar, setSelectedPillar] = useState<EstatePillarId | 'all'>('all');
   const [keyword, setKeyword] = useState('');
+  const [currentPage, setCurrentPage] = useState(1);
+  const articlesHeadingRef = useRef<HTMLHeadingElement>(null);
   const [activeTool, setActiveTool] = useState<'legal' | 'roi'>('legal');
 
   const filteredArticles = useMemo(() => {
@@ -50,6 +54,29 @@ export const MultiUseEstatePage: React.FC = () => {
       return hay.includes(q);
     });
   }, [selectedPillar, keyword]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredArticles.length / ARTICLES_PER_PAGE));
+  const page = Math.min(currentPage, totalPages);
+  const firstArticleIndex = (page - 1) * ARTICLES_PER_PAGE;
+  const visibleArticles = filteredArticles.slice(firstArticleIndex, firstArticleIndex + ARTICLES_PER_PAGE);
+  const pageNumbers: (number | 'ellipsis')[] = totalPages <= 7
+    ? Array.from({ length: totalPages }, (_, index) => index + 1)
+    : (() => {
+        const start = Math.max(2, Math.min(page - 1, totalPages - 3));
+        return [
+          1,
+          ...(start > 2 ? ['ellipsis' as const] : []),
+          start, start + 1, start + 2,
+          ...(start + 2 < totalPages - 1 ? ['ellipsis' as const] : []),
+          totalPages,
+        ];
+      })();
+
+  const changePage = (nextPage: number) => {
+    setCurrentPage(Math.max(1, Math.min(nextPage, totalPages)));
+    articlesHeadingRef.current?.focus({ preventScroll: true });
+    articlesHeadingRef.current?.scrollIntoView({ block: 'start', behavior: 'auto' });
+  };
 
   useSEO({
     title: isEn
@@ -189,7 +216,7 @@ export const MultiUseEstatePage: React.FC = () => {
         <section id="research-articles" className="space-y-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <h2 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
+              <h2 ref={articlesHeadingRef} tabIndex={-1} className="scroll-mt-32 text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
                 {isEn ? 'Published Research & Field Guides' : 'Kho Bài Nghiên Cứu Chuyên Sâu'}
               </h2>
               <p className="text-xs sm:text-sm text-forest-600 dark:text-forest-400 mt-1">
@@ -204,7 +231,10 @@ export const MultiUseEstatePage: React.FC = () => {
               <input
                 type="text"
                 value={keyword}
-                onChange={(e) => setKeyword(e.target.value)}
+                onChange={(e) => {
+                  setKeyword(e.target.value);
+                  setCurrentPage(1);
+                }}
                 placeholder={isEn ? 'Search topic, law, model...' : 'Tìm bài viết, Điều 218, farmstay...'}
                 className="w-full pl-10 pr-4 py-2 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-700 text-xs sm:text-sm text-forest-950 dark:text-cream-50 focus:outline-none focus:ring-2 focus:ring-teal-500"
               />
@@ -215,7 +245,10 @@ export const MultiUseEstatePage: React.FC = () => {
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
-              onClick={() => setSelectedPillar('all')}
+              onClick={() => {
+                setSelectedPillar('all');
+                setCurrentPage(1);
+              }}
               aria-pressed={selectedPillar === 'all'}
               className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition ${
                 selectedPillar === 'all'
@@ -229,7 +262,10 @@ export const MultiUseEstatePage: React.FC = () => {
               <button
                 key={pillar.id}
                 type="button"
-                onClick={() => setSelectedPillar(pillar.id)}
+                onClick={() => {
+                  setSelectedPillar(pillar.id);
+                  setCurrentPage(1);
+                }}
                 aria-pressed={selectedPillar === pillar.id}
                 className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition ${
                   selectedPillar === pillar.id
@@ -245,7 +281,7 @@ export const MultiUseEstatePage: React.FC = () => {
           {/* Articles Grid */}
           {filteredArticles.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {filteredArticles.map((article) => {
+              {visibleArticles.map((article) => {
                 const pillar = getEstatePillarById(article.pillarId);
                 return (
                   <Link
@@ -306,6 +342,51 @@ export const MultiUseEstatePage: React.FC = () => {
                   : 'Bài viết cho trụ cột này đang được chuẩn bị. Bạn có thể chọn trụ cột khác để đọc các bài đã đăng.')
                 : (isEn ? 'No matching articles found. Try another keyword or pillar.' : 'Không tìm thấy bài phù hợp. Hãy thử từ khóa hoặc trụ cột khác.')}
             </div>
+          )}
+
+          {filteredArticles.length > 0 && (
+            <p role="status" className="text-center text-xs sm:text-sm text-forest-600 dark:text-forest-400">
+              {isEn
+                ? `Showing ${firstArticleIndex + 1}–${firstArticleIndex + visibleArticles.length} of ${filteredArticles.length} articles`
+                : `Hiển thị ${firstArticleIndex + 1}–${firstArticleIndex + visibleArticles.length} trong ${filteredArticles.length} bài`}
+            </p>
+          )}
+
+          {totalPages > 1 && (
+            <nav aria-label={isEn ? 'Article pagination' : 'Phân trang bài viết'} className="flex flex-wrap justify-center items-center gap-2">
+              <button
+                type="button"
+                onClick={() => changePage(page - 1)}
+                disabled={page === 1}
+                className="min-h-11 px-3 rounded-xl border border-forest-200 dark:border-forest-700 bg-white dark:bg-charcoal-900 text-sm text-forest-800 dark:text-cream-200 hover:bg-forest-50 dark:hover:bg-charcoal-800 disabled:opacity-40 disabled:cursor-not-allowed"
+              >
+                {isEn ? 'Previous' : 'Trước'}
+              </button>
+              {pageNumbers.map((number, index) => number === 'ellipsis' ? (
+                <span key={`ellipsis-${index}`} aria-hidden="true" className="px-1 text-forest-500">…</span>
+              ) : (
+                <button
+                  key={number}
+                  type="button"
+                  aria-label={isEn ? `Page ${number}` : `Trang ${number}`}
+                  aria-current={page === number ? 'page' : undefined}
+                  onClick={() => changePage(number)}
+                  className={`min-w-11 min-h-11 px-3 rounded-xl border text-sm font-bold transition ${page === number
+                    ? 'bg-teal-700 text-white border-teal-700 dark:bg-teal-600 dark:border-teal-500'
+                    : 'bg-white dark:bg-charcoal-900 text-forest-800 dark:text-cream-200 border-forest-200 dark:border-forest-700 hover:bg-forest-50 dark:hover:bg-charcoal-800'}`}
+                >
+                  {number}
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={() => changePage(page + 1)}
+                disabled={page === totalPages}
+                className="min-h-11 px-3 rounded-xl border border-forest-200 dark:border-forest-700 bg-white dark:bg-charcoal-900 text-sm text-forest-800 dark:text-cream-200 hover:bg-forest-50 dark:hover:bg-charcoal-800 disabled:opacity-40 disabled:cursor-not-allowed"
+              >
+                {isEn ? 'Next' : 'Sau'}
+              </button>
+            </nav>
           )}
         </section>
 
