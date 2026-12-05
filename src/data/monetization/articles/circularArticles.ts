@@ -1,5 +1,6 @@
 import { ArticleFullContent } from '../types';
 import { CIRCULAR_BATCH_20261205 } from './circularBatch20261205';
+import { CIRCULAR_BATCH_TWO_20261205 } from './circularBatchTwo20261205';
 
 export const CIRCULAR_ARTICLES: ArticleFullContent[] = [
   {
@@ -335,4 +336,5 @@ When kitchen organic scraps traverse the alimentary canal of *Eisenia fetida*, p
     relatedArticleSlugs: ['kinh-te-tuan-hoan-nuoi-trun-que-ban-cong', 'u-rac-nha-bep-bang-men-bokashi-khong-hoi']
   },
   ...CIRCULAR_BATCH_20261205,
+  ...CIRCULAR_BATCH_TWO_20261205,
 ];
