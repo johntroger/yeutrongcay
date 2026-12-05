@@ -2,6 +2,2096 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    "id": "bds-17",
+    "slug": "kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc",
+    "pillarId": "phap-ly-quy-hoach",
+    "titleVi": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc",
+    "titleEn": "Check Access Routes and Access Rights Before Placing a Garden-Land Deposit",
+    "subtitleVi": "Ghi đường thực tế, đối chiếu hồ sơ và làm rõ phạm vi đi lại trước khi lập phương án khai thác.",
+    "subtitleEn": "Record the physical route, compare documents and clarify the scope of access before planning operations.",
+    "excerptVi": "Đường đi được hôm khảo sát chưa chứng minh quyền sử dụng lối đi hoặc khả năng đưa xe, vật tư và khách vào vườn. Bài đề xuất lập sơ đồ tiếp cận, bộ câu hỏi pháp lý và danh sách điểm phải xác minh trước đặt cọc; không tự kết luận lối đi hợp pháp từ ảnh, lời kể hoặc bản đồ phổ thông.",
+    "excerptEn": "A passable route on survey day establishes neither access rights nor suitability for vehicles, materials or visitors. Prepare an access sketch, legal questions and a pre-deposit verification list. Photographs, reports and general maps do not establish lawful access.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc/cover.jpg",
+    "coverImageAltVi": "Minh họa lối nhỏ dẫn tới cổng vườn, cạnh bàn có sơ đồ và thước đo.",
+    "coverImageAltEn": "Illustration of a rural lane leading to an orchard gate, with a sketch and tape measure on a table.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Lối đi đất vườn",
+      "Quyền tiếp cận",
+      "Thẩm định đất",
+      "Trước đặt cọc"
+    ],
+    "executiveSummaryVi": "Đường đi được hôm khảo sát chưa chứng minh quyền sử dụng lối đi hoặc khả năng đưa xe, vật tư và khách vào vườn. Bài đề xuất lập sơ đồ tiếp cận, bộ câu hỏi pháp lý và danh sách điểm phải xác minh trước đặt cọc; không tự kết luận lối đi hợp pháp từ ảnh, lời kể hoặc bản đồ phổ thông.",
+    "executiveSummaryEn": "A passable route on survey day establishes neither access rights nor suitability for vehicles, materials or visitors. Prepare an access sketch, legal questions and a pre-deposit verification list. Photographs, reports and general maps do not establish lawful access.",
+    "keyMetrics": [
+      {
+        "labelVi": "Lớp kiểm tra",
+        "labelEn": "Checks to keep separate",
+        "value": "3",
+        "noteVi": "Hiện trạng, quyền và nhu cầu vận hành; khung biên tập.",
+        "noteEn": "Physical conditions, rights and operating needs; an editorial framework."
+      },
+      {
+        "labelVi": "Hồ sơ tuyến tiếp cận",
+        "labelEn": "Access-route record",
+        "value": "1",
+        "noteVi": "Gắn sơ đồ, ảnh có ngày và những đoạn còn chưa xác minh.",
+        "noteEn": "Link the sketch, dated photographs and unverified sections."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Lớp kiểm tra",
+        "Cần ghi",
+        "Không tự suy ra"
+      ],
+      "headersEn": [
+        "Check",
+        "Record",
+        "Do not infer"
+      ],
+      "rowsVi": [
+        [
+          "Hiện trạng",
+          "Điểm hẹp, nền đường, dốc và vật cản quan sát được.",
+          "Đường hôm nay đi được thì dùng được quanh năm."
+        ],
+        [
+          "Quyền tiếp cận",
+          "Hồ sơ, thỏa thuận, quyết định liên quan và điểm cần hỏi.",
+          "Có dấu xe qua lại là có quyền phục vụ mọi hoạt động."
+        ],
+        [
+          "Vận hành",
+          "Phương tiện, tần suất, người sử dụng và việc giao hàng.",
+          "Có lối đi bộ là đủ cho xe và khách."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Physical conditions",
+          "Observed bottlenecks, surface, slopes and obstacles.",
+          "Today’s passability means year-round access."
+        ],
+        [
+          "Rights",
+          "Relevant records, agreements, decisions and questions.",
+          "Vehicle tracks authorize every proposed use."
+        ],
+        [
+          "Operations",
+          "Vehicles, frequency, users and deliveries.",
+          "A walking route is sufficient for deliveries and visitors."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Vẽ tuyến thực tế",
+        "description": "Đặt mã từng đoạn từ đường công cộng đến cổng."
+      },
+      {
+        "step": 2,
+        "title": "Gom và đối chiếu hồ sơ",
+        "description": "Gắn tài liệu với đúng đoạn; ghi nguồn và phần còn thiếu."
+      },
+      {
+        "step": 3,
+        "title": "Thử yêu cầu vận hành",
+        "description": "Đối chiếu phương tiện, tần suất và điều kiện mùa."
+      },
+      {
+        "step": 4,
+        "title": "Làm rõ trước cam kết",
+        "description": "Chuyển câu hỏi pháp lý và điều khoản giao dịch cho chuyên môn phù hợp."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map the actual route",
+        "description": "Identify segments from public road to gate."
+      },
+      {
+        "step": 2,
+        "title": "Collect and compare records",
+        "description": "Match records to segments and record provenance and gaps."
+      },
+      {
+        "step": 3,
+        "title": "Check operating needs",
+        "description": "Compare vehicles, frequency and seasonal conditions."
+      },
+      {
+        "step": 4,
+        "title": "Clarify before committing",
+        "description": "Refer legal questions and transaction terms to suitable advisers."
+      }
+    ],
+    "deepAnalysisVi": "Bắt đầu bằng một tuyến đi cụ thể. Từ đường công cộng tới cổng vườn, đánh dấu từng đoạn, chỗ đổi hướng, cổng và điểm phải đi qua thửa khác. Ghi ngày, thời tiết, ai dẫn đường và phần nào chỉ được kể lại. Ảnh nên chụp từ các điểm có mã trên sơ đồ để người kiểm tra sau có thể hiểu cùng một tuyến, thay vì ghép nhiều lối thành một đường thuận tiện trên giấy.\n\nĐiều 254 là căn cứ cần đọc, không phải giấy phép tự mở đường. Bộ luật Dân sự quy định quyền yêu cầu lối đi hợp lý trong điều kiện bất động sản bị vây bọc không có hoặc không đủ lối ra đường công cộng; vị trí và giới hạn cần được giải quyết theo quy định [1]. Bài không xác định một thửa đất có thỏa điều kiện đó hay không và không khuyên tự phá rào, chặt cây hoặc chiếm đường.\n\nĐối chiếu hồ sơ với tuyến đang được chỉ. Gom tài liệu về thửa mua, các đoạn tiếp cận, thỏa thuận hoặc quyết định nếu có; ghi bên nào cung cấp và bản nào còn thiếu. Đề nghị đầu mối có thẩm quyền và người tư vấn làm rõ loại tài liệu cần kiểm tra, phạm vi quyền và thủ tục áp dụng. Lời người bán “cả xóm đi lâu rồi” là thông tin cần kiểm chứng, không phải kết luận thẩm định.\n\nKiểm tra khả năng phục vụ đúng hoạt động. Một chủ vườn đi xe máy hằng tuần khác với xe chở giá thể, xe thu mua hoặc nhóm khách đến cùng lúc. Đối chiếu kích thước phương tiện thực, nơi tránh xe, quay đầu và dỡ hàng; ghi điều chưa đo. Khả năng đi lại thực tế không xác nhận được quyền tăng tải, tăng tần suất hoặc cải tạo tuyến. Không đưa một bề rộng chung làm tiêu chuẩn cho mọi đất vườn.\n\nQuyền tiếp cận và quyền khai thác là hai hồ sơ riêng. Có đường hợp pháp chưa đủ để xác nhận được xây công trình, đón khách hoặc kinh doanh trên khu đất. Nguồn Chính phủ phân biệt sử dụng đất kết hợp với chuyển mục đích và yêu cầu đối chiếu quy định liên quan [2]. Hãy giữ riêng câu hỏi về lối đi và câu hỏi về hoạt động sử dụng đất để không dùng kết quả của việc này thay cho việc kia.\n\nTrước đặt cọc, chốt danh sách vấn đề chưa giải quyết. Ghi tài liệu cần nhận, ai xác minh và quyết định phụ thuộc kết quả nào. Với cam kết liên quan lối đi trong giao dịch, nhờ tư vấn phù hợp kiểm tra điều khoản và bằng chứng trước khi ký, không dùng checklist của bài như hợp đồng. Nếu thông tin mâu thuẫn, giữ nguyên hồ sơ và dừng suy diễn cho tới khi được làm rõ.",
+    "deepAnalysisEn": "Start with one identified route from the public road to the garden gate. Mark segments, turns, gates and crossings over other parcels. Record date, weather, guide and reported information. Link photographs to sketch identifiers so later reviewers assess the same route rather than an artificial combination of convenient paths.\n\nArticle 254 is a legal starting point, not permission to create a road unilaterally. The Civil Code addresses a reasonable-access request for enclosed property lacking adequate access to a public road, with the route and limits resolved under the law [1]. This guide determines no parcel’s eligibility and authorizes no fence removal, tree cutting or occupation.\n\nMatch records to the route being shown. Collect parcel documents and available access agreements or decisions, identifying their providers and gaps. Ask the competent office and adviser which records, rights and procedures apply. A seller’s report of long-standing communal use is a lead to verify, not a due-diligence conclusion.\n\nCheck the proposed activity specifically. Weekly motorcycle visits differ from media deliveries, collection vehicles or simultaneous visitor arrivals. Compare actual vehicle dimensions, passing places, turning and unloading, labeling unmeasured conditions. Physical passage does not establish rights to heavier traffic, greater frequency or road alterations. No universal route width is prescribed.\n\nAccess and land-use permissions require separate files. Lawful access alone does not establish construction, visitor or business eligibility. The Government source distinguishes combined use from conversion and directs readers to the relevant rules [2]. Keep route questions separate from proposed-use questions so one finding cannot substitute for the other.\n\nBefore a deposit, list unresolved matters, missing documents, verification responsibility and dependent decisions. Obtain suitable advice on transaction terms and evidence rather than treating this checklist as a contract. Preserve conflicting information and defer conclusions until it is resolved.",
+    "legalNoteVi": "Biên tập ngày 05/12/2026 từ các nguồn liệt kê; không xác nhận quyền lối đi, ranh giới hoặc điều kiện giao dịch của thửa đất cụ thể. Cần kiểm tra quy định hiện hành, hồ sơ thực tế và tư vấn phù hợp trước khi ký hoặc tác động hiện trường.",
+    "legalNoteEn": "Edited on 5 December 2026 using the listed sources. No parcel-specific access right, boundary or transaction eligibility is established. Check current rules, actual records and suitable advice before signing or altering the site.",
+    "faqsVi": [
+      {
+        "question": "Có đường trên ứng dụng bản đồ là đủ không?",
+        "answer": "Không. Đó là đầu mối khảo sát; quyền, ranh và phạm vi sử dụng cần đối chiếu hồ sơ thích hợp."
+      },
+      {
+        "question": "Điều 254 cho tự mở lối qua đất hàng xóm không?",
+        "answer": "Không nên hiểu như vậy. Cần xác định điều kiện, phạm vi và cách giải quyết theo pháp luật; không tự ý tác động tài sản."
+      },
+      {
+        "question": "Lối cho xe máy có đủ cho mô hình đón khách không?",
+        "answer": "Chưa. Phải kiểm tra quyền, phương tiện, an toàn, lịch sử dụng và điều kiện hoạt động dự kiến riêng."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is a route on a mapping app sufficient?",
+        "answer": "No. It is a survey lead; rights, boundaries and scope require appropriate records."
+      },
+      {
+        "question": "Does Article 254 permit unilateral access across a neighbour’s land?",
+        "answer": "Do not interpret it that way. Establish conditions, scope and lawful resolution; do not interfere unilaterally with property."
+      },
+      {
+        "question": "Does motorcycle access establish visitor suitability?",
+        "answer": "No. Check rights, vehicles, safety, timing and the proposed activity separately."
+      }
+    ],
+    "references": [
+      {
+        "title": "Bộ luật Dân sự 91/2015/QH13 — Điều 254: Quyền về lối đi qua",
+        "url": "https://rfd.gov.vn/content/vanban/Lists/VBPQ/Attachments/108/91_2015_QH13_Bo%20Luat%20Dan%20su.pdf",
+        "source": "Quốc hội — bản đăng trên cổng thông tin Cục Tần số vô tuyến điện",
+        "publishedDate": "2015-11-24"
+      },
+      {
+        "title": "Điều kiện sử dụng đất kết hợp đa mục đích",
+        "url": "https://baochinhphu.vn/dieu-kien-su-dung-dat-ket-hop-da-muc-dich-102260623145743557.htm",
+        "source": "Báo Điện tử Chính phủ — trả lời của Bộ Nông nghiệp và Môi trường",
+        "publishedDate": "2026-06-23"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Đất vườn đọng nước sau mưa: ghi nhận gì trước khi cải tạo thoát nước?",
+        "labelEn": "Ponding After Rain: What to Record Before Altering Garden Drainage",
+        "path": "/bds-da-dung/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc"
+      },
+      {
+        "labelVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+        "labelEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+        "path": "/bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư",
+        "labelEn": "Combined Land Use and Land-Use Conversion: Distinguish Them Before Investing",
+        "path": "/bds-da-dung/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich"
+      }
+    ]
+  },
+  {
+    "id": "bds-18",
+    "slug": "dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc",
+    "pillarId": "kien-truc-sinh-thai",
+    "titleVi": "Đất vườn đọng nước sau mưa: ghi nhận gì trước khi cải tạo thoát nước?",
+    "titleEn": "Ponding After Rain: What to Record Before Altering Garden Drainage",
+    "subtitleVi": "Theo dõi nước vào, chỗ đọng và điểm thoát; làm rõ nguyên nhân trước khi chọn công trình.",
+    "subtitleEn": "Track inflow, ponding and outlets; investigate causes before choosing drainage works.",
+    "excerptVi": "Một vũng nước sau mưa chưa đủ để quyết định đào mương hoặc lắp ống. Lập nhật ký cùng điểm quan sát, phân biệt nước mặt với tình trạng đất bên dưới và kiểm tra ảnh hưởng ra ngoài khu đất. Bài chỉ hướng dẫn thu thập dữ liệu an toàn, không đưa kích thước mương hay thời gian rút nước chuẩn cho mọi vườn.",
+    "excerptEn": "A post-rain puddle is insufficient evidence for a ditch or pipe. Use repeat observation points, distinguish surface water from conditions below ground and consider effects beyond the parcel. This guide supports safe evidence gathering, not universal drain dimensions or drainage-time thresholds.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc/cover.jpg",
+    "coverImageAltVi": "Minh họa vườn sau mưa với vũng nước nhỏ, rãnh phủ cây và sổ ghi chép ở nơi khô có mái.",
+    "coverImageAltEn": "Illustration of small post-rain puddles, a vegetated drainage edge and a notebook in a dry sheltered area.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Thoát nước đất vườn",
+      "Đọng nước sau mưa",
+      "Khảo sát vườn",
+      "Hạ tầng sinh thái"
+    ],
+    "executiveSummaryVi": "Một vũng nước sau mưa chưa đủ để quyết định đào mương hoặc lắp ống. Lập nhật ký cùng điểm quan sát, phân biệt nước mặt với tình trạng đất bên dưới và kiểm tra ảnh hưởng ra ngoài khu đất. Bài chỉ hướng dẫn thu thập dữ liệu an toàn, không đưa kích thước mương hay thời gian rút nước chuẩn cho mọi vườn.",
+    "executiveSummaryEn": "A post-rain puddle is insufficient evidence for a ditch or pipe. Use repeat observation points, distinguish surface water from conditions below ground and consider effects beyond the parcel. This guide supports safe evidence gathering, not universal drain dimensions or drainage-time thresholds.",
+    "keyMetrics": [
+      {
+        "labelVi": "Vị trí theo dõi",
+        "labelEn": "Observation locations",
+        "value": "3",
+        "noteVi": "Nước vào, vùng đọng, điểm thoát; khung ghi chép của bài.",
+        "noteEn": "Inflow, ponding and outlet; an editorial recording framework."
+      },
+      {
+        "labelVi": "Đơn vị hồ sơ",
+        "labelEn": "Record unit",
+        "value": "1 sự kiện / event",
+        "noteVi": "Ghi ngày, các thời điểm quan sát và điều kiện; không suy cả mùa.",
+        "noteEn": "Record the date, observation times and conditions; do not infer a whole season."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Cần quan sát",
+        "Ghi lại",
+        "Chuyển chuyên môn khi"
+      ],
+      "headersEn": [
+        "Observation",
+        "Record",
+        "Seek specialist assessment when"
+      ],
+      "rowsVi": [
+        [
+          "Nước mặt",
+          "Hướng chảy quan sát được, rác hoặc vật cản.",
+          "Dòng chảy mạnh, xói lở hoặc gần công trình."
+        ],
+        [
+          "Vùng đọng",
+          "Ảnh cùng vị trí và thời điểm sau mưa.",
+          "Lặp lại nhưng nguyên nhân chưa rõ."
+        ],
+        [
+          "Điểm thoát",
+          "Đường nước ra và thông tin chưa xác minh.",
+          "Cần tác động ngoài đất hoặc đổi dòng chảy."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Surface water",
+          "Observed flow and debris/obstructions.",
+          "Strong flow, erosion or nearby structures are involved."
+        ],
+        [
+          "Ponding",
+          "Repeat photographs and time since rain.",
+          "It recurs with an unclear cause."
+        ],
+        [
+          "Outlet",
+          "Exit route and unverified information.",
+          "Off-site work or changed flows are proposed."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đánh mã điểm từ nơi an toàn",
+        "description": "Ghi vùng nước vào, đọng và thoát trên sơ đồ."
+      },
+      {
+        "step": 2,
+        "title": "Ghi sự kiện mưa",
+        "description": "Gắn ảnh với ngày, giờ và nguồn thông tin thời tiết."
+      },
+      {
+        "step": 3,
+        "title": "Tách quan sát và giả thuyết",
+        "description": "Ghi điều đã thấy, điều chưa đo và câu hỏi cần khảo sát."
+      },
+      {
+        "step": 4,
+        "title": "Lập yêu cầu chuyên môn",
+        "description": "Kiểm tra tác động, quyền liên quan và theo dõi trước khi thi công."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Identify points from safe ground",
+        "description": "Mark inflow, ponding and outlet areas."
+      },
+      {
+        "step": 2,
+        "title": "Record the rain event",
+        "description": "Link photographs to dates, times and weather sources."
+      },
+      {
+        "step": 3,
+        "title": "Separate facts and hypotheses",
+        "description": "Record observations, missing measurements and investigation questions."
+      },
+      {
+        "step": 4,
+        "title": "Prepare a specialist brief",
+        "description": "Check impacts, relevant rights and monitoring before works."
+      }
+    ],
+    "deepAnalysisVi": "Đi quan sát từ vị trí an toàn. Ghi nơi mưa có thể tập trung nước từ mái, đường hoặc vùng cao xuống vườn, nhưng phân biệt điều tự thấy với hướng chảy chỉ đang phỏng đoán. Không đi vào nước ngập, mép sạt, taluy hoặc khu có thiết bị điện chưa được kiểm tra. Một đợt mưa lớn có thể khiến tuyến khảo sát không còn dùng được; bỏ một lần chụp ảnh tốt hơn cố lấy dữ liệu trong điều kiện nguy hiểm.\n\nTách hiện tượng khỏi giải pháp. UMN mô tả thoát nước nông nghiệp gồm quản lý lượng nước thừa bằng các hệ mặt hoặc dưới mặt đất [1]. Điều đó không có nghĩa một vườn ở Việt Nam nên dùng thiết kế từ Minnesota. Trước khi nói “lắp ống”, ghi chính xác đang đọng ở đâu, vào lúc nào, đi kèm dấu hiệu gì và dữ liệu nào chưa có.\n\nTạo một hồ sơ cho từng sự kiện mưa. Dùng sơ đồ có mã điểm, ảnh trước mưa nếu có, giờ quan sát và thời điểm mưa được ghi nhận. Nếu có số đo mưa, nêu thiết bị hoặc nguồn cùng phạm vi đại diện; nếu chỉ có lời kể thì ghi lời kể. Chụp lại cùng vị trí khi tiếp cận an toàn, không chọn một ảnh đẹp làm bằng chứng nước rút tốt quanh năm.\n\nĐặt câu hỏi cho cả vùng rễ và lớp mặt. Một chỗ thấp, mặt đất bị nén, dòng nước từ bên ngoài hoặc điều kiện đất bên dưới đều là hướng cần kiểm tra; không tự chọn một nguyên nhân từ màu nước. Khi cần, nhờ chuyên môn khảo sát địa hình, đất và thủy văn phù hợp. Khung đánh giá đất của FAO nhắc việc xem đất trong quan hệ với mục đích sử dụng cụ thể [2], nên tiêu chí phải gắn cây và hoạt động dự kiến.\n\nVẽ nước sẽ đi đâu sau khi can thiệp. Một phương án chỉ chuyển đọng nước sang hàng xóm không giải quyết được toàn bộ vấn đề. Ghi điểm thoát hiện có, công trình xung quanh, đường và thông tin chưa xác minh về việc đấu nối. Hãy hỏi yêu cầu pháp lý và kỹ thuật trước khi đào, san hoặc đổi dòng; sổ quan sát không thay bản thiết kế, đánh giá nền móng hay xác nhận được xả nước.\n\nKết thúc bằng một yêu cầu khảo sát rõ. Bộ tài liệu bàn giao nên có sơ đồ, chuỗi ảnh, lịch sự kiện, mục tiêu sử dụng và danh sách giả thuyết cần kiểm tra. Yêu cầu người thiết kế nêu dữ liệu còn thiếu, giả định và cách theo dõi sau thực hiện. Không dùng một con số giờ rút nước hoặc độ sâu mương chung làm tiêu chí đạt cho mọi vườn.",
+    "deepAnalysisEn": "Observe from safe ground. Record possible runoff from roofs, roads and higher areas, distinguishing witnessed flow from hypotheses. Stay out of floodwater, unstable edges, slopes and areas with unverified electrical equipment. Heavy rain can make the survey route unusable; missing a photograph is preferable to hazardous data collection.\n\nSeparate the observation from a proposed fix. UMN describes agricultural drainage as managing excess water through surface or subsurface systems [1]. That does not justify transferring Minnesota designs to a Vietnamese garden. Before selecting pipes, identify where and when ponding occurs, associated observations and missing evidence.\n\nCreate an event record with point identifiers, any before-rain photograph, observation times and recorded rainfall timing. Identify instruments or rainfall-data sources and their coverage; label reports as reports. Return to the same points when safe instead of using one favourable image as evidence of year-round performance.\n\nAsk about both the surface and root zone. Low ground, compaction, off-site inflow or subsurface conditions are possible investigation topics, not diagnoses from water colour. Obtain appropriate terrain, soil or hydrological assessment. FAO evaluates land relative to a specified use [2], so criteria must fit the proposed crops and activities.\n\nTrace where water would go after intervention. Moving ponding to a neighbour is not a complete solution. Record existing outlets, structures, roads and unresolved connection information. Check legal and technical conditions before excavation, filling or rerouting; the log replaces neither design, foundation assessment nor discharge authorization.\n\nFinish with a clear investigation brief: sketch, repeat images, event chronology, intended use and hypotheses to test. Ask the designer to state evidence gaps, assumptions and post-work monitoring. Avoid a single universal drainage-time or ditch-depth target.",
+    "legalNoteVi": "Bài không thiết kế thoát nước, chẩn đoán nền đất hoặc xác nhận được đào đắp/xả nước. Mọi thay đổi dòng chảy, công trình, điện và ảnh hưởng thửa liền kề cần kiểm tra riêng với chuyên môn và cơ quan phù hợp.",
+    "legalNoteEn": "This is not a drainage design, ground diagnosis or excavation/discharge authorization. Check flow changes, structures, electrical risks and neighbouring-property effects separately with suitable specialists and authorities.",
+    "faqsVi": [
+      {
+        "question": "Đọng nước là phải đào mương ngay không?",
+        "answer": "Không thể chọn giải pháp chỉ từ một hiện tượng. Cần nguyên nhân, điều kiện điểm thoát và mục đích sử dụng."
+      },
+      {
+        "question": "Có số giờ rút nước chuẩn cho mọi vườn không?",
+        "answer": "Bài không đưa mức chung. Cần đánh giá theo cây, đất, hoạt động và yêu cầu áp dụng."
+      },
+      {
+        "question": "Có thể đưa nước sang rãnh ngoài đất không?",
+        "answer": "Phải làm rõ quyền, điều kiện kỹ thuật và ảnh hưởng; không suy từ việc rãnh đang có sẵn."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does ponding mean a ditch is needed immediately?",
+        "answer": "The observation alone cannot select a fix. Establish causes, outlet conditions and intended use."
+      },
+      {
+        "question": "Is there one drainage-time standard for every garden?",
+        "answer": "This guide sets none; assess crops, soils, activities and applicable requirements."
+      },
+      {
+        "question": "Can water simply be sent to an off-site drain?",
+        "answer": "Clarify rights, technical conditions and impacts; an existing drain does not establish permission."
+      }
+    ],
+    "references": [
+      {
+        "title": "How agricultural drainage works",
+        "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/how-agricultural-drainage-works",
+        "source": "University of Minnesota Extension"
+      },
+      {
+        "title": "A Framework for Land Evaluation — The nature and principles of land evaluation",
+        "url": "https://www.fao.org/4/x5310e/x5310e02.htm",
+        "source": "FAO"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc",
+        "labelEn": "Check Access Routes and Access Rights Before Placing a Garden-Land Deposit",
+        "path": "/bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc"
+      },
+      {
+        "labelVi": "Lập lịch chăm sóc và thu hoạch cho vườn đa tầng: tránh dồn công",
+        "labelEn": "Scheduling Multi-Layer Garden Care and Harvests Without Labour Bottlenecks",
+        "path": "/bds-da-dung/lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+        "labelEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+        "path": "/bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung"
+      }
+    ]
+  },
+  {
+    "id": "bds-19",
+    "slug": "lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong",
+    "pillarId": "kinh-te-vuon-rung",
+    "titleVi": "Lập lịch chăm sóc và thu hoạch cho vườn đa tầng: tránh dồn công",
+    "titleEn": "Scheduling Multi-Layer Garden Care and Harvests Without Labour Bottlenecks",
+    "subtitleVi": "Ghép nhu cầu của từng khu với người, dụng cụ và giờ làm thực sự có thể bố trí.",
+    "subtitleEn": "Match each zone’s requirements with the people, equipment and hours actually available.",
+    "excerptVi": "Một lịch vườn tốt phải nhìn thấy cả việc định kỳ, mùa thu hoạch và người thay. Lập bảng công theo vùng, ghi công chuẩn bị–di chuyển–dọn và kiểm tra tổng giờ trước khi nhận thêm lớp hoặc trồng thêm cây. Lịch trong bài là cách tổ chức, không phải lịch mùa vụ hay định mức công chung cho mọi loài.",
+    "excerptEn": "A useful garden schedule includes routine work, harvest peaks and backup people. Record zone-level tasks, preparation, movement and cleanup, checking available hours before adding classes or crops. This is an organizing method, not a universal crop calendar or labour standard.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong/cover.jpg",
+    "coverImageAltVi": "Minh họa bảng lịch không ghi ngày, giỏ thu hoạch và cành cắt tỉa bên vườn nhiều tầng cây.",
+    "coverImageAltEn": "Illustration of an undated work-calendar grid, harvest baskets and pruned branches beside a mixed garden.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Lịch chăm vườn",
+      "Công lao động",
+      "Vườn đa tầng",
+      "Lịch thu hoạch"
+    ],
+    "executiveSummaryVi": "Một lịch vườn tốt phải nhìn thấy cả việc định kỳ, mùa thu hoạch và người thay. Lập bảng công theo vùng, ghi công chuẩn bị–di chuyển–dọn và kiểm tra tổng giờ trước khi nhận thêm lớp hoặc trồng thêm cây. Lịch trong bài là cách tổ chức, không phải lịch mùa vụ hay định mức công chung cho mọi loài.",
+    "executiveSummaryEn": "A useful garden schedule includes routine work, harvest peaks and backup people. Record zone-level tasks, preparation, movement and cleanup, checking available hours before adding classes or crops. This is an organizing method, not a universal crop calendar or labour standard.",
+    "keyMetrics": [
+      {
+        "labelVi": "Công thiếu trong ví dụ",
+        "labelEn": "Example labour shortfall",
+        "value": "5",
+        "noteVi": "21 giờ cần − 16 giờ có; số hoàn toàn giả định cho một tuần.",
+        "noteEn": "21 required hours minus 16 available; invented for one week.",
+        "unit": "giờ/tuần / hours/week"
+      },
+      {
+        "labelVi": "Lớp thời gian",
+        "labelEn": "Time layers",
+        "value": "3",
+        "noteVi": "Mùa, tuần, việc phát sinh; cách tổ chức của bài.",
+        "noteEn": "Season, week and exceptions; an editorial structure."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc giả định trong tuần",
+        "Giờ công",
+        "Ghi chú"
+      ],
+      "headersEn": [
+        "Invented weekly activity",
+        "Labour hours",
+        "Note"
+      ],
+      "rowsVi": [
+        [
+          "Chăm định kỳ",
+          "9",
+          "Chỉ là đầu vào mô phỏng."
+        ],
+        [
+          "Thu hoạch & tập kết",
+          "8",
+          "Gồm thao tác và di chuyển giả định."
+        ],
+        [
+          "Chuẩn bị & phục vụ buổi hướng dẫn",
+          "4",
+          "Hoạt động thêm trong tuần ví dụ."
+        ],
+        [
+          "Tổng cần / Có thể bố trí",
+          "21 / 16",
+          "Thiếu 5 giờ, cần sửa kế hoạch."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Routine care",
+          "9",
+          "An invented model input."
+        ],
+        [
+          "Harvest & collection",
+          "8",
+          "Assumed handling and movement."
+        ],
+        [
+          "Workshop setup & delivery",
+          "4",
+          "An added activity in the example week."
+        ],
+        [
+          "Required / Available",
+          "21 / 16",
+          "A five-hour gap requiring revision."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Liệt kê việc theo khu",
+        "description": "Tách chăm định kỳ, đợt thu và hoạt động thêm."
+      },
+      {
+        "step": 2,
+        "title": "Ghi giờ và người thay",
+        "description": "Nêu nguồn ước tính; tính cả chuẩn bị, di chuyển và dọn."
+      },
+      {
+        "step": 3,
+        "title": "Đối chiếu năng lực tuần",
+        "description": "Cộng giờ công, đánh dấu trùng lịch và việc không đủ người."
+      },
+      {
+        "step": 4,
+        "title": "Cập nhật bằng thực tế",
+        "description": "Giữ dự kiến, ghi lệch và sửa kế hoạch tuần sau."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "List tasks by zone",
+        "description": "Separate routine care, harvest peaks and added activities."
+      },
+      {
+        "step": 2,
+        "title": "Record time and backups",
+        "description": "State estimation sources and include setup, movement and cleanup."
+      },
+      {
+        "step": 3,
+        "title": "Compare weekly capacity",
+        "description": "Sum labour hours and flag overlaps and uncovered tasks."
+      },
+      {
+        "step": 4,
+        "title": "Update from actuals",
+        "description": "Preserve estimates, record deviations and revise the following week."
+      }
+    ],
+    "deepAnalysisVi": "Đầu tiên, tách lịch sinh trưởng khỏi lịch của người làm. Cây có yêu cầu chăm theo điều kiện và giai đoạn, còn người vận hành có lịch gia đình, ngày nghỉ và việc khác. Lịch đẹp trên giấy sẽ không chạy nếu bỏ qua thời gian không có mặt. Ghi phần chưa biết về cây vào danh sách cần hỏi chuyên môn thay vì tự gán tất cả việc vào cuối tuần.\n\nXem toàn vườn khi thêm một hoạt động. Tài liệu quản trị của FAO dùng lịch lao động để xem nhu cầu của từng hoạt động và tổng thể qua thời gian [1]. Bài đề xuất lập ba lớp: mùa để thấy đợt cao điểm, tuần để giao người và danh sách phát sinh để xử lý lệch kế hoạch. Đây là khung biên tập; không lấy lịch một vùng khí hậu áp cho vườn ở nơi khác.\n\nMỗi dòng lịch cần đủ để bàn giao. Ghi mã khu, việc, điều kiện kích hoạt hoặc hạn dự kiến, người chính, người thay, vật tư và thời gian đã đo hay đang ước. Công thu hoạch phải tính cả chuẩn bị giỏ, đưa hàng ra ngoài và dọn sau đó. Nếu một người vừa hướng dẫn vừa chịu trách nhiệm tưới, đánh dấu khả năng trùng giờ thay vì cộng hai vai như hai nhân sự.\n\nVí dụ một tuần hoàn toàn giả định. Chăm định kỳ 9 giờ, thu hoạch và tập kết 8 giờ, thêm buổi hướng dẫn 4 giờ: tổng 21 giờ công. Người phụ trách chỉ bố trí được 16 giờ thì thiếu 5 giờ. Không tự giải bằng cách giả định người làm sẽ nhanh hơn; xem có thể đổi lịch buổi hướng dẫn, thu hẹp phạm vi hoặc thuê người phù hợp. Những việc gắn điều kiện cây và an toàn cần được đánh giá trước khi dời.\n\nGhi thực tế để sửa ước tính. Wisconsin khuyến nghị ghi cả lao động được trả và không trả cùng dữ liệu sản xuất, thời tiết và tài chính [2]. Chọn mức chi tiết có thể duy trì: bắt đầu/kết thúc hoặc tổng giờ, nguyên nhân chờ và lượng việc hoàn thành. Giữ cột dự kiến riêng để biết việc nào thường bị ước thiếu; không sửa ngược dự kiến sau buổi chỉ để hai cột khớp.\n\nRà lịch trước tuần mới và sau sự kiện bất thường. Kiểm tra người thay, nguồn nước, lượng cây/quả sẵn và đơn đã nhận. Việc không làm kịp phải có người quyết định giảm hoặc hoãn, chứ không biến mất khỏi sổ. Khi thêm cây trồng xen, dùng dữ liệu ô thử để ước công phần tăng thêm rồi kiểm tra lại cả lịch chăm cây chính.",
+    "deepAnalysisEn": "Separate crop requirements from the operator’s calendar. Plants require care according to conditions and growth stage, while people have household duties, rest and other work. A plan that ignores absences cannot function. Refer uncertain crop requirements for technical advice rather than allocating every task to weekends.\n\nAssess the whole garden when adding work. FAO uses labour calendars to view both individual enterprises and overall demand across time [1]. This guide proposes seasonal peaks, weekly assignments and an exception list. It is an editorial arrangement, not a transfer of another climate’s crop calendar.\n\nMake each schedule line handover-ready: zone, task, trigger or expected deadline, lead, backup, materials and measured or estimated time. Include harvest preparation, transport and cleanup. If one person teaches and waters, flag the overlap rather than treating two roles as two available workers.\n\nIn an entirely invented week, routine care takes nine labour hours, harvest/collection eight and a workshop four: 21 hours total. Availability of 16 leaves five hours uncovered. Do not assume the worker will become faster; consider rescheduling optional activities, reducing scope or arranging suitable help. Assess crop and safety constraints before moving essential work.\n\nUse actuals to improve estimates. Wisconsin recommends recording paid and unpaid labour alongside production, weather and financial information [2]. Choose sustainable detail: start/end or total time, waiting causes and output. Retain the original estimate so systematic underestimation remains visible instead of rewriting it to match actuals.\n\nReview before each week and after disruptions. Check backups, water, available plants/fruit and accepted orders. Uncovered work needs an explicit reduction or postponement decision rather than disappearing from the log. Use trial-plot records to estimate added intercrop work and reassess the main orchard’s schedule.",
+    "legalNoteVi": "Giờ công là ví dụ giả định, không phải định mức lao động hay quy trình chăm cây. Xác minh kỹ thuật cây trồng và nghĩa vụ lao động áp dụng trước khi bố trí công việc thực tế.",
+    "legalNoteEn": "Labour hours are invented examples, not work standards or crop-care prescriptions. Verify crop requirements and applicable employment obligations before assigning real work.",
+    "faqsVi": [
+      {
+        "question": "Có lịch tháng chuẩn cho mọi vườn đa tầng không?",
+        "answer": "Không. Cần theo cây, giống, vùng, giai đoạn và điều kiện thực tế."
+      },
+      {
+        "question": "Công gia đình có cần ghi không?",
+        "answer": "Có để thấy năng lực và công sức; phân biệt công chưa trả với khoản chi tiền thực tế."
+      },
+      {
+        "question": "Thiếu giờ thì cứ dời việc chăm cây được không?",
+        "answer": "Không tự dời. Xác định việc linh hoạt và việc cần chuyên môn đánh giá trước khi đổi lịch."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is there one monthly calendar for every multi-layer garden?",
+        "answer": "No. It depends on crop, variety, region, stage and actual conditions."
+      },
+      {
+        "question": "Should family labour be recorded?",
+        "answer": "Yes, to understand capacity and effort; distinguish unpaid work from cash payments."
+      },
+      {
+        "question": "Can care tasks simply be postponed when hours are short?",
+        "answer": "Not automatically. Distinguish flexible tasks from work requiring technical assessment before rescheduling."
+      }
+    ],
+    "references": [
+      {
+        "title": "Module 4: Farm Management Tools — Session 4.7 Labour planning",
+        "url": "https://www.fao.org/4/a1298e/a1298e12.pdf",
+        "source": "FAO"
+      },
+      {
+        "title": "Recordkeeping for your food or farm business",
+        "url": "https://farms.extension.wisc.edu/articles/recordkeeping-for-your-food-or-farm-business/",
+        "source": "University of Wisconsin–Madison Division of Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn cây ăn quả kết hợp tự hái: tổ chức thu hoạch và giới hạn khách",
+        "labelEn": "Pick-Your-Own Orchards: Organizing Harvests and Visitor Limits",
+        "path": "/bds-da-dung/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach"
+      },
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      }
+    ]
+  },
+  {
+    "id": "bds-20",
+    "slug": "vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach",
+    "pillarId": "mo-hinh-dong-tien",
+    "titleVi": "Vườn cây ăn quả kết hợp tự hái: tổ chức thu hoạch và giới hạn khách",
+    "titleEn": "Pick-Your-Own Orchards: Organizing Harvests and Visitor Limits",
+    "subtitleVi": "Bắt đầu từ lượng quả có thể phục vụ và năng lực hướng dẫn, không từ số vé muốn bán.",
+    "subtitleEn": "Start with available fruit and supervision capacity, not a desired ticket count.",
+    "excerptVi": "Tự hái là một hoạt động có thêm yêu cầu phục vụ khách, kiểm soát khu vực và ghi nhận sản phẩm. Kiểm tra quả sẵn, tuyến đi, người hướng dẫn, vệ sinh và cách cân–tính tiền trước khi mở lịch. Ví dụ tồn quả trong bài chỉ minh họa phân bổ hàng, không xác định sức chứa hoặc chứng minh an toàn thực phẩm.",
+    "excerptEn": "Pick-your-own adds customer service, access control and product-record requirements. Check fruit availability, routes, supervision, hygiene and weighing/payment before opening bookings. The stock example illustrates allocation only; it establishes neither occupancy nor food safety.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach/cover.jpg",
+    "coverImageAltVi": "Minh họa khách người lớn hái cam ở tầm thấp cùng người hướng dẫn, có bàn cân và giỏ riêng gần cổng.",
+    "coverImageAltEn": "Illustration of adult visitors picking reachable oranges with a host, with a separate scale and baskets near the gate.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Vườn tự hái",
+      "Vườn cây ăn quả",
+      "Giới hạn khách",
+      "Du lịch nông nghiệp"
+    ],
+    "executiveSummaryVi": "Tự hái là một hoạt động có thêm yêu cầu phục vụ khách, kiểm soát khu vực và ghi nhận sản phẩm. Kiểm tra quả sẵn, tuyến đi, người hướng dẫn, vệ sinh và cách cân–tính tiền trước khi mở lịch. Ví dụ tồn quả trong bài chỉ minh họa phân bổ hàng, không xác định sức chứa hoặc chứng minh an toàn thực phẩm.",
+    "executiveSummaryEn": "Pick-your-own adds customer service, access control and product-record requirements. Check fruit availability, routes, supervision, hygiene and weighing/payment before opening bookings. The stock example illustrates allocation only; it establishes neither occupancy nor food safety.",
+    "keyMetrics": [
+      {
+        "labelVi": "Quả phân bổ trong ví dụ",
+        "labelEn": "Example fruit allocation",
+        "value": "50",
+        "noteVi": "80 − 20 − 10; mọi đầu vào giả định, không phải khảo sát thực.",
+        "noteEn": "80 minus 20 minus 10; all inputs invented, not a real survey.",
+        "unit": "kg"
+      },
+      {
+        "labelVi": "Giới hạn theo tồn quả",
+        "labelEn": "Stock-only example limit",
+        "value": "10",
+        "noteVi": "50 kg / 5 kg mỗi nhóm; chưa xét các giới hạn phục vụ khác.",
+        "noteEn": "50 kg / 5 kg per group; other service constraints are not assessed.",
+        "unit": "nhóm / groups"
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Điểm kiểm tra",
+        "Dữ liệu cần có",
+        "Khi chưa đạt"
+      ],
+      "headersEn": [
+        "Check",
+        "Evidence needed",
+        "If unresolved"
+      ],
+      "rowsVi": [
+        [
+          "Quả sẵn",
+          "Ước lượng đã đối chiếu hiện trường và lô được phép sử dụng.",
+          "Không hứa lượng hái trước khi kiểm tra."
+        ],
+        [
+          "Tuyến & khu vực",
+          "Cây khách được tiếp cận, đường ra, vùng cấm.",
+          "Thu hẹp hoặc hoãn hoạt động."
+        ],
+        [
+          "Nhân sự & vệ sinh",
+          "Người hướng dẫn, rửa tay, dụng cụ và điểm cân.",
+          "Không lấy tồn quả làm lý do nhận thêm khách."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Fruit availability",
+          "Field-checked estimates and eligible batches.",
+          "Do not promise quantities before checking."
+        ],
+        [
+          "Routes & areas",
+          "Accessible trees, exits and restricted zones.",
+          "Reduce scope or postpone."
+        ],
+        [
+          "Staffing & hygiene",
+          "Hosts, handwashing, tools and weighing point.",
+          "Fruit stock alone does not justify more visitors."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Kiểm tra lô quả",
+        "description": "Ghi lượng dự kiến đủ điều kiện và phần đã giữ cho kênh khác."
+      },
+      {
+        "step": 2,
+        "title": "Chạy thử tuyến phục vụ",
+        "description": "Từ đón khách đến cân, thanh toán và dọn."
+      },
+      {
+        "step": 3,
+        "title": "Chốt giới hạn và điều kiện",
+        "description": "Dùng điểm nghẽn thấp nhất đã kiểm tra; nêu cách hoãn buổi."
+      },
+      {
+        "step": 4,
+        "title": "Đối chiếu sau buổi",
+        "description": "Ghi quả, tiền, hao hụt, giờ công và sự việc cần xử lý."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Check fruit batches",
+        "description": "Record expected eligible quantities and other-channel reservations."
+      },
+      {
+        "step": 2,
+        "title": "Rehearse service flow",
+        "description": "Test arrival through weighing, payment and cleanup."
+      },
+      {
+        "step": 3,
+        "title": "Set limits and conditions",
+        "description": "Use the verified bottleneck and define postponement arrangements."
+      },
+      {
+        "step": 4,
+        "title": "Reconcile after the session",
+        "description": "Record fruit, money, losses, labour and follow-up matters."
+      }
+    ],
+    "deepAnalysisVi": "Phân biệt bán quả với bán một buổi tự hái. Buổi tự hái cần người hướng dẫn, chuẩn bị khu vực và xử lý tình huống khách không thực hiện được như mong đợi. Viết trước dịch vụ gồm gì: được đến khu nào, hái theo hướng dẫn nào, tính tiền sản phẩm ra sao và có thể đổi lịch khi điều kiện không phù hợp không. Chỉ mở bán sau khi kiểm tra điều kiện hoạt động áp dụng cho địa điểm.\n\nLập sổ quả trước sổ khách. Đánh dấu lô, thời điểm kiểm tra, lượng dự kiến đủ điều kiện thu và phần dành cho kênh khác. Ước lượng cần cập nhật khi thời tiết hoặc tình trạng cây thay đổi; không biến số quả nhìn thấy thành cam kết cân nặng. Chỉ dùng sản phẩm đã được kiểm tra theo quy trình và yêu cầu thực tế, không kết luận an toàn vì khách tự hái hoặc quả có vẻ đẹp.\n\nVí dụ phân bổ hàng hoàn toàn giả định. Giả sử có 80 kg dự kiến phục vụ được, giữ 20 kg cho đơn khác và dành 10 kg làm phần hao hụt giả định; còn 50 kg để phân bổ. Nếu mỗi nhóm được đặt tối đa 5 kg, giới hạn từ tồn quả là 10 nhóm. Đây không phải mức khách được phép vào: nhân sự, tuyến đi, chất lượng, điều kiện pháp lý và khả năng phục vụ có thể buộc giảm thấp hơn.\n\nThiết kế vệ sinh và giới hạn tiếp cận như công việc thật. UMN khuyến nghị khách rửa tay trước khi hái và bố trí nơi rửa tay thuận tiện [1]. Bài đề xuất bàn giao giỏ, hướng dẫn khu được hái và giữ khách khỏi kho, thiết bị hoặc cây chưa mở phục vụ. Không đưa leo thang, dùng dụng cụ sắc hoặc thử quả chưa kiểm soát vào một buổi cơ bản; yêu cầu đặc thù cần đánh giá chuyên môn riêng.\n\nGiới hạn nhận khách bằng điểm nghẽn đã kiểm tra. Rutgers đề cập kiểm tra nguy cơ và bố trí lối vào, lối ra trong quản lý nông trại đón khách [2]. Chạy thử chuỗi đón–hướng dẫn–hái–cân–thanh toán–ra về để thấy hàng chờ và thời gian dọn. Nếu một người không thể đồng thời hướng dẫn ngoài vườn và trực cân, sửa lịch hoặc bố trí người; không chỉ tăng số giỏ.\n\nGhi cả quả đã hái nhưng không bán được. Đối chiếu lượng đầu, chuyển đi, bán, loại và còn lại theo lô; ghi nguyên nhân hao hụt và khoản hoàn. Thông báo rõ trước khi đặt chỗ cách tính sản phẩm, phần phí trải nghiệm nếu có và xử lý khi vườn phải hoãn. Điều kiện hoàn–hủy phải được rà soát theo quy định và thỏa thuận thực tế, không dùng nội quy ngắn để loại bỏ nghĩa vụ.",
+    "deepAnalysisEn": "Distinguish fruit sales from a pick-your-own session. The latter needs supervision, area preparation and handling of unmet expectations. Define accessible areas, picking instructions, product charging and rescheduling conditions. Open bookings only after checking the site’s applicable operating conditions.\n\nRecord fruit before visitors. Identify batches, inspection dates, expected eligible harvest and quantities reserved for other channels. Update estimates with weather or crop changes; visible fruit counts are not guaranteed weight. Use appropriate product checks rather than treating self-picking or appearance as proof of safety.\n\nEntirely invented stock example: 80 kg expected eligible fruit, less 20 kg for other orders and a 10 kg assumed loss allowance, leaves 50 kg. At a maximum allocation of 5 kg per group, stock alone supports ten groups. This is not permitted visitor capacity: staffing, routes, quality, permissions and service capability may require a lower limit.\n\nMake hygiene and access control operational tasks. UMN recommends handwashing before picking and conveniently located facilities [1]. Provide baskets, identify opened areas and keep visitors away from stores, machinery and unopened crops. Exclude ladders, sharp-tool work and uncontrolled tasting from a basic session; specialist assessment is needed for additional activities.\n\nBase bookings on verified bottlenecks. Rutgers discusses hazard checks and ingress/egress in agritourism management [2]. Rehearse arrival, briefing, picking, weighing, payment and departure to observe queues and cleanup. If one person cannot supervise picking and weigh fruit simultaneously, revise timing or staffing rather than adding baskets alone.\n\nTrack picked fruit that cannot be sold. Reconcile opening, transfers, sales, culls and closing stock by batch, recording losses and refunds. Before booking, explain produce charges, any experience fee and postponement arrangements. Review cancellation conditions against actual agreements and applicable rules rather than using brief house rules to waive obligations.",
+    "legalNoteVi": "Không xác nhận khu vườn được phép đón khách hoặc sản phẩm đạt yêu cầu an toàn thực phẩm. Nguồn nước ngoài chỉ hỗ trợ nguyên tắc vận hành; kiểm tra quy định Việt Nam, sản phẩm, đất đai và điều kiện phục vụ riêng.",
+    "legalNoteEn": "This establishes neither visitor-operation permission nor food-safety compliance. Foreign sources inform operational principles; verify Vietnamese rules, products, land and service conditions separately.",
+    "faqsVi": [
+      {
+        "question": "Có quả nhiều thì nhận khách không giới hạn được không?",
+        "answer": "Không. Phải kiểm tra năng lực phục vụ, tuyến đi, vệ sinh, an toàn và điều kiện pháp lý."
+      },
+      {
+        "question": "50 kg trong bài là năng suất vườn mẫu sao?",
+        "answer": "Không. Toàn bộ ví dụ là số dựng để minh họa phân bổ tồn quả."
+      },
+      {
+        "question": "Khách tự hái có chứng minh quả an toàn không?",
+        "answer": "Không. Cần quy trình và kiểm tra phù hợp từ sản xuất đến phục vụ."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does abundant fruit allow unlimited visitors?",
+        "answer": "No. Check staffing, routes, hygiene, safety and operating conditions."
+      },
+      {
+        "question": "Is the example’s 50 kg a real orchard yield?",
+        "answer": "No. All quantities were invented to demonstrate stock allocation."
+      },
+      {
+        "question": "Does self-picking establish produce safety?",
+        "answer": "No. Appropriate controls and checks are required from production through service."
+      }
+    ],
+    "references": [
+      {
+        "title": "Top 10 tips to reduce liability and food safety risks for U-picks and orchards this fall",
+        "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2022/09/top-10-tips-to-reduce-liability-and.html",
+        "source": "University of Minnesota Extension",
+        "publishedDate": "2025-09-15"
+      },
+      {
+        "title": "Managing Liability on Agritourism Farms",
+        "url": "https://extension.rutgers.edu/fs1265",
+        "source": "Rutgers Cooperative Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập lịch chăm sóc và thu hoạch cho vườn đa tầng: tránh dồn công",
+        "labelEn": "Scheduling Multi-Layer Garden Care and Harvests Without Labour Bottlenecks",
+        "path": "/bds-da-dung/lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong"
+      },
+      {
+        "labelVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+        "labelEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+        "path": "/bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the"
+      },
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      }
+    ]
+  },
+  {
+    "id": "bds-21",
+    "slug": "khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the",
+    "pillarId": "thi-truong-khach-hang",
+    "titleVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+    "titleEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+    "subtitleVi": "Xây hồ sơ nhóm khách từ hành vi thật, tuyến đi và lý do họ chọn một hoạt động khác.",
+    "subtitleEn": "Build audience profiles from actual behaviour, travel routes and reasons for choosing alternatives.",
+    "excerptVi": "Một vòng tròn bán kính quanh vườn không phải thị trường đã được chứng minh. Tách nhóm khách theo nhu cầu, phương tiện và khả năng dành thời gian; hỏi chuyến đi gần nhất, khảo sát tuyến thực tế và ghi lựa chọn thay thế. Dùng kết quả để sửa sản phẩm và cách tiếp cận, không nhân dân số với một tỷ lệ mua tự đặt.",
+    "excerptEn": "A radius around a garden is not a demonstrated market. Segment needs, transport and available time, ask about recent outings, check actual routes and record alternatives. Use evidence to revise the offer and outreach rather than multiplying population by an invented purchase rate.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the/cover.jpg",
+    "coverImageAltVi": "Minh họa người chủ vườn xem bản đồ khái niệm và các tuyến di chuyển không ghi địa danh trên bàn.",
+    "coverImageAltEn": "Illustration of a garden host reviewing a conceptual local map and travel-route sketches without place names.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Khảo sát khách hàng",
+      "Thị trường đất vườn",
+      "Thời gian di chuyển",
+      "Trải nghiệm làm vườn"
+    ],
+    "executiveSummaryVi": "Một vòng tròn bán kính quanh vườn không phải thị trường đã được chứng minh. Tách nhóm khách theo nhu cầu, phương tiện và khả năng dành thời gian; hỏi chuyến đi gần nhất, khảo sát tuyến thực tế và ghi lựa chọn thay thế. Dùng kết quả để sửa sản phẩm và cách tiếp cận, không nhân dân số với một tỷ lệ mua tự đặt.",
+    "executiveSummaryEn": "A radius around a garden is not a demonstrated market. Segment needs, transport and available time, ask about recent outings, check actual routes and record alternatives. Use evidence to revise the offer and outreach rather than multiplying population by an invented purchase rate.",
+    "keyMetrics": [
+      {
+        "labelVi": "Nhóm thông tin",
+        "labelEn": "Information groups",
+        "value": "4",
+        "noteVi": "Nhu cầu, hành trình, lựa chọn khác và hành vi đặt; khung của bài.",
+        "noteEn": "Needs, journey, alternatives and booking behaviour; an editorial framework."
+      },
+      {
+        "labelVi": "Bản đồ làm việc",
+        "labelEn": "Working map",
+        "value": "1",
+        "noteVi": "Gắn nguồn và thời điểm; không tự coi là bản đồ nhu cầu.",
+        "noteEn": "Attach sources and dates; do not treat it as a proven demand map."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Câu hỏi",
+        "Dữ liệu tốt hơn suy đoán",
+        "Cách sử dụng"
+      ],
+      "headersEn": [
+        "Question",
+        "Evidence better than assumptions",
+        "Use"
+      ],
+      "rowsVi": [
+        [
+          "Vì sao đi?",
+          "Hoạt động gần nhất và điều khách muốn hoàn thành.",
+          "Chọn nội dung buổi phù hợp."
+        ],
+        [
+          "Đi bằng gì, bao lâu?",
+          "Tuyến, phương tiện, giờ và điều kiện chuyến đi.",
+          "Kiểm tra lịch, hướng dẫn đường và rào cản."
+        ],
+        [
+          "Nếu không đến vườn?",
+          "Lựa chọn thay thế đã dùng và khoản chi thực.",
+          "So sánh giá trị với đối thủ trực tiếp và gián tiếp."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Why visit?",
+          "Recent activities and desired outcomes.",
+          "Select a relevant session."
+        ],
+        [
+          "How and how long?",
+          "Route, transport, timing and conditions.",
+          "Assess scheduling, directions and barriers."
+        ],
+        [
+          "If not the garden?",
+          "Alternatives actually used and spending.",
+          "Compare value with direct and indirect competitors."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đặt giả thuyết nhóm khách",
+        "description": "Viết nhu cầu, thời gian và phương tiện có thể có."
+      },
+      {
+        "step": 2,
+        "title": "Hỏi hành vi gần đây",
+        "description": "Ghi chuyến đi, lựa chọn khác và rào cản thực tế."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm tra hành trình",
+        "description": "Gắn tuyến với ngày, giờ và độ tin cậy dữ liệu."
+      },
+      {
+        "step": 4,
+        "title": "Thử và cập nhật",
+        "description": "Theo dõi hành vi sau thay đổi, ghi giới hạn của mẫu hỏi."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define audience hypotheses",
+        "description": "Describe potential needs, time and transport."
+      },
+      {
+        "step": 2,
+        "title": "Ask about recent behaviour",
+        "description": "Record outings, alternatives and actual barriers."
+      },
+      {
+        "step": 3,
+        "title": "Check the journey",
+        "description": "Link routes to dates, timing and confidence."
+      },
+      {
+        "step": 4,
+        "title": "Test and update",
+        "description": "Track behaviour after changes and state sampling limitations."
+      }
+    ],
+    "deepAnalysisVi": "Bắt đầu bằng việc khách muốn làm, không bằng tuổi hay nơi ở riêng lẻ. Một người muốn học sang chậu có thể chấp nhận hành trình khác người chỉ tìm chỗ dạo ngắn. Viết từng nhóm theo nhu cầu và tình huống: thời gian có thể dành, đi cùng ai, phương tiện và điều cản trở. Đây là giả thuyết cần hỏi, không phải chân dung đã được chứng minh chỉ vì nghe hợp lý.\n\nSBA đặt vị trí khách, nhu cầu và các lựa chọn cạnh tranh trong nghiên cứu thị trường [1]. Với vườn, hãy chuyển thành câu hỏi về chuyến đi gần đây, thời gian thực tế từ chuẩn bị đến về nhà và vì sao chọn nơi đó. Ghi riêng điều người trả lời đã làm với điều họ nói có thể làm; không dùng lời “thích ý tưởng” để tính doanh thu.\n\nBản đồ làm việc cần cả tuyến và thời điểm. Tạo danh sách điểm xuất phát đủ khái quát, phương tiện và thời gian di chuyển tự khai hoặc đã kiểm tra; không lưu địa chỉ nhà chi tiết khi không cần. Ghi ngày, giờ và giới hạn của dữ liệu. Một lần đo lúc đường vắng không đại diện cuối tuần, mùa mưa hay toàn bộ nhóm khách.\n\nHỏi cả lựa chọn ngoài nông trại. Quán có sân vườn, lớp học gần nhà hoặc ở nhà chăm cây đều có thể thay thế một buổi đến vườn. So điều khách cần đạt, thời gian, chi phí tổng chuyến và mức chủ động; không chỉ so vé vào cửa. Cornell lưu ý cân nhắc giá của hoạt động tương tự và chi phí khi định vị trải nghiệm [2]; không lấy một giá ở nước ngoài làm mức khách địa phương sẽ trả.\n\nThử thông điệp nhỏ rồi theo dõi chuỗi hành vi. Ghi nguồn khách biết tới, câu hỏi họ hỏi, yêu cầu lịch, đặt chỗ, đến thực tế và lý do bỏ. Thông báo rõ lịch chỉ dự kiến nếu hoạt động chưa mở; không nhận tiền cho một lời hứa chưa thể thực hiện. Nếu nhiều người hỏi đường nhưng ít người chọn ngày, đó là câu hỏi để nghiên cứu tiếp, chưa đủ kết luận do giá.\n\nKết quả nên dẫn tới thay đổi có thể thử. Ví dụ điều chỉnh giờ bắt đầu, hướng dẫn điểm đỗ hoặc rút gọn nội dung để phù hợp hành trình đã ghi nhận, trong phạm vi điều kiện được phép. Lưu điều thay đổi và kết quả quan sát sau đó. Chưa có dữ liệu đại diện thì mô tả là nhóm được hỏi, không công bố nhu cầu của toàn khu vực hoặc một con số khách chắc chắn.",
+    "deepAnalysisEn": "Start with the desired activity, not age or address alone. Someone learning repotting may accept a different journey from someone wanting a short stroll. Describe needs, available time, companions, transport and barriers as hypotheses to investigate rather than established profiles.\n\nSBA includes customer location, demand and alternatives in market research [1]. Adapt these into questions about a recent outing, total time from preparation to returning home and selection reasons. Separate past actions from hypothetical intentions; liking an idea cannot be converted directly into revenue.\n\nA working map needs routes and timing. Record suitably broad origins, transport and reported or checked travel times without collecting unnecessary home addresses. Date the information and state its limitations. One uncongested journey does not represent weekends, rainy seasons or every audience.\n\nInclude non-farm alternatives: a garden café, a nearby class or gardening at home. Compare outcomes, time, whole-trip cost and flexibility, not entry price alone. Cornell considers comparable offers and costs when pricing experiences [2]; overseas prices do not establish local willingness to pay.\n\nTest a small message and track discovery, inquiries, date requests, booking, attendance and reasons for dropping out. Clearly label proposed schedules when operations are not open and do not take payment for an undeliverable promise. Many route questions but few date selections warrant investigation, not an automatic conclusion about price.\n\nTurn findings into testable revisions: timing, parking directions or session scope, within permitted conditions. Record each change and subsequent observations. Without representative evidence, describe the people consulted rather than asserting regional demand or a guaranteed customer count.",
+    "legalNoteVi": "Bài không dự báo lượng khách hay hướng dẫn thu thập dữ liệu cá nhân vượt nhu cầu. Thử nghiệm nhận khách, quảng bá và nhận tiền phải phù hợp điều kiện pháp lý, khả năng cung cấp dịch vụ và nghĩa vụ hiện hành.",
+    "legalNoteEn": "This forecasts no visitor count and does not justify excessive personal-data collection. Visitor trials, promotion and payment collection must fit legal conditions, delivery capacity and current obligations.",
+    "faqsVi": [
+      {
+        "question": "Khách trong bán kính gần có chắc đến không?",
+        "answer": "Không. Nhu cầu, phương tiện, thời gian và lựa chọn khác đều cần kiểm tra."
+      },
+      {
+        "question": "Có nên lấy tỷ lệ mua từ một bài mẫu không?",
+        "answer": "Không dùng như dữ liệu địa phương. Tỷ lệ phải có nguồn, mẫu và phạm vi phù hợp."
+      },
+      {
+        "question": "Hỏi bạn bè có đủ đại diện không?",
+        "answer": "Chưa thể coi là đại diện. Ghi cách chọn người hỏi và tìm thêm người phù hợp với nhóm mục tiêu."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Will nearby residents necessarily visit?",
+        "answer": "No. Assess needs, transport, time and alternatives."
+      },
+      {
+        "question": "Should a sample article’s purchase rate be used?",
+        "answer": "Not as local evidence. Rates require suitable sources, samples and scope."
+      },
+      {
+        "question": "Are friends a representative sample?",
+        "answer": "Not automatically. Record recruitment and seek additional people relevant to the intended audience."
+      }
+    ],
+    "references": [
+      {
+        "title": "Plan your business — Market research and competitive analysis",
+        "url": "https://www.sba.gov/counseling/plan-your-business/",
+        "source": "U.S. Small Business Administration"
+      },
+      {
+        "title": "Pricing for Agritourism Operations — Fact Sheet",
+        "url": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/67806/6._Pricing_for_Agritourism_Operations_Fact_Sheet.pdf?1715619261=",
+        "source": "Cornell Cooperative Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn cây ăn quả kết hợp tự hái: tổ chức thu hoạch và giới hạn khách",
+        "labelEn": "Pick-Your-Own Orchards: Organizing Harvests and Visitor Limits",
+        "path": "/bds-da-dung/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach"
+      },
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc",
+        "labelEn": "Check Access Routes and Access Rights Before Placing a Garden-Land Deposit",
+        "path": "/bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc"
+      },
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      }
+    ]
+  },
+  {
+    "id": "bds-22",
+    "slug": "dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra",
+    "pillarId": "thi-truong-khach-hang",
+    "titleVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+    "titleEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+    "subtitleVi": "Tách chi phí theo buổi và theo người, rồi kiểm tra giá cùng nội dung dịch vụ thực tế.",
+    "subtitleEn": "Separate session and participant costs, then test price alongside the actual service.",
+    "excerptVi": "Giá vé cần được đối chiếu với chi phí, sức chứa đã kiểm tra và lựa chọn của khách. Ví dụ trong bài dùng số giả định để tính mức đủ bù các khoản đã liệt kê; đây không phải giá thị trường, lợi nhuận ròng hay số khách nên nhận. Khi kết quả đòi nhiều người hơn khả năng phục vụ, phải sửa phương án.",
+    "excerptEn": "Compare price with costs, verified capacity and customer alternatives. Invented figures illustrate coverage of listed costs, not market prices, net profit or recommended attendance. If the calculation requires more people than can be served, revise the proposal.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra/cover.jpg",
+    "coverImageAltVi": "Minh họa bàn hướng dẫn trồng chậu với vật liệu chia sẵn, sổ chi phí và máy tính.",
+    "coverImageAltEn": "Illustration of a potting-workshop table with portioned materials, a cost notebook and calculator.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Định giá trải nghiệm",
+      "Chi phí buổi học",
+      "Giá dịch vụ làm vườn",
+      "Kiểm chứng giá"
+    ],
+    "executiveSummaryVi": "Giá vé cần được đối chiếu với chi phí, sức chứa đã kiểm tra và lựa chọn của khách. Ví dụ trong bài dùng số giả định để tính mức đủ bù các khoản đã liệt kê; đây không phải giá thị trường, lợi nhuận ròng hay số khách nên nhận. Khi kết quả đòi nhiều người hơn khả năng phục vụ, phải sửa phương án.",
+    "executiveSummaryEn": "Compare price with costs, verified capacity and customer alternatives. Invented figures illustrate coverage of listed costs, not market prices, net profit or recommended attendance. If the calculation requires more people than can be served, revise the proposal.",
+    "keyMetrics": [
+      {
+        "labelVi": "Mức đủ bù khoản đã liệt kê",
+        "labelEn": "Listed-cost coverage threshold",
+        "value": "7",
+        "noteVi": "Làm tròn lên 900.000 / (200.000 − 70.000); ví dụ giả định.",
+        "noteEn": "Round up 900,000 / (200,000 − 70,000); invented example.",
+        "unit": "người / participants"
+      },
+      {
+        "labelVi": "Phần còn mỗi khách trước chi theo buổi",
+        "labelEn": "Per-person amount before session costs",
+        "value": "130.000 / 130,000",
+        "noteVi": "200.000 − 70.000 VND; chưa phải lợi nhuận ròng.",
+        "noteEn": "200,000 minus 70,000 VND; not net profit.",
+        "unit": "VND"
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Số người giả định",
+        "Thu vé (VND)",
+        "Chi đã liệt kê (VND)",
+        "Chênh lệch (VND)"
+      ],
+      "headersEn": [
+        "Assumed participants",
+        "Ticket receipts (VND)",
+        "Listed costs (VND)",
+        "Difference (VND)"
+      ],
+      "rowsVi": [
+        [
+          "6",
+          "1.200.000",
+          "1.320.000",
+          "−120.000"
+        ],
+        [
+          "7",
+          "1.400.000",
+          "1.390.000",
+          "10.000"
+        ],
+        [
+          "10",
+          "2.000.000",
+          "1.600.000",
+          "400.000"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "6",
+          "1,200,000",
+          "1,320,000",
+          "−120,000"
+        ],
+        [
+          "7",
+          "1,400,000",
+          "1,390,000",
+          "10,000"
+        ],
+        [
+          "10",
+          "2,000,000",
+          "1,600,000",
+          "400,000"
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chốt nội dung gói",
+        "description": "Ghi phần gồm, không gồm và khả năng phục vụ đã kiểm tra."
+      },
+      {
+        "step": 2,
+        "title": "Tách hai nhóm chi",
+        "description": "Theo buổi và theo người; liệt kê khoản chưa tính."
+      },
+      {
+        "step": 3,
+        "title": "Chạy phép thử giá",
+        "description": "Tính đủ bù khoản đã liệt kê và so với sức chứa."
+      },
+      {
+        "step": 4,
+        "title": "Thử và đối chiếu thực thu",
+        "description": "Ghi đặt chỗ, hoàn–hủy, công và vật tư thực dùng."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define the package",
+        "description": "Record inclusions, exclusions and verified service capacity."
+      },
+      {
+        "step": 2,
+        "title": "Separate cost groups",
+        "description": "Separate session and participant costs and list exclusions."
+      },
+      {
+        "step": 3,
+        "title": "Model the test price",
+        "description": "Calculate listed-cost coverage and compare with capacity."
+      },
+      {
+        "step": 4,
+        "title": "Test and reconcile receipts",
+        "description": "Record bookings, refunds, labour and actual supplies."
+      }
+    ],
+    "deepAnalysisVi": "Mô tả sản phẩm trước khi chọn giá. Một buổi gồm thời lượng, nội dung, vật liệu mang về, mức hỗ trợ và điều kiện tham gia; đừng so hai giá khi phần được nhận khác nhau. Cornell khuyến nghị xem cả chi phí lẫn hoạt động tương tự khi định giá [1]. Bài dùng nguyên tắc đó để lập một phép thử cho vườn Việt Nam, không chuyển giá hoặc quy định nước ngoài sang áp dụng.\n\nVí dụ hoàn toàn giả định, đơn vị VND. Chi theo buổi là 900.000: công người hướng dẫn đã trả gồm chuẩn bị và dọn 500.000, phần chi mặt bằng dùng cho buổi 200.000, vệ sinh thuê ngoài 200.000. Mỗi người thêm 70.000: chậu và giá thể 50.000, nước và vật tư tiêu hao 20.000. Giá thử 200.000/người chỉ là đầu vào tính toán, không phải báo giá đề xuất cho một địa điểm.\n\nPhép tính cần gắn nhãn giới hạn. Mỗi người còn 130.000 sau chi biến đổi; 900.000 / 130.000 ≈ 6,93 nên cần ít nhất 7 người để bù đúng khoản đã liệt kê. Với 6 người thiếu 120.000; 7 người còn 10.000; 10 người còn 400.000. Chưa tính quảng bá, phí thanh toán, thuế/phí áp dụng, khấu hao, vốn đầu tư và các chi phí cơ hội hoặc quản lý chưa nằm trong ví dụ; các phần còn lại không phải lợi nhuận ròng.\n\nKhông dùng điểm đủ bù chi phí làm sức chứa. Nếu tuyến đi và người hướng dẫn chỉ phục vụ được ít hơn số cần theo mô hình, phải đổi cấu trúc chi phí, nội dung, giá thử hoặc quyết định chưa mở. Không tự nhận thêm người để công thức đẹp hơn. Với nhiều gói, tính rõ vật tư và giờ công tăng thêm; một gói cao giá hơn chưa chắc tạo chênh lệch tốt hơn nếu tốn công hơn nhiều.\n\nKiểm tra mức chấp nhận bằng đề nghị rõ. SBA đặt mức giá của lựa chọn thay thế trong nghiên cứu khách hàng [2]. Khi đủ điều kiện thử, nêu đầy đủ dịch vụ, giá, phần trả thêm và lịch; ghi khách hỏi, đặt, thanh toán và đến. Phân biệt phản hồi của người đã trả với lời nhận xét về giá từ người chưa có nhu cầu. Không gọi giảm giá liên tục là bằng chứng chấp nhận giá niêm yết.\n\nHoàn–hủy và doanh thu thực thu cần được theo dõi riêng. Thông báo trước cách xử lý khi khách đổi lịch hoặc vườn phải hoãn, có rà soát nghĩa vụ áp dụng. Lưu khoản đã nhận, khoản phải hoàn và chi phí vẫn phát sinh; tiền nhận trước chưa tự trở thành phần có thể chi thoải mái. Sau mỗi buổi, đối chiếu công và vật tư thực tế để cập nhật giá thành trước khi quảng bá gói tiếp theo.",
+    "deepAnalysisEn": "Define the product before the price: duration, content, take-home materials, support and participation conditions. Comparing unlike offers is misleading. Cornell considers costs and comparable activities in pricing [1]. This guide adapts the principle into a local test rather than importing overseas prices or rules.\n\nEntirely invented example, in VND: session costs total 900,000—500,000 paid instructor labour including setup/cleanup, 200,000 allocated space payment and 200,000 outsourced cleaning. Each participant adds 70,000: 50,000 pots/media and 20,000 water/consumables. The test price of 200,000 is a model input, not a recommended local quote.\n\nLabel the calculation’s limits. Each person contributes 130,000 after variable costs; 900,000 / 130,000 ≈ 6.93, so seven cover the listed costs. Six leave a 120,000 deficit, seven a 10,000 surplus and ten a 400,000 surplus. Promotion, payment charges, applicable taxes/fees, depreciation, investment and unlisted opportunity/management costs remain excluded; these are not net profits.\n\nA cost-coverage threshold is not capacity. If routes and staffing support fewer people, revise costs, scope, test price or the decision to open. Do not add participants merely to improve the formula. For multiple packages, cost incremental materials and labour; a higher-priced package may consume disproportionately more work.\n\nTest a clearly specified offer. SBA includes alternative prices in customer research [2]. When eligible to run a trial, disclose the service, price, extras and schedule, tracking inquiries through payment and attendance. Separate paying-customer feedback from comments by people without a need. Persistent discounts do not establish acceptance of the listed price.\n\nTrack refunds and actual receipts separately. Disclose applicable arrangements for customer changes or garden postponement after reviewing obligations. Record receipts, refundable amounts and costs that remain; advance money is not automatically unrestricted cash. Reconcile actual work and materials before promoting the next package.",
+    "legalNoteVi": "Tất cả giá và chi phí là giả định biên tập, không phải khuyến nghị giá, tư vấn thuế hay điều kiện hợp đồng. Kiểm tra nghĩa vụ thông tin, thanh toán, hoàn–hủy và điều kiện kinh doanh thực tế.",
+    "legalNoteEn": "All prices and costs are editorial assumptions, not pricing recommendations, tax advice or contract terms. Check actual disclosure, payment, cancellation and operating obligations.",
+    "faqsVi": [
+      {
+        "question": "200.000 VND có phải giá nên bán không?",
+        "answer": "Không. Đây là số dựng cho ví dụ, cần thay bằng chi phí và nghiên cứu khách cụ thể."
+      },
+      {
+        "question": "Đủ 7 người nghĩa là có lãi không?",
+        "answer": "Chỉ bù các khoản đã liệt kê trong ví dụ. Nhiều khoản khác còn chưa tính."
+      },
+      {
+        "question": "Nếu chỉ phục vụ được 6 người thì làm sao?",
+        "answer": "Sửa phương án giá/chi phí/nội dung hoặc chưa mở; không ép nhận thêm người."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is 200,000 VND the recommended price?",
+        "answer": "No. It is invented and must be replaced with actual costs and audience research."
+      },
+      {
+        "question": "Do seven participants establish profit?",
+        "answer": "They cover only the listed example costs; several other costs remain excluded."
+      },
+      {
+        "question": "What if only six people can be served?",
+        "answer": "Revise price, costs or scope or defer opening; do not exceed service capacity."
+      }
+    ],
+    "references": [
+      {
+        "title": "Pricing for Agritourism Operations — Fact Sheet",
+        "url": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/67806/6._Pricing_for_Agritourism_Operations_Fact_Sheet.pdf?1715619261=",
+        "source": "Cornell Cooperative Extension"
+      },
+      {
+        "title": "Plan your business — Market research and competitive analysis",
+        "url": "https://www.sba.gov/counseling/plan-your-business/",
+        "source": "U.S. Small Business Administration"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn cây ăn quả kết hợp tự hái: tổ chức thu hoạch và giới hạn khách",
+        "labelEn": "Pick-Your-Own Orchards: Organizing Harvests and Visitor Limits",
+        "path": "/bds-da-dung/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach"
+      },
+      {
+        "labelVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+        "labelEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+        "path": "/bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the"
+      },
+      {
+        "labelVi": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt",
+        "labelEn": "Garden Contingency Reserves: Turn Risks into Cash Requirements",
+        "path": "/bds-da-dung/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      }
+    ]
+  },
+  {
+    "id": "bds-23",
+    "slug": "mua-thiet-bi-thue-may-thue-dich-vu-cho-vuon",
+    "pillarId": "tai-chinh-quan-tri",
+    "titleVi": "Mua thiết bị, thuê máy hay thuê dịch vụ cho vườn: so sánh theo mức sử dụng",
+    "titleEn": "Buy Equipment, Rent Machinery or Hire a Garden Service: Compare Actual Use",
+    "subtitleVi": "Tính cả giữ máy, bảo trì, người vận hành và lịch cần dùng trước khi so giá.",
+    "subtitleEn": "Include ownership, maintenance, operators and availability before comparing prices.",
+    "excerptVi": "Thiết bị rẻ khi mua chưa chắc có chi phí thấp khi dùng ít. Tách chi phí sở hữu theo năm, chi phí theo giờ và tiền cần trả đúng thời điểm; so các phương án có cùng phạm vi công việc. Ví dụ dùng thiết bị A giả định để học tính, không phải báo giá hoặc khuyến nghị chọn máy thực tế.",
+    "excerptEn": "A low purchase price does not establish low cost at limited use. Separate annual ownership, hourly operation and payment timing, comparing equivalent service scopes. The invented equipment-A example teaches arithmetic; it is neither a quote nor a recommendation for a real machine.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/mua-thiet-bi-thue-may-thue-dich-vu-cho-vuon/cover.jpg",
+    "coverImageAltVi": "Minh họa bơm tưới nhỏ, xe đẩy và máy cắt đã tắt bên sổ bảo trì trên nền khô.",
+    "coverImageAltEn": "Illustration of a compact pump, garden cart and switched-off mower beside a maintenance notebook on dry ground.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Chi phí thiết bị vườn",
+      "Mua hay thuê",
+      "Thuê dịch vụ làm vườn",
+      "Quản trị vốn"
+    ],
+    "executiveSummaryVi": "Thiết bị rẻ khi mua chưa chắc có chi phí thấp khi dùng ít. Tách chi phí sở hữu theo năm, chi phí theo giờ và tiền cần trả đúng thời điểm; so các phương án có cùng phạm vi công việc. Ví dụ dùng thiết bị A giả định để học tính, không phải báo giá hoặc khuyến nghị chọn máy thực tế.",
+    "executiveSummaryEn": "A low purchase price does not establish low cost at limited use. Separate annual ownership, hourly operation and payment timing, comparing equivalent service scopes. The invented equipment-A example teaches arithmetic; it is neither a quote nor a recommendation for a real machine.",
+    "keyMetrics": [
+      {
+        "labelVi": "Mức sử dụng bằng chi phí trong ví dụ",
+        "labelEn": "Example equal-cost utilization",
+        "value": "30",
+        "noteVi": "3.000.000 / (190.000 − 90.000); chỉ đúng với giả định của bài.",
+        "noteEn": "3,000,000 / (190,000 − 90,000); specific to the example assumptions.",
+        "unit": "giờ/năm / hours/year"
+      },
+      {
+        "labelVi": "Thời gian tính giả định",
+        "labelEn": "Assumed appraisal horizon",
+        "value": "4",
+        "noteVi": "Không phải tuổi thọ được xác nhận của thiết bị nào.",
+        "noteEn": "Not the verified life of any actual equipment.",
+        "unit": "năm / years"
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Giờ/năm giả định",
+        "Sở hữu: chi phí kinh tế/năm (VND)",
+        "Thuê máy: chi phí/năm (VND)"
+      ],
+      "headersEn": [
+        "Assumed hours/year",
+        "Ownership: annual economic cost (VND)",
+        "Rental: annual cost (VND)"
+      ],
+      "rowsVi": [
+        [
+          "20",
+          "4.800.000",
+          "3.800.000"
+        ],
+        [
+          "30",
+          "5.700.000",
+          "5.700.000"
+        ],
+        [
+          "60",
+          "8.400.000",
+          "11.400.000"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "20",
+          "4,800,000",
+          "3,800,000"
+        ],
+        [
+          "30",
+          "5,700,000",
+          "5,700,000"
+        ],
+        [
+          "60",
+          "8,400,000",
+          "11,400,000"
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Mô tả đầu việc",
+        "description": "Ghi khối lượng, lịch, tiếp cận và người vận hành."
+      },
+      {
+        "step": 2,
+        "title": "Gom chi phí cùng phạm vi",
+        "description": "Tách khoản theo năm, theo giờ và khoản chưa tính."
+      },
+      {
+        "step": 3,
+        "title": "So mức sử dụng và tiền mặt",
+        "description": "Chạy mức dùng khác nhau, kiểm tra tiền năm mua."
+      },
+      {
+        "step": 4,
+        "title": "Kiểm tra lịch và trách nhiệm",
+        "description": "Xác minh nhà cung cấp, sửa chữa và phương án khi không có máy."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Specify the task",
+        "description": "Record volume, timing, access and operators."
+      },
+      {
+        "step": 2,
+        "title": "Gather equivalent-scope costs",
+        "description": "Separate annual, hourly and unassessed costs."
+      },
+      {
+        "step": 3,
+        "title": "Compare use and cash timing",
+        "description": "Test utilization levels and purchase-year funding."
+      },
+      {
+        "step": 4,
+        "title": "Check availability and responsibility",
+        "description": "Verify providers, repairs and an unavailable-machine contingency."
+      }
+    ],
+    "deepAnalysisVi": "Xác định công việc trước khi hỏi mua máy. Ghi diện tích hoặc khối lượng cần xử lý, lịch phải làm, lối tiếp cận, điện/nước cần có và người đủ khả năng vận hành. So máy thuê không kèm người với dịch vụ trọn việc sẽ thiếu nhiều khoản nếu chỉ nhìn giá một giờ. Yêu cầu nhà cung cấp xác nhận phạm vi, vận chuyển, vật tư, thời gian chờ và trách nhiệm khi thiết bị không hoạt động.\n\nTách chi phí sở hữu và vận hành. Iowa State phân biệt chi phí sở hữu theo thời gian với chi phí thay đổi theo mức dùng [1]. Hãy dùng phân loại đó để lập sổ cho thiết bị của mình; không nhập các bảng giá, hệ số thuế hoặc loại máy ở Mỹ như dữ liệu Việt Nam. Chi phí kinh tế giúp so phương án, còn sổ tiền mặt trả lời có đủ tiền thanh toán hay không.\n\nVí dụ thiết bị A hoàn toàn giả định, đơn vị VND. Giá mua 10 triệu, giá trị còn lại sau 4 năm giả định 2 triệu: hao mòn phân bổ thẳng 2 triệu/năm. Cộng chi phí vốn giả định 0,6 triệu và chỗ giữ/bảo trì cố định 0,4 triệu, tổng sở hữu 3 triệu/năm. Chưa tính thuế/phí, bảo hiểm, vận chuyển, đào tạo và chi phí phát sinh khác; phải xác định và bổ sung khi có áp dụng. Đây là mô hình đơn giản, không phải lịch khấu hao thuế.\n\nSo theo cùng giờ vận hành. Giả định dùng máy sở hữu tốn 50.000/giờ cho năng lượng, hao mòn/sửa chữa biến đổi; công vận hành 40.000/giờ, tổng 90.000. Thuê máy giả định 150.000/giờ đã gồm năng lượng và sửa chữa nhưng chưa có người; thêm cùng 40.000 công thành 190.000. Khi mọi giả định giữ nguyên, hai chi phí bằng nhau tại 30 giờ/năm. Các dòng 20, 30 và 60 giờ trong bảng là kết quả số học, không phải dự báo máy sẽ sẵn vào đúng ngày.\n\nDòng tiền năm mua khác chi phí bình quân. Nếu trả ngay 10 triệu, phải đưa 10 triệu vào lịch chi tiền tại thời điểm mua, không chỉ đưa 2 triệu hao mòn; khi tính kinh tế không cộng lại toàn giá mua lên chi phí đã phân bổ. Nếu vay, bổ sung lịch nhận vay, gốc/lãi và điều kiện thực tế vào sổ riêng. Mô hình chưa có nợ và không khẳng định phương án có đủ vốn.\n\nKiểm tra lựa chọn thuê dịch vụ như một phương án riêng. Iowa State còn thảo luận mua, thuê và thuê thực hiện công việc [2]. Yêu cầu báo giá cùng đầu ra, kỹ năng, an toàn, lịch và xử lý hỏng; tính cả thời gian chủ vườn phải có mặt. Nếu dịch vụ hoặc máy thuê không sẵn đúng mùa, ghi rủi ro đó thay vì chọn phương án chỉ vì một con số thấp.",
+    "deepAnalysisEn": "Define the task before shopping: volume, required timing, access, utilities and competent operators. Comparing a bare rental with a completed service omits costs if only hourly prices are considered. Confirm scope, transport, consumables, waiting time and breakdown responsibility with providers.\n\nSeparate ownership and operation. Iowa State distinguishes time-related ownership costs from costs varying with use [1]. Apply the classification to local evidence without importing US prices, tax factors or machine categories. Economic costs compare alternatives; cash records establish whether payments can be made.\n\nEntirely invented equipment A, in VND: purchase 10 million and assumed residual value two million after four years imply straight-line economic depreciation of two million/year. Add assumed capital cost of 0.6 million and fixed storage/maintenance of 0.4 million: annual ownership cost is three million. Taxes/fees, insurance, transport, training and other costs remain to assess and add where applicable. This is not a tax depreciation schedule.\n\nCompare identical operating hours. Assume ownership operation costs 50,000/hour for energy and variable wear/repairs plus 40,000 operator labour: 90,000 total. Assume rental is 150,000 including energy/repairs but excluding an operator; adding the same labour gives 190,000. These assumptions yield equal costs at 30 hours/year. The table is arithmetic, not evidence of availability on required dates.\n\nPurchase-year cash differs from average economic cost. An immediate ten-million payment belongs in cashflow when paid, not merely the two-million depreciation charge. Do not add the full purchase again to an economic cost already allocated over time. Borrowing requires its own receipt and principal/interest schedule; this example contains no debt or funding assurance.\n\nAssess custom service separately. Iowa State discusses ownership, rental and hiring work [2]. Obtain equivalent-output quotes covering competence, safety, timing and breakdowns, including the owner’s attendance. Record seasonal unavailability rather than choosing solely from a lower modeled amount.",
+    "legalNoteVi": "Số liệu là giả định, không phải báo giá hay tư vấn khấu hao, thuế hoặc tín dụng. Chọn thiết bị cần kiểm tra yêu cầu kỹ thuật và an toàn; sử dụng người đủ năng lực, không coi ảnh bìa là hướng dẫn lắp đặt hoặc vận hành.",
+    "legalNoteEn": "Figures are invented, not quotes or depreciation, tax or credit advice. Check technical and safety requirements and use competent operators; the illustration is not installation or operating guidance.",
+    "faqsVi": [
+      {
+        "question": "30 giờ là mức nên mua máy cho mọi vườn không?",
+        "answer": "Không. Chỉ là điểm bằng chi phí của ví dụ giả định, thay đầu vào sẽ đổi kết quả."
+      },
+      {
+        "question": "Khấu hao có phải tiền trả mỗi năm không?",
+        "answer": "Không mặc nhiên. Phân biệt chi phí kinh tế với thời điểm tiền mua, vay và trả nợ thực tế."
+      },
+      {
+        "question": "Thuê dịch vụ chỉ cần so giá/giờ không?",
+        "answer": "Cần so cùng đầu ra và tính công, vật tư, vận chuyển, lịch và trách nhiệm."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is 30 hours a buying threshold for every garden?",
+        "answer": "No. It is specific to the invented inputs and changes with them."
+      },
+      {
+        "question": "Is depreciation an annual cash payment?",
+        "answer": "Not automatically. Separate economic cost from actual purchase, borrowing and repayment cashflows."
+      },
+      {
+        "question": "Is an hourly rate enough to compare services?",
+        "answer": "Compare equivalent outputs including labour, materials, transport, timing and responsibilities."
+      }
+    ],
+    "references": [
+      {
+        "title": "Estimating Farm Machinery Costs — A3-29, revised March 2026",
+        "url": "https://www.extension.iastate.edu/AGDM/crops/pdf/a3-29.pdf",
+        "source": "Iowa State University Extension and Outreach"
+      },
+      {
+        "title": "Acquiring Farm Machinery Services — A3-21",
+        "url": "https://www.extension.iastate.edu/Agdm/crops/html/a3-21.html",
+        "source": "Iowa State University Extension and Outreach"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập lịch chăm sóc và thu hoạch cho vườn đa tầng: tránh dồn công",
+        "labelEn": "Scheduling Multi-Layer Garden Care and Harvests Without Labour Bottlenecks",
+        "path": "/bds-da-dung/lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong"
+      },
+      {
+        "labelVi": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt",
+        "labelEn": "Garden Contingency Reserves: Turn Risks into Cash Requirements",
+        "path": "/bds-da-dung/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Bài Toán Tài Chính CAPEX/OPEX & Bộ Khung Thẩm Định (Due Diligence) BĐS Đa Dụng",
+        "labelEn": "CAPEX/OPEX Modeling & Pre-Acquisition Due Diligence for Multi-Use Estates",
+        "path": "/bds-da-dung/bai-toan-capex-opex-va-due-diligence-truoc-khi-mua-dat-da-dung"
+      }
+    ]
+  },
+  {
+    "id": "bds-24",
+    "slug": "lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat",
+    "pillarId": "tai-chinh-quan-tri",
+    "titleVi": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt",
+    "titleEn": "Garden Contingency Reserves: Turn Risks into Cash Requirements",
+    "subtitleVi": "Xác định khoản phải trả, thời điểm và nguồn thực dùng được thay vì chọn một tỷ lệ tùy ý.",
+    "subtitleEn": "Identify payments, timing and usable funding instead of choosing an arbitrary percentage.",
+    "excerptVi": "Quỹ dự phòng cần gắn với kịch bản và thời gian thiếu tiền cụ thể. Tách tiền vận hành thường xuyên, khoản giữ cho nghĩa vụ với khách và tiền tự do sử dụng; tránh tính trùng cùng chi phí ở nhiều kịch bản. Ví dụ trong bài chỉ minh họa nhu cầu bổ sung và không đưa mức quỹ chuẩn cho mọi vườn.",
+    "excerptEn": "Tie reserves to scenarios and timing. Separate routine operating money, customer-obligation funds and unrestricted cash, avoiding duplicated costs across scenarios. The example illustrates a funding gap and prescribes no universal reserve amount.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat/cover.jpg",
+    "coverImageAltVi": "Minh họa bàn lập dự phòng với sổ, tập hồ sơ, máy tính và đầu nối ống tưới dự phòng.",
+    "coverImageAltEn": "Illustration of a contingency-planning desk with ledger, folders, calculator and spare irrigation fitting.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Quỹ dự phòng",
+      "Rủi ro đất vườn",
+      "Dòng tiền vận hành",
+      "Vốn dự phòng"
+    ],
+    "executiveSummaryVi": "Quỹ dự phòng cần gắn với kịch bản và thời gian thiếu tiền cụ thể. Tách tiền vận hành thường xuyên, khoản giữ cho nghĩa vụ với khách và tiền tự do sử dụng; tránh tính trùng cùng chi phí ở nhiều kịch bản. Ví dụ trong bài chỉ minh họa nhu cầu bổ sung và không đưa mức quỹ chuẩn cho mọi vườn.",
+    "executiveSummaryEn": "Tie reserves to scenarios and timing. Separate routine operating money, customer-obligation funds and unrestricted cash, avoiding duplicated costs across scenarios. The example illustrates a funding gap and prescribes no universal reserve amount.",
+    "keyMetrics": [
+      {
+        "labelVi": "Nhu cầu trong kịch bản",
+        "labelEn": "Scenario cash requirement",
+        "value": "14",
+        "noteVi": "6 + 5 + 3 triệu; toàn bộ ví dụ giả định.",
+        "noteEn": "6 + 5 + 3 million; all invented.",
+        "unit": "triệu VND / million VND"
+      },
+      {
+        "labelVi": "Thiếu so với tiền tự do",
+        "labelEn": "Gap against unrestricted cash",
+        "value": "2",
+        "noteVi": "14 − 12 triệu; không lấy 4 triệu giữ cho khách để bù.",
+        "noteEn": "14 minus 12 million; four million held for customers is excluded.",
+        "unit": "triệu VND / million VND"
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Khoản giả định",
+        "Triệu VND",
+        "Cách đọc"
+      ],
+      "headersEn": [
+        "Assumed item",
+        "Million VND",
+        "Interpretation"
+      ],
+      "rowsVi": [
+        [
+          "Sửa bơm",
+          "6",
+          "Khoản phát sinh trong kịch bản."
+        ],
+        [
+          "Chăm vườn thiết yếu đến kỳ thu kế tiếp",
+          "5",
+          "Khoản đến hạn trong cùng kỳ, chỉ tính một lần."
+        ],
+        [
+          "Dọn và xử lý khu hoạt động",
+          "3",
+          "Khoản phát sinh giả định."
+        ],
+        [
+          "Tổng cần / Tiền tự do / Thiếu",
+          "14 / 12 / 2",
+          "Chưa thêm biên dự phòng hoặc nghĩa vụ khác."
+        ],
+        [
+          "Tiền giữ cho nghĩa vụ với khách",
+          "4",
+          "Tách riêng; không cộng vào 12 triệu tiền tự do."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Pump repair",
+          "6",
+          "A scenario-specific payment."
+        ],
+        [
+          "Essential care until next receipts",
+          "5",
+          "Due in the same period; count once."
+        ],
+        [
+          "Activity-area cleanup",
+          "3",
+          "An invented additional payment."
+        ],
+        [
+          "Required / Unrestricted cash / Gap",
+          "14 / 12 / 2",
+          "No additional buffer or other obligations included."
+        ],
+        [
+          "Funds held for customer obligations",
+          "4",
+          "Separate; not included in the 12 million unrestricted cash."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chọn kịch bản cụ thể",
+        "description": "Ghi sự kiện, công việc ảnh hưởng và kỳ thiếu tiền."
+      },
+      {
+        "step": 2,
+        "title": "Lập lịch thu chi điều chỉnh",
+        "description": "Tách khoản thêm, khoản đã có và nghĩa vụ khách."
+      },
+      {
+        "step": 3,
+        "title": "Đối chiếu nguồn sẵn",
+        "description": "Chỉ tính nguồn dùng được đúng lúc; ghi thiếu hụt."
+      },
+      {
+        "step": 4,
+        "title": "Phân quyền và rà soát",
+        "description": "Lưu chứng từ, số dư, nghĩa vụ mở và điều kiện mở lại."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Choose a concrete scenario",
+        "description": "Record the event, affected work and funding period."
+      },
+      {
+        "step": 2,
+        "title": "Revise the cash schedule",
+        "description": "Separate additional payments, existing items and customer obligations."
+      },
+      {
+        "step": 3,
+        "title": "Check available funding",
+        "description": "Count only funds available in time and record gaps."
+      },
+      {
+        "step": 4,
+        "title": "Assign authority and review",
+        "description": "Retain evidence, balances, open obligations and reopening checks."
+      }
+    ],
+    "deepAnalysisVi": "Đặt tên rủi ro bằng việc có thể xảy ra và hậu quả phải xử lý. “Mưa lớn” còn quá rộng; hãy ghi hoạt động nào dừng, khoản nào vẫn đến hạn, tài sản nào cần kiểm tra và ai quyết định. Tách nguy cơ con người khỏi bài toán tài trợ: có đủ tiền không làm một hoạt động trở nên an toàn để tiếp tục. Những tình huống vượt năng lực phải chuyển cho chuyên môn phù hợp.\n\nDùng lịch tiền mặt thay vì chỉ cộng mức thiệt hại. Wisconsin phân biệt dòng tiền với lợi nhuận và các khoản không chi tiền [1]. Với mỗi kịch bản, ghi ngày dự kiến thu/chi, việc nào bắt buộc duy trì, khoản có thể hoãn và nguồn tài trợ đã xác nhận. Một tài sản có giá trị chưa chắc bán được đúng lúc; một hạn mức chưa được chấp thuận chưa phải tiền sẵn.\n\nVí dụ hoàn toàn giả định, đơn vị triệu VND. Trong cùng kỳ trước lần thu tiếp theo, sửa bơm cần 6, chăm vườn thiết yếu 5 và dọn khu hoạt động 3: tổng 14. Tiền tự do có thể sử dụng là 12 nên thiếu 2. Một khoản 4 đang giữ để đáp ứng nghĩa vụ với khách được tách riêng, không nằm trong 12 và không dùng để làm kịch bản trông đủ vốn. Ví dụ chưa bao gồm thuế/phí, nợ hoặc nghĩa vụ khác.\n\nKhông cộng trùng rủi ro. Nếu 5 triệu chăm thiết yếu đã ở lịch vận hành trong cùng kỳ, dùng nó một lần trong tổng nhu cầu, không cộng thêm cả “hai tháng vận hành” gồm đúng khoản đó. Nếu hoãn buổi, doanh thu không thu được làm thay đổi lịch tiền vào; không ghi lại cùng số vừa là mất thu vừa là chi tiền. Giữ bảng điều chỉnh so với kế hoạch gốc để thấy từng thay đổi.\n\nĐặt người có quyền dùng quỹ và điều kiện phục hồi. Ghi ai xác minh báo giá, phê duyệt chi, lưu chứng từ và cập nhật số dư. Kế hoạch ứng phó của UMN nhấn mạnh bản đồ, liên hệ và phân công chuẩn bị [2]; bài dùng nguyên tắc đó để nối từng khoản dự phòng với một đầu việc. Không đặt một tỷ lệ dự phòng chung khi chưa biết quy mô, mùa vụ, hợp đồng và khả năng hỗ trợ.\n\nSau sự cố, cập nhật cả chi và điều kiện tái hoạt động. So dự kiến với thực trả, ghi việc chưa xử lý và khoản phải hoàn. Phần chưa chi không tự là tiền dư nếu nghĩa vụ còn mở. Trước lần mở tiếp theo, xác minh khả năng chăm cây, thiết bị, nhân sự và điều kiện an toàn; quyết định tài chính và quyết định vận hành cần cùng dùng dữ liệu mới nhất.",
+    "deepAnalysisEn": "Describe a risk as an event and its consequences. “Heavy rain” is too broad: identify stopped activities, due payments, assets requiring checks and decision-makers. Separate personal safety from funding; available money does not make continuing safe. Refer situations beyond the operator’s competence to appropriate specialists.\n\nUse cash timing rather than simply adding damage estimates. Wisconsin distinguishes cashflow from profitability and non-cash items [1]. For each scenario, schedule receipts/payments, essential and deferrable work and confirmed funding. A valuable asset may not be liquid in time, and unapproved credit is not available cash.\n\nEntirely invented example in million VND: before the next receipts, pump repairs require six, essential care five and activity-area cleanup three—14 total. Unrestricted cash of 12 leaves a gap of two. Four held for customer obligations is separate, excluded from the 12 and not used to make funding appear adequate. Taxes/fees, debt and other obligations are not included.\n\nAvoid double counting. If the five-million care payment is already in the period’s operating schedule, include it once rather than again inside a generic operating reserve. Lost session receipts change inflows; do not also enter the same amount as a payment. Reconcile scenario changes against the original plan.\n\nAssign authority for using and replenishing reserves. Identify quote verification, approval, evidence retention and balance updates. UMN emphasizes maps, contacts and coordinated emergency preparation [2]; this guide connects reserve items to assigned actions. No percentage is prescribed without scale, seasonality, agreements and support capacity.\n\nAfter disruption, update payments and reopening conditions. Compare estimates with actuals and record unresolved work and refunds. Unspent money is not surplus while obligations remain. Before reopening, verify plant care, equipment, staffing and safety using the same current evidence as the financial decision.",
+    "legalNoteVi": "Số liệu mô phỏng không phải tư vấn đầu tư, bảo hiểm, thuế hoặc xử lý tiền khách. Kiểm tra hợp đồng, nghĩa vụ và khả năng tài trợ thực tế; không dùng nguồn giữ cho nghĩa vụ khác nếu chưa có căn cứ phù hợp.",
+    "legalNoteEn": "The simulation is not investment, insurance, tax or customer-fund advice. Verify agreements, obligations and actual funding; do not use funds held for other commitments without an appropriate basis.",
+    "faqsVi": [
+      {
+        "question": "Có nên giữ một tỷ lệ doanh thu cố định không?",
+        "answer": "Bài không đưa tỷ lệ chung. Bắt đầu từ kịch bản, thời điểm và nguồn tiền thực dùng được."
+      },
+      {
+        "question": "Tiền khách trả trước có phải quỹ dự phòng không?",
+        "answer": "Không tự coi là tiền tự do; xác định nghĩa vụ cung cấp hoặc hoàn trả và tách khoản phải giữ."
+      },
+      {
+        "question": "2 triệu là mức cần giữ cho mọi vườn sao?",
+        "answer": "Không. Đó chỉ là phần thiếu của các số giả định trong ví dụ."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Should reserves be a fixed percentage of sales?",
+        "answer": "No universal percentage is proposed. Start with scenarios, timing and genuinely usable funds."
+      },
+      {
+        "question": "Are customer advances contingency reserves?",
+        "answer": "Do not assume they are unrestricted; identify delivery/refund obligations and separate required funds."
+      },
+      {
+        "question": "Is two million VND a reserve for every garden?",
+        "answer": "No. It is only the gap produced by this example’s invented inputs."
+      }
+    ],
+    "references": [
+      {
+        "title": "Cash flow budgeting",
+        "url": "https://farms.extension.wisc.edu/articles/cash-flow-budgeting/",
+        "source": "University of Wisconsin–Madison Division of Extension"
+      },
+      {
+        "title": "Creating farm emergency action plans",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/farm-safety/creating-farm-emergency-action-plans",
+        "source": "University of Minnesota Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Mua thiết bị, thuê máy hay thuê dịch vụ cho vườn: so sánh theo mức sử dụng",
+        "labelEn": "Buy Equipment, Rent Machinery or Hire a Garden Service: Compare Actual Use",
+        "path": "/bds-da-dung/mua-thiet-bi-thue-may-thue-dich-vu-cho-vuon"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      }
+    ]
+  },
+  {
+    "id": "bds-25",
+    "slug": "quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong",
+    "pillarId": "van-hanh-hop-tac",
+    "titleVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+    "titleEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+    "subtitleVi": "Ghi đủ để người khác hiểu việc đã làm, việc còn thiếu và ai cần quyết định tiếp.",
+    "subtitleEn": "Record enough for another person to understand completed work, gaps and the next decision.",
+    "excerptVi": "Nhật ký từ xa cần nối công việc, vị trí, thời gian và người chịu trách nhiệm; ảnh chỉ là một phần bằng chứng. Tách việc định kỳ với báo cáo bất thường, có đầu mối thay và xác nhận đã tiếp nhận. Bài đề xuất mẫu ghi chép đơn giản, không cam kết phát hiện mọi lỗi hoặc thay kiểm tra tại vườn.",
+    "excerptEn": "Remote logs must connect tasks, location, timing and responsibility; photographs are only part of the evidence. Separate routine work from exceptions, assign backups and acknowledge reports. This guide proposes simple records, not guaranteed fault detection or a replacement for site inspections.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong/cover.jpg",
+    "coverImageAltVi": "Minh họa người làm vườn ghi checklist cạnh điện thoại có ảnh vườn, phía xa có người tưới cây.",
+    "coverImageAltEn": "Illustration of a gardener recording a checklist beside a phone with garden photographs while another person waters in the background.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Quản lý vườn từ xa",
+      "Nhật ký công việc",
+      "Báo cáo bất thường",
+      "Bàn giao vườn"
+    ],
+    "executiveSummaryVi": "Nhật ký từ xa cần nối công việc, vị trí, thời gian và người chịu trách nhiệm; ảnh chỉ là một phần bằng chứng. Tách việc định kỳ với báo cáo bất thường, có đầu mối thay và xác nhận đã tiếp nhận. Bài đề xuất mẫu ghi chép đơn giản, không cam kết phát hiện mọi lỗi hoặc thay kiểm tra tại vườn.",
+    "executiveSummaryEn": "Remote logs must connect tasks, location, timing and responsibility; photographs are only part of the evidence. Separate routine work from exceptions, assign backups and acknowledge reports. This guide proposes simple records, not guaranteed fault detection or a replacement for site inspections.",
+    "keyMetrics": [
+      {
+        "labelVi": "Trạng thái xử lý",
+        "labelEn": "Work statuses",
+        "value": "3",
+        "noteVi": "Đến hạn, đang xử lý, đã xác nhận; mô hình ghi chép của bài.",
+        "noteEn": "Due, in progress and verified; an editorial record model."
+      },
+      {
+        "labelVi": "Đầu mối chính mỗi việc",
+        "labelEn": "Primary lead per task",
+        "value": "1",
+        "noteVi": "Gắn người thay và phạm vi quyết định.",
+        "noteEn": "Include a backup and decision boundaries."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Trường ghi",
+        "Ví dụ cách viết",
+        "Tránh"
+      ],
+      "headersEn": [
+        "Field",
+        "Suggested format",
+        "Avoid"
+      ],
+      "rowsVi": [
+        [
+          "Việc & khu",
+          "Mã khu, việc cụ thể và điều kiện cần kiểm tra.",
+          "Chỉ ghi “đã chăm”."
+        ],
+        [
+          "Thời điểm & người",
+          "Thời điểm làm, người làm, người xem lại.",
+          "Ảnh không rõ ngày/vị trí."
+        ],
+        [
+          "Bất thường & bước tiếp",
+          "Điều quan sát được, việc đã làm trong thẩm quyền, ai cần trả lời.",
+          "Tự đoán nguyên nhân rồi đóng việc."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Task & zone",
+          "Zone ID, specific work and check conditions.",
+          "Only writing “garden cared for”."
+        ],
+        [
+          "Time & person",
+          "Work time, operator and reviewer.",
+          "Images without reliable time/location."
+        ],
+        [
+          "Exception & next step",
+          "Observation, authorized actions and required respondent.",
+          "Guessing the cause and closing the task."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chọn câu hỏi quản lý",
+        "description": "Xác định việc cần biết, không thu mọi dữ liệu có thể thu."
+      },
+      {
+        "step": 2,
+        "title": "Thiết kế mẫu ngắn",
+        "description": "Gắn khu/lô, việc, người, thời gian và bằng chứng phù hợp."
+      },
+      {
+        "step": 3,
+        "title": "Thử đường báo",
+        "description": "Kiểm tra người thay, xác nhận tiếp nhận và phạm vi dừng việc."
+      },
+      {
+        "step": 4,
+        "title": "Rà soát và bàn giao",
+        "description": "Đối chiếu việc mở, phân quyền và sửa mô tả chưa rõ."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define management questions",
+        "description": "Specify useful information rather than collecting everything."
+      },
+      {
+        "step": 2,
+        "title": "Design a short record",
+        "description": "Connect zone/batch, task, person, timing and appropriate evidence."
+      },
+      {
+        "step": 3,
+        "title": "Test escalation",
+        "description": "Check backups, acknowledgement and stopping authority."
+      },
+      {
+        "step": 4,
+        "title": "Review and hand over",
+        "description": "Reconcile open items, access and unclear descriptions."
+      }
+    ],
+    "deepAnalysisVi": "Chọn quyết định cần hỗ trợ trước khi chọn ứng dụng. Chủ vườn cần biết cây được kiểm tra chưa, đơn nào chưa giao, vật tư nào gần hết hay điều gì cần tới hiện trường? Chỉ giữ những trường giúp trả lời các câu đó. Một bảng đơn giản có người cập nhật và xem lại có thể hữu ích hơn nhiều nhóm chat đầy ảnh nhưng không biết việc nào còn mở.\n\nNối hồ sơ sản xuất và tài chính ở mức cần thiết. Wisconsin đề cập ghi chép sản xuất, công và chứng từ để hỗ trợ quản lý [1]. Trong sổ vườn, mỗi việc có mã khu/lô, yêu cầu, hạn hoặc điều kiện kích hoạt, người làm, kết quả và khoản vật tư đã dùng. Khoản chi được ghi cùng chứng từ tham chiếu; không yêu cầu người chăm công khai thông tin cá nhân không cần thiết.\n\nẢnh cần bối cảnh và không được nhận vai trò quá lớn. Đặt mã điểm chụp, ngày ghi nhận và mô tả điều nhìn thấy; nếu gửi ảnh cũ để đối chiếu, ghi rõ ảnh cũ. Ảnh lá xanh không chứng minh cây được tưới đúng lượng, và ảnh đồng hồ không tự chứng minh chất lượng nước. Việc cần đo hoặc chuyên môn phải có cách kiểm tra riêng; chủ ở xa vẫn cần kế hoạch kiểm tra thực địa phù hợp.\n\nTách việc định kỳ và bất thường. Với việc định kỳ, ghi chưa làm, đang xử lý và đã được người phụ trách xác nhận theo cách đã thống nhất. Với bất thường, ghi sự kiện, vị trí, thời điểm, ảnh nếu an toàn và người cần phản hồi. UMN nhấn mạnh kỳ vọng công việc và phản hồi rõ [2]; không để một dấu tích trở thành kết luận “không còn rủi ro”.\n\nCó đường báo khi người chính không trả lời. Ghi đầu mối thay, việc được tạm dừng và việc không được tự làm, như sửa điện hoặc tác động công trình vượt năng lực. Thời gian phản hồi cần thỏa thuận theo rủi ro và điều kiện liên lạc, không lấy một con số chung cho mọi sự kiện. Sự việc nguy hiểm cần dùng quy trình khẩn cấp và đầu mối địa phương, không chờ chủ đọc hết nhóm chat.\n\nRà soát việc mở và bàn giao phiên bản đang dùng. Cuối kỳ, đối chiếu việc quá hạn, lặp lại, thiếu bằng chứng, vật tư và đơn hàng liên quan. Sửa mô tả nào thường bị hiểu khác nhau; giữ dấu thay đổi và người xác nhận. Chỉ cấp quyền xem/sửa phù hợp công việc, có bản sao dự phòng và thu hồi quyền khi người vận hành thay đổi. Công cụ ghi chép không tự thay thỏa thuận trách nhiệm.",
+    "deepAnalysisEn": "Choose the decisions before the software. Does the owner need inspection status, unfulfilled orders, low supplies or reasons for a site visit? Keep fields serving those questions. A simple maintained and reviewed table can be more useful than many photo-filled chats with unclear outstanding work.\n\nConnect production and finance where useful. Wisconsin discusses production, labour and financial evidence for management [1]. Give each task a zone/batch, requirement, trigger/deadline, operator, result and materials used. Reference spending evidence without collecting unnecessary personal information from workers.\n\nGive photographs context and limited claims. Identify photo point, recording date and observation, labeling older comparison images. Green leaves do not establish correct irrigation volume, and a meter photograph does not establish water quality. Measurements and specialist checks need separate methods; remote ownership still requires suitable site inspections.\n\nSeparate routine work from exceptions. Routine records distinguish pending, in-progress and verified work using an agreed check. Exceptions record event, location, timing, safe evidence and the required respondent. UMN emphasizes clear expectations and feedback [2]; a tick should not be read as proof that no risk remains.\n\nDefine escalation when the primary contact is unavailable: backup, stoppable work and excluded tasks such as electrical repairs beyond competence. Agree response expectations for risks and connectivity rather than prescribing one time for every event. Dangerous situations require the emergency process and local support, not a wait for the owner to read chat.\n\nReview overdue, recurring and undocumented work alongside materials and orders. Clarify descriptions repeatedly misunderstood, retaining changes and approvals. Grant proportionate access, keep backups and revoke access on staff changes. The recording tool itself does not replace agreed responsibilities.",
+    "legalNoteVi": "Mẫu nhật ký không chứng nhận chất lượng, an toàn hoặc việc hoàn thành nghĩa vụ hợp đồng. Xác định phân quyền, dữ liệu cá nhân và quan hệ công việc theo điều kiện thực tế và quy định Việt Nam.",
+    "legalNoteEn": "The log certifies neither quality, safety nor contractual completion. Determine access rights, personal-data handling and work relationships for the actual conditions and Vietnamese rules.",
+    "faqsVi": [
+      {
+        "question": "Có phải lắp cảm biến mới quản lý từ xa được không?",
+        "answer": "Không mặc nhiên. Bắt đầu từ thông tin cần cho quyết định và khả năng ghi đúng, xem lại."
+      },
+      {
+        "question": "Có ảnh là đủ xác nhận đã làm đúng không?",
+        "answer": "Chưa. Phải gắn đúng việc và bối cảnh; một số yêu cầu cần đo hoặc kiểm tra trực tiếp."
+      },
+      {
+        "question": "Khi chủ không liên lạc được thì sao?",
+        "answer": "Dùng đầu mối thay và quy trình đã thống nhất; không tự sửa hạng mục nguy hiểm hoặc vượt quyền."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Are sensors required for remote management?",
+        "answer": "Not automatically. Start with decision needs and reliable recording and review."
+      },
+      {
+        "question": "Does a photo prove correct completion?",
+        "answer": "Not alone. Match evidence to the task and context; some checks require measurements or site inspection."
+      },
+      {
+        "question": "What if the owner cannot be reached?",
+        "answer": "Use agreed backups and escalation; do not undertake hazardous or unauthorized work."
+      }
+    ],
+    "references": [
+      {
+        "title": "Recordkeeping for your food or farm business",
+        "url": "https://farms.extension.wisc.edu/articles/recordkeeping-for-your-food-or-farm-business/",
+        "source": "University of Wisconsin–Madison Division of Extension"
+      },
+      {
+        "title": "Managing farm employees effectively",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/marketing-farm-products/managing-farm-employees-effectively",
+        "source": "University of Minnesota Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập lịch chăm sóc và thu hoạch cho vườn đa tầng: tránh dồn công",
+        "labelEn": "Scheduling Multi-Layer Garden Care and Harvests Without Labour Bottlenecks",
+        "path": "/bds-da-dung/lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong"
+      },
+      {
+        "labelVi": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt",
+        "labelEn": "Garden Contingency Reserves: Turn Risks into Cash Requirements",
+        "path": "/bds-da-dung/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Thuê người vận hành hay hợp tác khai thác đất vườn? Những điều cần thống nhất",
+        "labelEn": "Hiring a Garden Operator or Sharing Operations: What Must Be Agreed?",
+        "path": "/bds-da-dung/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-26",
+    "slug": "ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi",
+    "pillarId": "van-hanh-hop-tac",
+    "titleVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+    "titleEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+    "subtitleVi": "Chốt ai quyết định, ai liên hệ và điều kiện tạm dừng trước khi sự cố xảy ra.",
+    "subtitleEn": "Agree decision-makers, contacts and stopping conditions before disruption.",
+    "excerptVi": "Một kế hoạch dự phòng cần dễ tìm, có người thay và được chạy thử trong điều kiện an toàn. Chuẩn bị sơ đồ, liên hệ, việc chăm thiết yếu, thông báo khách và điều kiện kiểm tra trước mở lại. Bài là khung tổ chức ứng phó, không hướng dẫn cứu hộ, sửa điện, chống sạt hoặc xử lý công trình.",
+    "excerptEn": "A contingency plan must be findable, backed by substitute staff and safely rehearsed. Prepare maps, contacts, essential care, visitor communications and reopening checks. This is an organizing framework, not rescue, electrical-repair, slope-stabilization or structural guidance.",
+    "readTimeMinutes": 7,
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập kiến thức đất vườn & vận hành sinh thái",
+    "authorRoleEn": "Garden Property & Ecological Operations Editorial Team",
+    "lastUpdated": "2026-12-05",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi/cover.jpg",
+    "coverImageAltVi": "Minh họa khu làm việc có mái với sơ đồ vườn, thẻ liên hệ trống, đèn pin và tủ dụng cụ đã đóng.",
+    "coverImageAltEn": "Illustration of a sheltered workspace with garden sketch, blank contact card, torch and secured tool cupboard.",
+    "coverImageCaptionVi": "Minh họa do AI tạo; không mô tả khu đất, hồ sơ được phê duyệt, số liệu đo hay kết quả vận hành thực tế.",
+    "coverImageCaptionEn": "AI-generated illustration; not an actual property, approved document, measurement or operating result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated illustration; no third-party stock license claimed",
+    "tags": [
+      "Kế hoạch dự phòng",
+      "Mưa lớn",
+      "Mất điện",
+      "Nhân sự chăm vườn"
+    ],
+    "executiveSummaryVi": "Một kế hoạch dự phòng cần dễ tìm, có người thay và được chạy thử trong điều kiện an toàn. Chuẩn bị sơ đồ, liên hệ, việc chăm thiết yếu, thông báo khách và điều kiện kiểm tra trước mở lại. Bài là khung tổ chức ứng phó, không hướng dẫn cứu hộ, sửa điện, chống sạt hoặc xử lý công trình.",
+    "executiveSummaryEn": "A contingency plan must be findable, backed by substitute staff and safely rehearsed. Prepare maps, contacts, essential care, visitor communications and reopening checks. This is an organizing framework, not rescue, electrical-repair, slope-stabilization or structural guidance.",
+    "keyMetrics": [
+      {
+        "labelVi": "Kịch bản làm việc",
+        "labelEn": "Planning scenarios",
+        "value": "3",
+        "noteVi": "Mưa lớn, mất điện, thiếu người; cần bổ sung theo hiện trường.",
+        "noteEn": "Heavy rain, power loss and staff absence; add site-specific scenarios."
+      },
+      {
+        "labelVi": "Lần diễn tập",
+        "labelEn": "Rehearsal type",
+        "value": "1",
+        "noteVi": "Thử trao đổi và bàn giao ở điều kiện an toàn; không tạo sự cố thật.",
+        "noteEn": "Test communication and handover safely; do not create a real incident."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Kịch bản",
+        "Chuẩn bị trước",
+        "Điều kiện cần xác minh lại"
+      ],
+      "headersEn": [
+        "Scenario",
+        "Prepare in advance",
+        "Recheck before resuming"
+      ],
+      "rowsVi": [
+        [
+          "Mưa lớn",
+          "Nguồn cảnh báo, tuyến tránh nguy cơ, quyền hoãn buổi.",
+          "Tuyến đi, cây/công trình liên quan, điều kiện tiếp cận."
+        ],
+        [
+          "Mất điện",
+          "Đầu mối điện, phụ thuộc bơm/nước và phương án dừng.",
+          "An toàn thiết bị và khả năng cấp nước; do người đủ năng lực kiểm tra."
+        ],
+        [
+          "Thiếu người",
+          "Người thay được hướng dẫn, việc thiết yếu và quyền nhận khách.",
+          "Năng lực thực có, công còn mở và lịch đã nhận."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Heavy rain",
+          "Alert sources, safe routes and postponement authority.",
+          "Routes, affected trees/structures and access."
+        ],
+        [
+          "Power loss",
+          "Electrical contacts, pump/water dependencies and stopping plan.",
+          "Equipment safety and water supply checked by competent people."
+        ],
+        [
+          "Staff absence",
+          "Trained backups, essential tasks and visitor authority.",
+          "Actual capacity, open work and accepted bookings."
+        ]
+      ]
+    },
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chọn kịch bản và quyền dừng",
+        "description": "Gắn từng tình huống với người chính và người thay."
+      },
+      {
+        "step": 2,
+        "title": "Chuẩn bị hồ sơ dễ tìm",
+        "description": "Sơ đồ, liên hệ đã xác minh, việc thiết yếu và lịch khách."
+      },
+      {
+        "step": 3,
+        "title": "Diễn tập an toàn",
+        "description": "Thử tìm thông tin và báo tin, không tạo sự cố thật."
+      },
+      {
+        "step": 4,
+        "title": "Kiểm tra trước mở lại",
+        "description": "Xác minh điều kiện kỹ thuật/an toàn và công việc còn mở."
+      }
+    ],
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define scenarios and stopping authority",
+        "description": "Assign leads and backups for each situation."
+      },
+      {
+        "step": 2,
+        "title": "Prepare findable records",
+        "description": "Provide maps, verified contacts, essential tasks and bookings."
+      },
+      {
+        "step": 3,
+        "title": "Rehearse safely",
+        "description": "Test information retrieval and communications without causing an incident."
+      },
+      {
+        "step": 4,
+        "title": "Check before resuming",
+        "description": "Verify technical/safety conditions and outstanding work."
+      }
+    ],
+    "deepAnalysisVi": "Chuẩn bị để giảm việc phải tự nghĩ khi đang thiếu thông tin. Với mỗi kịch bản, viết việc cần dừng, người có quyền quyết định, người thay và nơi lưu danh bạ. UMN khuyến nghị chuẩn bị bản đồ, tài sản, liên hệ và kế hoạch cùng người làm [1]. Bài chuyển nguyên tắc đó thành sổ vận hành cho vườn; số điện thoại và cơ quan hỗ trợ phải xác minh tại địa phương, không sao chép từ tài liệu nước ngoài.\n\nSơ đồ cần phục vụ người chưa quen vườn. Đặt cổng, tuyến tiếp cận, khu làm việc, điểm tập kết được đánh giá phù hợp và vùng không được vào. Ghi vị trí hạng mục kỹ thuật để chỉ cho người đủ năng lực, không để người chưa được hướng dẫn tự thao tác. Có bản đọc được khi mất mạng hoặc mất điện; rà xem khóa cổng và quyền vào có khiến người thay không tiếp cận được hay không.\n\nKhi mưa lớn, điều kiện an toàn đi trước lịch khách. Theo dõi cảnh báo chính thức phù hợp địa điểm và thông tin tại chỗ; người được phân công có quyền hoãn nếu tuyến, cây hoặc công trình chưa được xác minh an toàn. Không đi qua nước ngập, dòng chảy hoặc taluy bất ổn để lấy ảnh và không tổ chức diễn tập trong thời tiết nguy hiểm. Chuyển việc đánh giá kỹ thuật và cứu hộ cho lực lượng phù hợp.\n\nKhi mất điện, xác định hoạt động phụ thuộc trước khi mở lại. Bơm, chiếu sáng, liên lạc và thiết bị khác có thể cần kiểm tra riêng; người không đủ năng lực không tự sửa hoặc cấp điện lại. Không dùng bài để chọn máy phát, đấu nối hoặc thao tác điện. Ghi người liên hệ chuyên môn và phần việc phải tạm dừng; phương án nước dự phòng chỉ có ý nghĩa nếu lượng, chất lượng và khả năng sử dụng đã được kiểm tra cho mục đích đó.\n\nKhi thiếu người, giảm phạm vi thay vì chỉ đổi tên người phụ trách. Người thay cần biết việc, giới hạn và cách báo; UMN nhấn mạnh kỳ vọng rõ và phản hồi trong quản lý nhân sự [2]. Kiểm tra lịch chăm thiết yếu và nhóm khách đã nhận, chủ động điều chỉnh dịch vụ khi không đủ khả năng. Không để người thay nhận việc kỹ thuật hoặc trông coi hoạt động mà họ chưa được hướng dẫn.\n\nChạy thử bằng trao đổi và kiểm tra bàn giao an toàn. Giả định người chính vắng, yêu cầu người thay tìm danh bạ, nêu việc dừng và cách báo cho khách; không tạo mất điện hoặc gây ngập thật. Ghi điểm chưa rõ và sửa trước khi cần dùng. Sau một sự cố, chỉ mở lại theo điều kiện đã kiểm tra, lưu việc còn mở và người xác nhận; lịch ngày mới không tự có nghĩa mọi thứ đã an toàn.",
+    "deepAnalysisEn": "Prepare to reduce improvisation under uncertainty. For each scenario, identify stopped work, decision authority, backup and contact-list location. UMN recommends maps, inventories, contacts and coordinated planning [1]. Adapt the principle to the garden, verifying local support rather than copying foreign emergency contacts.\n\nMake the map useful to someone unfamiliar with the site. Mark gates, access, work areas, assessed meeting points and restricted zones. Identify technical assets for competent personnel, not untrained intervention. Keep an offline-readable copy and check whether locks and access arrangements prevent backups from entering.\n\nDuring heavy rain, safety takes precedence over bookings. Follow official local alerts and site information; authorized staff can postpone when routes, trees or structures remain unverified. Do not enter floodwater, moving water or unstable slopes for photographs, and do not rehearse in hazardous weather. Refer technical assessment and rescue to appropriate services.\n\nDuring power loss, identify dependencies before resuming. Pumps, lighting, communications and other equipment may need separate checks; unqualified people must not repair or re-energize them. This guide selects no generator or wiring method. Assign specialist contacts and stopped work; backup water requires verified quantity, quality and suitability for its intended use.\n\nDuring staff absence, reduce scope rather than merely changing a name. Backups need task knowledge, boundaries and escalation; UMN emphasizes expectations and feedback [2]. Review essential care and bookings, adjusting services to real capacity. Do not assign untrained technical or visitor-supervision work.\n\nRehearse through safe communication and handover. Assume the lead is absent and ask the backup to find contacts, explain stopped work and notify customers; do not create power loss or flooding. Correct unclear steps. After a real event, reopen against verified conditions with open issues and approvals recorded; a new calendar day does not itself establish safety.",
+    "legalNoteVi": "Khung này không thay kế hoạch an toàn bắt buộc, hướng dẫn cơ quan địa phương hoặc chuyên môn cứu hộ, điện, công trình. Khi có nguy hiểm, dùng đầu mối khẩn cấp đã xác minh và hướng dẫn của lực lượng có thẩm quyền; không chờ xử lý qua nhật ký vườn.",
+    "legalNoteEn": "This framework replaces neither required safety plans nor local-authority, rescue, electrical or structural guidance. For danger, use verified emergency contacts and competent-authority instructions rather than waiting for garden-log processing.",
+    "faqsVi": [
+      {
+        "question": "Có nên thử cắt điện thật để diễn tập không?",
+        "answer": "Bài không hướng dẫn gây sự cố. Chạy thử thông tin và bàn giao trong điều kiện an toàn."
+      },
+      {
+        "question": "Người thay chỉ cần nhận chìa khóa là đủ không?",
+        "answer": "Cần được hướng dẫn việc, giới hạn, liên hệ và quyền quyết định phù hợp."
+      },
+      {
+        "question": "Hết mưa là có thể mở lại ngay không?",
+        "answer": "Chưa thể suy như vậy. Cần kiểm tra hiện trạng, việc còn mở và yêu cầu chuyên môn trước khi nhận khách hoặc dùng thiết bị."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Should power be cut to rehearse?",
+        "answer": "This guide does not instruct incident creation. Rehearse information and handover safely."
+      },
+      {
+        "question": "Does a backup only need the keys?",
+        "answer": "They need task training, boundaries, contacts and appropriate authority."
+      },
+      {
+        "question": "Can operations resume as soon as rain stops?",
+        "answer": "Not automatically. Check conditions, outstanding issues and specialist requirements before receiving visitors or using equipment."
+      }
+    ],
+    "references": [
+      {
+        "title": "Creating farm emergency action plans",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/farm-safety/creating-farm-emergency-action-plans",
+        "source": "University of Minnesota Extension"
+      },
+      {
+        "title": "Managing farm employees effectively",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/marketing-farm-products/managing-farm-employees-effectively",
+        "source": "University of Minnesota Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Đất vườn đọng nước sau mưa: ghi nhận gì trước khi cải tạo thoát nước?",
+        "labelEn": "Ponding After Rain: What to Record Before Altering Garden Drainage",
+        "path": "/bds-da-dung/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc"
+      },
+      {
+        "labelVi": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt",
+        "labelEn": "Garden Contingency Reserves: Turn Risks into Cash Requirements",
+        "path": "/bds-da-dung/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat"
+      },
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+        "labelEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+        "path": "/bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung"
+      }
+    ]
+  },
+  {
     "id": "bds-07",
     "slug": "phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich",
     "pillarId": "phap-ly-quy-hoach",
