@@ -108,6 +108,13 @@ export const MONETIZATION_CATEGORIES: CategoryDefinition[] = [
     color: 'teal',
     pillarArticleSlug: 'kinh-te-tuan-hoan-nuoi-trun-que-ban-cong',
     interactiveEngineId: 'biowaste-cn-balancer',
+    subcategories: [
+      { slug: 'u-phan-nuoi-trun', titleVi: 'Ủ phân & nuôi trùn', titleEn: 'Composting & worms', descriptionVi: 'Chọn phương pháp, chăm thùng và kiểm tra thành phẩm trước khi dùng.', descriptionEn: 'Choose a method, maintain bins and assess the finished material before use.' },
+      { slug: 'tan-dung-phu-pham', titleVi: 'Tận dụng phụ phẩm', titleEn: 'Byproduct reuse', descriptionVi: 'Phân loại và tận dụng bã cà phê, lá khô, cành tỉa và vật liệu từ vườn.', descriptionEn: 'Sort and reuse coffee grounds, leaves, prunings and garden byproducts.' },
+      { slug: 'tai-dung-dat-vat-tu', titleVi: 'Tái dùng đất & vật tư', titleEn: 'Media & equipment reuse', descriptionVi: 'Đánh giá giá thể cũ, vệ sinh chậu và chọn vật tư phù hợp để dùng lại.', descriptionEn: 'Assess used growing media, clean pots and select suitable equipment for reuse.' },
+      { slug: 'thu-gom-tai-dung-nuoc', titleVi: 'Thu gom & tái dùng nước', titleEn: 'Water collection & reuse', descriptionVi: 'Thu nước mưa cho cây cảnh, quản lý lưu trữ và đường tràn phù hợp.', descriptionEn: 'Collect rainwater for ornamentals and manage storage and overflow appropriately.' },
+      { slug: 'chi-phi-mo-hinh-dich-vu', titleVi: 'Chi phí & mô hình dịch vụ', titleEn: 'Costs & service models', descriptionVi: 'Tính đủ công, vật tư và vận chuyển; thử dịch vụ nhỏ trước khi mở rộng.', descriptionEn: 'Include labor, supplies and transport costs; pilot a small service before expanding.' },
+    ],
     seoKeywordsVi: [
       'nuôi trùn quế thùng xốp',
       'ủ rác nhà bếp bokashi không hôi',

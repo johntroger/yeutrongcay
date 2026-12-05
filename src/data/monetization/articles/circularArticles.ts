@@ -159,6 +159,7 @@ When kitchen organic scraps traverse the alimentary canal of *Eisenia fetida*, p
   {
     id: 'art-circular-sub1',
     slug: 'cach-nuoi-trun-que-thung-xop-trong-can-ho',
+    subcategorySlug: 'u-phan-nuoi-trun',
     categorySlug: 'kinh-te-tuan-hoan',
     titleVi: 'Hướng Dẫn Nuôi Trùn Quế Thùng Xốp Trong Căn Hộ Chung Cư Tuyệt Đối Không Có Mùi',
     titleEn: 'Apartment Styrofoam Vermicomposting: 100% Odorless Indoor Scrap Recycling',
@@ -217,6 +218,7 @@ When kitchen organic scraps traverse the alimentary canal of *Eisenia fetida*, p
   {
     id: 'art-circular-sub2',
     slug: 'u-rac-nha-bep-bang-men-bokashi-khong-hoi',
+    subcategorySlug: 'u-phan-nuoi-trun',
     categorySlug: 'kinh-te-tuan-hoan',
     titleVi: 'Cách Tự Làm Thùng Ủ Rác Nhà Bếp Bokashi Bằng Men Vi Sinh Bản Địa Thu Dịch Tưới',
     titleEn: 'DIY Indoor Bokashi Fermentation: Zero-Odor Anaerobic Waste Recycling & Probiotic Tea',
@@ -276,6 +278,7 @@ When kitchen organic scraps traverse the alimentary canal of *Eisenia fetida*, p
   {
     id: 'art-circular-sub3',
     slug: 'tu-lam-than-sinh-hoc-biochar-tai-gia',
+    subcategorySlug: 'tan-dung-phu-pham',
     categorySlug: 'kinh-te-tuan-hoan',
     titleVi: 'Cách Làm & Hoạt Hóa Than Sinh Học (Biochar) Từ Vỏ Trấu và Cành Cây Khô Cố Định Carbon',
     titleEn: 'DIY Activated Biochar: Turning Rice Husks & Pruning Twigs into Living Carbon Reefs',

@@ -1,6 +1,13 @@
 import { ArticleFullContent, ArticleReference } from '../types';
 
-// Editorial groups use existing bilingual tags; UI/schema changes belong to Antigravity.
+// Match the existing category topic-filter schema while retaining bilingual tags.
+const groupSlugs: Record<string, string> = {
+  'Ủ phân & nuôi trùn': 'u-phan-nuoi-trun',
+  'Tận dụng phụ phẩm': 'tan-dung-phu-pham',
+  'Tái dùng đất & vật tư': 'tai-dung-dat-vat-tu',
+  'Thu gom & tái dùng nước': 'thu-gom-tai-dung-nuoc',
+  'Chi phí & mô hình dịch vụ': 'chi-phi-mo-hinh-dich-vu',
+};
 const refs: Record<string, ArticleReference> = {
   home: { title: 'Composting At Home', source: 'US Environmental Protection Agency', url: 'https://www.epa.gov/recycle/composting-home' },
   handbook: { title: 'Extension Gardener Handbook: 2. Composting', source: 'NC State Extension', url: 'https://content.ces.ncsu.edu/extension-gardener-handbook/2-composting' },
@@ -31,6 +38,7 @@ type Guide = {
 function guide(g: Guide): ArticleFullContent {
   return {
     id: `art-circular-${g.slug}`, slug: g.slug, categorySlug: 'kinh-te-tuan-hoan',
+    subcategorySlug: groupSlugs[g.group[0]],
     titleVi: g.title[0], titleEn: g.title[1], subtitleVi: g.subtitle[0], subtitleEn: g.subtitle[1],
     excerptVi: g.excerpt[0], excerptEn: g.excerpt[1],
     directAnswerSnippetVi: g.answer[0], directAnswerSnippetEn: g.answer[1],
