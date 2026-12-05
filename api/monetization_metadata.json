@@ -1,0 +1,785 @@
+{
+  "categories": {
+    "kiem-tien-tu-vuon": {
+      "title": "Kinh Tế Xanh & Nông Nghiệp Đô Thị Tuần Hoàn | Yêu Trồng Cây",
+      "description": "Cổng thông tin và bộ công cụ tính toán nông nghiệp đô thị: Vườn ươm nhân giống, chế biến sâu dược liệu, setup ban công, tuần hoàn rác trùn quế, rau mầm 7 ngày và cảm biến IoT.",
+      "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg"
+    },
+    "vuon-uom-nhan-giong": {
+      "title": "Vườn Ươm & Nhân Giống Vô Tính | Yêu Trồng Cây",
+      "description": "Chuyên mục làm chủ kỹ thuật nhân giống vô tính thực vật: giâm cành, chiết cành, ghép cành và phối trộn giá thể vô trùng vi sinh. Giúp người làm vườn đô thị tạo ra hàng chục cây giống thuần chủng mỗi tháng với tỷ lệ sống trên 95%.",
+      "image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80"
+    },
+    "che-bien-sau-duoc-lieu": {
+      "title": "Chế Biến Sâu & Dược Liệu Thủ Công | Yêu Trồng Cây",
+      "description": "Quy trình chuẩn hóa sản xuất siro ho thảo mộc, trà túi lọc sấy mộc và muối ngâm chân dược liệu tự nhiên. Ứng dụng nguyên lý cân bằng độ ngọt Brix tự bảo quản và bảo toàn tinh dầu dược tính mà không dùng hóa chất bảo quản.",
+      "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=1200&q=80"
+    },
+    "dich-vu-setup-ban-cong": {
+      "title": "Dịch Vụ Thiết Kế & Thi Công Vườn | Yêu Trồng Cây",
+      "description": "Cung cấp cẩm nang và công cụ tính toán toàn diện cho dịch vụ thiết kế, cải tạo ban công chung cư và nhà phố. Tối ưu tích phân ánh sáng DLI, bảo đảm giới hạn tải trọng kiến trúc < 150kg/m² và hệ thống tưới tự chảy không rò rỉ.",
+      "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80"
+    },
+    "kinh-te-tuan-hoan": {
+      "title": "Kinh Tế Tuần Hoàn & Tái Chế Sinh Thái | Yêu Trồng Cây",
+      "description": "Kỹ thuật nuôi trùn quế căn hộ, ủ men vi sinh Bokashi khử mùi amoniac tuyệt đối và chế tạo than sinh học Biochar. Giải pháp không phát thải rác hữu cơ, tự chủ 100% phân bón và thuốc bảo vệ sinh học cho khu vườn đô thị.",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80"
+    },
+    "canh-tac-sieu-toc": {
+      "title": "Rau mầm, Microgreens & Nấm ăn | Yêu Trồng Cây",
+      "description": "Hướng dẫn trồng rau mầm, microgreens và nấm ăn trong không gian nhỏ: chọn hạt và phôi, thực hành từng loại, an toàn sau thu hoạch và tính chi phí trước khi bán thử.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp"
+    },
+    "nong-nghiep-thong-minh": {
+      "title": "Nông Nghiệp Thông Minh & Tự Động Hóa | Yêu Trồng Cây",
+      "description": "Hướng dẫn thực hành tưới tự động, cảm biến và IoT, ánh sáng và vi khí hậu, theo dõi thủy canh, AI hỗ trợ quan sát và nhật ký vườn. Chọn thiết bị theo điều kiện thực tế, kiểm tra số đo và tính đủ công bảo trì trước khi mở rộng.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-tu-dong-hen-gio-hay-cam-bien/cover.webp"
+    }
+  },
+  "articles": {
+    "vuon-uom-nhan-giong/nhan-giong-ban-cong-micro-nursery": {
+      "title": "Kỹ Thuật Nhân Giống Vô Tính Tại Gia: Biến 2m² Ban Công Thành Vườn Ươm 60 Bầu Cây F1 Mỗi Tháng | Yêu Trồng Cây",
+      "description": "Hướng dẫn toàn diện biến không gian nhỏ hẹp thành vườn ươm siêu hiệu suất. Tối ưu giá thể Perlite - Peat moss, kiểm soát độ ẩm tán lá và tạo nguồn cây thảo dược giống khỏe mạnh quanh năm.",
+      "image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
+    },
+    "vuon-uom-nhan-giong/ky-thuat-giam-canh-dinh-lang-nep": {
+      "title": "Cách Giâm Cành Đinh Lăng Nếp Chuẩn Dược Liệu: 100% Bén Rễ Sau 14 Ngày | Yêu Trồng Cây",
+      "description": "Bí quyết nhân giống đinh lăng lá nhỏ nếp thơm - vị thuốc quý được ví như nhân sâm người nghèo. Tự tạo 20 bầu giống đinh lăng xanh tốt chỉ từ một bụi cây mẹ duy nhất.",
+      "image": "https://yeutrongcay.com/images/editorial/ky-thuat-giam-canh-dinh-lang-nep/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "vuon-uom-nhan-giong/chiet-canh-oi-le-bonsai-ban-cong": {
+      "title": "Kỹ Thuật Chiết Cành Ổi Lê Đài Loan Trong Bầu Xơ Dừa: Vốn 5k Thu 65k Sau 30 Ngày | Yêu Trồng Cây",
+      "description": "Hướng dẫn chi tiết từng bước chiết cành ổi lê siêu trái ngay trên ban công. Cây giống giữ nguyên phẩm chất ngọt giòn của cây mẹ, cho trái bói ngay sau 4 tháng trồng chậu.",
+      "image": "https://yeutrongcay.com/images/editorial/chiet-canh-oi-le-bonsai-ban-cong/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "vuon-uom-nhan-giong/giam-canh-huong-thao-rosemary-khong-thoi-goc": {
+      "title": "Bí Quyết Giâm Cành Hương Thảo (Rosemary) Chống Thối Đen Cổ Rễ Bách Phát Bách Trúng | Yêu Trồng Cây",
+      "description": "Giải mã nguyên nhân hương thảo giâm cành hay bị đen thân chết yểu và quy trình 2 giai đoạn độc quyền giúp cành rosemary mọng tinh dầu bung rễ tua tủa sau 10 ngày.",
+      "image": "https://yeutrongcay.com/images/editorial/giam-canh-huong-thao-rosemary-khong-thoi-goc/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "vuon-uom-nhan-giong/chon-phuong-phap-nhan-giong": {
+      "title": "Gieo hạt, giâm cành, chiết hay tách bụi: chọn cách nhân giống phù hợp | Yêu Trồng Cây",
+      "description": "So sánh bốn cách nhân giống thường gặp, phân biệt cây gieo hạt với cây nhân vô tính và lập kế hoạch thử một lô nhỏ tại nhà.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-phuong-phap-nhan-giong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/bo-tri-goc-vuon-uom-tai-nha": {
+      "title": "Bố trí góc vườn ươm tại nhà: khu cây mẹ, khay ươm và chỗ dưỡng cây con | Yêu Trồng Cây",
+      "description": "Tổ chức ba khu chức năng, kiểm tra nắng và đường thoát nước, chuẩn bị dụng cụ rồi thử vận hành trước khi tăng số khay.",
+      "image": "https://yeutrongcay.com/images/editorial/bo-tri-goc-vuon-uom-tai-nha/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/giam-canh-trong-nuoc-hay-gia-the": {
+      "title": "Giâm cành trong nước hay giá thể: khi nào nên chọn cách nào? | Yêu Trồng Cây",
+      "description": "Nước giúp nhìn thấy rễ, còn giá thể tạo môi trường khác cho hom. Học cách chọn phương án theo loài và tránh đổi cách giâm liên tục.",
+      "image": "https://yeutrongcay.com/images/editorial/giam-canh-trong-nuoc-hay-gia-the/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/tach-bui-tach-cay-con": {
+      "title": "Tách bụi và tách cây con: nhân giống lan ý, lưỡi hổ và lan chi | Yêu Trồng Cây",
+      "description": "Phân biệt chia bụi lan ý, tách chồi lưỡi hổ và dưỡng cây con lan chi. Mỗi phần tách cần có khả năng sống độc lập, không chỉ có lá.",
+      "image": "https://yeutrongcay.com/images/editorial/tach-bui-tach-cay-con/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/giam-canh-hung-chanh": {
+      "title": "Cách giâm húng chanh tại nhà: chọn hom, giữ ẩm và sang chậu | Yêu Trồng Cây",
+      "description": "Chọn đúng húng chanh lá dày có lông, lấy hom khỏe, giâm vào giá thể thoát nước và theo dõi rễ trước khi chuyển chậu.",
+      "image": "https://yeutrongcay.com/images/editorial/giam-canh-hung-chanh/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/nhan-giong-trau-ba-bang-dot-than": {
+      "title": "Nhân giống trầu bà bằng đốt thân: chọn mắt và chuyển cây sang chậu | Yêu Trồng Cây",
+      "description": "Hướng dẫn cho Epipremnum aureum: tìm đốt, giữ mắt khỏe, đặt hom đúng chiều và theo dõi đến khi cây ổn định sau sang chậu.",
+      "image": "https://yeutrongcay.com/images/editorial/nhan-giong-trau-ba-bang-dot-than/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/phong-benh-chet-rap-cay-con": {
+      "title": "Cây con đổ rạp, thối gốc trong khay ươm: nhận biết và phòng bệnh chết rạp | Yêu Trồng Cây",
+      "description": "Nhận biết dấu hiệu nghi chết rạp ở cây gieo hạt, kiểm tra các nguyên nhân gây héo khác và tổ chức vệ sinh để giảm nguy cơ cho khay khỏe.",
+      "image": "https://yeutrongcay.com/images/editorial/phong-benh-chet-rap-cay-con/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/sang-chau-duong-cay-sau-ra-re": {
+      "title": "Cành giâm đã ra rễ: khi nào sang chậu và cách dưỡng cây sau chuyển chậu | Yêu Trồng Cây",
+      "description": "Chuẩn bị chậu, hạn chế đứt rễ và điều chỉnh ánh sáng từng bước để đưa hom đã ra rễ thành cây giống ổn định.",
+      "image": "https://yeutrongcay.com/images/editorial/sang-chau-duong-cay-sau-ra-re/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/tinh-gia-thanh-cay-giong": {
+      "title": "Tính giá thành một cây giống: đừng bỏ sót hao hụt và công chăm sóc | Yêu Trồng Cây",
+      "description": "Tập hợp vật tư, công, chi phí dùng chung và chi phí bán; tính theo cây bán được và thử tình huống bán chậm trước khi mở rộng.",
+      "image": "https://yeutrongcay.com/images/editorial/tinh-gia-thanh-cay-giong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "vuon-uom-nhan-giong/ban-lo-cay-giong-dau-tien": {
+      "title": "Bán lô cây giống đầu tiên: thử nhu cầu, nhận đơn và giao cây tại địa phương | Yêu Trồng Cây",
+      "description": "Thử đầu ra trước khi nhân nhiều, phân biệt người quan tâm với đơn mua và chuẩn bị cây cùng thông tin chăm sóc cho người nhận.",
+      "image": "https://yeutrongcay.com/images/editorial/ban-lo-cay-giong-dau-tien/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/che-bien-sau-siro-tra-thao-moc": {
+      "title": "Artisanal Herbalism: Chuẩn Hóa Quy Trình Sản Xuất Siro Ho & Trà Thảo Mộc Đạt Chuẩn Dược Lý | Yêu Trồng Cây",
+      "description": "Cẩm nang tinh hoa biến vườn thảo dược ban công thành các dòng sản phẩm chăm sóc sức khỏe gia đình và kinh doanh nhỏ. Bí quyết nấu siro giữ nguyên tinh dầu không bị biến tính bởi nhiệt độ cao.",
+      "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
+    },
+    "che-bien-sau-duoc-lieu/cach-nau-siro-hung-chanh-quat-duong-phen": {
+      "title": "Công Thức Nấu Siro Húng Chanh Quất Đường Phèn Chuẩn Dược Liệu Trị Ho Cho Trẻ Nhỏ | Yêu Trồng Cây",
+      "description": "Chi tiết từng thao tác nấu siro trị ho cho bé từ vườn húng chanh ban công. Vị thơm ngọt dịu bé thích mê, dứt cơn ho đêm và long đờm nhanh chóng mà không cần lạm dụng kháng sinh.",
+      "image": "https://yeutrongcay.com/images/editorial/cach-nau-siro-hung-chanh-quat-duong-phen/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "che-bien-sau-duoc-lieu/tu-lam-tra-tia-to-sa-chanh-say-lanh": {
+      "title": "Quy Trình Tự Làm Trà Tía Tô Sả Chanh Túi Lọc Sấy Mộc Giữ Trọn Dược Tính Tại Nhà | Yêu Trồng Cây",
+      "description": "Hướng dẫn tự chế biến trà túi lọc tía tô sả chanh thanh nhiệt, đẹp da và giải cảm từ vườn nhà. Đóng gói chuyên nghiệp, màu nước hồng tím ruby sang trọng và vị thơm thanh thoát.",
+      "image": "https://yeutrongcay.com/images/editorial/tu-lam-tra-tia-to-sa-chanh-say-lanh/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "che-bien-sau-duoc-lieu/muoi-ngam-chan-thao-duoc-dinh-lang-la-lot": {
+      "title": "Tự Làm Muối Khoáng Ngâm Chân Dược Liệu Đinh Lăng Lá Lốt Giúp Ngủ Sâu & Giảm Đau Khớp | Yêu Trồng Cây",
+      "description": "Công thức phối trộn muối hạt biển thô, muối Epsom và bột thảo dược lá lốt, đinh lăng, gừng già. Món quà sức khỏe vô giá cho người lớn tuổi hay đau nhức xương khớp và người mất ngủ.",
+      "image": "https://yeutrongcay.com/images/editorial/muoi-ngam-chan-thao-duoc-dinh-lang-la-lot/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "che-bien-sau-duoc-lieu/so-che-thao-moc-ghi-chep-lo": {
+      "title": "Từ vườn đến khay sấy: chọn, làm sạch và ghi chép lô thảo mộc | Yêu Trồng Cây",
+      "description": "Quy trình sơ chế thảo mộc dùng làm thực phẩm: xác định đúng cây, loại nguyên liệu hư, rửa, làm ráo và ghi lại khối lượng trước khi sấy.",
+      "image": "https://yeutrongcay.com/images/editorial/so-che-thao-moc-ghi-chep-lo/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/phoi-hay-say-thao-moc": {
+      "title": "Phơi hay dùng máy sấy thảo mộc? Chọn theo nguyên liệu và thời tiết | Yêu Trồng Cây",
+      "description": "Cách chọn phương pháp làm khô thảo mộc, theo dõi mẻ sấy và tránh áp một nhiệt độ hoặc thời gian cho mọi loại lá.",
+      "image": "https://yeutrongcay.com/images/editorial/phoi-hay-say-thao-moc/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/tra-bac-ha-luc-say-kho": {
+      "title": "Làm trà bạc hà lục từ vườn nhà: chọn đúng cây, sấy và giữ hương | Yêu Trồng Cây",
+      "description": "Hướng dẫn làm một lô lá bạc hà lục khô để pha trà, ghi nhận chất lượng và tránh nhầm lẫn giữa các cây mang tên bạc hà.",
+      "image": "https://yeutrongcay.com/images/editorial/tra-bac-ha-luc-say-kho/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/phoi-tra-thao-moc-thu-me-nho": {
+      "title": "Cách phối trà thảo mộc: thử mẻ nhỏ và ghi lại hương, vị, màu nước | Yêu Trồng Cây",
+      "description": "Thiết kế ba mẫu phối vị từ nguyên liệu thực phẩm đã xác định, chuẩn hóa cách pha và ghi phản hồi trước khi tăng quy mô.",
+      "image": "https://yeutrongcay.com/images/editorial/phoi-tra-thao-moc-thu-me-nho/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/siro-gung-pha-do-uong": {
+      "title": "Làm siro gừng pha đồ uống: chuẩn hóa một mẻ nhỏ theo khối lượng | Yêu Trồng Cây",
+      "description": "Cách ghi công thức siro gừng, lượng nước bay hơi, khối lượng sau lọc và cách làm nguội, giữ lạnh cho mẻ đồ uống gia đình.",
+      "image": "https://yeutrongcay.com/images/editorial/siro-gung-pha-do-uong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/do-brix-siro-thao-moc": {
+      "title": "Độ Brix nói gì về siro thảo mộc và cần kiểm tra thêm những gì? | Yêu Trồng Cây",
+      "description": "Phân biệt Brix, pH, độ ẩm và hoạt độ nước; thực hành lấy mẫu, kiểm tra máy và ghi kết quả mà không suy ra hạn dùng từ một con số.",
+      "image": "https://yeutrongcay.com/images/editorial/do-brix-siro-thao-moc/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/tui-thom-vo-cam-thao-moc-kho": {
+      "title": "Làm túi thơm từ vỏ cam và thảo mộc khô: chọn nguyên liệu, phối hương, đóng túi | Yêu Trồng Cây",
+      "description": "Thiết kế một mẫu túi thơm khô không thêm tinh dầu, theo dõi hút ẩm và giảm hương trước khi phát triển thành quà tặng.",
+      "image": "https://yeutrongcay.com/images/editorial/tui-thom-vo-cam-thao-moc-kho/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/tui-thao-moc-va-muoi-ngam-chan": {
+      "title": "Túi thảo mộc ngâm chân và muối ngâm chân: khác nhau ở đâu? | Yêu Trồng Cây",
+      "description": "Phân biệt túi nguyên liệu thực vật khô với hỗn hợp muối, lập mẫu thử bao bì và tránh gắn công dụng chữa bệnh cho sản phẩm dùng ngoài.",
+      "image": "https://yeutrongcay.com/images/editorial/tui-thao-moc-va-muoi-ngam-chan/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/dong-goi-tra-thao-moc-quan-ly-lo": {
+      "title": "Đóng gói trà và thảo mộc khô: chọn túi, hũ và quản lý từng lô | Yêu Trồng Cây",
+      "description": "So sánh túi cản ẩm, hũ và lớp bao ngoài túi lọc; tổ chức kiểm tra đóng gói, mẫu lưu và hồ sơ lô mà không tự gán hạn dùng.",
+      "image": "https://yeutrongcay.com/images/editorial/dong-goi-tra-thao-moc-quan-ly-lo/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/gia-thanh-tra-thao-moc-hoa-von": {
+      "title": "Một gói trà thảo mộc thực sự tốn bao nhiêu? Tính giá thành và điểm hòa vốn | Yêu Trồng Cây",
+      "description": "Tách biến phí khỏi định phí, tính số dư đảm phí và số gói cần bán để hòa vốn; kiểm tra tác động khi giá hoặc sản lượng thay đổi.",
+      "image": "https://yeutrongcay.com/images/editorial/gia-thanh-tra-thao-moc-hoa-von/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "che-bien-sau-duoc-lieu/ve-sinh-thiet-bi-che-bien-tra": {
+      "title": "Vệ sinh khay sấy, máy xay và bàn đóng trà giữa hai mẻ | Yêu Trồng Cây",
+      "description": "Lập lịch vệ sinh thiết bị chế biến thảo mộc, phân biệt làm sạch và sát khuẩn, ghi nhận mẻ trước và xác nhận dụng cụ sẵn sàng cho mẻ sau.",
+      "image": "https://yeutrongcay.com/images/editorial/ve-sinh-thiet-bi-che-bien-tra/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/cat-nghien-sang-thao-moc": {
+      "title": "Cắt lát, nghiền hay sàng thảo mộc? Chọn kích thước cho trà rời và túi lọc | Yêu Trồng Cây",
+      "description": "Thiết kế thử cắt và sàng một mẻ nhỏ, kiểm tra khả năng giữ vụn của túi lọc, ghi hiệu suất thay vì chọn một cỡ nghiền chung.",
+      "image": "https://yeutrongcay.com/images/editorial/cat-nghien-sang-thao-moc/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/tra-atiso-do-bup-giam": {
+      "title": "Làm trà atisô đỏ: chọn đúng bụp giấm, sơ chế đài và thử vị | Yêu Trồng Cây",
+      "description": "Phân biệt bụp giấm với atisô xanh và dâm bụt cảnh, chuẩn bị đài cho mẻ đồ uống nhỏ và ghi lại màu, vị mà không gắn công dụng điều trị.",
+      "image": "https://yeutrongcay.com/images/editorial/tra-atiso-do-bup-giam/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/tra-sa-gung-dang-lat": {
+      "title": "Trà sả gừng dạng lát: chuẩn bị từng nguyên liệu rồi mới phối | Yêu Trồng Cây",
+      "description": "Cách tổ chức mẻ trà sả gừng từ nguyên liệu thực phẩm, kiểm tra độ đồng đều và thử vị bằng công thức minh họa, không suy ra công dụng giải cảm.",
+      "image": "https://yeutrongcay.com/images/editorial/tra-sa-gung-dang-lat/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/pha-nong-lam-lanh-tra-thao-moc": {
+      "title": "Pha nóng rồi làm lạnh hay ủ lạnh trực tiếp: trà thảo mộc cần lưu ý gì? | Yêu Trồng Cây",
+      "description": "Phân biệt đồ uống lạnh với cách chiết lạnh, hiểu vì sao lá khô không mặc định vô trùng và tổ chức pha, chia nhỏ, làm lạnh tại nhà.",
+      "image": "https://yeutrongcay.com/images/editorial/pha-nong-lam-lanh-tra-thao-moc/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/siro-atiso-do-pha-do-uong": {
+      "title": "Làm siro atisô đỏ pha đồ uống: ghi công thức, lọc và thử độ chua ngọt | Yêu Trồng Cây",
+      "description": "Chuẩn bị đài bụp giấm cho siro ẩm thực, cân dịch sau lọc, theo dõi đường thêm và làm lạnh kịp thời để so mẻ có căn cứ.",
+      "image": "https://yeutrongcay.com/images/editorial/siro-atiso-do-pha-do-uong/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/siro-lai-duong-tach-can-noi-bot": {
+      "title": "Siro bị lại đường, tách cặn hoặc nổi bọt: phân biệt lỗi chất lượng và dấu hiệu cần loại bỏ | Yêu Trồng Cây",
+      "description": "Cách lập phiếu bất thường cho siro gia đình hoặc mẻ phát triển sản phẩm, phân biệt giả thuyết kết tinh với nguy cơ hư và không nếm để kiểm tra.",
+      "image": "https://yeutrongcay.com/images/editorial/siro-lai-duong-tach-can-noi-bot/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/tinh-dau-va-dau-ngam-thao-moc": {
+      "title": "Tinh dầu và dầu ngâm thảo mộc khác nhau thế nào? | Yêu Trồng Cây",
+      "description": "Phân biệt tinh dầu, dầu ngâm và dầu nền, đặt câu hỏi với nhà cung cấp và tránh thay thế theo mùi hoặc một tỷ lệ pha chung.",
+      "image": "https://yeutrongcay.com/images/editorial/tinh-dau-va-dau-ngam-thao-moc/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/tu-lam-hay-thue-gia-cong-tra": {
+      "title": "Tự làm hay thuê gia công trà thảo mộc? Chuẩn bị gì trước mẻ thử | Yêu Trồng Cây",
+      "description": "Lập hồ sơ gửi xưởng, hỏi lượng đặt tối thiểu, duyệt mẫu và so báo giá gia công với tự làm mà không bỏ qua phần kiểm nghiệm, bao bì và hàng tồn.",
+      "image": "https://yeutrongcay.com/images/editorial/tu-lam-hay-thue-gia-cong-tra/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "che-bien-sau-duoc-lieu/ban-thu-lo-tra-thao-moc-dau-tien": {
+      "title": "Bán thử lô trà đầu tiên: chọn khách, lấy phản hồi và theo dõi mua lại | Yêu Trồng Cây",
+      "description": "Thiết kế thử đầu ra nhỏ cho sản phẩm đã đủ điều kiện bán, ghi phản hồi có cấu trúc, chi phí thử và thời gian quan sát thay vì suy ra thị trường từ người quen.",
+      "image": "https://yeutrongcay.com/images/editorial/ban-thu-lo-tra-thao-moc-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/dich-vu-setup-tu-thuoc-ban-cong": {
+      "title": "Dịch Vụ Thiết Kế & Thi Công \"Tủ Thuốc Ban Công Tự Dưỡng\": Mô Hình Kinh Doanh Cho Căn Hộ | Yêu Trồng Cây",
+      "description": "Cẩm nang chìa khóa trao tay khởi nghiệp dịch vụ tư vấn và lắp đặt vườn ban công dược liệu. Làm chủ phân tầng sinh thái 3 lớp, chống thấm sàn và cam kết sống 100% cho gia chủ bận rộn.",
+      "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
+    },
+    "dich-vu-setup-ban-cong/trong-cay-ban-cong-huong-tay-chiu-nang-gat": {
+      "title": "Giải Pháp Thiết Kế Vườn Thảo Dược Cho Ban Công Hướng Tây Nắng Gắt Tầng Cao | Yêu Trồng Cây",
+      "description": "Cách biến ban công hướng Tây từ \"chảo lửa mùa hè\" thành ốc đảo thảo mộc xanh mát rợp bóng. Bí quyết bảo vệ rễ cây không bị luộc chín bởi nhiệt độ bê tông lên tới 48°C.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-cay-ban-cong-huong-tay-chiu-nang-gat/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "dich-vu-setup-ban-cong/cong-thuc-tron-dat-trong-rau-ban-cong-3-nam": {
+      "title": "Công Thức Phối Trộn Đất Sống (Living Soil) Cho Ban Công 3 Năm Không Phải Thay Đất | Yêu Trồng Cây",
+      "description": "Chấm dứt nỗi ám ảnh khuân vác hàng chục bao đất nặng nhọc lên chung cư mỗi vụ trồng. Công thức đất sống tái tạo hữu cơ tự nhiên, càng trồng lâu đất càng phì nhiêu màu mỡ.",
+      "image": "https://yeutrongcay.com/images/editorial/cong-thuc-tron-dat-trong-rau-ban-cong-3-nam/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "dich-vu-setup-ban-cong/he-thong-tuoi-nho-giot-ban-cong-khong-can-bom": {
+      "title": "Tự Lắp Hệ Thống Tưới Nhỏ Giọt Ban Công Tự Chảy Trọng Lực: Không Cần Bơm Điện | Yêu Trồng Cây",
+      "description": "Hướng dẫn tự chế hệ thống tưới nhỏ giọt tự động cho ban công bằng bình nước kê cao. Hoạt động bền bỉ, không tốn 1 xu tiền điện, không lo chập cháy và giữ ẩm hoàn hảo suốt kỳ nghỉ du lịch 10 ngày.",
+      "image": "https://yeutrongcay.com/images/editorial/he-thong-tuoi-nho-giot-ban-cong-khong-can-bom/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "dich-vu-setup-ban-cong/khao-sat-ban-cong-truoc-khi-setup": {
+      "title": "Khảo sát ban công trước khi nhận setup: phiếu ghi nhận hiện trạng cho người làm dịch vụ | Yêu Trồng Cây",
+      "description": "Mẫu khảo sát ban công từ kích thước, nắng gió, nguồn nước đến nhu cầu gia chủ; phân biệt dữ liệu đã đo với thông tin còn cần xác minh.",
+      "image": "https://yeutrongcay.com/images/editorial/khao-sat-ban-cong-truoc-khi-setup/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/kiem-tra-tai-trong-va-an-toan-ban-cong": {
+      "title": "Trước khi đặt chậu và kệ: kiểm tra tải trọng, nguy cơ rơi và lối tiếp cận ban công | Yêu Trồng Cây",
+      "description": "Cách thống kê chậu, giá thể, nước và đồ dùng; nhận diện điều kiện phải dừng để đánh giá chuyên môn trước khi setup vườn ban công.",
+      "image": "https://yeutrongcay.com/images/editorial/kiem-tra-tai-trong-va-an-toan-ban-cong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/thiet-ke-ban-cong-nho-2-4m2": {
+      "title": "Thiết kế ban công 2–4 m²: ba phương án cho cây, góc ngồi và giặt phơi | Yêu Trồng Cây",
+      "description": "Ba tình huống bố trí giả định giúp người làm dịch vụ trao đổi với gia chủ: vườn gia vị, góc thư giãn và ban công đa năng.",
+      "image": "https://yeutrongcay.com/images/editorial/thiet-ke-ban-cong-nho-2-4m2/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/chon-cay-ban-cong-it-nang": {
+      "title": "Ban công ít nắng nên trồng gì? Chọn cây khi ánh sáng bị tòa nhà che | Yêu Trồng Cây",
+      "description": "Cách ghi ánh sáng, chọn cây lá cho vị trí được che nắng và thử một nhóm nhỏ trước khi bán gói setup ban công ít nắng.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-cay-ban-cong-it-nang/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/chon-chau-va-ke-ban-cong": {
+      "title": "Chọn chậu và kệ ban công: khối lượng, độ bền và khả năng bảo trì | Yêu Trồng Cây",
+      "description": "Bảng chọn chậu nhựa, đất nung, composite và kệ cho dịch vụ ban công; tính cả cây lớn, nước, vệ sinh và thay thế vật tư.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-chau-va-ke-ban-cong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/bo-tri-chau-va-thu-gom-nuoc-tuoi": {
+      "title": "Bố trí chậu và thu gom nước tưới: giữ đường thoát nước, dễ vệ sinh | Yêu Trồng Cây",
+      "description": "Cách bố trí chậu, khay và chân kê để quan sát nước dư, tiếp cận phễu thoát và bàn giao quy trình vệ sinh ban công.",
+      "image": "https://yeutrongcay.com/images/editorial/bo-tri-chau-va-thu-gom-nuoc-tuoi/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/ban-giao-vuon-ban-cong-30-ngay": {
+      "title": "Bàn giao vườn ban công: lịch chăm sóc 30 ngày đầu và mẫu nghiệm thu | Yêu Trồng Cây",
+      "description": "Mẫu ghi nhận cây, vật tư và việc còn tồn; lịch theo dõi 30 ngày, cách báo lỗi và phân biệt nghiệm thu với bảo hành.",
+      "image": "https://yeutrongcay.com/images/editorial/ban-giao-vuon-ban-cong-30-ngay/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/cai-tao-ban-cong-cay-suy-nuoc-dong": {
+      "title": "Cải tạo ban công cây suy, đất bí và nước đọng: giữ, thay hay làm lại? | Yêu Trồng Cây",
+      "description": "Quy trình kiểm tra cây, bầu rễ, chậu và nước dư; phân loại phần có thể giữ, cần theo dõi và phải thay trong dịch vụ cải tạo.",
+      "image": "https://yeutrongcay.com/images/editorial/cai-tao-ban-cong-cay-suy-nuoc-dong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/lap-bao-gia-setup-ban-cong": {
+      "title": "Lập báo giá setup ban công: tính đủ vật tư, nhân công, vận chuyển và hậu mãi | Yêu Trồng Cây",
+      "description": "Mẫu bóc tách báo giá và bài tính giả định bằng VND, gồm công của chủ dịch vụ, chi phí chung và dự phòng; không coi là giá thị trường.",
+      "image": "https://yeutrongcay.com/images/editorial/lap-bao-gia-setup-ban-cong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/khoi-dau-dich-vu-setup-ban-cong": {
+      "title": "Bắt đầu dịch vụ setup ban công quy mô nhỏ: xây gói và tìm khách đầu tiên | Yêu Trồng Cây",
+      "description": "Ba gói dịch vụ theo phạm vi, cách xây hồ sơ minh bạch, đo kênh tìm khách và ví dụ hòa vốn giả định cho đội nhỏ.",
+      "image": "https://yeutrongcay.com/images/editorial/khoi-dau-dich-vu-setup-ban-cong/cover.webp",
+      "lastmod": "2026-12-04"
+    },
+    "dich-vu-setup-ban-cong/nhat-ky-nang-ban-cong-theo-vi-tri": {
+      "title": "Lập nhật ký nắng ban công: chọn vị trí cây khi bóng che thay đổi | Yêu Trồng Cây",
+      "description": "Mẫu nhật ký nắng theo vị trí và ngày quan sát, cách cộng khoảng nắng đã ghi và sử dụng kết quả để thử bố trí cây.",
+      "image": "https://yeutrongcay.com/images/editorial/nhat-ky-nang-ban-cong-theo-vi-tri/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/chuan-bi-vuon-ban-cong-truoc-mua-gio": {
+      "title": "Chuẩn bị vườn ban công trước mưa gió: kiểm tra, thu gọn và phân công | Yêu Trồng Cây",
+      "description": "Checklist chuẩn bị trước mưa gió, trách nhiệm khi gia chủ vắng nhà và cách kiểm tra sau sự kiện mà không tự sửa kết cấu.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-vuon-ban-cong-truoc-mua-gio/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/setup-ban-cong-nha-thue-de-thao-chuyen": {
+      "title": "Setup ban công nhà thuê: dễ tháo, dễ chuyển và tái sử dụng vật tư | Yêu Trồng Cây",
+      "description": "Cách chia vườn thành các bộ chậu rời, lập hồ sơ hiện trạng và dự toán việc tháo chuyển mà không mặc định giải pháp không khoan luôn được phép.",
+      "image": "https://yeutrongcay.com/images/editorial/setup-ban-cong-nha-thue-de-thao-chuyen/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/chon-cay-ban-cong-nha-co-cho-meo": {
+      "title": "Chọn cây ban công cho nhà có chó mèo: kiểm tra đúng loài trước khi mua | Yêu Trồng Cây",
+      "description": "Mẫu sàng lọc cây theo tên khoa học và từng vật nuôi, với ví dụ lan chi và trầu bà vàng; không quảng bá một khu vườn an toàn tuyệt đối.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-cay-ban-cong-nha-co-cho-meo/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/kiem-nhan-cay-tu-nha-vuon": {
+      "title": "Nhận cây từ nhà vườn: kiểm tra bầu rễ, sâu hại và tổn thương vận chuyển | Yêu Trồng Cây",
+      "description": "Phiếu kiểm nhận cây theo mã hàng, tình trạng thân lá, bầu và chậu; phân biệt nhận, chờ làm rõ và từ chối, kèm cách bàn giao vận chuyển.",
+      "image": "https://yeutrongcay.com/images/editorial/kiem-nhan-cay-tu-nha-vuon/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/chon-tuoi-tay-chau-tu-tuoi-nho-giot": {
+      "title": "Tưới tay, chậu tự tưới hay nhỏ giọt: chọn phương án nào cho ban công? | Yêu Trồng Cây",
+      "description": "Bảng so sánh ba cách tưới và phiếu chọn phương án; phân biệt hệ tưới với phương án chăm cây khi vắng nhà.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-tuoi-tay-chau-tu-tuoi-nho-giot/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/quan-sat-rep-nhen-cay-ban-cong": {
+      "title": "Thấy rệp hoặc nhện trên cây ban công: quan sát, nhận diện và xử lý từng bước | Yêu Trồng Cây",
+      "description": "Nhật ký dấu hiệu dịch hại, ảnh cần chụp, cách phân biệt nhận định sơ bộ với chẩn đoán và nguyên tắc theo dõi sau can thiệp.",
+      "image": "https://yeutrongcay.com/images/editorial/quan-sat-rep-nhen-cay-ban-cong/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/cham-cay-ban-cong-khi-vang-nha": {
+      "title": "Vắng nhà 7–14 ngày: chuẩn bị người chăm và thử phương án tưới trước chuyến đi | Yêu Trồng Cây",
+      "description": "Phiếu giao việc chăm cây, cách kiểm tra hệ tưới trước khi đi xa và phương án báo sự cố; không cam kết một thời gian tự hành chung.",
+      "image": "https://yeutrongcay.com/images/editorial/cham-cay-ban-cong-khi-vang-nha/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/xay-goi-cham-soc-ban-cong-dinh-ky": {
+      "title": "Xây gói chăm sóc ban công định kỳ: tính giá theo công việc và số lượt ghé | Yêu Trồng Cây",
+      "description": "Mẫu phạm vi chăm theo lượt, phiếu ghi công và ví dụ chi phí giả định cho một khách trong một tháng; không phải bảng giá thị trường.",
+      "image": "https://yeutrongcay.com/images/editorial/xay-goi-cham-soc-ban-cong-dinh-ky/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "dich-vu-setup-ban-cong/quan-ly-phat-sinh-setup-ban-cong": {
+      "title": "Khách đổi cây, đổi chậu giữa chừng: quản lý phát sinh khi setup ban công | Yêu Trồng Cây",
+      "description": "Phiếu xác nhận thay đổi công việc cho đội setup nhỏ: phân biệt yêu cầu mới với sửa lỗi, theo dõi chi phí, tiến độ và điều kiện kỹ thuật.",
+      "image": "https://yeutrongcay.com/images/editorial/quan-ly-phat-sinh-setup-ban-cong/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/kinh-te-tuan-hoan-nuoi-trun-que-ban-cong": {
+      "title": "Khép Kín Vòng Dinh Dưỡng: Biến 100% Rác Thải Nhà Bếp Thành Phân Trùn Quế & Trà Trùn Vi Sinh | Yêu Trồng Cây",
+      "description": "Hướng dẫn toàn diện về kinh tế tuần hoàn quy mô hộ gia đình. Tái chế toàn bộ vỏ rau củ, bã cà phê thành phân trùn quế nguyên chất giàu acid humic và dịch trà trùn vi sinh siêu bổ dưỡng.",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+      "lastmod": "2026-11-08"
+    },
+    "kinh-te-tuan-hoan/cach-nuoi-trun-que-thung-xop-trong-can-ho": {
+      "title": "Hướng Dẫn Nuôi Trùn Quế Thùng Xốp Trong Căn Hộ Chung Cư Tuyệt Đối Không Có Mùi | Yêu Trồng Cây",
+      "description": "Giải pháp biến rác nhà bếp thành phân bón ngay dưới gầm tủ bếp hoặc góc ban công nhỏ. Không mùi hôi, không ruồi bọ, chi phí tự làm 0 đồng.",
+      "image": "https://yeutrongcay.com/images/editorial/cach-nuoi-trun-que-thung-xop-trong-can-ho/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "kinh-te-tuan-hoan/u-rac-nha-bep-bang-men-bokashi-khong-hoi": {
+      "title": "Cách Tự Làm Thùng Ủ Rác Nhà Bếp Bokashi Bằng Men Vi Sinh Bản Địa Thu Dịch Tưới | Yêu Trồng Cây",
+      "description": "Phương pháp ủ rác hữu cơ phong cách Nhật Bản dành riêng cho nhà phố. Lên men chua thơm dịu như dưa muối, không sinh mùi thối, xử lý được mọi loại thức ăn thừa kể cả dầu mỡ.",
+      "image": "https://yeutrongcay.com/images/editorial/u-rac-nha-bep-bang-men-bokashi-khong-hoi/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "kinh-te-tuan-hoan/tu-lam-than-sinh-hoc-biochar-tai-gia": {
+      "title": "Cách Làm & Hoạt Hóa Than Sinh Học (Biochar) Từ Vỏ Trấu và Cành Cây Khô Cố Định Carbon | Yêu Trồng Cây",
+      "description": "Hướng dẫn chế tạo \"rạn san hô sinh học\" cho đất trồng từ cành cây tỉa bỏ và vỏ trấu. Giữ nước, giữ phân bón vĩnh viễn trong đất hàng trăm năm và khử độc tố kim loại nặng.",
+      "image": "https://yeutrongcay.com/images/editorial/tu-lam-than-sinh-hoc-biochar-tai-gia/cover.jpg",
+      "lastmod": "2026-11-08"
+    },
+    "kinh-te-tuan-hoan/chon-compost-bokashi-hay-nuoi-trun": {
+      "title": "Ủ compost, Bokashi hay nuôi trùn: cách chọn cho căn hộ và nhà có sân | Yêu Trồng Cây",
+      "description": "So sánh ba phương pháp xử lý rác hữu cơ, nhận diện công đoạn còn thiếu và lập một đợt thử phù hợp với không gian sống.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-compost-bokashi-hay-nuoi-trun/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/xu-ly-thung-u-co-mui-ruoi-qua-uot": {
+      "title": "Thùng ủ có mùi, ruồi hoặc quá ướt: kiểm tra nguyên nhân và cách xử lý | Yêu Trồng Cây",
+      "description": "Một quy trình kiểm tra cho compost, Bokashi và thùng trùn: dừng nạp khi quá tải, xử lý đúng nguyên nhân và ghi lại kết quả.",
+      "image": "https://yeutrongcay.com/images/editorial/xu-ly-thung-u-co-mui-ruoi-qua-uot/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/nhan-biet-compost-chin-truoc-khi-bon": {
+      "title": "Phân compost đã dùng được chưa? Cách kiểm tra trước khi bón vào chậu | Yêu Trồng Cây",
+      "description": "Phân biệt vật liệu đang phân hủy, compost cần ổn định thêm và sản phẩm có thể thử dùng; hiểu giới hạn của quan sát tại nhà.",
+      "image": "https://yeutrongcay.com/images/editorial/nhan-biet-compost-chin-truoc-khi-bon/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/ba-ca-phe-dung-cho-cay-dung-cach": {
+      "title": "Bã cà phê dùng cho cây thế nào? Khi nên ủ và khi không nên rải trực tiếp | Yêu Trồng Cây",
+      "description": "Hiểu giới hạn của bã cà phê, lập cách nhận từ quán và phối hợp với vật liệu khác; không coi bã là phân bón hoàn chỉnh.",
+      "image": "https://yeutrongcay.com/images/editorial/ba-ca-phe-dung-cho-cay-dung-cach/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/tan-dung-la-kho-canh-tia-trong-vuon": {
+      "title": "Lá khô và cành tỉa: nên phủ gốc, ủ phân hay loại bỏ? | Yêu Trồng Cây",
+      "description": "Sắp xếp phụ phẩm vườn thành vật liệu phủ, đầu vào compost và phần cần xử lý riêng; lập cách lưu trữ và tránh phát tán bệnh.",
+      "image": "https://yeutrongcay.com/images/editorial/tan-dung-la-kho-canh-tia-trong-vuon/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/tai-su-dung-dat-trong-chau-sau-mot-vu": {
+      "title": "Tái sử dụng đất trồng chậu sau một vụ: giữ lại phần nào, thay phần nào? | Yêu Trồng Cây",
+      "description": "Một quy trình phân loại giá thể cũ, thử phối trộn và tính chi phí phục hồi; không áp dụng công thức khử bệnh tại nhà cho mọi trường hợp.",
+      "image": "https://yeutrongcay.com/images/editorial/tai-su-dung-dat-trong-chau-sau-mot-vu/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/ve-sinh-tai-su-dung-chau-khay-uom": {
+      "title": "Dùng lại chậu và khay ươm: cách chọn, vệ sinh và loại bỏ đúng lúc | Yêu Trồng Cây",
+      "description": "Kiểm tra nguồn gốc, độ bền, lỗ thoát và khả năng vệ sinh trước khi tái dùng chậu; phân biệt làm sạch với khử khuẩn.",
+      "image": "https://yeutrongcay.com/images/editorial/ve-sinh-tai-su-dung-chau-khay-uom/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/thu-nuoc-mua-tuoi-cay-tai-nha": {
+      "title": "Thu nước mưa tưới cây tại nhà: chọn thùng, chống muỗi và bố trí đường tràn | Yêu Trồng Cây",
+      "description": "Lập sơ đồ nước vào, lưu trữ và thoát tràn cho cây cảnh; tính sức nặng thùng đầy và giới hạn chất lượng nước trước khi lắp.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-nuoc-mua-tuoi-cay-tai-nha/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/tinh-chi-phi-tu-u-phan-tai-nha": {
+      "title": "Tự ủ phân có tiết kiệm không? Cách tính đủ chi phí cho một hộ gia đình | Yêu Trồng Cây",
+      "description": "Lập sổ thu chi cho thùng ủ bằng sản lượng thực dùng, chi phí bổ sung và công chăm; có ví dụ giả định để tự thay số.",
+      "image": "https://yeutrongcay.com/images/editorial/tinh-chi-phi-tu-u-phan-tai-nha/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/thu-nghiem-dich-vu-thu-gom-rac-huu-co": {
+      "title": "Dịch vụ thu gom rác hữu cơ và chăm thùng ủ: thiết kế một đợt thử nghiệm nhỏ | Yêu Trồng Cây",
+      "description": "Phác thảo thử nghiệm dịch vụ theo nguồn rác, tuyến nhận, đầu ra và sổ chi phí; có ví dụ hòa vốn giả định và điều kiện dừng.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-nghiem-dich-vu-thu-gom-rac-huu-co/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/thu-hoach-bao-quan-phan-trun": {
+      "title": "Thu hoạch và bảo quản phân trùn: tách trùn, giữ thành phẩm và ghi ngày thu | Yêu Trồng Cây",
+      "description": "Chọn cách tách phân trùn phù hợp, kiểm tra thức ăn tồn, đưa trùn về đệm và lập cách lưu thành phẩm dùng dần.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hoach-bao-quan-phan-trun/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/chon-giay-carton-cho-thung-u": {
+      "title": "Giấy carton nào có thể đưa vào thùng ủ? Cách loại băng keo, lớp phủ và tạp chất | Yêu Trồng Cây",
+      "description": "Phân biệt carton thường với bao bì có lớp ghép, lập cách sơ chế và dùng đúng vai trò trong compost hoặc thùng trùn.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-giay-carton-cho-thung-u/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/vo-trung-dung-cho-cay": {
+      "title": "Vỏ trứng dùng cho cây thế nào? Những điều cần biết trước khi nghiền và bón | Yêu Trồng Cây",
+      "description": "Đánh giá cách dùng vỏ trứng trong compost, kiểm tra nhu cầu của cây và tránh những suy luận thiếu căn cứ từ thành phần của vỏ.",
+      "image": "https://yeutrongcay.com/images/editorial/vo-trung-dung-cho-cay/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/gia-the-nam-sau-thu-hoach": {
+      "title": "Giá thể nấm sau thu hoạch: kiểm tra nguồn trước khi đưa về vườn | Yêu Trồng Cây",
+      "description": "Lập hồ sơ giá thể nấm cũ, phân biệt nguồn nguyên liệu và thử phạm vi nhỏ trước khi cân nhắc làm vật liệu cải tạo.",
+      "image": "https://yeutrongcay.com/images/editorial/gia-the-nam-sau-thu-hoach/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/tai-dung-coc-gian-day-buoc": {
+      "title": "Cọc chống, giàn leo và dây buộc: kiểm tra, sửa và dùng lại sau mỗi vụ | Yêu Trồng Cây",
+      "description": "Một quy trình thu hồi vật tư nhỏ trong vườn: kiểm tra độ bền, làm sạch, chọn cách xử lý bề mặt và tính phần mua mới tránh được.",
+      "image": "https://yeutrongcay.com/images/editorial/tai-dung-coc-gian-day-buoc/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/tinh-dung-tich-thung-nuoc-mua": {
+      "title": "Chọn dung tích thùng nước mưa: tính theo mái thu, lượng dùng và phần tràn | Yêu Trồng Cây",
+      "description": "Một ví dụ tính bằng mét vuông, milimét và lít để phân biệt lượng nước tiềm năng, lượng giữ được và lượng thực dùng cho cây cảnh.",
+      "image": "https://yeutrongcay.com/images/editorial/tinh-dung-tich-thung-nuoc-mua/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/phan-loai-nuoc-tai-dung-cho-cay-canh": {
+      "title": "Nước sinh hoạt nào có thể cân nhắc dùng lại cho cây cảnh? | Yêu Trồng Cây",
+      "description": "Phân biệt nước vòi chưa qua sử dụng, nước mưa và nước đã dùng; nhận ra khi nào cần dừng hoặc hỏi chuyên môn thay vì tự nối ống.",
+      "image": "https://yeutrongcay.com/images/editorial/phan-loai-nuoc-tai-dung-cho-cay-canh/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/nhat-ky-can-rac-huu-co-7-ngay": {
+      "title": "Cân rác hữu cơ trong 7 ngày: lập nhật ký để biết mình cần hệ xử lý cỡ nào | Yêu Trồng Cây",
+      "description": "Mẫu nhật ký thực hành để phân biệt lãng phí tránh được, nguyên liệu hệ nhận và rác phải chuyển tuyến khác trước khi chọn thùng.",
+      "image": "https://yeutrongcay.com/images/editorial/nhat-ky-can-rac-huu-co-7-ngay/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/thu-hoi-chau-khach-hang-doi-tra": {
+      "title": "Thu hồi chậu từ khách hàng: thiết kế vòng đổi trả và tính chi phí vệ sinh | Yêu Trồng Cây",
+      "description": "Một khung thử thu hồi chậu cho vườn ươm nhỏ, từ điều kiện nhận, sổ đổi trả đến tính chi phí trên mỗi chậu thực dùng lại.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hoi-chau-khach-hang-doi-tra/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "kinh-te-tuan-hoan/diem-doi-phu-pham-lay-compost": {
+      "title": "Điểm đổi phụ phẩm lấy compost: cách đặt quy tắc nhận và ghi sổ trao đổi | Yêu Trồng Cây",
+      "description": "Thiết kế thử một điểm trao đổi cộng đồng có giới hạn nhận, kiểm tra tạp chất, theo dõi lượng tồn và quy tắc cấp compost minh bạch.",
+      "image": "https://yeutrongcay.com/images/editorial/diem-doi-phu-pham-lay-compost/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/rau-mam-microgreens-nam-an-do-thi": {
+      "title": "Rau mầm, microgreens và nấm ăn tại nhà: cẩm nang bắt đầu với một lô nhỏ | Yêu Trồng Cây",
+      "description": "Lộ trình trồng rau non và nấm ăn trong không gian nhỏ, có hướng dẫn an toàn, nguồn tham khảo và cách đánh giá một lô thử.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/cach-trong-rau-mam-sup-lo-xanh-sulforaphane": {
+      "title": "Trồng microgreens súp lơ xanh: chọn hạt, theo dõi lá và thu hoạch | Yêu Trồng Cây",
+      "description": "Bắt đầu mẻ súp lơ trên giá thể, quản lý ẩm, sáng và vệ sinh; quyết định thu theo cây thay vì lịch cố định.",
+      "image": "https://yeutrongcay.com/images/editorial/cach-trong-rau-mam-sup-lo-xanh-sulforaphane/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-nam-so-nam-bao-ngu-ke-ban-cong": {
+      "title": "Trồng nấm sò từ phôi mua sẵn tại nhà: chọn vị trí và theo dõi từng đợt thu | Yêu Trồng Cây",
+      "description": "Lộ trình thử ít phôi nấm ăn, chọn nơi đặt, mở túi theo nhà cung cấp và ghi sản lượng từng đợt.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-nam-so-nam-bao-ngu-ke-ban-cong/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km": {
+      "title": "Bán thử microgreens tại địa phương: khảo sát nhu cầu, nhận đơn và giao hàng | Yêu Trồng Cây",
+      "description": "Kế hoạch bán thử có ghi giá thành, đơn đặt, bảo quản và phản hồi; không định vị rau mầm sống cho trẻ ăn dặm.",
+      "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/phan-biet-rau-mam-microgreens-rau-non": {
+      "title": "Rau mầm, microgreens và rau non khác nhau thế nào? Chọn cách trồng phù hợp | Yêu Trồng Cây",
+      "description": "Giải thích ba cách thu hoạch cây rau còn non, giúp người mới chọn sản phẩm và đọc đúng hướng dẫn về trồng, bảo quản và an toàn.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/chuan-bi-khay-rau-mam-dau-tien": {
+      "title": "Chuẩn bị khay rau mầm đầu tiên: chọn hạt, khay, giá thể và vị trí đặt | Yêu Trồng Cây",
+      "description": "Danh sách chuẩn bị cho một mẻ microgreens: kiểm tra hạt, thoát nước, ánh sáng, dụng cụ và nhật ký trước khi gieo.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-microgreens-cu-cai": {
+      "title": "Cách trồng microgreens củ cải: từ gieo hạt đến nhận biết lúc thu hoạch | Yêu Trồng Cây",
+      "description": "Hướng dẫn mẻ củ cải trong khay, từ lượng gieo theo diện tích đến đưa cây ra sáng và cắt phần thân lá.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-microgreens-cu-cai/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-ngon-dau-ha-lan-trong-khay": {
+      "title": "Cách trồng ngọn đậu Hà Lan trong khay: ngâm hạt, chăm sóc và thu hái | Yêu Trồng Cây",
+      "description": "Quy trình trồng ngọn đậu Hà Lan từ hạt dành cho microgreens, quản lý lớp hạt và kiểm tra cây trước khi cắt.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-ngon-dau-ha-lan-trong-khay/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-rau-mam-huong-duong": {
+      "title": "Cách trồng rau mầm hướng dương: quản lý vỏ hạt, độ ẩm và mật độ gieo | Yêu Trồng Cây",
+      "description": "Hướng dẫn chọn hạt hướng dương làm microgreens, theo dõi hạt mọc và quản lý vỏ còn bám lá khi thu hoạch.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-rau-mam-huong-duong/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/chon-phoi-nam-bao-ngu-cho-nguoi-moi": {
+      "title": "Chọn phôi nấm bào ngư cho người mới: hỏi gì trước khi mua? | Yêu Trồng Cây",
+      "description": "Phiếu hỏi nhà cung cấp về giống nấm, điều kiện ra quả thể, tình trạng phôi, giao nhận và hỗ trợ khi có bất thường.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-nam-so-nam-bao-ngu-ke-ban-cong/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/nam-bao-ngu-cuong-dai-kho-mep": {
+      "title": "Nấm bào ngư ít ra tai, cuống dài hoặc khô mép: kiểm tra điều kiện nào trước? | Yêu Trồng Cây",
+      "description": "Cách ghi nhận và kiểm tra giống, giai đoạn, thông khí, độ ẩm và nhiệt độ khi cụm nấm phát triển không như mong đợi.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-nam-so-nam-bao-ngu-ke-ban-cong/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/khay-rau-mam-to-trang-mui-la": {
+      "title": "Khay rau mầm có tơ trắng, nhớt hoặc mùi lạ: khi nào cần loại bỏ? | Yêu Trồng Cây",
+      "description": "Trình tự xử lý khay bất thường, giới hạn phân biệt lông hút với nấm mốc và cách ghi nhận để phòng lặp lại.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hoach-bao-quan-microgreens/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/thu-hoach-bao-quan-microgreens": {
+      "title": "Thu hoạch và bảo quản microgreens tại nhà: từ kéo cắt đến hộp lạnh | Yêu Trồng Cây",
+      "description": "Checklist cắt, phân loại, đóng hộp, ghi ngày và bảo quản mát; giải thích vì sao không nên tự gán hạn sử dụng cho mọi mẻ.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hoach-bao-quan-microgreens/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/tinh-gia-thanh-hop-microgreens": {
+      "title": "Tính giá thành một hộp microgreens trước khi nhận đơn bán thử | Yêu Trồng Cây",
+      "description": "Mẫu tính chi phí một lô microgreens, số hộp bán được và giá hòa vốn, giúp tránh nhầm doanh thu với tiền công hoặc lợi nhuận.",
+      "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/tinh-mat-do-gieo-microgreens": {
+      "title": "Gieo bao nhiêu hạt cho một khay microgreens? Cách tính theo diện tích và thử mật độ | Yêu Trồng Cây",
+      "description": "Cách đo diện tích gieo, quy đổi lượng hạt và so sánh các mật độ bằng sản lượng dùng được, thời gian chăm và hao hụt.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/chon-gia-the-microgreens": {
+      "title": "Xơ dừa, hỗn hợp gieo hạt hay thảm trồng: chọn giá thể cho microgreens | Yêu Trồng Cây",
+      "description": "Bảng câu hỏi chọn giá thể và cách thử nhỏ để đánh giá giữ ẩm, độ đồng đều, công cắt, vật tư và chất thải mỗi mẻ.",
+      "image": "https://yeutrongcay.com/images/editorial/chon-gia-the-microgreens/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/lap-lich-gieo-microgreens-cuon-chieu": {
+      "title": "Lập lịch gieo microgreens cuốn chiếu: có rau đều mà không thu dư | Yêu Trồng Cây",
+      "description": "Mẫu lịch từ số liệu mẻ thật, lượng dùng và số khay; phân biệt khay đang trồng với khay chờ vệ sinh hoặc dự phòng.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-microgreens-cai-be-xanh": {
+      "title": "Trồng microgreens cải bẹ xanh: chọn giống, gieo và thu lá mầm | Yêu Trồng Cây",
+      "description": "Hướng dẫn mẻ cải bẹ xanh từ nhãn hạt đến ghi nhận lá mở, tưới và thu; không áp một lịch chung cho mọi loại cải.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-microgreens-cai-be-xanh/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-microgreens-cai-xoan": {
+      "title": "Trồng microgreens cải xoăn: theo dõi nảy mầm, ánh sáng và thời điểm cắt | Yêu Trồng Cây",
+      "description": "Thử cải xoăn làm microgreens, phân biệt lá mầm với lá thật và ghi thời gian thu phù hợp giống, khay và nơi trồng.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-microgreens-cai-xoan/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/giu-phoi-nam-dot-sau-hay-thay-moi": {
+      "title": "Giữ phôi nấm bào ngư cho đợt sau hay thay phôi mới? Cách ghi để quyết định | Yêu Trồng Cây",
+      "description": "Mẫu nhật ký từng đợt thu để so lượng nấm dùng được, thời gian chờ và chi phí phát sinh; không đặt số đợt cố định cho mọi phôi.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-nam-so-nam-bao-ngu-ke-ban-cong/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/thu-hai-dong-goi-nam-bao-ngu": {
+      "title": "Thu hái, phân loại và đóng gói nấm bào ngư tươi cho lô nhỏ | Yêu Trồng Cây",
+      "description": "Checklist thu nấm, tách phần gốc, phân loại, cân và ghi lô; kiểm tra khả năng bảo quản và vận chuyển trước khi nhận đơn.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hai-dong-goi-nam-bao-ngu/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/ve-sinh-khay-microgreens-giua-hai-me": {
+      "title": "Vệ sinh khay microgreens giữa hai mẻ: từ bỏ rễ cũ đến chuẩn bị gieo lại | Yêu Trồng Cây",
+      "description": "Checklist làm sạch khay và dụng cụ thu, kiểm tra hư hỏng, khử khuẩn phù hợp và cất sạch để giảm nhiễm chéo giữa các mẻ.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hoach-bao-quan-microgreens/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/goi-microgreens-giao-dinh-ky": {
+      "title": "Thiết kế gói microgreens giao định kỳ: lượng mỗi hộp, lịch gieo và xử lý thiếu hàng | Yêu Trồng Cây",
+      "description": "Mẫu thiết kế gói nhỏ từ lượng khách dùng, lịch thu và chi phí giao; có cách quản lý tạm dừng, đổi loại và hoàn tiền khi thiếu hàng.",
+      "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/ban-microgreens-cho-quan-an": {
+      "title": "Bán microgreens cho quán ăn: chuẩn bị mẫu, thống nhất quy cách và nhận đơn thử | Yêu Trồng Cây",
+      "description": "Phiếu hỏi đầu bếp, quy cách mẫu thật và cách theo dõi một đơn thử trước khi nhận cung ứng thường xuyên.",
+      "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/tuoi-tu-dong-hen-gio-hay-cam-bien": {
+      "title": "Tưới tự động cho ban công: chọn bộ hẹn giờ hay điều khiển bằng cảm biến? | Yêu Trồng Cây",
+      "description": "So sánh tưới theo lịch và theo độ ẩm, kiểm tra điều kiện lắp đặt và lập bảng yêu cầu trước khi mua bộ điều khiển cho vườn nhỏ.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-tu-dong-hen-gio-hay-cam-bien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/tuoi-nho-giot-chia-vung-do-luu-luong": {
+      "title": "Lắp tưới nhỏ giọt cho nhiều chậu: chia vùng, đo lưu lượng và thử trước khi đi vắng | Yêu Trồng Cây",
+      "description": "Cách nhóm chậu, kiểm tra áp và lọc, đong nước đầu–cuối tuyến và tìm nguyên nhân khi các chậu nhận lượng nước khác nhau.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-nho-giot-chia-vung-do-luu-luong/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/hieu-chuan-cam-bien-do-am-dat": {
+      "title": "Hiệu chuẩn cảm biến độ ẩm đất: vì sao con số 30% chưa đủ để quyết định tưới? | Yêu Trồng Cây",
+      "description": "Kiểm tra đầu đo trong đúng giá thể, đặt ở vùng rễ đại diện và đối chiếu chu kỳ khô–ướt trước khi giao quyền điều khiển bơm.",
+      "image": "https://yeutrongcay.com/images/editorial/hieu-chuan-cam-bien-do-am-dat/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/he-tuoi-du-phong-mat-wifi-can-bon": {
+      "title": "Mất Wi-Fi, cạn bồn, cảm biến lỗi: thiết kế hệ tưới có cơ chế dự phòng | Yêu Trồng Cây",
+      "description": "Lập danh sách tình huống lỗi và phép thử cho hệ tưới nhỏ: mất mạng, số đo cũ, bồn thấp, khởi động lại và cảnh báo không đến nơi.",
+      "image": "https://yeutrongcay.com/images/editorial/he-tuoi-du-phong-mat-wifi-can-bon/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/do-anh-sang-ban-cong-trong-mot-ngay": {
+      "title": "Đo ánh sáng ban công trong một ngày: lập bản đồ đặt cây trước khi mua đèn | Yêu Trồng Cây",
+      "description": "Khảo sát nắng và bóng đổ tại tán cây, nhận biết giới hạn của điện thoại và tính DLI trong ví dụ ánh sáng ổn định.",
+      "image": "https://yeutrongcay.com/images/editorial/do-anh-sang-ban-cong-trong-mot-ngay/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/dat-cam-bien-nhiet-do-do-am-vuon": {
+      "title": "Đặt cảm biến nhiệt độ, độ ẩm ở đâu để theo dõi vườn đúng hơn? | Yêu Trồng Cây",
+      "description": "Chọn vị trí đại diện, che bức xạ nhưng vẫn thông gió và đọc biểu đồ ngày–đêm trước khi tự động bật quạt hay phun sương.",
+      "image": "https://yeutrongcay.com/images/editorial/dat-cam-bien-nhiet-do-do-am-vuon/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/but-ph-ec-thuy-canh-hieu-chuan": {
+      "title": "Bút pH và EC cho thủy canh tại nhà: chọn, hiệu chuẩn và bảo quản | Yêu Trồng Cây",
+      "description": "Phân biệt pH, EC và TDS; kiểm tra bằng dung dịch chuẩn, ghi nhiệt độ và bảo quản đúng loại điện cực để tránh quyết định từ số đọc sai.",
+      "image": "https://yeutrongcay.com/images/editorial/but-ph-ec-thuy-canh-hieu-chuan/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/theo-doi-bon-thuy-canh-canh-bao": {
+      "title": "Theo dõi bồn thủy canh: mực nước, nhiệt độ dung dịch và cảnh báo mất bơm | Yêu Trồng Cây",
+      "description": "Thiết lập bảng theo dõi bồn, kiểm tra đầu đo, nhận diện dữ liệu quá hạn và thử cảnh báo trước khi vận hành không có người bên cạnh.",
+      "image": "https://yeutrongcay.com/images/editorial/theo-doi-bon-thuy-canh-canh-bao/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/chup-anh-cay-ho-tro-ai": {
+      "title": "Chụp ảnh cây để AI hỗ trợ nhận diện: cần ảnh nào và thông tin gì? | Yêu Trồng Cây",
+      "description": "Chuẩn bị ảnh toàn cây, hai mặt lá và bối cảnh chăm sóc; đọc gợi ý AI có giới hạn và biết khi nào cần hỏi người chuyên môn.",
+      "image": "https://yeutrongcay.com/images/editorial/chup-anh-cay-ho-tro-ai/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/nhat-ky-vuon-so-nuoc-dien-thu-hoach": {
+      "title": "Nhật ký vườn số bằng bảng tính: theo dõi nước, điện, công chăm và thu hoạch | Yêu Trồng Cây",
+      "description": "Thiết kế bảng nhật ký theo vùng và lô trồng, thống nhất đơn vị, ghi đủ hao hụt và phân biệt thu hoạch dùng nhà với doanh thu thực nhận.",
+      "image": "https://yeutrongcay.com/images/editorial/nhat-ky-vuon-so-nuoc-dien-thu-hoach/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/cam-bien-iot-tu-dong-hoa-ban-cong": {
+      "title": "Nông nghiệp số cho ban công: lộ trình cảm biến, tưới và theo dõi vườn | Yêu Trồng Cây",
+      "description": "Lộ trình chọn cảm biến, tưới tự động, ánh sáng và nhật ký cho vườn nhỏ. Thử từng phần, kiểm tra dữ liệu và chuẩn bị bảo trì trước khi mở rộng.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-tu-dong-hen-gio-hay-cam-bien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/tu-che-cam-bien-do-am-dat-esp32": {
+      "title": "Tự làm bộ theo dõi độ ẩm đất với ESP32: đọc số thô và kiểm tra trước khi tưới | Yêu Trồng Cây",
+      "description": "Kế hoạch thử bộ đọc độ ẩm dùng ESP32: đối chiếu đúng board, kiểm tra đầu vào, lưu số thô và xác minh trong giá thể trước khi thêm điều khiển tưới.",
+      "image": "https://yeutrongcay.com/images/editorial/tu-che-cam-bien-do-am-dat-esp32/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/den-led-quang-hop-full-spectrum-cho-can-ho": {
+      "title": "Chọn đèn trồng cây trong căn hộ: đọc thông số và kiểm tra tại tán | Yêu Trồng Cây",
+      "description": "Chọn đèn theo cây, diện tích và ánh sáng tự nhiên; đọc bản đồ PPFD, bố trí khoảng treo và kiểm tra tại tán thay vì quyết định chỉ từ số watt.",
+      "image": "https://yeutrongcay.com/images/editorial/den-led-quang-hop-full-spectrum-cho-can-ho/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/nhan-dien-sau-benh-bang-ai-bac-si-cay": {
+      "title": "AI hỗ trợ quan sát bệnh cây: đọc gợi ý và kiểm tra nguyên nhân | Yêu Trồng Cây",
+      "description": "Chuẩn bị ảnh toàn cây, hai mặt lá và bối cảnh chăm sóc; đọc gợi ý AI có giới hạn và biết khi nào cần hỏi người chuyên môn.",
+      "image": "https://yeutrongcay.com/images/editorial/nhan-dien-sau-benh-bang-ai-bac-si-cay/cover.jpg",
+      "lastmod": "2026-12-05"
+    }
+  }
+}
