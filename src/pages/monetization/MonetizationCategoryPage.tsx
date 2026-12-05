@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { useParams, Link, Navigate } from 'react-router-dom';
+import { useParams, useSearchParams, Link, Navigate } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import { useSEO } from '../../utils/useSEO.ts';
 import {
@@ -82,6 +82,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const { categorySlug: paramSlug } = useParams<{ categorySlug: string }>();
   const activeSlug = propSlug || paramSlug;
   const { isEn } = useLanguage();
+  const [searchParams, setSearchParams] = useSearchParams();
 
   const category: CategoryDefinition | undefined = useMemo(() => {
     return activeSlug ? getCategoryBySlug(activeSlug) : undefined;
@@ -98,6 +99,16 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const subArticles: ArticleFullContent[] = useMemo(() => {
     return allArticles.filter((art) => !art.isPillar);
   }, [allArticles]);
+  const selectedGroup = category?.subcategories?.find(group => group.slug === searchParams.get('topic'));
+  const visibleArticles = selectedGroup
+    ? subArticles.filter(article => article.subcategorySlug === selectedGroup.slug)
+    : subArticles;
+  const selectGroup = (slug?: string) => {
+    const next = new URLSearchParams(searchParams);
+    if (slug) next.set('topic', slug);
+    else next.delete('topic');
+    setSearchParams(next, { preventScrollReset: true });
+  };
 
   // SEO configuration
   const canonicalUrl = typeof window !== 'undefined'
@@ -223,24 +234,24 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
               <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
                 <Sparkles className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>
-                  <strong className="text-slate-900 dark:text-white">100%</strong>{' '}
-                  {isEn ? 'Validated SOPs' : 'Quy trình kiểm nghiệm thực địa'}
+                  <strong className="text-slate-900 dark:text-white">{category.subcategories ? (isEn ? 'Source-based' : 'Có nguồn tham khảo') : '100%'}</strong>{' '}
+                  {category.subcategories ? (isEn ? 'Practical guides' : 'Hướng dẫn thực hành') : (isEn ? 'Validated SOPs' : 'Quy trình kiểm nghiệm thực địa')}
                 </span>
               </div>
-              <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+              {category.interactiveEngineId && <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
                 <Cpu className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>
                   <strong className="text-slate-900 dark:text-white">{isEn ? 'Live Engine' : 'Bộ tính toán'}</strong>{' '}
                   {isEn ? 'Interactive Calculator' : 'Thuật toán tương tác trực quan'}
                 </span>
-              </div>
+              </div>}
             </div>
           </div>
         </div>
       </section>
 
       {/* 3. INTERACTIVE ENGINE SECTION */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      {category.interactiveEngineId && <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div className="mb-6 flex items-center justify-between">
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
@@ -257,7 +268,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
         <div className="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 p-2 sm:p-6 overflow-hidden">
           {renderInteractiveWidget(category.interactiveEngineId)}
         </div>
-      </section>
+      </section>}
 
       {/* 4. PILLAR MASTERCLASS ARTICLE FEATURE */}
       {pillarArticle && (
@@ -353,8 +364,26 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {subArticles.map((article) => (
+        {category.subcategories && (
+          <div className="mb-7">
+            <div role="group" aria-label={isEn ? 'Guide topics' : 'Chuyên mục nhỏ'} className="flex flex-wrap gap-2">
+              {[{ slug: '', titleVi: 'Tất cả', titleEn: 'All guides' }, ...category.subcategories].map(group => (
+                <button key={group.slug} type="button" aria-pressed={group.slug === (selectedGroup?.slug || '')}
+                  onClick={() => selectGroup(group.slug)}
+                  className={`px-4 py-2.5 rounded-xl text-sm font-semibold border transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 ${group.slug === (selectedGroup?.slug || '') ? 'bg-emerald-800 text-white border-emerald-800 dark:bg-emerald-600 dark:border-emerald-600' : 'bg-white text-slate-700 border-slate-300 hover:border-emerald-600 dark:bg-slate-900 dark:text-slate-200 dark:border-slate-600'}`}>
+                  {isEn ? group.titleEn : group.titleVi}{' '}
+                  <span className="opacity-80">({group.slug ? subArticles.filter(article => article.subcategorySlug === group.slug).length : subArticles.length})</span>
+                </button>
+              ))}
+            </div>
+            <p role="status" className="mt-4 text-sm text-slate-600 dark:text-slate-300">
+              {selectedGroup ? (isEn ? selectedGroup.descriptionEn : selectedGroup.descriptionVi) : (isEn ? 'Start with the overview above, then choose a topic for your next growing batch.' : 'Bắt đầu từ cẩm nang tổng quan phía trên, rồi chọn nhóm bài cho mẻ trồng tiếp theo.')}
+              {' '}{visibleArticles.length} {isEn ? 'guides shown.' : 'bài đang hiển thị.'}
+            </p>
+          </div>
+        )}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6" id="guide-results">
+          {visibleArticles.map((article) => (
             <article
               key={article.id}
               className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-md hover:border-emerald-300 dark:hover:border-emerald-700/60 transition-all flex flex-col justify-between group"
@@ -377,7 +406,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                 {/* Body Content */}
                 <div className="p-5">
                   <div className="flex flex-wrap gap-1.5 mb-2.5">
-                    {article.tags.slice(0, 2).map((t) => (
+                    {(category.subcategories ? [isEn ? category.subcategories.find(g => g.slug === article.subcategorySlug)?.titleEn : category.subcategories.find(g => g.slug === article.subcategorySlug)?.titleVi].filter((tag): tag is string => Boolean(tag)) : article.tags.slice(0, 2)).map((t) => (
                       <span
                         key={t}
                         className="px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-800/60"

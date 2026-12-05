@@ -15,6 +15,7 @@ export interface CategoryDefinition {
   interactiveEngineId: string;
   seoKeywordsVi: string[];
   seoKeywordsEn: string[];
+  subcategories?: { slug: string; titleVi: string; titleEn: string; descriptionVi: string; descriptionEn: string }[];
 }
 
 export interface ArticleReference {
@@ -28,6 +29,7 @@ export interface ArticleMetaSummary {
   id: string;
   slug: string;
   categorySlug: string;
+  subcategorySlug?: string;
   titleVi: string;
   titleEn: string;
   subtitleVi: string;

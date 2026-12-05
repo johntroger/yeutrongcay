@@ -26,9 +26,9 @@
       "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80"
     },
     "canh-tac-sieu-toc": {
-      "title": "Canh Tác Vi Mô & Siêu Thực Phẩm | Yêu Trồng Cây",
-      "description": "Mô hình nông nghiệp vi mô năng suất cao thu hoạch sau 7 đến 10 ngày. Trồng mầm súp lơ xanh giàu sulforaphane, mầm củ cải đỏ và nấm sò treo kệ tầng. Siêu lợi nhuận, chi phí đầu tư ban đầu thấp, thị trường bán kính 2km ổn định.",
-      "image": "https://images.unsplash.com/photo-1557844352-761f2565b576?auto=format&fit=crop&w=1200&q=80"
+      "title": "Rau mầm, Microgreens & Nấm ăn | Yêu Trồng Cây",
+      "description": "Hướng dẫn trồng rau mầm, microgreens và nấm ăn trong không gian nhỏ: chọn hạt và phôi, thực hành từng loại, an toàn sau thu hoạch và tính chi phí trước khi bán thử.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp"
     },
     "nong-nghiep-thong-minh": {
       "title": "Nông Nghiệp Thông Minh & Tự Động Hóa | Yêu Trồng Cây",
@@ -374,28 +374,88 @@
       "lastmod": "2026-12-05"
     },
     "canh-tac-sieu-toc/rau-mam-microgreens-nam-an-do-thi": {
-      "title": "Nông Nghiệp Vi Mô Siêu Cao Sản: Khởi Nghiệp Rau Mầm Dinh Dưỡng & Phôi Nấm Vòng Quay 7 Ngày | Yêu Trồng Cây",
-      "description": "Mô hình nông nghiệp đô thị có tốc độ thu hồi vốn nhanh nhất hiện nay. Tối ưu hóa 1m² kệ ban công để thu hoạch 4-6kg rau mầm siêu sạch và nấm sò tươi ngon mỗi tuần.",
-      "image": "https://images.unsplash.com/photo-1557844352-761f2565b576?auto=format&fit=crop&w=1200&q=80",
-      "lastmod": "2026-11-08"
+      "title": "Rau mầm, microgreens và nấm ăn tại nhà: cẩm nang bắt đầu với một lô nhỏ | Yêu Trồng Cây",
+      "description": "Lộ trình trồng rau non và nấm ăn trong không gian nhỏ, có hướng dẫn an toàn, nguồn tham khảo và cách đánh giá một lô thử.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
     },
     "canh-tac-sieu-toc/cach-trong-rau-mam-sup-lo-xanh-sulforaphane": {
-      "title": "Quy Trình Trồng Mầm Súp Lơ Xanh Siêu Sulforaphane Thu Hoạch Chuẩn 7 Ngày | Yêu Trồng Cây",
-      "description": "Chi tiết từng giờ trong chu kỳ 7 ngày biến 30g hạt giống súp lơ thành nửa ký rau mầm dinh dưỡng thượng hạng. Mẹo giữ mầm giòn rụm không bị dập úng.",
+      "title": "Trồng microgreens súp lơ xanh: chọn hạt, theo dõi lá và thu hoạch | Yêu Trồng Cây",
+      "description": "Bắt đầu mẻ súp lơ trên giá thể, quản lý ẩm, sáng và vệ sinh; quyết định thu theo cây thay vì lịch cố định.",
       "image": "https://yeutrongcay.com/images/editorial/cach-trong-rau-mam-sup-lo-xanh-sulforaphane/cover.jpg",
-      "lastmod": "2026-11-08"
+      "lastmod": "2026-12-05"
     },
     "canh-tac-sieu-toc/trong-nam-so-nam-bao-ngu-ke-ban-cong": {
-      "title": "Kinh Nghiệm Treo 20 Bịch Phôi Nấm Sò Tại Ban Công: Thu Hoạch 2kg Nấm Tươi Mỗi Tuần | Yêu Trồng Cây",
-      "description": "Cách biến góc chết ẩm tối ở ban công thành trang trại nấm sò mini. Phôi nấm sinh trưởng thần tốc, bung tán xòe quạt trắng ngần thơm ngon chỉ sau 5 ngày mở nắp.",
+      "title": "Trồng nấm sò từ phôi mua sẵn tại nhà: chọn vị trí và theo dõi từng đợt thu | Yêu Trồng Cây",
+      "description": "Lộ trình thử ít phôi nấm ăn, chọn nơi đặt, mở túi theo nhà cung cấp và ghi sản lượng từng đợt.",
       "image": "https://yeutrongcay.com/images/editorial/trong-nam-so-nam-bao-ngu-ke-ban-cong/cover.jpg",
-      "lastmod": "2026-11-08"
+      "lastmod": "2026-12-05"
     },
     "canh-tac-sieu-toc/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km": {
-      "title": "Kế Hoạch Khởi Nghiệp Rau Mầm Ăn Dặm: Cung Cấp Cho Cư Dân Bán Kính 2km | Yêu Trồng Cây",
-      "description": "Chiến lược kinh doanh rau mầm vi mô siêu lợi nhuận dành cho các mẹ bỉm sữa và người yêu nông nghiệp đô thị. Tự tạo thu nhập 5-8 triệu/tháng từ 15 khách hàng thân thiết trong cùng khu đô thị.",
+      "title": "Bán thử microgreens tại địa phương: khảo sát nhu cầu, nhận đơn và giao hàng | Yêu Trồng Cây",
+      "description": "Kế hoạch bán thử có ghi giá thành, đơn đặt, bảo quản và phản hồi; không định vị rau mầm sống cho trẻ ăn dặm.",
       "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
-      "lastmod": "2026-11-08"
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/phan-biet-rau-mam-microgreens-rau-non": {
+      "title": "Rau mầm, microgreens và rau non khác nhau thế nào? Chọn cách trồng phù hợp | Yêu Trồng Cây",
+      "description": "Giải thích ba cách thu hoạch cây rau còn non, giúp người mới chọn sản phẩm và đọc đúng hướng dẫn về trồng, bảo quản và an toàn.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/chuan-bi-khay-rau-mam-dau-tien": {
+      "title": "Chuẩn bị khay rau mầm đầu tiên: chọn hạt, khay, giá thể và vị trí đặt | Yêu Trồng Cây",
+      "description": "Danh sách chuẩn bị cho một mẻ microgreens: kiểm tra hạt, thoát nước, ánh sáng, dụng cụ và nhật ký trước khi gieo.",
+      "image": "https://yeutrongcay.com/images/editorial/chuan-bi-khay-rau-mam-dau-tien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-microgreens-cu-cai": {
+      "title": "Cách trồng microgreens củ cải: từ gieo hạt đến nhận biết lúc thu hoạch | Yêu Trồng Cây",
+      "description": "Hướng dẫn mẻ củ cải trong khay, từ lượng gieo theo diện tích đến đưa cây ra sáng và cắt phần thân lá.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-microgreens-cu-cai/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-ngon-dau-ha-lan-trong-khay": {
+      "title": "Cách trồng ngọn đậu Hà Lan trong khay: ngâm hạt, chăm sóc và thu hái | Yêu Trồng Cây",
+      "description": "Quy trình trồng ngọn đậu Hà Lan từ hạt dành cho microgreens, quản lý lớp hạt và kiểm tra cây trước khi cắt.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-ngon-dau-ha-lan-trong-khay/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/trong-rau-mam-huong-duong": {
+      "title": "Cách trồng rau mầm hướng dương: quản lý vỏ hạt, độ ẩm và mật độ gieo | Yêu Trồng Cây",
+      "description": "Hướng dẫn chọn hạt hướng dương làm microgreens, theo dõi hạt mọc và quản lý vỏ còn bám lá khi thu hoạch.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-rau-mam-huong-duong/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/chon-phoi-nam-bao-ngu-cho-nguoi-moi": {
+      "title": "Chọn phôi nấm bào ngư cho người mới: hỏi gì trước khi mua? | Yêu Trồng Cây",
+      "description": "Phiếu hỏi nhà cung cấp về giống nấm, điều kiện ra quả thể, tình trạng phôi, giao nhận và hỗ trợ khi có bất thường.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-nam-so-nam-bao-ngu-ke-ban-cong/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/nam-bao-ngu-cuong-dai-kho-mep": {
+      "title": "Nấm bào ngư ít ra tai, cuống dài hoặc khô mép: kiểm tra điều kiện nào trước? | Yêu Trồng Cây",
+      "description": "Cách ghi nhận và kiểm tra giống, giai đoạn, thông khí, độ ẩm và nhiệt độ khi cụm nấm phát triển không như mong đợi.",
+      "image": "https://yeutrongcay.com/images/editorial/trong-nam-so-nam-bao-ngu-ke-ban-cong/cover.jpg",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/khay-rau-mam-to-trang-mui-la": {
+      "title": "Khay rau mầm có tơ trắng, nhớt hoặc mùi lạ: khi nào cần loại bỏ? | Yêu Trồng Cây",
+      "description": "Trình tự xử lý khay bất thường, giới hạn phân biệt lông hút với nấm mốc và cách ghi nhận để phòng lặp lại.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hoach-bao-quan-microgreens/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/thu-hoach-bao-quan-microgreens": {
+      "title": "Thu hoạch và bảo quản microgreens tại nhà: từ kéo cắt đến hộp lạnh | Yêu Trồng Cây",
+      "description": "Checklist cắt, phân loại, đóng hộp, ghi ngày và bảo quản mát; giải thích vì sao không nên tự gán hạn sử dụng cho mọi mẻ.",
+      "image": "https://yeutrongcay.com/images/editorial/thu-hoach-bao-quan-microgreens/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "canh-tac-sieu-toc/tinh-gia-thanh-hop-microgreens": {
+      "title": "Tính giá thành một hộp microgreens trước khi nhận đơn bán thử | Yêu Trồng Cây",
+      "description": "Mẫu tính chi phí một lô microgreens, số hộp bán được và giá hòa vốn, giúp tránh nhầm doanh thu với tiền công hoặc lợi nhuận.",
+      "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
+      "lastmod": "2026-12-05"
     },
     "nong-nghiep-thong-minh/cam-bien-iot-tu-dong-hoa-ban-cong": {
       "title": "Nông Nghiệp Số Ban Công: Tự Ráp Hệ Thống Cảm Biến IoT Siêu Rẻ & Tự Động Hóa Vi Khí Hậu | Yêu Trồng Cây",

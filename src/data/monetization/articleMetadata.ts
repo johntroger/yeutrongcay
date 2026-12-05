@@ -5,6 +5,7 @@ export const ARTICLES_METADATA_REGISTRY: ArticleMetaSummary[] = ALL_FULL_ARTICLE
   id: art.id,
   slug: art.slug,
   categorySlug: art.categorySlug,
+  subcategorySlug: art.subcategorySlug,
   titleVi: art.titleVi,
   titleEn: art.titleEn,
   subtitleVi: art.subtitleVi,
@@ -52,7 +53,14 @@ export const getRelatedArticlesMeta = (
   currentSlug: string,
   limit: number = 3
 ): ArticleMetaSummary[] => {
-  return ARTICLES_METADATA_REGISTRY.filter(
+  const current = ALL_FULL_ARTICLES.find(a => a.categorySlug === categorySlug && a.slug === currentSlug);
+  const candidates = ARTICLES_METADATA_REGISTRY.filter(
     (a) => a.categorySlug === categorySlug && a.slug !== currentSlug
-  ).slice(0, limit);
+  );
+  // Curated links take precedence; fill remaining places without duplicate cards.
+  const curated = (current?.relatedArticleSlugs || []).flatMap(slug => {
+    const match = candidates.find(a => a.slug === slug);
+    return match ? [match] : [];
+  });
+  return [...new Map([...curated, ...candidates].map(a => [a.slug, a])).values()].slice(0, limit);
 };
