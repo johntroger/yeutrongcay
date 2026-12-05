@@ -1,338 +1,550 @@
 import { ArticleFullContent } from '../types';
+import { SMART_AGRI_BATCH_ARTICLES } from './smartAgriBatchArticles';
 
 export const SMART_AGRI_ARTICLES: ArticleFullContent[] = [
+  ...SMART_AGRI_BATCH_ARTICLES,
+  ...[
   {
-    id: 'art-smart-pillar',
-    slug: 'cam-bien-iot-tu-dong-hoa-ban-cong',
-    categorySlug: 'nong-nghiep-thong-minh',
-    titleVi: 'Nông Nghiệp Số Ban Công: Tự Ráp Hệ Thống Cảm Biến IoT Siêu Rẻ & Tự Động Hóa Vi Khí Hậu',
-    titleEn: 'Digital Balcony Automation: Low-Cost ESP32 IoT Sensors & AI-Powered Microclimate Sync',
-    subtitleVi: 'Cảm biến dung kháng chống ăn mòn, năng lượng mặt trời tự hành và kết nối Bác Sĩ Cây AI',
-    subtitleEn: 'Corrosion-free capacitive sensing, autonomous solar power, and AI Plant Doctor integration',
-    excerptVi: 'Biến khu vườn ban công thành hệ sinh thái tự động thông minh với chi phí dưới 500.000đ. Tự động đo độ ẩm đất, kích hoạt bơm nhỏ giọt và báo cáo sức khỏe cây trồng trực tiếp về điện thoại.',
-    excerptEn: 'Turn your balcony into an autonomous digital agro-ecosystem under $25 budget. Real-time capacitive moisture tracking, precision solar pumping, and direct mobile status updates.',
-    readTimeMinutes: 13,
-    authorName: 'Ks. Vũ Thành Long',
-    authorRoleVi: 'Kỹ sư Trưởng Hệ thống IoT & Nhúng Nông nghiệp',
-    authorRoleEn: 'Lead Embedded IoT & Agricultural Systems Engineer',
-    lastUpdated: '2026-11-08',
-    isPillar: true,
-    interactiveEngineId: 'smart-irrigation-solar',
-    coverImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80',
-    tags: ['Nông nghiệp thông minh', 'ESP32 IoT', 'Tưới tự động năng lượng mặt trời', 'Cảm biến đất dung kháng', 'Bác sĩ cây AI'],
-    directAnswerSnippetVi: 'Hệ thống tự động hóa ban công tự hành chi phí dưới 500k gồm: vi điều khiển ESP32 kết nối Wi-Fi, cảm biến độ ẩm đất dung kháng v1.2 chống ăn mòn điện hóa, mạch hạ áp và relay 5V đóng ngắt bơm màng 12V mini. Nguồn điện được cấp bởi tấm pin mặt trời 20W kết hợp pin sạc 18650 dự phòng 3 ngày mưa, tự động gửi dữ liệu cảnh báo qua Telegram.',
-    directAnswerSnippetEn: 'An autonomous balcony IoT automation system under $25 comprises: an ESP32 Wi-Fi microcontroller, corrosion-resistant v1.2 capacitive moisture sensors, a 5V relay module, and a 12V diaphragm micro-pump. Powered continuously by a 20W monocrystalline solar panel and dual 18650 lithium cells, it auto-dispatches real-time Telegram status alerts.',
-    scientificData: {
-      botanicalName: 'Precision Urban Agro-Informatics',
-      optimalTemp: 'Nhiệt độ hoạt động mạch điện tử: -10°C - 60°C',
-      keyMetrics: [
-        { labelVi: 'Tuổi thọ cảm biến dung kháng', labelEn: 'Capacitive Sensor Longevity', value: '> 36 tháng', noteVi: 'Không bị oxy hóa như cảm biến trở kháng rỉ sét', noteEn: 'Zero galvanic oxidation vs resistive probes' },
-        { labelVi: 'Dung lượng pin 18650 dự phòng', labelEn: 'Battery Autonomy Buffer', value: '72 giờ mưa liên tục', noteVi: 'Nhờ thuật toán Deep Sleep tiêu thụ < 15µA', noteEn: 'Deep sleep duty cycle consuming < 15µA' },
-        { labelVi: 'Lượng nước tưới tiết kiệm', labelEn: 'Irrigation Water Savings', value: '62%', noteVi: 'Chỉ tưới khi độ ẩm rễ tụt dưới ngưỡng cài đặt', noteEn: 'Triggers strictly on real volumetric deficit' },
-        { labelVi: 'Tổng chi phí linh kiện BOM', labelEn: 'Total Component Hardware Cost', value: '420.000 đ', noteVi: 'Rẻ hơn 70% so với các bộ điều khiển nhập khẩu', noteEn: '70% cheaper than imported turn-key units' }
-      ],
-      comparisonTable: {
-        headersVi: ['Tiêu chí kỹ thuật', 'Cảm biến trở kháng 2 que kim loại rẻ tiền', 'Hệ Cảm Biến Dung Kháng ESP32 Yêu Trồng Cây'],
-        headersEn: ['Metric', 'Cheap 2-Prong Resistive Probes', 'YeuTrongCay Capacitive ESP32 System'],
-        rowsVi: [
-          ['Hiện tượng ăn mòn kim loại', 'Bị điện phân mòn cụt đầu sau 2-3 tuần cắm đất', 'Bọc lớp sơn hàn phủ kín mạch, bền 3 năm'],
-          ['Độ chính xác theo độ mặn EC', 'Sai số lớn khi bón phân (bị lừa bởi ion muối)', 'Đo điện dung hằng số điện môi nước, siêu chuẩn'],
-          ['Khả năng kết nối không dây', 'Chỉ kêu tít tít tại chỗ hoặc không có', 'Kết nối Wi-Fi/Bluetooth gửi tin nhắn qua bot Telegram'],
-          ['Tự chủ năng lượng', 'Phải cắm dây điện lưới 220V nguy hiểm ngoài mưa', 'Pin mặt trời 12V tự sạc an toàn chống giật']
-        ],
-        rowsEn: [
-          ['Electrolytic Corrosion', 'Probes corrode and dissolve within 3 weeks', 'Polymer-shielded capacitive traces, 3-year life'],
-          ['Salinity/EC Interference', 'Wild false readings when fertilizer is added', 'Measures dielectric constant of water accurately'],
-          ['Wireless Connectivity', 'None or primitive local beepers', 'Full Wi-Fi/Bluetooth telemetry via Telegram Bot'],
-          ['Energy Independence', 'Requires hazardous 220V mains wiring in rain', 'Safe low-voltage solar panel with battery buffer']
-        ]
-      }
+    "id": "art-smart-pillar",
+    "slug": "cam-bien-iot-tu-dong-hoa-ban-cong",
+    "categorySlug": "nong-nghiep-thong-minh",
+    "titleVi": "Nông nghiệp số cho ban công: lộ trình cảm biến, tưới và theo dõi vườn",
+    "titleEn": "Digital balcony gardening: a roadmap for sensing, irrigation and records",
+    "subtitleVi": "Bắt đầu nhỏ, kiểm tra dữ liệu và chuẩn bị bảo trì",
+    "subtitleEn": "Start small, verify data and plan maintenance",
+    "excerptVi": "Lộ trình chọn cảm biến, tưới tự động, ánh sáng và nhật ký cho vườn nhỏ. Thử từng phần, kiểm tra dữ liệu và chuẩn bị bảo trì trước khi mở rộng.",
+    "excerptEn": "A roadmap for small-garden sensing, irrigation, lighting and records. Pilot each part, verify data and plan maintenance before expanding.",
+    "readTimeMinutes": 6,
+    "authorName": "Ban biên tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập nội dung làm vườn thực hành",
+    "authorRoleEn": "Practical gardening editorial team",
+    "lastUpdated": "2026-12-05",
+    "isPillar": true,
+    "coverImage": "/images/editorial/tuoi-tu-dong-hen-gio-hay-cam-bien/cover.webp",
+    "coverImageAltVi": "Bộ hẹn giờ và hộp điều khiển cảm biến cạnh các chậu cây có dây tưới nhỏ giọt.",
+    "coverImageAltEn": "A timer and enclosed sensor controller beside pots with drip tubing.",
+    "coverImageCaptionVi": "Minh họa AI: Bộ hẹn giờ và hộp điều khiển cảm biến cạnh các chậu cây có dây tưới nhỏ giọt. Không phải ảnh khảo sát, sơ đồ lắp đặt hoặc kết quả thử nghiệm.",
+    "coverImageCaptionEn": "AI illustration: A timer and enclosed sensor controller beside pots with drip tubing. Not a field photograph, installation diagram or test result.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Tưới tự động",
+      "Bộ hẹn giờ",
+      "Cảm biến đất",
+      "Vườn ban công"
+    ],
+    "directAnswerSnippetVi": "Bắt đầu từ một nhu cầu và nhóm chậu thử, chọn thiết bị tương thích nguồn nước và điện, đối chiếu số đo và thử lỗi. Tính đủ chi phí bảo trì và đánh giá kết quả bằng dữ liệu thực; không có cấu hình giá rẻ hoặc thời gian tự chủ chung cho mọi vườn.",
+    "directAnswerSnippetEn": "Start with one task and a pilot pot group, match equipment to water and power, verify readings and test failures. Include maintenance costs and assess actual records; there is no universal low-cost configuration or autonomy duration.",
+    "scientificData": {
+      "keyMetrics": [
+        {
+          "labelVi": "Lượng nước mỗi lần",
+          "labelEn": "Water per event",
+          "value": "L = L/h × h",
+          "noteVi": "Tính bằng lưu lượng đo tại đầu tưới và thời gian chạy thực.",
+          "noteEn": "Use measured emitter flow and actual runtime."
+        },
+        {
+          "labelVi": "Chi phí sở hữu",
+          "labelEn": "Ownership cost",
+          "value": "VND / period",
+          "noteVi": "Gồm thiết bị, thay pin, bảo trì, nước và công kiểm tra; không phải báo giá.",
+          "noteEn": "Include equipment, batteries, maintenance, water and checking labor; not a price quote."
+        }
+      ]
     },
-    sopStepsVi: [
+    "sopStepsVi": [
       {
-        step: 1,
-        title: 'Lập trình firmware ESP32 chế độ Deep-Sleep tiết kiệm pin',
-        description: 'Nạp mã nguồn mã nguồn mở Yêu Trồng Cây vào bo mạch ESP32. Cài đặt chu kỳ ngủ sâu: mỗi 30 phút ESP32 thức dậy 3 giây đọc cảm biến độ ẩm, gửi dữ liệu qua Wi-Fi rồi ngủ tiếp để tiết kiệm 98% năng lượng.',
-        duration: '20 phút',
-        proTip: 'Đọc tài liệu và sơ đồ chân GPIO chi tiết trong bộ công cụ Smart Irrigation & Solar Sizer ở đầu bài viết.'
+        "step": 1,
+        "title": "Xác định việc cần làm",
+        "description": "Chọn một nhóm chậu và ghi hiện trạng trước khi mua thiết bị."
       },
       {
-        step: 2,
-        title: 'Chống thấm nước hộp mạch điều khiển bằng keo silicon',
-        description: 'Đặt bo mạch ESP32 và mạch relay vào trong hộp nhựa kỹ thuật IP65 có gioăng cao su. Quét sơn phủ chống ẩm (conformal coating) lên bề mặt mạch điện tử để chống hơi nước ngoài trời ban công.',
-        duration: '25 phút',
-        caution: 'Đặc biệt bịt kín cổ cáp nối cảm biến nơi cắm vào chậu cây.'
+        "step": 2,
+        "title": "Lập cấu hình",
+        "description": "Đối chiếu nguồn nước, áp, tải điện và hướng dẫn của từng model."
       },
       {
-        step: 3,
-        title: 'Lắp đặt tấm pin Solar 20W hướng về phía có ánh sáng tốt nhất',
-        description: 'Gắn tấm pin mặt trời 20W lên thanh lan can ở góc nghiêng 15-20 độ để nước mưa tự trôi bụi bẩn. Nối dây qua mạch sạc pin TP4056 hoặc mạch sạc năng lượng mặt trời chuyên dụng MPPT.',
-        duration: '30 phút'
+        "step": 3,
+        "title": "Đo và thử có giám sát",
+        "description": "Đong lưu lượng, kiểm tra đầu đo và thử cách dừng, mất mạng, khởi động lại."
       },
       {
-        step: 4,
-        title: 'Cắm cảm biến dung kháng vào tầng rễ và cân chỉnh ngưỡng',
-        description: 'Cắm sâu bản cảm biến dung kháng v1.2 vào tầng rễ của chậu cây đại diện. Mở ứng dụng điện thoại ghi nhận giá trị độ ẩm khi đất khô (ví dụ 35%) để làm mốc tự động bật bơm màng tưới 45 giây.',
-        duration: '15 phút'
+        "step": 4,
+        "title": "Ghi và bảo trì",
+        "description": "Lưu lỗi, công kiểm tra và vật tư thay; chỉ mở rộng sau khi thử đạt."
       }
     ],
-    sopStepsEn: [
+    "sopStepsEn": [
       {
-        step: 1,
-        title: 'Flash ESP32 Firmware with Low-Power Deep-Sleep Cycle',
-        description: 'Flash YeuTrongCay open-source firmware to the ESP32. Configure deep-sleep cycles: wake for 3 seconds every 30 minutes to sample sensor inputs and upload telemetry before sleeping.',
-        duration: '20 minutes',
-        proTip: 'Refer to GPIO pinout maps in the Smart Irrigation & Solar Sizer tool above.'
+        "step": 1,
+        "title": "Define the task",
+        "description": "Choose a pot group and record its baseline before purchasing."
       },
       {
-        step: 2,
-        title: 'Weatherproof Enclosure with IP65 Gasket & Conformal Coating',
-        description: 'Mount boards inside an IP65 junction box. Coat electronics with silicone conformal sealant to protect against humid balcony conditions.',
-        duration: '25 minutes',
-        caution: 'Seal the cable gland where probe wires penetrate the case.'
+        "step": 2,
+        "title": "Plan the configuration",
+        "description": "Check water supply, pressure, electrical loads and exact manuals."
       },
       {
-        step: 3,
-        title: 'Mount 20W Solar Panel at 15-Degree Self-Cleaning Tilt',
-        description: 'Clamp the monocrystalline solar module along the railing at a 15-degree incline. Route wiring into a lithium charging protection board.',
-        duration: '30 minutes'
+        "step": 3,
+        "title": "Measure and supervise trials",
+        "description": "Collect flow, verify probes and test shutdown, network loss and restarts."
       },
       {
-        step: 4,
-        title: 'Embed Capacitive Probe into Root Zone & Calibrate Threshold',
-        description: 'Insert the v1.2 capacitive probe into root media. Note readings when dry (e.g. 35%) to trigger the 12V pump for a 45-second precision pulse.',
-        duration: '15 minutes'
+        "step": 4,
+        "title": "Record and maintain",
+        "description": "Log faults, checking time and replacements; expand only after successful trials."
       }
     ],
-    deepContentVi: `
-### Tại Sao Nông Dân Đô Thị Cần Cảm Biến Dung Kháng Thay Vì Cảm Biến Trở Kháng?
-
-Hầu hết các bộ tưới tự động giá rẻ bán trôi nổi trên mạng đều sử dụng **cảm biến trở kháng (Resistive Sensor)** với 2 chân kim loại cắm thẳng vào đất.
-Khi có dòng điện một chiều (DC) chạy qua giữa 2 que kim loại trong môi trường đất ẩm:
-1. Hiện tượng điện phân xảy ra cực kỳ mãnh liệt, làm mạ đồng và hòa tan kim loại vào đất chỉ sau 2 tuần.
-2. Kim loại bị ăn mòn làm thay đổi điện trở, khiến hệ thống hiểu sai là đất đang "rất khô" và liên tục bơm nước làm ngập úng chết cây!
-
-**Cảm biến dung kháng (Capacitive Soil Moisture Sensor v1.2)** hoạt động theo nguyên lý hoàn toàn khác:
-Các đường mạch đồng dẫn điện được phủ kín hoàn toàn bên dưới lớp sơn phủ cách điện chuyên dụng. Mạch hoạt động như một tụ điện đo hằng số điện môi của hỗn hợp đất và nước. Không có bất kỳ dòng điện nào tiếp xúc trực tiếp với đất, loại bỏ 100% hiện tượng ăn mòn điện phân và cho kết quả ổn định suốt nhiều năm canh tác!
-`,
-    deepContentEn: `
-### Why Urban Growers Must Upgrade from Resistive to Capacitive Sensing
-
-Most cut-rate automatic watering kits flood the market with cheap **resistive soil probes** featuring two exposed metal prongs.
-When direct current (DC) passes between prongs in damp potting media:
-1. Severe galvanic electrolysis dissolves the copper traces into the soil within 14 days.
-2. Corroded traces dramatically skew resistance readings, fooling the system into believing soil is bone-dry, triggering endless pumping that drowns plant roots!
-
-**Capacitive Soil Moisture Sensors (v1.2)** operate on an entirely superior electromagnetic principle:
-Copper traces are hermetically sealed beneath an impermeable solder mask layer. The probe functions as a capacitor measuring the dielectric permittivity of soil water content. Zero current enters the wet soil, eliminating electrolytic corrosion and securing repeatable precision across multiple growing seasons!
-`,
-    faqsVi: [
+    "deepContentVi": "### Tự động hóa bắt đầu từ việc cần giải quyết\n\nGhi việc đang tốn công: tưới, theo dõi nóng hay lưu lịch chăm. Chọn một nhóm chậu để thử, ghi cây, giá thể, nguồn nước và điều kiện nắng. Không cần mua đồng thời cảm biến, pin mặt trời, camera và máy tính. Mỗi thiết bị cần trả lời một câu hỏi có thể kiểm tra tại vườn.\n\n### Đo, quyết định và tác động là ba phần\n\nĐầu đo cung cấp thông tin tại vị trí của nó. Bộ điều khiển dùng quy tắc đã cài. Bơm và đường ống quyết định nước thực đến đâu. Vì vậy số ẩm trên điện thoại, lệnh bật bơm và nước đến rễ là ba điều khác nhau. Dùng tài liệu đúng model, đo lưu lượng và đối chiếu đầu đo trước khi tự động hóa. Không có một ngưỡng phần trăm áp dụng chung cho mọi giá thể.\n\n### Tính cả nguồn điện và bảo trì\n\nLập danh sách tải, thời gian chạy, tổn hao, hộp bảo vệ, đường cáp và vật tư thay. Không chọn pin chỉ từ dòng ngủ của chip hoặc mặc định tấm pin nhỏ luôn đủ vào mùa mưa. Công cụ tính trên trang là hỗ trợ lập phương án, không phải bản thiết kế điện được nghiệm thu. Giá thực cần báo giá có ngày và cấu hình đầy đủ; bài này không cam kết chi phí dưới một mức cố định.\n\n### Đọc kho bài theo nhu cầu\n\nNhóm Tưới tự động giúp chọn lịch và đo nước; Cảm biến & IoT giúp kiểm tra đầu đo và dự phòng. Ánh sáng & vi khí hậu hướng dẫn khảo sát tại tán. Thủy canh thông minh tập trung đo dung dịch và vận hành. AI & nhật ký vườn giúp giữ hồ sơ và đối chiếu gợi ý. Kiểm tra mất mạng, mất điện và cách dừng trước khi giao hệ cho người khác. Đánh giá hiệu quả bằng dữ liệu của chính khu vườn, không dùng một tỷ lệ tiết kiệm chung.",
+    "deepContentEn": "### Begin with a task\n\nIdentify the work that needs help: watering, heat monitoring or care records. Pilot one pot group and document plants, medium, water supply and exposure. Sensors, solar panels and cameras need not be bought together. Each device should answer a question that can be checked in the garden.\n\n### Separate measurement, decisions and delivery\n\nA probe reports local conditions, a controller applies configured rules, and pumps and plumbing determine actual delivery. A phone reading, a pump command and water at roots are different observations. Use exact model documentation, measure flow and verify probes before automation. No moisture percentage suits every medium.\n\n### Include power and maintenance\n\nList loads, runtimes, losses, protection, cables and replacement supplies. Do not size batteries from chip sleep current alone or assume a small panel always suffices during rain. The page calculator supports planning; it is not an approved electrical design. Real prices need dated, complete quotations; this guide makes no fixed low-cost promise.\n\n### Navigate by practical need\n\nAutomatic watering covers schedules and delivery. Sensors & IoT covers verification and fallback behavior. Light & microclimate covers canopy surveys; smart hydroponics covers solution monitoring and operation. AI & garden records covers documentation and checking suggestions. Test network and power loss and stopping procedures before handover. Evaluate your own records rather than adopting a universal savings percentage.",
+    "faqsVi": [
       {
-        question: 'Nếu nhà tôi bị cúp điện hoặc mất Wi-Fi thì hệ thống có tưới cây được không?',
-        answer: 'HOÀN TOÀN TƯỚI BÌNH THƯỜNG. Firmware của chúng tôi được thiết kế với cơ chế "Edge Offline First": logic so sánh độ ẩm và lệnh bật tắt bơm relay được xử lý cục bộ ngay trên vi xử lý ESP32 mà không phụ thuộc vào máy chủ đám mây. Wi-Fi chỉ dùng để gửi tin nhắn thông báo khi có kết nối trở lại.'
+        "question": "Có sẵn firmware được kiểm chứng trong bài không?",
+        "answer": "Không. Đây là lộ trình lựa chọn và kiểm tra; không tuyên bố có bộ mã hoàn chỉnh đã nghiệm thu cho mọi cấu hình."
       },
       {
-        question: 'Dùng pin mặt trời vào mùa mưa ở miền Nam hoặc mùa nồm ẩm miền Bắc có đủ điện không?',
-        answer: 'Hệ thống tiêu thụ cực kỳ ít điện (chỉ khoảng 0.05W trung bình nhờ chế độ ngủ sâu). Tấm pin 20W ngay cả khi trời nhiều mây u ám vẫn có thể tạo ra 2-3W điện quang phổ khuếch tán, thừa sức nạp bù vào bộ đôi pin 18650 để vận hành bơm màng mini.'
+        "question": "Có thể để hệ chạy khi đi vắng ngay không?",
+        "answer": "Cần thử trong điều kiện thực, có giới hạn và người có thể xử lý sự cố. Không có cam kết vườn tự duy trì trong một số ngày cố định."
       }
     ],
-    faqsEn: [
+    "faqsEn": [
       {
-        question: 'Will plants be watered if home Wi-Fi drops or power fails?',
-        answer: 'YES, WITH COMPLETE AUTONOMY. The firmware executes an "Edge Offline First" architecture: sensor sampling thresholds and pump relay logic run locally on the ESP32 chip without cloud dependencies. Wi-Fi is used only for logging and status alerts.'
+        "question": "Does this guide supply validated firmware?",
+        "answer": "No. It is a selection and verification roadmap, not a claim of fully validated firmware for every setup."
       },
       {
-        question: 'Can solar panels maintain charge during monsoon or overcast winter seasons?',
-        answer: 'The system consumes minimal baseline power (averaging ~0.05W via deep sleep). Even under overcast skies, a 20W panel generates 2-3W of diffuse ambient current, easily recharging the dual 18650 lithium cells to drive micro-irrigation bursts.'
+        "question": "Can I immediately leave the system unattended?",
+        "answer": "Test actual conditions with operating limits and a responder. There is no guaranteed fixed number of unattended days."
       }
     ],
-    equipmentBOM: [
-      { itemVi: 'Bo mạch vi điều khiển ESP32 NodeMCU-32S Wi-Fi + Bluetooth', itemEn: 'ESP32 NodeMCU-32S development board with Wi-Fi & Bluetooth', estCostVnd: 85000, whereToBuyVi: 'Cửa hàng linh kiện điện tử hoặc Shopee', whereToBuyEn: 'Electronics retailer' },
-      { itemVi: 'Cảm biến độ ẩm đất dung kháng Capacitive v1.2 chống ăn mòn (2 cái)', itemEn: 'Corrosion-resistant v1.2 capacitive soil moisture sensor (2 pcs)', estCostVnd: 46000, whereToBuyVi: 'Cửa hàng linh kiện Arduino / IoT', whereToBuyEn: 'Maker hobby depot' },
-      { itemVi: 'Tấm pin năng lượng mặt trời Monocrystalline 20W 18V có khung nhôm', itemEn: '20W 18V Monocrystalline outdoor aluminum-frame solar panel', estCostVnd: 195000, whereToBuyVi: 'Cửa hàng thiết bị năng lượng mặt trời', whereToBuyEn: 'Solar equipment supplier' },
-      { itemVi: 'Bơm màng mini 12V 365 siêu êm tự hút nước', itemEn: '12V 365 self-priming ultra-quiet mini diaphragm pump', estCostVnd: 55000, whereToBuyVi: 'Cửa hàng máy bơm nước mini', whereToBuyEn: 'Miniature pump vendor' },
-      { itemVi: 'Mạch Relay cách ly quang Optocoupler 1 kênh 5V', itemEn: '1-channel 5V optocoupler isolated relay module', estCostVnd: 18000, whereToBuyVi: 'Cửa hàng linh kiện điện tử', whereToBuyEn: 'Electronics store' }
+    "urbanSafetyNoticeVi": "Dùng thiết bị đúng định mức và bảo vệ khỏi nước; phần điện lưới và đấu nối cố định cần người có chuyên môn. Không để đường tràn chảy sang căn hộ bên dưới.",
+    "urbanSafetyNoticeEn": "Use correctly rated, protected equipment; mains power and fixed wiring require a qualified person. Keep overflow away from neighboring apartments.",
+    "references": [
+      {
+        "title": "The Do-It-Yourself Guide to Backyard Drip Irrigation",
+        "url": "https://extension.usu.edu/yardandgarden/research/the-do-it-yourself-guide-to-backyard-drip-irrigation",
+        "source": "Utah State University Extension",
+        "publishedDate": "2025-06-19"
+      },
+      {
+        "title": "Using Trend Values from Soil Moisture Sensors for Irrigation Decisions",
+        "url": "https://extension.okstate.edu/fact-sheets/using-trend-values-from-soil-moisture-sensors-for-irrigation-decisions",
+        "source": "Oklahoma State University Extension"
+      }
     ],
-    urbanSafetyNoticeVi: 'AN TOÀN ĐIỆN NGOÀI TRỜI: Tuyệt đối không dùng nguồn điện trực tiếp 220V cắm ra ngoài ban công hở. Luôn sử dụng nguồn điện an toàn hạ áp DC 5V - 12V từ pin mặt trời để chống giật và chống chập cháy khi trời mưa to gió bão.',
-    urbanSafetyNoticeEn: 'OUTDOOR ELECTRICAL SAFETY: Never run exposed 220V AC mains onto an unsheltered balcony. Exclusively deploy low-voltage 5V-12V DC power from solar batteries to eliminate electrocution hazards during heavy rain.',
-    relatedArticleSlugs: [
-      'tu-che-cam-bien-do-am-dat-esp32',
-      'den-led-quang-hop-full-spectrum-cho-can-ho',
-      'nhan-dien-sau-benh-bang-ai-bac-si-cay'
+    "relatedArticleSlugs": [
+      "tuoi-nho-giot-chia-vung-do-luu-luong",
+      "hieu-chuan-cam-bien-do-am-dat",
+      "he-tuoi-du-phong-mat-wifi-can-bon"
+    ],
+    "interactiveEngineId": "smart-irrigation-solar"
+  },
+  {
+    "id": "art-smart-sub1",
+    "slug": "tu-che-cam-bien-do-am-dat-esp32",
+    "categorySlug": "nong-nghiep-thong-minh",
+    "subcategorySlug": "cam-bien-iot",
+    "titleVi": "Tự làm bộ theo dõi độ ẩm đất với ESP32: đọc số thô và kiểm tra trước khi tưới",
+    "titleEn": "DIY ESP32 soil-moisture monitoring: raw readings and checks before irrigation",
+    "subtitleVi": "Chọn đúng board, đầu đo và tài liệu ADC",
+    "subtitleEn": "Match the board, probe and ADC documentation",
+    "excerptVi": "Kế hoạch thử bộ đọc độ ẩm dùng ESP32: đối chiếu đúng board, kiểm tra đầu vào, lưu số thô và xác minh trong giá thể trước khi thêm điều khiển tưới.",
+    "excerptEn": "Plan an ESP32 moisture-monitor prototype: check the exact board, verify inputs, log raw readings and validate in the medium before adding irrigation control.",
+    "readTimeMinutes": 6,
+    "authorName": "Ban biên tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập nội dung làm vườn thực hành",
+    "authorRoleEn": "Practical gardening editorial team",
+    "lastUpdated": "2026-12-05",
+    "isPillar": false,
+    "coverImage": "/images/editorial/tu-che-cam-bien-do-am-dat-esp32/cover.jpg",
+    "coverImageAltVi": "Minh họa cảm biến độ ẩm đất nối với bộ điều khiển trong hộp bảo vệ và điện thoại bên chậu cây ban công.",
+    "coverImageAltEn": "Illustration of a soil-moisture probe connected to a protected controller and a phone beside a balcony planter.",
+    "coverImageCaptionVi": "Minh họa AI về theo dõi độ ẩm đất bằng cảm biến và điện thoại; không phải sơ đồ đấu nối hoặc ảnh thiết bị đã thử nghiệm.",
+    "coverImageCaptionEn": "AI illustration of soil-moisture monitoring with a sensor and phone; not a wiring diagram or a photograph of tested equipment.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Hiệu chuẩn",
+      "Độ ẩm đất",
+      "Cảm biến dung kháng",
+      "IoT"
+    ],
+    "directAnswerSnippetVi": "Xác định đúng board ESP32 và đầu đo, đối chiếu nguồn và giới hạn ADC trong tài liệu hãng, thử đọc số thô rồi kiểm tra phản ứng trong chậu. Chỉ thêm cảnh báo hoặc điều khiển bơm sau khi thử dữ liệu lỗi và mất kết nối; bài không cung cấp firmware đã nghiệm thu.",
+    "directAnswerSnippetEn": "Identify the exact ESP32 board and probe, check supply and ADC limits in manufacturer documents, bench-test raw output and verify response in a pot. Add alerts or pump control only after testing invalid data and disconnection; this guide does not supply validated firmware.",
+    "scientificData": {
+      "keyMetrics": [
+        {
+          "labelVi": "Chỉ số tương đối",
+          "labelEn": "Relative index",
+          "value": "0–100",
+          "noteVi": "Mốc do người dùng quy ước, không ghi thành % VWC khi chưa hiệu chuẩn.",
+          "noteEn": "User-defined endpoints; do not label as % VWC without calibration."
+        },
+        {
+          "labelVi": "Độ ẩm thể tích",
+          "labelEn": "Volumetric water content",
+          "value": "m³/m³",
+          "noteVi": "Thể tích nước trên thể tích mẫu đất; phải có phương pháp đo phù hợp.",
+          "noteEn": "Water volume per bulk sample volume; requires an appropriate measurement method."
+        }
+      ]
+    },
+    "sopStepsVi": [
+      {
+        "step": 1,
+        "title": "Đọc tài liệu đúng board",
+        "description": "Ghi model chip, sơ đồ chân và giới hạn đầu vào trước khi mua đầu đo."
+      },
+      {
+        "step": 2,
+        "title": "Thử trên bàn khô",
+        "description": "Kiểm tra kết nối và tương thích điện, đọc số thô theo hướng dẫn hãng."
+      },
+      {
+        "step": 3,
+        "title": "Đối chiếu trong chậu",
+        "description": "Ghi số và vị trí trong đúng giá thể qua chu kỳ khô–ướt."
+      },
+      {
+        "step": 4,
+        "title": "Bảo vệ và kiểm tra cảnh báo",
+        "description": "Dùng hộp/cáp phù hợp, đánh dấu dữ liệu cũ và thử ngắt kết nối."
+      }
+    ],
+    "sopStepsEn": [
+      {
+        "step": 1,
+        "title": "Read exact board documentation",
+        "description": "Record chip model, pinout and input limits before selecting the probe."
+      },
+      {
+        "step": 2,
+        "title": "Bench-test dry",
+        "description": "Verify connections and electrical compatibility and read raw values under manufacturer guidance."
+      },
+      {
+        "step": 3,
+        "title": "Check in the pot",
+        "description": "Log output and location through wetting–drying cycles in the actual medium."
+      },
+      {
+        "step": 4,
+        "title": "Protect and test alerts",
+        "description": "Use suitable enclosures/cables, flag stale data and test disconnection."
+      }
+    ],
+    "deepContentVi": "### Một bộ theo dõi trước khi thành bộ tưới\n\nESP32 có thể dùng để đọc đầu đo và ghi dữ liệu, nhưng tên ESP32 bao gồm nhiều dòng chip và board khác nhau. Xác định đúng model, sơ đồ chân, giới hạn điện áp và nguồn cấp trong tài liệu chính hãng. Không sao chép chân GPIO của một board sang mọi biến thể. Bài này là kế hoạch lắp thử có kiểm tra, không cung cấp firmware đã thử nghiệm hay thời gian lắp bảo đảm.\n\n### Kiểm tra điện và phần đo riêng\n\nChọn đầu đo có đầu ra tương thích ADC và nguồn cấp của board. Chỉ cấp nguồn sau khi kiểm tra sơ đồ và kết nối; không cho điện áp vượt giới hạn chân. Với một số ESP32, việc dùng Wi-Fi ảnh hưởng tài nguyên ADC, nên phải đối chiếu tài liệu đúng chip. Thử đọc số thô trên bàn khô, quan sát dao động và chỉ đưa đầu cảm biến ra chậu khi phần kết nối được bảo vệ đúng mức.\n\n### Dữ liệu có tên và thời gian\n\nMỗi bản ghi cần mã đầu đo, thời điểm, giá trị thô và trạng thái. Kiểm tra số liệu khi tưới và khô dần trong đúng giá thể. Thang 0–100 tự quy đổi nên ghi là chỉ số tương đối nếu chưa có hiệu chuẩn định lượng. University of Arizona lưu ý bảo trì và đối chiếu thủ công; cảm biến dung kháng không được mặc định bền một số năm hoặc miễn nhiễm độ mặn.\n\n### Kết nối không thay kiểm tra\n\nNếu thêm cảnh báo điện thoại, thử mất mạng, dữ liệu quá hạn và cách giữ kín khóa truy cập. Không nhúng bí mật vào mã công khai. Trước khi nối bơm, cần giới hạn chạy và phép thử lỗi riêng; bộ đọc ẩm hoạt động không chứng minh hệ tưới đã an toàn. Chi phí phụ thuộc board, nguồn, hộp, cáp và dịch vụ sử dụng, không chỉ giá đầu đo.",
+    "deepContentEn": "### Build a monitor before a controller\n\nESP32 can read probes and log data, but the family includes different chips and boards. Identify the exact model, pin map, voltage limits and power requirements in official documentation. Do not copy one board's GPIO assignment to every variant. This is a checked prototype plan, not tested firmware or a guaranteed build time.\n\n### Check power and measurement separately\n\nChoose a probe whose output and supply suit the board's ADC. Verify connections before powering up and never exceed input limits. Wi-Fi affects ADC resources on some ESP32 variants; consult the exact chip documentation. Read raw output on a dry bench, inspect variation and deploy only with suitably protected connections.\n\n### Name and timestamp the data\n\nRecord probe ID, timestamp, raw value and state. Check response through watering and drying in the actual medium. Label a rescaled 0–100 output as a relative index unless quantitative calibration supports other units. University of Arizona emphasizes maintenance and manual verification; capacitive probes do not have a universal guaranteed life or salinity immunity.\n\n### Connectivity does not replace verification\n\nFor phone alerts, test network loss and stale data and protect access keys. Keep secrets out of public code. Pump integration needs separate runtime limits and fault tests; a working monitor does not establish safe irrigation. Cost includes board, supply, enclosure, cables and services, not just the probe.",
+    "faqsVi": [
+      {
+        "question": "GPIO 34 có đúng cho mọi ESP32?",
+        "answer": "Không. Cần xem pinout và chức năng ADC của đúng biến thể chip và board."
+      },
+      {
+        "question": "Có thể nối bơm ngay khi đọc được độ ẩm?",
+        "answer": "Chưa đủ. Phải thiết kế tầng điều khiển, nguồn và bảo vệ phù hợp, rồi kiểm tra giới hạn và tình huống lỗi."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is GPIO 34 suitable for every ESP32?",
+        "answer": "No. Consult ADC functions and pinout for the exact chip and board variant."
+      },
+      {
+        "question": "Can I attach a pump as soon as readings work?",
+        "answer": "That is insufficient. Design suitable control, power and protection, then test limits and failures."
+      }
+    ],
+    "urbanSafetyNoticeVi": "Ngắt nguồn trước khi sửa cáp. Không dùng lò nấu thực phẩm để tự sấy mẫu đất nghi nhiễm hóa chất; hiệu chuẩn định lượng nên dùng quy trình và thiết bị phù hợp.",
+    "urbanSafetyNoticeEn": "Disconnect before cable work. Do not dry potentially contaminated soil in food ovens; quantitative calibration needs suitable procedures and equipment.",
+    "references": [
+      {
+        "title": "A Guide to Maintaining and Calibrating Field-Installed Soil and Plant Moisture Sensors",
+        "url": "https://www.extension.arizona.edu/publication/guide-maintaining-and-calibrating-field-installed-soil-and-plant-moisture-sensors",
+        "source": "University of Arizona Cooperative Extension"
+      },
+      {
+        "title": "Using Trend Values from Soil Moisture Sensors for Irrigation Decisions",
+        "url": "https://extension.okstate.edu/fact-sheets/using-trend-values-from-soil-moisture-sensors-for-irrigation-decisions",
+        "source": "Oklahoma State University Extension"
+      },
+      {
+        "title": "ESP-IDF Programming Guide — ADC",
+        "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/adc/index.html",
+        "source": "Espressif Systems"
+      }
+    ],
+    "relatedArticleSlugs": [
+      "he-tuoi-du-phong-mat-wifi-can-bon",
+      "tuoi-tu-dong-hen-gio-hay-cam-bien"
     ]
   },
   {
-    id: 'art-smart-sub1',
-    slug: 'tu-che-cam-bien-do-am-dat-esp32',
-    categorySlug: 'nong-nghiep-thong-minh',
-    titleVi: 'Hướng Dẫn Tự Làm Cảm Biến Độ Ẩm Đất Dung Kháng ESP32 Chi Phí Dưới 100k Báo Smartphone',
-    titleEn: 'DIY ESP32 Soil Sensor Under $5: Real-Time Mobile Alerts via Telegram Bot',
-    subtitleVi: 'Sơ đồ chân GPIO ADC, lập trình Arduino IDE và gửi tin nhắn cảnh báo thiếu nước tức thì',
-    subtitleEn: 'GPIO ADC pinouts, Arduino IDE firmware, and instant low-moisture Telegram notifications',
-    excerptVi: 'Tự chế tạo thiết bị đo độ ẩm đất thông minh kết nối Wi-Fi trong 30 phút. Nhận thông báo "Cây Đinh Lăng đang khát nước" kèm tỷ lệ % độ ẩm ngay trên điện thoại của bạn.',
-    excerptEn: 'Build a Wi-Fi-enabled soil moisture monitor in 30 minutes under $5. Receive push alerts when herbs need water directly on your smartphone.',
-    readTimeMinutes: 8,
-    authorName: 'Ks. Vũ Thành Long',
-    authorRoleVi: 'Kỹ sư Trưởng Hệ thống IoT & Nhúng Nông nghiệp',
-    authorRoleEn: 'Lead Embedded IoT Engineer',
-    lastUpdated: '2026-11-08',
-    isPillar: false,
-    coverImage: '/images/editorial/tu-che-cam-bien-do-am-dat-esp32/cover.jpg',
-    coverImageAltVi: 'Minh họa cảm biến độ ẩm đất nối với bộ điều khiển trong hộp bảo vệ và điện thoại bên chậu cây ban công.',
-    coverImageAltEn: 'Illustration of a soil-moisture probe connected to a protected controller and a phone beside a balcony planter.',
-    coverImageCaptionVi: 'Minh họa AI về theo dõi độ ẩm đất bằng cảm biến và điện thoại; không phải sơ đồ đấu nối hoặc ảnh thiết bị đã thử nghiệm.',
-    coverImageCaptionEn: 'AI illustration of soil-moisture monitoring with a sensor and phone; not a wiring diagram or a photograph of tested equipment.',
-    coverImageCredit: 'Yêu Trồng Cây · OpenAI ImageGen',
-    coverImageLicense: 'AI-generated editorial illustration',
-    tags: ['ESP32', 'Cảm biến đất', 'Telegram Bot', 'Tự làm IoT', 'Arduino'],
-    directAnswerSnippetVi: 'Tự làm cảm biến độ ẩm ESP32 dưới 100k: nối chân VCC cảm biến dung kháng vào 3.3V ESP32, GND vào GND, chân AOUT vào chân GPIO 34 (ADC1); nạp mã nguồn Arduino kết nối Wi-Fi đọc điện áp ADC; lập trình bot Telegram miễn phí tự động nhắn tin cảnh báo khi độ ẩm tụt dưới 30%.',
-    directAnswerSnippetEn: 'Build an ESP32 soil sensor under $5: connect capacitive sensor VCC to 3.3V, GND to GND, and analog AOUT to GPIO 34 (ADC1); flash Arduino firmware that samples moisture and calculates calibration curves; program a free Telegram Bot that dispatches instant push alerts whenever moisture drops below 30%.',
-    scientificData: {
-      botanicalName: 'Capacitive Permittivity Soil Telemetry',
-      optimalTemp: 'Nhiệt độ mạch ESP32: 20°C - 45°C',
-      keyMetrics: [
-        { labelVi: 'Độ phân giải đọc ADC ESP32', labelEn: 'ADC Sampling Resolution', value: '12-bit (0 - 4095)', noteVi: 'Đo chi tiết sự biến thiên độ ẩm vi mô', noteEn: 'High granularity moisture detection' },
-        { labelVi: 'Thời gian trễ thông báo Telegram', labelEn: 'Telegram Alert Latency', value: '< 1.5 giây', noteVi: 'Nhận tin nhắn ngay khi đất khô hạn', noteEn: 'Instantaneous push notification' }
+    "id": "art-smart-sub2",
+    "slug": "den-led-quang-hop-full-spectrum-cho-can-ho",
+    "categorySlug": "nong-nghiep-thong-minh",
+    "subcategorySlug": "anh-sang-vi-khi-hau",
+    "titleVi": "Chọn đèn trồng cây trong căn hộ: đọc thông số và kiểm tra tại tán",
+    "titleEn": "Choose apartment grow lights: read specifications and verify at canopy level",
+    "subtitleVi": "Xem phân bố PPFD, thời gian chiếu và chi phí điện",
+    "subtitleEn": "Review PPFD distribution, photoperiod and electricity use",
+    "excerptVi": "Chọn đèn theo cây, diện tích và ánh sáng tự nhiên; đọc bản đồ PPFD, bố trí khoảng treo và kiểm tra tại tán thay vì quyết định chỉ từ số watt.",
+    "excerptEn": "Select lights for the crop, area and daylight; review PPFD maps, mounting distance and canopy measurements instead of relying on wattage alone.",
+    "readTimeMinutes": 6,
+    "authorName": "Ban biên tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập nội dung làm vườn thực hành",
+    "authorRoleEn": "Practical gardening editorial team",
+    "lastUpdated": "2026-12-05",
+    "isPillar": false,
+    "coverImage": "/images/editorial/den-led-quang-hop-full-spectrum-cho-can-ho/cover.jpg",
+    "coverImageAltVi": "Minh họa đèn LED trắng treo trên các khay rau non và chậu thảo mộc trong căn hộ.",
+    "coverImageAltEn": "Illustration of a white LED grow light mounted above young vegetable trays and an indoor herb pot.",
+    "coverImageCaptionVi": "Minh họa AI về bố trí đèn trồng cây trong căn hộ; hình ảnh không thể hiện kết quả đo PPFD hoặc DLI.",
+    "coverImageCaptionEn": "AI illustration of an apartment grow-light setup; the image does not represent measured PPFD or DLI results.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Ánh sáng ban công",
+      "PPFD",
+      "DLI",
+      "Đèn trồng cây"
+    ],
+    "directAnswerSnippetVi": "Ghi nhu cầu loài và giai đoạn cây, khảo sát ánh sáng tự nhiên rồi so bản đồ PPFD và điều kiện đo của đèn. Sau lắp, kiểm tra nhiều điểm tại tán, nhiệt và lịch chiếu. Không có một công suất, khoảng treo hoặc số giờ phù hợp cho mọi cấu hình.",
+    "directAnswerSnippetEn": "Identify species and growth-stage requirements, survey daylight and compare fixture PPFD maps and test conditions. After installation, check several canopy points, heat and schedule. No single wattage, distance or duration suits every setup.",
+    "scientificData": {
+      "keyMetrics": [
+        {
+          "labelVi": "PPFD",
+          "labelEn": "PPFD",
+          "value": "µmol/m²/s",
+          "noteVi": "Cường độ photon tức thời tại mặt phẳng đo; không phải lượng cả ngày.",
+          "noteEn": "Instantaneous photon density at the measurement plane, not a daily total."
+        },
+        {
+          "labelVi": "DLI với đèn ổn định",
+          "labelEn": "DLI under constant light",
+          "value": "PPFD × giờ × 0.0036",
+          "noteVi": "Ví dụ 150 × 12 × 0,0036 = 6,48 mol/m²/ngày; không phải mục tiêu chung.",
+          "noteEn": "Example: 150 × 12 × 0.0036 = 6.48 mol/m²/day; not a universal target."
+        }
       ]
     },
-    sopStepsVi: [
-      { step: 1, title: 'Hàn chân nối và cắm dây bẹ', description: 'Nối 3 dây bẹ từ cảm biến dung kháng v1.2 vào bo ESP32: Đỏ (3.3V), Đen (GND), Vàng (GPIO 34).', duration: '10 phút' },
-      { step: 2, title: 'Tạo Telegram Bot miễn phí với BotFather', description: 'Mở Telegram tìm @BotFather, gõ /newbot để nhận Bot Token bí mật và lấy Chat ID của bạn.', duration: '10 phút' },
-      { step: 3, title: 'Cân chỉnh giá trị khô và ướt', description: 'Đo giá trị analog khi cảm biến để ngoài không khí khô (khoảng 3100) và khi cắm vào cốc nước (khoảng 1400) để quy đổi ra % độ ẩm thực.', duration: '10 phút' },
-      { step: 4, title: 'Nạp code và kiểm tra trên smartphone', description: 'Nạp code qua cổng Micro-USB, cắm cảm biến vào chậu cây và quan sát thông báo tin nhắn gửi về điện thoại.', duration: '15 phút' }
+    "sopStepsVi": [
+      {
+        "step": 1,
+        "title": "Khảo sát cây và nắng",
+        "description": "Ghi loài, giai đoạn, diện tích và ánh sáng tại vị trí dự kiến."
+      },
+      {
+        "step": 2,
+        "title": "So thông số công bố",
+        "description": "Đọc bản đồ PPFD, khoảng treo, công suất và điều kiện đo của đèn."
+      },
+      {
+        "step": 3,
+        "title": "Đo tại tán",
+        "description": "Kiểm tra tâm và mép sau lắp bằng phương pháp phù hợp; lưu đơn vị."
+      },
+      {
+        "step": 4,
+        "title": "Theo dõi lịch và nhiệt",
+        "description": "Điều chỉnh theo cây và mùa, ghi đáp ứng và điện thực dùng."
+      }
     ],
-    sopStepsEn: [
-      { step: 1, title: 'Wire Sensor to ESP32 ADC', description: 'Connect 3 jumper wires: Red to 3.3V, Black to GND, and Yellow signal wire to GPIO 34 (ADC1).', duration: '10 minutes' },
-      { step: 2, title: 'Generate Telegram Bot with BotFather', description: 'Message @BotFather on Telegram, type /newbot to obtain your private API bot token and chat ID.', duration: '10 minutes' },
-      { step: 3, title: 'Calibrate Dry & Wet Endpoints', description: 'Sample raw analog values in open air (~3100) vs submerged in water (~1400) to construct a linear % percentage curve.', duration: '10 minutes' },
-      { step: 4, title: 'Flash Firmware and Verify Mobile Alerts', description: 'Flash Arduino sketch via USB, insert probe into soil, and verify incoming push notification on your smartphone.', duration: '15 minutes' }
+    "sopStepsEn": [
+      {
+        "step": 1,
+        "title": "Survey crop and daylight",
+        "description": "Record species, stage, area and light at the intended site."
+      },
+      {
+        "step": 2,
+        "title": "Compare published data",
+        "description": "Review PPFD maps, mounting distance, power and test conditions."
+      },
+      {
+        "step": 3,
+        "title": "Measure at the canopy",
+        "description": "Check center and edges using an appropriate method and retain units."
+      },
+      {
+        "step": 4,
+        "title": "Track schedule and heat",
+        "description": "Adjust for crop and season, recording response and actual energy."
+      }
     ],
-    deepContentVi: 'Việc giám sát độ ẩm đất liên tục qua điện thoại giúp người làm vườn đô thị loại bỏ hoàn toàn cảm tính "thấy mặt đất khô là tưới". Rất nhiều trường hợp lớp đất mặt 1cm bị khô do gió quạt nhưng tầng rễ sâu 5cm bên dưới vẫn còn rất ẩm. Cảm biến dung kháng cắm sâu 7cm giúp bảo vệ cây khỏi bệnh thối rễ do tưới quá nhiều (Over-watering) – nguyên nhân gây chết cây số một trong các căn hộ chung cư.',
-    deepContentEn: 'Continuous smartphone soil moisture tracking eliminates guesswork. Wind often dries the top 1cm crust while the deep 5cm root zone remains saturated. Embedding the capacitive probe 7cm deep prevents over-watering—the single leading cause of plant mortality in condominium gardens.',
-    faqsVi: [
-      { question: 'Tại sao nên cắm cảm biến vào chân GPIO 34 mà không dùng chân GPIO 2?',
-      answer: 'Trên chip ESP32, bộ chuyển đổi analog ADC2 (gồm các chân GPIO 2, 4, 12, 13, 14, 15...) bị xung đột và mất chức năng khi bật Wi-Fi! Do đó, bắt buộc phải cắm cảm biến vào các chân thuộc bộ ADC1 (như GPIO 32, 33, 34, 35, 36, 39) để vừa đọc được độ ẩm vừa truyền được dữ liệu Wi-Fi cùng lúc.' }
+    "deepContentVi": "### Xác định cây và diện tích cần chiếu\n\nGhi loài, giai đoạn cây, diện tích tán và ánh sáng tự nhiên trước khi chọn đèn. Không có một khoảng PPFD hoặc số giờ phù hợp cho mọi rau và thảo mộc. Tài liệu Purdue cho thấy ánh sáng gồm cường độ, thời gian và chất lượng phổ; cây không chỉ dùng duy nhất hai bước sóng xanh–đỏ. Màu đèn nhìn bằng mắt không xác nhận hiệu quả quang hợp.\n\n### Đọc bảng đo thay vì chỉ xem watt\n\nYêu cầu phân bố PPFD tại diện tích và khoảng treo được công bố, cùng công suất đầu vào và điều kiện thử. Công suất hoặc tên chip không tự cho biết ánh sáng ở mép khay. Đèn trắng có thể hỗ trợ trồng cây nếu lượng và phân bố phù hợp; không mặc định đèn sinh hoạt luôn vô dụng. Thiết bị cần thông số, độ bền và bảo vệ phù hợp môi trường sử dụng.\n\n### Lịch đèn cần tính ánh sáng tự nhiên\n\nVới PPFD đèn giữ ổn định, DLI từ đèn tính bằng PPFD nhân giờ nhân 0,0036. Ánh sáng tự nhiên thay đổi cần theo dõi theo ngày, không suy từ số giờ nắng duy nhất. Chọn photoperiod theo loài và giai đoạn; không giải thích rằng mọi cây đều hỏng nếu chiếu 24 giờ, cũng không tự khuyến nghị chiếu liên tục. Tăng ánh sáng cần xem đáp ứng cây và nhiệt.\n\n### Kiểm tra sau khi lắp\n\nĐo nhiều điểm tại tán với thiết bị phù hợp, ghi khoảng treo và lịch. Điều chỉnh bố trí để giảm chênh giữa tâm và mép, rồi đo lại. Theo dõi nhiệt và biểu hiện cây, ghi cả điện năng và công chăm. Khoảng cách treo phải theo đèn và yêu cầu cây, không có con số cố định áp cho mọi bộ đèn.",
+    "deepContentEn": "### Define the crop and lit area\n\nRecord species, growth stage, canopy area and natural light before choosing a fixture. No PPFD range or daily duration suits every vegetable and herb. Purdue describes intensity, duration and spectral quality; plants do not use only two blue/red wavelengths. Visible lamp color does not establish photosynthetic performance.\n\n### Read measurement maps, not watts alone\n\nRequest PPFD distribution at stated area and mounting distance, input power and test conditions. Wattage or chip branding alone does not specify tray-edge light. White fixtures can support plants when delivery is appropriate; household lighting is not automatically useless. Equipment needs specifications, durability and protection suited to its environment.\n\n### Include daylight in the schedule\n\nFor constant fixture PPFD, DLI contribution equals PPFD × hours × 0.0036. Variable daylight requires daily observation rather than inference from one sun-duration figure. Choose photoperiod for species and stage; do not claim every plant is harmed by 24-hour light or automatically recommend continuous lighting. Consider plant response and heat when increasing light.\n\n### Verify after installation\n\nMeasure several canopy positions with suitable equipment, recording distance and schedule. Adjust layout to reduce center-to-edge differences and repeat measurements. Track heat, plant response, energy and labor. Follow fixture and crop requirements rather than a universal mounting distance.",
+    "faqsVi": [
+      {
+        "question": "Có phải đèn trắng không trồng cây được?",
+        "answer": "Không. Cần xét phổ, lượng photon đến tán, thời gian và nhu cầu cây, không kết luận chỉ từ màu nhìn thấy."
+      },
+      {
+        "question": "Mọi cây đều cần cùng số giờ tối?",
+        "answer": "Không. Phản ứng với quang chu kỳ khác theo loài và giai đoạn; dùng hướng dẫn phù hợp cây cụ thể."
+      }
     ],
-    faqsEn: [
-      { question: 'Why use GPIO 34 instead of GPIO 2?',
-      answer: 'On the ESP32 chip, ADC2 pins (GPIO 2, 4, 12-15) are multiplexed with the Wi-Fi module and disabled whenever Wi-Fi is active. You must connect analog sensors exclusively to ADC1 pins (GPIO 32-36, 39) to read moisture while transmitting Wi-Fi telemetry.' }
+    "faqsEn": [
+      {
+        "question": "Are white lights unsuitable for growing?",
+        "answer": "No. Assess spectrum, canopy photons, duration and crop requirements rather than visible color alone."
+      },
+      {
+        "question": "Do all plants require the same dark period?",
+        "answer": "No. Photoperiod responses vary by species and stage; use crop-specific guidance."
+      }
     ],
-    relatedArticleSlugs: ['cam-bien-iot-tu-dong-hoa-ban-cong', 'den-led-quang-hop-full-spectrum-cho-can-ho']
+    "urbanSafetyNoticeVi": "Cố định đèn chắc chắn, tuân thủ khoảng cách và định mức của hãng, bảo vệ dây khỏi nước và tránh chiếu chói vào căn hộ lân cận.",
+    "urbanSafetyNoticeEn": "Secure fixtures, follow manufacturer clearances and ratings, protect wiring from water and avoid glare into neighboring homes.",
+    "references": [
+      {
+        "title": "Measuring Daily Light Integral in a Greenhouse",
+        "url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-238-w.html",
+        "source": "Purdue Extension"
+      }
+    ],
+    "relatedArticleSlugs": [
+      "dat-cam-bien-nhiet-do-do-am-vuon",
+      "nhat-ky-vuon-so-nuoc-dien-thu-hoach"
+    ]
   },
   {
-    id: 'art-smart-sub2',
-    slug: 'den-led-quang-hop-full-spectrum-cho-can-ho',
-    categorySlug: 'nong-nghiep-thong-minh',
-    titleVi: 'Cách Chọn Đèn LED Quang Hợp Cho Căn Hộ Thiếu Sáng: Đo PPFD & DLI Thực Tế',
-    titleEn: 'Indoor Balcony Grow Lights: Calculating PPFD & Daily Light Integral (DLI)',
-    subtitleVi: 'Phổ ánh sáng Samsung LM301H, bước sóng 660nm Deep Red và tối ưu quang hợp lá',
-    subtitleEn: 'Samsung LM301H spectrum, 660nm Deep Red wavelengths, and photosynthetic efficiency',
-    excerptVi: 'Giải pháp cứu cánh cho những ban công hướng Bắc hoặc căn hộ bị tòa nhà chọc trời che khuất ánh sáng. Cách tính toán công suất đèn và số giờ bật để cây phát triển sum suê như ngoài trời.',
-    excerptEn: 'Rescue north-facing balconies and shadowed apartments. Calculate PPFD photon flux and daily lighting hours to keep herbs thriving indoors.',
-    readTimeMinutes: 8,
-    authorName: 'Ks. Vũ Thành Long',
-    authorRoleVi: 'Kỹ sư Trưởng Hệ thống IoT & Quang học Nông nghiệp',
-    authorRoleEn: 'Agricultural Optical & IoT Systems Engineer',
-    lastUpdated: '2026-11-08',
-    isPillar: false,
-    coverImage: '/images/editorial/den-led-quang-hop-full-spectrum-cho-can-ho/cover.jpg',
-    coverImageAltVi: 'Minh họa đèn LED trắng treo trên các khay rau non và chậu thảo mộc trong căn hộ.',
-    coverImageAltEn: 'Illustration of a white LED grow light mounted above young vegetable trays and an indoor herb pot.',
-    coverImageCaptionVi: 'Minh họa AI về bố trí đèn trồng cây trong căn hộ; hình ảnh không thể hiện kết quả đo PPFD hoặc DLI.',
-    coverImageCaptionEn: 'AI illustration of an apartment grow-light setup; the image does not represent measured PPFD or DLI results.',
-    coverImageCredit: 'Yêu Trồng Cây · OpenAI ImageGen',
-    coverImageLicense: 'AI-generated editorial illustration',
-    tags: ['Đèn LED quang hợp', 'PPFD và DLI', 'Trồng cây trong nhà', 'Samsung LM301H'],
-    directAnswerSnippetVi: 'Chọn đèn LED quang hợp cho căn hộ: ưu tiên chip LED toàn phổ (Full-Spectrum 4000K) kết hợp bước sóng đỏ sâu 660nm (Deep Red); khoảng cách treo cách ngọn cây 30-40cm để đạt mật độ photon quang hợp PPFD 150-250 µmol/m²/s; cài hẹn giờ chiếu sáng 12-14 giờ/ngày để đạt tích phân ánh sáng DLI 8-12 mol/m²/ngày cho rau thảo mộc.',
-    directAnswerSnippetEn: 'Select apartment grow lights: prioritize full-spectrum (4000K) combined with 660nm deep-red diodes (e.g. Samsung LM301H); hang 30-40cm above canopies to deliver PPFD 150-250 µmol/m²/s; program timers for 12-14 daily hours to accumulate a target Daily Light Integral (DLI) of 8-12 mol/m²/day for vigorous culinary herbs.',
-    scientificData: {
-      botanicalName: 'Photosynthetically Active Radiation (PAR 400-700nm)',
-      optimalTemp: 'Nhiệt độ tản nhiệt thanh nhôm: < 50°C',
-      keyMetrics: [
-        { labelVi: 'Hiệu suất quang thông photon PPE', labelEn: 'Photosynthetic Photon Efficacy', value: '2.7 µmol/J', noteVi: 'Tiết kiệm 65% điện so với bóng huỳnh quang cũ', noteEn: '65% more efficient than fluorescent T5' },
-        { labelVi: 'DLI mục tiêu cho cây thảo dược', labelEn: 'Target Herb DLI', value: '10 - 14 mol/m²/ngày', noteVi: 'Đảm bảo cành lá đanh chắc, nhiều tinh dầu', noteEn: 'Ensures dense branching and high essential oils' }
+    "id": "art-smart-sub3",
+    "slug": "nhan-dien-sau-benh-bang-ai-bac-si-cay",
+    "categorySlug": "nong-nghiep-thong-minh",
+    "subcategorySlug": "ai-nhat-ky-vuon",
+    "titleVi": "AI hỗ trợ quan sát bệnh cây: đọc gợi ý và kiểm tra nguyên nhân",
+    "titleEn": "AI-assisted plant health observation: interpret suggestions and check causes",
+    "subtitleVi": "Giữ ảnh, lịch chăm và giới hạn của công cụ",
+    "subtitleEn": "Keep images, care history and tool limitations together",
+    "excerptVi": "Chuẩn bị ảnh toàn cây, hai mặt lá và bối cảnh chăm sóc; đọc gợi ý AI có giới hạn và biết khi nào cần hỏi người chuyên môn.",
+    "excerptEn": "Prepare whole-plant and both-side leaf images with care history; interpret AI suggestions cautiously and know when to seek specialist assessment.",
+    "readTimeMinutes": 6,
+    "authorName": "Ban biên tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập nội dung làm vườn thực hành",
+    "authorRoleEn": "Practical gardening editorial team",
+    "lastUpdated": "2026-12-05",
+    "isPillar": false,
+    "coverImage": "/images/editorial/nhan-dien-sau-benh-bang-ai-bac-si-cay/cover.jpg",
+    "coverImageAltVi": "Minh họa điện thoại ghi hình lá cây có đốm vàng bên chậu cây, kính lúp và sổ ghi chép.",
+    "coverImageAltEn": "Illustration of a phone framing a yellow-mottled leaf beside a potted plant, magnifying glass and notebook.",
+    "coverImageCaptionVi": "Minh họa AI về ghi nhận triệu chứng lá để hỗ trợ đánh giá; không phải kết quả chẩn đoán bệnh cây.",
+    "coverImageCaptionEn": "AI illustration of documenting leaf symptoms to support assessment; not a plant-disease diagnosis.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "AI cây trồng",
+      "Ảnh triệu chứng",
+      "Nhật ký cây",
+      "Nhận diện bệnh"
+    ],
+    "directAnswerSnippetVi": "Chụp toàn cây và vị trí trồng, ảnh triệu chứng rõ nét ở hai mặt lá, thân hoặc rễ khi có thể quan sát mà không gây hại. Ghi loài, thời điểm bắt đầu, phân bố triệu chứng và lịch chăm. AI đưa gợi ý cần đối chiếu, không tự xác nhận tác nhân hay kê cách xử lý từ một ảnh.",
+    "directAnswerSnippetEn": "Photograph the whole plant and setting, clear symptoms on both leaf surfaces, and stems or roots where visible without damage. Record species, onset, symptom distribution and care history. Treat AI output as suggestions to check, not confirmation of a cause or a treatment prescription from one image.",
+    "scientificData": {
+      "keyMetrics": [
+        {
+          "labelVi": "Bối cảnh quan sát",
+          "labelEn": "Observation context",
+          "value": "Toàn cây / Whole plant + cận cảnh / close-up",
+          "noteVi": "Chụp thêm hai mặt lá và phân bố triệu chứng; không có số ảnh bảo đảm chẩn đoán.",
+          "noteEn": "Include both leaf surfaces and symptom distribution; no image count guarantees diagnosis."
+        },
+        {
+          "labelVi": "Mốc theo dõi",
+          "labelEn": "Tracking fields",
+          "value": "Ngày / Date + ID",
+          "noteVi": "Giữ mã và vị trí chụp để so sánh diễn biến; đây là quy ước hồ sơ.",
+          "noteEn": "Retain ID and camera position for follow-up; these are recordkeeping conventions."
+        }
       ]
     },
-    sopStepsVi: [
-      { step: 1, title: 'Đo lượng ánh sáng tự nhiên sẵn có', description: 'Tải ứng dụng đo Lux/PPFD trên điện thoại (như Photone) để đo lượng photon tự nhiên tại vị trí đặt cây vào giữa trưa.', duration: '15 phút' },
-      { step: 2, title: 'Tính toán công suất bù quang thiếu hụt', description: 'Nếu ban công chỉ nhận 2 giờ nắng/ngày (DLI ~ 3 mol), cần bổ sung 7 mol photon bằng cách bật đèn LED 30W trong 10 tiếng.', duration: '10 phút' },
-      { step: 3, title: 'Lắp đặt thanh LED và tản nhiệt nhôm', description: 'Treo thanh LED cách ngọn cây 35cm, hướng luồng sáng chiếu thẳng góc 90 độ xuống tán lá.', duration: '20 phút' },
-      { step: 4, title: 'Cài đặt ổ cắm hẹn giờ tự động', description: 'Cài đặt timer tự động bật đèn lúc 6h sáng và tắt lúc 18h tối để thiết lập nhịp sinh học ngày/đêm tự nhiên cho cây.', duration: '10 phút' }
+    "sopStepsVi": [
+      {
+        "step": 1,
+        "title": "Thu hồ sơ",
+        "description": "Chụp toàn cây và hai mặt lá, ghi cây, ngày và lịch chăm."
+      },
+      {
+        "step": 2,
+        "title": "Xem phạm vi công cụ",
+        "description": "Đọc loài và triệu chứng được hỗ trợ; lưu phiên bản và kết quả."
+      },
+      {
+        "step": 3,
+        "title": "Đối chiếu giả thuyết",
+        "description": "Quan sát rễ khi có thể, giá thể và phân bố; ghi những điều chưa phân biệt được."
+      },
+      {
+        "step": 4,
+        "title": "Theo dõi và hỏi chuyên môn",
+        "description": "Gửi hồ sơ khi cần, làm theo hướng dẫn lấy mẫu và ghi can thiệp."
+      }
     ],
-    sopStepsEn: [
-      { step: 1, title: 'Measure Ambient Photons with App', description: 'Use smartphone calibrated PAR apps (e.g. Photone) to measure baseline midday natural light intensity at plant canopy level.', duration: '15 minutes' },
-      { step: 2, title: 'Calculate Deficit Light Integral (DLI)', description: 'If your balcony receives only 2 hours of direct sun (DLI ~ 3 mol), supplement 7 mol with a 30W LED running for 10 hours.', duration: '10 minutes' },
-      { step: 3, title: 'Suspend Fixture with Aluminum Heatsink', description: 'Mount the LED bar 35cm above foliage, directing the 120-degree light beam perpendicular to the canopy.', duration: '20 minutes' },
-      { step: 4, title: 'Automate Day/Night Circadian Timer', description: 'Program an automated digital socket timer from 6:00 AM to 6:00 PM to establish natural circadian photoperiods.', duration: '10 minutes' }
+    "sopStepsEn": [
+      {
+        "step": 1,
+        "title": "Collect a record",
+        "description": "Photograph the whole plant and both leaf surfaces; record species, date and care."
+      },
+      {
+        "step": 2,
+        "title": "Check tool scope",
+        "description": "Check supported species and symptoms; save version and results."
+      },
+      {
+        "step": 3,
+        "title": "Compare hypotheses",
+        "description": "Check accessible roots, medium and distribution; document unresolved distinctions."
+      },
+      {
+        "step": 4,
+        "title": "Follow up and consult",
+        "description": "Share records when needed, follow sampling advice and document interventions."
+      }
     ],
-    deepContentVi: 'Nhiều người lầm tưởng lấy bóng đèn tuýp LED chiếu sáng gia đình thông thường để rọi cây. Đèn gia đình được thiết kế để mắt người nhìn thấy sáng (đo bằng đơn vị Lumen/Lux) nhưng lại thiếu hụt nghiêm trọng phổ ánh sáng xanh dương (450nm) và đỏ (660nm) – hai dải sóng duy nhất mà chất diệp lục Chlorophyll A & B của cây có thể hấp thụ để quang hợp tổng hợp đường bột.',
-    deepContentEn: 'A common pitfall is using standard household LED bulbs for indoor gardening. Residential bulbs are calibrated strictly for human ocular sensitivity (measured in lumens/lux) but lack intense peaks at 450nm (blue) and 660nm (deep red)—the exact absorption wavelengths used by Chlorophyll A & B for photosynthetic carbohydrate synthesis.',
-    faqsVi: [
-      { question: 'Có nên bật đèn quang hợp liên tục 24/24 giờ để cây mau lớn không?',
-      answer: 'TUYỆT ĐỐI KHÔNG. Thực vật cũng cần giấc ngủ ban đêm! Trong pha tối, cây thực hiện quá trình hô hấp tế bào và vận chuyển lượng đường bột quang hợp được từ lá xuống nuôi dưỡng rễ non. Chiếu sáng liên tục 24/24 sẽ gây stress oxy hóa làm cháy đầu lá và kiệt sức cây.' }
+    "deepContentVi": "### Vai trò phù hợp của ảnh và AI\n\nẢnh có thể ghi triệu chứng và giúp sàng lọc khả năng, nhưng nhiều nguyên nhân tạo biểu hiện giống nhau. Ghi tên cây, lịch chăm và diễn biến cùng ảnh; so cây bị với cây bình thường trong cùng khu vực. Pl@ntNet mô tả kết quả nhận diện như gợi ý sơ bộ trong phạm vi hỗ trợ, không phải xác nhận tác nhân gây bệnh.\n\n### Không chuyển điểm số thành chẩn đoán\n\nTên mô hình, số ảnh huấn luyện và tỷ lệ chính xác phải có tài liệu kiểm định của đúng công cụ mới được công bố. Bài này không khẳng định kiến trúc, nơi chạy suy luận, tốc độ hay độ chính xác của công cụ Yêu Trồng Cây khi chưa có bằng chứng. Nếu giao diện hiển thị điểm số, không mặc định đó là xác suất cây thật sự mắc bệnh.\n\n### Kiểm tra trước can thiệp\n\nVàng lá có thể liên quan rễ, nước, dinh dưỡng hoặc tác nhân sinh học. Xem tuổi lá, phân bố, độ ẩm và lịch thay đổi gần đây; không kết luận chỉ từ một dấu hiệu. Hồ sơ Digital Crop Doc của University of Minnesota dùng ảnh kèm bối cảnh và có thể yêu cầu mẫu. Khi diễn biến nhanh hoặc khó phân biệt, hỏi người chuyên môn về bước kiểm tra tiếp theo.\n\n### Xử lý cần căn cứ riêng\n\nKhông lấy một gợi ý AI để tự kê thuốc. Sản phẩm sinh học cũng phải dùng đúng nhãn và điều kiện, không có cam kết an toàn tuyệt đối cho gia đình hoặc cây. Lưu việc đã làm, chụp lại và đối chiếu. Bài này hướng dẫn đọc kết quả hỗ trợ, không xác nhận tính năng điều trị hay kê đơn của một ứng dụng.",
+    "deepContentEn": "### Use images and AI in the right role\n\nPhotos document symptoms and help screen possibilities, but different causes can look alike. Keep species, care history and progression with images; compare affected and normal plants in the same area. Pl@ntNet describes recognition as preliminary suggestions within supported scope, not confirmation of a pathogen.\n\n### Do not turn scores into diagnoses\n\nArchitecture, training counts and accuracy need validation for the actual tool before publication. This article makes no unverified claims about the YeuTrongCay tool's model, inference location, speed or accuracy. A displayed score is not automatically the probability that the plant truly has a disease.\n\n### Check before intervening\n\nYellowing can involve roots, water, nutrition or biological causes. Examine leaf age, distribution, medium moisture and recent changes; one sign is insufficient. University of Minnesota's Digital Crop Doc combines photos with context and may request samples. Seek specialist advice on the next check for rapid progression or unclear cases.\n\n### Treatment needs its own evidence\n\nDo not prescribe pesticides from an AI suggestion. Biological products also require correct label use and conditions; they are not absolutely safe for people or plants. Record interventions and repeat photos. This article explains supportive interpretation, not verified treatment or prescription features of an app.",
+    "faqsVi": [
+      {
+        "question": "Một ảnh đủ xác nhận thiếu dinh dưỡng không?",
+        "answer": "Không mặc định. Cần lịch chăm, môi trường rễ và có thể cần phân tích để phân biệt nguyên nhân."
+      },
+      {
+        "question": "Thuốc sinh học luôn an toàn tuyệt đối?",
+        "answer": "Không. Phải theo nhãn, đối tượng sử dụng và điều kiện an toàn của sản phẩm; không suy an toàn từ tên gọi."
+      }
     ],
-    faqsEn: [
-      { question: 'Can I run grow lights 24 hours a day to speed up growth?',
-      answer: 'ABSOLUTELY NOT. Plants require a dark period for cellular respiration and nutrient translocation from leaves to root tips. Continuous 24/7 lighting causes severe oxidative stress, photoinhibition, and premature chlorosis.' }
+    "faqsEn": [
+      {
+        "question": "Can one photo confirm a nutrient deficiency?",
+        "answer": "Not automatically. Care history, root conditions and sometimes analysis are needed to distinguish causes."
+      },
+      {
+        "question": "Are biological treatments always completely safe?",
+        "answer": "No. Follow product labels, permitted uses and safety conditions; the name does not establish safety."
+      }
     ],
-    relatedArticleSlugs: ['cam-bien-iot-tu-dong-hoa-ban-cong', 'tu-che-cam-bien-do-am-dat-esp32']
-  },
-  {
-    id: 'art-smart-sub3',
-    slug: 'nhan-dien-sau-benh-bang-ai-bac-si-cay',
-    categorySlug: 'nong-nghiep-thong-minh',
-    titleVi: 'Ứng Dụng Thị Giác Máy Tính AI Nhận Diện Sớm Bệnh Vàng Lá, Rệp Sáp & Thiếu Dinh Dưỡng',
-    titleEn: 'AI Computer Vision Plant Pathology: Detecting Leaf Chlorosis, Pests & Deficiencies Early',
-    subtitleVi: 'Mô hình học sâu MobileNetV3, phân tích triệu chứng biểu mô lá và phác đồ sinh học',
-    subtitleEn: 'MobileNetV3 deep learning models, leaf symptom segmentation, and bio-organic treatment protocols',
-    excerptVi: 'Hướng dẫn sử dụng công cụ Bác Sĩ Cây AI của Yêu Trồng Cây để chẩn đoán chính xác bệnh cây chỉ qua 1 bức ảnh chụp điện thoại. Kê đơn thuốc sinh học an toàn không độc hại cho gia đình.',
-    excerptEn: 'Learn how to deploy YeuTrongCay AI Plant Doctor to diagnose foliar pathologies from a single smartphone snap. Generate zero-chemical organic prescription cures.',
-    readTimeMinutes: 7,
-    authorName: 'Ks. Trần Anh Tuấn',
-    authorRoleVi: 'Kỹ sư Trưởng AI & Bác Sĩ Cây Trồng',
-    authorRoleEn: 'Lead AI & Plant Pathology Engineer',
-    lastUpdated: '2026-11-08',
-    isPillar: false,
-    coverImage: '/images/editorial/nhan-dien-sau-benh-bang-ai-bac-si-cay/cover.jpg',
-    coverImageAltVi: 'Minh họa điện thoại ghi hình lá cây có đốm vàng bên chậu cây, kính lúp và sổ ghi chép.',
-    coverImageAltEn: 'Illustration of a phone framing a yellow-mottled leaf beside a potted plant, magnifying glass and notebook.',
-    coverImageCaptionVi: 'Minh họa AI về ghi nhận triệu chứng lá để hỗ trợ đánh giá; không phải kết quả chẩn đoán bệnh cây.',
-    coverImageCaptionEn: 'AI illustration of documenting leaf symptoms to support assessment; not a plant-disease diagnosis.',
-    coverImageCredit: 'Yêu Trồng Cây · OpenAI ImageGen',
-    coverImageLicense: 'AI-generated editorial illustration',
-    tags: ['Bác sĩ cây AI', 'Chẩn đoán bệnh cây', 'Thị giác máy tính', 'Trị rệp sáp sinh học'],
-    directAnswerSnippetVi: 'Công nghệ AI Bác Sĩ Cây phân tích bệnh qua ảnh chụp lá bằng mạng nơ-ron MobileNetV3: nhận diện chính xác 94% các bệnh phổ biến như vàng lá do thiếu sắt (gân lá xanh, thịt lá vàng), rệp sáp trắng, nhện đỏ chích hút và nấm rỉ sắt; tự động đề xuất phác đồ điều trị bằng dung dịch tỏi ớt gừng hoặc dầu neem sinh học.',
-    directAnswerSnippetEn: 'AI Plant Doctor analyzes foliar pathologies via MobileNetV3 neural vision: achieving 94% precision identifying chlorosis (interveinal iron deficiency), mealybug clusters, two-spotted spider mites, and rust fungus; instantly outputting natural biopesticide remedies like cold-pressed neem oil and ginger-garlic extracts.',
-    scientificData: {
-      botanicalName: 'Computer Vision Agro-Diagnostics',
-      optimalTemp: 'Chụp ảnh dưới ánh sáng ban ngày tự nhiên (không bật flash)',
-      keyMetrics: [
-        { labelVi: 'Độ chính xác nhận diện Top-1', labelEn: 'Top-1 Neural Accuracy', value: '94.6%', noteVi: 'Huấn luyện trên 50.000 mẫu ảnh cây nhiệt đới', noteEn: 'Trained on 50,000 tropical leaf specimens' },
-        { labelVi: 'Thời gian phản hồi chẩn đoán', labelEn: 'Inference Latency', value: '< 800 ms', noteVi: 'Chạy trực tiếp trên trình duyệt web của bạn', noteEn: 'Runs on-device via WebAssembly/TensorFlow' }
-      ]
-    },
-    sopStepsVi: [
-      { step: 1, title: 'Chụp ảnh lá rõ nét dưới ánh sáng tự nhiên', description: 'Đưa ống kính camera cách mặt lá bị bệnh 15-20cm, lấy nét vào ranh giới giữa phần mô lá lành và mô lá bị tổn thương.', duration: '2 phút' },
-      { step: 2, title: 'Tải ảnh lên tính năng Bác Sĩ Cây AI', description: 'Truy cập chuyên trang Bác Sĩ Cây (/bac-si-cay-trong) trên Yêu Trồng Cây và tải ảnh lên hệ thống.', duration: '1 phút' },
-      { step: 3, title: 'Đọc kết quả phân tích nồng độ bệnh', description: 'Xem kết quả chẩn đoán: tên bệnh học, tỷ lệ xác suất % và nguyên nhân cốt lõi (do vi nấm, côn trùng hay dinh dưỡng).', duration: '2 phút' },
-      { step: 4, title: 'Áp dụng phác đồ sinh học được kê đơn', description: 'Thực hiện phun dung dịch dầu Neem nhũ hóa bồ hòn hoặc che chắn nắng theo hướng dẫn chi tiết từng bước.', duration: '15 phút' }
+    "urbanSafetyNoticeVi": "Không ăn thử lá nghi bệnh để nhận diện, không tự pha thuốc từ kết quả AI. Loại thông tin cá nhân và vị trí không cần thiết trước khi tải ảnh lên dịch vụ.",
+    "urbanSafetyNoticeEn": "Do not taste symptomatic leaves for identification or mix treatments from AI output. Remove unnecessary personal and location information before uploading.",
+    "references": [
+      {
+        "title": "Diseases and pests identification",
+        "url": "https://docs.plantnet.org/en/understand/diseases-and-pests-identifcation/",
+        "source": "Pl@ntNet documentation"
+      },
+      {
+        "title": "Digital Crop Doc",
+        "url": "https://extension.umn.edu/agriculture/crop-production/digital-crop-doc",
+        "source": "University of Minnesota Extension"
+      }
     ],
-    sopStepsEn: [
-      { step: 1, title: 'Capture Sharp Leaf Photo in Daylight', description: 'Position camera 15-20cm away, focusing on the boundary between healthy and necrotic leaf tissue without flash.', duration: '2 minutes' },
-      { step: 2, title: 'Upload to AI Plant Doctor Portal', description: 'Visit the AI Plant Doctor interface (/bac-si-cay-trong) and upload your photo.', duration: '1 minute' },
-      { step: 3, title: 'Review Pathology Assessment', description: 'Inspect neural confidence scores, disease taxonomy, and root etiologies (fungal, insect, or nutrient deficiency).', duration: '2 minutes' },
-      { step: 4, title: 'Deploy Prescribed Organic Bio-Protocol', description: 'Apply cold-pressed neem oil emulsified with soapberries or modify solar exposure following step-by-step guidance.', duration: '15 minutes' }
-    ],
-    deepContentVi: 'Sai lầm tai hại nhất của cư dân đô thị khi thấy cây bị bệnh là vội vàng chạy ra tiệm mua thuốc xịt trừ sâu hóa học về phun khắp ban công. Hóa chất độc hại phát tán trong không khí ban công bay ngược vào phòng khách, gây độc cho trẻ nhỏ và tiêu diệt luôn cả các loài côn trùng thiên địch có ích (như bọ rùa ăn rệp). AI Bác Sĩ Cây hướng dẫn bạn giải pháp sinh học an toàn tuyệt đối cho tổ ấm.',
-    deepContentEn: 'The most hazardous mistake urbanites commit upon seeing leaf spots is rushing to spray toxic synthetic pesticides over balconies. Airborne aerosols drift indoors into living rooms, endangering children and pets while wiping out beneficial predator insects (like aphid-eating ladybugs). AI Plant Doctor empowers you with 100% human-safe biological remedies.',
-    faqsVi: [
-      { question: 'Làm sao phân biệt giữa vàng lá do thiếu đạm và vàng lá do thừa nước úng rễ?',
-      answer: 'Quan sát vị trí và thể chất lá: (1) Thiếu đạm (Nitơ): Toàn bộ các lá già dưới gốc chuyển sang màu vàng nhạt đồng đều, lá mềm mỏng nhưng không nhũn; (2) Úng rễ thừa nước: Lá vàng kèm theo các vết thâm đen ở chóp lá, lá phù nước mềm nhũn và rụng hàng loạt khi chạm nhẹ vào.' }
-    ],
-    faqsEn: [
-      { question: 'How do I distinguish nitrogen deficiency chlorosis from overwatering root rot?',
-      answer: 'Examine pattern and leaf texture: (1) Nitrogen deficiency: Oldest bottom leaves turn uniformly pale yellow while remaining dry and thin; (2) Overwatering root rot: Foliage turns yellow with water-soaked blackened tips, turning mushy and dropping en masse at a light touch.' }
-    ],
-    relatedArticleSlugs: ['cam-bien-iot-tu-dong-hoa-ban-cong', 'tu-che-cam-bien-do-am-dat-esp32']
+    "relatedArticleSlugs": [
+      "nhat-ky-vuon-so-nuoc-dien-thu-hoach",
+      "hieu-chuan-cam-bien-do-am-dat"
+    ]
   }
+]
 ];

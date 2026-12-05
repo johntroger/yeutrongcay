@@ -32,8 +32,8 @@
     },
     "nong-nghiep-thong-minh": {
       "title": "Nông Nghiệp Thông Minh & Tự Động Hóa | Yêu Trồng Cây",
-      "description": "Ứng dụng vi điều khiển ESP32, cảm biến dung kháng chống ăn mòn, năng lượng mặt trời tự hành và thị giác máy tính AI. Giúp khu vườn tự duy trì sự sống ngay cả khi gia chủ vắng nhà cả tuần mà chi phí lắp ráp dưới 500k VNĐ.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+      "description": "Hướng dẫn thực hành tưới tự động, cảm biến và IoT, ánh sáng và vi khí hậu, theo dõi thủy canh, AI hỗ trợ quan sát và nhật ký vườn. Chọn thiết bị theo điều kiện thực tế, kiểm tra số đo và tính đủ công bảo trì trước khi mở rộng.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-tu-dong-hen-gio-hay-cam-bien/cover.webp"
     }
   },
   "articles": {
@@ -457,29 +457,89 @@
       "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
       "lastmod": "2026-12-05"
     },
+    "nong-nghiep-thong-minh/tuoi-tu-dong-hen-gio-hay-cam-bien": {
+      "title": "Tưới tự động cho ban công: chọn bộ hẹn giờ hay điều khiển bằng cảm biến? | Yêu Trồng Cây",
+      "description": "So sánh tưới theo lịch và theo độ ẩm, kiểm tra điều kiện lắp đặt và lập bảng yêu cầu trước khi mua bộ điều khiển cho vườn nhỏ.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-tu-dong-hen-gio-hay-cam-bien/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/tuoi-nho-giot-chia-vung-do-luu-luong": {
+      "title": "Lắp tưới nhỏ giọt cho nhiều chậu: chia vùng, đo lưu lượng và thử trước khi đi vắng | Yêu Trồng Cây",
+      "description": "Cách nhóm chậu, kiểm tra áp và lọc, đong nước đầu–cuối tuyến và tìm nguyên nhân khi các chậu nhận lượng nước khác nhau.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-nho-giot-chia-vung-do-luu-luong/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/hieu-chuan-cam-bien-do-am-dat": {
+      "title": "Hiệu chuẩn cảm biến độ ẩm đất: vì sao con số 30% chưa đủ để quyết định tưới? | Yêu Trồng Cây",
+      "description": "Kiểm tra đầu đo trong đúng giá thể, đặt ở vùng rễ đại diện và đối chiếu chu kỳ khô–ướt trước khi giao quyền điều khiển bơm.",
+      "image": "https://yeutrongcay.com/images/editorial/hieu-chuan-cam-bien-do-am-dat/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/he-tuoi-du-phong-mat-wifi-can-bon": {
+      "title": "Mất Wi-Fi, cạn bồn, cảm biến lỗi: thiết kế hệ tưới có cơ chế dự phòng | Yêu Trồng Cây",
+      "description": "Lập danh sách tình huống lỗi và phép thử cho hệ tưới nhỏ: mất mạng, số đo cũ, bồn thấp, khởi động lại và cảnh báo không đến nơi.",
+      "image": "https://yeutrongcay.com/images/editorial/he-tuoi-du-phong-mat-wifi-can-bon/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/do-anh-sang-ban-cong-trong-mot-ngay": {
+      "title": "Đo ánh sáng ban công trong một ngày: lập bản đồ đặt cây trước khi mua đèn | Yêu Trồng Cây",
+      "description": "Khảo sát nắng và bóng đổ tại tán cây, nhận biết giới hạn của điện thoại và tính DLI trong ví dụ ánh sáng ổn định.",
+      "image": "https://yeutrongcay.com/images/editorial/do-anh-sang-ban-cong-trong-mot-ngay/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/dat-cam-bien-nhiet-do-do-am-vuon": {
+      "title": "Đặt cảm biến nhiệt độ, độ ẩm ở đâu để theo dõi vườn đúng hơn? | Yêu Trồng Cây",
+      "description": "Chọn vị trí đại diện, che bức xạ nhưng vẫn thông gió và đọc biểu đồ ngày–đêm trước khi tự động bật quạt hay phun sương.",
+      "image": "https://yeutrongcay.com/images/editorial/dat-cam-bien-nhiet-do-do-am-vuon/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/but-ph-ec-thuy-canh-hieu-chuan": {
+      "title": "Bút pH và EC cho thủy canh tại nhà: chọn, hiệu chuẩn và bảo quản | Yêu Trồng Cây",
+      "description": "Phân biệt pH, EC và TDS; kiểm tra bằng dung dịch chuẩn, ghi nhiệt độ và bảo quản đúng loại điện cực để tránh quyết định từ số đọc sai.",
+      "image": "https://yeutrongcay.com/images/editorial/but-ph-ec-thuy-canh-hieu-chuan/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/theo-doi-bon-thuy-canh-canh-bao": {
+      "title": "Theo dõi bồn thủy canh: mực nước, nhiệt độ dung dịch và cảnh báo mất bơm | Yêu Trồng Cây",
+      "description": "Thiết lập bảng theo dõi bồn, kiểm tra đầu đo, nhận diện dữ liệu quá hạn và thử cảnh báo trước khi vận hành không có người bên cạnh.",
+      "image": "https://yeutrongcay.com/images/editorial/theo-doi-bon-thuy-canh-canh-bao/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/chup-anh-cay-ho-tro-ai": {
+      "title": "Chụp ảnh cây để AI hỗ trợ nhận diện: cần ảnh nào và thông tin gì? | Yêu Trồng Cây",
+      "description": "Chuẩn bị ảnh toàn cây, hai mặt lá và bối cảnh chăm sóc; đọc gợi ý AI có giới hạn và biết khi nào cần hỏi người chuyên môn.",
+      "image": "https://yeutrongcay.com/images/editorial/chup-anh-cay-ho-tro-ai/cover.webp",
+      "lastmod": "2026-12-05"
+    },
+    "nong-nghiep-thong-minh/nhat-ky-vuon-so-nuoc-dien-thu-hoach": {
+      "title": "Nhật ký vườn số bằng bảng tính: theo dõi nước, điện, công chăm và thu hoạch | Yêu Trồng Cây",
+      "description": "Thiết kế bảng nhật ký theo vùng và lô trồng, thống nhất đơn vị, ghi đủ hao hụt và phân biệt thu hoạch dùng nhà với doanh thu thực nhận.",
+      "image": "https://yeutrongcay.com/images/editorial/nhat-ky-vuon-so-nuoc-dien-thu-hoach/cover.webp",
+      "lastmod": "2026-12-05"
+    },
     "nong-nghiep-thong-minh/cam-bien-iot-tu-dong-hoa-ban-cong": {
-      "title": "Nông Nghiệp Số Ban Công: Tự Ráp Hệ Thống Cảm Biến IoT Siêu Rẻ & Tự Động Hóa Vi Khí Hậu | Yêu Trồng Cây",
-      "description": "Biến khu vườn ban công thành hệ sinh thái tự động thông minh với chi phí dưới 500.000đ. Tự động đo độ ẩm đất, kích hoạt bơm nhỏ giọt và báo cáo sức khỏe cây trồng trực tiếp về điện thoại.",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "lastmod": "2026-11-08"
+      "title": "Nông nghiệp số cho ban công: lộ trình cảm biến, tưới và theo dõi vườn | Yêu Trồng Cây",
+      "description": "Lộ trình chọn cảm biến, tưới tự động, ánh sáng và nhật ký cho vườn nhỏ. Thử từng phần, kiểm tra dữ liệu và chuẩn bị bảo trì trước khi mở rộng.",
+      "image": "https://yeutrongcay.com/images/editorial/tuoi-tu-dong-hen-gio-hay-cam-bien/cover.webp",
+      "lastmod": "2026-12-05"
     },
     "nong-nghiep-thong-minh/tu-che-cam-bien-do-am-dat-esp32": {
-      "title": "Hướng Dẫn Tự Làm Cảm Biến Độ Ẩm Đất Dung Kháng ESP32 Chi Phí Dưới 100k Báo Smartphone | Yêu Trồng Cây",
-      "description": "Tự chế tạo thiết bị đo độ ẩm đất thông minh kết nối Wi-Fi trong 30 phút. Nhận thông báo \"Cây Đinh Lăng đang khát nước\" kèm tỷ lệ % độ ẩm ngay trên điện thoại của bạn.",
+      "title": "Tự làm bộ theo dõi độ ẩm đất với ESP32: đọc số thô và kiểm tra trước khi tưới | Yêu Trồng Cây",
+      "description": "Kế hoạch thử bộ đọc độ ẩm dùng ESP32: đối chiếu đúng board, kiểm tra đầu vào, lưu số thô và xác minh trong giá thể trước khi thêm điều khiển tưới.",
       "image": "https://yeutrongcay.com/images/editorial/tu-che-cam-bien-do-am-dat-esp32/cover.jpg",
-      "lastmod": "2026-11-08"
+      "lastmod": "2026-12-05"
     },
     "nong-nghiep-thong-minh/den-led-quang-hop-full-spectrum-cho-can-ho": {
-      "title": "Cách Chọn Đèn LED Quang Hợp Cho Căn Hộ Thiếu Sáng: Đo PPFD & DLI Thực Tế | Yêu Trồng Cây",
-      "description": "Giải pháp cứu cánh cho những ban công hướng Bắc hoặc căn hộ bị tòa nhà chọc trời che khuất ánh sáng. Cách tính toán công suất đèn và số giờ bật để cây phát triển sum suê như ngoài trời.",
+      "title": "Chọn đèn trồng cây trong căn hộ: đọc thông số và kiểm tra tại tán | Yêu Trồng Cây",
+      "description": "Chọn đèn theo cây, diện tích và ánh sáng tự nhiên; đọc bản đồ PPFD, bố trí khoảng treo và kiểm tra tại tán thay vì quyết định chỉ từ số watt.",
       "image": "https://yeutrongcay.com/images/editorial/den-led-quang-hop-full-spectrum-cho-can-ho/cover.jpg",
-      "lastmod": "2026-11-08"
+      "lastmod": "2026-12-05"
     },
     "nong-nghiep-thong-minh/nhan-dien-sau-benh-bang-ai-bac-si-cay": {
-      "title": "Ứng Dụng Thị Giác Máy Tính AI Nhận Diện Sớm Bệnh Vàng Lá, Rệp Sáp & Thiếu Dinh Dưỡng | Yêu Trồng Cây",
-      "description": "Hướng dẫn sử dụng công cụ Bác Sĩ Cây AI của Yêu Trồng Cây để chẩn đoán chính xác bệnh cây chỉ qua 1 bức ảnh chụp điện thoại. Kê đơn thuốc sinh học an toàn không độc hại cho gia đình.",
+      "title": "AI hỗ trợ quan sát bệnh cây: đọc gợi ý và kiểm tra nguyên nhân | Yêu Trồng Cây",
+      "description": "Chuẩn bị ảnh toàn cây, hai mặt lá và bối cảnh chăm sóc; đọc gợi ý AI có giới hạn và biết khi nào cần hỏi người chuyên môn.",
       "image": "https://yeutrongcay.com/images/editorial/nhan-dien-sau-benh-bang-ai-bac-si-cay/cover.jpg",
-      "lastmod": "2026-11-08"
+      "lastmod": "2026-12-05"
     }
   }
 }

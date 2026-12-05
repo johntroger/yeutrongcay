@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import { useParams, useSearchParams, Link, Navigate } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import { useSEO } from '../../utils/useSEO.ts';
@@ -31,7 +31,8 @@ import {
   Hammer,
   Recycle,
   Wheat,
-  Cpu
+  Cpu,
+  Search
 } from 'lucide-react';
 
 interface MonetizationCategoryPageProps {
@@ -83,6 +84,10 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const activeSlug = propSlug || paramSlug;
   const { isEn } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
+  const topicButtonsRef = useRef<HTMLDivElement>(null);
+  const isSmartAgri = activeSlug === 'nong-nghiep-thong-minh';
+  const searchQuery = isSmartAgri ? searchParams.get('q') || '' : '';
+  const normalizeSearch = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
 
   const category: CategoryDefinition | undefined = useMemo(() => {
     return activeSlug ? getCategoryBySlug(activeSlug) : undefined;
@@ -100,9 +105,28 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
     return allArticles.filter((art) => !art.isPillar);
   }, [allArticles]);
   const selectedGroup = category?.subcategories?.find(group => group.slug === searchParams.get('topic'));
-  const visibleArticles = selectedGroup
+  useEffect(() => {
+    if (!isSmartAgri) return;
+    const list = topicButtonsRef.current;
+    const selected = list?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (list && selected && list.scrollWidth > list.clientWidth) {
+      list.scrollLeft += selected.getBoundingClientRect().left - list.getBoundingClientRect().left - (list.clientWidth - selected.offsetWidth) / 2;
+    }
+  }, [isSmartAgri, selectedGroup?.slug]);
+  const topicArticles = selectedGroup
     ? subArticles.filter(article => article.subcategorySlug === selectedGroup.slug)
     : subArticles;
+  const searchTerms = normalizeSearch(searchQuery.trim()).split(/\s+/).filter(Boolean);
+  const visibleArticles = topicArticles.filter(article => {
+    const searchable = normalizeSearch([article.titleVi, article.titleEn, article.subtitleVi, article.subtitleEn, article.excerptVi, article.excerptEn, ...article.tags].join(' '));
+    return searchTerms.every(term => searchable.includes(term));
+  });
+  const setSearchQuery = (value: string) => {
+    const next = new URLSearchParams(searchParams);
+    if (value) next.set('q', value);
+    else next.delete('q');
+    setSearchParams(next, { replace: true, preventScrollReset: true });
+  };
   const selectGroup = (slug?: string) => {
     const next = new URLSearchParams(searchParams);
     if (slug) next.set('topic', slug);
@@ -353,37 +377,49 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
 
       {/* 5. SUB-ARTICLES GRID */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        <div className="mb-6 flex items-center justify-between">
+        <div className="mb-6 flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
           <div>
-            <div className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
+            {!isSmartAgri && <div className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
               {isEn ? 'Specialized Guides' : 'Bộ Bài Viết Con Chuyên Sâu'}
-            </div>
+            </div>}
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {isEn ? 'Hands-on SOPs & Practical Execution' : 'Cẩm Nang Thực Hành & Quy Trình SOP Chi Tiết'}
+              {isSmartAgri ? (isEn ? 'Smart agriculture practical guides' : 'Kho bài thực hành Nông nghiệp thông minh') : (isEn ? 'Hands-on SOPs & Practical Execution' : 'Cẩm Nang Thực Hành & Quy Trình SOP Chi Tiết')}
             </h2>
+            {isSmartAgri && <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{isEn ? 'Explore watering, sensors, microclimate, hydroponics and garden records.' : 'Chọn chủ đề về tưới, cảm biến, vi khí hậu, thủy canh và nhật ký vườn.'}</p>}
           </div>
+          {isSmartAgri && <label className="relative block w-full lg:max-w-sm">
+            <span className="sr-only">{isEn ? 'Search practical guides' : 'Tìm bài thực hành'}</span>
+            <Search aria-hidden="true" className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-emerald-700 dark:text-emerald-400" />
+            <input type="search" value={searchQuery} onChange={event => setSearchQuery(event.target.value)}
+              aria-controls="guide-results" placeholder={isEn ? 'Search watering, pH, sensors…' : 'Tìm bài: tưới, pH, cảm biến…'}
+              className="min-h-11 w-full rounded-xl border border-slate-300 bg-white py-2.5 pl-10 pr-3 text-sm text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-700/20 dark:border-slate-600 dark:bg-slate-900 dark:text-white" />
+          </label>}
         </div>
 
         {category.subcategories && (
           <div className="mb-7">
-            <div role="group" aria-label={isEn ? 'Guide topics' : 'Chuyên mục nhỏ'} className={category.slug === 'vuon-uom-nhan-giong' ? 'flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible' : 'flex flex-wrap gap-2'}>
+            <div ref={topicButtonsRef} role="group" aria-label={isEn ? 'Guide topics' : 'Chuyên mục nhỏ'} className={isSmartAgri || category.slug === 'vuon-uom-nhan-giong' ? 'flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible' : 'flex flex-wrap gap-2'}>
               {[{ slug: '', titleVi: 'Tất cả', titleEn: 'All guides' }, ...category.subcategories].map(group => (
                 <button key={group.slug} type="button" aria-pressed={group.slug === (selectedGroup?.slug || '')}
                   aria-controls="guide-results"
                   onClick={() => selectGroup(group.slug)}
-                  className={`${category.slug === 'vuon-uom-nhan-giong' ? 'shrink-0 whitespace-nowrap ' : ''}px-4 py-2.5 rounded-xl text-sm font-semibold border transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 ${group.slug === (selectedGroup?.slug || '') ? 'bg-emerald-800 text-white border-emerald-800 dark:bg-emerald-600 dark:border-emerald-600' : 'bg-white text-slate-700 border-slate-300 hover:border-emerald-600 dark:bg-slate-900 dark:text-slate-200 dark:border-slate-600'}`}>
+                  className={`${isSmartAgri || category.slug === 'vuon-uom-nhan-giong' ? 'shrink-0 whitespace-nowrap ' : ''}px-4 py-2.5 rounded-xl text-sm font-semibold border transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 ${group.slug === (selectedGroup?.slug || '') ? 'bg-emerald-800 text-white border-emerald-800 dark:bg-emerald-600 dark:border-emerald-600' : 'bg-white text-slate-700 border-slate-300 hover:border-emerald-600 dark:bg-slate-900 dark:text-slate-200 dark:border-slate-600'}`}>
                   {isEn ? group.titleEn : group.titleVi}{' '}
                   <span className="opacity-80">({group.slug ? subArticles.filter(article => article.subcategorySlug === group.slug).length : subArticles.length})</span>
                 </button>
               ))}
             </div>
             <p role="status" className="mt-4 text-sm text-slate-600 dark:text-slate-300">
-              {selectedGroup ? (isEn ? selectedGroup.descriptionEn : selectedGroup.descriptionVi) : (isEn ? 'Start with the overview above, then choose a topic for your next growing batch.' : 'Bắt đầu từ cẩm nang tổng quan phía trên, rồi chọn nhóm bài cho mẻ trồng tiếp theo.')}
+              {selectedGroup ? (isEn ? selectedGroup.descriptionEn : selectedGroup.descriptionVi) : (isSmartAgri ? (isEn ? 'Choose a topic or search by the task you want to do.' : 'Chọn nhóm bài hoặc tìm theo việc bạn muốn làm.') : (isEn ? 'Start with the overview above, then choose a topic for your next growing batch.' : 'Bắt đầu từ cẩm nang tổng quan phía trên, rồi chọn nhóm bài cho mẻ trồng tiếp theo.'))}
               {' '}{visibleArticles.length} {isEn ? 'guides shown.' : 'bài đang hiển thị.'}
             </p>
           </div>
         )}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6" id="guide-results">
+          {isSmartAgri && visibleArticles.length === 0 && <div className="col-span-full rounded-xl border border-slate-200 p-6 text-slate-600 dark:border-slate-700 dark:text-slate-300">
+            <p>{isEn ? 'No guides match this topic and search. Try a shorter term or choose All guides.' : 'Chưa có bài khớp nhóm và từ khóa này. Thử từ khóa ngắn hơn hoặc chọn Tất cả.'}</p>
+            <button type="button" onClick={() => { const next = new URLSearchParams(searchParams); next.delete('q'); next.delete('topic'); setSearchParams(next, { preventScrollReset: true }); }} className="mt-3 rounded px-2 py-2 font-semibold text-emerald-800 underline focus-visible:outline focus-visible:outline-2 dark:text-emerald-300">{isEn ? 'Clear filters' : 'Xóa bộ lọc'}</button>
+          </div>}
           {visibleArticles.map((article) => (
             <article
               key={article.id}
@@ -394,7 +430,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                 <div className="relative h-48 overflow-hidden bg-slate-100 dark:bg-slate-800">
                   <img
                     src={article.coverImage}
-                    alt={isEn ? article.titleEn : article.titleVi}
+                    alt={isEn ? article.coverImageAltEn || article.titleEn : article.coverImageAltVi || article.titleVi}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
