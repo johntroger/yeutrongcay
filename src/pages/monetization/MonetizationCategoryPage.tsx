@@ -87,7 +87,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const topicButtonsRef = useRef<HTMLDivElement>(null);
   const guideHeadingRef = useRef<HTMLHeadingElement>(null);
   const isSmartAgri = activeSlug === 'nong-nghiep-thong-minh';
-  const hasPagination = isSmartAgri || activeSlug === 'vuon-uom-nhan-giong';
+  const hasPagination = isSmartAgri || activeSlug === 'vuon-uom-nhan-giong' || activeSlug === 'che-bien-sau-duoc-lieu';
   const searchQuery = isSmartAgri ? searchParams.get('q') || '' : '';
   const normalizeSearch = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
 
