@@ -1,5 +1,6 @@
 import { ArticleFullContent } from '../types';
 import { HERBAL_BATCH_20261204 } from './herbalBatch20261204';
+import { HERBAL_BATCH_20261205 } from './herbalBatch20261205';
 
 export const HERBAL_ARTICLES: ArticleFullContent[] = [
   {
@@ -370,4 +371,5 @@ Therefore, the **$63^\\circ - 65^\\circ\\text{Bx}$** bracket is universally reco
     relatedArticleSlugs: ['che-bien-sau-siro-tra-thao-moc', 'tu-lam-tra-tia-to-sa-chanh-say-lanh']
   },
   ...HERBAL_BATCH_20261204,
+  ...HERBAL_BATCH_20261205,
 ];
