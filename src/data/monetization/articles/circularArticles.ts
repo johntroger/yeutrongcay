@@ -1,4 +1,5 @@
 import { ArticleFullContent } from '../types';
+import { CIRCULAR_BATCH_20261205 } from './circularBatch20261205';
 
 export const CIRCULAR_ARTICLES: ArticleFullContent[] = [
   {
@@ -329,5 +330,6 @@ When kitchen organic scraps traverse the alimentary canal of *Eisenia fetida*, p
       answer: 'CAUTION: Commercial BBQ briquettes contain binders, petroleum accelerants, and toxic tars lethal to soil biomes. Only use pure natural hardwood lump charcoal thoroughly rinsed and bio-inoculated.' }
     ],
     relatedArticleSlugs: ['kinh-te-tuan-hoan-nuoi-trun-que-ban-cong', 'u-rac-nha-bep-bang-men-bokashi-khong-hoi']
-  }
+  },
+  ...CIRCULAR_BATCH_20261205,
 ];
