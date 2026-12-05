@@ -87,6 +87,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const topicButtonsRef = useRef<HTMLDivElement>(null);
   const guideHeadingRef = useRef<HTMLHeadingElement>(null);
   const isSmartAgri = activeSlug === 'nong-nghiep-thong-minh';
+  const hasPagination = isSmartAgri || activeSlug === 'vuon-uom-nhan-giong';
   const searchQuery = isSmartAgri ? searchParams.get('q') || '' : '';
   const normalizeSearch = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
 
@@ -125,11 +126,11 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const pageSize = 9;
   const pageCount = Math.max(1, Math.ceil(visibleArticles.length / pageSize));
   const requestedPage = Number(searchParams.get('page') || '1');
-  const currentPage = isSmartAgri && Number.isSafeInteger(requestedPage) && requestedPage > 0
+  const currentPage = hasPagination && Number.isSafeInteger(requestedPage) && requestedPage > 0
     ? Math.min(requestedPage, pageCount)
     : 1;
   const pageStart = (currentPage - 1) * pageSize;
-  const pageArticles = isSmartAgri ? visibleArticles.slice(pageStart, pageStart + pageSize) : visibleArticles;
+  const pageArticles = hasPagination ? visibleArticles.slice(pageStart, pageStart + pageSize) : visibleArticles;
   const pageNumbers = pageCount <= 7
     ? Array.from({ length: pageCount }, (_, index) => index + 1)
     : [...new Set([1, currentPage - 1, currentPage, currentPage + 1, pageCount])]
@@ -151,7 +152,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   };
   const selectGroup = (slug?: string) => {
     const next = new URLSearchParams(searchParams);
-    if (isSmartAgri) next.delete('page');
+    if (hasPagination) next.delete('page');
     if (slug) next.set('topic', slug);
     else next.delete('topic');
     setSearchParams(next, { preventScrollReset: true });
@@ -434,7 +435,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
             </div>
             <p role="status" className="mt-4 text-sm text-slate-600 dark:text-slate-300">
               {selectedGroup ? (isEn ? selectedGroup.descriptionEn : selectedGroup.descriptionVi) : (isSmartAgri ? (isEn ? 'Choose a topic or search by the task you want to do.' : 'Chọn nhóm bài hoặc tìm theo việc bạn muốn làm.') : (isEn ? 'Start with the overview above, then choose a topic for your next growing batch.' : 'Bắt đầu từ cẩm nang tổng quan phía trên, rồi chọn nhóm bài cho mẻ trồng tiếp theo.'))}
-              {' '}{isSmartAgri && visibleArticles.length > 0
+              {' '}{hasPagination && visibleArticles.length > 0
                 ? (isEn ? `Showing ${pageStart + 1}–${pageStart + pageArticles.length} of ${visibleArticles.length} guides.` : `Hiển thị ${pageStart + 1}–${pageStart + pageArticles.length} / ${visibleArticles.length} bài.`)
                 : `${visibleArticles.length} ${isEn ? 'guides shown.' : 'bài đang hiển thị.'}`}
             </p>
@@ -507,7 +508,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
             </article>
           ))}
         </div>
-        {isSmartAgri && pageCount > 1 && (
+        {hasPagination && pageCount > 1 && (
           <nav aria-label={isEn ? 'Guide pagination' : 'Phân trang bài viết'} className="mt-8 flex flex-wrap items-center justify-center gap-2">
             <button type="button" disabled={currentPage === 1} onClick={() => selectPage(currentPage - 1)}
               className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-slate-700 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:text-slate-200">{isEn ? 'Previous' : 'Trước'}</button>
