@@ -47,6 +47,13 @@ export const MONETIZATION_CATEGORIES: CategoryDefinition[] = [
     color: 'amber',
     pillarArticleSlug: 'che-bien-sau-siro-tra-thao-moc',
     interactiveEngineId: 'herbal-brix',
+    subcategories: [
+      { slug: 'so-che-say-bao-quan', titleVi: 'Sơ chế & bảo quản', titleEn: 'Preparation & storage', descriptionVi: 'Chọn và làm sạch nguyên liệu, theo dõi mẻ sấy và bảo quản thảo mộc khô.', descriptionEn: 'Select and clean ingredients, monitor drying batches and store dried herbs.' },
+      { slug: 'tra-thao-moc', titleVi: 'Trà thảo mộc', titleEn: 'Herbal tea', descriptionVi: 'Chọn đúng cây dùng làm thực phẩm, làm trà và thử phối hương vị theo mẻ nhỏ.', descriptionEn: 'Identify food-suitable herbs, prepare tea and trial small flavor blends.' },
+      { slug: 'siro-do-uong', titleVi: 'Siro & đồ uống', titleEn: 'Syrups & drinks', descriptionVi: 'Ghi công thức, theo dõi mẻ siro và hiểu giới hạn của Brix khi đánh giá bảo quản.', descriptionEn: 'Record recipes, monitor syrup batches and understand the limits of Brix in preservation assessment.' },
+      { slug: 'huong-thom-dung-ngoai', titleVi: 'Hương thơm & dùng ngoài', titleEn: 'Fragrance & external use', descriptionVi: 'Tìm hiểu túi thơm, sản phẩm ngâm chân và giới hạn an toàn của sản phẩm dùng ngoài.', descriptionEn: 'Explore scented sachets, foot-soak formats and safety limits for external-use products.' },
+      { slug: 'dong-goi-kinh-doanh', titleVi: 'Đóng gói & kinh doanh', titleEn: 'Packaging & business', descriptionVi: 'Chọn bao bì, quản lý từng lô và tính giá thành, điểm hòa vốn theo giả định rõ ràng.', descriptionEn: 'Choose packaging, track batches and calculate unit costs and break-even with explicit assumptions.' },
+    ],
     seoKeywordsVi: [
       'cách nấu siro húng chanh',
       'siro quất đường phèn',

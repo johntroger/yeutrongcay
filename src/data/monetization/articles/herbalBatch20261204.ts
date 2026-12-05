@@ -1,6 +1,6 @@
 import { ArticleFullContent, ArticleReference, MetricItem } from '../types';
 
-// Five editorial groups use existing tags; category navigation remains a UI task.
+// Explicit subcategory slugs drive the existing topic tabs; bilingual tags remain available.
 const refs: Record<string, ArticleReference> = {
   cleaning: { title: '7 Tips for Cleaning Fruits, Vegetables', source: 'U.S. Food and Drug Administration', url: 'https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables' },
   drying: { title: 'Herbs — Drying', source: 'National Center for Home Food Preservation, University of Georgia', url: 'https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/' },
@@ -52,6 +52,7 @@ const body = (rows: [string, string, string, string][]) => ({
 export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   guide({
     slug: 'so-che-thao-moc-ghi-chep-lo',
+    subcategorySlug: 'so-che-say-bao-quan',
     titleVi: 'Từ vườn đến khay sấy: chọn, làm sạch và ghi chép lô thảo mộc',
     titleEn: 'From Garden to Drying Tray: Sort, Clean and Record a Herb Batch',
     subtitleVi: 'Một lô nguyên liệu rõ nguồn giúp tìm lại nguyên nhân khi chất lượng thay đổi',
@@ -91,6 +92,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'phoi-hay-say-thao-moc',
+    subcategorySlug: 'so-che-say-bao-quan',
     titleVi: 'Phơi hay dùng máy sấy thảo mộc? Chọn theo nguyên liệu và thời tiết',
     titleEn: 'Air-Dry or Dehydrate Herbs? Match the Method to Material and Weather',
     subtitleVi: 'So sánh khả năng kiểm soát, hao hụt và chi phí của một mẻ nhỏ',
@@ -136,6 +138,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'tra-bac-ha-luc-say-kho',
+    subcategorySlug: 'tra-thao-moc',
     titleVi: 'Làm trà bạc hà lục từ vườn nhà: chọn đúng cây, sấy và giữ hương',
     titleEn: 'Garden Spearmint Tea: Identify, Dry and Protect the Aroma',
     subtitleVi: 'Bắt đầu với Mentha spicata dùng trong ẩm thực, không đánh đồng với tinh dầu',
@@ -175,6 +178,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'phoi-tra-thao-moc-thu-me-nho',
+    subcategorySlug: 'tra-thao-moc',
     titleVi: 'Cách phối trà thảo mộc: thử mẻ nhỏ và ghi lại hương, vị, màu nước',
     titleEn: 'Blending Herbal Tea: Small Trials for Aroma, Flavor and Color',
     subtitleVi: 'Thay một biến mỗi lần để tìm công thức có thể lặp lại',
@@ -214,6 +218,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'siro-gung-pha-do-uong',
+    subcategorySlug: 'siro-do-uong',
     titleVi: 'Làm siro gừng pha đồ uống: chuẩn hóa một mẻ nhỏ theo khối lượng',
     titleEn: 'Culinary Ginger Syrup: Standardize a Small Batch by Weight',
     subtitleVi: 'Một công thức thử vị dùng trong ngày, không phải siro thuốc hoặc công thức để ngoài lâu',
@@ -253,6 +258,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'do-brix-siro-thao-moc',
+    subcategorySlug: 'siro-do-uong',
     titleVi: 'Độ Brix nói gì về siro thảo mộc và cần kiểm tra thêm những gì?',
     titleEn: 'What Brix Tells You about Herbal Syrup—and What Else Needs Checking',
     subtitleVi: 'Đo tính nhất quán của dịch, đồng thời hiểu giới hạn của khúc xạ kế',
@@ -300,6 +306,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'tui-thom-vo-cam-thao-moc-kho',
+    subcategorySlug: 'huong-thom-dung-ngoai',
     titleVi: 'Làm túi thơm từ vỏ cam và thảo mộc khô: chọn nguyên liệu, phối hương, đóng túi',
     titleEn: 'Dried Orange Peel and Herb Sachets: Select, Blend and Pack',
     subtitleVi: 'Một sản phẩm tạo hương thủ công, phân biệt rõ với trà và thuốc',
@@ -339,6 +346,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'tui-thao-moc-va-muoi-ngam-chan',
+    subcategorySlug: 'huong-thom-dung-ngoai',
     titleVi: 'Túi thảo mộc ngâm chân và muối ngâm chân: khác nhau ở đâu?',
     titleEn: 'Herbal Foot-Soak Pouches and Bath Salts: What Is Different?',
     subtitleVi: 'So sánh dạng đóng gói, bã sau dùng và giới hạn an toàn trước khi phát triển sản phẩm',
@@ -386,6 +394,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'dong-goi-tra-thao-moc-quan-ly-lo',
+    subcategorySlug: 'dong-goi-kinh-doanh',
     titleVi: 'Đóng gói trà và thảo mộc khô: chọn túi, hũ và quản lý từng lô',
     titleEn: 'Packaging Dried Herbal Tea: Choose Pouches, Jars and Batch Records',
     subtitleVi: 'Bao bì cần bảo vệ nguyên liệu và giúp tìm lại nguồn của từng gói',
@@ -431,6 +440,7 @@ export const HERBAL_BATCH_20261204: ArticleFullContent[] = [
   }),
   guide({
     slug: 'gia-thanh-tra-thao-moc-hoa-von',
+    subcategorySlug: 'dong-goi-kinh-doanh',
     titleVi: 'Một gói trà thảo mộc thực sự tốn bao nhiêu? Tính giá thành và điểm hòa vốn',
     titleEn: 'What Does a Herbal Tea Pack Really Cost? Unit Costs and Break-Even',
     subtitleVi: 'Mô phỏng 100 gói 20 g với giá giả định, gồm công lao động và chi phí bán hàng',

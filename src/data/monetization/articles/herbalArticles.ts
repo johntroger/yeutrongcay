@@ -192,6 +192,7 @@ Therefore, the **$63^\\circ - 65^\\circ\\text{Bx}$** bracket is universally reco
   {
     id: 'art-herbal-sub1',
     slug: 'cach-nau-siro-hung-chanh-quat-duong-phen',
+    subcategorySlug: 'siro-do-uong',
     categorySlug: 'che-bien-sau-duoc-lieu',
     titleVi: 'Công Thức Nấu Siro Húng Chanh Quất Đường Phèn Chuẩn Dược Liệu Trị Ho Cho Trẻ Nhỏ',
     titleEn: 'Pediatric Herbal Cough Syrup: Cuban Oregano, Calamansi & Pure Rock Sugar Recipe',
@@ -251,6 +252,7 @@ Therefore, the **$63^\\circ - 65^\\circ\\text{Bx}$** bracket is universally reco
   {
     id: 'art-herbal-sub2',
     slug: 'tu-lam-tra-tia-to-sa-chanh-say-lanh',
+    subcategorySlug: 'tra-thao-moc',
     categorySlug: 'che-bien-sau-duoc-lieu',
     titleVi: 'Quy Trình Tự Làm Trà Tía Tô Sả Chanh Túi Lọc Sấy Mộc Giữ Trọn Dược Tính Tại Nhà',
     titleEn: 'DIY Cold-Dried Perilla & Lemongrass Tea Bags: Preserving Essential Oils at Home',
@@ -310,6 +312,7 @@ Therefore, the **$63^\\circ - 65^\\circ\\text{Bx}$** bracket is universally reco
   {
     id: 'art-herbal-sub3',
     slug: 'muoi-ngam-chan-thao-duoc-dinh-lang-la-lot',
+    subcategorySlug: 'huong-thom-dung-ngoai',
     categorySlug: 'che-bien-sau-duoc-lieu',
     titleVi: 'Tự Làm Muối Khoáng Ngâm Chân Dược Liệu Đinh Lăng Lá Lốt Giúp Ngủ Sâu & Giảm Đau Khớp',
     titleEn: 'Crafting Botanical Foot Soak Salts: Dinh Lang, Wild Betel & Epsom Mineral Blend',
