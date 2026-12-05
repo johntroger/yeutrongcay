@@ -16,6 +16,13 @@ export const MONETIZATION_CATEGORIES: CategoryDefinition[] = [
     color: 'emerald',
     pillarArticleSlug: 'nhan-giong-ban-cong-micro-nursery',
     interactiveEngineId: 'substrate-mixer',
+    subcategories: [
+      { slug: 'bat-dau-vuon-uom', titleVi: 'Bắt đầu vườn ươm', titleEn: 'Getting started', descriptionVi: 'Chọn cách nhân giống và bố trí góc ươm cho lô cây đầu tiên.', descriptionEn: 'Choose a propagation method and prepare a nursery space for your first batch.' },
+      { slug: 'ky-thuat-nhan-giong', titleVi: 'Kỹ thuật nhân giống', titleEn: 'Propagation techniques', descriptionVi: 'So sánh giâm nước, giâm giá thể và thực hành tách bụi, tách cây con.', descriptionEn: 'Compare water and medium rooting and learn division and plantlet propagation.' },
+      { slug: 'nhan-giong-tung-cay', titleVi: 'Nhân giống từng cây', titleEn: 'Plant-by-plant guides', descriptionVi: 'Chọn vật liệu và chăm hom, cành chiết theo từng loài cây.', descriptionEn: 'Select material and care for cuttings and layers according to the plant species.' },
+      { slug: 'cham-soc-cay-giong', titleVi: 'Chăm sóc cây giống', titleEn: 'Young plant care', descriptionVi: 'Phòng chết rạp, sang chậu và dưỡng cây sau ra rễ.', descriptionEn: 'Prevent damping-off, pot rooted cuttings and help young plants establish.' },
+      { slug: 'kinh-doanh-cay-giong', titleVi: 'Kinh doanh cây giống', titleEn: 'Nursery business', descriptionVi: 'Tính đủ chi phí, hao hụt và thử đầu ra trước khi tăng số lượng.', descriptionEn: 'Account for costs and losses and test demand before increasing production.' },
+    ],
     seoKeywordsVi: [
       'nhân giống cây ban công',
       'giâm cành đinh lăng nếp',

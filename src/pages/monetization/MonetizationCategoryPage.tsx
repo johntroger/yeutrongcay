@@ -366,11 +366,12 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
 
         {category.subcategories && (
           <div className="mb-7">
-            <div role="group" aria-label={isEn ? 'Guide topics' : 'Chuyên mục nhỏ'} className="flex flex-wrap gap-2">
+            <div role="group" aria-label={isEn ? 'Guide topics' : 'Chuyên mục nhỏ'} className={category.slug === 'vuon-uom-nhan-giong' ? 'flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible' : 'flex flex-wrap gap-2'}>
               {[{ slug: '', titleVi: 'Tất cả', titleEn: 'All guides' }, ...category.subcategories].map(group => (
                 <button key={group.slug} type="button" aria-pressed={group.slug === (selectedGroup?.slug || '')}
+                  aria-controls="guide-results"
                   onClick={() => selectGroup(group.slug)}
-                  className={`px-4 py-2.5 rounded-xl text-sm font-semibold border transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 ${group.slug === (selectedGroup?.slug || '') ? 'bg-emerald-800 text-white border-emerald-800 dark:bg-emerald-600 dark:border-emerald-600' : 'bg-white text-slate-700 border-slate-300 hover:border-emerald-600 dark:bg-slate-900 dark:text-slate-200 dark:border-slate-600'}`}>
+                  className={`${category.slug === 'vuon-uom-nhan-giong' ? 'shrink-0 whitespace-nowrap ' : ''}px-4 py-2.5 rounded-xl text-sm font-semibold border transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 ${group.slug === (selectedGroup?.slug || '') ? 'bg-emerald-800 text-white border-emerald-800 dark:bg-emerald-600 dark:border-emerald-600' : 'bg-white text-slate-700 border-slate-300 hover:border-emerald-600 dark:bg-slate-900 dark:text-slate-200 dark:border-slate-600'}`}>
                   {isEn ? group.titleEn : group.titleVi}{' '}
                   <span className="opacity-80">({group.slug ? subArticles.filter(article => article.subcategorySlug === group.slug).length : subArticles.length})</span>
                 </button>

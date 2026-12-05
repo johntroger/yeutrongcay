@@ -1,6 +1,6 @@
 import { ArticleFullContent, ArticleReference, MetricItem } from '../types';
 
-// Editorial groups use existing tags until the category UI supports subcategories.
+// Stable subcategory slugs power the topic filters; existing editorial tags remain searchable.
 const refs: Record<string, ArticleReference> = {
   propagation: { title: 'Extension Gardener Handbook: 13. Propagation', source: 'NC State Extension', url: 'https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation' },
   houseplants: { title: 'Propagating Houseplants', source: 'Iowa State University Extension and Outreach', url: 'https://yardandgarden.extension.iastate.edu/how-to/propagating-houseplants' },
@@ -50,6 +50,7 @@ const faq = (rows: [string, string, string, string][]) => ({
 export const NURSERY_BATCH_20261204: ArticleFullContent[] = [
   guide({
     slug: 'chon-phuong-phap-nhan-giong',
+    subcategorySlug: 'bat-dau-vuon-uom',
     titleVi: 'Gieo hạt, giâm cành, chiết hay tách bụi: chọn cách nhân giống phù hợp',
     titleEn: 'Seeds, Cuttings, Air Layering or Division: Choose a Propagation Method',
     subtitleVi: 'Bắt đầu từ loài cây và mục đích sử dụng, rồi mới chọn dụng cụ',
@@ -132,6 +133,7 @@ Starting cuttings are not saleable plants. Rooting, potting, growing on and reje
   }),
   guide({
     slug: 'bo-tri-goc-vuon-uom-tai-nha',
+    subcategorySlug: 'bat-dau-vuon-uom',
     titleVi: 'Bố trí góc vườn ươm tại nhà: khu cây mẹ, khay ươm và chỗ dưỡng cây con',
     titleEn: 'Set Up a Home Nursery: Mother Plants, Propagation and Growing-On Space',
     subtitleVi: 'Một checklist bố trí và vệ sinh dành cho không gian nhỏ',
@@ -212,6 +214,7 @@ Low stable shelves and clear access make work easier. For balconies, consult bui
   }),
   guide({
     slug: 'giam-canh-trong-nuoc-hay-gia-the',
+    subcategorySlug: 'ky-thuat-nhan-giong',
     titleVi: 'Giâm cành trong nước hay giá thể: khi nào nên chọn cách nào?',
     titleEn: 'Root Cuttings in Water or Growing Medium: Which Should You Choose?',
     subtitleVi: 'So sánh cách theo dõi, công chăm và bước chuyển sang chậu',
@@ -294,6 +297,7 @@ Also record water-changing or moisture-checking time, space occupied and discard
   }),
   guide({
     slug: 'tach-bui-tach-cay-con',
+    subcategorySlug: 'ky-thuat-nhan-giong',
     titleVi: 'Tách bụi và tách cây con: nhân giống lan ý, lưỡi hổ và lan chi',
     titleEn: 'Division and Plantlets: Propagate Peace Lily, Snake Plant and Spider Plant',
     subtitleVi: 'Nhìn cấu trúc chồi và rễ trước khi chia một chậu thành nhiều cây',
@@ -372,6 +376,7 @@ Label each pot with the parent and separation date. Monitor stability, basal tis
   }),
   guide({
     slug: 'giam-canh-hung-chanh',
+    subcategorySlug: 'nhan-giong-tung-cay',
     titleVi: 'Cách giâm húng chanh tại nhà: chọn hom, giữ ẩm và sang chậu',
     titleEn: 'Propagate Cuban Oregano at Home: Cuttings, Moisture and Potting',
     subtitleVi: 'Hướng dẫn cho Coleus amboinicus, còn gặp tên Plectranthus amboinicus',
@@ -450,6 +455,7 @@ After potting, record leaf retention, stability and continued growth under ordin
   }),
   guide({
     slug: 'nhan-giong-trau-ba-bang-dot-than',
+    subcategorySlug: 'nhan-giong-tung-cay',
     titleVi: 'Nhân giống trầu bà bằng đốt thân: chọn mắt và chuyển cây sang chậu',
     titleEn: 'Propagate Golden Pothos from Stem Nodes and Establish It in a Pot',
     subtitleVi: 'Phân biệt hom có mắt với một chiếc lá rời',
@@ -530,6 +536,7 @@ Record cutting, first-root and potting dates separately. Before handover, check 
   }),
   guide({
     slug: 'phong-benh-chet-rap-cay-con',
+    subcategorySlug: 'cham-soc-cay-giong',
     titleVi: 'Cây con đổ rạp, thối gốc trong khay ươm: nhận biết và phòng bệnh chết rạp',
     titleEn: 'Collapsed Seedlings and Rotted Stem Bases: Recognize and Prevent Damping-Off',
     subtitleVi: 'Ưu tiên phòng bệnh và tách nguồn lây, không chẩn đoán tác nhân chỉ bằng ảnh',
@@ -608,6 +615,7 @@ This guide prescribes no pesticide or universal active-ingredient dose. For cont
   }),
   guide({
     slug: 'sang-chau-duong-cay-sau-ra-re',
+    subcategorySlug: 'cham-soc-cay-giong',
     titleVi: 'Cành giâm đã ra rễ: khi nào sang chậu và cách dưỡng cây sau chuyển chậu',
     titleEn: 'Your Cutting Has Roots: When to Pot It and How to Help It Establish',
     subtitleVi: 'Quyết định theo bộ rễ và trạng thái cây, không chỉ theo lịch',
@@ -686,6 +694,7 @@ This is an internal checklist, not nursery certification. Tell the recipient whe
   }),
   guide({
     slug: 'tinh-gia-thanh-cay-giong',
+    subcategorySlug: 'kinh-doanh-cay-giong',
     titleVi: 'Tính giá thành một cây giống: đừng bỏ sót hao hụt và công chăm sóc',
     titleEn: 'Calculate the Cost of a Young Plant: Include Losses and Your Labor',
     subtitleVi: 'Một ví dụ giả định bằng VND cho một lô thử, không phải bảng giá thị trường',
@@ -768,6 +777,7 @@ Do not advertise 32 acceptable plants from 40 cuttings as a general success rate
   }),
   guide({
     slug: 'ban-lo-cay-giong-dau-tien',
+    subcategorySlug: 'kinh-doanh-cay-giong',
     titleVi: 'Bán lô cây giống đầu tiên: thử nhu cầu, nhận đơn và giao cây tại địa phương',
     titleEn: 'Sell Your First Batch of Young Plants: Test Demand and Arrange Local Handover',
     subtitleVi: 'Từ mô tả đúng cây đến phản hồi sau giao, bắt đầu bằng lô nhỏ',
