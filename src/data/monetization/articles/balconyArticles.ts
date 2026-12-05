@@ -1,5 +1,6 @@
 import { ArticleFullContent } from '../types';
 import { BALCONY_BATCH_20261204 } from './balconyBatch20261204';
+import { BALCONY_BATCH_20261205 } from './balconyBatch20261205';
 
 export const BALCONY_ARTICLES: ArticleFullContent[] = [
   {
@@ -341,4 +342,5 @@ Our **"Urban Balcony Living Apothecary"** package addresses these headaches comp
     relatedArticleSlugs: ['dich-vu-setup-tu-thuoc-ban-cong', 'trong-cay-ban-cong-huong-tay-chiu-nang-gat']
   },
   ...BALCONY_BATCH_20261204,
+  ...BALCONY_BATCH_20261205,
 ];
