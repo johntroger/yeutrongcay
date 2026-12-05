@@ -1,6 +1,12 @@
 import { ArticleFullContent, ArticleReference } from '../types';
 
 export const MICROGREENS_REFS: Record<string, ArticleReference> = {
+  vt: { title: 'Introduction to Microgreen Production in Indoor Vertical Farms and Greenhouses', source: 'Virginia Cooperative Extension / Virginia Tech', url: 'https://www.pubs.ext.vt.edu/SPES/spes-756.html' },
+  maryland: { title: 'Growing Microgreens and Baby Greens Indoors', source: 'University of Maryland Extension', url: 'https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors' },
+  mississippi: { title: 'Growing Microgreens for the Mississippi Gardener', source: 'Mississippi State University Extension', url: 'https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener' },
+  hygiene: { title: 'Microgreens and Produce Safety', source: 'University of Nevada, Reno Extension', url: 'https://extension.unr.edu/4h/pub.aspx?PubID=3468' },
+  postharvest: { title: 'Post-Harvesting Handling', source: 'Cornell Small Farms Program — Harvest to Market Guide', url: 'https://smallfarms.cornell.edu/resources/harvest-to-market-guide/post-harvesting-handling/' },
+  channels: { title: 'Strategic Marketing/Channel Assessment', source: 'Cornell Small Farms Program — Harvest to Market Guide', url: 'https://smallfarms.cornell.edu/resources/harvest-to-market-guide/f-strategic-marketing-channel-assessment/' },
   usu: { title: 'Grow Your Own Microgreens', source: 'Utah State University Extension', url: 'https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens' },
   florida: { title: 'Microgreens — Gardening Solutions', source: 'University of Florida IFAS Extension', url: 'https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/' },
   safety: { title: 'Sprouts and microgreens (updated July 6, 2026)', source: 'Gouvernement du Québec', url: 'https://www.quebec.ca/en/health/nutrition/food-safety-risk-prevention/food-safety/preparing-cooking-food-safely/food-handling-precautions/sprouts-microgreens' },

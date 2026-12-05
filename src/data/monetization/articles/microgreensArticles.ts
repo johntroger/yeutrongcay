@@ -1,6 +1,7 @@
 import { ArticleFullContent } from '../types';
 import { microgreensGuide as guide } from './microgreensGuide';
 import { MICROGREENS_BATCH_20261205 } from './microgreensBatch20261205';
+import { MICROGREENS_BATCH2_20261205 } from './microgreensBatch2_20261205';
 
 // Retain existing IDs, routes and pillar identity while correcting unsupported claims.
 export const MICROGREENS_ARTICLES: ArticleFullContent[] = [
@@ -105,4 +106,5 @@ export const MICROGREENS_ARTICLES: ArticleFullContent[] = [
     ], safety: ['Không quảng bá sprouts sống cho trẻ nhỏ. Gợi ý kinh doanh không phải cam kết lợi nhuận hay kết luận pháp lý; xác minh yêu cầu áp dụng trước khi bán.', 'Do not promote raw sprouts to young children. Business guidance is not a profit promise or legal determination; check applicable requirements before selling.'], sources: ['budget', 'safety', 'fda'], related: ['tinh-gia-thanh-hop-microgreens', 'thu-hoach-bao-quan-microgreens', 'khay-rau-mam-to-trang-mui-la'],
   }),
   ...MICROGREENS_BATCH_20261205,
+  ...MICROGREENS_BATCH2_20261205,
 ];
