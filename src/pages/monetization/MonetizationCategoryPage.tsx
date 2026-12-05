@@ -85,6 +85,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const { isEn } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
   const topicButtonsRef = useRef<HTMLDivElement>(null);
+  const guideHeadingRef = useRef<HTMLHeadingElement>(null);
   const isSmartAgri = activeSlug === 'nong-nghiep-thong-minh';
   const searchQuery = isSmartAgri ? searchParams.get('q') || '' : '';
   const normalizeSearch = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
@@ -121,14 +122,36 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
     const searchable = normalizeSearch([article.titleVi, article.titleEn, article.subtitleVi, article.subtitleEn, article.excerptVi, article.excerptEn, ...article.tags].join(' '));
     return searchTerms.every(term => searchable.includes(term));
   });
+  const pageSize = 9;
+  const pageCount = Math.max(1, Math.ceil(visibleArticles.length / pageSize));
+  const requestedPage = Number(searchParams.get('page') || '1');
+  const currentPage = isSmartAgri && Number.isSafeInteger(requestedPage) && requestedPage > 0
+    ? Math.min(requestedPage, pageCount)
+    : 1;
+  const pageStart = (currentPage - 1) * pageSize;
+  const pageArticles = isSmartAgri ? visibleArticles.slice(pageStart, pageStart + pageSize) : visibleArticles;
+  const pageNumbers = pageCount <= 7
+    ? Array.from({ length: pageCount }, (_, index) => index + 1)
+    : [...new Set([1, currentPage - 1, currentPage, currentPage + 1, pageCount])]
+      .filter(page => page >= 1 && page <= pageCount).sort((a, b) => a - b);
+  const selectPage = (page: number) => {
+    const next = new URLSearchParams(searchParams);
+    if (page > 1) next.set('page', String(page));
+    else next.delete('page');
+    setSearchParams(next, { preventScrollReset: true });
+    guideHeadingRef.current?.focus({ preventScroll: true });
+    guideHeadingRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
+  };
   const setSearchQuery = (value: string) => {
     const next = new URLSearchParams(searchParams);
+    next.delete('page');
     if (value) next.set('q', value);
     else next.delete('q');
     setSearchParams(next, { replace: true, preventScrollReset: true });
   };
   const selectGroup = (slug?: string) => {
     const next = new URLSearchParams(searchParams);
+    if (isSmartAgri) next.delete('page');
     if (slug) next.set('topic', slug);
     else next.delete('topic');
     setSearchParams(next, { preventScrollReset: true });
@@ -382,7 +405,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
             {!isSmartAgri && <div className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
               {isEn ? 'Specialized Guides' : 'Bộ Bài Viết Con Chuyên Sâu'}
             </div>}
-            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+            <h2 ref={guideHeadingRef} tabIndex={-1} className="scroll-mt-32 text-xl sm:text-2xl font-bold text-slate-900 dark:text-white focus:outline-none">
               {isSmartAgri ? (isEn ? 'Smart agriculture practical guides' : 'Kho bài thực hành Nông nghiệp thông minh') : (isEn ? 'Hands-on SOPs & Practical Execution' : 'Cẩm Nang Thực Hành & Quy Trình SOP Chi Tiết')}
             </h2>
             {isSmartAgri && <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{isEn ? 'Explore watering, sensors, microclimate, hydroponics and garden records.' : 'Chọn chủ đề về tưới, cảm biến, vi khí hậu, thủy canh và nhật ký vườn.'}</p>}
@@ -411,16 +434,18 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
             </div>
             <p role="status" className="mt-4 text-sm text-slate-600 dark:text-slate-300">
               {selectedGroup ? (isEn ? selectedGroup.descriptionEn : selectedGroup.descriptionVi) : (isSmartAgri ? (isEn ? 'Choose a topic or search by the task you want to do.' : 'Chọn nhóm bài hoặc tìm theo việc bạn muốn làm.') : (isEn ? 'Start with the overview above, then choose a topic for your next growing batch.' : 'Bắt đầu từ cẩm nang tổng quan phía trên, rồi chọn nhóm bài cho mẻ trồng tiếp theo.'))}
-              {' '}{visibleArticles.length} {isEn ? 'guides shown.' : 'bài đang hiển thị.'}
+              {' '}{isSmartAgri && visibleArticles.length > 0
+                ? (isEn ? `Showing ${pageStart + 1}–${pageStart + pageArticles.length} of ${visibleArticles.length} guides.` : `Hiển thị ${pageStart + 1}–${pageStart + pageArticles.length} / ${visibleArticles.length} bài.`)
+                : `${visibleArticles.length} ${isEn ? 'guides shown.' : 'bài đang hiển thị.'}`}
             </p>
           </div>
         )}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6" id="guide-results">
           {isSmartAgri && visibleArticles.length === 0 && <div className="col-span-full rounded-xl border border-slate-200 p-6 text-slate-600 dark:border-slate-700 dark:text-slate-300">
             <p>{isEn ? 'No guides match this topic and search. Try a shorter term or choose All guides.' : 'Chưa có bài khớp nhóm và từ khóa này. Thử từ khóa ngắn hơn hoặc chọn Tất cả.'}</p>
-            <button type="button" onClick={() => { const next = new URLSearchParams(searchParams); next.delete('q'); next.delete('topic'); setSearchParams(next, { preventScrollReset: true }); }} className="mt-3 rounded px-2 py-2 font-semibold text-emerald-800 underline focus-visible:outline focus-visible:outline-2 dark:text-emerald-300">{isEn ? 'Clear filters' : 'Xóa bộ lọc'}</button>
+            <button type="button" onClick={() => { const next = new URLSearchParams(searchParams); next.delete('q'); next.delete('topic'); next.delete('page'); setSearchParams(next, { preventScrollReset: true }); }} className="mt-3 rounded px-2 py-2 font-semibold text-emerald-800 underline focus-visible:outline focus-visible:outline-2 dark:text-emerald-300">{isEn ? 'Clear filters' : 'Xóa bộ lọc'}</button>
           </div>}
-          {visibleArticles.map((article) => (
+          {pageArticles.map((article) => (
             <article
               key={article.id}
               className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-md hover:border-emerald-300 dark:hover:border-emerald-700/60 transition-all flex flex-col justify-between group"
@@ -482,6 +507,22 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
             </article>
           ))}
         </div>
+        {isSmartAgri && pageCount > 1 && (
+          <nav aria-label={isEn ? 'Guide pagination' : 'Phân trang bài viết'} className="mt-8 flex flex-wrap items-center justify-center gap-2">
+            <button type="button" disabled={currentPage === 1} onClick={() => selectPage(currentPage - 1)}
+              className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-slate-700 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:text-slate-200">{isEn ? 'Previous' : 'Trước'}</button>
+            {pageNumbers.map((page, index) => (
+              <React.Fragment key={page}>
+                {index > 0 && page - pageNumbers[index - 1] > 1 && <span aria-hidden="true" className="px-1 text-slate-500">…</span>}
+                <button type="button" aria-label={isEn ? `Page ${page}` : `Trang ${page}`} aria-current={page === currentPage ? 'page' : undefined}
+                  onClick={() => selectPage(page)}
+                  className={`min-h-11 min-w-11 rounded-lg border px-3 text-sm font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 ${page === currentPage ? 'border-emerald-800 bg-emerald-800 text-white dark:border-emerald-600 dark:bg-emerald-600' : 'border-slate-300 bg-white text-slate-700 hover:border-emerald-600 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200'}`}>{page}</button>
+              </React.Fragment>
+            ))}
+            <button type="button" disabled={currentPage === pageCount} onClick={() => selectPage(currentPage + 1)}
+              className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-slate-700 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:text-slate-200">{isEn ? 'Next' : 'Sau'}</button>
+          </nav>
+        )}
       </section>
 
       {/* 6. CROSS-CATEGORY SILO NAVIGATION */}
