@@ -303,6 +303,9 @@ export const AdminPage: React.FC = () => {
               </label>
               <input
                 type="text"
+                name="username"
+                autoComplete="username"
+                spellCheck={false}
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 placeholder="admin"
@@ -317,6 +320,8 @@ export const AdminPage: React.FC = () => {
               </label>
               <input
                 type="password"
+                name="password"
+                autoComplete="current-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••••••"

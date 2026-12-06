@@ -9,6 +9,15 @@
     <meta name="description" content="Nền tảng sinh thái thực vật bản địa Việt Nam: Tủ thuốc xanh gia đình, cây ăn trái sân thượng, chẩn đoán bệnh lá AI 3 giây và trạm trao đổi hạt giống lân cận." />
     <meta name="keywords" content="yêu trồng cây, yeutrongcay, cây thuốc nam, thảo dược, cây ăn trái sân thượng, trồng cây ban công, chẩn đoán bệnh cây trồng, đổi cây, hạt giống" />
     <meta name="theme-color" content="#0F2E1E" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var savedTheme = localStorage.getItem('ytc_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.querySelector('meta[name="color-scheme"]').setAttribute('content', savedTheme);
+        }
+      } catch (e) {}
+    </script>
 
     <!-- Open Graph / Facebook / Zalo Preview -->
     <meta property="og:type" content="website" />

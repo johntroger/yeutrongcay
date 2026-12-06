@@ -299,6 +299,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
                 <Mail className="w-3.5 h-3.5 text-gray-400 absolute left-3 top-3 pointer-events-none" />
                 <input
                   type="email"
+                  name="email"
+                  autoComplete="username"
+                  spellCheck={false}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder={isEn ? 'Your email address...' : 'Nhập địa chỉ email...'}
@@ -312,6 +315,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
                   <Lock className="w-3.5 h-3.5 text-gray-400 absolute left-3 top-3 pointer-events-none" />
                   <input
                     type="password"
+                    name="password"
+                    autoComplete={authMode === 'signup' ? 'new-password' : 'current-password'}
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder={isEn ? 'Password (min 6 chars)...' : 'Mật khẩu (tối thiểu 6 ký tự)...'}

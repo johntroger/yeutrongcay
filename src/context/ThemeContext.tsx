@@ -34,7 +34,15 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       root.classList.remove('dark');
       root.style.colorScheme = 'light';
     }
-    localStorage.setItem('ytc_theme', theme);
+    const metaColorScheme = document.querySelector('meta[name="color-scheme"]');
+    if (metaColorScheme) {
+      metaColorScheme.setAttribute('content', theme);
+    }
+    try {
+      localStorage.setItem('ytc_theme', theme);
+    } catch {
+      // Bỏ qua nếu trình duyệt chặn storage
+    }
   }, [theme]);
 
   const toggleTheme = () => {

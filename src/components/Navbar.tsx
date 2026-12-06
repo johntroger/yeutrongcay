@@ -281,6 +281,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               }}
               onKeyDown={(e) => {
                 if (e.key === 'Enter') {
+                  if (e.nativeEvent.isComposing || e.keyCode === 229) {
+                    return;
+                  }
                   setIsSearchFocused(false);
                   if (location.pathname !== '/') {
                     navigate('/');
@@ -1042,6 +1045,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               }}
               onKeyDown={(e) => {
                 if (e.key === 'Enter') {
+                  if (e.nativeEvent.isComposing || e.keyCode === 229) {
+                    return;
+                  }
                   setIsSearchFocused(false);
                   if (location.pathname !== '/') {
                     navigate('/');
