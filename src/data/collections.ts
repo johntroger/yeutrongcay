@@ -216,6 +216,33 @@ export const PLANT_COLLECTIONS: PlantCollection[] = [
     ],
     companion_planting_tip: 'Bố trí các chậu cây dọc theo lối đi, cửa sổ và cửa ban công phòng ngủ nơi gió lùa để tinh dầu khuếch tán vào nhà.',
     companion_planting_tip_en: 'Line windowsills, balcony doorways, and hallways with aromatic pots so drafts waft bug-deterring fragrances inside.'
+  },
+  {
+    id: 'col-09',
+    slug: 'bo-cay-da-dung-vuon-rung',
+    title: 'Bộ Cây Đa Dụng & Vườn Rừng Bền Vững (ICRAF)',
+    title_en: 'Multipurpose Trees & Food Forest Collection (ICRAF)',
+    subtitle: 'Cố định đạm, chắn gió, giữ đất kết hợp thu hoạch hạt, tinh dầu & dược liệu',
+    subtitle_en: 'Nitrogen-fixing, windbreak & soil-building trees yielding nuts, oils & NTFPs',
+    description: 'Tuyển tập các loài cây thân gỗ và cây bụi đa dụng theo chuẩn ICRAF kết nối từ BĐS Đa Dụng tới Vườn Rừng 5 tầng: vừa cung cấp sản phẩm kinh tế ngắn-dài hạn vừa tái tạo đất và điều hòa vi khí hậu.',
+    description_en: 'Curated ICRAF-aligned multipurpose trees and shrubs linking multi-use estates with five-strata food forests: delivering diversified yields while rebuilding soil and microclimates.',
+    icon: '🌳',
+    badge: 'ICRAF MPTS',
+    badge_en: 'Agroforestry MPTS',
+    themeColor: 'teal',
+    plantIds: ['mpts-01', 'mpts-02', 'mpts-03', 'mpts-04', 'mpts-06', 'mpts-08', 'mpts-12', 'mpts-14', 'mpts-15', 'mpts-16', 'herb-10', 'herb-86', 'herb-83', 'fruit-33', 'orn-22'],
+    benefits: [
+      'Cộng sinh cố định đạm sinh học & bơm khoáng tầng sâu lên lớp đất mặt',
+      'Tạo hàng rào sống, đai chắn gió bão và băng xanh cản lửa tự nhiên',
+      'Đa dạng hóa dòng tiền ngắn – trung – dài hạn trên cùng một diện tích đất'
+    ],
+    benefits_en: [
+      'Symbiotic nitrogen fixation and deep subsoil mineral cycling',
+      'Living farm fences, storm windbreaks, and natural green firebreaks',
+      'Multi-horizon revenue streams across short, medium, and long rotations'
+    ],
+    companion_planting_tip: 'Bố trí tầng vượt tán (Giổi xanh, Trám) kết hợp tầng trung chắn gió (Mắc ca, Quế) và băng đồng mức cố định đạm (Đậu triều, Đỗ mai, Cốt khí) theo chuẩn Permaculture.',
+    companion_planting_tip_en: 'Pair emergent canopy trees (Magnolia, Canarium) with windbreak rows (Macadamia, Cinnamon) and nitrogen-fixing contour hedges (Pigeon pea, Gliricidia, Tephrosia).'
   }
 ];
 
@@ -267,7 +294,13 @@ export const SUBCATEGORIES: SubCategory[] = [
   // Forest (Rừng & Khu Sinh Thái)
   { id: 'rung-nguyen-sinh', category: 'forest', name: 'Rừng Nguyên Sinh & Vườn Quốc Gia', name_en: 'Primary Forests & National Parks', icon: '🌲', description: 'Hệ sinh thái cổ thụ nghìn năm và đa dạng sinh học cốt lõi', description_en: 'Ancient primeval forest canopies and core biodiversity sanctuaries' },
   { id: 'khu-bao-ton-sinh-thai', category: 'forest', name: 'Khu Dự Trữ Sinh Quyển & Bảo Tồn', name_en: 'Biosphere Reserves', icon: '🏞️', description: 'Các vùng sinh thái đệm, rạn san hô và hành lang bảo tồn động thực vật', description_en: 'Buffer conservation corridors, marine sanctuaries, and protected biomes' },
-  { id: 'vung-ngap-nuoc-rung-ngap-man', category: 'forest', name: 'Rừng Ngập Mặn & Vùng Ngập Nước', name_en: 'Mangroves & Wetland Biomes', icon: '🦀', description: 'Lá chắn sóng xanh, đầm lầy Ramsar và bể hấp thụ carbon khổng lồ', description_en: 'Coastal green tidal shields, Ramsar wetlands, and blue carbon sinks' }
+  { id: 'vung-ngap-nuoc-rung-ngap-man', category: 'forest', name: 'Rừng Ngập Mặn & Vùng Ngập Nước', name_en: 'Mangroves & Wetland Biomes', icon: '🦀', description: 'Lá chắn sóng xanh, đầm lầy Ramsar và bể hấp thụ carbon khổng lồ', description_en: 'Coastal green tidal shields, Ramsar wetlands, and blue carbon sinks' },
+
+  // Multipurpose (Cây Đa Dụng - ICRAF MPTS)
+  { id: 'co-dinh-dam-cai-tao-dat', category: 'multipurpose', name: 'Cố Định Đạm & Cải Tạo Đất', name_en: 'Nitrogen-Fixing & Soil Builders', icon: '🌱', description: 'Cộng sinh cố định đạm, cắt tỉa tủ gốc phân xanh và chống xói mòn đất dốc', description_en: 'Symbiotic N₂ fixers for chop-and-drop mulch and contour slope protection' },
+  { id: 'lam-san-ngoai-go-duoc-lieu', category: 'multipurpose', name: 'Lâm Sản Ngoài Gỗ & Dược Liệu Thân Gỗ', name_en: 'NTFPs, Oils & Woody Medicinals', icon: '🌿', description: 'Thu hoạch vỏ, hạt, tinh dầu, nhựa và hoa mật kết hợp giữ đất đầu nguồn', description_en: 'Sustainable bark, seed oil, essential oil, resin, and watershed canopy' },
+  { id: 'hang-rao-sinh-hoc-chan-gio', category: 'multipurpose', name: 'Hàng Rào Sinh Học & Chắn Gió', name_en: 'Living Fences & Windbreaks', icon: '🛡️', description: 'Hàng rào gai/xanh bảo vệ trang trại, đai chắn gió bão và điều hòa vi khí hậu', description_en: 'Living security hedges, storm shelterbelts, and microclimate buffers' },
+  { id: 'cay-khung-vuon-rung-sinh-khoi', category: 'multipurpose', name: 'Cây Khung Vườn Rừng & Sinh Khối', name_en: 'Canopy, Apiculture & Biomass', icon: '🌳', description: 'Tầng tán cao vườn rừng 5 tầng, cây di sản, nguồn mật ong và tích lũy carbon', description_en: 'Emergent food-forest anchors, heritage species, bee forage, and carbon sinks' }
 ];
 
 const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
@@ -629,7 +662,29 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
   'culinary-21': 'gia-vi-len-men',
 
   'forest-21': 'khu-bao-ton-sinh-thai',
-  'forest-22': 'khu-bao-ton-sinh-thai'
+  'forest-22': 'khu-bao-ton-sinh-thai',
+
+  // Multipurpose Trees & Shrubs (mpts-01..20)
+  'mpts-01': 'co-dinh-dam-cai-tao-dat',
+  'mpts-02': 'co-dinh-dam-cai-tao-dat',
+  'mpts-03': 'co-dinh-dam-cai-tao-dat',
+  'mpts-04': 'co-dinh-dam-cai-tao-dat',
+  'mpts-05': 'co-dinh-dam-cai-tao-dat',
+  'mpts-06': 'lam-san-ngoai-go-duoc-lieu',
+  'mpts-07': 'lam-san-ngoai-go-duoc-lieu',
+  'mpts-08': 'lam-san-ngoai-go-duoc-lieu',
+  'mpts-09': 'lam-san-ngoai-go-duoc-lieu',
+  'mpts-10': 'lam-san-ngoai-go-duoc-lieu',
+  'mpts-11': 'hang-rao-sinh-hoc-chan-gio',
+  'mpts-12': 'hang-rao-sinh-hoc-chan-gio',
+  'mpts-13': 'hang-rao-sinh-hoc-chan-gio',
+  'mpts-14': 'hang-rao-sinh-hoc-chan-gio',
+  'mpts-15': 'hang-rao-sinh-hoc-chan-gio',
+  'mpts-16': 'cay-khung-vuon-rung-sinh-khoi',
+  'mpts-17': 'cay-khung-vuon-rung-sinh-khoi',
+  'mpts-18': 'cay-khung-vuon-rung-sinh-khoi',
+  'mpts-19': 'cay-khung-vuon-rung-sinh-khoi',
+  'mpts-20': 'cay-khung-vuon-rung-sinh-khoi'
 };
 
 /**

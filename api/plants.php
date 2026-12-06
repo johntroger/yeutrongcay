@@ -80,7 +80,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     $commonNameVi = trim($data['common_name']);
     $scientificName = trim($data['scientific_name'] ?? '');
-    $category = in_array($data['category'] ?? '', ['herb', 'fruit', 'ornamental', 'space', 'recycle', 'culinary', 'forest']) ? $data['category'] : 'herb';
+    $category = in_array($data['category'] ?? '', ['herb', 'fruit', 'ornamental', 'space', 'recycle', 'culinary', 'forest', 'multipurpose']) ? $data['category'] : 'herb';
     $descriptionVi = trim($data['description'] ?? '');
     $imageUrl = trim($data['image_url'] ?? '');
     

@@ -36730,5 +36730,2865 @@
         "url": "https://www.iucn.org/"
       }
     ]
+  },
+  {
+    "id": "mpts-01",
+    "slug": "dau-trieu-cajanus-cajan",
+    "common_name": "Đậu Triều (Đậu Cọc Rào Đa Dụng)",
+    "scientific_name": "Cajanus cajan",
+    "aliases": [
+      "Đậu cọc rào",
+      "Đậu săng",
+      "Mộc đậu",
+      "Pigeon pea"
+    ],
+    "category": "multipurpose",
+    "description": "Cây bụi hóa gỗ lâu năm cố định đạm mạnh, rễ cọc phá tầng đất nén chặt, vừa thu hạt giàu đạm, lá nuôi gia súc vừa che bóng tạm thời và phủ xanh cải tạo đất bạc màu.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cajanus_cajan_Steve_Hurst_1.jpg/960px-Cajanus_cajan_Steve_Hurst_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "a47db283dce63e9790f27df89cbc6cc7afb9dae091303a5e5cad953518fed886",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "4–6 tháng",
+    "container_suitable": true,
+    "tags": [
+      "Cố định đạm",
+      "Cải tạo đất",
+      "Hàng rào sống",
+      "Chịu hạn",
+      "Vườn rừng",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Đậu triều (Cajanus cajan) là cây bụi hóa gỗ đa dụng họ Đậu sống 3–5 năm, chịu hạn cực tốt với pH đất 5.0–7.5 và cần 6–8 giờ nắng mỗi ngày. Cây cố định đạm sinh học, phá tầng đất nén chặt, thu hoạch hạt sau 120–150 ngày và cho sinh khối cắt tỉa tủ gốc liên tục.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Ấn Độ, Đông Nam Á, trồng rộng rãi khắp Việt Nam",
+      "active_compounds": [
+        "Protein thực vật (20–22% hạt)",
+        "Flavonoid (Cajanin, Pinostrobin)",
+        "Isoflavone (Genistein)"
+      ],
+      "soil_ph": "5.0 - 7.5",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Chậu hoặc thùng lớn 40cm - 60cm / Trồng đất đồi"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chuẩn bị hạt giống & đất tơi xốp",
+        "instruction": "Ngâm hạt đậu triều trong nước ấm 40°C khoảng 4–6 giờ cho mềm vỏ. Trộn đất tơi xốp hoặc xẻ rãnh theo đường đồng mức trên đất dốc, giữ pH khoảng 5.5–7.0."
+      },
+      {
+        "step": 2,
+        "title": "Gieo hạt đúng mật độ & che bóng xen canh",
+        "instruction": "Gieo sâu 2–3cm, khoảng cách 50x50cm nếu làm hàng rào giữ đất hoặc 1x1m khi trồng xen cây ăn quả non. Tưới giữ ẩm nhẹ 7 ngày đầu để hạt nảy mầm đồng đều."
+      },
+      {
+        "step": 3,
+        "title": "Cắt tỉa tái sinh chồi & thu hoạch đa tầng",
+        "instruction": "Sau 4 tháng bắt đầu thu quả non hoặc hạt khô. Cắt tỉa cành cao 60–80cm trước mùa mưa để tủ gốc giữ ẩm, bổ sung đạm tự nhiên cho cây trồng chính bên cạnh."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Đậu triều có trồng được trong thùng lớn trên sân thượng không?",
+        "answer": "Có. Chọn thùng sâu tối thiểu 40–50cm thoát nước tốt; đậu triều vừa cho hạt ăn vừa tạo tán che nắng cho cây ưa râm bên dưới."
+      },
+      {
+        "question": "Cây cố định đạm giúp ích gì cho vườn rừng và đất đồi?",
+        "answer": "Rễ cộng sinh vi khuẩn Rhizobium chuyển hóa nitơ khí trời thành đạm dễ tiêu, đồng thời rễ cọc ăn sâu giúp đất tơi xốp và giảm xói mòn."
+      }
+    ],
+    "seasonality": {
+      "north": "Gieo hạt vụ Xuân (tháng 2–4) hoặc đầu mùa thu, tránh rét đậm dưới 10°C khi cây còn non.",
+      "central": "Trồng rất tốt quanh năm trừ cao điểm bão lũ tháng 10–11; cực hợp đất cát pha khô hạn.",
+      "south": "Gieo đầu mùa mưa (tháng 5–7), cây phát triển nhanh và chịu hạn suốt mùa khô.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Không cắt sát gốc dưới 30cm ở cây già trên 2 năm tuổi để tránh suy kiệt khả năng nảy chồi."
+    },
+    "related_plant_ids": [
+      "mpts-02",
+      "mpts-04",
+      "herb-10"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Hạt giàu đạm (20–22%) làm thực phẩm",
+        "Lá & vỏ quả làm thức ăn gia súc",
+        "Thân gỗ nhỏ làm củi đun & cọc giàn",
+        "Lá & rễ dùng trong y học cổ truyền"
+      ],
+      "production_functions_en": [
+        "Protein-rich edible seeds (20–22%)",
+        "Foliage and pods for livestock fodder",
+        "Woody stems for fuelwood and garden stakes",
+        "Traditional medicinal leaves and roots"
+      ],
+      "service_functions": [
+        "Cố định đạm sinh học (Rhizobium)",
+        "Rễ cọc phá tầng đất nén chặt",
+        "Che bóng tạm thời cho cây ăn quả non",
+        "Sinh khối cắt tỉa tủ gốc (chop-and-drop)"
+      ],
+      "service_functions_en": [
+        "Symbiotic nitrogen fixation",
+        "Deep taproot subsoil fracturing",
+        "Temporary nurse shade for young orchards",
+        "High-biomass chop-and-drop green mulch"
+      ],
+      "nitrogen_fixing": true,
+      "coppicing_ability": "high",
+      "canopy_stratum": "shrub",
+      "land_use_systems": [
+        "Băng xanh chống xói mòn",
+        "Trồng xen vườn cây ăn quả non",
+        "Thùng lớn sân thượng"
+      ],
+      "land_use_systems_en": [
+        "Contour hedgerows",
+        "Young orchard nurse crop",
+        "Large rooftop planters"
+      ]
+    }
+  },
+  {
+    "id": "mpts-02",
+    "slug": "do-mai-gliricidia-sepium",
+    "common_name": "Đỗ Mai (Muồng Hoa Đào / Cây Cọc Sống)",
+    "scientific_name": "Gliricidia sepium",
+    "aliases": [
+      "Cây đỗ mai",
+      "Muồng hoa đào",
+      "Hồng mai",
+      "Quickstick"
+    ],
+    "category": "multipurpose",
+    "description": "Loài MPTS kinh điển hàng đầu của ICRAF: giâm cành to 1,5m sống ngay làm hàng rào sống, choái sống hồ tiêu, che bóng cà phê, nuôi ong và ủ phân xanh giàu đạm.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Gliricidia_sepium_0002.jpg/960px-Gliricidia_sepium_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "af8d2b737e931133a333848d550ff2fdde450a2da0c5f8ff0b00d1c9a2870426",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "6–12 tháng",
+    "container_suitable": false,
+    "tags": [
+      "Cố định đạm",
+      "Hàng rào sống",
+      "Choái sống",
+      "Phân xanh",
+      "Nuôi ong",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Đỗ mai (Gliricidia sepium) là cây gỗ nhỏ họ Đậu cao 6–10m, cần nắng toàn phần 6–8 giờ/ngày và thích nghi pH 5.0–7.5. Cành bánh tẻ đường kính 3–5cm giâm xuống đất nảy rễ sau 2–3 tuần, cung cấp sinh khối đạm cao, hoa nuôi ong và choái sống bền vững.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Trung Mỹ, thuần hóa phổ biến tại Việt Nam (Tây Nguyên, Đông Nam Bộ, Nam Trung Bộ)",
+      "active_compounds": [
+        "Coumarin",
+        "Afrormosin",
+        "Saponin & Tanin thực vật"
+      ],
+      "soil_ph": "5.0 - 7.5",
+      "ideal_temp": "22°C - 36°C",
+      "pot_size": "Trồng đất vườn, bờ rào trang trại hoặc choái hồ tiêu"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn cành giâm bánh tẻ làm cọc sống",
+        "instruction": "Cắt cành bánh tẻ thẳng dài 1–1.5m, đường kính 3–5cm; vạt chéo gốc và để ráo nhựa 24 giờ nơi râm mát trước khi cắm."
+      },
+      {
+        "step": 2,
+        "title": "Cắm cọc theo hàng rào hoặc gốc cây leo",
+        "instruction": "Chôn sâu 25–30cm xuống hố đất tơi xốp đầu mùa mưa, nén chặt gốc. Khoảng cách 1–1.5m làm hàng rào sống hoặc 2.5–3m làm choái hồ tiêu."
+      },
+      {
+        "step": 3,
+        "title": "Tỉa tán định kỳ 2–3 lần/năm lấy phân xanh",
+        "instruction": "Cắt tỉa cành lá vào đầu và cuối mùa mưa để điều tiết ánh sáng cho cây trồng xen, đồng thời rải lá tủ gốc bổ sung đạm hữu cơ."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao ICRAF coi Đỗ mai là cây đa dụng hàng đầu?",
+        "answer": "Vì cành to cắm trực tiếp là sống, tái sinh chồi cực mạnh sau cắt tỉa, vừa cố định đạm vừa làm choái sống và phân xanh."
+      },
+      {
+        "question": "Lá Đỗ mai có cho bò, dê ăn được không?",
+        "answer": "Động vật nhai lại (trâu, bò, dê) ăn được lá héo nhẹ trộn cùng cỏ (khoảng 20–30% khẩu phần) để bổ sung đạm, tránh cho ăn tươi hoàn toàn ngày đầu."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng tốt ở vùng ấm trung du và đồng bằng vào tháng 3–5; rụng lá nhẹ khi rét đậm mùa đông.",
+      "central": "Chịu nắng gió Lào tốt tại Duyên hải Nam Trung Bộ và Tây Nguyên, trồng đầu mùa mưa.",
+      "south": "Sinh trưởng quanh năm, ra hoa rộ dịp giáp Tết – đầu xuân tạo nguồn mật ong tự nhiên.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Hạt và vỏ cây có chứa coumarin độc với chuột và động vật dạ dày đơn; không dùng hạt làm thức ăn cho lợn, gà hoặc người."
+    },
+    "related_plant_ids": [
+      "mpts-01",
+      "mpts-04",
+      "mpts-15"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Sinh khối lá giàu đạm làm phân xanh",
+        "Hoa nở rộ tạo nguồn mật nuôi ong",
+        "Thức ăn bổ sung cho dê, bò (lá héo)",
+        "Cọc gỗ & củi đun tái sinh liên tục"
+      ],
+      "production_functions_en": [
+        "Nitrogen-rich foliage for green manure",
+        "Abundant winter-spring blossoms for apiculture",
+        "Wilted leaf fodder for goats and cattle",
+        "Renewable fuelwood and poles"
+      ],
+      "service_functions": [
+        "Cố định đạm cộng sinh Rhizobium",
+        "Hàng rào sống & choái sống hồ tiêu/ca cao",
+        "Điều tiết bóng mát cho cà phê & chè",
+        "Chống xói mòn đất dốc theo đường đồng mức"
+      ],
+      "service_functions_en": [
+        "Symbiotic nitrogen fixation",
+        "Living fence posts & pepper/cocoa support",
+        "Regulated shade for coffee and tea",
+        "Contour erosion control on slopes"
+      ],
+      "nitrogen_fixing": true,
+      "coppicing_ability": "high",
+      "canopy_stratum": "understory",
+      "land_use_systems": [
+        "Hàng rào sống trang trại",
+        "Choái sống hồ tiêu",
+        "Che bóng cà phê Tây Nguyên"
+      ],
+      "land_use_systems_en": [
+        "Living farm boundaries",
+        "Black pepper living stakes",
+        "Shade-grown coffee agroforestry"
+      ]
+    }
+  },
+  {
+    "id": "mpts-03",
+    "slug": "so-dua-sesbania-grandiflora",
+    "common_name": "So Đũa (Cây Đũa Bếp Đa Dụng)",
+    "scientific_name": "Sesbania grandiflora",
+    "aliases": [
+      "So đũa trắng",
+      "So đũa đỏ",
+      "Agati",
+      "Hummingbird tree"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ nhỏ mọc cực nhanh vùng nhiệt đới ẩm: vừa thu hoa so đũa đặc sản ẩm thực, lá giàu đạm cho chăn nuôi, vỏ làm thuốc vừa cố định đạm cải tạo đất phèn.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Starr_070207-4296_Sesbania_grandiflora.jpg/960px-Starr_070207-4296_Sesbania_grandiflora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "60ca0982760dc83b40fe63d6aae074680aa67b2e6c24e9b9c03a1275110902ee",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "4–6 tháng",
+    "container_suitable": true,
+    "tags": [
+      "Cố định đạm",
+      "Hoa ăn được",
+      "Thức ăn gia súc",
+      "Bờ ao VACR",
+      "Mọc nhanh",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "So đũa (Sesbania grandiflora) là cây gỗ nhỏ họ Đậu lớn nhanh bậc nhất, cần 6–8 giờ nắng và pH 5.5–8.0. Chỉ sau 4–6 tháng trồng từ hạt, cây đã ra hoa ăn được, đồng thời cố định đạm cải tạo đất bờ ao, làm cọc leo và cung cấp lá giàu protein.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Đông Nam Á, phổ biến khắp Đồng bằng sông Cửu Long & Nam Bộ",
+      "active_compounds": [
+        "Canxi & Vitamin C trong hoa",
+        "Saponin & Leucocyanidin",
+        "Protein lá (25–30% chất khô)"
+      ],
+      "soil_ph": "5.5 - 8.0",
+      "ideal_temp": "24°C - 35°C",
+      "pot_size": "Chậu lớn 45cm+ hoặc trồng bờ ao, bờ ruộng"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Ngâm hạt & ươm bầu đất thịt nhẹ",
+        "instruction": "Ngâm hạt 6–8 giờ trong nước ấm, gieo vào bầu đất pha tro trấu hoặc xơ dừa 25–30 ngày đến khi cây cao 25cm."
+      },
+      {
+        "step": 2,
+        "title": "Trồng nơi đất ẩm thoát nước, đón nắng",
+        "instruction": "Trồng dọc bờ ao, bờ thửa cách nhau 1.5–2m; có thể trồng thùng lớn 50L trên sân thượng nếu bấm ngọn giữ cao 2m."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoa hàng ngày & bấm ngọn tạo tán",
+        "instruction": "Hái hoa khi nụ vừa hé sáng sớm (nhớ bỏ nhụy vàng cho đỡ đắng). Cắt ngọn ở độ cao 1.5–2m để tán xòe thấp, dễ thu hái và chắn gió."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoa so đũa đỏ và trắng khác nhau thế nào?",
+        "answer": "Cả hai đều ăn được và cố định đạm tốt; hoa trắng vị thanh dịu hơn, phổ biến nấu canh chua cá linh ĐBSCL."
+      },
+      {
+        "question": "So đũa có cải tạo đất phèn được không?",
+        "answer": "Rất tốt. So đũa chịu được đất phèn nhẹ và ngập úng ngắn ngày, giúp giữ bờ ao VACR và bổ sung đạm tự nhiên."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng vụ Xuân–Hè (tháng 3–8); cây nhạy cảm với rét đậm kéo dài dưới 12°C.",
+      "central": "Trồng tốt từ tháng 2–9 ở vùng đồng bằng ven sông, tránh nơi gió bão trực diện vì gỗ giòn.",
+      "south": "Phát triển cực mạnh quanh năm ở ĐBSCL và Đông Nam Bộ, chịu ngập ngắn ngày tốt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Thân gỗ mềm và giòn, không trồng ở vị trí đón gió bão mạnh mà không có đai chắn; bỏ nhụy hoa trước khi chế biến món ăn."
+    },
+    "related_plant_ids": [
+      "mpts-01",
+      "mpts-02",
+      "culinary-01"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Hoa & lá non giàu canxi làm rau đặc sản",
+        "Lá giàu đạm (25–30%) nuôi dê, bò, cá",
+        "Vỏ cây dùng trong bài thuốc dân gian",
+        "Gỗ mềm làm củi đun nhanh & bột giấy"
+      ],
+      "production_functions_en": [
+        "Calcium-rich edible flowers and young leaves",
+        "High-protein leaf fodder (25–30%) for livestock and fish",
+        "Traditional medicinal bark",
+        "Fast-cycling domestic fuelwood"
+      ],
+      "service_functions": [
+        "Cố định đạm mạnh trên đất ẩm bờ ao",
+        "Choái sống cho dây leo (trầu, mướp, bầu)",
+        "Che bóng nhẹ & giữ ổn định bờ mương VACR",
+        "Cải tạo nhanh độ phì đất hoang hóa"
+      ],
+      "service_functions_en": [
+        "Rapid nitrogen fixation on moist soils",
+        "Living trellis for climbing vines",
+        "Pond-bank stabilization in VACR systems",
+        "Pioneer soil fertility restoration"
+      ],
+      "nitrogen_fixing": true,
+      "coppicing_ability": "moderate",
+      "canopy_stratum": "understory",
+      "land_use_systems": [
+        "Mô hình Vườn - Ao - Chuồng (VACR)",
+        "Bờ thửa ĐBSCL",
+        "Thùng lớn sân thượng"
+      ],
+      "land_use_systems_en": [
+        "VACR pond-garden-livestock systems",
+        "Mekong Delta raised beds",
+        "Large terrace containers"
+      ]
+    }
+  },
+  {
+    "id": "mpts-04",
+    "slug": "cot-khi-cu-tephrosia-candida",
+    "common_name": "Cốt Khí Củ (Cốt Khí Tía Cải Tạo Đất)",
+    "scientific_name": "Tephrosia candida",
+    "aliases": [
+      "Cốt khí trắng",
+      "Muồng cốt khí",
+      "Cây phân xanh cốt khí",
+      "White tephrosia"
+    ],
+    "category": "multipurpose",
+    "description": "Cây bụi bản địa chủ lực trong nông lâm kết hợp đất dốc của VAFS: chịu đất chua nghèo dinh dưỡng pH 4.5, cố định đạm cực mạnh, chống rửa trôi và làm phân xanh.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tephrosia_candida_87097.jpg/960px-Tephrosia_candida_87097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "850681961b648129e1d898b9737790d7dc14ec37e4e47a1db07c47b353fb4a54",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "4–5 tháng",
+    "container_suitable": false,
+    "tags": [
+      "Chống xói mòn",
+      "Cố định đạm",
+      "Đất chua pH thấp",
+      "Phân xanh",
+      "Nông lâm kết hợp",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Cốt khí củ (Tephrosia candida) là cây bụi hóa gỗ họ Đậu chịu đất chua pH 4.5–7.0, ưa nắng 6–8 giờ/ngày. Theo quy trình VAFS, gieo theo băng đồng mức giúp giữ đất dốc, cố định 100–200kg đạm sinh học/ha/năm và cắt tỉa 2–3 lứa lá tủ gốc mỗi năm.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Bản địa vùng đồi núi Đông Bắc, Tây Bắc và Trung du Việt Nam",
+      "active_compounds": [
+        "Rotenone (diệt trừ sâu bọ tự nhiên)",
+        "Deguelin",
+        "Tephrosin"
+      ],
+      "soil_ph": "4.5 - 7.0",
+      "ideal_temp": "18°C - 34°C",
+      "pot_size": "Trồng băng xanh đường đồng mức trên đất đồi, vườn rừng"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Xử lý hạt & rạch hàng đồng mức",
+        "instruction": "Ngâm hạt trong nước ấm 50°C trong 15 phút rồi ngâm nước thường 4 giờ. Rạch rãnh ngang sườn dốc theo đường đồng mức."
+      },
+      {
+        "step": 2,
+        "title": "Gieo dày tạo băng xanh giữ đất",
+        "instruction": "Gieo hạt dày cách nhau 10–15cm thành hàng kép (hai hàng cách nhau 40cm) để bộ rễ đan lưới chắn đất trôi hiệu quả."
+      },
+      {
+        "step": 3,
+        "title": "Cắt tỉa cành cao 50cm trước mùa mưa",
+        "instruction": "Khi cây cao 1.2–1.5m, cắt chừa gốc 50cm rải cành lá ngay phía trên băng xanh để làm phân hữu cơ và kích thích đâm chồi mới."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao không dùng hạt Cốt khí củ làm thức ăn chăn nuôi?",
+        "answer": "Vì cây chứa rotenone có độc tính với cá và một số động vật; công dụng chính là phân xanh, giữ đất và chế phẩm sinh học."
+      },
+      {
+        "question": "Cốt khí sống được bao lâu trên đất đồi?",
+        "answer": "Thường 3–5 năm; sau đó hệ rễ hoai mục tạo mùn sâu cho cây ăn quả và cây gỗ lớn đã khép tán thay thế."
+      }
+    ],
+    "seasonality": {
+      "north": "Gieo đầu mùa xuân (tháng 2–4) trên đất đồi trung du và miền núi phía Bắc.",
+      "central": "Gieo đầu mùa mưa (tháng 8–9 ở Bắc Trung Bộ hoặc tháng 5–6 ở Tây Nguyên) để phục hồi đất sau đốt rẫy.",
+      "south": "Trồng tốt ở đất xám bạc màu Đông Nam Bộ vào đầu mùa mưa (tháng 5–7).",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Hạt và lá chứa rotenone độc với cá và động vật thủy sinh — tuyệt đối không ngâm lá hay xả bã cây xuống ao nuôi cá."
+    },
+    "related_plant_ids": [
+      "mpts-01",
+      "mpts-02",
+      "mpts-15"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Sinh khối phân xanh (10–20 tấn tươi/ha/năm)",
+        "Chiết xuất rotenone làm thuốc trừ sâu sinh học",
+        "Thân gỗ nhỏ làm củi đun nông hộ",
+        "Rễ dùng trong y học cổ truyền (sao chế đúng cách)"
+      ],
+      "production_functions_en": [
+        "High green-manure biomass (10–20 t/ha/yr)",
+        "Natural rotenone source for bio-pesticides",
+        "Small domestic fuelwood",
+        "Processed roots in traditional remedies"
+      ],
+      "service_functions": [
+        "Băng xanh đồng mức chống xói mòn đất dốc",
+        "Cố định đạm trên đất chua bạc màu pH 4.5",
+        "Cải tạo lý hóa tính đất đồi sau khai hoang",
+        "Che bóng tạm thời cho chè & cây ăn quả con"
+      ],
+      "service_functions_en": [
+        "Contour hedgerow erosion barrier",
+        "Nitrogen fixation on acidic degraded soils (pH 4.5)",
+        "Physical soil restoration on slopes",
+        "Nurse shade for young tea and fruit orchards"
+      ],
+      "nitrogen_fixing": true,
+      "coppicing_ability": "high",
+      "canopy_stratum": "shrub",
+      "land_use_systems": [
+        "Băng xanh đất dốc VAFS",
+        "Phục hồi đất bạc màu",
+        "Trồng xen đồi chè & mắc ca"
+      ],
+      "land_use_systems_en": [
+        "VAFS sloping-land contour belts",
+        "Degraded hill rehabilitation",
+        "Tea and macadamia intercropping"
+      ]
+    }
+  },
+  {
+    "id": "mpts-05",
+    "slug": "muong-den-senna-siamea",
+    "common_name": "Muồng Đen (Muồng Xiêm Chắn Gió)",
+    "scientific_name": "Senna siamea",
+    "aliases": [
+      "Muồng xiêm",
+      "Muồng lá me",
+      "Kassod tree",
+      "Cassia siamea"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ đa dụng bản địa Đông Nam Á: chịu hạn khắc nghiệt, bộ rễ sâu chống bão làm đai chắn gió cho vườn cà phê/hồ tiêu Tây Nguyên và cho gỗ lõi đen quý.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Kassod_%28Senna_siamea%29_flowers_W_IMG_0540.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_sha256": "6141bd698b95bc3484a705fba3a5d023bf5c9dbe3e754bcc52f8dbf86c33318c",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "3–5 năm",
+    "container_suitable": false,
+    "tags": [
+      "Đai chắn gió",
+      "Che bóng cà phê",
+      "Gỗ lõi bền",
+      "Chịu hạn",
+      "Vườn rừng",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Muồng đen (Senna siamea) là cây gỗ bản địa cao 12–20m, ưa nắng 7–8 giờ/ngày và đất pH 5.5–7.5. Dù thuộc họ Đậu nhưng không cố định đạm nốt sần; bù lại cây bơm dinh dưỡng tầng sâu, chịu hạn xuất sắc, tái sinh chồi khỏe để làm đai chắn gió và gỗ lõi bền.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu — Phân họ Vang)",
+      "native_range": "Bản địa Đông Nam Á (Việt Nam, Thái Lan, Campuchia)",
+      "active_compounds": [
+        "Barakol (lá & hoa)",
+        "Sennoside",
+        "Tanin lõi gỗ"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "22°C - 36°C",
+      "pot_size": "Trồng đai chắn gió ranh giới vườn hoặc cây che bóng cà phê"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Xử lý hạt & ươm cây con trong bầu",
+        "instruction": "Ngâm hạt trong nước sôi 100°C để nguội dần trong 24 giờ, gieo vào bầu đất thịt pha cát 3–4 tháng đến khi cây cao 35–40cm."
+      },
+      {
+        "step": 2,
+        "title": "Trồng đai chắn gió cách nhau 2.5–3m",
+        "instruction": "Đào hố 40x40x40cm dọc ranh giới trang trại hoặc xen hàng che bóng cà phê (cách 8–10m), bón lót phân chuồng hoai mục đầu mùa mưa."
+      },
+      {
+        "step": 3,
+        "title": "Tỉa cành thông thoáng & khai thác luân kỳ",
+        "instruction": "Tỉa cành thấp để giữ thân thẳng lấy gỗ và tránh rợp quá mức cho cây bên dưới; có thể chặt tỉa luân kỳ lấy củi hoặc cọc rào."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Muồng đen thuộc họ Đậu nhưng có cố định đạm không?",
+        "answer": "Không. Muồng đen thuộc phân họ Vang (Caesalpinioideae) không tạo nốt sần cố định đạm; vai trò sinh thái của nó là bơm khoáng từ tầng đất sâu, chắn gió và tạo mùn lá."
+      },
+      {
+        "question": "Tại sao nông dân Tây Nguyên thích trồng Muồng đen chắn gió?",
+        "answer": "Vì rễ bám sâu chống đổ ngã mùa bão, không rụng lá trụi vào mùa khô và tái sinh chồi mạnh khi cắt tỉa cành."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng vụ Xuân (tháng 2–4) ở vùng trung du ấm, tránh sương muối vùng núi cao.",
+      "central": "Cực kỳ phổ biến làm đai chắn gió và che bóng cho vườn cà phê, sầu riêng tại Tây Nguyên.",
+      "south": "Sinh trưởng mạnh trên đất đỏ bazan và đất xám Đông Nam Bộ, chịu hạn mùa khô xuất sắc.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Lá và hoa chứa barakol gây độc cho lợn và gia cầm nếu ăn sống; không dùng làm thức ăn chăn nuôi dạ dày đơn."
+    },
+    "related_plant_ids": [
+      "mpts-02",
+      "mpts-15",
+      "mpts-16"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Gỗ lõi màu nâu đen cứng bền đóng đồ nội thất",
+        "Cành tỉa làm củi & than sinh học (biochar)",
+        "Lá ủ phân hữu cơ giàu kali & mùn",
+        "Hoa cung cấp phấn cho ong rừng"
+      ],
+      "production_functions_en": [
+        "Durable dark heartwood for joinery and poles",
+        "Pruned branches for fuelwood and biochar",
+        "Foliage compost rich in organic matter",
+        "Pollen source for wild bees"
+      ],
+      "service_functions": [
+        "Đai chắn gió bão & gió Lào cho trang trại",
+        "Che bóng điều hòa nhiệt độ cho cà phê/chè",
+        "Bơm dinh dưỡng từ tầng đất sâu lên mặt đất",
+        "Giữ ẩm bề mặt đất mùa khô"
+      ],
+      "service_functions_en": [
+        "Farm windbreak against typhoons and hot dry winds",
+        "Microclimate shade for coffee and tea",
+        "Deep mineral nutrient cycling to topsoil",
+        "Dry-season soil moisture conservation"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "high",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Đai chắn gió trang trại",
+        "Cà phê che bóng Tây Nguyên",
+        "Trồng rừng phân tán"
+      ],
+      "land_use_systems_en": [
+        "Perimeter farm windbreaks",
+        "Highland shade coffee systems",
+        "Scattered farm timber"
+      ]
+    }
+  },
+  {
+    "id": "mpts-06",
+    "slug": "que-thanh-cinnamomum-cassia",
+    "common_name": "Quế Thanh (Quế Bản Địa Đa Giá Trị)",
+    "scientific_name": "Cinnamomum cassia",
+    "aliases": [
+      "Quế Ngọc Trà",
+      "Quế Văn Yên",
+      "Quế Thanh Hóa",
+      "Chinese cassia"
+    ],
+    "category": "multipurpose",
+    "description": "Cây đặc sản bản địa số 1 của lâm nghiệp đa dụng Việt Nam: thu vỏ quế dược liệu, chưng cất tinh dầu từ cành lá tỉa thưa hàng năm, giữ đất đầu nguồn và tích lũy carbon.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cinnamomum_cassia_003.jpg/960px-Cinnamomum_cassia_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "a06c2e1d9ae47be8d52e19732cc53f7ed0be35d09a922d38e9d24910aab02fd1",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "5–10 năm",
+    "container_suitable": false,
+    "tags": [
+      "Lâm sản ngoài gỗ",
+      "Tinh dầu",
+      "Dược liệu thân gỗ",
+      "Giữ đất đầu nguồn",
+      "VAFS",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Quế thanh (Cinnamomum cassia) là cây gỗ thường xanh bản địa ưa đất chua pH 4.5–6.0, cần bóng râm nhẹ 2 năm đầu trước khi vươn đón nắng. Từ năm thứ 4 đã thu cành lá tỉa thưa chưng cất tinh dầu Cinnamaldehyde, và thu vỏ quế thương phẩm từ năm thứ 7–12.",
+    "botanical_details": {
+      "family": "Lauraceae (Họ Nguyệt Quế)",
+      "native_range": "Bản địa Việt Nam (Văn Yên, Trà My, Quế Phong, Thanh Hóa)",
+      "active_compounds": [
+        "Cinnamaldehyde (70–90% tinh dầu)",
+        "Eugenol",
+        "Coumarin & Polyphenol"
+      ],
+      "soil_ph": "4.5 - 6.0",
+      "ideal_temp": "20°C - 28°C",
+      "pot_size": "Trồng đất đồi ẩm thoát nước tốt, dưới tán che nhẹ 2 năm đầu"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Che bóng nhẹ giai đoạn cây con (năm 1–2)",
+        "instruction": "Trồng đầu mùa xuân với mật độ 2x2m hoặc 2.5x2.5m; giữ thực bì tự nhiên hoặc trồng xen cây họ Đậu che nắng gắt 2 năm đầu."
+      },
+      {
+        "step": 2,
+        "title": "Tỉa cành lấy lá chưng cất tinh dầu (năm 4+)",
+        "instruction": "Tỉa bỏ cành tăm, cành sát gốc để dồn dinh dưỡng nuôi vỏ thân chính, tận dụng toàn bộ lá và cành non chưng cất tinh dầu quế."
+      },
+      {
+        "step": 3,
+        "title": "Bóc vỏ đúng mùa nhựa dâng (tháng 3–4 & 8–9)",
+        "instruction": "Chọn cây đạt tuổi khai thác, bóc vỏ vào mùa xuân hoặc mùa thu khi vỏ dễ tách và hàm lượng tinh dầu đạt đỉnh."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Trồng quế bao lâu thì bắt đầu có dòng tiền?",
+        "answer": "Từ năm thứ 4–5 có thể tỉa thưa bán lá và cành nhỏ chưng cất tinh dầu; năm 7–12 bóc vỏ quế giá trị cao."
+      },
+      {
+        "question": "Quế có trồng xen cây gì được không?",
+        "answer": "Trong 3 năm đầu trồng xen đậu triều, cốt khí hoặc sa nhân tím dưới tán giúp giữ ẩm và tăng thu nhập ngắn hạn."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển tốt tại Yên Bái, Lào Cai, Quảng Ninh; trồng vụ Xuân (tháng 2–4).",
+      "central": "Vùng bản địa Trà My (Quảng Nam), Thanh Hóa, Nghệ An; trồng đầu mùa mưa.",
+      "south": "Chỉ phù hợp vùng núi cao mát ẩm (Lâm Đồng) do cần độ ẩm không khí cao.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Vỏ quế Cassia chứa coumarin cao hơn quế Tích Lan; không dùng liều cao kéo dài hàng ngày cho người bệnh gan hoặc đang dùng thuốc chống đông máu."
+    },
+    "related_plant_ids": [
+      "mpts-07",
+      "mpts-04",
+      "mpts-16"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Vỏ quế dược liệu & gia vị xuất khẩu",
+        "Tinh dầu quế chưng cất từ lá & cành tỉa thưa",
+        "Gỗ thân thơm làm đồ mộc & hương trầm",
+        "Lá & nụ hoa làm trà thảo mộc"
+      ],
+      "production_functions_en": [
+        "Export-grade medicinal & culinary bark",
+        "Essential oil distilled from leaf/twig thinnings",
+        "Aromatic timber and incense powder",
+        "Dried buds and leaves for spiced teas"
+      ],
+      "service_functions": [
+        "Rừng phòng hộ giữ đất & điều tiết nước đầu nguồn",
+        "Tạo tán che phủ thường xanh quanh năm",
+        "Tích lũy sinh khối carbon dài hạn",
+        "Nuôi hệ dược liệu dưới tán (sa nhân, ba kích)"
+      ],
+      "service_functions_en": [
+        "Evergreen watershed & slope stabilization",
+        "Year-round canopy cover",
+        "Long-term forest carbon sequestration",
+        "Understory habitat for shade medicinals"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "high",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Vườn rừng quế – sa nhân",
+        "Rừng sản xuất đất dốc",
+        "Trang trại dược liệu trung du"
+      ],
+      "land_use_systems_en": [
+        "Cinnamon-cardamom agroforestry",
+        "Sloping production forests",
+        "Midland medicinal estates"
+      ]
+    }
+  },
+  {
+    "id": "mpts-07",
+    "slug": "dai-hoi-illicium-verum",
+    "common_name": "Đại Hồi Lạng Sơn (Hồi Hương Rừng)",
+    "scientific_name": "Illicium verum",
+    "aliases": [
+      "Hoa hồi",
+      "Bát giác hồi hương",
+      "Tai vị",
+      "Star anise"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ thường xanh đặc hữu vùng Đông Bắc: thu 2 vụ hoa hồi mỗi năm làm gia vị, tinh dầu & nguồn acid shikimic, đồng thời giữ đất đồi núi dốc bền vững hàng chục năm.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Illicium_verum20170511_7549.jpg/960px-Illicium_verum20170511_7549.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "138137c403d709bc5db3a3c3fb5b01b2f51faebc9dd8653882fe3bcf9da598dd",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "6–8 năm",
+    "container_suitable": false,
+    "tags": [
+      "Lâm sản ngoài gỗ",
+      "Gia vị bản địa",
+      "Acid shikimic",
+      "Giữ đất đồi",
+      "Đông Bắc",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Đại hồi (Illicium verum) là cây gỗ thường xanh ưa khí hậu mát ẩm 15–26°C và đất chua pH 4.5–6.0, cần che bóng 3–4 năm đầu. Cây cho thu hoạch quả hồi 2 vụ/năm từ năm thứ 6–7, sống khỏe 60–80 năm và tạo rừng giữ nước đầu nguồn.",
+    "botanical_details": {
+      "family": "Schisandraceae (Họ Ngũ Vị Tử)",
+      "native_range": "Đặc sản bản địa Đông Bắc Việt Nam (Lạng Sơn, Cao Bằng, Quảng Ninh)",
+      "active_compounds": [
+        "Trans-anethole (80–90% tinh dầu)",
+        "Shikimic acid",
+        "Estragole"
+      ],
+      "soil_ph": "4.5 - 6.0",
+      "ideal_temp": "15°C - 26°C",
+      "pot_size": "Trồng đất đồi núi mát ẩm 300–800m, tránh gió nóng"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Ươm hạt tươi & che nắng vườn ươm",
+        "instruction": "Hạt hồi nhanh mất sức nảy mầm nên gieo ngay sau khi tách quả chín; che lưới giảm nắng 60% cho cây con 18–24 tháng."
+      },
+      {
+        "step": 2,
+        "title": "Trồng xen dưới tán cây che bóng tạm thời",
+        "instruction": "Trồng khoảng cách 4x4m hoặc 5x5m trên sườn đồi thoáng gió nhẹ, giữ thảm cỏ hoặc cây phân xanh che gốc chống khô hạn."
+      },
+      {
+        "step": 3,
+        "title": "Thu hái quả hồi xanh-vàng trước khi tách cánh",
+        "instruction": "Thu 2 vụ (vụ chiêm tháng 3–4 và vụ mùa tháng 8–9) khi quả chuyển vàng xanh để giữ trọn tinh dầu anethole."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao cây hồi con hay chết vào mùa hè đầu tiên?",
+        "answer": "Do hệ rễ non rất sợ nắng gắt trực tiếp; bắt buộc trồng dưới tán che tạm thời 2–3 năm đầu và phủ gốc giữ ẩm."
+      },
+      {
+        "question": "Tuổi thọ khai thác của vườn rừng đại hồi là bao lâu?",
+        "answer": "Cây có thể cho quả ổn định 50–80 năm, càng lớn tuổi tán càng rộng và giữ đất đầu nguồn càng tốt."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển lý tưởng tại Lạng Sơn, Cao Bằng, Bắc Kạn; trồng vụ Xuân ẩm (tháng 2–3).",
+      "central": "Chỉ trồng được ở vùng núi cao mát ẩm (từ 500m trở lên), không hợp nắng nóng ven biển.",
+      "south": "Không phù hợp vùng đồng bằng nóng quanh năm; chỉ thử nghiệm ở cao nguyên Lâm Đồng.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Tuyệt đối phân biệt Đại hồi (Illicium verum - 8 cánh đều thơm ngọt) với Hồi Nhật độc (Illicium anisatum - nhiều cánh nhọn, chứa anisatin gây co giật)."
+    },
+    "related_plant_ids": [
+      "mpts-06",
+      "mpts-08",
+      "mpts-16"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Quả hồi khô làm gia vị (phở, ngũ vị hương)",
+        "Tinh dầu hồi chưng cất từ quả & lá rụng",
+        "Nguồn nguyên liệu acid shikimic dược phẩm",
+        "Mật hoa hồi cho nghề nuôi ong vùng cao"
+      ],
+      "production_functions_en": [
+        "Dried star anise pods for culinary spice",
+        "Trans-anethole essential oil from pods and fallen leaves",
+        "Shikimic acid pharmaceutical precursor",
+        "Highland honeybee nectar"
+      ],
+      "service_functions": [
+        "Giữ đất & chống trượt lở vùng núi cao Đông Bắc",
+        "Che phủ rừng thường xanh dài hạn (60–80 năm)",
+        "Điều hòa độ ẩm tiểu vùng khí hậu",
+        "Bảo tồn hệ sinh thái cây bản địa"
+      ],
+      "service_functions_en": [
+        "Long-term mountain slope stabilization",
+        "60–80 year evergreen forest canopy",
+        "Microclimate humidity regulation",
+        "Native highland biodiversity support"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "low",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Vườn rừng đặc sản vùng cao",
+        "Nông lâm kết hợp sở – hồi",
+        "Rừng phòng hộ kết hợp sinh kế"
+      ],
+      "land_use_systems_en": [
+        "Highland heritage food forests",
+        "Camellia-anise agroforestry",
+        "Protective livelihood forests"
+      ]
+    }
+  },
+  {
+    "id": "mpts-08",
+    "slug": "so-dau-camellia-oleifera",
+    "common_name": "Sở Dầu (Trà Dầu Chống Cháy Rừng)",
+    "scientific_name": "Camellia oleifera",
+    "aliases": [
+      "Cây sở",
+      "Trà dầu",
+      "Sở trắng",
+      "Tea-oil camellia"
+    ],
+    "category": "multipurpose",
+    "description": "Cây bụi/gỗ nhỏ bản địa đa dụng bậc thầy: ép dầu hạt Sở cao cấp sánh ngang dầu ô-liu, bã khô dầu diệt ốc bươu vàng hữu cơ, hoa nở mùa đông nuôi ong và làm băng xanh cản lửa chống cháy rừng.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Camellia_oleifera.jpg/960px-Camellia_oleifera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "73fe50417a1b0a018cf577291a41049c1b217e16779f61560a219ddbff2f1b01",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "4–6 năm",
+    "container_suitable": true,
+    "tags": [
+      "Dầu thực vật",
+      "Băng cản lửa",
+      "Bã diệt ốc sinh học",
+      "Nuôi ong mùa đông",
+      "VAFS",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Sở dầu (Camellia oleifera) là cây họ Chè chịu đất đồi chua pH 4.5–6.0, cần 5–7 giờ nắng/ngày. Hạt sở ép được dầu ăn giàu axit oleic (75–85%), bã ép dùng diệt ốc bươu vàng sinh học, lá dày mọng nước giúp tạo băng xanh cản lửa cực tốt cho rừng trồng.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Bản địa miền Bắc Việt Nam (Quảng Ninh, Lạng Sơn, Bắc Giang, Phú Thọ) & Nam Trung Quốc",
+      "active_compounds": [
+        "Oleic acid (75–85% trong dầu hạt)",
+        "Camelliasaponin (bã hạt)",
+        "Polyphenol & Vitamin E"
+      ],
+      "soil_ph": "4.5 - 6.0",
+      "ideal_temp": "15°C - 30°C",
+      "pot_size": "Trồng đất đồi chua pH 4.5–6.0 hoặc chậu lớn 50cm vùng mát"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn đất chua thoát nước & lên hố đồng mức",
+        "instruction": "Đào hố 50x50x50cm theo đường đồng mức khoảng cách 3x3m, bón lót phân hữu cơ hoai mục trước khi trồng 15 ngày."
+      },
+      {
+        "step": 2,
+        "title": "Trồng giống ghép hoặc cây thực sinh 1 năm",
+        "instruction": "Trồng vào đầu mùa xuân ấm ẩm (tháng 2–4), giữ mặt bầu ngang mặt đất và phủ rơm rạ cách gốc 10cm."
+      },
+      {
+        "step": 3,
+        "title": "Tỉa tán thấp & thu hạt vào cuối thu",
+        "instruction": "Tỉa bỏ cành giao tán để thu hoạch quả thuận tiện (tháng 10–11); tận dụng bã ép dầu ủ làm phân và diệt ốc hại lúa."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao Sở dầu được trồng làm băng cản lửa cho rừng thông?",
+        "answer": "Vì lá sở dày, hàm lượng nước cao và ít nhựa dễ cháy hơn lá thông/bạch đàn, giúp ngăn lửa lan nhanh trong mùa hanh khô."
+      },
+      {
+        "question": "Dầu sở có giá trị dinh dưỡng thế nào?",
+        "answer": "Hàm lượng axit béo không bão hòa đơn (oleic acid) đạt 75–85%, điểm khói cao và không chứa cholesterol."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển rất tốt ở Quảng Ninh (Bình Liêu), Lạng Sơn, Bắc Giang, Hòa Bình.",
+      "central": "Trồng được tại vùng đồi trung du Thanh Hóa, Nghệ An, Hà Tĩnh.",
+      "south": "Chỉ phù hợp vùng khí hậu mát Tây Nguyên (Lâm Đồng) do cây cần phân hóa mầm hoa mùa mát.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Bã khô dầu sở chứa camelliasaponin rất hiệu quả diệt ốc bươu vàng nhưng cũng gây hại cho cá; kiểm soát liều lượng khi dùng gần thủy sản."
+    },
+    "related_plant_ids": [
+      "mpts-13",
+      "mpts-07",
+      "mpts-06"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Dầu hạt Sở cao cấp giàu axit oleic (75–85%)",
+        "Bã khô dầu chứa saponin diệt ốc bươu vàng hữu cơ",
+        "Vỏ quả làm chất đốt & than hoạt tính",
+        "Hoa nở mùa đông nuôi ong mật"
+      ],
+      "production_functions_en": [
+        "High-oleic edible cooking & cosmetic oil",
+        "Saponin-rich press cake for organic snail control",
+        "Fruit husks for biofuel and activated carbon",
+        "Winter nectar source for honeybees"
+      ],
+      "service_functions": [
+        "Băng xanh cản lửa chống cháy rừng trồng",
+        "Giữ đất đồi dốc vùng trung du miền núi",
+        "Che phủ thường xanh chịu đất chua pH 4.5",
+        "Tăng đa dạng sinh học tầng trung"
+      ],
+      "service_functions_en": [
+        "Living green firebreak protecting timber stands",
+        "Hillside erosion control",
+        "Acid-soil evergreen cover",
+        "Mid-story biodiversity support"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "moderate",
+      "canopy_stratum": "shrub",
+      "land_use_systems": [
+        "Băng cản lửa rừng thông/keo",
+        "Vườn rừng Bình Liêu – Đông Bắc",
+        "Trang trại dầu thực vật"
+      ],
+      "land_use_systems_en": [
+        "Pine forest firebreak belts",
+        "Northeast Vietnam agroforestry",
+        "Perennial oilseed orchards"
+      ]
+    }
+  },
+  {
+    "id": "mpts-09",
+    "slug": "tram-gio-melaleuca-cajuputi",
+    "common_name": "Tràm Gió Bản Địa (Tràm Đất Phèn & Tinh Dầu)",
+    "scientific_name": "Melaleuca cajuputi",
+    "aliases": [
+      "Tràm gió",
+      "Tràm cừ",
+      "Cajeput",
+      "Swamp tea-tree"
+    ],
+    "category": "multipurpose",
+    "description": "Loài cây đa dụng trụ cột vùng đất phèn và ngập nước Việt Nam: thu lá chưng cất tinh dầu tràm gió quanh năm, hoa tạo mật ong tràm, thân làm cừ tràm và phục hồi đất phèn.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cajeput_%282923282356%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_sha256": "f5641193d00db9d8edaf64d2d283cfd19bef9f848c5f7c21f10f175d24f80891",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "2–4 năm",
+    "container_suitable": true,
+    "tags": [
+      "Tinh dầu tràm",
+      "Chịu phèn ngập",
+      "Mật ong hoa tràm",
+      "Đất ngập nước",
+      "Cừ tràm",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Tràm gió (Melaleuca cajuputi) chịu được đất phèn nặng pH 3.5–6.5, ưa nắng 6–8 giờ/ngày và chịu ngập úng theo mùa. Cây cho thu hái lá chưng cất tinh dầu 1,8-Cineole từ năm thứ 2, hoa nở quanh năm nuôi ong mật và tái sinh chồi cực khỏe sau chặt tỉa.",
+    "botanical_details": {
+      "family": "Myrtaceae (Họ Sim)",
+      "native_range": "Bản địa Việt Nam (Huế, Quảng Trị, Đồng Tháp Mười, Tứ giác Long Xuyên, U Minh)",
+      "active_compounds": [
+        "1,8-Cineole (40–65% tinh dầu)",
+        "Alpha-terpineol",
+        "Limonene"
+      ],
+      "soil_ph": "3.5 - 6.5",
+      "ideal_temp": "22°C - 36°C",
+      "pot_size": "Trồng đất phèn/ngập mùa, bờ đê sinh thái hoặc chậu ẩm 45cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn đất ẩm phèn hoặc đắp mô đất trồng",
+        "instruction": "Ở vùng ngập sâu lên mô cao 30–40cm; ở vùng đất cát khô miền Trung trồng hố sâu giữ ẩm mùa khô."
+      },
+      {
+        "step": 2,
+        "title": "Trồng mật độ dày nếu thu lá tinh dầu",
+        "instruction": "Nếu trồng lấy lá chưng cất tinh dầu, trồng mật độ 1x1m và bấm ngọn thấp 1.2m để dễ thu hái cành lá."
+      },
+      {
+        "step": 3,
+        "title": "Thu hái cành lá định kỳ 2 lần/năm",
+        "instruction": "Cắt tỉa cành lá vào mùa khô nắng ráo để tỷ lệ tinh dầu cineole đạt cao nhất; chừa lại thân chính hoặc gốc 40cm để nảy chồi mới."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tràm gió khác gì Tràm trà Úc (Tea Tree)?",
+        "answer": "Tràm gió (M. cajuputi) giàu 1,8-Cineole (hợp xông, giữ ấm, xoa bóp truyền thống Việt Nam), còn Tràm trà Úc (M. alternifolia) giàu Terpinen-4-ol chuyên trị mụn/kháng khuẩn da."
+      },
+      {
+        "question": "Cây tràm gió có trồng chậu làm cây đuổi muỗi sân vườn được không?",
+        "answer": "Có. Trồng chậu 40–50cm giữ ẩm tốt và cắt tỉa thấp 1–1.5m để lá tỏa hương tinh dầu tự nhiên."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng được ở vùng đất chua phèn ven biển Bắc Bộ vào tháng 3–5.",
+      "central": "Đặc sản tràm gió Quảng Trị – Thừa Thiên Huế; chịu khô hạn cát nội đồng và mưa bão tốt.",
+      "south": "Vua của vùng đất phèn Đồng Tháp Mười & U Minh; nuôi ong mật hoa tràm và giữ sinh thái đất ngập nước.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Tinh dầu tràm gió nguyên chất chỉ dùng ngoài da/xông hơi pha loãng; không uống trực tiếp và tránh bôi sát mắt mũi trẻ sơ sinh."
+    },
+    "related_plant_ids": [
+      "mpts-10",
+      "orn-52",
+      "forest-06"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Tinh dầu tràm gió giàu 1,8-Cineole từ lá tươi",
+        "Nguồn mật hoa tạo mật ong tràm đặc sản",
+        "Thân gỗ làm cừ tràm gia cố nền đất ẩm",
+        "Cành khô làm chất đốt nông thôn"
+      ],
+      "production_functions_en": [
+        "1,8-Cineole essential oil from fresh foliage",
+        "Abundant nectar for Melaleuca honey",
+        "Rot-resistant cajeput poles for construction",
+        "Renewable fuelwood from thinnings"
+      ],
+      "service_functions": [
+        "Chịu phèn nặng (pH 3.5) & phục hồi đất ngập nước",
+        "Đai chắn sóng, giữ bờ kênh rạch ĐBSCL",
+        "Tái sinh chồi cực nhanh sau cắt tỉa hoặc cháy",
+        "Nơi trú ẩn cho chim nước & cá đồng"
+      ],
+      "service_functions_en": [
+        "Acid sulfate wetland rehabilitation (pH 3.5)",
+        "Canal bank and flood-wave buffering",
+        "Rapid post-harvest & post-fire coppicing",
+        "Wetland wildlife and fish sanctuary"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "high",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Rừng tràm – ong – cá vùng phèn",
+        "Đai ven bờ kênh rạch",
+        "Trang trại chưng cất tinh dầu miền Trung"
+      ],
+      "land_use_systems_en": [
+        "Melaleuca-honey-fish wetland systems",
+        "Canal & dike buffers",
+        "Coastal essential oil farms"
+      ]
+    }
+  },
+  {
+    "id": "mpts-10",
+    "slug": "mu-u-calophyllum-inophyllum",
+    "common_name": "Mù U (Cây Dầu Tamanu & Chắn Gió Biển)",
+    "scientific_name": "Calophyllum inophyllum",
+    "aliases": [
+      "Cây mù u",
+      "Hồ đồng",
+      "Tamanu",
+      "Kamani"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ thường xanh bản địa chịu mặn và gió bão: hạt ép dầu Mù u (Tamanu oil) quý trong dược mỹ phẩm tái tạo da, hoa thơm nuôi ong, gỗ bền đóng thuyền và lá chắn cát mặn ven biển.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Starr_010309-0546_Calophyllum_inophyllum.jpg/960px-Starr_010309-0546_Calophyllum_inophyllum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "30de835c691df9ddac49df3a6787c895fb8b00d189080cfc07bfaa60aedce0a3",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "4–6 năm",
+    "container_suitable": false,
+    "tags": [
+      "Dầu Mù u Tamanu",
+      "Chịu mặn chắn gió",
+      "Gỗ đóng thuyền",
+      "Bờ kênh ĐBSCL",
+      "Dược mỹ phẩm",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Mù u (Calophyllum inophyllum) là cây gỗ thường xanh chịu mặn, gió bão và cát ven biển, ưa nắng 6–8 giờ/ngày và pH 5.5–8.0. Cây cho quả từ năm thứ 4–5 để ép dầu Tamanu giàu calophyllolide trị bỏng/lành da, đồng thời bảo vệ bờ kênh và chắn gió biển cực tốt.",
+    "botanical_details": {
+      "family": "Calophyllaceae (Họ Còng / Mù U)",
+      "native_range": "Bản địa ven biển và đồng bằng Nam Bộ, Trung Bộ Việt Nam",
+      "active_compounds": [
+        "Calophyllolide (kháng viêm, tái tạo da)",
+        "Inophyllum",
+        "Oleic & Linoleic acid"
+      ],
+      "soil_ph": "5.5 - 8.0",
+      "ideal_temp": "22°C - 36°C",
+      "pot_size": "Trồng đất vườn rộng, bờ kênh hoặc đai phòng hộ ven biển"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Gieo hạt đã tách vỏ cứng ngoài",
+        "instruction": "Đập nhẹ nứt lớp vỏ gỗ ngoài của hạt mù u (tránh làm dập nhân) và ngâm nước 24 giờ trước khi gieo bầu cát pha."
+      },
+      {
+        "step": 2,
+        "title": "Trồng đai phòng hộ ven biển hoặc bờ kênh",
+        "instruction": "Trồng cây con cao 40cm theo hàng cách nhau 4–5m ở ven bờ kênh, ranh giới vườn ven biển; phủ gốc giữ ẩm 6 tháng đầu."
+      },
+      {
+        "step": 3,
+        "title": "Thu nhặt quả rụng phơi khô ép dầu Tamanu",
+        "instruction": "Quả rụng tự nhiên được tách lấy nhân, phơi khô 4–6 tuần cho chuyển màu sẫm rồi ép lạnh lấy dầu Mù u nguyên chất."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao dầu Mù u (Tamanu oil) có giá trị kinh tế cao?",
+        "answer": "Dầu ép lạnh từ nhân hạt phơi khô chứa calophyllolide giúp làm dịu bỏng nhẹ, mờ sẹo và phục hồi hàng rào da, được ưa chuộng trong mỹ phẩm tự nhiên."
+      },
+      {
+        "question": "Cây Mù u chịu được đất nhiễm mặn nhẹ không?",
+        "answer": "Có. Đây là một trong những loài cây bản địa chắn gió biển, chịu hơi muối và ngập triều nhẹ tốt nhất Việt Nam."
+      }
+    ],
+    "seasonality": {
+      "north": "Ít phổ biến ở miền Bắc do nhạy cảm rét đậm mùa đông dưới 10°C.",
+      "central": "Rất thích hợp làm đai chắn cát, chắn gió mặn ven biển từ Quảng Bình đến Bình Thuận.",
+      "south": "Bản địa quen thuộc dọc kênh rạch ĐBSCL và ven biển Đông Nam Bộ, sinh trưởng quanh năm.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Dầu Mù u chỉ dùng bôi ngoài da, tuyệt đối không ăn uống trực tiếp; hạt tươi chứa hoạt chất không ăn được."
+    },
+    "related_plant_ids": [
+      "mpts-09",
+      "mpts-12",
+      "fruit-42"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Dầu Mù u (Tamanu oil) ép lạnh từ nhân hạt",
+        "Gỗ cứng chịu nước dùng đóng thuyền & đồ mộc",
+        "Hoa trắng thơm dịu tạo mật ong",
+        "Nhựa vỏ cây trong y học dân gian"
+      ],
+      "production_functions_en": [
+        "Cold-pressed Tamanu oil from cured kernels",
+        "Water-resistant timber for boats and furniture",
+        "Fragrant white blossoms for honeybees",
+        "Traditional medicinal bark resin"
+      ],
+      "service_functions": [
+        "Đai chắn gió bão & cát bay ven biển",
+        "Giữ bờ kênh rạch chống sạt lở đất phèn/mặn",
+        "Che bóng mát dày đặc quanh năm",
+        "Chịu ngập triều nhẹ và hơi muối biển"
+      ],
+      "service_functions_en": [
+        "Coastal typhoon and sand-drift shelterbelt",
+        "Canal levee stabilization against erosion",
+        "Dense evergreen shade canopy",
+        "Salt-spray and tidal tolerance"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "moderate",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Đai phòng hộ nông trại ven biển",
+        "Bờ kênh vườn trái cây ĐBSCL",
+        "Vườn dược mỹ phẩm sinh thái"
+      ],
+      "land_use_systems_en": [
+        "Coastal farm shelterbelts",
+        "Mekong canal orchard borders",
+        "Botanical skincare estates"
+      ]
+    }
+  },
+  {
+    "id": "mpts-11",
+    "slug": "bo-ket-gleditsia-fera",
+    "common_name": "Bồ Kết (Hàng Rào Gai Sinh Học & Dược Liệu)",
+    "scientific_name": "Gleditsia fera",
+    "aliases": [
+      "Cây bồ kết",
+      "Chùm kết",
+      "Tạo giác",
+      "Asian honey locust"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ gai bản địa giàu saponin: quả bồ kết làm dầu gội thảo dược & chất tẩy rửa sinh học, gai làm dược liệu và tạo hàng rào sinh học bảo vệ trang trại thay tường bê tông.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gleditsia-triacanthos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_sha256": "1b25802119baafdcdae330575a21db0305e12e0d60cf15ea8ed16bb91f04bcee",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "4–6 năm",
+    "container_suitable": false,
+    "tags": [
+      "Dầu gội thảo dược",
+      "Saponin tự nhiên",
+      "Hàng rào gai",
+      "Cây bản địa",
+      "Chịu hạn",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Bồ kết (Gleditsia fera) là cây gỗ rụng lá mùa đông ưa nắng 6–8 giờ/ngày và pH đất 5.5–7.5. Từ năm thứ 4–5 cây cho quả chứa tới 10% saponin tự nhiên để nấu dầu gội thảo mộc, đồng thời thân có gai phân nhánh tạo hàng rào sinh học chống xâm nhập hiệu quả.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu — Phân họ Vang)",
+      "native_range": "Bản địa miền Bắc và Trung Bộ Việt Nam",
+      "active_compounds": [
+        "Triterpenoid saponin (10% trong quả)",
+        "Flavonoid (Luteolin, Vitexin)",
+        "Gai tạo giác thích"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "16°C - 35°C",
+      "pot_size": "Trồng ranh giới trang trại, bờ rào sinh thái hoặc vườn dược liệu"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mài vỏ hạt & ngâm nước ấm kích nảy mầm",
+        "instruction": "Hạt bồ kết vỏ rất cứng: dùng giấy nhám mài nhẹ đầu hạt không có mầm rồi ngâm nước ấm 50°C trong 12 giờ trước khi gieo."
+      },
+      {
+        "step": 2,
+        "title": "Trồng cây ghép hoặc cây hạt theo ranh giới",
+        "instruction": "Nếu muốn ra quả sớm năm thứ 3–4 nên chọn cây ghép từ cây mẹ sai quả; trồng cách nhau 3–4m dọc hàng rào trang trại."
+      },
+      {
+        "step": 3,
+        "title": "Thu quả chín màu nâu sẫm & phơi khô",
+        "instruction": "Thu quả vào tháng 10–12 khi vỏ chuyển nâu sẫm, phơi nắng 3–4 ngày cho khô giòn rồi bảo quản nơi thoáng mát dùng quanh năm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao nên chọn cây Bồ kết ghép thay vì cây gieo hạt?",
+        "answer": "Cây gieo hạt có thể gặp cây đực không ra quả hoặc mất 7–8 năm mới bói; cây ghép từ cành cái cho quả ngay từ năm thứ 3–4."
+      },
+      {
+        "question": "Bồ kết có cố định đạm như cây họ Đậu khác không?",
+        "answer": "Không tạo nốt sần cố định đạm (thuộc phân họ Vang), nhưng rễ sâu chịu hạn tốt và lá rụng tạo mùn bề mặt."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển bản địa xuất sắc khắp trung du và đồng bằng Bắc Bộ (Bắc Giang, Hải Dương, Ninh Bình).",
+      "central": "Trồng tốt tại Thanh Hóa, Nghệ An, Hà Tĩnh và các vùng đồi bán sơn địa.",
+      "south": "Có thể trồng ở vùng cao mát hoặc đất thoát nước tốt, nhưng sai quả nhất ở vùng có mùa đông se lạnh.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Dịch quả bồ kết chứa saponin gây kích ứng niêm mạc mắt và độc với cá; không để nước gội dính vào mắt và không xả bã xuống ao cá."
+    },
+    "related_plant_ids": [
+      "mpts-05",
+      "mpts-12",
+      "culinary-02"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Quả bồ kết giàu saponin (dầu gội, nước rửa chén sinh học)",
+        "Gai bồ kết (tạo giác thích) & hạt làm dược liệu",
+        "Gỗ cứng dùng làm nông cụ & củi đun",
+        "Hương khói bồ kết xông thanh lọc không khí"
+      ],
+      "production_functions_en": [
+        "Saponin-rich pods for herbal shampoo and eco-detergents",
+        "Medicinal trunk spines and seeds",
+        "Hardwood for farm tools and fuel",
+        "Traditional aromatic smoke purification"
+      ],
+      "service_functions": [
+        "Hàng rào gai sinh học bảo vệ ranh giới trang trại",
+        "Đai chắn gió chịu hạn trung du",
+        "Che bóng nhẹ với tán lá kép lông chim thoáng sáng",
+        "Hấp thụ bụi và làm mát không gian"
+      ],
+      "service_functions_en": [
+        "Thorny living security perimeter",
+        "Drought-hardy midland windbreak",
+        "Filtered light-canopy shade",
+        "Particulate dust capture and cooling"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "moderate",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Hàng rào bảo vệ trang trại",
+        "Vườn dược mỹ phẩm hữu cơ",
+        "Cây phân tán vùng trung du"
+      ],
+      "land_use_systems_en": [
+        "Living farm security borders",
+        "Organic herbal cosmetic estates",
+        "Midland scattered trees"
+      ]
+    }
+  },
+  {
+    "id": "mpts-12",
+    "slug": "sau-dau-neem-azadirachta-indica",
+    "common_name": "Sầu Đâu Neem (Cây Bảo Vệ Thực Vật & Chịu Hạn)",
+    "scientific_name": "Azadirachta indica",
+    "aliases": [
+      "Cây neem",
+      "Sầu đâu Ấn Độ",
+      "Xoan chịu hạn",
+      "Neem"
+    ],
+    "category": "multipurpose",
+    "description": "Cây đa dụng \"bảo vệ thực vật\" hàng đầu thế giới: hạt và lá chiết xuất Azadirachtin làm thuốc trừ sâu hữu cơ, chịu nắng hạn bán sa mạc Ninh Thuận, gỗ kháng mối mọt và lá non ăn gỏi.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Neem_%28Azadirachta_indica%29_in_Hyderabad_W_IMG_6976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_sha256": "8dcf127d77840d91e24670816ff66e80a5fc4ec13905f733e0aa35374f86c320",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "3–5 năm",
+    "container_suitable": true,
+    "tags": [
+      "Trừ sâu sinh học",
+      "Chịu hạn cực đoan",
+      "Chống sa mạc hóa",
+      "Gỗ kháng mối mọt",
+      "Vườn hữu cơ",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Sầu đâu Neem (Azadirachta indica) chịu nhiệt tới 40°C, chịu hạn cực đoan và đất kiềm nhẹ pH 5.5–8.5 với 7–8 giờ nắng/ngày. Hạt neem ép lấy dầu giàu Azadirachtin trừ bọ trĩ, rệp sáp hữu cơ, còn tán cây phủ xanh chống sa mạc hóa cực hiệu quả.",
+    "botanical_details": {
+      "family": "Meliaceae (Họ Xoan)",
+      "native_range": "Ấn Độ, thuần hóa rất thành công tại Ninh Thuận, Bình Thuận, ĐBSCL",
+      "active_compounds": [
+        "Azadirachtin (kháng côn trùng sinh học)",
+        "Nimbin",
+        "Salannin & Gedunin"
+      ],
+      "soil_ph": "5.5 - 8.5",
+      "ideal_temp": "24°C - 40°C",
+      "pot_size": "Trồng đất cát khô hạn, ranh giới vườn hữu cơ hoặc chậu lớn 50cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Gieo hạt tươi ngay sau thu hoạch",
+        "instruction": "Hạt neem chỉ giữ sức nảy mầm tốt trong 2–3 tuần; bỏ lớp thịt quả, rửa sạch và gieo vào bầu cát pha thoát nước cực tốt."
+      },
+      {
+        "step": 2,
+        "title": "Trồng nơi nắng gắt & đất thoát nước hoàn toàn",
+        "instruction": "Trồng khoảng cách 4x4m hoặc dọc hàng rào vườn hữu cơ; tránh vùng đất trũng đọng nước mùa mưa vì rễ neem sợ úng."
+      },
+      {
+        "step": 3,
+        "title": "Thu hạt ngâm/ép dầu trừ sâu sinh học",
+        "instruction": "Từ năm thứ 3–4 thu quả chín vàng, tách hạt phơi râm và ép dầu hoặc giã ngâm nước 24 giờ phun phòng trừ sâu rầy cho toàn vườn."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Dầu neem có diệt luôn ong mật thụ phấn không?",
+        "answer": "Azadirachtin tác động chủ yếu lên sâu ăn lá và côn trùng chích hút qua đường tiêu hóa, ít ảnh hưởng ong nếu phun vào chiều mát khi ong đã về tổ."
+      },
+      {
+        "question": "Sầu đâu ăn gỏi ở miền Tây có phải cây Neem này không?",
+        "answer": "Đúng, người Nam Bộ quen gọi là cây Sầu đâu (tuy cùng họ Xoan nhưng khác với cây Xoan ta Melia azedarach có độc tính cao ở quả)."
+      }
+    ],
+    "seasonality": {
+      "north": "Chịu rét kém; chỉ trồng chậu hoặc nơi khuất gió ấm áp, tránh sương giá mùa đông.",
+      "central": "Phủ xanh xuất sắc vùng nắng hạn Ninh Thuận, Bình Thuận, chịu đất cát nghèo kiệt.",
+      "south": "Phát triển mạnh ở ĐBSCL (An Giang, Kiên Giang) và Đông Nam Bộ; đọt non làm gỏi sầu đâu đặc sản.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Không dùng dầu neem hoặc cao lá neem đậm đặc cho phụ nữ mang thai, người đang cố gắng thụ thai hoặc trẻ nhỏ uống trong."
+    },
+    "related_plant_ids": [
+      "mpts-11",
+      "mpts-10",
+      "recycle-01"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Dầu hạt & bột hạt chứa Azadirachtin trừ sâu hữu cơ",
+        "Bã hạt neem (Neem cake) bón gốc diệt tuyến trùng rễ",
+        "Gỗ cứng kháng mối mọt tự nhiên",
+        "Đọt non & hoa làm món gỏi sầu đâu (dùng đúng cách)"
+      ],
+      "production_functions_en": [
+        "Azadirachtin seed oil for organic pest management",
+        "Neem cake soil amendment against root nematodes",
+        "Termite-resistant durable timber",
+        "Edible bitter shoots and blossoms in regional cuisine"
+      ],
+      "service_functions": [
+        "Chống sa mạc hóa & phủ xanh vùng nắng hạn 40°C",
+        "Hàng rào sinh học xua đuổi côn trùng cho vườn hữu cơ",
+        "Tạo bóng mát hạ nhiệt tường & chuồng trại",
+        "Cải tạo đất cát khô cằn"
+      ],
+      "service_functions_en": [
+        "Anti-desertification green cover in 40°C drylands",
+        "Pest-repellent organic farm perimeter",
+        "Microclimate cooling for barns and orchards",
+        "Sandy dryland soil stabilization"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "high",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Vùng khô hạn Nam Trung Bộ",
+        "Ranh giới trang trại hữu cơ",
+        "Chậu lớn sân thượng nắng Tây"
+      ],
+      "land_use_systems_en": [
+        "Semi-arid coastal drylands",
+        "Organic farm perimeters",
+        "Sunny west-facing terrace tubs"
+      ]
+    }
+  },
+  {
+    "id": "mpts-13",
+    "slug": "che-xanh-camellia-sinensis",
+    "common_name": "Chè Xanh Trung Du (Băng Giữ Đất & Trà Dược)",
+    "scientific_name": "Camellia sinensis",
+    "aliases": [
+      "Cây chè xanh",
+      "Trà xanh",
+      "Chè trung du",
+      "Tea plant"
+    ],
+    "category": "multipurpose",
+    "description": "Cây bụi thường xanh lâu năm gắn với văn hóa nông lâm Việt Nam: trồng theo băng đồng mức giữ đất dốc, hái búp chế biến trà giàu EGCG, hoa nuôi ong và hạt ép dầu.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Csinensis.jpg/960px-Csinensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "e77382bfed326ecbf8fa3a201d410d898d7279f4183eaae330b62977877179aa",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "2–3 năm",
+    "container_suitable": true,
+    "tags": [
+      "Trà thảo mộc",
+      "Băng giữ đất dốc",
+      "Đất chua pH thấp",
+      "Trồng dưới tán",
+      "EGCG",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Chè xanh (Camellia sinensis) là cây bụi hóa gỗ ưa đất chua pH 4.5–5.5, thoát nước tốt và nắng dịu hoặc che bóng nhẹ 4–6 giờ/ngày. Trồng chè theo băng đồng mức dưới tán cây họ Đậu hay Mắc ca giúp giữ đất dốc hiệu quả và thu búp trà liên tục hàng chục năm.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Bản địa vùng đồi trung du và miền núi Việt Nam (Thái Nguyên, Phú Thọ, Lâm Đồng)",
+      "active_compounds": [
+        "EGCG (Epigallocatechin gallate)",
+        "L-Theanine",
+        "Caffeine & Catechin"
+      ],
+      "soil_ph": "4.5 - 5.5",
+      "ideal_temp": "18°C - 28°C",
+      "pot_size": "Trồng băng đồng mức đất đồi hoặc chậu đất chua 40cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Kiểm tra đất chua pH 4.5–5.5 & thoát nước",
+        "instruction": "Chọn đất đồi tơi xốp, không úng nước; nếu trồng chậu trộn đất đỏ hoặc đất thịt chua với vỏ thông mục và mùn hữu cơ."
+      },
+      {
+        "step": 2,
+        "title": "Trồng hàng dày theo đường đồng mức",
+        "instruction": "Trồng cây giống giâm cành cách nhau 40–50cm trên băng đồng mức; trồng xen cây che bóng thưa (như muồng, mắc ca) để lá chè dày xanh đậm."
+      },
+      {
+        "step": 3,
+        "title": "Đốn phớt tạo tán & thu hái 1 tôm 2 lá",
+        "instruction": "Đốn tạo tán cao 60–75cm để kích thích bật búp đều; hái 1 tôm 2 lá vào sáng sớm và bón bổ sung phân hữu cơ hoai mục sau mỗi lứa."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao trồng chè dưới tán cây đa dụng lại cho chất lượng trà ngon hơn?",
+        "answer": "Bóng râm nhẹ giúp giảm bức xạ gắt, tăng hàm lượng L-Theanine (vị ngọt hậu) và giảm vị chát gắt, đồng thời giữ ẩm đất mùa khô."
+      },
+      {
+        "question": "Chè trồng chậu ban công cần lưu ý gì nhất?",
+        "answer": "Độ pH đất! Nước máy có độ pH trung tính/kiềm lâu ngày làm vàng lá; cần định kỳ bổ sung mùn vỏ thông hoặc phân hữu cơ có tính chua nhẹ."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển đặc sản tại Thái Nguyên, Phú Thọ, Hà Giang, Sơn La; trồng đầu xuân hoặc đầu thu.",
+      "central": "Trồng tốt ở vùng đồi Nghệ An, Hà Tĩnh, Quảng Nam có độ ẩm cao.",
+      "south": "Thích hợp vùng cao nguyên mát Bảo Lộc, Đà Lạt (Lâm Đồng).",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Không uống nước chè đặc khi đói bụng hoặc sát giờ ngủ; người thiếu máu thiếu sắt nên uống trà cách bữa ăn ít nhất 1 giờ."
+    },
+    "related_plant_ids": [
+      "mpts-08",
+      "mpts-15",
+      "mpts-04"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Búp & lá chè tươi/khô giàu EGCG & L-Theanine",
+        "Hoa chè nở mùa thu đông cung cấp phấn nuôi ong",
+        "Hạt chè ép dầu công nghiệp & làm sạch tự nhiên",
+        "Cành đốn tỉa ủ phân mùn giàu polyphenol"
+      ],
+      "production_functions_en": [
+        "EGCG- and L-theanine-rich tea flushes",
+        "Autumn-winter blossoms for bee pollen",
+        "Tea seed oil for industrial and soap uses",
+        "Pruned twigs for polyphenol-rich mulch"
+      ],
+      "service_functions": [
+        "Hệ rễ chùm dày giữ đất chống xói mòn đường đồng mức",
+        "Tầng cây bụi thích hợp nông lâm kết hợp dưới tán",
+        "Hấp thụ CO₂ và giữ ẩm bề mặt đồi trọc",
+        "Hàng rào xanh rậm rạp ổn định lâu năm"
+      ],
+      "service_functions_en": [
+        "Dense fibrous roots binding contour slopes",
+        "Ideal understory crop in agroforestry systems",
+        "Slope moisture retention and carbon capture",
+        "Long-lived evergreen hedge structure"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "high",
+      "canopy_stratum": "shrub",
+      "land_use_systems": [
+        "Đồi chè – mắc ca – cây họ Đậu",
+        "Băng giữ đất trung du",
+        "Chậu đất chua sân vườn mát"
+      ],
+      "land_use_systems_en": [
+        "Shade-grown tea-macadamia hills",
+        "Midland contour terraces",
+        "Acid-soil patio containers"
+      ]
+    }
+  },
+  {
+    "id": "mpts-14",
+    "slug": "dam-but-hibiscus-rosa-sinensis",
+    "common_name": "Dâm Bụt Bản Địa (Hàng Rào Sống & Trà Hoa)",
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "aliases": [
+      "Bông bụt",
+      "Phù tang",
+      "Chu cận",
+      "Shoe-flower"
+    ],
+    "category": "multipurpose",
+    "description": "Cây bụi đa dụng gần gũi nhất từ ban công tới hàng rào làng quê: giâm cành cực dễ làm hàng rào chắn bụi giảm ồn, hoa pha trà & tạo màu thực phẩm, lá làm thức ăn xanh & dược liệu.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Hibiscus_petal.jpg/960px-Hibiscus_petal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "939ae4f4615befbf5fbcd80a34d5c76561fbfa9424b7cb0e6699950fc0fed403",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "3–4 tháng",
+    "container_suitable": true,
+    "tags": [
+      "Hàng rào sống",
+      "Trà hoa thảo mộc",
+      "Thu hút thụ phấn",
+      "Dễ trồng chậu",
+      "Chắn bụi",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Dâm bụt (Hibiscus rosa-sinensis) là cây bụi hóa gỗ dễ sống bậc nhất, cần 5–7 giờ nắng/ngày và pH 6.0–7.0. Cây giâm cành 15–20cm bén rễ sau 2 tuần, vừa làm hàng rào xanh chắn bụi, vừa cho hoa pha trà thanh nhiệt, lá giàu đạm cho thỏ/dê và thu hút ong bướm thụ phấn.",
+    "botanical_details": {
+      "family": "Malvaceae (Họ Bông / Cẩm Quỳ)",
+      "native_range": "Đông Á & Đông Nam Á, trồng phổ biến từ phố tới nông thôn Việt Nam",
+      "active_compounds": [
+        "Anthocyanin (sắc tố cánh hoa)",
+        "Chất nhầy thực vật (Mucilage)",
+        "Quercetin & Vitamin C"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Chậu ban công 35–45cm hoặc hàng rào sống sân vườn"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Giâm cành bánh tẻ dễ sống 95%",
+        "instruction": "Cắt cành bánh tẻ dài 15–20cm, vặt bớt lá gốc, cắm vào cát ẩm hoặc đất tơi xốp nơi thoáng mát 2 tuần là ra rễ."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dày 40–50cm nếu làm hàng rào xanh",
+        "instruction": "Trồng dọc ranh giới sân vườn hoặc ban công lớn trong chậu 35–45cm để chắn gió, giảm bụi và tạo màn xanh riêng tư."
+      },
+      {
+        "step": 3,
+        "title": "Cắt tỉa định kỳ kích hoa & thu hái cánh hoa",
+        "instruction": "Tỉa ngọn sau mỗi đợt hoa giúp tán dày kín; hái hoa đỏ tươi (bỏ nhụy) phơi râm hoặc pha trà chanh mật ong thanh mát."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Dâm bụt thường có giống với Bụp giấm (Hibiscus sabdariffa) không?",
+        "answer": "Cùng họ Bông nhưng khác loài: Bụp giấm (atiso đỏ) là cây thân thảo 1 năm lấy đài hoa chua, còn Dâm bụt là cây bụi gỗ sống hàng chục năm."
+      },
+      {
+        "question": "Lá dâm bụt dùng làm gì trong nông hộ?",
+        "answer": "Lá non có chất nhầy làm dịu da trong dân gian và là thức ăn xanh ưa thích cho thỏ, dê, rùa cạn."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng quanh năm, tốt nhất tháng 2–5 và 8–10; cây vẫn xanh qua mùa đông ấm.",
+      "central": "Chịu nắng gió miền Trung rất tốt, ra hoa quanh năm nơi đủ nắng.",
+      "south": "Sinh trưởng cực khỏe và nở hoa rực rỡ suốt 12 tháng.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Chỉ dùng hoa trồng sạch không phun thuốc trừ sâu hóa học để pha trà; phụ nữ mang thai nên tham khảo ý kiến bác sĩ trước khi dùng thường xuyên."
+    },
+    "related_plant_ids": [
+      "mpts-01",
+      "mpts-11",
+      "orn-02"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Cánh hoa giàu anthocyanin pha trà & tạo màu tự nhiên",
+        "Lá làm thức ăn xanh cho thỏ, dê & làm dịu da dân gian",
+        "Cành tỉa dồi dào làm vật liệu ủ phân compost",
+        "Hoa cung cấp mật & phấn cho ong bướm"
+      ],
+      "production_functions_en": [
+        "Anthocyanin-rich petals for teas and natural food color",
+        "Palatable leaf fodder for rabbits/goats and poultices",
+        "Pruned stems for garden compost",
+        "Nectar and pollen for bees and butterflies"
+      ],
+      "service_functions": [
+        "Hàng rào sống chắn bụi, giảm tiếng ồn & tạo riêng tư",
+        "Đai thu hút côn trùng thụ phấn cho vườn rau quả",
+        "Phủ xanh nhanh ban công nắng gắt đến sân vườn",
+        "Chịu cắt tỉa tạo hình liên tục"
+      ],
+      "service_functions_en": [
+        "Living hedge for dust, noise, and privacy buffering",
+        "Pollinator-attracting border for fruit/veg gardens",
+        "Fast greening from sunny balconies to rural yards",
+        "Tolerates frequent hedge shearing"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "high",
+      "canopy_stratum": "shrub",
+      "land_use_systems": [
+        "Hàng rào nhà vườn & nông trại",
+        "Đai dẫn dụ thụ phấn vườn rau quả",
+        "Chậu ban công lớn"
+      ],
+      "land_use_systems_en": [
+        "Home & farm living hedges",
+        "Orchard pollinator borders",
+        "Large balcony containers"
+      ]
+    }
+  },
+  {
+    "id": "mpts-15",
+    "slug": "mac-ca-xen-canh-macadamia-integrifolia",
+    "common_name": "Mắc Ca Xen Canh (Cây Hạt Dinh Dưỡng & Chắn Gió)",
+    "scientific_name": "Macadamia integrifolia",
+    "aliases": [
+      "Cây mắc ca",
+      "Hạt macadamia",
+      "Hoàng hậu hạt khô",
+      "Queensland nut"
+    ],
+    "category": "multipurpose",
+    "description": "Mô hình nông lâm kết hợp chủ lực của ICRAF & VAFS tại Việt Nam: vừa thu hạt mắc ca giá trị kinh tế cao, vừa làm đai chắn gió sương muối che bóng cho cà phê/chè, vỏ cứng làm biochar.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Starr_070112-3410_Macadamia_integrifolia.jpg/960px-Starr_070112-3410_Macadamia_integrifolia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "a031e775245b7c09ce4e00dd128ad44865c96241babeee41f1b10974fccebc53",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "4–5 năm",
+    "container_suitable": false,
+    "tags": [
+      "Hạt dinh dưỡng",
+      "Chắn gió cà phê",
+      "Biochar vỏ hạt",
+      "Tây Nguyên Tây Bắc",
+      "VAFS",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Mắc ca (Macadamia integrifolia) là cây gỗ thường xanh cao 10–15m, ưa đất pH 5.0–6.5, nắng 6–8 giờ/ngày và cần mùa đông mát 12–18°C để phân hóa mầm hoa. Cây ghép bói quả từ năm 4–5; trồng xen hàng 8–10m giúp chắn gió cho vườn cà phê/chè và tăng thu nhập kép.",
+    "botanical_details": {
+      "family": "Proteaceae (Họ Quắn Hoa)",
+      "native_range": "Úc, được ICRAF & VAFS phát triển mạnh tại Tây Nguyên và Tây Bắc Việt Nam",
+      "active_compounds": [
+        "Axit béo không bão hòa đơn (80% dầu nhân)",
+        "Palmitoleic acid (Omega-7)",
+        "Vitamin E & Selen"
+      ],
+      "soil_ph": "5.0 - 6.5",
+      "ideal_temp": "15°C - 28°C",
+      "pot_size": "Trồng đất đồi đỏ bazan hoặc đất thịt sâu vùng mát"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống ghép chuẩn vùng khí hậu",
+        "instruction": "Ưu tiên giống ghép thích nghi Tây Nguyên/Tây Bắc (OC, QN1, 246, 849...); đào hố 60x60x60cm trước mùa mưa."
+      },
+      {
+        "step": 2,
+        "title": "Bố trí khoảng cách trồng xen cà phê/chè",
+        "instruction": "Trồng xen hàng 8x8m hoặc 9x4.5m với cà phê/chè bên dưới để mắc ca đóng vai trò đai chắn gió và điều tiết bức xạ nhiệt."
+      },
+      {
+        "step": 3,
+        "title": "Cắm cọc chống gió 2 năm đầu & thu quả rụng",
+        "instruction": "Rễ cọc mắc ca non dễ lung lay trước gió lớn nên cần cọc chống 2 năm đầu; thu hạt khi vỏ xanh bắt đầu nứt hoặc rụng tự nhiên."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao mắc ca trồng ở đồng bằng nóng lại ít ra quả?",
+        "answer": "Mắc ca cần giai đoạn nhiệt độ đêm xuống mát (khoảng 12–18°C) vào mùa đông để kích thích phân hóa mầm hoa đồng loạt."
+      },
+      {
+        "question": "Vỏ cứng hạt mắc ca tận dụng vào việc gì?",
+        "answer": "Vỏ mắc ca có nhiệt lượng cao dùng làm viên nén sinh khối hoặc đốt yếm khí thành than sinh học (biochar) cải tạo đất rất bền."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển tốt tại Điện Biên, Sơn La, Lai Châu nhờ mùa đông mát kích hoa.",
+      "central": "Vùng trọng điểm Tây Nguyên (Đắk Lắk, Đắk Nông, Lâm Đồng, Gia Lai) trồng xen cà phê.",
+      "south": "Không phù hợp vùng đồng bằng nóng quanh năm (khó đậu quả); chỉ hợp vùng cao nguyên mát.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Hạt mắc ca gây độc cho chó (gây yếu chi sau tạm thời) — tuyệt đối không cho thú cưng ăn; tránh bón lạm dụng phân lân vì họ Proteaceae rất nhạy cảm với dư thừa P."
+    },
+    "related_plant_ids": [
+      "mpts-13",
+      "mpts-05",
+      "mpts-02"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Nhân hạt mắc ca giàu Omega-7 giá trị cao",
+        "Vỏ cứng làm than sinh học (biochar) & chất đốt",
+        "Hoa thơm tạo mật ong mắc ca",
+        "Vỏ xanh ủ phân hữu cơ giàu kali"
+      ],
+      "production_functions_en": [
+        "High-value Omega-7 rich edible kernels",
+        "Hard shells for biochar and biomass fuel",
+        "Fragrant racemes for honeybee forage",
+        "Green husks for potassium-rich compost"
+      ],
+      "service_functions": [
+        "Đai chắn gió & giảm sương muối cho cà phê, chè",
+        "Tán thường xanh giữ ẩm vi khí hậu vườn rừng",
+        "Tích lũy sinh khối carbon lâu năm",
+        "Đa dạng hóa nguồn thu tránh rủi ro độc canh"
+      ],
+      "service_functions_en": [
+        "Windbreak & frost-shielding overstory for coffee/tea",
+        "Evergreen microclimate moisture buffer",
+        "Long-term woody carbon storage",
+        "Income diversification beyond monocropping"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "low",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Cà phê – Mắc ca Tây Nguyên",
+        "Chè – Mắc ca Tây Bắc",
+        "Vườn rừng BĐS đa dụng"
+      ],
+      "land_use_systems_en": [
+        "Highland coffee-macadamia intercrops",
+        "Northwest tea-macadamia hills",
+        "Multi-use estate food forests"
+      ]
+    }
+  },
+  {
+    "id": "mpts-16",
+    "slug": "gioi-xanh-an-hat-magnolia-mediocris",
+    "common_name": "Giổi Xanh Ăn Hạt (Cây Gỗ Quý & Gia Vị Rừng)",
+    "scientific_name": "Magnolia mediocris",
+    "aliases": [
+      "Cây giổi xanh",
+      "Giổi ăn hạt",
+      "Michelia mediocris",
+      "Vàng đen Tây Bắc"
+    ],
+    "category": "multipurpose",
+    "description": "Hình mẫu \"lấy ngắn nuôi dài\" của VAFS: trồng cây ghép từ năm thứ 6–7 thu hạt dổi (\"vàng đen\" gia vị Tây Bắc) đều đặn hàng năm trong khi thân gỗ quý nhóm III tiếp tục tích lũy giá trị.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Magnolia_champaca_flower.jpg/960px-Magnolia_champaca_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "4a9d59f1a415eb0fdf6381e57e8b33ccfc7252245cae6794a7b0175037ab8dd4",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "6–8 năm",
+    "container_suitable": false,
+    "tags": [
+      "Hạt dổi Tây Bắc",
+      "Gỗ quý bản địa",
+      "Lấy ngắn nuôi dài",
+      "Tầng vượt tán",
+      "VAFS",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Giổi xanh ăn hạt (Magnolia mediocris) là cây gỗ lớn bản địa ưa đất sâu ẩm pH 4.5–6.5, cần che bóng 30–40% trong 2 năm đầu trước khi vươn tầng tán chính. Cây giổi ghép cho thu hạt gia vị thơm quý từ năm thứ 6–7 mà không cần chặt hạ cây, vừa giữ rừng vừa tạo thu nhập bền vững.",
+    "botanical_details": {
+      "family": "Magnoliaceae (Họ Ngọc Lan)",
+      "native_range": "Bản địa Việt Nam (Hòa Bình, Sơn La, Phú Thọ, Tây Nguyên)",
+      "active_compounds": [
+        "Linalool & Eugenol (tinh dầu hạt dổi)",
+        "Magnolol",
+        "Safrole vết tự nhiên"
+      ],
+      "soil_ph": "4.5 - 6.5",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Trồng đất rừng, vườn đồi thoát nước tốt, tầng đất sâu"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn cây giổi ghép từ cây đầu dòng sai hạt",
+        "instruction": "Ưu tiên cây ghép từ giống giổi ăn hạt chuẩn nguồn (Hòa Bình, Tây Nguyên) để rút ngắn thời gian ra quả xuống 5–6 năm."
+      },
+      {
+        "step": 2,
+        "title": "Trồng phân tán hoặc tầng vượt tán vườn rừng",
+        "instruction": "Trồng khoảng cách 6x6m hoặc 8x8m; che bóng nhẹ 2 năm đầu bằng cốt khí hoặc đậu triều."
+      },
+      {
+        "step": 3,
+        "title": "Thu hạt chín đỏ & phơi râm giữ tinh dầu",
+        "instruction": "Thu quả khi vỏ nang bắt đầu nứt hé lộ hạt áo đỏ (tháng 9–11), tách hạt phơi râm thoáng gió để không bay mất hương thơm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Giổi xanh ghép lại quan trọng trong kinh tế vườn rừng?",
+        "answer": "Cây gieo hạt mất 12–15 năm mới có quả và phân ly phẩm chất hạt; cây ghép cho quả sớm sau 5–6 năm với kích thước hạt đều và thơm chuẩn."
+      },
+      {
+        "question": "Giổi xanh trồng xen với cây gì dưới tán?",
+        "answer": "Rất hợp trồng xen cà phê, chè hoặc các cây dược liệu ưa bóng như ba kích, sa nhân, lan kim tuyến."
+      }
+    ],
+    "seasonality": {
+      "north": "Đặc sản bản địa Hòa Bình, Phú Thọ, Sơn La, Tuyên Quang; trồng vụ Xuân (tháng 2–4).",
+      "central": "Phát triển rất tốt ở vùng đồi núi Bắc Trung Bộ và Tây Nguyên.",
+      "south": "Chỉ phù hợp vùng đất đỏ bazan thoát nước tốt ở Đông Nam Bộ – Tây Nguyên.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Hạt dổi chứa tinh dầu thơm rất đậm — chỉ dùng lượng nhỏ 2–3 hạt nướng thơm cho một món ăn, không lạm dụng lượng lớn."
+    },
+    "related_plant_ids": [
+      "mpts-06",
+      "mpts-17",
+      "mpts-15"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Hạt dổi khô làm gia vị đặc sản giá trị cao",
+        "Gỗ giổi nhóm III bền đẹp, ít mối mọt",
+        "Hoa & vỏ thân chứa tinh dầu thơm",
+        "Tín chỉ sinh khối carbon vườn rừng"
+      ],
+      "production_functions_en": [
+        "High-value aromatic Gioi spice seeds",
+        "Grade-III durable native timber",
+        "Fragrant bark and floral essential oils",
+        "Agroforestry biomass carbon value"
+      ],
+      "service_functions": [
+        "Tầng tán chính giữ đất & nước đầu nguồn",
+        "Che bóng điều hòa vi khí hậu cho tầng dưới",
+        "Tán rộng không quá dày, cho ánh sáng tán xạ lọt qua",
+        "Bảo tồn nguồn gen cây gỗ quý bản địa"
+      ],
+      "service_functions_en": [
+        "Primary watershed and slope canopy",
+        "Filtered shade canopy for understory crops",
+        "Microclimate buffering for estates",
+        "Conservation of native hardwood genetics"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "low",
+      "canopy_stratum": "emergent",
+      "land_use_systems": [
+        "Vườn rừng BĐS đa dụng",
+        "Giổi ghép – Cà phê / Chè",
+        "Rừng gỗ lớn kết hợp NTFP"
+      ],
+      "land_use_systems_en": [
+        "Multi-use estate food forests",
+        "Grafted Gioi-coffee agroforestry",
+        "High-value timber + NTFP stands"
+      ]
+    }
+  },
+  {
+    "id": "mpts-17",
+    "slug": "tram-trang-canarium-album",
+    "common_name": "Trám Trắng (Cây Đặc Sản Rừng & Nhựa Elemi)",
+    "scientific_name": "Canarium album",
+    "aliases": [
+      "Cây trám trắng",
+      "Cà na rừng",
+      "Thanh quả",
+      "Chinese olive"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ lớn bản địa rễ bám cực sâu chống bão: quả trám dùng làm món kho, ô mai, dược liệu thanh họng; nhựa trám công nghiệp, gỗ bền và tán lớn bảo vệ đất đồi.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nam_liap_mu_sap.jpg/960px-Nam_liap_mu_sap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "90882f7cf5e4ebb38c3d3a4fb0a3f43a80dcae9fad9cb7b39b99dab3cbb08daa",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "5–7 năm",
+    "container_suitable": false,
+    "tags": [
+      "Quả đặc sản",
+      "Nhựa Elemi",
+      "Chống bão rễ sâu",
+      "Cây di sản trung du",
+      "Vườn rừng",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Trám trắng (Canarium album) là cây gỗ bản địa cao 15–25m, ưa nắng toàn phần 6–8 giờ/ngày và đất pH 5.0–6.8. Cây có bộ rễ sâu chống bão xuất sắc; giống ghép cho quả sau 4–5 năm vừa thu đặc sản ẩm thực, trích nhựa trám vừa bảo vệ đất dốc lâu dài.",
+    "botanical_details": {
+      "family": "Burseraceae (Họ Trám)",
+      "native_range": "Bản địa miền Bắc và Bắc Trung Bộ Việt Nam (Phú Thọ, Bắc Giang, Lạng Sơn)",
+      "active_compounds": [
+        "Polyphenol & Tannin quả trám",
+        "Nhựa Elemi (Alpha-amyrin, Elemol)",
+        "Vitamin C & Khoáng chất"
+      ],
+      "soil_ph": "5.0 - 6.8",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "Trồng đất đồi trung du, sân vườn rộng hoặc ranh giới trang trại"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống trám ghép lùn sai quả",
+        "instruction": "Trám có cây đực cây cái, nên trồng giống ghép cái (có thể xen 10% cây đực thụ phấn) để chắc chắn đậu quả sớm năm 4–5."
+      },
+      {
+        "step": 2,
+        "title": "Đào hố rộng 60x60x60cm nơi đất sâu thoáng",
+        "instruction": "Trồng khoảng cách 7x7m hoặc trồng phân tán dọc đường giao thông nội bộ trang trại; giữ ẩm gốc 2 năm đầu."
+      },
+      {
+        "step": 3,
+        "title": "Thu quả chín xanh-vàng & chế biến bảo quản",
+        "instruction": "Hái quả vào tháng 8–10; om nước ấm 60–70°C để tách hạt làm trám kho, muối chua hoặc sấy dẻo tăng giá trị thương phẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao trồng trám gieo hạt nhiều cây 10 năm vẫn không có quả?",
+        "answer": "Do Trám trắng là cây khác gốc (có cây đực chỉ ra hoa không đậu quả); bắt buộc trồng cây ghép từ cành cái hoặc giữ cây đực thụ phấn kế bên."
+      },
+      {
+        "question": "Nhựa trám dùng để làm gì?",
+        "answer": "Nhựa trám (elemi) được dùng trong sơn mài truyền thống, hương liệu và một số bài thuốc dán ngoài da."
+      }
+    ],
+    "seasonality": {
+      "north": "Cây di sản bản địa vùng trung du Phú Thọ, Bắc Giang, Hà Nội, Lạng Sơn.",
+      "central": "Trồng rất tốt ở Thanh Hóa, Nghệ An, Hà Tĩnh và vùng đồi bán sơn địa.",
+      "south": "Ít phổ biến hơn ở đồng bằng nóng; phù hợp vùng chuyển tiếp cao nguyên.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Quả trám chứa nhiều tanin — không ăn quá nhiều lúc đói bụng để tránh cồn cào dạ dày."
+    },
+    "related_plant_ids": [
+      "mpts-16",
+      "mpts-18",
+      "fruit-06"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Quả trám làm món kho, ô mai, mứt & thanh họng",
+        "Nhựa trám (elemi) làm sơn mài & hương liệu",
+        "Hạt nhân trám ăn bùi béo giàu dầu thực vật",
+        "Gỗ thân bền chắc làm đồ gia dụng"
+      ],
+      "production_functions_en": [
+        "Edible fruits for culinary braising, pickles & throat remedies",
+        "Aromatic elemi resin for lacquer and incense",
+        "Oil-rich edible kernels",
+        "Durable light hardwood for household items"
+      ],
+      "service_functions": [
+        "Rễ sâu bám chắc đất chống gió bão lớn",
+        "Tán cây rộng che mát trang trại & đường làng",
+        "Giữ đất đồi trung du bền vững 50–80 năm",
+        "Tạo cảnh quan sinh thái di sản Bắc Bộ"
+      ],
+      "service_functions_en": [
+        "Deep windfirm roots against tropical storms",
+        "Broad shade canopy for avenues and farmsteads",
+        "50–80 year hillside soil conservation",
+        "Cultural and ecological heritage landscape"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "low",
+      "canopy_stratum": "emergent",
+      "land_use_systems": [
+        "Vườn rừng trung du Bắc Bộ",
+        "Đai chắn bão ranh giới trang trại",
+        "Cảnh quan Farmstay di sản"
+      ],
+      "land_use_systems_en": [
+        "Northern midland food forests",
+        "Storm-resilient farm borders",
+        "Heritage farmstay landscapes"
+      ]
+    }
+  },
+  {
+    "id": "mpts-18",
+    "slug": "co-bau-trung-du-livistona-saribus",
+    "common_name": "Cọ Bầu Trung Du (Cây Giữ Đất Đồi & Kiến Trúc Xanh)",
+    "scientific_name": "Livistona saribus",
+    "aliases": [
+      "Cây cọ trung du",
+      "Cọ xẻ",
+      "Lá cọ",
+      "Taraw palm"
+    ],
+    "category": "multipurpose",
+    "description": "Biểu tượng nông lâm trung du Bắc Bộ: hệ rễ chùm đan dày chống sạt lở đất đồi tuyệt vời, lá lợp mái kiến trúc sinh thái farmstay mát tự nhiên, quả cọ ỏm ẩm thực và thân làm cột.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Livistona_saribus_Townsville_Palmetum.jpg/960px-Livistona_saribus_Townsville_Palmetum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "9f6d0dd30f169ef2a8f5e124bef0290f9ade6d29bc3929bb5530f083d47b2914",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "5–8 năm",
+    "container_suitable": true,
+    "tags": [
+      "Chống sạt lở",
+      "Lá lợp Farmstay",
+      "Quả cọ ỏm",
+      "Vật liệu tự nhiên",
+      "Trung du Bắc Bộ",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Cọ bầu trung du (Livistona saribus) chịu đất chua pH 4.5–6.5, ưa nắng 5–8 giờ/ngày (cây con chịu râm nhẹ). Hệ rễ chùm cực dày giúp neo giữ đất đồi chống sạt lở; từ năm thứ 4–5 có thể tỉa lá bánh tẻ định kỳ lợp mái nhà sinh thái mát dịu và thu quả cọ ỏm đặc sản.",
+    "botanical_details": {
+      "family": "Arecaceae (Họ Cau Dừa)",
+      "native_range": "Bản địa vùng đồi trung du Phú Thọ, Tuyên Quang, Yên Bái & Đông Nam Á",
+      "active_compounds": [
+        "Sợi xenlulo bền nước trong lá",
+        "Polyphenol quả cọ",
+        "Chất béo tự nhiên cùi quả"
+      ],
+      "soil_ph": "4.5 - 6.5",
+      "ideal_temp": "16°C - 34°C",
+      "pot_size": "Trồng đất đồi dốc chống sạt lở hoặc chậu cảnh lớn 50cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Gieo hạt ươm bầu nơi râm mát",
+        "instruction": "Ngâm hạt cọ sạch vỏ thịt trong nước ấm 48 giờ rồi ươm vào bầu đất ẩm; hạt nảy mầm chậm sau 4–8 tuần."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dọc taluy hoặc đỉnh đồi giữ đất",
+        "instruction": "Trồng cây con 1.5 năm tuổi dọc bờ taluy, sườn đồi dễ sạt lở với khoảng cách 3x3m hoặc 4x4m."
+      },
+      {
+        "step": 3,
+        "title": "Tỉa lá đúng kỹ thuật giữ ngọn phát triển",
+        "instruction": "Mỗi năm chỉ tỉa 4–6 lá bánh tẻ phía dưới để lợp mái chòi farmstay hoặc đan nón; luôn giữ đủ tán lá xanh trên ngọn nuôi cây."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mái lợp lá cọ có lợi thế gì cho mô hình Farmstay / BĐS Đa Dụng?",
+        "answer": "Lá cọ cách nhiệt bức xạ mặt trời tự nhiên rất tốt, giúp không gian chòi nghỉ mát hơn mái tôn 5–7°C và giữ được 7–10 năm nếu lợp đúng kỹ thuật."
+      },
+      {
+        "question": "Cây cọ có trồng chậu trang trí sân vườn được không?",
+        "answer": "Có. Cây cọ con 2–4 năm tuổi trồng chậu lớn 50cm làm kiểng lá nhiệt đới rất bền và chịu thiếu nước nhẹ."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển bản địa đặc trưng tại Phú Thọ, Tuyên Quang, Vĩnh Phúc, Thái Nguyên.",
+      "central": "Trồng tốt ở vùng đồi núi Bắc Trung Bộ và cảnh quan sinh thái ven suối.",
+      "south": "Thích hợp trồng cảnh quan sinh thái, giữ bờ taluy và tạo bóng mát nhiệt đới.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Cuống lá cọ có gai sắc hai bên mép; luôn đeo găng tay dày khi thu hái và cắt tỉa lá."
+    },
+    "related_plant_ids": [
+      "mpts-17",
+      "mpts-08",
+      "space-02"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Lá cọ lợp mái kiến trúc sinh thái Farmstay",
+        "Quả cọ ỏm ẩm thực đặc sản trung du",
+        "Cuống lá làm vật liệu đan lát, mành che, củi",
+        "Thân cọ già làm cột nhà & cầu gỗ bền"
+      ],
+      "production_functions_en": [
+        "Fan fronds for cooling eco-thatch roofing",
+        "Traditional braised palm fruits",
+        "Petioles for weaving, blinds, and fuel",
+        "Mature trunks for rural construction"
+      ],
+      "service_functions": [
+        "Hệ rễ chùm cực dày neo đất chống sạt lở taluy",
+        "Giảm tốc độ dòng chảy mưa lớn trên đất đồi",
+        "Tạo cảnh quan sinh thái bản địa độc đáo",
+        "Chịu được đất chua nghèo dinh dưỡng"
+      ],
+      "service_functions_en": [
+        "Dense fibrous root mat preventing slope landslides",
+        "Slowing surface rainwater runoff on hills",
+        "Distinctive native eco-landscape aesthetic",
+        "Thrives on poor acidic soils"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "low",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Taluy chống sạt lở BĐS đa dụng",
+        "Rừng cọ – chè Phú Thọ",
+        "Cảnh quan Farmstay sinh thái"
+      ],
+      "land_use_systems_en": [
+        "Slope-stabilized multi-use estates",
+        "Palm-tea midland hills",
+        "Eco-farmstay architecture landscapes"
+      ]
+    }
+  },
+  {
+    "id": "mpts-19",
+    "slug": "gao-do-bombax-ceiba",
+    "common_name": "Gạo Đỏ (Mộc Miên Dược Liệu & Sinh Thái Chim Thụ Phấn)",
+    "scientific_name": "Bombax ceiba",
+    "aliases": [
+      "Cây gạo",
+      "Mộc miên",
+      "Pơ lang",
+      "Red silk cotton"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ lớn tầng vượt tán di sản Việt Nam: sợi bông nhồi gối sinh thái, hoa/vỏ làm dược liệu thanh nhiệt, nguồn mật mùa xuân thu hút chim ăn sâu bảo vệ toàn bộ trang trại.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bombax_ceiba_Flower_in_Lantau_island%2C_Hong_Kong.JPG/960px-Bombax_ceiba_Flower_in_Lantau_island%2C_Hong_Kong.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "04981d25d9f237a1c7671b8a3e1ded24d59ea211a8652b779f5dc03502fe237d",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "5–8 năm",
+    "container_suitable": false,
+    "tags": [
+      "Tầng vượt tán",
+      "Dẫn dụ chim ăn sâu",
+      "Bông tự nhiên",
+      "Hoa dược liệu",
+      "Cây di sản",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Gạo đỏ (Bombax ceiba) là cây gỗ rụng lá tầng vượt tán cao 15–25m, ưa nắng 7–8 giờ/ngày và pH đất 5.5–7.5. Hoa gạo nở rộ tháng 3–4 tạo nguồn mật dồi dào dẫn dụ chim ăn sâu hại cho vườn cây ăn quả, đồng thời cung cấp bông tự nhiên và hoa phơi khô làm trà dược liệu.",
+    "botanical_details": {
+      "family": "Malvaceae (Họ Bông / Gạo)",
+      "native_range": "Bản địa khắp Việt Nam (Đồng bằng Bắc Bộ, Tây Nguyên, Đông Nam Bộ)",
+      "active_compounds": [
+        "Mangiferin (vỏ & hoa)",
+        "Polysaccharide & Tanin",
+        "Sợi bông xenlulo rỗng nhẹ"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "18°C - 36°C",
+      "pot_size": "Trồng không gian trang trại lớn, đầu làng hoặc điểm nhấn Farmstay"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Gieo hạt bông gạo nơi đất thịt thoát nước",
+        "instruction": "Tách hạt khỏi sợi bông, ngâm nước 12 giờ rồi gieo vào bầu lớn; cây lớn rất nhanh trong mùa mưa đầu tiên."
+      },
+      {
+        "step": 2,
+        "title": "Chọn vị trí thoáng rộng xa công trình kiên cố",
+        "instruction": "Trồng làm cây điểm nhấn cổng trang trại hoặc rìa vườn rừng (cách nhà tối thiểu 6–8m) để đón nắng và tránh rễ bạnh nổi."
+      },
+      {
+        "step": 3,
+        "title": "Thu nhặt hoa rụng & quả bông chín khô",
+        "instruction": "Nhặt hoa đỏ tươi mới rụng (bỏ cuống, rửa sạch) phơi khô làm trà thanh nhiệt; thu quả chín trước khi bung gió để lấy sợi bông tự nhiên."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoa gạo mang lại lợi ích sinh thái gì cho vườn cây ăn quả?",
+        "answer": "Hoa gạo nở vào thời điểm giao mùa tạo mật ngọt thu hút hàng chục loài chim chóc và ong đến làm tổ, giúp kiểm soát sâu ăn lá tự nhiên."
+      },
+      {
+        "question": "Cây Gạo đỏ có làm bonsai chậu nhỏ được không?",
+        "answer": "Thân non phân tầng cành chữ thập rất đẹp nhưng cây lớn nhanh và cần không gian rộng; phù hợp làm cây điểm nhấn mặt đất hơn là chậu ban công."
+      }
+    ],
+    "seasonality": {
+      "north": "Biểu tượng mùa xuân đồng bằng Bắc Bộ (tháng 3 hoa nở đỏ rực); trồng vụ Xuân.",
+      "central": "Cây Pơ lang gắn với văn hóa Tây Nguyên và vùng núi Trường Sơn, chịu hạn tốt.",
+      "south": "Sinh trưởng nhanh trên đất phù sa cao ráo và đất đỏ bazan.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Thân cây non có gai nhọn hình nón bảo vệ; sợi bông bay nhiều vào cuối xuân có thể gây kích ứng nhẹ mũi với người dị ứng phấn/bụi."
+    },
+    "related_plant_ids": [
+      "mpts-17",
+      "mpts-20",
+      "mpts-05"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Sợi bông tự nhiên nhẹ, không thấm nước nhồi gối sinh thái",
+        "Hoa gạo phơi khô làm trà thanh nhiệt giải độc",
+        "Vỏ thân & rễ dùng trong Đông y (Mộc miên bì)",
+        "Gỗ nhẹ đóng thùng hàng, ván khuôn"
+      ],
+      "production_functions_en": [
+        "Buoyant hollow floss for natural pillows and cushions",
+        "Dried blossoms for cooling herbal infusions",
+        "Traditional medicinal bark and roots",
+        "Lightweight timber for crates and soft carpentry"
+      ],
+      "service_functions": [
+        "Thu hút chim ăn sâu & ong thụ phấn cho toàn vườn",
+        "Cây tầng vượt tán giữ cân bằng vi khí hậu trang trại",
+        "Rụng lá mùa đông giúp ánh nắng sưởi ấm tầng dưới",
+        "Cảnh quan di sản & nhận diện thương hiệu Farmstay"
+      ],
+      "service_functions_en": [
+        "Attracts insectivorous birds and pollinators farm-wide",
+        "Emergent canopy wind and solar moderation",
+        "Winter deciduous habit lets sunlight reach understory crops",
+        "Iconic heritage landmark for eco-estates"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "moderate",
+      "canopy_stratum": "emergent",
+      "land_use_systems": [
+        "Cây điểm nhấn Farmstay & BĐS đa dụng",
+        "Vườn rừng 5 tầng",
+        "Hành lang sinh thái chim thụ phấn"
+      ],
+      "land_use_systems_en": [
+        "Farmstay & multi-use estate landmarks",
+        "Five-strata food forests",
+        "Pollinator & avian corridors"
+      ]
+    }
+  },
+  {
+    "id": "mpts-20",
+    "slug": "muong-hoang-yen-cassia-fistula",
+    "common_name": "Muồng Hoàng Yến (Bò Cạp Vàng Cảnh Quan & Dược Liệu)",
+    "scientific_name": "Cassia fistula",
+    "aliases": [
+      "Bò cạp vàng",
+      "Osaka vàng",
+      "Mai dây",
+      "Golden shower tree"
+    ],
+    "category": "multipurpose",
+    "description": "Cây gỗ cảnh quan & đa dụng nổi tiếng với chùm hoa vàng rực rỡ mùa hè: cơm quả được ghi nhận trong dược liệu nhuận tràng, gỗ cứng bền làm nông cụ và tán lá thoáng chịu hạn tốt.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cassia_fistula_%28Golden_rain_tree%29_flowers.jpg/960px-Cassia_fistula_%28Golden_rain_tree%29_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "e05f6b261026dd21deda0f080490ace1691d8e2af07855239ee3ac6269c9f94e",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "3–5 năm",
+    "container_suitable": false,
+    "tags": [
+      "Cảnh quan Farmstay",
+      "Dược liệu quả",
+      "Gỗ cứng nông cụ",
+      "Chịu hạn",
+      "Nuôi ong",
+      "ICRAF MPTS"
+    ],
+    "quick_answer": "Muồng hoàng yến (Cassia fistula) là cây gỗ nhỡ cao 8–15m, chịu nắng nóng tới 38°C và pH đất 5.5–7.8 với 6–8 giờ nắng/ngày. Cây vừa làm bóng mát cảnh quan Farmstay, cung cấp phấn hoa nuôi ong, gỗ lõi cứng bền và cơm quả dùng làm dược liệu nhuận tràng nhẹ theo Dược điển.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu — Phân họ Vang)",
+      "native_range": "Nam Á & Đông Nam Á, thuần hóa phổ biến tại Tây Nguyên, Nam Bộ và đô thị Việt Nam",
+      "active_compounds": [
+        "Anthraquinone (Sennoside A, B trong cơm quả)",
+        "Rhein",
+        "Lupeol & Catechin"
+      ],
+      "soil_ph": "5.5 - 7.8",
+      "ideal_temp": "20°C - 38°C",
+      "pot_size": "Trồng lối đi trang trại, công viên hoặc vườn sinh thái nhiều nắng"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Xử lý hạt cứng & ươm bầu nắng nhẹ",
+        "instruction": "Ngâm hạt trong nước ấm 60°C trong 12–24 giờ để làm mềm vỏ cứng, gieo vào bầu đất tơi xốp giữ ẩm vừa phải."
+      },
+      {
+        "step": 2,
+        "title": "Trồng nơi nhiều nắng dọc lối đi trang trại",
+        "instruction": "Trồng cây cao 60–80cm cách nhau 5–6m dọc đường dạo Farmstay hoặc rìa vườn; cắm cọc giữ thẳng thân 18 tháng đầu."
+      },
+      {
+        "step": 3,
+        "title": "Cắt tỉa cành thấp & thu quả chín đen",
+        "instruction": "Tỉa bỏ cành ngang dưới 2m để tạo tán dù thoáng sáng cho thảm cỏ bên dưới; thu quả chín màu nâu đen dài 30–50cm vào cuối mùa khô."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Muồng hoàng yến có làm rợp chết cỏ và cây bên dưới không?",
+        "answer": "Không. Tán lá kép thưa giúp ánh sáng lọt xuống nhẹ nhàng, rất hợp trồng cùng thảm cỏ hoặc cây bụi ưa bán râm bên dưới."
+      },
+      {
+        "question": "Muồng hoàng yến có cố định đạm như cây họ Đậu khác không?",
+        "answer": "Tương tự Muồng đen và Bồ kết (phân họ Vang), cây không tạo nốt sần cố định đạm mà nổi bật ở khả năng chịu hạn, gỗ cứng, hoa nuôi ong và dược liệu."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng được ở vùng đồng bằng Bắc Bộ (Hà Nội, Hải Phòng) nhưng nở hoa muộn hơn (tháng 5–7).",
+      "central": "Nở hoa cực đẹp dọc ven biển miền Trung và Tây Nguyên (Đà Nẵng, Nha Trang, Buôn Ma Thuột).",
+      "south": "Phát triển mạnh quanh năm, rộ hoa vàng rực từ tháng 4–6.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Cơm quả có tác dụng nhuận tràng mạnh nhờ anthraquinone; không dùng quá liều, không dùng cho phụ nữ mang thai, trẻ nhỏ hoặc người đang tiêu chảy."
+    },
+    "related_plant_ids": [
+      "mpts-05",
+      "mpts-19",
+      "orn-36"
+    ],
+    "reference_sources": [
+      {
+        "title": "Multipurpose tree germplasm: Proceedings, recommendations, and documents of a planning workshop to discuss international cooperation",
+        "author": "Burley, J., & von Carlowitz, P. (Eds.)",
+        "organization": "International Council for Research in Agroforestry (ICRAF)",
+        "verification_type": "ICRAF Foundational Monograph (1984)"
+      },
+      {
+        "title": "Danh mục loài cây trồng lâm nghiệp chính và kỹ thuật nông lâm kết hợp Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)",
+        "verification_type": "National Forestry Standard"
+      },
+      {
+        "title": "Agroforestree Database: A tree reference and selection guide",
+        "organization": "World Agroforestry (ICRAF)",
+        "verification_type": "Global Agroforestry Database"
+      }
+    ],
+    "mpts_spec": {
+      "production_functions": [
+        "Cơm quả chứa sennoside làm dược liệu nhuận tràng",
+        "Gỗ lõi cứng nặng làm cán nông cụ & cọc bền",
+        "Vỏ cây giàu tanin dùng thuộc da truyền thống",
+        "Hoa vàng cung cấp phấn & mật cho ong"
+      ],
+      "production_functions_en": [
+        "Anthraquinone pod pulp for pharmacopeial laxatives",
+        "Dense hardwood for tool handles and durable posts",
+        "Tannin-rich bark for traditional tanning",
+        "Golden blossoms for bee forage"
+      ],
+      "service_functions": [
+        "Tạo cảnh quan hoa vàng thu hút du lịch nông nghiệp",
+        "Che bóng tán xạ chịu nắng nóng tới 38°C",
+        "Ổn định rìa đường & sườn đất dốc nhẹ",
+        "Chịu đất khô cằn và ô nhiễm bụi đô thị"
+      ],
+      "service_functions_en": [
+        "High-appeal agritourism floral avenue canopy",
+        "Filtered shade tolerating 38°C heat",
+        "Roadside and mild-slope stabilization",
+        "Resilient to drought and urban dust"
+      ],
+      "nitrogen_fixing": false,
+      "coppicing_ability": "moderate",
+      "canopy_stratum": "canopy",
+      "land_use_systems": [
+        "Trục cảnh quan Farmstay & BĐS đa dụng",
+        "Rìa vườn nông lâm kết hợp",
+        "Cây bóng mát chịu hạn"
+      ],
+      "land_use_systems_en": [
+        "Agritourism farmstay avenues",
+        "Agroforestry perimeter rows",
+        "Drought-hardy shade canopy"
+      ]
+    }
   }
 ]

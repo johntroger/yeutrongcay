@@ -1130,6 +1130,96 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             </section>
           )}
 
+          {/* Section 3B: ICRAF Multipurpose Matrix (If MPTS) */}
+          {plant.mpts_spec && (
+            <section className="bg-white dark:bg-charcoal-900 rounded-3xl p-6 sm:p-8 border border-emerald-200 dark:border-emerald-800/60 shadow-sm space-y-6">
+              <div className="border-b border-emerald-100 dark:border-emerald-900/60 pb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
+                  <Layers className="w-5 h-5 text-emerald-600" />
+                  <span>
+                    {isEn
+                      ? 'ICRAF Multipurpose Functions (Production × Service)'
+                      : 'Ma Trận Đa Chức Năng ICRAF (Sản Xuất × Dịch Vụ Sinh Thái)'}
+                  </span>
+                </h2>
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300">
+                  ICRAF MPTS (1984)
+                </span>
+              </div>
+
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+                <div className="p-3 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Nitrogen Fixing' : 'Cố định đạm'}</p>
+                  <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5">
+                    {plant.mpts_spec.nitrogen_fixing
+                      ? (isEn ? 'Yes (Symbiotic N₂)' : 'Có (Cộng sinh nốt sần)')
+                      : (isEn ? 'No (Nutrient Pump)' : 'Không (Bơm dinh dưỡng)')}
+                  </p>
+                </div>
+                <div className="p-3 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Coppicing' : 'Tái sinh chồi'}</p>
+                  <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5 capitalize">
+                    {plant.mpts_spec.coppicing_ability === 'high'
+                      ? (isEn ? 'High (Cut & Mulch)' : 'Mạnh (Chịu cắt tỉa)')
+                      : plant.mpts_spec.coppicing_ability === 'moderate'
+                      ? (isEn ? 'Moderate' : 'Trung bình')
+                      : (isEn ? 'Low (Avoid heavy cut)' : 'Thấp (Hạn chế cắt nặng)')}
+                  </p>
+                </div>
+                <div className="p-3 rounded-2xl bg-teal-50/70 dark:bg-teal-950/30 border border-teal-100 dark:border-teal-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Canopy Stratum' : 'Tầng tán vườn rừng'}</p>
+                  <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5 capitalize">
+                    {plant.mpts_spec.canopy_stratum === 'emergent'
+                      ? (isEn ? 'Emergent Canopy' : 'Tầng vượt tán')
+                      : plant.mpts_spec.canopy_stratum === 'canopy'
+                      ? (isEn ? 'Main Canopy' : 'Tầng tán chính')
+                      : plant.mpts_spec.canopy_stratum === 'understory'
+                      ? (isEn ? 'Understory' : 'Tầng trung / dưới tán')
+                      : (isEn ? 'Woody Shrub' : 'Tầng cây bụi hóa gỗ')}
+                  </p>
+                </div>
+                <div className="p-3 rounded-2xl bg-lime-50/70 dark:bg-lime-950/30 border border-lime-100 dark:border-lime-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Land-Use Fit' : 'Hệ sử dụng đất'}</p>
+                  <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5 truncate" title={(isEn ? (plant.mpts_spec.land_use_systems_en || plant.mpts_spec.land_use_systems) : plant.mpts_spec.land_use_systems).join(', ')}>
+                    {(isEn ? (plant.mpts_spec.land_use_systems_en || plant.mpts_spec.land_use_systems) : plant.mpts_spec.land_use_systems)[0]}
+                  </p>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="p-4 rounded-2xl bg-cream-50/80 dark:bg-charcoal-800/60 border border-forest-100 dark:border-forest-800 space-y-2">
+                  <h3 className="text-sm font-bold text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
+                    <span>🧺</span>
+                    <span>{isEn ? 'Production Functions (Products)' : 'Chức Năng Sản Xuất (Sản phẩm)'}</span>
+                  </h3>
+                  <ul className="space-y-1.5 text-xs sm:text-sm text-forest-800 dark:text-forest-200">
+                    {(isEn ? (plant.mpts_spec.production_functions_en || plant.mpts_spec.production_functions) : plant.mpts_spec.production_functions).map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <span className="text-amber-600 font-bold">•</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="p-4 rounded-2xl bg-cream-50/80 dark:bg-charcoal-800/60 border border-forest-100 dark:border-forest-800 space-y-2">
+                  <h3 className="text-sm font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1.5">
+                    <span>🌍</span>
+                    <span>{isEn ? 'Service Functions (Ecology)' : 'Chức Năng Dịch Vụ (Môi trường)'}</span>
+                  </h3>
+                  <ul className="space-y-1.5 text-xs sm:text-sm text-forest-800 dark:text-forest-200">
+                    {(isEn ? (plant.mpts_spec.service_functions_en || plant.mpts_spec.service_functions) : plant.mpts_spec.service_functions).map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <span className="text-emerald-600 font-bold">•</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Section 4: Seasonality Calendar */}
           {plant.seasonality && (
             <section className="bg-white rounded-3xl p-6 sm:p-8 border border-forest-100 shadow-sm space-y-4">

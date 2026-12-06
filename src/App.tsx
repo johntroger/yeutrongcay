@@ -69,6 +69,7 @@ function DynamicCategoryWrapper({
   else if (cat === 'sang-che-tai-che' || cat === 'tai-che' || cat === 'recycle') mode = 'recycle';
   else if (cat === 'am-thuc-duoc-thien' || cat === 'duoc-thien' || cat === 'culinary') mode = 'culinary';
   else if (cat === 'vuon-quoc-gia' || cat === 'rung-viet-nam' || cat === 'forest') mode = 'forest';
+  else if (cat === 'cay-da-dung' || cat === 'multipurpose' || cat === 'mpts') mode = 'multipurpose';
   else if (cat) mode = cat as PlantCategory;
 
   useEffect(() => {
@@ -92,6 +93,7 @@ export default function App() {
     if (path.includes('sang-che-tai-che') || path.includes('recycle')) return 'recycle';
     if (path.includes('am-thuc-duoc-thien') || path.includes('culinary')) return 'culinary';
     if (path.includes('vuon-quoc-gia') || path.includes('forest')) return 'forest';
+    if (path.includes('cay-da-dung') || path.includes('multipurpose')) return 'multipurpose';
     return 'herb';
   });
 
@@ -207,7 +209,7 @@ export default function App() {
               }
             />
 
-            {/* 7 URL Chuyên mục riêng biệt (Mỗi category 1 URL độc lập, chuẩn SEO) */}
+            {/* 8 URL Chuyên mục riêng biệt (Mỗi category 1 URL độc lập, chuẩn SEO) */}
             <Route
               path="/thao-duoc"
               element={
@@ -313,6 +315,26 @@ export default function App() {
               element={
                 <CategoryPage
                   category="forest"
+                  searchQuery={searchQuery}
+                  onClearSearch={() => setSearchQuery('')}
+                />
+              }
+            />
+            <Route
+              path="/cay-da-dung"
+              element={
+                <CategoryPage
+                  category="multipurpose"
+                  searchQuery={searchQuery}
+                  onClearSearch={() => setSearchQuery('')}
+                />
+              }
+            />
+            <Route
+              path="/mpts"
+              element={
+                <CategoryPage
+                  category="multipurpose"
                   searchQuery={searchQuery}
                   onClearSearch={() => setSearchQuery('')}
                 />

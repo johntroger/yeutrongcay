@@ -7560,6 +7560,166 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Cloud Forest",
           "Biodiversity"
       ]
+  },
+  "mpts-01": {
+      "common_name": "Pigeon Pea (Multipurpose Nitrogen Fixer)",
+      "aliases": ["Đậu cọc rào", "Đậu săng", "Mộc đậu", "Pigeon pea"],
+      "description": "A woody perennial legume that fixes atmospheric nitrogen, breaks compacted subsoils with deep taproots, and yields protein-rich edible seeds, fodder, and green manure.",
+      "growth_time": "4–6 months",
+      "quick_answer": "Pigeon pea (Cajanus cajan) is a multipurpose woody perennial shrub living 3–5 years, thriving in full sun (6–8h daily) and pH 5.0–7.5 soils. It fixes atmospheric nitrogen, breaks hardpan subsoils, yields edible seeds in 120–150 days, and provides continuous chop-and-drop mulch biomass.",
+      "tags": ["Nitrogen fixing", "Soil builder", "Living fence", "Drought tolerant", "Food forest", "ICRAF MPTS"]
+  },
+  "mpts-02": {
+      "common_name": "Gliricidia (Quickstick / Mother of Cocoa)",
+      "aliases": ["Cây đỗ mai", "Muồng hoa đào", "Hồng mai", "Quickstick"],
+      "description": "A flagship ICRAF multipurpose tree: large stem cuttings root directly into living fences, pepper stakes, and coffee shade while supplying nectar and nitrogen-rich mulch.",
+      "growth_time": "6–12 months",
+      "quick_answer": "Gliricidia sepium is a fast-growing nitrogen-fixing tree reaching 6–10m in full sun (6–8h/day) and pH 5.0–7.5 soils. Thick stem cuttings (3–5cm) root within 2–3 weeks, yielding nitrogen-rich green manure, bee forage, and living support stakes.",
+      "tags": ["Nitrogen fixing", "Living fence", "Living stake", "Green manure", "Bee forage", "ICRAF MPTS"]
+  },
+  "mpts-03": {
+      "common_name": "Vegetable Hummingbird (Sesbania)",
+      "aliases": ["So đũa trắng", "So đũa đỏ", "Agati", "Hummingbird tree"],
+      "description": "Fast-growing tropical woody perennial producing edible blossoms, high-protein fodder, medicinal bark, and rapid nitrogen fixation for wet or mildly acid soils.",
+      "growth_time": "4–6 months",
+      "quick_answer": "Sesbania grandiflora is one of the fastest-growing nitrogen-fixing trees, needing 6–8h full sun and pH 5.5–8.0. Within 4–6 months from seed, it produces edible flowers while fixing soil nitrogen, stabilizing pond banks, and yielding high-protein forage.",
+      "tags": ["Nitrogen fixing", "Edible flower", "Fodder", "Pond bank", "Fast growing", "ICRAF MPTS"]
+  },
+  "mpts-04": {
+      "common_name": "White Hoarypea (Soil-Building Contour Shrub)",
+      "aliases": ["Cốt khí trắng", "Muồng cốt khí", "Cây phân xanh cốt khí", "White tephrosia"],
+      "description": "A hardy native agroforestry shrub prioritized by VAFS for acidic sloping lands (pH 4.5+): fixes nitrogen, arrests soil erosion along contours, and supplies dense green mulch.",
+      "growth_time": "4–5 months",
+      "quick_answer": "Tephrosia candida is an acid-tolerant woody legume (pH 4.5–7.0) thriving in 6–8h full sun. Planted along contour lines per VAFS agroforestry guidelines, it halts slope erosion, fixes substantial atmospheric nitrogen, and yields 2–3 annual prunings of green mulch.",
+      "tags": ["Erosion control", "Nitrogen fixing", "Acid soil tolerant", "Green manure", "Agroforestry", "ICRAF MPTS"]
+  },
+  "mpts-05": {
+      "common_name": "Siamese Cassia (Kassod Windbreak Tree)",
+      "aliases": ["Muồng xiêm", "Muồng lá me", "Kassod tree", "Cassia siamea"],
+      "description": "A drought-hardy Southeast Asian timber and windbreak tree widely planted across Vietnam highlands to shelter coffee farms while producing durable dark heartwood and dense mulch.",
+      "growth_time": "3–5 years",
+      "quick_answer": "Senna siamea is a native 12–20m timber and windbreak tree thriving in 7–8h full sun and pH 5.5–7.5 soils. Unlike many legumes, it does not nodulate for N2 fixation; instead it acts as a vigorous nutrient pump, windbreak, coppicing fuelwood, and dense heartwood producer.",
+      "tags": ["Windbreak", "Coffee shade", "Durable heartwood", "Drought tolerant", "Agroforestry", "ICRAF MPTS"]
+  },
+  "mpts-06": {
+      "common_name": "Cassia Cinnamon (Native NTFP Tree)",
+      "aliases": ["Quế Ngọc Trà", "Quế Văn Yên", "Quế Thanh Hóa", "Chinese cassia"],
+      "description": "Vietnam flagship multipurpose native tree: yields high-value medicinal bark, essential oil distilled from annual leaf/twig thinnings, watershed protection, and long-term timber.",
+      "growth_time": "5–10 years",
+      "quick_answer": "Cassia cinnamon (Cinnamomum cassia) is a native evergreen thriving in acidic pH 4.5–6.0 hill soils, needing light shade for the first 2 years. Thinned twigs and leaves yield cinnamaldehyde essential oil from year 4, with prime bark harvest from years 7–12.",
+      "tags": ["NTFP", "Essential oil", "Medicinal tree", "Watershed protection", "VAFS", "ICRAF MPTS"]
+  },
+  "mpts-07": {
+      "common_name": "Star Anise (Highland Spice & Medicinal Tree)",
+      "aliases": ["Hoa hồi", "Bát giác hồi hương", "Tai vị", "Star anise"],
+      "description": "An iconic evergreen spice tree of Northeast Vietnam yielding two annual star anise harvests, trans-anethole oil, shikimic acid, and multi-decade slope protection.",
+      "growth_time": "6–8 years",
+      "quick_answer": "Star anise (Illicium verum) is an evergreen highland tree suited to cool 15–26°C climates and pH 4.5–6.0 soils, requiring shade during its first 3–4 years. Fruit harvests begin in years 6–7 with two crops annually over a 60–80 year lifespan.",
+      "tags": ["NTFP", "Native spice", "Shikimic acid", "Slope protection", "Highlands", "ICRAF MPTS"]
+  },
+  "mpts-08": {
+      "common_name": "Oil-Seed Camellia (Edible Oil & Firebreak Shrub)",
+      "aliases": ["Cây sở", "Trà dầu", "Sở trắng", "Tea-oil camellia"],
+      "description": "A prized native evergreen yielding olive-grade oleic cooking oil, saponin-rich seed cake for organic snail control, winter bee forage, and effective forest firebreak belts.",
+      "growth_time": "4–6 years",
+      "quick_answer": "Oil-seed camellia (Camellia oleifera) thrives in acidic pH 4.5–6.0 hill soils with 5–7h sun. Seeds yield 75–85% oleic oil, the residual cake acts as organic molluscicide, winter flowers feed bees, and thick evergreen leaves form effective forest firebreaks.",
+      "tags": ["Edible seed oil", "Firebreak belt", "Bio-molluscicide", "Winter bee forage", "VAFS", "ICRAF MPTS"]
+  },
+  "mpts-09": {
+      "common_name": "Cajeput Tree (Wetland & Essential Oil MPTS)",
+      "aliases": ["Tràm gió", "Tràm cừ", "Cajeput", "Swamp tea-tree"],
+      "description": "A resilient wetland multipurpose tree native to Vietnam: harvests cajeput leaves for cineole oil, yields abundant honeybee nectar, provides rot-resistant poles, and rehabilitates acid sulfate soils.",
+      "growth_time": "2–4 years",
+      "quick_answer": "Melaleuca cajuputi tolerates severe acid sulfate soils (pH 3.5–6.5), seasonal flooding, and 6–8h full sun. Leaf harvests for 1,8-cineole oil start in year 2, flowers sustain honeybees, and coppiced stems regrow rapidly.",
+      "tags": ["Cajeput oil", "Acid wetland", "Melaleuca honey", "Wetland buffer", "Timber poles", "ICRAF MPTS"]
+  },
+  "mpts-10": {
+      "common_name": "Alexandrian Laurel (Tamanu Oil & Coastal Windbreak)",
+      "aliases": ["Cây mù u", "Hồ đồng", "Tamanu", "Kamani"],
+      "description": "A salt- and wind-tolerant coastal native yielding high-value Tamanu skin-healing oil from its nuts, fragrant bee blossoms, boat-building timber, and resilient coastal shelterbelts.",
+      "growth_time": "4–6 years",
+      "quick_answer": "Calophyllum inophyllum is a salt- and storm-hardy evergreen thriving in 6–8h sun and pH 5.5–8.0 coastal or alluvial soils. Nuts from year 4–5 yield Tamanu oil (rich in calophyllolide) for skin repair while sheltering coastal farms.",
+      "tags": ["Tamanu oil", "Coastal windbreak", "Marine timber", "Mekong canal tree", "Skincare NTFP", "ICRAF MPTS"]
+  },
+  "mpts-11": {
+      "common_name": "Honey Locust (Saponin Pod & Living Barrier Tree)",
+      "aliases": ["Cây bồ kết", "Chùm kết", "Tạo giác", "Asian honey locust"],
+      "description": "A thorny native multipurpose tree yielding saponin-rich pods for herbal haircare and bio-detergents, medicinal spines, durable wood, and impenetrable living farm boundaries.",
+      "growth_time": "4–6 years",
+      "quick_answer": "Gleditsia fera is a deciduous native tree thriving in 6–8h full sun and pH 5.5–7.5 soils. From year 4–5, pods yield up to 10% natural saponins for herbal shampoos while branched trunk spines form effective living farm security hedges.",
+      "tags": ["Herbal shampoo", "Natural saponin", "Thorny hedge", "Native tree", "Drought tolerant", "ICRAF MPTS"]
+  },
+  "mpts-12": {
+      "common_name": "Neem Tree (Bio-Pesticide & Arid Land Reclaimer)",
+      "aliases": ["Cây neem", "Sầu đâu Ấn Độ", "Xoan chịu hạn", "Neem"],
+      "description": "A premier arid-zone multipurpose tree: seeds and leaves yield azadirachtin bio-pesticide, thrives in semi-arid sandy soils, provides termite-resistant timber, and supplies edible shoots in Southern Vietnam.",
+      "growth_time": "3–5 years",
+      "quick_answer": "Neem (Azadirachta indica) endures 40°C heat, extreme drought, and pH 5.5–8.5 soils in 7–8h full sun. Seed kernels yield azadirachtin oil for organic pest control against aphids and thrips while reforesting drylands.",
+      "tags": ["Bio-pesticide", "Extreme drought", "Dryland restoration", "Termite-resistant wood", "Organic farm", "ICRAF MPTS"]
+  },
+  "mpts-13": {
+      "common_name": "Tea Shrub (Contour Soil Binder & Polyphenol Crop)",
+      "aliases": ["Cây chè xanh", "Trà xanh", "Chè trung du", "Tea plant"],
+      "description": "A classic evergreen woody shrub of Vietnamese midlands: planted along contour terraces to bind sloping soils, yielding EGCG-rich tea leaves, winter bee pollen, and seed oil.",
+      "growth_time": "2–3 years",
+      "quick_answer": "Camellia sinensis is an acid-loving woody shrub (pH 4.5–5.5) thriving in 4–6h filtered sun. Planted in contour hedgerows beneath shade trees like macadamia or legumes, it prevents hillside erosion while yielding EGCG-rich tea flushes for decades.",
+      "tags": ["Tea shrub", "Contour soil binder", "Acid soil", "Shade-grown", "EGCG", "ICRAF MPTS"]
+  },
+  "mpts-14": {
+      "common_name": "Tropical Hibiscus (Living Hedge & Herbal Blossom Shrub)",
+      "aliases": ["Bông bụt", "Phù tang", "Chu cận", "Shoe-flower"],
+      "description": "An accessible urban-to-rural multipurpose shrub: cuttings root effortlessly into dust-trapping living fences while supplying anthocyanin-rich tea petals, fodder leaves, and pollinator nectar.",
+      "growth_time": "3–4 months",
+      "quick_answer": "Hibiscus rosa-sinensis is a fast-rooting woody shrub thriving in 5–7h sun and pH 6.0–7.0 soils. Stem cuttings (15–20cm) root in 2 weeks to form dust-filtering hedges while producing edible tea petals, nutritious fodder foliage, and pollinator habitat.",
+      "tags": ["Living hedge", "Floral tea", "Pollinator magnet", "Container friendly", "Dust barrier", "ICRAF MPTS"]
+  },
+  "mpts-15": {
+      "common_name": "Macadamia (Agroforestry Nut & Windbreak Tree)",
+      "aliases": ["Cây mắc ca", "Hạt macadamia", "Hoàng hậu hạt khô", "Queensland nut"],
+      "description": "A flagship ICRAF & VAFS agroforestry species in Vietnam highlands: yields high-value macadamia nuts, shelters coffee and tea from wind and frost, and converts hard shells into biochar.",
+      "growth_time": "4–5 years",
+      "quick_answer": "Macadamia integrifolia grows 10–15m tall in pH 5.0–6.5 deep soils and 6–8h sun, needing cool 12–18°C winters for flower induction. Grafted trees bear nuts from year 4–5 while serving as windbreaks and shade rows in coffee or tea farms.",
+      "tags": ["Nut crop", "Coffee windbreak", "Shell biochar", "Highland agroforestry", "VAFS", "ICRAF MPTS"]
+  },
+  "mpts-16": {
+      "common_name": "Michelia / Gioi Tree (Spice Seed & Timber MPTS)",
+      "aliases": ["Cây giổi xanh", "Giổi ăn hạt", "Michelia mediocris", "Vàng đen Tây Bắc"],
+      "description": "A model VAFS short-term-for-long-term native species: grafted trees yield prized aromatic Gioi spice seeds annually from year 6–7 while accumulating high-grade timber and forest carbon.",
+      "growth_time": "6–8 years",
+      "quick_answer": "Magnolia mediocris is a native timber and spice tree thriving in deep pH 4.5–6.5 soils with 30–40% shade for its first 2 years. Grafted trees begin yielding high-value aromatic seeds from year 6–7 without felling, pairing annual income with long-term timber.",
+      "tags": ["Gioi spice seed", "Native timber", "Long-term asset", "Canopy layer", "VAFS", "ICRAF MPTS"]
+  },
+  "mpts-17": {
+      "common_name": "Chinese White Olive (Edible Fruit & Resin Tree)",
+      "aliases": ["Cây trám trắng", "Cà na rừng", "Thanh quả", "Chinese olive"],
+      "description": "A windfirm native canopy tree with deep anchoring roots: yields culinary and throat-soothing fruits, industrial elemi resin, durable timber, and multi-decade hillside protection.",
+      "growth_time": "5–7 years",
+      "quick_answer": "Canarium album is a storm-resilient native tree reaching 15–25m in 6–8h sun and pH 5.0–6.8 soils. Grafted varieties fruit in 4–5 years for culinary and medicinal preserves while providing elemi resin and deep-rooted slope stability.",
+      "tags": ["Heritage fruit", "Elemi resin", "Windfirm roots", "Midland heritage", "Food forest", "ICRAF MPTS"]
+  },
+  "mpts-18": {
+      "common_name": "Taraw Palm (Slope Binder & Eco-Thatch Palm)",
+      "aliases": ["Cây cọ trung du", "Cọ xẻ", "Lá cọ", "Taraw palm"],
+      "description": "An iconic palm of Northern Vietnam hills: dense fibrous roots anchor steep slopes against landslides, fan leaves provide cooling eco-thatch for farmstays, and fruits yield traditional delicacies.",
+      "growth_time": "5–8 years",
+      "quick_answer": "Livistona saribus thrives in acidic pH 4.5–6.5 soils and 5–8h sun (seedlings tolerate partial shade). Its dense fibrous root mat prevents hill landslides while regular pruning from year 4–5 supplies cooling eco-thatch leaves and edible autumn fruits.",
+      "tags": ["Landslide control", "Eco-thatch", "Edible palm fruit", "Natural craft", "Midland palm", "ICRAF MPTS"]
+  },
+  "mpts-19": {
+      "common_name": "Red Silk-Cotton Tree (Fiber, Medicinal & Avian Magnet)",
+      "aliases": ["Cây gạo", "Mộc miên", "Pơ lang", "Red silk cotton"],
+      "description": "An iconic emergent heritage tree of Vietnam: yields buoyant kapok-like pillow fibers, medicinal blossoms, and spring nectar that attracts insect-eating birds to protect surrounding crops.",
+      "growth_time": "5–8 years",
+      "quick_answer": "Bombax ceiba is an emergent deciduous tree reaching 15–25m in 7–8h sun and pH 5.5–7.5 soils. Its prolific spring blossoms draw insectivorous birds for natural orchard pest control while supplying silky pillow fibers and dried medicinal flowers.",
+      "tags": ["Emergent canopy", "Avian pest control", "Natural floss", "Medicinal flower", "Heritage tree", "ICRAF MPTS"]
+  },
+  "mpts-20": {
+      "common_name": "Golden Shower Tree (Ornamental Canopy & Medicinal Pod)",
+      "aliases": ["Bò cạp vàng", "Osaka vàng", "Mai dây", "Golden shower tree"],
+      "description": "A drought-hardy ornamental and agroforestry tree famed for cascading golden summer blooms, pharmacopeial laxative fruit pulp, dense hardwood for tool handles, and light dappled shade.",
+      "growth_time": "3–5 years",
+      "quick_answer": "Cassia fistula is a medium tree (8–15m) enduring 38°C heat in 6–8h sun and pH 5.5–7.8 soils. It delivers striking golden-blossom landscaping, bee forage, dense tool-handle hardwood, and pharmacopeial medicinal pod pulp.",
+      "tags": ["Farmstay landscape", "Medicinal pod", "Toolwood", "Drought tolerant", "Bee forage", "ICRAF MPTS"]
   }
 };
 

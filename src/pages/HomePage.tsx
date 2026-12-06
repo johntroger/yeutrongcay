@@ -510,6 +510,10 @@ export const HomePage: React.FC<HomePageProps> = ({
       path: '/vuon-quoc-gia',
       name: isEn ? 'Natural Forests & Eco-Zones' : 'Rừng & Khu Sinh Thái',
     },
+    multipurpose: {
+      path: '/cay-da-dung',
+      name: isEn ? 'Multipurpose Trees & Shrubs (MPTS)' : 'Cây Đa Dụng & Nông Lâm Sinh Thái (MPTS)',
+    },
   };
 
   const currentSortOption = useMemo(() => {

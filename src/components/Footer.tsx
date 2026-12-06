@@ -141,6 +141,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
                   <ArrowUpRight className="w-3 h-3 text-teal-400 opacity-70" />
                 </Link>
               </li>
+              <li>
+                <Link to="/cay-da-dung" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition flex items-center gap-1">
+                  <span>{t('footer.linkMultipurpose')}</span>
+                  <ArrowUpRight className="w-3 h-3 text-emerald-400 opacity-70" />
+                </Link>
+              </li>
               <li className="pt-1 border-t border-forest-800/60">
                 <Link to="/vuon-cua-toi" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition flex items-center gap-1 font-semibold text-herbal-400">
                   <span>{t('footer.linkMyGarden')}</span>

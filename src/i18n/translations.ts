@@ -364,7 +364,7 @@ export const translations = {
     },
     footer: {
       aboutBrand: 'Nền tảng kết nối những người đam mê thực vật bản địa, cây ăn trái sân thượng và nông nghiệp gia đình Việt Nam.',
-      columnEcosystem: '7 Chuyên Mục Sinh Thái',
+      columnEcosystem: '8 Chuyên Mục Sinh Thái',
       linkHerbs: '• Tủ Thuốc Xanh (Thảo dược)',
       linkFruits: '• Trái Ngọt Phố (Cây ăn quả)',
       linkOrnamentals: '• Cây Cảnh & Bonsai Thư Thái',
@@ -372,6 +372,7 @@ export const translations = {
       linkRecycle: '• Sáng Chế Tái Chế Tuần Hoàn',
       linkCulinary: '• Dược Thiện & Ẩm Thực Xanh',
       linkForest: '• Rừng & Vườn Quốc Gia Việt Nam',
+      linkMultipurpose: '• Cây Đa Dụng & Nông Lâm (MPTS)',
       linkMyGarden: '• Vườn Số Của Tôi (Nhật Ký Ảnh)',
       linkMonetization: '• Cẩm Nang Làm Kinh Tế Vườn',
       linkMultiUseEstate: '• Bất Động Sản Đa Dụng (Nghiên Cứu)',
@@ -798,7 +799,7 @@ export const translations = {
     },
     footer: {
       aboutBrand: 'A community platform connecting enthusiasts of native herbs, rooftop fruit trees, and family urban gardening in Vietnam.',
-      columnEcosystem: '7 Ecological Categories',
+      columnEcosystem: '8 Ecological Categories',
       linkHerbs: '• Green Pharmacy (Medicinal Herbs)',
       linkFruits: '• Balcony Fruits (Urban Orchards)',
       linkOrnamentals: '• Calming Bonsai & Ornamentals',
@@ -806,6 +807,7 @@ export const translations = {
       linkRecycle: '• Upcycled Garden DIY & Inventions',
       linkCulinary: '• Herbal Kitchen & Natural Elixirs',
       linkForest: '• Vietnam National Parks & Forests',
+      linkMultipurpose: '• Multipurpose Trees & Shrubs (MPTS)',
       linkMyGarden: '• My Digital Garden (Photo Journal)',
       linkMonetization: '• Garden Monetization Guide',
       linkMultiUseEstate: '• Multi-Use Ecological Real Estate',

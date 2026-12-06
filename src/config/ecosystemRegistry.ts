@@ -230,6 +230,29 @@ export const ECOSYSTEM_CATEGORIES: Record<PlantCategory, EcosystemCategoryConfig
     cardBorderHover: 'hover:border-teal-400 dark:hover:border-teal-500',
     cardTitleHover: 'group-hover:text-teal-800 dark:group-hover:text-teal-400',
   },
+  multipurpose: {
+    id: 'multipurpose',
+    placement: 'home_only',
+    dedicatedPath: '/cay-da-dung',
+    defaultNftClass: 'botanical',
+    icon: '🌳',
+    badgeColorClass: 'bg-emerald-950/85 text-emerald-100 border border-emerald-400/30',
+    labelVi: 'Cây Đa Dụng',
+    labelEn: 'Multipurpose Trees (MPTS)',
+    shortLabelVi: 'Cây Đa Dụng',
+    shortLabelEn: 'Multipurpose (MPTS)',
+    headingVi: 'Cây Đa Dụng & Nông Lâm Sinh Thái (MPTS)',
+    headingEn: 'Multipurpose Trees & Shrubs (ICRAF MPTS)',
+    descriptionVi: 'Các loài cây thân gỗ và cây bụi lâu năm theo chuẩn ICRAF (Burley & von Carlowitz, 1984): đồng thời tạo sản phẩm (gỗ, hạt, dược liệu, tinh dầu, mật ong) và dịch vụ sinh thái (cố định đạm, chắn gió, giữ đất, cải tạo vườn – rừng).',
+    descriptionEn: 'Woody perennials defined by ICRAF (Burley & von Carlowitz, 1984) that purposefully deliver multiple production outputs and ecological services within agroforestry and multi-use land systems.',
+    summaryVi: 'Cây thân gỗ & cây bụi đa chức năng: cố định đạm, chắn gió, dược liệu & sinh khối',
+    summaryEn: 'Multi-use woody perennials: nitrogen fixing, windbreaks, NTFPs & agroforestry',
+    unitVi: 'loài đa dụng',
+    unitEn: 'MPTS species',
+    cardBadgeClass: 'text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200/50 dark:border-emerald-800/40',
+    cardBorderHover: 'hover:border-emerald-500 dark:hover:border-emerald-400',
+    cardTitleHover: 'group-hover:text-emerald-800 dark:group-hover:text-emerald-400',
+  },
 };
 
 export const NFT_ASSET_CLASSES: Record<NftAssetClass, NftAssetClassConfig> = {
@@ -519,7 +542,7 @@ export function inferNftClassFromPassport(passport: {
 }
 
 export function isBotanicalSpecies(category: PlantCategory): boolean {
-  return category === 'herb' || category === 'fruit' || category === 'ornamental';
+  return category === 'herb' || category === 'fruit' || category === 'ornamental' || category === 'multipurpose';
 }
 
 /**
@@ -600,7 +623,7 @@ export function getValidForestGpsCheckinPass(slug: string): ForestGpsCheckinPass
  * 9-12 sản phẩm đầu tiên khách thấy phong phú đa ngành.
  */
 export function interleaveMarketplaceItems(items: Plant[]): Plant[] {
-  const order: PlantCategory[] = ['herb', 'space', 'fruit', 'recycle', 'ornamental', 'culinary', 'forest'];
+  const order: PlantCategory[] = ['herb', 'space', 'fruit', 'multipurpose', 'recycle', 'ornamental', 'culinary', 'forest'];
   const buckets: Record<PlantCategory, Plant[]> = {
     herb: [],
     fruit: [],
@@ -609,6 +632,7 @@ export function interleaveMarketplaceItems(items: Plant[]): Plant[] {
     recycle: [],
     culinary: [],
     forest: [],
+    multipurpose: [],
   };
 
   for (const item of items) {

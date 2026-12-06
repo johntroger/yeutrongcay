@@ -48,6 +48,10 @@ function verifyImageContentAlignment(string $category, string $commonName, strin
         'recycle' => [
             'pattern' => '/luxury-car|fashion-model|landfill|toxic-smoke|trash-pile|garbage-dump|urban-bio-materials|saving[-_]life|hospital|patient|surgery|clinical|syringe|blood|needle|infusion[-_]bag|principle\.png|schematic|vector[-_]diagram|flowchart|bernoulli|aerodynamic|tomato[-_]support/i',
             'reason' => 'Bài viết Sáng chế xanh phải minh họa mô hình/dụng cụ tự chế hữu ích thực tế làm vườn; tuyệt đối cấm ảnh dụng cụ y tế/bệnh nhân, sơ đồ vật lý lý thuyết hay bãi rác ô nhiễm.'
+        ],
+        'multipurpose' => [
+            'pattern' => '/indoor-living|bedroom|living-room|office-desk|plastic-pot|burger|pizza|coffee-cup|latte/i',
+            'reason' => 'Bài viết Cây Đa Dụng (MPTS) phải thể hiện cây thân gỗ/cây bụi, hoa, quả hoặc hệ thống nông lâm ngoài thực địa; không dùng ảnh nội thất hoặc đồ ăn chế biến sẵn.'
         ]
     ];
 

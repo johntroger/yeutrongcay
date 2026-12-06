@@ -30,6 +30,7 @@ import { useLanguage } from '../context/LanguageContext.tsx';
 import { useTheme } from '../context/ThemeContext.tsx';
 import { getUsernameFromEmail } from '../services/plantPassportRegistryService.ts';
 import { searchPlantsList } from '../utils/searchUtils.ts';
+import { getCategoryConfig } from '../config/ecosystemRegistry.ts';
 
 interface NavbarProps {
   onModeChange?: (mode: PlantCategory) => void;
@@ -370,11 +371,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                           </p>
                         </div>
                         <span className="text-[10px] px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 shrink-0 font-medium capitalize">
-                          {plant.category === 'fruit'
-                            ? (isEn ? 'Fruit Tree' : 'Ăn trái')
-                            : plant.category === 'herb'
-                            ? (isEn ? 'Medicinal' : 'Thảo dược')
-                            : (isEn ? 'Ornamental' : 'Cây cảnh')}
+                          {(() => {
+                            const cfg = getCategoryConfig(plant.category);
+                            return isEn ? (cfg.shortLabelEn || cfg.labelEn) : (cfg.shortLabelVi || cfg.labelVi);
+                          })()}
                         </span>
                       </Link>
                     ))}

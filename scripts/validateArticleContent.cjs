@@ -9,7 +9,9 @@ const TRUSTED_SOURCE_KEYWORDS = [
   'duoc dien', 'do tat loi', 'vien duoc lieu', 'kew', 'powo', 'wfo', 'ncbi', 
   'pubmed', 'pubchem', 'sofri', 'favri', 'vnua', 'can tho', 'bo nong nghiep', 
   'mard', 'khuyen nong', 'nasa', 'wolverton', 'missouri botanical', 'tropicos', 
-  'hoi sinh vat canh', 'y hoc co truyen', 'vien sinh thai'
+  'hoi sinh vat canh', 'y hoc co truyen', 'vien sinh thai',
+  'icraf', 'world agroforestry', 'burley', 'carlowitz', 'vafs',
+  'vien khoa hoc lam nghiep', 'fao', 'prosea', 'agroforestree'
 ];
 
 /**

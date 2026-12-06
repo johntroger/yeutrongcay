@@ -3,7 +3,7 @@
  * Tuân thủ 15 móc nối tương thích (H1 - H15) từ KE_HOACH_MILESTONES.md
  */
 
-export type PlantCategory = 'herb' | 'fruit' | 'ornamental' | 'space' | 'recycle' | 'culinary' | 'forest';
+export type PlantCategory = 'herb' | 'fruit' | 'ornamental' | 'space' | 'recycle' | 'culinary' | 'forest' | 'multipurpose';
 
 export type NftAssetClass = 'botanical' | 'space_method' | 'eco_invention' | 'culinary_recipe' | 'geo_forest_10000m2';
 
@@ -41,6 +41,18 @@ export interface RecipeSpec {
   servings: string;
   botanical_ingredients: string[];
   health_benefits: string[];
+}
+
+export interface MultipurposeSpec {
+  production_functions: string[];
+  production_functions_en?: string[];
+  service_functions: string[];
+  service_functions_en?: string[];
+  nitrogen_fixing: boolean;
+  coppicing_ability: 'high' | 'moderate' | 'low';
+  canopy_stratum: 'emergent' | 'canopy' | 'understory' | 'shrub';
+  land_use_systems: string[];
+  land_use_systems_en?: string[];
 }
 
 export interface PlantHeartReview {
@@ -143,6 +155,7 @@ export interface Plant {
   blueprint_spec?: BlueprintSpec; // Bản vẽ kỹ thuật & dự toán không gian (space)
   eco_spec?: EcoInventionSpec;  // Thông số tái chế & giảm carbon (recycle)
   recipe_spec?: RecipeSpec;    // Công thức ẩm thực & dưỡng sinh (culinary)
+  mpts_spec?: MultipurposeSpec; // Thông số cây đa dụng ICRAF (multipurpose)
 }
 
 export interface PlantCollection {

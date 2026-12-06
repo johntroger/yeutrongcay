@@ -12,6 +12,7 @@ import {
   Calculator,
   ShieldAlert,
   Sparkles,
+  Trees,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useSEO } from '../utils/useSEO.ts';
@@ -177,6 +178,13 @@ export const MultiUseEstatePage: React.FC = () => {
                 <Scale className="w-4 h-4 text-teal-300" />
                 <span>{isEn ? 'Legal & ROI Tools' : 'Công Cụ Tra Cứu & Tính ROI'}</span>
               </a>
+              <Link
+                to="/cay-da-dung"
+                className="px-4 py-2.5 rounded-xl bg-emerald-950/60 hover:bg-emerald-900/80 text-emerald-100 border border-emerald-400/30 font-semibold text-xs sm:text-sm inline-flex items-center gap-2 transition"
+              >
+                <Trees className="w-4 h-4 text-emerald-300" />
+                <span>{isEn ? 'MPTS Flora Catalog' : 'Tra Cứu Cây Đa Dụng (MPTS)'}</span>
+              </Link>
             </div>
           </div>
 
