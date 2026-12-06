@@ -9,7 +9,6 @@ import { AuthModal } from './components/AuthModal.tsx';
 import { PrivacyModal } from './components/PrivacyModal.tsx';
 import { OfflineBanner } from './components/OfflineBanner.tsx';
 import { MobileBottomNav } from './components/MobileBottomNav.tsx';
-import { trackPageView } from './utils/analytics.ts';
 import { useLanguage } from './context/LanguageContext';
 import { subscribeToAuthState, logoutFirebase } from './services/firebaseClient.ts';
 import { savePlantToMyGarden } from './services/apiService.ts';
@@ -144,67 +143,16 @@ export default function App() {
     return () => unsubscribe();
   }, []);
 
-  // Cập nhật title SEO theo URL & Ngôn ngữ
+  // Đồng bộ activeMode theo URL (document.title và GA4 page_view được quản lý tập trung qua useSEO ở từng trang)
   useEffect(() => {
     const path = location.pathname;
-    if (path === '/' || path === '/thao-duoc') {
-      document.title = isEn
-        ? 'Green Pharmacy (Native Herbs) | Yeu Trong Cay'
-        : 'Tủ Thuốc Xanh (Thảo Dược Bản Địa) | Yêu Trồng Cây';
+    if (path === '/thao-duoc') {
       setActiveMode('herb');
     } else if (path === '/cay-an-trai') {
-      document.title = isEn
-        ? 'Urban Sweet Fruit (Balcony Fruit Trees) | Yeu Trong Cay'
-        : 'Trái Ngọt Phố (Cây Ăn Quả Ban Công) | Yêu Trồng Cây';
       setActiveMode('fruit');
     } else if (path === '/cay-canh') {
-      document.title = isEn
-        ? 'Ornamentals & Bonsai Serenity | Yeu Trong Cay'
-        : 'Cây Cảnh & Bonsai Thư Thái | Yêu Trồng Cây';
       setActiveMode('ornamental');
-    } else if (path === '/trao-doi-cay') {
-      document.title = isEn
-        ? 'Plant & Seed Community Swap Station | Yeu Trong Cay'
-        : 'Trạm Trao Đổi Cây & Hạt Giống | Yêu Trồng Cây';
-    } else if (path === '/bac-si-cay-trong') {
-      document.title = isEn
-        ? 'AI Plant Clinic (Instant Diagnostics) | Yeu Trong Cay'
-        : 'Hội Quán Bác Sĩ Cây Trồng (AI 3s) | Yêu Trồng Cây';
-    } else if (path === '/lien-he') {
-      document.title = isEn
-        ? 'Contact & Community Knowledge Hub | Yeu Trong Cay'
-        : 'Liên Hệ & Đóng Góp Tri Thức | Yêu Trồng Cây';
-    } else if (path === '/about' || path === '/gioi-thieu' || path === '/ve-chung-toi') {
-      document.title = isEn
-        ? 'About Yeu Trong Cay | Native Botanical Archive & Digital Ecology'
-        : 'Giới Thiệu Yêu Trồng Cây | Kho Tri Thức Cây Bản Địa & Nông Nghiệp Số';
-    } else if (path === '/founder' || path === '/nha-sang-lap') {
-      document.title = isEn
-        ? 'Tran Thanh Tung, MBA — Founder & Admin | Yeu Trong Cay'
-        : 'ThS. Trần Thanh Tùng — Nhà Sáng Lập & Quản Trị | Yêu Trồng Cây';
-    } else if (path === '/web3-sandbox') {
-      document.title = isEn
-        ? 'Digital Plant Passport Web3 Sandbox | Yeu Trong Cay'
-        : 'Hộ Chiếu Cây Số Web3 Sandbox | Yêu Trồng Cây';
-    } else if (path === '/vuon-cua-toi' || path === '/khu-vuon-cua-toi') {
-      document.title = isEn
-        ? 'My Digital Garden & Urban Diary | Yeu Trong Cay'
-        : 'Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị | Yêu Trồng Cây';
-    } else if (path === '/kiem-tien-tu-vuon') {
-      document.title = isEn
-        ? 'Urban Garden Economics & Monetization | Yeu Trong Cay'
-        : 'Kinh Tế Vườn Ban Công & Khởi Nghiệp Xanh | Yêu Trồng Cây';
-    } else if (path === '/bds-da-dung') {
-      document.title = isEn
-        ? 'Multi-Use Ecological Real Estate | Yeu Trong Cay'
-        : 'Bất Động Sản Đa Dụng & Sinh Thái | Yêu Trồng Cây';
     }
-
-  }, [location.pathname, isEn]);
-
-  // Gửi sự kiện Page View về GA4 chỉ khi đổi trang (không tính thao tác lọc trên cùng trang)
-  useEffect(() => {
-    trackPageView(location.pathname, document.title);
   }, [location.pathname]);
 
 

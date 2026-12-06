@@ -1,5 +1,8 @@
 import { useEffect } from 'react';
 import { resolveAbsoluteImageUrl } from './imageUrl.ts';
+import { trackPageView } from './analytics.ts';
+
+let lastTrackedPathname = '';
 
 interface SEOProps {
   title: string;
@@ -25,8 +28,15 @@ export function useSEO({
   jsonLdSchemas = [],
 }: SEOProps) {
   useEffect(() => {
-    // 1. Title
+    // 1. Title & GA4 SPA Page View (đảm bảo gửi sau khi document.title đã cập nhật chính xác)
     document.title = title;
+    if (typeof window !== 'undefined') {
+      const currentPath = window.location.pathname;
+      if (currentPath !== lastTrackedPathname) {
+        lastTrackedPathname = currentPath;
+        trackPageView(currentPath, title);
+      }
+    }
 
     // Helper cập nhật hoặc tạo thẻ meta
     const setMetaTag = (attrName: string, attrVal: string, content: string) => {
