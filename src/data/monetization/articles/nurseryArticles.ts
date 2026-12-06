@@ -1,5 +1,6 @@
 import { ArticleFullContent } from '../types';
 import { NURSERY_BATCH_20261204 } from './nurseryBatch20261204';
+import { NURSERY_BATCH_20261206 } from './nurseryBatch20261206';
 
 export const NURSERY_ARTICLES: ArticleFullContent[] = [
   {
@@ -394,4 +395,5 @@ Our 4D Substrate Framework establishes four protective barriers:
     relatedArticleSlugs: ['nhan-giong-ban-cong-micro-nursery', 'ky-thuat-giam-canh-dinh-lang-nep']
   },
   ...NURSERY_BATCH_20261204,
+  ...NURSERY_BATCH_20261206,
 ];
