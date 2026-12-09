@@ -52,6 +52,10 @@ function verifyImageContentAlignment(string $category, string $commonName, strin
         'multipurpose' => [
             'pattern' => '/indoor-living|bedroom|living-room|office-desk|plastic-pot|burger|pizza|coffee-cup|latte/i',
             'reason' => 'Bài viết Cây Đa Dụng (MPTS) phải thể hiện cây thân gỗ/cây bụi, hoa, quả hoặc hệ thống nông lâm ngoài thực địa; không dùng ảnh nội thất hoặc đồ ăn chế biến sẵn.'
+        ],
+        'endemic' => [
+            'pattern' => '/indoor-living|bedroom|living-room|office-desk|burger|pizza|coffee-cup|latte/i',
+            'reason' => 'Bài viết Thực Vật Đặc Hữu Việt Nam phải sử dụng ảnh thực vật học hoặc minh họa thực vật đặc hữu chuẩn xác; không dùng ảnh nội thất hoặc đồ ăn nhanh.'
         ]
     ];
 

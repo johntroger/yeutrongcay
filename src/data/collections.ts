@@ -243,6 +243,33 @@ export const PLANT_COLLECTIONS: PlantCollection[] = [
     ],
     companion_planting_tip: 'Bố trí tầng vượt tán (Giổi xanh, Trám) kết hợp tầng trung chắn gió (Mắc ca, Quế) và băng đồng mức cố định đạm (Đậu triều, Đỗ mai, Cốt khí) theo chuẩn Permaculture.',
     companion_planting_tip_en: 'Pair emergent canopy trees (Magnolia, Canarium) with windbreak rows (Macadamia, Cinnamon) and nitrogen-fixing contour hedges (Pigeon pea, Gliricidia, Tephrosia).'
+  },
+  {
+    id: 'col-10',
+    slug: 'bo-thuc-vat-dac-huu-viet-nam',
+    title: 'Bộ Báu Vật Thực Vật Đặc Hữu 100% Việt Nam',
+    title_en: 'Strictly Endemic Flora of Vietnam Collection',
+    subtitle: 'Những loài thực vật độc nhất trên Trái Đất chỉ phân bố tự nhiên tại Việt Nam',
+    subtitle_en: 'Irreplaceable botanical species found naturally nowhere else on Earth',
+    description: 'Tuyển tập các loài cổ thực vật, Trà hoa vàng, Lan hài, Sâm Ngọc Linh và thực vật đá vôi chỉ có duy nhất tại Việt Nam theo chuẩn Kew POWO, gắn liền hồ sơ IUCN, Nghị định 84/2021 và các Vườn Quốc Gia bảo tồn.',
+    description_en: 'Curated strictly Vietnam-endemic conifers, cycads, golden camellias, slipper orchids, and Ngoc Linh ginseng documented with IUCN, Decree 84/2021, and national park links.',
+    icon: '🏵️',
+    badge: 'Đặc Hữu 100% VN',
+    badge_en: '100% VN Endemic',
+    themeColor: 'rose',
+    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20'],
+    benefits: [
+      'Chuẩn phân bố đặc hữu nghiêm ngặt 100% tại Việt Nam theo Royal Botanic Gardens, Kew (POWO)',
+      'Ẩn tọa độ GPS chi tiết chống săn trộm & minh bạch tình trạng IUCN / CITES / NĐ 84',
+      'Kết nối trực tiếp tới 22 Vườn Quốc Gia và nguồn giống nhân tạo hợp pháp'
+    ],
+    benefits_en: [
+      'Verified 100% Vietnam-only natural distribution per Royal Botanic Gardens, Kew (POWO)',
+      'Anti-poaching coordinate masking with clear IUCN, CITES & Decree 84/2021 legal status',
+      'Direct links to Vietnam National Parks and legal ex-situ conservation nurseries'
+    ],
+    companion_planting_tip: 'Với các loài được phép nhân giống hợp pháp (Trà hoa vàng, Hải đường, Cẩm cù, Thu hải đường karst), luôn chọn cây giâm cành/nuôi cấy mô từ vườn ươm và tuyệt đối nói KHÔNG với cây khai thác rừng tự nhiên.',
+    companion_planting_tip_en: 'For legally propagated endemics, choose only nursery cuttings or lab-flasked seedlings and strictly refuse wild-dug forest plants.'
   }
 ];
 
@@ -300,7 +327,13 @@ export const SUBCATEGORIES: SubCategory[] = [
   { id: 'co-dinh-dam-cai-tao-dat', category: 'multipurpose', name: 'Cố Định Đạm & Cải Tạo Đất', name_en: 'Nitrogen-Fixing & Soil Builders', icon: '🌱', description: 'Cộng sinh cố định đạm, cắt tỉa tủ gốc phân xanh và chống xói mòn đất dốc', description_en: 'Symbiotic N₂ fixers for chop-and-drop mulch and contour slope protection' },
   { id: 'lam-san-ngoai-go-duoc-lieu', category: 'multipurpose', name: 'Lâm Sản Ngoài Gỗ & Dược Liệu Thân Gỗ', name_en: 'NTFPs, Oils & Woody Medicinals', icon: '🌿', description: 'Thu hoạch vỏ, hạt, tinh dầu, nhựa và hoa mật kết hợp giữ đất đầu nguồn', description_en: 'Sustainable bark, seed oil, essential oil, resin, and watershed canopy' },
   { id: 'hang-rao-sinh-hoc-chan-gio', category: 'multipurpose', name: 'Hàng Rào Sinh Học & Chắn Gió', name_en: 'Living Fences & Windbreaks', icon: '🛡️', description: 'Hàng rào gai/xanh bảo vệ trang trại, đai chắn gió bão và điều hòa vi khí hậu', description_en: 'Living security hedges, storm shelterbelts, and microclimate buffers' },
-  { id: 'cay-khung-vuon-rung-sinh-khoi', category: 'multipurpose', name: 'Cây Khung Vườn Rừng & Sinh Khối', name_en: 'Canopy, Apiculture & Biomass', icon: '🌳', description: 'Tầng tán cao vườn rừng 5 tầng, cây di sản, nguồn mật ong và tích lũy carbon', description_en: 'Emergent food-forest anchors, heritage species, bee forage, and carbon sinks' }
+  { id: 'cay-khung-vuon-rung-sinh-khoi', category: 'multipurpose', name: 'Cây Khung Vườn Rừng & Sinh Khối', name_en: 'Canopy, Apiculture & Biomass', icon: '🌳', description: 'Tầng tán cao vườn rừng 5 tầng, cây di sản, nguồn mật ong và tích lũy carbon', description_en: 'Emergent food-forest anchors, heritage species, bee forage, and carbon sinks' },
+
+  // Endemic (Đặc Hữu Việt Nam - 100% Native to Vietnam)
+  { id: 'hat-tran-tue-dac-huu', category: 'endemic', name: 'Hạt Trần & Tuế Đặc Hữu', name_en: 'Endemic Conifers & Cycads', icon: '🌲', description: 'Thông lá dẹt, Hoàng đàn Hữu Liên, Dẻ tùng và các loài Tuế đặc hữu Việt Nam', description_en: 'Ancient flat-needled pine, cypress, yew, and karst cycads native only to Vietnam' },
+  { id: 'tra-hoa-vang-dac-huu', category: 'endemic', name: 'Trà & Hải Đường Đặc Hữu', name_en: 'Endemic Camellias', icon: '🌼', description: 'Trà hoa vàng Tam Đảo, Cúc Phương, Cát Tiên và Hải đường cổ truyền Việt Nam', description_en: 'Rare golden camellias and traditional Hai Duong strictly endemic to Vietnam' },
+  { id: 'lan-dac-huu-viet-nam', category: 'endemic', name: 'Lan Hài & Lan Đặc Hữu', name_en: 'Endemic Orchids', icon: '🌺', description: 'Lan hài Việt Nam, Hài hồng, Hài Xuân Cảnh và các loài phong lan núi cao đặc hữu', description_en: 'Critically rare slipper orchids and montane epiphytes exclusive to Vietnam' },
+  { id: 'thao-moc-karst-quoc-bao', category: 'endemic', name: 'Quốc Bảo, Nắp Ấm & Karst', name_en: 'National Treasures & Karst Flora', icon: '🏵️', description: 'Sâm Ngọc Linh, Nắp ấm Thorel, Cẩm cù, Tỏi rừng và Thu hải đường đá vôi đặc hữu', description_en: 'Ngoc Linh ginseng, rediscovered pitcher plants, hoyas, and limestone karst endemics' }
 ];
 
 const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
@@ -684,7 +717,29 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
   'mpts-17': 'cay-khung-vuon-rung-sinh-khoi',
   'mpts-18': 'cay-khung-vuon-rung-sinh-khoi',
   'mpts-19': 'cay-khung-vuon-rung-sinh-khoi',
-  'mpts-20': 'cay-khung-vuon-rung-sinh-khoi'
+  'mpts-20': 'cay-khung-vuon-rung-sinh-khoi',
+
+  // Endemic Flora of Vietnam (endemic-01..20)
+  'endemic-01': 'hat-tran-tue-dac-huu',
+  'endemic-02': 'hat-tran-tue-dac-huu',
+  'endemic-03': 'hat-tran-tue-dac-huu',
+  'endemic-04': 'hat-tran-tue-dac-huu',
+  'endemic-05': 'hat-tran-tue-dac-huu',
+  'endemic-06': 'tra-hoa-vang-dac-huu',
+  'endemic-07': 'tra-hoa-vang-dac-huu',
+  'endemic-08': 'tra-hoa-vang-dac-huu',
+  'endemic-09': 'tra-hoa-vang-dac-huu',
+  'endemic-10': 'tra-hoa-vang-dac-huu',
+  'endemic-11': 'lan-dac-huu-viet-nam',
+  'endemic-12': 'lan-dac-huu-viet-nam',
+  'endemic-13': 'lan-dac-huu-viet-nam',
+  'endemic-14': 'lan-dac-huu-viet-nam',
+  'endemic-15': 'lan-dac-huu-viet-nam',
+  'endemic-16': 'thao-moc-karst-quoc-bao',
+  'endemic-17': 'thao-moc-karst-quoc-bao',
+  'endemic-18': 'thao-moc-karst-quoc-bao',
+  'endemic-19': 'thao-moc-karst-quoc-bao',
+  'endemic-20': 'thao-moc-karst-quoc-bao'
 };
 
 /**

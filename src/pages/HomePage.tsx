@@ -514,6 +514,10 @@ export const HomePage: React.FC<HomePageProps> = ({
       path: '/cay-da-dung',
       name: isEn ? 'Multipurpose Trees & Shrubs (MPTS)' : 'Cây Đa Dụng & Nông Lâm Sinh Thái (MPTS)',
     },
+    endemic: {
+      path: '/dac-huu-viet-nam',
+      name: isEn ? 'Endemic Flora of Vietnam (100% Native)' : 'Thực Vật Đặc Hữu Việt Nam (Chỉ có tại Việt Nam)',
+    },
   };
 
   const currentSortOption = useMemo(() => {

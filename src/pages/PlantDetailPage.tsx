@@ -977,7 +977,11 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             <div className="border-b border-forest-50 pb-3 flex items-center justify-between">
               <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 flex items-center gap-2">
                 <Layers className="w-5 h-5 text-herbal-600" />
-                <span>{isEn ? '2. Step-by-Step Balcony Propagation Guide' : '2. Hướng Dẫn Trồng & Nhân Giống Chậu Ban Công Chuẩn 3 Bước'}</span>
+                <span>
+                  {plant.endemic_spec && !plant.endemic_spec.legal_cultivation_allowed
+                    ? (isEn ? '2. Morphology, Wild Ecology & Conservation Protocol' : '2. Nhận Diện Hình Thái, Sinh Thái Rừng & Bảo Tồn')
+                    : (isEn ? '2. Step-by-Step Balcony Propagation Guide' : '2. Hướng Dẫn Trồng & Nhân Giống Chậu Ban Công Chuẩn 3 Bước')}
+                </span>
               </h2>
             </div>
 
@@ -1215,6 +1219,80 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                       </li>
                     ))}
                   </ul>
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Section 3C: Endemic Conservation Profile (If Endemic) */}
+          {plant.endemic_spec && (
+            <section className="bg-white dark:bg-charcoal-900 rounded-3xl p-6 sm:p-8 border border-rose-200 dark:border-rose-900/60 shadow-sm space-y-6">
+              <div className="border-b border-rose-100 dark:border-rose-900/60 pb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-lg sm:text-xl font-serif font-bold text-rose-950 dark:text-cream-50 flex items-center gap-2">
+                  <ShieldCheck className="w-5 h-5 text-rose-600" />
+                  <span>
+                    {isEn
+                      ? 'Vietnamese Endemic Conservation & Legal Profile'
+                      : 'Hồ Sơ Bảo Tồn & Pháp Lý Thực Vật Đặc Hữu Việt Nam'}
+                  </span>
+                </h2>
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300">
+                  100% Native to Vietnam
+                </span>
+              </div>
+
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+                <div className="p-3 rounded-2xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-100 dark:border-rose-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'IUCN Red List' : 'Sách Đỏ IUCN'}</p>
+                  <p className="font-bold text-rose-800 dark:text-rose-300 mt-0.5">{plant.endemic_spec.iucn_status}</p>
+                </div>
+                <div className="p-3 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Decree 84/2021' : 'Nghị định 84/2021'}</p>
+                  <p className="font-bold text-amber-900 dark:text-amber-300 mt-0.5">
+                    {plant.endemic_spec.vietnam_decree_84 === 'Not_Listed'
+                      ? (isEn ? 'Wild Protected' : 'Bảo vệ sinh cảnh')
+                      : (isEn ? `Group ${plant.endemic_spec.vietnam_decree_84}` : `Nhóm ${plant.endemic_spec.vietnam_decree_84}`)}
+                  </p>
+                </div>
+                <div className="p-3 rounded-2xl bg-purple-50/80 dark:bg-purple-950/30 border border-purple-100 dark:border-purple-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">CITES</p>
+                  <p className="font-bold text-purple-900 dark:text-purple-300 mt-0.5">
+                    {plant.endemic_spec.cites_appendix === 'None'
+                      ? (isEn ? 'Not Listed' : 'Không thuộc phụ lục')
+                      : (isEn ? `Appendix ${plant.endemic_spec.cites_appendix}` : `Phụ lục ${plant.endemic_spec.cites_appendix}`)}
+                  </p>
+                </div>
+                <div className="p-3 rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Elevation Band' : 'Độ cao phân bố'}</p>
+                  <p className="font-bold text-emerald-900 dark:text-emerald-300 mt-0.5">{plant.endemic_spec.elevation_range_m}</p>
+                </div>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-cream-50/80 dark:bg-charcoal-800/60 border border-forest-100 dark:border-forest-800 space-y-2 text-xs sm:text-sm">
+                <p className="font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5">
+                  <MapPin className="w-4 h-4 text-rose-600 shrink-0" />
+                  <span>
+                    {isEn ? 'Protected Distribution (Province / National Park Level Only):' : 'Vùng phân bố đặc hữu (Ẩn tọa độ GPS chống săn trộm):'}
+                  </span>
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {(isEn ? (plant.endemic_spec.distribution_provinces_en || plant.endemic_spec.distribution_provinces) : plant.endemic_spec.distribution_provinces).map((loc, idx) => (
+                    <span key={idx} className="px-2.5 py-1 rounded-full bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-700 text-xs font-medium text-forest-800 dark:text-forest-200">
+                      {loc}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-amber-50/90 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-700/60 text-xs sm:text-sm text-slate-800 dark:text-amber-100 leading-relaxed flex items-start gap-2.5">
+                <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-bold text-amber-900 dark:text-amber-200 mb-1">
+                    {plant.endemic_spec.legal_cultivation_allowed
+                      ? (isEn ? 'Legal Ex-Situ Propagation Notice' : 'Lưu ý Gây Trồng Hợp Pháp & Bảo Tồn Nguồn Gen')
+                      : (isEn ? 'Strict Anti-Poaching & Conservation Notice' : 'Cảnh Báo Nghiêm Cấm Khai Thác & Buôn Bán Mẫu Vật Tự Nhiên')}
+                  </p>
+                  <p>{isEn ? (plant.endemic_spec.conservation_note_en || plant.endemic_spec.conservation_note) : plant.endemic_spec.conservation_note}</p>
                 </div>
               </div>
             </section>

@@ -253,6 +253,29 @@ export const ECOSYSTEM_CATEGORIES: Record<PlantCategory, EcosystemCategoryConfig
     cardBorderHover: 'hover:border-emerald-500 dark:hover:border-emerald-400',
     cardTitleHover: 'group-hover:text-emerald-800 dark:group-hover:text-emerald-400',
   },
+  endemic: {
+    id: 'endemic',
+    placement: 'home_only',
+    dedicatedPath: '/dac-huu-viet-nam',
+    defaultNftClass: 'botanical',
+    icon: '🏵️',
+    badgeColorClass: 'bg-rose-950/85 text-amber-100 border border-amber-400/35',
+    labelVi: 'Đặc Hữu Việt Nam',
+    labelEn: 'Vietnamese Endemics',
+    shortLabelVi: 'Đặc Hữu VN',
+    shortLabelEn: 'VN Endemics',
+    headingVi: 'Thực Vật Đặc Hữu Việt Nam (100% Native Endemics)',
+    headingEn: 'Endemic Flora of Vietnam (Strictly Native)',
+    descriptionVi: 'Những loài thực vật chỉ phân bố tự nhiên duy nhất tại Việt Nam theo chuẩn Kew POWO: gắn hồ sơ pháp lý IUCN, Nghị định 84/2021, CITES và cam kết bảo tồn nguồn gen quý.',
+    descriptionEn: 'Botanical species occurring naturally nowhere else on Earth except Vietnam (per Kew POWO), documented with IUCN, Decree 84/2021, and CITES conservation status.',
+    summaryVi: 'Các loài thực vật duy nhất chỉ có tại Việt Nam, hồ sơ IUCN & bảo tồn nguồn gen',
+    summaryEn: 'Strictly Vietnam-only flora with IUCN, CITES & genetic conservation records',
+    unitVi: 'loài đặc hữu',
+    unitEn: 'endemic species',
+    cardBadgeClass: 'text-rose-800 dark:text-rose-300 bg-rose-50 dark:bg-rose-950/60 border border-rose-200/50 dark:border-rose-800/40',
+    cardBorderHover: 'hover:border-rose-500 dark:hover:border-rose-400',
+    cardTitleHover: 'group-hover:text-rose-800 dark:group-hover:text-rose-400',
+  },
 };
 
 export const NFT_ASSET_CLASSES: Record<NftAssetClass, NftAssetClassConfig> = {
@@ -542,7 +565,7 @@ export function inferNftClassFromPassport(passport: {
 }
 
 export function isBotanicalSpecies(category: PlantCategory): boolean {
-  return category === 'herb' || category === 'fruit' || category === 'ornamental' || category === 'multipurpose';
+  return category === 'herb' || category === 'fruit' || category === 'ornamental' || category === 'multipurpose' || category === 'endemic';
 }
 
 /**
@@ -623,7 +646,7 @@ export function getValidForestGpsCheckinPass(slug: string): ForestGpsCheckinPass
  * 9-12 sản phẩm đầu tiên khách thấy phong phú đa ngành.
  */
 export function interleaveMarketplaceItems(items: Plant[]): Plant[] {
-  const order: PlantCategory[] = ['herb', 'space', 'fruit', 'multipurpose', 'recycle', 'ornamental', 'culinary', 'forest'];
+  const order: PlantCategory[] = ['herb', 'endemic', 'space', 'fruit', 'multipurpose', 'recycle', 'ornamental', 'culinary', 'forest'];
   const buckets: Record<PlantCategory, Plant[]> = {
     herb: [],
     fruit: [],
@@ -633,6 +656,7 @@ export function interleaveMarketplaceItems(items: Plant[]): Plant[] {
     culinary: [],
     forest: [],
     multipurpose: [],
+    endemic: [],
   };
 
   for (const item of items) {

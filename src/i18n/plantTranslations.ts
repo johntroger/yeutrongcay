@@ -7720,6 +7720,1405 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       "growth_time": "3–5 years",
       "quick_answer": "Cassia fistula is a medium tree (8–15m) enduring 38°C heat in 6–8h sun and pH 5.5–7.8 soils. It delivers striking golden-blossom landscaping, bee forage, dense tool-handle hardwood, and pharmacopeial medicinal pod pulp.",
       "tags": ["Farmstay landscape", "Medicinal pod", "Toolwood", "Drought tolerant", "Bee forage", "ICRAF MPTS"]
+  },
+  "endemic-01": {
+      "common_name": "Krempf's Pine (Flat-Needled Pine)",
+      "aliases": [
+          "Thông hai lá dẹt",
+          "Thông Krempf",
+          "Sụ",
+          "Flat-needled pine"
+      ],
+      "description": "A botanical living fossil and the only pine on Earth with flat lanceolate needles; strictly endemic to misty montane forests of Lam Dong and Khanh Hoa, Vietnam.",
+      "growth_time": "Centuries-old relic conifer",
+      "quick_answer": "Pinus krempfii is the world only flat-needled pine (needles 2–4mm wide), strictly endemic to 1,200–2,000m cloud forests in Lam Dong and Khanh Hoa on acidic pH 4.5–5.8 soils. Listed as Vulnerable (IUCN), wild extraction is strictly prohibited.",
+      "botanical_details": {
+          "family": "Pinaceae (Họ Thông)",
+          "native_range": "Đặc hữu 100% Việt Nam — Cao nguyên Lâm Viên (Lâm Đồng, Khánh Hòa)",
+          "active_compounds": [
+              "Alpha-pinene & Limonene (oleoresin)",
+              "Resin diterpenoids",
+              "Heartwood flavanones"
+          ],
+          "soil_ph": "4.5 - 5.8",
+          "ideal_temp": "14°C - 24°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Identify unique flattened two-needle fascicles",
+              "instruction": "Recognize paired flat, lanceolate needles (4–7cm long, 2–4mm wide) unlike any cylindrical-needled pine species on Earth."
+          },
+          {
+              "step": 2,
+              "title": "Preserve montane cloud-forest microclimate",
+              "instruction": "Occurs in mixed broad-leaved evergreen forests at 1,200–2,000m where intact canopy moisture is critical for seedling recruitment."
+          },
+          {
+              "step": 3,
+              "title": "Support legal in-situ park conservation",
+              "instruction": "Never collect cones, resin, or wild seedlings; observe respectfully along guided trails in Bidoup-Nui Ba National Park."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why do botanists call Pinus krempfii a living fossil?",
+              "answer": "Placed in its own monotypic subsection Krempfianae, its ancestral flat-needle morphology survives nowhere else on Earth except Vietnam."
+          },
+          {
+              "question": "Can Pinus krempfii be kept as a city balcony bonsai?",
+              "answer": "No. It relies on specific montane mycorrhizal fungi and cool 14–24°C cloud-forest humidity; wild collection is illegal and lethal to the tree."
+          }
+      ],
+      "seasonality": {
+          "north": "Không phân bố tự nhiên ngoài miền Bắc; nhiệt độ mùa hè nóng ẩm đồng bằng không phù hợp.",
+          "central": "Vùng lõi đặc hữu duy nhất tại Khánh Hòa (Hòn Bà) và vùng giáp ranh cao nguyên.",
+          "south": "Phân bố chính tại VQG Bidoup – Núi Bà, Đà Lạt (Lâm Đồng) ở đai cao 1.200–2.000m.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Loài cổ thực vật Sách Đỏ (VU) đặc hữu hẹp của Việt Nam; nghiêm cấm chặt hạ, trích nhựa hoặc thu hái hạt giống trái phép trong rừng đặc dụng."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Living fossil",
+          "IUCN Vulnerable",
+          "Bidoup Nui Ba",
+          "Protected flora",
+          "Kew POWO"
+      ]
+  },
+  "endemic-02": {
+      "common_name": "Poilane's Catkin Yew",
+      "aliases": [
+          "Dẻ tùng Poilane",
+          "Sam bông Kon Tum",
+          "Poilane's catkin yew"
+      ],
+      "description": "A rare endangered conifer of the yew family strictly endemic to misty montane forests around Ngoc Linh massif in Central Vietnam, distinguished by pale stomatal bands beneath its leaves.",
+      "growth_time": "Very slow montane growth",
+      "quick_answer": "Amentotaxus poilanei is an evergreen yew relative strictly endemic to Ngoc Linh mountain forests at 1,500–2,300m on humid acidic soils (pH 4.5–5.5). It is globally threatened and strictly protected from wild harvesting.",
+      "botanical_details": {
+          "family": "Taxaceae (Họ Thanh Tùng)",
+          "native_range": "Đặc hữu 100% Việt Nam — Khối núi Ngọc Linh (Kon Tum, Quảng Nam)",
+          "active_compounds": [
+              "Biflavonoids (Amentoflavone)",
+              "Taxaceae-type trace taxanes",
+              "Bark catechins"
+          ],
+          "soil_ph": "4.5 - 5.5",
+          "ideal_temp": "14°C - 22°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Identify broad white underside stomatal bands",
+              "instruction": "Opposite flat leathery leaves (5–8cm) carry two distinct pale-white stomatal bands beneath, unlike surrounding broadleaves."
+          },
+          {
+              "step": 2,
+              "title": "Safeguard deep humus & closed-canopy shade",
+              "instruction": "Requires 60–80% canopy cover along misty mountain gullies; highly vulnerable to understory clearing."
+          },
+          {
+              "step": 3,
+              "title": "Support Ngoc Linh sanctuary monitoring",
+              "instruction": "Avoid disturbing fruiting mother trees with red arils so natural regeneration persists."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Are Amentotaxus poilanei seeds edible?",
+              "answer": "No. Members of Taxaceae often contain toxic taxane compounds; the species value lies in biodiversity conservation and scientific study."
+          },
+          {
+              "question": "Where is Amentotaxus poilanei found?",
+              "answer": "Strictly on high misty ridges around Ngoc Linh massif in Kon Tum and adjacent Quang Nam above 1,500m elevation."
+          }
+      ],
+      "seasonality": {
+          "north": "Không phân bố tại miền Bắc (miền Bắc có loài khác cùng chi).",
+          "central": "Vùng phân bố duy nhất tại khối núi Ngọc Linh (Kon Tum, Quảng Nam) ở độ cao trên 1.500m.",
+          "south": "Không phân bố tự nhiên tại đồng bằng Nam Bộ.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Nghiêm cấm chặt hạ, khai thác gỗ hoặc đào bứng cây rừng tự nhiên; thuộc danh mục bảo tồn ưu tiên cao của Sách Đỏ Việt Nam."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Ngoc Linh",
+          "Yew family",
+          "IUCN Threatened",
+          "Cloud forest",
+          "Kew POWO"
+      ]
+  },
+  "endemic-03": {
+      "common_name": "Huu Lien Cypress (Vietnamese Golden Cypress)",
+      "aliases": [
+          "Hoàng đàn Lạng Sơn",
+          "Hoàng đàn tuyết",
+          "Huu Lien cypress"
+      ],
+      "description": "Critically Endangered (CR) conifer strictly endemic to northern Vietnamese limestone cliffs, famous for intensely fragrant rot-resistant heartwood and strictly protected under Decree 84 Group IA.",
+      "growth_time": "Slow-growing karst conifer",
+      "quick_answer": "Cupressus tonkinensis is a Critically Endangered (CR), Group IA protected conifer clinging to alkaline pH 6.8–8.0 limestone karsts at 300–900m in Lang Son, Vietnam. Wild logging or collection is strictly illegal.",
+      "botanical_details": {
+          "family": "Cupressaceae (Họ Hoàng Đàn)",
+          "native_range": "Đặc hữu 100% Việt Nam — Vách đá vôi Lạng Sơn (Hữu Liên) & núi đá vôi Bắc Bộ",
+          "active_compounds": [
+              "Cedrol & Cedrene (aromatic wood oil)",
+              "Thujopsene",
+              "Natural Hinokitiol traces"
+          ],
+          "soil_ph": "6.8 - 8.0",
+          "ideal_temp": "14°C - 28°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Identify scale foliage & globose woody cones",
+              "instruction": "Slender branchlets carry tightly appressed dark-green scale leaves and 1.5–2cm globose cones with 6–8 thick scales."
+          },
+          {
+              "step": 2,
+              "title": "Strictly safeguard wild karst cliff survivors",
+              "instruction": "Very few mature individuals remain on steep limestone ridges in Huu Lien; root digging or wood chipping is devastating."
+          },
+          {
+              "step": 3,
+              "title": "Support official VAFS conservation propagation",
+              "instruction": "Only forestry agencies and licensed conservation nurseries may propagate seedlings for ecological restoration."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Cupressus tonkinensis Critically Endangered?",
+              "answer": "Centuries of overharvesting for its fragrant heartwood reduced wild populations to tiny cliff-top remnants in northern Vietnam."
+          },
+          {
+              "question": "Is wild harvesting allowed for bonsai?",
+              "answer": "No. Group IA status strictly prohibits commercial harvesting or trade of wild specimens."
+          }
+      ],
+      "seasonality": {
+          "north": "Đặc hữu hẹp vùng núi đá vôi Hữu Liên (Lạng Sơn) và khu vực lân cận.",
+          "central": "Không phân bố tự nhiên ngoài miền Bắc.",
+          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Thuộc Nhóm IA Nghị định 84/2021/NĐ-CP và CR (IUCN): mọi hành vi khai thác, vận chuyển, mua bán gỗ hoặc cây Hoàng đàn tự nhiên trái phép đều bị truy cứu trách nhiệm hình sự."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Group IA Protected",
+          "Critically Endangered",
+          "Huu Lien Lang Son",
+          "Limestone karst",
+          "Kew POWO"
+      ]
+  },
+  "endemic-04": {
+      "common_name": "Ha Long Cycad (Karst Island Cycad)",
+      "aliases": [
+          "Tuế Hạ Long",
+          "Tuế Cát Bà",
+          "Vạn tuế đá vôi Hạ Long"
+      ],
+      "description": "An ancient cycad strictly endemic to steep limestone sea cliffs of Ha Long Bay and Cat Ba Archipelago, thriving in salt spray and alkaline crevices.",
+      "growth_time": "Slow karst perennial",
+      "quick_answer": "Cycas tropophylla is strictly endemic to Ha Long Bay and Cat Ba limestone cliffs, enduring alkaline pH 7.0–8.2 crevices, salt spray, and intense sun. Protected under CITES Appendix II within World Heritage park boundaries.",
+      "botanical_details": {
+          "family": "Cycadaceae (Họ Tuế)",
+          "native_range": "Đặc hữu 100% Việt Nam — Đảo đá vôi Vịnh Hạ Long (Quảng Ninh) & Cát Bà (Hải Phòng)",
+          "active_compounds": [
+              "Cycasin (cycad glycoside)",
+              "Macrozamin",
+              "Cycad biflavonoids"
+          ],
+          "soil_ph": "7.0 - 8.2",
+          "ideal_temp": "16°C - 34°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize cliff-clinging caudex & deciduous flush",
+              "instruction": "Often clings to sheer coastal limestone with seasonal leaf-shedding adaptations (tropophyllous) to survive dry winter winds."
+          },
+          {
+              "step": 2,
+              "title": "Never uproot wild limestone specimens",
+              "instruction": "Coralloid roots host nitrogen-fixing cyanobacteria on bare rock; wild extraction breaks this symbiosis and violates CITES/park law."
+          },
+          {
+              "step": 3,
+              "title": "Protect Ha Long – Cat Ba karst habitats",
+              "instruction": "Admire populations from tour boats and park trails without disturbing rock crevices or seeds."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Cycas tropophylla differ from common Sago Palm?",
+              "answer": "Sago palm (Cycas revoluta) originates in Japan/China, whereas C. tropophylla is an endemic Vietnamese karst-cliff species with distinct leaflet anatomy."
+          },
+          {
+              "question": "Are cycad seeds safe to touch or eat?",
+              "answer": "No—cycad seeds and tissues contain toxic cycasin; never ingest any part of the plant."
+          }
+      ],
+      "seasonality": {
+          "north": "Vùng phân bố duy nhất trên Trái Đất tại Vịnh Hạ Long (Quảng Ninh) và Đảo Cát Bà (Hải Phòng).",
+          "central": "Không phân bố tự nhiên tại miền Trung.",
+          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Toàn bộ hạt và thân các loài Tuế chứa cycasin và BMAA độc với gan, thần kinh người và thú cưng; nghiêm cấm đào bứng mẫu tự nhiên."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Ha Long Bay",
+          "Cat Ba NP",
+          "CITES II",
+          "Ancient cycad",
+          "Kew POWO"
+      ]
+  },
+  "endemic-05": {
+      "common_name": "Coastal Elongate Cycad",
+      "aliases": [
+          "Tuế thân cao",
+          "Tuế bờ biển",
+          "Tuế Nam Trung Bộ"
+      ],
+      "description": "A tall-trunked cycad strictly endemic to Vietnam driest coastal granite hills from Quang Ngai to Ninh Thuan, enduring 38°C heat and prolonged drought.",
+      "growth_time": "Slow-growing arid coastal cycad",
+      "quick_answer": "Cycas elongata is strictly endemic to dry coastal granite hills from Quang Ngai to Ninh Thuan (including Nui Chua NP) on pH 5.8–7.5 sandy soils. Listed as Vulnerable (IUCN) and CITES Appendix II.",
+      "botanical_details": {
+          "family": "Cycadaceae (Họ Tuế)",
+          "native_range": "Đặc hữu 100% Việt Nam — Dải đồi cát & đá granite ven biển từ Quảng Ngãi đến Ninh Thuận",
+          "active_compounds": [
+              "Cycasin",
+              "Macrozamin",
+              "Cycad stem polysaccharides"
+          ],
+          "soil_ph": "5.8 - 7.5",
+          "ideal_temp": "24°C - 38°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Identify slender tall trunk & glaucous fronds",
+              "instruction": "Mature trunks reach 2–5m in dry coastal scrub with 1–1.5m blue-green fronds adapted to intense radiation."
+          },
+          {
+              "step": 2,
+              "title": "Prevent dry-season scrub fires & land clearing",
+              "instruction": "Protect coastal scrub habitats; while mature trunks resist brief fires, seedlings and cones are easily destroyed."
+          },
+          {
+              "step": 3,
+              "title": "Support Nui Chua biosphere conservation",
+              "instruction": "Never purchase wild-dug coastal cycads for landscaping; verify CITES-compliant nursery origin."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Cycas elongata survive Vietnam driest coastal region?",
+              "answer": "Its thick moisture-storing caudex and deep granite-crevice roots endure 6–8 month dry seasons."
+          },
+          {
+              "question": "Which national park protects this species?",
+              "answer": "Nui Chua National Park (Ninh Thuan) safeguards core coastal populations of Cycas elongata."
+          }
+      ],
+      "seasonality": {
+          "north": "Không phân bố tự nhiên tại miền Bắc.",
+          "central": "Vùng phân bố đặc hữu duy nhất: Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận.",
+          "south": "Không phân bố tự nhiên tại Nam Bộ.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Chứa độc tố cycasin ở hạt và lá; thuộc Phụ lục II CITES và Danh lục Đỏ IUCN (VU), cấm đào bứng tự nhiên."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Nui Chua NP",
+          "CITES II",
+          "Extreme drought",
+          "IUCN Vulnerable",
+          "Kew POWO"
+      ]
+  },
+  "endemic-06": {
+      "common_name": "Cuc Phuong Golden Camellia",
+      "aliases": [
+          "Kim hoa trà Cúc Phương",
+          "Chè hoa vàng lá lớn",
+          "Cuc Phuong yellow camellia"
+      ],
+      "description": "A famed golden-flowered camellia strictly endemic to Cuc Phuong limestone forests in northern Vietnam, legally propagated ex-situ via cuttings for conservation gardens and polyphenol-rich floral tea.",
+      "growth_time": "3–5 years (propagated)",
+      "quick_answer": "Camellia flava is strictly endemic to northern Vietnam limestone forest understories, thriving in 50% filtered shade and humus-rich pH 5.5–6.8 soil. Cultivate only legally propagated nursery cuttings; never collect wild forest plants.",
+      "botanical_details": {
+          "family": "Theaceae (Họ Chè)",
+          "native_range": "Đặc hữu 100% Việt Nam — Rừng đá vôi Cúc Phương (Ninh Bình) & Hòa Bình",
+          "active_compounds": [
+              "EGCG & tea polyphenols",
+              "Camellia saponins",
+              "Flavonoids (Quercetin, Kaempferol)"
+          ],
+          "soil_ph": "5.5 - 6.8",
+          "ideal_temp": "16°C - 28°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source legally propagated nursery stock",
+              "instruction": "Acquire only cutting- or tissue-propagated saplings from licensed nurseries; reject wild-dug trunks from Cuc Phuong."
+          },
+          {
+              "step": 2,
+              "title": "Prepare aerated humus mix under 50% shade",
+              "instruction": "Blend loam, aged pine bark, and rice-hull biochar (pH 5.5–6.8) under partial canopy or 50–60% shade cloth."
+          },
+          {
+              "step": 3,
+              "title": "Maintain even moisture & winter floral harvest",
+              "instruction": "Water every 2–3 days without waterlogging; harvest winter-spring blossoms for gentle cold-dried herbal tea."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How long until propagated Camellia flava blooms?",
+              "answer": "Healthy cutting- or graft-propagated plants typically flower within 2–3 years under 50% filtered shade."
+          },
+          {
+              "question": "Why is Camellia flava suited to under-canopy agroforestry?",
+              "answer": "In nature it grows beneath tall limestone forest trees, making it ideal for shaded garden corners."
+          }
+      ],
+      "seasonality": {
+          "north": "Vùng bản địa đặc hữu tại Ninh Bình (VQG Cúc Phương), Hòa Bình, Thanh Hóa.",
+          "central": "Có thể trồng thuần dưới tán vườn râm mát từ Thanh Hóa đến Nghệ An.",
+          "south": "Chỉ hợp vùng cao nguyên mát (Lâm Đồng) do cây cần nhiệt độ mát phân hóa nụ hoa.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Không mua bán hoặc tiếp tay đào bứng cây mẹ ngoài tự nhiên; nước trà hoa vàng pha loãng vừa phải, tránh uống đặc lúc đói."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Golden camellia",
+          "Cuc Phuong NP",
+          "Shade loving",
+          "Medicinal tea",
+          "Kew POWO"
+      ]
+  },
+  "endemic-07": {
+      "common_name": "Vietnamese Rose Camellia (Hai Duong)",
+      "aliases": [
+          "Hoa hải đường ta",
+          "Hải đường đỏ",
+          "Hải đường Tam Đảo"
+      ],
+      "description": "Vietnam beloved Lunar New Year courtyard flower is scientifically a strictly Vietnamese endemic camellia originating from northern mountain forests like Tam Dao, prized for stem-clasping leaves and crimson-pink winter blooms.",
+      "growth_time": "2–3 years",
+      "quick_answer": "Camellia amplexicaulis is a strictly Vietnamese endemic shrub thriving in 3–4h morning sun and acidic pH 5.0–6.5 humus soil. Widely propagated legally in nurseries, potted specimens bloom reliably in crimson-pink during Lunar New Year.",
+      "botanical_details": {
+          "family": "Theaceae (Họ Chè)",
+          "native_range": "Đặc hữu 100% Việt Nam — Nguồn gốc Tam Đảo (Vĩnh Phúc) & miền núi phía Bắc, thuần hóa vườn cổ truyền",
+          "active_compounds": [
+              "Petal anthocyanins",
+              "Leaf catechins & polyphenols",
+              "Natural saponins"
+          ],
+          "soil_ph": "5.0 - 6.5",
+          "ideal_temp": "15°C - 28°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Prepare acidic well-drained potting mix",
+              "instruction": "Blend 50% hill loam, 30% aged rice-hull/coir, and 20% worm castings or pine bark to keep pH 5.0–6.5."
+          },
+          {
+              "step": 2,
+              "title": "Site in morning sun & afternoon shade",
+              "instruction": "Place on east-facing verandas or under light tree shade; harsh >34°C afternoon sun scorches thick foliage."
+          },
+          {
+              "step": 3,
+              "title": "Bud thinning & pre-Tet organic feed",
+              "instruction": "Keep 1–2 strong buds per twig in late autumn and apply organic P-K feed for vivid Lunar New Year blooms."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Vietnamese Hai Duong the same as Chinese crabapple?",
+              "answer": "No. Chinese \"Hai Tang\" refers to Malus species (Rosaceae), whereas Vietnam Hai Duong (Camellia amplexicaulis) is a strictly Vietnamese endemic Camellia."
+          },
+          {
+              "question": "Why do flower buds sometimes drop before opening?",
+              "answer": "Sudden pot relocation, root waterlogging, or overly dry winter air commonly cause bud drop."
+          }
+      ],
+      "seasonality": {
+          "north": "Phát triển tuyệt vời khắp đồng bằng & trung du Bắc Bộ; nở hoa rực rỡ dịp Tết.",
+          "central": "Trồng tốt từ Thanh Hóa đến Thừa Thiên Huế nơi có hiên mát tránh gió Lào.",
+          "south": "Thích hợp vùng cao nguyên Đà Lạt – Bảo Lộc; ở TP.HCM cần che mát và giữ ẩm cao.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Quần thể tự nhiên trong rừng Tam Đảo rất ít; chỉ mua cây giống chiết/giâm cành từ các làng hoa truyền thống, không đào cây rừng."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Tet flower",
+          "Tam Dao",
+          "Container friendly",
+          "Theaceae",
+          "Kew POWO"
+      ]
+  },
+  "endemic-08": {
+      "common_name": "Tam Dao Golden Camellia",
+      "aliases": [
+          "Trà vàng Tam Đảo",
+          "Kim hoa trà Tam Đảo"
+      ],
+      "description": "A rare golden-flowered camellia strictly endemic to the Tam Dao mountain range, celebrated for waxy golden blooms, potent antioxidant polyphenols, and local ex-situ conservation farming.",
+      "growth_time": "3–4 years (propagated)",
+      "quick_answer": "Camellia tamdaoensis is strictly endemic to Tam Dao National Park (400–1,100m), preferring acidic humus pH 4.8–6.0 and 60% shade. Only legally propagated buffer-zone nursery stock should be grown.",
+      "botanical_details": {
+          "family": "Theaceae (Họ Chè)",
+          "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc Gia Tam Đảo (Vĩnh Phúc, Thái Nguyên, Tuyên Quang)",
+          "active_compounds": [
+              "Camellianin A & B",
+              "High-concentration polyphenols & catechins",
+              "Trace Selenium & Zinc"
+          ],
+          "soil_ph": "4.8 - 6.0",
+          "ideal_temp": "15°C - 26°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source licensed Tam Dao buffer-zone cuttings",
+              "instruction": "Plant only clonally propagated nursery stock; refuse wild-collected forest specimens."
+          },
+          {
+              "step": 2,
+              "title": "Provide 60% shade & porous acidic mulch",
+              "instruction": "Grow beneath high-canopy shade in leaf-mold rich soil on well-drained slopes."
+          },
+          {
+              "step": 3,
+              "title": "Feed compost twice yearly & pick fresh blooms",
+              "instruction": "Top-dress aged compost in spring and autumn; harvest freshly opened golden flowers for gentle drying."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "When does Camellia tamdaoensis bloom?",
+              "answer": "Mainly from November through March during cool misty mountain weather."
+          },
+          {
+              "question": "Is buffer-zone cultivation helping conservation?",
+              "answer": "Yes—legal clonal propagation in Tam Dao buffer zones supplies tea demand without poaching wild forest trees."
+          }
+      ],
+      "seasonality": {
+          "north": "Vùng đặc hữu bản địa tại dãy Tam Đảo (Vĩnh Phúc, Thái Nguyên, Tuyên Quang).",
+          "central": "Có thể thử nghiệm tại vùng núi mát ẩm Bắc Trung Bộ.",
+          "south": "Chỉ phù hợp cao nguyên mát Lâm Đồng.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Ảnh minh họa thực vật học dùng để nhận diện hình thái; nghiêm cấm mọi hành vi xâm nhập VQG Tam Đảo đào bứng cây rừng."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Golden camellia",
+          "Tam Dao NP",
+          "Ex-situ conservation",
+          "Antioxidant",
+          "Kew POWO"
+      ]
+  },
+  "endemic-09": {
+      "common_name": "Hakoda's Golden Camellia",
+      "aliases": [
+          "Trà Hakoda",
+          "Trà hoa vàng Ninh-Hakoda"
+      ],
+      "description": "A narrow endemic golden camellia of Tam Dao named after botanist Naotoshi Hakoda, distinguished by large cup-shaped golden blossoms and leathery oblong leaves.",
+      "growth_time": "4–5 years",
+      "quick_answer": "Camellia hakodae is a narrow Tam Dao endemic thriving in acidic humus (pH 4.8–6.0) under 60–70% forest shade. Due to tiny wild numbers, priority is placed on in-situ protection and scientific propagation.",
+      "botanical_details": {
+          "family": "Theaceae (Họ Chè)",
+          "native_range": "Đặc hữu 100% Việt Nam — Vùng núi Tam Đảo (Vĩnh Phúc)",
+          "active_compounds": [
+              "Floral polyphenols & flavonoids",
+              "Epicatechin",
+              "Natural saponins"
+          ],
+          "soil_ph": "4.8 - 6.0",
+          "ideal_temp": "15°C - 26°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Identify large cup-shaped golden blossoms",
+              "instruction": "Produces axillary waxy yellow blooms 5–7cm wide with dense golden stamens."
+          },
+          {
+              "step": 2,
+              "title": "Maintain streamside canopy humidity",
+              "instruction": "Inhabits moist ravines beneath evergreen Tam Dao forest canopy; requires intact shade cover."
+          },
+          {
+              "step": 3,
+              "title": "Support botanical garden gene banks",
+              "instruction": "Conservation relies on protecting wild ravines alongside authorized scientific collections."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does Tam Dao host multiple endemic golden camellias?",
+              "answer": "Its isolated mountain topography and year-round cloud humidity drove localized speciation within Camellia."
+          },
+          {
+              "question": "Is the image an illustration?",
+              "answer": "Yes—a botanical illustration depicting flower and leaf morphology to avoid exposing wild locations."
+          }
+      ],
+      "seasonality": {
+          "north": "Chỉ ghi nhận tự nhiên tại vùng núi Tam Đảo (Vĩnh Phúc).",
+          "central": "Không phân bố tự nhiên tại miền Trung.",
+          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Quần thể hoang dã cực kỳ hạn chế; không khai thác mẫu vật tự nhiên dưới mọi hình thức. Ảnh trong bài là minh họa thực vật học."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Golden camellia",
+          "Tam Dao",
+          "Gene conservation",
+          "Theaceae",
+          "Kew POWO"
+      ]
+  },
+  "endemic-10": {
+      "common_name": "Cat Tien Golden Camellia",
+      "aliases": [
+          "Trà vàng Cát Tiên",
+          "Kim hoa trà Cát Tiên"
+      ],
+      "description": "A remarkable golden camellia strictly endemic to lowland tropical rainforests of Cat Tien National Park, proving golden camellias also thrive in warm southern Vietnamese ecosystems.",
+      "growth_time": "4–5 years",
+      "quick_answer": "Camellia cattienensis is strictly endemic to lowland forests (120–300m) in Cat Tien National Park, thriving in warm 22–32°C shaded pH 5.0–6.5 soils. Strictly protected within the UNESCO biosphere reserve.",
+      "botanical_details": {
+          "family": "Theaceae (Họ Chè)",
+          "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc Gia Cát Tiên (Đồng Nai, Lâm Đồng)",
+          "active_compounds": [
+              "Plant polyphenols",
+              "Petal flavonoids",
+              "Camellia tannins"
+          ],
+          "soil_ph": "5.0 - 6.5",
+          "ideal_temp": "22°C - 32°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize warm lowland rainforest adaptation",
+              "instruction": "Unlike northern mountain camellias, it thrives in warm 22–32°C shaded riparian corridors of Cat Tien."
+          },
+          {
+              "step": 2,
+              "title": "Respect Cat Tien strictly protected zones",
+              "instruction": "Never collect cuttings or seedlings along eco-trails inside the national park."
+          },
+          {
+              "step": 3,
+              "title": "Promote lowland biodiversity awareness",
+              "instruction": "Highlights the irreplaceable endemic flora of southern Vietnam lowland forests."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What makes Camellia cattienensis scientifically remarkable?",
+              "answer": "It is one of the very few golden camellias adapted to warm lowland tropical rainforests rather than cool mountain cloud belts."
+          },
+          {
+              "question": "Can visitors explore its habitat?",
+              "answer": "Yes, via authorized eco-tourism routes in Cat Tien National Park with park guides."
+          }
+      ],
+      "seasonality": {
+          "north": "Không phân bố tự nhiên tại miền Bắc.",
+          "central": "Không phân bố tự nhiên tại miền Trung.",
+          "south": "Vùng phân bố duy nhất tại Vườn Quốc Gia Cát Tiên (Đồng Nai / giáp Lâm Đồng).",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Nằm trong vùng lõi Vườn Quốc Gia Cát Tiên — nghiêm cấm tuyệt đối khai thác mẫu vật tự nhiên. Ảnh dùng trong bài là minh họa thực vật học."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Cat Tien NP",
+          "Golden camellia",
+          "Lowland rainforest",
+          "UNESCO Biosphere",
+          "Kew POWO"
+      ]
+  },
+  "endemic-11": {
+      "common_name": "Vietnamese Slipper Orchid",
+      "aliases": [
+          "Hài Việt Nam",
+          "Lan hài Thái Nguyên",
+          "Paph. vietnamense"
+      ],
+      "description": "The globally celebrated slipper orchid bearing Vietnam name, discovered in Thai Nguyen in 1998; Critically Endangered (CR), Group IA protected, and CITES Appendix I listed.",
+      "growth_time": "4–6 years from lab flask",
+      "quick_answer": "Paphiopedilum vietnamense is strictly endemic to mossy limestone crevices (pH 6.5–7.5, 350–550m) in Thai Nguyen under 70% shade. Listed as CR, Group IA, and CITES Appendix I—wild collection and trade are strictly illegal.",
+      "botanical_details": {
+          "family": "Orchidaceae (Họ Phong Lan)",
+          "native_range": "Đặc hữu 100% Việt Nam — Núi đá vôi Thái Nguyên",
+          "active_compounds": [
+              "Pink-magenta petal anthocyanins",
+              "Orchid trace alkaloids",
+              "Root polysaccharides"
+          ],
+          "soil_ph": "6.5 - 7.5",
+          "ideal_temp": "16°C - 26°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize mottled foliage & magenta-pink pouch",
+              "instruction": "Dark silver-marbled leaves with purple undersides; 10–12cm pink-white flowers with a deep rose-purple pouch."
+          },
+          {
+              "step": 2,
+              "title": "Zero tolerance for wild-collected plants",
+              "instruction": "Over-collection pushed wild populations to the brink within years of discovery; never purchase wild-sourced slipper orchids."
+          },
+          {
+              "step": 3,
+              "title": "Support CITES-certified lab flasking",
+              "instruction": "Ex-situ survival depends strictly on authorized sterile seed-flasking and habitat guarding."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Paphiopedilum vietnamense Critically Endangered?",
+              "answer": "Its entire wild range is confined to tiny limestone hills in Thai Nguyen, devastated by illegal poaching soon after its 1998 discovery."
+          },
+          {
+              "question": "Is international trade allowed?",
+              "answer": "Wild-collected plants are banned globally under CITES Appendix I; only registered lab-propagated seedlings with permits may move legally."
+          }
+      ],
+      "seasonality": {
+          "north": "Vùng phân bố duy nhất trên Trái Đất tại vùng núi đá vôi tỉnh Thái Nguyên.",
+          "central": "Không phân bố tự nhiên tại miền Trung.",
+          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "CITES Phụ lục I & Nhóm IA Nghị định 84/2021/NĐ-CP: nghiêm cấm tuyệt đối mọi hành vi khai thác, vận chuyển, buôn bán cây tự nhiên."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Group IA Protected",
+          "CITES I",
+          "Critically Endangered",
+          "Slipper orchid",
+          "Kew POWO"
+      ]
+  },
+  "endemic-12": {
+      "common_name": "Delanat's Slipper Orchid",
+      "aliases": [
+          "Lan hài hồng",
+          "Hài Nha Trang",
+          "Hài Delenatii"
+      ],
+      "description": "A world-renowned pink-pouched slipper orchid strictly endemic to mossy granite ridges in south-central Vietnam, uniquely preferring acidic humus rather than limestone.",
+      "growth_time": "3–4 years (CITES flasked)",
+      "quick_answer": "Paphiopedilum delenatii is strictly endemic to 600–1,500m granite mountains in south-central Vietnam, preferring acidic pH 5.5–6.5 humus and 60% shade. Grow only CITES-certified lab-propagated seedlings; wild collection is banned.",
+      "botanical_details": {
+          "family": "Orchidaceae (Họ Phong Lan)",
+          "native_range": "Đặc hữu 100% Việt Nam — Rừng đá granite ẩm Khánh Hòa, Ninh Thuận, Lâm Đồng",
+          "active_compounds": [
+              "Rose-pink anthocyanins",
+              "Light floral monoterpenes",
+              "Succulent leaf polysaccharides"
+          ],
+          "soil_ph": "5.5 - 6.5",
+          "ideal_temp": "16°C - 27°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Acquire only CITES-certified lab-flasked plants",
+              "instruction": "Artificially propagated seedlings are widely available; refuse all wild-harvested clumps."
+          },
+          {
+              "step": 2,
+              "title": "Use acidic airy bark mix (avoid limestone)",
+              "instruction": "Unlike northern karst Paphiopedilums, grow in fine pine bark, perlite, and moss at pH 5.5–6.5 without calcium carbonate."
+          },
+          {
+              "step": 3,
+              "title": "Provide soft morning light & low-mineral water",
+              "instruction": "Water every 2–3 days with low-EC water under 60–75% humidity and gentle air movement."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does Paphiopedilum delenatii dislike limestone mixes?",
+              "answer": "Its wild habitat is acidic mossy granite crevices (pH 5.5–6.5) rather than alkaline karst limestone."
+          },
+          {
+              "question": "Is Paphiopedilum delenatii fragrant?",
+              "answer": "Yes—unlike most slipper orchids, its blooms emit a delicate rose-citrus scent in morning light."
+          }
+      ],
+      "seasonality": {
+          "north": "Trồng thuần được trong vườn lan có che nắng và giữ ấm nhẹ khi rét dưới 12°C.",
+          "central": "Vùng bản địa gốc tại Khánh Hòa, Ninh Thuận (khối núi ven biển cao trên 600m).",
+          "south": "Vùng bản địa tại Lâm Đồng; ở vùng nóng cần tiểu khí hậu mát ẩm.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Quần thể hoang dã xếp hạng Nguy cấp (EN), Nhóm IA (Nghị định 84/2021) và CITES Phụ lục I; cấm khai thác cây rừng tự nhiên."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "CITES I",
+          "Group IA Protected",
+          "Pink slipper orchid",
+          "Fragrant orchid",
+          "Kew POWO"
+      ]
+  },
+  "endemic-13": {
+      "common_name": "Canh's Slipper Orchid",
+      "aliases": [
+          "Hài Cảnh",
+          "Lan hài Điện Biên",
+          "Paph. canhii"
+      ],
+      "description": "Discovered in 2010 in Dien Bien and placed in its own distinct subgenus Megastaminodium due to its oversized staminode; strictly endemic and Critically Endangered (CR).",
+      "growth_time": "Very slow micro-endemic",
+      "quick_answer": "Paphiopedilum canhii is a micro-endemic restricted to 1,100–1,500m limestone cliffs in Dien Bien (pH 6.8–7.8). Listed as CR, Group IA, and CITES Appendix I—wild collection is strictly forbidden.",
+      "botanical_details": {
+          "family": "Orchidaceae (Họ Phong Lan)",
+          "native_range": "Đặc hữu 100% Việt Nam — Vách đá vôi vùng núi cao Điện Biên",
+          "active_compounds": [
+              "Pale-violet petal anthocyanins",
+              "Montane UV-protective flavonoids",
+              "Trace saponins"
+          ],
+          "soil_ph": "6.8 - 7.8",
+          "ideal_temp": "12°C - 24°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize oversized heart-shaped staminode",
+              "instruction": "Compact 2–4 silver-mottled leaves producing spring blooms with a uniquely large yellow-green staminode."
+          },
+          {
+              "step": 2,
+              "title": "Prevent lowland poaching mortality",
+              "instruction": "Wild plants rapidly perish in warm lowland climates; poaching wiped out over 90% of initial colonies."
+          },
+          {
+              "step": 3,
+              "title": "Protect exact locations & report illegal trade",
+              "instruction": "Keep karst ridge locations undisclosed and never purchase wild-harvested Group IA orchids."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why was a separate subgenus created for Paphiopedilum canhii?",
+              "answer": "Its giant staminode and DNA placement reveal a unique evolutionary bridge within Paphiopedilum."
+          },
+          {
+              "question": "Can it survive outside cool highland limestone cliffs?",
+              "answer": "Wild plants rarely survive warm lowlands; strict in-situ habitat conservation is essential."
+          }
+      ],
+      "seasonality": {
+          "north": "Vùng phân bố duy nhất tại vùng núi đá vôi tỉnh Điện Biên ở độ cao 1.100–1.500m.",
+          "central": "Không phân bố tự nhiên tại miền Trung.",
+          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Cực kỳ nguy cấp (CR), Nhóm IA (Nghị định 84/2021) và CITES Phụ lục I; nghiêm cấm khai thác, tàng trữ và buôn bán trái phép."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Critically Endangered",
+          "CITES I",
+          "Group IA Protected",
+          "Dien Bien",
+          "Kew POWO"
+      ]
+  },
+  "endemic-14": {
+      "common_name": "Moore's Coelogyne (Snow Orchid)",
+      "aliases": [
+          "Thanh đạm Tuyết Ngọc",
+          "Thanh đạm Đà Lạt",
+          "Moore's Coelogyne"
+      ],
+      "description": "The snow-white orchid jewel strictly endemic to misty Langbiang cloud forests near Da Lat, bearing fragrant pure-white blooms with glowing golden-yellow throats.",
+      "growth_time": "2–3 years (nursery stock)",
+      "quick_answer": "Coelogyne mooreana is strictly endemic to Da Lat-Langbiang cloud forests (1,300–2,000m), thriving in cool 12–24°C air, 50% shade, and pH 5.5–6.5 pine bark. Grow only nursery-propagated divisions.",
+      "botanical_details": {
+          "family": "Orchidaceae (Họ Phong Lan)",
+          "native_range": "Đặc hữu 100% Việt Nam — Cao nguyên Lâm Viên / Langbiang (Lâm Đồng)",
+          "active_compounds": [
+              "Natural phenanthrenes & stilbenoids",
+              "Sweet floral monoterpenes",
+              "Pseudobulb polysaccharides"
+          ],
+          "soil_ph": "5.5 - 6.5",
+          "ideal_temp": "12°C - 24°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source legal Da Lat nursery divisions",
+              "instruction": "Widely propagated ex-situ in Da Lat; never buy wild-stripped clumps from Bidoup forests."
+          },
+          {
+              "step": 2,
+              "title": "Pot in medium aerated pine bark",
+              "instruction": "Use 1–2cm pine bark with pumice for rapid drainage and healthy pseudobulbs."
+          },
+          {
+              "step": 3,
+              "title": "Cool humidity & slight winter rest",
+              "instruction": "Maintain 65–80% humidity and cooler night drops (12–16°C) to trigger pure-white fragrant spikes."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Can Coelogyne mooreana bloom in hot tropical cities?",
+              "answer": "It prefers cool highland nights (12–18°C) and struggles in prolonged >30°C urban heat without cooling mist."
+          },
+          {
+              "question": "What distinguishes its flowers?",
+              "answer": "Upright racemes of pristine snow-white petals contrasting with a vivid golden-orange lip throat."
+          }
+      ],
+      "seasonality": {
+          "north": "Trồng tốt vào mùa thu–đông–xuân, mùa hè cần che mát và thông gió mạnh.",
+          "central": "Hợp vùng núi cao mát ẩm Tây Nguyên.",
+          "south": "Vùng bản địa đặc hữu tại cao nguyên Lâm Viên – Bidoup (Lâm Đồng).",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Không khai thác mẫu rừng tự nhiên trong VQG Bidoup – Núi Bà; tránh nhiệt độ nóng >30°C kéo dài làm thối nhũn giả hành."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Da Lat Langbiang",
+          "Snow orchid",
+          "Fragrant",
+          "CITES II",
+          "Kew POWO"
+      ]
+  },
+  "endemic-15": {
+      "common_name": "Tran Tuan's Dendrobium",
+      "aliases": [
+          "Lan Trần Tuấn",
+          "Hoàng thảo Trần Tuấn",
+          "Dendrobium trantuanii"
+      ],
+      "description": "A miniature epiphytic orchid strictly endemic to northwestern Vietnam named after Vietnamese botanist Tran Trong Tuan, famed for compressed silvery pseudobulbs bearing disproportionately large rose-lilac flowers.",
+      "growth_time": "2–3 years (nursery stock)",
+      "quick_answer": "Dendrobium trantuanii is strictly endemic to northwestern Vietnam forests (600–1,200m), thriving in 50% filtered sun and cool winter rest. Only cultivate legally propagated keikis or lab-raised seedlings.",
+      "botanical_details": {
+          "family": "Orchidaceae (Họ Phong Lan)",
+          "native_range": "Đặc hữu 100% Việt Nam — Rừng núi Tây Bắc (Sơn La, Hòa Bình, Điện Biên)",
+          "active_compounds": [
+              "Trace dendrobine-type alkaloids",
+              "Bibenzyls (Gigantol)",
+              "Stem polysaccharides"
+          ],
+          "soil_ph": "5.5 - 6.5",
+          "ideal_temp": "14°C - 28°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Select nursery-grown keikis or flasks",
+              "instruction": "Readily propagated from stem keikis in cultivation; avoid wild-stripped forest plants."
+          },
+          {
+              "step": 2,
+              "title": "Mount on hardwood bark with bright filtered light",
+              "instruction": "Attach to seasoned hardwood with minimal moss under 50% shade and brisk airflow."
+          },
+          {
+              "step": 3,
+              "title": "Provide a 4–6 week cool dry winter rest",
+              "instruction": "Reduce watering during cool Nov–Dec nights (12–18°C) to induce abundant spring blossoms."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What makes Dendrobium trantuanii distinctive?",
+              "answer": "Its dwarf flattened grayish pseudobulbs contrast dramatically with 4–5cm waxy rose-purple blooms."
+          },
+          {
+              "question": "Why might a healthy plant fail to bloom?",
+              "answer": "Excess winter watering or lack of a cool dry rest period suppresses flower bud formation."
+          }
+      ],
+      "seasonality": {
+          "north": "Vùng bản địa đặc hữu tại Tây Bắc (Sơn La, Hòa Bình, Điện Biên, Lai Châu).",
+          "central": "Trồng thuần được ở vùng có mùa đông se lạnh.",
+          "south": "Khó ra hoa tại vùng nóng quanh năm nếu không có nhiệt độ đêm hạ mát mùa đông.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Thuộc Phụ lục II CITES và nhóm thực vật rừng cần kiểm soát; nghiêm cấm bóc tách lan rừng tự nhiên."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Northwest orchid",
+          "CITES II",
+          "Miniature Dendrobium",
+          "Vietnamese namesake",
+          "Kew POWO"
+      ]
+  },
+  "endemic-16": {
+      "common_name": "Vietnamese Ginseng (Ngoc Linh Ginseng)",
+      "aliases": [
+          "Sâm Khu 5",
+          "Sâm đốt trúc",
+          "Thuốc giấu Xê Đăng",
+          "Quốc bảo Việt Nam"
+      ],
+      "description": "Vietnam national medicinal treasure discovered on Mt. Ngoc Linh in 1973, containing uniquely high levels of Majonoside-R2 saponins; wild roots are strictly protected under Group IA.",
+      "growth_time": "5–7 years under old-growth canopy",
+      "quick_answer": "Vietnamese Ginseng (Panax vietnamensis var. vietnamensis) is strictly endemic to Mt. Ngoc Linh at 1,200–2,100m beneath 70–85% forest shade in acidic pH 4.8–6.0 humus. Wild extraction is banned under Group IA; use only legally cultivated canopy-grown roots.",
+      "botanical_details": {
+          "family": "Araliaceae (Họ Nhân Sâm / Ngũ Gia Bì)",
+          "native_range": "Đặc hữu 100% Việt Nam — Núi Ngọc Linh (Kon Tum, Quảng Nam)",
+          "active_compounds": [
+              "Majonoside-R2 (>50% total saponins)",
+              "Ginsenosides Rb1, Rg1, Rd",
+              "52+ Ocotillol & Dammarane saponins"
+          ],
+          "soil_ph": "4.8 - 6.0",
+          "ideal_temp": "12°C - 22°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Strict old-growth forest canopy conditions",
+              "instruction": "Requires >20cm forest leaf-litter humus, 70–85% shade, cool 12–22°C temperatures, and constant mountain humidity."
+          },
+          {
+              "step": 2,
+              "title": "Cultivation from licensed geographical-indication stock",
+              "instruction": "Propagated legally from seed in Tu Mo Rong / Nam Tra My forest-floor plots for 5–7+ years before harvest."
+          },
+          {
+              "step": 3,
+              "title": "Verify origin & Majonoside-R2 testing",
+              "instruction": "Purchase only certified canopy-cultivated ginseng; wild-dug roots are illegal under Group IA."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What distinguishes Panax vietnamensis var. vietnamensis?",
+              "answer": "This strict Ngoc Linh endemic variety is uniquely rich in ocotillol-type Majonoside-R2, unlike var. fuscidiscus found further north."
+          },
+          {
+              "question": "Can it be grown in lowland pots?",
+              "answer": "No. It requires >1,200m elevation, 12–22°C cool air, and undisturbed montane forest humus."
+          }
+      ],
+      "seasonality": {
+          "north": "Miền Bắc có loài khác là Tam thất hoang / Sâm Lai Châu (var. fuscidiscus), không phải thứ var. vietnamensis.",
+          "central": "Vùng đặc hữu duy nhất tại khối núi Ngọc Linh (Kon Tum & Quảng Nam).",
+          "south": "Không phân bố tự nhiên tại đồng bằng Nam Bộ.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Sâm Ngọc Linh tự nhiên thuộc Nhóm IA (Nghị định 84/2021): nghiêm cấm khai thác, buôn bán sâm rừng; người cao huyết áp hoặc đang xuất huyết cần hỏi ý kiến bác sĩ trước khi dùng."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "National treasure",
+          "Group IA Protected",
+          "Majonoside-R2",
+          "Ngoc Linh",
+          "Kew POWO"
+      ]
+  },
+  "endemic-17": {
+      "common_name": "Thorel's Pitcher Plant",
+      "aliases": [
+          "Cây nắp ấm Thorel",
+          "Bình nước Thorel",
+          "Thorel's pitcher plant"
+      ],
+      "description": "A carnivorous pitcher plant strictly endemic to seasonally wet grasslands of Lo Go-Xa Mat National Park (Tay Ninh), rediscovered in 2011 after being feared extinct for over a century.",
+      "growth_time": "2–3 years (tissue culture)",
+      "quick_answer": "Nepenthes thorelii is strictly endemic to seasonally inundated acidic sandy grasslands (pH 4.2–5.5) in Tay Ninh under 6–8h sun. Protected under CITES Appendix II and national park rules after its 2011 rediscovery.",
+      "botanical_details": {
+          "family": "Nepenthaceae (Họ Nắp Ấm)",
+          "native_range": "Đặc hữu 100% Việt Nam — Trảng cỏ ngập mùa VQG Lò Gò – Xa Mát (Tây Ninh)",
+          "active_compounds": [
+              "Nepenthesin (protease enzyme)",
+              "Plumbagin",
+              "Tuber naphthoquinones"
+          ],
+          "soil_ph": "4.2 - 5.5",
+          "ideal_temp": "24°C - 35°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize fire-adapted underground tuber",
+              "instruction": "Forms compact rosettes with a swollen rootstock that survives seasonal dry-season grassland droughts and fires."
+          },
+          {
+              "step": 2,
+              "title": "Never collect wild tubers in Tay Ninh",
+              "instruction": "Drainage shifts and poaching severely threaten its sole remaining lowland habitat in Lo Go-Xa Mat."
+          },
+          {
+              "step": 3,
+              "title": "Cultivate only lab-flasked specimens",
+              "instruction": "Grow in nutrient-poor sphagnum and quartz sand (pH 4.5–5.5) watered with pure rainwater."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How was Nepenthes thorelii rediscovered after a century?",
+              "answer": "Botanical expeditions in 2011 relocated true N. thorelii populations in Lo Go-Xa Mat National Park, resolving decades of taxonomic confusion."
+          },
+          {
+              "question": "Why does it trap insects?",
+              "answer": "Nutrient-poor acidic sandy soils lack nitrogen, so modified pitcher leaves digest insects to supply essential nutrients."
+          }
+      ],
+      "seasonality": {
+          "north": "Không phân bố tự nhiên; mùa đông lạnh cần giữ ấm trên 16°C nếu nuôi trong nhà kính.",
+          "central": "Không phân bố tự nhiên tại miền Trung.",
+          "south": "Vùng phân bố duy nhất trên thế giới tại tỉnh Tây Ninh (VQG Lò Gò – Xa Mát).",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Từng suýt tuyệt chủng trong 100 năm; tuyệt đối không khai thác mẫu tự nhiên. Cây ăn thịt không được bón phân trực tiếp vào gốc kẻo cháy rễ."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Rediscovered 2011",
+          "Carnivorous plant",
+          "Tay Ninh",
+          "CITES II",
+          "Kew POWO"
+      ]
+  },
+  "endemic-18": {
+      "common_name": "Lock's Wax Plant",
+      "aliases": [
+          "Lan cẩm cù Lock",
+          "Cẩm cù Bạch Mã",
+          "Hoya lockii"
+      ],
+      "description": "A critically rare epiphytic wax plant strictly endemic to Thua Thien Hue rainforests, described in 2012 in honor of Prof. Phan Ke Loc and famed for porcelain-white fragrant umbels.",
+      "growth_time": "1–2 years (nursery cutting)",
+      "quick_answer": "Hoya lockii is strictly endemic to moist forests (500–900m) of Thua Thien Hue, preferring 50–60% filtered shade and airy pH 5.5–6.5 bark media. Critically Endangered in the wild; grow only nursery-propagated cuttings.",
+      "botanical_details": {
+          "family": "Apocynaceae (Họ Trúc Đào / Thiên Lý)",
+          "native_range": "Đặc hữu 100% Việt Nam — Rừng ẩm Thừa Thiên Huế (vùng Bạch Mã – A Lưới)",
+          "active_compounds": [
+              "Latex triterpenes & beta-amyrin",
+              "Waxy petal flavonoids",
+              "Leaf polysaccharides"
+          ],
+          "soil_ph": "5.5 - 6.5",
+          "ideal_temp": "18°C - 28°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source only nursery-propagated cuttings",
+              "instruction": "Wild populations in Hue are tiny; never purchase forest-collected vines."
+          },
+          {
+              "step": 2,
+              "title": "Pot in chunky epiphytic bark-and-husk mix",
+              "instruction": "Use fine pine bark, coco chunks, and perlite for rapid root aeration."
+          },
+          {
+              "step": 3,
+              "title": "Preserve spent peduncles for repeat blooms",
+              "instruction": "Water when top media dries; never snip old flower spurs as new umbels re-bloom from the same peduncle."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Hoya lockii prized among collectors?",
+              "answer": "Its upright shrubby habit and porcelain-white reflexed fragrant umbels set it apart from vining Hoyas."
+          },
+          {
+              "question": "Who was Hoya lockii named after?",
+              "answer": "Renowned Vietnamese botanist Prof. Phan Ke Loc, following its formal description in 2012."
+          }
+      ],
+      "seasonality": {
+          "north": "Trồng thuần trong giàn mát, giữ ấm tránh rét đậm dưới 12°C vào mùa đông.",
+          "central": "Vùng bản địa đặc hữu tại Thừa Thiên Huế (khối rừng ẩm Bạch Mã – Trường Sơn).",
+          "south": "Thích nghi tốt dưới lưới lan che nắng 60% và thoáng gió.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Nhựa mủ trắng họ Trúc đào có thể gây kích ứng nhẹ da nhạy cảm hoặc thú cưng nếu nhai lá; bảo vệ tuyệt đối quần thể rừng Thừa Thiên Huế."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Critically Endangered",
+          "Thua Thien Hue",
+          "Bach Ma NP",
+          "Wax plant",
+          "Kew POWO"
+      ]
+  },
+  "endemic-19": {
+      "common_name": "Nikolai's Cast-Iron Plant",
+      "aliases": [
+          "Tỏi rừng Nikolai",
+          "Lan tỏi rễ chống",
+          "Aspidistra nikolaii"
+      ],
+      "description": "An extraordinary understory species strictly endemic to Thua Thien Hue Green Corridor, standing up to 1m on stilt roots and bearing mysterious deep violet-black bell flowers at ground level.",
+      "growth_time": "1–2 years (nursery division)",
+      "quick_answer": "Aspidistra nikolaii is strictly endemic to Thua Thien Hue shaded rainforests (75–90% shade, pH 5.5–6.8 humus). Noted for stilt roots and dark violet ground blooms, it adapts well to shaded patios from legal nursery divisions.",
+      "botanical_details": {
+          "family": "Asparagaceae (Họ Măng Tây)",
+          "native_range": "Đặc hữu 100% Việt Nam — Hành lang Xanh Thừa Thiên Huế",
+          "active_compounds": [
+              "Steroidal saponins",
+              "Trace aspidistrin",
+              "Rhizome polysaccharides"
+          ],
+          "soil_ph": "5.5 - 6.8",
+          "ideal_temp": "18°C - 30°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Start with legal nursery rhizome divisions",
+              "instruction": "Never dig wild rhizomes from Thua Thien Hue forest floors."
+          },
+          {
+              "step": 2,
+              "title": "Site in 75–90% shade away from direct sun",
+              "instruction": "Thrives in shaded courtyards, north-facing patios, or bright indoor corners."
+          },
+          {
+              "step": 3,
+              "title": "Keep humus mix evenly moist & porous",
+              "instruction": "Blend loam, leaf mold, and perlite; water 2–3 times weekly to support ground-level violet blooms."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How are ground-level violet Aspidistra flowers pollinated?",
+              "answer": "Their dark ground-hugging bell flowers attract tiny forest flies and litter-dwelling arthropods."
+          },
+          {
+              "question": "Why is Vietnam famous for Aspidistra?",
+              "answer": "Over the past two decades, Vietnam has yielded dozens of newly discovered, strictly endemic Aspidistra species."
+          }
+      ],
+      "seasonality": {
+          "north": "Trồng tốt trong nhà kính râm mát hoặc hiên nhà kín gió mùa đông.",
+          "central": "Vùng bản địa đặc hữu tại Thừa Thiên Huế (hành lang rừng ẩm Trường Sơn).",
+          "south": "Phát triển khỏe dưới bóng râm tán cây lớn hoặc trong nhà.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Không ăn lá hay thân rễ; giữ nguyên môi trường rừng Hành lang Xanh để bảo vệ hàng loạt loài Aspidistra đặc hữu của Việt Nam."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Thua Thien Hue",
+          "Deep shade",
+          "Stilt roots",
+          "Asparagaceae",
+          "Kew POWO"
+      ]
+  },
+  "endemic-20": {
+      "common_name": "Sizemore's Whiskered Begonia",
+      "aliases": [
+          "Thu hải đường râu trắng",
+          "Begonia longiciliata",
+          "Sizemore's begonia"
+      ],
+      "description": "A striking rhizomatous begonia strictly endemic to northern Vietnamese limestone karsts, famed for puckered velvet-green foliage covered in long white whisker-like trichomes.",
+      "growth_time": "4–6 months (leaf cutting)",
+      "quick_answer": "Begonia sizemoreae is strictly endemic to shaded northern Vietnamese limestone karsts, thriving in 70–85% shade, 65–80% humidity, and airy pH 6.2–7.5 media. Easily propagated legally from cultivated leaf cuttings.",
+      "botanical_details": {
+          "family": "Begoniaceae (Họ Thu Hải Đường)",
+          "native_range": "Đặc hữu 100% Việt Nam — Vách đá vôi ẩm Bắc Bộ",
+          "active_compounds": [
+              "Trace protective cucurbitacins",
+              "Underside anthocyanins",
+              "Natural oxalic acid"
+          ],
+          "soil_ph": "6.2 - 7.5",
+          "ideal_temp": "18°C - 28°C"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Propagate legally via cultivated leaf wedges",
+              "instruction": "Pin a healthy veined leaf section onto damp perlite or sphagnum moss to sprout new plantlets."
+          },
+          {
+              "step": 2,
+              "title": "Use airy limestone-friendly substrate",
+              "instruction": "Blend sphagnum moss, perlite, fine bark, and a pinch of crushed limestone grit (pH 6.2–7.5)."
+          },
+          {
+              "step": 3,
+              "title": "Maintain 65–80% humidity without wetting foliage",
+              "instruction": "Water at the soil line rather than misting the dense white leaf hairs to prevent rot."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What purpose do the long white leaf whiskers serve?",
+              "answer": "They trap microclimate moisture, diffuse sudden sunflecks, and deter tiny grazing insects on limestone cliffs."
+          },
+          {
+              "question": "Should I mist the leaves daily?",
+              "answer": "No—water trapped in the dense hairs invites fungal rot; provide ambient humidity around the pot instead."
+          }
+      ],
+      "seasonality": {
+          "north": "Phát triển bản địa tại các khe đá vôi ẩm miền Bắc, tránh gió khô hanh mùa đông.",
+          "central": "Trồng tốt trong terrarium hoặc hiên ẩm có che nắng.",
+          "south": "Thích nghi trong môi trường nhà mát 20–28°C, độ ẩm ổn định.",
+          "best_months": [
+              2,
+              3,
+              4,
+              10,
+              11
+          ],
+          "warning": "Chứa axit oxalic và cucurbitacin nhẹ trong thân lá — không ăn và tránh xa tầm gặm của chó mèo; không khai thác mẫu từ vách đá vôi tự nhiên."
+      },
+      "tags": [
+          "Strictly VN endemic",
+          "Karst begonia",
+          "Terrarium plant",
+          "Leaf propagation",
+          "Northern karst",
+          "Kew POWO"
+      ]
   }
 };
 

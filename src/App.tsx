@@ -70,6 +70,7 @@ function DynamicCategoryWrapper({
   else if (cat === 'am-thuc-duoc-thien' || cat === 'duoc-thien' || cat === 'culinary') mode = 'culinary';
   else if (cat === 'vuon-quoc-gia' || cat === 'rung-viet-nam' || cat === 'forest') mode = 'forest';
   else if (cat === 'cay-da-dung' || cat === 'multipurpose' || cat === 'mpts') mode = 'multipurpose';
+  else if (cat === 'dac-huu-viet-nam' || cat === 'thuc-vat-dac-huu' || cat === 'endemic') mode = 'endemic';
   else if (cat) mode = cat as PlantCategory;
 
   useEffect(() => {
@@ -94,6 +95,7 @@ export default function App() {
     if (path.includes('am-thuc-duoc-thien') || path.includes('culinary')) return 'culinary';
     if (path.includes('vuon-quoc-gia') || path.includes('forest')) return 'forest';
     if (path.includes('cay-da-dung') || path.includes('multipurpose')) return 'multipurpose';
+    if (path.includes('dac-huu-viet-nam') || path.includes('thuc-vat-dac-huu') || path.includes('endemic')) return 'endemic';
     return 'herb';
   });
 
@@ -209,7 +211,7 @@ export default function App() {
               }
             />
 
-            {/* 8 URL Chuyên mục riêng biệt (Mỗi category 1 URL độc lập, chuẩn SEO) */}
+            {/* 9 URL Chuyên mục riêng biệt (Mỗi category 1 URL độc lập, chuẩn SEO) */}
             <Route
               path="/thao-duoc"
               element={
@@ -335,6 +337,26 @@ export default function App() {
               element={
                 <CategoryPage
                   category="multipurpose"
+                  searchQuery={searchQuery}
+                  onClearSearch={() => setSearchQuery('')}
+                />
+              }
+            />
+            <Route
+              path="/dac-huu-viet-nam"
+              element={
+                <CategoryPage
+                  category="endemic"
+                  searchQuery={searchQuery}
+                  onClearSearch={() => setSearchQuery('')}
+                />
+              }
+            />
+            <Route
+              path="/thuc-vat-dac-huu"
+              element={
+                <CategoryPage
+                  category="endemic"
                   searchQuery={searchQuery}
                   onClearSearch={() => setSearchQuery('')}
                 />

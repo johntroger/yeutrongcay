@@ -13,7 +13,8 @@ if (!defined('TRUSTED_SOURCE_KEYWORDS')) {
         'mard', 'khuyen nong', 'nasa', 'wolverton', 'missouri botanical', 'tropicos', 
         'hoi sinh vat canh', 'y hoc co truyen', 'vien sinh thai',
         'icraf', 'world agroforestry', 'burley', 'carlowitz', 'vafs',
-        'vien khoa hoc lam nghiep', 'fao', 'prosea', 'agroforestree'
+        'vien khoa hoc lam nghiep', 'fao', 'prosea', 'agroforestree',
+        'iucn', 'cites', 'sach do', 'thuc vat chi viet nam', 'pham hoang ho', 'nghi dinh 84'
     ]);
 }
 

@@ -3,7 +3,7 @@
  * Tuân thủ 15 móc nối tương thích (H1 - H15) từ KE_HOACH_MILESTONES.md
  */
 
-export type PlantCategory = 'herb' | 'fruit' | 'ornamental' | 'space' | 'recycle' | 'culinary' | 'forest' | 'multipurpose';
+export type PlantCategory = 'herb' | 'fruit' | 'ornamental' | 'space' | 'recycle' | 'culinary' | 'forest' | 'multipurpose' | 'endemic';
 
 export type NftAssetClass = 'botanical' | 'space_method' | 'eco_invention' | 'culinary_recipe' | 'geo_forest_10000m2';
 
@@ -53,6 +53,18 @@ export interface MultipurposeSpec {
   canopy_stratum: 'emergent' | 'canopy' | 'understory' | 'shrub';
   land_use_systems: string[];
   land_use_systems_en?: string[];
+}
+
+export interface EndemicConservationSpec {
+  iucn_status: 'CR' | 'EN' | 'VU' | 'NT' | 'LC' | 'DD';
+  vietnam_decree_84: 'IA' | 'IIA' | 'Not_Listed';
+  cites_appendix: 'I' | 'II' | 'None';
+  distribution_provinces: string[];
+  distribution_provinces_en?: string[];
+  elevation_range_m: string;
+  legal_cultivation_allowed: boolean;
+  conservation_note: string;
+  conservation_note_en?: string;
 }
 
 export interface PlantHeartReview {
@@ -156,6 +168,7 @@ export interface Plant {
   eco_spec?: EcoInventionSpec;  // Thông số tái chế & giảm carbon (recycle)
   recipe_spec?: RecipeSpec;    // Công thức ẩm thực & dưỡng sinh (culinary)
   mpts_spec?: MultipurposeSpec; // Thông số cây đa dụng ICRAF (multipurpose)
+  endemic_spec?: EndemicConservationSpec; // Hồ sơ bảo tồn thực vật đặc hữu VN (endemic)
 }
 
 export interface PlantCollection {
