@@ -84,11 +84,16 @@ function validateArticleContent(article) {
     warnings.push('Gate 3 [GEO]: Nên có thông số pH đất hoặc kích thước kỹ thuật (botanical_details.soil_ph)');
   }
 
-  // Gate 4: Hoạt chất dược tính / Dinh dưỡng có danh pháp khoa học
+  // Gate 4: Hoạt chất dược tính / Dinh dưỡng có danh pháp khoa học (hoặc đặc điểm sinh thái với cây đặc hữu)
   const compounds = bio.active_compounds || bio.key_components || bio.ecological_features || [];
   if (!Array.isArray(compounds) || compounds.length < 2) {
-    errors.push('Gate 4 [GEO]: Cần tối thiểu 2 hoạt chất sinh học / thành phần then chốt có danh pháp khoa học');
-    score -= 10;
+    const msg = 'Gate 4 [GEO]: Cần tối thiểu 2 hoạt chất sinh học / thành phần then chốt có danh pháp khoa học (hoặc ecological_features với cây đặc hữu)';
+    if (article.category === 'endemic') {
+      warnings.push(msg);
+    } else {
+      errors.push(msg);
+      score -= 10;
+    }
   }
 
   // Gate 5: Câu hỏi thường gặp FAQs (Tối thiểu 2 câu thực chiến)

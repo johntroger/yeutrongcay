@@ -145,6 +145,8 @@ export interface Plant {
   quick_answer?: string;        // Khối AEO Direct Answer 40-60 từ tối ưu cho AI Overviews / Perplexity
   botanical_details?: PlantBotanicalDetails; // GEO Entity Grounding & Knowledge Graph
   image_url: string;            // Ảnh đại diện chất lượng cao
+  image_credit?: string;        // Tác giả / nguồn ảnh bìa (bắt buộc với ảnh CC BY / CC BY-SA)
+  image_license?: string;       // Giấy phép ảnh bìa (VD: CC BY-SA 4.0, CC BY 4.0, Public Domain)
   image_sha256?: string;        // Bằng chứng mã băm cho Web3
   sunlight: 'full_sun' | 'partial_shade' | 'indoor'; // Ánh sáng
   watering: 'daily' | 'moderate' | 'drought_tolerant'; // Lịch tưới

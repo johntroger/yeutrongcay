@@ -191,6 +191,8 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
     plant?.botanical_details?.native_range ||
     (isEn ? 'Native to Vietnam & Monsoon Tropical Southeast Asia' : 'Bản địa Việt Nam & Đông Nam Á nhiệt đới gió mùa');
 
+  const ecologicalFeatures = plant?.botanical_details?.ecological_features;
+  const hasExplicitCompounds = Boolean(plant?.botanical_details?.active_compounds?.length);
   const activeCompounds =
     plant?.botanical_details?.active_compounds ||
     (isEn
@@ -665,6 +667,21 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             </div>
           </div>
         </div>
+
+        {(plant.image_credit || plant.image_license) && (
+          <div className="px-6 sm:px-8 py-2.5 bg-white border-t border-forest-100 flex flex-wrap items-center justify-between gap-2 text-xs text-forest-700">
+            <span className="font-medium">
+              {plant.image_credit
+                ? `${isEn ? 'Photo credit' : 'Tác giả / Nguồn ảnh'}: ${plant.image_credit}`
+                : isEn ? 'Cover image license' : 'Giấy phép ảnh bìa'}
+            </span>
+            {plant.image_license && (
+              <span className="px-2.5 py-0.5 rounded-full bg-forest-50 border border-forest-200 text-[11px] font-semibold text-forest-800">
+                {plant.image_license}
+              </span>
+            )}
+          </div>
+        )}
 
         {/* Quick Biological Metrics Strip */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-6 sm:p-8 bg-forest-50/60 border-t border-forest-100 text-xs sm:text-sm">
@@ -1244,7 +1261,11 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
                 <div className="p-3 rounded-2xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-100 dark:border-rose-900/50">
                   <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'IUCN Red List' : 'Sách Đỏ IUCN'}</p>
-                  <p className="font-bold text-rose-800 dark:text-rose-300 mt-0.5">{plant.endemic_spec.iucn_status}</p>
+                  <p className="font-bold text-rose-800 dark:text-rose-300 mt-0.5">
+                    {plant.endemic_spec.iucn_status === 'NE'
+                      ? (isEn ? 'Not Evaluated (NE)' : 'Chưa đánh giá (NE)')
+                      : plant.endemic_spec.iucn_status}
+                  </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
                   <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Decree 84/2021' : 'Nghị định 84/2021'}</p>
@@ -1634,19 +1655,38 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <span className="text-gray-500 block text-[11px]">{t('plantDetail.nativeRange')}:</span>
                 <span className="font-bold text-forest-900">{nativeRange}</span>
               </div>
-              <div>
-                <span className="text-gray-500 block text-[11px]">{t('plantDetail.activeCompounds')}:</span>
-                <div className="flex flex-wrap gap-1 mt-1">
-                  {activeCompounds.map((act, i) => (
-                    <span
-                      key={i}
-                      className="px-2 py-0.5 rounded-md bg-forest-50 text-forest-800 text-[11px] font-medium border border-forest-100"
-                    >
-                      {act}
-                    </span>
-                  ))}
+              {ecologicalFeatures && ecologicalFeatures.length > 0 && (
+                <div>
+                  <span className="text-gray-500 block text-[11px]">
+                    {isEn ? 'Ecological & Morphological Features' : 'Đặc điểm sinh thái & hình thái'}:
+                  </span>
+                  <div className="flex flex-wrap gap-1 mt-1">
+                    {ecologicalFeatures.map((feat, i) => (
+                      <span
+                        key={i}
+                        className="px-2 py-0.5 rounded-md bg-forest-50 text-forest-800 text-[11px] font-medium border border-forest-100"
+                      >
+                        {feat}
+                      </span>
+                    ))}
+                  </div>
                 </div>
-              </div>
+              )}
+              {(hasExplicitCompounds || !ecologicalFeatures?.length) && (
+                <div>
+                  <span className="text-gray-500 block text-[11px]">{t('plantDetail.activeCompounds')}:</span>
+                  <div className="flex flex-wrap gap-1 mt-1">
+                    {activeCompounds.map((act, i) => (
+                      <span
+                        key={i}
+                        className="px-2 py-0.5 rounded-md bg-forest-50 text-forest-800 text-[11px] font-medium border border-forest-100"
+                      >
+                        {act}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
               <div className="grid grid-cols-2 gap-2 pt-2 border-t border-forest-50">
                 <div>
                   <span className="text-gray-500 block text-[11px] flex items-center gap-1">

@@ -19,15 +19,14 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đang mở
 
-- [ ] 2026-12-11 · Gửi: Claude → Antigravity · Thêm ô ghi tác giả và giấy phép ảnh cho hồ sơ cây
-  Chi tiết: thêm `image_credit` và `image_license` (tùy chọn) vào kiểu `Plant` (`src/types/index.ts`) và hiển thị dưới ảnh bìa trang chi tiết cây. Ảnh CC BY/CC BY-SA bắt buộc ghi tác giả; hiện tác giả ảnh của endemic-21..23 đang ghi tạm trong `reference_sources` (mục "Ảnh bìa: ..."). Khi có ô mới, báo lại tại đây để phía nội dung chuyển dữ liệu sang. Commit gốc: 34da155.
-- [ ] 2026-12-11 · Gửi: Claude → Antigravity · Hiển thị `ecological_features` và mức IUCN `NE`
-  Chi tiết: commit 34da155 thêm `botanical_details.ecological_features?: string[]` (đặc điểm hình thái/sinh thái then chốt, dùng khi loài chưa có hoạt chất được công bố) và giá trị `iucn_status: 'NE'` (chưa đánh giá). `PlantDetailPage.tsx` chưa hiển thị `ecological_features`; nên hiển thị như `active_compounds`, và hiện `NE` thành "Chưa đánh giá / Not Evaluated".
-- [ ] 2026-12-11 · Gửi: Claude → Antigravity · Nới Gate 4 của trình kiểm định cây
-  Chi tiết: `scripts/validateArticleContent.cjs` (và `api/content_validator.php` nếu cùng luật) buộc mỗi hồ sơ có ≥2 hoạt chất. Nhiều loài đặc hữu chưa có dữ liệu hoạt chất được công bố, nên luật này dễ đẩy tới việc ghi số liệu không có nguồn. Đề xuất: chấp nhận `ecological_features` (validator đã đọc trường này) và để Gate 4 là cảnh báo thay vì lỗi với `category: 'endemic'`.
 - [ ] 2026-12-11 · Gửi: Claude → người dùng · [CẦN NGƯỜI DÙNG] Bốn loài đặc hữu chưa có ảnh thật được phép dùng
   Chi tiết: Vân sam Fansipan, Tuế Lindström, Thiên tuế Hải Vân, Trầm Bà Nà. Chờ người dùng quyết dùng ảnh minh họa AI hay để sau.
+- [ ] 2026-12-11 · Gửi: Antigravity → Claude · Chuyển tác giả/giấy phép ảnh endemic-21..23 sang `image_credit` và `image_license`
+  Chi tiết: đã thêm `image_credit?: string` và `image_license?: string` vào `Plant` (`src/types/index.ts`) và hiển thị ngay dưới ảnh bìa trong `src/pages/PlantDetailPage.tsx`. Nhờ Claude chuyển thông tin tác giả/giấy phép ảnh bìa của `endemic-21..23` từ `reference_sources` sang hai trường mới này. File: `src/types/index.ts`, `src/pages/PlantDetailPage.tsx`.
 
 ## Đã xong
 
+- [x] 2026-12-11 · Antigravity · Thêm `image_credit` & `image_license` vào `Plant` và hiển thị dưới ảnh bìa ở `PlantDetailPage.tsx`.
+- [x] 2026-12-11 · Antigravity · Hiển thị `botanical_details.ecological_features` và nhãn `Chưa đánh giá (NE)` / `Not Evaluated (NE)` cho `iucn_status: 'NE'` ở `PlantDetailPage.tsx`.
+- [x] 2026-12-11 · Antigravity · Nới Gate 4 trong `scripts/validateArticleContent.cjs` và `api/content_validator.php` (chấp nhận `ecological_features`, hạ mức Gate 4 xuống cảnh báo đối với `category: 'endemic'`).
 - [x] 2026-12-11 · Claude · Thêm endemic-21 Cọ Hạ Long, endemic-22 Primulina drakei, endemic-23 Cau chuột Cát Tiên (commit 34da155).

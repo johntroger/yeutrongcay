@@ -74,11 +74,16 @@ function verifyArticleContentQuality(array $article): array {
         $score -= 15;
     }
 
-    // Gate 4: Hoạt chất dược tính / Dinh dưỡng có danh pháp khoa học
+    // Gate 4: Hoạt chất dược tính / Dinh dưỡng có danh pháp khoa học (hoặc đặc điểm sinh thái với cây đặc hữu)
     $compounds = $bio['active_compounds'] ?? $bio['key_components'] ?? $bio['ecological_features'] ?? [];
     if (!is_array($compounds) || count($compounds) < 2) {
-        $errors[] = 'Gate 4 [GEO]: Cần tối thiểu 2 hoạt chất sinh học / thành phần then chốt có danh pháp khoa học';
-        $score -= 10;
+        $msg = 'Gate 4 [GEO]: Cần tối thiểu 2 hoạt chất sinh học / thành phần then chốt có danh pháp khoa học (hoặc ecological_features với cây đặc hữu)';
+        if (($article['category'] ?? '') === 'endemic') {
+            $warnings[] = $msg;
+        } else {
+            $errors[] = $msg;
+            $score -= 10;
+        }
     }
 
     // Gate 5: Câu hỏi thường gặp FAQs (Tối thiểu 2 câu thực chiến)
