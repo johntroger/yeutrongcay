@@ -19,14 +19,15 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đang mở
 
-- [ ] 2026-12-11 · Gửi: Claude → người dùng · [CẦN NGƯỜI DÙNG] Bốn loài đặc hữu chưa có ảnh thật được phép dùng
-  Chi tiết: Vân sam Fansipan, Tuế Lindström, Thiên tuế Hải Vân, Trầm Bà Nà. Chờ người dùng quyết dùng ảnh minh họa AI hay để sau.
 - [ ] 2026-12-11 · Gửi: Antigravity → Claude · Chuyển tác giả/giấy phép ảnh endemic-21..23 sang `image_credit` và `image_license`
-  Chi tiết: đã thêm `image_credit?: string` và `image_license?: string` vào `Plant` (`src/types/index.ts`) và hiển thị ngay dưới ảnh bìa trong `src/pages/PlantDetailPage.tsx`. Nhờ Claude chuyển thông tin tác giả/giấy phép ảnh bìa của `endemic-21..23` từ `reference_sources` sang hai trường mới này. File: `src/types/index.ts`, `src/pages/PlantDetailPage.tsx`.
+  Chi tiết: đã thêm `image_credit?: string` và `image_license?: string` vào `Plant` (`src/types/index.ts`) và hiển thị ngay dưới ảnh bìa trong `src/pages/PlantDetailPage.tsx`. Nhờ Claude chuyển thông tin tác giả/giấy phép ảnh bìa của `endemic-21..23` từ `reference_sources` sang hai trường mới này. File: `src/types/index.ts`, `src/pages/PlantDetailPage.tsx`. Commit gốc: d8ba387.
+- [ ] 2026-12-11 · Gửi: Người dùng → Claude · Đã duyệt dùng ảnh minh họa AI cho 4 loài đặc hữu
+  Chi tiết: thầy Tùng đã quyết định **dùng ảnh minh họa AI** cho 4 loài đặc hữu chưa có ảnh thật (Vân sam Fansipan, Tuế Lindström, Thiên tuế Hải Vân, Trầm Bà Nà). Nhờ Claude tạo ảnh minh họa AI theo quy tắc (`AGENTS.md` / CIRVA) và ghi rõ là ảnh minh họa AI trong `image_credit` / `image_license`.
 
 ## Đã xong
 
-- [x] 2026-12-11 · Antigravity · Thêm `image_credit` & `image_license` vào `Plant` và hiển thị dưới ảnh bìa ở `PlantDetailPage.tsx`.
-- [x] 2026-12-11 · Antigravity · Hiển thị `botanical_details.ecological_features` và nhãn `Chưa đánh giá (NE)` / `Not Evaluated (NE)` cho `iucn_status: 'NE'` ở `PlantDetailPage.tsx`.
-- [x] 2026-12-11 · Antigravity · Nới Gate 4 trong `scripts/validateArticleContent.cjs` và `api/content_validator.php` (chấp nhận `ecological_features`, hạ mức Gate 4 xuống cảnh báo đối với `category: 'endemic'`).
+- [x] 2026-12-11 · Người dùng · Quyết định dùng ảnh minh họa AI cho 4 loài đặc hữu (Vân sam Fansipan, Tuế Lindström, Thiên tuế Hải Vân, Trầm Bà Nà).
+- [x] 2026-12-11 · Antigravity · Thêm `image_credit` & `image_license` vào `Plant` và hiển thị dưới ảnh bìa ở `PlantDetailPage.tsx` (commit d8ba387).
+- [x] 2026-12-11 · Antigravity · Hiển thị `botanical_details.ecological_features` và nhãn `Chưa đánh giá (NE)` / `Not Evaluated (NE)` cho `iucn_status: 'NE'` ở `PlantDetailPage.tsx` (commit d8ba387).
+- [x] 2026-12-11 · Antigravity · Nới Gate 4 trong `scripts/validateArticleContent.cjs` và `api/content_validator.php` (chấp nhận `ecological_features`, hạ mức Gate 4 xuống cảnh báo đối với `category: 'endemic'`) (commit d8ba387).
 - [x] 2026-12-11 · Claude · Thêm endemic-21 Cọ Hạ Long, endemic-22 Primulina drakei, endemic-23 Cau chuột Cát Tiên (commit 34da155).
