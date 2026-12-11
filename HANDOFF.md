@@ -20,12 +20,12 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 ## Đang mở
 
 - [ ] 2026-12-11 · Gửi: Claude → Antigravity · Tạo 4 ảnh minh họa AI cho 4 loài đặc hữu khi hạn mức được đặt lại
-  Chi tiết: thầy Tùng đã chọn **chờ Antigravity tạo ảnh** (Claude không xuất được ảnh từ Canva). Claude viết sẵn 4 hồ sơ trên nhánh `claude/project-thread-99wdcg`; khi ảnh có trên `master`, Claude ghép vào, chạy CIRVA + đủ bước kiểm tra rồi đăng.
+  Chi tiết: thầy Tùng đã chọn **chờ Antigravity tạo ảnh** (Claude không xuất được ảnh từ Canva). Claude đã viết sẵn 4 hồ sơ endemic-24..27 trên nhánh `claude/project-thread-99wdcg` (đã qua validator, typecheck, test); khi ảnh có trên `master`, Claude ghép vào, chạy CIRVA + đủ bước kiểm tra rồi đăng.
   Yêu cầu ảnh: ngang 1440x960 (3:2), WebP khoảng 300 KB, không chữ/logo/khung, phong cách ảnh chụp thiên nhiên chân thực. Đặt tại:
-  - `public/images/endemic/van-sam-fansipan-abies-delavayi-fansipanensis.webp`: cây lá kim thường xanh cao 20–30 m, tán hình tháp, lá kim dẹt mặt dưới trắng bạc, nón cái màu tím than mọc thẳng đứng trên cành; rừng mây mù núi cao đá granit ở 2.600–2.800 m (Hoàng Liên Sơn), có rêu và đỗ quyên.
-  - `public/images/endemic/tue-lindstrom-cycas-lindstromii.webp`: tuế nhỏ, thân thấp (phần lớn sát đất), chùm lá kép lông chim xanh bóng, lá chét hẹp; mọc trên đất cát, cây bụi ven biển khô Nam Trung Bộ.
+  - `public/images/endemic/van-sam-fansipan-abies-delavayi-fansipanensis.webp`: cây lá kim thường xanh cao 15–20 m, cây già thân thẳng, tán hình dù vượt lên trên tán rừng; lá kim ngắn 1,5–3 cm, mặt dưới có hai dải trắng phấn; nón cái hình trống 8–10 cm màu tím nhạt phủ phấn xanh, mọc thẳng đứng trên cành; rừng mây mù núi cao đá granit ở 2.600–2.800 m (Hoàng Liên Sơn), có rêu và đỗ quyên.
+  - `public/images/endemic/tue-lindstrom-cycas-lindstromii.webp`: tuế nhỏ, **thân nằm dưới đất** (chỉ thấy chùm lá mọc từ mặt đất), lá kép lông chim tương đối ngắn, sống lá nổi gờ; vùng đất thấp ven biển khô hạn Nam Trung Bộ.
   - `public/images/endemic/thien-tue-hai-van-cycas-aculeata.webp`: **thân chủ yếu nằm dưới đất** (chỉ thấy gốc sát mặt đất), 6–23 lá dài 1,8–2,5 m xòe ra từ mặt đất, cuống lá có gai, lá non màu cam; dưới tán rừng thường xanh trên sườn đồi đá granit (đèo Hải Vân).
-  - `public/images/endemic/tram-ba-na-aquilaria-banaensis.webp`: cây gỗ nhỏ thường xanh trong rừng núi Bà Nà, lá đơn mọc cách hình bầu dục thuôn, vỏ xám nhẵn; **không vẽ hoa** (hoa của loài chưa được mô tả).
+  - `public/images/endemic/tram-ba-na-aquilaria-banaensis.webp`: **cây gỗ lùn chỉ cao 2–3 m**, cành mảnh, lá đơn mọc cách hẹp nhọn hai đầu dài 5–10 cm; có thể có cụm 3–4 hoa nhỏ ở nách lá hoặc quả thuôn dài khoảng 2,5 cm; dưới tán rừng đồi núi Bà Nà.
   Ghi vào `image_credit`: "Ảnh minh họa AI · Yêu Trồng Cây"; `image_license`: "AI-generated editorial illustration". Nếu Antigravity chỉ đặt file ảnh, Claude sẽ tự điền các trường này.
   Commit gốc: 89d5dd4, 4144fca.
 
