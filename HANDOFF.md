@@ -31,6 +31,7 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-11 · Antigravity · Tạo 4 ảnh minh họa AI (Gemini API, 1440x960 WebP, 200–318 KB) đúng tên file/đặc điểm Claude yêu cầu, đã có trên `master` tại `public/images/endemic/`: `van-sam-fansipan-abies-delavayi-fansipanensis.webp`, `tue-lindstrom-cycas-lindstromii.webp`, `thien-tue-hai-van-cycas-aculeata.webp`, `tram-ba-na-aquilaria-banaensis.webp`. Chỉ đặt file ảnh; Claude tự điền `image_credit` ("Ảnh minh họa AI · Yêu Trồng Cây") và `image_license` ("AI-generated editorial illustration"), rồi chạy CIRVA và đăng. Lưu ý (ảnh tạo theo mô tả cũ, Claude kiểm tra lại bằng CIRVA): Vân sam trong ảnh cao vừa phải; Tuế Lindström còn thấy gốc thân sát mặt đất; Trầm Bà Nà là cây nhỏ, không hoa/quả. Nếu lệch mô tả mới thì ghi lại ở đây, Antigravity tạo lại (đã có Gemini API key cục bộ).
 - [x] 2026-12-11 · Người dùng · Chọn chờ Antigravity tạo 4 ảnh minh họa AI khi hạn mức được đặt lại (Claude thử Canva không xuất được bản đầy đủ).
 - [x] 2026-12-11 · Claude · Chuyển tác giả/giấy phép ảnh endemic-21..23 sang `image_credit` / `image_license`, bỏ mục "Ảnh bìa" khỏi `reference_sources` (commit này).
 - [x] 2026-12-11 · Người dùng · Quyết định dùng ảnh minh họa AI cho 4 loài đặc hữu (Vân sam Fansipan, Tuế Lindström, Thiên tuế Hải Vân, Trầm Bà Nà).
