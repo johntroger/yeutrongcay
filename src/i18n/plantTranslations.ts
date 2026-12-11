@@ -9362,6 +9362,69 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Group IA"
       ]
   },
+  "endemic-25": {
+      "common_name": "Lindström's Cycad",
+      "aliases": [
+          "Tuế Lindström",
+          "Epicycas lindstromii"
+      ],
+      "description": "A cycad with an underground stem, endemic to the dry coastal belt of southern Vietnam; described in 1997 from Tuy Phong (Binh Thuan) and assessed as Endangered by IUCN.",
+      "growth_time": "Slow-growing perennial; no published growth data",
+      "quick_answer": "Cycas lindstromii is a cycad endemic to southern Vietnam, recorded in Ba Ria – Vung Tau, Binh Thuan, Khanh Hoa and Ninh Thuan (province names as in the sources). It is close to Cycas siamensis but has an underground stem, shorter keeled leaves and longer megasporophylls. The type was collected in 1994 at Tuy Phong, at about 25 m. IUCN lists it as Endangered (2010).",
+      "botanical_details": {
+          "family": "Cycadaceae (Cycad family)",
+          "native_range": "Endemic to Vietnam — coastal Ba Ria – Vung Tau, Binh Thuan, Ninh Thuan and Khanh Hoa",
+          "ecological_features": [
+              "Stem underground; only the crown of leaves rises from the soil",
+              "Pinnate leaves shorter than in Cycas siamensis, with a keeled midrib",
+              "Megasporophylls (female seed-bearing organs) longer than in related species",
+              "Type collected in coastal lowland at about 25 m"
+          ],
+          "pot_size": "Not for pots — an Endangered wild species"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognise an underground-stemmed cycad",
+              "instruction": "Unlike cycads with a columnar trunk, Lindström's cycad keeps its stem below ground; above the soil you see only a crown of pinnate leaves with a clearly keeled midrib."
+          },
+          {
+              "step": 2,
+              "title": "Tell it apart from Cycas siamensis",
+              "instruction": "The two are close relatives. C. lindstromii has an underground stem, shorter leaves and longer megasporophylls; reliable identification needs an expert and fertile material."
+          },
+          {
+              "step": 3,
+              "title": "Never dig cycads from the wild",
+              "instruction": "All Cycas species are in Group IIA (Decree 84/2021) and CITES Appendix II. Digging plants or collecting seed for the ornamental trade is one cause of cycad decline."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Where does the name 'Lindström' come from?",
+              "answer": "It honours Anders Lindström of Sweden, cycad curator at Nong Nooch Tropical Garden (Thailand), who helped with its discovery. S.L. Yang, K.D. Hill and Nguyen Tien Hiep published the species in 1997 in the journal Novon."
+          },
+          {
+              "question": "Can I buy Lindström's cycad as an ornamental?",
+              "answer": "Only buy plants from documented, legally propagated stock. The species is in Group IIA and CITES Appendix II, so taking, trading or transporting wild plants needs official permits."
+          }
+      ],
+      "seasonality": {
+          "north": "Not native here.",
+          "central": "Recorded in Ninh Thuan and Khanh Hoa (province names as in the sources).",
+          "south": "Recorded in Binh Thuan and Ba Ria – Vung Tau (province names as in the sources); the type comes from Tuy Phong, Binh Thuan.",
+          "best_months": [],
+          "warning": "Endangered: do not dig plants or collect seed from the wild."
+      },
+      "tags": [
+          "VN endemic",
+          "Cycad",
+          "Underground stem",
+          "Southern coast",
+          "IUCN EN",
+          "CITES II"
+      ]
+  },
   "endemic-26": {
       "common_name": "Hai Van Cycad",
       "aliases": [
@@ -9423,6 +9486,72 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Underground stem",
           "Hai Van Pass",
           "IUCN EN",
+          "CITES II"
+      ]
+  },
+  "endemic-27": {
+      "common_name": "Ba Na Agarwood Tree",
+      "aliases": [
+          "Dó Bà Nà",
+          "Trầm Bà Nà",
+          "Aquilaria banaense",
+          "Aquilaria banaensae"
+      ],
+      "description": "A dwarf tree 2–3 m tall in the agarwood genus Aquilaria, found only in the hills of Ba Na, western Quang Nam and Thua Thien Hue; described by Pham Hoang Ho in 1986 and assessed as Vulnerable by IUCN.",
+      "growth_time": "Long-lived dwarf tree; no published growth data",
+      "quick_answer": "Aquilaria banaensis is an agarwood tree endemic to Vietnam, restricted to the hills of Ba Na, western Quang Nam and Thua Thien Hue. It is a dwarf tree 2–3 m tall with narrow leaves 5–10 cm long pointed at both ends, axillary inflorescences usually of 3–4 flowers, and an elongated fruit about 2.5 cm long. Pham Hoang Ho described it in 1986; IUCN lists it as Vulnerable (2018).",
+      "botanical_details": {
+          "family": "Thymelaeaceae (Daphne family)",
+          "native_range": "Endemic to Vietnam — hills of Ba Na, western Quang Nam and Thua Thien Hue",
+          "ecological_features": [
+              "Dwarf tree 2–3 m tall with slender branches, sparsely hairy when young",
+              "Simple alternate leaves, narrow and pointed at both ends, 5–10 cm long and 1.6–3.5 cm wide, without coarse hairs",
+              "Axillary inflorescences usually bearing 3–4 flowers",
+              "Elongated fruit about 2.5 cm long and 1.2 cm wide, brown shell about 1 mm thick, one seed",
+              "Recorded in Sao La Nature Reserve (Hue)"
+          ],
+          "pot_size": "Not for pots — a Vulnerable wild species"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognise a dwarf agarwood tree",
+              "instruction": "Unlike Aquilaria crassna, a large timber tree, the Ba Na species grows only 2–3 m tall with slender branches and narrow leaves 5–10 cm long pointed at both ends. It looks much like other Aquilaria species, so identification usually needs an expert."
+          },
+          {
+              "step": 2,
+              "title": "Understand why it is threatened",
+              "instruction": "Aquilaria produces valuable agarwood, so many species are overharvested. The Ba Na agarwood tree has a small range in the central Truong Son, leaving it highly sensitive to harvesting and forest loss."
+          },
+          {
+              "step": 3,
+              "title": "Do not fell or 'inoculate' wild trees",
+              "instruction": "Do not cut wild trees or drill and inoculate them to induce agarwood. All Aquilaria species are in CITES Appendix II, so international trade needs permits."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does the Ba Na agarwood tree produce agarwood?",
+              "answer": "It belongs to Aquilaria, the genus famous for agarwood. However, no published study has assessed the agarwood quality of this species specifically; current research mainly covers its chloroplast genome and the antimicrobial activity of leaf and stem extracts."
+          },
+          {
+              "question": "Is the correct name banaensis or banaense?",
+              "answer": "Sources use Aquilaria banaensis, A. banaense and A. banaensae. World Flora Online uses A. banaensis, first published in 1986 in the Bulletin du Muséum National d'Histoire Naturelle (Paris)."
+          }
+      ],
+      "seasonality": {
+          "north": "Not native here.",
+          "central": "Hills of Ba Na (Da Nang), western Quang Nam and Thua Thien Hue (province names as in the sources, before the 2025 administrative merger).",
+          "south": "Not native here.",
+          "best_months": [],
+          "warning": "Vulnerable: do not fell trees or induce agarwood on wild trees."
+      },
+      "tags": [
+          "VN endemic",
+          "Aquilaria",
+          "Ba Na",
+          "Truong Son",
+          "IUCN VU",
           "CITES II"
       ]
   }

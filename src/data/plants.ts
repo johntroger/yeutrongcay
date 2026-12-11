@@ -42493,6 +42493,141 @@ export const SEED_PLANTS: Plant[] = [
     "image_sha256": "576b01123da4c94a552cbd512be3be3e89f37b40d36a2d83271f83103308d37d"
   },
   {
+    "id": "endemic-25",
+    "slug": "tue-lindstrom-cycas-lindstromii",
+    "common_name": "Tuế Lindström",
+    "scientific_name": "Cycas lindstromii",
+    "aliases": [
+      "Epicycas lindstromii",
+      "Lindström's cycad"
+    ],
+    "category": "endemic",
+    "description": "Loài tuế có thân nằm dưới đất, đặc hữu vùng ven biển khô hạn miền Nam Việt Nam; được mô tả năm 1997 từ mẫu thu ở Tuy Phong (Bình Thuận), IUCN xếp hạng Nguy cấp.",
+    "image_url": "/images/endemic/tue-lindstrom-cycas-lindstromii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 4,
+    "growth_time": "Cây lâu năm sinh trưởng chậm; chưa có số liệu sinh trưởng công bố",
+    "container_suitable": false,
+    "tags": [
+      "Đặc hữu VN",
+      "Tuế",
+      "Thân ngầm",
+      "Ven biển miền Nam",
+      "IUCN EN",
+      "CITES II"
+    ],
+    "quick_answer": "Tuế Lindström (Cycas lindstromii) là loài tuế đặc hữu miền Nam Việt Nam, ghi nhận ở Bà Rịa – Vũng Tàu, Bình Thuận, Khánh Hòa và Ninh Thuận (tên tỉnh theo tài liệu gốc). Loài gần với Cycas siamensis nhưng có thân nằm dưới đất, lá ngắn hơn với sống nổi gờ và lá noãn dài hơn. Mẫu chuẩn thu năm 1994 ở Tuy Phong, độ cao khoảng 25 m. IUCN xếp hạng Nguy cấp (EN, 2010).",
+    "botanical_details": {
+      "family": "Cycadaceae (Họ Tuế)",
+      "native_range": "Đặc hữu Việt Nam — vùng ven biển Bà Rịa – Vũng Tàu, Bình Thuận, Ninh Thuận, Khánh Hòa",
+      "ecological_features": [
+        "Thân nằm dưới đất, chỉ thấy chùm lá mọc lên từ mặt đất",
+        "Lá kép lông chim ngắn hơn Cycas siamensis, có sống lá nổi gờ",
+        "Lá noãn (cơ quan mang noãn của cây cái) dài hơn các loài gần",
+        "Mẫu chuẩn thu ở vùng đất thấp ven biển, độ cao khoảng 25 m"
+      ],
+      "pot_size": "Không trồng chậu — loài hoang dã Nguy cấp"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhận diện tuế thân ngầm",
+        "instruction": "Khác với các loài tuế có thân cột, tuế Lindström giữ thân dưới mặt đất; trên mặt đất chỉ thấy một chùm lá kép lông chim, sống lá nổi gờ rõ."
+      },
+      {
+        "step": 2,
+        "title": "Phân biệt với Cycas siamensis",
+        "instruction": "Hai loài gần nhau. Tuế Lindström có thân ngầm, lá ngắn hơn và lá noãn dài hơn; cần chuyên gia và mẫu có cơ quan sinh sản để định loại chắc chắn."
+      },
+      {
+        "step": 3,
+        "title": "Không đào tuế ngoài tự nhiên",
+        "instruction": "Mọi loài Cycas đều thuộc Nhóm IIA (Nghị định 84/2021/NĐ-CP) và Phụ lục II CITES. Việc đào cây hay thu hạt ngoài tự nhiên để chơi cảnh là một trong các nguyên nhân làm suy giảm quần thể tuế."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tên 'Lindström' đến từ đâu?",
+        "answer": "Loài được đặt theo tên Anders Lindström, người Thụy Điển, phụ trách bộ sưu tập tuế ở vườn Nong Nooch (Thái Lan), người đã hỗ trợ phát hiện loài. Loài do S.L. Yang, K.D. Hill và Nguyễn Tiến Hiệp công bố năm 1997 trên tạp chí Novon."
+      },
+      {
+        "question": "Có thể mua tuế Lindström làm cây cảnh không?",
+        "answer": "Chỉ nên mua cây có nguồn gốc nhân giống hợp pháp, có giấy tờ. Loài thuộc Nhóm IIA và Phụ lục II CITES, nên khai thác, mua bán, vận chuyển cây từ tự nhiên phải có phép của cơ quan quản lý."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Ghi nhận ở Ninh Thuận và Khánh Hòa (tên tỉnh theo tài liệu gốc).",
+      "south": "Ghi nhận ở Bình Thuận và Bà Rịa – Vũng Tàu (tên tỉnh theo tài liệu gốc); mẫu chuẩn thu ở Tuy Phong, Bình Thuận.",
+      "best_months": [],
+      "warning": "Loài Nguy cấp: không đào cây, không thu hạt từ tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-04",
+      "endemic-05",
+      "endemic-26"
+    ],
+    "reference_sources": [
+      {
+        "title": "Cycas lindstromii (Cycadaceae), a New Species from Southern Vietnam — Novon 7(2): 213–215",
+        "author": "S.L. Yang, K.D. Hill & Nguyễn Tiến Hiệp (1997)",
+        "organization": "Missouri Botanical Garden Press",
+        "verification_type": "Original species description",
+        "url": "https://www.jstor.org/stable/3392199"
+      },
+      {
+        "title": "Cycas lindstromii — The IUCN Red List of Threatened Species 2010: e.T42056A10640470",
+        "author": "Nguyễn Tiến Hiệp (2010)",
+        "organization": "IUCN",
+        "verification_type": "Red List assessment",
+        "url": "https://www.iucnredlist.org/species/42056/10640470"
+      },
+      {
+        "title": "Cycas lindstromii S.L.Yang, K.D.Hill & T.H.Nguyên — mẫu chuẩn, phân bố, IUCN",
+        "organization": "The World List of Cycads (cycadlist.org)",
+        "verification_type": "Taxonomic & type specimen record",
+        "url": "https://cycadlist.org/scientific_name/147"
+      },
+      {
+        "title": "Nghị định 84/2021/NĐ-CP sửa đổi Nghị định 06/2019/NĐ-CP — Phụ lục I: Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiếm",
+        "organization": "Chính phủ Việt Nam",
+        "verification_type": "Legal protection status",
+        "url": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Nghi-dinh-84-2021-ND-CP-sua-doi-Nghi-dinh-06-2019-ND-CP-quan-ly-thuc-vat-rung-488788.aspx"
+      },
+      {
+        "title": "CITES Appendices I, II and III (Cycadaceae spp., Aquilaria spp. thuộc Phụ lục II)",
+        "organization": "CITES Secretariat",
+        "verification_type": "International trade status",
+        "url": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "EN",
+      "vietnam_decree_84": "IIA",
+      "cites_appendix": "II",
+      "distribution_provinces": [
+        "Bà Rịa – Vũng Tàu",
+        "Bình Thuận",
+        "Ninh Thuận",
+        "Khánh Hòa"
+      ],
+      "distribution_provinces_en": [
+        "Ba Ria – Vung Tau",
+        "Binh Thuan",
+        "Ninh Thuan",
+        "Khanh Hoa"
+      ],
+      "elevation_range_m": "Đất thấp ven biển (mẫu chuẩn ở khoảng 25 m)",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "IUCN xếp hạng EN (2010) do quần thể suy giảm và vùng phân bố hẹp. Thuộc Nhóm IIA (Nghị định 84/2021/NĐ-CP) và Phụ lục II CITES; không khai thác cây, hạt từ tự nhiên.",
+      "conservation_note_en": "Assessed as Endangered by IUCN (2010) because of population decline and a small range. Listed in Group IIA (Decree 84/2021) and CITES Appendix II; do not take plants or seed from the wild."
+    },
+    "image_sha256": "513c742fcdd4abbfa495e1b1c7eea77f7d699ea9c35594a1b11c0f2fc2e328af"
+  },
+  {
     "id": "endemic-26",
     "slug": "thien-tue-hai-van-cycas-aculeata",
     "common_name": "Thiên Tuế Hải Vân",
@@ -42566,9 +42701,9 @@ export const SEED_PLANTS: Plant[] = [
       "warning": "Loài Nguy cấp chỉ có ở một điểm: không đào cây, không thu hạt."
     },
     "related_plant_ids": [
+      "endemic-25",
       "endemic-04",
-      "endemic-05",
-      "endemic-02"
+      "endemic-05"
     ],
     "reference_sources": [
       {
@@ -42626,6 +42761,135 @@ export const SEED_PLANTS: Plant[] = [
       "conservation_note_en": "Assessed as Endangered by IUCN (reassessed 2023); known from a single site. Listed in Group IIA (Decree 84/2021) and CITES Appendix II."
     },
     "image_sha256": "5e94eadfcaf2cc77b88fc9cfb8d29ba3f03c72cba9b69bbadc1c860e63207a43"
+  },
+  {
+    "id": "endemic-27",
+    "slug": "tram-ba-na-aquilaria-banaensis",
+    "common_name": "Dó Bà Nà (Trầm Bà Nà)",
+    "scientific_name": "Aquilaria banaensis",
+    "aliases": [
+      "Aquilaria banaense",
+      "Aquilaria banaensae",
+      "Ba Na agarwood"
+    ],
+    "category": "endemic",
+    "description": "Cây gỗ lùn cao 2–3 m thuộc chi Dó (chi cho trầm hương), chỉ có ở vùng đồi núi Bà Nà, tây Quảng Nam và Thừa Thiên Huế; được Phạm Hoàng Hộ mô tả năm 1986, IUCN xếp hạng Sắp nguy cấp.",
+    "image_url": "/images/endemic/tram-ba-na-aquilaria-banaensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "Cây gỗ lùn lâu năm; chưa có số liệu sinh trưởng công bố",
+    "container_suitable": false,
+    "tags": [
+      "Đặc hữu VN",
+      "Chi Dó (Aquilaria)",
+      "Bà Nà",
+      "Trường Sơn",
+      "IUCN VU",
+      "CITES II"
+    ],
+    "quick_answer": "Dó Bà Nà (Aquilaria banaensis) là loài dó đặc hữu Việt Nam, chỉ có ở vùng đồi núi Bà Nà, tây Quảng Nam và Thừa Thiên Huế. Cây gỗ lùn cao 2–3 m, lá hẹp nhọn hai đầu dài 5–10 cm, cụm hoa ở nách lá thường có 3–4 hoa, quả thuôn dài khoảng 2,5 cm. Loài do Phạm Hoàng Hộ mô tả năm 1986; IUCN xếp hạng Sắp nguy cấp (VU, 2018).",
+    "botanical_details": {
+      "family": "Thymelaeaceae (Họ Trầm)",
+      "native_range": "Đặc hữu Việt Nam — vùng đồi núi Bà Nà, tây Quảng Nam và Thừa Thiên Huế",
+      "ecological_features": [
+        "Cây gỗ lùn cao 2–3 m, cành mảnh, có lông thưa khi non",
+        "Lá đơn mọc cách, hẹp, nhọn hai đầu, dài 5–10 cm, rộng 1,6–3,5 cm, không có lông cứng",
+        "Cụm hoa ở nách lá, thường mang 3–4 hoa",
+        "Quả thuôn dài khoảng 2,5 cm, rộng 1,2 cm, vỏ nâu dày khoảng 1 mm, chứa một hạt",
+        "Có ghi nhận ở Khu bảo tồn Sao La (Huế)"
+      ],
+      "pot_size": "Không trồng chậu — loài hoang dã Sắp nguy cấp"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhận diện cây dó lùn",
+        "instruction": "Khác với dó bầu (Aquilaria crassna) là cây gỗ lớn, dó Bà Nà chỉ cao 2–3 m, cành mảnh, lá hẹp dài 5–10 cm nhọn ở cả hai đầu. Hình thái gần với các loài dó khác nên việc định loại thường cần chuyên gia."
+      },
+      {
+        "step": 2,
+        "title": "Hiểu vì sao loài bị đe dọa",
+        "instruction": "Chi Aquilaria cho trầm hương có giá trị cao nên nhiều loài bị khai thác quá mức. Dó Bà Nà có vùng phân bố hẹp ở dải Trường Sơn miền Trung nên rất nhạy cảm với khai thác và mất rừng."
+      },
+      {
+        "step": 3,
+        "title": "Không chặt, không 'tạo trầm' cây rừng",
+        "instruction": "Không chặt cây, không khoan hay cấy tạo trầm trên cây mọc tự nhiên. Mọi loài Aquilaria thuộc Phụ lục II CITES, việc mua bán quốc tế cần giấy phép."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Dó Bà Nà có cho trầm hương không?",
+        "answer": "Loài thuộc chi Aquilaria, chi nổi tiếng cho trầm hương. Tuy vậy, chưa thấy công bố nào đánh giá chất lượng trầm riêng của dó Bà Nà; nghiên cứu hiện có chủ yếu về giải trình tự hệ gen lục lạp và hoạt tính kháng khuẩn của chiết xuất lá, thân."
+      },
+      {
+        "question": "Tên khoa học đúng là banaensis hay banaense?",
+        "answer": "Tài liệu ghi cả Aquilaria banaensis, A. banaense và A. banaensae. World Flora Online dùng A. banaensis, công bố lần đầu năm 1986 trên Bulletin du Muséum National d'Histoire Naturelle (Paris)."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Vùng đồi núi Bà Nà (Đà Nẵng), tây Quảng Nam và Thừa Thiên Huế (tên tỉnh theo tài liệu gốc, trước khi sắp xếp đơn vị hành chính năm 2025).",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [],
+      "warning": "Loài Sắp nguy cấp: không chặt cây, không tạo trầm trên cây rừng."
+    },
+    "related_plant_ids": [
+      "endemic-16",
+      "endemic-26",
+      "endemic-10"
+    ],
+    "reference_sources": [
+      {
+        "title": "The Complete Chloroplast Genome of the Vietnamese Endemic Species Aquilaria banaense P.H. Hô, 1986 — Ecology and Evolution 15(7): e71708",
+        "author": "Văn Thị Yến và cộng sự (2025)",
+        "organization": "Wiley / PubMed Central",
+        "verification_type": "Peer-reviewed study (morphology & distribution)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12301069"
+      },
+      {
+        "title": "Aquilaria banaensis — The IUCN Red List of Threatened Species 2018: e.T35897A2861035",
+        "author": "Y. Harvey-Brown & P. Thomas (2018)",
+        "organization": "IUCN",
+        "verification_type": "Red List assessment",
+        "url": "https://www.iucnredlist.org/species/35897/2861035"
+      },
+      {
+        "title": "Aquilaria banaensis Phamh.",
+        "organization": "World Flora Online",
+        "verification_type": "Taxonomic backbone",
+        "url": "https://list.worldfloraonline.org/wfo-0001281652"
+      },
+      {
+        "title": "CITES Appendices I, II and III (Cycadaceae spp., Aquilaria spp. thuộc Phụ lục II)",
+        "organization": "CITES Secretariat",
+        "verification_type": "International trade status",
+        "url": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "VU",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "II",
+      "distribution_provinces": [
+        "Đà Nẵng (Bà Nà)",
+        "Quảng Nam (phía tây)",
+        "Thừa Thiên Huế"
+      ],
+      "distribution_provinces_en": [
+        "Da Nang (Ba Na)",
+        "Quang Nam (western part)",
+        "Thua Thien Hue"
+      ],
+      "elevation_range_m": "Vùng đồi núi (chưa có số liệu độ cao công bố)",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "IUCN xếp hạng VU (2018). Không có tên riêng trong danh mục Nghị định 84/2021/NĐ-CP, nhưng thuộc Phụ lục II CITES như mọi loài Aquilaria. Không chặt cây hay tạo trầm trên cây rừng.",
+      "conservation_note_en": "Assessed as Vulnerable by IUCN (2018). Not named in the Decree 84/2021 list, but covered by CITES Appendix II like all Aquilaria species. Do not fell wild trees or induce agarwood on them."
+    },
+    "image_sha256": "fde0605c185d968997acc3796618a6cb82489c909399fd6f8a420b63552a9a29"
   }
 ];
 
