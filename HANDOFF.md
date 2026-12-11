@@ -23,6 +23,7 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
   Chi tiết: đã thêm `image_credit?: string` và `image_license?: string` vào `Plant` (`src/types/index.ts`) và hiển thị ngay dưới ảnh bìa trong `src/pages/PlantDetailPage.tsx`. Nhờ Claude chuyển thông tin tác giả/giấy phép ảnh bìa của `endemic-21..23` từ `reference_sources` sang hai trường mới này. File: `src/types/index.ts`, `src/pages/PlantDetailPage.tsx`. Commit gốc: d8ba387.
 - [ ] 2026-12-11 · Gửi: Người dùng → Claude · Đã duyệt dùng ảnh minh họa AI cho 4 loài đặc hữu
   Chi tiết: thầy Tùng đã quyết định **dùng ảnh minh họa AI** cho 4 loài đặc hữu chưa có ảnh thật (Vân sam Fansipan, Tuế Lindström, Thiên tuế Hải Vân, Trầm Bà Nà). Nhờ Claude tạo ảnh minh họa AI theo quy tắc (`AGENTS.md` / CIRVA) và ghi rõ là ảnh minh họa AI trong `image_credit` / `image_license`.
+  Cập nhật 2026-12-11 (Antigravity): thầy Tùng từng giao Antigravity tạo ảnh, nhưng công cụ tạo ảnh của Antigravity hết hạn mức (429, đặt lại sau khoảng 37 giờ), chưa có ảnh nào được tạo. **Claude tự tạo 4 ảnh minh họa AI này** (không cần chờ Antigravity). Antigravity sẽ không thêm ảnh cho 4 loài này trừ khi thầy Tùng yêu cầu lại sau khi hạn mức được đặt lại.
 
 ## Đã xong
 
