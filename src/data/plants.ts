@@ -42002,6 +42002,8 @@ export const SEED_PLANTS: Plant[] = [
     "category": "endemic",
     "description": "Loài cọ quạt chỉ mọc tự nhiên trong khe nứt vách đá vôi trên các đảo vịnh Hạ Long; mẫu đầu tiên được thu năm 1999 và loài được công bố năm 2000.",
     "image_url": "/images/endemic/co-ha-long-livistona-halongensis.webp",
+    "image_credit": "Shawn O'Donnell · iNaturalist (quan sát 36347747, Cát Bà 2019; đã cắt khung, chỉnh tương phản)",
+    "image_license": "CC BY 4.0",
     "image_sha256": "967a616a984ba9a34f85cf15002201da804e898b8d4e0efeee01a385056a45e3",
     "sunlight": "full_sun",
     "watering": "drought_tolerant",
@@ -42099,13 +42101,6 @@ export const SEED_PLANTS: Plant[] = [
         "organization": "UNESCO World Heritage Centre",
         "verification_type": "Heritage site boundary",
         "url": "https://whc.unesco.org/en/list/672"
-      },
-      {
-        "title": "Ảnh bìa: Livistona halongensis tại Cát Bà, 30/11/2019 (đã cắt khung, chỉnh tương phản)",
-        "author": "Shawn O'Donnell",
-        "organization": "iNaturalist — CC BY 4.0",
-        "verification_type": "Image credit",
-        "url": "https://www.inaturalist.org/observations/36347747"
       }
     ],
     "endemic_spec": {
@@ -42138,6 +42133,8 @@ export const SEED_PLANTS: Plant[] = [
     "category": "endemic",
     "description": "Cây bụi nhỏ họ Tai voi, thân hóa gỗ, nở hoa tím; chỉ mọc trên đá, vách và sườn đá vụn của các đảo vịnh Hạ Long từ sát mực nước biển đến khoảng 100 m.",
     "image_url": "/images/endemic/primulina-drakei-ha-long.webp",
+    "image_credit": "Shawn O'Donnell · iNaturalist (quan sát 36309457, Cát Hải 2019; đã cắt khung)",
+    "image_license": "CC BY 4.0",
     "image_sha256": "1316ab531b692dc5a5ce7257ea86f875809c7869caa7657c0debd43280637000",
     "sunlight": "partial_shade",
     "watering": "moderate",
@@ -42229,13 +42226,6 @@ export const SEED_PLANTS: Plant[] = [
         "organization": "UNESCO World Heritage Centre",
         "verification_type": "Heritage site boundary",
         "url": "https://whc.unesco.org/en/list/672"
-      },
-      {
-        "title": "Ảnh bìa: Primulina drakei tại Cát Hải, Hải Phòng, 02/12/2019 (đã cắt khung)",
-        "author": "Shawn O'Donnell",
-        "organization": "iNaturalist — CC BY 4.0",
-        "verification_type": "Image credit",
-        "url": "https://www.inaturalist.org/observations/36309457"
       }
     ],
     "endemic_spec": {
@@ -42268,6 +42258,8 @@ export const SEED_PLANTS: Plant[] = [
     "category": "endemic",
     "description": "Loài cau nhỏ mọc thành bụi dày dưới tán rừng ngập theo mùa ở Vườn quốc gia Cát Tiên; được mô tả năm 2008 từ mẫu thu ven sông Đồng Nai.",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Pinanga_cattienensis.jpg/960px-Pinanga_cattienensis.jpg",
+    "image_credit": "Roy Bateman · Wikimedia Commons (File:Pinanga_cattienensis.jpg)",
+    "image_license": "CC BY-SA 4.0",
     "sunlight": "partial_shade",
     "watering": "daily",
     "propagation_difficulty": 4,
@@ -42350,13 +42342,6 @@ export const SEED_PLANTS: Plant[] = [
         "organization": "Phytotaxa / Plazi TreatmentBank",
         "verification_type": "Comparative taxonomy",
         "url": "https://treatment.plazi.org/GgServer/html/03C38781FF83FFFFFF776939FF05FCB4"
-      },
-      {
-        "title": "Ảnh bìa: Pinanga cattienensis tại VQG Cát Tiên",
-        "author": "Roy Bateman",
-        "organization": "Wikimedia Commons — CC BY-SA 4.0",
-        "verification_type": "Image credit",
-        "url": "https://commons.wikimedia.org/wiki/File:Pinanga_cattienensis.jpg"
       }
     ],
     "endemic_spec": {
