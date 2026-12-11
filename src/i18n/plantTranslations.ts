@@ -9296,6 +9296,264 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Dong Nai",
           "Described 2008"
       ]
+  },
+  "endemic-24": {
+      "common_name": "Fansipan Fir",
+      "aliases": [
+          "Vân sam Fansipan",
+          "Vân sam phan si păng",
+          "Abies fansipanensis"
+      ],
+      "description": "A fir found only on the eastern flank of Mt Fansipan (Lao Cai) in a narrow band at 2,600–2,800 m; described in 1997 and assessed as Critically Endangered by IUCN.",
+      "growth_time": "Long-lived large tree; almost no natural regeneration seen for over 25 years",
+      "quick_answer": "The Fansipan fir (Abies delavayi subsp. fansipanensis) is a conifer endemic to Vietnam, found only on the eastern flank of Mt Fansipan at 2,600–2,800 m. Trees reach 15–20 m; needles are 1.5–3 cm with two chalk-white bands beneath, and seed cones are 8–10 cm long, pale pruinose purple to blue. Only about 200–400 mature trees remain, with almost no seedlings. IUCN lists it as Critically Endangered (2011); it is in Group IA.",
+      "botanical_details": {
+          "family": "Pinaceae (Pine family)",
+          "native_range": "Endemic to Vietnam — eastern flank of Mt Fansipan, Hoang Lien Son range (Lao Cai)",
+          "ecological_features": [
+              "Tree 15–20 m tall, trunk about 1 m across; crown pyramidal when young, umbrella-shaped when old",
+              "Needles 1.5–3 cm, glossy dark green above with two chalk-white stomatal bands beneath",
+              "Seed cones barrel-shaped, 8–10 (–14) cm long and 4–6 cm wide, pale pruinose purple to blue",
+              "Emergent tree in montane evergreen forest with over 3,500 mm of rain a year and occasional snow",
+              "Grows with Borinda bamboo, Tsuga dumosa, Acer, Sorbus and Rhododendron"
+          ],
+          "pot_size": "Not for pots — a Critically Endangered wild species inside a national park"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Spot the emergent fir",
+              "instruction": "On the high slopes, old trees with straight trunks and umbrella-shaped crowns rise well above the maples, Sorbus and rhododendrons. Short needles show two white bands beneath; purple-blue seed cones stand upright on the branches."
+          },
+          {
+              "step": 2,
+              "title": "Understand why it is Critically Endangered",
+              "instruction": "The whole population sits on one mountain, covering under 4 km². Lower parts of the stand burned in the 1970s–1980s, and almost no seedlings have appeared for over 25 years."
+          },
+          {
+              "step": 3,
+              "title": "Climb Fansipan responsibly",
+              "instruction": "The main summit trail runs through the fir forest. Stay on the trail, never light fires, and do not break branches or take cones or seed."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does the Fansipan fir have almost no seedlings?",
+              "answer": "Conservation sources record no natural regeneration for about 25 years but have not published a specific cause. The small population (about 200–400 mature trees), together with fire risk and tourism, leaves the subspecies highly vulnerable."
+          },
+          {
+              "question": "Can I buy Fansipan fir seedlings?",
+              "answer": "Better not. It is in Group IA of Decree 84/2021, which bans commercial exploitation from the wild. A few trees grown from seed collected in 1993–1994 live in botanic collections in the UK, but no legal source of planting stock has been published in Vietnam."
+          }
+      ],
+      "seasonality": {
+          "north": "Found only on the eastern flank of Mt Fansipan (Hoang Lien Son range, Lao Cai), inside Hoang Lien National Park; surveys elsewhere in the range found no other stands.",
+          "central": "Not native here.",
+          "south": "Not native here.",
+          "best_months": [],
+          "warning": "Critically Endangered, Group IA: no fires, no breaking branches, no collecting cones or seed in the forest."
+      },
+      "tags": [
+          "VN endemic",
+          "Conifer",
+          "Mt Fansipan",
+          "Hoang Lien NP",
+          "IUCN CR",
+          "Group IA"
+      ]
+  },
+  "endemic-25": {
+      "common_name": "Lindström's Cycad",
+      "aliases": [
+          "Tuế Lindström",
+          "Epicycas lindstromii"
+      ],
+      "description": "A cycad with an underground stem, endemic to the dry coastal belt of southern Vietnam; described in 1997 from Tuy Phong (Binh Thuan) and assessed as Endangered by IUCN.",
+      "growth_time": "Slow-growing perennial; no published growth data",
+      "quick_answer": "Cycas lindstromii is a cycad endemic to southern Vietnam, recorded in Ba Ria – Vung Tau, Binh Thuan, Khanh Hoa and Ninh Thuan (province names as in the sources). It is close to Cycas siamensis but has an underground stem, shorter keeled leaves and longer megasporophylls. The type was collected in 1994 at Tuy Phong, at about 25 m. IUCN lists it as Endangered (2010).",
+      "botanical_details": {
+          "family": "Cycadaceae (Cycad family)",
+          "native_range": "Endemic to Vietnam — coastal Ba Ria – Vung Tau, Binh Thuan, Ninh Thuan and Khanh Hoa",
+          "ecological_features": [
+              "Stem underground; only the crown of leaves rises from the soil",
+              "Pinnate leaves shorter than in Cycas siamensis, with a keeled midrib",
+              "Megasporophylls (female seed-bearing organs) longer than in related species",
+              "Type collected in coastal lowland at about 25 m"
+          ],
+          "pot_size": "Not for pots — an Endangered wild species"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognise an underground-stemmed cycad",
+              "instruction": "Unlike cycads with a columnar trunk, Lindström's cycad keeps its stem below ground; above the soil you see only a crown of pinnate leaves with a clearly keeled midrib."
+          },
+          {
+              "step": 2,
+              "title": "Tell it apart from Cycas siamensis",
+              "instruction": "The two are close relatives. C. lindstromii has an underground stem, shorter leaves and longer megasporophylls; reliable identification needs an expert and fertile material."
+          },
+          {
+              "step": 3,
+              "title": "Never dig cycads from the wild",
+              "instruction": "All Cycas species are in Group IIA (Decree 84/2021) and CITES Appendix II. Digging plants or collecting seed for the ornamental trade is one cause of cycad decline."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Where does the name 'Lindström' come from?",
+              "answer": "It honours Anders Lindström of Sweden, cycad curator at Nong Nooch Tropical Garden (Thailand), who helped with its discovery. S.L. Yang, K.D. Hill and Nguyen Tien Hiep published the species in 1997 in the journal Novon."
+          },
+          {
+              "question": "Can I buy Lindström's cycad as an ornamental?",
+              "answer": "Only buy plants from documented, legally propagated stock. The species is in Group IIA and CITES Appendix II, so taking, trading or transporting wild plants needs official permits."
+          }
+      ],
+      "seasonality": {
+          "north": "Not native here.",
+          "central": "Recorded in Ninh Thuan and Khanh Hoa (province names as in the sources).",
+          "south": "Recorded in Binh Thuan and Ba Ria – Vung Tau (province names as in the sources); the type comes from Tuy Phong, Binh Thuan.",
+          "best_months": [],
+          "warning": "Endangered: do not dig plants or collect seed from the wild."
+      },
+      "tags": [
+          "VN endemic",
+          "Cycad",
+          "Underground stem",
+          "Southern coast",
+          "IUCN EN",
+          "CITES II"
+      ]
+  },
+  "endemic-26": {
+      "common_name": "Hai Van Cycad",
+      "aliases": [
+          "Thiên tuế Hải Vân",
+          "Cycas aculeata K.D.Hill & T.H.Nguyên"
+      ],
+      "description": "An underground-stemmed cycad known from a single site on the southern slopes of the Hai Van Pass; new leaves are orange and the petioles bear sharp spines. Described in 2004 and assessed as Endangered by IUCN.",
+      "growth_time": "Slow-growing perennial; no published growth data",
+      "quick_answer": "Cycas aculeata is a cycad endemic to Vietnam, known only from one site on the southern slopes of the Hai Van Pass. Its stem is underground and carries 6–23 leaves 1.8–2.5 m long; new leaves are covered in orange hairs and turn glossy dark green. The name 'aculeata' (prickly) refers to the sharp spines on the petiole. Published in 2004; IUCN lists it as Endangered (reassessed 2023).",
+      "botanical_details": {
+          "family": "Cycadaceae (Cycad family)",
+          "native_range": "Endemic to Vietnam — one site on the southern slopes of the Hai Van Pass (Thua Thien Hue – Da Nang border)",
+          "ecological_features": [
+              "Underground stem 15–18 cm across",
+              "6–23 pinnate leaves 1.8–2.5 m long, each with 100–150 leaflets 35–52 cm long",
+              "New leaves covered in orange hairs, later glossy dark green",
+              "Petioles with prominent sharp spines; male cones 15–20 cm long, female cones not yet described",
+              "Grows in deep loam over granite in forest"
+          ],
+          "pot_size": "Not for pots — an Endangered wild species"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Look for orange new leaves",
+              "instruction": "The plant has no visible trunk; leaves up to 2.5 m long rise straight from the ground. New leaves carry a striking orange coat of hairs, and the petioles have a row of short sharp spines."
+          },
+          {
+              "step": 2,
+              "title": "Understand its granite forest habitat",
+              "instruction": "It grows in forest on deep loam over granite on the southern slopes of the Hai Van Pass. This is its only known site, so any impact on the forest affects the entire species."
+          },
+          {
+              "step": 3,
+              "title": "Never dig or buy wild plants",
+              "instruction": "All Cycas species are in Group IIA (Decree 84/2021) and CITES Appendix II. Do not dig plants or collect seed; report any harvesting to the forest rangers."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is it called aculeata?",
+              "answer": "In Latin, aculeatus means 'prickly'. The name refers to the prominent sharp spines on the petiole, a feature that helps distinguish the species."
+          },
+          {
+              "question": "Was the species affected by the war?",
+              "answer": "Some sources suggest that herbicide spraying and bombing during the war may have disturbed its habitat and killed many plants, but this has not been quantified."
+          }
+      ],
+      "seasonality": {
+          "north": "Not native here.",
+          "central": "Known from one site on the southern slopes of the Hai Van Pass (the type label says Phu Loc, Thua Thien Hue; databases list Da Nang).",
+          "south": "Not native here.",
+          "best_months": [],
+          "warning": "Endangered and known from one site: do not dig plants or collect seed."
+      },
+      "tags": [
+          "VN endemic",
+          "Cycad",
+          "Underground stem",
+          "Hai Van Pass",
+          "IUCN EN",
+          "CITES II"
+      ]
+  },
+  "endemic-27": {
+      "common_name": "Ba Na Agarwood Tree",
+      "aliases": [
+          "Dó Bà Nà",
+          "Trầm Bà Nà",
+          "Aquilaria banaense",
+          "Aquilaria banaensae"
+      ],
+      "description": "A dwarf tree 2–3 m tall in the agarwood genus Aquilaria, found only in the hills of Ba Na, western Quang Nam and Thua Thien Hue; described by Pham Hoang Ho in 1986 and assessed as Vulnerable by IUCN.",
+      "growth_time": "Long-lived dwarf tree; no published growth data",
+      "quick_answer": "Aquilaria banaensis is an agarwood tree endemic to Vietnam, restricted to the hills of Ba Na, western Quang Nam and Thua Thien Hue. It is a dwarf tree 2–3 m tall with narrow leaves 5–10 cm long pointed at both ends, axillary inflorescences usually of 3–4 flowers, and an elongated fruit about 2.5 cm long. Pham Hoang Ho described it in 1986; IUCN lists it as Vulnerable (2018).",
+      "botanical_details": {
+          "family": "Thymelaeaceae (Daphne family)",
+          "native_range": "Endemic to Vietnam — hills of Ba Na, western Quang Nam and Thua Thien Hue",
+          "ecological_features": [
+              "Dwarf tree 2–3 m tall with slender branches, sparsely hairy when young",
+              "Simple alternate leaves, narrow and pointed at both ends, 5–10 cm long and 1.6–3.5 cm wide, without coarse hairs",
+              "Axillary inflorescences usually bearing 3–4 flowers",
+              "Elongated fruit about 2.5 cm long and 1.2 cm wide, brown shell about 1 mm thick, one seed",
+              "Recorded in Sao La Nature Reserve (Hue)"
+          ],
+          "pot_size": "Not for pots — a Vulnerable wild species"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognise a dwarf agarwood tree",
+              "instruction": "Unlike Aquilaria crassna, a large timber tree, the Ba Na species grows only 2–3 m tall with slender branches and narrow leaves 5–10 cm long pointed at both ends. It looks much like other Aquilaria species, so identification usually needs an expert."
+          },
+          {
+              "step": 2,
+              "title": "Understand why it is threatened",
+              "instruction": "Aquilaria produces valuable agarwood, so many species are overharvested. The Ba Na agarwood tree has a small range in the central Truong Son, leaving it highly sensitive to harvesting and forest loss."
+          },
+          {
+              "step": 3,
+              "title": "Do not fell or 'inoculate' wild trees",
+              "instruction": "Do not cut wild trees or drill and inoculate them to induce agarwood. All Aquilaria species are in CITES Appendix II, so international trade needs permits."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does the Ba Na agarwood tree produce agarwood?",
+              "answer": "It belongs to Aquilaria, the genus famous for agarwood. However, no published study has assessed the agarwood quality of this species specifically; current research mainly covers its chloroplast genome and the antimicrobial activity of leaf and stem extracts."
+          },
+          {
+              "question": "Is the correct name banaensis or banaense?",
+              "answer": "Sources use Aquilaria banaensis, A. banaense and A. banaensae. World Flora Online uses A. banaensis, first published in 1986 in the Bulletin du Muséum National d'Histoire Naturelle (Paris)."
+          }
+      ],
+      "seasonality": {
+          "north": "Not native here.",
+          "central": "Hills of Ba Na (Da Nang), western Quang Nam and Thua Thien Hue (province names as in the sources, before the 2025 administrative merger).",
+          "south": "Not native here.",
+          "best_months": [],
+          "warning": "Vulnerable: do not fell trees or induce agarwood on wild trees."
+      },
+      "tags": [
+          "VN endemic",
+          "Aquilaria",
+          "Ba Na",
+          "Truong Son",
+          "IUCN VU",
+          "CITES II"
+      ]
   }
 };
 

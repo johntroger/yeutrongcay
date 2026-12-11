@@ -257,7 +257,7 @@ export const PLANT_COLLECTIONS: PlantCollection[] = [
     badge: 'Đặc Hữu 100% VN',
     badge_en: '100% VN Endemic',
     themeColor: 'rose',
-    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20', 'endemic-21', 'endemic-22', 'endemic-23'],
+    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20', 'endemic-21', 'endemic-22', 'endemic-23', 'endemic-24', 'endemic-25', 'endemic-26', 'endemic-27'],
     benefits: [
       'Chuẩn phân bố đặc hữu nghiêm ngặt 100% tại Việt Nam theo Royal Botanic Gardens, Kew (POWO)',
       'Ẩn tọa độ GPS chi tiết chống săn trộm & minh bạch tình trạng IUCN / CITES / NĐ 84',
@@ -743,7 +743,11 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
   'endemic-20': 'thao-moc-karst-quoc-bao',
   'endemic-21': 'co-cau-dac-huu',
   'endemic-22': 'thao-moc-karst-quoc-bao',
-  'endemic-23': 'co-cau-dac-huu'
+  'endemic-23': 'co-cau-dac-huu',
+  'endemic-24': 'hat-tran-tue-dac-huu',
+  'endemic-25': 'hat-tran-tue-dac-huu',
+  'endemic-26': 'hat-tran-tue-dac-huu',
+  'endemic-27': 'thao-moc-karst-quoc-bao'
 };
 
 /**
