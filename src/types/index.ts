@@ -56,7 +56,7 @@ export interface MultipurposeSpec {
 }
 
 export interface EndemicConservationSpec {
-  iucn_status: 'CR' | 'EN' | 'VU' | 'NT' | 'LC' | 'DD';
+  iucn_status: 'CR' | 'EN' | 'VU' | 'NT' | 'LC' | 'DD' | 'NE'; // NE = Not Evaluated (chưa có đánh giá IUCN)
   vietnam_decree_84: 'IA' | 'IIA' | 'Not_Listed';
   cites_appendix: 'I' | 'II' | 'None';
   distribution_provinces: string[];
@@ -125,6 +125,7 @@ export interface PlantBotanicalDetails {
   family?: string;              // Họ thực vật chuẩn Latinh & tên Việt (e.g. Lamiaceae - Họ Hoa Môi)
   native_range?: string;        // Vùng phân bố địa lý (Việt Nam, Đông Nam Á...)
   active_compounds?: string[];  // Hoạt chất hóa thực vật chính (Thymol, Carvacrol, Tanin...)
+  ecological_features?: string[]; // Đặc điểm hình thái/sinh thái then chốt, dùng khi loài chưa có hoạt chất được công bố
   soil_ph?: string;             // Độ pH đất tối ưu (e.g. 6.0 - 7.0)
   ideal_temp?: string;          // Nhiệt độ sinh trưởng lý tưởng (e.g. 22°C - 32°C)
   pot_size?: string;            // Kích thước chậu ban công khuyến nghị (e.g. 25cm - 40cm)

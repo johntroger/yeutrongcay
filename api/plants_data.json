@@ -41987,5 +41987,390 @@
       "conservation_note": "Nhân giống rất dễ bằng giâm lá từ cây thuần hóa; nghiêm cấm bứng cây hoang dã tại các vườn quốc gia karst.",
       "conservation_note_en": "Easily propagated via cultivated leaf cuttings; wild harvesting in karst national parks is prohibited."
     }
+  },
+  {
+    "id": "endemic-21",
+    "slug": "co-ha-long-livistona-halongensis",
+    "common_name": "Cọ Hạ Long",
+    "scientific_name": "Livistona halongensis",
+    "aliases": [
+      "Cọ quạt Hạ Long",
+      "Ha Long fan palm"
+    ],
+    "category": "endemic",
+    "description": "Loài cọ quạt chỉ mọc tự nhiên trong khe nứt vách đá vôi trên các đảo vịnh Hạ Long; mẫu đầu tiên được thu năm 1999 và loài được công bố năm 2000.",
+    "image_url": "/images/endemic/co-ha-long-livistona-halongensis.webp",
+    "image_sha256": "967a616a984ba9a34f85cf15002201da804e898b8d4e0efeee01a385056a45e3",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 5,
+    "growth_time": "Cây hoang dã lâu năm, chưa có số liệu sinh trưởng công bố",
+    "container_suitable": false,
+    "tags": [
+      "Đặc hữu VN",
+      "Cọ quạt",
+      "Đảo đá vôi",
+      "Vịnh Hạ Long",
+      "Di sản UNESCO",
+      "Mô tả năm 2000"
+    ],
+    "quick_answer": "Cọ Hạ Long (Livistona halongensis) là loài cọ quạt đặc hữu Việt Nam, chỉ ghi nhận trên các đảo đá vôi vịnh Hạ Long, mọc trong khe nứt vách đá. Cây cao tới khoảng 10 m, thân đường kính khoảng 20 cm, lá dài tới 77 cm, hoa vàng, quả xanh. Loài do Nguyễn Tiến Hiệp và Ruth Kiew mô tả năm 2000; đến nay chưa thấy đánh giá IUCN được công bố.",
+    "botanical_details": {
+      "family": "Arecaceae (Họ Cau)",
+      "native_range": "Đặc hữu Việt Nam — các đảo đá vôi vịnh Hạ Long (Quảng Ninh) và vùng đảo kế cận",
+      "ecological_features": [
+        "Thân đơn cao tới ~10 m, đường kính ~20 cm",
+        "Lá hình quạt dài tới 77 cm",
+        "Cụm hoa vàng, quả xanh",
+        "Bám rễ trong khe nứt vách đá vôi trên đảo"
+      ],
+      "pot_size": "Không trồng chậu — loài hoang dã trong khu di sản thiên nhiên"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhận diện cọ quạt thân đơn trên vách đá",
+        "instruction": "Cây thân đơn cao tới khoảng 10 m, đường kính thân khoảng 20 cm, lá xẻ hình quạt dài tới 77 cm; cụm hoa màu vàng và quả còn xanh khi non."
+      },
+      {
+        "step": 2,
+        "title": "Hiểu sinh cảnh khe đá vôi",
+        "instruction": "Cây bám rễ trong các khe nứt trên vách đá vôi của đảo, nơi đất rất mỏng; vì vậy quần thể dễ tổn thương khi vách đá bị xâm hại."
+      },
+      {
+        "step": 3,
+        "title": "Quan sát có trách nhiệm trong khu di sản",
+        "instruction": "Ngắm cây từ thuyền hoặc lối đi được phép; không leo vách, không hái lá, quả hay đào cây con. Việc thu mẫu nghiên cứu cần được Ban quản lý vịnh cho phép."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao một loài cọ cao tới 10 m mà đến năm 2000 mới được đặt tên?",
+        "answer": "Hệ thực vật trên các đảo đá vôi Hạ Long khó tiếp cận và từng ít được khảo sát. Mẫu đầu tiên được thu năm 1999 và loài được công bố năm 2000 trên tạp chí Gardens' Bulletin Singapore."
+      },
+      {
+        "question": "Có thể mua cây Cọ Hạ Long về trồng không?",
+        "answer": "Hiện chưa thấy nguồn giống thương mại được công bố. Không thu hái hạt hay cây con trong khu di sản; ai muốn trồng cần nguồn giống hợp pháp có xuất xứ rõ ràng."
+      }
+    ],
+    "seasonality": {
+      "north": "Phân bố tự nhiên duy nhất ở các đảo đá vôi vịnh Hạ Long (Quảng Ninh) và vùng đảo kế cận như Cát Bà (Hải Phòng).",
+      "central": "Không phân bố tự nhiên.",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [],
+      "warning": "Loài đặc hữu hẹp trong khu di sản thế giới; không leo vách, không khai thác lá, quả hay cây con."
+    },
+    "related_plant_ids": [
+      "endemic-22",
+      "endemic-04",
+      "endemic-23"
+    ],
+    "reference_sources": [
+      {
+        "title": "New and interesting plants from Ha Long Bay, Vietnam — Gardens' Bulletin Singapore 52(1)",
+        "author": "Nguyễn Tiến Hiệp & Ruth Kiew (2000)",
+        "organization": "Singapore Botanic Gardens",
+        "verification_type": "Original species description",
+        "url": "https://www.nparks.gov.sg/sbg/research/publications/gardens-bulletin-singapore/-/media/sbg/gardens-bulletin/gbs_52_01_y2000/52_01_06_y2000_v52p1_gbs_pg185.pdf"
+      },
+      {
+        "title": "Livistona halongensis T.H.Nguyên & Kiew",
+        "organization": "International Plant Names Index (IPNI)",
+        "verification_type": "Nomenclature record",
+        "url": "https://www.ipni.org/n/1016907-1"
+      },
+      {
+        "title": "Livistona halongensis T.H.Nguyên & Kiew",
+        "organization": "Plants of the World Online — Royal Botanic Gardens, Kew",
+        "verification_type": "Taxonomic backbone",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1016907-1"
+      },
+      {
+        "title": "A taxonomic account of Livistona R.Br. (Arecaceae) — Gardens' Bulletin Singapore 60(2)",
+        "author": "John Leslie Dowe (2009)",
+        "organization": "Singapore Botanic Gardens",
+        "verification_type": "Taxonomic revision",
+        "url": "https://www.nparks.gov.sg/sbg/research/publications/gardens-bulletin-singapore/-/media/sbg/gardens-bulletin/4-4-60-2-02-y2009-v60p2-gbs-pg-185.pdf"
+      },
+      {
+        "title": "Ha Long Bay – Cat Ba Archipelago (Di sản thế giới số 672)",
+        "organization": "UNESCO World Heritage Centre",
+        "verification_type": "Heritage site boundary",
+        "url": "https://whc.unesco.org/en/list/672"
+      },
+      {
+        "title": "Ảnh bìa: Livistona halongensis tại Cát Bà, 30/11/2019 (đã cắt khung, chỉnh tương phản)",
+        "author": "Shawn O'Donnell",
+        "organization": "iNaturalist — CC BY 4.0",
+        "verification_type": "Image credit",
+        "url": "https://www.inaturalist.org/observations/36347747"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Quảng Ninh (vịnh Hạ Long)",
+        "Hải Phòng (quần đảo Cát Bà)"
+      ],
+      "distribution_provinces_en": [
+        "Quang Ninh (Ha Long Bay)",
+        "Hai Phong (Cat Ba Archipelago)"
+      ],
+      "elevation_range_m": "Vách đá vôi trên đảo (chưa có số liệu độ cao công bố)",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "Chưa có đánh giá IUCN công bố. Quần thể nằm trong khu di sản thế giới vịnh Hạ Long – quần đảo Cát Bà; không thu hái lá, quả, cây con từ tự nhiên.",
+      "conservation_note_en": "No published IUCN assessment yet. Populations lie within the Ha Long Bay – Cat Ba Archipelago World Heritage site; do not collect leaves, fruit or seedlings from the wild."
+    }
+  },
+  {
+    "id": "endemic-22",
+    "slug": "primulina-drakei-ha-long",
+    "common_name": "Primulina Drake (Hoa Tím Vách Đá Hạ Long)",
+    "scientific_name": "Primulina drakei",
+    "aliases": [
+      "Chirita drakei",
+      "Chirita bracteosa"
+    ],
+    "category": "endemic",
+    "description": "Cây bụi nhỏ họ Tai voi, thân hóa gỗ, nở hoa tím; chỉ mọc trên đá, vách và sườn đá vụn của các đảo vịnh Hạ Long từ sát mực nước biển đến khoảng 100 m.",
+    "image_url": "/images/endemic/primulina-drakei-ha-long.webp",
+    "image_sha256": "1316ab531b692dc5a5ce7257ea86f875809c7869caa7657c0debd43280637000",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "Cây bụi lâu năm, chưa có số liệu sinh trưởng công bố",
+    "container_suitable": false,
+    "tags": [
+      "Đặc hữu VN",
+      "Họ Tai voi",
+      "Vách đá vôi",
+      "Vịnh Hạ Long",
+      "IUCN LC",
+      "Hoa tím"
+    ],
+    "quick_answer": "Primulina drakei (trước đây xếp trong chi Chirita) là cây bụi đặc hữu Việt Nam, chỉ có trên các đảo vịnh Hạ Long. Cây cao tới khoảng 100 cm, rộng 60 cm, thân hóa gỗ đường kính tới 4 cm, mỗi cụm có 2–3 hoa tím. Cây mọc trên đá, vách và sườn đá vụn từ sát mực nước biển đến khoảng 100 m; IUCN xếp hạng Ít quan ngại (LC, đánh giá năm 2012).",
+    "botanical_details": {
+      "family": "Gesneriaceae (Họ Tai voi)",
+      "native_range": "Đặc hữu Việt Nam — các đảo đá vôi vịnh Hạ Long và vùng đảo kế cận",
+      "ecological_features": [
+        "Cây bụi cao tới ~100 cm, rộng ~60 cm",
+        "Thân hóa gỗ đường kính tới 4 cm",
+        "Mỗi cụm 2–3 hoa tím",
+        "Mọc trên đá, vách và sườn đá vụn từ 0–100 m"
+      ],
+      "pot_size": "Không trồng chậu — loài hoang dã trong khu di sản thiên nhiên"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhận diện cây bụi hoa tím trên vách đá",
+        "instruction": "Cây mọc thành bụi, thân hóa gỗ đường kính tới 4 cm, cao tới khoảng 100 cm; mỗi cụm hoa mang 2–3 hoa hình ống màu tím."
+      },
+      {
+        "step": 2,
+        "title": "Hiểu sinh cảnh đá vôi ven biển",
+        "instruction": "Cây sống trên mặt đá, vách đá và sườn đá vụn từ sát mực nước biển đến khoảng 100 m trên các đảo; rễ bám vào lớp mùn mỏng trong kẽ đá."
+      },
+      {
+        "step": 3,
+        "title": "Ngắm hoa mà không bứng cây",
+        "instruction": "Chỉ chụp ảnh từ lối đi hoặc thuyền; không bẻ cành, không gỡ cây khỏi vách đá. Cây gỡ khỏi kẽ đá thường mất rễ và không sống được."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Primulina drakei có phải loài nguy cấp không?",
+        "answer": "Không. IUCN đánh giá loài này ở mức Ít quan ngại (LC) năm 2012. Tuy vậy, cây chỉ có ở vịnh Hạ Long nên mọi tác động lên vách đá ven đảo đều ảnh hưởng trực tiếp đến toàn bộ phân bố của loài."
+      },
+      {
+        "question": "Vì sao tên khoa học đổi từ Chirita sang Primulina?",
+        "answer": "Các nghiên cứu phân loại phân tử đã sắp xếp lại chi Chirita; loài này được chuyển sang chi Primulina với tên Primulina drakei (B.L.Burtt) Mich.Möller & A.Weber. Tên Chirita drakei nay là tên đồng nghĩa."
+      }
+    ],
+    "seasonality": {
+      "north": "Phân bố tự nhiên duy nhất trên các đảo đá vôi vịnh Hạ Long (Quảng Ninh) và vùng đảo kế cận như Cát Bà (Hải Phòng).",
+      "central": "Không phân bố tự nhiên.",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [],
+      "warning": "Không gỡ cây khỏi vách đá; cây chỉ có ở vịnh Hạ Long và vùng đảo kế cận."
+    },
+    "related_plant_ids": [
+      "endemic-21",
+      "endemic-04",
+      "endemic-20"
+    ],
+    "reference_sources": [
+      {
+        "title": "New and interesting plants from Ha Long Bay, Vietnam — Gardens' Bulletin Singapore 52(1)",
+        "author": "Nguyễn Tiến Hiệp & Ruth Kiew (2000)",
+        "organization": "Singapore Botanic Gardens",
+        "verification_type": "Original species description",
+        "url": "https://www.nparks.gov.sg/sbg/research/publications/gardens-bulletin-singapore/-/media/sbg/gardens-bulletin/gbs_52_01_y2000/52_01_06_y2000_v52p1_gbs_pg185.pdf"
+      },
+      {
+        "title": "Primulina drakei — The IUCN Red List of Threatened Species 2012: e.T201820A2720537",
+        "author": "Nguyễn Tiến Hiệp (2012)",
+        "organization": "IUCN",
+        "verification_type": "Red List assessment",
+        "url": "https://www.iucnredlist.org/species/201820/2720537"
+      },
+      {
+        "title": "Primulina drakei (B.L.Burtt) Mich.Möller & A.Weber",
+        "organization": "Plants of the World Online — Royal Botanic Gardens, Kew",
+        "verification_type": "Taxonomic backbone",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77112982-1"
+      },
+      {
+        "title": "Ha Long Bay – Cat Ba Archipelago (Di sản thế giới số 672)",
+        "organization": "UNESCO World Heritage Centre",
+        "verification_type": "Heritage site boundary",
+        "url": "https://whc.unesco.org/en/list/672"
+      },
+      {
+        "title": "Ảnh bìa: Primulina drakei tại Cát Hải, Hải Phòng, 02/12/2019 (đã cắt khung)",
+        "author": "Shawn O'Donnell",
+        "organization": "iNaturalist — CC BY 4.0",
+        "verification_type": "Image credit",
+        "url": "https://www.inaturalist.org/observations/36309457"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "LC",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Quảng Ninh (vịnh Hạ Long)",
+        "Hải Phòng (quần đảo Cát Bà)"
+      ],
+      "distribution_provinces_en": [
+        "Quang Ninh (Ha Long Bay)",
+        "Hai Phong (Cat Ba Archipelago)"
+      ],
+      "elevation_range_m": "0 – 100 m",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "IUCN xếp hạng LC (2012), nhưng toàn bộ phân bố nằm trong vùng vịnh Hạ Long; không bứng cây khỏi vách đá trong khu di sản.",
+      "conservation_note_en": "Listed as Least Concern by IUCN (2012), yet its entire range lies within the Ha Long Bay area; never remove plants from cliffs inside the heritage site."
+    }
+  },
+  {
+    "id": "endemic-23",
+    "slug": "cau-chuot-cat-tien-pinanga-cattienensis",
+    "common_name": "Cau Chuột Cát Tiên",
+    "scientific_name": "Pinanga cattienensis",
+    "aliases": [
+      "Cau rừng Cát Tiên",
+      "Cat Tien pinanga palm"
+    ],
+    "category": "endemic",
+    "description": "Loài cau nhỏ mọc thành bụi dày dưới tán rừng ngập theo mùa ở Vườn quốc gia Cát Tiên; được mô tả năm 2008 từ mẫu thu ven sông Đồng Nai.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Pinanga_cattienensis.jpg/960px-Pinanga_cattienensis.jpg",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 4,
+    "growth_time": "Cây bụi lâu năm, chưa có số liệu sinh trưởng công bố",
+    "container_suitable": false,
+    "tags": [
+      "Đặc hữu VN",
+      "Cau rừng",
+      "Rừng ngập theo mùa",
+      "VQG Cát Tiên",
+      "Đồng Nai",
+      "Mô tả năm 2008"
+    ],
+    "quick_answer": "Cau chuột Cát Tiên (Pinanga cattienensis) là loài cau nhỏ đặc hữu Việt Nam, đến nay chỉ biết ở Vườn quốc gia Cát Tiên, trong rừng nhiệt đới đất thấp ngập nước theo mùa. Cây mọc thành bụi dày, thân thường cao khoảng 0,5 m (có khi tới 1,5 m), không có bẹ ôm thân dạng 'cổ tàu', quả chín màu đỏ hồng dài 18–20 mm. Loài được Henderson, Ban và Dung công bố năm 2008.",
+    "botanical_details": {
+      "family": "Arecaceae (Họ Cau)",
+      "native_range": "Đặc hữu Việt Nam — rừng ngập theo mùa ở VQG Cát Tiên (Đồng Nai)",
+      "ecological_features": [
+        "Thân mọc cụm cao ~0,5 m (có khi 1,5 m), phủ vảy nâu đỏ",
+        "Không có cổ tàu; cụm hoa xuyên qua bẹ lá cũ",
+        "Bộ ba hoa xếp xoắn; 9–13 lá chét mỗi bên",
+        "Quả elip 18–20 mm, chín đỏ hồng"
+      ],
+      "pot_size": "Không trồng chậu — loài hoang dã trong vườn quốc gia"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhận diện bụi cau thấp không có cổ tàu",
+        "instruction": "Thân mọc cụm, đường kính khoảng 20 mm, phủ vảy nâu đỏ; bẹ lá mở, không tạo cổ tàu. Lá có cuống dài 0,87–1,16 m, trục lá 90–95 cm với 9–13 lá chét mỗi bên."
+      },
+      {
+        "step": 2,
+        "title": "Nhìn cụm hoa xuyên qua bẹ lá cũ",
+        "instruction": "Khác các loài Pinanga khác ở Việt Nam, cụm hoa đâm xuyên qua bẹ lá già đang mục thay vì nằm dưới tán lá; quả hình elip dài 18–20 mm, chín màu đỏ hồng."
+      },
+      {
+        "step": 3,
+        "title": "Quan sát theo lối đi của vườn quốc gia",
+        "instruction": "Cây sống dưới tán rừng đất thấp ngập theo mùa; chỉ quan sát dọc lối đi được phép, không đào cây hay thu quả trong VQG Cát Tiên."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Cau chuột Cát Tiên được phát hiện ở đâu?",
+        "answer": "Mẫu chuẩn do Henderson và cộng sự thu ngày 27/5/2007 ven đường cạnh sông Đồng Nai trong VQG Cát Tiên, ở độ cao khoảng 150 m. Loài được công bố trên tạp chí Palms năm 2008."
+      },
+      {
+        "question": "Loài này khác cau chuột Pinanga humilis thế nào?",
+        "answer": "Theo bản mô tả gốc, P. cattienensis có các bộ ba hoa xếp xoắn (không xếp hai dãy), trục lá dài 900–950 mm (so với 380–390 mm) và 9–13 lá chét mỗi bên (so với 5–7)."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Không phân bố tự nhiên.",
+      "south": "Đến nay chỉ ghi nhận ở rừng đất thấp ngập theo mùa trong VQG Cát Tiên (Đồng Nai).",
+      "best_months": [],
+      "warning": "Loài mới mô tả, phân bố đã biết rất hẹp; không đào cây, không thu quả trong vườn quốc gia."
+    },
+    "related_plant_ids": [
+      "endemic-10",
+      "endemic-21",
+      "forest-02"
+    ],
+    "reference_sources": [
+      {
+        "title": "Pinanga cattienensis Andr.Hend., N.K.Ban & N.Q.Dung — Palms 52(2): 64 (2008)",
+        "organization": "International Plant Names Index (IPNI)",
+        "verification_type": "Nomenclature & type specimen record",
+        "url": "https://www.ipni.org/n/60448294-2"
+      },
+      {
+        "title": "Pinanga cattienensis Andr.Hend., N.K.Ban & N.Q.Dung",
+        "organization": "Plants of the World Online — Royal Botanic Gardens, Kew",
+        "verification_type": "Taxonomic backbone",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60448294-2"
+      },
+      {
+        "title": "Pinanga spiralis Henderson & Nguyen Quoc Dung, 2017 (so sánh với P. cattienensis)",
+        "organization": "Phytotaxa / Plazi TreatmentBank",
+        "verification_type": "Comparative taxonomy",
+        "url": "https://treatment.plazi.org/GgServer/html/03C38781FF83FFFFFF776939FF05FCB4"
+      },
+      {
+        "title": "Ảnh bìa: Pinanga cattienensis tại VQG Cát Tiên",
+        "author": "Roy Bateman",
+        "organization": "Wikimedia Commons — CC BY-SA 4.0",
+        "verification_type": "Image credit",
+        "url": "https://commons.wikimedia.org/wiki/File:Pinanga_cattienensis.jpg"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Đồng Nai (VQG Cát Tiên)"
+      ],
+      "distribution_provinces_en": [
+        "Dong Nai (Cat Tien NP)"
+      ],
+      "elevation_range_m": "Đất thấp, mẫu chuẩn ở khoảng 150 m",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "Chưa có đánh giá IUCN công bố; phân bố đã biết chỉ trong VQG Cát Tiên. Không đào cây, thu quả hay hạt từ rừng.",
+      "conservation_note_en": "No published IUCN assessment yet; the known range lies entirely within Cat Tien National Park. Do not dig plants or collect fruit or seed from the forest."
+    }
   }
 ]

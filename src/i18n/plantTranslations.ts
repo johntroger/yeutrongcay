@@ -28,6 +28,7 @@ export interface LocalizedPlantData {
     family?: string;
     native_range?: string;
     active_compounds?: string[];
+    ecological_features?: string[];
     soil_ph?: string;
     ideal_temp?: string;
     pot_size?: string;
@@ -9118,6 +9119,182 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Leaf propagation",
           "Northern karst",
           "Kew POWO"
+      ]
+  },
+  "endemic-21": {
+      "common_name": "Ha Long Fan Palm",
+      "aliases": [
+          "Cọ Hạ Long",
+          "Cọ quạt Hạ Long",
+          "Ha Long fan palm"
+      ],
+      "description": "A fan palm that grows wild only in crevices of limestone cliffs on the islands of Ha Long Bay; first collected in 1999 and described as a new species in 2000.",
+      "growth_time": "Long-lived wild palm; no published growth data",
+      "quick_answer": "Livistona halongensis is a fan palm endemic to Vietnam, recorded only on the limestone islands of Ha Long Bay, where it roots in rock crevices. It reaches about 10 m tall with a stem about 20 cm across, leaves up to 77 cm long, yellow flowers and green fruit. Nguyen Tien Hiep and Ruth Kiew described it in 2000; no IUCN assessment has been published so far.",
+      "botanical_details": {
+          "family": "Arecaceae (Palm family)",
+          "native_range": "Endemic to Vietnam — limestone islands of Ha Long Bay (Quang Ninh) and nearby islands",
+          "ecological_features": ["Solitary stem up to ~10 m tall, ~20 cm across", "Fan-shaped leaves up to 77 cm long", "Yellow flowers, green fruit", "Roots in crevices of island limestone cliffs"],
+          "pot_size": "Not for pots — a wild species of a natural heritage site"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Spot a solitary fan palm on the cliffs",
+              "instruction": "A single-stemmed palm up to about 10 m tall with a stem about 20 cm across and fan-shaped leaves up to 77 cm long; flowers are yellow and young fruit green."
+          },
+          {
+              "step": 2,
+              "title": "Understand its limestone-crevice habitat",
+              "instruction": "It roots in cracks on the islands' limestone cliffs where soil is very thin, so populations are easily harmed when cliffs are disturbed."
+          },
+          {
+              "step": 3,
+              "title": "Observe responsibly inside the heritage site",
+              "instruction": "Watch from boats or permitted paths; do not climb cliffs or take leaves, fruit or seedlings. Research collecting requires permission from the bay's management board."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why was a 10 m palm only named in 2000?",
+              "answer": "The flora of Ha Long's limestone islands is hard to reach and was long under-surveyed. The first specimen was collected in 1999 and the species was published in 2000 in the Gardens' Bulletin Singapore."
+          },
+          {
+              "question": "Can I buy a Ha Long fan palm to plant?",
+              "answer": "No commercial seed source has been published. Never collect seed or seedlings inside the heritage site; growers need a legal source with clear provenance."
+          }
+      ],
+      "seasonality": {
+          "north": "Grows wild only on the limestone islands of Ha Long Bay (Quang Ninh) and nearby islands such as Cat Ba (Hai Phong).",
+          "central": "Not native here.",
+          "south": "Not native here.",
+          "best_months": [],
+          "warning": "A narrow endemic of a World Heritage site; do not climb cliffs or take leaves, fruit or seedlings."
+      },
+      "tags": [
+          "VN endemic",
+          "Fan palm",
+          "Limestone islands",
+          "Ha Long Bay",
+          "UNESCO heritage",
+          "Described 2000"
+      ]
+  },
+  "endemic-22": {
+      "common_name": "Drake's Primulina (Ha Long Cliff Violet-flower)",
+      "aliases": [
+          "Chirita drakei",
+          "Chirita bracteosa"
+      ],
+      "description": "A small woody shrub of the Gesneriaceae with violet flowers, found only on rocks, cliffs and scree of the Ha Long Bay islands from sea level to about 100 m.",
+      "growth_time": "Perennial shrub; no published growth data",
+      "quick_answer": "Primulina drakei (formerly in Chirita) is a shrub endemic to Vietnam, found only on the islands of Ha Long Bay. It grows up to about 100 cm tall and 60 cm wide with a woody trunk up to 4 cm across, bearing 2–3 violet flowers per inflorescence. It grows on rocks, cliffs and scree from sea level to about 100 m; IUCN rates it Least Concern (assessed 2012).",
+      "botanical_details": {
+          "family": "Gesneriaceae (Gesneriad family)",
+          "native_range": "Endemic to Vietnam — limestone islands of Ha Long Bay and nearby islands",
+          "ecological_features": ["Shrub up to ~100 cm tall and ~60 cm wide", "Woody trunk up to 4 cm across", "2–3 violet flowers per inflorescence", "Grows on rocks, cliffs and scree from 0–100 m"],
+          "pot_size": "Not for pots — a wild species of a natural heritage site"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Identify the violet-flowered cliff shrub",
+              "instruction": "A bushy plant with a woody trunk up to 4 cm across and up to about 100 cm tall; each inflorescence carries 2–3 tubular violet flowers."
+          },
+          {
+              "step": 2,
+              "title": "Understand its coastal limestone habitat",
+              "instruction": "It lives on rock faces, cliffs and scree from sea level to about 100 m on the islands, rooting in thin humus in rock crevices."
+          },
+          {
+              "step": 3,
+              "title": "Enjoy the flowers without uprooting",
+              "instruction": "Photograph from paths or boats only; do not break stems or pull plants off the rock. Plants torn from crevices usually lose their roots and die."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Primulina drakei endangered?",
+              "answer": "No. IUCN assessed it as Least Concern in 2012. Still, it grows only in Ha Long Bay, so any damage to the island cliffs affects its entire range."
+          },
+          {
+              "question": "Why did its name change from Chirita to Primulina?",
+              "answer": "Molecular studies reorganised the genus Chirita; this species was moved to Primulina as Primulina drakei (B.L.Burtt) Mich.Möller & A.Weber. Chirita drakei is now a synonym."
+          }
+      ],
+      "seasonality": {
+          "north": "Grows wild only on the limestone islands of Ha Long Bay (Quang Ninh) and nearby islands such as Cat Ba (Hai Phong).",
+          "central": "Not native here.",
+          "south": "Not native here.",
+          "best_months": [],
+          "warning": "Never remove plants from cliffs; the species lives only in Ha Long Bay and nearby islands."
+      },
+      "tags": [
+          "VN endemic",
+          "Gesneriad",
+          "Limestone cliffs",
+          "Ha Long Bay",
+          "IUCN LC",
+          "Violet flowers"
+      ]
+  },
+  "endemic-23": {
+      "common_name": "Cat Tien Pinanga Palm",
+      "aliases": [
+          "Cau chuột Cát Tiên",
+          "Cau rừng Cát Tiên",
+          "Cat Tien pinanga palm"
+      ],
+      "description": "A small clustering palm forming dense clumps under seasonally flooded forest in Cat Tien National Park; described in 2008 from a specimen collected beside the Dong Nai River.",
+      "growth_time": "Perennial clumping palm; no published growth data",
+      "quick_answer": "Pinanga cattienensis is a small palm endemic to Vietnam, so far known only from Cat Tien National Park in seasonally flooded lowland tropical forest. It forms dense clumps of stems usually about 0.5 m tall (sometimes 1.5 m), lacks a crownshaft, and bears ellipsoid fruit 18–20 mm long that ripen red-pink. Henderson, Ban and Dung published it in 2008.",
+      "botanical_details": {
+          "family": "Arecaceae (Palm family)",
+          "native_range": "Endemic to Vietnam — seasonally flooded forest of Cat Tien National Park (Dong Nai)",
+          "ecological_features": ["Clustered stems ~0.5 m tall (sometimes 1.5 m) with reddish-brown scales", "No crownshaft; inflorescences push through old leaf sheaths", "Spirally arranged flower triads; 9–13 pinnae per side", "Ellipsoid fruit 18–20 mm, red-pink when ripe"],
+          "pot_size": "Not for pots — a wild species of a national park"
+      },
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognise a low clumping palm without a crownshaft",
+              "instruction": "Clustered stems about 20 mm across with reddish-brown scales; leaf sheaths are open and form no crownshaft. Petioles are 0.87–1.16 m long and the rachis 90–95 cm with 9–13 pinnae per side."
+          },
+          {
+              "step": 2,
+              "title": "Look for inflorescences pushing through old sheaths",
+              "instruction": "Unlike other Vietnamese Pinanga, its inflorescences push through the disintegrating old leaf sheaths instead of sitting below the leaves; fruits are ellipsoid, 18–20 mm long and red-pink when ripe."
+          },
+          {
+              "step": 3,
+              "title": "Observe along national park trails",
+              "instruction": "It grows beneath seasonally flooded lowland forest; watch only from permitted trails and never dig plants or collect fruit in Cat Tien National Park."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Where was the Cat Tien pinanga discovered?",
+              "answer": "The type specimen was collected by Henderson and colleagues on 27 May 2007 beside a road along the Dong Nai River in Cat Tien National Park, at about 150 m. The species was published in the journal Palms in 2008."
+          },
+          {
+              "question": "How does it differ from Pinanga humilis?",
+              "answer": "According to the original description, P. cattienensis has spirally (not distichously) arranged flower triads, a 900–950 mm rachis (versus 380–390 mm) and 9–13 pinnae per side (versus 5–7)."
+          }
+      ],
+      "seasonality": {
+          "north": "Not native here.",
+          "central": "Not native here.",
+          "south": "So far recorded only in seasonally flooded lowland forest of Cat Tien National Park (Dong Nai).",
+          "best_months": [],
+          "warning": "A recently described species with a very narrow known range; do not dig plants or collect fruit in the national park."
+      },
+      "tags": [
+          "VN endemic",
+          "Forest palm",
+          "Seasonally flooded forest",
+          "Cat Tien NP",
+          "Dong Nai",
+          "Described 2008"
       ]
   }
 };

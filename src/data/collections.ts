@@ -257,7 +257,7 @@ export const PLANT_COLLECTIONS: PlantCollection[] = [
     badge: 'Đặc Hữu 100% VN',
     badge_en: '100% VN Endemic',
     themeColor: 'rose',
-    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20'],
+    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20', 'endemic-21', 'endemic-22', 'endemic-23'],
     benefits: [
       'Chuẩn phân bố đặc hữu nghiêm ngặt 100% tại Việt Nam theo Royal Botanic Gardens, Kew (POWO)',
       'Ẩn tọa độ GPS chi tiết chống săn trộm & minh bạch tình trạng IUCN / CITES / NĐ 84',
@@ -333,7 +333,8 @@ export const SUBCATEGORIES: SubCategory[] = [
   { id: 'hat-tran-tue-dac-huu', category: 'endemic', name: 'Hạt Trần & Tuế Đặc Hữu', name_en: 'Endemic Conifers & Cycads', icon: '🌲', description: 'Thông lá dẹt, Hoàng đàn Hữu Liên, Dẻ tùng và các loài Tuế đặc hữu Việt Nam', description_en: 'Ancient flat-needled pine, cypress, yew, and karst cycads native only to Vietnam' },
   { id: 'tra-hoa-vang-dac-huu', category: 'endemic', name: 'Trà & Hải Đường Đặc Hữu', name_en: 'Endemic Camellias', icon: '🌼', description: 'Trà hoa vàng Tam Đảo, Cúc Phương, Cát Tiên và Hải đường cổ truyền Việt Nam', description_en: 'Rare golden camellias and traditional Hai Duong strictly endemic to Vietnam' },
   { id: 'lan-dac-huu-viet-nam', category: 'endemic', name: 'Lan Hài & Lan Đặc Hữu', name_en: 'Endemic Orchids', icon: '🌺', description: 'Lan hài Việt Nam, Hài hồng, Hài Xuân Cảnh và các loài phong lan núi cao đặc hữu', description_en: 'Critically rare slipper orchids and montane epiphytes exclusive to Vietnam' },
-  { id: 'thao-moc-karst-quoc-bao', category: 'endemic', name: 'Quốc Bảo, Nắp Ấm & Karst', name_en: 'National Treasures & Karst Flora', icon: '🏵️', description: 'Sâm Ngọc Linh, Nắp ấm Thorel, Cẩm cù, Tỏi rừng và Thu hải đường đá vôi đặc hữu', description_en: 'Ngoc Linh ginseng, rediscovered pitcher plants, hoyas, and limestone karst endemics' }
+  { id: 'thao-moc-karst-quoc-bao', category: 'endemic', name: 'Quốc Bảo, Nắp Ấm & Karst', name_en: 'National Treasures & Karst Flora', icon: '🏵️', description: 'Sâm Ngọc Linh, Nắp ấm Thorel, Cẩm cù, Tỏi rừng và Thu hải đường đá vôi đặc hữu', description_en: 'Ngoc Linh ginseng, rediscovered pitcher plants, hoyas, and limestone karst endemics' },
+  { id: 'co-cau-dac-huu', category: 'endemic', name: 'Cọ & Cau Đặc Hữu', name_en: 'Endemic Palms', icon: '🌴', description: 'Cọ Hạ Long trên đảo đá vôi và Cau chuột Cát Tiên dưới tán rừng ngập theo mùa', description_en: 'Ha Long fan palm on limestone islands and the Cat Tien pinanga of seasonally flooded forest' }
 ];
 
 const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
@@ -739,7 +740,10 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
   'endemic-17': 'thao-moc-karst-quoc-bao',
   'endemic-18': 'thao-moc-karst-quoc-bao',
   'endemic-19': 'thao-moc-karst-quoc-bao',
-  'endemic-20': 'thao-moc-karst-quoc-bao'
+  'endemic-20': 'thao-moc-karst-quoc-bao',
+  'endemic-21': 'co-cau-dac-huu',
+  'endemic-22': 'thao-moc-karst-quoc-bao',
+  'endemic-23': 'co-cau-dac-huu'
 };
 
 /**
