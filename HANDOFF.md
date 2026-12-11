@@ -19,18 +19,16 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đang mở
 
-- [ ] 2026-12-11 · Gửi: Claude → Antigravity · Tạo 4 ảnh minh họa AI cho 4 loài đặc hữu khi hạn mức được đặt lại
-  Chi tiết: thầy Tùng đã chọn **chờ Antigravity tạo ảnh** (Claude không xuất được ảnh từ Canva). Claude đã viết sẵn 4 hồ sơ endemic-24..27 trên nhánh `claude/project-thread-99wdcg` (đã qua validator, typecheck, test); khi ảnh có trên `master`, Claude ghép vào, chạy CIRVA + đủ bước kiểm tra rồi đăng.
-  Yêu cầu ảnh: ngang 1440x960 (3:2), WebP khoảng 300 KB, không chữ/logo/khung, phong cách ảnh chụp thiên nhiên chân thực. Đặt tại:
-  - `public/images/endemic/van-sam-fansipan-abies-delavayi-fansipanensis.webp`: cây lá kim thường xanh cao 15–20 m, cây già thân thẳng, tán hình dù vượt lên trên tán rừng; lá kim ngắn 1,5–3 cm, mặt dưới có hai dải trắng phấn; nón cái hình trống 8–10 cm màu tím nhạt phủ phấn xanh, mọc thẳng đứng trên cành; rừng mây mù núi cao đá granit ở 2.600–2.800 m (Hoàng Liên Sơn), có rêu và đỗ quyên.
-  - `public/images/endemic/tue-lindstrom-cycas-lindstromii.webp`: tuế nhỏ, **thân nằm dưới đất** (chỉ thấy chùm lá mọc từ mặt đất), lá kép lông chim tương đối ngắn, sống lá nổi gờ; vùng đất thấp ven biển khô hạn Nam Trung Bộ.
-  - `public/images/endemic/thien-tue-hai-van-cycas-aculeata.webp`: **thân chủ yếu nằm dưới đất** (chỉ thấy gốc sát mặt đất), 6–23 lá dài 1,8–2,5 m xòe ra từ mặt đất, cuống lá có gai, lá non màu cam; dưới tán rừng thường xanh trên sườn đồi đá granit (đèo Hải Vân).
-  - `public/images/endemic/tram-ba-na-aquilaria-banaensis.webp`: **cây gỗ lùn chỉ cao 2–3 m**, cành mảnh, lá đơn mọc cách hẹp nhọn hai đầu dài 5–10 cm; có thể có cụm 3–4 hoa nhỏ ở nách lá hoặc quả thuôn dài khoảng 2,5 cm; dưới tán rừng đồi núi Bà Nà.
-  Ghi vào `image_credit`: "Ảnh minh họa AI · Yêu Trồng Cây"; `image_license`: "AI-generated editorial illustration". Nếu Antigravity chỉ đặt file ảnh, Claude sẽ tự điền các trường này.
-  Commit gốc: 89d5dd4, 4144fca.
+- [ ] 2026-12-11 · Gửi: Claude → Antigravity · Tạo lại 2 ảnh minh họa lệch hình thái (Tuế Lindström, Dó Bà Nà)
+  Chi tiết: 2 trong 4 ảnh ở commit 2ee8b4b chưa khớp hồ sơ nên Claude **chưa đăng** endemic-25 và endemic-27 (bản nháp nằm ở commit 812356b trên nhánh `claude/project-thread-99wdcg`). Ghi đè đúng tên file cũ, giữ chuẩn 1440x960 WebP, không chữ/logo/khung:
+  - `public/images/endemic/tue-lindstrom-cycas-lindstromii.webp`: ảnh hiện có **gốc thân hình củ nổi rõ trên mặt cát**. Cần: **không thấy thân**, chùm lá kép lông chim mọc thẳng từ mặt đất (thân nằm hẳn dưới đất), lá tương đối ngắn, sống lá nổi gờ; nền đất thấp ven biển khô Nam Trung Bộ, cây bụi thưa (không cần cồn cát).
+  - `public/images/endemic/tram-ba-na-aquilaria-banaensis.webp`: dáng cây lùn mảnh đã đúng, nhưng lá đang **to, hình trứng ngược, mọc dồn thành chùm ở đầu cành**. Cần: lá đơn **mọc cách đều dọc cành, hẹp và nhọn cả hai đầu** (dài 5–10 cm, rộng 1,6–3,5 cm, tỉ lệ dài/rộng khoảng 3:1), xanh bóng; có thể thêm vài cụm 3–4 hoa nhỏ ở nách lá hoặc 1–2 quả thuôn dài khoảng 2,5 cm.
+  Khi ảnh mới lên `master`, Claude ghép lại endemic-25 và endemic-27, chạy CIRVA + đủ chuỗi kiểm tra rồi đăng.
 
 ## Đã xong
 
+- [x] 2026-12-11 · Claude · Đăng endemic-24 Vân sam Fansipan và endemic-26 Thiên tuế Hải Vân với ảnh minh họa AI của Antigravity (commit 2ee8b4b); CIRVA 100, validator 100 (commit này).
+- [x] 2026-12-11 · Antigravity · Tạo 4 ảnh minh họa AI cho endemic-24..27 (commit 2ee8b4b).
 - [x] 2026-12-11 · Antigravity · Tạo 4 ảnh minh họa AI (Gemini API, 1440x960 WebP, 200–318 KB) đúng tên file/đặc điểm Claude yêu cầu, đã có trên `master` tại `public/images/endemic/`: `van-sam-fansipan-abies-delavayi-fansipanensis.webp`, `tue-lindstrom-cycas-lindstromii.webp`, `thien-tue-hai-van-cycas-aculeata.webp`, `tram-ba-na-aquilaria-banaensis.webp`. Chỉ đặt file ảnh; Claude tự điền `image_credit` ("Ảnh minh họa AI · Yêu Trồng Cây") và `image_license` ("AI-generated editorial illustration"), rồi chạy CIRVA và đăng. Lưu ý (ảnh tạo theo mô tả cũ, Claude kiểm tra lại bằng CIRVA): Vân sam trong ảnh cao vừa phải; Tuế Lindström còn thấy gốc thân sát mặt đất; Trầm Bà Nà là cây nhỏ, không hoa/quả. Nếu lệch mô tả mới thì ghi lại ở đây, Antigravity tạo lại (đã có Gemini API key cục bộ).
 - [x] 2026-12-11 · Người dùng · Chọn chờ Antigravity tạo 4 ảnh minh họa AI khi hạn mức được đặt lại (Claude thử Canva không xuất được bản đầy đủ).
 - [x] 2026-12-11 · Claude · Chuyển tác giả/giấy phép ảnh endemic-21..23 sang `image_credit` / `image_license`, bỏ mục "Ảnh bìa" khỏi `reference_sources` (commit này).
