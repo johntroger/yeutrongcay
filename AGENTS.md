@@ -6,7 +6,7 @@
 - Antigravity phụ trách giao diện, schema, backend, công cụ kiểm định và hạ tầng triển khai.
 - Với tác vụ biên tập, sửa dữ liệu trong `src/data/multiUseEstate/articles.ts`, `src/data/monetization/articles/*` và ảnh trong `public/`. Thay đổi hạ tầng cần được phối hợp riêng; không ghi đè công việc của Antigravity.
 - Người dùng đã yêu cầu tự xuất bản khi bài được giao hoàn tất. Tôn trọng yêu cầu riêng của từng lần giao việc (ví dụ chỉ viết nháp); không tự suy ra lịch chạy định kỳ hoặc số lượng bài chưa được giao.
-- Người dùng tự chuyển thông báo cho Antigravity: soạn thông báo để họ gửi; không tự gửi qua UI/chat nếu chưa có yêu cầu mới.
+- Phối hợp giữa các agent qua `HANDOFF.md` ở thư mục gốc repo (người dùng quyết định ngày 2026-12-11): mỗi lần bắt đầu làm việc, pull rồi đọc file này và xử lý mục đang chờ phía mình; khi cần bên kia làm gì thì ghi mục mới vào đó và commit cùng công việc, không nhờ người dùng chuyển lời. Chỉ báo người dùng với mục ghi `[CẦN NGƯỜI DÙNG]`.
 
 ## Định tuyến và vị trí dữ liệu
 
