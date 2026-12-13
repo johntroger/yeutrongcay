@@ -37,7 +37,8 @@ import { PlantCategory } from '../types/index.ts';
 import {
   ECOSYSTEM_CATEGORIES,
   NFT_ASSET_CLASSES_LIST,
-  getNftClassConfig
+  getNftClassConfig,
+  getPlantDetailPath
 } from '../config/ecosystemRegistry.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useSEO } from '../utils/useSEO.ts';
@@ -773,7 +774,7 @@ export const AboutPage: React.FC = () => {
                       {isEn ? 'Real profile ID: herb-01' : 'Mã hồ sơ thực tế: herb-01'}
                     </span>
                     <Link
-                      to="/cay/hung-chanh"
+                      to="/thao-duoc/hung-chanh"
                       className="font-bold text-herbal-700 dark:text-emerald-400 hover:underline inline-flex items-center gap-1"
                     >
                       <span>{isEn ? 'Open live Húng Chanh profile' : 'Mở hồ sơ Húng Chanh thật'}</span>
@@ -1082,7 +1083,7 @@ export const AboutPage: React.FC = () => {
                     {activeCategoryMeta.samples.map((sample) => (
                       <Link
                         key={sample.slug}
-                        to={`/cay/${sample.slug}`}
+                        to={getPlantDetailPath(activeCategoryMeta.id, sample.slug)}
                         className="px-2.5 py-1.5 rounded-xl bg-forest-50 hover:bg-herbal-100 dark:bg-charcoal-800 dark:hover:bg-forest-900 text-xs font-semibold text-forest-900 dark:text-emerald-300 border border-forest-200/70 dark:border-forest-700 transition inline-flex items-center gap-1"
                       >
                         <span>{isEn ? sample.nameEn : sample.nameVi}</span>

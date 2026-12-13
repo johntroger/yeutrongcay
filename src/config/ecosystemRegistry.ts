@@ -708,3 +708,37 @@ export function interleaveMarketplaceItems(items: Plant[]): Plant[] {
 
   return result;
 }
+
+/**
+ * Danh sách 10 đường dẫn chuyên mục cấp 1 dùng làm prefix URL bài viết chi tiết
+ * (VD: /thao-duoc/:slug, /bao-quan-rau-cu-qua/:slug, /vuon-quoc-gia/:slug...)
+ */
+export const ECOSYSTEM_DETAIL_PATHS: string[] = Object.values(ECOSYSTEM_CATEGORIES).map(
+  (cfg) => cfg.dedicatedPath
+);
+
+/**
+ * Single Source of Truth: Sinh đường dẫn URL chi tiết chuẩn theo đúng chuyên mục của bài viết.
+ * VD: preservation -> /bao-quan-rau-cu-qua/{slug}, herb -> /thao-duoc/{slug}
+ */
+export function getPlantDetailPath(
+  plantOrCategory: Pick<Plant, 'category' | 'slug' | 'id'> | PlantCategory | string | undefined,
+  slugOverride?: string
+): string {
+  let category: PlantCategory = 'herb';
+  let slug = slugOverride || '';
+
+  if (typeof plantOrCategory === 'string') {
+    if (plantOrCategory in ECOSYSTEM_CATEGORIES) {
+      category = plantOrCategory as PlantCategory;
+    }
+  } else if (plantOrCategory && typeof plantOrCategory === 'object') {
+    if (plantOrCategory.category && plantOrCategory.category in ECOSYSTEM_CATEGORIES) {
+      category = plantOrCategory.category;
+    }
+    slug = slugOverride || plantOrCategory.slug || plantOrCategory.id || '';
+  }
+
+  const basePath = ECOSYSTEM_CATEGORIES[category]?.dedicatedPath || '/thao-duoc';
+  return slug ? `${basePath}/${slug}` : basePath;
+}

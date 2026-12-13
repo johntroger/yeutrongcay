@@ -17,9 +17,9 @@
   RewriteRule ^dieu-khoan-dich-vu/?$ dieu-khoan-dich-vu.html [L]
   RewriteRule ^xoa-du-lieu/?$ xoa-du-lieu.html [L]
 
-  # Social Crawlers OpenGraph: Phục vụ riêng thẻ og:title, og:image 1200x630 cho Facebook & Zalo Bot
+  # Social Crawlers OpenGraph: Phục vụ riêng thẻ og:title, og:image 1200x630 cho Facebook & Zalo Bot (10 chuyên mục + tương thích ngược /cay/)
   RewriteCond %{HTTP_USER_AGENT} (facebookexternalhit|Facebot|meta-externalagent|Twitterbot|Zalo|TelegramBot|WhatsApp|LinkedInBot) [NC]
-  RewriteRule ^cay/([a-zA-Z0-9\-]+)/?$ api/og_render.php?slug=$1 [L,QSA]
+  RewriteRule ^(cay|thao-duoc|cay-an-trai|cay-canh|khong-gian-xanh|sang-che-tai-che|am-thuc-duoc-thien|vuon-quoc-gia|cay-da-dung|dac-huu-viet-nam|bao-quan-rau-cu-qua)/([a-zA-Z0-9\-]+)/?$ api/og_render.php?slug=$2 [L,QSA]
 
   # Search Engine & AI Crawler SSR Prerendering cho /about, /bds-da-dung, /kiem-tien-tu-vuon, 6 Chuyên Mục Kinh Tế Xanh & Bài Viết Silo
   RewriteCond %{HTTP_USER_AGENT} (googlebot|bingbot|perplexitybot|gptbot|claudebot|baiduspider|facebookexternalhit|Facebot|meta-externalagent|Twitterbot|Zalo|TelegramBot|WhatsApp|LinkedInBot) [NC]

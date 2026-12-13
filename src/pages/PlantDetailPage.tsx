@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
 import { Plant } from '../types/index.ts';
 import { SEED_PLANTS } from '../data/plants.ts';
 import { getPlantBySlug, isPlantInMyGarden, savePlantToMyGarden } from '../services/apiService.ts';
@@ -42,7 +42,7 @@ import { ShareModal } from '../components/ShareModal.tsx';
 import { plantPassportRegistryService, RegisteredPlantPassport } from '../services/plantPassportRegistryService.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { PlantHeartReviewSection } from '../components/PlantHeartReviewSection.tsx';
-import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass } from '../config/ecosystemRegistry.ts';
+import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 
 interface PlantDetailPageProps {
   onOpenMyGarden?: () => void;
@@ -54,6 +54,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
 }) => {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
+  const location = useLocation();
   const { language, t, isEn } = useLanguage();
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [isReportModalOpen, setIsReportModalOpen] = useState(false);
@@ -70,8 +71,13 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
   useEffect(() => {
     if (rawPlant) {
       setIsSaved(isPlantInMyGarden(rawPlant.id) || isPlantInMyGarden(rawPlant.slug));
+      // Tự động chuyển hướng mượt từ URL cũ /cay/:slug hoặc sai chuyên mục sang URL chuẩn /{chuyen-muc}/{slug}
+      const canonicalPath = getPlantDetailPath(rawPlant);
+      if (location.pathname !== canonicalPath) {
+        navigate(`${canonicalPath}${location.search}${location.hash}`, { replace: true });
+      }
     }
-  }, [rawPlant]);
+  }, [rawPlant, location.pathname, location.search, location.hash, navigate]);
 
   useEffect(() => {
     if (slug) {
@@ -323,7 +329,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             ]);
 
   // 6. Tích hợp Dynamic SEO
-  const pageUrl = `https://yeutrongcay.com/cay/${plant?.slug || ''}`;
+  const pageUrl = plant ? `https://yeutrongcay.com${getPlantDetailPath(plant)}` : 'https://yeutrongcay.com';
   const metaTitle = isEn
     ? `${plant?.common_name} (${plant?.scientific_name}) - Uses, Care & Botanical Guide | Yeu Trong Cay`
     : `${plant?.common_name} (${plant?.scientific_name}) - Tác Dụng, Cách Trồng & Dược Tính | Yêu Trồng Cây`;
@@ -968,7 +974,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                             {companionPlants.slice(0, 4).map((cp) => (
                               <Link
                                 key={cp.id}
-                                to={`/cay/${cp.slug}`}
+                                to={getPlantDetailPath(cp)}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="px-3 py-1 rounded-xl text-xs font-medium bg-forest-50 hover:bg-forest-100 text-forest-900 border border-forest-100 transition flex items-center gap-1.5"
@@ -1801,7 +1807,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               {relatedPlants.map((rel) => (
                 <Link
                   key={rel.id}
-                  to={`/cay/${rel.slug}`}
+                  to={getPlantDetailPath(rel)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-2 rounded-2xl hover:bg-forest-50 transition group"

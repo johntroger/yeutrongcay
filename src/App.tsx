@@ -12,6 +12,7 @@ import { MobileBottomNav } from './components/MobileBottomNav.tsx';
 import { useLanguage } from './context/LanguageContext';
 import { subscribeToAuthState, logoutFirebase } from './services/firebaseClient.ts';
 import { savePlantToMyGarden } from './services/apiService.ts';
+import { ECOSYSTEM_DETAIL_PATHS } from './config/ecosystemRegistry.ts';
 
 // Code-splitting các trang thứ cấp để giảm bundle khởi tạo và tăng tốc độ tải
 const CategoryPage = lazy(() => import('./pages/CategoryPage.tsx').then((m) => ({ default: m.CategoryPage })));
@@ -402,7 +403,23 @@ export default function App() {
               }
             />
 
-            {/* URL Riêng Biệt Cho Mỗi Bài Viết / Loài Cây */}
+            {/* URL Riêng Biệt Chuẩn Silo Theo Đúng 10 Chuyên Mục (VD: /thao-duoc/:slug, /bao-quan-rau-cu-qua/:slug) */}
+            {ECOSYSTEM_DETAIL_PATHS.map((catPath) => (
+              <Route
+                key={catPath}
+                path={`${catPath}/:slug`}
+                element={
+                  <PlantDetailPage
+                    onOpenMyGarden={() => setIsMyGardenOpen(true)}
+                    onAddPlantToGarden={(plant) => {
+                      savePlantToMyGarden(plant);
+                    }}
+                  />
+                }
+              />
+            ))}
+
+            {/* Tương thích ngược URL cũ /cay/:slug (PlantDetailPage tự động redirect sang /{chuyen-muc}/{slug}) */}
             <Route
               path="/cay/:slug"
               element={

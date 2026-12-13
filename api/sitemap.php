@@ -135,6 +135,8 @@ $staticPages = [
     ],
 ];
 
+require_once __DIR__ . '/url_helper.php';
+
 // 2. Lấy danh sách URL động của các loài cây (từ MySQL Database hoặc plants_data.json)
 $plants = [];
 
@@ -145,13 +147,14 @@ if (file_exists($dbFile)) {
         $pdo = getDbConnection();
         if ($pdo) {
             try {
-                $stmt = $pdo->query("SELECT slug, updated_at FROM plants ORDER BY id ASC");
+                $stmt = $pdo->query("SELECT slug, category, updated_at FROM plants ORDER BY id ASC");
                 while ($row = $stmt->fetch()) {
                     if (!empty($row['slug'])) {
                         $lastmod = !empty($row['updated_at']) ? substr($row['updated_at'], 0, 10) : $today;
                         $plants[] = [
-                            'slug'    => $row['slug'],
-                            'lastmod' => $lastmod
+                            'slug'     => $row['slug'],
+                            'category' => $row['category'] ?? 'herb',
+                            'lastmod'  => $lastmod
                         ];
                     }
                 }
@@ -172,8 +175,9 @@ if (empty($plants)) {
             foreach ($jsonPlants as $p) {
                 if (!empty($p['slug'])) {
                     $plants[] = [
-                        'slug'    => $p['slug'],
-                        'lastmod' => $today
+                        'slug'     => $p['slug'],
+                        'category' => $p['category'] ?? 'herb',
+                        'lastmod'  => $today
                     ];
                 }
             }
@@ -195,9 +199,9 @@ foreach ($staticPages as $page) {
     echo "  </url>\n";
 }
 
-// Xuất các trang chi tiết cây động
+// Xuất các trang chi tiết theo đúng chuyên mục (/{categoryPath}/{slug})
 foreach ($plants as $plant) {
-    $loc = $baseUrl . '/cay/' . $plant['slug'];
+    $loc = getPlantCanonicalUrl($baseUrl, $plant['category'] ?? 'herb', $plant['slug']);
     echo "  <url>\n";
     echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
     echo "    <lastmod>" . $plant['lastmod'] . "</lastmod>\n";

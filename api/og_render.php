@@ -15,6 +15,8 @@ header('Vary: User-Agent');
 header('X-LiteSpeed-Cache-Control: no-cache');
 header('Cache-Control: public, max-age=3600');
 
+require_once __DIR__ . '/url_helper.php';
+
 $baseUrl = 'https://yeutrongcay.com';
 $slug = isset($_GET['slug']) ? preg_replace('/[^a-z0-9\-]/', '', strtolower($_GET['slug'])) : '';
 $route = isset($_GET['route']) ? trim(preg_replace('/[^a-z0-9\-\/]/', '', strtolower($_GET['route'])), '/') : '';
@@ -108,7 +110,7 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     
     $cleanDesc = htmlspecialchars(mb_substr(strip_tags($descRaw), 0, 240, 'UTF-8'), ENT_QUOTES, 'UTF-8');
     $pageTitle = "{$commonName} ({$sciName}) - Cẩm Nang Trồng & Chăm Sóc | Yêu Trồng Cây";
-    $pageUrl = "{$baseUrl}/cay/{$slug}";
+    $pageUrl = getPlantCanonicalUrl($baseUrl, $plant['category'] ?? 'herb', $slug);
     $ogImageUrl = "{$baseUrl}/api/og_image.php?slug={$slug}";
 } else {
     // Giá trị mặc định nếu là trang chủ hoặc không tìm thấy slug

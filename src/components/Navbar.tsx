@@ -30,7 +30,7 @@ import { useLanguage } from '../context/LanguageContext.tsx';
 import { useTheme } from '../context/ThemeContext.tsx';
 import { getUsernameFromEmail } from '../services/plantPassportRegistryService.ts';
 import { searchPlantsList } from '../utils/searchUtils.ts';
-import { getCategoryConfig } from '../config/ecosystemRegistry.ts';
+import { getCategoryConfig, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 
 interface NavbarProps {
   onModeChange?: (mode: PlantCategory) => void;
@@ -351,7 +351,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     {quickMatches.map((plant: Plant) => (
                       <Link
                         key={plant.id}
-                        to={`/cay/${plant.slug || plant.id}`}
+                        to={getPlantDetailPath(plant)}
                         onClick={() => {
                           setIsSearchFocused(false);
                         }}
@@ -1093,7 +1093,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     {quickMatches.map((plant: Plant) => (
                       <Link
                         key={plant.id}
-                        to={`/cay/${plant.slug || plant.id}`}
+                        to={getPlantDetailPath(plant)}
                         onClick={() => {
                           setIsSearchFocused(false);
                         }}

@@ -29,7 +29,8 @@ import {
   getNftClassConfig,
   calculateHaversineDistanceKm,
   saveForestGpsCheckinPass,
-  getValidForestGpsCheckinPass
+  getValidForestGpsCheckinPass,
+  getPlantDetailPath
 } from '../../config/ecosystemRegistry.ts';
 
 // 4 giống cây quý bản địa mẫu để cấp hộ chiếu thực vật số
@@ -651,7 +652,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             </div>
           </div>
           <Link
-            to={`/cay/${selectedArticleSlug}`}
+            to={getPlantDetailPath(SEED_PLANTS.find((p) => p.slug === selectedArticleSlug)?.category || 'herb', selectedArticleSlug)}
             className="px-3.5 py-2 rounded-xl bg-forest-800 hover:bg-forest-700 text-emerald-300 hover:text-white text-xs font-bold border border-forest-700 shrink-0 transition text-center"
           >
             {isEn ? '← Back to Article' : '← Xem Bài Viết Cây Này'}
@@ -1135,7 +1136,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
 
                 {selectedArticleSlug && (
                   <Link
-                    to={`/cay/${selectedArticleSlug}`}
+                    to={getPlantDetailPath(SEED_PLANTS.find((p) => p.slug === selectedArticleSlug)?.category || 'herb', selectedArticleSlug)}
                     className="px-3 py-1 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition flex items-center gap-1"
                   >
                     <span>Xem bài viết cây</span>

@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useEffect, useCallback } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 import {
   Calendar,
   CloudSun,
@@ -1009,7 +1010,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                         <div className="grid grid-cols-2 gap-2 pt-2 border-t border-forest-50 dark:border-forest-800/60">
                           
                           <Link
-                            to={`/cay/${plant.slug}`}
+                            to={getPlantDetailPath(plant)}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="py-2 px-2 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-700 dark:hover:bg-charcoal-600 text-forest-900 dark:text-cream-100 text-xs font-bold transition flex items-center justify-center gap-1"

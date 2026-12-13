@@ -283,8 +283,9 @@ function r2BuildReelCaption(string $videoSlug, ?array $plantData, string $baseUr
         $sciName    = trim($plantData['scientific_name'] ?? '');
         $desc       = trim($plantData['description'] ?? '');
         $uses       = $plantData['medical_info']['uses'] ?? [];
+        require_once __DIR__ . '/url_helper.php';
         $plantSlug  = trim($plantData['slug'] ?? $videoSlug);
-        $targetUrl  = "{$baseUrl}/cay/{$plantSlug}?{$utm}";
+        $targetUrl  = getPlantCanonicalUrl($baseUrl, $plantData['category'] ?? 'herb', $plantSlug) . "?{$utm}";
 
         $caption  = "🎬 [VIDEO VƯỜN PHỐ] " . mb_strtoupper($commonName, 'UTF-8') . "\n\n";
         $caption .= "Chào buổi tối cộng đồng Yêu Trồng Cây! 🌙\n";

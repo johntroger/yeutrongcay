@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Plant } from '../types/index.ts';
-import { getCategoryConfig } from '../config/ecosystemRegistry.ts';
+import { getCategoryConfig, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { ArrowUpRight, Droplets, Sun, Sprout, Heart } from 'lucide-react';
 
@@ -33,7 +33,7 @@ export const PlantListItem: React.FC<PlantListItemProps> = ({ plant, onTagClick,
 
   return (
     <Link
-      to={`/cay/${plant.slug}`}
+      to={getPlantDetailPath(plant)}
       target="_blank"
       rel="noopener noreferrer"
       className="group bg-white dark:bg-charcoal-900 rounded-3xl p-4 sm:p-5 border border-forest-100 dark:border-forest-900 hover:border-herbal-500/50 dark:hover:border-herbal-400/50 shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col md:flex-row gap-4 md:gap-6 items-start md:items-center justify-between cursor-pointer"

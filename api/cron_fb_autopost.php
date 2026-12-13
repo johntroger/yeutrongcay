@@ -285,10 +285,11 @@ if ($pdo) {
             ON DUPLICATE KEY UPDATE target_url = VALUES(target_url), is_active = 1
         ");
 
+        require_once __DIR__ . '/url_helper.php';
         foreach ($allPlants as $slug => $p) {
-            $cat = $p['category'] ?? 'general';
+            $cat = $p['category'] ?? 'herb';
             $label = $cat === 'herb' ? 'Thảo Dược' : ($cat === 'fruit' ? 'Cây Ăn Trái' : ($cat === 'ornamental' ? 'Cây Cảnh' : ucfirst($cat)));
-            $url = "{$baseUrl}/cay/{$slug}";
+            $url = getPlantCanonicalUrl($baseUrl, $cat, $slug);
             $insertStmt->execute([
                 ':cat'   => $cat,
                 ':label' => $label,
@@ -335,7 +336,8 @@ if ($r2Enabled && file_exists(__DIR__ . '/r2_reels_helper.php')) {
             $r2PublicBase = rtrim($r2Config['public_url'], '/');
             $encodedKey   = implode('/', array_map('rawurlencode', explode('/', ltrim($videoKey, '/'))));
             $videoUrl     = "{$r2PublicBase}/{$encodedKey}";
-            $targetUrl    = $plantMatch ? "{$baseUrl}/cay/{$matchedSlug}" : $baseUrl;
+            require_once __DIR__ . '/url_helper.php';
+            $targetUrl    = $plantMatch ? getPlantCanonicalUrl($baseUrl, $plantMatch['category'] ?? 'herb', $matchedSlug) : $baseUrl;
             $caption      = r2BuildReelCaption($videoSlug, $plantMatch, $baseUrl);
 
             $fbPostId   = null;
@@ -501,11 +503,12 @@ if (!$chosenItem) {
         $idx = ((int)date('z') * 2 + ($slot === 'morning' ? 0 : 1)) % count($slugKeys);
         $slug = $slugKeys[$idx];
         $p = $allPlants[$slug];
+        require_once __DIR__ . '/url_helper.php';
         $chosenItem = [
             'ref_slug'       => $slug,
             'category_slug'  => $p['category'] ?? 'herb',
             'category_label' => 'Thảo Dược',
-            'target_url'     => "{$baseUrl}/cay/{$slug}",
+            'target_url'     => getPlantCanonicalUrl($baseUrl, $p['category'] ?? 'herb', $slug),
             'post_count'     => 0
         ];
     }

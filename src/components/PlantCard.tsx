@@ -7,7 +7,7 @@ import { localizePlant } from '../i18n/plantTranslations.ts';
 import { getPlantSubcategory } from '../data/collections.ts';
 import { plantPassportRegistryService, RegisteredPlantPassport } from '../services/plantPassportRegistryService.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
-import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass } from '../config/ecosystemRegistry.ts';
+import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 
 interface PlantCardProps {
   plant: Plant;
@@ -87,7 +87,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
 
   return (
     <Link
-      to={`/cay/${plant.slug}`}
+      to={getPlantDetailPath(plant)}
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => {
