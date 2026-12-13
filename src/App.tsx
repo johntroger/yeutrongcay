@@ -71,6 +71,7 @@ function DynamicCategoryWrapper({
   else if (cat === 'vuon-quoc-gia' || cat === 'rung-viet-nam' || cat === 'forest') mode = 'forest';
   else if (cat === 'cay-da-dung' || cat === 'multipurpose' || cat === 'mpts') mode = 'multipurpose';
   else if (cat === 'dac-huu-viet-nam' || cat === 'thuc-vat-dac-huu' || cat === 'endemic') mode = 'endemic';
+  else if (cat === 'bao-quan-rau-cu-qua' || cat === 'bao-quan' || cat === 'preservation') mode = 'preservation';
   else if (cat) mode = cat as PlantCategory;
 
   useEffect(() => {
@@ -96,6 +97,7 @@ export default function App() {
     if (path.includes('vuon-quoc-gia') || path.includes('forest')) return 'forest';
     if (path.includes('cay-da-dung') || path.includes('multipurpose')) return 'multipurpose';
     if (path.includes('dac-huu-viet-nam') || path.includes('thuc-vat-dac-huu') || path.includes('endemic')) return 'endemic';
+    if (path.includes('bao-quan-rau-cu-qua') || path.includes('bao-quan') || path.includes('preservation')) return 'preservation';
     return 'herb';
   });
 
@@ -211,7 +213,7 @@ export default function App() {
               }
             />
 
-            {/* 9 URL Chuyên mục riêng biệt (Mỗi category 1 URL độc lập, chuẩn SEO) */}
+            {/* 10 URL Chuyên mục riêng biệt (Mỗi category 1 URL độc lập, chuẩn SEO) */}
             <Route
               path="/thao-duoc"
               element={
@@ -357,6 +359,26 @@ export default function App() {
               element={
                 <CategoryPage
                   category="endemic"
+                  searchQuery={searchQuery}
+                  onClearSearch={() => setSearchQuery('')}
+                />
+              }
+            />
+            <Route
+              path="/bao-quan-rau-cu-qua"
+              element={
+                <CategoryPage
+                  category="preservation"
+                  searchQuery={searchQuery}
+                  onClearSearch={() => setSearchQuery('')}
+                />
+              }
+            />
+            <Route
+              path="/bao-quan"
+              element={
+                <CategoryPage
+                  category="preservation"
                   searchQuery={searchQuery}
                   onClearSearch={() => setSearchQuery('')}
                 />

@@ -42888,5 +42888,2593 @@
       "conservation_note_en": "Assessed as Vulnerable by IUCN (2018). Not named in the Decree 84/2021 list, but covered by CITES Appendix II like all Aquilaria species. Do not fell wild trees or induce agarwood on them."
     },
     "image_sha256": "fde0605c185d968997acc3796618a6cb82489c909399fd6f8a420b63552a9a29"
+  },
+  {
+    "id": "pres-01",
+    "slug": "bao-quan-rau-an-la-tuoi-gion",
+    "common_name": "Bảo Quản Rau Ăn Lá Tươi Giòn 10–14 Ngày (Cải, Xà Lách, Rau Muống)",
+    "common_name_en": "Keeping Leafy Greens Crisp for 10–14 Days (Lettuce, Mustard Greens, Water Spinach)",
+    "scientific_name": "Lactuca sativa · Brassica juncea · Ipomoea aquatica (Post-Harvest Protocol)",
+    "aliases": [
+      "Giữ tươi rau ăn lá",
+      "Bảo quản xà lách rau cải",
+      "Rau lá không úng tủ lạnh"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/HK_food_%E8%94%AC%E8%8F%9C_vegetable_Lettuce_%E7%94%9F%E8%8F%9C_Lactuca_Sativa_green_leaves_with_fresh_clear_water_January_2019_SSG_02.jpg/960px-HK_food_%E8%94%AC%E8%8F%9C_vegetable_Lettuce_%E7%94%9F%E8%8F%9C_Lactuca_Sativa_green_leaves_with_fresh_clear_water_January_2019_SSG_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "9481f46978456c844db829a33be5632bd3e16339bf9a2e0633c10ac97396f85a",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Giữ tươi 10–14 ngày ở 0–2°C",
+    "description": "Quy trình bảo quản rau ăn lá nhiệt đới và ôn đới (xà lách, cải ngọt, cải thìa, rau muống) tươi giòn 10–14 ngày theo khuyến cáo UC Davis Postharvest Technology Center và FAO: nhặt bỏ lá dập, rửa sạch, quay ly tâm ráo nước hoàn toàn rồi lót giấy thấm trong hộp kín ở 0–2°C, tách xa nguồn phát khí Ethylene.",
+    "description_en": "Science-based post-harvest protocol for keeping leafy greens (lettuce, bok choy, mustard greens, water spinach) crisp for 10–14 days per UC Davis Postharvest Center & FAO: trim damaged leaves, wash and spin completely dry, line airtight containers with paper towels at 0–2°C, and isolate from ethylene emitters.",
+    "quick_answer": "Để giữ rau ăn lá tươi giòn 10–14 ngày, hãy nhặt bỏ lá úng, rửa nhanh rồi quay ly tâm cho ráo nước hoàn toàn, lót 2 lớp giấy thấm trong hộp kín hoặc túi zip hé nhẹ ở ngăn mát 0–2°C (độ ẩm 95–98% RH) và đặt cách xa trái cây chín phát Ethylene.",
+    "seasonality": {
+      "north": "Mùa nồm ẩm tháng 2–4 cần đặc biệt quay thật ráo nước và thay giấy thấm sau 3–4 ngày để tránh thối nhũn do vi khuẩn Erwinia.",
+      "central": "Mùa hè gió Lào nóng 38–40°C cần thu hoạch sáng sớm 5–7h và làm mát ngay trong vòng 30 phút sau cắt.",
+      "south": "Quanh năm nóng ẩm 28–35°C; rau mua chợ hoặc cắt từ sân thượng phải hạ nhiệt ngay trước khi đóng hộp vào tủ lạnh.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không đóng kín rau khi lá còn đọng giọt nước tự do; nước đọng gây thiếu oxy cục bộ và thối nhũn chỉ sau 48 giờ."
+    },
+    "botanical_details": {
+      "family": "Sau thu hoạch Rau Ăn Lá (Non-Climacteric Leafy Greens)",
+      "native_range": "Ứng dụng tại hộ gia đình, vườn sân thượng & nông hộ nhỏ Việt Nam",
+      "active_compounds": [
+        "Chlorophyll (Diệp lục)",
+        "Vitamin C (Axit Ascorbic)",
+        "Folate",
+        "Polyphenol chống oxy hóa"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Lettuce & Leafy Greens: Recommendations for Maintaining Postharvest Quality",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Post-harvest management of fruits and vegetables in the Asia-Pacific region",
+        "organization": "FAO (2018)"
+      },
+      {
+        "title": "Sổ tay công nghệ bảo quản rau tươi sau thu hoạch",
+        "organization": "VIAEP"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-04",
+      "pres-05",
+      "pres-02"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "0–2°C (tủ lạnh gia đình: ngăn rau 2–4°C)",
+      "optimal_rh_percent": "95–98% RH (hộp kín lót giấy thấm)",
+      "shelf_life_range": "10–14 ngày (xà lách, cải bó xôi); 7–10 ngày (cải ngọt, rau muống)",
+      "shelf_life_range_en": "10–14 days (lettuce, spinach); 7–10 days (bok choy, water spinach)",
+      "ethylene_profile": "sensitive",
+      "chilling_injury_temp_c": "Đông đá dưới -0.5°C gây vỡ tế bào (riêng rau muống nhạy lạnh dưới 7–10°C)",
+      "food_safety_warning": "Rau lá ăn sống (xà lách, cải mầm) bắt buộc rửa dưới vòi nước sạch chảy qua lưới lọc và để ráo trước khi dùng; không để chung khay với thịt cá sống để tránh nhiễm chéo E. coli, Salmonella và Listeria.",
+      "food_safety_warning_en": "Wash raw leafy greens thoroughly under running potable water; store strictly above and separate from raw meat/seafood to prevent E. coli, Salmonella, and Listeria cross-contamination."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Loại bỏ lá dập úng & phân loại",
+        "instruction": "Nhặt sạch lá vàng, dập nát hoặc sâu ăn vì một lá hỏng sẽ giải phóng dịch tế bào kích hoạt nấm mốc và vi khuẩn thối mềm lan ra cả bó trong 24 giờ."
+      },
+      {
+        "step": 2,
+        "title": "Rửa nhanh & rút nhiệt bằng nước mát",
+        "instruction": "Nếu rau nhiều đất cát, rửa nhanh trong chậu nước mát sạch 10–15°C rồi vớt ra ngay; không ngâm quá 5 phút để tránh thất thoát Vitamin C và úng mô lá."
+      },
+      {
+        "step": 3,
+        "title": "Quay ly tâm ráo nước 100%",
+        "instruction": "Dùng rổ quay rau (salad spinner) hoặc vẩy nhẹ rồi trải lên khăn sạch 5 phút. Đây là bước quan trọng nhất: lá phải đủ ẩm bên trong nhưng khô ráo hoàn toàn giọt nước trên bề mặt."
+      },
+      {
+        "step": 4,
+        "title": "Lót giấy thấm trong hộp kín & xếp tơi",
+        "instruction": "Lót 1 lớp khăn giấy ăn dưới đáy hộp nhựa thực phẩm/thủy tinh, xếp rau tơi (không nén chặt), phủ thêm 1 lớp giấy thấm lên trên để hút hơi nước ngưng tụ."
+      },
+      {
+        "step": 5,
+        "title": "Cất ngăn rau 2–4°C & cách ly Ethylene",
+        "instruction": "Đặt hộp ở ngăn rau củ (đóng khe thông gió về mức High Humidity), tuyệt đối tránh đặt cạnh chuối, táo, cà chua, bơ. Thay giấy thấm sau 4–5 ngày nếu thấy ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nên rửa rau trước hay để nguyên không rửa khi cất tủ lạnh?",
+        "answer": "Nếu rau sạch trồng tại nhà không dính đất, để nguyên không rửa rồi bọc giấy thấm sẽ giữ tươi lâu nhất (10–14 ngày). Nếu rau dính bùn đất, bắt buộc rửa sạch và quay ly tâm thật khô ráo trước khi đóng hộp."
+      },
+      {
+        "question": "Vì sao rau muống cất tủ lạnh 2°C hay bị thâm đen lá?",
+        "answer": "Khác với xà lách hay cải ôn đới chịu được 0–2°C, rau muống (Ipomoea aquatica) là rau nhiệt đới nên dễ bị tổn thương lạnh (chilling injury) dưới 7–10°C. Hãy để rau muống ở ngăn cửa hoặc vùng ấm hơn (7–10°C) và dùng trong 4–5 ngày."
+      },
+      {
+        "question": "Dùng túi nilon buộc chặt hay hộp nhựa lót giấy tốt hơn?",
+        "answer": "Hộp cứng lót giấy thấm tốt hơn hẳn vì tránh làm dập lá, đồng thời lớp giấy hút sạch giọt nước ngưng tụ khi nhiệt độ tủ lạnh dao động."
+      }
+    ],
+    "monetization_tips": [
+      "Nông hộ trồng rau ăn lá sân thượng/nhà màng áp dụng quy trình rút nhiệt + quay ly tâm + đóng túi đục lỗ vi mô (micro-perforated) giúp giảm tỷ lệ hao hụt từ 25% xuống dưới 5% và kéo dài thời gian trưng bày tại cửa hàng thực phẩm sạch."
+    ],
+    "tags": [
+      "Bảo quản rau lá",
+      "UC Davis",
+      "Xà lách tươi lâu",
+      "Chống úng rau",
+      "Sau thu hoạch"
+    ]
+  },
+  {
+    "id": "pres-02",
+    "slug": "bao-quan-rau-thom-gia-vi-la",
+    "common_name": "Bảo Quản Rau Thơm & Gia Vị Lá Không Thâm Đen (Húng Quế, Tía Tô, Hành Lá, Ngò Rí)",
+    "common_name_en": "Storing Fresh Culinary Herbs Without Blackening (Basil, Perilla, Scallions, Cilantro)",
+    "scientific_name": "Ocimum basilicum · Perilla frutescens · Coriandrum sativum · Allium fistulosum",
+    "aliases": [
+      "Bảo quản húng quế không thâm",
+      "Giữ tươi ngò rí hành lá",
+      "Cắm nước rau thơm"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Babari_Herb.JPG/960px-Babari_Herb.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "1789f115bb987aceef955503ae4e9d1446380994f70c21a3b22e2001f4ed7970",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Giữ tươi 7–14 ngày tùy nhóm chịu lạnh",
+    "description": "Hướng dẫn phân loại và bảo quản rau thơm, gia vị lá theo ngưỡng tổn thương lạnh (UC Davis Postharvest Center): tách biệt nhóm chịu lạnh 0–4°C (ngò rí, hành lá, thì là, bạc hà, hương thảo) khỏi nhóm nhạy lạnh dưới 10–12°C (húng quế, kinh giới, tía tô) để không bị đen lá và mất tinh dầu thơm.",
+    "description_en": "Temperature-segregated herb storage guide per UC Davis Postharvest Center: separate cold-tolerant herbs (0–4°C: cilantro, scallions, dill, mint, rosemary) from chilling-sensitive tropical herbs (10–12°C+: sweet basil, perilla) to prevent blackening and essential-oil loss.",
+    "quick_answer": "Phân đôi rau thơm khi bảo quản: ngò rí, hành lá, thì là, bạc hà cắm gốc trong lọ nước 2–3cm trùm túi nhẹ ở ngăn mát 2–4°C tươi 10–14 ngày; riêng húng quế (Ocimum basilicum) bị thâm đen dưới 10–12°C nên cắm bình nước ở nhiệt độ phòng 18–22°C tránh nắng.",
+    "seasonality": {
+      "north": "Mùa đông lạnh 10–15°C rất thuận lợi cắm bình húng quế, tía tô ở kệ bếp; mùa hè nóng trên 35°C cần thay nước cắm mỗi ngày.",
+      "central": "Mùa khô nóng nên bọc túi thoáng khí trùm lỏng lên bó rau cắm nước để giữ ẩm lá, tránh héo rũ.",
+      "south": "Nhiệt độ bếp thường 28–32°C; với húng quế nên đặt gần khu vực thoáng mát trong nhà và thay nước mỗi 24 giờ.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Tuyệt đối không để húng quế tươi sát dàn lạnh 0–4°C vì màng tế bào vỡ do sốc lạnh (chilling injury), lá sẽ thâm đen hàng loạt trong 12–24 giờ."
+    },
+    "botanical_details": {
+      "family": "Thảo Mộc & Gia Vị Lá (Lamiaceae · Apiaceae · Amaryllidaceae)",
+      "native_range": "Phổ biến trong mọi gian bếp & vườn ban công Việt Nam",
+      "active_compounds": [
+        "Eugenol & Linalool (Húng quế)",
+        "Perillaldehyde (Tía tô)",
+        "Allicin (Hành lá)",
+        "Decenal (Ngò rí)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Fresh Culinary Herbs: Recommendations for Maintaining Postharvest Quality",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Postharvest physiology and handling of fresh culinary herbs",
+        "author": "Cantwell, M. & Reid, M. (1993)",
+        "organization": "UC Davis"
+      },
+      {
+        "title": "Fresh Herbs Storage Guidelines",
+        "organization": "USDA FoodKeeper"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-01",
+      "pres-05",
+      "herb-01"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "0–4°C (ngò, hành, bạc hà) | 12–15°C (húng quế, tía tô)",
+      "optimal_rh_percent": "90–95% RH",
+      "shelf_life_range": "7–14 ngày (tùy loài và cách cắm nước/bọc giấy)",
+      "shelf_life_range_en": "7–14 days depending on species and bouquet/towel method",
+      "ethylene_profile": "sensitive",
+      "chilling_injury_temp_c": "Húng quế < 10–12°C bị thâm đen lá và mất hương tinh dầu",
+      "food_safety_warning": "Thay nước trong lọ cắm rau thơm mỗi 2 ngày và loại bỏ phần lá ngập dưới mực nước để tránh vi khuẩn gây nhớt và mùi hôi thối.",
+      "food_safety_warning_en": "Refresh jar water every 2 days and strip all submerged lower leaves to prevent bacterial slime and off-odors."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chia 3 nhóm sinh lý ngay khi về bếp",
+        "instruction": "Nhóm 1 chịu lạnh thân mềm (ngò rí, hành lá, thì là, bạc hà); Nhóm 2 nhạy lạnh nhiệt đới (húng quế, tía tô, rau răm); Nhóm 3 thân gỗ (hương thảo, xạ hương, lá nguyệt quế)."
+      },
+      {
+        "step": 2,
+        "title": "Tỉa gốc chéo 1cm & tuốt lá ngập nước",
+        "instruction": "Dùng kéo sắc cắt vát 1cm phần cuối cuống để mở mạch dẫn nước; tuốt sạch mọi lá ở đoạn 4cm dưới gốc để không bị thối trong nước."
+      },
+      {
+        "step": 3,
+        "title": "Phương pháp cắm hoa cho nhóm thân mềm",
+        "instruction": "Đổ 2–3cm nước sạch vào lọ thủy tinh, cắm bó ngò rí/bạc hà/hành lá vào, trùm lỏng 1 túi zip đục 2–3 lỗ kim lên tán lá và đặt ở ngăn mát 2–4°C."
+      },
+      {
+        "step": 4,
+        "title": "Bảo quản húng quế ở nhiệt độ mát ngoài tủ",
+        "instruction": "Cắm húng quế vào lọ nước sạch đặt trên bàn bếp mát 18–22°C tránh nắng gắt (hoặc bọc giấy khô trong hộp kín để ở ngăn cửa tủ ấm nhất 10–12°C)."
+      },
+      {
+        "step": 5,
+        "title": "Cuộn giấy ẩm nhẹ cho nhóm thân gỗ",
+        "instruction": "Hương thảo, xạ hương không cần cắm nước; chỉ cần trải trên khăn giấy hơi ẩm (vắt thật kiệt), cuộn lỏng rồi cho vào túi zip cất ngăn mát 2–4°C giữ tươi tới 2–3 tuần."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao húng quế bỏ tủ lạnh hôm trước hôm sau đã đen kịt?",
+        "answer": "Húng quế là cây nguồn gốc nhiệt đới có ngưỡng tổn thương lạnh rất cao (10–12°C). Khi gặp nhiệt độ ngăn mát 2–4°C, màng tế bào bị phá vỡ khiến enzyme polyphenol oxidase oxy hóa lá thành màu đen."
+      },
+      {
+        "question": "Hành lá có thể bảo quản đông đá được không?",
+        "answer": "Có. Rửa sạch hành lá, để thật ráo, thái nhỏ rồi cho vào chai nhựa khô ráo hoặc hộp kín đặt ngăn đông -18°C; hành sẽ tơi rời không vón cục và dùng nấu canh/xào suốt 3–6 tháng."
+      },
+      {
+        "question": "Có nên rửa rau thơm trước khi cắm nước không?",
+        "answer": "Không cần rửa tán lá nếu chưa ăn ngay; chỉ cần rửa sạch đất ở rễ/gốc rồi cắm nước. Rửa lá trước khi cất dễ làm dập tuyến tinh dầu và gây úng."
+      }
+    ],
+    "monetization_tips": [
+      "Đóng khay rau thơm gia vị bán lẻ nên phân tách hộp húng quế riêng khỏi ngò rí để tránh lệch nhiệt độ trưng bày tại tủ mát siêu thị."
+    ],
+    "tags": [
+      "Bảo quản rau thơm",
+      "Húng quế không thâm",
+      "Ngò rí",
+      "Hành lá",
+      "UC Davis"
+    ]
+  },
+  {
+    "id": "pres-03",
+    "slug": "bao-quan-nam-tuoi-rau-mam-gia-do",
+    "common_name": "Sơ Chế & Bảo Quản Nấm Tươi, Rau Mầm, Giá Đỗ Không Bị Nhớt",
+    "common_name_en": "Storing Fresh Mushrooms, Microgreens & Bean Sprouts Without Slime",
+    "scientific_name": "Pleurotus ostreatus · Vigna radiata sprouts · Microgreens (Post-Harvest)",
+    "aliases": [
+      "Bảo quản nấm bào ngư không nhớt",
+      "Giữ tươi giá đỗ",
+      "Bảo quản rau mầm"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Oyster_mushoom_fells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_sha256": "4501cb25ae75eac6eed6b44871d6ee92d8ce98968244fe97993f0bb182e2b6ef",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "container_suitable": true,
+    "growth_time": "Giữ tươi 5–7 ngày (nấm) | 3–5 ngày (giá đỗ, rau mầm)",
+    "description": "Nhóm nông sản hô hấp cực mạnh gồm nấm tươi (bào ngư, kim châm, đùi gà, rơm), giá đỗ và rau mầm rất dễ đổ nhớt, thâm nâu chỉ sau 1–2 ngày. Bài viết chuẩn hóa quy trình bảo quản theo USDA/FDA & UC Davis: dùng túi giấy thoáng khí cho nấm, không rửa trước, hạ nhiệt nhanh về 0–2°C và kiểm soát an toàn vi sinh cho giá đỗ.",
+    "description_en": "High-respiration produce—fresh mushrooms (oyster, enoki, king oyster), bean sprouts, and microgreens—turn slimy within 48 hours if sealed wet. Follow USDA/FDA & UC Davis protocols: unwashed paper-bag storage for mushrooms, rapid cooling to 0–2°C, and strict microbial safety for sprouts.",
+    "quick_answer": "Không rửa nấm tươi trước khi cất; lau sạch gốc bằng khăn ẩm rồi cho vào túi giấy nâu (paper bag) hoặc hộp lót giấy thấm ở 0–2°C giúp nấm tươi khô ráo 5–7 ngày. Giá đỗ và rau mầm cần xả ráo nước hoàn toàn, cất hộp lót giấy ở 1–3°C và dùng hết trong 3–4 ngày.",
+    "seasonality": {
+      "north": "Nấm rơm và nấm bào ngư mua chợ mùa hè có tốc độ hô hấp rất cao, cần mở ngay túi nilon buộc kín để thoát hơi ẩm.",
+      "central": "Nhiệt độ phòng cao làm nấm nhanh nở dù và phát bào tử; bắt buộc bảo quản lạnh 0–4°C ngay sau khi mua.",
+      "south": "Độ ẩm không khí cao khiến nấm dễ ướt bề mặt; túi giấy thấm ẩm là lựa chọn tối ưu hơn màng bọc thực phẩm.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không ăn sống giá đỗ bảo quản quá 4 ngày hoặc nấm đã xuất hiện lớp nhớt trơn và mùi chua amoniac; trẻ nhỏ, phụ nữ mang thai và người suy giảm miễn dịch nên nấu chín kỹ giá đỗ và nấm kim châm theo khuyến cáo FDA."
+    },
+    "botanical_details": {
+      "family": "Nấm Ăn & Nhóm Mầm Hô Hấp Cao (High-Respiration Produce)",
+      "native_range": "Gia đình & trang trại nấm/rau mầm đô thị",
+      "active_compounds": [
+        "Beta-glucan (Nấm)",
+        "Ergothioneine",
+        "Enzyme Amylase & Vitamin C (Giá đỗ)",
+        "Sulforaphane (Rau mầm họ cải)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Mushrooms & Sprouts: Postharvest Quality Guidelines",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Selecting and Serving Produce Safely (Sprouts & Enoki Mushroom Safety)",
+        "organization": "FDA"
+      },
+      {
+        "title": "Fresh Mushrooms & Bean Sprouts Storage",
+        "organization": "USDA FoodKeeper"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-01",
+      "pres-20",
+      "pres-05"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "0–2°C (riêng nấm rơm 10–15°C vì sợ lạnh)",
+      "optimal_rh_percent": "85–90% RH (thoáng khí, không đọng nước)",
+      "shelf_life_range": "5–7 ngày (nấm bào ngư, đùi gà) | 3–5 ngày (giá đỗ, rau mầm)",
+      "shelf_life_range_en": "5–7 days (oyster/king mushrooms) | 3–5 days (sprouts, microgreens)",
+      "ethylene_profile": "sensitive",
+      "chilling_injury_temp_c": "Nấm rơm (Volvariella volvacea) bị nhũn nước dưới 10°C; các loại nấm khác chịu được 0–2°C",
+      "food_safety_warning": "Giá đỗ và nấm kim châm có nguy cơ nhiễm vi khuẩn Listeria monocytogenes và Salmonella cao hơn rau thường; bắt buộc giữ lạnh <= 4°C, nấu chín kỹ trước khi ăn và bỏ ngay khi có mùi chua hoặc nhớt.",
+      "food_safety_warning_en": "Bean sprouts and enoki mushrooms carry elevated Listeria and Salmonella risks; keep strictly at <= 4°C, cook thoroughly, and discard immediately if slimy or sour."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tháo bỏ ngay túi nilon kín khí đối với nấm",
+        "instruction": "Nấm chứa tới 85–90% nước và hô hấp mạnh gấp 5–10 lần rau thường; bọc kín bằng màng bọc thực phẩm sẽ giữ hơi nước gây nhớt chỉ sau 24 giờ."
+      },
+      {
+        "step": 2,
+        "title": "Làm sạch khô, tuyệt đối không rửa nước",
+        "instruction": "Dùng chổi mềm hoặc khăn giấy khô lau sạch mùn cưa/đất ở chân nấm. Chỉ rửa nấm ngay trước lúc nấu."
+      },
+      {
+        "step": 3,
+        "title": "Đóng túi giấy nâu thoáng khí ở 0–2°C",
+        "instruction": "Cho nấm vào túi giấy kraft hoặc hộp hở nhẹ có lót 2 lớp khăn giấy trên và dưới. Riêng nấm rơm nhiệt đới chỉ nên chần sơ nước sôi 2 phút rồi cấp đông nếu chưa ăn trong 24 giờ."
+      },
+      {
+        "step": 4,
+        "title": "Sơ chế khô ráo cho giá đỗ và rau mầm",
+        "instruction": "Nhặt bỏ vỏ đậu xanh và hạt hỏng; nếu đã rửa thì phải để ráo hoàn toàn trên rổ thoáng rồi xếp vào hộp lót giấy thấm, đặt ở kệ lạnh sâu nhất 1–3°C và tiêu thụ trong 3–4 ngày."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao nấm rơm cất ngăn mát tủ lạnh lại chảy nước nhũn rất nhanh?",
+        "answer": "Nấm rơm (Volvariella volvacea) là loài nấm nhiệt đới bị tổn thương lạnh dưới 10°C. Nếu không dùng trong 24 giờ ở 10–15°C, cách tốt nhất là gọt sạch gốc, chần nước sôi có chút muối 2 phút, để nguội rồi cấp đông."
+      },
+      {
+        "question": "Có nên ngâm giá đỗ ngập nước trong tủ lạnh để giữ trắng giòn không?",
+        "answer": "Cách ngâm ngập nước có thể giữ giá giòn 3–4 ngày nhưng phải thay nước sạch đun sôi để nguội mỗi ngày và bắt buộc nấu chín kỹ khi ăn vì môi trường nước dễ phát tán vi khuẩn nếu có hạt giá hỏng."
+      },
+      {
+        "question": "Rau mầm tự trồng tại nhà nên cắt trước khi cất hay để nguyên trên khay?",
+        "answer": "Để nguyên trên khay giá thể ở nơi râm mát sẽ giữ tươi lâu nhất; chỉ cắt sát lúc ăn. Nếu đã cắt hàng loạt, đặt vào hộp nhựa thoáng có lót giấy thấm khô ở 2–4°C."
+      }
+    ],
+    "monetization_tips": [
+      "Trại nấm và xưởng rau mầm nhỏ sử dụng khay giấy/khay PET có màng thở điều chỉnh khí quyển (MAP) kết hợp làm mát nhanh trước khi giao giúp tăng gấp đôi thời hạn trưng bày."
+    ],
+    "tags": [
+      "Bảo quản nấm tươi",
+      "Giá đỗ",
+      "Rau mầm",
+      "An toàn thực phẩm",
+      "USDA FDA"
+    ]
+  },
+  {
+    "id": "pres-04",
+    "slug": "ky-thuat-rut-nhiet-dong-ruong-hydro-cooling",
+    "common_name": "Kỹ Thuật Rút Nhiệt Đồng Ruộng (Hydro-Cooling) Ngay Sau Thu Hoạch",
+    "common_name_en": "Post-Harvest Field Heat Removal (Hydro-Cooling) for Urban & Small Farms",
+    "scientific_name": "Post-Harvest Pre-Cooling Protocol (FAO · UC Davis · VIAEP)",
+    "aliases": [
+      "Rút nhiệt đồng ruộng",
+      "Làm mát nhanh rau quả",
+      "Hydro-cooling tại nhà"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Washing_Vegetables_%287960593440%29.jpg/960px-Washing_Vegetables_%287960593440%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "072049d8e4f39c7376a714612bde4ce8bd4152622f48ddc68ae6f8c3985d31b0",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "container_suitable": true,
+    "growth_time": "Kéo dài độ tươi gấp 2–3 lần so với cất nóng",
+    "description": "Theo quy luật Q10 của sinh lý sau thu hoạch (UC Davis & FAO), cứ tăng thêm 10°C thì tốc độ hô hấp và lão hóa của rau quả tăng gấp 2–3 lần. Kỹ thuật rút nhiệt đồng ruộng bằng nước mát (Hydro-cooling) giúp hạ nhanh nhiệt độ lõi nông sản trong 5–15 phút ngay tại vườn sân thượng hoặc nông hộ nhỏ, giữ giòn ngọt và giảm hao hụt nước tối đa.",
+    "description_en": "By the Q10 post-harvest respiration law (UC Davis & FAO), every 10°C rise doubles or triples produce aging. Hydro-cooling removes field heat within 5–15 minutes on rooftop gardens or small farms, locking in crunch, sweetness, and weight.",
+    "quick_answer": "Thu hoạch rau quả vào sáng sớm 5–7h khi nhiệt độ thấp nhất, sau đó nhúng ngay vào chậu nước sạch 4–10°C (hoặc 12–15°C với quả nhiệt đới) trong 5–10 phút rồi vớt ra quay ráo trước khi vào tủ mát; 1 giờ chậm rút nhiệt ngoài nắng 35°C có thể làm mất 1–2 ngày độ tươi.",
+    "seasonality": {
+      "north": "Mùa hè tháng 5–8 nắng nóng 37–40°C bắt buộc rút nhiệt ngay trong bóng râm để rau cải, đậu đũa, mướp không bị xốp héo.",
+      "central": "Gió Tây Nam khô nóng làm rau mất nước cực nhanh; chuẩn bị sẵn thùng đá nước sạch ngay lối xuống sân thượng trước khi cắt.",
+      "south": "Mùa khô tháng 12–4 nắng gắt từ 8h sáng; thu hoạch trước 7h và hydro-cooling 5 phút giúp rau ăn lá giòn vượt trội.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không áp dụng Hydro-cooling cho các loại nông sản kỵ nước như nấm tươi, dâu tây chín mềm, hành tỏi củ và khoai cần hong vỏ (curing)."
+    },
+    "botanical_details": {
+      "family": "Công Nghệ Tiền Làm Lạnh Sau Thu Hoạch (Post-Harvest Pre-Cooling)",
+      "native_range": "Áp dụng cho vườn sân thượng, vườn nhà & hợp tác xã nông sản",
+      "active_compounds": [
+        "Quy luật hô hấp Q10",
+        "Giảm tổn thất khối lượng nước (Transpiration)",
+        "Bảo toàn đường & Vitamin C"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Cooling Horticultural Commodities (Hydro-cooling & Room Cooling)",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Basic Harvest and Post-Harvest Handling Considerations for Fresh Fruits and Vegetables",
+        "organization": "FAO"
+      },
+      {
+        "title": "Hướng dẫn làm mát nhanh rau quả nhiệt đới quy mô nông hộ",
+        "organization": "VIAEP"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-01",
+      "pres-15",
+      "pres-05"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "Nước làm mát 2–5°C (rau lá, cà rốt, bông cải) | 12–15°C (dưa leo, cà chua, xoài)",
+      "optimal_rh_percent": "95–98% RH sau khi làm ráo bề mặt",
+      "shelf_life_range": "Tăng tuổi thọ bảo quản thêm 50–150% so với để nguội tự nhiên",
+      "shelf_life_range_en": "Extends shelf life by 50–150% compared to ambient cooling",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Tránh dùng nước đá 0°C cho rau quả nhạy lạnh (dưa leo, đậu bắp, húng quế, xoài)",
+      "food_safety_warning": "Nước dùng cho Hydro-cooling bắt buộc là nước sạch đạt chuẩn sinh hoạt và thay mới giữa các mẻ; nước bẩn kết hợp chênh lệch nhiệt độ có thể hút vi khuẩn vào bên trong cuống quả qua cơ chế chênh áp.",
+      "food_safety_warning_en": "Use only potable water and refresh between batches; dirty cold water creates a pressure differential that can infiltrate pathogens into warm fruit stems."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Thu hoạch vào khung giờ mát nhất (5h–7h sáng)",
+        "instruction": "Cắt rau quả khi mô thực vật còn no nước và nhiệt độ đồng ruộng thấp nhất trong ngày; đặt rổ ngay dưới bóng râm."
+      },
+      {
+        "step": 2,
+        "title": "Chuẩn bị bồn/thùng nước mát đúng ngưỡng nhiệt",
+        "instruction": "Dùng nước sạch pha đá viên giữ ở 4–8°C cho rau cải, xà lách, cà rốt, bông cải, đậu cô ve; giữ 12–15°C cho dưa leo, cà chua, xoài để tránh sốc lạnh."
+      },
+      {
+        "step": 3,
+        "title": "Nhúng ngập và khuấy nhẹ 5–10 phút",
+        "instruction": "Nước truyền nhiệt nhanh gấp 15 lần không khí nên chỉ cần 5–10 phút là hạ được 7/8 nhiệt lượng đồng ruộng (7/8 cooling time) của rau lá."
+      },
+      {
+        "step": 4,
+        "title": "Làm ráo nhanh & chuyển ngay vào kho/tủ mát",
+        "instruction": "Vớt ra quay ly tâm hoặc quạt gió nhẹ cho ráo giọt nước bề mặt rồi đóng hộp cất ngay vào tủ lạnh để tránh tái tăng nhiệt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao không cho thẳng rau vừa cắt ngoài nắng vào tủ lạnh mà phải rút nhiệt bằng nước?",
+        "answer": "Tủ lạnh gia đình làm mát bằng không khí rất chậm (mất 4–6 giờ mới hạ lõi rau), đồng thời hơi nóng từ rau làm tăng nhiệt toàn tủ và gây đọng sương ướt sũng trong hộp."
+      },
+      {
+        "question": "Loại rau quả nào KHÔNG được dùng Hydro-cooling?",
+        "answer": "Dâu tây, quả mọng vỏ mỏng, nấm tươi, nho chín, hành tỏi khô và khoai lang/khoai tây tuyệt đối không ngâm nước rút nhiệt vì nước làm nứt vỏ hoặc gây mốc nhanh."
+      },
+      {
+        "question": "Nông hộ nhỏ không có máy làm lạnh nước thì làm thế nào?",
+        "answer": "Dùng thùng cách nhiệt lớn (thùng xốp/thùng đá) chứa nước sạch thả chai đá đông lạnh kín để giữ nhiệt 6–10°C, kết hợp thay nước sạch sau mỗi 2–3 mẻ."
+      }
+    ],
+    "monetization_tips": [
+      "Áp dụng Hydro-cooling tại vườn giúp rau giao cho khách hàng đô thị giữ nguyên độ giòn ngọt như vừa hái sau 24–48 giờ vận chuyển, giảm tỷ lệ hoàn hàng rõ rệt."
+    ],
+    "tags": [
+      "Hydro-cooling",
+      "Rút nhiệt sau thu hoạch",
+      "FAO",
+      "UC Davis",
+      "VIAEP"
+    ]
+  },
+  {
+    "id": "pres-05",
+    "slug": "ban-do-tach-nhom-ethylene-trong-tu-lanh",
+    "common_name": "Bản Đồ Tách Nhóm Ethylene (C₂H₄) Trong Tủ Lạnh & Kho Mát",
+    "common_name_en": "Ethylene (C₂H₄) Compatibility Chart for Home Refrigerators & Cold Rooms",
+    "scientific_name": "Ethylene Physiology & Storage Compatibility Matrix (UC Davis)",
+    "aliases": [
+      "Bảng tách khí Ethylene",
+      "Rau quả kỵ nhau trong tủ lạnh",
+      "Chống vàng lá đắng củ"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Vegetables_in_Refrigerator_Bin.jpg/960px-Vegetables_in_Refrigerator_Bin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "6b2a630b26646ff2720e697e82d445007e53516a7cd0839e8967e571e711513b",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Áp dụng ngay — giảm 40–60% rau quả hỏng sớm",
+    "description": "Khí Ethylene (C₂H₄) là hormone chín tự nhiên do táo, chuối, bơ, xoài, cà chua, đu đủ tiết ra. Nếu đặt chung ngăn với nhóm nhạy cảm (rau cải, xà lách, dưa leo, cà rốt, bông cải), rau sẽ nhanh vàng lá, dưa leo nhũn và cà rốt sinh chất đắng isocoumarin. Bài viết cung cấp bản đồ phân vùng tủ lạnh chuẩn UC Davis Postharvest Center.",
+    "description_en": "Ethylene (C₂H₄) is a natural ripening hormone emitted by apples, bananas, avocados, mangoes, and tomatoes. Storing emitters alongside sensitive greens, broccoli, cucumbers, or carrots triggers yellowing, softening, and bitter isocoumarin in carrots. Use this UC Davis compatibility map to zone your fridge.",
+    "quick_answer": "Phân tách tủ lạnh 0°C–4°C thành 2 ngăn độc lập: Ngăn 1 (độ ẩm 90–95% RH, khe gió đóng) dành riêng cho rau lá, bông cải, dưa leo, cà rốt nhạy Ethylene; Ngăn 2 (khe gió mở 80–85% RH) dành cho táo, lê, bơ chín, cà chua phát Ethylene mạnh.",
+    "seasonality": {
+      "north": "Mùa nồm và mùa hè nhiệt độ cao làm trái cây để ngoài chín và xả Ethylene rất mạnh; không để giỏ chuối/xoài cạnh rổ rau củ.",
+      "central": "Nhiệt độ phòng trên 35°C kích thích phát Ethylene tăng vọt; trái cây chín cần chuyển sang ngăn riêng ngay khi đạt độ mềm mong muốn.",
+      "south": "Trái cây nhiệt đới (xoài, bơ, sầu riêng, chuối, đu đủ) dồi dào quanh năm — bắt buộc tách riêng khỏi ngăn rau xanh.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Cà rốt đặt cạnh táo hoặc chuối trong tủ lạnh sẽ tổng hợp hợp chất isocoumarin gây vị đắng chát dù nhìn bề ngoài vẫn còn tươi."
+    },
+    "botanical_details": {
+      "family": "Sinh Lý Khí Ethylene Sau Thu Hoạch (Ethylene Compatibility)",
+      "native_range": "Tiêu chuẩn quốc tế UC Davis & USDA cho hộ gia đình và kho lạnh",
+      "active_compounds": [
+        "Ethylene (C₂H₄)",
+        "Isocoumarin (vị đắng ở cà rốt khi nhiễm Ethylene)",
+        "Chlorophyllase (enzyme làm vàng rau xanh)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Storing Fresh Fruits and Vegetables for Better Taste (Ethylene Chart)",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Postharvest Technology of Horticultural Crops",
+        "author": "Kader, A. A. (2002)",
+        "organization": "UC Davis"
+      },
+      {
+        "title": "The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks",
+        "organization": "USDA Agricultural Handbook 66"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-01",
+      "pres-11",
+      "pres-12"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "0–4°C (ngăn mát chia 2 vùng) | 13–20°C (kệ ngoài cho quả nhiệt đới xanh)",
+      "optimal_rh_percent": "90–95% RH (ngăn rau nhạy cảm) | 80–85% RH (ngăn quả phát Ethylene)",
+      "shelf_life_range": "Giảm 40–60% hư hỏng chéo trong tủ lạnh gia đình",
+      "shelf_life_range_en": "Cuts cross-spoilage in home refrigerators by 40–60%",
+      "ethylene_profile": "high_producer",
+      "chilling_injury_temp_c": "Không cất chuối, xoài xanh, cà chua chưa chín, khoai lang vào tủ < 12°C",
+      "food_safety_warning": "Luôn lau rửa ngăn tủ lạnh định kỳ 2 tuần/lần bằng dung dịch baking soda loãng để loại bỏ bào tử nấm mốc và mùi khí tích tụ; không dùng chất tẩy rửa công nghiệp có mùi nồng.",
+      "food_safety_warning_en": "Sanitize crisper drawers every 2 weeks with mild baking soda solution to clear mold spores and trapped volatiles; avoid scented chemical cleaners."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhận diện nhóm phát Ethylene MẠNH (Cần cách ly)",
+        "instruction": "Gồm: táo, lê, chuối chín, bơ, xoài, đu đủ, sầu riêng, chanh dây, cà chua chín, đào, mận. Tuyệt đối không để chung hộp hoặc chung ngăn với rau xanh."
+      },
+      {
+        "step": 2,
+        "title": "Nhận diện nhóm NHẠY CẢM Ethylene (Cần bảo vệ)",
+        "instruction": "Gồm: xà lách, rau cải, rau thơm, bông cải xanh, dưa leo, cà rốt, đậu bắp, đậu cô ve, khoai tây (dễ nảy mầm nếu để cạnh táo/hành)."
+      },
+      {
+        "step": 3,
+        "title": "Thiết lập 2 ngăn kéo tủ lạnh đúng khe thông gió",
+        "instruction": "Ngăn High Humidity (đóng khe gió) cho rau lá và nhóm nhạy Ethylene; Ngăn Low Humidity (mở khe gió) cho trái cây phát Ethylene để khí C₂H₄ thoát ra ngoài."
+      },
+      {
+        "step": 4,
+        "title": "Tận dụng Ethylene có kiểm soát khi cần giấm chín",
+        "instruction": "Khi muốn bơ, xoài hoặc chuối xanh chín nhanh hơn 1–2 ngày, đặt chung vào túi giấy nâu cùng 1 quả táo hoặc chuối chín ở nhiệt độ phòng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao khoai tây để cạnh hành tây lại nhanh mọc mầm và thối?",
+        "answer": "Cả hành tây và khoai tây đều tỏa ẩm và khí sinh học kích thích nhau: hành kích thích khoai tây nảy mầm sớm, còn ẩm từ khoai làm hành nhanh thối cổ củ."
+      },
+      {
+        "question": "Gói hút khí Ethylene (KMnO₄ / than hoạt tính) có thực sự hiệu quả không?",
+        "answer": "Có hiệu quả trong kho lạnh hoặc hộp kín lớn (hấp phụ/oxy hóa khí C₂H₄), nhưng ở tủ lạnh gia đình việc tách riêng 2 ngăn và mở khe gió ngăn trái cây đã giải quyết được 80% vấn đề."
+      },
+      {
+        "question": "Cam, chanh, dâu tây, dứa có phát nhiều Ethylene không?",
+        "answer": "Không. Nhóm Non-Climacteric (cam, chanh, bưởi, dâu tây, nho, dứa, dưa hấu) phát rất ít Ethylene và không chín thêm sau khi hái."
+      }
+    ],
+    "monetization_tips": [
+      "Cửa hàng nông sản sạch chỉ cần tách kệ trưng bày táo/bơ/xoài khỏi tủ mát rau cải là có thể tiết kiệm hàng triệu đồng tiền rau vàng úa mỗi tháng."
+    ],
+    "tags": [
+      "Khí Ethylene",
+      "Bản đồ tủ lạnh",
+      "UC Davis",
+      "USDA",
+      "Giảm lãng phí thực phẩm"
+    ]
+  },
+  {
+    "id": "pres-06",
+    "slug": "hong-vo-curing-tru-khoai-lang-khoai-tay",
+    "common_name": "Hong Vỏ (Curing) & Trữ Khoai Lang, Khoai Tây 3–6 Tháng Không Mọc Mầm",
+    "common_name_en": "Curing & Storing Sweet Potatoes and Potatoes for 3–6 Months Without Sprouting",
+    "scientific_name": "Ipomoea batatas · Solanum tuberosum (Post-Harvest Curing)",
+    "aliases": [
+      "Hong vỏ khoai lang",
+      "Bảo quản khoai tây không mọc mầm",
+      "Phòng độc tố Solanine"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sweet_Potato_Harvest_%2837442144660%29.jpg/960px-Sweet_Potato_Harvest_%2837442144660%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "1040e7d0d6506eff4ab8c3171e6aa4de9c2cb014e0c2daef16e8b5f89774ff84",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "container_suitable": true,
+    "growth_time": "Trữ được 3–6 tháng sau khi hong vỏ (Curing)",
+    "description": "Bí quyết giữ khoai lang ngọt mật và khoai tây chắc củ 3–6 tháng không cần tủ lạnh là bước hong liền vỏ (Curing) ngay sau thu hoạch theo chuẩn UC Davis & FAO: giúp lớp vỏ hình thành màng suberin tự chữa lành vết xước, sau đó trữ ở nơi tối thoáng mát, tuyệt đối không cất ngăn mát tủ lạnh và phòng tránh độc tố Solanine.",
+    "description_en": "Keep sweet potatoes honey-sweet and potatoes firm for 3–6 months without refrigeration using UC Davis & FAO curing protocols: form a protective suberin skin layer after harvest, store in cool darkness (never in the fridge), and prevent toxic Solanine greening.",
+    "quick_answer": "Không rửa và không bỏ khoai vào tủ lạnh (< 10°C). Sau thu hoạch, hong vỏ (curing) khoai lang 5–7 ngày ở 28–30°C ẩm 85%, khoai tây 10–14 ngày ở 15–20°C nơi tối, rồi xếp sọt thoáng ở chỗ tối mát 12–16°C sẽ trữ bền 3–6 tháng.",
+    "seasonality": {
+      "north": "Vụ khoai đông-xuân rất lý tưởng để curing và trữ nơi thoáng mát trong nhà; tránh đặt sát nền gạch ẩm mùa nồm.",
+      "central": "Mùa hè nóng > 35°C làm khoai nhanh tóp và nảy mầm; nên chọn góc nhà mát nhất, lót trấu khô hoặc thùng carton đục lỗ.",
+      "south": "Nhiệt độ phòng 28–32°C rút ngắn thời gian trữ khoai tây xuống 4–6 tuần; khoai lang sau curing vẫn giữ được 2–3 tháng rất ngọt.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Khoai tây tiếp xúc ánh sáng bị hóa xanh vỏ hoặc mọc mầm dài chứa glycoalkaloid Solanine gây ngộ độc (buồn nôn, đau bụng, rối loạn thần kinh); nấu chín không phá hủy hết Solanine nên cần bỏ ngay củ đã xanh sâu hoặc mọc mầm nhiều."
+    },
+    "botanical_details": {
+      "family": "Củ Giàu Tinh Bột Cần Hong Vỏ (Root & Tuber Curing)",
+      "native_range": "Quy trình chuẩn hóa cho nông hộ & gia đình Việt Nam",
+      "active_compounds": [
+        "Lớp bần Suberin (liền vết thương vỏ)",
+        "Amylase chuyển tinh bột thành đường (khoai lang)",
+        "Solanine (độc tố cần phòng tránh ở khoai tây xanh)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Sweetpotato & Potato: Curing and Storage Recommendations",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Roots, tubers, plantains and bananas in human nutrition (Post-harvest curing)",
+        "organization": "FAO (1990)"
+      },
+      {
+        "title": "Natural Toxins in Food: Glycoalkaloids (Solanine) in Potatoes",
+        "organization": "USDA / FDA"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-07",
+      "pres-08",
+      "pres-20"
+    ],
+    "preservation_spec": {
+      "method_type": "ambient_curing",
+      "optimal_temp_c": "13–16°C (khoai lang) | 7–10°C (khoai tây ăn tươi)",
+      "optimal_rh_percent": "85–90% RH (thoáng khí, không đọng nước)",
+      "shelf_life_range": "3–6 tháng (sau curing đạt chuẩn ở nơi tối mát)",
+      "shelf_life_range_en": "3–6 months after proper curing in cool dark storage",
+      "ethylene_profile": "sensitive",
+      "chilling_injury_temp_c": "Khoai lang < 12°C bị lõi cứng (hardcore); khoai tây < 4°C chuyển tinh bột thành đường gây khét khi chiên",
+      "food_safety_warning": "Tuyệt đối không ăn khoai tây vỏ xanh sâu, có vị đắng hoặc đã mọc mầm dài do chứa độc tố Solanine bền nhiệt; không ăn khoai lang có đốm đen thối mục do chứa độc tố ipomeamarone gây hại gan.",
+      "food_safety_warning_en": "Discard greened, bitter, or heavily sprouted potatoes (heat-stable Solanine toxin) and black-rot sweet potatoes (hepatotoxic ipomeamarone)."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Thu hoạch nhẹ tay & không rửa nước",
+        "instruction": "Đào củ tránh trầy xước vỏ; chỉ phủi nhẹ lớp đất khô bám ngoài, tuyệt đối không rửa nước vì nước làm nấm mốc xâm nhập vết thương."
+      },
+      {
+        "step": 2,
+        "title": "Hong liền vỏ (Curing) đúng nhiệt độ",
+        "instruction": "Khoai lang: xếp nơi ấm 28–30°C, độ ẩm cao 85% (che vải ẩm nhẹ) trong 5–7 ngày để vỏ dày lên và tinh bột chuyển ngọt. Khoai tây: hong nơi tối mát 15–20°C trong 10–14 ngày."
+      },
+      {
+        "step": 3,
+        "title": "Phân loại củ lành và củ xây xát",
+        "instruction": "Tách riêng mọi củ bị sứt mẻ, sâu hà để ăn trước trong tuần; chỉ đưa củ lành lặn hoàn toàn vào trữ dài ngày."
+      },
+      {
+        "step": 4,
+        "title": "Xếp sọt thoáng ở nơi tối hoàn toàn",
+        "instruction": "Xếp khoai vào giỏ tre, túi giấy hoặc thùng carton đục lỗ đặt nơi tối, thoáng gió, cách xa hành tây và táo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao không nên cất khoai tây và khoai lang trong ngăn mát tủ lạnh?",
+        "answer": "Nhiệt độ 2–4°C làm khoai lang bị tổn thương lạnh (nấu lên bị sượng lõi cứng) và khiến tinh bột trong khoai tây chuyển thành đường, khi chiên rán sẽ nhanh cháy đen và tạo nhiều acrylamide."
+      },
+      {
+        "question": "Vì sao khoai lang để 1–2 tuần sau thu hoạch lại ngọt hơn hẳn khoai mới đào?",
+        "answer": "Trong quá trình hong vỏ (curing), enzyme amylase tự nhiên phân giải một phần tinh bột thành đường maltose, giúp khoai ngọt mật và mềm dẻo hơn."
+      },
+      {
+        "question": "Khoai tây mới nhú mầm nhỏ li ti có gọt sâu ăn được không?",
+        "answer": "Nếu củ vẫn cứng chắc và không xanh vỏ, có thể khoét thật sâu vùng mắt mầm rồi nấu chín; nhưng nếu củ đã mềm nhăn, vỏ chuyển xanh hoặc mầm dài > 1cm thì nên bỏ hoàn toàn."
+      }
+    ],
+    "monetization_tips": [
+      "Nông hộ trồng khoai lang mật Đà Lạt/Vĩnh Long áp dụng curing 7 ngày trước khi đóng thùng bán lẻ giúp tăng độ ngọt Brix tự nhiên và bán được giá cao hơn 20–30%."
+    ],
+    "tags": [
+      "Hong vỏ khoai lang",
+      "Curing",
+      "Khoai tây",
+      "Solanine",
+      "UC Davis FAO"
+    ]
+  },
+  {
+    "id": "pres-07",
+    "slug": "bao-quan-hanh-toi-kho-gung-nghe-tuoi",
+    "common_name": "Bảo Quản Hành Khô, Tỏi Khô, Gừng, Nghệ Tươi Trong Khí Hậu Nồm Ẩm",
+    "common_name_en": "Storing Dry Onions, Garlic, Fresh Ginger & Turmeric in Humid Tropical Climates",
+    "scientific_name": "Allium cepa · Allium sativum · Zingiber officinale · Curcuma longa",
+    "aliases": [
+      "Bảo quản hành tỏi không mốc",
+      "Giữ tỏi không mọc mầm",
+      "Bảo quản gừng nghệ tươi"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ristra_de_Ajos-_Madrid.jpg/960px-Ristra_de_Ajos-_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "fefdff56b38e374dc616c383e79ec5806a5f9f874e65c2fbae854a77b81b2bf2",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Hành tỏi khô 4–8 tháng | Gừng nghệ tươi 1–3 tháng",
+    "description": "Khí hậu nồm ẩm miền Bắc và mưa ẩm miền Nam khiến hành khô, tỏi khô nhanh mốc đen (Aspergillus niger), ọp tép và mọc mầm. Áp dụng chuẩn hong khô cổ củ và thông gió đối lưu của UC Davis & VIAEP kết hợp bảo quản lạnh đúng ngưỡng 13°C cho gừng, nghệ tươi giúp gia vị bền 4–8 tháng.",
+    "description_en": "Humid tropical weather quickly causes black mold (Aspergillus niger), shriveling, and sprouting in onions and garlic. Follow UC Davis & VIAEP neck-curing and airflow methods for dry alliums alongside 13°C storage for fresh ginger and turmeric to preserve spices for 4–8 months.",
+    "quick_answer": "Hành khô, tỏi khô cần phơi râm hong khô cổ củ 10–14 ngày rồi treo giàn lưới thoáng gió ở độ ẩm 65–70% RH (tuyệt đối không bọc túi nilon kín hoặc cất tủ lạnh 2–4°C). Gừng, nghệ tươi nguyên vỏ bọc giấy thấm cho vào túi zip để ngăn mát 12–13°C hoặc cấp đông nguyên củ dùng quanh năm.",
+    "seasonality": {
+      "north": "Tháng 2–4 trời nồm ẩm > 90% RH là kẻ thù số 1 của hành tỏi; cần treo cao trên giàn bếp khô thoáng hoặc dùng thùng có túi hút ẩm silicagel thực phẩm.",
+      "central": "Thu hoạch tỏi Lý Sơn, hành tím vụ Xuân rất thuận nắng để phơi râm hong khô cổ củ đạt chuẩn trước khi cất.",
+      "south": "Mùa mưa tháng 5–11 nên mua lượng vừa đủ dùng 1–2 tháng và treo túi lưới cách tường ẩm ít nhất 20cm.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không bao giờ ngâm tỏi tươi trong dầu ăn rồi để ở nhiệt độ phòng quá 2 giờ vì nguy cơ sinh độc tố vi khuẩn kỵ khí Clostridium botulinum cực kỳ nguy hiểm theo cảnh báo FDA/USDA."
+    },
+    "botanical_details": {
+      "family": "Củ Gia Vị Khô & Thân Rễ (Amaryllidaceae · Zingiberaceae)",
+      "native_range": "Mọi gia đình Việt Nam & vùng trồng tỏi Lý Sơn, hành Kinh Môn, Vĩnh Châu",
+      "active_compounds": [
+        "Allicin & Quercetin (Hành tỏi)",
+        "Gingerol (Gừng)",
+        "Curcumin (Nghệ)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Dry Onion, Garlic & Ginger: Postharvest Quality Recommendations",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Công nghệ làm khô và bảo quản hành tỏi thương phẩm tại Việt Nam",
+        "organization": "VIAEP"
+      },
+      {
+        "title": "Garlic-in-Oil Botulism Prevention Guidelines",
+        "organization": "FDA / USDA"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-06",
+      "pres-09",
+      "pres-20"
+    ],
+    "preservation_spec": {
+      "method_type": "ambient_curing",
+      "optimal_temp_c": "Treo thoáng 15–25°C (hoặc kho lạnh 0°C khô 65% RH) | Gừng nghệ: 13°C",
+      "optimal_rh_percent": "65–70% RH (hành, tỏi khô) | 85–90% RH (gừng, nghệ tươi)",
+      "shelf_life_range": "4–8 tháng (hành tỏi khô) | 1–3 tháng (gừng nghệ tươi) | 12 tháng (cấp đông)",
+      "shelf_life_range_en": "4–8 months (dry onions/garlic) | 1–3 months (fresh ginger/turmeric)",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Gừng, nghệ tươi dễ mềm mốc dưới 10–12°C; tỏi để ngăn mát 4–8°C bị kích thích mọc mầm rất nhanh",
+      "food_safety_warning": "Loại bỏ ngay củ hành/tỏi đã mềm nhũn hoặc mốc xanh/đen sâu vào thịt củ; tuyệt đối không tự làm tỏi ngâm dầu để nhiệt độ thường để phòng ngộ độc Botulinum.",
+      "food_safety_warning_en": "Discard soft or deeply moldy alliums; never store homemade garlic-in-oil at room temperature due to Clostridium botulinum risk."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Hong khô cổ củ (Neck Curing) 10–14 ngày",
+        "instruction": "Trải hành, tỏi mới thu hoạch ở nơi râm mát có gió lùa (không phơi nắng gắt làm cháy vỏ) đến khi cổ củ khô tóp hoàn toàn và lớp vỏ ngoài sột soạt."
+      },
+      {
+        "step": 2,
+        "title": "Tết chùm hoặc đựng túi lưới treo cao",
+        "instruction": "Treo hành tỏi trong túi lưới, rổ tre thưa ở góc bếp khô ráo thoáng gió; không đổ đống trong túi nilon vì hơi ẩm tích tụ gây mốc đen."
+      },
+      {
+        "step": 3,
+        "title": "Xử lý chống nồm ẩm mùa mưa",
+        "instruction": "Trong những tuần độ ẩm không khí > 85%, có thể đặt hành tỏi vào hũ sành khô có lót lớp tro bếp sạch hoặc giấy báo khô và kiểm tra loại bỏ củ ọp mỗi 2 tuần."
+      },
+      {
+        "step": 4,
+        "title": "Bảo quản gừng và nghệ tươi dài ngày",
+        "instruction": "Giữ nguyên vỏ gừng/nghệ, lau khô, bọc khăn giấy cho vào túi zip để ngăn ấm nhất của tủ lạnh (10–13°C) giữ tươi 4–6 tuần; hoặc rửa sạch để nguyên vỏ cấp đông -18°C, khi nấu lấy ra bào trực tiếp không cần rã đông."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao tỏi cất ngăn mát tủ lạnh 4°C lại mọc mầm nhanh hơn để ngoài?",
+        "answer": "Nhiệt độ 4–10°C kèm độ ẩm cao trong ngăn mát vô tình mô phỏng mùa đông (xuân hóa), đánh thức chồi ngủ của tép tỏi khiến tỏi đâm mầm xanh chỉ sau 1–2 tuần."
+      },
+      {
+        "question": "Tỏi mọc mầm xanh có độc không?",
+        "answer": "Khác với khoai tây, tỏi mọc mầm không độc và vẫn giàu chất chống oxy hóa, nhưng tép tỏi sẽ bị héo teo và vị nồng hăng giảm đi."
+      },
+      {
+        "question": "Gừng bóc vỏ sẵn hay để nguyên vỏ bảo quản tốt hơn?",
+        "answer": "Để nguyên vỏ bảo quản tốt hơn gấp nhiều lần vì lớp vỏ bần mỏng ngăn mất nước và nấm mốc. Chỉ gọt vỏ ngay trước khi chế biến."
+      }
+    ],
+    "monetization_tips": [
+      "Nông hộ trồng hành tỏi vùng Kinh Môn, Lý Sơn, Vĩnh Châu đầu tư giàn sấy đối lưu nhẹ 35–38°C kết hợp kho khô RH 65% giúp giữ giá bán vào mùa nghịch tăng 40–60%."
+    ],
+    "tags": [
+      "Bảo quản hành tỏi",
+      "Gừng nghệ tươi",
+      "Chống nồm ẩm",
+      "UC Davis",
+      "An toàn Botulinum"
+    ]
+  },
+  {
+    "id": "pres-08",
+    "slug": "bao-quan-bi-do-bi-dao-bau-gia-nguyen-trai",
+    "common_name": "Bảo Quản Bí Đỏ, Bí Đao, Bầu Già Nguyên Trái 4–6 Tháng Không Cần Tủ Lạnh",
+    "common_name_en": "Storing Whole Winter Squash, Wax Gourd & Mature Gourds 4–6 Months Without Refrigeration",
+    "scientific_name": "Cucurbita moschata · Benincasa hispida (Ambient Post-Harvest)",
+    "aliases": [
+      "Bảo quản bí đỏ nguyên quả",
+      "Trữ bí đao già phấn trắng",
+      "Giữ bí không bị thối cuống"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Winter_squash_-_kabocha.jpg/960px-Winter_squash_-_kabocha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "0698cc0a57354afdb3f064918fa2270e14171f1a3924e13d7735d8bd1251294a",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Bền 4–6 tháng nguyên trái ở nhiệt độ phòng mát",
+    "description": "Bí đỏ (bí ngô) và bí đao già phấn trắng là hai siêu thực phẩm trữ dài ngày tự nhiên bậc nhất của vườn nhà Việt Nam. Áp dụng đúng kỹ thuật thu hái chừa cuống 3–5cm, giữ nguyên lớp phấn sáp tự nhiên và hong vỏ 10 ngày theo UC Davis & FAO giúp quả bền 4–6 tháng mà không tốn một kWh điện nào.",
+    "description_en": "Mature winter squash (Cucurbita moschata) and wax gourd (Benincasa hispida) are premier zero-electricity storage crops. Following UC Davis & FAO protocols—leaving a 3–5 cm stem, preserving natural epicuticular wax, and curing 10 days—keeps whole fruits sound for 4–6 months.",
+    "quick_answer": "Chọn quả thật già (bấm móng tay không lún vỏ, bí đao phủ lớp phấn trắng dày), cắt chừa cuống dài 3–5cm, hong nơi thoáng 24–28°C trong 7–10 ngày rồi kê lên kệ gỗ khô 12–20°C (độ ẩm 55–70% RH) sẽ giữ bền 4–6 tháng không cần tủ lạnh.",
+    "seasonality": {
+      "north": "Bí đỏ và bí đao thu vụ Thu–Đông có thể xếp gác bếp hoặc kệ gỗ khô dùng trọn mùa đông đến tận tháng 3–4 năm sau.",
+      "central": "Rất thích hợp làm kho dự trữ thực phẩm mùa mưa bão tháng 9–11 khi rau xanh khan hiếm.",
+      "south": "Đặt quả trên kệ thoáng có gió đối lưu, tránh xếp chồng đè nặng lên nhau để không gây dập vỏ sinh mốc.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không đặt bí nguyên trái xuống nền gạch ẩm lạnh và không bao giờ nhấc quả bằng cuống vì gãy cuống sẽ tạo cửa ngõ cho nấm thối đen xâm nhập lõi quả."
+    },
+    "botanical_details": {
+      "family": "Họ Bầu Bí Vỏ Cứng (Cucurbitaceae — Winter Squash & Wax Gourd)",
+      "native_range": "Vườn nhà, sân thượng & nông hộ trồng bí khắp 3 miền Việt Nam",
+      "active_compounds": [
+        "Beta-carotene (tăng dần khi trữ bí đỏ)",
+        "Lớp sáp phấn trắng (Epicuticular wax ở bí đao)",
+        "Chất xơ hòa tan"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Winter Squash & Pumpkin: Recommendations for Maintaining Postharvest Quality",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Post-harvest handling of cucurbits and winter squash",
+        "organization": "FAO"
+      },
+      {
+        "title": "Kỹ thuật thu hoạch và bảo quản bí đao phấn, bí đỏ quy mô nông hộ",
+        "organization": "VIAEP"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-06",
+      "pres-09",
+      "pres-10"
+    ],
+    "preservation_spec": {
+      "method_type": "ambient_curing",
+      "optimal_temp_c": "12–16°C (lý tưởng) | 18–25°C (nhiệt độ phòng thoáng mát vẫn bền 3–4 tháng)",
+      "optimal_rh_percent": "55–70% RH (khô thoáng)",
+      "shelf_life_range": "4–6 tháng nguyên trái (bí đao phấn có thể tới 8 tháng)",
+      "shelf_life_range_en": "4–6 months whole (wax gourd up to 8 months)",
+      "ethylene_profile": "sensitive",
+      "chilling_injury_temp_c": "Bí đỏ & bí đao bị tổn thương lạnh và nhanh thối rữa nếu trữ nguyên trái dưới 10°C",
+      "food_safety_warning": "Bí đã bổ miếng bắt buộc moi sạch ruột hạt, bọc màng thực phẩm cất ngăn mát 2–4°C và dùng trong 4–5 ngày; bỏ ngay nếu thấy có mùi chua hoặc nhớt trắng trên mặt cắt.",
+      "food_safety_warning_en": "Once cut, scoop out seeds, wrap tightly, refrigerate at 2–4°C, and consume within 4–5 days; discard if slimy or sour."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Thu hái đúng độ già sinh lý & chừa cuống 3–5cm",
+        "instruction": "Chỉ hái khi vỏ cứng chắc (móng tay không bấm vào được), cuống bắt đầu hóa gỗ và bí đao phủ phấn trắng. Dùng kéo sắc cắt chừa cuống 3–5cm; tuyệt đối không cầm cuống xách quả."
+      },
+      {
+        "step": 2,
+        "title": "Lau khô nhẹ — giữ nguyên lớp phấn tự nhiên",
+        "instruction": "Không cọ rửa bí đao vì lớp phấn sáp trắng là áo giáp chống mất nước và nấm mốc tự nhiên. Với bí đỏ, có thể lau nhẹ bằng khăn thấm giấm pha loãng 1:10 rồi lau thật khô."
+      },
+      {
+        "step": 3,
+        "title": "Hong liền vỏ (Curing) 7–10 ngày",
+        "instruction": "Đặt quả nơi thoáng ấm 24–28°C tránh nắng gắt trong 7–10 ngày để đầu cuống khô se hoàn toàn và vỏ dày cứng hơn."
+      },
+      {
+        "step": 4,
+        "title": "Xếp đơn tầng trên kệ gỗ khô & đảo mặt định kỳ",
+        "instruction": "Xếp mỗi quả cách nhau 2–3cm trên kệ gỗ/thùng carton có lót rơm khô (không chạm nền gạch ẩm), cách xa táo/chuối và xoay mặt quả 1 tháng/lần."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao quả bí bị rụng cuống lại nhanh hỏng dù vỏ ngoài còn nguyên?",
+        "answer": "Vết gãy sát đầu cuống là mô xốp hở không có lớp sáp bảo vệ, nấm mốc dễ xuyên thẳng vào khoang ruột. Quả bị gãy cuống nên ưu tiên chế biến trong 1–2 tuần."
+      },
+      {
+        "question": "Bí đỏ để lâu có bị mất chất dinh dưỡng không?",
+        "answer": "Ngược lại, theo nghiên cứu sau thu hoạch, hàm lượng tinh bột trong bí đỏ tiếp tục chuyển hóa thành đường và nồng độ Beta-carotene (tiền Vitamin A) còn tăng nhẹ trong 1–2 tháng đầu trữ."
+      },
+      {
+        "question": "Bí đỏ mua về đã cắt nửa quả thì bảo quản thế nào?",
+        "answer": "Moi sạch hạt và xơ ruột (phần dễ lên men nhất), dùng khăn giấy thấm khô mặt cắt, bọc kín cất ngăn mát 2–4°C dùng trong 4–5 ngày hoặc cắt miếng cấp đông dùng 6 tháng."
+      }
+    ],
+    "monetization_tips": [
+      "Nông hộ trồng bí đao phấn Bắc Kạn/Đồng Tháp và bí đỏ hồ lô nếu thu hái giữ cuống + bảo quản gác thoáng có thể bán rải vụ vào mùa giáp hạt với giá gấp 1.5–2 lần."
+    ],
+    "tags": [
+      "Bảo quản bí đỏ",
+      "Bí đao phấn",
+      "Trữ không tủ lạnh",
+      "UC Davis",
+      "FAO"
+    ]
+  },
+  {
+    "id": "pres-09",
+    "slug": "ky-thuat-chon-cat-am-giu-tuoi-ca-rot-cu-cai",
+    "common_name": "Kỹ Thuật Chôn Cát Ẩm Giữ Tươi Cà Rốt, Củ Cải, Gừng Tươi Không Tốn Điện",
+    "common_name_en": "Damp Sand Clamp Storage for Carrots, Radishes & Ginger Without Electricity",
+    "scientific_name": "Daucus carota · Raphanus sativus (Ecological Sand Storage)",
+    "aliases": [
+      "Chôn cát giữ tươi cà rốt",
+      "Bảo quản củ cải không xốp",
+      "Bảo quản sinh thái không điện"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Big_and_fresh_carrots_01.jpg/960px-Big_and_fresh_carrots_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "0b2c51602022a77cd3e820c20dff8b84e85817f2f0835242abe335f4fdc16341",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Giữ tươi giòn 4–8 tuần không tốn điện",
+    "description": "Phương pháp sinh thái cổ truyền được FAO công nhận cho vùng nông thôn và vườn đô thị: cắt sát lá ngọn rồi vùi cà rốt, củ cải trắng, củ dền, gừng tươi trong thùng cát sạch hơi ẩm. Lớp cát đóng vai trò đệm ẩm 90–95% RH, ngăn bay hơi nước, chống thâm vỏ và hạn chế tiếp xúc khí Ethylene.",
+    "description_en": "An FAO-recognized zero-energy ecological storage technique: trim tops cleanly and bury carrots, daikon radishes, beets, or ginger in slightly damp clean sand. Sand buffers humidity at 90–95% RH, prevents shriveling and pithiness, and blocks ethylene exposure.",
+    "quick_answer": "Cắt bỏ phần lá ngọn (chừa 1–2cm cuống), không rửa sạch đất mà chỉ phủi khô, rồi xếp từng lớp cà rốt/củ cải/gừng không chạm nhau trong thùng cát xây dựng đã rửa sạch phơi khô và phun ẩm nhẹ (bóp không ra nước), đặt nơi râm mát giữ tươi 4–8 tuần.",
+    "seasonality": {
+      "north": "Mùa đông-xuân nhiệt độ 12–20°C là thời điểm lý tưởng nhất để chôn cát cà rốt, củ cải, su hào tươi giòn tới 2 tháng.",
+      "central": "Đặt thùng cát dưới gầm cầu thang hoặc góc mát kín gió; kiểm tra độ ẩm cát mỗi 10 ngày.",
+      "south": "Nhiệt độ cao hơn nên phù hợp nhất cho gừng, nghệ, riềng tươi (giữ 6–8 tuần) và cà rốt/củ cải ngắn ngày (2–3 tuần).",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Cát quá ướt (vắt ra nước) sẽ gây thiếu khí và thối nhũn toàn bộ củ trong vài ngày; chỉ dùng cát sạch đã rửa mặn và phơi nắng khử khuẩn."
+    },
+    "botanical_details": {
+      "family": "Bảo Quản Sinh Thái Nhóm Củ Rễ (Root Crop Clamp Storage)",
+      "native_range": "Kỹ thuật truyền thống bền vững cho hộ gia đình & vườn sinh thái",
+      "active_compounds": [
+        "Beta-carotene (Cà rốt)",
+        "Glucosinolate (Củ cải)",
+        "Duy trì áp suất trương tế bào (Turgor pressure)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Storage and processing of roots and tubers in the tropics (Sand & Sawdust Clamp Storage)",
+        "organization": "FAO (1998)"
+      },
+      {
+        "title": "Carrots & Root Vegetables: Maintaining High Humidity",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Kỹ thuật bảo quản củ giống và nông sản vùng cao bằng cát ẩm",
+        "organization": "Trung tâm Khuyến nông Quốc gia"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-06",
+      "pres-07",
+      "pres-08"
+    ],
+    "preservation_spec": {
+      "method_type": "ambient_curing",
+      "optimal_temp_c": "0–5°C (tủ lạnh) | 12–20°C (thùng cát mát không điện)",
+      "optimal_rh_percent": "90–95% RH (cát ẩm tơi, bóp không rỉ nước)",
+      "shelf_life_range": "4–8 tuần (nhiệt độ mát) | 2–3 tháng (mùa đông miền Bắc)",
+      "shelf_life_range_en": "4–8 weeks (cool ambient) | 2–3 months (northern winter)",
+      "ethylene_profile": "sensitive",
+      "chilling_injury_temp_c": "Cà rốt và củ cải chịu lạnh tốt (0–2°C); riêng gừng/nghệ nhạy lạnh dưới 12°C",
+      "food_safety_warning": "Bắt buộc dùng cát xây dựng sạch đã rửa trôi bùn mặn và phơi nắng khử trùng (không dùng cát biển mặn hay cát có phân động vật); rửa thật sạch củ dưới vòi nước trước khi nấu.",
+      "food_safety_warning_en": "Use only washed, sun-sanitized river/builder sand (never salty beach sand or pet-contaminated sand); scrub roots thoroughly under running water before cooking."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Cắt sát phần lá ngọn để chặn thoát nước",
+        "instruction": "Dùng dao sắc cắt bỏ lá xanh chừa lại khoảng 1–2cm cổ củ. Để nguyên lá sẽ hút ngược nước từ củ khiến cà rốt, củ cải héo mềm chỉ sau 2 ngày."
+      },
+      {
+        "step": 2,
+        "title": "Chuẩn bị cát sạch đạt độ ẩm chuẩn",
+        "instruction": "Rửa sạch cát sông, phơi nắng khô hoàn toàn rồi trộn phun sương nước sạch sao cho khi nắm chặt cát hơi kết khối nhẹ nhưng không rỉ một giọt nước nào."
+      },
+      {
+        "step": 3,
+        "title": "Xếp lớp xen kẽ không để củ chạm nhau",
+        "instruction": "Rải lớp cát đáy 5cm vào thùng xốp/nhựa có đục vài lỗ thoát khí nhỏ, xếp một lớp củ nằm ngang cách nhau 2–3cm rồi phủ kín 4–5cm cát. Lặp lại cho đến đầy."
+      },
+      {
+        "step": 4,
+        "title": "Đặt góc mát & rút dần khi sử dụng",
+        "instruction": "Đặt thùng ở nơi râm mát nhất trong nhà; khi cần dùng thì đào lấy củ ở lớp trên và phủ cát lại kín bề mặt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nếu không có cát, có thể thay bằng mùn cưa khô hoặc xơ dừa không?",
+        "answer": "Có thể dùng mùn cưa gỗ tự nhiên không tẩm hóa chất hoặc xơ dừa đã xử lý chát phun ẩm nhẹ theo đúng nguyên tắc tương tự."
+      },
+      {
+        "question": "Có nên rửa sạch cà rốt trước khi vùi cát không?",
+        "answer": "Không nên rửa nếu củ mới đào ở vườn nhà; chỉ phủi sạch đất vón cục. Nếu mua siêu thị đã rửa sẵn, hãy để khô ráo vỏ ngoài hoàn toàn rồi mới vùi cát."
+      },
+      {
+        "question": "Trữ cà rốt trong tủ lạnh có cách nào thay thế chôn cát không?",
+        "answer": "Có: cắt bỏ lá ngọn, cho cà rốt vào hộp kín chứa nước sạch ngập củ ở ngăn mát 2–4°C và thay nước 3 ngày/lần (giữ giòn 2–3 tuần)."
+      }
+    ],
+    "monetization_tips": [
+      "Nhà vườn trồng gừng trâu, nghệ nếp và cà rốt hữu cơ áp dụng kho cát ẩm kết hợp thông gió giúp duy trì nguồn cung củ tươi quanh mùa khô mà không tốn chi phí điện kho lạnh."
+    ],
+    "tags": [
+      "Chôn cát ẩm",
+      "Cà rốt tươi lâu",
+      "Củ cải",
+      "Không tốn điện",
+      "FAO"
+    ]
+  },
+  {
+    "id": "pres-10",
+    "slug": "bao-quan-hat-dau-ngo-hat-giong-chong-mot",
+    "common_name": "Bảo Quản Hạt Đậu, Ngô, Hạt Giống Khô Chống Mọt Tự Nhiên (Độ Ẩm < 12%)",
+    "common_name_en": "Hermetic & Natural Weevil-Free Storage for Dry Beans, Corn & Seeds (< 12% Moisture)",
+    "scientific_name": "Vigna radiata · Zea mays · Hermetic Grain & Seed Storage (FAO)",
+    "aliases": [
+      "Bảo quản đậu xanh đậu đen chống mọt",
+      "Bảo quản hạt giống tại nhà",
+      "Phòng nấm mốc Aflatoxin"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mung_beans_raw.jpg/960px-Mung_beans_raw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "8a2beb3f3baf4237d5efdcb748b4089a3abe03f0f7ae7c90dd1bc200d3b7efad",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Bền 12–24 tháng không mọt, không mốc",
+    "description": "Mọt đậu (Callosobruchus) và nấm mốc sinh độc tố Aflatoxin (Aspergillus flavus) là hai mối đe dọa lớn nhất với hạt đậu, lạc, ngô và hạt giống dự trữ tại Việt Nam. Áp dụng nguyên lý hạ ẩm chuẩn < 12%, cấp đông diệt trứng mọt 48 giờ và đóng kín kỵ khí (Hermetic Storage) theo FAO/IRRI giúp hạt sạch mọt 1–2 năm hoàn toàn không hóa chất.",
+    "description_en": "Bean weevils (Callosobruchus) and Aflatoxin-producing molds (Aspergillus flavus) are the top threats to stored legumes, peanuts, corn, and garden seeds in humid tropics. Combine drying below 12% moisture, a 48-hour freeze-kill cycle, and FAO/IRRI hermetic sealing for 1–2 years of chemical-free storage.",
+    "quick_answer": "Phơi khô hạt đạt độ ẩm < 12% (cắn nghe giòn tách, không dính răng), cấp đông -18°C trong 48–72 giờ (với hạt ăn, không dùng cho hạt giống ẩm) để diệt sạch trứng mọt ẩn, để về nhiệt độ phòng trong túi kín rồi trữ trong hũ thủy tinh nắp gioăng kín khí cùng vài lá nguyệt quế/ớt khô.",
+    "seasonality": {
+      "north": "Mùa nồm tháng 2–4 hạt rất nhanh hút ẩm trở lại; bắt buộc dùng hũ nắp gioăng kín hoặc túi zip khóa đôi có gói hút ẩm silicagel thực phẩm.",
+      "central": "Nắng mùa hè rất thuận lợi phơi hạt đậu, lạc; lưu ý để hạt nguội hẳn trong bóng râm 2 giờ trước khi đóng hũ để tránh đọng hơi nước.",
+      "south": "Độ ẩm mùa mưa cao dễ kích phát nấm mốc Aflatoxin ở đậu phộng và ngô; ưu tiên bảo quản lạc nhân trong hũ kín ở ngăn mát tủ lạnh.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Tuyệt đối không ăn đậu phộng (lạc), hạt ngô hoặc hạt đậu đã có đốm mốc xanh vàng, mùi hôi dầu hoặc vị đắng vì chứa độc tố Aflatoxin gây ung thư gan và KHÔNG bị phá hủy khi đun sôi hay rang chín."
+    },
+    "botanical_details": {
+      "family": "Bảo Quản Hạt Khô & Hạt Giống (Hermetic Grain & Seed Storage)",
+      "native_range": "Áp dụng cho ngũ cốc gia đình, nông hộ & ngân hàng hạt giống vườn nhà",
+      "active_compounds": [
+        "Kiểm soát hoạt độ nước Aw < 0.65",
+        "Nguyên lý kín khí Hermetic làm ngạt mọt",
+        "Phòng ngừa Aflatoxin B1"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Rural structures in the tropics: Design and development (Hermetic Grain Storage)",
+        "organization": "FAO (2011)"
+      },
+      {
+        "title": "Hermetic Storage Systems for Seed and Grain",
+        "organization": "IRRI"
+      },
+      {
+        "title": "Code of Practice for the Prevention and Reduction of Aflatoxin Contamination in Peanuts & Grains",
+        "organization": "WHO / FAO Codex Alimentarius"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-17",
+      "pres-20",
+      "pres-08"
+    ],
+    "preservation_spec": {
+      "method_type": "drying",
+      "optimal_temp_c": "15–22°C nơi khô tối (hoặc ngăn mát 4°C cho lạc nhân/hạt giống)",
+      "optimal_rh_percent": "Độ ẩm không khí < 60% RH | Độ ẩm hạt < 12% (lạc < 9%)",
+      "shelf_life_range": "12–24 tháng (hạt đậu, ngô, hạt giống đóng kín khí)",
+      "shelf_life_range_en": "12–24 months (hermetically sealed beans, corn, seeds)",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Không bị tổn thương lạnh; riêng hạt giống chỉ cấp đông khi độ ẩm hạt < 8%",
+      "food_safety_warning": "Độc tố nấm mốc Aflatoxin trên đậu phộng, ngô, hạt điều bị mốc cực bền nhiệt (trên 250°C mới phân hủy). Phải loại bỏ hoàn toàn hạt mốc, không rửa phơi lại để ăn.",
+      "food_safety_warning_en": "Aflatoxin in moldy peanuts, corn, or nuts is heat-stable (> 250°C). Discard moldy batches completely—never wash, roast, or salvage them."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sàng lọc hạt vỡ & phơi đạt độ ẩm < 12%",
+        "instruction": "Loại bỏ hạt lép, nứt vỡ và hạt có dấu hiệu mốc. Phơi nắng dịu 2–3 buổi trên mẹt thoáng (không trải trực tiếp lên nền xi măng quá nóng làm chết phôi hạt giống) đến khi hạt cứng giòn."
+      },
+      {
+        "step": 2,
+        "title": "Xử lý diệt trứng mọt ẩn bằng cấp đông 48 giờ",
+        "instruction": "Với đậu ăn (đậu xanh, đậu đen, đậu đỏ, gạo lứt), đóng túi zip kín đặt ngăn đông -18°C trong 48–72 giờ để tiêu diệt 100% trứng và ấu trùng mọt ẩn bên trong hạt."
+      },
+      {
+        "step": 3,
+        "title": "Để cân bằng nhiệt độ trước khi mở túi",
+        "instruction": "Lấy túi hạt từ ngăn đông ra để nguyên đóng kín ở nhiệt độ phòng 4–6 giờ cho hết lạnh rồi mới mở đổ vào hũ, tránh hơi ẩm không khí ngưng tụ làm ướt hạt."
+      },
+      {
+        "step": 4,
+        "title": "Đóng hũ kín khí (Hermetic) kết hợp thảo mộc xua mọt",
+        "instruction": "Đựng trong hũ thủy tinh nắp gioăng cao su hoặc chai nhựa PET khô sạch vặn thật chặt; có thể đặt thêm 2–3 lá nguyệt quế khô hoặc quả ớt khô nguyên trái để xua côn trùng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Cấp đông 48 giờ có làm mất khả năng nảy mầm của hạt giống không?",
+        "answer": "Nếu hạt giống chưa khô kiệt (< 8% ẩm), tinh thể băng có thể làm chết phôi. Do đó hạt giống tự thu chỉ cần phơi râm thật khô, đóng lọ kín kèm gói silicagel và cất ở ngăn mát tủ lạnh 4–8°C là giữ tỷ lệ nảy mầm cao 2–3 năm."
+      },
+      {
+        "question": "Thử độ ẩm hạt dưới 12% tại nhà không có máy đo bằng cách nào?",
+        "answer": "Dùng phép thử muối khô (Salt Jar Test) của IRRI: cho hạt vào lọ thủy tinh khô cùng 1 thìa muối tinh khô, lắc 1 phút rồi để 15 phút; nếu muối bám dính vào thành lọ nghĩa là hạt vẫn ẩm > 15%, cần phơi thêm."
+      },
+      {
+        "question": "Bỏ tép tỏi tươi vào hũ gạo/đậu chống mọt có tốt không?",
+        "answer": "Không nên dùng tỏi tươi vì tỏi tiết ẩm gây mốc cục bộ; nếu dùng thảo mộc xua mọt phải dùng lá nguyệt quế khô, ớt khô hoặc hoa hồi khô hoàn toàn."
+      }
+    ],
+    "monetization_tips": [
+      "Nông hộ bán đậu sạch và hạt giống địa phương áp dụng túi kín khí PICS/SuperGrain hoặc hũ thủy tinh hút chân không giúp bảo hành 100% không mọt, nâng cao uy tín thương hiệu."
+    ],
+    "tags": [
+      "Bảo quản hạt đậu",
+      "Chống mọt tự nhiên",
+      "Hạt giống",
+      "Aflatoxin",
+      "FAO IRRI"
+    ]
+  },
+  {
+    "id": "pres-11",
+    "slug": "dieu-khien-do-chin-bo-chuoi-xoai-du-du",
+    "common_name": "Điều Khiển Độ Chín & Trữ Lạnh Bơ, Chuối, Xoài, Đu Đủ Không Bị Sượng Thâm",
+    "common_name_en": "Ripening Control & Cold Storage for Avocados, Bananas, Mangoes & Papayas",
+    "scientific_name": "Persea americana · Musa spp. · Mangifera indica · Carica papaya",
+    "aliases": [
+      "Ủ chín bơ không bị sượng",
+      "Bảo quản chuối chín không thâm",
+      "Giữ xoài đu đủ tươi lâu"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ripe_mangoes.jpg/960px-Ripe_mangoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "5b16d4708307a69f67470e4ae4fcf5381d132dadb4d4f14a9bec1fa238d58860",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Kéo dài thời gian thưởng thức thêm 5–10 ngày sau khi chín",
+    "description": "Bơ, chuối, xoài, đu đủ đều thuộc nhóm quả hô hấp đột biến (Climacteric) nhạy cảm lạnh dưới 12–13°C. Sai lầm cho quả xanh vào tủ lạnh làm quả bị sượng, đen xơ và không bao giờ chín mềm được nữa. Bài viết chuẩn hóa quy trình 2 giai đoạn của UC Davis & FAO: ủ chín ở nhiệt độ phòng rồi mới phanh chín bằng ngăn mát.",
+    "description_en": "Avocados, bananas, mangoes, and papayas are climacteric tropical fruits highly susceptible to chilling injury below 12–13°C. Refrigerating unripe fruit permanently stalls ripening and causes gray, rubbery flesh. Follow the UC Davis & FAO two-stage protocol: ripen at ambient temperature first, then cold-brake once ripe.",
+    "quick_answer": "Nguyên tắc 2 thì cho quả nhiệt đới: (1) Khi còn xanh cứng, để hoàn toàn ngoài tủ lạnh ở 20–25°C (bọc túi giấy cùng 1 quả chuối chín nếu muốn chín nhanh); (2) Ngay khi bóp nhẹ thấy vừa chín mềm, chuyển vào ngăn mát 4–7°C sẽ phanh chín giữ ngon thêm 4–7 ngày.",
+    "seasonality": {
+      "north": "Mùa đông lạnh 12–15°C bơ và chuối khó chín; nên đặt trong thùng carton lót báo cùng 1 quả táo/chuối chín ở góc bếp ấm.",
+      "central": "Mùa hè nắng nóng > 36°C làm xoài và bơ chín ép và nhanh thối đầu cuống; nên để nơi thoáng mát 24–28°C và ăn sớm.",
+      "south": "Mùa rộ xoài, bơ Đắk Lắk (tháng 4–8) nên chia lô: một nửa để thoáng cho chín trước, một nửa để chỗ mát nhất nhằm rải đều thời gian ăn.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không bao giờ cất bơ xanh, xoài xanh, đu đủ xanh vào ngăn mát 2–4°C; tổn thương lạnh làm đứt gãy enzyme chín, khiến thịt quả sượng cứng và thâm xơ."
+    },
+    "botanical_details": {
+      "family": "Quả Nhiệt Đới Hô Hấp Đột Biến (Climacteric Tropical Fruits)",
+      "native_range": "Trái cây chủ lực tại Việt Nam (Tây Nguyên, ĐBSCL, Đông Nam Bộ)",
+      "active_compounds": [
+        "Đỉnh hô hấp Ethylene (Climacteric peak)",
+        "Enzyme Pectinase (làm mềm thịt quả)",
+        "Chất béo không bão hòa đơn (Bơ)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Avocado, Banana, Mango & Papaya: Maintaining Postharvest Quality",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Post-harvest management of mango and tropical fruits",
+        "organization": "FAO"
+      },
+      {
+        "title": "Quy trình thu hoạch và xử lý sau thu hoạch xoài, thanh long, bơ",
+        "organization": "SOFRI"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-05",
+      "pres-15",
+      "pres-12"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "20–25°C (ủ chín) | 4–7°C (giữ quả đã chín mềm)",
+      "optimal_rh_percent": "85–90% RH",
+      "shelf_life_range": "Chín sau 2–5 ngày ngoài trời + giữ thêm 4–7 ngày trong ngăn mát",
+      "shelf_life_range_en": "Ripen 2–5 days ambient + hold 4–7 days refrigerated once ripe",
+      "ethylene_profile": "high_producer",
+      "chilling_injury_temp_c": "Quả xanh tổn thương lạnh dưới 12–13°C (bơ < 7–10°C, chuối < 13°C, xoài & đu đủ < 12°C)",
+      "food_safety_warning": "Rửa sạch vỏ bơ, xoài, đu đủ dưới vòi nước trước khi bổ để dao không kéo vi khuẩn Salmonella hoặc Listeria từ vỏ ngoài vào phần thịt quả ăn trực tiếp.",
+      "food_safety_warning_en": "Wash intact skins of avocados, mangoes, and papayas under running water before slicing so knives do not transfer surface pathogens onto edible flesh."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Kiểm tra độ chín bằng tay thay vì nhìn màu vỏ",
+        "instruction": "Ấn nhẹ gần đầu cuống (không bóp mạnh thân quả làm bầm dập). Bơ/xoài vừa mềm êm tay là thời điểm chín vàng."
+      },
+      {
+        "step": 2,
+        "title": "Tăng tốc chín bằng túi giấy nâu (không dùng túi nilon)",
+        "instruction": "Cho quả xanh vào túi giấy cùng 1 quả chuối chín hoặc táo; túi giấy giữ khí Ethylene tự nhiên nhưng vẫn thoát hơi ẩm để không mốc cuống."
+      },
+      {
+        "step": 3,
+        "title": "Hãm chín cho chuối bằng cách bọc màng cuống nải",
+        "instruction": "Bọc chặt phần đầu cuống nải chuối bằng màng bọc thực phẩm hoặc giấy bạc để giảm khuếch tán khí Ethylene, giúp chuối chậm chín thêm 2–3 ngày."
+      },
+      {
+        "step": 4,
+        "title": "Phanh chín bằng tủ lạnh đúng thời điểm",
+        "instruction": "Khi bơ, xoài, đu đủ đã chín vừa ăn mà chưa dùng hết, cho ngay vào ngăn mát 4–7°C (tách riêng ngăn rau xanh). Riêng chuối chín vỏ sẽ sạm đen trong tủ lạnh nhưng ruột bên trong vẫn trắng ngọt thêm 4–5 ngày."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bơ đã bổ đôi ăn không hết làm sao giữ không bị thâm đen?",
+        "answer": "Giữ nguyên hạt ở nửa quả còn lại, phết một lớp mỏng nước cốt chanh hoặc dầu ô liu lên bề mặt thịt bơ (ức chế enzyme polyphenol oxidase), ép sát màng bọc thực phẩm rồi cất ngăn mát dùng trong 24–48 giờ."
+      },
+      {
+        "question": "Tại sao chuối bỏ tủ lạnh vỏ bị đen nhưng ruột vẫn ăn được?",
+        "answer": "Nhiệt độ dưới 13°C làm tổn thương tế bào sắc tố ở vỏ chuối gây đen vỏ, nhưng khi chuối đã chín hoàn toàn thì độ lạnh làm chậm quá trình phân hủy thịt quả bên trong."
+      },
+      {
+        "question": "Có nên ủ bơ/xoài trong thùng gạo không?",
+        "answer": "Ủ trong thùng gạo có thể giữ khí Ethylene giúp chín nhanh hơn, nhưng dễ làm gạo bị ẩm và mốc nếu quả có vết thối cuống; dùng túi giấy nâu sạch sẽ và an toàn hơn."
+      }
+    ],
+    "monetization_tips": [
+      "Nhà vườn bán bơ 034, xoài cát Hòa Lộc gửi ship xa nên thu hái ở độ già 80–85%, đóng thùng carton đục lỗ thông gió kèm phiếu hướng dẫn không bỏ tủ lạnh khi quả còn xanh giúp giảm 70% khiếu nại sượng quả."
+    ],
+    "tags": [
+      "Ủ chín bơ",
+      "Bảo quản xoài chuối",
+      "Chilling injury",
+      "UC Davis",
+      "SOFRI"
+    ]
+  },
+  {
+    "id": "pres-12",
+    "slug": "giu-tuoi-ca-chua-dua-leo-ot-chuong-dau-bap",
+    "common_name": "Giữ Tươi Cà Chua, Dưa Leo, Ớt Chuông, Đậu Bắp Đúng Vùng Nhiệt 10–13°C",
+    "common_name_en": "Storing Tomatoes, Cucumbers, Bell Peppers & Okra at Optimal 10–13°C",
+    "scientific_name": "Solanum lycopersicum · Cucumis sativus · Capsicum annuum · Abelmoschus esculentus",
+    "aliases": [
+      "Bảo quản cà chua giữ hương vị",
+      "Dưa leo không bị lõm úng",
+      "Bảo quản đậu bắp ớt chuông"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tomatoes%2C_cucumbers%2C_onions_and_green_peppers.jpg/960px-Tomatoes%2C_cucumbers%2C_onions_and_green_peppers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "7ca4721c286df050d60c38294f5f57b76fe3887933a32e6f0888a78117167420",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Giữ tươi 7–14 ngày giữ trọn vị ngọt giòn",
+    "description": "Nhóm rau ăn quả nhiệt đới (cà chua, dưa leo, ớt chuông, đậu bắp, cà tím) đều chịu tổn thương lạnh dưới 7–10°C: cà chua cất 4°C sẽ mất tới 60% hợp chất thơm dễ bay hơi và bột thịt (nghiên cứu PNAS/UC Davis), còn dưa leo bị lõm vỏ úng nước. Bài viết hướng dẫn cách bảo quản đúng vùng nhiệt 10–13°C ngay trong tủ lạnh gia đình.",
+    "description_en": "Warm-season fruiting vegetables (tomatoes, cucumbers, bell peppers, okra, eggplant) suffer chilling injury below 7–10°C: tomatoes refrigerated at 4°C lose up to 60% of aroma volatiles and turn mealy (UC Davis), while cucumbers pit and waterlog. Learn how to hold them in the 10–13°C zone at home.",
+    "quick_answer": "Để cà chua chín ở nhiệt độ phòng 18–22°C (úp phần cuống xuống dưới) ăn ngon nhất trong 3–5 ngày; chỉ cất tủ lạnh khi đã chín rục. Dưa leo, ớt chuông, đậu bắp bọc khăn giấy khô đặt ở ngăn ấm nhất của tủ lạnh (cánh cửa hoặc kệ trên cùng 8–12°C) và tách xa cà chua/táo phát Ethylene.",
+    "seasonality": {
+      "north": "Mùa đông 15–20°C có thể để cà chua, ớt chuông, dưa leo ngay trên rổ thoáng ngoài bếp tươi rất lâu và thơm ngọt.",
+      "central": "Mùa hè quá nóng > 35°C buộc phải dùng ngăn ấm nhất của tủ lạnh (bọc giấy khô cách nhiệt nhẹ) để tránh quả nhanh héo.",
+      "south": "Đặt dưa leo và đậu bắp trong hộp lót giấy thấm ở ngăn cửa tủ lạnh (8–10°C), dùng trong 5–7 ngày để giữ độ giòn.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không đặt dưa leo, đậu bắp chung ngăn với cà chua chín vì dưa leo cực kỳ nhạy cảm với khí Ethylene từ cà chua, sẽ nhanh bị vàng vỏ và mềm nhũn."
+    },
+    "botanical_details": {
+      "family": "Rau Ăn Quả Nhạy Lạnh (Chilling-Sensitive Fruiting Vegetables)",
+      "native_range": "Nhóm rau quả phổ biến nhất trong bữa ăn gia đình Việt Nam",
+      "active_compounds": [
+        "Lycopene & hợp chất mùi thơm C6 (Cà chua)",
+        "Chất nhầy Pectin (Đậu bắp)",
+        "Vitamin C (Ớt chuông)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Tomato, Cucumber, Bell Pepper & Okra: Postharvest Recommendations",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Chilling-induced tomato flavor loss is associated with altered volatile synthesis",
+        "author": "Zhang, B. et al. (2016)",
+        "organization": "PNAS"
+      },
+      {
+        "title": "Chilling Injury Thresholds for Fruiting Vegetables",
+        "organization": "USDA Agricultural Handbook 66"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-05",
+      "pres-11",
+      "pres-04"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "10–13°C (cà chua chín đỏ, dưa leo, đậu bắp) | 7–10°C (ớt chuông)",
+      "optimal_rh_percent": "90–95% RH",
+      "shelf_life_range": "7–14 ngày (cà chua, ớt chuông) | 5–10 ngày (dưa leo, đậu bắp)",
+      "shelf_life_range_en": "7–14 days (tomatoes, bell peppers) | 5–10 days (cucumbers, okra)",
+      "ethylene_profile": "sensitive",
+      "chilling_injury_temp_c": "Cà chua < 10°C mất hương; dưa leo < 10°C lõm vỏ; đậu bắp & ớt chuông < 7°C thâm đốm",
+      "food_safety_warning": "Cà chua hoặc dưa leo đã cắt lát bắt buộc cất ngăn mát <= 4°C trong hộp kín và tiêu thụ trong 24–48 giờ; không để rau quả đã cắt ở nhiệt độ phòng quá 2 giờ.",
+      "food_safety_warning_en": "Once sliced, tomatoes and cucumbers must be refrigerated at <= 4°C in covered containers and eaten within 24–48 hours (never left out > 2 hours)."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Cà chua: úp cuống xuống dưới ở nhiệt độ phòng",
+        "instruction": "Xếp cà chua đơn lớp ở rổ thoáng nơi râm mát, úp phần sẹo cuống xuống mặt giấy sạch để giảm thoát ẩm và tránh côn trùng xâm nhập. Chỉ đưa vào tủ lạnh khi quả đã chín mềm cần giữ thêm 2–3 ngày."
+      },
+      {
+        "step": 2,
+        "title": "Dưa leo: lau khô & quấn giấy đặt ngăn ấm",
+        "instruction": "Rửa sạch (nếu dính bụi), lau thật khô, quấn từng quả hoặc lót giấy thấm vào túi zip hở nhẹ đặt ở kệ trên cùng hoặc cánh cửa tủ lạnh (vùng 8–12°C)."
+      },
+      {
+        "step": 3,
+        "title": "Đậu bắp: giữ khô tuyệt đối, không rửa trước",
+        "instruction": "Đậu bắp rất dễ thâm đen nếu dính nước và gặp lạnh sâu; để nguyên khô ráo trong túi giấy hoặc hộp lót giấy thấm ở vùng 8–10°C, dùng trong 4–5 ngày."
+      },
+      {
+        "step": 4,
+        "title": "Ớt chuông: bảo quản khô ráo nguyên cuống",
+        "instruction": "Không rửa ớt chuông trước khi cất; đặt trong hộp thoáng lót giấy ở ngăn rau 7–10°C sẽ giữ giòn ngọt tới 10–14 ngày."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Cà chua đã lỡ cất tủ lạnh có phục hồi lại hương vị được không?",
+        "answer": "Để cà chua ra nhiệt độ phòng 24 giờ trước khi ăn giúp phục hồi một phần cấu trúc và mùi thơm, nhưng các gen tổng hợp hương bị ức chế bởi lạnh dưới 5°C không hồi phục hoàn toàn 100%."
+      },
+      {
+        "question": "Vì sao dưa leo cất tủ lạnh hay xuất hiện các vết lõm tròn mềm nước?",
+        "answer": "Đó là triệu chứng điển hình của tổn thương lạnh (chilling injury) khi dưa leo bị đặt ở ngăn lạnh sâu 1–4°C quá 3 ngày."
+      },
+      {
+        "question": "Ớt cay tươi ăn không kịp bảo quản cách nào lâu nhất?",
+        "answer": "Rửa sạch ớt tươi, để thật ráo, bỏ cuống rồi cấp đông nguyên quả trong hộp kín ở -18°C; ớt giữ nguyên độ cay và màu đỏ suốt 6–12 tháng."
+      }
+    ],
+    "monetization_tips": [
+      "Nhà màng trồng dưa leo baby và cà chua bi cần cài đặt kho đệm đóng gói ở 10–12°C thay vì dùng chung kho lạnh 2°C của rau ăn lá."
+    ],
+    "tags": [
+      "Bảo quản cà chua",
+      "Dưa leo giòn lâu",
+      "Đậu bắp",
+      "Ớt chuông",
+      "UC Davis"
+    ]
+  },
+  {
+    "id": "pres-13",
+    "slug": "bao-quan-cam-chanh-buoi-quat-tuoi-mong",
+    "common_name": "Bảo Quản Nhóm Có Múi (Cam, Chanh, Bưởi, Quất) Tươi Mọng 1–3 Tháng",
+    "common_name_en": "Keeping Citrus Fruits (Oranges, Limes, Pomelo, Kumquats) Juicy for 1–3 Months",
+    "scientific_name": "Citrus sinensis · Citrus aurantiifolia · Citrus maxima (Post-Harvest)",
+    "aliases": [
+      "Bảo quản chanh tươi không khô vỏ",
+      "Trữ bưởi diễn bưởi da xanh lâu",
+      "Bảo quản cam tươi"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fresh_Oranges_%28Unsplash%29.jpg/960px-Fresh_Oranges_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "1f0d2f51573145479e1bdbbbdbeace0458999317191abd2d9543bba415b57b09",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Tươi mọng 3–6 tuần (chanh, cam) | 2–4 tháng (bưởi Diễn, bưởi da xanh)",
+    "description": "Cam, chanh, bưởi, quất là nhóm quả không hô hấp đột biến (Non-Climacteric) có lớp vỏ giàu tinh dầu bảo vệ rất tốt. Chỉ cần thu hái giữ nguyên đài quả, xử lý khô cuống và kiểm soát mất nước đúng chuẩn UC Davis & VIAEP, bưởi có thể trữ 2–4 tháng xuống nước càng ngọt, còn chanh tươi mọng 4–6 tuần không bị khô cứng vỏ.",
+    "description_en": "Citrus fruits (oranges, limes, pomelos, kumquats) are non-climacteric with protective oil-rich rinds. Keeping the calyx intact, sealing dry stems, and preventing desiccation per UC Davis & VIAEP lets pomelos cure sweeter for 2–4 months and limes stay juicy for 4–6 weeks.",
+    "quick_answer": "Thu hái hoặc chọn quả còn nguyên đài cuống, vỏ không dập xước. Bưởi Diễn/bưởi da xanh chấm chút vôi tôi (Ca(OH)₂) vào vết cắt cuống rồi xếp kệ thoáng nơi mát giữ được 2–4 tháng. Chanh, cam, quất lau thật khô, bọc giấy ăn cho vào hộp/túi zip đục 2 lỗ kim ở ngăn mát 6–10°C tươi mọng 4–6 tuần.",
+    "seasonality": {
+      "north": "Bưởi Diễn thu tháng 11–12 âm lịch trữ nơi khô mát (xuống nước) 1–3 tháng đến Tết và ra Giêng có vị ngọt sắc, ráo tép ngon nhất.",
+      "central": "Mùa nắng nóng cần tránh để cam chanh ngoài bếp quá 5 ngày vì vỏ nhanh teo khô; ưu tiên bọc kín thoáng khí trong ngăn mát.",
+      "south": "Chanh không hạt và bưởi da xanh thu quanh năm; lưu ý không cất chanh xuống dưới 5°C quá lâu để tránh rỗ vỏ (chilling pitting).",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Một quả cam/chanh bị mốc xanh lục (Penicillium digitatum) phát tán hàng triệu bào tử cực nhanh; cần kiểm tra định kỳ 1 tuần/lần và cách ly ngay quả có đốm mềm."
+    },
+    "botanical_details": {
+      "family": "Họ Cam Chanh (Rutaceae — Non-Climacteric Citrus)",
+      "native_range": "Đặc sản 3 miền Việt Nam (Cam Vinh, Bưởi Diễn, Bưởi Da Xanh, Chanh không hạt)",
+      "active_compounds": [
+        "Vitamin C & Axit Citric",
+        "Limonene (tinh dầu vỏ chống khuẩn tự nhiên)",
+        "Flavonoid Hesperidin"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Citrus (Orange, Lime, Grapefruit/Pomelo): Postharvest Quality",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Kỹ thuật bảo quản bưởi Diễn và cam quýt tươi dài ngày không hóa chất độc hại",
+        "organization": "VIAEP"
+      },
+      {
+        "title": "Quy trình thu hoạch giữ đài và bao gói bưởi da xanh xuất khẩu",
+        "organization": "SOFRI"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-14",
+      "pres-15",
+      "fruit-03"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "6–10°C (cam, chanh, quất) | 12–16°C (bưởi nguyên quả)",
+      "optimal_rh_percent": "85–90% RH",
+      "shelf_life_range": "4–6 tuần (chanh, cam) | 2–4 tháng (bưởi Diễn, bưởi da xanh)",
+      "shelf_life_range_en": "4–6 weeks (limes, oranges) | 2–4 months (pomelos)",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Chanh và bưởi dễ bị rỗ đốm nâu vỏ (pitting) nếu trữ sâu dưới 5–7°C kéo dài",
+      "food_safety_warning": "Rửa sạch vỏ cam, chanh, quất bằng nước ấm nhẹ hoặc muối loãng trước khi vắt hoặc bào vỏ vì vỏ có múi dễ bám bụi và nấm mốc bề mặt.",
+      "food_safety_warning_en": "Wash citrus rinds thoroughly under running water before slicing, juicing, or zesting to remove surface dust and mold spores."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn quả nguyên đài, không dập vết tinh dầu",
+        "instruction": "Khi cắt tại vườn, dùng kéo cắt 2 lần (lần 2 sát đài quả) để cuống nhọn không chọc thủng vỏ các quả khác trong giỏ."
+      },
+      {
+        "step": 2,
+        "title": "Xử lý chống thối cuống cho bưởi trữ dài ngày",
+        "instruction": "Lau sạch vỏ bưởi bằng khăn khô, chấm nhẹ một lớp vôi tôi sạch vào mặt cắt cuống (tạo môi trường kiềm ngăn nấm thối cuống Diplodia), để nơi thoáng 2–3 ngày cho ráo vỏ."
+      },
+      {
+        "step": 3,
+        "title": "Bọc giấy hoặc túi lưới thoáng cho bưởi",
+        "instruction": "Bọc từng quả bưởi bằng giấy báo sạch hoặc màng thực phẩm thoáng khí, xếp lên kệ gỗ nơi khô mát (hoặc vùi cát khô) để bưởi xuống nước ngọt đậm 2–4 tháng."
+      },
+      {
+        "step": 4,
+        "title": "Giữ chanh, cam, quất mọng nước trong tủ lạnh",
+        "instruction": "Lau thật khô từng quả chanh/cam, quấn riêng hoặc lót giấy thấm vào hộp kín có 2 lỗ kim nhỏ rồi đặt ở ngăn rau 6–10°C. Cách này giữ chanh xanh tươi 4–6 tuần không khô vỏ."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Bưởi Diễn để càng lâu vỏ càng nhăn có phải bị hỏng không?",
+        "answer": "Không. Hiện tượng vỏ bưởi hơi héo xuống nước là quá trình giảm ẩm vỏ tự nhiên giúp múi bưởi bên trong ráo tép, giảm vị the và tăng độ ngọt đậm đà."
+      },
+      {
+        "question": "Chanh tươi mua nhiều quá có thể vắt nước cốt cấp đông không?",
+        "answer": "Rất tốt. Vắt nước cốt chanh lọc bỏ hạt, rót vào khay đá viên cấp đông -18°C rồi trút vào túi zip; mỗi lần nấu chỉ cần lấy 1–2 viên, giữ trọn Vitamin C và hương thơm suốt 4–6 tháng."
+      },
+      {
+        "question": "Có nên ngâm chanh ngập nước trong hộp cất tủ lạnh như mẹo trên mạng không?",
+        "answer": "Ngâm ngập nước giữ vỏ chanh căng được 2–3 tuần nhưng phải thay nước sạch mỗi 3–4 ngày để tránh vi khuẩn; phương pháp lau khô bọc giấy trong hộp kín an toàn vi sinh hơn và giữ được 4–6 tuần."
+      }
+    ],
+    "monetization_tips": [
+      "Nhà vườn bưởi Diễn và cam đặc sản áp dụng cắt sát đài + chấm vôi cuống + bọc túi lưới xốp có thể kéo dài mùa bán qua Tết Nguyên Đán với tỷ lệ hao hụt dưới 5%."
+    ],
+    "tags": [
+      "Bảo quản bưởi",
+      "Chanh tươi lâu",
+      "Cam quýt",
+      "UC Davis",
+      "VIAEP"
+    ]
+  },
+  {
+    "id": "pres-14",
+    "slug": "bao-quan-dau-tay-nho-vai-nhan-oi-chong-moc",
+    "common_name": "Bảo Quản Dâu Tây, Nho, Nhãn, Vải, Ổi, Mận Chống Nấm Mốc Nhanh",
+    "common_name_en": "Preventing Rapid Mold on Strawberries, Grapes, Lychees, Longans & Guavas",
+    "scientific_name": "Fragaria × ananassa · Vitis vinifera · Litchi chinensis · Dimocarpus longan",
+    "aliases": [
+      "Bảo quản dâu tây không mốc",
+      "Giữ vải nhãn tươi đỏ vỏ",
+      "Rửa giấm loãng quả mọng"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Delicious_fresh_strawberries_%284735910403%29.jpg/960px-Delicious_fresh_strawberries_%284735910403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "28a2843e5f857219d8551c87ba09a86a51327104e20db3abc27ba2a6ae9e2126",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "container_suitable": true,
+    "growth_time": "Giữ tươi 5–7 ngày (dâu tây) | 10–14 ngày (nho, vải, nhãn, ổi)",
+    "description": "Dâu tây, nho, vải thiều, nhãn lồng và mận có vỏ rất mỏng, giàu đường nên nấm mốc xám (Botrytis cinerea) và hiện tượng thâm nâu vỏ vải (Pericarp browning) diễn ra chỉ sau 24–48 giờ. Áp dụng kỹ thuật nhặt quả dập, tắm giấm trắng loãng 1:3 làm khô hoàn toàn và xếp đơn tầng ở 0–2°C theo UC Davis & USDA giúp kéo dài độ tươi gấp 2–3 lần.",
+    "description_en": "Thin-skinned, sugar-rich fruits (strawberries, grapes, lychees, longans, plums) succumb to gray mold (Botrytis cinerea) and lychee pericarp browning within 24–48 hours. Use UC Davis & USDA protocols: cull bruised berries, optional 1:3 vinegar-water rinse with thorough drying, and single-layer storage at 0–2°C.",
+    "quick_answer": "Nhặt bỏ ngay quả dập nát trước khi cất. Với dâu tây, nếu muốn giữ 5–7 ngày có thể nhúng nhanh dung dịch giấm trắng : nước sạch (tỷ lệ 1:3) trong 60 giây, tráng nhẹ rồi hong khô 100% trên khăn sạch, xếp 1 lớp trong hộp lót giấy thấm ở 0–2°C. Vải, nhãn cắt chừa cuống 1cm bọc giấy ẩm trong túi kín ở 2–4°C giữ đỏ vỏ 10–14 ngày.",
+    "seasonality": {
+      "north": "Mùa vải thiều (tháng 5–6), mận hậu Mộc Châu, nhãn lồng Hưng Yên rơi đúng cao điểm nắng nóng 38°C — bắt buộc làm mát ngay sau khi mua.",
+      "central": "Dâu tây Đà Lạt và nho Ninh Thuận vận chuyển xa cần mở hộp kiểm tra loại bỏ quả dập ngay khi nhận hàng.",
+      "south": "Ổi lê, ổi nữ hoàng dễ bị tổn thương lạnh dưới 8°C nên để ở ngăn ấm hơn (8–10°C) thay vì ngăn sát dàn lạnh.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Nếu thấy bất kỳ quả dâu tây hoặc nho nào đã mọc sợi nấm mốc trắng/xám, phải loại bỏ quả đó và các quả tiếp xúc trực tiếp, đồng thời rửa hộp sạch vì bào tử Botrytis lan cực nhanh."
+    },
+    "botanical_details": {
+      "family": "Quả Mọng & Quả Vỏ Mỏng Nhạy Nấm Mốc (Berries & Thin-Skinned Fruits)",
+      "native_range": "Đặc sản quả mọng & quả mùa hè Việt Nam (Đà Lạt, Bắc Giang, Sơn La, Ninh Thuận)",
+      "active_compounds": [
+        "Anthocyanin (sắc tố đỏ vỏ vải, dâu tây)",
+        "Polyphenol Oxidase (gây thâm vỏ vải khi mất ẩm)",
+        "Vitamin C (Ổi)"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Strawberry, Table Grape, Lychee & Guava: Postharvest Quality",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Postharvest physiology and handling of lychee and longan",
+        "organization": "FAO"
+      },
+      {
+        "title": "Fresh Berries and Grapes Storage",
+        "organization": "USDA FoodKeeper"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-13",
+      "pres-19",
+      "fruit-11"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "0–2°C (dâu tây, nho, vải, nhãn, mận) | 8–10°C (ổi)",
+      "optimal_rh_percent": "90–95% RH (bề mặt khô ráo, không đọng giọt)",
+      "shelf_life_range": "5–7 ngày (dâu tây) | 10–14 ngày (nho, vải, nhãn, ổi)",
+      "shelf_life_range_en": "5–7 days (strawberries) | 10–14 days (grapes, lychees, longans, guavas)",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Dâu, nho, vải, nhãn chịu lạnh tốt (0–2°C); ổi tổn thương lạnh dưới 8°C",
+      "food_safety_warning": "Không cắt bỏ cuống xanh dâu tây trước khi rửa để tránh nước và vi sinh vật thấm vào lõi quả; rửa sạch dưới vòi nước lạnh ngay trước khi ăn.",
+      "food_safety_warning_en": "Leave green strawberry caps intact while rinsing so water and microbes do not enter the fruit core; rinse under cold running water right before eating."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Phân loại khắt khe — bỏ quả dập ngay lập tức",
+        "instruction": "Đổ nhẹ dâu tây, nho, vải ra khay phẳng; nhặt bỏ mọi quả nứt vỏ, mềm nhũn hoặc có đốm mốc để ăn trước hoặc loại bỏ."
+      },
+      {
+        "step": 2,
+        "title": "Rửa giấm loãng 1:3 & làm khô 100% (cho dâu tây, quả mọng)",
+        "instruction": "Ngâm nhanh 60 giây trong 1 phần giấm trắng + 3 phần nước sạch (giúp hạ pH bề mặt diệt bào tử nấm mốc), tráng sơ nước lọc rồi trải lên khăn sạch hong quạt cho khô hoàn toàn giọt nước."
+      },
+      {
+        "step": 3,
+        "title": "Xếp đơn tầng lót giấy thấm ở 0–2°C",
+        "instruction": "Xếp dâu tây 1 lớp (không chồng đè) trong hộp rộng lót khăn giấy, đậy nắp hở nhẹ 1 góc để hơi ẩm thoát ra, cất ngăn lạnh sâu 0–2°C."
+      },
+      {
+        "step": 4,
+        "title": "Giữ vỏ vải thiều và nhãn không thâm nâu",
+        "instruction": "Dùng kéo cắt từng quả chừa cuống 0.5–1cm (không bứt rách vỏ), xếp vào hộp có lót 1 lớp giấy hơi ẩm (vắt kiệt) đậy kín cất 2–4°C giúp chặn mất nước gây thâm vỏ suốt 10–14 ngày."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Rửa dâu tây bằng giấm loãng có bị mùi chua giấm không?",
+        "answer": "Không. Sau khi ngâm 60 giây ở tỷ lệ 1:3, chỉ cần tráng nhanh qua nước lọc sạch và hong thật khô, hoàn toàn không còn mùi giấm."
+      },
+      {
+        "question": "Nho tươi mua về có nên rửa sạch lớp phấn trắng rồi mới cất tủ lạnh không?",
+        "answer": "Không nên rửa trước. Lớp phấn trắng tự nhiên trên vỏ nho là màng sáp bảo vệ chống mất nước và nấm mốc; hãy để nguyên cuống khô trong túi đục lỗ ở 0–2°C và chỉ rửa sát lúc ăn."
+      },
+      {
+        "question": "Vì sao vải thiều để ngoài 1 ngày là vỏ chuyển sang màu nâu xỉn?",
+        "answer": "Vỏ vải mất nước rất nhanh làm tế bào vỏ vỡ và enzyme polyphenol oxidase oxy hóa sắc tố đỏ anthocyanin thành màu nâu. Giữ ẩm cao 90–95% trong hộp kín ở 2–4°C sẽ giữ vỏ đỏ tươi."
+      }
+    ],
+    "monetization_tips": [
+      "Nhà vườn dâu tây Đà Lạt và vải thiều Bắc Giang đóng hộp vỏ sò thoáng khí (clamshell) kết hợp làm mát cưỡng bức (forced-air cooling) xuống 2°C trong 2 giờ đầu giảm hao hụt tới 80%."
+    ],
+    "tags": [
+      "Bảo quản dâu tây",
+      "Vải thiều đỏ vỏ",
+      "Chống mốc Botrytis",
+      "Nho tươi",
+      "UC Davis"
+    ]
+  },
+  {
+    "id": "pres-15",
+    "slug": "xu-ly-nuoc-nong-hot-water-treatment-trai-cay",
+    "common_name": "Xử Lý Nước Nóng (Hot Water Treatment) 50–55°C Diệt Nấm Thán Thư Sau Thu Hoạch",
+    "common_name_en": "Post-Harvest Hot Water Treatment (50–55°C) Against Anthracnose on Tropical Fruits",
+    "scientific_name": "Colletotrichum gloeosporioides Control (VIAEP · FAO · SOFRI)",
+    "aliases": [
+      "Xử lý nước nóng xoài thanh long",
+      "Diệt nấm thán thư sau thu hoạch",
+      "Hot Water Treatment không hóa chất"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pitaya_cross_section_ed2.jpg/960px-Pitaya_cross_section_ed2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "04c537afdeb01c4d4d518835e7acc5d69b59822c38e7f2616135c16a0aec5fdc",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "container_suitable": true,
+    "growth_time": "Giảm 80–90% đốm đen thán thư, kéo dài tuổi thọ quả 2–3 tuần",
+    "description": "Bệnh thán thư (Colletotrichum gloeosporioides) thường nằm ẩn dưới vỏ xoài, đu đủ, thanh long khi còn xanh và chỉ bùng phát thành đốm đen thối rữa lúc quả chín. Kỹ thuật xử lý nước nóng (Hot Water Treatment — HWT) của FAO, UC Davis và VIAEP tiêu diệt bào tử nấm bằng nhiệt vật lý ở 50–55°C hoàn toàn không cần thuốc diệt nấm hóa học.",
+    "description_en": "Latent anthracnose (Colletotrichum gloeosporioides) hides invisibly in green mangoes, papayas, and dragon fruit, erupting into black rot spots upon ripening. Post-harvest Hot Water Treatment (HWT) per FAO, UC Davis, and VIAEP eliminates fungal spores physically at 50–55°C without synthetic fungicides.",
+    "quick_answer": "Nhúng ngập quả vừa thu hoạch (đã rửa sạch mủ) vào bể nước sạch kiểm soát chính xác bằng nhiệt kế: Xoài 52–55°C trong 3–5 phút; Thanh long 50–52°C trong 2–3 phút; Đu đủ 48–49°C trong 15–20 phút (hoặc 52°C trong 3 phút), sau đó làm nguội ngay bằng nước mát và quạt khô hoàn toàn.",
+    "seasonality": {
+      "north": "Xoài Sơn La, nhãn, bưởi thu hoạch mùa mưa tháng 6–8 có áp lực nấm thán thư rất cao — HWT phát huy hiệu quả rõ rệt nhất.",
+      "central": "Áp dụng rất hiệu quả cho xoài Cam Lâm và thanh long Bình Thuận trước khi đóng thùng đi xa.",
+      "south": "Mùa mưa ĐBSCL làm tỷ lệ thối đen xoài cát và đu đủ tăng vọt; xử lý nước nóng trong 24 giờ sau hái giúp giữ mã quả đẹp xuất sắc.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Bắt buộc dùng nhiệt kế điện tử chính xác ±0.5°C; vượt quá 56°C hoặc nhúng quá thời gian quy định sẽ làm bỏng vỏ (heat scalding) khiến quả bị đen sạm và không chín đều."
+    },
+    "botanical_details": {
+      "family": "Công Nghệ Vật Lý Sau Thu Hoạch (Physical Post-Harvest Sanitation)",
+      "native_range": "Áp dụng cho nông hộ, hợp tác xã trái cây & nhà vườn hữu cơ Việt Nam",
+      "active_compounds": [
+        "Bất hoạt bào tử nấm Colletotrichum bằng nhiệt",
+        "Protein sốc nhiệt (HSP) giúp quả tăng chịu lạnh",
+        "Không tồn dư hóa chất bảo vệ thực vật"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Hot Water Immersion Treatments for Tropical Fruits",
+        "organization": "FAO / IAEA"
+      },
+      {
+        "title": "Postharvest Heat Treatments for Decay Control",
+        "organization": "UC Davis Postharvest Technology Center"
+      },
+      {
+        "title": "Quy trình xử lý nước nóng phòng trừ bệnh thán thư trên xoài và thanh long",
+        "organization": "VIAEP & SOFRI"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-04",
+      "pres-11",
+      "pres-13"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "Nhúng 50–55°C (2–5 phút) → Bảo quản sau xử lý ở 10–13°C",
+      "optimal_rh_percent": "85–90% RH (phải quạt khô vỏ hoàn toàn sau xử lý)",
+      "shelf_life_range": "2–3 tuần (giảm 80–90% tỷ lệ thối đốm đen thán thư)",
+      "shelf_life_range_en": "2–3 weeks (cuts anthracnose black-spot decay by 80–90%)",
+      "ethylene_profile": "high_producer",
+      "chilling_injury_temp_c": "Quả sau HWT tăng nhẹ khả năng chịu lạnh nhưng vẫn không nên trữ dưới 10°C (thanh long 7–10°C)",
+      "food_safety_warning": "Thay nước bể nhúng định kỳ và giữ vệ sinh bồn chứa; không xử lý nước nóng trên quả đã bị dập nứt hoặc chín mềm vì nhiệt sẽ làm rữa mô quả.",
+      "food_safety_warning_en": "Refresh tank water regularly to prevent microbial buildup; never heat-treat bruised or already-ripe fruit, as heat accelerates tissue breakdown."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Rửa sạch bụi & xử lý mủ cuống trước khi nhúng",
+        "instruction": "Với xoài, cắt cuống chừa 1cm, đặt úp cuống xuống lưới trong 30 phút để chảy hết nhựa mủ (tránh bỏng nhựa làm thâm vỏ) rồi rửa sạch bằng nước thường."
+      },
+      {
+        "step": 2,
+        "title": "Gia nhiệt bể nước & đo kiểm chính xác bằng nhiệt kế",
+        "instruction": "Đun nước sạch tới đúng ngưỡng mục tiêu (Xoài: 52–55°C; Thanh long: 50–52°C; Đu đủ: 52°C), khuấy đều để nhiệt độ đồng nhất khắp bể."
+      },
+      {
+        "step": 3,
+        "title": "Nhúng ngập đúng thời gian tiêu chuẩn",
+        "instruction": "Thả rổ quả ngập hoàn toàn trong 3–5 phút (thanh long 2–3 phút). Bấm đồng hồ chính xác từng giây, không ước lượng cảm tính."
+      },
+      {
+        "step": 4,
+        "title": "Hạ nhiệt tức thì & quạt khô 100%",
+        "instruction": "Vớt quả ra nhúng ngay vào bồn nước sạch mát (20–25°C) trong 3–5 phút để ngừng truyền nhiệt vào lõi quả, sau đó trải lên giàn quạt gió khô ráo hoàn toàn trước khi đóng thùng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nhúng nước 52–55°C có làm chín ép hoặc mất Vitamin C của xoài/thanh long không?",
+        "answer": "Không. Thời gian tiếp xúc chỉ 2–5 phút chỉ đủ làm nóng lớp biểu bì vỏ ngoài 1–2mm nơi bào tử nấm trú ngụ, hoàn toàn không làm chín thịt quả hay suy giảm Vitamin C."
+      },
+      {
+        "question": "Hộ gia đình mua xoài/đu đủ xanh ở chợ về có tự làm HWT trong nồi bếp được không?",
+        "answer": "Hoàn toàn được nếu có nhiệt kế thực phẩm điện tử (loại đo nước/thịt): pha nước sôi với nước lạnh đạt đúng 52°C, nhúng 3 phút rồi vớt ra lau khô."
+      },
+      {
+        "question": "Tại sao sau HWT bắt buộc phải quạt khô hoàn toàn mới được đóng hộp?",
+        "answer": "Nếu để vỏ quả còn ẩm ướt trong thùng kín, các bào tử nấm khác trong không khí sẽ bám vào và nảy mầm lại rất nhanh."
+      }
+    ],
+    "monetization_tips": [
+      "Hợp tác xã trồng xoài hữu cơ và thanh long sạch áp dụng HWT thay thế thuốc nấm hóa học giúp dễ dàng đạt chứng nhận GlobalGAP/hữu cơ và mở cửa thị trường xuất khẩu giá trị cao."
+    ],
+    "tags": [
+      "Hot Water Treatment",
+      "Diệt nấm thán thư",
+      "VIAEP",
+      "SOFRI",
+      "FAO"
+    ]
+  },
+  {
+    "id": "pres-16",
+    "slug": "chan-so-blanching-cap-dong-nhanh-rau-cu",
+    "common_name": "Kỹ Thuật Chần Sơ (Blanching) & Cấp Đông Nhanh Rau Củ Giữ Màu Xanh 6–12 Tháng",
+    "common_name_en": "Blanching & Flash-Freezing Vegetables to Lock Color & Nutrients for 6–12 Months",
+    "scientific_name": "Enzyme Inactivation & IQF Home Freezing Protocol (USDA · NCHFP)",
+    "aliases": [
+      "Chần rau trước khi cấp đông",
+      "Cấp đông bông cải đậu bắp cà rốt",
+      "Bảo quản rau củ ngăn đá"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frozen_peas.JPG/960px-Frozen_peas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "cadc88afe261bf7cde670c198f30a5b255b4371b2f7a674f4b4be337cd247121",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Lưu trữ 8–12 tháng ở -18°C giữ 85–95% dinh dưỡng",
+    "description": "Cấp đông là phương pháp giữ vitamin tốt nhất khi rau củ vườn nhà thu hoạch rộ, nhưng nếu bỏ thẳng rau sống vào ngăn đá, các enzyme tự nhiên (Peroxidase, Catalase) vẫn hoạt động chậm gây thâm xỉn, dai xơ và mùi cỏ hăng. Kỹ thuật chần sơ (Blanching) chuẩn USDA / NCHFP kết hợp cấp đông rời (IQF) giữ rau xanh mướt và ngọt giòn tới 12 tháng.",
+    "description_en": "Freezing preserves peak-harvest nutrients better than canning or drying, but freezing raw vegetables leaves Peroxidase and Catalase enzymes active—causing browning, tough fibers, and grassy off-flavors. Follow USDA/NCHFP blanching times and tray flash-freezing for 8–12 months of vibrant veggies.",
+    "quick_answer": "Chần rau củ trong nước sôi mạnh (hoặc hấp hơi) đúng thời gian chuẩn USDA: đậu Hà Lan/đậu cô ve 2–3 phút, bông cải/cà rốt thái lát 3 phút, đậu bắp 3–4 phút; vớt ngay vào chậu nước đá 0°C với thời gian tương đương, thấm thật khô, trải rời trên khay cấp đông 2 giờ rồi đóng túi hút kiệt khí ở -18°C.",
+    "seasonality": {
+      "north": "Vụ rau đông (bông cải xanh, súp lơ, đậu Hà Lan, cà rốt, su hào) rất rẻ và ngọt — lý tưởng để chần cấp đông dùng sang mùa hè.",
+      "central": "Dự trữ rau củ cấp đông giúp gia đình chủ động dinh dưỡng sạch trong các đợt bão lũ kéo dài.",
+      "south": "Rất hiệu quả để trữ đậu bắp, bắp ngọt, hành lá, ớt, chanh dây và trái cây làm sinh tố quanh năm.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không cấp đông lại rau củ đã rã đông hoàn toàn ở nhiệt độ phòng vì tinh thể băng tái kết tinh làm nát tế bào và tăng nguy cơ vi sinh vật phát triển."
+    },
+    "botanical_details": {
+      "family": "Công Nghệ Cấp Đông Bảo Quản Dài Ngày (Thermal Blanching & Freezing)",
+      "native_range": "Tiêu chuẩn hộ gia đình của USDA & National Center for Home Food Preservation",
+      "active_compounds": [
+        "Vô hoạt enzyme Peroxidase & Catalase",
+        "Cố định sắc tố Diệp lục (Chlorophyll)",
+        "Bảo toàn Vitamin C & khoáng chất"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Blanching Vegetables Timetable",
+        "organization": "NCHFP (University of Georgia)"
+      },
+      {
+        "title": "Freezing and Food Safety",
+        "organization": "USDA Food Safety and Inspection Service"
+      },
+      {
+        "title": "Freezing Fruits and Vegetables at Home",
+        "organization": "UC Davis Postharvest Technology Center"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-17",
+      "pres-01",
+      "pres-20"
+    ],
+    "preservation_spec": {
+      "method_type": "freezing",
+      "optimal_temp_c": "-18°C (ngăn đông sâu chuẩn)",
+      "optimal_rh_percent": "Đóng gói kín khí chống cháy lạnh (Freezer burn)",
+      "shelf_life_range": "8–12 tháng ở -18°C (trái cây 6–12 tháng)",
+      "shelf_life_range_en": "8–12 months at -18°C (fruits 6–12 months)",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Không áp dụng cho rau ăn sống nhiều nước (xà lách, dưa leo, giá đỗ) vì sẽ bị nhũn khi rã đông",
+      "food_safety_warning": "Rau củ cấp đông vẫn cần nấu chín trước khi ăn (không dùng như thực phẩm ăn liền trừ khi đã có quy trình kiểm soát vi sinh công nghiệp); ghi rõ ngày đóng gói lên túi và dùng theo nguyên tắc vào trước – ra trước (FIFO).",
+      "food_safety_warning_en": "Cook home-frozen vegetables thoroughly before eating (not ready-to-eat); label bags with dates and rotate first-in, first-out (FIFO)."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sơ chế đồng đều kích thước",
+        "instruction": "Rửa sạch, thái miếng vừa ăn kích thước đều nhau để nhiệt chần thấm đều, tránh miếng nhỏ bị nhũn trong khi miếng to chưa vô hoạt hết enzyme."
+      },
+      {
+        "step": 2,
+        "title": "Chần nước sôi (hoặc hấp) đúng đồng hồ chuẩn USDA",
+        "instruction": "Dùng tỷ lệ tối thiểu 4 lít nước sôi cho mỗi 500g rau để nước sôi lại ngay sau khi thả. Đậu cô ve/bắp hạt: 2–3 phút; bông cải/cà rốt thái miếng: 3 phút; đậu bắp nguyên quả: 3–4 phút."
+      },
+      {
+        "step": 3,
+        "title": "Sốc lạnh nước đá (Ice Bath) & thấm khô kiệt",
+        "instruction": "Vớt rau thả ngay vào thau nước đá lạnh (nhiều đá viên) trong thời gian bằng đúng thời gian chần để khóa màu xanh ngọc, sau đó vớt ra thấm thật khô nước bề mặt."
+      },
+      {
+        "step": 4,
+        "title": "Cấp đông rời trên khay (Home IQF) & ép hết khí",
+        "instruction": "Trải rau thành 1 lớp rời trên khay lót giấy nến, đặt ngăn đông 2 giờ cho cứng rời từng miếng rồi trút vào túi zip dày, ép kiệt không khí (hoặc hút chân không), dán nhãn ngày tháng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Những loại rau củ nào KHÔNG cần chần trước khi cấp đông?",
+        "answer": "Ớt chuông, ớt cay, hành lá, hành tây, cà chua (dùng nấu sốt) và hầu hết trái cây (xoài, dâu, chuối, bơ làm sinh tố) không cần chần nước sôi trước khi cấp đông."
+      },
+      {
+        "question": "Khi nấu rau củ cấp đông có cần rã đông trước không?",
+        "answer": "Không nên rã đông trước với rau chần (bông cải, đậu cô ve, cà rốt, ngô); thả trực tiếp vào chảo xào hoặc nồi canh sôi để rau giữ được độ giòn và ít mất nước nhất."
+      },
+      {
+        "question": "Cháy lạnh (Freezer Burn) là gì và có ăn được không?",
+        "answer": "Cháy lạnh là những mảng trắng khô xốp trên bề mặt do không khí lọt vào túi làm thăng hoa tinh thể đá. Nó không gây ngộ độc nhưng làm giảm hương vị và kết cấu — phòng tránh bằng cách ép kiệt khí khi đóng túi."
+      }
+    ],
+    "monetization_tips": [
+      "Các xưởng sơ chế nhỏ cung cấp combo rau củ chần cấp đông sẵn cho gia đình bận rộn (bông cải, đậu Hà Lan, cà rốt, bắp ngọt) đạt biên lợi nhuận cao và giảm triệt để rác thải nông sản."
+    ],
+    "tags": [
+      "Chần sơ Blanching",
+      "Cấp đông rau củ",
+      "USDA NCHFP",
+      "Giữ màu xanh",
+      "Home IQF"
+    ]
+  },
+  {
+    "id": "pres-17",
+    "slug": "say-gio-say-doi-luu-say-lanh-rau-cu-thao-moc",
+    "common_name": "Sấy Gió, Sấy Đối Lưu & Sấy Lạnh Rau Củ Quả – Thảo Mộc Tại Gia",
+    "common_name_en": "Air Drying, Convection & Low-Temp Dehydration for Produce & Herbs at Home",
+    "scientific_name": "Post-Harvest Dehydration & Water Activity Control (Aw < 0.60)",
+    "aliases": [
+      "Sấy rau củ quả tại nhà",
+      "Sấy thảo mộc giữ tinh dầu",
+      "Kiểm soát độ ẩm chống hồi ẩm"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Dried_berries.jpg/960px-Dried_berries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "d6ded7ea37b0937e2ad40ddc4d9531d70881188dab675d93da76df41a0debd76",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "container_suitable": true,
+    "growth_time": "Lưu trữ 6–12 tháng không cần tủ lạnh",
+    "description": "Sấy khô là giải pháp thu gọn thể tích nông sản tới 80% và kéo dài thời hạn sử dụng lên 6–12 tháng bằng cách hạ hoạt độ nước (Aw < 0.60) khiến nấm mốc và vi khuẩn không thể phát triển. Bài viết hướng dẫn chi tiết nhiệt độ sấy tối ưu cho từng nhóm (thảo mộc 35–45°C, rau củ 50–55°C, trái cây 55–60°C) và bước ủ cân bằng ẩm (Conditioning) chống mốc chuẩn NCHFP/FAO.",
+    "description_en": "Dehydration shrinks produce volume by 80% and extends ambient shelf life to 6–12 months by lowering water activity (Aw < 0.60). Follow NCHFP & FAO temperature guidelines (herbs 35–45°C, vegetables 50–55°C, fruits 55–60°C) plus the crucial 7-day conditioning step to prevent hidden jar mold.",
+    "quick_answer": "Sấy đúng nhiệt độ để giữ màu và tinh dầu: thảo mộc 35–45°C (4–8h), rau củ đã chần 50–55°C (6–10h), trái cây thái lát 55–60°C (8–14h). Sau sấy, bắt buộc để nguội hẳn và ủ cân bằng ẩm (Conditioning) trong hũ kín 7 ngày (lắc mỗi ngày) trước khi đóng trữ dài ngày.",
+    "seasonality": {
+      "north": "Mùa nồm độ ẩm không khí cao không nên phơi gió tự nhiên vì sản phẩm dễ mốc giữa chừng; nên dùng máy sấy đối lưu hoặc nồi chiên không dầu có chế độ sấy 50°C.",
+      "central": "Nắng khô mùa hè rất phù hợp làm nhà phơi năng lượng mặt trời (solar dryer) có lưới chắn bụi và ruồi.",
+      "south": "Mùa khô tháng 12–4 thuận lợi sấy chuối, xoài, mít, lá thảo mộc; mùa mưa bắt buộc dùng máy sấy kín.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        12
+      ],
+      "warning": "Nhiệt độ sấy quá cao (> 70°C) gây hiện tượng đóng vỏ cứng (case hardening): bên ngoài khô cháy nhưng lõi bên trong vẫn ẩm, dẫn đến mốc toàn bộ hũ chỉ sau 1–2 tuần."
+    },
+    "botanical_details": {
+      "family": "Công Nghệ Sấy Khô & Hạ Hoạt Độ Nước (Dehydration Science)",
+      "native_range": "Gia đình, xưởng trà thảo mộc & cơ sở chế biến nông sản nhỏ",
+      "active_compounds": [
+        "Hoạt độ nước Aw < 0.60 (chặn nấm mốc)",
+        "Chống oxy hóa bằng nước chanh/Vitamin C (trái cây)",
+        "Bảo toàn tinh dầu dễ bay hơi ở < 45°C"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Drying Fruits, Vegetables and Herbs at Home (Conditioning Protocol)",
+        "organization": "NCHFP (University of Georgia)"
+      },
+      {
+        "title": "Solar Drying and Dehydration of Fruits and Vegetables",
+        "organization": "FAO"
+      },
+      {
+        "title": "Công nghệ sấy bơm nhiệt (sấy lạnh) bảo toàn màu sắc và dược tính nông sản",
+        "organization": "VIAEP"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-10",
+      "pres-16",
+      "pres-19"
+    ],
+    "preservation_spec": {
+      "method_type": "drying",
+      "optimal_temp_c": "35–45°C (thảo mộc) | 50–55°C (rau củ) | 55–60°C (trái cây)",
+      "optimal_rh_percent": "Hoạt độ nước Aw < 0.60 | Độ ẩm cuối < 10% (rau/lá) hoặc 15–20% (trái cây dẻo)",
+      "shelf_life_range": "6–12 tháng trong hũ kín tránh sáng (tới 18 tháng nếu hút chân không)",
+      "shelf_life_range_en": "6–12 months in dark airtight jars (up to 18 months vacuum-sealed)",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Không bị tổn thương lạnh; cất ngăn mát/ngăn đông giúp kéo dài độ thơm gấp đôi",
+      "food_safety_warning": "Nếu trong 7 ngày ủ cân bằng ẩm thấy có hơi sương đọng trên thành hũ thủy tinh, bắt buộc mang ra sấy tiếp ngay lập tức để tránh nấm mốc sinh độc tố; không phơi thực phẩm trần ngoài trời gần đường giao thông.",
+      "food_safety_warning_en": "If condensation appears on jar walls during the 7-day conditioning check, return fruit to the dehydrator immediately to prevent mold; never sun-dry uncovered near roadways."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tiền xử lý giữ màu sáng đẹp",
+        "instruction": "Thái lát mỏng đều 3–5mm. Trái cây dễ thâm (chuối, táo, xoài, thanh long) nhúng nhanh 2 phút vào nước pha nước cốt chanh (1 thìa canh nước chanh / 250ml nước) rồi thấm ráo. Rau củ cứng (cà rốt, đậu) nên chần sơ 2 phút."
+      },
+      {
+        "step": 2,
+        "title": "Sấy đúng ngưỡng nhiệt độ theo nhóm",
+        "instruction": "Thảo mộc (bạc hà, tía tô, hương thảo, trà hoa) sấy 35–45°C để không bay mất tinh dầu; rau củ 50–55°C; trái cây 55–60°C. Sấy đến khi rau/lá giòn vụn, trái cây dẻo dai bẻ gập không rỉ nước."
+      },
+      {
+        "step": 3,
+        "title": "Để nguội hoàn toàn trước khi cho vào hũ",
+        "instruction": "Trải thành phẩm nguội hẳn về nhiệt độ phòng (30–60 phút). Đóng hũ khi còn ấm sẽ tạo hơi nước ngưng tụ gây mốc ngay."
+      },
+      {
+        "step": 4,
+        "title": "Ủ cân bằng ẩm (Conditioning) 7 ngày chuẩn NCHFP",
+        "instruction": "Cho trái cây sấy vào hũ thủy tinh đầy 2/3, đậy kín và lắc đều mỗi ngày trong 7 ngày để độ ẩm phân bố đều giữa các miếng. Nếu thấy đọng sương trên kính, sấy thêm 1–2 giờ rồi mới cất kho tối."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Sấy đối lưu (sấy nhiệt) và sấy lạnh (bơm nhiệt) khác nhau thế nào?",
+        "answer": "Sấy đối lưu dùng khí nóng 50–65°C chi phí máy rẻ, phù hợp hộ gia đình; sấy lạnh tách ẩm ở nhiệt thấp 25–45°C giữ màu xanh diệp lục, Vitamin C và mùi thơm tinh dầu vượt trội hơn hẳn."
+      },
+      {
+        "question": "Nồi chiên không dầu có sấy rau củ và thảo mộc được không?",
+        "answer": "Được nếu nồi chỉnh được nhiệt độ thấp 45–60°C. Lưu ý với lá thảo mộc nhẹ cần dùng vỉ lưới inox đè lên để gió quạt không thổi lá bay vào thanh nhiệt."
+      },
+      {
+        "question": "Gói hút ẩm thực phẩm (Silica gel / Oxygen absorber) nên dùng loại nào?",
+        "answer": "Với rau củ/thảo mộc khô giòn dùng gói hút ẩm Silica gel chuẩn thực phẩm; với trái cây sấy dẻo nhiều đường dùng gói hút oxy (Oxygen absorber) giúp chống oxy hóa sạm màu và chống mốc."
+      }
+    ],
+    "monetization_tips": [
+      "Nông hộ kết hợp máy sấy bơm nhiệt quy mô 20–50kg/mẻ để sấy trái cây dẻo (xoài, thanh long, chuối) và trà thảo mộc vườn nhà giúp gia tăng giá trị gấp 3–5 lần so với bán nông sản tươi lúc rộ mùa."
+    ],
+    "tags": [
+      "Sấy khô rau củ",
+      "Sấy lạnh thảo mộc",
+      "Conditioning",
+      "NCHFP",
+      "VIAEP"
+    ]
+  },
+  {
+    "id": "pres-18",
+    "slug": "muoi-chua-len-men-lactic-an-toan",
+    "common_name": "Muối Chua Lên Men Lactic (Dưa Cải, Cà Pháo, Kim Chi) Chuẩn Tỷ Lệ Muối 2–3%",
+    "common_name_en": "Safe Lacto-Fermentation (Pickled Mustard Greens, Eggplant & Kimchi) at 2–3% Salt",
+    "scientific_name": "Lactobacillus plantarum · Leuconostoc mesenteroides (Lacto-Fermentation)",
+    "aliases": [
+      "Muối dưa cải chuẩn tỷ lệ muối",
+      "Lên men lactic an toàn",
+      "Tránh nitrit trong dưa muối xổi"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Korea-Hanok-Jars-Kimchi-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "image_sha256": "62386c3ed23d010c0503f217eb94829fdbd50285db68bb6c7386331cf7844352",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "container_suitable": true,
+    "growth_time": "Chín ngon sau 3–7 ngày; bảo quản lạnh bền 2–6 tháng",
+    "description": "Muối chua lên men Lactic là di sản bảo quản nông sản tuyệt vời giàu lợi khuẩn Probiotic (Lactobacillus). Tuy nhiên, muối sai tỷ lệ hoặc ăn dưa muối xổi còn xanh (ngày 1–2) có thể tồn dư hàm lượng Nitrit cao. Bài viết chuẩn hóa công thức tỷ lệ muối 2–3% theo khối lượng, giữ ngập yếm khí và hạ pH < 4.6 theo chuẩn FAO & NCHFP.",
+    "description_en": "Lacto-fermentation preserves surplus vegetables while generating beneficial Lactobacillus probiotics. However, wrong salinity or eating under-fermented pickles (days 1–2) risks elevated nitrites or spoilage. Follow FAO & NCHFP standards: 2–3% salt by total weight, full brine submersion, and pH < 4.6.",
+    "quick_answer": "Dùng tỷ lệ muối tinh khiết (không i-ốt) chuẩn 2–3% tính trên tổng khối lượng rau + nước (tức 20–30g muối cho mỗi 1kg hỗn hợp), nén rau ngập hoàn toàn dưới mặt nước muối trong vại sành/thủy tinh ở 20–25°C; chỉ ăn khi dưa đã chuyển vàng chín chua (ngày thứ 4–7, pH < 4.2) rồi chuyển tủ mát 4°C giữ ngon 2–6 tháng.",
+    "seasonality": {
+      "north": "Mùa đông lạnh 15–18°C lên men chậm (5–7 ngày) nhưng cho dưa cải và kim chi giòn thơm, ít bị khú nhất trong năm.",
+      "central": "Mùa nóng nên tăng muối lên mức 2.5–3% để kiểm soát tốc độ lên men, tránh dưa bị chua gắt và nổi váng quá nhanh.",
+      "south": "Nhiệt độ 28–32°C làm dưa chín nhanh sau 2–3 ngày; cần chuyển vào ngăn mát tủ lạnh ngay khi đạt độ chua dịu vừa ý.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Không ăn dưa muối xổi ngày 1–2 khi rau còn hăng xanh (đỉnh hàm lượng Nitrit theo nghiên cứu an toàn thực phẩm); bỏ ngay mẻ dưa bị nhớt, mùi thối khú hoặc xuất hiện mốc xanh/đen/hồng."
+    },
+    "botanical_details": {
+      "family": "Bảo Quản Sinh Học Lên Men Lactic (Lacto-Fermentation)",
+      "native_range": "Ẩm thực truyền thống Việt Nam & Châu Á (dưa cải, cà pháo, măng chua, kim chi)",
+      "active_compounds": [
+        "Axit Lactic (hạ pH < 4.6 ức chế vi khuẩn hại)",
+        "Lợi khuẩn Leuconostoc & Lactobacillus",
+        "Vitamin C & Vitamin nhóm B"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Fermented Fruits and Vegetables: A Global Perspective (Lactic Acid Fermentation)",
+        "organization": "FAO (1998)"
+      },
+      {
+        "title": "Fermenting Vegetables Safely (Brine Salinity & pH Control)",
+        "organization": "NCHFP (University of Georgia)"
+      },
+      {
+        "title": "Khuyến cáo an toàn thực phẩm khi sử dụng dưa cà muối chua (kiểm soát Nitrit)",
+        "organization": "Viện Dinh dưỡng Quốc gia"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-19",
+      "pres-20",
+      "pres-01"
+    ],
+    "preservation_spec": {
+      "method_type": "fermentation",
+      "optimal_temp_c": "18–25°C (giai đoạn lên men) → 2–4°C (lưu trữ dài ngày)",
+      "optimal_rh_percent": "Môi trường ngập nước muối yếm khí 100%, pH cuối < 4.2",
+      "shelf_life_range": "2–6 tháng trong ngăn mát tủ lạnh sau khi lên men đạt chuẩn",
+      "shelf_life_range_en": "2–6 months refrigerated once fully fermented (pH < 4.2)",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Ngăn mát 2–4°C làm chậm hẳn quá trình lên men giúp dưa giữ độ giòn lâu",
+      "food_safety_warning": "Bắt buộc dùng vại sành sứ hoặc thủy tinh (không dùng thùng nhựa tái chế hoặc nồi kim loại dễ thôi nhiễm khi gặp axit); giữ rau luôn chìm dưới nước muối và không ăn dưa còn xanh hăng (nhiều Nitrit) hoặc dưa bị khú mốc.",
+      "food_safety_warning_en": "Ferment only in food-grade glass or stoneware (never reactive metal or recycled plastic); keep solids submerged under brine and avoid under-fermented (high-nitrite) or fuzzy-moldy batches."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Phơi héo nhẹ & vệ sinh hũ thủy tinh/sành",
+        "instruction": "Rửa sạch cải bẹ/cà pháo, phơi nắng nhẹ 2–3 giờ cho lá hơi héo dẻo (giúp dưa giòn rụm và giảm lượng nước loãng). Tráng nước sôi hũ thủy tinh hoặc vại sành và vật nén."
+      },
+      {
+        "step": 2,
+        "title": "Cân tỷ lệ muối 2–3% chính xác theo khối lượng",
+        "instruction": "Dùng muối biển sạch không pha chất chống vón hay i-ốt (i-ốt làm chậm lợi khuẩn). Cân tổng khối lượng rau + nước (VD: 1kg rau + 1 lít nước = 2kg) rồi nhân 2.5% = 50g muối; thêm 10–15g đường hỗ trợ lợi khuẩn khởi động."
+      },
+      {
+        "step": 3,
+        "title": "Nén chìm hoàn toàn trong môi trường yếm khí",
+        "instruction": "Đặt đĩa sứ hoặc vỉ nén sạch sao cho 100% bề mặt rau nằm chìm dưới nước muối tối thiểu 2cm. Mọi cọng rau nổi lên mặt nước tiếp xúc oxy đều dễ sinh váng trắng (Kahm yeast) hoặc mốc."
+      },
+      {
+        "step": 4,
+        "title": "Theo dõi độ chín & chuyển lạnh bảo quản",
+        "instruction": "Khi dưa chuyển vàng óng, thơm mùi chua thanh, hết vị hăng cay (ngày thứ 4–7 ở miền Bắc, ngày 3–4 ở miền Nam — lúc này hàm lượng Nitrit đã giảm về ngưỡng an toàn), đậy kín chuyển vào tủ mát 2–4°C dùng dần 2–6 tháng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Lớp váng trắng mỏng trên mặt vại dưa có phải mốc độc không?",
+        "answer": "Váng trắng phẳng, mịn thường là nấm men Kahm (vô hại nhưng làm dưa có mùi lạ và mềm); bạn có thể vớt sạch và đè rau ngập hơn. Ngược lại, nếu thấy mốc có lông tơ màu xanh, đen hoặc hồng thì phải bỏ cả mẻ."
+      },
+      {
+        "question": "Vì sao không nên ăn dưa muối xổi ở ngày thứ 1–2?",
+        "answer": "Trong 24–48 giờ đầu, vi khuẩn khử Nitrat tự nhiên trong rau thành Nitrit đạt đỉnh trước khi lợi khuẩn Lactic đủ mạnh để hạ pH xuống dưới 4.5 và phân giải Nitrit. Ăn dưa đã chín vàng chua dịu an toàn hơn hẳn."
+      },
+      {
+        "question": "Có cần dùng nước đun sôi để nguội để muối dưa không?",
+        "answer": "Nên dùng nước lọc sạch hoặc nước đun sôi để nguội hẳn (25–30°C) để loại bỏ Clo trong nước máy vì Clo ức chế lợi khuẩn Lactobacillus."
+      }
+    ],
+    "monetization_tips": [
+      "Sản phẩm dưa cải muối chuẩn vi sinh, kim chi thảo mộc hoặc măng ớt lên men đóng hũ thủy tinh có kiểm soát pH < 4.2 là dòng sản phẩm chế biến sâu bán rất chạy quanh năm."
+    ],
+    "tags": [
+      "Lên men Lactic",
+      "Muối dưa an toàn",
+      "Kiểm soát Nitrit",
+      "FAO",
+      "NCHFP"
+    ]
+  },
+  {
+    "id": "pres-19",
+    "slug": "co-dac-mut-ngam-duong-tiet-trung-water-bath",
+    "common_name": "Bảo Quản Trái Cây Bằng Cô Đặc Mứt, Ngâm Đường & Tiệt Trùng Hũ Thủy Tinh (Water-Bath)",
+    "common_name_en": "Fruit Jam Preservation, Syrup Packing & Boiling Water-Bath Canning (pH < 4.6)",
+    "scientific_name": "High-Acid Fruit Preservation & Water-Bath Canning (USDA · NCHFP)",
+    "aliases": [
+      "Tiệt trùng hũ mứt thủy tinh",
+      "Water-bath canning tại nhà",
+      "Bảo quản trái cây bằng mứt 12 tháng"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Fruit_jam.JPG/960px-Fruit_jam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "039b074146b5a4bef3891e22e293bb665dddba70230d54a0af7a5ca8279c550d",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "container_suitable": true,
+    "growth_time": "Lưu trữ 6–12 tháng ở nhiệt độ phòng (chưa mở nắp)",
+    "description": "Khi dâu tằm, dâu tây, chanh dây, xoài, mận hay quất chín rộ, phương pháp cô đặc mứt kết hợp tiệt trùng hũ thủy tinh ngập nước sôi (Boiling Water-Bath Canning) theo tiêu chuẩn USDA / NCHFP giúp tạo áp suất chân không tự nhiên và bảo quản thành phẩm 6–12 tháng hoàn toàn không cần chất bảo quản hóa học.",
+    "description_en": "When mulberries, strawberries, passion fruit, mangoes, or plums peak, cooking high-acid fruit jams combined with USDA/NCHFP Boiling Water-Bath Canning creates a natural vacuum seal that stays shelf-stable for 6–12 months with zero chemical preservatives.",
+    "quick_answer": "Chỉ áp dụng tiệt trùng nước sôi (Water-Bath 100°C) cho thực phẩm giàu axit tự nhiên pH < 4.6 (dâu, mận, chanh dây, cam, quất, xoài có thêm nước cốt chanh). Rót mứt nóng vào hũ thủy tinh đã tiệt trùng chừa khoảng trống 0.6cm, vặn nắp thiếc chuẩn rồi luộc ngập nước sôi 10–15 phút để tạo nắp lõm chân không, bền 6–12 tháng.",
+    "seasonality": {
+      "north": "Rất phù hợp làm mứt dâu tằm (tháng 4), mận hậu (tháng 5–6), sấu, mơ, quất đào để dùng quanh năm.",
+      "central": "Chanh dây, thanh long đỏ, xoài chín rộ mùa hè dễ dàng chế biến thành mứt sệt hoặc cốt pha chế tiệt trùng.",
+      "south": "Tận dụng dứa (thơm), sơ ri, tắc, dâu tằm, chanh dây quanh năm để sản xuất mứt thủ công sạch.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "TUYỆT ĐỐI không dùng phương pháp luộc hũ nước sôi (Water-Bath) cho rau củ ít axit pH >= 4.6 (đậu, ngô, cà rốt, bí đỏ, nấm, thịt cá) vì bào tử Clostridium botulinum chịu được 100°C và chỉ bị tiêu diệt ở 116–121°C bằng nồi áp suất chuyên dụng (Pressure Canner)."
+    },
+    "botanical_details": {
+      "family": "Bảo Quản Nhiệt & Áp Suất Thẩm Thấu Đường (High-Acid Canning)",
+      "native_range": "Tiêu chuẩn an toàn thực phẩm gia đình USDA & NCHFP",
+      "active_compounds": [
+        "Pectin tự nhiên tạo gel",
+        "Áp suất thẩm thấu đường (60–65% Brix)",
+        "Độ axit pH < 4.6 ức chế Botulinum"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Complete Guide to Home Canning — Boiling Water Canning for High-Acid Foods",
+        "organization": "USDA (2015)"
+      },
+      {
+        "title": "Making Jams, Jellies and Fruit Preserves Safely",
+        "organization": "NCHFP (University of Georgia)"
+      },
+      {
+        "title": "Acidified & Low-Acid Canned Foods Safety Standards",
+        "organization": "FDA"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-18",
+      "pres-20",
+      "pres-14"
+    ],
+    "preservation_spec": {
+      "method_type": "fermentation",
+      "optimal_temp_c": "Tiệt trùng 100°C (10–15 phút) → Trữ nơi mát 15–25°C (mở nắp cất 4°C)",
+      "optimal_rh_percent": "Hũ thủy tinh nắp chân không kín khí hoàn toàn, pH < 4.6",
+      "shelf_life_range": "6–12 tháng chưa mở nắp | 3–4 tuần trong ngăn mát sau khi mở nắp",
+      "shelf_life_range_en": "6–12 months unopened | 3–4 weeks refrigerated after opening",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Không bị tổn thương lạnh; bảo quản mát giúp giữ màu sắc tươi lâu hơn",
+      "food_safety_warning": "Chỉ áp dụng Water-Bath 100°C cho trái cây giàu axit (pH < 4.6). Sau 12–24 giờ nguội, ấn vào giữa nắp thiếc phải lõm cứng không kêu bụp; hũ nào nắp không hút lõm phải cất tủ lạnh ăn ngay trong 1–2 tuần.",
+      "food_safety_warning_en": "Boiling water-bath canning is strictly for high-acid foods (pH < 4.6). After 12–24h cooling, jar lids must be concave and firm; refrigerate any unsealed jars immediately and consume within 1–2 weeks."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tiệt trùng hũ thủy tinh & nắp thiếc chịu nhiệt",
+        "instruction": "Rửa sạch hũ thủy tinh, đun ngập nước sôi 10 phút rồi để ráo trên khăn sạch. Dùng nắp thiếc 2 mảnh hoặc nắp xoắn chuyên dụng có lớp gioăng cao su chịu nhiệt mới."
+      },
+      {
+        "step": 2,
+        "title": "Sên mứt chuẩn độ đường & bổ sung axit chanh",
+        "instruction": "Tỷ lệ đường khoảng 40–60% khối lượng thịt quả (thêm 2–3 thìa canh nước cốt chanh cho mỗi 1kg quả ngọt như xoài, thanh long để đảm bảo pH < 4.2 và kích hoạt Pectin tạo độ sánh)."
+      },
+      {
+        "step": 3,
+        "title": "Rót nóng chừa khoảng trống đỉnh (Headspace 0.6cm)",
+        "instruction": "Rót mứt đang sôi vào hũ nóng chừa đúng 6mm cách miệng hũ, lau thật sạch vành miệng bằng khăn ẩm nóng rồi vặn nắp vừa chặt tay."
+      },
+      {
+        "step": 4,
+        "title": "Tiệt trùng ngập nước sôi (Water-Bath) 10–15 phút & kiểm tra nắp",
+        "instruction": "Đặt hũ lên vỉ lót đáy nồi (không chạm trực tiếp đáy nóng), đổ nước ngập trên nắp hũ tối thiểu 2.5cm, đun sôi mạnh 10–15 phút. Nhấc ra để nguội yên 12–24 giờ rồi kiểm tra độ lõm chân không của nắp."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Úp ngược hũ mứt nóng thay vì luộc Water-Bath có an toàn không?",
+        "answer": "USDA và NCHFP KHÔNG khuyến khích phương pháp úp ngược (inversion method) vì lực hút chân không yếu, dễ sót bào tử nấm mốc ở miệng nắp và giảm độ an toàn khi trữ nhiệt độ phòng dài ngày."
+      },
+      {
+        "question": "Nếu muốn làm mứt ít đường (20–30% đường) thì bảo quản được bao lâu?",
+        "answer": "Mứt ít đường có hoạt độ nước cao hơn nên kể cả khi đã tiệt trùng nắp kín vẫn nên trữ trong ngăn mát tủ lạnh 2–4°C (bền 2–3 tháng) hoặc cấp đông."
+      },
+      {
+        "question": "Làm sao biết mứt đã đạt độ sệt chuẩn mà không cần máy đo Brix?",
+        "answer": "Dùng phép thử đĩa lạnh (Wrinkle Test): cho 1 đĩa sứ vào ngăn đá 10 phút, nhỏ 1 giọt mứt lên đĩa chờ 1 phút rồi đẩy nhẹ bằng ngón tay; nếu bề mặt mứt nhăn lại không chảy loang là đã đạt."
+      }
+    ],
+    "monetization_tips": [
+      "Mứt trái cây vườn nhà (dâu tằm, mận, chanh dây, vỏ bưởi) đóng hũ thủy tinh tiệt trùng chuẩn Water-Bath có hạn dùng 6–12 tháng không chất bảo quản rất được ưa chuộng làm quà tặng nông sản sạch."
+    ],
+    "tags": [
+      "Water-bath canning",
+      "Tiệt trùng hũ mứt",
+      "USDA NCHFP",
+      "pH dưới 4.6",
+      "Chế biến sâu"
+    ]
+  },
+  {
+    "id": "pres-20",
+    "slug": "cam-nang-an-toan-thuc-pham-bao-quan-tai-nha",
+    "common_name": "Cẩm Nang An Toàn Thực Phẩm Khi Bảo Quản Rau Củ Quả Tại Nhà (Phòng Botulinum, Aflatoxin, Solanine)",
+    "common_name_en": "Home Produce Preservation Food Safety Guide (Botulinum, Aflatoxin, Solanine & Nitrite)",
+    "scientific_name": "Post-Harvest Food Safety & Hazard Control (FDA · USDA · WHO)",
+    "aliases": [
+      "An toàn thực phẩm bảo quản rau củ",
+      "Phòng ngộ độc Botulinum tại nhà",
+      "Phòng Aflatoxin và Solanine"
+    ],
+    "category": "preservation",
+    "nft_class": "space_method",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Chef_prepares_fresh_ingredients_by_chopping_red_vegetables.jpg/960px-Chef_prepares_fresh_ingredients_by_chopping_red_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "image_sha256": "fee3a64d3223bb6cf58c69f8c7c1cff3746c55f9f7dd3baf2cf7b4bb82d75181",
+    "image_credit": "Wikimedia Commons",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "container_suitable": true,
+    "growth_time": "Nguyên tắc an toàn trọn đời cho mọi gia đình",
+    "description": "Bảo quản sai cách không chỉ làm hỏng rau củ mà còn có thể tạo ra 4 mối nguy độc tố sinh học nghiêm trọng: vi khuẩn kỵ khí Clostridium botulinum (trong tỏi ngâm dầu, đồ hộp ít axit tự làm), độc tố nấm mốc Aflatoxin (lạc, ngô mốc), glycoalkaloid Solanine (khoai tây xanh/mọc mầm) và Nitrit (dưa muối xổi). Cẩm nang tổng hợp nguyên tắc phòng ngừa chuẩn FDA, USDA và WHO.",
+    "description_en": "Improper home preservation can create four serious biological hazards: anaerobic Clostridium botulinum (homemade garlic-in-oil, low-acid canning), Aflatoxin (moldy peanuts/corn), Solanine (green/sprouted potatoes), and peak Nitrites (under-fermented pickles). Master FDA, USDA, and WHO safety barriers.",
+    "quick_answer": "Ghi nhớ 4 quy tắc vàng an toàn thực phẩm khi bảo quản tại nhà: (1) Tủ lạnh luôn duy trì <= 4°C và tách riêng rau ăn sống khỏi thịt cá sống; (2) Đồ đóng hũ/ngâm dầu không axit (pH >= 4.6) không bao giờ để nhiệt độ phòng quá 2 giờ; (3) Loại bỏ hoàn toàn hạt/lạc mốc (Aflatoxin) và khoai tây xanh mầm (Solanine); (4) Nghi ngờ thì bỏ — không nếm thử hũ bị phồng nắp hoặc có mùi lạ.",
+    "seasonality": {
+      "north": "Mùa nồm ẩm tháng 2–4 là mùa cao điểm nấm mốc Aflatoxin trên hạt khô và thực phẩm sấy; cần rà soát hũ trữ mỗi 2 tuần.",
+      "central": "Mùa nắng nóng > 38°C rút ngắn vùng nguy hiểm nhiệt độ (4–60°C) xuống chỉ còn 1 giờ đối với rau quả đã cắt sẵn.",
+      "south": "Khí hậu nóng quanh năm đòi hỏi mọi loại tỏi/thảo mộc ngâm dầu và rau củ đã cắt lát phải bảo quản lạnh <= 4°C ngay lập tức.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Độc tố Botulinum KHÔNG có mùi, KHÔNG có vị và KHÔNG làm biến đổi màu thực phẩm; tuyệt đối không nếm thử đồ hộp/hũ ngâm có nắp phồng, xì bọt bất thường hoặc có mùi chua thối."
+    },
+    "botanical_details": {
+      "family": "Kiểm Soát Mối Nguy Sinh Học Sau Thu Hoạch (Post-Harvest HACCP)",
+      "native_range": "Tiêu chuẩn an toàn thực phẩm quốc tế FDA · USDA · WHO · Cục ATTP Việt Nam",
+      "active_compounds": [
+        "Clostridium botulinum (kỵ khí pH >= 4.6)",
+        "Aflatoxin B1 (bền nhiệt > 250°C)",
+        "Solanine (khoai xanh)",
+        "Vùng nguy hiểm nhiệt độ 4–60°C"
+      ]
+    },
+    "reference_sources": [
+      {
+        "title": "Bad Bug Book & Safe Produce Handling",
+        "organization": "FDA"
+      },
+      {
+        "title": "Danger Zone (40°F–140°F / 4°C–60°C) & Home Canning Safety",
+        "organization": "USDA FSIS"
+      },
+      {
+        "title": "Five Keys to Safer Food Manual & Mycotoxins Fact Sheet",
+        "organization": "WHO"
+      }
+    ],
+    "related_plant_ids": [
+      "pres-18",
+      "pres-19",
+      "pres-10"
+    ],
+    "preservation_spec": {
+      "method_type": "fresh_cold",
+      "optimal_temp_c": "Ngăn mát <= 4°C | Ngăn đông <= -18°C | Tránh vùng nguy hiểm 4–60°C",
+      "optimal_rh_percent": "Kiểm soát theo từng nhóm + giữ sạch chéo tuyệt đối",
+      "shelf_life_range": "Áp dụng xuyên suốt cho 100% quy trình bảo quản thực phẩm tại nhà",
+      "shelf_life_range_en": "Applies across 100% of home food preservation workflows",
+      "ethylene_profile": "neutral",
+      "chilling_injury_temp_c": "Ưu tiên an toàn vi sinh (<= 4°C) cho mọi rau quả ĐÃ CẮT GỌT hoặc ĐÃ NẤU CHÍN",
+      "food_safety_warning": "Khi có bất kỳ dấu hiệu nghi ngờ nào (nắp hũ phồng, xì khí, dịch đục nhớt, mốc sâu, khoai xanh đắng), hãy vứt bỏ an toàn ngay lập tức theo nguyên tắc vàng FDA: When in doubt, throw it out.",
+      "food_safety_warning_en": "If a jar bulges, leaks, smells off, turns slimy, or shows deep mold, discard safely without tasting—follow the FDA rule: When in doubt, throw it out."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chặn đứng độc tố Clostridium botulinum (Kỵ khí)",
+        "instruction": "Không tự ngâm tỏi, ớt, thảo mộc tươi trong dầu ăn để ở nhiệt độ phòng (phải cất ngăn mát <= 4°C và dùng trong 4 ngày, hoặc cấp đông). Không đóng hũ nước sôi (Water-Bath) các loại rau củ ít axit (pH >= 4.6)."
+      },
+      {
+        "step": 2,
+        "title": "Phòng tránh tuyệt đối nấm mốc Aflatoxin & Patulin",
+        "instruction": "Loại bỏ hoàn toàn lạc (đậu phộng), ngô, hạt đậu bị mốc xanh/vàng và táo/trái cây bị thối nâu sâu; không cắt bỏ phần mốc rồi ăn phần còn lại vì sợi nấm và độc tố bền nhiệt đã lan sâu bên trong."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm soát độc tố tự nhiên Solanine & Nitrit",
+        "instruction": "Bảo quản khoai tây nơi tối hoàn toàn và bỏ củ xanh vỏ/mọc mầm dài. Với dưa muối chua, chờ dưa chín vàng (ngày 4–7, pH < 4.2) mới ăn để tránh đỉnh Nitrit."
+      },
+      {
+        "step": 4,
+        "title": "Tuân thủ 5 chìa khóa an toàn WHO trong tủ lạnh",
+        "instruction": "Dùng nhiệt kế kiểm tra tủ lạnh luôn ở 1–4°C; xếp rau củ ăn sống ở kệ trên cùng, thịt cá sống bọc kín ở ngăn dưới cùng để không nhỏ dịch nhiễm chéo; áp dụng quy tắc 2 giờ với rau quả đã cắt lát."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Đun sôi lại thức ăn bị mốc có diệt được độc tố Aflatoxin không?",
+        "answer": "KHÔNG. Đun sôi 100°C diệt được nấm nhưng không phá hủy được độc tố Aflatoxin (chịu nhiệt trên 250°C). Vì vậy thực phẩm, hạt, lạc đã mốc phải bỏ hoàn toàn."
+      },
+      {
+        "question": "Cắt bỏ phần bị mốc trên quả mềm (cà chua, dâu tây, dưa leo) ăn phần lành được không?",
+        "answer": "Theo khuyến cáo USDA, với rau quả mềm nhiều nước (dâu, cà chua, dưa leo, đào) khi đã mốc phải bỏ cả quả vì sợi nấm thấm sâu. Chỉ các loại củ quả rất cứng (cà rốt, bắp cải, ớt chuông) mới có thể cắt bỏ rộng tối thiểu 2.5cm xung quanh vết mốc."
+      },
+      {
+        "question": "Hút chân không rau củ tươi để ngoài nhiệt độ phòng có an toàn không?",
+        "answer": "KHÔNG an toàn. Môi trường thiếu oxy (hút chân không) ở nhiệt độ phòng trên 4°C lại chính là điều kiện lý tưởng cho bào tử Clostridium botulinum phát triển trên rau củ bám đất. Rau củ hút chân không bắt buộc phải giữ lạnh <= 4°C hoặc cấp đông."
+      }
+    ],
+    "monetization_tips": [
+      "Nông hộ và bếp thực phẩm sạch minh bạch quy trình kiểm soát 4 mối nguy (nhiệt độ, pH, độ ẩm, chống nhiễm chéo) trên bao bì sẽ tạo lợi thế niềm tin tuyệt đối với khách hàng đô thị."
+    ],
+    "tags": [
+      "An toàn thực phẩm",
+      "Phòng Botulinum",
+      "Aflatoxin",
+      "Solanine",
+      "FDA USDA WHO"
+    ]
   }
 ]

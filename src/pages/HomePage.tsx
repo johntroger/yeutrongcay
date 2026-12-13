@@ -518,6 +518,10 @@ export const HomePage: React.FC<HomePageProps> = ({
       path: '/dac-huu-viet-nam',
       name: isEn ? 'Endemic Flora of Vietnam (100% Native)' : 'Thực Vật Đặc Hữu Việt Nam (Chỉ có tại Việt Nam)',
     },
+    preservation: {
+      path: '/bao-quan-rau-cu-qua',
+      name: isEn ? 'Post-Harvest Produce Preservation & Storage' : 'Bảo Quản Rau - Củ - Quả Sau Thu Hoạch',
+    },
   };
 
   const currentSortOption = useMemo(() => {

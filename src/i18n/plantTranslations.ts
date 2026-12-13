@@ -9554,6 +9554,1157 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "IUCN VU",
           "CITES II"
       ]
+  },
+  // === PRESERVATION (Bảo Quản Rau - Củ - Quả) ===
+  "pres-01": {
+      "common_name": "Keeping Leafy Greens Crisp for 10–14 Days (Lettuce, Mustard Greens, Water Spinach)",
+      "aliases": [
+          "Leafy greens storage",
+          "Crisp lettuce protocol",
+          "Post-harvest leafy storage"
+      ],
+      "description": "Science-based post-harvest protocol for keeping leafy greens (lettuce, bok choy, mustard greens, water spinach) crisp for 10–14 days per UC Davis Postharvest Center & FAO: trim damaged leaves, wash and spin completely dry, line airtight containers with paper towels at 0–2°C, and isolate from ethylene emitters.",
+      "quick_answer": "Keep leafy greens crisp for 10–14 days by trimming bruised leaves, spinning completely dry after washing, lining a food-grade container with 2 layers of paper towel at 0–2°C (95–98% RH), and isolating from ethylene-producing fruits.",
+      "growth_time": "10–14 days shelf life at 0–2°C",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Trim bruised and yellowing leaves",
+              "instruction": "Remove any damaged or slimy leaves immediately, as ruptured cells trigger Erwinia soft rot across the entire batch within 24 hours."
+          },
+          {
+              "step": 2,
+              "title": "Quick cool-water rinse",
+              "instruction": "If soil is present, rinse briefly in cool potable water (10–15°C) and lift out within 5 minutes to prevent vitamin C leaching and tissue waterlogging."
+          },
+          {
+              "step": 3,
+              "title": "Spin 100% surface-dry",
+              "instruction": "Use a salad spinner or pat dry on a clean towel. Surface water droplets cause localized anoxia and rapid slime formation."
+          },
+          {
+              "step": 4,
+              "title": "Line container with absorbent towels",
+              "instruction": "Place a dry paper towel on the bottom and top of a rigid container; pack greens loosely without crushing stems."
+          },
+          {
+              "step": 5,
+              "title": "Store at 2–4°C away from ethylene",
+              "instruction": "Place in the high-humidity crisper drawer away from apples, bananas, avocados, and tomatoes. Swap damp towels every 4–5 days."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Should I wash leafy greens before refrigerating?",
+              "answer": "Clean homegrown greens last longest unwashed in towel-lined containers. If muddy, wash thoroughly and spin 100% dry before storing."
+          },
+          {
+              "question": "Why does water spinach blacken at 2°C?",
+              "answer": "Unlike temperate lettuce or spinach, tropical water spinach (Ipomoea aquatica) suffers chilling injury below 7–10°C. Store it in a warmer fridge zone (7–10°C) for 4–5 days."
+          },
+          {
+              "question": "Are rigid containers better than tied plastic bags?",
+              "answer": "Yes. Rigid containers prevent mechanical bruising while paper towels buffer condensation caused by fridge compressor cycles."
+          }
+      ],
+      "monetization_tips": [
+          "Small urban growers combining hydro-cooling, spin-drying, and micro-perforated bags cut leafy green post-harvest shrink from 25% to under 5%."
+      ],
+      "tags": [
+          "Leafy greens",
+          "UC Davis",
+          "Post-harvest",
+          "Cold storage",
+          "Zero waste"
+      ]
+  },
+  "pres-02": {
+      "common_name": "Storing Fresh Culinary Herbs Without Blackening (Basil, Perilla, Scallions, Cilantro)",
+      "aliases": [
+          "Fresh herb storage",
+          "Keep basil green",
+          "Cilantro bouquet method"
+      ],
+      "description": "Temperature-segregated herb storage guide per UC Davis Postharvest Center: separate cold-tolerant herbs (0–4°C: cilantro, scallions, dill, mint, rosemary) from chilling-sensitive tropical herbs (10–12°C+: sweet basil, perilla) to prevent blackening and essential-oil loss.",
+      "quick_answer": "Split herbs by cold tolerance: stand cilantro, scallions, dill, and mint in 2–3 cm of water loosely tented in the fridge at 2–4°C for 10–14 days; keep sweet basil at room temperature (18–22°C) in water out of direct sun because it blackens below 10–12°C.",
+      "growth_time": "7–14 days fresh depending on group",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Sort into 3 physiological groups",
+              "instruction": "Group 1 cold-tolerant tender herbs (cilantro, scallions, dill, mint); Group 2 chilling-sensitive tropical herbs (basil, perilla); Group 3 woody herbs (rosemary, thyme)."
+          },
+          {
+              "step": 2,
+              "title": "Trim stems and strip lower leaves",
+              "instruction": "Snip 1 cm off the stem ends at an angle and remove all leaves along the bottom 4 cm so no foliage sits in water."
+          },
+          {
+              "step": 3,
+              "title": "Bouquet method for tender cold-tolerant herbs",
+              "instruction": "Stand cilantro, mint, or scallions in a jar with 2–3 cm of clean water, tent loosely with a vented bag, and refrigerate at 2–4°C."
+          },
+          {
+              "step": 4,
+              "title": "Keep basil out of the cold zone",
+              "instruction": "Place basil in a water jar on a cool shaded counter (18–22°C) and change water every 24–48 hours."
+          },
+          {
+              "step": 5,
+              "title": "Slightly damp towel roll for woody herbs",
+              "instruction": "Roll rosemary or thyme loosely in a barely damp paper towel inside a zip bag at 2–4°C for 2–3 weeks."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does sweet basil turn black overnight in the fridge?",
+              "answer": "Basil is highly chilling-sensitive (threshold 10–12°C). Fridge temperatures of 2–4°C rupture cell membranes and trigger rapid enzymatic browning."
+          },
+          {
+              "question": "Can scallions be frozen?",
+              "answer": "Yes. Wash, dry thoroughly, chop finely, and freeze in a dry airtight bottle or container at -18°C for 3–6 months of free-flowing soup garnish."
+          },
+          {
+              "question": "Should I wash herbs before storing?",
+              "answer": "Avoid wetting leaves until ready to eat; rinse only muddy roots/stems to preserve delicate essential oil glands."
+          }
+      ],
+      "monetization_tips": [
+          "Retail herb packs should separate basil from cold-tolerant herbs so chilled display cases (2–4°C) do not ruin basil appearance."
+      ],
+      "tags": [
+          "Culinary herbs",
+          "Basil storage",
+          "Chilling injury",
+          "UC Davis",
+          "Post-harvest"
+      ]
+  },
+  "pres-03": {
+      "common_name": "Storing Fresh Mushrooms, Microgreens & Bean Sprouts Without Slime",
+      "aliases": [
+          "Fresh mushroom storage",
+          "Bean sprout safety",
+          "Microgreens post-harvest"
+      ],
+      "description": "High-respiration produce—fresh mushrooms (oyster, enoki, king oyster), bean sprouts, and microgreens—turn slimy within 48 hours if sealed wet. Follow USDA/FDA & UC Davis protocols: unwashed paper-bag storage for mushrooms, rapid cooling to 0–2°C, and strict microbial safety for sprouts.",
+      "quick_answer": "Never wash fresh mushrooms before storing; wipe stems dry and store in a breathable brown paper bag at 0–2°C for 5–7 days. Keep bean sprouts and microgreens thoroughly drained in towel-lined boxes at 1–3°C and consume within 3–4 days.",
+      "growth_time": "5–7 days (mushrooms) | 3–5 days (sprouts & microgreens)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Remove airtight plastic wrap immediately",
+              "instruction": "Mushrooms respire 5–10x faster than typical greens; sealed plastic traps condensation and triggers bacterial slime within 24 hours."
+          },
+          {
+              "step": 2,
+              "title": "Dry-brush only; wash right before cooking",
+              "instruction": "Brush off substrate debris with a soft cloth or dry paper towel. Never soak mushrooms ahead of storage."
+          },
+          {
+              "step": 3,
+              "title": "Store in a brown paper bag at 0–2°C",
+              "instruction": "Paper absorbs excess moisture while maintaining breathability. Note: tropical paddy straw mushrooms (Volvariella) chill-injure below 10°C and should be blanched and frozen if kept beyond 24h."
+          },
+          {
+              "step": 4,
+              "title": "Drain sprouts and microgreens dry",
+              "instruction": "Remove dark hulls, drain completely, store in a towel-lined container at 1–3°C, and cook sprouts thoroughly within 3–4 days."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why do paddy straw mushrooms turn watery in the fridge?",
+              "answer": "Paddy straw mushrooms suffer chilling injury below 10°C. Use within 24 hours or blanch for 2 minutes in salted boiling water and freeze."
+          },
+          {
+              "question": "Is submerging bean sprouts in water safe?",
+              "answer": "Only if you change potable cold water daily and cook sprouts thoroughly before eating; stagnant water accelerates bacterial growth."
+          },
+          {
+              "question": "Should homegrown microgreens be harvested before storage?",
+              "answer": "Keep them growing on the tray until needed. Once cut, store dry in a towel-lined box at 2–4°C for up to 5 days."
+          }
+      ],
+      "monetization_tips": [
+          "Small mushroom and microgreen growers using breathable clamshells or MAP films with rapid pre-cooling double retail shelf life."
+      ],
+      "tags": [
+          "Fresh mushrooms",
+          "Bean sprouts",
+          "Microgreens",
+          "Food safety",
+          "FDA USDA"
+      ]
+  },
+  "pres-04": {
+      "common_name": "Post-Harvest Field Heat Removal (Hydro-Cooling) for Urban & Small Farms",
+      "aliases": [
+          "Field heat removal",
+          "Small-scale hydro-cooling",
+          "Rapid produce cooling"
+      ],
+      "description": "By the Q10 post-harvest respiration law (UC Davis & FAO), every 10°C rise doubles or triples produce aging. Hydro-cooling removes field heat within 5–15 minutes on rooftop gardens or small farms, locking in crunch, sweetness, and weight.",
+      "quick_answer": "Harvest at 5–7 AM when field heat is lowest, immerse tolerant produce in clean 4–10°C water (12–15°C for tropical fruits) for 5–10 minutes, spin dry, and refrigerate immediately—every hour of delay at 35°C costs 1–2 days of shelf life.",
+      "growth_time": "Extends freshness 2–3x over warm storage",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Harvest at dawn (5–7 AM)",
+              "instruction": "Pick when tissue turgor is highest and ambient heat is lowest; keep baskets shaded immediately."
+          },
+          {
+              "step": 2,
+              "title": "Prepare temperature-matched potable water",
+              "instruction": "Keep clean water at 4–8°C for leafy greens, carrots, and broccoli, or 12–15°C for cucumbers, tomatoes, and mangoes."
+          },
+          {
+              "step": 3,
+              "title": "Submerge and gently agitate for 5–10 minutes",
+              "instruction": "Water transfers heat 15x faster than air, achieving 7/8 cooling of leafy produce in minutes."
+          },
+          {
+              "step": 4,
+              "title": "Drain rapidly and transfer to cold storage",
+              "instruction": "Spin or fan-dry surface droplets and refrigerate immediately to prevent re-warming."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why not put sun-warmed greens straight into the fridge?",
+              "answer": "Home refrigerators cool slowly by air (4–6 hours), causing heavy condensation inside boxes and warming nearby food."
+          },
+          {
+              "question": "Which produce should NOT be hydro-cooled?",
+              "answer": "Strawberries, delicate berries, mushrooms, table grapes, dry onions/garlic, and potatoes/sweet potatoes should be air-cooled instead."
+          },
+          {
+              "question": "How can small farms hydro-cool without a chiller?",
+              "answer": "Use insulated tubs of clean potable water chilled with sealed frozen water jugs (6–10°C) and replace water every 2–3 batches."
+          }
+      ],
+      "monetization_tips": [
+          "Small farms using on-site hydro-cooling deliver noticeably crisper produce 24–48 hours later, cutting urban delivery rejections."
+      ],
+      "tags": [
+          "Hydro-cooling",
+          "Pre-cooling",
+          "FAO",
+          "UC Davis",
+          "Post-harvest"
+      ]
+  },
+  "pres-05": {
+      "common_name": "Ethylene (C₂H₄) Compatibility Chart for Home Refrigerators & Cold Rooms",
+      "aliases": [
+          "Ethylene compatibility chart",
+          "Fridge produce zoning",
+          "Prevent bitter carrots"
+      ],
+      "description": "Ethylene (C₂H₄) is a natural ripening hormone emitted by apples, bananas, avocados, mangoes, and tomatoes. Storing emitters alongside sensitive greens, broccoli, cucumbers, or carrots triggers yellowing, softening, and bitter isocoumarin in carrots. Use this UC Davis compatibility map to zone your fridge.",
+      "quick_answer": "Split your 0–4°C fridge into 2 zones: Drawer 1 (90–95% RH, vent closed) for ethylene-sensitive greens, broccoli, cucumbers, and carrots; Drawer 2 (80–85% RH, vent open) for ethylene-emitting apples, pears, ripe avocados, and tomatoes.",
+      "growth_time": "Immediate setup — cuts spoilage by 40–60%",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Identify HIGH ethylene emitters",
+              "instruction": "Apples, pears, ripe bananas, avocados, mangoes, papayas, passion fruit, ripe tomatoes, peaches, and plums must be isolated from greens."
+          },
+          {
+              "step": 2,
+              "title": "Identify ethylene-SENSITIVE produce",
+              "instruction": "Lettuce, leafy greens, herbs, broccoli, cucumbers, carrots (turn bitter), okra, green beans, and potatoes (sprout faster)."
+          },
+          {
+              "step": 3,
+              "title": "Configure crisper drawer vents",
+              "instruction": "Set the High-Humidity drawer (vent closed) for sensitive vegetables and the Low-Humidity drawer (vent open) for ethylene-emitting fruits so C₂H₄ vents away."
+          },
+          {
+              "step": 4,
+              "title": "Harness ethylene intentionally for ripening",
+              "instruction": "Place unripe avocado or mango in a brown paper bag with one ripe banana or apple at room temperature to speed ripening by 1–2 days."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why should potatoes and onions never be stored together?",
+              "answer": "Gases and moisture exchanged between them cause potatoes to sprout prematurely and onions to rot faster."
+          },
+          {
+              "question": "Do ethylene absorber sachets work?",
+              "answer": "Potassium permanganate or activated carbon sachets help in sealed cold rooms, but proper two-drawer zoning solves ~80% of home issues for free."
+          },
+          {
+              "question": "Do citrus fruits and berries emit high ethylene?",
+              "answer": "No. Non-climacteric fruits (citrus, strawberries, grapes, pineapple, watermelon) produce very little ethylene."
+          }
+      ],
+      "monetization_tips": [
+          "Fresh produce shops that separate apple/avocado displays from leafy vegetable chillers immediately cut shrinkage from yellowing greens."
+      ],
+      "tags": [
+          "Ethylene chart",
+          "Fridge zoning",
+          "UC Davis",
+          "USDA Handbook 66",
+          "Food waste"
+      ]
+  },
+  "pres-06": {
+      "common_name": "Curing & Storing Sweet Potatoes and Potatoes for 3–6 Months Without Sprouting",
+      "aliases": [
+          "Sweet potato curing",
+          "Potato dark storage",
+          "Solanine safety"
+      ],
+      "description": "Keep sweet potatoes honey-sweet and potatoes firm for 3–6 months without refrigeration using UC Davis & FAO curing protocols: form a protective suberin skin layer after harvest, store in cool darkness (never in the fridge), and prevent toxic Solanine greening.",
+      "quick_answer": "Never wash or refrigerate (< 10°C) raw potatoes or sweet potatoes. Cure sweet potatoes for 5–7 days at 28–30°C (85% RH) and potatoes for 10–14 days at 15–20°C in the dark, then store in ventilated dark baskets at 12–16°C for 3–6 months.",
+      "growth_time": "3–6 months shelf life after curing",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Harvest gently and do not wash",
+              "instruction": "Brush off loose dry soil only; washing drives fungal spores into micro-abrasions."
+          },
+          {
+              "step": 2,
+              "title": "Cure to heal skins",
+              "instruction": "Sweet potatoes: 5–7 days at 28–30°C, 85% RH to form suberin and convert starch to sugar. Potatoes: 10–14 days at 15–20°C in darkness."
+          },
+          {
+              "step": 3,
+              "title": "Cull damaged tubers",
+              "instruction": "Eat bruised or cut tubers within a week; store only blemish-free roots long-term."
+          },
+          {
+              "step": 4,
+              "title": "Store in ventilated total darkness",
+              "instruction": "Use bamboo baskets, paper sacks, or perforated boxes in a cool dark spot far from onions and apples."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why should potatoes and sweet potatoes stay out of the fridge?",
+              "answer": "Cold below 10°C causes hardcore chilling injury in sweet potatoes and cold-induced sweetening in potatoes (leading to dark burning and acrylamide when fried)."
+          },
+          {
+              "question": "Why do cured sweet potatoes taste sweeter?",
+              "answer": "Natural amylase enzymes convert starch into maltose sugars during curing."
+          },
+          {
+              "question": "Is slightly sprouted potato safe?",
+              "answer": "Firm, non-green potatoes with tiny buds can be deeply pared; discard any shriveled, green-skinned, or heavily sprouted tubers due to heat-stable Solanine."
+          }
+      ],
+      "monetization_tips": [
+          "Small farms curing sweet potatoes for 7 days before packing achieve higher natural sweetness and 20–30% better retail pricing."
+      ],
+      "tags": [
+          "Curing",
+          "Sweet potato",
+          "Potato storage",
+          "Solanine",
+          "FAO UC Davis"
+      ]
+  },
+  "pres-07": {
+      "common_name": "Storing Dry Onions, Garlic, Fresh Ginger & Turmeric in Humid Tropical Climates",
+      "aliases": [
+          "Dry onion garlic storage",
+          "Humid climate allium storage",
+          "Fresh ginger freezing"
+      ],
+      "description": "Humid tropical weather quickly causes black mold (Aspergillus niger), shriveling, and sprouting in onions and garlic. Follow UC Davis & VIAEP neck-curing and airflow methods for dry alliums alongside 13°C storage for fresh ginger and turmeric to preserve spices for 4–8 months.",
+      "quick_answer": "Cure dry onions and garlic in shaded airflow for 10–14 days until necks seal, then hang in mesh bags at 65–70% RH (never in plastic bags or 4°C fridges). Store unpeeled ginger/turmeric in paper-lined zip bags at 12–13°C or freeze whole for year-round grating.",
+      "growth_time": "4–8 months (onions/garlic) | 1–3 months (fresh ginger)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Shade-cure necks for 10–14 days",
+              "instruction": "Air-dry freshly harvested bulbs in breezy shade (avoid scorching sun) until necks tighten and outer skins turn papery."
+          },
+          {
+              "step": 2,
+              "title": "Hang in mesh bags or open baskets",
+              "instruction": "Suspend alliums in breathable mesh in a dry kitchen corner; never trap them in sealed plastic."
+          },
+          {
+              "step": 3,
+              "title": "Manage monsoon humidity",
+              "instruction": "When RH exceeds 85%, line dry stoneware crocks with dry newsprint or food-grade desiccant and cull soft bulbs biweekly."
+          },
+          {
+              "step": 4,
+              "title": "Keep ginger and turmeric fresh or frozen",
+              "instruction": "Wrap unpeeled dry rhizomes in paper towels inside a zip bag at 10–13°C for 4–6 weeks, or freeze whole at -18°C to grate straight from frozen."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does garlic sprout faster in the refrigerator?",
+              "answer": "Chilling at 4–10°C with high humidity mimics vernalization and breaks bulb dormancy within 1–2 weeks."
+          },
+          {
+              "question": "Is sprouted garlic toxic?",
+              "answer": "Unlike potatoes, sprouted garlic is not toxic, though cloves become pithy and slightly sharper."
+          },
+          {
+              "question": "Should I peel ginger before storing?",
+              "answer": "No—keep the papery skin intact to prevent moisture loss and mold."
+          }
+      ],
+      "monetization_tips": [
+          "Small garlic and shallot farms using gentle 35–38°C warm-air neck curing and 65% RH dry storage capture 40–60% higher off-season prices."
+      ],
+      "tags": [
+          "Onion garlic storage",
+          "Ginger turmeric",
+          "Humidity control",
+          "UC Davis",
+          "Botulism safety"
+      ]
+  },
+  "pres-08": {
+      "common_name": "Storing Whole Winter Squash, Wax Gourd & Mature Gourds 4–6 Months Without Refrigeration",
+      "aliases": [
+          "Winter squash storage",
+          "Wax gourd ambient storage",
+          "Zero-electricity storage"
+      ],
+      "description": "Mature winter squash (Cucurbita moschata) and wax gourd (Benincasa hispida) are premier zero-electricity storage crops. Following UC Davis & FAO protocols—leaving a 3–5 cm stem, preserving natural epicuticular wax, and curing 10 days—keeps whole fruits sound for 4–6 months.",
+      "quick_answer": "Harvest fully mature squash/wax gourd with a 3–5 cm stem intact (preserve the white waxy bloom), cure for 7–10 days at 24–28°C, then store single-layer on dry wooden shelves at 12–20°C (55–70% RH) for 4–6 months without refrigeration.",
+      "growth_time": "4–6 months whole at cool room temperature",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Harvest mature with a 3–5 cm stem",
+              "instruction": "Ensure rinds resist fingernail pressure and wax gourds have a full white bloom. Cut leaving a 3–5 cm stem and never lift by the handle."
+          },
+          {
+              "step": 2,
+              "title": "Keep natural wax intact",
+              "instruction": "Do not scrub wax gourds—the white bloom is a natural moisture barrier. Wipe squash gently with diluted vinegar (1:10) only if soiled, then dry completely."
+          },
+          {
+              "step": 3,
+              "title": "Cure for 7–10 days",
+              "instruction": "Hold in a warm, breezy shaded space (24–28°C) until stems dry corky and rinds harden."
+          },
+          {
+              "step": 4,
+              "title": "Store single-layer off damp floors",
+              "instruction": "Space fruits 2–3 cm apart on dry wood slats or cardboard away from ethylene emitters, rotating monthly."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why do stemless squash rot faster?",
+              "answer": "A snapped stem exposes spongy tissue directly to fungal entry. Use stemless fruits within 1–2 weeks."
+          },
+          {
+              "question": "Does winter squash lose nutrition during storage?",
+              "answer": "Starch converts to sweeter sugars and beta-carotene levels remain stable or increase slightly during the first 1–2 months."
+          },
+          {
+              "question": "How do I store cut squash?",
+              "answer": "Scoop out seeds and pulp, pat dry, wrap tightly, and refrigerate at 2–4°C for 4–5 days (or cube and freeze for 6 months)."
+          }
+      ],
+      "monetization_tips": [
+          "Growers who cure wax gourds and pumpkins with stems intact sell into off-season windows at 1.5–2x harvest prices."
+      ],
+      "tags": [
+          "Winter squash",
+          "Wax gourd",
+          "Ambient storage",
+          "UC Davis",
+          "FAO"
+      ]
+  },
+  "pres-09": {
+      "common_name": "Damp Sand Clamp Storage for Carrots, Radishes & Ginger Without Electricity",
+      "aliases": [
+          "Sand storage carrots",
+          "Zero-energy root cellar",
+          "Ecological clamp storage"
+      ],
+      "description": "An FAO-recognized zero-energy ecological storage technique: trim tops cleanly and bury carrots, daikon radishes, beets, or ginger in slightly damp clean sand. Sand buffers humidity at 90–95% RH, prevents shriveling and pithiness, and blocks ethylene exposure.",
+      "quick_answer": "Trim leafy tops to 1–2 cm, brush off loose soil without washing, and layer unblemished carrots, radishes, or ginger non-touching inside clean, barely damp sand (holds shape loosely without dripping) in a shaded corner for 4–8 weeks.",
+      "growth_time": "4–8 weeks crisp without electricity",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Twist or cut off leafy tops",
+              "instruction": "Leave 1–2 cm of crown; attached greens draw moisture out of roots and cause wilting within 48 hours."
+          },
+          {
+              "step": 2,
+              "title": "Prepare sanitized barely-damp sand",
+              "instruction": "Wash river sand, sun-dry to sanitize, then mist lightly until it barely clumps when squeezed with zero dripping water."
+          },
+          {
+              "step": 3,
+              "title": "Layer roots without touching",
+              "instruction": "Spread 5 cm of sand in a vented bin, place roots 2–3 cm apart, cover with 4–5 cm sand, and repeat."
+          },
+          {
+              "step": 4,
+              "title": "Store in the coolest shaded corner",
+              "instruction": "Keep away from direct sun and heat; pull roots from the top layer as needed and re-cover."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Can sawdust or coco coir replace sand?",
+              "answer": "Yes—untreated natural sawdust or rinsed coco coir lightly misted works on the same moisture-buffering principle."
+          },
+          {
+              "question": "Should I wash carrots before burying in sand?",
+              "answer": "For homegrown roots, brush off soil dry; if store-bought and pre-washed, air-dry skins completely first."
+          },
+          {
+              "question": "What is the refrigerator alternative?",
+              "answer": "Trim tops and submerge carrots in a covered container of clean water at 2–4°C, refreshing water every 3 days."
+          }
+      ],
+      "monetization_tips": [
+          "Organic ginger and carrot growers use shaded sand clamps to extend fresh off-season sales with zero cold-room electricity costs."
+      ],
+      "tags": [
+          "Sand storage",
+          "Carrots",
+          "Zero energy",
+          "FAO",
+          "Root crops"
+      ]
+  },
+  "pres-10": {
+      "common_name": "Hermetic & Natural Weevil-Free Storage for Dry Beans, Corn & Seeds (< 12% Moisture)",
+      "aliases": [
+          "Weevil-free bean storage",
+          "Hermetic seed storage",
+          "Aflatoxin prevention"
+      ],
+      "description": "Bean weevils (Callosobruchus) and Aflatoxin-producing molds (Aspergillus flavus) are the top threats to stored legumes, peanuts, corn, and garden seeds in humid tropics. Combine drying below 12% moisture, a 48-hour freeze-kill cycle, and FAO/IRRI hermetic sealing for 1–2 years of chemical-free storage.",
+      "quick_answer": "Dry grains/beans below 12% moisture (< 9% for peanuts), freeze edible legumes at -18°C for 48–72 hours to eliminate hidden weevil eggs, warm to room temperature sealed before opening, and store in gasketed airtight jars with dry bay leaves or dried chilies.",
+      "growth_time": "12–24 months pest-free & mold-free",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Sort and dry below 12% moisture",
+              "instruction": "Remove cracked or moldy seeds; dry gently in mild sun on breathable trays until kernels snap cleanly."
+          },
+          {
+              "step": 2,
+              "title": "Freeze-kill hidden weevil eggs (48–72h)",
+              "instruction": "For culinary beans and grains, seal in a zip bag and freeze at -18°C for 48–72 hours to kill eggs and larvae without chemicals."
+          },
+          {
+              "step": 3,
+              "title": "Equilibrate sealed to room temperature",
+              "instruction": "Let the sealed bag warm for 4–6 hours before opening so ambient moisture does not condense on cold seeds."
+          },
+          {
+              "step": 4,
+              "title": "Seal hermetically with dry botanicals",
+              "instruction": "Transfer to gasket-sealed glass jars or thick PET bottles with 2–3 dried bay leaves or whole dried chilies."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does freezing harm garden seeds?",
+              "answer": "Seeds above 8% moisture can suffer ice-crystal embryo damage. Store thoroughly dried garden seeds with silica gel in the fridge (4–8°C) instead."
+          },
+          {
+              "question": "How can I test grain dryness without a meter?",
+              "answer": "Use the IRRI Salt Jar Test: shake dry salt with grain in a sealed dry jar for 1 minute; if salt sticks to the glass after 15 minutes, grain moisture exceeds 15% and needs more drying."
+          },
+          {
+              "question": "Should I put fresh garlic cloves in bean jars?",
+              "answer": "No—fresh garlic releases moisture that causes mold. Use only completely dry bay leaves, star anise, or dried chilies."
+          }
+      ],
+      "monetization_tips": [
+          "Small farms adopting hermetic PICS/SuperGrain bags or vacuum jars guarantee weevil-free organic beans and heirloom seeds year-round."
+      ],
+      "tags": [
+          "Hermetic storage",
+          "Dry beans",
+          "Seed saving",
+          "Aflatoxin",
+          "FAO IRRI"
+      ]
+  },
+  "pres-11": {
+      "common_name": "Ripening Control & Cold Storage for Avocados, Bananas, Mangoes & Papayas",
+      "aliases": [
+          "Avocado ripening",
+          "Tropical fruit cold storage",
+          "Prevent chilling injury"
+      ],
+      "description": "Avocados, bananas, mangoes, and papayas are climacteric tropical fruits highly susceptible to chilling injury below 12–13°C. Refrigerating unripe fruit permanently stalls ripening and causes gray, rubbery flesh. Follow the UC Davis & FAO two-stage protocol: ripen at ambient temperature first, then cold-brake once ripe.",
+      "quick_answer": "Use the 2-stage tropical rule: (1) Keep unripe avocados, bananas, mangoes, and papayas out of the fridge at 20–25°C until softly yielding; (2) Once ripe, move to 4–7°C to brake further ripening for 4–7 extra days.",
+      "growth_time": "Extends ripe eating window by 5–10 days",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Test ripeness gently at the stem end",
+              "instruction": "Press softly near the stem rather than squeezing the body; gentle give signals peak ripeness."
+          },
+          {
+              "step": 2,
+              "title": "Speed ripening in a brown paper bag",
+              "instruction": "Pair unripe fruit with a ripe banana or apple in a breathable paper bag (not plastic) to concentrate ethylene without trapping mold-inducing moisture."
+          },
+          {
+              "step": 3,
+              "title": "Slow banana ripening by wrapping crowns",
+              "instruction": "Wrap banana stem crowns tightly with plastic wrap or foil to slow ethylene diffusion by 2–3 days."
+          },
+          {
+              "step": 4,
+              "title": "Refrigerate only after ripe",
+              "instruction": "Move ripe avocados, mangoes, and papayas to 4–7°C away from leafy greens. Ripe banana peels darken in the cold, but the flesh stays sweet for 4–5 days."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How do I stop cut avocado from browning?",
+              "answer": "Brush exposed flesh with lemon/lime juice, press plastic wrap directly onto the surface, and refrigerate for 24–48 hours."
+          },
+          {
+              "question": "Are black-skinned refrigerated bananas still safe to eat?",
+              "answer": "Yes—if they were already ripe before chilling, only the peel pigments darken while the interior stays firm and sweet."
+          },
+          {
+              "question": "Is ripening avocados in rice bins recommended?",
+              "answer": "A clean brown paper bag is safer and avoids transferring fruit moisture or rot spores into dry rice."
+          }
+      ],
+      "monetization_tips": [
+          "Direct-to-consumer avocado and mango farms including a Do-not-refrigerate-until-soft card cut customer complaints about rubbery fruit by 70%."
+      ],
+      "tags": [
+          "Avocado",
+          "Mango",
+          "Banana",
+          "Ripening control",
+          "UC Davis"
+      ]
+  },
+  "pres-12": {
+      "common_name": "Storing Tomatoes, Cucumbers, Bell Peppers & Okra at Optimal 10–13°C",
+      "aliases": [
+          "Tomato flavor storage",
+          "Crisp cucumber storage",
+          "Warm-season veggie storage"
+      ],
+      "description": "Warm-season fruiting vegetables (tomatoes, cucumbers, bell peppers, okra, eggplant) suffer chilling injury below 7–10°C: tomatoes refrigerated at 4°C lose up to 60% of aroma volatiles and turn mealy (UC Davis), while cucumbers pit and waterlog. Learn how to hold them in the 10–13°C zone at home.",
+      "quick_answer": "Keep ripe tomatoes stem-side down at 18–22°C for 3–5 days for peak aroma (refrigerate only when dead-ripe). Store dry cucumbers, bell peppers, and okra wrapped in paper towels in the warmest fridge zone (door/top shelf, 8–12°C) away from tomatoes.",
+      "growth_time": "7–14 days crisp and flavorful",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Tomatoes: stem-side down at room temperature",
+              "instruction": "Place single-layer in shaded airflow with stem scars facing down to slow moisture loss. Refrigerate only if overripe."
+          },
+          {
+              "step": 2,
+              "title": "Cucumbers: dry-wrap in the warmest fridge zone",
+              "instruction": "Wipe completely dry, wrap in paper towels inside a vented bag on the top shelf or fridge door (8–12°C), far from tomatoes."
+          },
+          {
+              "step": 3,
+              "title": "Okra: keep strictly dry",
+              "instruction": "Never wash okra before storing; moisture plus cold blackens pods. Hold dry in a paper bag at 8–10°C for 4–5 days."
+          },
+          {
+              "step": 4,
+              "title": "Bell peppers: dry with stems intact",
+              "instruction": "Store unwashed in a towel-lined box at 7–10°C for 10–14 days of crunch."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does warming refrigerated tomatoes restore their flavor?",
+              "answer": "Bringing them to room temperature for 24 hours improves texture and aroma partially, though cold-suppressed volatile genes do not fully recover."
+          },
+          {
+              "question": "Why do refrigerated cucumbers develop sunken watery pits?",
+              "answer": "Pitting is classic chilling injury from holding cucumbers at 1–4°C for more than 3 days."
+          },
+          {
+              "question": "What is the best way to preserve fresh hot chilies?",
+              "answer": "Wash, dry completely, remove stems, and freeze whole at -18°C for 6–12 months."
+          }
+      ],
+      "monetization_tips": [
+          "Greenhouse growers of baby cucumbers and cherry tomatoes should use a 10–12°C packing chiller rather than sharing a 2°C leafy-greens room."
+      ],
+      "tags": [
+          "Tomatoes",
+          "Cucumbers",
+          "Bell peppers",
+          "Chilling injury",
+          "UC Davis"
+      ]
+  },
+  "pres-13": {
+      "common_name": "Keeping Citrus Fruits (Oranges, Limes, Pomelo, Kumquats) Juicy for 1–3 Months",
+      "aliases": [
+          "Citrus storage",
+          "Pomelo curing",
+          "Keep limes juicy"
+      ],
+      "description": "Citrus fruits (oranges, limes, pomelos, kumquats) are non-climacteric with protective oil-rich rinds. Keeping the calyx intact, sealing dry stems, and preventing desiccation per UC Davis & VIAEP lets pomelos cure sweeter for 2–4 months and limes stay juicy for 4–6 weeks.",
+      "quick_answer": "Pick intact citrus with the calyx attached. Dab clean slaked lime on pomelo stem cuts and rack in a cool dry room for 2–4 months. Store dry limes, oranges, and kumquats in towel-lined vented boxes at 6–10°C to stay juicy for 4–6 weeks.",
+      "growth_time": "4–6 weeks (limes/oranges) | 2–4 months (pomelos)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Double-clip stems cleanly",
+              "instruction": "Clip stems flush with the calyx so sharp stubs do not puncture neighboring fruits in baskets."
+          },
+          {
+              "step": 2,
+              "title": "Seal pomelo stems against stem-end rot",
+              "instruction": "Wipe rinds dry, dab a tiny touch of food-grade slaked lime onto the cut stem to deter Diplodia rot, and air-cure 2–3 days."
+          },
+          {
+              "step": 3,
+              "title": "Wrap and rack pomelos in cool air",
+              "instruction": "Wrap individually in clean paper and place on dry shelves at 12–16°C; slight rind shriveling concentrates sweetness."
+          },
+          {
+              "step": 4,
+              "title": "Store dry limes and oranges at 6–10°C",
+              "instruction": "Place thoroughly dry fruit in a towel-lined container with 2–3 pinholes in the crisper drawer for 4–6 weeks."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does wrinkled pomelo skin mean it went bad?",
+              "answer": "No—gentle rind dehydration makes pomelo segments juicier, less bitter, and noticeably sweeter."
+          },
+          {
+              "question": "Can I freeze fresh lime juice?",
+              "answer": "Yes. Strain out seeds, freeze in ice cube trays at -18°C, and bag the cubes for 4–6 months."
+          },
+          {
+              "question": "Is submerging whole limes in water safe?",
+              "answer": "Dry towel-lined storage is safer microbiologically and lasts longer (4–6 weeks) without needing frequent water changes."
+          }
+      ],
+      "monetization_tips": [
+          "Pomelo and specialty orange orchards using flush clipping and stem sealing extend sales past Lunar New Year with under 5% loss."
+      ],
+      "tags": [
+          "Citrus storage",
+          "Pomelo",
+          "Limes",
+          "UC Davis",
+          "VIAEP"
+      ]
+  },
+  "pres-14": {
+      "common_name": "Preventing Rapid Mold on Strawberries, Grapes, Lychees, Longans & Guavas",
+      "aliases": [
+          "Berry mold prevention",
+          "Lychee red peel storage",
+          "Vinegar berry wash"
+      ],
+      "description": "Thin-skinned, sugar-rich fruits (strawberries, grapes, lychees, longans, plums) succumb to gray mold (Botrytis cinerea) and lychee pericarp browning within 24–48 hours. Use UC Davis & USDA protocols: cull bruised berries, optional 1:3 vinegar-water rinse with thorough drying, and single-layer storage at 0–2°C.",
+      "quick_answer": "Cull damaged fruit immediately. For strawberries, dip 60 seconds in 1:3 white vinegar-to-water, rinse lightly, fan-dry 100%, and store single-layer in a towel-lined box at 0–2°C for 5–7 days. Keep trimmed lychees/longans in high-humidity sealed boxes at 2–4°C for 10–14 days.",
+      "growth_time": "5–7 days (berries) | 10–14 days (grapes, lychees, guavas)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Sort strictly and cull bruised fruit",
+              "instruction": "Spread fruit gently on a tray and remove any cracked, soft, or moldy berries before chilling."
+          },
+          {
+              "step": 2,
+              "title": "Optional 1:3 vinegar wash & 100% drying",
+              "instruction": "Swish berries for 60 seconds in 1 part white vinegar + 3 parts water to reduce mold spores, rinse briefly, and dry completely on a clean towel."
+          },
+          {
+              "step": 3,
+              "title": "Store single-layer at 0–2°C",
+              "instruction": "Place berries in one unstacked layer in a towel-lined container with a slightly vented lid at 0–2°C."
+          },
+          {
+              "step": 4,
+              "title": "Prevent lychee & longan pericarp browning",
+              "instruction": "Clip fruits leaving a 0.5–1 cm stem, store in a sealed container lined with a barely damp towel at 2–4°C to stop rapid peel desiccation."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Will berries taste like vinegar?",
+              "answer": "No—a brief cold-water rinse after the 60-second dip removes all vinegar taste."
+          },
+          {
+              "question": "Should I wash the white bloom off grapes before storing?",
+              "answer": "No. The natural waxy bloom protects grapes from dehydration; store unwashed on stems at 0–2°C and rinse just before eating."
+          },
+          {
+              "question": "Why do lychee shells turn brown in a single day?",
+              "answer": "Rapid peel desiccation ruptures cells and lets PPO enzymes oxidize red anthocyanins. High-humidity cold storage (2–4°C) keeps them bright red."
+          }
+      ],
+      "monetization_tips": [
+          "Strawberry and lychee farms combining vented clamshells with forced-air cooling to 2°C within 2 hours of harvest cut spoilage by up to 80%."
+      ],
+      "tags": [
+          "Strawberries",
+          "Lychees",
+          "Grapes",
+          "Botrytis control",
+          "UC Davis"
+      ]
+  },
+  "pres-15": {
+      "common_name": "Post-Harvest Hot Water Treatment (50–55°C) Against Anthracnose on Tropical Fruits",
+      "aliases": [
+          "Hot water treatment",
+          "Organic anthracnose control",
+          "Mango dragon fruit HWT"
+      ],
+      "description": "Latent anthracnose (Colletotrichum gloeosporioides) hides invisibly in green mangoes, papayas, and dragon fruit, erupting into black rot spots upon ripening. Post-harvest Hot Water Treatment (HWT) per FAO, UC Davis, and VIAEP eliminates fungal spores physically at 50–55°C without synthetic fungicides.",
+      "quick_answer": "Immerse clean, desapped unripe fruit in thermometer-verified clean water: Mango 52–55°C for 3–5 min; Dragon fruit 50–52°C for 2–3 min; Papaya 52°C for 3 min. Immediately hydro-cool in 20–25°C water and fan-dry 100%.",
+      "growth_time": "Cuts anthracnose decay 80–90%; extends shelf life 2–3 weeks",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Desap and pre-wash intact green fruit",
+              "instruction": "Drain mango sap stem-down for 30 minutes and wash off field soil before heat immersion."
+          },
+          {
+              "step": 2,
+              "title": "Stabilize bath temperature (±0.5°C)",
+              "instruction": "Heat clean potable water to exact target (Mango 52–55°C; Dragon fruit 50–52°C) verified with a digital probe thermometer."
+          },
+          {
+              "step": 3,
+              "title": "Time immersion precisely",
+              "instruction": "Submerge fruit completely for 2–5 minutes depending on species using a stopwatch—never guess by hand."
+          },
+          {
+              "step": 4,
+              "title": "Cool immediately and fan-dry completely",
+              "instruction": "Transfer into 20–25°C clean water for 3–5 minutes to halt core heating, then fan-dry completely before packing."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does a 52–55°C dip cook the fruit or destroy Vitamin C?",
+              "answer": "No. The brief 2–5 minute dip heats only the outer 1–2 mm peel where latent fungal spores reside."
+          },
+          {
+              "question": "Can home gardeners do HWT in a kitchen pot?",
+              "answer": "Yes, provided you use an accurate digital thermometer to hold exactly 52°C for 3 minutes."
+          },
+          {
+              "question": "Why is complete drying mandatory after HWT?",
+              "answer": "Residual surface moisture invites secondary mold spores inside shipping cartons."
+          }
+      ],
+      "monetization_tips": [
+          "Organic mango and dragon fruit cooperatives replacing chemical fungicides with HWT meet strict export and GlobalGAP standards with 80–90% less rot."
+      ],
+      "tags": [
+          "Hot water treatment",
+          "Anthracnose",
+          "VIAEP",
+          "FAO",
+          "Organic post-harvest"
+      ]
+  },
+  "pres-16": {
+      "common_name": "Blanching & Flash-Freezing Vegetables to Lock Color & Nutrients for 6–12 Months",
+      "aliases": [
+          "Vegetable blanching",
+          "Home IQF freezing",
+          "USDA freezing guide"
+      ],
+      "description": "Freezing preserves peak-harvest nutrients better than canning or drying, but freezing raw vegetables leaves Peroxidase and Catalase enzymes active—causing browning, tough fibers, and grassy off-flavors. Follow USDA/NCHFP blanching times and tray flash-freezing for 8–12 months of vibrant veggies.",
+      "quick_answer": "Blanch evenly cut veggies in vigorously boiling water per USDA times (green beans/peas 2–3 min, broccoli/sliced carrots 3 min, okra 3–4 min), plunge into an ice bath for the same duration, pat completely dry, tray-freeze 2 hours, and seal air-free at -18°C.",
+      "growth_time": "8–12 months storage at -18°C retaining 85–95% nutrients",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Cut to uniform pieces",
+              "instruction": "Even sizing ensures heat inactivates enzymes uniformly without overcooking smaller pieces."
+          },
+          {
+              "step": 2,
+              "title": "Blanch in abundant boiling water",
+              "instruction": "Use at least 4 liters of boiling water per 500 g vegetables: green beans/corn 2–3 min; broccoli florets/carrot coins 3 min; whole okra 3–4 min."
+          },
+          {
+              "step": 3,
+              "title": "Shock in ice water & pat completely dry",
+              "instruction": "Plunge immediately into ice water for the exact blanch time to lock bright green color, then drain and blot thoroughly dry."
+          },
+          {
+              "step": 4,
+              "title": "Tray flash-freeze (Home IQF) & pack airtight",
+              "instruction": "Freeze in a single layer on a parchment-lined tray for 2 hours until solid, then pack into heavy freezer bags with all air pressed out and label the date."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Which produce does NOT need blanching before freezing?",
+              "answer": "Bell peppers, hot chilies, scallions, onions, tomatoes (for sauces), and most fruits (mango, berries, banana) can be frozen raw."
+          },
+          {
+              "question": "Should frozen blanched vegetables be thawed before cooking?",
+              "answer": "No—cook directly from frozen in boiling water, steam, or a hot pan for the crispest texture."
+          },
+          {
+              "question": "Is freezer-burned food unsafe?",
+              "answer": "No, it is safe to eat, though dry and bland. Prevent it by pressing all air out of thick freezer bags."
+          }
+      ],
+      "monetization_tips": [
+          "Small local kitchens offering pre-blanched IQF vegetable medleys capture high margins while eliminating harvest-peak waste."
+      ],
+      "tags": [
+          "Blanching",
+          "Freezing vegetables",
+          "USDA NCHFP",
+          "Home IQF",
+          "Nutrient retention"
+      ]
+  },
+  "pres-17": {
+      "common_name": "Air Drying, Convection & Low-Temp Dehydration for Produce & Herbs at Home",
+      "aliases": [
+          "Home food dehydration",
+          "Herb drying protocol",
+          "Fruit conditioning"
+      ],
+      "description": "Dehydration shrinks produce volume by 80% and extends ambient shelf life to 6–12 months by lowering water activity (Aw < 0.60). Follow NCHFP & FAO temperature guidelines (herbs 35–45°C, vegetables 50–55°C, fruits 55–60°C) plus the crucial 7-day conditioning step to prevent hidden jar mold.",
+      "quick_answer": "Dry at group-specific temperatures: herbs 35–45°C (4–8h), blanched veggies 50–55°C (6–10h), sliced fruits 55–60°C (8–14h). Cool completely and condition dried fruit in sealed jars for 7 days (shaking daily) before long-term dark storage.",
+      "growth_time": "6–12 months shelf-stable without refrigeration",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Pre-treat for bright color",
+              "instruction": "Slice evenly to 3–5 mm. Dip browning-prone fruits in lemon water (1 tbsp juice per 250 ml) for 2 minutes; blanch dense vegetables 2 minutes."
+          },
+          {
+              "step": 2,
+              "title": "Dehydrate at the right temperature",
+              "instruction": "Herbs 35–45°C (preserves essential oils), vegetables 50–55°C until brittle, fruits 55–60°C until leathery with no moisture beads when torn."
+          },
+          {
+              "step": 3,
+              "title": "Cool completely before jarring",
+              "instruction": "Wait 30–60 minutes until room temperature so residual warmth does not condense inside containers."
+          },
+          {
+              "step": 4,
+              "title": "Condition dried fruit for 7 days (NCHFP)",
+              "instruction": "Pack jars two-thirds full, seal, and shake daily for 7 days to equalize moisture. Re-dry immediately if any condensation appears on the glass."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does heat-pump (cold) drying differ from convection drying?",
+              "answer": "Heat-pump dryers dehumidify at 25–45°C, preserving chlorophyll, Vitamin C, and delicate herb aromas far better than 60°C hot-air dryers."
+          },
+          {
+              "question": "Can an air fryer dehydrate herbs?",
+              "answer": "Yes, if it goes down to 45–60°C; weigh light leaves down with a stainless mesh rack so they do not blow into the heating element."
+          },
+          {
+              "question": "Should I use silica gel or oxygen absorbers?",
+              "answer": "Use food-grade silica gel for crispy herbs/veggies and oxygen absorbers for chewy dried fruits to prevent browning."
+          }
+      ],
+      "monetization_tips": [
+          "Small farms investing in 20–50 kg heat-pump dryers turn harvest-peak mangoes, dragon fruit, and herbs into 3–5x higher-value shelf-stable products."
+      ],
+      "tags": [
+          "Dehydration",
+          "Dried fruit",
+          "Herb drying",
+          "NCHFP",
+          "FAO"
+      ]
+  },
+  "pres-18": {
+      "common_name": "Safe Lacto-Fermentation (Pickled Mustard Greens, Eggplant & Kimchi) at 2–3% Salt",
+      "aliases": [
+          "Lacto-fermentation",
+          "Safe vegetable pickling",
+          "Nitrite control pickles"
+      ],
+      "description": "Lacto-fermentation preserves surplus vegetables while generating beneficial Lactobacillus probiotics. However, wrong salinity or eating under-fermented pickles (days 1–2) risks elevated nitrites or spoilage. Follow FAO & NCHFP standards: 2–3% salt by total weight, full brine submersion, and pH < 4.6.",
+      "quick_answer": "Use 2–3% non-iodized salt by total weight of vegetables plus water (20–30 g per kg), keep solids 100% submerged in glass or stoneware at 20–25°C, wait until fully golden and tangy (days 4–7, pH < 4.2) so nitrites drop, then refrigerate at 4°C for 2–6 months.",
+      "growth_time": "Ready in 3–7 days; keeps 2–6 months refrigerated",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Lightly wilt greens & sanitize glass/crocks",
+              "instruction": "Sun-wilt washed mustard greens for 2–3 hours for crunch; scald glass jars and fermentation weights with boiling water."
+          },
+          {
+              "step": 2,
+              "title": "Weigh 2–3% pure salt accurately",
+              "instruction": "Use additive-free sea salt (no iodine/anti-caking agents) at 2.5% of combined vegetable + water weight, plus 0.5–1% sugar if desired."
+          },
+          {
+              "step": 3,
+              "title": "Submerge completely under brine",
+              "instruction": "Weigh vegetables at least 2 cm below the brine surface to maintain anaerobic conditions and block surface molds."
+          },
+          {
+              "step": 4,
+              "title": "Chill once golden and tangy",
+              "instruction": "When pickles turn bright yellow and pleasantly sour (pH < 4.2, days 3–7), transfer to 2–4°C cold storage for 2–6 months."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is thin white film on brine dangerous mold?",
+              "answer": "Flat white film is usually harmless Kahm yeast (skim off and re-submerge), whereas fuzzy green, black, or pink mold requires discarding the entire batch."
+          },
+          {
+              "question": "Why avoid eating quick-pickled greens on day 1–2?",
+              "answer": "Nitrite levels peak during the first 24–48 hours before lactic acid bacteria lower pH below 4.5 and break nitrites down."
+          },
+          {
+              "question": "Should I use boiled cooled water?",
+              "answer": "Yes—filtered or boiled-and-cooled water removes tap chlorine that inhibits beneficial Lactobacillus."
+          }
+      ],
+      "monetization_tips": [
+          "Small-batch lacto-fermented mustard greens, kimchi, and chili bamboo shoots in glass jars with verified pH < 4.2 command strong year-round demand."
+      ],
+      "tags": [
+          "Lacto-fermentation",
+          "Probiotics",
+          "Kimchi",
+          "FAO",
+          "NCHFP"
+      ]
+  },
+  "pres-19": {
+      "common_name": "Fruit Jam Preservation, Syrup Packing & Boiling Water-Bath Canning (pH < 4.6)",
+      "aliases": [
+          "Water-bath canning",
+          "Home fruit jam preservation",
+          "High-acid canning"
+      ],
+      "description": "When mulberries, strawberries, passion fruit, mangoes, or plums peak, cooking high-acid fruit jams combined with USDA/NCHFP Boiling Water-Bath Canning creates a natural vacuum seal that stays shelf-stable for 6–12 months with zero chemical preservatives.",
+      "quick_answer": "Use Boiling Water-Bath Canning (100°C) strictly for high-acid fruits (pH < 4.6). Ladle hot jam into sterilized jars leaving 6 mm headspace, tighten heat-safe lids, boil submerged under 2.5 cm water for 10–15 minutes, and verify concave vacuum seals after 12–24 hours.",
+      "growth_time": "6–12 months shelf-stable unopened",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Sterilize jars and heat-safe lids",
+              "instruction": "Boil clean glass jars for 10 minutes; use fresh heat-safe plastisol or two-piece canning lids."
+          },
+          {
+              "step": 2,
+              "title": "Cook jam with adequate sugar & lemon juice",
+              "instruction": "Use 40–60% sugar by fruit weight and add 2–3 tbsp lemon juice per kg for sweeter fruits (mango, dragon fruit) to guarantee pH < 4.2 and pectin set."
+          },
+          {
+              "step": 3,
+              "title": "Hot-fill leaving 6 mm headspace",
+              "instruction": "Ladle boiling jam into hot jars, wipe rims spotless with a clean damp cloth, and apply lids fingertip-tight."
+          },
+          {
+              "step": 4,
+              "title": "Process in boiling water 10–15 min & test seals",
+              "instruction": "Submerge jars on a rack under at least 2.5 cm boiling water for 10–15 minutes; cool undisturbed 12–24 hours and press lid centers to confirm firm concave seals."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is flipping hot jars upside down as safe as water-bath canning?",
+              "answer": "No. USDA and NCHFP advise against inversion sealing because it creates weak seals and fails to destroy surface mold spores reliably."
+          },
+          {
+              "question": "How long do low-sugar jams last?",
+              "answer": "Low-sugar jams (20–30%) have higher water activity and should be refrigerated (2–3 months) or frozen even after sealing."
+          },
+          {
+              "question": "How do I check jam gel set without a Brix meter?",
+              "answer": "Use the cold-plate wrinkle test: spoon a drop onto a freezer-chilled plate for 1 minute; if it wrinkles when nudged, it is set."
+          }
+      ],
+      "monetization_tips": [
+          "Artisan garden fruit jams processed via boiling water-bath canning achieve 6–12 month preservative-free shelf life ideal for premium gifting."
+      ],
+      "tags": [
+          "Water-bath canning",
+          "Fruit jam",
+          "USDA NCHFP",
+          "High-acid foods",
+          "Preservative-free"
+      ]
+  },
+  "pres-20": {
+      "common_name": "Home Produce Preservation Food Safety Guide (Botulinum, Aflatoxin, Solanine & Nitrite)",
+      "aliases": [
+          "Home preservation safety",
+          "Botulism prevention",
+          "Aflatoxin & Solanine guide"
+      ],
+      "description": "Improper home preservation can create four serious biological hazards: anaerobic Clostridium botulinum (homemade garlic-in-oil, low-acid canning), Aflatoxin (moldy peanuts/corn), Solanine (green/sprouted potatoes), and peak Nitrites (under-fermented pickles). Master FDA, USDA, and WHO safety barriers.",
+      "quick_answer": "Follow 4 golden home safety rules: (1) Hold refrigerators at <= 4°C and isolate raw produce above raw meat; (2) Never leave low-acid (pH >= 4.6) oil infusions or vacuum-packed fresh veggies at room temperature; (3) Discard moldy nuts/grains (Aflatoxin) and green/sprouted potatoes (Solanine); (4) When in doubt, throw it out without tasting.",
+      "growth_time": "Essential safety standard for every kitchen",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Block Clostridium botulinum",
+              "instruction": "Never store fresh garlic or herbs in oil at room temperature (refrigerate <= 4°C for max 4 days or freeze). Never boiling-water-can low-acid vegetables (pH >= 4.6)."
+          },
+          {
+              "step": 2,
+              "title": "Eliminate Aflatoxin & Patulin molds",
+              "instruction": "Discard moldy peanuts, corn, beans, and rotten soft fruits completely—heat-stable mycotoxins penetrate beyond visible mold."
+          },
+          {
+              "step": 3,
+              "title": "Control Solanine & Nitrites",
+              "instruction": "Keep potatoes strictly dark and discard green/heavily sprouted tubers; let lacto-fermented pickles mature to pH < 4.2 (days 4–7) before eating."
+          },
+          {
+              "step": 4,
+              "title": "Apply WHO Five Keys in the fridge",
+              "instruction": "Verify fridge temp at 1–4°C, store ready-to-eat produce above sealed raw meats, and refrigerate cut produce within 2 hours (1 hour above 32°C)."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does boiling or roasting destroy Aflatoxin in moldy peanuts?",
+              "answer": "NO. Aflatoxin survives above 250°C; discard moldy nuts and grains completely."
+          },
+          {
+              "question": "Can I cut mold off soft produce and eat the rest?",
+              "answer": "Per USDA, discard moldy high-moisture produce (tomatoes, berries, cucumbers) entirely; only firm low-moisture veggies (carrots, cabbage, bell peppers) can be trimmed at least 2.5 cm around the spot."
+          },
+          {
+              "question": "Is vacuum-sealing fresh vegetables at room temperature safe?",
+              "answer": "NO. Oxygen-free vacuum bags above 4°C create ideal conditions for C. botulinum on soil-grown produce; always refrigerate <= 4°C or freeze."
+          }
+      ],
+      "monetization_tips": [
+          "Clean-food kitchens and farms documenting temperature, pH, and cross-contamination controls earn unmatched trust from health-conscious urban buyers."
+      ],
+      "tags": [
+          "Food safety",
+          "Botulism",
+          "Aflatoxin",
+          "Solanine",
+          "FDA USDA WHO"
+      ]
   }
 };
 

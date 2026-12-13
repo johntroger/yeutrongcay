@@ -3,7 +3,7 @@
  * Tuân thủ 15 móc nối tương thích (H1 - H15) từ KE_HOACH_MILESTONES.md
  */
 
-export type PlantCategory = 'herb' | 'fruit' | 'ornamental' | 'space' | 'recycle' | 'culinary' | 'forest' | 'multipurpose' | 'endemic';
+export type PlantCategory = 'herb' | 'fruit' | 'ornamental' | 'space' | 'recycle' | 'culinary' | 'forest' | 'multipurpose' | 'endemic' | 'preservation';
 
 export type NftAssetClass = 'botanical' | 'space_method' | 'eco_invention' | 'culinary_recipe' | 'geo_forest_10000m2';
 
@@ -65,6 +65,18 @@ export interface EndemicConservationSpec {
   legal_cultivation_allowed: boolean;
   conservation_note: string;
   conservation_note_en?: string;
+}
+
+export interface PreservationSpec {
+  method_type: 'fresh_cold' | 'ambient_curing' | 'freezing' | 'drying' | 'fermentation';
+  optimal_temp_c: string;
+  optimal_rh_percent: string;
+  shelf_life_range: string;
+  shelf_life_range_en?: string;
+  ethylene_profile: 'high_producer' | 'sensitive' | 'neutral';
+  chilling_injury_temp_c?: string;
+  food_safety_warning: string;
+  food_safety_warning_en?: string;
 }
 
 export interface PlantHeartReview {
@@ -172,6 +184,7 @@ export interface Plant {
   recipe_spec?: RecipeSpec;    // Công thức ẩm thực & dưỡng sinh (culinary)
   mpts_spec?: MultipurposeSpec; // Thông số cây đa dụng ICRAF (multipurpose)
   endemic_spec?: EndemicConservationSpec; // Hồ sơ bảo tồn thực vật đặc hữu VN (endemic)
+  preservation_spec?: PreservationSpec; // Thông số bảo quản sau thu hoạch UC Davis/FAO (preservation)
 }
 
 export interface PlantCollection {

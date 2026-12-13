@@ -997,6 +997,8 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <span>
                   {plant.endemic_spec && !plant.endemic_spec.legal_cultivation_allowed
                     ? (isEn ? '2. Morphology, Wild Ecology & Conservation Protocol' : '2. Nhận Diện Hình Thái, Sinh Thái Rừng & Bảo Tồn')
+                    : plant.preservation_spec
+                    ? (isEn ? '2. Step-by-Step Post-Harvest Preservation Protocol' : '2. Quy Trình Sơ Chế & Bảo Quản Chuẩn 3 Bước')
                     : (isEn ? '2. Step-by-Step Balcony Propagation Guide' : '2. Hướng Dẫn Trồng & Nhân Giống Chậu Ban Công Chuẩn 3 Bước')}
                 </span>
               </h2>
@@ -1314,6 +1316,72 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                       : (isEn ? 'Strict Anti-Poaching & Conservation Notice' : 'Cảnh Báo Nghiêm Cấm Khai Thác & Buôn Bán Mẫu Vật Tự Nhiên')}
                   </p>
                   <p>{isEn ? (plant.endemic_spec.conservation_note_en || plant.endemic_spec.conservation_note) : plant.endemic_spec.conservation_note}</p>
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Section 3D: Post-Harvest Preservation Parameters (If Preservation) */}
+          {plant.preservation_spec && (
+            <section className="bg-white dark:bg-charcoal-900 rounded-3xl p-6 sm:p-8 border border-sky-200 dark:border-sky-900/60 shadow-sm space-y-6">
+              <div className="border-b border-sky-100 dark:border-sky-900/60 pb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-lg sm:text-xl font-serif font-bold text-sky-950 dark:text-cream-50 flex items-center gap-2">
+                  <Thermometer className="w-5 h-5 text-sky-600" />
+                  <span>
+                    {isEn
+                      ? 'Post-Harvest Storage Specifications (UC Davis / FAO)'
+                      : 'Bảng Thông Số Bảo Quản Chuẩn Sau Thu Hoạch (UC Davis / FAO)'}
+                  </span>
+                </h2>
+                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-950 text-sky-800 dark:text-sky-300">
+                  Post-Harvest Science
+                </span>
+              </div>
+
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+                <div className="p-3 rounded-2xl bg-sky-50/80 dark:bg-sky-950/30 border border-sky-100 dark:border-sky-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Optimal Temp' : 'Nhiệt độ lý tưởng'}</p>
+                  <p className="font-bold text-sky-900 dark:text-sky-300 mt-0.5">{plant.preservation_spec.optimal_temp_c}</p>
+                </div>
+                <div className="p-3 rounded-2xl bg-cyan-50/80 dark:bg-cyan-950/30 border border-cyan-100 dark:border-cyan-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Relative Humidity' : 'Độ ẩm tương đối (RH)'}</p>
+                  <p className="font-bold text-cyan-900 dark:text-cyan-300 mt-0.5">{plant.preservation_spec.optimal_rh_percent}</p>
+                </div>
+                <div className="p-3 rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Shelf Life' : 'Thời hạn giữ tươi/trữ'}</p>
+                  <p className="font-bold text-emerald-900 dark:text-emerald-300 mt-0.5">
+                    {isEn ? (plant.preservation_spec.shelf_life_range_en || plant.preservation_spec.shelf_life_range) : plant.preservation_spec.shelf_life_range}
+                  </p>
+                </div>
+                <div className="p-3 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Ethylene Profile' : 'Nhóm khí Ethylene'}</p>
+                  <p className="font-bold text-amber-900 dark:text-amber-300 mt-0.5">
+                    {plant.preservation_spec.ethylene_profile === 'high_producer'
+                      ? (isEn ? 'High Producer (Isolate)' : 'Phát mạnh (Cần tách riêng)')
+                      : plant.preservation_spec.ethylene_profile === 'sensitive'
+                      ? (isEn ? 'Sensitive (Keep Away)' : 'Nhạy cảm (Tránh quả chín)')
+                      : (isEn ? 'Neutral / Low' : 'Trung tính / Ít nhạy cảm')}
+                  </p>
+                </div>
+              </div>
+
+              {plant.preservation_spec.chilling_injury_temp_c && (
+                <div className="p-3.5 rounded-2xl bg-sky-50/60 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-800/50 text-xs sm:text-sm text-sky-950 dark:text-sky-200 flex items-center gap-2">
+                  <span>❄️</span>
+                  <span>
+                    <strong>{isEn ? 'Chilling Injury Threshold:' : 'Ngưỡng tổn thương lạnh:'}</strong>{' '}
+                    {plant.preservation_spec.chilling_injury_temp_c}
+                  </span>
+                </div>
+              )}
+
+              <div className="p-4 rounded-2xl bg-amber-50/90 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-700/60 text-xs sm:text-sm text-slate-800 dark:text-amber-100 leading-relaxed flex items-start gap-2.5">
+                <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-bold text-amber-900 dark:text-amber-200 mb-1">
+                    {isEn ? 'Food Safety & Spoilage Prevention' : 'Lưu Ý An Toàn Thực Phẩm & Phòng Tránh Hư Hỏng'}
+                  </p>
+                  <p>{isEn ? (plant.preservation_spec.food_safety_warning_en || plant.preservation_spec.food_safety_warning) : plant.preservation_spec.food_safety_warning}</p>
                 </div>
               </div>
             </section>

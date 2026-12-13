@@ -12,7 +12,8 @@ const TRUSTED_SOURCE_KEYWORDS = [
   'hoi sinh vat canh', 'y hoc co truyen', 'vien sinh thai',
   'icraf', 'world agroforestry', 'burley', 'carlowitz', 'vafs',
   'vien khoa hoc lam nghiep', 'fao', 'prosea', 'agroforestree',
-  'iucn', 'cites', 'sach do', 'thuc vat chi viet nam', 'pham hoang ho', 'nghi dinh 84'
+  'iucn', 'cites', 'sach do', 'thuc vat chi viet nam', 'pham hoang ho', 'nghi dinh 84',
+  'uc davis', 'postharvest', 'viaep', 'sau thu hoach', 'usda', 'fda', 'an toan thuc pham'
 ];
 
 /**
@@ -80,7 +81,7 @@ function validateArticleContent(article) {
     errors.push('Gate 3 [GEO]: Thiếu họ thực vật chính xác (botanical_details.family)');
     score -= 15;
   }
-  if (!bio.soil_ph && !bio.dimensions && !article.forest_spec && !article.recipe_spec) {
+  if (!bio.soil_ph && !bio.dimensions && !article.forest_spec && !article.recipe_spec && !article.preservation_spec) {
     warnings.push('Gate 3 [GEO]: Nên có thông số pH đất hoặc kích thước kỹ thuật (botanical_details.soil_ph)');
   }
 

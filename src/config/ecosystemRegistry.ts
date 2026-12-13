@@ -276,6 +276,29 @@ export const ECOSYSTEM_CATEGORIES: Record<PlantCategory, EcosystemCategoryConfig
     cardBorderHover: 'hover:border-rose-500 dark:hover:border-rose-400',
     cardTitleHover: 'group-hover:text-rose-800 dark:group-hover:text-rose-400',
   },
+  preservation: {
+    id: 'preservation',
+    placement: 'home_only',
+    dedicatedPath: '/bao-quan-rau-cu-qua',
+    defaultNftClass: 'space_method',
+    icon: '🧊',
+    badgeColorClass: 'bg-sky-900/85 text-sky-100 border border-sky-400/35',
+    labelVi: 'Bảo Quản Rau - Củ - Quả',
+    labelEn: 'Produce Preservation',
+    shortLabelVi: 'Bảo Quản Rau Củ',
+    shortLabelEn: 'Produce Storage',
+    headingVi: 'Bảo Quản Rau - Củ - Quả Sau Thu Hoạch',
+    headingEn: 'Post-Harvest Produce Preservation & Storage',
+    descriptionVi: 'Khoa học giữ tươi, hong vỏ (curing), kiểm soát khí Ethylene, tránh tổn thương lạnh, cấp đông, sấy khô và lên men an toàn theo chuẩn UC Davis, FAO & VIAEP.',
+    descriptionEn: 'Science-based post-harvest storage: cold-chain thresholds, ethylene segregation, root curing, blanching & freezing, drying, and safe lacto-fermentation per UC Davis & FAO.',
+    summaryVi: 'Giữ tươi rau củ quả, kiểm soát Ethylene, curing, cấp đông & lên men an toàn',
+    summaryEn: 'Fresh storage, ethylene control, curing, freezing, drying & food safety',
+    unitVi: 'quy trình',
+    unitEn: 'guides',
+    cardBadgeClass: 'text-sky-800 dark:text-sky-300 bg-sky-50 dark:bg-sky-950/60 border border-sky-200/50 dark:border-sky-800/40',
+    cardBorderHover: 'hover:border-sky-500 dark:hover:border-sky-400',
+    cardTitleHover: 'group-hover:text-sky-800 dark:group-hover:text-sky-400',
+  },
 };
 
 export const NFT_ASSET_CLASSES: Record<NftAssetClass, NftAssetClassConfig> = {
@@ -646,7 +669,7 @@ export function getValidForestGpsCheckinPass(slug: string): ForestGpsCheckinPass
  * 9-12 sản phẩm đầu tiên khách thấy phong phú đa ngành.
  */
 export function interleaveMarketplaceItems(items: Plant[]): Plant[] {
-  const order: PlantCategory[] = ['herb', 'endemic', 'space', 'fruit', 'multipurpose', 'recycle', 'ornamental', 'culinary', 'forest'];
+  const order: PlantCategory[] = ['herb', 'endemic', 'preservation', 'space', 'fruit', 'multipurpose', 'recycle', 'ornamental', 'culinary', 'forest'];
   const buckets: Record<PlantCategory, Plant[]> = {
     herb: [],
     fruit: [],
@@ -657,6 +680,7 @@ export function interleaveMarketplaceItems(items: Plant[]): Plant[] {
     forest: [],
     multipurpose: [],
     endemic: [],
+    preservation: [],
   };
 
   for (const item of items) {

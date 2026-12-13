@@ -56,6 +56,10 @@ function verifyImageContentAlignment(string $category, string $commonName, strin
         'endemic' => [
             'pattern' => '/indoor-living|bedroom|living-room|office-desk|burger|pizza|coffee-cup|latte/i',
             'reason' => 'Bài viết Thực Vật Đặc Hữu Việt Nam phải sử dụng ảnh thực vật học hoặc minh họa thực vật đặc hữu chuẩn xác; không dùng ảnh nội thất hoặc đồ ăn nhanh.'
+        ],
+        'preservation' => [
+            'pattern' => '/bedroom|living-room|office-desk|luxury-car|fashion-model|fast-food|burger|pizza/i',
+            'reason' => 'Bài viết Bảo Quản Rau - Củ - Quả phải thể hiện nông sản tươi, sơ chế, kho mát, cấp đông, sấy khô hoặc hũ lên men thực tế; không dùng ảnh đồ ăn nhanh hay nội thất.'
         ]
     ];
 

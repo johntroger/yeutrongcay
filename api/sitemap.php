@@ -80,6 +80,12 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/bao-quan-rau-cu-qua',
+        'changefreq' => 'daily',
+        'priority'   => '0.9',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/bac-si-cay-trong',
         'changefreq' => 'weekly',
         'priority'   => '0.8',

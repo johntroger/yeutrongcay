@@ -270,6 +270,33 @@ export const PLANT_COLLECTIONS: PlantCollection[] = [
     ],
     companion_planting_tip: 'Với các loài được phép nhân giống hợp pháp (Trà hoa vàng, Hải đường, Cẩm cù, Thu hải đường karst), luôn chọn cây giâm cành/nuôi cấy mô từ vườn ươm và tuyệt đối nói KHÔNG với cây khai thác rừng tự nhiên.',
     companion_planting_tip_en: 'For legally propagated endemics, choose only nursery cuttings or lab-flasked seedlings and strictly refuse wild-dug forest plants.'
+  },
+  {
+    id: 'col-11',
+    slug: 'bo-bao-quan-rau-cu-qua-sau-thu-hoach',
+    title: 'Bộ Cẩm Nang Bảo Quản Rau - Củ - Quả Chuẩn UC Davis & FAO',
+    title_en: 'UC Davis & FAO Post-Harvest Produce Preservation Kit',
+    subtitle: 'Giữ tươi rau lá 14 ngày, củ quả 3–6 tháng, cấp đông & lên men an toàn không lãng phí',
+    subtitle_en: 'Keep greens crisp 14 days, roots 3–6 months, plus safe freezing, drying & fermentation',
+    description: 'Tuyển tập 20 quy trình bảo quản nông sản sau thu hoạch chuẩn hóa theo UC Davis Postharvest Technology Center, FAO, VIAEP và USDA/FDA: kiểm soát nhiệt độ, độ ẩm RH%, khí Ethylene, hong vỏ Curing, chần cấp đông, sấy khô và phòng tránh độc tố thực phẩm tại nhà.',
+    description_en: '20 science-backed post-harvest preservation protocols aligned with UC Davis, FAO, VIAEP, and USDA/FDA: temperature/RH zoning, ethylene separation, root curing, blanch-freezing, dehydration, lacto-fermentation, and home food safety.',
+    icon: '🧊',
+    badge: 'Sau Thu Hoạch',
+    badge_en: 'Post-Harvest',
+    themeColor: 'blue',
+    plantIds: ['pres-01', 'pres-02', 'pres-03', 'pres-04', 'pres-05', 'pres-06', 'pres-07', 'pres-08', 'pres-09', 'pres-10', 'pres-11', 'pres-12', 'pres-13', 'pres-14', 'pres-15', 'pres-16', 'pres-17', 'pres-18', 'pres-19', 'pres-20'],
+    benefits: [
+      'Giảm 40–60% lượng rau củ quả bị héo úng, thâm lạnh và bỏ phí trong gia đình',
+      'Chuẩn hóa bảng nhiệt độ, độ ẩm RH% và tách nhóm khí Ethylene theo UC Davis & FAO',
+      'Kiểm soát an toàn thực phẩm tuyệt đối: phòng Botulinum, Aflatoxin, Solanine & Nitrit'
+    ],
+    benefits_en: [
+      'Cuts household produce spoilage, chilling injury, and food waste by 40–60%',
+      'Quantified temperature, RH%, and ethylene zoning aligned with UC Davis & FAO',
+      'Comprehensive home food-safety barriers against Botulinum, Aflatoxin, Solanine & Nitrite'
+    ],
+    companion_planting_tip: 'Bắt đầu ngay bằng Bản đồ tách nhóm Ethylene trong tủ lạnh (pres-05) và kỹ thuật quay ráo nước rau lá (pres-01) để thấy hiệu quả giữ tươi tăng gấp đôi ngay trong tuần đầu tiên.',
+    companion_planting_tip_en: 'Start with the Fridge Ethylene Zoning Map (pres-05) and spin-dry leafy green protocol (pres-01) to double produce freshness in your first week.'
   }
 ];
 
@@ -334,7 +361,13 @@ export const SUBCATEGORIES: SubCategory[] = [
   { id: 'tra-hoa-vang-dac-huu', category: 'endemic', name: 'Trà & Hải Đường Đặc Hữu', name_en: 'Endemic Camellias', icon: '🌼', description: 'Trà hoa vàng Tam Đảo, Cúc Phương, Cát Tiên và Hải đường cổ truyền Việt Nam', description_en: 'Rare golden camellias and traditional Hai Duong strictly endemic to Vietnam' },
   { id: 'lan-dac-huu-viet-nam', category: 'endemic', name: 'Lan Hài & Lan Đặc Hữu', name_en: 'Endemic Orchids', icon: '🌺', description: 'Lan hài Việt Nam, Hài hồng, Hài Xuân Cảnh và các loài phong lan núi cao đặc hữu', description_en: 'Critically rare slipper orchids and montane epiphytes exclusive to Vietnam' },
   { id: 'thao-moc-karst-quoc-bao', category: 'endemic', name: 'Quốc Bảo, Nắp Ấm & Karst', name_en: 'National Treasures & Karst Flora', icon: '🏵️', description: 'Sâm Ngọc Linh, Nắp ấm Thorel, Cẩm cù, Tỏi rừng và Thu hải đường đá vôi đặc hữu', description_en: 'Ngoc Linh ginseng, rediscovered pitcher plants, hoyas, and limestone karst endemics' },
-  { id: 'co-cau-dac-huu', category: 'endemic', name: 'Cọ & Cau Đặc Hữu', name_en: 'Endemic Palms', icon: '🌴', description: 'Cọ Hạ Long trên đảo đá vôi và Cau chuột Cát Tiên dưới tán rừng ngập theo mùa', description_en: 'Ha Long fan palm on limestone islands and the Cat Tien pinanga of seasonally flooded forest' }
+  { id: 'co-cau-dac-huu', category: 'endemic', name: 'Cọ & Cau Đặc Hữu', name_en: 'Endemic Palms', icon: '🌴', description: 'Cọ Hạ Long trên đảo đá vôi và Cau chuột Cát Tiên dưới tán rừng ngập theo mùa', description_en: 'Ha Long fan palm on limestone islands and the Cat Tien pinanga of seasonally flooded forest' },
+
+  // Preservation (Bảo Quản Rau - Củ - Quả - UC Davis / FAO / VIAEP)
+  { id: 'bao-quan-rau-la-thao-moc', category: 'preservation', name: 'Rau Lá, Thảo Mộc & Nấm Tươi', name_en: 'Leafy Greens, Herbs & Mushrooms', icon: '🥬', description: 'Giữ tươi rau cải, xà lách, húng quế, nấm, rút nhiệt Hydro-cooling & tách nhóm Ethylene', description_en: 'Crisp leafy greens, chilling-safe herbs, dry mushrooms, hydro-cooling & ethylene zoning' },
+  { id: 'bao-quan-cu-hat-nhiet-do-thuong', category: 'preservation', name: 'Củ, Hạt & Quả Nhiệt Độ Thường', name_en: 'Ambient Curing & Dry Storage', icon: '🥔', description: 'Hong vỏ khoai lang khoai tây, hành tỏi khô, bí đỏ nguyên trái, chôn cát ẩm & chống mọt hạt', description_en: 'Root curing, dry alliums, winter squash, damp sand clamps & hermetic weevil-free seeds' },
+  { id: 'bao-quan-trai-cay-do-chin', category: 'preservation', name: 'Trái Cây Tươi & Điều Khiển Độ Chín', name_en: 'Fresh Fruits & Ripening Control', icon: '🥭', description: 'Ủ chín bơ xoài chuối, giữ hương cà chua dưa leo, cam bưởi, chống mốc quả mọng & HWT 52°C', description_en: 'Tropical ripening control, 10–13°C fruiting veggies, citrus curing, berries & hot water treatment' },
+  { id: 'cap-dong-say-kho-len-men', category: 'preservation', name: 'Cấp Đông, Sấy Khô, Lên Men & ATTP', name_en: 'Freezing, Drying, Fermenting & Safety', icon: '🫙', description: 'Chần sơ cấp đông, sấy thảo mộc trái cây, muối chua Lactic 2–3%, Water-bath & an toàn thực phẩm', description_en: 'Blanch-freezing, low-temp dehydration, lacto-fermentation, water-bath canning & food safety' }
 ];
 
 const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
@@ -747,7 +780,29 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
   'endemic-24': 'hat-tran-tue-dac-huu',
   'endemic-25': 'hat-tran-tue-dac-huu',
   'endemic-26': 'hat-tran-tue-dac-huu',
-  'endemic-27': 'thao-moc-karst-quoc-bao'
+  'endemic-27': 'thao-moc-karst-quoc-bao',
+
+  // Preservation (Bảo Quản Rau - Củ - Quả)
+  'pres-01': 'bao-quan-rau-la-thao-moc',
+  'pres-02': 'bao-quan-rau-la-thao-moc',
+  'pres-03': 'bao-quan-rau-la-thao-moc',
+  'pres-04': 'bao-quan-rau-la-thao-moc',
+  'pres-05': 'bao-quan-rau-la-thao-moc',
+  'pres-06': 'bao-quan-cu-hat-nhiet-do-thuong',
+  'pres-07': 'bao-quan-cu-hat-nhiet-do-thuong',
+  'pres-08': 'bao-quan-cu-hat-nhiet-do-thuong',
+  'pres-09': 'bao-quan-cu-hat-nhiet-do-thuong',
+  'pres-10': 'bao-quan-cu-hat-nhiet-do-thuong',
+  'pres-11': 'bao-quan-trai-cay-do-chin',
+  'pres-12': 'bao-quan-trai-cay-do-chin',
+  'pres-13': 'bao-quan-trai-cay-do-chin',
+  'pres-14': 'bao-quan-trai-cay-do-chin',
+  'pres-15': 'bao-quan-trai-cay-do-chin',
+  'pres-16': 'cap-dong-say-kho-len-men',
+  'pres-17': 'cap-dong-say-kho-len-men',
+  'pres-18': 'cap-dong-say-kho-len-men',
+  'pres-19': 'cap-dong-say-kho-len-men',
+  'pres-20': 'cap-dong-say-kho-len-men'
 };
 
 /**

@@ -14,7 +14,8 @@ if (!defined('TRUSTED_SOURCE_KEYWORDS')) {
         'hoi sinh vat canh', 'y hoc co truyen', 'vien sinh thai',
         'icraf', 'world agroforestry', 'burley', 'carlowitz', 'vafs',
         'vien khoa hoc lam nghiep', 'fao', 'prosea', 'agroforestree',
-        'iucn', 'cites', 'sach do', 'thuc vat chi viet nam', 'pham hoang ho', 'nghi dinh 84'
+        'iucn', 'cites', 'sach do', 'thuc vat chi viet nam', 'pham hoang ho', 'nghi dinh 84',
+        'uc davis', 'postharvest', 'viaep', 'sau thu hoach', 'usda', 'fda', 'an toan thuc pham'
     ]);
 }
 
