@@ -2,6 +2,1746 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    "id": "bds-27",
+    "slug": "kiem-tra-hop-dong-thue-dat-vuon",
+    "pillarId": "phap-ly-quy-hoach",
+    "titleVi": "Thuê đất vườn để khai thác: những điều cần làm rõ trước khi ký",
+    "subtitleVi": "Lập hồ sơ về bên cho thuê, phạm vi sử dụng và tài sản sẽ bàn giao.",
+    "excerptVi": "Lập hồ sơ về bên cho thuê, phạm vi sử dụng và tài sản sẽ bàn giao.",
+    "coverImageAltVi": "Hai người đối chiếu sơ đồ khu đất và checklist trước cổng vườn.",
+    "executiveSummaryVi": "Đánh dấu phần đất thuê, kiểm tra ai có quyền ký và đặt chi phí cải tạo cạnh thời hạn thuê. Ghi ngay cách xử lý cây, thiết bị và công trình khi kết thúc.",
+    "deepAnalysisVi": "Bắt đầu từ giấy tờ của đúng thửa. Ghi số thửa, loại đất, thời hạn còn lại, căn cứ sử dụng đất và người có quyền ký. Điều 45 Luật Đất đai là điểm tra cứu về điều kiện thực hiện quyền cho thuê hoặc cho thuê lại [1]. Đối chiếu quy định đang có hiệu lực và hồ sơ cụ thể với chuyên môn, nhất là khi người ký đại diện, quyền sử dụng thuộc nhiều người hoặc đất do Nhà nước cho thuê.\n\nDùng phụ lục sơ đồ để chỉ ranh thuê, cổng, lối dùng chung, đồng hồ và chỗ giao nhận. Đi hết tuyến cùng bên giao đất, đối chiếu ảnh với sơ đồ và ghi những quyền tiếp cận chưa xác minh. Nếu hợp đồng chỉ ghi diện tích tổng, yêu cầu mô tả cụ thể phần có thể sử dụng trước khi lập dự toán.\n\nTách từng hoạt động như canh tác, đóng gói hoặc đón khách. Với mỗi việc, ghi khu vực, hạng mục cải tạo và yêu cầu cần xác minh theo pháp luật đất đai, xây dựng và chuyên ngành. Đọc Nghị định 49/2026/NĐ-CP nếu dự kiến sử dụng đất kết hợp [2]. Chốt ai chịu trách nhiệm xác minh, ai trả chi phí và việc nào phải chờ trước khi đặt mua vật tư.\n\nMở bảng tài sản với ba nhóm: có sẵn, bên thuê mang vào và sẽ phát sinh. Với hệ tưới, bồn chứa hoặc cây lâu năm, ghi riêng quyền sử dụng, chủ sở hữu, người bảo trì và cách bàn giao. Xem điều gì xảy ra nếu thời hạn thuê ngắn hơn thời gian dự kiến thu hồi chi phí, hoặc phải kết thúc trước vụ thu.",
+    "legalNoteVi": "Checklist dùng để chuẩn bị hồ sơ. Rà hình thức hợp đồng, nghĩa vụ và văn bản hiện hành với người có chuyên môn trước khi ký.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Kiểm tra quyền ký",
+        "description": "Đối chiếu chủ thể, hồ sơ và phạm vi đại diện."
+      },
+      {
+        "step": 2,
+        "title": "Chốt sơ đồ bàn giao",
+        "description": "Ghi lối đi, công tơ và tài sản kèm ảnh có ngày."
+      },
+      {
+        "step": 3,
+        "title": "Rà điều kiện và phương án rời vườn",
+        "description": "Trình bày từng hoạt động và từng khoản cải tạo để tư vấn rà soát."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Bên cho thuê đồng ý dựng kho thì đã đủ chưa?",
+        "answer": "Cần xác minh riêng yêu cầu áp dụng cho khu đất, công trình và hoạt động."
+      },
+      {
+        "question": "Cây do bên thuê trồng thì ghi gì?",
+        "answer": "Ghi chi phí, quyền chăm và thu hoạch, cách xử lý lúc hết hạn và người chịu chi phí bàn giao."
+      }
+    ],
+    "titleEn": "Leasing Garden Land: What to Check Before Signing",
+    "subtitleEn": "Document the lessor, permitted activities and assets to be handed over.",
+    "excerptEn": "Document the lessor, permitted activities and assets to be handed over.",
+    "coverImageAltEn": "Two people comparing a parcel sketch and checklist at an orchard gate.",
+    "executiveSummaryEn": "Map the leased area, verify signing authority and compare improvement costs with the term. Agree how trees, equipment and structures will be handled at exit.",
+    "deepAnalysisEn": "Start with the actual parcel: record its identifier, land category, remaining term, tenure basis and signing authority. Article 45 is a starting point for reviewing the conditions for leasing or subleasing land-use rights [1]. Ask a qualified adviser to check the current rules and actual documents, especially for representatives, multiple rights holders or State-leased land.\n\nUse a sketch annex to identify the leased area, gates, shared routes, meters and delivery points. Walk the route jointly, reconcile photos with the sketch and record unverified access rights. If only a total area is stated, clarify usable areas before preparing a budget.\n\nList cultivation, packing and visitor activities separately. Identify locations, alterations and the land, construction or sector requirements to verify. Consult Decree 49/2026 if combined land use is proposed [2]. Agree who verifies conditions, who pays and which purchases depend on those checks.\n\nCreate an asset register for existing, tenant-supplied and future assets. Record use rights, ownership, maintenance and handover for irrigation, tanks and perennial plants. Consider a term shorter than the expected cost recovery period, or an exit before harvest.",
+    "legalNoteEn": "Use the checklist to prepare documents. Have a qualified adviser review contract form, obligations and current law before signing.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Verify signing authority",
+        "description": "Compare parties, records and authority."
+      },
+      {
+        "step": 2,
+        "title": "Agree the handover sketch",
+        "description": "Record access, meters and assets with dated photos."
+      },
+      {
+        "step": 3,
+        "title": "Review permissions and exit terms",
+        "description": "Give advisers the activity and investment list."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is the lessor’s consent enough to build a shed?",
+        "answer": "Verify applicable land, construction and operating requirements separately."
+      },
+      {
+        "question": "What should be recorded for tenant-planted trees?",
+        "answer": "Record costs, care and harvest rights, end-of-term treatment and handover costs."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/kiem-tra-hop-dong-thue-dat-vuon/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Thuê đất vườn để khai thác",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Nhóm tài sản",
+        "labelEn": "Asset categories",
+        "value": "3",
+        "noteVi": "Có sẵn, mang vào và phát sinh.",
+        "noteEn": "Existing, brought in and added."
+      },
+      {
+        "labelVi": "Hồ sơ bàn giao",
+        "labelEn": "Handover dossier",
+        "value": "1",
+        "noteVi": "Sơ đồ và ảnh có ngày.",
+        "noteEn": "A sketch and dated photos."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Kiểm tra quyền ký",
+          "Đối chiếu chủ thể, hồ sơ và phạm vi đại diện."
+        ],
+        [
+          "Chốt sơ đồ bàn giao",
+          "Ghi lối đi, công tơ và tài sản kèm ảnh có ngày."
+        ],
+        [
+          "Rà điều kiện và phương án rời vườn",
+          "Trình bày từng hoạt động và từng khoản cải tạo để tư vấn rà soát."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Verify signing authority",
+          "Compare parties, records and authority."
+        ],
+        [
+          "Agree the handover sketch",
+          "Record access, meters and assets with dated photos."
+        ],
+        [
+          "Review permissions and exit terms",
+          "Give advisers the activity and investment list."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Văn bản hợp nhất 44/VBHN-VPQH — Luật Đất đai, Điều 45",
+        "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-vpqh-469129.htm",
+        "source": "Văn phòng Quốc hội",
+        "publishedDate": "2026-03-16"
+      },
+      {
+        "title": "Nghị định 49/2026/NĐ-CP",
+        "url": "https://vanban.chinhphu.vn/?docid=216860&pageid=27160",
+        "source": "Chính phủ",
+        "publishedDate": "2026-01-31"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc",
+        "labelEn": "Check Access Routes and Access Rights Before Placing a Garden-Land Deposit",
+        "path": "/bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc"
+      },
+      {
+        "labelVi": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư",
+        "labelEn": "Combined Land Use and Land-Use Conversion: Distinguish Them Before Investing",
+        "path": "/bds-da-dung/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich"
+      },
+      {
+        "labelVi": "Phủ đất trong vườn cây lâu năm: chọn vật liệu, tính công và theo dõi hiệu quả",
+        "labelEn": "Mulching an Orchard: Materials, Labour and Monitoring",
+        "path": "/bds-da-dung/phu-dat-vuon-cay-lau-nam-chon-vat-lieu"
+      }
+    ]
+  },
+  {
+    "id": "bds-28",
+    "slug": "phu-dat-vuon-cay-lau-nam-chon-vat-lieu",
+    "pillarId": "kinh-te-vuon-rung",
+    "titleVi": "Phủ đất trong vườn cây lâu năm: chọn vật liệu, tính công và theo dõi hiệu quả",
+    "subtitleVi": "Thử trên vài vùng giống nhau và ghi công bổ sung sau mưa, sau tưới.",
+    "excerptVi": "Thử trên vài vùng giống nhau và ghi công bổ sung sau mưa, sau tưới.",
+    "coverImageAltVi": "Hai ô phủ rơm và dăm gỗ nằm dưới hai cây ăn quả.",
+    "executiveSummaryVi": "Chọn một mục tiêu cụ thể như giảm thời gian làm cỏ. So vật liệu theo nguồn, khả năng giữ tại chỗ và công duy trì, rồi đo kết quả trên một ô thử có đối chiếu.",
+    "deepAnalysisVi": "Ghi gốc cây, khu dễ đọng nước, đường tưới và lối thu hoạch trước khi phủ. UC IPM trình bày lớp phủ như một lựa chọn quản lý cỏ quanh cây ăn quả [1]. UF/IFAS lưu ý để vật liệu cách thân cây [2]. Xác định mục tiêu riêng theo vùng và giữ phần gốc quan sát được; độ dày cần xét cây, đất và vật liệu thực tế.\n\nRơm có thể dễ rải nhưng cần kiểm tra nguồn, hạt cỏ và khả năng bị gió cuốn. Dăm gỗ thô cần xác minh nguồn sạch, tránh gỗ đã xử lý hoặc lẫn tạp chất. Với từng loại, ghi giá tại nơi lấy, cước, công dỡ và đường đưa vào. Mẫu giao thử giúp phát hiện vật liệu lẫn đất hoặc đóng bánh trước khi mua cả chuyến.\n\nGiả định mua 300.000 đồng vật liệu, trả 120.000 đồng vận chuyển và dùng 3 giờ công định giá 60.000 đồng/giờ trên ô thử 30 m². Chi phí đợt đầu là 600.000 đồng, tương đương 20.000 đồng/m². Ví dụ chưa gồm bổ sung, thu dọn hoặc thuế/phí nếu áp dụng. Nếu dùng công nhà chưa trả, phần chi tiền trong ví dụ là 420.000 đồng.\n\nGiữ một vùng chăm theo cách hiện tại và so ở cùng thời điểm. Ghi phút làm cỏ, nhu cầu bổ sung, lớp phủ bị dịch chuyển và dấu hiệu quanh thân. Nếu ô thử khác ô đối chiếu về dốc, tán hoặc lịch tưới, ghi khác biệt trước khi diễn giải. Dùng số giờ duy trì thực tế để quyết định có mở rộng hay đổi vật liệu.",
+    "legalNoteVi": "Các khoản chi là giả định cho một đợt phủ. Nếu chưa rõ tình trạng cây hoặc vật liệu, hỏi cán bộ kỹ thuật địa phương.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chọn hai ô quan sát",
+        "description": "Ghi mục tiêu, diện tích và khác biệt ban đầu."
+      },
+      {
+        "step": 2,
+        "title": "Kiểm tra mẫu vật liệu",
+        "description": "Ghi nguồn, tạp chất, cước và công rải."
+      },
+      {
+        "step": 3,
+        "title": "Đối chiếu sau một chu kỳ chăm",
+        "description": "So công làm cỏ, công bổ sung và hiện trạng quanh gốc."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Vật liệu miễn phí có thật sự rẻ không?",
+        "answer": "Tính cả gom, chở, dỡ, rải và bổ sung rồi so trên cùng diện tích."
+      },
+      {
+        "question": "Có thể áp một độ dày cho mọi vườn không?",
+        "answer": "Chọn theo cây, vật liệu và vị trí. Theo dõi hiện trường trước khi nhân rộng."
+      }
+    ],
+    "titleEn": "Mulching an Orchard: Materials, Labour and Monitoring",
+    "subtitleEn": "Compare similar plots and log replenishment after rain and irrigation.",
+    "excerptEn": "Compare similar plots and log replenishment after rain and irrigation.",
+    "coverImageAltEn": "Separate straw and wood-chip plots beneath two orchard trees.",
+    "executiveSummaryEn": "Choose a specific goal such as reducing weeding time. Compare materials by origin, stability and maintenance labour, then measure a small trial against a comparison plot.",
+    "deepAnalysisEn": "Map trunks, wet areas, irrigation lines and harvest access before mulching. UC IPM describes mulch as one option for orchard weed control [1]. UF/IFAS advises keeping it away from trunks [2]. Set a zone-specific objective and keep trunk bases visible; choose depth for the actual trees, soil and material.\n\nStraw may be easy to spread, but check provenance, weed seeds and wind displacement. Verify clean sources for coarse chips and exclude treated timber and contaminants. Record purchase, freight, unloading and access costs. Inspect a sample before ordering a full load.\n\nSuppose material costs VND 300,000, freight VND 120,000 and three labour hours valued at VND 60,000 each for a 30 m² plot. Initial economic cost is VND 600,000 or VND 20,000/m², before replenishment, removal or applicable taxes. With unpaid household labour, cash outlay in the example is VND 420,000.\n\nRetain a comparison area under current management and observe at matching times. Record weeding minutes, top-ups, displacement and trunk observations. Document differences in slope, canopy or irrigation before interpreting outcomes. Use actual maintenance hours to decide whether to expand or change materials.",
+    "legalNoteEn": "Costs are invented for one application. Seek local technical advice if tree condition or material suitability is uncertain.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Choose two observation plots",
+        "description": "Record the aim, area and starting differences."
+      },
+      {
+        "step": 2,
+        "title": "Inspect material samples",
+        "description": "Record origin, contaminants, freight and spreading work."
+      },
+      {
+        "step": 3,
+        "title": "Review after a care cycle",
+        "description": "Compare weeding, replenishment and trunk conditions."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is free material necessarily cheap?",
+        "answer": "Include collection, transport, unloading, spreading and replenishment per comparable area."
+      },
+      {
+        "question": "Can every orchard use the same depth?",
+        "answer": "Choose for the crop, material and site. Observe the trial before scaling."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/phu-dat-vuon-cay-lau-nam-chon-vat-lieu/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Phủ đất trong vườn cây lâu năm",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Diện tích thử",
+        "labelEn": "Trial area",
+        "value": "30 m²",
+        "noteVi": "Ví dụ giả định.",
+        "noteEn": "Invented example."
+      },
+      {
+        "labelVi": "Chi phí kinh tế",
+        "labelEn": "Economic cost",
+        "value": "20.000 / 20,000 VND/m²",
+        "noteVi": "Chi phí đợt đầu giả định.",
+        "noteEn": "Invented initial application."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Chọn hai ô quan sát",
+          "Ghi mục tiêu, diện tích và khác biệt ban đầu."
+        ],
+        [
+          "Kiểm tra mẫu vật liệu",
+          "Ghi nguồn, tạp chất, cước và công rải."
+        ],
+        [
+          "Đối chiếu sau một chu kỳ chăm",
+          "So công làm cỏ, công bổ sung và hiện trạng quanh gốc."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Choose two observation plots",
+          "Record the aim, area and starting differences."
+        ],
+        [
+          "Inspect material samples",
+          "Record origin, contaminants, freight and spreading work."
+        ],
+        [
+          "Review after a care cycle",
+          "Compare weeding, replenishment and trunk conditions."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Weed Management Around Fruit and Nut Trees",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/weed-management-around-fruit-and-nut-trees/",
+        "source": "University of California Statewide IPM Program"
+      },
+      {
+        "title": "Mulching Herbs, Vegetables and Fruit Trees",
+        "url": "https://ask.ifas.ufl.edu/publication/ep625",
+        "source": "University of Florida IFAS Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      },
+      {
+        "labelVi": "Đất vườn đọng nước sau mưa: ghi nhận gì trước khi cải tạo thoát nước?",
+        "labelEn": "Ponding After Rain: What to Record Before Altering Garden Drainage",
+        "path": "/bds-da-dung/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc"
+      },
+      {
+        "labelVi": "Quản lý tán cây trong vườn đa tầng: ánh sáng, lối chăm sóc và giới hạn can thiệp",
+        "labelEn": "Managing Canopies in a Multi-Layer Orchard",
+        "path": "/bds-da-dung/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc"
+      }
+    ]
+  },
+  {
+    "id": "bds-29",
+    "slug": "quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc",
+    "pillarId": "kinh-te-vuon-rung",
+    "titleVi": "Quản lý tán cây trong vườn đa tầng: ánh sáng, lối chăm sóc và giới hạn can thiệp",
+    "subtitleVi": "Ghi thay đổi bóng râm và đường làm việc trước khi quyết định can thiệp lên cây.",
+    "excerptVi": "Ghi thay đổi bóng râm và đường làm việc trước khi quyết định can thiệp lên cây.",
+    "coverImageAltVi": "Người làm vườn quan sát tán cây từ mặt đất cạnh lối đi giữa các hàng.",
+    "executiveSummaryVi": "Vẽ tán, ghi điểm thiếu sáng và xác định việc đang bị cản. So thay đổi bằng lịch, vị trí cây tầng dưới hoặc luồng đi trước khi quyết định đụng đến tán.",
+    "deepAnalysisVi": "Quan sát bóng râm cùng một điểm ở các giờ khác nhau. Đánh dấu mùa chưa quan sát và ô cây dưới tán có cùng điều kiện tưới hay không. Tài liệu Ontario giải thích hình dạng và mật độ tán ảnh hưởng phân bố ánh sáng [1]. Dùng nguyên tắc để đặt câu hỏi, rồi chọn phương án dựa trên loài và giai đoạn thực tế.\n\nĐặt mỗi vấn đề cạnh tác vụ. Bóng râm ở chỗ nghỉ có thể hữu ích, trong khi cành thấp trên đường xe đẩy gây cản. Vẽ tuyến mang giỏ, đầu tưới cần kiểm tra và nơi khuất tầm nhìn. Hướng dẫn trồng xen của UMN lưu ý ánh sáng, nước, khoảng cách và thiết bị [2]. Xem cả công việc cần làm bên dưới tán.\n\nSo ba lựa chọn trên bản đồ: chuyển cây tầng thấp, đổi tuyến chăm, hoặc yêu cầu chuyên môn đánh giá tán. Ghi ngày, chi phí, tác động đến quả và công chăm, khả năng đảo ngược. Đối với cây nghi mất ổn định, cành trên cao hoặc gần dây điện, hạn chế tiếp cận khu vực và liên hệ đơn vị phù hợp.\n\nChọn mốc ảnh và đo lại sau thay đổi. Ghi thời gian hoàn thành một lượt thu gom, vùng tán che theo giờ và phản ứng của cây tầng dưới. Diễn giải cùng yếu tố mùa, mưa và tưới. Nếu dữ liệu còn ít, giữ nguyên phạm vi thử và tiếp tục theo dõi.",
+    "legalNoteVi": "Khung quan sát từ mặt đất. Việc tỉa trên cao, gần điện hoặc liên quan cây có nguy cơ đổ cần đơn vị đủ năng lực.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Vẽ tán và lối làm việc",
+        "description": "Chọn điểm quan sát có thể lặp lại từ mặt đất."
+      },
+      {
+        "step": 2,
+        "title": "So phương án",
+        "description": "Ghi lợi ích, chi phí, hạn chế và phần cần người có chuyên môn."
+      },
+      {
+        "step": 3,
+        "title": "Đặt mốc đánh giá",
+        "description": "Theo dõi dữ liệu lối đi, bóng và cây tầng dưới."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có dùng một tỷ lệ tỉa chung không?",
+        "answer": "Bài dùng khung đánh giá. Đề nghị tư vấn theo loài, tuổi, sức cây và điều kiện khu vực."
+      },
+      {
+        "question": "Có nhất thiết tỉa khi lối đi bị cản?",
+        "answer": "Cân nhắc đổi luồng làm việc và xem xét cả tác động lên cây trước khi can thiệp."
+      }
+    ],
+    "titleEn": "Managing Canopies in a Multi-Layer Orchard",
+    "subtitleEn": "Track shade and working access before deciding to alter trees.",
+    "excerptEn": "Track shade and working access before deciding to alter trees.",
+    "coverImageAltEn": "A grower observing orchard canopies from ground level beside a service lane.",
+    "executiveSummaryEn": "Map canopy and shade and identify the obstructed work. Compare schedule, understory placement or access changes before considering canopy work.",
+    "deepAnalysisEn": "Observe shade from fixed points at different times. Flag unobserved seasons and differences in irrigation. Ontario’s guide explains how canopy form and density affect light distribution [1]. Use that principle to frame questions, then assess the actual species and stage.\n\nTie each observation to a task. Shade at a rest spot can be desirable, while low branches may obstruct cart access. Map basket routes, irrigation inspection points and blind corners. UMN’s alley-cropping guide identifies light, water, spacing and equipment as design factors [2]. Consider the work actually performed below the canopy.\n\nCompare moving understory plants, rerouting maintenance and seeking a professional canopy assessment. Record timing, cost, effects on fruit and care, and reversibility. For suspected instability, high branches or proximity to power lines, restrict access and contact the appropriate professionals.\n\nChoose repeat photo points and reassess after a change. Record collection time, shade by hour and understory response. Interpret alongside seasonal, rainfall and irrigation differences. Keep the trial small when evidence remains limited.",
+    "legalNoteEn": "Observe from the ground. High pruning, electrical proximity and unstable trees require competent professionals.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map canopy and work routes",
+        "description": "Use repeatable ground-level observation points."
+      },
+      {
+        "step": 2,
+        "title": "Compare options",
+        "description": "Record benefits, costs, limitations and specialist needs."
+      },
+      {
+        "step": 3,
+        "title": "Schedule review",
+        "description": "Track access, shade and understory data."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is there one universal pruning percentage?",
+        "answer": "Use the assessment framework and obtain advice for species, age, vigour and site."
+      },
+      {
+        "question": "Does an obstructed route require pruning?",
+        "answer": "Compare route changes and assess tree effects before intervening."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Quản lý tán cây trong vườn đa tầng",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Phương án cần so",
+        "labelEn": "Options to compare",
+        "value": "3",
+        "noteVi": "Đổi vị trí, đổi tuyến, đánh giá tán.",
+        "noteEn": "Relocate, reroute, assess canopy."
+      },
+      {
+        "labelVi": "Mốc ảnh",
+        "labelEn": "Repeat-photo baseline",
+        "value": "1+",
+        "noteVi": "Điểm chụp từ mặt đất.",
+        "noteEn": "Ground-level viewpoints."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Vẽ tán và lối làm việc",
+          "Chọn điểm quan sát có thể lặp lại từ mặt đất."
+        ],
+        [
+          "So phương án",
+          "Ghi lợi ích, chi phí, hạn chế và phần cần người có chuyên môn."
+        ],
+        [
+          "Đặt mốc đánh giá",
+          "Theo dõi dữ liệu lối đi, bóng và cây tầng dưới."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Map canopy and work routes",
+          "Use repeatable ground-level observation points."
+        ],
+        [
+          "Compare options",
+          "Record benefits, costs, limitations and specialist needs."
+        ],
+        [
+          "Schedule review",
+          "Track access, shade and understory data."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Guide to Training and Pruning Tender Fruit Trees",
+        "url": "https://www.ontario.ca/files/2026-05/omafa-publication-814a-en-2026-05-04.pdf",
+        "source": "Ontario Ministry of Agriculture, Food and Agribusiness"
+      },
+      {
+        "title": "Alley cropping",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agroforestry/alley-cropping",
+        "source": "University of Minnesota Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      },
+      {
+        "labelVi": "Chuyển vườn đơn canh sang vườn đa tầng theo từng giai đoạn",
+        "labelEn": "Converting a Single-Crop Orchard to a Multi-Layer Garden in Stages",
+        "path": "/bds-da-dung/chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan"
+      },
+      {
+        "labelVi": "Bố trí khu tập kết và đóng gói nông sản tại vườn",
+        "labelEn": "Planning an On-Farm Produce Collection and Packing Area",
+        "path": "/bds-da-dung/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-30",
+    "slug": "bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon",
+    "pillarId": "kien-truc-sinh-thai",
+    "titleVi": "Bố trí khu tập kết và đóng gói nông sản tại vườn",
+    "subtitleVi": "Vẽ đường di chuyển của nông sản, thùng bẩn, bao bì và người giao hàng.",
+    "excerptVi": "Vẽ đường di chuyển của nông sản, thùng bẩn, bao bì và người giao hàng.",
+    "coverImageAltVi": "Khu có mái với bàn phân loại và các thùng rau đặt ở hai phía.",
+    "executiveSummaryVi": "Chạy thử luồng tiếp nhận, phân loại, đóng gói và xuất hàng bằng đúng loại thùng sẽ dùng. Xác định chỗ giao cắt và điều kiện vệ sinh trước khi đầu tư cố định.",
+    "deepAnalysisVi": "Vẽ điểm nhận từ vườn, vùng chờ phân loại, nơi cất bao bì và cửa ra của đơn đã đóng. Sơ đồ của Cornell Cooperative Extension hướng dẫn tổ chức luồng theo hướng từ khu nguyên liệu chưa xử lý đến khu sạch, hạn chế giao cắt [1]. Vẽ thêm chiều quay về của sọt rỗng, rác và dụng cụ từ ngoài ruộng vì đây là các đường dễ bị bỏ qua.\n\nVới mỗi điểm, xác định nơi đặt thùng, số thùng có thể chờ và người kiểm tra. Thử một buổi mô phỏng với thùng rỗng: người giao hàng đi từ đâu, ai cân, ai giữ nhãn lô, có cần đi ngược qua bàn đang đóng hay không. Nếu mặt bằng nhỏ, xem việc xếp lịch các công đoạn có thể thực thi và giám sát được không.\n\nThiết kế quanh sản phẩm thực tế. Tách danh sách hoạt động làm sạch khô, rửa, cắt và bảo quản vì mỗi việc có yêu cầu khác nhau. Xác minh nguồn nước và yêu cầu vệ sinh trước khi đưa công đoạn rửa vào quy trình. Thiết kế bề mặt, thoát nước, kho chứa và điều kiện nhiệt độ theo sản phẩm và quy định áp dụng, với người có chuyên môn khi cần.\n\nGắn mã lô khi thùng được tiếp nhận. Chỉ định vị trí giữ hàng chờ, hàng loại và hàng đã xuất. UMass đặt hồ sơ và truy xuất cùng kế hoạch vệ sinh [2]. Cuối ca hãy rà một thùng từ khu trồng đến đơn hàng, cùng việc vệ sinh đã làm và người xác nhận. Đo công vận chuyển và thời gian chờ để chọn hạng mục đầu tư đầu tiên.",
+    "legalNoteVi": "Sơ đồ phục vụ lập phương án. Kiểm tra điều kiện xây dựng, nước, vệ sinh và bảo quản tại Việt Nam trước vận hành.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Vẽ luồng đi hai chiều",
+        "description": "Ghi cả bao bì, sọt trả và chất thải."
+      },
+      {
+        "step": 2,
+        "title": "Chạy thử với thùng rỗng",
+        "description": "Đếm giao cắt, chỗ tắc và thao tác lặp."
+      },
+      {
+        "step": 3,
+        "title": "Rà yêu cầu theo sản phẩm",
+        "description": "Đối chiếu nước, vệ sinh, điều kiện lưu giữ và trách nhiệm."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có bắt buộc rửa mọi loại nông sản trước khi đóng không?",
+        "answer": "Xác định quy trình theo sản phẩm, điều kiện nước và yêu cầu đang áp dụng."
+      },
+      {
+        "question": "Bàn inox có đủ để xác nhận an toàn không?",
+        "answer": "Cần đánh giá toàn quy trình, gồm nguồn đầu vào, vệ sinh, bảo quản và thao tác."
+      }
+    ],
+    "titleEn": "Planning an On-Farm Produce Collection and Packing Area",
+    "subtitleEn": "Map the movements of produce, used crates, packaging and delivery staff.",
+    "excerptEn": "Map the movements of produce, used crates, packaging and delivery staff.",
+    "coverImageAltEn": "A sheltered sorting bench with produce crates on separate sides.",
+    "executiveSummaryEn": "Rehearse intake, grading, packing and dispatch with the actual containers. Identify crossings and sanitation needs before building.",
+    "deepAnalysisEn": "Map field intake, sorting queues, packaging storage and dispatch. Cornell Cooperative Extension illustrates moving work from incoming to cleaner areas while avoiding crossed routes [1]. Add the return routes of empty crates, waste and field tools, which are easy to overlook.\n\nAssign staging space, queue limits and an owner to each point. Rehearse with empty containers: where do drivers enter, who weighs, who keeps the lot labels, and does anyone cross active packing? On a small site, assess whether time separation can be enforced and observed.\n\nDesign around the actual product. List dry cleaning, washing, cutting and storage separately because requirements differ. Verify water and sanitation conditions before adding a washing step. Choose surfaces, drainage, storage and temperature arrangements with suitable specialist advice and applicable requirements.\n\nAssign lot identification at intake. Designate separate holding, rejected and dispatched stock. UMass includes records and traceability in farm safety planning [2]. At shift end, trace one crate from plot to order and review cleaning records and approvals. Measure handling and waiting to prioritize investment.",
+    "legalNoteEn": "Use the sketch for planning. Verify Vietnamese construction, water, hygiene and storage conditions before operation.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map both directions",
+        "description": "Include packaging, returned crates and waste."
+      },
+      {
+        "step": 2,
+        "title": "Rehearse with empty crates",
+        "description": "Record crossings, bottlenecks and repeated handling."
+      },
+      {
+        "step": 3,
+        "title": "Verify requirements by product",
+        "description": "Check water, sanitation, storage and responsibilities."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Must all produce be washed before packing?",
+        "answer": "Establish the process for the product, water conditions and applicable requirements."
+      },
+      {
+        "question": "Does a stainless table establish safety?",
+        "answer": "Assess the full process including inputs, hygiene, storage and handling."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Bố trí khu tập kết và đóng gói nông sản tại vườn",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Công đoạn chính",
+        "labelEn": "Main stages",
+        "value": "4",
+        "noteVi": "Nhận, phân loại, đóng và giao.",
+        "noteEn": "Receive, sort, pack and dispatch."
+      },
+      {
+        "labelVi": "Buổi chạy thử",
+        "labelEn": "Rehearsal",
+        "value": "1",
+        "noteVi": "Chạy thử bằng thùng rỗng.",
+        "noteEn": "Use empty crates."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Vẽ luồng đi hai chiều",
+          "Ghi cả bao bì, sọt trả và chất thải."
+        ],
+        [
+          "Chạy thử với thùng rỗng",
+          "Đếm giao cắt, chỗ tắc và thao tác lặp."
+        ],
+        [
+          "Rà yêu cầu theo sản phẩm",
+          "Đối chiếu nước, vệ sinh, điều kiện lưu giữ và trách nhiệm."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Map both directions",
+          "Include packaging, returned crates and waste."
+        ],
+        [
+          "Rehearse with empty crates",
+          "Record crossings, bottlenecks and repeated handling."
+        ],
+        [
+          "Verify requirements by product",
+          "Check water, sanitation, storage and responsibilities."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Wash Line & Packing Shed Design for Food Safety",
+        "url": "https://www.umass.edu/agriculture-food-environment/sites/ag.umass.edu/files/sop_packing_shed_-_feb_2015_0.pdf",
+        "source": "Cornell Cooperative Extension · UMass Amherst Extension archive"
+      },
+      {
+        "title": "Farm Food Safety Plans & Traceability",
+        "url": "https://www.umass.edu/agriculture-food-environment/resources/food-safety/for-farmers/general-food-safety-information/farm-food-safety-plans-traceability",
+        "source": "UMass Amherst Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+        "labelEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+        "path": "/bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon"
+      },
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao",
+        "labelEn": "Harvest Lot Tracking from Garden to Delivered Order",
+        "path": "/bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang"
+      }
+    ]
+  },
+  {
+    "id": "bds-31",
+    "slug": "theo-doi-lo-thu-hoach-tu-vuon-den-don-hang",
+    "pillarId": "van-hanh-hop-tac",
+    "titleVi": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao",
+    "subtitleVi": "Thử truy một đơn hàng về khu thu hoạch và tìm các đơn khác dùng cùng lô.",
+    "excerptVi": "Thử truy một đơn hàng về khu thu hoạch và tìm các đơn khác dùng cùng lô.",
+    "coverImageAltVi": "Hai thùng rau có thẻ màu riêng cạnh bảng ghi chép.",
+    "executiveSummaryVi": "Mã lô phải đi theo nông sản qua các lần chia, gộp và giao. Dùng nhật ký ngắn và kiểm tra ngược từ một đơn thử trước khi áp dụng rộng.",
+    "deepAnalysisVi": "Xác định thế nào là một lô trong quy trình của mình. Chọn mã duy nhất nối loại hàng, khu và ngày thu, đồng thời ghi người phụ trách và nơi lưu hồ sơ. UMass mô tả truy xuất theo hai chiều từ nguồn đến người nhận [1]. Đặt mã ngắn đủ dùng và kiểm tra trùng trước khi in hoặc ghi nhãn.\n\nKhi chia thùng, giữ mã lô và ghi đơn nhận từng phần. Khi gộp nguyên liệu, tạo liên kết đến tất cả lô đầu vào để tra lại được. Ví dụ giả định lô X có 12 kg: giao đơn A 5 kg, đơn B 4 kg, loại 1 kg và còn 2 kg. Khi chênh số, tìm lại phiếu cân và thời điểm chuyển thay vì sửa số để cân bảng.\n\nDùng mã đơn và đầu mối liên hệ cần thiết trong sổ nội bộ. Phiếu giao nên đủ để nối với nhãn và lượng hàng, còn quyền xem dữ liệu khách cần phù hợp công việc. Thử bảng giấy hoặc tệp đơn giản trước khi mua thiết bị. Kiểm tra nhãn vẫn đọc được sau khi vận chuyển hoặc thay thùng.\n\nDiễn tập bằng tình huống giả lập: chọn đơn B, tìm toàn bộ lô nguồn, rồi tìm các đơn khác cùng lô. Ghi thời gian, bản ghi thiếu và người có thể truy cập khi người chính vắng. Hướng dẫn sơ chế của Cornell Cooperative Extension nhấn mạnh luồng và vệ sinh [2]. Dùng sổ lô cùng các kiểm soát đó và hỏi đầu mối có thẩm quyền nếu có sự cố thật.",
+    "legalNoteVi": "Truy xuất hỗ trợ quản lý hồ sơ. Kiểm tra quy định nhãn, truy xuất, an toàn thực phẩm và bảo vệ dữ liệu áp dụng cho mô hình.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Tạo mã và sổ lô",
+        "description": "Ghi ngày thu, khu, lượng và người chịu trách nhiệm."
+      },
+      {
+        "step": 2,
+        "title": "Ghi lúc chuyển hàng",
+        "description": "Liên kết phiếu cân, thùng và đơn nhận."
+      },
+      {
+        "step": 3,
+        "title": "Diễn tập truy hai chiều",
+        "description": "Đối chiếu số lượng và sửa điểm đứt hồ sơ."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Cần mã QR ngay không?",
+        "answer": "Bắt đầu bằng mã duy nhất và sổ có thể truy lại. Chọn công nghệ phù hợp yêu cầu thực tế."
+      },
+      {
+        "question": "Gộp hai lô vào một đơn ghi thế nào?",
+        "answer": "Giữ liên kết tới từng lô và phần lượng tương ứng nếu xác định được."
+      }
+    ],
+    "titleEn": "Harvest Lot Tracking from Garden to Delivered Order",
+    "subtitleEn": "Trace a delivered order back to its harvest block and find other orders from that lot.",
+    "excerptEn": "Trace a delivered order back to its harvest block and find other orders from that lot.",
+    "coverImageAltEn": "Two produce crates with distinct coloured cards beside a clipboard.",
+    "executiveSummaryEn": "Lot identity should follow produce through splitting, combining and delivery. Use a short log and test a mock order before expanding.",
+    "deepAnalysisEn": "Define what constitutes a lot in your workflow. Choose a unique identifier linking crop, block and harvest date, adding responsibility and record location. UMass describes tracing backward to origin and forward to recipients [1]. Keep identifiers short and check for duplicates before labelling.\n\nKeep the lot identity when splitting crates and record recipient orders. For combined stock, retain references to every input lot. In an invented example, lot X has 12 kg: 5 to A, 4 to B, 1 rejected and 2 remaining. Investigate discrepancies through weighing and transfer records before changing figures.\n\nUse order IDs and necessary contact information in internal records. Delivery documents should connect labels and quantities, with customer records restricted to appropriate staff. Trial paper or a simple file before buying equipment. Check that labels remain legible after transport or repacking.\n\nRun a mock drill: choose order B, find all source lots, then locate other recipients. Note elapsed time, gaps and backup access. Cornell Cooperative Extension handling guidance emphasizes flow and sanitation [2]. Use the lot log alongside those controls and consult competent authorities for a real incident.",
+    "legalNoteEn": "Traceability supports record management. Verify applicable labelling, traceability, food safety and privacy requirements.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Create identifiers and a log",
+        "description": "Record date, block, quantity and responsibility."
+      },
+      {
+        "step": 2,
+        "title": "Record transfers",
+        "description": "Connect weighing records, crates and recipient orders."
+      },
+      {
+        "step": 3,
+        "title": "Mock-trace both directions",
+        "description": "Reconcile quantities and fix record gaps."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is a QR code required to start?",
+        "answer": "Start with unique IDs and searchable records. Choose technology appropriate to actual requirements."
+      },
+      {
+        "question": "How should two source lots in one order be recorded?",
+        "answer": "Retain links to each source lot and its quantity where identifiable."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Theo dõi lô thu hoạch",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Hướng truy hồ sơ",
+        "labelEn": "Tracing directions",
+        "value": "2",
+        "noteVi": "Về nguồn và tới bên nhận.",
+        "noteEn": "Back to source and forward to recipients."
+      },
+      {
+        "labelVi": "Lượng đầu lô X",
+        "labelEn": "Starting weight of lot X",
+        "value": "12 kg",
+        "noteVi": "Ví dụ giả định.",
+        "noteEn": "Invented example."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Tạo mã và sổ lô",
+          "Ghi ngày thu, khu, lượng và người chịu trách nhiệm."
+        ],
+        [
+          "Ghi lúc chuyển hàng",
+          "Liên kết phiếu cân, thùng và đơn nhận."
+        ],
+        [
+          "Diễn tập truy hai chiều",
+          "Đối chiếu số lượng và sửa điểm đứt hồ sơ."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Create identifiers and a log",
+          "Record date, block, quantity and responsibility."
+        ],
+        [
+          "Record transfers",
+          "Connect weighing records, crates and recipient orders."
+        ],
+        [
+          "Mock-trace both directions",
+          "Reconcile quantities and fix record gaps."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Farm Food Safety Plans & Traceability",
+        "url": "https://www.umass.edu/agriculture-food-environment/resources/food-safety/for-farmers/general-food-safety-information/farm-food-safety-plans-traceability",
+        "source": "UMass Amherst Extension"
+      },
+      {
+        "title": "Wash Line & Packing Shed Design for Food Safety",
+        "url": "https://www.umass.edu/agriculture-food-environment/sites/ag.umass.edu/files/sop_packing_shed_-_feb_2015_0.pdf",
+        "source": "Cornell Cooperative Extension · UMass Amherst Extension archive"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Vườn cây ăn quả kết hợp tự hái: tổ chức thu hoạch và giới hạn khách",
+        "labelEn": "Pick-Your-Own Orchards: Organizing Harvests and Visitor Limits",
+        "path": "/bds-da-dung/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach"
+      },
+      {
+        "labelVi": "Giỏ nông sản đặt trước từ vườn: lập lịch cung ứng và xử lý khi thiếu hàng",
+        "labelEn": "Preordered Produce Boxes: Supply Planning and Shortfalls",
+        "path": "/bds-da-dung/gio-nong-san-dat-truoc-lich-cung-ung"
+      }
+    ]
+  },
+  {
+    "id": "bds-32",
+    "slug": "gio-nong-san-dat-truoc-lich-cung-ung",
+    "pillarId": "mo-hinh-dong-tien",
+    "titleVi": "Giỏ nông sản đặt trước từ vườn: lập lịch cung ứng và xử lý khi thiếu hàng",
+    "subtitleVi": "Chốt số giỏ theo lượng thu có thể giao và thống nhất cách thay hàng trước khi nhận tiền.",
+    "excerptVi": "Chốt số giỏ theo lượng thu có thể giao và thống nhất cách thay hàng trước khi nhận tiền.",
+    "coverImageAltVi": "Các hộp rau theo mùa bên sổ theo dõi đơn hàng.",
+    "executiveSummaryVi": "Xác định nội dung giỏ, lượng giữ cho các kênh khác và thời điểm chốt đơn. Chuẩn bị lựa chọn thay thế, thông báo và xử lý tiền nhận trước khi nguồn cung biến động.",
+    "deepAnalysisVi": "Định nghĩa lời hứa theo quy cách, khối lượng hoặc nhóm sản phẩm, điểm giao và thời điểm nhận. USDA mô tả CSA là mô hình bán trực tiếp có yếu tố chia sẻ lợi ích và rủi ro [1]. Nếu chỉ bán đặt trước theo tuần, viết điều khách thực sự mua và xử lý thiếu hàng theo điều khoản áp dụng cho giao dịch đó.\n\nXác định sản phẩm giới hạn số giỏ. Giả định sau khi trừ đơn đã cam kết và hàng loại, có 18 kg rau và 12 kg dưa. Nếu một giỏ cần 0,6 kg rau và 0,5 kg dưa, rau đủ 30 giỏ nhưng dưa đủ 24. Mức 24 chỉ là giới hạn theo hai nguyên liệu trong ví dụ. Công đóng, giao hàng và vùng đệm có thể làm giảm số nhận.\n\nĐặt mốc rà trước khi chốt đơn và trước ngày giao. Ghi ai có quyền giảm số giỏ, xác nhận sản phẩm thay, hoặc liên hệ người mua. Nếu hàng mua bổ sung từ nơi khác, phải giữ hồ sơ nguồn và thông tin đã cam kết với khách. Duy trì một danh sách đơn có trạng thái để tránh nhận trùng chỗ hoặc hứa quá năng lực.\n\nĐối chiếu tiền nhận, số giỏ giao và phần phải xử lý sau tuần. Ghi chi phí tăng do thay hàng, đóng gói và giao lại; ghi phần doanh thu bị mất nếu giảm đơn. Khung ngân sách thay đổi của Iowa State [2] có thể giúp so một chính sách giao/thay hàng với cách đang làm. Hỏi người có chuyên môn về nghĩa vụ thanh toán và thực phẩm trước khi bán.",
+    "legalNoteVi": "Ví dụ năng lực là giả định cho một kỳ giao. Kiểm tra nghĩa vụ thông tin, an toàn sản phẩm, hoàn tiền và thuế/phí áp dụng.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chốt cấu hình giỏ",
+        "description": "Ghi quy cách và lựa chọn thay thế có thể công bố."
+      },
+      {
+        "step": 2,
+        "title": "Tính giới hạn từng nguyên liệu",
+        "description": "Trừ cam kết cũ, hao hụt và so với công giao."
+      },
+      {
+        "step": 3,
+        "title": "Đối chiếu từng đơn",
+        "description": "Ghi đã giao, thay hàng, yêu cầu hoàn và số tiền liên quan."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có đặt số giỏ theo tổng kg cả vườn được không?",
+        "answer": "Tính từng thành phần và dùng giới hạn thấp nhất, sau đó kiểm tra năng lực phục vụ."
+      },
+      {
+        "question": "Thiếu một món có tự đổi được không?",
+        "answer": "Thực hiện theo điều kiện đã thông báo, lựa chọn của khách và nghĩa vụ áp dụng."
+      }
+    ],
+    "titleEn": "Preordered Produce Boxes: Supply Planning and Shortfalls",
+    "subtitleEn": "Set box quantities by deliverable harvest and agree substitutions before taking payment.",
+    "excerptEn": "Set box quantities by deliverable harvest and agree substitutions before taking payment.",
+    "coverImageAltEn": "Seasonal produce boxes beside an order notebook.",
+    "executiveSummaryEn": "Define box contents, reservations for other channels and order cutoffs. Prepare substitution, notification and payment procedures for supply changes.",
+    "deepAnalysisEn": "Define the offer by specification, weight or product group, delivery point and timing. USDA describes CSA as a direct-marketing model sharing benefits and risks [1]. For weekly preorders, specify the actual purchase and handle shortfalls under the applicable transaction terms.\n\nFind the limiting component. Suppose 18 kg of greens and 12 kg of cucumbers remain after commitments and culls. At 0.6 kg greens and 0.5 kg cucumbers per box, greens cover 30 boxes and cucumbers 24. The 24-box figure is only the ingredient limit in this example. Packing, deliveries and buffers may lower it.\n\nReview estimates before closing orders and again before delivery. Assign authority to reduce slots, approve alternatives and contact buyers. If sourcing elsewhere, preserve origin records and respect promises to buyers. Keep one order register to avoid double booking or overcommitment.\n\nReconcile receipts, boxes delivered and unresolved items after each week. Record added cost from replacements, packing and redelivery, plus revenue lost from cancellations. Iowa State’s partial budgeting [2] helps compare a proposed fulfillment policy with current practice. Verify payment and food-related obligations before selling.",
+    "legalNoteEn": "Capacity is invented for a delivery cycle. Verify disclosure, product safety, refund and applicable tax obligations.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define box contents",
+        "description": "Record specifications and publishable alternatives."
+      },
+      {
+        "step": 2,
+        "title": "Check ingredient limits",
+        "description": "Deduct commitments and losses, then check fulfillment capacity."
+      },
+      {
+        "step": 3,
+        "title": "Reconcile orders",
+        "description": "Record deliveries, substitutions and refunds."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Can total harvest weight determine box count?",
+        "answer": "Calculate each ingredient limit, then check fulfillment capacity."
+      },
+      {
+        "question": "Can a missing item be replaced automatically?",
+        "answer": "Follow disclosed terms, buyer choices and applicable obligations."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/gio-nong-san-dat-truoc-lich-cung-ung/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Giỏ nông sản đặt trước từ vườn",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Giới hạn nguyên liệu",
+        "labelEn": "Ingredient limit",
+        "value": "24",
+        "noteVi": "Số giỏ giả định trước khi xét công và đệm.",
+        "noteEn": "Invented boxes before labour and buffer."
+      },
+      {
+        "labelVi": "Mốc rà nguồn cung",
+        "labelEn": "Supply reviews",
+        "value": "2",
+        "noteVi": "Trước chốt đơn và trước giao.",
+        "noteEn": "Before order cutoff and before delivery."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Chốt cấu hình giỏ",
+          "Ghi quy cách và lựa chọn thay thế có thể công bố."
+        ],
+        [
+          "Tính giới hạn từng nguyên liệu",
+          "Trừ cam kết cũ, hao hụt và so với công giao."
+        ],
+        [
+          "Đối chiếu từng đơn",
+          "Ghi đã giao, thay hàng, yêu cầu hoàn và số tiền liên quan."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Define box contents",
+          "Record specifications and publishable alternatives."
+        ],
+        [
+          "Check ingredient limits",
+          "Deduct commitments and losses, then check fulfillment capacity."
+        ],
+        [
+          "Reconcile orders",
+          "Record deliveries, substitutions and refunds."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Community Supported Agriculture",
+        "url": "https://www.nal.usda.gov/farms-and-agricultural-production-systems/community-supported-agriculture",
+        "source": "USDA National Agricultural Library"
+      },
+      {
+        "title": "Partial Budgeting: A Tool to Analyze Farm Business Changes",
+        "url": "https://www.extension.iastate.edu/AGDm/wholefarm/html/c1-50.html",
+        "source": "Iowa State University Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn cây ăn quả kết hợp tự hái: tổ chức thu hoạch và giới hạn khách",
+        "labelEn": "Pick-Your-Own Orchards: Organizing Harvests and Visitor Limits",
+        "path": "/bds-da-dung/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach"
+      },
+      {
+        "labelVi": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt",
+        "labelEn": "Garden Contingency Reserves: Turn Risks into Cash Requirements",
+        "path": "/bds-da-dung/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat"
+      },
+      {
+        "labelVi": "Vườn hoa cắt cành kết hợp trải nghiệm cắm hoa: thử mô hình ở quy mô nhỏ",
+        "labelEn": "Trial a Cut-Flower Garden with Flower-Arranging Workshops",
+        "path": "/bds-da-dung/vuon-hoa-cat-canh-trai-nghiem-cam-hoa"
+      }
+    ]
+  },
+  {
+    "id": "bds-33",
+    "slug": "vuon-hoa-cat-canh-trai-nghiem-cam-hoa",
+    "pillarId": "mo-hinh-dong-tien",
+    "titleVi": "Vườn hoa cắt cành kết hợp trải nghiệm cắm hoa: thử mô hình ở quy mô nhỏ",
+    "subtitleVi": "Lập sổ cành theo ngày và tính riêng phần dành cho bán hoa, lớp học và hao hụt.",
+    "excerptVi": "Lập sổ cành theo ngày và tính riêng phần dành cho bán hoa, lớp học và hao hụt.",
+    "coverImageAltVi": "Luống hoa nhiều màu cạnh bàn thực hành cắm hoa trong vườn.",
+    "executiveSummaryVi": "Thử một lứa hoa và một buổi cắm hoa quy mô nhỏ. Dùng số cành đạt quy cách, giờ chuẩn bị và lượng bán mất đi để quyết định có lặp lại.",
+    "deepAnalysisVi": "Chọn đầu ra trước khi chọn giống. Người mua bó hoa và người học cắm hoa có thể cần chiều dài, độ đồng đều và ngày nhận khác nhau. Tài liệu Penn State tập hợp các yếu tố sản xuất hoa cắt cành [1]. Xác minh giống phù hợp khí hậu, đất, nguồn nước và kỹ thuật địa phương. Với lứa đầu, ghi ngày thu thực tế thay vì hứa theo lịch ra hoa của nơi khác.\n\nLập sổ cành đạt và cành loại. Ví dụ giả định có 100 cành thu, loại 20 và giữ 30 cho đơn đã xác nhận, còn 50 cành linh hoạt. Một lớp dự kiến dùng 8 cành/người, thêm 10 cành cho phần mẫu và dự phòng, tức chỉ đủ nguyên liệu cho tối đa 5 người. Số người nhận thực tế còn phụ thuộc bàn làm việc, hướng dẫn và điều kiện đón khách.\n\nChuẩn bị bàn học tách khu thu và đóng hàng. Thử trước hoạt động với vật liệu, dụng cụ và thời gian dọn thực tế. Ghi ai chuẩn bị hoa, ai hướng dẫn, ai chăm vườn trong giờ lớp. Xác định ngày hoãn hoặc phương án thay loại hoa theo thông tin đã công bố. Kiểm tra yêu cầu tổ chức trải nghiệm tại địa điểm dự kiến.\n\nSo buổi thử với phương án chỉ bán hoa. Theo ngân sách thay đổi của Iowa State [2], ghi tiền học tăng thêm, vật tư và công lớp, phần doanh thu bán cành có thể mất, và chi phí tiết kiệm nếu có. Ghi riêng cành thực sự dư và cành phải rút khỏi đơn bán. Rà nhu cầu lặp lại và chất lượng hoa qua nhiều lứa trước khi mở thêm lịch.",
+    "legalNoteVi": "Số cành trong ví dụ là giả định. Kiểm tra kỹ thuật từng giống và điều kiện đón khách ở địa phương.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chọn sản phẩm và lứa thử",
+        "description": "Ghi quy cách cần đạt và thời điểm theo dõi."
+      },
+      {
+        "step": 2,
+        "title": "Khóa lượng cho từng đầu ra",
+        "description": "Giữ đủ cho đơn xác nhận và đo hao hụt."
+      },
+      {
+        "step": 3,
+        "title": "So hai cách khai thác",
+        "description": "Đối chiếu tiền, giờ công và số cành bán còn lại."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có đủ hoa là mở thêm lớp được không?",
+        "answer": "Cần kiểm tra nhân sự, bàn, lịch vườn, nhu cầu và điều kiện tiếp khách."
+      },
+      {
+        "question": "Cành đưa vào lớp tính giá trị gì?",
+        "answer": "Ghi chi phí tăng thêm và số bán có thể mất nếu đem hoa từ kênh bán sang lớp."
+      }
+    ],
+    "titleEn": "Trial a Cut-Flower Garden with Flower-Arranging Workshops",
+    "subtitleEn": "Track stems by day and separate sales, workshops and losses.",
+    "excerptEn": "Track stems by day and separate sales, workshops and losses.",
+    "coverImageAltEn": "Colourful flower beds beside an arranging table in the garden.",
+    "executiveSummaryEn": "Pilot one flower crop and one small arranging session. Use saleable stems, preparation time and displaced sales to decide whether to repeat.",
+    "deepAnalysisEn": "Choose the outlet before choosing varieties. Bouquet buyers and workshop participants may need different stem lengths, consistency and dates. Penn State summarizes cut-flower production factors [1]. Verify cultivars for local climate, soil, water and practices. Record actual harvest dates before promising a schedule based on another region.\n\nLog usable and rejected stems. Suppose 100 are harvested, 20 rejected and 30 reserved for confirmed sales, leaving 50 unallocated. At eight stems per participant plus ten for demonstrations and buffer, materials cover at most five people. Actual attendance also depends on space, supervision and visitor conditions.\n\nSeparate teaching from harvesting and dispatch. Rehearse with actual materials, tools and cleanup time. Assign flower preparation, teaching and garden care during class. Define postponement and substitutions consistent with the published offer. Verify site-specific visitor requirements.\n\nCompare the workshop with flower sales alone. Iowa State’s partial-budget approach [2] captures added fees, workshop supplies and labour, displaced stem sales and avoided costs. Separate truly surplus stems from those taken from sales. Review recurring demand and flower quality over several harvests before adding sessions.",
+    "legalNoteEn": "Stem counts are invented. Verify cultivar requirements and local visitor conditions.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Choose the product and trial crop",
+        "description": "Record required specifications and observation times."
+      },
+      {
+        "step": 2,
+        "title": "Allocate stems by outlet",
+        "description": "Reserve confirmed orders and measure losses."
+      },
+      {
+        "step": 3,
+        "title": "Compare operating options",
+        "description": "Compare receipts, labour and remaining marketable stems."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does enough stock justify another class?",
+        "answer": "Check staffing, workspace, farm schedule, demand and visitor requirements."
+      },
+      {
+        "question": "How should workshop stems be valued?",
+        "answer": "Record added costs and sales forgone when taking stems from the sales channel."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/vuon-hoa-cat-canh-trai-nghiem-cam-hoa/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Vườn hoa cắt cành kết hợp trải nghiệm cắm hoa",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Cành linh hoạt",
+        "labelEn": "Unallocated stems",
+        "value": "50",
+        "noteVi": "Theo ví dụ giả định sau khi trừ loại và đơn đã giữ.",
+        "noteEn": "Invented example after culls and reservations."
+      },
+      {
+        "labelVi": "Giới hạn vật liệu",
+        "labelEn": "Material limit",
+        "value": "5",
+        "noteVi": "Người trong ví dụ, trước khi xét vận hành.",
+        "noteEn": "Participants in the example, before operating constraints."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Chọn sản phẩm và lứa thử",
+          "Ghi quy cách cần đạt và thời điểm theo dõi."
+        ],
+        [
+          "Khóa lượng cho từng đầu ra",
+          "Giữ đủ cho đơn xác nhận và đo hao hụt."
+        ],
+        [
+          "So hai cách khai thác",
+          "Đối chiếu tiền, giờ công và số cành bán còn lại."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Choose the product and trial crop",
+          "Record required specifications and observation times."
+        ],
+        [
+          "Allocate stems by outlet",
+          "Reserve confirmed orders and measure losses."
+        ],
+        [
+          "Compare operating options",
+          "Compare receipts, labour and remaining marketable stems."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Cut Flower Production",
+        "url": "https://extension.psu.edu/cut-flower-production",
+        "source": "Penn State Extension"
+      },
+      {
+        "title": "Partial Budgeting: A Tool to Analyze Farm Business Changes",
+        "url": "https://www.extension.iastate.edu/AGDm/wholefarm/html/c1-50.html",
+        "source": "Iowa State University Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      },
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Bán nông sản cho quán ăn, cửa hàng hay khách lẻ: chọn kênh theo năng lực vườn",
+        "labelEn": "Choosing Produce Sales Channels for Your Garden’s Capacity",
+        "path": "/bds-da-dung/chon-kenh-ban-nong-san-quan-an-cua-hang-khach-le"
+      }
+    ]
+  },
+  {
+    "id": "bds-34",
+    "slug": "chon-kenh-ban-nong-san-quan-an-cua-hang-khach-le",
+    "pillarId": "thi-truong-khach-hang",
+    "titleVi": "Bán nông sản cho quán ăn, cửa hàng hay khách lẻ: chọn kênh theo năng lực vườn",
+    "subtitleVi": "So tiền thực thu và công phục vụ trên cùng lượng hàng đạt yêu cầu.",
+    "excerptVi": "So tiền thực thu và công phục vụ trên cùng lượng hàng đạt yêu cầu.",
+    "coverImageAltVi": "Một sọt giao sỉ, các gói rau đồng đều và một giỏ nông sản trên bàn.",
+    "executiveSummaryVi": "So kênh theo quy cách, lượng giao ổn định, hạn thanh toán và chi phí phục vụ. Dùng đơn thử để xác nhận khả năng; giữ phương án khác nếu sản lượng hoặc lịch thay đổi.",
+    "deepAnalysisVi": "Hỏi người mua về loại, cỡ, lượng mỗi lần, dung sai và ngày giao. Với cửa hàng, hỏi thêm bao bì và tiêu chí trả hàng; với khách lẻ, ghi số điểm giao và công trả lời từng đơn. Ghi điều đã được xác nhận và điều đang giả định. Dùng dữ liệu vài đợt thu để xác định khối lượng có thể giao theo đúng quy cách.\n\nUMN phân tích kênh bằng chi phí lao động, di chuyển và khoản trực tiếp [1]. Lập sổ so cùng kỳ: thực thu, bao bì, giao nhận, thời gian bán, thất thoát và đơn chưa thanh toán. Nếu kênh cửa hàng cần loại thêm để đạt quy cách, ghi lượng bị loại hoặc chuyển kênh và phần thu tương ứng.\n\nVí dụ một đơn giả định 20 kg có thực thu 600.000 đồng. Trừ 60.000 bao bì, 80.000 vận chuyển và 100.000 công phục vụ thì còn 360.000 đồng trước chi phí trồng, thuế/phí và phần chưa tính. Nếu chưa nhận tiền, hạch toán riêng khoản phải thu trong sổ quản trị. Giá giả định chỉ dùng để so cấu trúc chi phí.\n\nThử truy lại từng đơn từ lô thu như gợi ý hồ sơ của UMass [2]. Ghi hàng bị từ chối, nguyên nhân và thời gian xử lý. Trước khi cam kết giao định kỳ, xác nhận cách báo thiếu, đổi hàng, kiểm tra lúc nhận và thời điểm trả tiền. Chọn kênh vừa với công chăm vườn và khả năng chịu chậm thanh toán.",
+    "legalNoteVi": "Giá và chi phí minh họa là giả định. Kiểm tra quy cách, nhãn, an toàn thực phẩm và nghĩa vụ giao dịch thực tế.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lấy yêu cầu từ người mua",
+        "description": "Ghi quy cách, lượng, ngày giao và cách nghiệm thu."
+      },
+      {
+        "step": 2,
+        "title": "Tính công phục vụ",
+        "description": "Tách bao bì, di chuyển, giao tiếp, hàng trả và giờ công."
+      },
+      {
+        "step": 3,
+        "title": "Chạy đơn thử và đối chiếu",
+        "description": "Ghi thực thu, công và các điểm không đáp ứng được."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Kênh giá cao nhất có nên chọn trước không?",
+        "answer": "So theo khoản thực thu và chi phí phục vụ, rồi kiểm tra khả năng giao ổn định."
+      },
+      {
+        "question": "Đơn đã giao nhưng chưa trả thì ghi thế nào?",
+        "answer": "Theo dõi khoản phải thu riêng và ghi tiền vào dòng tiền khi thực nhận."
+      }
+    ],
+    "titleEn": "Choosing Produce Sales Channels for Your Garden’s Capacity",
+    "subtitleEn": "Compare actual receipts and service effort for equivalent marketable stock.",
+    "excerptEn": "Compare actual receipts and service effort for equivalent marketable stock.",
+    "coverImageAltEn": "A bulk crate, uniform packs and a household produce basket on a table.",
+    "executiveSummaryEn": "Compare specifications, steady volumes, payment timing and fulfillment costs. Test small orders and retain alternatives when supply or schedules change.",
+    "deepAnalysisEn": "Ask about product, size, quantity, tolerances and delivery dates. Ask stores about packaging and rejection criteria, and count delivery stops and messages for household sales. Separate confirmed terms from assumptions. Use several harvest records to estimate reliably deliverable volume.\n\nUMN analyzes channels through labour, mileage and direct expenses [1]. Compare the same period using receipts, packaging, deliveries, selling time, losses and unsettled invoices. If store specifications require additional grading, record rejected or diverted quantities and any resulting receipts.\n\nFor an invented 20 kg order, receipts of VND 600,000 less VND 60,000 packaging, VND 80,000 transport and VND 100,000 service labour leave VND 360,000 before growing costs, applicable taxes and other unlisted items. Record receivables separately when payment is pending. These invented figures demonstrate the cost structure.\n\nTrace trial orders to their source lots following UMass record principles [2]. Record returns, causes and resolution time. Before a recurring commitment, agree shortage notice, replacements, receiving checks and payment timing. Choose outlets compatible with orchard work and capacity to absorb late payment.",
+    "legalNoteEn": "Prices and costs are invented. Verify specifications, labelling, safety and transaction obligations.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Collect buyer requirements",
+        "description": "Record specifications, volume, timing and acceptance."
+      },
+      {
+        "step": 2,
+        "title": "Cost fulfillment",
+        "description": "Separate packing, transport, communication, returns and labour."
+      },
+      {
+        "step": 3,
+        "title": "Run and reconcile trial orders",
+        "description": "Record receipts, labour and unmet requirements."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Should the highest price take priority?",
+        "answer": "Compare actual receipts and fulfillment cost, then verify delivery reliability."
+      },
+      {
+        "question": "How should unpaid delivered orders be recorded?",
+        "answer": "Track receivables separately and recognize cash when received."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/chon-kenh-ban-nong-san-quan-an-cua-hang-khach-le/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Bán nông sản cho quán ăn, cửa hàng hay khách lẻ",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Lượng đơn ví dụ",
+        "labelEn": "Example order weight",
+        "value": "20 kg",
+        "noteVi": "Số dựng để so cách tính.",
+        "noteEn": "Invented for comparison."
+      },
+      {
+        "labelVi": "Chênh lệch minh họa",
+        "labelEn": "Illustrative remainder",
+        "value": "360.000 / 360,000 VND",
+        "noteVi": "Trước chi trồng và khoản chưa tính.",
+        "noteEn": "Before growing and unlisted costs."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Lấy yêu cầu từ người mua",
+          "Ghi quy cách, lượng, ngày giao và cách nghiệm thu."
+        ],
+        [
+          "Tính công phục vụ",
+          "Tách bao bì, di chuyển, giao tiếp, hàng trả và giờ công."
+        ],
+        [
+          "Chạy đơn thử và đối chiếu",
+          "Ghi thực thu, công và các điểm không đáp ứng được."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Collect buyer requirements",
+          "Record specifications, volume, timing and acceptance."
+        ],
+        [
+          "Cost fulfillment",
+          "Separate packing, transport, communication, returns and labour."
+        ],
+        [
+          "Run and reconcile trial orders",
+          "Record receipts, labour and unmet requirements."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Marketing mix analysis for farm operators",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/marketing-farm-products/marketing-mix-analysis-for-farm-operators",
+        "source": "University of Minnesota Extension"
+      },
+      {
+        "title": "Farm Food Safety Plans & Traceability",
+        "url": "https://www.umass.edu/agriculture-food-environment/resources/food-safety/for-farmers/general-food-safety-information/farm-food-safety-plans-traceability",
+        "source": "UMass Amherst Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+        "labelEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+        "path": "/bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the"
+      },
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Thêm một hoạt động mới vào vườn: tính phần thu–chi thay đổi trước khi đầu tư",
+        "labelEn": "Adding a Garden Activity: Estimate the Changes in Revenue and Cost",
+        "path": "/bds-da-dung/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-35",
+    "slug": "tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon",
+    "pillarId": "tai-chinh-quan-tri",
+    "titleVi": "Thêm một hoạt động mới vào vườn: tính phần thu–chi thay đổi trước khi đầu tư",
+    "subtitleVi": "Tính phần thay đổi so với hiện trạng và kiểm tra việc mới có làm mất nguồn thu đang có không.",
+    "excerptVi": "Tính phần thay đổi so với hiện trạng và kiểm tra việc mới có làm mất nguồn thu đang có không.",
+    "coverImageAltVi": "Sổ dự tính chia bốn ô đặt cạnh máy tính và giỏ nông sản.",
+    "executiveSummaryVi": "Ghi bốn nhóm thu tăng, chi giảm, chi tăng và thu giảm. Kiểm tra cả việc mới chiếm công, mặt bằng hoặc sản phẩm của hoạt động cũ.",
+    "deepAnalysisVi": "Chọn thay đổi đủ cụ thể để so, ví dụ thêm một buổi hướng dẫn trong tháng vào vườn đang thu hoạch. Ghi phương án cơ sở, kỳ tính và những nguồn lực sẽ thay đổi. Iowa State dùng ngân sách từng phần để đánh giá thay đổi nhỏ qua bốn nhóm tác động [1]. Tách khoản chung giữ nguyên khỏi bảng và kiểm tra riêng khi thay đổi lan rộng.\n\nVí dụ giả định trong một tháng, thu vé thêm 2,4 triệu đồng, tiết kiệm 0,2 triệu khoản thuê ngoài đã có căn cứ trong kịch bản. Chi thêm 1,3 triệu gồm vật tư, vệ sinh và công đã định giá. Thu từ bán nông sản giảm 0,6 triệu vì chuyển một phần sang lớp. Chênh lệch mô phỏng là 0,7 triệu đồng trước các nghĩa vụ, đầu tư và chi phí chưa tính.\n\nKiểm tra phần bị chiếm dụng. Việc mới có thể dùng bàn sơ chế vào giờ giao, lấy người khỏi chăm cây hoặc làm thiếu hàng cho kênh cũ. UMN nêu công phục vụ và vận chuyển khi so kênh [2]. Ghi công chủ chưa trả trong tính kinh tế, và đối chiếu với tiền mặt riêng; theo dõi đơn bị mất để tránh bỏ sót hay tính trùng.\n\nThử thay một đầu vào dễ sai. Nếu thu vé thấp hơn 0,8 triệu trong khi các khoản khác giữ nguyên, chênh lệch chuyển thành âm 0,1 triệu. Nếu nhu cầu làm thêm công thay đổi theo số khách, chạy kịch bản phản ánh cả hai. Sau buổi thử, thay dự toán bằng thực tế và ghi điều kiện tiếp tục, sửa hoặc dừng.",
+    "legalNoteVi": "Tất cả số liệu là giả định cho một tháng, dùng để minh họa cách tính.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chọn kỳ và phương án cơ sở",
+        "description": "Mô tả cách vận hành nếu chưa có hoạt động mới."
+      },
+      {
+        "step": 2,
+        "title": "Ghi bốn nhóm thay đổi",
+        "description": "Tách thu thêm, chi giảm, chi thêm và thu mất đi."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm tra độ nhạy và dòng tiền",
+        "description": "Thử đầu vào xấu hơn và ghi ngày tiền thực thu, thực chi."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Chênh lệch dương là đủ để làm không?",
+        "answer": "Kiểm tra thêm tiền mặt, nhân lực, điều kiện triển khai và khả năng kết quả lặp lại."
+      },
+      {
+        "question": "Có đưa toàn bộ chi phí vườn vào bảng không?",
+        "answer": "Đưa khoản thay đổi vào phép so. Dùng dự toán toàn vườn riêng để đánh giá tổng thể."
+      }
+    ],
+    "titleEn": "Adding a Garden Activity: Estimate the Changes in Revenue and Cost",
+    "subtitleEn": "Compare against current operations and account for income displaced by the new activity.",
+    "excerptEn": "Compare against current operations and account for income displaced by the new activity.",
+    "coverImageAltEn": "A four-quadrant planning notebook next to a calculator and a produce basket.",
+    "executiveSummaryEn": "Record added revenue, reduced costs, added costs and reduced revenue. Identify labour, space and product diverted from the current business.",
+    "deepAnalysisEn": "Define a specific change such as adding one workshop in a harvest month. Record the baseline, period and resources affected. Iowa State’s partial budgeting examines incremental changes through four effects [1]. Keep unchanged items outside the comparison and reassess scope if effects spread.\n\nIn a fictional month, tickets add VND 2.4 million and existing outsourced costs fall by VND 0.2 million under the assumptions. VND 1.3 million in added costs covers supplies, cleaning and valued labour. Produce sales fall VND 0.6 million because some stock goes to the workshop. The modeled improvement is VND 0.7 million before unlisted obligations, investment and costs.\n\nCheck displacement: a new activity may occupy the packing bench at dispatch time, divert care or take stock from existing outlets. UMN includes marketing labour and transportation in channel analysis [2]. Value unpaid owner labour in the economic comparison and keep cash timing separate; track lost orders to avoid omission or duplication.\n\nStress-test an uncertain input. If ticket receipts fall VND 0.8 million and other items stay fixed, the result becomes negative VND 0.1 million. If staffing varies with attendance, model both changes. Replace forecasts with actuals after the trial and define whether to continue, revise or stop.",
+    "legalNoteEn": "All figures are invented for one month to demonstrate the calculation.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Set a period and baseline",
+        "description": "Describe operations without the proposed activity."
+      },
+      {
+        "step": 2,
+        "title": "Record four effects",
+        "description": "Separate added revenue, reduced cost, added cost and lost revenue."
+      },
+      {
+        "step": 3,
+        "title": "Stress-test results and cash",
+        "description": "Test weaker assumptions and actual cash dates."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does a positive result justify proceeding?",
+        "answer": "Check cash, staff, operating conditions and repeatability."
+      },
+      {
+        "question": "Does the table include every orchard cost?",
+        "answer": "Include changes in this comparison and use a separate whole-garden budget for overall performance."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Thêm một hoạt động mới vào vườn",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Nhóm thay đổi",
+        "labelEn": "Types of change",
+        "value": "4",
+        "noteVi": "Thu tăng, chi giảm, chi tăng, thu giảm.",
+        "noteEn": "Added revenue, reduced costs, added costs, lost revenue."
+      },
+      {
+        "labelVi": "Chênh lệch cơ sở",
+        "labelEn": "Base-case improvement",
+        "value": "700.000 / 700,000 VND",
+        "noteVi": "Giả định trong một tháng.",
+        "noteEn": "Invented for one month."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Khoản thay đổi",
+        "Triệu VND/tháng",
+        "Xử lý trong phép tính"
+      ],
+      "headersEn": [
+        "Change",
+        "Million VND/month",
+        "Treatment in the comparison"
+      ],
+      "rowsVi": [
+        [
+          "Thu vé tăng",
+          "2,4",
+          "Cộng"
+        ],
+        [
+          "Chi thuê ngoài giảm",
+          "0,2",
+          "Cộng"
+        ],
+        [
+          "Chi vật tư, vệ sinh và công tăng",
+          "1,3",
+          "Trừ"
+        ],
+        [
+          "Thu bán nông sản giảm",
+          "0,6",
+          "Trừ"
+        ],
+        [
+          "Chênh lệch mô phỏng",
+          "0,7",
+          "Trước các khoản chưa tính"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Added ticket revenue",
+          "2.4",
+          "Add"
+        ],
+        [
+          "Reduced outsourced costs",
+          "0.2",
+          "Add"
+        ],
+        [
+          "Added supplies, cleaning and labour",
+          "1.3",
+          "Subtract"
+        ],
+        [
+          "Lost produce revenue",
+          "0.6",
+          "Subtract"
+        ],
+        [
+          "Modeled change",
+          "0.7",
+          "Before unlisted items"
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Partial Budgeting: A Tool to Analyze Farm Business Changes",
+        "url": "https://www.extension.iastate.edu/AGDm/wholefarm/html/c1-50.html",
+        "source": "Iowa State University Extension"
+      },
+      {
+        "title": "Marketing mix analysis for farm operators",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/marketing-farm-products/marketing-mix-analysis-for-farm-operators",
+        "source": "University of Minnesota Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Mua thiết bị, thuê máy hay thuê dịch vụ cho vườn: so sánh theo mức sử dụng",
+        "labelEn": "Buy Equipment, Rent Machinery or Hire a Garden Service: Compare Actual Use",
+        "path": "/bds-da-dung/mua-thiet-bi-thue-may-thue-dich-vu-cho-vuon"
+      },
+      {
+        "labelVi": "Lập lịch bảo trì hạ tầng vườn: đường đi, hệ tưới, hàng rào và thiết bị",
+        "labelEn": "A Maintenance Calendar for Garden Infrastructure",
+        "path": "/bds-da-dung/lap-lich-bao-tri-ha-tang-dat-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-36",
+    "slug": "lap-lich-bao-tri-ha-tang-dat-vuon",
+    "pillarId": "van-hanh-hop-tac",
+    "titleVi": "Lập lịch bảo trì hạ tầng vườn: đường đi, hệ tưới, hàng rào và thiết bị",
+    "subtitleVi": "Gắn mỗi tài sản với người kiểm tra, điều kiện dừng và bằng chứng mở lại.",
+    "excerptVi": "Gắn mỗi tài sản với người kiểm tra, điều kiện dừng và bằng chứng mở lại.",
+    "coverImageAltVi": "Lối vườn khô, cổng và các đường ống tưới nổi được quan sát từ lối đi.",
+    "executiveSummaryVi": "Lập sổ tài sản và lịch theo hướng dẫn thiết bị, tần suất sử dụng và sự kiện bất thường. Dùng người đủ năng lực cho việc kỹ thuật, ghi cả xác nhận sau sửa.",
+    "deepAnalysisVi": "Đi tuyến kiểm kê và gắn mã cho đoạn đường, cửa, van và thiết bị. Ghi ảnh hiện trạng, người phụ trách, hướng dẫn nhà sản xuất và lần kiểm tra gần nhất. UMN đưa sơ đồ, đường tiếp cận, tài sản và đầu mối vào kế hoạch ứng phó [2]. Dùng chung mã để sổ bảo trì và kế hoạch ứng phó chỉ cùng vị trí.\n\nXếp ba nhóm kiểm tra: trước sử dụng, theo chu kỳ và sau sự kiện. Với đường và hàng rào, ghi đọng nước, vật cản, chốt hỏng hoặc dấu hư hại từ vị trí an toàn. Lịch tăng theo tải sử dụng hoặc khi có mưa, va chạm, sửa chữa. Lấy chu kỳ kỹ thuật từ hồ sơ thiết bị và đánh giá hiện trường.\n\nPenn State nêu lọc và kiểm tra rò trong duy trì tưới nhỏ giọt [1]. Lập checklist quan sát riêng cho từng hệ với vị trí cần kiểm tra và dấu hiệu phải báo. Phân công việc trên đường ống áp lực, bơm, điện hoặc hóa chất theo năng lực và quy trình phù hợp. Nếu có rò gần điện hoặc hạng mục có dấu mất ổn định, ngừng sử dụng khu vực và chuyển người đủ chuyên môn.\n\nMột lỗi mở cần mã tài sản, người xử lý, ngày cần phản hồi và biện pháp tạm thời. Ví dụ lối B đọng nước, chuyển sang tuyến đã kiểm tra, báo người phụ trách và ghi khi nào xác nhận lại. Khi sửa xong, ghi người nghiệm thu, điều kiện kiểm tra và hạn tiếp theo. Kiểm kê tồn phụ tùng theo danh mục thiết bị để tránh mua sai hoặc thiếu lúc cần.",
+    "legalNoteVi": "Bài hướng dẫn lập lịch và ghi chép. Việc điện, kết cấu, áp lực và thiết bị cần người đủ năng lực thực hiện.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Gắn mã và hồ sơ",
+        "description": "Ghi vị trí, tài liệu, ảnh hiện trạng và người phụ trách."
+      },
+      {
+        "step": 2,
+        "title": "Đặt thời điểm kiểm tra",
+        "description": "Chọn trước dùng, định kỳ và sau sự kiện theo hạng mục."
+      },
+      {
+        "step": 3,
+        "title": "Đóng việc sau khi xác nhận",
+        "description": "Ghi xử lý, người kiểm tra lại và quyết định mở lại."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Bao lâu nên kiểm tra một lần?",
+        "answer": "Dựa vào hướng dẫn, mức sử dụng, thời tiết và hậu quả nếu hỏng."
+      },
+      {
+        "question": "Có sửa rồi thì mở lại ngay được không?",
+        "answer": "Đối chiếu điều kiện kiểm tra và người có quyền xác nhận trước khi cho dùng lại."
+      }
+    ],
+    "titleEn": "A Maintenance Calendar for Garden Infrastructure",
+    "subtitleEn": "Assign inspections, stopping conditions and return-to-service evidence to each asset.",
+    "excerptEn": "Assign inspections, stopping conditions and return-to-service evidence to each asset.",
+    "coverImageAltEn": "A dry garden path, gate and above-ground irrigation lines viewed from the path.",
+    "executiveSummaryEn": "Build an asset register and schedule from manuals, usage and abnormal events. Assign technical work to competent people and record post-repair checks.",
+    "deepAnalysisEn": "Walk the site and give routes, gates, valves and equipment identifiers. Record baseline photos, responsibility, manuals and recent checks. UMN includes access maps, inventories and contacts in emergency planning [2]. Use the same location IDs in maintenance and emergency records.\n\nGroup checks by pre-use, recurring and post-event triggers. From safe ground, note standing water, obstacles, faulty latches and damage to paths and fences. Increase checks with use, rain, impact or repairs. Use equipment documentation and site assessment to set service intervals.\n\nPenn State includes filtration and leak checks in drip maintenance [1]. Make a system-specific observation checklist with reporting triggers. Assign pressurized pipe, pumping, electrical and chemical work by competence and appropriate procedures. For leaks near electricity or indications of instability, stop use and refer the area to qualified personnel.\n\nAn open issue needs an asset ID, assigned person, follow-up date and interim action. For example, ponding at route B can trigger diversion to a verified route and a reported recheck. After repair, record reviewer, inspection conditions and next due date. Match spare parts to the equipment register.",
+    "legalNoteEn": "This guide covers scheduling and records. Electrical, structural, pressurized and equipment work requires competent personnel.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Identify assets and records",
+        "description": "Record locations, manuals, baseline photos and ownership."
+      },
+      {
+        "step": 2,
+        "title": "Set inspection triggers",
+        "description": "Set pre-use, recurring and post-event checks for each asset."
+      },
+      {
+        "step": 3,
+        "title": "Close issues after verification",
+        "description": "Record repair, reviewer and return-to-service decision."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "How often should checks occur?",
+        "answer": "Use manuals, usage, weather and consequences of failure."
+      },
+      {
+        "question": "Can an asset reopen immediately after repair?",
+        "answer": "Check acceptance conditions and authorized verification before reopening."
+      }
+    ],
+    "isFeatured": false,
+    "readTimeMinutes": 5,
+    "lastUpdated": "2026-12-13",
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "coverImage": "/images/editorial/lap-lich-bao-tri-ha-tang-dat-vuon/cover.webp",
+    "coverImageCaptionVi": "Minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "coverImageCredit": "Yêu Trồng Cây · OpenAI ImageGen",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "tags": [
+      "Lập lịch bảo trì hạ tầng vườn",
+      "Đất vườn đa dụng"
+    ],
+    "keyMetrics": [
+      {
+        "labelVi": "Loại mốc kiểm tra",
+        "labelEn": "Inspection triggers",
+        "value": "3",
+        "noteVi": "Trước dùng, định kỳ, sau sự kiện.",
+        "noteEn": "Pre-use, recurring and post-event."
+      },
+      {
+        "labelVi": "Đầu mối mỗi hạng mục",
+        "labelEn": "Asset point of contact",
+        "value": "1",
+        "noteVi": "Ghi người thay và quyền xác nhận.",
+        "noteEn": "Record backups and approval authority."
+      }
+    ],
+    "comparisonTable": {
+      "headersVi": [
+        "Việc cần rà",
+        "Nội dung ghi nhận"
+      ],
+      "headersEn": [
+        "Review item",
+        "Information to record"
+      ],
+      "rowsVi": [
+        [
+          "Gắn mã và hồ sơ",
+          "Ghi vị trí, tài liệu, ảnh hiện trạng và người phụ trách."
+        ],
+        [
+          "Đặt thời điểm kiểm tra",
+          "Chọn trước dùng, định kỳ và sau sự kiện theo hạng mục."
+        ],
+        [
+          "Đóng việc sau khi xác nhận",
+          "Ghi xử lý, người kiểm tra lại và quyết định mở lại."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Identify assets and records",
+          "Record locations, manuals, baseline photos and ownership."
+        ],
+        [
+          "Set inspection triggers",
+          "Set pre-use, recurring and post-event checks for each asset."
+        ],
+        [
+          "Close issues after verification",
+          "Record repair, reviewer and return-to-service decision."
+        ]
+      ]
+    },
+    "references": [
+      {
+        "title": "Drip Irrigation for Vegetable Production",
+        "url": "https://extension.psu.edu/downloadable/download/sample/sample_id/14090/",
+        "source": "Penn State Extension"
+      },
+      {
+        "title": "Creating farm emergency action plans",
+        "url": "https://extension.umn.edu/agriculture/farm-operations-and-systems/farm-safety/creating-farm-emergency-action-plans",
+        "source": "University of Minnesota Extension"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Thêm một hoạt động mới vào vườn: tính phần thu–chi thay đổi trước khi đầu tư",
+        "labelEn": "Adding a Garden Activity: Estimate the Changes in Revenue and Cost",
+        "path": "/bds-da-dung/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon"
+      }
+    ]
+  },
+  {
     "id": "bds-17",
     "slug": "kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc",
     "pillarId": "phap-ly-quy-hoach",

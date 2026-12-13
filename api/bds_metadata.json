@@ -4,6 +4,66 @@
     "description": "Chuyên trang Bất động sản đa dụng: pháp lý, mô hình khai thác, kiến trúc sinh thái, kinh tế vườn rừng, tài chính, phát triển khách hàng và hợp tác vận hành.",
     "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg"
   },
+  "bds-da-dung/kiem-tra-hop-dong-thue-dat-vuon": {
+    "title": "Thuê đất vườn để khai thác: những điều cần làm rõ trước khi ký | Yêu Trồng Cây",
+    "description": "Lập hồ sơ về bên cho thuê, phạm vi sử dụng và tài sản sẽ bàn giao.",
+    "image": "https://yeutrongcay.com/images/editorial/kiem-tra-hop-dong-thue-dat-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/phu-dat-vuon-cay-lau-nam-chon-vat-lieu": {
+    "title": "Phủ đất trong vườn cây lâu năm: chọn vật liệu, tính công và theo dõi hiệu quả | Yêu Trồng Cây",
+    "description": "Thử trên vài vùng giống nhau và ghi công bổ sung sau mưa, sau tưới.",
+    "image": "https://yeutrongcay.com/images/editorial/phu-dat-vuon-cay-lau-nam-chon-vat-lieu/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc": {
+    "title": "Quản lý tán cây trong vườn đa tầng: ánh sáng, lối chăm sóc và giới hạn can thiệp | Yêu Trồng Cây",
+    "description": "Ghi thay đổi bóng râm và đường làm việc trước khi quyết định can thiệp lên cây.",
+    "image": "https://yeutrongcay.com/images/editorial/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon": {
+    "title": "Bố trí khu tập kết và đóng gói nông sản tại vườn | Yêu Trồng Cây",
+    "description": "Vẽ đường di chuyển của nông sản, thùng bẩn, bao bì và người giao hàng.",
+    "image": "https://yeutrongcay.com/images/editorial/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang": {
+    "title": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao | Yêu Trồng Cây",
+    "description": "Thử truy một đơn hàng về khu thu hoạch và tìm các đơn khác dùng cùng lô.",
+    "image": "https://yeutrongcay.com/images/editorial/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/gio-nong-san-dat-truoc-lich-cung-ung": {
+    "title": "Giỏ nông sản đặt trước từ vườn: lập lịch cung ứng và xử lý khi thiếu hàng | Yêu Trồng Cây",
+    "description": "Chốt số giỏ theo lượng thu có thể giao và thống nhất cách thay hàng trước khi nhận tiền.",
+    "image": "https://yeutrongcay.com/images/editorial/gio-nong-san-dat-truoc-lich-cung-ung/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/vuon-hoa-cat-canh-trai-nghiem-cam-hoa": {
+    "title": "Vườn hoa cắt cành kết hợp trải nghiệm cắm hoa: thử mô hình ở quy mô nhỏ | Yêu Trồng Cây",
+    "description": "Lập sổ cành theo ngày và tính riêng phần dành cho bán hoa, lớp học và hao hụt.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-hoa-cat-canh-trai-nghiem-cam-hoa/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/chon-kenh-ban-nong-san-quan-an-cua-hang-khach-le": {
+    "title": "Bán nông sản cho quán ăn, cửa hàng hay khách lẻ: chọn kênh theo năng lực vườn | Yêu Trồng Cây",
+    "description": "So tiền thực thu và công phục vụ trên cùng lượng hàng đạt yêu cầu.",
+    "image": "https://yeutrongcay.com/images/editorial/chon-kenh-ban-nong-san-quan-an-cua-hang-khach-le/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon": {
+    "title": "Thêm một hoạt động mới vào vườn: tính phần thu–chi thay đổi trước khi đầu tư | Yêu Trồng Cây",
+    "description": "Tính phần thay đổi so với hiện trạng và kiểm tra việc mới có làm mất nguồn thu đang có không.",
+    "image": "https://yeutrongcay.com/images/editorial/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/lap-lich-bao-tri-ha-tang-dat-vuon": {
+    "title": "Lập lịch bảo trì hạ tầng vườn: đường đi, hệ tưới, hàng rào và thiết bị | Yêu Trồng Cây",
+    "description": "Gắn mỗi tài sản với người kiểm tra, điều kiện dừng và bằng chứng mở lại.",
+    "image": "https://yeutrongcay.com/images/editorial/lap-lich-bao-tri-ha-tang-dat-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
   "bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc": {
     "title": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc | Yêu Trồng Cây",
     "description": "Đường đi được hôm khảo sát chưa chứng minh quyền sử dụng lối đi hoặc khả năng đưa xe, vật tư và khách vào vườn. Bài đề xuất lập sơ đồ tiếp cận, bộ câu hỏi pháp lý và danh sách điểm phải xác minh trước đặt cọc; không tự kết luận lối đi hợp pháp từ ảnh, lời kể hoặc bản đồ phổ thông.",
