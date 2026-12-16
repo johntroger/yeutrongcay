@@ -1,0 +1,186 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { PLANT_DISEASES } from '../src/data/plantDiseases.ts';
+import { ORGANIC_RECIPES } from '../src/data/organicRecipes.ts';
+import {
+  answerFollowUpOffline,
+  calculateOrganicDosage,
+  findRelatedEncyclopediaPlants,
+  runRuleBasedDiagnosis,
+} from '../src/engines/clinic/diagnosticEngine.ts';
+import { SEED_PLANTS } from '../src/data/plants.ts';
+import { checkCommunityModeration } from '../src/utils/moderation.ts';
+
+test('Plant Clinic Knowledge Base: >= 25 unique disorders with complete VI/EN & H15 compliance', () => {
+  assert.ok(PLANT_DISEASES.length >= 25, `Expected >= 25 diseases, got ${PLANT_DISEASES.length}`);
+
+  const seenIds = new Set();
+  const validCategories = new Set([
+    'pest',
+    'fungal',
+    'bacterial_viral',
+    'nutrient',
+    'environmental',
+  ]);
+
+  for (const d of PLANT_DISEASES) {
+    assert.ok(!seenIds.has(d.id), `Duplicate disease id: ${d.id}`);
+    seenIds.add(d.id);
+
+    assert.ok(validCategories.has(d.category), `Invalid category for ${d.id}: ${d.category}`);
+    assert.ok(d.nameVi.length > 0 && d.nameEn.length > 0, `Missing bilingual name on ${d.id}`);
+    assert.ok(d.scientificName.length > 0, `Missing scientificName on ${d.id}`);
+    assert.ok(d.organicProtocolVi.length >= 2, `Missing VI protocol on ${d.id}`);
+    assert.ok(d.organicProtocolEn.length >= 2, `Missing EN protocol on ${d.id}`);
+    assert.ok(d.recoveryTimeline.length >= 3, `Missing timeline on ${d.id}`);
+
+    // H15 compliance: zero banned chemical pesticides or flagged claims
+    const fullText = [
+      d.nameVi,
+      d.nameEn,
+      d.causeVi,
+      d.causeEn,
+      ...d.organicProtocolVi,
+      ...d.organicProtocolEn,
+      d.safetyNoteVi,
+      d.safetyNoteEn,
+    ].join(' ');
+    const mod = checkCommunityModeration(fullText);
+    assert.equal(mod.isBlocked, false, `Blocked H15 term found in disease ${d.id}: ${mod.term}`);
+  }
+});
+
+test('Organic Dosage Calculator: Exact proportional scaling and safe clamping', () => {
+  assert.ok(ORGANIC_RECIPES.length >= 6, 'Expected at least 6 organic H15 recipes');
+
+  const neem5L = calculateOrganicDosage('neem_oil', 5);
+  assert.ok(neem5L, 'Neem recipe must exist');
+  assert.equal(neem5L.volumeLiters, 5);
+  assert.equal(neem5L.ingredients[0].totalAmount, 25); // 5ml * 5L
+  assert.equal(neem5L.ingredients[1].totalAmount, 10); // 2ml * 5L
+  assert.equal(neem5L.ingredients[2].totalAmount, 5);  // 1L * 5
+
+  // Clamping boundaries [0.25, 50]
+  const minClamped = calculateOrganicDosage('baking_soda_fungicide', 0.05);
+  assert.equal(minClamped?.volumeLiters, 0.25);
+  const maxClamped = calculateOrganicDosage('trichoderma_drench', 999);
+  assert.equal(maxClamped?.volumeLiters, 50);
+
+  assert.equal(calculateOrganicDosage('non_existent_id', 1), null);
+});
+
+test('Diagnostic Engine: Accurately differentiates 7 distinct plant disorders & low-signal fallback', () => {
+  // 1. Mealybug
+  const mealy = runRuleBasedDiagnosis({
+    plantName: 'Ổi Lê',
+    region: 'south',
+    affectedParts: ['leaf_lower', 'new_shoot'],
+    symptomIds: ['white_cotton', 'sticky_ants'],
+    description: 'Kiến đen bu nhiều quanh ổ bông sáp trắng ở nách lá',
+    lang: 'vi',
+  });
+  assert.equal(mealy.disease_id, 'mealybug');
+  assert.equal(mealy.low_confidence_warning, false);
+
+  // 2. Spider mites
+  const mites = runRuleBasedDiagnosis({
+    plantName: 'Hoa hồng',
+    region: 'south',
+    affectedParts: ['leaf_lower', 'leaf_upper'],
+    symptomIds: ['stippled_yellow'],
+    description: 'Lá lấm tấm chấm vàng li ti, có tơ nhện mỏng dưới lá khi nắng nóng',
+    sunlightLevel: 'harsh_sun',
+    wateringHabit: 'dry',
+    lang: 'vi',
+  });
+  assert.equal(mites.disease_id, 'spider_mites');
+
+  // 3. Powdery mildew
+  const mildew = runRuleBasedDiagnosis({
+    plantName: 'Hoa hồng',
+    region: 'north',
+    affectedParts: ['leaf_upper', 'new_shoot'],
+    symptomIds: ['white_powder'],
+    description: 'Lớp bột phấn trắng như bột mì phủ trên mặt lá',
+    lang: 'vi',
+  });
+  assert.equal(mildew.disease_id, 'powdery_mildew');
+
+  // 4. Root rot
+  const rootRot = runRuleBasedDiagnosis({
+    plantName: 'Đinh lăng',
+    region: 'north',
+    affectedParts: ['root_soil', 'leaf_lower'],
+    symptomIds: ['wilted_wet', 'stem_black_rot'],
+    description: 'Lá héo rũ dù đất vẫn ướt sũng, rễ thối đen mùi chua',
+    wateringHabit: 'daily_heavy',
+    lang: 'vi',
+  });
+  assert.equal(rootRot.disease_id, 'root_rot');
+
+  // 5. Iron / Magnesium chlorosis
+  const chlorosis = runRuleBasedDiagnosis({
+    plantName: 'Chanh',
+    region: 'central',
+    affectedParts: ['new_shoot', 'leaf_upper'],
+    symptomIds: ['green_veins_yellow_leaf'],
+    description: 'Lá non vàng chanh nhưng gân lá vẫn xanh đậm nổi rõ',
+    lang: 'vi',
+  });
+  assert.equal(chlorosis.disease_id, 'iron_magnesium_chlorosis');
+
+  // 6. Calcium blossom end rot
+  const blossomRot = runRuleBasedDiagnosis({
+    plantName: 'Cà chua',
+    region: 'south',
+    affectedParts: ['flower_fruit'],
+    symptomIds: ['blossom_end_rot'],
+    description: 'Thối đen đít quả cà chua',
+    lang: 'vi',
+  });
+  assert.equal(blossomRot.disease_id, 'calcium_blossom_end_rot');
+
+  // 7. Sunburn heat stress (English)
+  const sunburn = runRuleBasedDiagnosis({
+    plantName: 'Bell Pepper',
+    region: 'south',
+    affectedParts: ['leaf_upper'],
+    symptomIds: ['leaf_scorch_margin'],
+    description: 'Large bleached white sunburn patches on sun-facing upper leaves',
+    sunlightLevel: 'harsh_sun',
+    lang: 'en',
+  });
+  assert.equal(sunburn.disease_id, 'sunburn_heat_stress');
+  assert.ok(sunburn.disease_name.toLowerCase().includes('sunscald'));
+
+  // 8. Low-signal honesty check
+  const vague = runRuleBasedDiagnosis({
+    region: 'south',
+    affectedParts: [],
+    symptomIds: [],
+    description: '',
+    lang: 'vi',
+  });
+  assert.equal(vague.low_confidence_warning, true);
+  assert.ok(vague.confidence <= 55, `Expected low confidence <= 55, got ${vague.confidence}`);
+});
+
+test('Offline Follow-Up Q&A & Encyclopedia Matching', () => {
+  const diag = runRuleBasedDiagnosis({
+    plantName: 'Ổi Lê',
+    region: 'south',
+    affectedParts: ['leaf_lower'],
+    symptomIds: ['white_cotton'],
+    description: 'Rệp sáp trắng bám thân',
+    lang: 'vi',
+  });
+
+  const altAns = answerFollowUpOffline('Nếu chưa có Dầu Neem thì thay bằng gì?', diag, 'vi');
+  assert.ok(altAns.includes('Tỏi') || altAns.includes('Xà phòng Kali'));
+
+  const safetyAns = answerFollowUpOffline('Cây đang đậu quả có ăn được không?', diag, 'vi');
+  assert.ok(safetyAns.includes('H15') && safetyAns.includes('ngày'));
+
+  const matchedPlants = findRelatedEncyclopediaPlants('Ổi Lê', SEED_PLANTS, 3);
+  assert.ok(matchedPlants.length > 0, 'Should match Guava in SEED_PLANTS');
+});

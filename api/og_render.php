@@ -83,6 +83,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $cleanDesc = 'Khám phá sứ mệnh, kiến trúc 7 chuyên mục sinh thái, bộ công cụ Bác Sĩ Cây AI 3s, Lịch Nông Vụ 3 Miền, Kinh Tế Vườn và Hộ Chiếu Cây Số minh bạch của Yêu Trồng Cây (yeutrongcay.com).';
     $pageUrl = "{$baseUrl}/about";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
+} elseif ($route === 'bac-si-cay-trong' || $route === 'bac-si-cay' || $route === 'benh-cay') {
+    $pageTitle = 'Bác Sĩ Cây Trồng AI & Phác Đồ Hữu Cơ H15 | Yêu Trồng Cây';
+    $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini 2.5 đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
+    $pageUrl = "{$baseUrl}/bac-si-cay-trong";
+    $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
 } elseif ($monetizationItem) {
     $pageTitle = htmlspecialchars($monetizationItem['title'] ?? 'Yêu Trồng Cây', ENT_QUOTES, 'UTF-8');
     $cleanDesc = htmlspecialchars($monetizationItem['description'] ?? '', ENT_QUOTES, 'UTF-8');

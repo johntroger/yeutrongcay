@@ -254,8 +254,10 @@ export async function submitClinicQuestion(payload: {
   description: string;
   region: 'north' | 'central' | 'south';
   symptoms: string[];
+  user_id?: string;
   user_name?: string;
   images?: string[];
+  ai_instant_diagnosis?: string;
 }): Promise<ClinicQuestion | null> {
   try {
     const res = await fetch(`${API_BASE}/clinic.php`, {
@@ -332,6 +334,7 @@ export async function verifyClinicAnswer(payload: {
   question_id: string;
   answer_id: string;
   user_id?: string;
+  is_verified?: boolean;
 }): Promise<boolean> {
   try {
     const res = await fetch(`${API_BASE}/clinic.php`, {

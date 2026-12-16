@@ -1,0 +1,786 @@
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
+import {
+  Activity,
+  AlertTriangle,
+  ArrowRight,
+  Beaker,
+  BookmarkCheck,
+  BookmarkPlus,
+  Bot,
+  CalendarClock,
+  Check,
+  CheckCheck,
+  Copy,
+  HelpCircle,
+  Key,
+  Loader2,
+  MessageCircle,
+  Printer,
+  RefreshCw,
+  Send,
+  Share2,
+  ShieldAlert,
+  ShieldCheck,
+  Sparkles,
+  Sprout,
+  Stethoscope,
+} from 'lucide-react';
+import type { GardenPlant, Plant } from '../../types/index.ts';
+import type {
+  AffectedPart,
+  ClinicDiagnosisProvider,
+  ClinicFollowUpMessage,
+  ClinicRegion,
+  ExtendedDiagnosisResult,
+} from './types.ts';
+import { ORGANIC_RECIPES } from '../../data/organicRecipes.ts';
+import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
+
+export interface QuickDemoPreset {
+  id: string;
+  labelVi: string;
+  labelEn: string;
+  plantName: string;
+  region: ClinicRegion;
+  affectedParts: AffectedPart[];
+  symptomIds: string[];
+  descriptionVi: string;
+  descriptionEn: string;
+}
+
+export const QUICK_DEMO_PRESETS: QuickDemoPreset[] = [
+  {
+    id: 'demo-guava-mealybug',
+    labelVi: 'Ổi lê rệp sáp trắng & rụng nụ',
+    labelEn: 'Guava mealybugs & bud drop',
+    plantName: 'Ổi Lê Đài Loan',
+    region: 'south',
+    affectedParts: ['leaf_lower', 'new_shoot', 'flower_fruit'],
+    symptomIds: ['white_cotton', 'sticky_ants', 'flower_drop'],
+    descriptionVi:
+      'Cây ổi trồng chậu trên ban công có mảng bông trắng bám ở nách lá và cuống trái non, kiến đen bò nhiều và nụ non thâm rụng.',
+    descriptionEn:
+      'Potted guava on balcony has white cottony clusters on leaf axils and young buds, black ants crawling, and buds dropping.',
+  },
+  {
+    id: 'demo-aralia-root-rot',
+    labelVi: 'Đinh lăng vàng rũ dù đất ướt',
+    labelEn: 'Ming Aralia wilting in wet soil',
+    plantName: 'Đinh Lăng Nếp',
+    region: 'north',
+    affectedParts: ['root_soil', 'leaf_lower', 'stem_branch'],
+    symptomIds: ['wilted_wet', 'yellow_lower_leaves', 'stem_black_rot'],
+    descriptionVi:
+      'Mới trồng chậu đất thịt tưới ngày 2 lần, lá tầng gốc vàng ươm và rũ mềm dù đất vẫn ướt sũng, gốc có mùi chua nhẹ.',
+    descriptionEn:
+      'Watered twice daily in heavy soil; lower leaves turned yellow and wilted even though soil stays wet, slight sour smell at collar.',
+  },
+  {
+    id: 'demo-rose-mildew',
+    labelVi: 'Hoa hồng phủ phấn trắng nụ xoăn',
+    labelEn: 'Rose powdery white coating',
+    plantName: 'Hoa Hồng Bụi',
+    region: 'central',
+    affectedParts: ['leaf_upper', 'new_shoot', 'flower_fruit'],
+    symptomIds: ['white_powder', 'curled_shoot'],
+    descriptionVi:
+      'Lá non và nụ hoa hồng xuất hiện lớp bột trắng như rắc phấn mì, nụ cứng không nở được sau mấy ngày trời ẩm.',
+    descriptionEn:
+      'White flour-like powder on upper young rose leaves and buds after humid nights; buds fail to open.',
+  },
+];
+
+interface DiagnosisReportCardProps {
+  diagnosis: ExtendedDiagnosisResult | null;
+  usedProvider: ClinicDiagnosisProvider | null;
+  providerError: string | null;
+  isScanning: boolean;
+  isSavedToHistory: boolean;
+  relatedPlants: Plant[];
+  gardenPlants: GardenPlant[];
+  followUpMessages: ClinicFollowUpMessage[];
+  isAskingFollowUp: boolean;
+  isSavingToDiary: boolean;
+  diarySavedMessage: string | null;
+  isEn: boolean;
+  onApplyPreset: (preset: QuickDemoPreset) => void;
+  onOpenKeyModal: () => void;
+  onOpenRecipeCalculator: (recipeId: string) => void;
+  onSaveToHistory: () => void;
+  onSaveToGardenDiary: (gardenPlantId: string) => void;
+  onApplyToCommunityForm: () => void;
+  onCopyPrescription: () => void;
+  copiedPrescription: boolean;
+  onShareDiagnosis: () => void;
+  onPrintPrescription: () => void;
+  onResetScan: () => void;
+  onAskFollowUp: (question: string) => void;
+}
+
+export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
+  diagnosis,
+  usedProvider,
+  providerError,
+  isScanning,
+  isSavedToHistory,
+  relatedPlants,
+  gardenPlants,
+  followUpMessages,
+  isAskingFollowUp,
+  isSavingToDiary,
+  diarySavedMessage,
+  isEn,
+  onApplyPreset,
+  onOpenKeyModal,
+  onOpenRecipeCalculator,
+  onSaveToHistory,
+  onSaveToGardenDiary,
+  onApplyToCommunityForm,
+  onCopyPrescription,
+  copiedPrescription,
+  onShareDiagnosis,
+  onPrintPrescription,
+  onResetScan,
+  onAskFollowUp,
+}) => {
+  const [followUpInput, setFollowUpInput] = useState('');
+  const [showDiaryPicker, setShowDiaryPicker] = useState(false);
+  const [selectedGardenPlantId, setSelectedGardenPlantId] = useState<string>(
+    gardenPlants[0]?.id || ''
+  );
+
+  const quickQuestions = isEn
+    ? [
+        'What can I use instead of Neem oil?',
+        'Is it safe if my plant is flowering or edible?',
+        'How should I adjust watering & fertilizer now?',
+        'Can this spread to neighboring pots?',
+      ]
+    : [
+        'Nếu chưa có Dầu Neem thì thay bằng gì?',
+        'Cây đang ra hoa/đậu quả có phun được không?',
+        'Nên điều chỉnh tưới nước & bón phân thế nào?',
+        'Bệnh này có lây sang chậu bên cạnh không?',
+      ];
+
+  const handleFollowUpSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!followUpInput.trim() || isAskingFollowUp) return;
+    onAskFollowUp(followUpInput.trim());
+    setFollowUpInput('');
+  };
+
+  if (isScanning) {
+    return (
+      <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-6 border border-emerald-200 dark:border-emerald-800 shadow-sm flex flex-col items-center justify-center min-h-[420px] text-center space-y-4">
+        <div className="relative w-16 h-16 rounded-2xl bg-emerald-100 dark:bg-emerald-950/60 flex items-center justify-center text-emerald-600 dark:text-emerald-400">
+          <Activity className="w-8 h-8 animate-pulse" />
+          <div className="absolute -inset-1 rounded-2xl border-2 border-emerald-500 border-t-transparent animate-spin" />
+        </div>
+        <div className="space-y-1 max-w-sm">
+          <h3 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
+            {isEn ? 'Analyzing Plant Pathology...' : 'Đang Đối Chiếu Triệu Chứng & Bệnh Lý...'}
+          </h3>
+          <p className="text-xs text-slate-600 dark:text-slate-300">
+            {isEn
+              ? 'Cross-checking leaf lesions, context signals, and H15 organic treatment protocols.'
+              : 'Hệ thống đang phân tích vị trí tổn thương, ngữ cảnh tưới nắng và đối chiếu phác đồ hữu cơ chuẩn H15.'}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (!diagnosis) {
+    return (
+      <div className="bg-gradient-to-br from-cream-50 to-forest-50/50 dark:from-charcoal-900 dark:to-charcoal-800/80 rounded-3xl p-5 sm:p-6 border border-forest-100 dark:border-slate-800 shadow-sm flex flex-col justify-between min-h-[420px] space-y-5">
+        <div className="space-y-4">
+          <div className="flex items-center gap-3">
+            <div className="w-11 h-11 rounded-2xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 flex items-center justify-center shrink-0">
+              <Stethoscope className="w-6 h-6" />
+            </div>
+            <div>
+              <h2 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
+                {isEn ? 'Clinical Diagnostic Report' : 'Hồ Sơ Chẩn Đoán & Phác Đồ H15'}
+              </h2>
+              <p className="text-xs text-slate-600 dark:text-slate-300">
+                {isEn
+                  ? 'Select symptoms or upload leaf photos on the left to receive your organic treatment plan.'
+                  : 'Chọn triệu chứng hoặc tải ảnh lá bên trái để nhận chẩn đoán phân biệt & phác đồ sinh học.'}
+              </p>
+            </div>
+          </div>
+
+          {/* 3-Step Visual Guide */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+            {[
+              {
+                num: '01',
+                title: isEn ? 'Differential Match' : 'Chẩn đoán phân biệt',
+                desc: isEn
+                  ? 'Top primary match + alternative causes & quick field test.'
+                  : 'Chỉ rõ bệnh chính + 2 khả năng dễ nhầm và cách phân biệt.',
+              },
+              {
+                num: '02',
+                title: isEn ? 'H15 Organic Protocol' : 'Phác đồ hữu cơ H15',
+                desc: isEn
+                  ? 'Zero toxic chemicals; direct link to exact ml dosage calculator.'
+                  : '100% sinh học an toàn, nối thẳng máy tính pha chế ml chuẩn.',
+              },
+              {
+                num: '03',
+                title: isEn ? '14-Day Recovery' : 'Lộ trình 14 ngày',
+                desc: isEn
+                  ? 'Day-by-day checklist saved to Health Log or Garden Diary.'
+                  : 'Mốc chăm sóc Ngày 1–14, lưu Sổ khám & Nhật ký vườn số.',
+              },
+            ].map((item) => (
+              <div
+                key={item.num}
+                className="p-3 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 space-y-1"
+              >
+                <span className="font-mono text-[10px] font-bold text-herbal-600 dark:text-emerald-400">
+                  STEP {item.num}
+                </span>
+                <p className="font-bold text-forest-950 dark:text-cream-50 text-xs">{item.title}</p>
+                <p className="text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed">
+                  {item.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Quick Demo Presets */}
+        <div className="p-4 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 space-y-2.5">
+          <p className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
+            <Sparkles className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
+            <span>
+              {isEn ? 'Try a sample urban garden case in 1 click:' : 'Thử nhanh ca bệnh mẫu chỉ với 1 chạm:'}
+            </span>
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {QUICK_DEMO_PRESETS.map((preset) => (
+              <button
+                key={preset.id}
+                type="button"
+                onClick={() => onApplyPreset(preset)}
+                className="px-3 py-1.5 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-herbal-50 dark:hover:bg-emerald-950/50 text-forest-900 dark:text-cream-100 border border-forest-100 dark:border-slate-700 hover:border-herbal-500 text-[11px] font-semibold transition flex items-center gap-1"
+              >
+                <span>{isEn ? preset.labelEn : preset.labelVi}</span>
+                <ArrowRight className="w-3 h-3 text-herbal-600 dark:text-emerald-400" />
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  const linkedRecipes = ORGANIC_RECIPES.filter((r) =>
+    (diagnosis.recommended_recipe_ids || []).includes(r.id)
+  );
+
+  return (
+    <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-4 sm:p-6 border border-emerald-200 dark:border-emerald-800/80 shadow-sm space-y-4 text-xs">
+      {/* Provider Fallback Warning Banner (Never silent!) */}
+      {providerError && (
+        <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-amber-900 dark:text-amber-200 flex items-start justify-between gap-2">
+          <div className="flex items-start gap-2">
+            <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+            <p className="text-[11px] leading-relaxed">{providerError}</p>
+          </div>
+          <button
+            type="button"
+            onClick={onOpenKeyModal}
+            className="px-2.5 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-[10px] shrink-0 flex items-center gap-1"
+          >
+            <Key className="w-3 h-3" />
+            <span>{isEn ? 'Check Key' : 'Kiểm tra Key'}</span>
+          </button>
+        </div>
+      )}
+
+      {/* Header Badges */}
+      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-forest-100 dark:border-slate-800">
+        <div className="flex items-center gap-2">
+          <div className="w-8 h-8 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 flex items-center justify-center">
+            <Bot className="w-4 h-4" />
+          </div>
+          <div>
+            <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+              {usedProvider === 'user_gemini'
+                ? isEn
+                  ? 'Personal Gemini Vision'
+                  : 'Gemini Vision Cá Nhân'
+                : usedProvider === 'user_openai'
+                ? isEn
+                  ? 'Personal OpenAI Vision'
+                  : 'OpenAI Vision Cá Nhân'
+                : isEn
+                ? 'Built-in 32-Disorder Engine'
+                : 'Động Cơ Nông Học 32 Bệnh'}
+            </span>
+            <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50 leading-snug">
+              {diagnosis.disease_name}
+            </h3>
+            {diagnosis.scientific_name && (
+              <p className="text-[11px] italic text-slate-500 dark:text-slate-400">
+                {diagnosis.scientific_name}
+              </p>
+            )}
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-1.5">
+          <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-600 text-white">
+            {diagnosis.confidence}% {isEn ? 'Match' : 'Khớp'}
+          </span>
+          <span
+            className={`px-2.5 py-1 rounded-full text-[11px] font-bold ${
+              diagnosis.severity === 'high'
+                ? 'bg-rose-100 text-rose-700 dark:bg-rose-950/60 dark:text-rose-300'
+                : diagnosis.severity === 'medium'
+                ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                : 'bg-sky-100 text-sky-700 dark:bg-sky-950/60 dark:text-sky-300'
+            }`}
+          >
+            {diagnosis.severity === 'high'
+              ? isEn
+                ? 'High Risk'
+                : 'Nguy cơ cao'
+              : diagnosis.severity === 'medium'
+              ? isEn
+                ? 'Moderate'
+                : 'Trung bình'
+              : isEn
+              ? 'Mild'
+              : 'Mức độ nhẹ'}
+          </span>
+          {diagnosis.contagious && (
+            <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-rose-50 text-rose-700 dark:bg-rose-950/40 dark:text-rose-300 border border-rose-200 dark:border-rose-800">
+              {isEn ? 'Quarantine Recommended' : 'Cần cách ly chậu'}
+            </span>
+          )}
+        </div>
+      </div>
+
+      {/* Low Confidence Notice */}
+      {diagnosis.low_confidence_warning && (
+        <div className="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800 text-[11px] text-sky-900 dark:text-sky-200 flex items-start gap-2">
+          <HelpCircle className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
+          <span>
+            {isEn
+              ? 'Signal strength is low because few symptoms or notes were provided. Select more symptoms, upload leaf photos, or check the clarifying questions below.'
+              : 'Độ tin cậy đang ở mức tham khảo sơ bộ vì bạn mới nhập ít dữ liệu. Hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá rõ nét.'}
+          </span>
+        </div>
+      )}
+
+      {/* Root Cause & Visual Signs */}
+      <div className="space-y-2">
+        <p className="text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
+          <strong className="text-forest-950 dark:text-cream-50">
+            {isEn ? 'Root Cause: ' : 'Nguyên nhân gốc rễ: '}
+          </strong>
+          {diagnosis.primary_cause}
+        </p>
+
+        {diagnosis.symptoms_identified.length > 0 && (
+          <ul className="space-y-1 pl-1">
+            {diagnosis.symptoms_identified.map((sign, i) => (
+              <li
+                key={i}
+                className="text-[11px] text-slate-700 dark:text-slate-300 flex items-start gap-1.5"
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-herbal-500 mt-1.5 shrink-0" />
+                <span>{sign}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+
+      {/* Differential Diagnoses */}
+      {diagnosis.differential_diagnoses && diagnosis.differential_diagnoses.length > 0 && (
+        <div className="p-3 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2">
+          <p className="font-bold text-forest-900 dark:text-cream-100 text-[11px]">
+            {isEn
+              ? 'Differential Possibilities (Rule Out Similar Issues):'
+              : 'Chẩn Đoán Phân Biệt (Các khả năng dễ nhầm lẫn):'}
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            {diagnosis.differential_diagnoses.map((diff, i) => (
+              <div
+                key={i}
+                className="p-2.5 rounded-xl bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 space-y-1"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-bold text-forest-950 dark:text-cream-50 text-[11px]">
+                    {diff.diseaseName}
+                  </span>
+                  <span className="px-1.5 py-0.5 rounded-md bg-slate-100 dark:bg-charcoal-800 text-slate-700 dark:text-slate-300 text-[10px] font-mono font-bold">
+                    ~{diff.likelihood}%
+                  </span>
+                </div>
+                <p className="text-[10px] text-slate-600 dark:text-slate-300 leading-relaxed">
+                  {diff.distinguishTip}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* H15 Organic Treatment Protocol */}
+      <div className="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/70 space-y-2.5">
+        <p className="font-bold text-forest-950 dark:text-emerald-300 text-xs flex items-center gap-1.5">
+          <ShieldAlert className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+          <span>
+            {isEn
+              ? 'Organic Treatment Protocol (100% H15 Compliant):'
+              : 'Phác Đồ Điều Trị Sinh Học Hữu Cơ (Chuẩn H15):'}
+          </span>
+        </p>
+        <ol className="list-decimal list-inside space-y-1.5 text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
+          {diagnosis.organic_prescription.map((step, idx) => (
+            <li
+              key={idx}
+              className="marker:text-emerald-700 dark:marker:text-emerald-400 marker:font-bold"
+            >
+              {step}
+            </li>
+          ))}
+        </ol>
+
+        {/* Direct Links to Dosage Calculator */}
+        {linkedRecipes.length > 0 && (
+          <div className="pt-2 border-t border-emerald-200/70 dark:border-emerald-800/60 flex flex-wrap items-center gap-1.5">
+            <span className="text-[10px] font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1">
+              <Beaker className="w-3.5 h-3.5" />
+              {isEn ? 'Calculate Exact Dosage:' : 'Tính liều pha cho bình xịt:'}
+            </span>
+            {linkedRecipes.map((rec) => (
+              <button
+                key={rec.id}
+                type="button"
+                onClick={() => onOpenRecipeCalculator(rec.id)}
+                className="px-2.5 py-1 rounded-xl bg-white dark:bg-charcoal-900 hover:bg-emerald-600 hover:text-white text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 text-[10px] font-semibold transition"
+              >
+                {isEn ? rec.nameEn : rec.nameVi} →
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* 14-Day Recovery Timeline */}
+      {diagnosis.recovery_timeline && diagnosis.recovery_timeline.length > 0 && (
+        <div className="space-y-1.5">
+          <p className="font-bold text-forest-900 dark:text-cream-100 text-[11px] flex items-center gap-1.5">
+            <CalendarClock className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
+            <span>{isEn ? '14-Day Recovery Milestones:' : 'Lộ Trình Theo Dõi Hồi Phục 14 Ngày:'}</span>
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+            {diagnosis.recovery_timeline.map((m, idx) => (
+              <div
+                key={idx}
+                className="p-2.5 rounded-xl bg-cream-100/80 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700"
+              >
+                <span className="text-[10px] font-bold text-herbal-700 dark:text-emerald-400 uppercase">
+                  {m.day}
+                </span>
+                <p className="text-[11px] text-slate-700 dark:text-slate-200 mt-0.5 leading-snug">
+                  {m.action}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Clarifying Questions & Safety Note */}
+      {((diagnosis.clarifying_questions && diagnosis.clarifying_questions.length > 0) ||
+        diagnosis.safety_note) && (
+        <div className="p-3 rounded-2xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/80 dark:border-amber-800/50 space-y-1.5 text-[11px]">
+          {diagnosis.clarifying_questions && diagnosis.clarifying_questions.length > 0 && (
+            <div>
+              <p className="font-bold text-amber-900 dark:text-amber-300">
+                {isEn ? 'Verify at the pot:' : 'Câu hỏi tự kiểm chứng tại chậu:'}
+              </p>
+              <ul className="list-disc list-inside text-amber-900/90 dark:text-amber-200/90 space-y-0.5">
+                {diagnosis.clarifying_questions.map((q, i) => (
+                  <li key={i}>{q}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {diagnosis.safety_note && (
+            <p className="text-amber-950 dark:text-amber-200">
+              <strong>{isEn ? 'Safety & Harvest Note: ' : 'An toàn & Cách ly thu hoạch: '}</strong>
+              {diagnosis.safety_note}
+            </p>
+          )}
+          <p className="text-slate-700 dark:text-slate-300">
+            <strong>{isEn ? 'Long-term Prevention: ' : 'Phòng ngừa lâu dài: '}</strong>
+            {diagnosis.prevention}
+          </p>
+        </div>
+      )}
+
+      {/* Related Encyclopedia Species */}
+      {relatedPlants.length > 0 && (
+        <div className="p-3 rounded-2xl bg-forest-50/70 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2">
+          <p className="font-bold text-forest-900 dark:text-cream-100 text-[11px] flex items-center gap-1.5">
+            <Sprout className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
+            <span>
+              {isEn
+                ? 'Care Guides in Botanical Encyclopedia:'
+                : 'Hồ sơ kỹ thuật chăm sóc loài liên quan:'}
+            </span>
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {relatedPlants.map((p) => (
+              <Link
+                key={p.id}
+                to={getPlantDetailPath(p)}
+                className="flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 hover:border-herbal-500 transition"
+              >
+                <img
+                  src={p.image_url || '/logo.jpg'}
+                  alt={p.common_name}
+                  className="w-6 h-6 rounded-md object-cover"
+                />
+                <span className="text-[11px] font-semibold text-forest-900 dark:text-cream-100">
+                  {isEn && p.common_name_en ? p.common_name_en : p.common_name}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Interactive Follow-Up Q&A with Plant Doctor */}
+      <div className="p-3.5 rounded-2xl bg-cream-100/90 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2.5">
+        <div className="flex items-center justify-between">
+          <span className="font-bold text-forest-950 dark:text-cream-50 text-xs flex items-center gap-1.5">
+            <MessageCircle className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
+            <span>{isEn ? 'Ask Follow-Up Questions' : 'Hỏi Tiếp Bác Sĩ Cây Trồng'}</span>
+          </span>
+          <span className="text-[10px] text-slate-500 dark:text-slate-400">
+            {isEn ? 'H15 Organic Assistant' : 'Trợ lý sinh học H15'}
+          </span>
+        </div>
+
+        {/* Quick Question Chips */}
+        <div className="flex flex-wrap gap-1.5">
+          {quickQuestions.map((qq) => (
+            <button
+              key={qq}
+              type="button"
+              onClick={() => onAskFollowUp(qq)}
+              disabled={isAskingFollowUp}
+              className="px-2.5 py-1 rounded-full bg-white dark:bg-charcoal-900 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 text-forest-900 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-[10px] font-medium transition"
+            >
+              {qq}
+            </button>
+          ))}
+        </div>
+
+        {/* Conversation Thread */}
+        {followUpMessages.length > 0 && (
+          <div className="space-y-2 max-h-48 overflow-y-auto pr-1">
+            {followUpMessages.map((msg) => (
+              <div
+                key={msg.id}
+                className={`p-2.5 rounded-xl text-[11px] leading-relaxed ${
+                  msg.role === 'user'
+                    ? 'bg-forest-900 text-white ml-6'
+                    : 'bg-white dark:bg-charcoal-900 text-slate-800 dark:text-slate-200 border border-emerald-200 dark:border-emerald-800 mr-4'
+                }`}
+              >
+                {msg.content}
+              </div>
+            ))}
+          </div>
+        )}
+
+        <form onSubmit={handleFollowUpSubmit} className="flex items-center gap-2">
+          <input
+            type="text"
+            value={followUpInput}
+            onChange={(e) => setFollowUpInput(e.target.value)}
+            placeholder={
+              isEn
+                ? 'Ask about alternatives, watering, or fruit safety...'
+                : 'Hỏi thêm về chế phẩm thay thế, liều tưới hoặc độ an toàn...'
+            }
+            className="flex-1 px-3 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-herbal-500"
+          />
+          <button
+            type="submit"
+            disabled={!followUpInput.trim() || isAskingFollowUp}
+            className="px-3 py-1.5 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white font-semibold text-xs flex items-center gap-1 disabled:opacity-40"
+          >
+            {isAskingFollowUp ? (
+              <Loader2 className="w-3.5 h-3.5 animate-spin" />
+            ) : (
+              <Send className="w-3.5 h-3.5" />
+            )}
+          </button>
+        </form>
+      </div>
+
+      {/* Save to My Garden Diary Picker */}
+      {showDiaryPicker && (
+        <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 space-y-2">
+          {gardenPlants.length > 0 ? (
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+              <select
+                value={selectedGardenPlantId}
+                onChange={(e) => setSelectedGardenPlantId(e.target.value)}
+                className="flex-1 px-3 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-300 dark:border-emerald-700 text-xs text-forest-950 dark:text-cream-100"
+              >
+                {gardenPlants.map((gp) => (
+                  <option key={gp.id} value={gp.id}>
+                    {gp.custom_name} ({gp.pot_type})
+                  </option>
+                ))}
+              </select>
+              <button
+                type="button"
+                disabled={isSavingToDiary || !selectedGardenPlantId}
+                onClick={() => onSaveToGardenDiary(selectedGardenPlantId)}
+                className="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs flex items-center justify-center gap-1.5"
+              >
+                {isSavingToDiary ? (
+                  <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                ) : (
+                  <Check className="w-3.5 h-3.5" />
+                )}
+                <span>{isEn ? 'Confirm Save to Diary' : 'Lưu vào Nhật Ký'}</span>
+              </button>
+            </div>
+          ) : (
+            <div className="flex items-center justify-between gap-2 text-[11px]">
+              <span className="text-slate-700 dark:text-slate-200">
+                {isEn
+                  ? 'You have no plants in My Garden yet.'
+                  : 'Bạn chưa thêm chậu cây nào vào Vườn Số.'}
+              </span>
+              <Link
+                to="/vuon-cua-toi"
+                className="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-semibold"
+              >
+                {isEn ? 'Open My Garden →' : 'Mở Vườn Của Tôi →'}
+              </Link>
+            </div>
+          )}
+        </div>
+      )}
+
+      {diarySavedMessage && (
+        <div className="p-2.5 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-200 text-[11px] font-semibold flex items-center justify-between gap-2">
+          <span className="flex items-center gap-1.5">
+            <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+            {diarySavedMessage}
+          </span>
+          <Link to="/vuon-cua-toi" className="underline">
+            {isEn ? 'View Garden →' : 'Xem Vườn →'}
+          </Link>
+        </div>
+      )}
+
+      {/* Action Toolbar */}
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5 pt-2 border-t border-forest-100 dark:border-slate-800 print:hidden">
+        <button
+          type="button"
+          onClick={onSaveToHistory}
+          className={`py-2 px-2.5 rounded-xl font-semibold text-[11px] flex items-center justify-center gap-1.5 transition border ${
+            isSavedToHistory
+              ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-700'
+              : 'bg-forest-900 dark:bg-emerald-600 hover:opacity-95 text-white border-transparent'
+          }`}
+        >
+          {isSavedToHistory ? (
+            <>
+              <BookmarkCheck className="w-3.5 h-3.5" />
+              <span>{isEn ? 'Saved in Log' : 'Đã lưu Sổ Khám'}</span>
+            </>
+          ) : (
+            <>
+              <BookmarkPlus className="w-3.5 h-3.5" />
+              <span>{isEn ? 'Save to Log' : 'Lưu Sổ Khám'}</span>
+            </>
+          )}
+        </button>
+
+        <button
+          type="button"
+          onClick={() => setShowDiaryPicker((v) => !v)}
+          className="py-2 px-2.5 rounded-xl bg-herbal-50 dark:bg-emerald-950/40 hover:bg-herbal-100 dark:hover:bg-emerald-950/70 text-herbal-700 dark:text-emerald-300 border border-herbal-500/40 dark:border-emerald-700 font-semibold text-[11px] flex items-center justify-center gap-1.5 transition"
+        >
+          <Sprout className="w-3.5 h-3.5" />
+          <span>{isEn ? 'Garden Diary' : 'Ghi Nhật Ký Vườn'}</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onApplyToCommunityForm}
+          className="py-2 px-2.5 rounded-xl bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-slate-800 text-forest-900 dark:text-cream-100 border border-slate-200 dark:border-slate-700 font-semibold text-[11px] flex items-center justify-center gap-1.5 transition"
+        >
+          <Check className="w-3.5 h-3.5 text-herbal-600" />
+          <span>{isEn ? 'Copy to Form' : 'Chèn vào mô tả'}</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onCopyPrescription}
+          className="py-2 px-2.5 rounded-xl bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-slate-800 text-forest-900 dark:text-cream-100 border border-slate-200 dark:border-slate-700 font-semibold text-[11px] flex items-center justify-center gap-1.5 transition"
+        >
+          {copiedPrescription ? (
+            <>
+              <CheckCheck className="w-3.5 h-3.5 text-emerald-600" />
+              <span className="text-emerald-600">{isEn ? 'Copied' : 'Đã sao chép'}</span>
+            </>
+          ) : (
+            <>
+              <Copy className="w-3.5 h-3.5" />
+              <span>{isEn ? 'Copy Rx' : 'Chép phác đồ'}</span>
+            </>
+          )}
+        </button>
+
+        <button
+          type="button"
+          onClick={onPrintPrescription}
+          className="py-2 px-2.5 rounded-xl bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-slate-800 text-forest-900 dark:text-cream-100 border border-slate-200 dark:border-slate-700 font-semibold text-[11px] flex items-center justify-center gap-1.5 transition"
+        >
+          <Printer className="w-3.5 h-3.5" />
+          <span>{isEn ? 'Print Card' : 'In phiếu khám'}</span>
+        </button>
+
+        <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={onShareDiagnosis}
+            className="flex-1 py-2 px-2 rounded-xl bg-amber-50 dark:bg-amber-950/30 hover:bg-amber-100 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-semibold text-[11px] flex items-center justify-center gap-1 transition"
+          >
+            <Share2 className="w-3.5 h-3.5" />
+            <span>{isEn ? 'Share' : 'Chia sẻ'}</span>
+          </button>
+          <button
+            type="button"
+            onClick={onResetScan}
+            title={isEn ? 'New Scan' : 'Khám ca mới'}
+            className="p-2 rounded-xl bg-slate-100 dark:bg-charcoal-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition"
+          >
+            <RefreshCw className="w-3.5 h-3.5" />
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};

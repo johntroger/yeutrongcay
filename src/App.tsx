@@ -436,7 +436,7 @@ export default function App() {
             <Route path="/vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
             <Route path="/khu-vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
             <Route path="/trao-doi-cay" element={<SwapPage />} />
-            <Route path="/bac-si-cay-trong" element={<ClinicPage />} />
+            <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} />} />
             <Route path="/kiem-tien-tu-vuon" element={<MonetizationPage />} />
             <Route path="/bds-da-dung" element={<MultiUseEstatePage />} />
             <Route path="/bds-da-dung/:slug" element={<MultiUseEstateArticlePage />} />

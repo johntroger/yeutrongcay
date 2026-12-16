@@ -149,7 +149,30 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
     }
 
     try {
-        $stmt = $pdo->query("SELECT * FROM clinic_questions WHERE status = 'visible' ORDER BY created_at DESC LIMIT 30");
+        $regionFilter = isset($_GET['region']) && in_array($_GET['region'], ['north', 'central', 'south'], true)
+            ? $_GET['region']
+            : null;
+        $queryFilter = isset($_GET['q']) ? trim((string)$_GET['q']) : '';
+        $verifiedOnly = isset($_GET['verified']) && ($_GET['verified'] === '1' || $_GET['verified'] === 'true');
+
+        $whereClauses = ["q.status = 'visible'"];
+        $params = [];
+
+        if ($regionFilter !== null) {
+            $whereClauses[] = "q.region = :region";
+            $params[':region'] = $regionFilter;
+        }
+        if ($queryFilter !== '') {
+            $whereClauses[] = "(q.title LIKE :q OR q.description LIKE :q OR q.plant_name_hint LIKE :q)";
+            $params[':q'] = '%' . $queryFilter . '%';
+        }
+        if ($verifiedOnly) {
+            $whereClauses[] = "EXISTS (SELECT 1 FROM clinic_answers a WHERE a.question_id = q.id AND a.is_verified = 1 AND a.status = 'visible')";
+        }
+
+        $sql = "SELECT q.* FROM clinic_questions q WHERE " . implode(' AND ', $whereClauses) . " ORDER BY q.created_at DESC LIMIT 40";
+        $stmt = $pdo->prepare($sql);
+        $stmt->execute($params);
         $questions = $stmt->fetchAll();
 
         // Lấy danh sách câu trả lời cho các câu hỏi
@@ -382,35 +405,266 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ],
                 'prevention_vi' => 'Thay 30% lớp đất mặt mỗi 6 tháng bằng đất sạch phối trộn trùn quế vi sinh.',
                 'prevention_en' => 'Refresh 30% of surface soil every 6 months with vermicompost-enriched organic loam.'
+            ],
+            'spider_mites' => [
+                'keywords' => ['nhện đỏ', 'nhen do', 'tơ nhện', 'chấm li ti', 'spider mite', 'webbing', 'stippling'],
+                'name_vi' => 'Nhện Đỏ Hại Lá Nắng Nóng (Tetranychus urticae)',
+                'name_en' => 'Two-Spotted Spider Mites (Tetranychus urticae)',
+                'confidence' => 92,
+                'severity' => 'high',
+                'symptoms_vi' => [
+                    'Mặt trên lá có nhiều chấm vàng trắng li ti như mũi kim châm, lá bạc màu đồng',
+                    'Mặt dưới lá có tơ nhện siêu mịn và chấm nhỏ li ti di chuyển',
+                    'Lá giòn khô và rụng nhanh vào những ngày nắng nóng hanh khô'
+                ],
+                'symptoms_en' => [
+                    'Pinpoint yellow/white stipple dots across upper leaves giving a bronze tint',
+                    'Fine silk webbing and tiny moving mites on leaf undersides',
+                    'Foliage dries brittle during hot dry spells'
+                ],
+                'cause_vi' => 'Nắng nóng khô hanh trên ban công hướng Tây hoặc sân thượng bê tông tích nhiệt.',
+                'cause_en' => 'Hot, dry microclimates (< 50% humidity) on west-facing balconies and sunny rooftops.',
+                'prescription_vi' => [
+                    'Dùng vòi nước sạch xịt mạnh trực tiếp mặt dưới lá 2 buổi sáng liên tiếp để phá vỡ mạng tơ.',
+                    'Phun Xà phòng Kali (10ml/1L) hoặc Dầu Neem nhũ hóa (5ml/1L) phủ kín mặt dưới lá vào chiều mát 3 ngày/lần.',
+                    'Kê khay nước sỏi tăng ẩm cục bộ hoặc che lưới lan 30% lúc nắng gắt 11:00-15:00.'
+                ],
+                'prescription_en' => [
+                    'Blast leaf undersides with a strong clean water spray for 2 consecutive mornings.',
+                    'Alternate Potassium soap (10ml/1L) and emulsified Neem oil (5ml/1L) under leaves every 3 days at dusk.',
+                    'Add pebble humidity trays or 30% afternoon shade cloth during heatwaves.'
+                ],
+                'prevention_vi' => 'Không để chậu cây khát nước kéo dài trong nắng gắt; phun sương rửa mặt dưới lá buổi sáng.',
+                'prevention_en' => 'Avoid prolonged drought stress in harsh sun and mist leaf undersides on dry mornings.'
+            ],
+            'thrips' => [
+                'keywords' => ['bọ trĩ', 'bo tri', 'xoăn ngọn', 'xoăn lá non', 'thrips', 'curled', 'hoa không nở'],
+                'name_vi' => 'Bọ Trĩ Hại Đọt Non & Nụ Hoa (Scirtothrips dorsalis)',
+                'name_en' => 'Chilli & Flower Thrips (Scirtothrips dorsalis)',
+                'confidence' => 91,
+                'severity' => 'high',
+                'symptoms_vi' => [
+                    'Lá non mới ra xoăn tít cong mép, phiến lá dày cứng',
+                    'Mặt dưới lá và cánh hoa có vệt sẹo xám bạc hoặc nâu đồng',
+                    'Nụ hoa bị thui đen mép cánh và không nở bung được'
+                ],
+                'symptoms_en' => [
+                    'New shoots curl tightly upward and turn stiff and stunted',
+                    'Silvery or bronze scarred streaks on leaf undersides and petals',
+                    'Flower buds scorch at margins and fail to open'
+                ],
+                'cause_vi' => 'Bọ trĩ siêu nhỏ ẩn trong khe nụ non và đọt lá, bùng phát mạnh vào mùa nắng ấm.',
+                'cause_en' => 'Minute thrips hiding inside tender buds and pupating in topsoil during warm weather.',
+                'prescription_vi' => [
+                    'Cắt bỏ đọt non và nụ hoa đã xoăn nặng cho vào túi buộc kín.',
+                    'Phun luân phiên Dịch Tỏi - Ớt - Gừng (50ml/1L) và Dầu Neem nhũ hóa lúc chạng vạng 3 ngày/lần.',
+                    'Treo bẫy dính màu xanh dương hoặc vàng ngay sát tán ngọn.'
+                ],
+                'prescription_en' => [
+                    'Prune and bag severely curled tips and damaged flower buds.',
+                    'Alternate Garlic-Chili-Ginger extract (50ml/1L) and Neem oil at twilight every 3 days.',
+                    'Hang blue or yellow sticky traps near young shoots.'
+                ],
+                'prevention_vi' => 'Dọn sạch hoa tàn rơi trên mặt chậu và thay 2cm lớp đất mặt sau đợt dịch.',
+                'prevention_en' => 'Clear spent blooms from soil surface and refresh top 2cm of potting mix after outbreaks.'
+            ],
+            'aphids' => [
+                'keywords' => ['rệp vừng', 'rệp muội', 'rầy mềm', 'bọ xanh', 'aphids', 'greenfly'],
+                'name_vi' => 'Rệp Vừng / Rệp Muội Đọt Non (Aphis gossypii)',
+                'name_en' => 'Green & Black Aphids (Aphis gossypii)',
+                'confidence' => 93,
+                'severity' => 'medium',
+                'symptoms_vi' => [
+                    'Đàn rệp mềm màu xanh, đen hoặc vàng bám dày đặc quanh ngọn non và nụ',
+                    'Lá non hơi quăn kèm dịch dính ngọt và kiến đen bu quanh',
+                    'Xác lột màu trắng nhỏ rải rác trên mặt lá'
+                ],
+                'symptoms_en' => [
+                    'Dense colonies of soft green, black, or yellow bugs crowding shoot tips',
+                    'Sticky honeydew droplets attracting black ants',
+                    'Tiny white shed skins scattered across upper leaves'
+                ],
+                'cause_vi' => 'Bón dư đạm tạo chồi quá non mềm hoặc gió mang rệp có cánh đáp xuống vườn.',
+                'cause_en' => 'Excess nitrogen fertilizer producing succulent shoots or wind-borne winged aphids.',
+                'prescription_vi' => [
+                    'Dùng tia nước sạch xịt rửa trôi ngay phần lớn rệp bám trên ngọn.',
+                    'Phun Xà phòng Kali (10ml/1L nước mềm) hoặc Dầu Neem 3 ngày/lần.',
+                    'Ngưng bón phân đạm cao; trồng xen húng quế hoặc cúc vạn thọ xua rệp.'
+                ],
+                'prescription_en' => [
+                    'Blast colonies off tender tips immediately with a clean water stream.',
+                    'Apply Potassium soap (10ml/1L soft water) or Neem oil every 3 days.',
+                    'Pause high-nitrogen feeds and companion-plant basil or marigolds.'
+                ],
+                'prevention_vi' => 'Cân bằng dinh dưỡng bằng phân trùn quế thay cho phân đạm hòa tan liều cao.',
+                'prevention_en' => 'Balance feeding with vermicompost rather than excess soluble nitrogen.'
+            ],
+            'leaf_miner' => [
+                'keywords' => ['vẽ bùa', 've bua', 'đường hầm', 'ngoằn ngoèo', 'leaf miner', 'serpentine'],
+                'name_vi' => 'Sâu Vẽ Bùa Đục Lá Non (Phyllocnistis citrella)',
+                'name_en' => 'Leaf Miner Larvae (Phyllocnistis citrella)',
+                'confidence' => 95,
+                'severity' => 'medium',
+                'symptoms_vi' => [
+                    'Đường hầm ngoằn ngoèo màu trắng bạc nằm giữa lớp biểu bì lá non',
+                    'Cuối đường vẽ có thể thấy sâu non nhỏ dài 2-3mm',
+                    'Lá non cong biến dạng và giảm quang hợp'
+                ],
+                'symptoms_en' => [
+                    'Silvery serpentine winding tunnels etched beneath the upper leaf cuticle',
+                    'Minute pale larva visible at the widening end of the trail',
+                    'Young foliage curls and distorts'
+                ],
+                'cause_vi' => 'Bướm đêm đẻ trứng ngay khi cây nhú lộc non; sâu non chui vào trong thịt lá.',
+                'cause_en' => 'Nocturnal moths lay eggs on emerging flushes; larvae tunnel inside leaf blades.',
+                'prescription_vi' => [
+                    'Dùng ngón tay bóp nhẹ điểm cuối đường hầm để tiêu diệt sâu non mà không cần ngắt bỏ hết lá.',
+                    'Phun phủ Dầu Neem nhũ hóa (5ml/1L) bảo vệ các lộc non mới nhú.',
+                    'Treo bẫy dính màu vàng gần tầng đọt non.'
+                ],
+                'prescription_en' => [
+                    'Pinch the widening end of each tunnel gently to crush the larva while keeping green leaf tissue.',
+                    'Coat emerging new flushes with emulsified Neem oil (5ml/1L) to deter egg laying.',
+                    'Place yellow sticky traps near young shoots.'
+                ],
+                'prevention_vi' => 'Phun phòng Dầu Neem ngay thời điểm cây có múi bắt đầu bật lộc non.',
+                'prevention_en' => 'Apply preventive Neem mist as soon as citrus trees push new growth.'
+            ],
+            'rust_fungus' => [
+                'keywords' => ['gỉ sắt', 'rỉ sắt', 'gi sat', 'mụn cam', 'bụi cam', 'rust'],
+                'name_vi' => 'Bệnh Nấm Gỉ Sắt Mặt Dưới Lá (Puccinia spp.)',
+                'name_en' => 'Leaf Rust Fungus (Puccinia spp.)',
+                'confidence' => 93,
+                'severity' => 'medium',
+                'symptoms_vi' => [
+                    'Mặt dưới lá nổi nhiều mụn bụi nhỏ màu cam hoặc nâu gỉ sắt',
+                    'Mặt trên lá có chấm vàng lốm đốm tương ứng',
+                    'Lá già khô rụng dần từ gốc lên'
+                ],
+                'symptoms_en' => [
+                    'Dusty orange or cinnamon pustules clustered on leaf undersides',
+                    'Corresponding yellow speckles on upper leaf surfaces',
+                    'Lower leaves dry and shed upward'
+                ],
+                'cause_vi' => 'Sương đêm ẩm ướt kéo dài kết hợp tán cây trồng quá dày thiếu gió.',
+                'cause_en' => 'Overnight dew combined with dense unventilated foliage.',
+                'prescription_vi' => [
+                    'Ngắt nhẹ các lá có mụn cam cho vào túi kín tránh làm bay bụi bào tử.',
+                    'Phun Baking Soda sinh học hoặc Dầu Neem kỹ mặt dưới lá 5 ngày/lần.',
+                    'Tỉa thoáng tán gốc và chỉ tưới nước vào buổi sáng.'
+                ],
+                'prescription_en' => [
+                    'Snip pustule-laden leaves gently into a bag without shaking spores.',
+                    'Spray Baking Soda bio-fungicide or Neem oil under leaves every 5 days.',
+                    'Thin lower stems and water strictly in the morning.'
+                ],
+                'prevention_vi' => 'Không trồng rau thơm/bạc hà quá dày khít; thu hoạch tỉa ngọn thường xuyên.',
+                'prevention_en' => 'Avoid overcrowding herbs and harvest tips regularly for airflow.'
+            ],
+            'sunburn_heat_stress' => [
+                'keywords' => ['cháy nắng', 'chay nang', 'sốc nhiệt', 'bạc trắng', 'sunburn', 'sunscald', 'bleached'],
+                'name_vi' => 'Cháy Nắng & Sốc Nhiệt Ban Công',
+                'name_en' => 'Sunscald & Balcony Heat Stress',
+                'confidence' => 89,
+                'severity' => 'medium',
+                'symptoms_vi' => [
+                    'Mảng khô trắng bệch hoặc nâu xám ngay phần lá/quả hứng nắng trưa trực tiếp',
+                    'Ranh giới vết cháy rõ, không có viền vàng loang kiểu nấm',
+                    'Lá rợp bóng bên dưới vẫn xanh bình thường'
+                ],
+                'symptoms_en' => [
+                    'Papery bleached-white or tan patches strictly on sun-facing surfaces',
+                    'Sharp borders without yellow fungal halos',
+                    'Shaded lower leaves remain unharmed'
+                ],
+                'cause_vi' => 'Chuyển cây ra nắng gắt đột ngột hoặc bức xạ nhiệt ban công hướng Tây vượt 38°C.',
+                'cause_en' => 'Sudden transition to intense sun or reflected west-balcony heat exceeding 38°C.',
+                'prescription_vi' => [
+                    'Che lưới lan 30-50% từ 11:00 đến 15:30 hoặc dời chậu vào nơi chỉ đón nắng sáng.',
+                    'Kê chậu cách sàn bê tông nóng; quấn cách nhiệt quanh thành chậu nhựa tối màu.',
+                    'Tưới mát gốc vào 06:30 sáng; không phun dầu Neem khi cây đang sốc nhiệt.'
+                ],
+                'prescription_en' => [
+                    'Add 30-50% midday shade cloth (11:00-15:30) or shift to morning sun.',
+                    'Elevate pots off hot concrete floors and shade dark pot walls.',
+                    'Water deeply at dawn; never apply oil sprays to heat-stressed plants.'
+                ],
+                'prevention_vi' => 'Luyện nắng từ từ trong 10-14 ngày khi mang cây mới mua từ vườn ươm về.',
+                'prevention_en' => 'Harden off newly purchased nursery plants gradually over 10-14 days.'
+            ],
+            'fertilizer_burn' => [
+                'keywords' => ['xót phân', 'xot phan', 'sốc phân', 'cháy đầu lá', 'quá liều', 'fertilizer burn', 'npk'],
+                'name_vi' => 'Xót Phân & Ngộ Độc Muối Dinh Dưỡng',
+                'name_en' => 'Fertilizer Burn & Salt Toxicity',
+                'confidence' => 91,
+                'severity' => 'high',
+                'symptoms_vi' => [
+                    'Chóp và mép lá đột ngột cháy đen giòn sau khi bón phân 1-3 ngày',
+                    'Mặt đất hoặc thành chậu đóng cặn muối trắng',
+                    'Cây héo xụ dù đất vẫn ẩm'
+                ],
+                'symptoms_en' => [
+                    'Leaf tips and margins scorch dark brown within 1-3 days after fertilizing',
+                    'White salt crusting on soil or terracotta pot rims',
+                    'Wilting despite moist soil due to reverse osmosis'
+                ],
+                'cause_vi' => 'Bón quá liều phân tan nhanh hoặc phân chuồng chưa ủ hoai khi đất đang khô.',
+                'cause_en' => 'Over-fertilizing with soluble salts or uncomposted manure into dry soil.',
+                'prescription_vi' => [
+                    'Xả đất khẩn cấp: hớt bỏ phân trên mặt, tưới xối nước sạch lượng gấp 3-4 lần thể tích chậu.',
+                    'Ngưng bón toàn bộ phân trong 21 ngày.',
+                    'Sau 3 ngày đất se có thể tưới nhẹ Trichoderma phục hồi rễ tơ.'
+                ],
+                'prescription_en' => [
+                    'Flush immediately: scoop surface fertilizer and leach with 3-4x pot volume of clean water.',
+                    'Withhold all fertilizers for 21 days.',
+                    'Apply gentle Trichoderma drench after 3 days to soothe rootlets.'
+                ],
+                'prevention_vi' => 'Luôn tưới ẩm đất trước khi bón phân và chỉ dùng 1/2 liều khuyến cáo cho cây chậu.',
+                'prevention_en' => 'Pre-moisten soil before feeding and use half-strength rates in containers.'
             ]
         ];
 
-        // Khớp từ khóa tìm bệnh
+        // Chấm điểm đa từ khóa thay vì dừng ở từ khóa đầu tiên
         $query_text = mb_strtolower($plant_hint . ' ' . implode(' ', $symptoms) . ' ' . $description, 'UTF-8');
-        $selected_case = null;
+        $best_case = null;
+        $best_score = 0;
 
         foreach ($diagnoses_db as $key => $case) {
+            $score = 0;
             foreach ($case['keywords'] as $kw) {
                 if (mb_strpos($query_text, $kw) !== false) {
-                    $selected_case = $case;
-                    break 2;
+                    $score += 10;
                 }
+            }
+            if ($score > $best_score) {
+                $best_score = $score;
+                $best_case = $case;
             }
         }
 
-        if (!$selected_case) {
+        $is_en = ($lang === 'en');
+        if (!$best_case || $best_score === 0) {
             $selected_case = $diagnoses_db['root_rot'];
+            $confidence = 48;
+            $cause_text = ($is_en
+                ? 'Insufficient symptom detail for a definitive match; inspect root moisture first. '
+                : 'Thông tin mô tả còn ít để kết luận chắc chắn; hãy kiểm tra độ ẩm rễ trước. ')
+                . ($is_en ? $selected_case['cause_en'] : $selected_case['cause_vi']);
+        } else {
+            $selected_case = $best_case;
+            $confidence = min(94, 65 + $best_score);
+            $cause_text = $is_en ? $selected_case['cause_en'] : $selected_case['cause_vi'];
         }
 
-        $is_en = ($lang === 'en');
         echo json_encode([
             'success' => true,
             'diagnosis' => [
                 'disease_name' => $is_en ? $selected_case['name_en'] : $selected_case['name_vi'],
-                'confidence' => $selected_case['confidence'],
+                'confidence' => $confidence,
                 'severity' => $selected_case['severity'],
                 'symptoms_identified' => $is_en ? $selected_case['symptoms_en'] : $selected_case['symptoms_vi'],
-                'primary_cause' => $is_en ? $selected_case['cause_en'] : $selected_case['cause_vi'],
+                'primary_cause' => $cause_text,
                 'organic_prescription' => $is_en ? $selected_case['prescription_en'] : $selected_case['prescription_vi'],
                 'prevention' => $is_en ? $selected_case['prevention_en'] : $selected_case['prevention_vi'],
                 'disclaimer' => $is_en
@@ -499,6 +753,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $question_id = trim($data['question_id'] ?? '');
         $answer_id   = trim($data['answer_id'] ?? '');
         $actor_id    = trim($data['user_id'] ?? '');
+        $target_verified = isset($data['is_verified']) ? (bool)$data['is_verified'] : true;
 
         if (empty($question_id) || empty($answer_id)) {
             http_response_code(400);
@@ -506,20 +761,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit;
         }
 
-        $verified = false;
         if ($pdo) {
             try {
-                // Đánh dấu câu trả lời này là is_verified = 1
-                $stmt = $pdo->prepare("UPDATE clinic_answers SET is_verified = TRUE WHERE id = :aid AND question_id = :qid");
-                $stmt->execute([':aid' => $answer_id, ':qid' => $question_id]);
-                $verified = true;
-
-                // Lấy thông tin tác giả câu trả lời để thưởng Karma (+25 điểm)
-                $ans_info = $pdo->prepare("SELECT user_id, author_name FROM clinic_answers WHERE id = :aid");
-                $ans_info->execute([':aid' => $answer_id]);
+                // Kiểm tra trạng thái trước khi cập nhật để chỉ thưởng Karma khi chuyển sang verified
+                $ans_info = $pdo->prepare("SELECT user_id, author_name, is_verified FROM clinic_answers WHERE id = :aid AND question_id = :qid");
+                $ans_info->execute([':aid' => $answer_id, ':qid' => $question_id]);
                 $author = $ans_info->fetch();
 
-                if ($author && !empty($author['user_id'])) {
+                $stmt = $pdo->prepare("UPDATE clinic_answers SET is_verified = :verified WHERE id = :aid AND question_id = :qid");
+                $stmt->execute([
+                    ':verified' => $target_verified ? 1 : 0,
+                    ':aid' => $answer_id,
+                    ':qid' => $question_id
+                ]);
+
+                if ($target_verified && $author && empty($author['is_verified']) && !empty($author['user_id'])) {
                     logUserKarmaEvent($pdo, $author['user_id'], 'verify_answer', 25, $answer_id, [
                         'question_id' => $question_id,
                         'verified_by' => $actor_id
@@ -533,7 +789,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         echo json_encode([
             'success' => true,
             'action' => 'verify_answer',
-            'is_verified' => true,
+            'is_verified' => $target_verified,
             'answer_id' => $answer_id
         ], JSON_UNESCAPED_UNICODE);
         exit;
@@ -586,7 +842,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $symptoms    = is_array($data['symptoms'] ?? null) ? $data['symptoms'] : [];
     $user_name   = isset($data['user_name']) ? trim(htmlspecialchars($data['user_name'], ENT_QUOTES, 'UTF-8')) : 'Chủ Vườn';
     $user_id     = isset($data['user_id']) ? trim($data['user_id']) : ('usr-' . substr(md5($_SERVER['REMOTE_ADDR'] ?? 'guest'), 0, 8));
-    $images      = is_array($data['images'] ?? null) ? $data['images'] : [];
+    $images_raw  = is_array($data['images'] ?? null) ? $data['images'] : [];
+    $images      = array_slice(array_values(array_filter(array_map(function ($url) {
+        return is_string($url) ? trim($url) : '';
+    }, $images_raw))), 0, 3);
 
     if (empty($description)) {
         http_response_code(400);
@@ -601,11 +860,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $symptoms_text = !empty($symptoms) ? implode(', ', $symptoms) : 'Suy yếu chung';
     $title = "Cây {$plant_hint} gặp tình trạng: {$symptoms_text}";
 
-    // Tạo chẩn đoán AI lập tức theo khu vực và triệu chứng
+    // Tạo hoặc nhận chẩn đoán AI từ phiên khám của người dùng (có kiểm duyệt H6/H15)
     $region_names = ['north' => 'Miền Bắc', 'central' => 'Miền Trung', 'south' => 'Miền Nam'];
     $region_vn = $region_names[$region] ?? 'Toàn quốc';
+    $client_diag = isset($data['ai_instant_diagnosis']) ? trim((string)$data['ai_instant_diagnosis']) : '';
+    $client_diag_mod = $client_diag !== '' ? checkContentModeration($client_diag) : ['flagged' => false];
 
-    $ai_instant_diagnosis = "Phân tích AI tức thì (khu vực {$region_vn}): Cây {$plant_hint} có dấu hiệu {$symptoms_text}. Khuyến nghị: 1) Tạm ngưng bón phân hóa học ngay; 2) Kiểm tra lỗ thoát nước đáy chậu tránh úng thối rễ; 3) Cách ly chậu cây khỏi các bụi cây khỏe khác; 4) Sử dụng chế phẩm sinh học tỏi - ớt - gừng hoặc nấm Trichoderma để dưỡng rễ phục hồi.";
+    if ($client_diag !== '' && !$client_diag_mod['flagged']) {
+        $ai_instant_diagnosis = htmlspecialchars(mb_substr($client_diag, 0, 2000, 'UTF-8'), ENT_QUOTES, 'UTF-8');
+    } else {
+        $ai_instant_diagnosis = "Phân tích AI tức thì (khu vực {$region_vn}): Cây {$plant_hint} có dấu hiệu {$symptoms_text}. Khuyến nghị: 1) Tạm ngưng bón phân hóa học ngay; 2) Kiểm tra lỗ thoát nước đáy chậu tránh úng thối rễ; 3) Cách ly chậu cây khỏi các bụi cây khỏe khác; 4) Sử dụng chế phẩm sinh học tỏi - ớt - gừng, dầu Neem hoặc nấm Trichoderma để phục hồi.";
+    }
 
     // Kiểm duyệt nội dung câu hỏi (H6, H15)
     $mod_check = checkContentModeration($title . ' ' . $description . ' ' . $plant_hint);
