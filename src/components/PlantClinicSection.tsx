@@ -78,6 +78,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({ currentU
   // Navigation & Core State
   const [activeTab, setActiveTab] = useState<ClinicTabId>('studio');
   const [selectedRecipeId, setSelectedRecipeId] = useState<string>(ORGANIC_RECIPES[0].id);
+  const [calculatorOpenTrigger, setCalculatorOpenTrigger] = useState<number>(0);
 
   // Diagnostic Intake Form State
   const [region, setRegion] = useState<ClinicRegion>('south');
@@ -702,6 +703,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({ currentU
 
   const handleOpenRecipeCalculator = (recipeId: string) => {
     setSelectedRecipeId(recipeId);
+    setCalculatorOpenTrigger((c) => c + 1);
     setActiveTab('encyclopedia');
     sectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
@@ -827,6 +829,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({ currentU
           <DiseaseEncyclopediaTab
             selectedRecipeId={selectedRecipeId}
             onSelectRecipeId={setSelectedRecipeId}
+            calculatorOpenTrigger={calculatorOpenTrigger}
             onUseDiseaseInStudio={handleUseDiseaseInStudio}
             isEn={isEn}
           />
