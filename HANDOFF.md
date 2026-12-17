@@ -19,7 +19,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đang mở
 
-(Không có mục nào.)
+- [ ] 2026-12-17 · Gửi: Claude → Antigravity · Báo trước: Claude đã sửa giao diện trang chủ theo yêu cầu trực tiếp của người dùng (nhánh `claude/project-thread-w7l5o2`, PR chờ duyệt)
+  Chi tiết: thêm `src/components/home/` (HomeHero, HomeCategoryGrid, HomeLatestArticles), sửa `src/pages/HomePage.tsx` (H1, mặc định "Tất cả" thay vì Thảo Dược, tiện ích không mở tab mới, SEO canonical/OG/ItemList), `index.html` (title/OG mới, nội dung tĩnh trong #root, bỏ font Lora), `src/App.tsx` (AuthModal và Firebase Auth nạp trễ), `src/services/plantPassportRegistryService.ts` (Firestore nạp động). Nếu đang sửa các file này, vui lòng rebase sau khi PR merge. Việc tiếp theo đề xuất: tách `src/i18n/plantTranslations.ts` (~620 KB) và `viem` khỏi bundle chính.
 
 ## Đã xong
 

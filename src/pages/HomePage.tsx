@@ -14,6 +14,9 @@ import { getPlantSubcategory, getPlantsForCollection } from '../data/collections
 import { matchPlantSearch, calculateRelevance } from '../utils/searchUtils.ts';
 import { interleaveMarketplaceItems, getCategoryConfig, getAllEcosystemCategories } from '../config/ecosystemRegistry.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
+import { HomeHero } from '../components/home/HomeHero.tsx';
+import { HomeCategoryGrid } from '../components/home/HomeCategoryGrid.tsx';
+import { HomeLatestArticles } from '../components/home/HomeLatestArticles.tsx';
 import {
   Filter,
   Sparkles,
@@ -174,6 +177,16 @@ export const HomePage: React.FC<HomePageProps> = ({
     };
   });
 
+  // Khách vào bằng liên kết lọc sẵn (?cat=, ?tag=...) thì đưa thẳng tới kho tra cứu, không hiện phần giới thiệu
+  const [isDeepLink] = useState(() =>
+    ['cat', 'subcat', 'tag', 'collection', 'sunlight', 'watering', 'difficulty'].some((k) => searchParams.has(k))
+  );
+  const showIntro = !isDeepLink && !searchQuery.trim();
+
+  const scrollToCatalog = () => {
+    document.getElementById('bach-khoa')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
   const [sortBy, setSortBy] = useState<SortOption>('default');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>(() => {
     try {
@@ -237,8 +250,13 @@ export const HomePage: React.FC<HomePageProps> = ({
     }
   };
 
-  // Đồng bộ khi activeMode đổi từ Navbar
+  // Đồng bộ khi activeMode đổi từ Navbar (bỏ qua lần mount đầu để trang chủ mặc định hiển thị Tất cả)
+  const isFirstModeSync = useRef(true);
   useEffect(() => {
+    if (isFirstModeSync.current) {
+      isFirstModeSync.current = false;
+      return;
+    }
     setFilters((prev) => (prev.category === activeMode ? prev : { ...prev, category: activeMode }));
     setVisibleCount(9);
   }, [activeMode]);
@@ -560,36 +578,72 @@ export const HomePage: React.FC<HomePageProps> = ({
     searchQuery.trim()
   );
 
+  const countByCategory = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const p of allPlants) counts[p.category] = (counts[p.category] || 0) + 1;
+    return counts;
+  }, [allPlants]);
+
+  const roundedPlantCount = Math.max(10, Math.floor(allPlants.length / 10) * 10);
+
+  const homeJsonLd = useMemo(
+    () => [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: isEn ? 'Plant encyclopedia categories' : 'Chuyên mục bách khoa cây trồng',
+        itemListElement: ecosystemCategories.map((cat, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: isEn ? cat.labelEn : cat.labelVi,
+          url: `https://yeutrongcay.com${cat.dedicatedPath}`,
+        })),
+      },
+    ],
+    [ecosystemCategories, isEn]
+  );
+
   useSEO({
     title: isEn
-      ? 'Yeu Trong Cay - Native Herbs & Urban Balcony Gardening'
-      : 'Yêu Trồng Cây - Nền Tảng Thực Vật Bản Địa & Cây Trồng Đô Thị Việt Nam',
+      ? 'Yeu Trong Cay: Vietnamese Native Plants & Urban Gardening Guide'
+      : 'Yêu Trồng Cây: Cẩm Nang Cây Bản Địa & Làm Vườn Đô Thị',
     description: isEn
-      ? 'Botanical knowledge base, family herbal pharmacy, balcony container fruit tree secrets, and biosecure seed exchange.'
-      : 'Bách khoa tri thức thực vật, tủ thuốc thảo dược gia đình, bí quyết trồng cây ăn quả ban công và trạm trao đổi hạt giống an toàn ba miền.',
+      ? `Look up ${roundedPlantCount}+ Vietnamese medicinal herbs, fruit trees, ornamentals and endemic plants, with balcony growing guides, a plant doctor and green-economy guides.`
+      : `Tra cứu ${roundedPlantCount}+ loài cây thuốc nam, cây ăn trái, cây cảnh, thực vật đặc hữu Việt Nam; hướng dẫn trồng ban công, bác sĩ cây và kinh tế vườn có dẫn nguồn.`,
+    canonicalUrl: 'https://yeutrongcay.com/',
+    ogImage: 'https://yeutrongcay.com/og-home.jpg',
+    jsonLdSchemas: homeJsonLd,
   });
 
   return (
     <div className="min-h-screen bg-cream-100 dark:bg-charcoal-950 text-charcoal-900 dark:text-cream-100 flex flex-col transition-colors duration-200">
       {/* Plants Catalog Grid with Smart Filter */}
       <main className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-8 sm:pb-10 flex-1 w-full space-y-6">
+        {showIntro && (
+          <div className="space-y-10 sm:space-y-12 pb-4">
+            <HomeHero
+              plantCount={allPlants.length}
+              categoryCount={ecosystemCategories.length}
+              onExploreCatalog={scrollToCatalog}
+            />
+            <HomeCategoryGrid categories={ecosystemCategories} countByCategory={countByCategory} />
+            <HomeLatestArticles />
+          </div>
+        )}
+
         {/* Hệ Sinh Thái Tiện Ích Chuyên Sâu (Compact Quick Ribbon) */}
         <section aria-label="Tiện ích chuyên sâu" className="w-full">
           <div className="flex items-center justify-between mb-2.5 px-0.5">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <h3 className="text-xs sm:text-[13px] font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100 flex items-center gap-1.5 font-serif">
+              <h2 className="text-xs sm:text-[13px] font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100 flex items-center gap-1.5 font-serif">
                 <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                <span>{isEn ? 'Dedicated Garden Utilities' : 'Tiện Ích Chuyên Sâu'}</span>
-              </h3>
+                <span>{isEn ? 'Garden Tools' : 'Công Cụ Làm Vườn'}</span>
+              </h2>
               <span className="hidden sm:inline text-xs text-forest-600 dark:text-forest-400 font-normal">
-                • {isEn ? '7 independent tools opening in new tabs' : '7 không gian độc lập mở tab mới'}
+                • {isEn ? '7 free garden tools' : '7 công cụ miễn phí cho người làm vườn'}
               </span>
             </div>
-            <span className="text-[11px] text-forest-500 dark:text-forest-400 flex items-center gap-1 font-medium">
-              <span className="hidden xs:inline">{isEn ? 'Open in new tab' : 'Mở tab mới'}</span>
-              <ArrowUpRight className="w-3 h-3 text-forest-400" />
-            </span>
           </div>
 
           <div className="flex sm:grid gap-2 sm:gap-2.5 overflow-x-auto pb-2 sm:pb-0 scrollbar-none snap-x sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
@@ -599,8 +653,6 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <Link
                   key={feat.id}
                   to={feat.path}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className={`group relative p-2.5 sm:p-3 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100/90 dark:border-forest-800/80 shadow-2xs hover:shadow-md ${feat.hoverBorder} hover:scale-[1.01] transition-all duration-200 flex flex-col justify-between w-[150px] sm:w-auto shrink-0 snap-start`}
                 >
                   <div className="flex items-center justify-between gap-1 mb-1.5">
@@ -634,6 +686,8 @@ export const HomePage: React.FC<HomePageProps> = ({
             })}
           </div>
         </section>
+
+        <div id="bach-khoa" className="scroll-mt-24" aria-hidden="true" />
 
         {/* Nút Mở Bộ Lọc Cho Màn Hình Di Động (< lg) */}
         <div className="lg:hidden flex items-center justify-between gap-3 p-3 bg-white dark:bg-charcoal-900 rounded-2xl border border-forest-100 dark:border-forest-800 shadow-2xs">
@@ -709,13 +763,13 @@ export const HomePage: React.FC<HomePageProps> = ({
           </aside>
 
           {/* CỘT PHẢI: NỘI DUNG SẢN PHẨM & BÁCH KHOA CÂY TRỒNG */}
-          <div id="search-results" className="flex-1 min-w-0 space-y-6 w-full">
+          <div id="search-results" className="flex-1 min-w-0 space-y-6 w-full scroll-mt-24">
             {/* Tiêu đề & Thống kê kết quả lọc */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-forest-100 dark:border-forest-800">
               <div>
                 <h2 className="text-xl sm:text-2xl lg:text-3xl font-serif font-bold text-forest-900 dark:text-cream-50 tracking-tight">
                   {filters.category === 'all'
-                    ? isEn ? `Comprehensive Botanical & Eco Marketplace (${allPlants.length} Publications)` : `Sàn Tri Thức & Bách Khoa Sinh Thái (${allPlants.length} Ấn Phẩm)`
+                    ? isEn ? `Plant Encyclopedia (${allPlants.length} profiles)` : `Bách Khoa Cây Trồng (${allPlants.length} hồ sơ)`
                     : (() => {
                         const c = getCategoryConfig(filters.category as PlantCategory);
                         const count = allPlants.filter(p => p.category === filters.category).length;
