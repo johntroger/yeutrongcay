@@ -5,12 +5,10 @@ import { PlantCategory, UserProfile } from './types/index.ts';
 import { Navbar } from './components/Navbar.tsx';
 import { Footer } from './components/Footer.tsx';
 import { HomePage } from './pages/HomePage.tsx';
-import { AuthModal } from './components/AuthModal.tsx';
 import { PrivacyModal } from './components/PrivacyModal.tsx';
 import { OfflineBanner } from './components/OfflineBanner.tsx';
 import { MobileBottomNav } from './components/MobileBottomNav.tsx';
 import { useLanguage } from './context/LanguageContext';
-import { subscribeToAuthState, logoutFirebase } from './services/firebaseClient.ts';
 import { savePlantToMyGarden } from './services/apiService.ts';
 import { ECOSYSTEM_DETAIL_PATHS } from './config/ecosystemRegistry.ts';
 
@@ -29,6 +27,7 @@ const AdminPage = lazy(() => import('./pages/AdminPage.tsx').then((m) => ({ defa
 const SeasonalCalendarPage = lazy(() => import('./pages/SeasonalCalendarPage.tsx').then((m) => ({ default: m.SeasonalCalendarPage })));
 const PublicProfilePage = lazy(() => import('./pages/PublicProfilePage.tsx').then((m) => ({ default: m.PublicProfilePage })));
 const MonetizationCategoryPage = lazy(() => import('./pages/monetization/MonetizationCategoryPage.tsx').then((m) => ({ default: m.MonetizationCategoryPage })));
+const AuthModal = lazy(() => import('./components/AuthModal.tsx').then((m) => ({ default: m.AuthModal })));
 const MyGardenModal = lazy(() => import('./components/MyGardenModal.tsx').then((m) => ({ default: m.MyGardenModal })));
 const MonetizationArticlePage = lazy(() => import('./pages/monetization/MonetizationArticlePage.tsx').then((m) => ({ default: m.MonetizationArticlePage })));
 const MultiUseEstatePage = lazy(() => import('./pages/MultiUseEstatePage.tsx').then((m) => ({ default: m.MultiUseEstatePage })));
@@ -126,6 +125,7 @@ export default function App() {
 
   const handleLogout = async () => {
     try {
+      const { logoutFirebase } = await import('./services/firebaseClient.ts');
       await logoutFirebase();
     } catch (err) {
       console.error('Logout error:', err);
@@ -142,12 +142,28 @@ export default function App() {
 
   // Lắng nghe phiên đăng nhập Firebase Auth tự động
   useEffect(() => {
-    const unsubscribe = subscribeToAuthState((fbUser) => {
-      if (fbUser) {
-        setCurrentUser(fbUser);
-      }
-    });
-    return () => unsubscribe();
+    // Nạp Firebase Auth sau khi trang đã hiển thị (idle) để không chặn lần tải đầu
+    let unsubscribe: (() => void) | null = null;
+    let cancelled = false;
+    const start = () => {
+      import('./services/firebaseClient.ts')
+        .then(({ subscribeToAuthState }) => {
+          if (cancelled) return;
+          unsubscribe = subscribeToAuthState((fbUser) => {
+            if (fbUser) {
+              setCurrentUser(fbUser);
+            }
+          });
+        })
+        .catch(() => {});
+    };
+    const idle = (window as any).requestIdleCallback as ((cb: () => void, opts?: { timeout: number }) => number) | undefined;
+    const handle = idle ? idle(start, { timeout: 3000 }) : window.setTimeout(start, 1500);
+    return () => {
+      cancelled = true;
+      if (!idle) window.clearTimeout(handle);
+      unsubscribe?.();
+    };
   }, []);
 
   // Đồng bộ activeMode theo URL (document.title và GA4 page_view được quản lý tập trung qua useSEO ở từng trang)
@@ -485,14 +501,18 @@ export default function App() {
       />
 
       {/* 4. Auth Modal */}
-      <AuthModal
-        isOpen={isAuthOpen}
-        onClose={() => setIsAuthOpen(false)}
-        onLoginSuccess={(user) => {
-          setCurrentUser(user);
-          setIsAuthOpen(false);
-        }}
-      />
+      {isAuthOpen && (
+        <Suspense fallback={null}>
+          <AuthModal
+            isOpen={isAuthOpen}
+            onClose={() => setIsAuthOpen(false)}
+            onLoginSuccess={(user) => {
+              setCurrentUser(user);
+              setIsAuthOpen(false);
+            }}
+          />
+        </Suspense>
+      )}
 
       {/* 5. My Digital Garden Modal */}
       {currentUser && isMyGardenOpen && (

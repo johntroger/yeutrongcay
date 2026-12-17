@@ -11,8 +11,15 @@
  * 5. Tích hợp thuật toán Fuzzy Matching (Levenshtein Distance >= 85%) và khử sạch hậu tố phân loại thực vật để chống lách luật.
  */
 
-import { getFirestoreInstance } from './firebaseClient.ts';
-import { collection, doc, getDocs, setDoc } from 'firebase/firestore';
+// Firebase (~180 KB gzip) chỉ nạp khi thật sự cần đồng bộ Firestore, không chặn lần tải trang đầu.
+async function loadFirestore() {
+  const [{ getFirestoreInstance }, firestore] = await Promise.all([
+    import('./firebaseClient.ts'),
+    import('firebase/firestore'),
+  ]);
+  const db = getFirestoreInstance();
+  return db ? { db, ...firestore } : null;
+}
 import type { NftAssetClass, PlantCategory } from '../types/index.ts';
 import { inferNftClassFromPassport } from '../config/ecosystemRegistry.ts';
 
@@ -569,8 +576,9 @@ export const plantPassportRegistryService = {
     }
 
     // 4. Đồng bộ từ Firebase Firestore (nếu có phiên đăng nhập)
-    const db = getFirestoreInstance();
-    if (db) {
+    const fs = await loadFirestore().catch(() => null);
+    if (fs) {
+      const { db, getDocs, collection } = fs;
       try {
         const snap = await getDocs(collection(db, FIRESTORE_COLLECTION));
         snap.forEach((docSnap) => {
@@ -608,8 +616,9 @@ export const plantPassportRegistryService = {
     }).catch(() => {});
 
     // 2. Ghi lên Firestore Cloud
-    const db = getFirestoreInstance();
-    if (!db) return;
+    const fs = await loadFirestore().catch(() => null);
+    if (!fs) return;
+    const { db, setDoc, doc } = fs;
 
     try {
       const docId = `${passport.contract_address.toLowerCase()}_${passport.token_id}`;
@@ -880,8 +889,9 @@ export const plantPassportRegistryService = {
     }
 
     // 2. Tải cấu hình hồ sơ từ Firestore (nếu có quyền)
-    const db = getFirestoreInstance();
-    if (db) {
+    const fs = await loadFirestore().catch(() => null);
+    if (fs) {
+      const { db, getDocs, collection } = fs;
       try {
         const snap = await getDocs(collection(db, PROFILE_FIRESTORE_COLLECTION));
         snap.forEach((docSnap) => {
@@ -1028,12 +1038,12 @@ export const plantPassportRegistryService = {
     }).catch(() => {});
 
     // 2. Đồng bộ cấu hình hồ sơ lên Firestore Cloud
-    const db = getFirestoreInstance();
-    if (db) {
-      setDoc(doc(db, PROFILE_FIRESTORE_COLLECTION, current.original_handle.toLowerCase()), updatedProfile).catch(
-        () => {}
-      );
-    }
+    loadFirestore()
+      .then((fs) => {
+        if (!fs) return;
+        return fs.setDoc(fs.doc(fs.db, PROFILE_FIRESTORE_COLLECTION, current.original_handle.toLowerCase()), updatedProfile);
+      })
+      .catch(() => {});
 
     window.dispatchEvent(new CustomEvent('ytc_public_profile_updated', { detail: updatedProfile }));
     window.dispatchEvent(new CustomEvent('ytc_passport_registry_updated'));
