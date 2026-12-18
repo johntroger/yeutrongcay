@@ -41,7 +41,7 @@ export async function generateMetadataFiles() {
       'kiem-tien-tu-vuon': {
         title: 'Kinh Tế Xanh & Nông Nghiệp Đô Thị Tuần Hoàn | Yêu Trồng Cây',
         description:
-          'Cổng thông tin và bộ công cụ tính toán nông nghiệp đô thị: Vườn ươm nhân giống, chế biến sâu dược liệu, setup ban công, tuần hoàn rác trùn quế, rau mầm 7 ngày và cảm biến IoT.',
+          'Cổng tri thức & công cụ nông nghiệp đô thị: gợi ý mô hình theo ban công, mô phỏng chi phí thử nghiệm có hao hụt, 6 công cụ tương tác và 144+ cẩm nang từ 6 chuyên mục độc lập.',
         image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
       },
     },

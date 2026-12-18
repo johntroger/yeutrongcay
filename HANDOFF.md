@@ -23,6 +23,7 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-18 · Antigravity · Nâng cấp toàn diện cổng `/kiem-tien-tu-vuon` (Green Economy Studio): engine `greenEconomyHubEngine.ts`, store lưu kịch bản/checklist `greenEconomyStoreService.ts`, bộ nạp metadata nhẹ 144 bài từ `api/monetization_metadata.json`, 5 tab (`MonetizationHeader`, `SiloOverviewTab`, `ModelMatcherTab`, `ToolsLabTab`, `GuideLibraryTab`), nâng cấp `MicroFarmingRoiCalculator` (7 mô hình, 3 kịch bản giả định, hao hụt/bao bì/giờ công, dòng tiền SVG 12 tháng), `BatchUnitCostCalculatorWidget`, FAQPage + WebApplication JSON-LD trên `MonetizationPage.tsx`, và unit tests `tests/green-economy-hub-engine.test.mjs`.
 - [x] 2026-12-18 · Antigravity · Đã rebase sạch lên commit `23b70f3` (`feat(home)`) trong đợt nâng cấp toàn diện `/trao-doi-cay` (giữ nguyên phần lazy Firebase/AuthModal và HomePage; đề xuất tách `src/i18n/plantTranslations.ts` và `viem` khỏi bundle chính ghi nhận cho đợt tối ưu hiệu năng tiếp theo).
 - [x] 2026-12-17 · Claude · Báo trước sửa giao diện trang chủ (`src/components/home/`, `src/pages/HomePage.tsx`, `index.html`, `src/App.tsx`, `src/services/plantPassportRegistryService.ts`, commit `23b70f3`).
 
