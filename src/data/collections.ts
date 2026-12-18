@@ -257,7 +257,7 @@ export const PLANT_COLLECTIONS: PlantCollection[] = [
     badge: 'Đặc Hữu 100% VN',
     badge_en: '100% VN Endemic',
     themeColor: 'rose',
-    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20', 'endemic-21', 'endemic-22', 'endemic-23', 'endemic-24', 'endemic-25', 'endemic-26', 'endemic-27', 'endemic-28', 'endemic-29', 'endemic-30', 'endemic-31', 'endemic-32', 'endemic-33', 'endemic-34', 'endemic-35', 'endemic-36', 'endemic-37'],
+    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20', 'endemic-21', 'endemic-22', 'endemic-23', 'endemic-24', 'endemic-25', 'endemic-26', 'endemic-27', 'endemic-28', 'endemic-29', 'endemic-30', 'endemic-31', 'endemic-32', 'endemic-33', 'endemic-34', 'endemic-35', 'endemic-36', 'endemic-37', 'endemic-38', 'endemic-39', 'endemic-40', 'endemic-41', 'endemic-42', 'endemic-43'],
     benefits: [
       'Chuẩn phân bố đặc hữu nghiêm ngặt 100% tại Việt Nam theo Royal Botanic Gardens, Kew (POWO)',
       'Ẩn tọa độ GPS chi tiết chống săn trộm & minh bạch tình trạng IUCN / CITES / NĐ 84',
@@ -791,6 +791,12 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
   'endemic-35': 'thao-moc-karst-quoc-bao',
   'endemic-36': 'co-cau-dac-huu',
   'endemic-37': 'co-cau-dac-huu',
+  'endemic-38': 'hat-tran-tue-dac-huu',
+  'endemic-39': 'hat-tran-tue-dac-huu',
+  'endemic-40': 'lan-dac-huu-viet-nam',
+  'endemic-41': 'lan-dac-huu-viet-nam',
+  'endemic-42': 'thao-moc-karst-quoc-bao',
+  'endemic-43': 'co-cau-dac-huu',
 
   // Preservation (Bảo Quản Rau - Củ - Quả)
   'pres-01': 'bao-quan-rau-la-thao-moc',

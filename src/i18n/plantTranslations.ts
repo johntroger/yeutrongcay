@@ -11146,6 +11146,271 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Nghe An",
           "Arecaceae"
       ]
+  },
+  // === ENDEMIC BATCH 3 (endemic-38..43) ===
+  "endemic-38": {
+      "common_name": "Phu Tho Subterranean Cycad (Cycas fugax)",
+      "aliases": [
+          "Phu Tho cycad",
+          "Northern Vietnam subterranean cycad"
+      ],
+      "description": "A subterranean-stemmed cycad 100% endemic to low hills of Phu Tho Province and adjacent Hanoi in northern Vietnam, published by K.D. Hill, T.H. Nguyen, and P.K. Loc in 2004. Assessed as Critically Endangered (IUCN CR) due to severe lowland hill habitat conversion and overcollection.",
+      "quick_answer": "Cycas fugax is a subterranean-stemmed cycad strictly endemic to low hills of Phu Tho and adjacent Hanoi (50–200 m elevation), sending 1.5–2 m slender pinnate fronds straight from the soil. Listed as IUCN Critically Endangered (CR), Decree 84 Group IIA, and CITES Appendix II.",
+      "growth_time": "Very slow-growing subterranean perennial",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize the trunkless hill habit",
+              "instruction": "Unlike cliff-dwelling karst cycads, C. fugax keeps its stem entirely underground in red-brown hillside loam."
+          },
+          {
+              "step": 2,
+              "title": "Strictly prohibit wild digging or seed collection",
+              "instruction": "Protected as IUCN CR, Decree 84 Group IIA, and CITES Appendix II; wild extraction risks immediate extinction."
+          },
+          {
+              "step": 3,
+              "title": "Support institutional ex-situ conservation",
+              "instruction": "Botanical gardens maintain controlled seed propagation programs to reinforce surviving Phu Tho stands."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is it named Cycas fugax?",
+              "answer": "Latin \"fugax\" means fleeting or disappearing—chosen in 2004 to highlight the alarming loss of its lowland hill habitat."
+          },
+          {
+              "question": "Can Cycas fugax be bought as an ornamental?",
+              "answer": "Never purchase wild plants; all Cycas species are regulated under Vietnam Decree 84/2021 Group IIA and CITES Appendix II."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Phu Tho",
+          "Cycad",
+          "IUCN CR",
+          "CITES II"
+      ]
+  },
+  "endemic-39": {
+      "common_name": "Ba Be Short-Spined Cycad (Cycas brachycantha)",
+      "aliases": [
+          "Bac Kan cycad",
+          "Short-spined cycad"
+      ],
+      "description": "A karst limestone cycad 100% endemic to northern Vietnam, centered in Bac Kan Province (especially Ba Be National Park). Named for the notably short spines along its petioles (brachycantha), it anchors on mossy limestone boulders under evergreen forest canopy and is listed as IUCN Vulnerable (VU).",
+      "quick_answer": "Cycas brachycantha is a karst cycad strictly endemic to Bac Kan limestone forests (Ba Be National Park, 150–600 m), with compact 30–80 cm stems and short petiole spines. Listed as IUCN Vulnerable (VU), Decree 84 Group IIA, and CITES Appendix II.",
+      "growth_time": "Slow-growing karst perennial",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize the short petiole spines",
+              "instruction": "Petiole margins carry conspicuously short spines compared to related karst cycads, paired with glossy arching leaflets."
+          },
+          {
+              "step": 2,
+              "title": "Respect Ba Be National Park protection",
+              "instruction": "All Cycas species are Decree 84 Group IIA and CITES Appendix II protected; never disturb wild plants or seeds."
+          },
+          {
+              "step": 3,
+              "title": "Practice low-impact eco-tourism",
+              "instruction": "Observe specimens from designated trails in Ba Be National Park without trampling limestone understory flora."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "When was Cycas brachycantha described?",
+              "answer": "Published in 2004 by K.D. Hill, Nguyen Tien Hiep, and Phan Ke Loc."
+          },
+          {
+              "question": "Why is Ba Be National Park vital for this species?",
+              "answer": "It protects the core limestone habitat of C. brachycantha against poaching and habitat disturbance."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Ba Be",
+          "Karst cycad",
+          "IUCN VU",
+          "CITES II"
+      ]
+  },
+  "endemic-40": {
+      "common_name": "Eberhardt Coelogyne Orchid (Coelogyne eberhardtii)",
+      "aliases": [
+          "Eberhardt coelogyne",
+          "Da Lat white coelogyne"
+      ],
+      "description": "A prized montane epiphytic orchid 100% endemic to the Langbiang / Da Lat highlands (Lam Dong, Vietnam), published by F. Gagnepain in 1931 from specimens collected by Philippe Eberhardt. Produces luminous pure-white blooms accented by a vivid golden-orange keeled lip; CITES Appendix II listed.",
+      "quick_answer": "Coelogyne eberhardtii is an epiphytic cloud-forest orchid strictly endemic to Da Lat highlands (1,200–1,800 m), featuring clustered green pseudobulbs and pure-white racemes with a golden-orange lip blotch. CITES Appendix II protected; grow only legal nursery stock.",
+      "growth_time": "Perennial highland epiphyte; spring blooming (Mar–May)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Select legal lab-raised or divided stock",
+              "instruction": "Never buy wild-stripped orchids from Lam Dong; nursery divisions adapt cleanly and stay disease-free."
+          },
+          {
+              "step": 2,
+              "title": "Replicate cool breezy cloud-forest moisture",
+              "instruction": "Pot in fine pine bark, pumice, and light sphagnum with 65–80% humidity and filtered shade."
+          },
+          {
+              "step": 3,
+              "title": "Provide a mild cool dry rest before spring bloom",
+              "instruction": "Ease watering slightly during cool winter months without shriveling pseudobulbs, then resume as spikes emerge."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Coelogyne eberhardtii compare to C. mooreana?",
+              "answer": "Both are iconic Da Lat endemics, separated by lip keel architecture and inflorescence morphology in the Flora of Vietnam."
+          },
+          {
+              "question": "Who does the name honor?",
+              "answer": "French botanist Philippe Eberhardt, who extensively surveyed Indochinese flora in the early 20th century."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Coelogyne",
+          "Da Lat",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-41": {
+      "common_name": "Ba Na Cymbidium Orchid (Cymbidium banaense)",
+      "aliases": [
+          "Ba Na cymbidium",
+          "Central Vietnam cymbidium"
+      ],
+      "description": "A graceful Cymbidium orchid 100% endemic to central Vietnam, described by F. Gagnepain in 1951 from type material collected on Ba Na Hills (Da Nang). Features slender strap-like dark-green foliage and elegant pale greenish-cream star-shaped flowers flushed with rose-maroon markings on the lip; CITES Appendix II listed.",
+      "quick_answer": "Cymbidium banaense is strictly endemic to central Vietnam montane rainforests (Ba Na Hills, Da Nang, 700–1,500 m elevation), bearing pale greenish-cream blooms with rose-maroon lip markings. Protected under CITES Appendix II; grow only legal nursery stock.",
+      "growth_time": "Perennial central rainforest orchid",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Acquire only legally propagated divisions",
+              "instruction": "Refuse wild-harvested orchids from Ba Na or Bach Ma to protect sparse native stands."
+          },
+          {
+              "step": 2,
+              "title": "Maintain humid airflow under 50–60% shade",
+              "instruction": "Use airy medium bark and pumice in deep ventilated pots with steady air movement."
+          },
+          {
+              "step": 3,
+              "title": "Water consistently without waterlogging",
+              "instruction": "Allow the top layer to dry slightly between waterings to keep roots and pseudobulbs healthy."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Cymbidium banaense differ from C. erythrostylum?",
+              "answer": "C. banaense is endemic to central Vietnam (Ba Na) with greenish-cream flowers, while C. erythrostylum is endemic to Da Lat with pure-white petals and a crimson column."
+          },
+          {
+              "question": "What other Ba Na endemics are in this database?",
+              "answer": "See also Aquilaria banaensis (endemic-27) and Nenga banaensis (endemic-36)."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Cymbidium",
+          "Ba Na",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-42": {
+      "common_name": "Kon Tum Rhododendron (Rhododendron kontumense)",
+      "aliases": [
+          "Ngoc Linh rhododendron",
+          "Central Highlands rhododendron"
+      ],
+      "description": "A montane cloud-forest rhododendron 100% endemic to Kon Tum (Ngoc Linh mountain massif, Central Highlands of Vietnam), published by Ericaceae specialist H.O. Sleumer in 1958. Forms a compact evergreen shrub with glossy leathery leaves and luminous clusters of bell-shaped pale pink-to-white blossoms.",
+      "quick_answer": "Rhododendron kontumense is an evergreen montane shrub strictly endemic to Kon Tum cloud forests (Ngoc Linh massif, 1,500–2,400 m elevation), blooming in soft pink-to-white bell trusses each spring. Requires cool humid montane protection in-situ.",
+      "growth_time": "Slow-growing montane evergreen shrub",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect intact Ngoc Linh cloud forests",
+              "instruction": "This species relies on cool 12–20°C misty ridges and acidic humus rich in ericoid mycorrhizal fungi."
+          },
+          {
+              "step": 2,
+              "title": "Never dig wild highland rhododendrons for bonsai",
+              "instruction": "Wild-dug plants almost always perish in hot lowlands due to heat stress and loss of root mycorrhizae."
+          },
+          {
+              "step": 3,
+              "title": "Highland conservation propagation only",
+              "instruction": "Specialized highland stations propagate semi-hardwood cuttings in acidic sphagnum-bark media (pH 4.5–5.2)."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Can Kon Tum Rhododendron grow in lowland cities?",
+              "answer": "No—it requires cool montane temperatures (1,500–2,400 m) and very acidic mossy soils (pH 4.5–5.5)."
+          },
+          {
+              "question": "Who described Rhododendron kontumense?",
+              "answer": "German botanist Hermann Otto Sleumer formally published it in 1958 from Kon Tum mountain collections."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Rhododendron",
+          "Kon Tum",
+          "Ngoc Linh",
+          "Ericaceae"
+      ]
+  },
+  "endemic-43": {
+      "common_name": "Robinson Fan Palm (Licuala robinsoniana)",
+      "aliases": [
+          "Robinson licuala",
+          "Central Vietnam fan palm"
+      ],
+      "description": "A sculptural understory fan palm 100% endemic to central and south-central Vietnam, published by Italian palm specialist Odoardo Beccari in 1913 from specimens collected by C.B. Robinson near Nha Trang (Khanh Hoa). Prized for deeply pleated, wedge-segmented circular glossy palmate leaves.",
+      "quick_answer": "Licuala robinsoniana is an understory fan palm strictly endemic to humid evergreen forests of south-central Vietnam (Khanh Hoa, Phu Yen, 100–800 m elevation), growing 1–2.5 m tall with glossy circular pleated palmate leaves adapted to deep shade.",
+      "growth_time": "Slow-growing understory fan palm (1–2.5 m)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize the wedge-segmented fan leaves",
+              "instruction": "Circular pleated blades divide into blunt-tipped toothed wedges characteristic of Licuala understory palms."
+          },
+          {
+              "step": 2,
+              "title": "Refuse wild-dug forest palms",
+              "instruction": "Protect narrow native stands in Khanh Hoa and Hon Ba by avoiding wild-harvested seedlings."
+          },
+          {
+              "step": 3,
+              "title": "Grow legal seed-raised stock in humid shade",
+              "instruction": "Thrives in sheltered patios or bright indoor atriums with humus-rich acidic soil (pH 5.2–6.2) and high humidity."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Who does the name \"robinsoniana\" honor?",
+              "answer": "Botanist Charles Budd Robinson, who collected the type specimen near Nha Trang in 1911 before O. Beccari published it in 1913."
+          },
+          {
+              "question": "Is it suitable for shaded indoor gardens?",
+              "answer": "Yes—legally seed-grown plants stay compact and tolerate low light well when given high humidity."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Licuala",
+          "Fan palm",
+          "Khanh Hoa",
+          "Arecaceae"
+      ]
   }
 };
 
