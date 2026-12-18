@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import {
   X,
   ChevronLeft,
@@ -14,7 +15,11 @@ import {
   BookOpen,
   Trash2,
   Lock,
-  Heart
+  Heart,
+  Sparkles,
+  Pencil,
+  Stethoscope,
+  Repeat
 } from 'lucide-react';
 import { GardenPlant, GardenCareItemType } from '../../types/index.ts';
 import type { PlantSeasonalEvaluation } from '../../utils/gardenSeasonalIntegration.ts';
@@ -43,6 +48,9 @@ export interface PlantCareDetailModalProps {
   onHarvestCrop?: (plant: GardenPlant) => void;
   seasonalEval?: PlantSeasonalEvaluation | null;
   onOpenShop?: () => void;
+  zoneLabel?: string;
+  onEditPlant?: (plant: GardenPlant) => void;
+  onNotify?: (message: string) => void;
 }
 
 export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
@@ -62,13 +70,23 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
   onMintNft,
   onHarvestCrop,
   seasonalEval,
-  onOpenShop
+  onOpenShop,
+  zoneLabel,
+  onEditPlant,
+  onNotify
 }) => {
   const [floatingNotice, setFloatingNotice] = useState<{ text: string; icon: string } | null>(null);
+  const [confirmingDelete, setConfirmingDelete] = useState(false);
+
+  const livePlant = plant ? (allPlants.find((p) => p.id === plant.id) || plant) : null;
+
+  useEffect(() => {
+    setConfirmingDelete(false);
+  }, [livePlant?.id, isOpen]);
 
   // Điều hướng bàn phím (trái/phải chuyển cây, ESC đóng)
   useEffect(() => {
-    if (!isOpen || !plant) return;
+    if (!isOpen || !livePlant) return;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         onClose();
@@ -80,11 +98,11 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, plant, allPlants]);
+  }, [isOpen, livePlant?.id, allPlants]);
 
-  if (!isOpen || !plant) return null;
+  if (!isOpen || !livePlant) return null;
 
-  const currentIndex = allPlants.findIndex((p) => p.id === plant.id);
+  const currentIndex = allPlants.findIndex((p) => p.id === livePlant.id);
   const hasPrev = currentIndex > 0;
   const hasNext = currentIndex < allPlants.length - 1;
 
@@ -100,20 +118,21 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
     }
   };
 
-  const profile = getPlantGrowthProfile(plant.custom_name, plant.plant_id);
+  const profile = getPlantGrowthProfile(livePlant.custom_name, livePlant.plant_id);
   const targetExp = profile.target_exp;
-  const currentExp = plant.growth_exp ?? 0;
-  const currentStage = Math.min(5, Math.max(1, plant.growth_stage ?? 1));
+  const currentExp = livePlant.growth_exp ?? 0;
+  const currentStage = Math.min(5, Math.max(1, livePlant.growth_stage ?? 1));
   const currentStageInfo = profile.stage_thresholds[currentStage - 1] || profile.stage_thresholds[0];
   const expProgressPercent = Math.min(100, Math.round((currentExp / targetExp) * 100));
 
-  const moisture = plant.moisture_level ?? 80;
-  const nutrients = plant.nutrient_level ?? 75;
-  const sunlight = plant.sunlight_level ?? 80;
-  const soil = plant.soil_level ?? 90;
-  const health = plant.health_score ?? 100;
+  const moisture = livePlant.moisture_level ?? 80;
+  const nutrients = livePlant.nutrient_level ?? 75;
+  const sunlight = livePlant.sunlight_level ?? 80;
+  const soil = livePlant.soil_level ?? 90;
+  const health = livePlant.health_score ?? 100;
+  const isStressed = health < 75 || livePlant.current_status === 'recovering';
 
-  const plantedTime = plant.planted_date ? new Date(plant.planted_date).getTime() : Date.now();
+  const plantedTime = livePlant.planted_date ? new Date(livePlant.planted_date).getTime() : Date.now();
   const daysPlanted = Math.max(0, Math.floor((Date.now() - plantedTime) / (1000 * 60 * 60 * 24)));
   const daysRemaining = Math.max(0, profile.base_maturity_days - daysPlanted);
   const inOptimalZone = moisture >= 60 && moisture <= 85 && nutrients >= 55 && nutrients <= 80;
@@ -124,17 +143,21 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
       if (onOpenShop) {
         onOpenShop();
       }
-      alert(
-        isEn
-          ? `Out of stock for this item! Opening the Eco-Supply Shop to exchange.`
-          : `Túi đồ đã hết vật phẩm này! Đang mở Cửa Hàng Sinh Thái để bạn đổi thêm.`
-      );
+      if (onNotify) {
+        onNotify(
+          isEn
+            ? 'Out of stock for this item! Opening the Eco-Supply Shop to exchange.'
+            : 'Túi đồ đã hết vật phẩm này! Đang mở Cửa Hàng Sinh Thái để bạn đổi thêm.'
+        );
+      }
       return;
     }
 
-    const check = canApplyCareAction(plant, action);
+    const check = canApplyCareAction(livePlant, action);
     if (!check.canApply) {
-      alert(isEn ? check.reason_en : check.reason_vi);
+      if (onNotify) {
+        onNotify((isEn ? check.reason_en : check.reason_vi) || (isEn ? 'Action unsafe.' : 'Thao tác chưa phù hợp.'));
+      }
       return;
     }
 
@@ -148,7 +171,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
     });
     setTimeout(() => setFloatingNotice(null), 1200);
 
-    onCareAction(plant, action);
+    onCareAction(livePlant, action);
   };
 
   const getMoistureColor = (val: number) => {
@@ -165,10 +188,11 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
     return 'bg-red-500 text-red-200 animate-pulse';
   };
 
-  const waterCheck = canApplyCareAction(plant, 'water');
-  const fertCheck = canApplyCareAction(plant, 'fertilizer');
-  const sunCheck = canApplyCareAction(plant, 'sunlight');
-  const soilCheck = canApplyCareAction(plant, 'soil');
+  const waterCheck = canApplyCareAction(livePlant, 'water');
+  const fertCheck = canApplyCareAction(livePlant, 'fertilizer');
+  const sunCheck = canApplyCareAction(livePlant, 'sunlight');
+  const soilCheck = canApplyCareAction(livePlant, 'soil');
+  const sprayCheck = canApplyCareAction(livePlant, 'spray');
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/70 backdrop-blur-sm animate-fade-in">
@@ -222,21 +246,58 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
             </button>
           </div>
 
-          <div className="flex items-center gap-1">
-            <button
-              onClick={() => {
-                if (confirm(isEn ? `Are you sure you want to delete "${plant.custom_name}"?` : `Bạn có chắc muốn xóa chậu "${plant.custom_name}" khỏi vườn?`)) {
-                  onDeletePlant(plant.id, plant.custom_name);
+          <div className="flex items-center gap-1.5">
+            {onEditPlant && (
+              <button
+                type="button"
+                onClick={() => {
                   onClose();
-                }
-              }}
-              className="p-2 rounded-xl text-stone-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-950/40 transition cursor-pointer"
-              title={isEn ? 'Delete plant' : 'Xóa chậu cây'}
-            >
-              <Trash2 className="w-4 h-4" />
-            </button>
+                  onEditPlant(livePlant);
+                }}
+                className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-700 hover:bg-emerald-50 dark:hover:bg-charcoal-600 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-700 text-xs font-bold flex items-center gap-1 transition cursor-pointer"
+                title={isEn ? 'Edit plant details' : 'Sửa thông tin chậu cây'}
+              >
+                <Pencil className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
+                <span className="hidden sm:inline">{isEn ? 'Edit' : 'Sửa'}</span>
+              </button>
+            )}
+
+            {confirmingDelete ? (
+              <div className="flex items-center gap-1 bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800 rounded-xl px-2 py-1">
+                <span className="text-[11px] font-bold text-rose-700 dark:text-rose-200">
+                  {isEn ? 'Remove?' : 'Xóa cây?'}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onDeletePlant(livePlant.id, livePlant.custom_name);
+                    onClose();
+                  }}
+                  className="px-2 py-0.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-[11px] font-bold cursor-pointer"
+                >
+                  {isEn ? 'Yes' : 'Xóa'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setConfirmingDelete(false)}
+                  className="px-1.5 py-0.5 rounded-lg text-stone-600 dark:text-stone-300 text-[11px] font-semibold cursor-pointer"
+                >
+                  {isEn ? 'No' : 'Hủy'}
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setConfirmingDelete(true)}
+                className="p-2 rounded-xl text-stone-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-950/40 transition cursor-pointer"
+                title={isEn ? 'Delete plant' : 'Xóa chậu cây'}
+              >
+                <Trash2 className="w-4 h-4" />
+              </button>
+            )}
 
             <button
+              type="button"
               onClick={onClose}
               className="p-2 rounded-xl text-stone-500 hover:text-stone-900 dark:hover:text-cream-50 hover:bg-stone-100 dark:hover:bg-charcoal-700 transition cursor-pointer"
               title={isEn ? 'Close (Esc)' : 'Đóng (Esc)'}
@@ -251,8 +312,8 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
           {/* Ảnh Bìa Lớn & Huy Hiệu Cây */}
           <div className="relative aspect-[16/10] sm:aspect-[21/9] rounded-2xl bg-forest-950 overflow-hidden shadow-sm">
             <img
-              src={plant.cover_image_url || 'https://images.unsplash.com/photo-1545241047-6083a3684587?w=1000&auto=format&fit=crop&q=80'}
-              alt={plant.custom_name}
+              src={livePlant.cover_image_url || 'https://images.unsplash.com/photo-1545241047-6083a3684587?w=1000&auto=format&fit=crop&q=80'}
+              alt={livePlant.custom_name}
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/30 pointer-events-none" />
@@ -264,15 +325,15 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                 <span>{isEn ? `Stage ${currentStage}: ${currentStageInfo.name_en}` : `Cấp ${currentStage}: ${currentStageInfo.name_vi}`}</span>
               </span>
 
-              {plant.passport_token_id && (
+              {livePlant.passport_token_id && (
                 <a
-                  href={plant.passport_tx_hash ? `https://sepolia.etherscan.io/tx/${plant.passport_tx_hash}` : undefined}
+                  href={livePlant.passport_tx_hash ? `https://sepolia.etherscan.io/tx/${livePlant.passport_tx_hash}` : undefined}
                   target="_blank"
                   rel="noreferrer"
                   className="px-2.5 py-1 rounded-xl text-[10px] font-black shadow-md bg-amber-500 text-stone-950 flex items-center gap-1 hover:bg-amber-400 transition"
                 >
                   <Award className="w-3.5 h-3.5" />
-                  <span>NFT Verified #{plant.passport_token_id}</span>
+                  <span>NFT Verified #{livePlant.passport_token_id}</span>
                   <ExternalLink className="w-2.5 h-2.5" />
                 </a>
               )}
@@ -292,14 +353,25 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
 
           {/* Tên Cây & EXP Sinh Thái */}
           <div>
-            <h3 className="font-serif font-bold text-xl sm:text-2xl text-forest-950 dark:text-cream-50">
-              {plant.custom_name}
-            </h3>
-            {plant.species_name && (
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="font-serif font-bold text-xl sm:text-2xl text-forest-950 dark:text-cream-50">
+                {livePlant.custom_name}
+              </h3>
+              {zoneLabel && (
+                <span className="px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 text-xs font-semibold">
+                  {zoneLabel}
+                </span>
+              )}
+            </div>
+            {livePlant.species_name && (
               <p className="text-xs italic text-herbal-700 dark:text-herbal-400 font-serif mt-0.5">
-                {plant.species_name}
+                {livePlant.species_name}
               </p>
             )}
+            <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+              {livePlant.pot_type}
+              {livePlant.notes ? ` · ${livePlant.notes}` : ''}
+            </p>
           </div>
 
           {/* Thanh Tiến Trình Sinh Trưởng EXP */}
@@ -406,9 +478,10 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
           {/* Thu Hoạch hoặc Đúc NFT */}
           {currentStage >= 5 && (
             <div className="space-y-2">
-              {!plant.passport_token_id && currentExp >= targetExp && onMintNft && (
+              {!livePlant.passport_token_id && currentExp >= targetExp && onMintNft && (
                 <button
-                  onClick={() => onMintNft(plant)}
+                  type="button"
+                  onClick={() => onMintNft(livePlant)}
                   className="w-full py-2.5 px-4 rounded-2xl bg-gradient-to-r from-amber-500 via-amber-600 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-stone-950 font-black text-xs sm:text-sm shadow-md transition flex items-center justify-center gap-2 transform active:scale-98 animate-pulse cursor-pointer"
                 >
                   <Award className="w-4 h-4 text-stone-950" />
@@ -418,7 +491,8 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
 
               {onHarvestCrop && (
                 <button
-                  onClick={() => onHarvestCrop(plant)}
+                  type="button"
+                  onClick={() => onHarvestCrop(livePlant)}
                   className="w-full py-2.5 px-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-500 hover:to-teal-600 text-white font-bold text-xs sm:text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>🧺</span>
@@ -428,7 +502,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
             </div>
           )}
 
-          {/* 4 Nút Chăm Sóc Sinh Thái Tiêu Hao Vật Phẩm */}
+          {/* 5 Nút Chăm Sóc Sinh Thái Tiêu Hao Vật Phẩm */}
           <div>
             <div className="flex items-center justify-between mb-2">
               <span className="text-xs font-bold text-forest-950 dark:text-cream-50 uppercase tracking-wider">
@@ -436,6 +510,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
               </span>
               {onOpenShop && (
                 <button
+                  type="button"
                   onClick={onOpenShop}
                   className="text-xs text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1 font-semibold cursor-pointer"
                 >
@@ -444,9 +519,10 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
               )}
             </div>
 
-            <div className="grid grid-cols-4 gap-2">
+            <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
               {/* Nút Tưới */}
               <button
+                type="button"
                 onClick={() => handleCareClick('water')}
                 disabled={!waterCheck.canApply || (inventory.water || 0) <= 0}
                 className={`py-2.5 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-1 transition ${
@@ -454,18 +530,19 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-blue-600 hover:bg-blue-500 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={waterCheck.canApply ? (isEn ? 'Water plant (-1)' : 'Tưới nước cho cây (-1)') : waterCheck.reason_vi}
+                title={waterCheck.canApply ? (isEn ? 'Water plant (-1)' : 'Tưới nước cho cây (-1)') : (isEn ? waterCheck.reason_en : waterCheck.reason_vi)}
               >
                 <div className="flex items-center gap-0.5">
                   <Droplets className="w-4 h-4" />
                   {!waterCheck.canApply && <Lock className="w-3 h-3 text-amber-500" />}
                 </div>
-                <span>{isEn ? 'Water' : 'Tưới'}</span>
+                <span className="text-[11px]">{isEn ? 'Water' : 'Tưới'}</span>
                 <span className="text-[10px] opacity-80">({inventory.water || 0})</span>
               </button>
 
               {/* Nút Bón Phân */}
               <button
+                type="button"
                 onClick={() => handleCareClick('fertilizer')}
                 disabled={!fertCheck.canApply || (inventory.fertilizer || 0) <= 0}
                 className={`py-2.5 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-1 transition ${
@@ -473,18 +550,19 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-amber-600 hover:bg-amber-500 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={fertCheck.canApply ? (isEn ? 'Fertilize plant (-1)' : 'Bón phân hữu cơ cho cây (-1)') : fertCheck.reason_vi}
+                title={fertCheck.canApply ? (isEn ? 'Fertilize plant (-1)' : 'Bón phân hữu cơ cho cây (-1)') : (isEn ? fertCheck.reason_en : fertCheck.reason_vi)}
               >
                 <div className="flex items-center gap-0.5">
                   <Package className="w-4 h-4" />
                   {!fertCheck.canApply && <Lock className="w-3 h-3 text-amber-500" />}
                 </div>
-                <span>{isEn ? 'Feed' : 'Bón phân'}</span>
+                <span className="text-[11px]">{isEn ? 'Feed' : 'Bón'}</span>
                 <span className="text-[10px] opacity-80">({inventory.fertilizer || 0})</span>
               </button>
 
               {/* Nút Tắm Nắng */}
               <button
+                type="button"
                 onClick={() => handleCareClick('sunlight')}
                 disabled={!sunCheck.canApply || (inventory.sunlight || 0) <= 0}
                 className={`py-2.5 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-1 transition ${
@@ -492,18 +570,19 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-yellow-600 hover:bg-yellow-500 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={sunCheck.canApply ? (isEn ? 'Sunlight boost (-1)' : 'Tắm nắng ban mai (-1)') : sunCheck.reason_vi}
+                title={sunCheck.canApply ? (isEn ? 'Sunlight boost (-1)' : 'Tắm nắng ban mai (-1)') : (isEn ? sunCheck.reason_en : sunCheck.reason_vi)}
               >
                 <div className="flex items-center gap-0.5">
                   <Sun className="w-4 h-4" />
                   {!sunCheck.canApply && <Lock className="w-3 h-3 text-amber-500" />}
                 </div>
-                <span>{isEn ? 'Sun' : 'Tắm nắng'}</span>
+                <span className="text-[11px]">{isEn ? 'Sun' : 'Nắng'}</span>
                 <span className="text-[10px] opacity-80">({inventory.sunlight || 0})</span>
               </button>
 
               {/* Nút Xới Đất */}
               <button
+                type="button"
                 onClick={() => handleCareClick('soil')}
                 disabled={!soilCheck.canApply || (inventory.soil || 0) <= 0}
                 className={`py-2.5 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-1 transition ${
@@ -511,29 +590,47 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-stone-700 hover:bg-stone-600 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={soilCheck.canApply ? (isEn ? 'Aerated soil (-1)' : 'Xới đất chậu (-1)') : soilCheck.reason_vi}
+                title={soilCheck.canApply ? (isEn ? 'Aerated soil (-1)' : 'Xới đất chậu (-1)') : (isEn ? soilCheck.reason_en : soilCheck.reason_vi)}
               >
                 <div className="flex items-center gap-0.5">
                   <Layers className="w-4 h-4" />
                   {!soilCheck.canApply && <Lock className="w-3 h-3 text-amber-500" />}
                 </div>
-                <span>{isEn ? 'Soil' : 'Xới đất'}</span>
+                <span className="text-[11px]">{isEn ? 'Soil' : 'Xới đất'}</span>
                 <span className="text-[10px] opacity-80">({inventory.soil || 0})</span>
+              </button>
+
+              {/* Nút Xịt Thảo Mộc */}
+              <button
+                type="button"
+                onClick={() => handleCareClick('spray')}
+                disabled={!sprayCheck.canApply || (inventory.spray || 0) <= 0}
+                className={`py-2.5 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-1 transition ${
+                  sprayCheck.canApply && (inventory.spray || 0) > 0
+                    ? 'bg-emerald-700 hover:bg-emerald-600 text-white shadow-xs active:scale-95 cursor-pointer'
+                    : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
+                }`}
+                title={isEn ? 'Herbal garlic-neem spray (-1)' : 'Xịt thảo mộc phòng trừ sâu bệnh (-1)'}
+              >
+                <Sparkles className="w-4 h-4" />
+                <span className="text-[11px]">{isEn ? 'Spray' : 'Xịt lá'}</span>
+                <span className="text-[10px] opacity-80">({inventory.spray || 0})</span>
               </button>
             </div>
           </div>
 
-          {/* Khối Tiện Ích: Nhật Ký, In Sách, So Sánh Giống */}
-          <div className="pt-2 border-t border-forest-100 dark:border-forest-800">
-            <span className="text-xs font-bold text-forest-950 dark:text-cream-50 uppercase tracking-wider block mb-2">
-              {isEn ? 'Plant Journal & Records:' : 'Nhật Ký & Hồ Sơ:'}
+          {/* Khối Tiện Ích: Nhật Ký, In Sách, So Sánh Giống & Kết Nối Hệ Sinh Thái */}
+          <div className="pt-2 border-t border-forest-100 dark:border-forest-800 space-y-2.5">
+            <span className="text-xs font-bold text-forest-950 dark:text-cream-50 uppercase tracking-wider block">
+              {isEn ? 'Plant Journal & Ecosystem:' : 'Nhật Ký & Kết Nối Hệ Sinh Thái:'}
             </span>
 
             <div className="grid grid-cols-3 gap-2">
               <button
+                type="button"
                 onClick={() => {
                   onClose();
-                  onOpenAddDiary(plant.id);
+                  onOpenAddDiary(livePlant.id);
                 }}
                 className="py-2 px-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-800 dark:text-forest-200 text-xs font-bold transition flex items-center justify-center gap-1 cursor-pointer"
               >
@@ -542,9 +639,10 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
               </button>
 
               <button
+                type="button"
                 onClick={() => {
                   onClose();
-                  onOpenPrintBook(plant.id);
+                  onOpenPrintBook(livePlant.id);
                 }}
                 className="py-2 px-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-800 dark:text-forest-200 text-xs font-bold transition flex items-center justify-center gap-1 cursor-pointer"
               >
@@ -553,15 +651,40 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
               </button>
 
               <button
+                type="button"
                 onClick={() => {
                   onClose();
-                  onComparePlant(plant);
+                  onComparePlant(livePlant);
                 }}
                 className="py-2 px-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-800 dark:text-forest-200 text-xs font-bold transition flex items-center justify-center gap-1 cursor-pointer"
               >
                 <SplitSquareVertical className="w-3.5 h-3.5 text-blue-600" />
                 <span>{isEn ? 'Compare' : 'So sánh'}</span>
               </button>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <Link
+                to={`/bac-si-cay-trong?plant=${encodeURIComponent(livePlant.custom_name)}`}
+                onClick={onClose}
+                className={`py-2 px-3 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5 border ${
+                  isStressed
+                    ? 'bg-rose-50 dark:bg-rose-950/50 text-rose-800 dark:text-rose-200 border-rose-300 dark:border-rose-700 hover:bg-rose-100'
+                    : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-cream-100 border-forest-100 dark:border-forest-700 hover:bg-forest-50'
+                }`}
+              >
+                <Stethoscope className="w-3.5 h-3.5 text-rose-600 dark:text-rose-400" />
+                <span>{isEn ? 'Diagnose on Plant Doctor' : 'Khám tại Bác Sĩ Cây Trồng'}</span>
+              </Link>
+
+              <Link
+                to={`/trao-doi-cay?plant=${encodeURIComponent(livePlant.custom_name)}`}
+                onClick={onClose}
+                className="py-2 px-3 rounded-xl bg-cream-50 dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-100 dark:border-forest-700 text-xs font-bold transition flex items-center justify-center gap-1.5"
+              >
+                <Repeat className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
+                <span>{isEn ? 'Share Cutting on Swap' : 'Chia Sẻ Cành / Hạt Giống'}</span>
+              </Link>
             </div>
           </div>
         </div>

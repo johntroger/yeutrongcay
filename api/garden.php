@@ -291,7 +291,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
                 ORDER BY d.entry_date DESC, d.created_at DESC LIMIT 50");
             $diaryStmt->execute([':garden_id' => $garden['id']]);
         }
-        $diaries = $diaryStmt->fetchAll(PDO::FETCH_ASSOC);
+        $diaries = array_map(function ($row) {
+            if (!empty($row['metrics_json'])) {
+                $decoded = json_decode($row['metrics_json'], true);
+                if (is_array($decoded)) {
+                    $row['metrics'] = $decoded;
+                }
+            }
+            return $row;
+        }, $diaryStmt->fetchAll(PDO::FETCH_ASSOC));
 
         // 4. Lấy Túi đồ nghề người làm vườn (Inventory)
         $invStmt = $pdo->prepare("SELECT item_type, quantity FROM user_inventory WHERE user_id = :user_id");
@@ -470,6 +478,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 :planted_date, :pot_type, :current_status, :cover_image_url, :notes,
                 :watering_interval, :fertilizing_interval, :last_watered_at, :last_fertilized_at
             ) ON DUPLICATE KEY UPDATE
+                plant_id = VALUES(plant_id),
+                species_name = VALUES(species_name),
+                planted_date = VALUES(planted_date),
                 custom_name = VALUES(custom_name),
                 pot_type = VALUES(pot_type),
                 current_status = VALUES(current_status),
@@ -536,6 +547,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $note = trim($input['note'] ?? '');
         $imageUrl = trim($input['image_url'] ?? '');
         $imageSha256 = trim($input['image_sha256'] ?? '');
+        $metricsInput = isset($input['metrics']) && is_array($input['metrics']) ? $input['metrics'] : null;
+        $metricsJson = $metricsInput ? json_encode($metricsInput, JSON_UNESCAPED_UNICODE) : null;
 
         if (empty($gardenPlantId) || empty($imageUrl) || empty($note)) {
             http_response_code(400);
@@ -546,10 +559,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         try {
             $stmt = $pdo->prepare("INSERT INTO plant_diaries (
                 id, garden_plant_id, user_id, entry_date, stage,
-                note, image_url, image_sha256, status
+                note, image_url, image_sha256, metrics_json, status
             ) VALUES (
                 :id, :garden_plant_id, :user_id, :entry_date, :stage,
-                :note, :image_url, :image_sha256, 'visible'
+                :note, :image_url, :image_sha256, :metrics_json, 'visible'
             )");
 
             $stmt->execute([
@@ -560,7 +573,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':stage' => htmlspecialchars($stage, ENT_QUOTES, 'UTF-8'),
                 ':note' => htmlspecialchars($note, ENT_QUOTES, 'UTF-8'),
                 ':image_url' => filter_var($imageUrl, FILTER_SANITIZE_URL),
-                ':image_sha256' => !empty($imageSha256) ? substr($imageSha256, 0, 64) : null
+                ':image_sha256' => !empty($imageSha256) ? substr($imageSha256, 0, 64) : null,
+                ':metrics_json' => $metricsJson
             ]);
 
             echo json_encode([
@@ -575,6 +589,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     'note' => $note,
                     'image_url' => $imageUrl,
                     'image_sha256' => $imageSha256,
+                    'metrics' => $metricsInput,
                     'created_at' => date('Y-m-d H:i:s')
                 ]
             ], JSON_UNESCAPED_UNICODE);

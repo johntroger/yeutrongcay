@@ -1,5 +1,5 @@
 import React from 'react';
-import { Droplets, Sprout, Sparkles, Heart } from 'lucide-react';
+import { Droplets, Sparkles, Heart, Sprout, Pencil } from 'lucide-react';
 import { GardenPlant } from '../../types/index.ts';
 import { getPlantGrowthProfile } from '../../services/gardenGameService.ts';
 
@@ -9,6 +9,9 @@ export interface CompactPlantCardProps {
   onOpenDetail: (plant: GardenPlant) => void;
   onQuickWater?: (plant: GardenPlant, e: React.MouseEvent) => void;
   onHarvestCrop?: (plant: GardenPlant, e: React.MouseEvent) => void;
+  zoneLabel?: string;
+  isOverdueWater?: boolean;
+  onEditPlant?: (plant: GardenPlant) => void;
 }
 
 export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
@@ -16,7 +19,10 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
   isEn,
   onOpenDetail,
   onQuickWater,
-  onHarvestCrop
+  onHarvestCrop,
+  zoneLabel,
+  isOverdueWater,
+  onEditPlant
 }) => {
   const profile = getPlantGrowthProfile(plant.custom_name, plant.plant_id);
   const targetExp = profile.target_exp;
@@ -74,15 +80,35 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
         </div>
 
         {/* Số ngày đã trồng */}
-        <div className="absolute bottom-1.5 left-2 text-[10px] font-medium text-white/90">
-          {daysPlanted} {isEn ? 'days' : 'ngày'}
+        <div className="absolute bottom-1.5 left-2 flex items-center gap-1.5 text-[10px] font-medium text-white/90">
+          <span>{daysPlanted} {isEn ? 'days' : 'ngày'}</span>
+          {zoneLabel && (
+            <span className="px-1.5 py-0.5 rounded bg-black/50 backdrop-blur-xs text-[9px] font-semibold text-emerald-200 max-w-[92px] truncate">
+              {zoneLabel}
+            </span>
+          )}
         </div>
 
-        {/* Cảnh báo khát nước nếu có */}
-        {isThirsty && (
-          <div className="absolute bottom-1.5 right-2 px-1.5 py-0.5 rounded-md bg-rose-600/90 text-white text-[9px] font-bold animate-pulse flex items-center gap-0.5">
+        {/* Nút Sửa Nhanh trên Hover */}
+        {onEditPlant && (
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              onEditPlant(plant);
+            }}
+            className="absolute bottom-1.5 right-2 p-1 rounded-lg bg-black/60 hover:bg-emerald-600 text-white opacity-0 group-hover:opacity-100 transition cursor-pointer"
+            title={isEn ? 'Edit plant' : 'Chỉnh sửa cây'}
+          >
+            <Pencil className="w-3 h-3" />
+          </button>
+        )}
+
+        {/* Cảnh báo khát nước hoặc quá hạn tưới */}
+        {(isThirsty || isOverdueWater) && (
+          <div className={`absolute ${onEditPlant ? 'bottom-8' : 'bottom-1.5'} right-2 px-1.5 py-0.5 rounded-md bg-rose-600/90 text-white text-[9px] font-bold animate-pulse flex items-center gap-0.5`}>
             <Droplets className="w-2.5 h-2.5" />
-            <span>{isEn ? 'Thirsty' : 'Khát nước'}</span>
+            <span>{isThirsty ? (isEn ? 'Thirsty' : 'Khát nước') : (isEn ? 'Water Due' : 'Đến hạn tưới')}</span>
           </div>
         )}
       </div>

@@ -34,6 +34,12 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
   const { isEn } = useLanguage();
   const [filterPlantId, setFilterPlantId] = useState<string | null>(initialPlantId);
 
+  React.useEffect(() => {
+    if (isOpen) {
+      setFilterPlantId(initialPlantId);
+    }
+  }, [isOpen, initialPlantId]);
+
   if (!isOpen) return null;
 
   const filteredPlants = filterPlantId

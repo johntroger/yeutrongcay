@@ -10,7 +10,9 @@ import {
   SplitSquareVertical,
   BookOpen,
   Trash2,
-  Lock
+  Lock,
+  Pencil,
+  Sparkles
 } from 'lucide-react';
 import { GardenPlant, GardenCareItemType } from '../../types/index.ts';
 import type { PlantSeasonalEvaluation } from '../../utils/gardenSeasonalIntegration.ts';
@@ -35,6 +37,9 @@ export interface GamifiedPlantCardProps {
   onHarvestCrop?: (plant: GardenPlant) => void;
   seasonalEval?: PlantSeasonalEvaluation | null;
   onOpenShop?: () => void;
+  zoneLabel?: string;
+  onEditPlant?: (plant: GardenPlant) => void;
+  onNotify?: (message: string) => void;
 }
 
 export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
@@ -50,7 +55,10 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
   onMintNft,
   onHarvestCrop,
   seasonalEval,
-  onOpenShop
+  onOpenShop,
+  zoneLabel,
+  onEditPlant,
+  onNotify
 }) => {
   const [floatingNotice, setFloatingNotice] = useState<{ text: string; icon: string } | null>(null);
 
@@ -84,15 +92,17 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
       if (onOpenShop) {
         onOpenShop();
       }
-      alert(isEn 
-        ? `Out of stock for this item! Opening the Eco-Supply Shop to exchange.`
-        : `Túi đồ đã hết vật phẩm này! Đang mở Cửa Hàng Sinh Thái để bạn đổi thêm.`);
+      const msg = isEn
+        ? 'Out of stock for this item! Opening the Eco-Supply Shop to exchange.'
+        : 'Túi đồ đã hết vật phẩm này! Đang mở Cửa Hàng Sinh Thái để bạn đổi thêm.';
+      if (onNotify) onNotify(msg);
       return;
     }
 
     const check = canApplyCareAction(plant, action);
     if (!check.canApply) {
-      alert(isEn ? check.reason_en : check.reason_vi);
+      const msg = (isEn ? check.reason_en : check.reason_vi) || (isEn ? 'Action unsafe.' : 'Thao tác chưa phù hợp.');
+      if (onNotify) onNotify(msg);
       return;
     }
 
@@ -179,14 +189,27 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
             )}
           </div>
 
-          {/* Nút Xóa Chậu Cây */}
-          <button
-            onClick={() => onDeletePlant(plant.id, plant.custom_name)}
-            title={isEn ? 'Remove plant' : 'Xóa chậu cây'}
-            className="absolute top-3 right-3 p-1.5 rounded-full bg-stone-950/70 hover:bg-red-600 text-white transition backdrop-blur-md"
-          >
-            <Trash2 className="w-3.5 h-3.5" />
-          </button>
+          {/* Nút Sửa & Xóa Chậu Cây */}
+          <div className="absolute top-3 right-3 flex items-center gap-1.5">
+            {onEditPlant && (
+              <button
+                type="button"
+                onClick={() => onEditPlant(plant)}
+                title={isEn ? 'Edit plant' : 'Chỉnh sửa cây'}
+                className="p-1.5 rounded-full bg-stone-950/70 hover:bg-emerald-600 text-white transition backdrop-blur-md cursor-pointer"
+              >
+                <Pencil className="w-3.5 h-3.5" />
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => onDeletePlant(plant.id, plant.custom_name)}
+              title={isEn ? 'Remove plant' : 'Xóa chậu cây'}
+              className="p-1.5 rounded-full bg-stone-950/70 hover:bg-red-600 text-white transition backdrop-blur-md cursor-pointer"
+            >
+              <Trash2 className="w-3.5 h-3.5" />
+            </button>
+          </div>
 
           {/* Ngày Trồng & Sức Khỏe */}
           <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[11px] font-semibold text-white">
@@ -202,9 +225,16 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
         {/* Thông tin cây & Thanh tiến độ EXP */}
         <div className="p-4 sm:p-5 space-y-3">
           <div>
-            <h3 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50 leading-snug">
-              {plant.custom_name}
-            </h3>
+            <div className="flex items-start justify-between gap-2">
+              <h3 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50 leading-snug">
+                {plant.custom_name}
+              </h3>
+              {zoneLabel && (
+                <span className="shrink-0 px-2 py-0.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 text-[10px] font-semibold">
+                  {zoneLabel}
+                </span>
+              )}
+            </div>
             {plant.species_name && (
               <p className="text-xs italic text-herbal-700 dark:text-herbal-400 font-serif">
                 {plant.species_name}
@@ -343,10 +373,11 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
           </button>
         )}
 
-        {/* 4 Nút Chăm Sóc 1-Click Tiêu Hao Vật Phẩm */}
-        <div className="grid grid-cols-4 gap-1.5 pt-2 border-t border-forest-100 dark:border-forest-800">
+        {/* 5 Nút Chăm Sóc 1-Click Tiêu Hao Vật Phẩm */}
+        <div className="grid grid-cols-5 gap-1.5 pt-2 border-t border-forest-100 dark:border-forest-800">
           {/* Nút Tưới Nước */}
           <button
+            type="button"
             onClick={() => handleCareClick('water')}
             disabled={!waterCheck.canApply || (inventory.water || 0) <= 0}
             className={`py-2 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-0.5 transition ${
@@ -354,7 +385,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-blue-600 hover:bg-blue-500 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={waterCheck.canApply ? (isEn ? 'Water plant (-1)' : 'Tưới nước cho cây (-1)') : waterCheck.reason_vi}
+            title={waterCheck.canApply ? (isEn ? 'Water plant (-1)' : 'Tưới nước cho cây (-1)') : (isEn ? waterCheck.reason_en : waterCheck.reason_vi)}
           >
             <div className="flex items-center gap-0.5">
               <Droplets className="w-3.5 h-3.5" />
@@ -366,6 +397,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
 
           {/* Nút Bón Phân */}
           <button
+            type="button"
             onClick={() => handleCareClick('fertilizer')}
             disabled={!fertCheck.canApply || (inventory.fertilizer || 0) <= 0}
             className={`py-2 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-0.5 transition ${
@@ -373,7 +405,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-amber-600 hover:bg-amber-500 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={fertCheck.canApply ? (isEn ? 'Feed compost (-1)' : 'Bón phân trùn quế (-1)') : fertCheck.reason_vi}
+            title={fertCheck.canApply ? (isEn ? 'Feed compost (-1)' : 'Bón phân trùn quế (-1)') : (isEn ? fertCheck.reason_en : fertCheck.reason_vi)}
           >
             <div className="flex items-center gap-0.5">
               <Package className="w-3.5 h-3.5" />
@@ -385,6 +417,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
 
           {/* Nút Tắm Nắng */}
           <button
+            type="button"
             onClick={() => handleCareClick('sunlight')}
             disabled={(inventory.sunlight || 0) <= 0}
             className={`py-2 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-0.5 transition ${
@@ -401,6 +434,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
 
           {/* Nút Xới Đất */}
           <button
+            type="button"
             onClick={() => handleCareClick('soil')}
             disabled={(inventory.soil || 0) <= 0}
             className={`py-2 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-0.5 transition ${
@@ -411,8 +445,25 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
             title={isEn ? 'Enrich potting soil (-1)' : 'Thêm đất vi sinh (-1)'}
           >
             <Layers className="w-3.5 h-3.5" />
-            <span className="text-[10px]">{isEn ? 'Soil' : 'Xới Đất'}</span>
+            <span className="text-[10px]">{isEn ? 'Soil' : 'Đất'}</span>
             <span className="text-[9px] opacity-80">({inventory.soil || 0})</span>
+          </button>
+
+          {/* Nút Xịt Thảo Mộc */}
+          <button
+            type="button"
+            onClick={() => handleCareClick('spray')}
+            disabled={(inventory.spray || 0) <= 0}
+            className={`py-2 px-1 rounded-xl text-xs font-bold flex flex-col items-center justify-center gap-0.5 transition ${
+              (inventory.spray || 0) > 0
+                ? 'bg-emerald-700 hover:bg-emerald-600 text-white shadow-xs active:scale-95'
+                : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
+            }`}
+            title={isEn ? 'Herbal pest spray (-1)' : 'Xịt thảo mộc trừ sâu bệnh (-1)'}
+          >
+            <Sparkles className="w-3.5 h-3.5" />
+            <span className="text-[10px]">{isEn ? 'Spray' : 'Xịt'}</span>
+            <span className="text-[9px] opacity-80">({inventory.spray || 0})</span>
           </button>
         </div>
 

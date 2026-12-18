@@ -83,6 +83,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $cleanDesc = 'Khám phá sứ mệnh, kiến trúc 7 chuyên mục sinh thái, bộ công cụ Bác Sĩ Cây AI 3s, Lịch Nông Vụ 3 Miền, Kinh Tế Vườn và Hộ Chiếu Cây Số minh bạch của Yêu Trồng Cây (yeutrongcay.com).';
     $pageUrl = "{$baseUrl}/about";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
+} elseif ($route === 'vuon-cua-toi' || $route === 'khu-vuon-cua-toi') {
+    $pageTitle = 'Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị (Digital Garden Studio) | Yêu Trồng Cây';
+    $cleanDesc = 'Quản lý khu vườn ban công và sân thượng thông minh: chỉ số sức khỏe vườn, lịch chăm sóc 7 ngày xuất .ics, nông vụ 3 miền, nhật ký ảnh Before/After tẩy EXIF (H7) và hộ chiếu cây NFT.';
+    $pageUrl = "{$baseUrl}/vuon-cua-toi";
+    $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'bac-si-cay-trong' || $route === 'bac-si-cay' || $route === 'benh-cay') {
     $pageTitle = 'Bác Sĩ Cây Trồng AI & Phác Đồ Hữu Cơ H15 | Yêu Trồng Cây';
     $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini 2.5 đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
