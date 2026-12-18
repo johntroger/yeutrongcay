@@ -28,6 +28,9 @@ export default defineConfig({
             if (id.includes('lucide-react')) {
               return 'vendor-icons';
             }
+            if (id.includes('viem')) {
+              return 'vendor-viem';
+            }
           }
           if (id.includes('src/data/plants.ts')) {
             return 'botanical-database';

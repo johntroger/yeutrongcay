@@ -471,6 +471,7 @@ export default function App() {
             <Route path="/bac-si-cay" element={<Navigate to="/bac-si-cay-trong" replace />} />
             <Route path="/doi-cay" element={<Navigate to="/trao-doi-cay" replace />} />
             <Route path="/web3" element={<Navigate to="/web3-sandbox" replace />} />
+            <Route path="/vuon-uom-web3" element={<Navigate to="/web3-sandbox" replace />} />
 
             {/* 6 Chuyên Mục Kinh Tế Xanh & Nông Nghiệp Đô Thị Độc Lập Cấp 1 */}
             <Route path="/vuon-uom-nhan-giong" element={<MonetizationCategoryPage categorySlug="vuon-uom-nhan-giong" />} />

@@ -93,6 +93,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini 2.5 đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
     $pageUrl = "{$baseUrl}/bac-si-cay-trong";
     $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
+} elseif ($route === 'web3-sandbox' || $route === 'web3' || $route === 'vuon-uom-web3') {
+    $pageTitle = 'Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số (100% Testnet) | Yêu Trồng Cây';
+    $cleanDesc = 'Thực hành Web3 an toàn 0đ tiền thật: trắc nghiệm chống lừa đảo, vòi Faucet 5 mạng Testnet, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, tra cứu SHA-256 không cần ví, mô phỏng Escrow 7 ngày và Agri-DeFi ReFi DAO.';
+    $pageUrl = "{$baseUrl}/web3-sandbox";
+    $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'trao-doi-cay' || $route === 'doi-cay') {
     $pageTitle = 'Trạm Trao Đổi Cây & Hạt Giống 3 Miền (An Toàn Sinh Học H8) | Yêu Trồng Cây';
     $cleanDesc = 'Sàn trao đổi cành giâm, cây con và hạt giống sạch 3 miền: bản đồ làm mờ vị trí H8, gợi ý khớp cặp đổi cây thông minh và cẩm nang cách ly 7 ngày.';

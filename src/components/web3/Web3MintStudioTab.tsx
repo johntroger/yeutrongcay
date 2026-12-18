@@ -77,6 +77,21 @@ export interface Web3MintStudioTabProps {
   ownedPassports: RegisteredPlantPassport[];
   handleOpenBurnModal: (passport: Web3TestnetPassport | RegisteredPlantPassport) => void;
   setRewardNotice: (notice: { points: number; title: string; desc: string } | null) => void;
+  onMintSuccess?: (params: {
+    mode: 'onchain' | 'signature';
+    plantNameVi: string;
+    plantNameEn: string;
+    txHash: string;
+    network: string;
+    tokenId: string;
+  }) => void;
+  onOwnedPassportMutated?: (params: {
+    type: 'upgrade' | 'transfer';
+    passport: RegisteredPlantPassport;
+    txHash: string;
+    detail: string;
+  }) => void;
+  onInspectExistingPassport?: (tokenId: string) => void;
 }
 
 export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
@@ -89,7 +104,10 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
   setReincarnationNotice,
   ownedPassports,
   handleOpenBurnModal,
-  setRewardNotice
+  setRewardNotice,
+  onMintSuccess,
+  onOwnedPassportMutated,
+  onInspectExistingPassport
 }) => {
   const [searchParams] = useSearchParams();
 
@@ -432,7 +450,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
           name: `${finalDisplayName} - Botanical Passport #${effectiveTokenId}`,
           description: `Chung chi Thuc Vat So & Ho Chieu Sinh Truong yeutrongcay.com cho cay ${finalDisplayName}. Lop tai san: ${selectedAssetClass}.`,
           image: plantImg,
-          external_url: `https://yeutrongcay.com/vuon-uom-web3?token=${effectiveTokenId}`,
+          external_url: `https://yeutrongcay.com/web3-sandbox?tab=verify&token=${effectiveTokenId}`,
           attributes: [
             { trait_type: 'Species', value: plantNameVi },
             { trait_type: 'Scientific Name', value: scientificName },
@@ -509,6 +527,14 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             ? `Your plant passport NFT is live on blockchain! Tx: ${realTxHash.slice(0, 10)}...`
             : `Hộ Chiếu Cây Trồng Số của bạn đã ghi nhận on-chain thành công! Tx: ${realTxHash.slice(0, 10)}...`
         });
+        onMintSuccess?.({
+          mode: 'onchain',
+          plantNameVi: finalDisplayName,
+          plantNameEn: finalDisplayNameEn,
+          txHash: realTxHash,
+          network: activeNetwork,
+          tokenId: effectiveTokenId
+        });
       } catch (err: unknown) {
         const e = err as { message?: string };
         setWalletError(e.message || (isEn ? 'On-chain NFT transaction rejected or failed' : 'Giao dịch đúc NFT trên blockchain bị từ chối hoặc thất bại'));
@@ -573,6 +599,14 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
         desc: isEn
           ? `You successfully signed with your real wallet to create a digital genetic plant passport on ${activeNetwork}!`
           : `Bạn đã dùng ví thật ký số mật mã học thành công cấp Hộ Chiếu Cây trên sổ cái ${activeNetwork}!`
+      });
+      onMintSuccess?.({
+        mode: 'signature',
+        plantNameVi: finalDisplayName,
+        plantNameEn: finalDisplayNameEn,
+        txHash: simulatedTx,
+        network: activeNetwork,
+        tokenId: effectiveTokenId
       });
     } catch (err: unknown) {
       const e = err as { message?: string };
@@ -730,13 +764,66 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
           </div>
 
           <div className="p-2.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-800 text-[10px] font-mono text-forest-600 dark:text-gray-400 space-y-1 shadow-xs">
-            <span className="text-forest-900 dark:text-gray-300 font-semibold block">Bằng chứng mật mã học (SHA-256):</span>
+            <span className="text-forest-900 dark:text-gray-300 font-semibold block">
+              {isEn ? 'Cryptographic Proof (SHA-256):' : 'Bằng chứng mật mã học (SHA-256):'}
+            </span>
             <span className="text-emerald-700 dark:text-emerald-300 truncate block">
               {plantSource === 'custom' && customImageSha
                 ? `sha256:${customImageSha.slice(0, 24)}...stage${evolutionStage}`
                 : `sha256:${SAMPLE_MINT_PLANTS[selectedPlantIndex].id}...stage${evolutionStage}`}
             </span>
           </div>
+
+          {/* Live Pre-Mint Exclusivity Check */}
+          {(() => {
+            const chosenSample = SAMPLE_MINT_PLANTS[selectedPlantIndex];
+            const previewName =
+              plantSource === 'custom' ? customPlantName.trim() || 'Mẫu thực vật cá nhân' : chosenSample.name_vi;
+            const previewSci =
+              plantSource === 'custom' ? customScientific.trim() : chosenSample.scientific;
+            const previewCheck = plantPassportRegistryService.checkPlantExclusivity({
+              plantName: previewName,
+              scientificName: previewSci,
+              sha256: plantSource === 'custom' ? customImageSha || undefined : undefined,
+              walletAddress: wallet?.address,
+              nftClass: selectedAssetClass,
+              forestSlug: selectedArticleSlug || undefined,
+              totalAreaM2: forestSpec?.total_area_m2 || 1000000
+            });
+
+            if (previewCheck.isAllowed) {
+              return (
+                <div className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-[11px] text-emerald-800 dark:text-emerald-300 flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
+                  <span>
+                    {isEn
+                      ? 'Available to Mint — Unique in Registry!'
+                      : 'Sẵn sàng đúc — Đủ điều kiện Độc Bản!'}
+                  </span>
+                </div>
+              );
+            }
+
+            return (
+              <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-800 text-[11px] text-amber-900 dark:text-amber-200 space-y-1.5">
+                <p className="font-bold">
+                  {isEn ? 'Exclusivity Lock Active:' : 'Đã Có Chủ Sở Hữu Độc Bản:'}
+                </p>
+                <p className="leading-snug opacity-90">{previewCheck.reason}</p>
+                {previewCheck.existingPassport && onInspectExistingPassport && (
+                  <button
+                    type="button"
+                    onClick={() => onInspectExistingPassport(previewCheck.existingPassport!.token_id)}
+                    className="text-emerald-700 dark:text-emerald-300 font-bold hover:underline cursor-pointer"
+                  >
+                    {isEn
+                      ? `Inspect Token #${previewCheck.existingPassport.token_id} →`
+                      : `Xem Token #${previewCheck.existingPassport.token_id} trong Tra Cứu →`}
+                  </button>
+                )}
+              </div>
+            );
+          })()}
         </div>
 
         {/* Form Lựa Chọn & Nút Ký Ví Thật (md:col-span-7) */}
@@ -1192,55 +1279,42 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                     </div>
                   )}
                   
-                  {mintedPassport.network.includes('Sepolia') && !mintedPassport.network.includes('Base') ? (
-                    <div className="flex flex-wrap items-center gap-4">
+                  <div className="flex flex-wrap items-center gap-4">
+                    <a
+                      href={web3WalletService.getExplorerTxUrlByNetwork(
+                        mintedPassport.transaction_hash,
+                        mintedPassport.network
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-amber-700 dark:text-amber-300 hover:underline flex items-center gap-1 font-semibold"
+                    >
+                      <span>
+                        {isEn
+                          ? `View Tx on ${mintedPassport.network} Explorer`
+                          : `Xem giao dịch trên ${mintedPassport.network} Explorer`}
+                      </span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+
+                    {mintedPassport.contract_address && (
                       <a
-                        href={`https://sepolia.etherscan.io/tx/${mintedPassport.transaction_hash}`}
+                        href={web3WalletService.getBlockscoutTokenUrl(
+                          mintedPassport.contract_address,
+                          mintedPassport.token_id,
+                          mintedPassport.network
+                        )}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-amber-700 dark:text-amber-300 hover:underline flex items-center gap-1 font-semibold"
+                        className="text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1 font-semibold"
                       >
-                        <span>Xem giao dịch trên Sepolia Etherscan</span>
+                        <span>
+                          {isEn ? 'View NFT Metadata on Explorer' : 'Xem hình ảnh & Metadata NFT'}
+                        </span>
                         <ExternalLink className="w-3 h-3" />
                       </a>
-
-                      {mintedPassport.contract_address && (
-                        <a
-                          href={`https://eth-sepolia.blockscout.com/token/${mintedPassport.contract_address}/instance/${mintedPassport.token_id.replace('#', '')}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1 font-semibold"
-                        >
-                          <span>Xem hình ảnh & Metadata NFT trên Blockscout</span>
-                          <ExternalLink className="w-3 h-3" />
-                        </a>
-                      )}
-                    </div>
-                  ) : (
-                    <div className="flex flex-wrap items-center gap-4">
-                      <a
-                        href={`https://sepolia.basescan.org/tx/${mintedPassport.transaction_hash}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-amber-700 dark:text-amber-300 hover:underline flex items-center gap-1 font-semibold"
-                      >
-                        <span>Xem giao dịch trên BaseScan Sepolia</span>
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
-
-                      {mintedPassport.contract_address && (
-                        <a
-                          href={`https://base-sepolia.blockscout.com/token/${mintedPassport.contract_address}/instance/${mintedPassport.token_id.replace('#', '')}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1 font-semibold"
-                        >
-                          <span>Xem hình ảnh & Metadata NFT trên Blockscout</span>
-                          <ExternalLink className="w-3 h-3" />
-                        </a>
-                      )}
-                    </div>
-                  )}
+                    )}
+                  </div>
                 </div>
 
                 {/* Nút Đốt Bỏ & Tái Sinh */}
@@ -1272,6 +1346,8 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
         wallet={wallet}
         ownedPassports={ownedPassports}
         handleOpenBurnModal={handleOpenBurnModal}
+        onPassportMutated={onOwnedPassportMutated}
+        onWalletError={setWalletError}
       />
     </div>
   );

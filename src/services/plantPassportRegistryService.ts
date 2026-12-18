@@ -1305,6 +1305,69 @@ export const plantPassportRegistryService = {
   },
 
   /**
+   * NÂNG CẤP GIAI ĐOẠN SINH TRƯỞNG DYNAMIC NFT (Stage 1 -> 2 -> 3)
+   * Xác thực chặt chẽ chỉ chủ sở hữu hiện tại (owner_address) mới có quyền cập nhật cột mốc.
+   */
+  upgradePassportStage(params: {
+    tokenId: string;
+    callerWalletAddress: string;
+    newStage: 1 | 2 | 3;
+    newSha256?: string;
+    newImageUrl?: string;
+    txHash?: string;
+  }): {
+    success: boolean;
+    updatedPassport?: RegisteredPlantPassport;
+    message: string;
+  } {
+    const all = this.getAllRegistrations();
+    const cleanTokenId = params.tokenId.replace('#', '').trim();
+    const caller = params.callerWalletAddress.toLowerCase().trim();
+
+    const targetIndex = all.findIndex(
+      (p) =>
+        (p.token_id === cleanTokenId || p.token_id === `#${cleanTokenId}` || p.id === cleanTokenId) &&
+        p.status === 'ACTIVE_ORIGINAL'
+    );
+
+    if (targetIndex === -1) {
+      return {
+        success: false,
+        message: `Không tìm thấy Hộ Chiếu Độc Bản còn hiệu lực với Token ID #${cleanTokenId}`
+      };
+    }
+
+    const passport = all[targetIndex];
+    const currentOwner = (passport.owner_address || passport.creator_wallet).toLowerCase().trim();
+    if (!caller || currentOwner !== caller) {
+      return {
+        success: false,
+        message: `Bảo mật vi phạm: Chỉ ví chủ sở hữu (${currentOwner.slice(0, 6)}...${currentOwner.slice(-4)}) mới được phép nâng cấp giai đoạn sinh trưởng!`
+      };
+    }
+
+    const updatedRecord: RegisteredPlantPassport = {
+      ...passport,
+      evolution_stage: params.newStage,
+      image_sha256: params.newSha256?.trim() || passport.image_sha256,
+      image_url: params.newImageUrl?.trim() || passport.image_url,
+      transaction_hash: params.txHash?.trim() || passport.transaction_hash
+    };
+
+    all[targetIndex] = updatedRecord;
+    localStorage.setItem(REGISTRY_STORAGE_KEY, JSON.stringify(all));
+
+    this.uploadToCloud(updatedRecord).catch(() => {});
+    window.dispatchEvent(new CustomEvent('ytc_passport_registry_updated', { detail: updatedRecord }));
+
+    return {
+      success: true,
+      updatedPassport: updatedRecord,
+      message: `Đã nâng cấp thành công Hộ Chiếu #${cleanTokenId} lên Giai đoạn ${params.newStage}/3!`
+    };
+  },
+
+  /**
    * LẤY DANH SÁCH HỘ CHIẾU ĐỘC BẢN HỢP LỆ CỦA NGƯỜI DÙNG ĐỂ HIỂN THỊ GALLERY
    * BỘ LỌC NGHIÊM NGẶT:
    * - Ai đăng nhập (email/username/id) thì chỉ hiển thị NFT thuộc sở hữu của người đó.

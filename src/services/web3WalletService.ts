@@ -5,7 +5,10 @@
  * Môi trường: 100% Testnet (Base Sepolia / Polygon Amoy) - Học tập & trải nghiệm 0đ tiền thật
  */
 
-import { encodeFunctionData } from 'viem';
+async function loadEncodeFunctionData() {
+  const { encodeFunctionData } = await import('viem');
+  return encodeFunctionData;
+}
 import { PLANT_PASSPORT_ABI, CONTRACT_ADDRESSES } from '../contracts/PlantPassportABI.ts';
 import { AGRI_DEFI_ABI, AGRI_DEFI_CONTRACT_ADDRESSES } from '../contracts/AgriDeFiABI.ts';
 
@@ -460,6 +463,7 @@ export const web3WalletService = {
 
     try {
       // 1. Mã hóa dữ liệu gọi hàm mintPassport theo chuẩn ABI
+      const encodeFunctionData = await loadEncodeFunctionData();
       const callData = encodeFunctionData({
         abi: PLANT_PASSPORT_ABI,
         functionName: 'mintPassport',
@@ -507,6 +511,7 @@ export const web3WalletService = {
     error?: string;
   }> {
     const targetContract = params.contractAddress || this.getContractAddressForChain(params.chainId || null);
+    const encodeFunctionData = await loadEncodeFunctionData();
     const callData = encodeFunctionData({
       abi: PLANT_PASSPORT_ABI,
       functionName: 'ownerOf',
@@ -609,6 +614,7 @@ export const web3WalletService = {
 
     try {
       // 1. Mã hóa gọi hàm burn(uint256) chuẩn ERC-721 Burnable
+      const encodeFunctionData = await loadEncodeFunctionData();
       const callData = encodeFunctionData({
         abi: PLANT_PASSPORT_ABI,
         functionName: 'burn',
@@ -653,6 +659,7 @@ export const web3WalletService = {
     }
 
     const targetContract = params.contractAddress || this.getContractAddressForChain(params.chainId || null);
+    const encodeFunctionData = await loadEncodeFunctionData();
 
     const callData = encodeFunctionData({
       abi: PLANT_PASSPORT_ABI,
@@ -679,6 +686,51 @@ export const web3WalletService = {
         throw new Error('Bạn đã hủy phê duyệt giao dịch chuyển nhượng trên ví.');
       }
       throw new Error(e.message || 'Lỗi khi gửi giao dịch chuyển nhượng lên blockchain.');
+    }
+  },
+
+  /**
+   * Nâng cấp giai đoạn sinh trưởng Dynamic NFT (recordGrowthMilestone) ON-CHAIN THẬT
+   */
+  async recordGrowthMilestoneOnChain(params: {
+    tokenId: number;
+    newStage: 1 | 2 | 3;
+    newSha256Proof: string;
+    newUri: string;
+    userAddress: `0x${string}`;
+    contractAddress?: `0x${string}`;
+    chainId?: string;
+  }): Promise<string> {
+    if (!window.ethereum) {
+      throw new Error('Không phát hiện tiện ích ví Web3 để cập nhật cột mốc sinh trưởng on-chain.');
+    }
+
+    const targetContract = params.contractAddress || this.getContractAddressForChain(params.chainId || null);
+    const encodeFunctionData = await loadEncodeFunctionData();
+    const callData = encodeFunctionData({
+      abi: PLANT_PASSPORT_ABI,
+      functionName: 'recordGrowthMilestone',
+      args: [BigInt(params.tokenId), params.newStage, params.newSha256Proof, params.newUri]
+    });
+
+    try {
+      const txHash = (await window.ethereum.request({
+        method: 'eth_sendTransaction',
+        params: [
+          {
+            from: params.userAddress,
+            to: targetContract,
+            data: callData
+          }
+        ]
+      })) as string;
+      return txHash;
+    } catch (err: unknown) {
+      const e = err as { code?: number; message?: string };
+      if (e.code === 4001) {
+        throw new Error('Bạn đã hủy phê duyệt giao dịch nâng cấp giai đoạn sinh trưởng trên ví.');
+      }
+      throw new Error(e.message || 'Lỗi khi gửi giao dịch nâng cấp Dynamic NFT lên blockchain.');
     }
   },
 
@@ -719,22 +771,71 @@ export const web3WalletService = {
    * Lấy URL xem giao dịch trên Block Explorer tương ứng với mạng
    */
   getExplorerTxUrl(txHash: string, chainId: string | null): string {
+    return this.getExplorerTxUrlByNetwork(txHash, chainId);
+  },
+
+  /**
+   * Chuẩn hóa tra cứu Block Explorer Tx URL theo cả Chain ID (hex/decimal) hoặc Tên Mạng
+   */
+  getExplorerTxUrlByNetwork(txHash: string, chainIdOrNetwork: string | null): string {
     if (!txHash) return '#';
-    const hex = chainId?.toLowerCase();
-    if (hex === BASE_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || hex === '84532') {
+    const raw = (chainIdOrNetwork || '').toLowerCase();
+    if (raw === BASE_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || raw === '84532' || raw.includes('base')) {
       return `https://sepolia.basescan.org/tx/${txHash}`;
     }
-    if (hex === BSC_TESTNET_CHAIN_ID_HEX.toLowerCase() || hex === '97') {
+    if (raw === BSC_TESTNET_CHAIN_ID_HEX.toLowerCase() || raw === '97' || raw.includes('bnb') || raw.includes('bsc')) {
       return `https://testnet.bscscan.com/tx/${txHash}`;
     }
-    if (hex === POLYGON_AMOY_CHAIN_ID_HEX.toLowerCase() || hex === '80002') {
+    if (raw === POLYGON_AMOY_CHAIN_ID_HEX.toLowerCase() || raw === '80002' || raw.includes('polygon') || raw.includes('amoy')) {
       return `https://amoy.polygonscan.com/tx/${txHash}`;
     }
-    if (hex === ARBITRUM_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || hex === '421614') {
+    if (raw === ARBITRUM_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || raw === '421614' || raw.includes('arbitrum')) {
       return `https://sepolia.arbiscan.io/tx/${txHash}`;
     }
-    // Mặc định Ethereum Sepolia
     return `https://sepolia.etherscan.io/tx/${txHash}`;
+  },
+
+  /**
+   * Lấy URL xem địa chỉ ví hoặc Smart Contract trên Block Explorer tương ứng
+   */
+  getExplorerAddressUrl(address: string, chainIdOrNetwork: string | null): string {
+    if (!address) return '#';
+    const raw = (chainIdOrNetwork || '').toLowerCase();
+    if (raw === BASE_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || raw === '84532' || raw.includes('base')) {
+      return `https://sepolia.basescan.org/address/${address}`;
+    }
+    if (raw === BSC_TESTNET_CHAIN_ID_HEX.toLowerCase() || raw === '97' || raw.includes('bnb') || raw.includes('bsc')) {
+      return `https://testnet.bscscan.com/address/${address}`;
+    }
+    if (raw === POLYGON_AMOY_CHAIN_ID_HEX.toLowerCase() || raw === '80002' || raw.includes('polygon') || raw.includes('amoy')) {
+      return `https://amoy.polygonscan.com/address/${address}`;
+    }
+    if (raw === ARBITRUM_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || raw === '421614' || raw.includes('arbitrum')) {
+      return `https://sepolia.arbiscan.io/address/${address}`;
+    }
+    return `https://sepolia.etherscan.io/address/${address}`;
+  },
+
+  /**
+   * Lấy URL xem chi tiết hình ảnh & metadata NFT trên Blockscout / Explorer cho 5 mạng Testnet
+   */
+  getBlockscoutTokenUrl(contractAddress: string, tokenId: string, chainIdOrNetwork: string | null): string {
+    if (!contractAddress) return '#';
+    const cleanId = String(tokenId || '').replace('#', '').trim();
+    const raw = (chainIdOrNetwork || '').toLowerCase();
+    if (raw === BASE_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || raw === '84532' || raw.includes('base')) {
+      return `https://base-sepolia.blockscout.com/token/${contractAddress}/instance/${cleanId}`;
+    }
+    if (raw === ARBITRUM_SEPOLIA_CHAIN_ID_HEX.toLowerCase() || raw === '421614' || raw.includes('arbitrum')) {
+      return `https://arbitrum-sepolia.blockscout.com/token/${contractAddress}/instance/${cleanId}`;
+    }
+    if (raw === POLYGON_AMOY_CHAIN_ID_HEX.toLowerCase() || raw === '80002' || raw.includes('polygon') || raw.includes('amoy')) {
+      return `https://amoy.polygonscan.com/token/${contractAddress}?a=${cleanId}`;
+    }
+    if (raw === BSC_TESTNET_CHAIN_ID_HEX.toLowerCase() || raw === '97' || raw.includes('bnb') || raw.includes('bsc')) {
+      return `https://testnet.bscscan.com/token/${contractAddress}?a=${cleanId}`;
+    }
+    return `https://eth-sepolia.blockscout.com/token/${contractAddress}/instance/${cleanId}`;
   },
 
   /**
@@ -765,6 +866,7 @@ export const web3WalletService = {
       throw new Error('Không phát hiện tiện ích ví Web3 để thực hiện giao dịch Staking on-chain.');
     }
     const contract = this.getAgriDeFiContractAddress(chainId);
+    const encodeFunctionData = await loadEncodeFunctionData();
     const callData = encodeFunctionData({
       abi: AGRI_DEFI_ABI,
       functionName: 'stakeSeeds',
@@ -800,6 +902,7 @@ export const web3WalletService = {
       throw new Error('Không phát hiện tiện ích ví Web3 để thực hiện giao dịch rút hạt giống on-chain.');
     }
     const contract = this.getAgriDeFiContractAddress(chainId);
+    const encodeFunctionData = await loadEncodeFunctionData();
     const callData = encodeFunctionData({
       abi: AGRI_DEFI_ABI,
       functionName: 'unstakeSeeds',
@@ -835,6 +938,7 @@ export const web3WalletService = {
       throw new Error('Không phát hiện tiện ích ví Web3 để thực hiện giao dịch thu hoạch on-chain.');
     }
     const contract = this.getAgriDeFiContractAddress(chainId);
+    const encodeFunctionData = await loadEncodeFunctionData();
     const callData = encodeFunctionData({
       abi: AGRI_DEFI_ABI,
       functionName: 'claimBioFertilizer',
@@ -875,6 +979,7 @@ export const web3WalletService = {
       throw new Error('Không phát hiện tiện ích ví Web3 để thực hiện giao dịch ReFi Carbon on-chain.');
     }
     const contract = this.getAgriDeFiContractAddress(params.chainId);
+    const encodeFunctionData = await loadEncodeFunctionData();
     const callData = encodeFunctionData({
       abi: AGRI_DEFI_ABI,
       functionName: 'offsetCarbonWithForest',
@@ -915,6 +1020,7 @@ export const web3WalletService = {
       throw new Error('Không phát hiện tiện ích ví Web3 để thực hiện biểu quyết DAO on-chain.');
     }
     const contract = this.getAgriDeFiContractAddress(params.chainId);
+    const encodeFunctionData = await loadEncodeFunctionData();
     const callData = encodeFunctionData({
       abi: AGRI_DEFI_ABI,
       functionName: 'castVote',

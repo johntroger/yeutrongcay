@@ -129,8 +129,8 @@ $staticPages = [
     ],
     [
         'loc'        => $baseUrl . '/web3-sandbox',
-        'changefreq' => 'monthly',
-        'priority'   => '0.5',
+        'changefreq' => 'weekly',
+        'priority'   => '0.7',
         'lastmod'    => $today,
     ],
 ];
