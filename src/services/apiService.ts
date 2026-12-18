@@ -17,6 +17,8 @@ import {
   PlantDiaryEntry,
   GardenCareItemType
 } from '../types/index.ts';
+import type { SwapRequest, SwapRequestStatus } from '../features/swap/types.ts';
+import { normalizeSwapImage } from '../engines/swap/swapEngine.ts';
 import { evaluateLazyPlantDecay } from './gardenGameService.ts';
 import { SEED_PLANTS } from '../data/plants.ts';
 import { INITIAL_CLINIC_QUESTIONS } from '../data/clinicCases.ts';
@@ -510,8 +512,15 @@ export async function getSwapOffers(
     if (res.ok) {
       const json = await res.json();
       if (json.success && Array.isArray(json.data) && json.data.length > 0) {
-        // Hợp nhất tin mới nhất từ MySQL với SEED_SWAP_OFFERS
-        const liveOffers: SwapOffer[] = json.data;
+        const liveOffers: SwapOffer[] = json.data.map((o: SwapOffer) => ({
+          ...o,
+          image_url: normalizeSwapImage(o.image_url),
+          quantity_total: o.quantity_total ?? 1,
+          quantity_available: o.quantity_available ?? 1,
+          interest_count: o.interest_count ?? 0,
+          delivery_method: o.delivery_method || 'meetup',
+          fulfillment_status: o.fulfillment_status || ((o.quantity_available ?? 1) > 0 ? 'open' : 'fulfilled'),
+        }));
         const liveIds = new Set(liveOffers.map((o) => o.id));
         const filteredSeeds = SEED_SWAP_OFFERS.filter((s) => !liveIds.has(s.id));
 
@@ -522,7 +531,6 @@ export async function getSwapOffers(
     console.warn('API swap.php unreachable, using local fallback:', err);
   }
 
-  // Fallback cục bộ
   let fallback = SEED_SWAP_OFFERS;
   if (region && region !== 'all') {
     fallback = fallback.filter((item) => item.region_zone === region);
@@ -546,16 +554,19 @@ export async function getSwapOffers(
 /**
  * Đăng tin trao đổi / tặng giống cây mới lên MySQL
  */
-export async function submitSwapOffer(payload: Partial<SwapOffer>): Promise<{
+export async function submitSwapOffer(
+  payload: Partial<SwapOffer> & { owner_token?: string }
+): Promise<{
   success: boolean;
   message?: string;
+  moderation_warning?: string | null;
   data?: SwapOffer;
 }> {
   try {
     const res = await fetch(`${API_BASE}/swap.php`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
+      body: JSON.stringify({ action: 'create', ...payload }),
     });
 
     const json = await res.json();
@@ -563,7 +574,10 @@ export async function submitSwapOffer(payload: Partial<SwapOffer>): Promise<{
       return {
         success: true,
         message: json.message,
-        data: json.data,
+        moderation_warning: json.moderation_warning ?? null,
+        data: json.data
+          ? { ...json.data, image_url: normalizeSwapImage(json.data.image_url) }
+          : undefined,
       };
     } else {
       return {
@@ -575,8 +589,139 @@ export async function submitSwapOffer(payload: Partial<SwapOffer>): Promise<{
     console.error('Error submitting swap offer to MySQL:', err);
     return {
       success: false,
-      message: 'Không thể kết nối đến máy chủ. Vui lòng thử lại.',
+      message: 'Không thể kết nối đến máy chủ. Đang lưu cục bộ.',
     };
+  }
+}
+
+export async function updateSwapOffer(
+  payload: Partial<SwapOffer> & { id: string; user_id?: string; owner_token?: string }
+): Promise<{ success: boolean; message?: string; data?: SwapOffer }> {
+  try {
+    const res = await fetch(`${API_BASE}/swap.php`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'update_offer', ...payload }),
+    });
+    const json = await res.json();
+    if (res.ok && json.success) {
+      return {
+        success: true,
+        message: json.message,
+        data: json.data
+          ? { ...json.data, image_url: normalizeSwapImage(json.data.image_url) }
+          : undefined,
+      };
+    }
+    return { success: false, message: json.message || 'Không thể cập nhật tin đăng.' };
+  } catch (err) {
+    console.warn('updateSwapOffer offline fallback:', err);
+    return { success: false, message: 'Offline mode' };
+  }
+}
+
+export async function deleteSwapOffer(
+  id: string,
+  userId?: string,
+  ownerToken?: string
+): Promise<{ success: boolean; message?: string }> {
+  try {
+    const res = await fetch(`${API_BASE}/swap.php`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        action: 'delete_offer',
+        id,
+        user_id: userId,
+        owner_token: ownerToken,
+      }),
+    });
+    const json = await res.json();
+    return { success: Boolean(res.ok && json.success), message: json.message };
+  } catch (err) {
+    console.warn('deleteSwapOffer offline fallback:', err);
+    return { success: false, message: 'Offline mode' };
+  }
+}
+
+export async function submitSwapRequest(payload: {
+  offer_id: string;
+  offer_plant_name: string;
+  offer_owner_id?: string;
+  offer_owner_name: string;
+  offer_contact_note?: string;
+  requester_id: string;
+  requester_name: string;
+  requester_contact: string;
+  offered_in_return?: string;
+  quantity_requested: number;
+  delivery_choice: 'meetup' | 'postal_ship';
+  message: string;
+}): Promise<{ success: boolean; message?: string; data?: SwapRequest }> {
+  try {
+    const res = await fetch(`${API_BASE}/swap.php`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'request_swap', ...payload }),
+    });
+    const json = await res.json();
+    if (res.ok && json.success) {
+      return { success: true, message: json.message, data: json.data };
+    }
+    return { success: false, message: json.message || 'Không thể gửi yêu cầu trao đổi.' };
+  } catch (err) {
+    console.warn('submitSwapRequest offline fallback:', err);
+    return { success: false, message: 'Offline mode' };
+  }
+}
+
+export async function getSwapRequests(
+  userId: string
+): Promise<{ requests: SwapRequest[]; isLive: boolean }> {
+  try {
+    if (!userId) return { requests: [], isLive: false };
+    const res = await fetch(
+      `${API_BASE}/swap.php?action=requests&user_id=${encodeURIComponent(userId)}`,
+      { headers: { Accept: 'application/json' } }
+    );
+    if (res.ok) {
+      const json = await res.json();
+      if (json.success && Array.isArray(json.data)) {
+        return { requests: json.data, isLive: json.database === 'connected' };
+      }
+    }
+  } catch (err) {
+    console.warn('getSwapRequests unreachable:', err);
+  }
+  return { requests: [], isLive: false };
+}
+
+export async function updateSwapRequestStatus(payload: {
+  request_id: string;
+  status: SwapRequestStatus;
+  actor_user_id: string;
+  owner_token?: string;
+}): Promise<{ success: boolean; message?: string; updated_offer?: SwapOffer }> {
+  try {
+    const res = await fetch(`${API_BASE}/swap.php`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'update_request_status', ...payload }),
+    });
+    const json = await res.json();
+    if (res.ok && json.success) {
+      return {
+        success: true,
+        message: json.message,
+        updated_offer: json.updated_offer
+          ? { ...json.updated_offer, image_url: normalizeSwapImage(json.updated_offer.image_url) }
+          : undefined,
+      };
+    }
+    return { success: false, message: json.message || 'Không thể cập nhật trạng thái.' };
+  } catch (err) {
+    console.warn('updateSwapRequestStatus offline fallback:', err);
+    return { success: false, message: 'Offline mode' };
   }
 }
 

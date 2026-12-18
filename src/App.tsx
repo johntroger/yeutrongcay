@@ -451,7 +451,7 @@ export default function App() {
             {/* Các Tính Năng Chuyên Sâu Độc Lập - Giải Phóng Cho Trang Chủ */}
             <Route path="/vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
             <Route path="/khu-vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
-            <Route path="/trao-doi-cay" element={<SwapPage />} />
+            <Route path="/trao-doi-cay" element={<SwapPage currentUser={currentUser} />} />
             <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} />} />
             <Route path="/kiem-tien-tu-vuon" element={<MonetizationPage />} />
             <Route path="/bds-da-dung" element={<MultiUseEstatePage />} />

@@ -88,6 +88,42 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini 2.5 đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
     $pageUrl = "{$baseUrl}/bac-si-cay-trong";
     $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
+} elseif ($route === 'trao-doi-cay' || $route === 'doi-cay') {
+    $pageTitle = 'Trạm Trao Đổi Cây & Hạt Giống 3 Miền (An Toàn Sinh Học H8) | Yêu Trồng Cây';
+    $cleanDesc = 'Sàn trao đổi cành giâm, cây con và hạt giống sạch 3 miền: bản đồ làm mờ vị trí H8, gợi ý khớp cặp đổi cây thông minh và cẩm nang cách ly 7 ngày.';
+    $pageUrl = "{$baseUrl}/trao-doi-cay";
+    $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
+
+    $offerParam = isset($_GET['offer']) ? preg_replace('/[^a-zA-Z0-9\-_]/', '', trim($_GET['offer'])) : '';
+    if (!empty($offerParam) && file_exists($dbFile)) {
+        require_once $dbFile;
+        if (function_exists('getDbConnection')) {
+            $pdoSwap = getDbConnection();
+            if ($pdoSwap) {
+                try {
+                    $stmtSwap = $pdoSwap->prepare("SELECT id, plant_name, location_name, description, image_url FROM swap_offers WHERE id = :id AND status = 'visible' LIMIT 1");
+                    $stmtSwap->execute([':id' => $offerParam]);
+                    $swapRow = $stmtSwap->fetch();
+                    if ($swapRow) {
+                        $sName = htmlspecialchars($swapRow['plant_name'] ?? 'Giống cây cộng đồng', ENT_QUOTES, 'UTF-8');
+                        $sLoc = htmlspecialchars($swapRow['location_name'] ?? '', ENT_QUOTES, 'UTF-8');
+                        $sDesc = htmlspecialchars(mb_substr(strip_tags($swapRow['description'] ?? $cleanDesc), 0, 220, 'UTF-8'), ENT_QUOTES, 'UTF-8');
+                        $pageTitle = "{$sName} ({$sLoc}) - Trạm Trao Đổi Cây | Yêu Trồng Cây";
+                        $cleanDesc = $sDesc;
+                        $pageUrl = "{$baseUrl}/trao-doi-cay?offer=" . urlencode($offerParam);
+                        $rawImg = trim((string)($swapRow['image_url'] ?? ''));
+                        if ($rawImg !== '' && strpos($rawImg, 'photo-1544005313-94ddf0286df2') === false) {
+                            $ogImageUrl = preg_match('#^https?://#i', $rawImg)
+                                ? htmlspecialchars($rawImg, ENT_QUOTES, 'UTF-8')
+                                : htmlspecialchars($baseUrl . '/' . ltrim($rawImg, '/'), ENT_QUOTES, 'UTF-8');
+                        } else {
+                            $ogImageUrl = "{$baseUrl}/logo.jpg";
+                        }
+                    }
+                } catch (\Throwable $e) {}
+            }
+        }
+    }
 } elseif ($monetizationItem) {
     $pageTitle = htmlspecialchars($monetizationItem['title'] ?? 'Yêu Trồng Cây', ENT_QUOTES, 'UTF-8');
     $cleanDesc = htmlspecialchars($monetizationItem['description'] ?? '', ENT_QUOTES, 'UTF-8');

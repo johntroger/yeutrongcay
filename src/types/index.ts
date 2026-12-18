@@ -318,6 +318,19 @@ export interface SwapOffer {
   status: ContentStatus;                      // Tuân thủ H5
   created_at: string;
   contact_note?: string;
+  // Extended marketplace & matching fields
+  plant_category?: 'herb' | 'vegetable' | 'fruit' | 'ornamental' | 'seed' | 'rare';
+  item_format?: 'cutting' | 'seedling' | 'seed' | 'bulb' | 'potted';
+  delivery_method?: 'meetup' | 'postal_ship' | 'both';
+  quantity_total?: number;
+  quantity_available?: number;
+  wanted_in_return?: string;
+  linked_plant_slug?: string;
+  linked_plant_category?: PlantCategory;
+  care_difficulty?: 'easy' | 'medium' | 'hard';
+  fulfillment_status?: 'open' | 'reserved' | 'fulfilled';
+  interest_count?: number;
+  province_name?: string;
 }
 
 // ==========================================
