@@ -10705,6 +10705,447 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Solanine",
           "FDA USDA WHO"
       ]
+  },
+  // === ENDEMIC BATCH 2 (endemic-28..37) ===
+  "endemic-28": {
+      "common_name": "Hoa Binh Karst Cycad (Cycas hoabinhensis)",
+      "aliases": [
+          "Hoa Binh cycad",
+          "Northern Vietnam karst cycad"
+      ],
+      "description": "A dwarf karst cycad 100% endemic to northern Vietnam limestone hills (Hoa Binh, Ha Nam, Ninh Binh, Hanoi), growing in shaded limestone crevices at 50–300 m elevation. Assessed as Endangered (EN) on the IUCN Red List due to ornamental poaching and habitat loss.",
+      "quick_answer": "Cycas hoabinhensis is a dwarf cycad strictly endemic to northern Vietnam karst forests (50–300 m elevation), with short trunks (10–40 cm) and glossy pinnate fronds (50–120 cm). Listed as IUCN Endangered (EN), Vietnam Decree 84 Group IIA, and CITES Appendix II.",
+      "growth_time": "Slow-growing perennial living decades on limestone cliffs",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize the dwarf karst habit",
+              "instruction": "Trunks rarely exceed 40 cm, anchoring into shaded limestone fissures with soft, glossy dark-green pinnate leaves."
+          },
+          {
+              "step": 2,
+              "title": "Refuse wild-collected cycads",
+              "instruction": "All Cycas species are regulated under Vietnam Decree 84/2021 Group IIA and CITES Appendix II; never purchase wild-dug plants."
+          },
+          {
+              "step": 3,
+              "title": "Licensed ex-situ conservation care",
+              "instruction": "In permitted botanical gardens, provide fast-draining limestone grit media, 40–60% filtered shade, and moderate watering."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Cycas hoabinhensis differ from Ha Long cycad (C. tropophylla)?",
+              "answer": "C. hoabinhensis inhabits inland karst hills of Hoa Binh, Ha Nam, and Ninh Binh with a shorter trunk and softer leaflets, whereas C. tropophylla occurs on coastal limestone islands of Ha Long and Cat Ba."
+          },
+          {
+              "question": "Is wild collection allowed for bonsai?",
+              "answer": "No. It is IUCN Endangered and protected under Group IIA (Decree 84/2021); wild collection is strictly illegal."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Karst cycad",
+          "Hoa Binh",
+          "IUCN EN",
+          "CITES II"
+      ]
+  },
+  "endemic-29": {
+      "common_name": "Con Dao Island Cycad (Cycas condaoensis)",
+      "aliases": [
+          "Con Dao cycad",
+          "Con Son island cycad"
+      ],
+      "description": "An arborescent coastal cycad 100% endemic to the Con Dao archipelago (Con Dao National Park, southern Vietnam), adapted to salt-laden sea breezes and sandy granite hillslopes. Described by K.D. Hill & S.L. Yang in 2004 and safeguarded within Con Dao National Park.",
+      "quick_answer": "Cycas condaoensis is a coastal cycad strictly endemic to the Con Dao islands (10–250 m elevation), forming 1.5–2.5 m trunks tolerant of salt wind and drought. Protected inside Con Dao National Park (IUCN LC), it remains under Decree 84 Group IIA and CITES Appendix II.",
+      "growth_time": "Slow-growing arborescent cycad reaching 1.5–2.5 m",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Observe responsibly on eco-trails",
+              "instruction": "View wild specimens along designated trails in Con Dao National Park without disturbing fronds or cones."
+          },
+          {
+              "step": 2,
+              "title": "Respect CITES and Decree 84 protections",
+              "instruction": "All Cycas species fall under Group IIA (Decree 84/2021) and CITES Appendix II; never collect wild seeds or offsets."
+          },
+          {
+              "step": 3,
+              "title": "Support island wildfire prevention",
+              "instruction": "Protecting coastal forest buffers against dry-season fires is vital to sustaining this island endemic."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Cycas condaoensis listed as Least Concern despite its small island range?",
+              "answer": "Most of its population lies securely within Con Dao National Park with stable mature stands."
+          },
+          {
+              "question": "How does it differ from Cycas elongata?",
+              "answer": "C. condaoensis is an island endemic of Con Dao with distinct megasporophyll morphology, whereas C. elongata grows on mainland south-central coastal hills."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Con Dao",
+          "Island cycad",
+          "IUCN LC",
+          "CITES II"
+      ]
+  },
+  "endemic-30": {
+      "common_name": "Swollen-Stem Cycad (Cycas pachypoda)",
+      "aliases": [
+          "Swollen-base cycad",
+          "Binh Thuan cycad"
+      ],
+      "description": "One of the most threatened cycads on Earth (IUCN Critically Endangered — CR), 100% endemic to arid coastal granite scrubland of Binh Thuan and Ninh Thuan provinces in Vietnam. Uniquely characterized by a strongly swollen, bulbous stem base (pachypoda) evolved to store water through prolonged drought.",
+      "quick_answer": "Cycas pachypoda is strictly endemic to dry coastal granite hills of Binh Thuan and Ninh Thuan (20–150 m elevation), distinguished by a bulbous water-storing stem base and stiff bluish-green fronds. Listed as IUCN Critically Endangered (CR), Decree 84 Group IIA, and CITES Appendix II.",
+      "growth_time": "Extremely slow-growing arid-zone perennial",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize the bulbous pachycaul base",
+              "instruction": "Its epithet pachypoda refers to the distinctly swollen woody trunk base adapted to survive severe coastal drought."
+          },
+          {
+              "step": 2,
+              "title": "Strict protection for wild stands (IUCN CR)",
+              "instruction": "With very few mature individuals left in the wild, any poaching or trade of wild plants threatens immediate extinction and violates Decree 84/2021."
+          },
+          {
+              "step": 3,
+              "title": "Support institutional ex-situ recovery",
+              "instruction": "Botanical gardens conduct controlled hand-pollination and seed banking to safeguard its genetic lineage."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Cycas pachypoda Critically Endangered?",
+              "answer": "Its tiny coastal range in Binh Thuan and Ninh Thuan faces severe habitat conversion and illegal ornamental collection."
+          },
+          {
+              "question": "When was Cycas pachypoda scientifically described?",
+              "answer": "It was formally described by Australian cycad specialist K.D. Hill in 2004."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Cycad",
+          "IUCN CR",
+          "CITES II",
+          "Arid flora"
+      ]
+  },
+  "endemic-31": {
+      "common_name": "Da Lat Golden Camellia (Camellia dalatensis)",
+      "aliases": [
+          "Da Lat yellow camellia",
+          "Langbiang golden camellia"
+      ],
+      "description": "A golden-flowered camellia 100% endemic to the Da Lat Plateau (Lam Dong, Vietnam), published by Vietnamese–Japanese botanists (V.D. Luong, T. Ninh & N. Hakoda) in 2012. With an Extent of Occurrence under 100 km² in shrinking montane cloud forests, it is assessed as Critically Endangered (IUCN CR).",
+      "quick_answer": "Camellia dalatensis is strictly endemic to Da Lat highland evergreen forests (1,400–1,700 m elevation), bearing glossy serrated elliptic leaves and waxy golden-yellow blooms (4–5 cm wide). Due to its tiny range (< 100 km²), it is assessed as IUCN Critically Endangered (CR).",
+      "growth_time": "Evergreen understory small tree; winter–spring blooming",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source only legal nursery cuttings",
+              "instruction": "Never buy wild-dug plants; choose only legally propagated cuttings from licensed Da Lat conservation nurseries."
+          },
+          {
+              "step": 2,
+              "title": "Replicate cool highland humidity (16–24°C)",
+              "instruction": "Provide 50–60% filtered shade and good airflow, shielding from harsh midday heat."
+          },
+          {
+              "step": 3,
+              "title": "Use airy acidic leaf-mold substrate (pH 5.0–5.8)",
+              "instruction": "Blend composted leaf mold, fine pine bark, and perlite for steady moisture with rapid drainage."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Can Camellia dalatensis grow in hot lowland cities?",
+              "answer": "It struggles in lowland heat because it evolved in 1,400–1,700 m cool montane forests; highland or climate-controlled shade houses are best."
+          },
+          {
+              "question": "Who described Camellia dalatensis?",
+              "answer": "Vietnamese and Japanese botanists V.D. Luong (Da Lat University), T. Ninh, and N. Hakoda published the species in 2012."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Da Lat",
+          "IUCN CR",
+          "Theaceae"
+      ]
+  },
+  "endemic-32": {
+      "common_name": "Dormoy Golden Camellia (Camellia dormoyana)",
+      "aliases": [
+          "Thea dormoyana",
+          "Dong Nai yellow camellia"
+      ],
+      "description": "One of the earliest yellow-flowered camellias ever discovered (type collected in southern Vietnam in the 1870s by J.B.L. Pierre), 100% endemic to lowland and mid-elevation evergreen forests of Dong Nai and Lam Dong. A shade-loving understory shrub bearing delicate creamy-yellow to soft golden blossoms.",
+      "quick_answer": "Camellia dormoyana is a historic yellow camellia strictly endemic to southern Vietnam (Dong Nai, Lam Dong) along shaded forest streams at 100–900 m elevation. More heat-tolerant than montane golden camellias, it is IUCN Vulnerable (VU) due to lowland habitat loss.",
+      "growth_time": "Understory evergreen shrub/small tree",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Use only legally propagated cuttings",
+              "instruction": "Acquire cuttings or air-layers from conservation nurseries rather than wild-collected plants."
+          },
+          {
+              "step": 2,
+              "title": "Provide 50–70% dappled shade & high humidity",
+              "instruction": "Mimic humid streamside forest understories and shield foliage from harsh afternoon sun."
+          },
+          {
+              "step": 3,
+              "title": "Plant in acidic well-drained organic media",
+              "instruction": "Use airy leaf-mold, rinsed coco coir, and fine bark (pH 5.2–6.0) with light organic feeding every 2 months."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What is the historical significance of Camellia dormoyana?",
+              "answer": "It was among the earliest yellow camellias ever collected in Vietnam during the 1870s by French botanist J.B.L. Pierre."
+          },
+          {
+              "question": "Can it grow in warmer southern Vietnam climates?",
+              "answer": "Yes—because it is native to 100–900 m forests in Dong Nai and Lam Dong, nursery stock adapts better to warm humid gardens than alpine species."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Yellow camellia",
+          "Dong Nai",
+          "IUCN VU",
+          "Theaceae"
+      ]
+  },
+  "endemic-33": {
+      "common_name": "Red-Column Cymbidium (Cymbidium erythrostylum)",
+      "aliases": [
+          "Red Column Cymbidium",
+          "Da Lat white cymbidium"
+      ],
+      "description": "A celebrated Cymbidium orchid 100% endemic to the Langbiang / Da Lat highlands (Lam Dong, Vietnam), prized worldwide for crystalline snow-white petals contrasting with a vivid crimson column (erythrostylum). It is a foundational parent of early-blooming white hybrid Cymbidiums globally.",
+      "quick_answer": "Cymbidium erythrostylum is strictly endemic to Da Lat highland forests (1,200–1,500 m elevation), producing snow-white flowers with a crimson column in autumn (Sep–Nov). Protected under CITES Appendix II; grow only lab-propagated stock.",
+      "growth_time": "Perennial highland orchid; autumn blooming (Sep–Nov)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Choose lab-flasked or legal divisions",
+              "instruction": "Never purchase wild-collected orchids from Langbiang; tissue-cultured plants are vigorous and disease-free."
+          },
+          {
+              "step": 2,
+              "title": "Provide airy bark mix and cool nights",
+              "instruction": "Pot in medium pine bark with perlite/charcoal; cool night temperatures (14–18°C) trigger autumn flower spikes."
+          },
+          {
+              "step": 3,
+              "title": "Give 50% bright filtered light",
+              "instruction": "Water thoroughly as media begins to dry and reduce nitrogen fertilizer in late summer to promote blooming."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Cymbidium erythrostylum famous in orchid breeding?",
+              "answer": "Its pure white petals, bright red column, and early autumn bloom made it a key parent of modern white hybrid Cymbidiums."
+          },
+          {
+              "question": "Is it protected under CITES?",
+              "answer": "Yes—all Orchidaceae species are listed on CITES Appendix II."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Cymbidium",
+          "Da Lat",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-34": {
+      "common_name": "Vietnam Vanda Orchid (Vanda vietnamica / Christensonia vietnamica)",
+      "aliases": [
+          "Christensonia vietnamica",
+          "Vietnamese Vanda"
+      ],
+      "description": "A miniature monopodial orchid 100% endemic to Vietnam, originally described as the monotypic endemic genus Christensonia vietnamica (Haager, 1993) before molecular phylogenetics transferred it to Vanda vietnamica. Bears charming chartreuse-green petals with a crisp white lip and thrives from legal lab-raised stock.",
+      "quick_answer": "Vanda vietnamica (syn. Christensonia vietnamica) is a compact monopodial orchid strictly endemic to dry lowland forests of central and southern Vietnam (50–700 m). Blooming chartreuse-green with a white lip in May–July, it is CITES Appendix II listed and thrives from legal lab-raised stock.",
+      "growth_time": "Compact perennial orchid; summer blooming (May–July)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Choose legal lab-flasked seedlings",
+              "instruction": "Select nursery-raised seedlings to eliminate poaching pressure on wild dry-forest stands."
+          },
+          {
+              "step": 2,
+              "title": "Mount on hardwood or open slatted baskets",
+              "instruction": "Aerial roots must dry rapidly after watering; avoid dense moisture-retaining moss."
+          },
+          {
+              "step": 3,
+              "title": "Provide bright morning sun (60–70%)",
+              "instruction": "Grow in breezy bright light and water in the morning so roots dry before nightfall."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Are Christensonia vietnamica and Vanda vietnamica the same species?",
+              "answer": "Yes. Published in 1993 as the monotypic genus Christensonia vietnamica, DNA studies in 2012 placed it within Vanda as Vanda vietnamica (accepted by POWO Kew)."
+          },
+          {
+              "question": "Is it suitable for urban balconies?",
+              "answer": "Yes—legal lab-raised plants stay compact (10–25 cm) and bloom reliably on bright, breezy balconies."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Vanda vietnamica",
+          "Christensonia",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-35": {
+      "common_name": "Braian Magnolia (Magnolia braianensis)",
+      "aliases": [
+          "Michelia braianensis",
+          "Di Linh magnolia"
+      ],
+      "description": "An endangered evergreen timber and flowering tree in the Magnolia family 100% endemic to Mount Braian, Di Linh, and Langbiang montane forests (Lam Dong, Vietnam), bearing glossy leathery leaves and sculptural fragrant creamy-white blossoms. Assessed as IUCN Endangered (EN) due to montane forest fragmentation.",
+      "quick_answer": "Magnolia braianensis is an evergreen montane forest tree strictly endemic to Mount Braian, Di Linh, and Langbiang (Lam Dong) at 1,000–1,800 m elevation, growing 15–25 m tall with fragrant creamy-white waxy blooms. Assessed as IUCN Endangered (EN).",
+      "growth_time": "Long-lived evergreen canopy tree (15–25 m)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize Magnolia diagnostic traits",
+              "instruction": "Alternate leathery glossy leaves with stipular bud scars and large fragrant creamy-white waxy spring blossoms."
+          },
+          {
+              "step": 2,
+              "title": "Prioritize in-situ watershed conservation",
+              "instruction": "Safeguarding intact highland forests around Di Linh, Bidoup–Nui Ba, and Langbiang is critical for this IUCN EN tree."
+          },
+          {
+              "step": 3,
+              "title": "Sow recalcitrant seeds fresh in forestry nurseries",
+              "instruction": "Magnolia seeds lose viability rapidly if dried; conservation forestry stations must sow ripe seeds immediately."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Where does the name \"braianensis\" come from?",
+              "answer": "It honors Mount Braian in Di Linh (Lam Dong), where the type specimen was collected by Eugène Poilane and published by F. Gagnepain in 1938."
+          },
+          {
+              "question": "Can Braian Magnolia grow in apartment pots?",
+              "answer": "No—it is a 15–25 m montane canopy tree requiring deep forest soil and cool highland climate."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Magnolia",
+          "Lam Dong",
+          "IUCN EN",
+          "Magnoliaceae"
+      ]
+  },
+  "endemic-36": {
+      "common_name": "Ba Na Rainforest Palm (Nenga banaensis)",
+      "aliases": [
+          "Pinanga banaensis",
+          "Ba Na understory palm"
+      ],
+      "description": "A graceful understory rainforest palm 100% endemic to central Vietnam (type from Ba Na Hills, Da Nang, extending along the central Annamites), prized for slender ringed green cane stems, arching glossy pinnate fronds, and pendant clusters of bright reddish-orange ovoid fruits.",
+      "quick_answer": "Nenga banaensis (basionym Pinanga banaensis) is an understory palm strictly endemic to central Vietnam montane rainforests (400–1,400 m around Ba Na Hills and the central Annamites), growing 2–4 m tall with ringed green canes and bright reddish-orange fruit clusters.",
+      "growth_time": "Moderate-growing understory palm (2–4 m)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize its accepted taxonomy",
+              "instruction": "Originally described as Pinanga banaensis (1930), POWO Kew currently accepts Nenga banaensis (Magalon) Burret."
+          },
+          {
+              "step": 2,
+              "title": "Conserve humid central rainforest canopies",
+              "instruction": "This shade-loving palm depends on intact moist mountain forests across Ba Na and Bach Ma."
+          },
+          {
+              "step": 3,
+              "title": "Cultivate legal seed-grown plants in shade",
+              "instruction": "Grow nursery-raised stock in humid, shaded gardens with humus-rich acidic soil (pH 5.0–6.0) away from harsh sun."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Nenga banaensis the same as Pinanga banaensis?",
+              "answer": "Yes—Nenga banaensis is the accepted name on POWO Kew, while Pinanga banaensis is its original basionym."
+          },
+          {
+              "question": "How does it differ from Pinanga cattienensis?",
+              "answer": "Nenga banaensis inhabits montane rainforests of central Vietnam (400–1,400 m), whereas P. cattienensis grows in seasonally flooded lowland forests of Cat Tien."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Rainforest palm",
+          "Ba Na",
+          "Arecaceae",
+          "Annamites"
+      ]
+  },
+  "endemic-37": {
+      "common_name": "Pu Huong Lady Palm (Rhapis puhuongensis)",
+      "aliases": [
+          "Pu Huong dwarf lady palm",
+          "Nghe An lady palm"
+      ],
+      "description": "A dwarf clustering lady palm 100% endemic to Vietnam, scientifically described in 2008 from Pu Huong Nature Reserve (Nghe An province) by M.S. Trudgen, Tran Phuong Anh, and A.J. Henderson. Distinguished by slender fiber-sheathed stems and glossy dark-green palmate leaves split into 4–7 narrow ribbed segments.",
+      "quick_answer": "Rhapis puhuongensis is a dwarf clustering lady palm strictly endemic to Pu Huong Nature Reserve (Nghe An) at 300–700 m elevation. Reaching 1–2 m tall with glossy 4–7-segmented fan leaves, it thrives in deep shade and holds promise for legal ex-situ conservation.",
+      "growth_time": "Slow-clustering dwarf palm (1–2 m)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Distinguish from common lady palm (Rhapis excelsa)",
+              "instruction": "R. puhuongensis is more compact with finer fiber sheaths and fewer narrow leaf segments (4–7), native exclusively to Pu Huong."
+          },
+          {
+              "step": 2,
+              "title": "Safeguard wild stands in Pu Huong Nature Reserve",
+              "instruction": "Never harvest wild clumps from Nghe An protected forests."
+          },
+          {
+              "step": 3,
+              "title": "Grow legal ex-situ stock in bright shade",
+              "instruction": "Use airy humus-rich soil (pH 5.8–6.8) in shaded indoor or patio spots with steady moderate moisture."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "When was Rhapis puhuongensis discovered?",
+              "answer": "It was formally published in 2008 in the journal Palms by M.S. Trudgen, Tran Phuong Anh, and Andrew Henderson."
+          },
+          {
+              "question": "Is Vietnam rich in endemic Rhapis palms?",
+              "answer": "Yes—Vietnam is a key Southeast Asian diversity center for lady palms, with R. puhuongensis uniquely tied to Pu Huong."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Lady palm",
+          "Pu Huong",
+          "Nghe An",
+          "Arecaceae"
+      ]
   }
 };
 
