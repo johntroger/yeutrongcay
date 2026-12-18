@@ -47868,6 +47868,1206 @@ export const SEED_PLANTS: Plant[] = [
       "Arecaceae",
       "Rattan"
     ]
+  },
+  {
+    "id": "endemic-48",
+    "slug": "tra-hoa-vang-vu-quang-camellia-vuquangensis",
+    "common_name": "Trà Hoa Vàng Vũ Quang (Kim Hoa Trà Hà Tĩnh)",
+    "common_name_en": "Vu Quang Golden Camellia (Camellia vuquangensis)",
+    "scientific_name": "Camellia vuquangensis",
+    "aliases": [
+      "Trà Vũ Quang",
+      "Kim hoa trà Vũ Quang",
+      "Vu Quang yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-vu-quang-camellia-vuquangensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "af7e549b8c60ec80c004237bfb8e216dde3a5803ffb3bb8f076ceb5f9fd9a3e6",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây gỗ nhỏ thường xanh tầng dưới tán rừng ẩm Bắc Trung Bộ",
+    "container_suitable": true,
+    "description": "Loài trà hoa vàng đặc hữu 100% Vườn Quốc gia Vũ Quang (Hà Tĩnh, Việt Nam), do Lương Văn Dũng, Trần Ninh và Nguyễn Lê Trung công bố khoa học năm 2016. Quần thể tự nhiên ghi nhận rất ít cá thể trưởng thành dưới tán rừng mưa Bắc Trường Sơn, được đề xuất mức Nguy cấp đến Cực kỳ nguy cấp theo tiêu chí IUCN.",
+    "description_en": "A golden-flowered camellia 100% endemic to Vu Quang National Park (Ha Tinh, Vietnam), published by V.D. Luong, T. Ninh, and L.T. Nguyen in 2016. Known from very few mature individuals beneath northern Annamite rainforest canopies and evaluated as Endangered to Critically Endangered under IUCN criteria.",
+    "quick_answer": "Trà Hoa Vàng Vũ Quang (Camellia vuquangensis) là loài trà hoa vàng đặc hữu duy nhất tại Vườn Quốc gia Vũ Quang (Hà Tĩnh) ở độ cao 300–900 m, lá thuôn xanh bóng răng cưa mịn và hoa vàng sáp nở mùa Đông – Xuân. Do số lượng cá thể ngoài tự nhiên rất ít, loài được đánh giá mức Nguy cấp (EN).",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc gia Vũ Quang (Hà Tĩnh)",
+      "soil_ph": "Đất feralit mùn rừng mưa Bắc Trường Sơn ẩm tơi, chua nhẹ pH 5.0–5.8",
+      "ecological_features": [
+        "Công bố mới cho khoa học năm 2016 từ Vườn Quốc gia Vũ Quang (Hà Tĩnh)",
+        "Cây gỗ nhỏ tầng dưới tán rừng thường xanh ven khe suối ẩm độ cao 300–900 m",
+        "Hoa đơn độc cánh sáp màu vàng rực rỡ với chùm nhị vàng dày nổi bật",
+        "Quần thể tự nhiên rất hạn chế, cần bảo vệ nghiêm ngặt trong vùng lõi VQG Vũ Quang"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Bảo vệ tuyệt đối quần thể tự nhiên tại VQG Vũ Quang",
+        "instruction": "Tuyệt đối không khai thác cây con, cành giâm hoặc hoa từ rừng tự nhiên VQG Vũ Quang nhằm bảo vệ nguồn gen quý Bắc Trung Bộ."
+      },
+      {
+        "step": 2,
+        "title": "Chọn duy nhất cây nhân giống vô tính có nguồn gốc hợp pháp",
+        "instruction": "Nếu sưu tầm bảo tồn, chỉ chọn cây giâm cành từ các vườn bảo tồn họ Chè được cấp phép nghiên cứu."
+      },
+      {
+        "step": 3,
+        "title": "Chăm sóc trong môi trường râm mát ẩm 50–65% ánh sáng",
+        "instruction": "Trồng trong giá thể đất thịt nhẹ trộn mùn lá và vỏ thông chua nhẹ (pH 5.0–5.8), tưới giữ ẩm đều và che nắng gắt buổi trưa."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Trà Hoa Vàng Vũ Quang được phát hiện năm nào?",
+        "answer": "Loài được nhóm nhà thực vật học Việt Nam (Lương Văn Dũng, Trần Ninh, Nguyễn Lê Trung) công bố năm 2016 trên tạp chí Korean Journal of Plant Taxonomy."
+      },
+      {
+        "question": "Vì sao VQG Vũ Quang nổi tiếng về đa dạng sinh học?",
+        "answer": "VQG Vũ Quang nằm trên dãy Bắc Trường Sơn với độ ẩm cao quanh năm, từng là nơi phát hiện loài Sao La và nhiều thực vật đặc hữu quý hiếm như Camellia vuquangensis."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên phía Bắc sông Mã.",
+      "central": "Đặc hữu Bắc Trung Bộ — Vườn Quốc gia Vũ Quang (Hà Tĩnh), nở hoa chủ yếu tháng 11–2.",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Loài đặc hữu cực hiếm trong VQG Vũ Quang (EN): nghiêm cấm khai thác từ tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-49",
+      "endemic-31",
+      "endemic-06"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia vuquangensis Luong, Tran & L.T.Nguyen — Korean Journal of Plant Taxonomy (2016)",
+        "author": "V.D. Luong, T. Ninh & L.T. Nguyen",
+        "organization": "Đại học Đà Lạt / Korean Society of Plant Taxonomists"
+      },
+      {
+        "title": "IUCN Red List Criteria & Global Tree Assessment for Vietnamese Camellia",
+        "organization": "IUCN / BGCI",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "Danh lục Thực vật Vườn Quốc gia Vũ Quang (Hà Tĩnh)",
+        "organization": "Viện Sinh thái và Tài nguyên Sinh vật"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "EN",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Hà Tĩnh (Vườn Quốc gia Vũ Quang)"
+      ],
+      "distribution_provinces_en": [
+        "Ha Tinh (Vu Quang National Park)"
+      ],
+      "elevation_range_m": "300–900 m (rừng thường xanh Bắc Trường Sơn)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đánh giá mức Nguy cấp (EN) theo tiêu chí IUCN do quần thể rất nhỏ tại VQG Vũ Quang; nghiêm cấm bứng cây rừng tự nhiên.",
+      "conservation_note_en": "Evaluated as Endangered (EN) under IUCN criteria due to very small wild population in Vu Quang National Park; strictly prohibit wild harvesting."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Vũ Quang",
+      "Hà Tĩnh",
+      "IUCN EN"
+    ]
+  },
+  {
+    "id": "endemic-49",
+    "slug": "tra-hoa-vang-ninh-camellia-ninhii",
+    "common_name": "Trà Hoa Vàng Ninh (Kim Hoa Trà Cát Tiên – Lâm Đồng)",
+    "common_name_en": "Ninh Golden Camellia (Camellia ninhii)",
+    "scientific_name": "Camellia ninhii",
+    "aliases": [
+      "Trà Ninh",
+      "Trà vàng Cát Tiên",
+      "Ninh yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-ninh-camellia-ninhii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "1430279117c365b5cfc29d49da8085f8e8a92738789b6b260741cacb6291730f",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây bụi thường xanh rừng ẩm đất thấp đến trung bình",
+    "container_suitable": true,
+    "description": "Loài trà hoa vàng đặc hữu 100% tỉnh Lâm Đồng (khu vực huyện Cát Tiên – nam Lâm Đồng), được Lương Văn Dũng và Lê Nguyệt Hải Ninh công bố để tôn vinh GS. Trần Ninh — nhà nghiên cứu hàng đầu về chi Trà (Camellia) tại Việt Nam. Do diện tích phân bố cực hẹp, loài được đánh giá Cực kỳ nguy cấp (CR).",
+    "description_en": "A golden camellia 100% endemic to southern Lam Dong Province (Cat Tien area, Vietnam), named in honor of Prof. Tran Ninh—a leading authority on Vietnamese Camellia taxonomy. Due to an extremely restricted area of occupancy, botanical assessments classify it as Critically Endangered (CR).",
+    "quick_answer": "Trà Hoa Vàng Ninh (Camellia ninhii) là loài trà hoa vàng đặc hữu 100% vùng rừng thường xanh nam Lâm Đồng (khu vực Cát Tiên) ở độ cao 150–600 m, chịu nền nhiệt ấm ẩm tốt hơn nhóm trà núi cao. Do vùng phân bố rất hẹp, loài được đánh giá Cực kỳ nguy cấp (CR).",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu 100% Việt Nam — vùng rừng thường xanh huyện Cát Tiên (nam Lâm Đồng)",
+      "soil_ph": "Đất mùn ẩm ven suối thoát nước tốt, chua nhẹ pH 5.2–6.0",
+      "ecological_features": [
+        "Tôn vinh GS. Trần Ninh — chuyên gia hàng đầu Việt Nam về họ Chè (Theaceae)",
+        "Mọc tầng dưới tán rừng ẩm độ cao thấp – trung bình (150–600 m), thích nghi khí hậu ấm ẩm tốt",
+        "Hoa vàng sáp thanh tao với chùm nhị vàng dày, lá thuôn dày màu xanh lục đậm",
+        "Vùng phân bố hẹp dễ bị tác động bởi chuyển đổi đất rừng nên được xếp mức CR"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nói KHÔNG với cây đào rừng nam Lâm Đồng",
+        "instruction": "Do quần thể tự nhiên rất nhỏ (CR), chỉ sử dụng cây giâm cành hoặc chiết cành hợp pháp từ vườn bảo tồn nguồn gen."
+      },
+      {
+        "step": 2,
+        "title": "Tạo bóng râm 50–70% & độ ẩm không khí ổn định",
+        "instruction": "Đặt dưới tán cây lớn hoặc giàn lưới mát, tránh nắng trực diện buổi chiều làm cháy mép lá."
+      },
+      {
+        "step": 3,
+        "title": "Giá thể tơi xốp giữ ẩm và dinh dưỡng hữu cơ nhẹ",
+        "instruction": "Trộn đất thịt nhẹ + xơ dừa xử lý + vỏ thông vụn (pH 5.2–6.0); bón phân trùn quế liều nhỏ định kỳ 2 tháng/lần."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Trà Hoa Vàng Ninh khác gì Trà Hoa Vàng Cát Tiên (Camellia cattienensis)?",
+        "answer": "Cả hai đều là trà hoa vàng đặc hữu khu vực Cát Tiên – nam Lâm Đồng nhưng là hai loài riêng biệt với đặc điểm hình thái hoa, đài, lá và nhụy khác nhau rõ rệt trong khóa phân loại."
+      },
+      {
+        "question": "Trà Hoa Vàng Ninh có dễ thuần ở miền Nam hơn trà hoa vàng Đà Lạt không?",
+        "answer": "Có. Vì sinh cảnh tự nhiên ở độ cao thấp hơn (150–600 m), cây nhân giống hợp pháp chịu nhiệt ấm tốt hơn nhóm trà núi cao 1.500 m."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Đặc hữu nam Tây Nguyên — vùng Cát Tiên (Lâm Đồng).",
+      "south": "Vùng tiếp giáp Đông Nam Bộ có khí hậu phù hợp trồng bảo tồn cây giống nhân tạo dưới bóng mát.",
+      "best_months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "warning": "Đánh giá Cực kỳ nguy cấp (CR): nghiêm cấm khai thác từ tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-10",
+      "endemic-32",
+      "endemic-48"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia ninhii V.D.Luong & Le — Taxonomic Publication & Vietnamese Camellia Checklist",
+        "author": "V.D. Luong & N.H.N. Le",
+        "organization": "Đại học Đà Lạt (DLU)"
+      },
+      {
+        "title": "IUCN Red List Criteria & Botanical Conservation Assessment for Camellia ninhii (CR)",
+        "organization": "IUCN / BGCI",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "International Camellia Society — Yellow Camellias of Vietnam",
+        "organization": "International Camellia Society / Kew"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "CR",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Lâm Đồng (vùng Cát Tiên)"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong (Cat Tien area)"
+      ],
+      "elevation_range_m": "150–600 m (rừng thường xanh ven suối)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đánh giá Cực kỳ nguy cấp (CR) do diện tích phân bố cực hẹp; khuyến khích nhân giống vô tính bảo tồn và nghiêm cấm đào cây rừng.",
+      "conservation_note_en": "Assessed as Critically Endangered (CR) due to tiny range; support legal nursery propagation and strictly refuse wild-dug plants."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Lâm Đồng",
+      "Cát Tiên",
+      "IUCN CR"
+    ]
+  },
+  {
+    "id": "endemic-50",
+    "slug": "tra-hoa-vang-oconoriana-camellia-oconoriana",
+    "common_name": "Trà Hoa Vàng O'Connor (Camellia oconoriana)",
+    "common_name_en": "O'Connor Golden Camellia (Camellia oconoriana)",
+    "scientific_name": "Camellia oconoriana",
+    "aliases": [
+      "Trà vàng Oconor",
+      "O'Connor yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-oconoriana-camellia-oconoriana.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "a97e59174da3314594dd41fcf10756d249f766fe11998cafa353403fd722893e",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây bụi thường xanh rừng núi cao Lâm Đồng",
+    "container_suitable": true,
+    "description": "Loài trà hoa vàng đặc hữu 100% cao nguyên Lâm Đồng (Việt Nam), được nhóm tác giả quốc tế và Việt Nam (George Orel, Anthony Curry & Lưu Hồng Trường) công bố năm 2013. Nổi bật với cấu trúc bông nhiều cánh màu vàng tươi rực rỡ, lá dày xanh đậm nổi gân đẹp mắt dưới tán rừng mây Tây Nguyên.",
+    "description_en": "A striking golden camellia 100% endemic to Lam Dong highlands (Vietnam), published in 2013 by George Orel, Anthony Curry, and Luu Hong Truong. Distinguished by multi-petaled bright waxy yellow blossoms and leathery strongly veined dark-green leaves in Central Highlands cloud forests.",
+    "quick_answer": "Trà Hoa Vàng O'Connor (Camellia oconoriana) là loài đặc hữu 100% rừng thường xanh núi cao Lâm Đồng ở độ cao 1.000–1.500 m, được G. Orel, A. Curry & Lưu Hồng Trường công bố năm 2013. Cây có hoa vàng tươi nhiều cánh nổi bật, ưa khí hậu mát ẩm cao nguyên và cần bảo vệ khỏi nạn bứng cây rừng.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu 100% Việt Nam — rừng thường xanh núi cao tỉnh Lâm Đồng",
+      "soil_ph": "Đất feralit mùn rừng núi cao tơi xốp, chua nhẹ pH 5.0–5.8",
+      "ecological_features": [
+        "Công bố khoa học năm 2013 bởi G. Orel, A. Curry và Lưu Hồng Trường (Viện Sinh học Nhiệt đới)",
+        "Hoa vàng tươi nhiều cánh dày sáp với cấu trúc đài hoa độc đáo trong nhóm trà hoa vàng Việt Nam",
+        "Phiến lá dày xanh đậm, hệ gân phụ nổi rõ tạo vẻ đẹp sang trọng cả khi chưa ra hoa",
+        "Đặc hữu hẹp tại cao nguyên Lâm Đồng — điểm nóng đa dạng bậc nhất thế giới của chi Camellia"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tuyệt đối chọn giống nhân tạo từ vườn bảo tồn",
+        "instruction": "Không mua cây khai thác từ rừng Lâm Đồng; ưu tiên giống giâm cành/ghép hợp pháp từ các bộ sưu tập bảo tồn trà hoa vàng."
+      },
+      {
+        "step": 2,
+        "title": "Duy trì nền nhiệt mát 16–25°C & bóng râm 50–60%",
+        "instruction": "Cây sinh trưởng khỏe nhất ở khí hậu cao nguyên mát ẩm hoặc nhà lưới có phun sương giảm nhiệt mùa hè."
+      },
+      {
+        "step": 3,
+        "title": "Giá thể chua nhẹ thoát nước nhanh & tưới nước sạch",
+        "instruction": "Trộn đất thịt tơi + mùn lá + vỏ thông nhỏ (pH 5.0–5.8), tưới giữ ẩm đều và tránh úng rễ kéo dài."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Lâm Đồng có tới nhiều loài trà hoa vàng đặc hữu khác nhau?",
+        "answer": "Địa hình chia cắt mạnh với nhiều đỉnh núi độc lập (Langbiang, Bidoup, Di Linh, Cát Tiên) tạo ra các tiểu vùng khí hậu cô lập giúp chi Camellia tiến hóa thành hàng chục loài đặc hữu hẹp riêng biệt."
+      },
+      {
+        "question": "Camellia oconoriana được công bố năm nào?",
+        "answer": "Loài được công bố khoa học năm 2013 bởi George Orel, Anthony Curry và TS. Lưu Hồng Trường."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Đặc hữu cao nguyên Lâm Đồng (Tây Nguyên), nở hoa rộ mùa Đông – Xuân (tháng 11–2).",
+      "south": "Không phân bố tự nhiên ở vùng đồng bằng nóng.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Loài đặc hữu hẹp Lâm Đồng: không khai thác từ rừng tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-31",
+      "endemic-45",
+      "endemic-49"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia oconoriana (Theaceae), a new species from Vietnam — Edinburgh Journal of Botany (2013)",
+        "author": "G. Orel, A.S. Curry & Lưu Hồng Trường",
+        "organization": "Royal Botanic Garden Edinburgh / Viện Sinh học Nhiệt đới"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Camellia Checklist of Vietnam",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "International Camellia Society — Vietnamese Yellow Camellias",
+        "organization": "International Camellia Society"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Lâm Đồng"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong"
+      ],
+      "elevation_range_m": "1.000–1.500 m (rừng thường xanh núi cao)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Chưa đánh giá chính thức trên IUCN (NE) nhưng có vùng phân bố hẹp tại Lâm Đồng; bảo vệ tại chỗ và chỉ nhân giống từ nguồn hợp pháp.",
+      "conservation_note_en": "IUCN Not Evaluated (NE) with a restricted Lam Dong highland distribution; protect wild stands and propagate only from legal nursery stock."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Lâm Đồng",
+      "Theaceae"
+    ]
+  },
+  {
+    "id": "endemic-51",
+    "slug": "tra-hoa-vang-luong-camellia-luongii",
+    "common_name": "Trà Hoa Vàng Lương (Kim Hoa Trà Định Hóa – Thái Nguyên)",
+    "common_name_en": "Luong Golden Camellia (Camellia luongii)",
+    "scientific_name": "Camellia luongii",
+    "aliases": [
+      "Trà vàng Định Hóa",
+      "Trà Thái Nguyên đặc hữu",
+      "Luong yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-luong-camellia-luongii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "b2e5354b607953bd8ca955a6776f8ce7907eee1e4c68762afeb386d4c3d6de04",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây bụi thường xanh rừng á nhiệt đới Đông Bắc Bộ",
+    "container_suitable": true,
+    "description": "Loài trà hoa vàng đặc hữu 100% vùng núi Đông Bắc Việt Nam (huyện Định Hóa, tỉnh Thái Nguyên), do Trần Ninh và Lê Nguyệt Hải Ninh công bố năm 2015 để tôn vinh nhà nghiên cứu trà hoa vàng Lương Văn Dũng. Nở hoa vàng rực vào mùa Đông – Xuân giữa khí hậu lạnh ẩm miền núi phía Bắc.",
+    "description_en": "A golden camellia 100% endemic to northeastern Vietnam (Dinh Hoa District, Thai Nguyen Province), published in 2015 by Tran Ninh and Le Nguyet Hai Ninh honoring Vietnamese Camellia researcher Luong Van Dung. Blooms in rich waxy golden-yellow during cool northern winters.",
+    "quick_answer": "Trà Hoa Vàng Lương (Camellia luongii) là loài trà hoa vàng đặc hữu duy nhất tại vùng rừng núi Định Hóa (Thái Nguyên) ở độ cao 200–700 m, được công bố năm 2015. Cây chịu lạnh mùa đông miền Bắc rất tốt, nở hoa vàng đậm vào tháng 11–2 và cần bảo tồn nguồn gen nhân giống hợp pháp.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu 100% Việt Nam — vùng rừng thường xanh huyện Định Hóa (Thái Nguyên)",
+      "soil_ph": "Đất feralit mùn rừng miền núi phía Bắc, chua nhẹ pH 5.0–5.8",
+      "ecological_features": [
+        "Đặc hữu vùng đất chè Thái Nguyên (huyện Định Hóa), công bố khoa học năm 2015",
+        "Chịu lạnh mùa đông Đông Bắc Bộ tốt hơn hẳn các loài trà hoa vàng miền Nam",
+        "Hoa màu vàng đậm sáp bóng với chùm nhị vàng nổi bật nở rộ mùa Đông – Xuân",
+        "Có giá trị cao trong nghiên cứu bảo tồn và lai tạo nguồn gen họ Chè bản địa Việt Nam"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn cây giâm cành từ vườn bảo tồn hợp pháp tại miền Bắc",
+        "instruction": "Không mua cây khai thác từ rừng tự nhiên Thái Nguyên; chỉ chọn cây nhân giống vô tính có nguồn gốc minh bạch."
+      },
+      {
+        "step": 2,
+        "title": "Bố trí ánh sáng tán xạ 50–60% & tránh nắng hè gay gắt",
+        "instruction": "Cây chịu rét mùa đông miền Bắc tốt nhưng cần lưới che hoặc tán cây cao che nắng buổi trưa mùa hè."
+      },
+      {
+        "step": 3,
+        "title": "Giá thể đất đồi tơi giàu mùn lá & bón hữu cơ định kỳ",
+        "instruction": "Dùng đất đồi trộn mùn lá hoai và trấu hun thoáng rễ (pH 5.0–5.8), tưới giữ ẩm đều quanh năm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Thái Nguyên có phải chỉ có cây chè xanh Camellia sinensis không?",
+        "answer": "Không. Ngoài chè xanh nổi tiếng Tân Cương, rừng tự nhiên Thái Nguyên còn lưu giữ những loài trà hoa vàng hoang dã đặc hữu quý hiếm như Camellia luongii (Định Hóa)."
+      },
+      {
+        "question": "Camellia luongii có trồng được ở Hà Nội và vùng trung du miền Bắc không?",
+        "answer": "Cây nhân giống hợp pháp thích nghi rất tốt với khí hậu trung du và đồng bằng Bắc Bộ miễn là được trồng nơi râm mát 50–60% ánh sáng và đất thoát nước tốt."
+      }
+    ],
+    "seasonality": {
+      "north": "Đặc hữu vùng núi Định Hóa (Thái Nguyên), ra hoa rộ vào mùa Đông – Xuân (tháng 11–2).",
+      "central": "Không phân bố tự nhiên.",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Loài đặc hữu hẹp tại Thái Nguyên: nghiêm cấm bứng cây từ rừng tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-08",
+      "endemic-06",
+      "endemic-48"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia luongii (Theaceae), a new yellow camellia species from Vietnam — International Camellia Journal (2015)",
+        "author": "Trần Ninh & Lê Nguyệt Hải Ninh",
+        "organization": "International Camellia Society / ĐHQG Hà Nội"
+      },
+      {
+        "title": "Vietnamese Yellow Camellias Taxonomic Checklist",
+        "organization": "Viện Sinh thái và Tài nguyên Sinh vật / Kew"
+      },
+      {
+        "title": "Nghiên cứu bảo tồn nguồn gen Trà Hoa Vàng miền Bắc Việt Nam",
+        "organization": "Viện Khoa học Lâm nghiệp Việt Nam (VAFS)"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thái Nguyên (Định Hóa)"
+      ],
+      "distribution_provinces_en": [
+        "Thai Nguyen (Dinh Hoa)"
+      ],
+      "elevation_range_m": "200–700 m (rừng thường xanh Đông Bắc Bộ)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Chưa đánh giá chính thức trên IUCN (NE), đặc hữu hẹp tại Định Hóa (Thái Nguyên); ưu tiên bảo tồn tại chỗ và nhân giống vô tính hợp pháp.",
+      "conservation_note_en": "IUCN Not Evaluated (NE), narrowly endemic to Dinh Hoa (Thai Nguyen); protect wild habitat and use only legally propagated cuttings."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Thái Nguyên",
+      "Đông Bắc Bộ",
+      "Theaceae"
+    ]
+  },
+  {
+    "id": "endemic-52",
+    "slug": "lan-ho-diep-chiba-phalaenopsis-chibae",
+    "common_name": "Lan Hồ Điệp Chiba (Hồ Điệp Rừng Mini Đà Lạt)",
+    "common_name_en": "Chiba Miniature Moth Orchid (Phalaenopsis chibae)",
+    "scientific_name": "Phalaenopsis chibae",
+    "aliases": [
+      "Hồ điệp Chiba",
+      "Hồ điệp mini đặc hữu Việt Nam",
+      "Chiba moth orchid"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/lan-ho-diep-chiba-phalaenopsis-chibae.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "1d381ceb7ff1cd980c5667594fe4492c5858339ba5578042b6068c7d570532c6",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Phong lan đơn thân siêu nhỏ; nở hoa bền nhiều tuần mùa Xuân – Hè",
+    "container_suitable": true,
+    "description": "Loài lan Hồ Điệp rừng siêu nhỏ đặc hữu 100% vùng núi cao Đà Lạt – Lâm Đồng (Việt Nam), do nhà thực vật học Nhật Bản Tomohisa Yukawa công bố năm 1996. Cánh hoa nhỏ xinh màu vàng nghệ điểm sọc nâu gụ độc đáo cùng lưỡi hoa trắng tím; thuộc Phụ lục II CITES và hiện đã nhân giống gieo hạt phòng lab thành công.",
+    "description_en": "A miniature moth orchid 100% endemic to Da Lat highland forests (Lam Dong, Vietnam), published by Japanese botanist Tomohisa Yukawa in 1996. Produces charming golden-yellow blossoms barred with rich mahogany-brown and a white-and-purple lip; CITES Appendix II listed and successfully lab-propagated.",
+    "quick_answer": "Lan Hồ Điệp Chiba (Phalaenopsis chibae) là loài hồ điệp rừng mini đặc hữu duy nhất tại vùng núi cao Đà Lạt – Lâm Đồng ở độ cao 400–1.000 m, lá dày nhỏ gọn 8–12 cm và hoa vàng sọc nâu gụ rất độc đáo. Thuộc Phụ lục II CITES; luôn chọn cây gieo hạt phòng thí nghiệm hợp pháp.",
+    "botanical_details": {
+      "family": "Orchidaceae (Họ Phong Lan)",
+      "native_range": "Đặc hữu 100% Việt Nam — vùng rừng ẩm Đà Lạt / Lâm Đồng",
+      "soil_ph": "Ghép bảng gỗ lũa có ít rêu ẩm hoặc chậu nhỏ vỏ thông mịn pH 5.5–6.2",
+      "ecological_features": [
+        "Kích thước siêu mini (lá chỉ dài 8–12 cm), lý tưởng cho sưu tầm bảo tồn không gian nhỏ",
+        "Hoa nhỏ màu vàng ấm có vằn nâu đỏ đậm nổi bật — hiếm gặp trong chi Phalaenopsis",
+        "Được công bố năm 1996 bởi Tomohisa Yukawa và được giới chơi lan quốc tế rất yêu thích",
+        "Thuộc Phụ lục II CITES; nguồn cây gieo hạt vô trùng hiện sẵn có thay thế hoàn toàn hàng rừng"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn duy nhất cây gieo hạt chai mô (Flask) hợp pháp",
+        "instruction": "Phalaenopsis chibae đã được gieo hạt thành công rộng rãi; tuyệt đối không mua hàng bóc rừng Lâm Đồng để bảo vệ quần thể hoang dã."
+      },
+      {
+        "step": 2,
+        "title": "Ghép gỗ hoặc trồng chậu nhỏ siêu thoáng rễ",
+        "instruction": "Ghép lên bảng gỗ nhãn/lũa kèm lớp rêu Chile mỏng hoặc chậu đất nung nhỏ với vỏ thông mịn giúp rễ thở tốt và không úng cổ lá."
+      },
+      {
+        "step": 3,
+        "title": "Ánh sáng dịu 40–50% & tưới phun sương sáng sớm",
+        "instruction": "Đặt nơi râm sáng tránh nắng gắt, giữ ẩm không khí 65–80% và thông gió nhẹ để tránh thối nhũn lá."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Lan Hồ Điệp Chiba có phải tổ tiên của Hồ Điệp công nghiệp không?",
+        "answer": "Không phải tổ tiên chính (chủ yếu từ P. amabilis/aphrodite), nhưng P. chibae là nguồn gen quý đặc hữu Việt Nam được dùng để lai tạo các dòng Hồ Điệp mini hoa vàng vằn nâu độc lạ."
+      },
+      {
+        "question": "Cây giống gieo hạt P. chibae có dễ trồng ở ban công không?",
+        "answer": "Rất phù hợp ban công râm mát thoáng gió nhờ kích thước nhỏ gọn, ít tốn diện tích và có thể ra hoa bền 4–6 tuần mỗi năm."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên; cây giống gieo hạt cần giữ ấm trên 14°C vào mùa đông.",
+      "central": "Đặc hữu vùng rừng ẩm Lâm Đồng – Đà Lạt, ra hoa chủ yếu mùa Xuân – Hè (tháng 3–7).",
+      "south": "Cây gieo hạt trồng tốt ở nơi râm mát có gió thoáng.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Thuộc Phụ lục II CITES: tuyệt đối không bóc tách lan rừng tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-34",
+      "endemic-40",
+      "endemic-53"
+    ],
+    "reference_sources": [
+      {
+        "title": "Phalaenopsis chibae T.Yukawa — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Phalaenopsis chibae (Orchidaceae), a new species from Vietnam — Annals of the Tsukuba Botanical Garden 15 (1996)",
+        "author": "T. Yukawa",
+        "organization": "Tsukuba Botanical Garden"
+      },
+      {
+        "title": "CITES Appendices I, II and III (Orchidaceae — Appendix II)",
+        "organization": "CITES Secretariat",
+        "url": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "II",
+      "distribution_provinces": [
+        "Lâm Đồng (Đà Lạt)"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong (Da Lat)"
+      ],
+      "elevation_range_m": "400–1.000 m (rừng thường xanh ẩm)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu 100% Việt Nam, thuộc Phụ lục II CITES; hiện có nguồn cây gieo hạt phòng lab dồi dào — chỉ mua cây nhân tạo hợp pháp.",
+      "conservation_note_en": "Strictly endemic to Vietnam and CITES Appendix II listed; choose only lab-flasked nursery plants to protect wild populations."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Lan hồ điệp",
+      "Đà Lạt",
+      "CITES II",
+      "Orchidaceae"
+    ]
+  },
+  {
+    "id": "endemic-53",
+    "slug": "hoang-thao-vang-viet-nam-dendrobium-ochraceum",
+    "common_name": "Hoàng Thảo Vàng Việt Nam (Hoàng Thảo Sắc Hoàng Thổ)",
+    "common_name_en": "Vietnamese Ochre Dendrobium (Dendrobium ochraceum)",
+    "scientific_name": "Dendrobium ochraceum",
+    "aliases": [
+      "Hoàng thảo vàng Tây Nguyên",
+      "Ochre dendrobium"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/hoang-thao-vang-viet-nam-dendrobium-ochraceum.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "6f9f10f30b678f41f85c359b62e140ca66f72c84c41d1d26ae4734c21a54b70a",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Phong lan thân đốt lâu năm; nở hoa sắc vàng cam rực rỡ mùa Xuân",
+    "container_suitable": true,
+    "description": "Loài phong lan Hoàng Thảo đặc hữu 100% Việt Nam, được É. De Wildeman công bố năm 1906 từ mẫu thu miền Bắc Việt Nam và sau đó ghi nhận thêm tại vùng rừng núi Gia Lai (Kon Hà Nừng). Hoa mọc thành chùm sắc vàng hoàng thổ đến vàng cam rực rỡ với vân nâu đỏ sắc nét trên cánh môi; thuộc Phụ lục II CITES.",
+    "description_en": "An epiphytic Dendrobium orchid 100% endemic to Vietnam, published by É. De Wildeman in 1906 from northern Vietnam material and also documented in Central Highlands forests (Gia Lai / Kon Ha Nung). Bears vibrant clusters of warm ochre-yellow to golden-orange flowers with fine reddish-brown lip veining; CITES Appendix II listed.",
+    "quick_answer": "Hoàng Thảo Vàng Việt Nam (Dendrobium ochraceum) là loài phong lan thân đốt đặc hữu 100% Việt Nam (miền núi Bắc Bộ và cao nguyên Gia Lai – Kon Hà Nừng) ở độ cao 600–1.500 m, nổi bật với chùm hoa vàng cam điểm vân nâu đỏ rực rỡ. Thuộc Phụ lục II CITES; chỉ sưu tầm cây nhân giống hợp pháp.",
+    "botanical_details": {
+      "family": "Orchidaceae (Họ Phong Lan)",
+      "native_range": "Đặc hữu 100% Việt Nam — miền núi Bắc Bộ và vùng rừng Gia Lai (Kon Hà Nừng)",
+      "soil_ph": "Ghép gỗ nhãn/vú sữa hoặc chậu vỏ thông thoáng rễ, nước tưới pH 5.5–6.5",
+      "ecological_features": [
+        "Công bố khoa học sớm từ năm 1906 bởi nhà thực vật học Bỉ Émile De Wildeman",
+        "Thân đốt mọc thành khóm bám vỏ cây rừng thường xanh ở độ cao 600–1.500 m",
+        "Hoa sắc vàng hoàng thổ (ochraceum) đến vàng cam ấm áp, lưỡi có vân nâu đỏ nổi bật",
+        "Thuộc Phụ lục II CITES, cần bảo vệ trước nạn khai thác lan rừng làm cảnh"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chỉ mua cây tách keiki hoặc gieo hạt phòng thí nghiệm",
+        "instruction": "Không mua Hoàng Thảo khai thác từ rừng Bắc Bộ hoặc Kon Hà Nừng; cây nhân tạo đã thuần khí hậu, ra rễ khỏe và ít bệnh."
+      },
+      {
+        "step": 2,
+        "title": "Ghép bảng gỗ hoặc trồng chậu nan siêu thoáng",
+        "instruction": "Rễ Hoàng Thảo cần thoáng gió và khô nhanh sau tưới; dùng vỏ thông cỡ vừa trộn than củi sạch."
+      },
+      {
+        "step": 3,
+        "title": "Tạo mùa nghỉ khô nhẹ mùa đông để sai hoa mùa Xuân",
+        "instruction": "Giảm tưới khi thân đã thắt ngọn vào cuối thu – đầu đông, giữ ánh sáng tán xạ 60% để kích thích mầm hoa đồng loạt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tên khoa học \"ochraceum\" nghĩa là gì?",
+        "answer": "Trong tiếng Latin, \"ochraceum\" chỉ sắc vàng đất / vàng hoàng thổ đậm ấm — đặc trưng màu sắc cánh hoa của loài Hoàng Thảo đặc hữu Việt Nam này."
+      },
+      {
+        "question": "Khu Dự trữ Sinh quyển Kon Hà Nừng (Gia Lai) có vai trò gì?",
+        "answer": "Kon Hà Nừng là hành lang rừng thường xanh nguyên sinh rộng lớn bảo vệ nhiều loài lan đặc hữu Tây Nguyên như Dendrobium ochraceum."
+      }
+    ],
+    "seasonality": {
+      "north": "Ghi nhận lịch sử tại miền núi Bắc Bộ; mùa đông khô mát tự nhiên giúp cây dễ ra hoa mùa Xuân.",
+      "central": "Ghi nhận tại cao nguyên Gia Lai (vùng Kon Hà Nừng), nở hoa chủ yếu tháng 2–5.",
+      "south": "Không phân bố tự nhiên ở vùng đồng bằng nóng.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Thuộc Phụ lục II CITES: nghiêm cấm bóc tách lan hoang dã từ rừng."
+    },
+    "related_plant_ids": [
+      "endemic-15",
+      "endemic-52",
+      "endemic-33"
+    ],
+    "reference_sources": [
+      {
+        "title": "Dendrobium ochraceum De Wild. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "CITES Appendices I, II and III (Orchidaceae — Appendix II)",
+        "organization": "CITES Secretariat",
+        "url": "https://cites.org/eng/app/appendices.php"
+      },
+      {
+        "title": "Cây cỏ Việt Nam & Danh lục Phong Lan Việt Nam",
+        "author": "Phạm Hoàng Hộ / Averyanov",
+        "organization": "NXB Trẻ / Viện Sinh thái và Tài nguyên Sinh vật"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "II",
+      "distribution_provinces": [
+        "Miền núi Bắc Bộ",
+        "Gia Lai (Kon Hà Nừng)"
+      ],
+      "distribution_provinces_en": [
+        "Northern Vietnam mountains",
+        "Gia Lai (Kon Ha Nung)"
+      ],
+      "elevation_range_m": "600–1.500 m (rừng thường xanh núi trung bình)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu 100% Việt Nam, chưa đánh giá IUCN (NE), thuộc Phụ lục II CITES; chỉ trồng cây nhân giống hợp pháp.",
+      "conservation_note_en": "Strictly endemic to Vietnam, IUCN NE, CITES Appendix II listed; grow only legally propagated divisions or seedlings."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Hoàng thảo",
+      "Gia Lai",
+      "CITES II",
+      "Orchidaceae"
+    ]
+  },
+  {
+    "id": "endemic-54",
+    "slug": "moc-lan-bidoup-magnolia-bidoupensis",
+    "common_name": "Mộc Lan Bidoup (Giổi Mộc Lan Bidoup – Núi Bà)",
+    "common_name_en": "Bidoup Magnolia (Magnolia bidoupensis)",
+    "scientific_name": "Magnolia bidoupensis",
+    "aliases": [
+      "Mộc lan Núi Bà",
+      "Bidoup magnolia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/moc-lan-bidoup-magnolia-bidoupensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "da80689b927631ef87528de4e9608fde2f45c206c8d0467f96229ec0912b0aae",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "Cây gỗ lớn thường xanh rừng mây núi cao",
+    "container_suitable": false,
+    "description": "Loài cây gỗ quý thuộc họ Ngọc Lan (Magnoliaceae) đặc hữu 100% Vườn Quốc gia Bidoup – Núi Bà (Lâm Đồng, Việt Nam), do TS. Vũ Quang Nam công bố khoa học năm 2011. Cây cao 15–20 m dưới màn sương lạnh cao nguyên, nở hoa lớn trắng kem cánh dày thơm ngát; IUCN và Global Tree Assessment xếp hạng Nguy cấp (EN).",
+    "description_en": "An endangered evergreen magnolia tree 100% endemic to Bidoup–Nui Ba National Park (Lam Dong, Vietnam), published by Vietnamese botanist Vu Quang Nam in 2011. Grows 15–20 m tall in misty highland cloud forests with sculptural fragrant creamy-white blossoms; assessed as Endangered (IUCN EN).",
+    "quick_answer": "Mộc Lan Bidoup (Magnolia bidoupensis) là loài cây gỗ thường xanh đặc hữu duy nhất tại Vườn Quốc gia Bidoup – Núi Bà (Lâm Đồng) ở độ cao 1.400–2.000 m, cao 15–20 m với hoa trắng kem cánh dày thơm dịu. IUCN xếp hạng Nguy cấp (EN) do diện tích rừng mây bị phân mảnh.",
+    "botanical_details": {
+      "family": "Magnoliaceae (Họ Ngọc Lan)",
+      "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc gia Bidoup – Núi Bà (Lâm Đồng)",
+      "soil_ph": "Đất feralit mùn rừng mây núi cao ẩm sâu, chua nhẹ pH 4.8–5.6",
+      "ecological_features": [
+        "Do nhà thực vật học Việt Nam Vũ Quang Nam phát hiện và công bố năm 2011",
+        "Đặc hữu vùng lõi Vườn Quốc gia Bidoup – Núi Bà (Khu Dự trữ Sinh quyển Langbiang)",
+        "Hoa trắng kem lớn cánh dày sáp, tỏa hương thơm đặc trưng thu hút côn trùng thụ phấn rừng mây",
+        "Xếp hạng Nguy cấp (IUCN EN) trong Đánh giá Cây Gỗ Toàn cầu (Global Tree Assessment)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Bảo vệ nguyên vẹn vùng lõi VQG Bidoup – Núi Bà",
+        "instruction": "Mộc Lan Bidoup là loài cây gỗ khung rừng mây Nguy cấp (EN); duy trì độ che phủ rừng đầu nguồn là giải pháp bảo tồn số một."
+      },
+      {
+        "step": 2,
+        "title": "Thu hạt chín & gieo tươi tại vườn ươm lâm nghiệp bảo tồn",
+        "instruction": "Hạt họ Ngọc Lan có vỏ thịt đỏ thu hút chim phát tán và nhanh mất sức nảy mầm nếu phơi khô; cần xử lý sạch vỏ thịt và gieo ngay tại trạm lâm nghiệp vùng cao."
+      },
+      {
+        "step": 3,
+        "title": "Phục hồi sinh cảnh bản địa cao nguyên Langbiang",
+        "instruction": "Cây con từ vườn ươm VQG được trồng làm giàu rừng tại các khoảnh rừng thứ sinh độ cao trên 1.400 m."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mộc Lan Bidoup khác gì Mộc Lan Braian (Magnolia braianensis)?",
+        "answer": "Cả hai đều là loài Magnolia Nguy cấp (EN) đặc hữu tỉnh Lâm Đồng, nhưng M. bidoupensis phân bố đặc trưng ở rừng mây cao VQG Bidoup – Núi Bà (công bố 2011) với đặc điểm lá, lông tơ chồi và bầu nhụy riêng biệt so với M. braianensis (vùng Di Linh – Braian, công bố 1938)."
+      },
+      {
+        "question": "Mộc Lan Bidoup có thuộc Khu Dự trữ Sinh quyển Thế giới không?",
+        "answer": "Có. VQG Bidoup – Núi Bà là vùng lõi quan trọng nhất của Khu Dự trữ Sinh quyển Thế giới Langbiang được UNESCO công nhận năm 2015."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Đặc hữu VQG Bidoup – Núi Bà (Lâm Đồng), ra hoa chủ yếu vào mùa Xuân (tháng 3–5).",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [
+        3,
+        4,
+        5
+      ],
+      "warning": "Loài Nguy cấp (IUCN EN): nghiêm cấm chặt hạ và khai thác lâm sản trái phép trong VQG Bidoup – Núi Bà."
+    },
+    "related_plant_ids": [
+      "endemic-35",
+      "endemic-01",
+      "endemic-45"
+    ],
+    "reference_sources": [
+      {
+        "title": "Magnolia bidoupensis Q.N.Vu — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Magnolia bidoupensis — Global Tree Assessment / IUCN Red List (EN)",
+        "organization": "IUCN / BGCI / Fondation Franklinia",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "Nghiên cứu họ Ngọc Lan (Magnoliaceae) tại Việt Nam",
+        "author": "Vũ Quang Nam",
+        "organization": "Đại học Lâm nghiệp Việt Nam / Viện Hàn lâm KH&CN Việt Nam (VAST)"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "EN",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Lâm Đồng (VQG Bidoup – Núi Bà)"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong (Bidoup–Nui Ba National Park)"
+      ],
+      "elevation_range_m": "1.400–2.000 m (rừng mây thường xanh núi cao)",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "IUCN xếp hạng Nguy cấp (EN) trong Global Tree Assessment; bảo tồn nghiêm ngặt tại VQG Bidoup – Núi Bà và nhân giống lâm nghiệp bảo tồn.",
+      "conservation_note_en": "IUCN Endangered (EN) under the Global Tree Assessment; strictly protected in Bidoup–Nui Ba National Park with forestry seed restoration."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Mộc lan",
+      "Bidoup",
+      "Lâm Đồng",
+      "IUCN EN"
+    ]
+  },
+  {
+    "id": "endemic-55",
+    "slug": "hoa-tim-tam-dao-primulina-tamiana",
+    "common_name": "Hoa Tím Tam Đảo (Tai Voi Nhỏ Tam Đảo)",
+    "common_name_en": "Tam Dao Violet Primulina (Primulina tamiana)",
+    "scientific_name": "Primulina tamiana",
+    "aliases": [
+      "Chirita tamiana",
+      "Deinostigma tamianum",
+      "Tam Dao chirita"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/hoa-tim-tam-dao-primulina-tamiana.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "e86e5873c081387ccbe426e77b4a06510b04f05b2f184f1b7431ae34a117263b",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thảo mộc mini sống lâu năm; nở hoa liên tục gần như quanh năm",
+    "container_suitable": true,
+    "description": "Loài thảo mộc siêu mini nổi tiếng thế giới trong giới chơi cây kiểng lá (Terrarium / Gesneriaceae), đặc hữu 100% Vườn Quốc gia Tam Đảo (Vĩnh Phúc, Việt Nam). Tán lá nhung xanh đậm điểm gân giữa ánh bạc tinh tế và vòi hoa trắng muốt nổi bật với hai vệt tím đậm trong họng hoa; rất dễ giâm lá bảo tồn hợp pháp.",
+    "description_en": "A world-famous miniature Gesneriad prized in terrariums, 100% endemic to Tam Dao National Park (Vinh Phuc, Vietnam). Forms a tidy rosette of velvety dark-green leaves with a silvery midvein and crisp white tubular flowers marked by two bold violet throat stripes; easily propagated from legal leaf cuttings.",
+    "quick_answer": "Hoa Tím Tam Đảo (Primulina tamiana, đồng danh Chirita tamiana / Deinostigma tamianum) là loài thảo mộc mini đặc hữu 100% Vườn Quốc gia Tam Đảo (Vĩnh Phúc) ở độ cao 700–1.100 m, lá nhung chỉ dài 3–6 cm và hoa trắng sọc tím nở quanh năm. Rất dễ nhân giống bằng giâm lá từ nguồn cây hợp pháp.",
+    "botanical_details": {
+      "family": "Gesneriaceae (Họ Tai Voi)",
+      "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc gia Tam Đảo (Vĩnh Phúc)",
+      "soil_ph": "Giá thể tơi xốp thoáng rễ trộn đá perlite + mùn lá pH 6.0–6.8",
+      "ecological_features": [
+        "Đặc hữu 100% VQG Tam Đảo (tên tamiana xuất phát từ địa danh Tam Đảo)",
+        "Kích thước mini hoàn hảo (đường kính tán 8–12 cm), lá phủ lông nhung mịn gân ánh bạc",
+        "Hoa hình chuông trắng tinh khôi nổi bật hai sọc tím đậm đặc trưng trong họng hoa",
+        "Dễ nhân giống vô tính bằng giâm cuống lá — mô hình bảo tồn chuyển vị (Ex-situ) cực kỳ thành công"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn cây nhân giống từ lá (không hái cây trong VQG Tam Đảo)",
+        "instruction": "Primulina tamiana đã được nhân giống rộng rãi trong cộng đồng chơi terrarium/cây cảnh hợp pháp; tuyệt đối không thu hái cây hoang dã tại Tam Đảo."
+      },
+      {
+        "step": 2,
+        "title": "Trồng chậu mini hoặc bể bán cạn (Terrarium) thoáng ẩm",
+        "instruction": "Dùng giá thể siêu tơi (50% perlite/đá bọt + 50% mùn dừa/rêu dớn mịn), đặt nơi ánh sáng gián tiếp hoặc đèn LED cây cảnh 8–10 giờ/ngày."
+      },
+      {
+        "step": 3,
+        "title": "Tưới nước vào gốc (tránh đọng nước lên lá nhung)",
+        "instruction": "Tưới thấm đáy hoặc tưới sát mép chậu khi mặt giá thể vừa se nhẹ; không để nước đọng lâu trên lá nhung gây đốm lá."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Primulina tamiana, Chirita tamiana và Deinostigma tamianum có phải cùng một loài?",
+        "answer": "Đúng. Cây được B.L. Burtt mô tả đầu tiên với tên Chirita tamiana từ mẫu Tam Đảo, sau đó được chuyển sang Primulina tamiana và gần đây một số tác giả xếp vào Deinostigma tamianum."
+      },
+      {
+        "question": "Có thể tự nhân giống Hoa Tím Tam Đảo bằng giâm lá không?",
+        "answer": "Rất dễ! Chỉ cần cắt 1 lá bánh tẻ chừa cuống 1.5 cm, cắm vào giá thể rêu dớn + perlite ẩm trong hộp kín sáng dịu, sau 4–6 tuần sẽ nảy cụm cây con mới."
+      }
+    ],
+    "seasonality": {
+      "north": "Đặc hữu VQG Tam Đảo (Vĩnh Phúc); sinh trưởng và nở hoa gần như quanh năm trong điều kiện mát ẩm 18–26°C.",
+      "central": "Cây nhân giống hợp pháp trồng tốt trong nhà có ánh sáng tán xạ mát.",
+      "south": "Thích hợp trồng trong nhà máy lạnh hoặc bể terrarium mát.",
+      "best_months": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "warning": "Tuyệt đối không khai thác cây tự nhiên trong VQG Tam Đảo; sử dụng nguồn giống nhân tạo hợp pháp."
+    },
+    "related_plant_ids": [
+      "endemic-22",
+      "endemic-08",
+      "endemic-56"
+    ],
+    "reference_sources": [
+      {
+        "title": "Primulina tamiana (B.L.Burtt) Mich.Möller & A.Weber — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Taxonomic Revision of Chirita / Primulina / Deinostigma in Vietnam",
+        "organization": "Royal Botanic Garden Edinburgh / Kew"
+      },
+      {
+        "title": "Danh lục Thực vật Vườn Quốc gia Tam Đảo (Vĩnh Phúc)",
+        "organization": "Viện Sinh thái và Tài nguyên Sinh vật"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Vĩnh Phúc (Vườn Quốc gia Tam Đảo)"
+      ],
+      "distribution_provinces_en": [
+        "Vinh Phuc (Tam Dao National Park)"
+      ],
+      "elevation_range_m": "700–1.100 m (vách đá ẩm rừng thường xanh)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu 100% VQG Tam Đảo (IUCN NE); nghiêm cấm thu hái trong VQG nhưng đã được nhân giống bằng giâm lá rất thành công trong bảo tồn chuyển vị.",
+      "conservation_note_en": "100% endemic to Tam Dao National Park (IUCN NE); wild collection is prohibited, while legal leaf-propagated stock thrives in ex-situ cultivation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Tam Đảo",
+      "Primulina",
+      "Terrarium",
+      "Gesneriaceae"
+    ]
+  },
+  {
+    "id": "endemic-56",
+    "slug": "thu-hai-duong-not-den-begonia-melanobullata",
+    "common_name": "Thu Hải Đường Nốt Đen (Thu Hải Đường Karst Bắc Bộ)",
+    "common_name_en": "Black-Bullae Limestone Begonia (Begonia melanobullata)",
+    "scientific_name": "Begonia melanobullata",
+    "aliases": [
+      "Thu hải đường gai đen",
+      "Thu hải đường đá vôi Bắc Bộ",
+      "Black bullae begonia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/thu-hai-duong-not-den-begonia-melanobullata.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "82f0a42a48cda2cb684f14649cce5d49ecf94fe35e2e9dab139c1fea92c646b0",
+    "sunlight": "indoor",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thảo mộc thân rễ lâu năm; phát triển ổn định trong bể ẩm terrarium",
+    "container_suitable": true,
+    "description": "Một trong những loài Thu Hải Đường có hoa văn lá ấn tượng bậc nhất thế giới, đặc hữu 100% vùng núi đá vôi karst miền Bắc Việt Nam, do Ching-I Peng và Che-Wei Lin công bố năm 2015. Phiến lá xanh nõn chuối nổi bật hàng trăm nốt u hình chóp màu đen tuyền (melanobullata = nốt phồng đen) độc nhất vô nhị.",
+    "description_en": "One of the world’s most sculptural foliage begonias, 100% endemic to northern Vietnam limestone karst caves and cliffs, published by Ching-I Peng and Che-Wei Lin in 2015. Vibrant chartreuse-green leaves are dramatically studded with raised conical jet-black bullae (melanobullata).",
+    "quick_answer": "Thu Hải Đường Nốt Đen (Begonia melanobullata) là loài thân rễ đặc hữu 100% vùng núi đá vôi karst miền Bắc Việt Nam (độ cao 100–600 m), công bố năm 2015. Nổi bật với lá xanh nõn phủ nốt chóp đen tuyền cực kỳ độc đáo; rất dễ giâm mảnh lá từ cây giống nhân tạo hợp pháp trong bể ẩm 70–85% RH.",
+    "botanical_details": {
+      "family": "Begoniaceae (Họ Thu Hải Đường)",
+      "native_range": "Đặc hữu 100% Việt Nam — vùng núi đá vôi karst ẩm miền Bắc Việt Nam",
+      "soil_ph": "Giá thể thoáng khí có đá vôi/đá bọt kiềm nhẹ pH 6.8–7.5",
+      "ecological_features": [
+        "Công bố mới cho khoa học năm 2015 (Botanical Studies) bởi C.I Peng & C.W. Lin",
+        "Lá bất đối xứng màu xanh nõn chuối phủ dày các nốt chóp đen tuyền (bullae) có lông tơ mảnh",
+        "Sống bám trên vách đá vôi râm ẩm cửa hang nơi độ ẩm không khí luôn đạt 75–90%",
+        "Khả năng nhân giống cực tốt bằng giâm mảnh lá — giảm mạnh áp lực khai thác tự nhiên"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn cây giâm lá hợp pháp từ người chơi / vườn ươm",
+        "instruction": "Begonia melanobullata hiện được nhân giống bằng giâm lá rộng rãi toàn cầu; tuyệt đối không thu hái cây hoang dã tại các hang động đá vôi."
+      },
+      {
+        "step": 2,
+        "title": "Nuôi trong bể kín/bán kín (Terrarium) ẩm 70–85% RH",
+        "instruction": "Lá nốt đen dễ khô viền nếu không khí quá khô; đặt trong bình kính/bể terrarium có ánh sáng LED dịu, tránh nắng chiếu trực tiếp."
+      },
+      {
+        "step": 3,
+        "title": "Giá thể tơi thoáng bổ sung chút đá vôi vụn",
+        "instruction": "Trộn rêu dớn + đá perlite + đá pumice + ít đá vôi vụn sạch (pH 6.8–7.5); giữ ẩm nhẹ, tuyệt đối không để úng đọng nước."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Begonia melanobullata khác gì Begonia ferox?",
+        "answer": "Hai loài có bề ngoài nốt đen khá giống nhau (nhưng B. ferox phân bố ở Quảng Tây, Trung Quốc), còn B. melanobullata là đặc hữu 100% miền Bắc Việt Nam, khác về cấu trúc hoa, lá kèm và hình dáng nốt đen sắc nét hơn."
+      },
+      {
+        "question": "Vì sao nốt đen trên lá B. melanobullata lại có tác dụng sinh thái gì?",
+        "answer": "Các nhà sinh học cho rằng cấu trúc nốt chóp đen kết hợp màu xanh chói giúp tán xạ ánh sáng yếu dưới hang đá vôi và ngụy trang đánh lừa sâu bọ ăn lá."
+      }
+    ],
+    "seasonality": {
+      "north": "Đặc hữu vùng đá vôi karst miền Bắc Việt Nam; sinh trưởng tốt quanh năm ở 18–26°C độ ẩm cao.",
+      "central": "Cây nhân giống hợp pháp trồng tốt trong bể terrarium mát trong nhà.",
+      "south": "Thích hợp trồng trong bể terrarium phòng mát (tránh nóng trên 30°C kéo dài).",
+      "best_months": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "warning": "Tuyệt đối không khai thác Thu Hải Đường hoang dã từ vách đá vôi tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-20",
+      "endemic-55",
+      "endemic-22"
+    ],
+    "reference_sources": [
+      {
+        "title": "Begonia melanobullata C.I Peng & C.W.Lin — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Begonia melanobullata (sect. Coelocentrum), a new species from limestone areas in northern Vietnam — Botanical Studies 56 (2015)",
+        "author": "C.I Peng & C.W. Lin",
+        "organization": "Academia Sinica / Springer"
+      },
+      {
+        "title": "Đa dạng chi Thu Hải Đường (Begonia) trên vùng đá vôi Việt Nam",
+        "organization": "Viện Sinh thái và Tài nguyên Sinh vật"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Vùng đá vôi karst miền Bắc Việt Nam"
+      ],
+      "distribution_provinces_en": [
+        "Northern Vietnam limestone karst"
+      ],
+      "elevation_range_m": "100–600 m (vách đá vôi râm ẩm cửa hang)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu 100% vùng đá vôi miền Bắc (IUCN NE); tuyệt đối không khai thác hoang dã, khuyến khích bảo tồn chuyển vị bằng cây giâm lá hợp pháp.",
+      "conservation_note_en": "100% endemic to northern Vietnam karst (IUCN NE); refuse wild-collected specimens and propagate legally via leaf cuttings."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thu hải đường",
+      "Begonia",
+      "Karst đá vôi",
+      "Terrarium"
+    ]
+  },
+  {
+    "id": "endemic-57",
+    "slug": "cau-chuot-trung-bo-pinanga-annamensis",
+    "common_name": "Cau Chuột Trung Bộ (Cau Rừng An Nam)",
+    "common_name_en": "Central Vietnam Pinanga Palm (Pinanga annamensis)",
+    "scientific_name": "Pinanga annamensis",
+    "aliases": [
+      "Cau rừng Trung Bộ",
+      "Annam pinanga palm"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/cau-chuot-trung-bo-pinanga-annamensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "c799e4e9285cacbe6bf7fe2a6f59c1f36f7344b7f816241a65bc0bec6004ae58",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cau tầng dưới tán sinh trưởng trung bình, cao 2–4 m",
+    "container_suitable": true,
+    "description": "Loài cau rừng tầng dưới tán đặc hữu 100% miền Trung Việt Nam (vùng Trung Bộ / Annam), được M. Magalon mô tả khoa học năm 1930. Cây mọc thành khóm mảnh thân xanh đốt rõ, tán lá kép lông chim xanh bóng uốn cong và chùm quả hình trứng chín đỏ cam nổi bật dưới tán rừng mưa ẩm Trường Sơn.",
+    "description_en": "A graceful understory rainforest palm 100% endemic to central Vietnam (Annam region), scientifically described by M. Magalon in 1930. Forms slender ringed green cane clusters with arching glossy pinnate leaves and pendant clusters of bright red-orange ovoid fruits beneath humid Annamite canopies.",
+    "quick_answer": "Cau Chuột Trung Bộ (Pinanga annamensis) là loài cau rừng tầng dưới tán đặc hữu 100% dải rừng mưa miền Trung Việt Nam ở độ cao 300–1.200 m, được M. Magalon công bố năm 1930. Cây cao 2–4 m, thân đốt xanh thanh mảnh, ưa bóng ẩm và góp phần nuôi dưỡng chim rừng qua chùm quả đỏ cam.",
+    "botanical_details": {
+      "family": "Arecaceae (Họ Cau)",
+      "native_range": "Đặc hữu 100% Việt Nam — dải rừng mưa thường xanh miền Trung (Thừa Thiên Huế, Đà Nẵng, Quảng Nam, Khánh Hòa)",
+      "soil_ph": "Đất mùn rừng mưa ẩm giàu lá mục, chua nhẹ pH 5.0–6.0",
+      "ecological_features": [
+        "Công bố khoa học năm 1930 bởi M. Magalon trong chuyên khảo về họ Cau Đông Dương",
+        "Thân mảnh có đốt rõ màu xanh lục, cổ bẹ mịn ôm lấy cụm quả treo đỏ cam bắt mắt",
+        "Chịu bóng sâu tầng dưới tán rừng mưa Trường Sơn, chịu lượng mưa lớn quanh năm",
+        "Quả chín là nguồn thức ăn tự nhiên cho nhiều loài chim và thú nhỏ ăn quả trong rừng"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Phân biệt với Cau Chuột Bà Nà (Nenga banaensis) và Cát Tiên (P. cattienensis)",
+        "instruction": "Pinanga annamensis phân bố dọc rừng mưa miền Trung với cấu trúc cụm hoa và hạt đặc trưng của chi Pinanga, khác với Nenga banaensis (chi Nenga) và P. cattienensis (rừng ngập theo mùa miền Nam)."
+      },
+      {
+        "step": 2,
+        "title": "Bảo tồn sinh cảnh rừng thường xanh Trường Sơn",
+        "instruction": "Không bứng cây hoang dã từ rừng phòng hộ và vườn quốc gia miền Trung."
+      },
+      {
+        "step": 3,
+        "title": "Trồng cảnh quan râm mát từ nguồn hạt giống hợp pháp",
+        "instruction": "Cây gieo hạt hợp pháp phát triển rất đẹp ở sân vườn râm mát, giếng trời ẩm độ cao với đất mùn tơi thoát nước (pH 5.0–6.0)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao tên khoa học có chữ \"annamensis\"?",
+        "answer": "\"Annamensis\" là tính từ Latin chỉ vùng Trung Kỳ / Trung Bộ Việt Nam (Annam) — nơi M. Magalon khảo sát và mô tả loài năm 1930."
+      },
+      {
+        "question": "Họ Cau đặc hữu Việt Nam hiện có bao nhiêu loài trên website?",
+        "answer": "Tính đến lô này, tiểu danh mục Cọ & Cau Đặc Hữu đã có 6 loài 100% đặc hữu Việt Nam: Cọ Hạ Long, Cau Chuột Cát Tiên, Cau Chuột Bà Nà, Mật Cật Pù Huống, Lá Nón Robinson, Mây Bạch Mã và Cau Chuột Trung Bộ (7 loài)."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Đặc hữu dải rừng mưa thường xanh miền Trung (Thừa Thiên Huế, Đà Nẵng, Quảng Nam, Khánh Hòa).",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Loài cau đặc hữu miền Trung: không khai thác cây rừng tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-36",
+      "endemic-23",
+      "endemic-47"
+    ],
+    "reference_sources": [
+      {
+        "title": "Pinanga annamensis Magalon — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Palms of Southern Asia (Andrew Henderson, 2009)",
+        "author": "Andrew Henderson",
+        "organization": "Princeton University Press / NYBG"
+      },
+      {
+        "title": "Contribution à l’étude des Palmiers de l’Indochine française (Magalon, 1930)",
+        "author": "M. Magalon",
+        "organization": "Thực vật chí Việt Nam / IEBR"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thừa Thiên Huế",
+        "Đà Nẵng",
+        "Quảng Nam",
+        "Khánh Hòa"
+      ],
+      "distribution_provinces_en": [
+        "Thua Thien Hue",
+        "Da Nang",
+        "Quang Nam",
+        "Khanh Hoa"
+      ],
+      "elevation_range_m": "300–1.200 m (rừng mưa thường xanh miền Trung)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Chưa đánh giá chính thức trên IUCN (NE), đặc hữu rừng mưa miền Trung Việt Nam; bảo vệ tại chỗ và chỉ nhân giống từ nguồn hạt hợp pháp.",
+      "conservation_note_en": "IUCN Not Evaluated (NE), endemic to central Vietnam rainforests; protect wild habitats and propagate only from legal seed sources."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Cau chuột",
+      "Miền Trung",
+      "Arecaceae",
+      "Trường Sơn"
+    ]
   }
 ];
 

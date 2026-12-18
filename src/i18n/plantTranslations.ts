@@ -11588,6 +11588,446 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Arecaceae",
           "Rainforest"
       ]
+  },
+  // === ENDEMIC BATCH 5 (endemic-48..57) ===
+  "endemic-48": {
+      "common_name": "Vu Quang Golden Camellia (Camellia vuquangensis)",
+      "aliases": [
+          "Vu Quang yellow camellia",
+          "Ha Tinh golden camellia"
+      ],
+      "description": "A golden-flowered camellia 100% endemic to Vu Quang National Park (Ha Tinh, Vietnam), published by V.D. Luong, T. Ninh, and L.T. Nguyen in 2016. Known from very few mature individuals beneath northern Annamite rainforest canopies and evaluated as Endangered to Critically Endangered under IUCN criteria.",
+      "quick_answer": "Camellia vuquangensis is strictly endemic to Vu Quang National Park (Ha Tinh, 300–900 m elevation), bearing glossy serrated leaves and waxy golden-yellow winter blooms. Evaluated as Endangered (EN) due to tiny wild populations.",
+      "growth_time": "Evergreen understory small tree",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect wild populations inside Vu Quang National Park",
+              "instruction": "Never collect wild plants, cuttings, or flowers from Vu Quang protected forests."
+          },
+          {
+              "step": 2,
+              "title": "Source only licensed conservation cuttings",
+              "instruction": "Acquire propagated plants solely from authorized botanical nurseries."
+          },
+          {
+              "step": 3,
+              "title": "Grow in 50–65% dappled shade and acidic humus",
+              "instruction": "Use airy leaf-mold and fine bark media (pH 5.0–5.8) with steady moisture."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "When was Camellia vuquangensis published?",
+              "answer": "Published in 2016 in the Korean Journal of Plant Taxonomy by V.D. Luong, T. Ninh, and L.T. Nguyen."
+          },
+          {
+              "question": "Why is Vu Quang National Park biodiverse?",
+              "answer": "Its wet northern Annamite forests harbor iconic endemics from the Saola to rare Camellia species."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Vu Quang",
+          "IUCN EN",
+          "Theaceae"
+      ]
+  },
+  "endemic-49": {
+      "common_name": "Ninh Golden Camellia (Camellia ninhii)",
+      "aliases": [
+          "Ninh yellow camellia",
+          "Southern Lam Dong golden camellia"
+      ],
+      "description": "A golden camellia 100% endemic to southern Lam Dong Province (Cat Tien area, Vietnam), named in honor of Prof. Tran Ninh—a leading authority on Vietnamese Camellia taxonomy. Due to an extremely restricted area of occupancy, botanical assessments classify it as Critically Endangered (CR).",
+      "quick_answer": "Camellia ninhii is strictly endemic to southern Lam Dong evergreen forests (Cat Tien area, 150–600 m elevation), tolerating warmer humid climates better than alpine golden camellias. Evaluated as Critically Endangered (CR).",
+      "growth_time": "Evergreen understory shrub",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Refuse wild-dug plants from southern Lam Dong",
+              "instruction": "Choose only legally propagated cuttings from conservation nurseries."
+          },
+          {
+              "step": 2,
+              "title": "Provide 50–70% dappled shade and humidity",
+              "instruction": "Shield glossy leaves from harsh afternoon sun."
+          },
+          {
+              "step": 3,
+              "title": "Plant in acidic well-drained organic mix",
+              "instruction": "Use loam, rinsed coco coir, and fine bark (pH 5.2–6.0) with light organic feeding."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does it differ from Camellia cattienensis?",
+              "answer": "Both occur in the Cat Tien region but are distinct species separated by floral, calyx, and stamen traits."
+          },
+          {
+              "question": "Does it tolerate warmer southern climates?",
+              "answer": "Yes—native to 150–600 m elevations, legal nursery stock adapts better to warm gardens than 1,500 m highland camellias."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Lam Dong",
+          "IUCN CR",
+          "Theaceae"
+      ]
+  },
+  "endemic-50": {
+      "common_name": "O'Connor Golden Camellia (Camellia oconoriana)",
+      "aliases": [
+          "Oconor golden camellia",
+          "Lam Dong yellow camellia"
+      ],
+      "description": "A striking golden camellia 100% endemic to Lam Dong highlands (Vietnam), published in 2013 by George Orel, Anthony Curry, and Luu Hong Truong. Distinguished by multi-petaled bright waxy yellow blossoms and leathery strongly veined dark-green leaves in Central Highlands cloud forests.",
+      "quick_answer": "Camellia oconoriana is strictly endemic to Lam Dong montane forests (1,000–1,500 m elevation), published in 2013 by Orel, Curry & Luu. Noted for multi-petaled bright waxy yellow flowers and bold veined leaves; grow only legal nursery cuttings.",
+      "growth_time": "Evergreen montane understory shrub",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Choose legally propagated cuttings only",
+              "instruction": "Never purchase wild-dug plants from Lam Dong; source cuttings from authorized conservation collections."
+          },
+          {
+              "step": 2,
+              "title": "Keep cool (16–25°C) under 50–60% shade",
+              "instruction": "Ideal for highland gardens or mist-cooled shade houses."
+          },
+          {
+              "step": 3,
+              "title": "Use acidic airy forest substrate (pH 5.0–5.8)",
+              "instruction": "Blend leaf mold, light loam, and fine pine bark with rapid drainage."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does Lam Dong host so many endemic golden camellias?",
+              "answer": "Isolated mountain massifs and varied elevation microclimates drove remarkable local speciation across the genus Camellia."
+          },
+          {
+              "question": "When was Camellia oconoriana described?",
+              "answer": "Published in 2013 in the Edinburgh Journal of Botany by G. Orel, A. Curry, and Luu Hong Truong."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Lam Dong",
+          "Theaceae"
+      ]
+  },
+  "endemic-51": {
+      "common_name": "Luong Golden Camellia (Camellia luongii)",
+      "aliases": [
+          "Dinh Hoa yellow camellia",
+          "Thai Nguyen golden camellia"
+      ],
+      "description": "A golden camellia 100% endemic to northeastern Vietnam (Dinh Hoa District, Thai Nguyen Province), published in 2015 by Tran Ninh and Le Nguyet Hai Ninh honoring Vietnamese Camellia researcher Luong Van Dung. Blooms in rich waxy golden-yellow during cool northern winters.",
+      "quick_answer": "Camellia luongii is strictly endemic to Dinh Hoa forests (Thai Nguyen, 200–700 m elevation), published in 2015. Cold-hardy in northern winters with rich golden blooms from November to February; grow only legal nursery stock.",
+      "growth_time": "Evergreen subtropical understory shrub",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Select legal northern nursery cuttings",
+              "instruction": "Never buy wild-dug plants from Thai Nguyen forests."
+          },
+          {
+              "step": 2,
+              "title": "Provide 50–60% shade from summer heat",
+              "instruction": "Cold-hardy in winter, yet appreciates overhead shade during hot northern summers."
+          },
+          {
+              "step": 3,
+              "title": "Grow in acidic well-drained hillside loam",
+              "instruction": "Use aerated hill loam with leaf mold and charred rice hulls (pH 5.0–5.8)."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Thai Nguyen only famous for green tea (Camellia sinensis)?",
+              "answer": "Beyond its famed green tea, Thai Nguyen’s natural forests also shelter rare wild endemic yellow camellias such as Camellia luongii."
+          },
+          {
+              "question": "Can it grow in Hanoi or northern midland gardens?",
+              "answer": "Yes—legally propagated plants adapt well to northern midland climates when given 50–60% shade and airy acidic soil."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Thai Nguyen",
+          "Theaceae"
+      ]
+  },
+  "endemic-52": {
+      "common_name": "Chiba Miniature Moth Orchid (Phalaenopsis chibae)",
+      "aliases": [
+          "Chiba moth orchid",
+          "Vietnamese miniature Phalaenopsis"
+      ],
+      "description": "A miniature moth orchid 100% endemic to Da Lat highland forests (Lam Dong, Vietnam), published by Japanese botanist Tomohisa Yukawa in 1996. Produces charming golden-yellow blossoms barred with rich mahogany-brown and a white-and-purple lip; CITES Appendix II listed and successfully lab-propagated.",
+      "quick_answer": "Phalaenopsis chibae is a miniature moth orchid strictly endemic to Lam Dong forests (400–1,000 m elevation), featuring compact 8–12 cm leaves and golden mahogany-barred blooms. CITES Appendix II protected; grow only legal lab-flasked seedlings.",
+      "growth_time": "Miniature perennial epiphyte; blooms spring–summer",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Select legal lab-flasked seedlings",
+              "instruction": "Widely propagated in orchid labs; never buy wild-collected plants from Lam Dong."
+          },
+          {
+              "step": 2,
+              "title": "Mount on wood or pot in airy fine bark",
+              "instruction": "Provide rapid root drying with a thin moss pad or small clay pot."
+          },
+          {
+              "step": 3,
+              "title": "Give 40–50% bright shade & morning misting",
+              "instruction": "Maintain 65–80% humidity with gentle airflow to prevent crown rot."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Phalaenopsis chibae used in breeding?",
+              "answer": "Yes—its miniature stature and unique yellow-brown barred petals make it prized in novelty miniature Phalaenopsis hybrids."
+          },
+          {
+              "question": "Can lab-raised plants grow on shaded balconies?",
+              "answer": "Yes—compact and tidy, blooming for 4–6 weeks in bright humid shade."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Phalaenopsis",
+          "Da Lat",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-53": {
+      "common_name": "Vietnamese Ochre Dendrobium (Dendrobium ochraceum)",
+      "aliases": [
+          "Ochre dendrobium",
+          "Kon Ha Nung dendrobium"
+      ],
+      "description": "An epiphytic Dendrobium orchid 100% endemic to Vietnam, published by É. De Wildeman in 1906 from northern Vietnam material and also documented in Central Highlands forests (Gia Lai / Kon Ha Nung). Bears vibrant clusters of warm ochre-yellow to golden-orange flowers with fine reddish-brown lip veining; CITES Appendix II listed.",
+      "quick_answer": "Dendrobium ochraceum is an epiphytic cane orchid strictly endemic to northern Vietnam mountains and Gia Lai (Kon Ha Nung, 600–1,500 m), blooming in warm ochre-yellow clusters each spring. Protected under CITES Appendix II.",
+      "growth_time": "Perennial cane orchid; spring blooming (Feb–May)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Acquire legal keikis or lab seedlings",
+              "instruction": "Never buy wild-stripped orchids from northern Vietnam or Kon Ha Nung."
+          },
+          {
+              "step": 2,
+              "title": "Mount on wood or airy bark baskets",
+              "instruction": "Use medium pine bark and charcoal so roots dry swiftly after watering."
+          },
+          {
+              "step": 3,
+              "title": "Give a cool drier rest in winter",
+              "instruction": "Reduce water once canes mature in late autumn under 60% bright light to trigger spring blooms."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What does \"ochraceum\" mean?",
+              "answer": "Latin for warm ochre-yellow—describing the rich golden-orange tone of its blossoms."
+          },
+          {
+              "question": "Why is Kon Ha Nung important for this orchid?",
+              "answer": "The Kon Ha Nung Biosphere Reserve preserves intact montane forest corridors essential for Central Highlands epiphytes."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Dendrobium",
+          "Gia Lai",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-54": {
+      "common_name": "Bidoup Magnolia (Magnolia bidoupensis)",
+      "aliases": [
+          "Bidoup–Nui Ba magnolia",
+          "Langbiang magnolia"
+      ],
+      "description": "An endangered evergreen magnolia tree 100% endemic to Bidoup–Nui Ba National Park (Lam Dong, Vietnam), published by Vietnamese botanist Vu Quang Nam in 2011. Grows 15–20 m tall in misty highland cloud forests with sculptural fragrant creamy-white blossoms; assessed as Endangered (IUCN EN).",
+      "quick_answer": "Magnolia bidoupensis is an evergreen cloud-forest tree strictly endemic to Bidoup–Nui Ba National Park (Lam Dong, 1,400–2,000 m), reaching 15–20 m tall with fragrant creamy-white waxy blooms. Assessed as IUCN Endangered (EN).",
+      "growth_time": "Evergreen montane canopy tree (15–20 m)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Safeguard Bidoup–Nui Ba core cloud forests",
+              "instruction": "Maintaining intact highland forest cover is essential for this IUCN Endangered tree."
+          },
+          {
+              "step": 2,
+              "title": "Sow fresh seeds in highland forestry nurseries",
+              "instruction": "Clean red arils and sow immediately, as Magnolia seeds lose viability when dried."
+          },
+          {
+              "step": 3,
+              "title": "Restore native Langbiang buffer zones",
+              "instruction": "Outplant nursery seedlings into degraded montane sites above 1,400 m."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Magnolia bidoupensis differ from M. braianensis?",
+              "answer": "Published in 2011 from Bidoup–Nui Ba, M. bidoupensis differs in leaf indumentum, bud scales, and gynoecium traits from M. braianensis (Di Linh, 1938)."
+          },
+          {
+              "question": "Is it inside a UNESCO Biosphere Reserve?",
+              "answer": "Yes—Bidoup–Nui Ba forms the core zone of the UNESCO Langbiang Biosphere Reserve."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Magnolia",
+          "Bidoup",
+          "IUCN EN",
+          "Magnoliaceae"
+      ]
+  },
+  "endemic-55": {
+      "common_name": "Tam Dao Violet Primulina (Primulina tamiana)",
+      "aliases": [
+          "Chirita tamiana",
+          "Deinostigma tamianum",
+          "Tam Dao mini gesneriad"
+      ],
+      "description": "A world-famous miniature Gesneriad prized in terrariums, 100% endemic to Tam Dao National Park (Vinh Phuc, Vietnam). Forms a tidy rosette of velvety dark-green leaves with a silvery midvein and crisp white tubular flowers marked by two bold violet throat stripes; easily propagated from legal leaf cuttings.",
+      "quick_answer": "Primulina tamiana (syn. Chirita tamiana) is a miniature velvety rosette plant strictly endemic to Tam Dao National Park (700–1,100 m), blooming year-round with white violet-striped flowers. Easily propagated from legal leaf cuttings for terrariums.",
+      "growth_time": "Perennial miniature rosette; near year-round blooms",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Use legal leaf-propagated stock only",
+              "instruction": "Never collect wild plants from Tam Dao National Park; nursery stock is abundant."
+          },
+          {
+              "step": 2,
+              "title": "Grow in bright indirect light or terrariums",
+              "instruction": "Use airy 50% perlite + 50% fine peat/sphagnum mix (pH 6.0–6.8) under 8–10h indirect light."
+          },
+          {
+              "step": 3,
+              "title": "Water at the base to keep velvety leaves dry",
+              "instruction": "Bottom-water when the top dries slightly to prevent leaf spotting."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Are Primulina tamiana and Chirita tamiana the same species?",
+              "answer": "Yes—originally named Chirita tamiana for Tam Dao, later transferred to Primulina (and also treated under Deinostigma tamianum)."
+          },
+          {
+              "question": "Can it be propagated from a single leaf?",
+              "answer": "Yes—insert a mature leaf petiole into damp perlite-sphagnum in a clear humid box; plantlets emerge in 4–6 weeks."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Tam Dao",
+          "Primulina",
+          "Terrarium",
+          "Gesneriaceae"
+      ]
+  },
+  "endemic-56": {
+      "common_name": "Black-Bullae Limestone Begonia (Begonia melanobullata)",
+      "aliases": [
+          "Black bullae begonia",
+          "Northern Vietnam karst begonia"
+      ],
+      "description": "One of the world’s most sculptural foliage begonias, 100% endemic to northern Vietnam limestone karst caves and cliffs, published by Ching-I Peng and Che-Wei Lin in 2015. Vibrant chartreuse-green leaves are dramatically studded with raised conical jet-black bullae (melanobullata).",
+      "quick_answer": "Begonia melanobullata is a rhizomatous karst begonia strictly endemic to northern Vietnam limestone hills (100–600 m), published in 2015. Famous for chartreuse leaves covered in spiky jet-black cones; easily propagated from legal leaf wedges in 70–85% RH terrariums.",
+      "growth_time": "Perennial rhizomatous foliage begonia",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source legal leaf-propagated plants",
+              "instruction": "Widely propagated in specialty terrarium nurseries; never buy wild-collected karst begonias."
+          },
+          {
+              "step": 2,
+              "title": "Maintain 70–85% humidity in a terrarium",
+              "instruction": "High humidity prevents crisping leaf margins; use soft LED light away from direct sun."
+          },
+          {
+              "step": 3,
+              "title": "Use airy limestone-amended substrate",
+              "instruction": "Blend sphagnum, perlite, pumice, and crushed limestone (pH 6.8–7.5) with zero standing water."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does it differ from Begonia ferox?",
+              "answer": "B. ferox is native to Guangxi (China), whereas B. melanobullata is strictly endemic to northern Vietnam with distinct floral and conical bullae traits."
+          },
+          {
+              "question": "Why does it have black spikes on bright green leaves?",
+              "answer": "Botanists suggest the textured cones may help capture dim cave light and deter herbivorous insects."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Begonia",
+          "Karst flora",
+          "Terrarium",
+          "Begoniaceae"
+      ]
+  },
+  "endemic-57": {
+      "common_name": "Central Vietnam Pinanga Palm (Pinanga annamensis)",
+      "aliases": [
+          "Annam pinanga",
+          "Central Vietnam understory palm"
+      ],
+      "description": "A graceful understory rainforest palm 100% endemic to central Vietnam (Annam region), scientifically described by M. Magalon in 1930. Forms slender ringed green cane clusters with arching glossy pinnate leaves and pendant clusters of bright red-orange ovoid fruits beneath humid Annamite canopies.",
+      "quick_answer": "Pinanga annamensis is an understory rainforest palm strictly endemic to central Vietnam (300–1,200 m elevation), described in 1930. Reaching 2–4 m tall with ringed green canes and red-orange fruit clusters, it thrives in shaded humid forests.",
+      "growth_time": "Moderate-growing understory palm (2–4 m)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Distinguish from Nenga banaensis & P. cattienensis",
+              "instruction": "P. annamensis inhabits central Annamite rainforests with distinct Pinanga floral structure."
+          },
+          {
+              "step": 2,
+              "title": "Conserve central Vietnam rainforest understories",
+              "instruction": "Never dig wild palms from central protected forests."
+          },
+          {
+              "step": 3,
+              "title": "Grow legal seed-raised plants in humid shade",
+              "instruction": "Use airy acidic leaf-mold soil (pH 5.0–6.0) in sheltered shaded gardens."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What does \"annamensis\" refer to?",
+              "answer": "It refers to Annam (central Vietnam), where M. Magalon described the species in 1930."
+          },
+          {
+              "question": "How many endemic Vietnamese palms are covered here?",
+              "answer": "Seven strictly endemic palms now feature in the Endemic Palms subcategory."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Pinanga",
+          "Central Vietnam",
+          "Arecaceae",
+          "Rainforest palm"
+      ]
   }
 };
 
