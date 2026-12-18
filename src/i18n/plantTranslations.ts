@@ -11411,6 +11411,183 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Khanh Hoa",
           "Arecaceae"
       ]
+  },
+  // === ENDEMIC BATCH 4 (endemic-44..47) ===
+  "endemic-44": {
+      "common_name": "Krempf Golden Camellia (Camellia krempfii)",
+      "aliases": [
+          "Hon Ba yellow camellia",
+          "Thea krempfii"
+      ],
+      "description": "A rare golden-flowered camellia 100% endemic to central-highland Vietnam (notably Hon Ba Nature Reserve in Khanh Hoa and adjacent Lam Dong), named for botanist Armand Krempf. Distinguished by remarkably large, long glossy oblong-elliptic leaves and waxy golden-yellow blooms in misty montane rainforest.",
+      "quick_answer": "Camellia krempfii is a golden camellia strictly endemic to Hon Ba (Khanh Hoa) and adjacent Lam Dong at 600–1,500 m elevation, notable for large 20–35 cm glossy leaves and waxy yellow flowers. Listed as IUCN Data Deficient (DD).",
+      "growth_time": "Evergreen understory shrub/small tree",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Recognize the oversized oblong-elliptic leaves",
+              "instruction": "Leaves reach 20–35 cm long with crisp venation and fine serrations, adapted to low understory light."
+          },
+          {
+              "step": 2,
+              "title": "Protect Hon Ba wild stands",
+              "instruction": "Never collect wild plants or cuttings from Hon Ba Nature Reserve."
+          },
+          {
+              "step": 3,
+              "title": "Grow legal nursery stock in cool humid shade",
+              "instruction": "Provide 50–60% shade, airy acidic humus-bark substrate (pH 5.0–5.8), and steady humidity."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does it share the epithet \"krempfii\" with Pinus krempfii?",
+              "answer": "Both Vietnamese endemics honor French biologist Armand Krempf, who surveyed the Nha Trang, Hon Ba, and Langbiang flora in the early 1900s."
+          },
+          {
+              "question": "Why is it listed as IUCN Data Deficient (DD)?",
+              "answer": "Known from very few specimens and localized stands in Hon Ba, it lacks comprehensive wild population trend data."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Hon Ba",
+          "IUCN DD",
+          "Theaceae"
+      ]
+  },
+  "endemic-45": {
+      "common_name": "Langbiang Golden Camellia (Camellia langbianensis)",
+      "aliases": [
+          "Dankia langbianensis",
+          "Langbiang yellow camellia"
+      ],
+      "description": "A storied golden camellia once considered lost for decades before being rediscovered on the Langbiang Plateau (Da Lat, Lam Dong, Vietnam), originally published as Dankia langbianensis (Gagnep., 1939). 100% endemic to the Langbiang highlands with luminous pale-to-golden yellow cup-shaped blooms.",
+      "quick_answer": "Camellia langbianensis (syn. Dankia langbianensis) is strictly endemic to the Langbiang Plateau (Lam Dong, 1,300–1,800 m elevation) and was rediscovered after decades without records. Baseline IUCN status is Data Deficient (DD), with recent surveys emphasizing urgent protection.",
+      "growth_time": "Evergreen highland understory small tree",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Safeguard rediscovered Langbiang stands",
+              "instruction": "Never collect wild cuttings or plants around Dankia and Langbiang; use only licensed conservation nursery stock."
+          },
+          {
+              "step": 2,
+              "title": "Maintain cool highland temperatures (15–23°C)",
+              "instruction": "Provide 50–60% filtered shade and protect from prolonged hot dry air above 30°C."
+          },
+          {
+              "step": 3,
+              "title": "Plant in acidic airy leaf-mold substrate",
+              "instruction": "Mix leaf mold, loam, and fine pine bark (pH 5.0–5.8) with steady non-waterlogged moisture."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why was it originally called Dankia langbianensis?",
+              "answer": "F. Gagnepain erected the genus Dankia in 1939 based on specimens from Dankia (Da Lat); later taxonomy united it into Camellia."
+          },
+          {
+              "question": "Is it distinct from Camellia dalatensis?",
+              "answer": "Yes—both are distinct Da Lat endemics differing in leaf, pedicel, sepal, and ovary traits."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Langbiang",
+          "IUCN DD",
+          "Theaceae"
+      ]
+  },
+  "endemic-46": {
+      "common_name": "Ha Long Limestone Balsam (Impatiens halongensis)",
+      "aliases": [
+          "Ha Long balsam",
+          "Ha Long Bay impatiens"
+      ],
+      "description": "A micro-endemic limestone balsam 100% restricted to the karst islands of Ha Long Bay UNESCO World Heritage Site (Quang Ninh, Vietnam), published by Ruth Kiew and Nguyen Tien Hiep in 2000. Clings to damp shaded limestone crevices with succulent stems and spurred pale-pink to lavender-white flowers.",
+      "quick_answer": "Impatiens halongensis is a micro-endemic succulent balsam restricted exclusively to shaded limestone crevices on Ha Long Bay islands (5–150 m elevation). Strictly protected inside Ha Long Bay World Heritage Site.",
+      "growth_time": "Perennial succulent karst herb",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Respect Ha Long Bay World Heritage protections",
+              "instruction": "Picking flowers or digging plants on Ha Long Bay limestone islands is strictly prohibited."
+          },
+          {
+              "step": 2,
+              "title": "Appreciate its maritime karst niche",
+              "instruction": "Grows in mossy shaded cave entrances and damp limestone fissures sheltered from direct salt spray."
+          },
+          {
+              "step": 3,
+              "title": "Institutional research conservation only",
+              "instruction": "Ex-situ botanical collections use fast-draining limestone grit with leaf mold (pH 7.0–7.8) and high humidity."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What other Ha Long Bay endemics are documented here?",
+              "answer": "See also Cycas tropophylla (endemic-04), Livistona halongensis (endemic-21), and Primulina drakei (endemic-22)."
+          },
+          {
+              "question": "When was Impatiens halongensis published?",
+              "answer": "Described in 2000 by Ruth Kiew and Nguyen Tien Hiep in Gardens’ Bulletin Singapore."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Ha Long Bay",
+          "Impatiens",
+          "Karst flora",
+          "Balsaminaceae"
+      ]
+  },
+  "endemic-47": {
+      "common_name": "Bach Ma Rattan Palm (Calamus bachmaensis)",
+      "aliases": [
+          "Bach Ma rattan",
+          "Central Vietnam rattan"
+      ],
+      "description": "A clustering rattan palm 100% endemic to central Vietnam, discovered and published in 2008 by Andrew Henderson, Ninh Khac Ban, and Nguyen Quoc Dung from Bach Ma National Park (Thua Thien Hue). Forms slender climbing spiny-sheathed canes in Vietnam’s wettest montane rainforests.",
+      "quick_answer": "Calamus bachmaensis is a clustering rattan palm strictly endemic to Bach Ma National Park and adjacent central Vietnam rainforests (200–1,200 m elevation). Described in 2008, it requires strict in-situ protection against wild rattan harvesting.",
+      "growth_time": "Perennial climbing rainforest rattan",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect wild populations inside Bach Ma National Park",
+              "instruction": "Never cut wild canes inside protected forests; rely on certified sustainably farmed rattan species in buffer zones."
+          },
+          {
+              "step": 2,
+              "title": "Recognize its hyper-humid rainforest niche",
+              "instruction": "Thrives under heavy central Vietnam rainfall (3,000–4,000 mm/yr) climbing mid-story trees via spiny tendrils."
+          },
+          {
+              "step": 3,
+              "title": "Support WWF / forestry sustainable rattan alternatives",
+              "instruction": "Use common cultivated rattan species for handicrafts to relieve harvesting pressure on rare endemics."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How was Calamus bachmaensis discovered?",
+              "answer": "Identified during the joint IEBR–New York Botanical Garden survey of Vietnamese palms and published in 2008."
+          },
+          {
+              "question": "What other Bach Ma – Hai Van endemics are covered?",
+              "answer": "Explore Cycas aculeata (endemic-26), Aquilaria banaensis (endemic-27), Nenga banaensis (endemic-36), and Cymbidium banaense (endemic-41)."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Rattan",
+          "Bach Ma",
+          "Arecaceae",
+          "Rainforest"
+      ]
   }
 };
 

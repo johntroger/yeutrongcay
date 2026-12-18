@@ -47390,6 +47390,484 @@ export const SEED_PLANTS: Plant[] = [
       "Arecaceae",
       "Cọ quạt"
     ]
+  },
+  {
+    "id": "endemic-44",
+    "slug": "tra-hoa-vang-krempf-camellia-krempfii",
+    "common_name": "Trà Hoa Vàng Krempf (Trà Hòn Bà)",
+    "common_name_en": "Krempf Golden Camellia (Camellia krempfii)",
+    "scientific_name": "Camellia krempfii",
+    "aliases": [
+      "Trà Hòn Bà",
+      "Thea krempfii",
+      "Krempf yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-krempf-camellia-krempfii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "dee5960e1c44a68bd43b3ffb9caed212de4b1cef7d9659b58bc308e0a85d79f0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây bụi / gỗ nhỏ thường xanh tầng dưới tán rừng mây",
+    "container_suitable": true,
+    "description": "Loài trà hoa vàng đặc hữu 100% miền Trung – Tây Nguyên Việt Nam (nổi tiếng tại Khu Bảo tồn Thiên nhiên Hòn Bà, Khánh Hòa và vùng tiếp giáp Lâm Đồng), đặt theo tên nhà thực vật học Armand Krempf. Nổi bật với bản lá rất lớn thuôn dài xanh bóng cùng bông trà vàng sáp nở rộ giữa rừng mưa núi trung bình.",
+    "description_en": "A rare golden-flowered camellia 100% endemic to central-highland Vietnam (notably Hon Ba Nature Reserve in Khanh Hoa and adjacent Lam Dong), named for botanist Armand Krempf. Distinguished by remarkably large, long glossy oblong-elliptic leaves and waxy golden-yellow blooms in misty montane rainforest.",
+    "quick_answer": "Trà Hoa Vàng Krempf (Camellia krempfii) là loài trà hoa vàng đặc hữu duy nhất tại vùng núi Hòn Bà (Khánh Hòa) và vùng tiếp giáp Lâm Đồng ở độ cao 600–1.500 m, nổi bật với phiến lá lớn dài 20–35 cm và hoa vàng sáp. IUCN xếp hạng Thiếu dữ liệu (DD) do quần thể phân bố hẹp và hiếm gặp.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu 100% Việt Nam — Khu Bảo tồn Thiên nhiên Hòn Bà (Khánh Hòa) và vùng tiếp giáp Lâm Đồng",
+      "soil_ph": "Đất mùn rừng mưa núi trung bình ẩm tơi, chua nhẹ pH 5.0–5.8",
+      "ecological_features": [
+        "Phiến lá thuôn dài rất lớn (20–35 cm), gân nổi rõ và mép khía răng cưa mịn đặc trưng",
+        "Hoa màu vàng sáp sáng với chùm nhị vàng dày mọc ở nách lá dưới tán rừng ẩm",
+        "Tên khoa học tôn vinh Armand Krempf — người cũng gắn với Thông Lá Dẹt (Pinus krempfii)",
+        "Phân bố hẹp tại rừng mưa thường xanh Hòn Bà – Khánh Hòa, cần khảo sát bổ sung dữ liệu bảo tồn"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhận diện bản lá đại đặc trưng của Camellia krempfii",
+        "instruction": "So với nhiều loài trà hoa vàng khác, Camellia krempfii có bản lá rất dài và to (20–35 cm), màu xanh lục đậm bóng mượt, giúp hấp thu ánh sáng tán xạ dưới tán rừng kín."
+      },
+      {
+        "step": 2,
+        "title": "Không khai thác cây giống tự nhiên tại Hòn Bà",
+        "instruction": "Do loài đang xếp hạng Thiếu dữ liệu (IUCN DD) với quần thể hẹp trong khu bảo tồn thiên nhiên, tuyệt đối không đào cây hoặc bẻ cành ngoài tự nhiên."
+      },
+      {
+        "step": 3,
+        "title": "Chăm sóc cây nhân giống hợp pháp trong môi trường mát ẩm",
+        "instruction": "Cây nhân giống vô tính từ vườn bảo tồn cần ánh sáng tán xạ 50–60%, giá thể mùn lá trộn vỏ thông chua nhẹ pH 5.0–5.8 và giữ độ ẩm không khí ổn định."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Trà Hoa Vàng Krempf có liên quan gì tới Thông Lá Dẹt Krempf không?",
+        "answer": "Cả hai đều là những loài đặc hữu quý hiếm của Việt Nam cùng được đặt tên theo nhà sinh vật học Pháp Armand Krempf, người thực hiện nhiều chuyến khảo sát ở Nha Trang – Hòn Bà – Langbiang đầu thế kỷ 20."
+      },
+      {
+        "question": "Vì sao IUCN xếp hạng Camellia krempfii là DD (Thiếu dữ liệu)?",
+        "answer": "Loài chỉ được ghi nhận qua số ít mẫu vật và điểm phân bố hẹp ở Hòn Bà – Khánh Hòa, chưa có đủ số liệu thống kê tổng số cá thể trưởng thành để chốt hạng nguy cấp chính thức."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Đặc hữu vùng núi ẩm Hòn Bà (Khánh Hòa) và vùng giáp ranh Lâm Đồng; nở hoa vào mùa Đông – Xuân (tháng 11–2).",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Loài đặc hữu hẹp tại KBTTN Hòn Bà: nghiêm cấm khai thác cây rừng tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-31",
+      "endemic-32",
+      "endemic-45"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia krempfii (Gagnep.) Sealy — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Camellia krempfii — The IUCN Red List of Threatened Species (DD)",
+        "organization": "IUCN Red List",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "Nghiên cứu phân loại chi Trà (Camellia) tại Khánh Hòa – Lâm Đồng",
+        "organization": "Đại học Đà Lạt / Viện Sinh thái và Tài nguyên Sinh vật"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "DD",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Khánh Hòa (Khu BTTN Hòn Bà)",
+        "Lâm Đồng"
+      ],
+      "distribution_provinces_en": [
+        "Khanh Hoa (Hon Ba Nature Reserve)",
+        "Lam Dong"
+      ],
+      "elevation_range_m": "600–1.500 m (rừng mưa thường xanh núi trung bình)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "IUCN xếp hạng Thiếu dữ liệu (DD) do quần thể hẹp và ít khảo sát định lượng; ưu tiên bảo vệ tại KBTTN Hòn Bà và chỉ nhân giống từ nguồn hợp pháp.",
+      "conservation_note_en": "IUCN Data Deficient (DD) due to narrow range and scarce population counts; prioritize protection in Hon Ba Nature Reserve and legal nursery propagation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Hòn Bà",
+      "Khánh Hòa",
+      "IUCN DD"
+    ]
+  },
+  {
+    "id": "endemic-45",
+    "slug": "tra-hoa-vang-langbiang-camellia-langbianensis",
+    "common_name": "Trà Hoa Vàng Langbiang (Trà Đankia)",
+    "common_name_en": "Langbiang Golden Camellia (Camellia langbianensis)",
+    "scientific_name": "Camellia langbianensis",
+    "aliases": [
+      "Dankia langbianensis",
+      "Trà Đankia",
+      "Langbiang yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-langbiang-camellia-langbianensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "fda67097ad03974bf5a076548e5a2809f92dbf1c52b84625d82440f51f2d8a84",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây gỗ nhỏ thường xanh rừng mây cao nguyên Lâm Viên",
+    "container_suitable": true,
+    "description": "Loài trà hoa vàng quý hiếm từng bị coi là mất dấu nhiều thập kỷ trước khi được tái phát hiện tại cao nguyên Langbiang (Đà Lạt – Lâm Đồng, Việt Nam), từng mang danh pháp Dankia langbianensis (Gagnep., 1939). Đặc hữu 100% cao nguyên Lâm Viên với bông trà vàng nhạt đến vàng óng thanh tao dưới tán rừng mây.",
+    "description_en": "A storied golden camellia once considered lost for decades before being rediscovered on the Langbiang Plateau (Da Lat, Lam Dong, Vietnam), originally published as Dankia langbianensis (Gagnep., 1939). 100% endemic to the Langbiang highlands with luminous pale-to-golden yellow cup-shaped blooms.",
+    "quick_answer": "Trà Hoa Vàng Langbiang (Camellia langbianensis, đồng danh Dankia langbianensis) là loài đặc hữu 100% cao nguyên Langbiang – Lâm Đồng ở độ cao 1.300–1.800 m, được tái phát hiện sau nhiều thập kỷ. Baseline IUCN ghi nhận Thiếu dữ liệu (DD), trong khi các nghiên cứu thực địa gần đây cảnh báo nguy cơ cực kỳ nguy cấp do quần thể rất ít.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu 100% Việt Nam — cao nguyên Langbiang / Đankia – Suối Vàng (Lâm Đồng)",
+      "soil_ph": "Đất mùn rừng mây cao nguyên giàu hữu cơ, chua nhẹ pH 5.0–5.8",
+      "ecological_features": [
+        "Từng được đặt thành chi riêng Dankia (1939) trước khi sáp nhập về chi Camellia",
+        "Tái phát hiện ngoài tự nhiên tại cao nguyên Langbiang sau nhiều thập kỷ vắng bóng mẫu vật",
+        "Hoa hình chén màu vàng dịu đến vàng óng thanh lịch, cánh dày sáp nở vào mùa khô mát",
+        "Quần thể tự nhiên rất hạn chế, nhạy cảm với biến đổi khí hậu và thu hẹp rừng thông – lá rộng"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Bảo tồn nghiêm ngặt các cá thể tái phát hiện ở Langbiang",
+        "instruction": "Không thu hái cành, hoa hoặc bứng cây tự nhiên tại vùng Đankia – Langbiang; mọi nguồn giống thương mại phải xuất phát từ vườn ươm bảo tồn có giấy phép."
+      },
+      {
+        "step": 2,
+        "title": "Giữ điều kiện mát ẩm đặc trưng cao nguyên (15–23°C)",
+        "instruction": "Đặt cây nhân giống dưới lưới che 50–60% ánh sáng, tránh nắng nóng khô trên 30°C kéo dài."
+      },
+      {
+        "step": 3,
+        "title": "Giá thể tơi thoáng giàu mùn lá & tưới nước mềm",
+        "instruction": "Sử dụng hỗn hợp đất thịt nhẹ + mùn lá rừng + vỏ thông mịn (pH 5.0–5.8), tưới giữ ẩm đều không để úng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Camellia langbianensis từng có tên là Dankia langbianensis?",
+        "answer": "Năm 1939, F. Gagnepain công bố loài từ mẫu thu tại vùng Đankia (Đà Lạt) và lập chi mới Dankia; về sau các nghiên cứu hình thái và phân tử xác nhận loài thuộc chi Camellia (C. langbianensis)."
+      },
+      {
+        "question": "Trà Hoa Vàng Langbiang có giống Trà Hoa Vàng Đà Lạt (C. dalatensis) không?",
+        "answer": "Đây là hai loài đặc hữu riêng biệt cùng phân bố trên cao nguyên Lâm Viên (Lâm Đồng), khác nhau về hình thái lá, cuống hoa, đài hoa và cấu trúc bầu nhụy."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Đặc hữu cao nguyên Langbiang – Đankia (Lâm Đồng), nở hoa mùa Đông – Xuân (tháng 12–3).",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "warning": "Loài đặc hữu tái phát hiện cực hiếm tại Langbiang: nghiêm cấm khai thác từ tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-31",
+      "endemic-44",
+      "endemic-08"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia langbianensis (Gagnep.) P.H.Hô — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Camellia langbianensis — The IUCN Red List of Threatened Species (DD) & Rediscovery Studies",
+        "organization": "IUCN Red List / Đại học Đà Lạt",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "Cây cỏ Việt Nam — Họ Chè (Theaceae)",
+        "author": "Phạm Hoàng Hộ",
+        "organization": "NXB Trẻ"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "DD",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Lâm Đồng (Langbiang – Đankia)"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong (Langbiang – Dankia)"
+      ],
+      "elevation_range_m": "1.300–1.800 m (rừng thường xanh núi cao)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Baseline IUCN xếp hạng DD (Thiếu dữ liệu) nhưng các khảo sát gần đây cảnh báo quần thể cực nhỏ sau tái phát hiện; tuyệt đối không bứng cây rừng.",
+      "conservation_note_en": "IUCN baseline Data Deficient (DD), with recent field surveys noting very small rediscovered populations; strictly refuse wild-dug plants."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Langbiang",
+      "Đà Lạt",
+      "IUCN DD"
+    ]
+  },
+  {
+    "id": "endemic-46",
+    "slug": "bong-nuoc-ha-long-impatiens-halongensis",
+    "common_name": "Bóng Nước Hạ Long (Móng Tay Đá Vôi Hạ Long)",
+    "common_name_en": "Ha Long Limestone Balsam (Impatiens halongensis)",
+    "scientific_name": "Impatiens halongensis",
+    "aliases": [
+      "Bóng nước Vịnh Hạ Long",
+      "Ha Long balsam"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/bong-nuoc-ha-long-impatiens-halongensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "68e479480cfdf1c1f3e81982916d17b5cede09216aba2fb74be6e15b67b48e58",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Thảo mộc thân mọng lâu năm trên vách đá vôi ẩm",
+    "container_suitable": true,
+    "description": "Loài thực vật đặc hữu hẹp (micro-endemic) 100% chỉ tồn tại trên các đảo đá vôi Di sản Thiên nhiên Thế giới Vịnh Hạ Long (Quảng Ninh, Việt Nam), do Ruth Kiew và Nguyễn Tiến Hiệp công bố năm 2000. Nổi bật với thân mọng nước bám khe đá vôi râm ẩm và hoa có cựa màu hồng phấn – trắng tím điểm họng vàng tươi.",
+    "description_en": "A micro-endemic limestone balsam 100% restricted to the karst islands of Ha Long Bay UNESCO World Heritage Site (Quang Ninh, Vietnam), published by Ruth Kiew and Nguyen Tien Hiep in 2000. Clings to damp shaded limestone crevices with succulent stems and spurred pale-pink to lavender-white flowers.",
+    "quick_answer": "Bóng Nước Hạ Long (Impatiens halongensis) là loài thảo mộc đặc hữu hẹp 100% chỉ sống trong khe đá vôi ẩm trên các đảo Vịnh Hạ Long (Quảng Ninh) ở độ cao 5–150 m. Là biểu tượng đa dạng sinh học đá vôi biển cùng Cọ Hạ Long và Thiên Tuế Hạ Long; nghiêm cấm hái hoa hoặc bứng cây trên đảo.",
+    "botanical_details": {
+      "family": "Balsaminaceae (Họ Bóng Nước)",
+      "native_range": "Đặc hữu 100% Việt Nam — các đảo đá vôi Vịnh Hạ Long (Quảng Ninh)",
+      "soil_ph": "Đất mùn hốc đá vôi ẩm kiềm nhẹ pH 7.0–7.8, thoáng rễ",
+      "ecological_features": [
+        "Đặc hữu hẹp (micro-endemic) chỉ ghi nhận trên hệ thống đảo đá vôi Vịnh Hạ Long",
+        "Thân thảo mọng nước tích ẩm giúp vượt qua mùa khô gió biển trên vách đá vôi",
+        "Hoa có cựa mật đặc trưng màu hồng phớt đến trắng tím với chấm vàng nổi bật ở họng hoa",
+        "Cùng Cọ Hạ Long (Livistona halongensis) và Primulina drakei tạo nên hệ thực vật đặc hữu độc nhất Vịnh Hạ Long"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tôn trọng vùng lõi Di sản Thiên nhiên Thế giới Vịnh Hạ Long",
+        "instruction": "Mọi hành vi hái hoa, bứng cây hoặc làm hư hại thảm thực vật trên các đảo đá vôi Vịnh Hạ Long đều bị nghiêm cấm theo quy chế bảo vệ Di sản."
+      },
+      {
+        "step": 2,
+        "title": "Nhận diện sinh thái nhóm thực vật ưa đá vôi biển",
+        "instruction": "Cây mọc bám vào khe đá vôi có rêu ẩm ở cửa hang và sườn râm mát, nơi tránh được nắng gắt trực diện và gió mặn mạnh."
+      },
+      {
+        "step": 3,
+        "title": "Bảo tồn nghiên cứu tại vườn thực vật chuyên biệt",
+        "instruction": "Trong nghiên cứu bảo tồn chuyển vị, cây cần giá thể đá vôi vụn trộn mùn lá thoát nước nhanh, độ ẩm không khí 70–85% và ánh sáng tán xạ dịu."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vịnh Hạ Long có bao nhiêu loài thực vật đặc hữu nổi bật đã lên kho?",
+        "answer": "Ngoài Bóng Nước Hạ Long (Impatiens halongensis), kho Đặc Hữu Việt Nam hiện có Thiên Tuế Hạ Long (Cycas tropophylla), Cọ Hạ Long (Livistona halongensis) và Primulina drakei."
+      },
+      {
+        "question": "Bóng Nước Hạ Long được công bố khoa học năm nào?",
+        "answer": "Loài được nhà thực vật học Ruth Kiew và Nguyễn Tiến Hiệp công bố năm 2000 trên tạp chí Gardens’ Bulletin Singapore."
+      }
+    ],
+    "seasonality": {
+      "north": "Đặc hữu duy nhất trên các đảo đá vôi Vịnh Hạ Long (Quảng Ninh); sinh trưởng mạnh mùa Xuân – Hè – Thu khi độ ẩm cao.",
+      "central": "Không phân bố tự nhiên.",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Thực vật đặc hữu hẹp trong Di sản Thiên nhiên Thế giới Vịnh Hạ Long: nghiêm cấm thu hái."
+    },
+    "related_plant_ids": [
+      "endemic-21",
+      "endemic-22",
+      "endemic-04"
+    ],
+    "reference_sources": [
+      {
+        "title": "Impatiens halongensis Kiew & T.H.Nguyên — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Seven new species of Impatiens (Balsaminaceae) from Vietnam — Gardens’ Bulletin Singapore 52 (2000)",
+        "author": "R. Kiew & Nguyễn Tiến Hiệp",
+        "organization": "Singapore Botanic Gardens"
+      },
+      {
+        "title": "Danh lục Thực vật Đặc hữu Vịnh Hạ Long – Cát Bà",
+        "organization": "Viện Sinh thái và Tài nguyên Sinh vật"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Quảng Ninh (Vịnh Hạ Long)"
+      ],
+      "distribution_provinces_en": [
+        "Quang Ninh (Ha Long Bay)"
+      ],
+      "elevation_range_m": "5–150 m (vách và khe đá vôi trên đảo)",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "Chưa đánh giá chính thức trên IUCN (NE) nhưng là loài đặc hữu cực hẹp của Di sản Vịnh Hạ Long; bảo vệ nghiêm ngặt tại chỗ.",
+      "conservation_note_en": "IUCN Not Evaluated (NE) yet micro-endemic to Ha Long Bay limestone islands; strictly protected in-situ within the World Heritage Site."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Vịnh Hạ Long",
+      "Bóng nước",
+      "Karst đá vôi",
+      "Balsaminaceae"
+    ]
+  },
+  {
+    "id": "endemic-47",
+    "slug": "may-bach-ma-calamus-bachmaensis",
+    "common_name": "Mây Bạch Mã (Song Mây Vườn Quốc Gia Bạch Mã)",
+    "common_name_en": "Bach Ma Rattan Palm (Calamus bachmaensis)",
+    "scientific_name": "Calamus bachmaensis",
+    "aliases": [
+      "Song mây Bạch Mã",
+      "Bach Ma rattan"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/may-bach-ma-calamus-bachmaensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "image_sha256": "08cf34eade59e1c6ef58a0ee58fa729b5e86bcce6d81c5929c95d9dd2f44ceb1",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Song mây leo lâu năm tầng dưới tán rừng mưa miền Trung",
+    "container_suitable": false,
+    "description": "Loài song mây đặc hữu 100% miền Trung Việt Nam, được Andrew Henderson, Ninh Khắc Bản và Nguyễn Quốc Dựng phát hiện và công bố năm 2008 từ Vườn Quốc gia Bạch Mã (Thừa Thiên Huế). Sinh trưởng thành bụi thân leo mảnh có bẹ gai đặc trưng trong rừng mưa ẩm nhiệt đới có lượng mưa cao nhất Việt Nam.",
+    "description_en": "A clustering rattan palm 100% endemic to central Vietnam, discovered and published in 2008 by Andrew Henderson, Ninh Khac Ban, and Nguyen Quoc Dung from Bach Ma National Park (Thua Thien Hue). Forms slender climbing spiny-sheathed canes in Vietnam’s wettest montane rainforests.",
+    "quick_answer": "Mây Bạch Mã (Calamus bachmaensis) là loài song mây đặc hữu 100% rừng mưa ẩm miền Trung Việt Nam (Vườn Quốc gia Bạch Mã, Thừa Thiên Huế và vùng tiếp giáp Đà Nẵng – Quảng Nam) ở độ cao 200–1.200 m. Được công bố năm 2008, loài cần được bảo vệ khỏi nạn khai thác mây rừng tự nhiên quá mức.",
+    "botanical_details": {
+      "family": "Arecaceae (Họ Cau)",
+      "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc gia Bạch Mã (Thừa Thiên Huế) và vùng tiếp giáp Đà Nẵng – Quảng Nam",
+      "soil_ph": "Đất feralit mùn rừng mưa nhiệt đới ẩm quanh năm, chua nhẹ pH 4.8–5.8",
+      "ecological_features": [
+        "Phát hiện mới cho khoa học năm 2008 tại Vườn Quốc gia Bạch Mã bởi A.J. Henderson, N.K. Bản & N.Q. Dựng",
+        "Mọc thành bụi thân leo mảnh với bẹ lá mang gai bảo vệ và roi leo (cirrus) bám tán cây rừng",
+        "Thích nghi hoàn hảo với lượng mưa cực lớn (3.000–4.000 mm/năm) của dãy Bạch Mã – Hải Vân",
+        "Đóng vai trò mắt xích sinh thái và nguồn gen quý trong bảo tồn đa dạng chi Mây (Calamus) tại Đông Dương"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Bảo vệ nghiêm ngặt nguồn gen trong VQG Bạch Mã",
+        "instruction": "Không chặt khai thác thân mây hoang dã trong khu vực VQG Bạch Mã và các khu rừng phòng hộ lân cận; thay thế bằng mây trồng vùng đệm có chứng nhận bền vững."
+      },
+      {
+        "step": 2,
+        "title": "Nhận diện sinh thái song mây rừng mưa ẩm",
+        "instruction": "Loài mọc ở tầng dưới rừng thường xanh có độ ẩm không khí rất cao, thân leo bám vào cây gỗ trung bình nhờ các roi gai mảnh."
+      },
+      {
+        "step": 3,
+        "title": "Khuyến khích mô hình trồng mây bền vững vùng đệm từ nguồn giống hợp pháp",
+        "instruction": "Các chương trình lâm nghiệp bền vững (WWF / kiểm lâm) ưu tiên sử dụng các loài mây bản địa phổ biến cho thủ công mỹ nghệ để giảm áp lực lên loài đặc hữu hẹp như Calamus bachmaensis."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Mây Bạch Mã được phát hiện trong chương trình nghiên cứu nào?",
+        "answer": "Loài được phát hiện trong dự án khảo sát toàn diện họ Cau và Song Mây Việt Nam do Viện Sinh thái & Tài nguyên Sinh vật phối hợp Vườn Thực vật New York (NYBG) thực hiện và công bố năm 2008."
+      },
+      {
+        "question": "Khu vực Bạch Mã – Hải Vân còn loài đặc hữu nào khác đã có trên website?",
+        "answer": "Bạn có thể xem thêm Thiên Tuế Hải Vân (Cycas aculeata), Dó Bà Nà (Aquilaria banaensis), Cau Chuột Bà Nà (Nenga banaensis) và Lan Kiếm Bà Nà (Cymbidium banaense)."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phân bố tự nhiên.",
+      "central": "Đặc hữu Vườn Quốc gia Bạch Mã (Thừa Thiên Huế) và vùng tiếp giáp Đà Nẵng – Quảng Nam; sinh trưởng mạnh quanh năm nhờ độ ẩm cao.",
+      "south": "Không phân bố tự nhiên.",
+      "best_months": [],
+      "warning": "Loài đặc hữu hẹp trong Vườn Quốc gia Bạch Mã: nghiêm cấm khai thác mây hoang dã."
+    },
+    "related_plant_ids": [
+      "endemic-36",
+      "endemic-43",
+      "endemic-37"
+    ],
+    "reference_sources": [
+      {
+        "title": "Calamus bachmaensis A.J.Hend., N.K.Ban & N.Q.Dung — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "New species of Calamus (Palmae) from Vietnam — Palms 52(4) (2008)",
+        "author": "A.J. Henderson, Ninh Khắc Bản & Nguyễn Quốc Dựng",
+        "organization": "New York Botanical Garden / Viện Sinh thái và Tài nguyên Sinh vật"
+      },
+      {
+        "title": "Palms of Southern Asia & Sustainable Rattan Conservation in Central Vietnam",
+        "organization": "NYBG / WWF Vietnam"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thừa Thiên Huế (VQG Bạch Mã)",
+        "Đà Nẵng",
+        "Quảng Nam"
+      ],
+      "distribution_provinces_en": [
+        "Thua Thien Hue (Bach Ma National Park)",
+        "Da Nang",
+        "Quang Nam"
+      ],
+      "elevation_range_m": "200–1.200 m (rừng mưa thường xanh ẩm quanh năm)",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "Chưa đánh giá chính thức trên IUCN (NE) nhưng đặc hữu hẹp tại VQG Bạch Mã; nghiêm cấm khai thác mây tự nhiên trong khu bảo tồn.",
+      "conservation_note_en": "IUCN Not Evaluated (NE) yet narrowly endemic to Bach Ma National Park; strictly prohibit wild rattan harvesting inside protected forests."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Mây Bạch Mã",
+      "Thừa Thiên Huế",
+      "Arecaceae",
+      "Rattan"
+    ]
   }
 ];
 
