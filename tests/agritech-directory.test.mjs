@@ -20,13 +20,13 @@ async function loadTs(relativePath) {
   return import(dataUrl);
 }
 
-test('Agritech directory has 9 valid categories and 36 complete bilingual companies', async () => {
+test('Agritech directory has 9 valid categories and 200 complete bilingual companies', async () => {
   const { agritechCategories, agritechCompanies, getAgritechCompanyBySlug } = await loadTs(
     'src/data/agritech/index.ts',
   );
 
   assert.equal(agritechCategories.length, 9);
-  assert.equal(agritechCompanies.length, 36);
+  assert.equal(agritechCompanies.length, 200);
 
   const catSlugs = new Set(agritechCategories.map((c) => c.slug));
   const ids = new Set();

@@ -1,6 +1,6 @@
 {
   "san-agritech": {
-    "title": "Sàn Agritech Việt Nam (36+ Công Ty Nông Nghiệp Công Nghệ Cao) | Yêu Trồng Cây",
+    "title": "Sàn Agritech Việt Nam (200+ Công Ty Nông Nghiệp Công Nghệ Cao) | Yêu Trồng Cây",
     "description": "Tra cứu các công ty Agritech và nông nghiệp công nghệ cao uy tín tại Việt Nam: IoT nông trại thông minh, nhà màng thủy canh, drone nông nghiệp, sinh học, truy xuất nguồn gốc, chuỗi cung ứng B2B và chuỗi lạnh.",
     "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg"
   },
@@ -217,6 +217,990 @@
   "san-agritech/viet-uc-group": {
     "title": "Tập đoàn Việt Úc — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
     "description": "Tập đoàn Việt Úc: Đầu tư nghiên cứu di truyền tôm bố mẹ, sản xuất tôm giống chất lượng cao và mô hình nuôi tôm siêu thâm canh trong nhà kính bảo vệ môi trường.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vinamilk-green-farm": {
+    "title": "Vinamilk (Green Farm) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vinamilk (Green Farm): Vận hành chuỗi trang trại bò sữa ứng dụng công nghệ 4.0, năng lượng mặt trời, xử lý biogas tuần hoàn và tiêu chuẩn GlobalG.A.P./hữu cơ châu Âu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/thaco-agri": {
+    "title": "THACO AGRI — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "THACO AGRI: Phát triển mô hình sản xuất trồng trọt (chuối, dứa, sầu riêng) kết hợp chăn nuôi bò, heo và lâm nghiệp trên nền tảng cơ giới hóa, hữu cơ sinh học.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/ttc-agris": {
+    "title": "TTC AgriS — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "TTC AgriS: Ứng dụng công nghệ canh tác chính xác (FRM), dữ liệu vệ tinh, giống mía năng suất cao và mô hình chuỗi giá trị tuần hoàn mía – dừa – chuối – gạo.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/trung-an-hi-tech-farming": {
+    "title": "Trung An Hi-Tech Farming — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Trung An Hi-Tech Farming: Xây dựng vùng nguyên liệu lúa sạch và hữu cơ tại ĐBSCL, kiểm soát nghiêm ngặt dư lượng để xuất khẩu gạo thơm sang EU, Hàn Quốc, Nhật Bản.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/tan-long-group": {
+    "title": "Tập đoàn Tân Long (Gạo A An) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Tập đoàn Tân Long (Gạo A An): Phát triển chuỗi giá trị gạo sạch A An, hệ thống nhà máy sấy – xay xát hiện đại quy mô lớn và liên kết nông nghiệp công nghệ cao toàn quốc.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nutifood-nutimilk": {
+    "title": "NutiFood (NutiMilk) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "NutiFood (NutiMilk): Phát triển trang trại bò sữa NutiMilk tại Gia Lai ứng dụng quản trị dinh dưỡng, kiểm soát chuồng trại công nghệ cao cho nguồn sữa tươi chất lượng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/moc-chau-milk": {
+    "title": "Mộc Châu Milk — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Mộc Châu Milk: Kết hợp trang trại bò sữa công nghệ cao tại cao nguyên Mộc Châu với mô hình liên kết hàng trăm hộ chăn nuôi đạt chuẩn VietGAHP.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/doveco": {
+    "title": "Doveco (TP Xuất khẩu Đồng Giao) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Doveco (TP Xuất khẩu Đồng Giao): Sở hữu 3 trung tâm chế biến rau quả công nghệ châu Âu tại Ninh Bình, Gia Lai và Sơn La, xuất khẩu nước ép, rau quả đóng hộp và IQF đi toàn cầu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vina-tt-group": {
+    "title": "Vina T&T Group — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vina T&T Group: Xây dựng chuỗi vùng trồng đạt mã số xuất khẩu, ứng dụng công nghệ xử lý sau thu hoạch, chiếu xạ và bảo quản lạnh cho xoài, nhãn, sầu riêng, thanh long.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/chanh-thu-group": {
+    "title": "Chánh Thu Group — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Chánh Thu Group: Liên kết vùng trồng sầu riêng, chôm chôm, xoài, bưởi đạt chuẩn GlobalGAP cùng công nghệ cấp đông nhanh bằng nitơ lỏng phục vụ xuất khẩu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/gc-food": {
+    "title": "GC Food (Cánh Đồng Việt) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "GC Food (Cánh Đồng Việt): Ứng dụng công nghệ nhân giống cấy mô nha đam sạch bệnh, tưới nhỏ giọt tiết kiệm nước tại vùng khô hạn Ninh Thuận và chế biến xuất khẩu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/phuc-sinh-group": {
+    "title": "Phúc Sinh Group (K Coffee) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Phúc Sinh Group (K Coffee): Xây dựng mạng lưới nông dân canh tác cà phê và hồ tiêu đạt chứng nhận bền vững Rainforest Alliance, đầu tư nhà máy chế biến sâu chuẩn quốc tế.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/simexco-daklak": {
+    "title": "Simexco Đắk Lắk — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Simexco Đắk Lắk: Kết nối hàng chục nghìn hộ trồng cà phê, hồ tiêu tại Đắk Lắk triển khai nông nghiệp tái sinh, cảnh quan bền vững và truy xuất đáp ứng EUDR.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vinh-hiep-lamant": {
+    "title": "Vĩnh Hiệp (L’amant Café) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vĩnh Hiệp (L’amant Café): Phát triển trang trại cà phê hữu cơ đạt chứng nhận Mỹ, EU, Nhật cùng hệ thống chế biến và xuất khẩu cà phê nhân chất lượng cao.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/visimex": {
+    "title": "Visimex — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Visimex: Xây dựng chuỗi liên kết nông nghiệp hữu cơ chứng nhận quốc tế cho hạt điều, gia vị và cà phê, đồng hành cùng nông hộ vùng sâu nâng cao giá trị.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/cau-dat-farm": {
+    "title": "Cầu Đất Farm — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Cầu Đất Farm: Kết hợp canh tác chè Ô Long, cà phê Arabica, nhà kính rau thủy canh công nghệ cao và trải nghiệm du lịch nông nghiệp tại vùng đồi Cầu Đất.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/langfarm-quang-thai": {
+    "title": "L’angfarm (Quảng Thái) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "L’angfarm (Quảng Thái): Chế biến và phân phối hàng trăm sản phẩm đặc sản Đà Lạt (trà thảo mộc, atiso, trái cây sấy dẻo, sấy giòn) đạt chuẩn an toàn thực phẩm.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/lavifood": {
+    "title": "Lavifood — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Lavifood: Đầu tư tổ hợp nhà máy chế biến rau quả hiện đại tại Tây Ninh, ứng dụng công nghệ sấy, cấp đông IQF, nước ép HPP và liên kết vùng trồng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/intimex-group": {
+    "title": "Intimex Group — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Intimex Group: Sở hữu mạng lưới nhà máy chế biến cà phê nhân, cà phê hòa tan, tiêu sạch và xay xát gạo với dây chuyền phân loại quang học hiện đại.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/lasuco-lam-son": {
+    "title": "Lasuco (Mía Đường Lam Sơn) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Lasuco (Mía Đường Lam Sơn): Ứng dụng công nghệ nuôi cấy mô, cơ giới hóa đồng bộ và phát triển các dòng sữa gạo lứt, nước mía tươi, nông sản CNC tại Thanh Hóa.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/hoa-phat-agriculture": {
+    "title": "Nông nghiệp Hòa Phát — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nông nghiệp Hòa Phát: Đầu tư bài bản vào thức ăn chăn nuôi, trang trại heo an toàn sinh học, chăn nuôi bò Úc và sản xuất trứng gà sạch công nghệ chuồng kín.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/ba-huan": {
+    "title": "Ba Huân — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Ba Huân: Ứng dụng dây chuyền rửa, soi chiếu tia UV và phân loại trứng tự động công nghệ Hà Lan kết hợp hệ thống trang trại chăn nuôi khép kín.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/rang-dong-smart-farm": {
+    "title": "Rạng Đông (LED Nông nghiệp CNC) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Rạng Đông (LED Nông nghiệp CNC): Nghiên cứu và sản xuất đèn LED phổ ánh sáng chuyên biệt cho thanh long, hoa cúc, nuôi cấy mô, thủy canh, đông trùng hạ thảo tích hợp cảm biến IoT.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/viettel-solutions-smart-agri": {
+    "title": "Viettel Solutions (Nông nghiệp Số) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Viettel Solutions (Nông nghiệp Số): Triển khai hạ tầng kết nối NB-IoT, nền tảng quản lý vùng trồng, cảnh báo thiên tai và truy xuất nguồn gốc nông sản cho tỉnh thành và doanh nghiệp.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/mobiagri-mobifone": {
+    "title": "MobiAgri (MobiFone) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "MobiAgri (MobiFone): Ứng dụng di động giúp nhà nông chụp ảnh nhận diện bệnh cây bằng AI, theo dõi thời tiết nông vụ, quản lý vùng trồng và hỏi đáp trực tiếp chuyên gia.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/facefarm-sorimachi": {
+    "title": "FaceFarm (Sorimachi Việt Nam) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "FaceFarm (Sorimachi Việt Nam): Giúp hợp tác xã và nông hộ ghi chép nhật ký canh tác trên bản đồ số, kiểm soát phân thuốc, lập kế hoạch mùa vụ và xuất mã QR đạt chuẩn VietGAP/GlobalGAP.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/icheck-trace": {
+    "title": "iCheck (iCheck Trace) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "iCheck (iCheck Trace): Cung cấp giải pháp iCheck Trace đáp ứng chuẩn TCVN và GS1 quốc tế, hỗ trợ doanh nghiệp nông sản quản lý lô hàng, nhật ký sản xuất và tem QR chống giả.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/fpt-is-agri": {
+    "title": "FPT IS (Chuyển đổi số Nông nghiệp) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "FPT IS (Chuyển đổi số Nông nghiệp): Triển khai hệ thống hoạch định nguồn lực doanh nghiệp (SAP/ERP), truy xuất số và nền tảng kiểm kê khí nhà kính VertZéro cho tập đoàn nông – thủy sản.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/misa-agri": {
+    "title": "MISA (Nền tảng Quản trị Nông nghiệp & HTX) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "MISA (Nền tảng Quản trị Nông nghiệp & HTX): Hỗ trợ hợp tác xã nông nghiệp, trang trại và hệ thống đại lý vật tư nông nghiệp số hóa kế toán, kho hàng, công nợ và hóa đơn điện tử.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/advantech-vietnam": {
+    "title": "Advantech Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Advantech Việt Nam: Cung cấp bộ điều khiển biên (Edge IoT), mô-đun thu thập dữ liệu WISE/ADAM và nền tảng giám sát môi trường độ bền công nghiệp cho Smart Farming.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/schneider-electric-vietnam": {
+    "title": "Schneider Electric Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Schneider Electric Việt Nam: Cung cấp biến tần bơm tưới năng lượng mặt trời, tủ điện điều khiển nhà kính và nền tảng EcoStruxure tối ưu năng lượng cho nông nghiệp công nghiệp.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/bosch-vietnam-agri": {
+    "title": "Bosch Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Bosch Việt Nam: Cung ứng cảm biến môi trường, hệ thống thủy lực cho máy nông nghiệp và công nghệ kết nối dữ liệu phục vụ tự động hóa nông nghiệp hiện đại.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/siemens-vietnam-agri": {
+    "title": "Siemens Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Siemens Việt Nam: Cung cấp hệ thống điều khiển tự động hóa, tối ưu dây chuyền chế biến nông sản, thức ăn chăn nuôi và quản trị trang trại nhà kính quy mô lớn.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vegastar-technology": {
+    "title": "Vegastar Technology — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vegastar Technology: Ứng dụng ảnh vệ tinh đa phổ và phân tích địa không gian giúp giám sát diện tích gieo trồng, sức khỏe cây trồng và cảnh báo hạn mặn, cháy rừng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/lumi-vietnam-smart-agri": {
+    "title": "Lumi Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Lumi Việt Nam: Phát triển thiết bị công tắc thông minh, bộ hẹn giờ tưới tự động và cảm biến điều khiển qua điện thoại phù hợp cho sân vườn, ban công và nhà màng nhỏ.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vnpt-check": {
+    "title": "VNPT Check — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "VNPT Check: Hỗ trợ doanh nghiệp và hợp tác xã bảo vệ thương hiệu đặc sản địa phương, chống hàng giả và minh bạch thông tin vùng trồng qua mã QR.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/bkav-ai-iot": {
+    "title": "Bkav (Giải pháp AIoT & Chuyển đổi số) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Bkav (Giải pháp AIoT & Chuyển đổi số): Cung cấp giải pháp camera AI View giám sát an ninh trang trại, theo dõi hoạt động kho nông sản và tích hợp nền tảng chuyển đổi số doanh nghiệp.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/cmc-technology-solutions": {
+    "title": "CMC Technology & Solution — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "CMC Technology & Solution: Đồng hành cùng doanh nghiệp chế biến nông sản và bán lẻ thực phẩm triển khai hạ tầng Cloud, ERP, phân tích dữ liệu chuỗi cung ứng và bảo mật.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/tma-solutions-agritech": {
+    "title": "TMA Solutions (Agritech Lab) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "TMA Solutions (Agritech Lab): Sở hữu trung tâm nghiên cứu IoT/AI phát triển giải pháp giám sát nông trại thông minh, quản lý tưới tiêu và phân tích sức khỏe cây trồng cho đối tác trong và ngoài nước.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/checkvn-traceability": {
+    "title": "CheckVN — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "CheckVN: Ứng dụng công nghệ bảo mật mã hóa nhiều lớp giúp nông sản vùng miền, hợp tác xã bảo vệ chỉ dẫn địa lý và tạo niềm tin với người tiêu dùng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vnpt-egap": {
+    "title": "eGAP Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "eGAP Việt Nam: Số hóa quy trình ghi chép giống, phân bón, thuốc BVTV và thu hoạch theo từng thửa ruộng, giúp hợp tác xã minh bạch dữ liệu khi đánh giá chứng nhận.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/khang-minh-agri-iot": {
+    "title": "AgriMedia (Thời tiết & Truyền thông Nông vụ) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "AgriMedia (Thời tiết & Truyền thông Nông vụ): Kết nối thông tin mùa vụ, cảnh báo thời tiết nông nghiệp và xây dựng thương hiệu số cho doanh nghiệp vật tư, hợp tác xã và nông sản Việt.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/rivulis-vietnam": {
+    "title": "Rivulis (Giải pháp Tưới Israel) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Rivulis (Giải pháp Tưới Israel): Cung cấp dây tưới nhỏ giọt, béc phun mưa bù áp, bộ lọc đĩa và giải pháp tưới chính xác cho cây ăn trái, cà phê, mía và nhà kính tại Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nha-be-agri": {
+    "title": "Nhà Bè Agri — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nhà Bè Agri: Phân phối thiết bị tưới từ Israel, châu Âu, thiết kế thi công tưới nhỏ giọt – phun mưa tự động cho vườn sầu riêng, cà phê, dưa lưới và cảnh quan.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/thuy-canh-mien-nam": {
+    "title": "Thủy Canh Miền Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Thủy Canh Miền Nam: Cung cấp trọn bộ máng thủy canh lục giác, dinh dưỡng thủy canh, bút đo PPM/pH và dịch vụ thi công vườn rau sân thượng lẫn farm thương mại.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nong-nghiep-pho": {
+    "title": "Nông Nghiệp Phố — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nông Nghiệp Phố: Cung ứng đất sạch, phân bón hữu cơ, hạt giống, chậu trồng thông minh, bộ tưới nhỏ giọt ban công và tư vấn kỹ thuật trồng rau – hoa tại nhà.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/hoang-dung-green": {
+    "title": "Hoàng Dũng Green — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Hoàng Dũng Green: Cung cấp màng nhà kính nhập khẩu Israel, lưới che nắng, lưới chắn côn trùng, bạt phủ chống cỏ và bạt lót hồ HDPE cho trang trại công nghệ cao.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/azud-vietnam": {
+    "title": "AZUD (Công nghệ Lọc & Tưới Tây Ban Nha) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "AZUD (Công nghệ Lọc & Tưới Tây Ban Nha): Cung cấp hệ thống lọc đĩa tự động chống tắc nghẽn nguồn nước sông/hồ và dây tưới nhỏ giọt ứng dụng rộng rãi tại các trang trại lớn ở Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/irritec-vietnam": {
+    "title": "Irritec (Giải pháp Tưới Ý) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Irritec (Giải pháp Tưới Ý): Cung ứng dây tưới nhỏ giọt, phụ kiện nối ống chịu áp và bộ châm phân tự động cho nhà màng, vườn rau màu và cây công nghiệp tại Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/rain-bird-vietnam": {
+    "title": "Rain Bird (Tưới Cảnh quan & Nông nghiệp) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Rain Bird (Tưới Cảnh quan & Nông nghiệp): Cung cấp bộ điều khiển tưới thông minh kết nối Wi-Fi, van điện từ và đầu tưới tiết kiệm nước cho trang trại sinh thái, khu nghỉ dưỡng và vườn đô thị.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/hunter-industries-vietnam": {
+    "title": "Hunter Industries (Tưới Tự động) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Hunter Industries (Tưới Tự động): Nổi bật với nền tảng điều khiển tưới Hydrawise tự động điều chỉnh lịch tưới theo dữ liệu thời tiết địa phương cho khu vườn và trang trại nghỉ dưỡng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nhua-binh-minh-agri": {
+    "title": "Nhựa Bình Minh (Hệ thống Ống Tưới) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nhựa Bình Minh (Hệ thống Ống Tưới): Sản xuất ống uPVC, HDPE chịu áp lực cao đạt chuẩn quốc tế, đóng vai trò xương sống đường ống chính cho hàng nghìn trang trại tưới tự động tại VN.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nhua-tien-phong-agri": {
+    "title": "Nhựa Tiền Phong (Hạ tầng Cấp nước Nông nghiệp) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nhựa Tiền Phong (Hạ tầng Cấp nước Nông nghiệp): Cung cấp giải pháp ống dẫn nước HDPE, ống gân xoắn thoát nước và phụ kiện chuẩn hóa cho các vùng sản xuất nông nghiệp công nghệ cao và nuôi trồng thủy sản.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/sai-gon-hoa": {
+    "title": "Sài Gòn Hoa — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Sài Gòn Hoa: Thiết kế thi công cảnh quan, tường cây xanh tích hợp tưới tự động, vườn sân thượng và cung cấp cây giống, giá thể cho không gian xanh đô thị.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/apg-eco": {
+    "title": "APG ECO — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "APG ECO: Cung cấp giải pháp thiết kế kết cấu thép nhà màng chống gió bão, hệ thống tưới nhỏ giọt tự động và vật tư canh tác cho trang trại công nghệ cao.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/skyfarm-vietnam": {
+    "title": "Skyfarm Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Skyfarm Việt Nam: Thiết kế lắp đặt giàn thủy canh, hệ thống trồng rau sạch ban công – sân thượng và cung cấp vật tư, dinh dưỡng thủy canh cho gia đình thành thị.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/tuoi-cong-nghe-cao-asop": {
+    "title": "Tưới Công Nghệ Cao ASOP — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Tưới Công Nghệ Cao ASOP: Nghiên cứu sản xuất và phân phối béc tưới bù áp, ống dẫn LDPE và hệ thống tưới tự động chuyên dụng cho sầu riêng, bơ, mít, cà phê vùng đồi dốc.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/bon-mua-greenhouse": {
+    "title": "Nông Nghiệp Đạt Nông — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nông Nghiệp Đạt Nông: Phân phối màng nhà kính, hệ thống tưới nhỏ giọt, giá thể và tư vấn thi công nhà màng nông nghiệp công nghệ cao tại Lâm Đồng và toàn quốc.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/claber-vietnam": {
+    "title": "Claber (Thiết bị Tưới Sân vườn Ý) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Claber (Thiết bị Tưới Sân vườn Ý): Nổi tiếng với các bộ kit tưới nhỏ giọt không cần điện/áp lực thấp, bộ hẹn giờ tưới pin và vòi phun chất lượng cao cho vườn đô thị tại Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/priva-horticulture": {
+    "title": "Priva (Điều khiển Khí hậu Nhà kính Hà Lan) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Priva (Điều khiển Khí hậu Nhà kính Hà Lan): Cung cấp máy tính điều khiển khí hậu nhà kính, hệ thống tái sử dụng nước tưới và quản trị năng lượng cho các dự án nhà kính công nghệ cao tại VN.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/khang-nguyen-agri": {
+    "title": "Khang Nguyên (Vật tư & Nhà màng CNC) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Khang Nguyên (Vật tư & Nhà màng CNC): Cung cấp vật tư nhà màng, hệ thống tưới nhỏ giọt, giá thể trồng dưa lưới – rau sạch và tư vấn triển khai mô hình nhà kính hiệu quả.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/gardena-vietnam": {
+    "title": "Gardena (Công cụ & Tưới Vườn Đức) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Gardena (Công cụ & Tưới Vườn Đức): Cung cấp bộ tưới nhỏ giọt Micro-Drip, đồng hồ hẹn giờ tưới thông minh và dụng cụ cắt tỉa, chăm sóc cây cảnh độ bền cao cho gia đình đô thị.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/canh-dieu-viet": {
+    "title": "Cánh Diều Việt — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Cánh Diều Việt: Chuyên cung cấp máy bay phun thuốc, rải phân, gieo sạ công suất lớn kèm chương trình đào tạo phi công, trạm bảo hành và hỗ trợ xây dựng đội bay dịch vụ.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/mismart-ai-drone": {
+    "title": "MiSmart — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "MiSmart: Nghiên cứu thiết bị bay không người lái kết hợp thị giác máy tính giúp quét bản đồ sức khỏe cây trồng và phun chính xác vào khu vực có sâu bệnh.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/yanmar-vietnam": {
+    "title": "Yanmar Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Yanmar Việt Nam: Cung cấp máy kéo, máy gặt đập liên hợp, máy cấy lúa độ bền cao cùng nền tảng theo dõi vận hành máy nông nghiệp từ xa (SMARTASSIST).",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/bui-van-ngo": {
+    "title": "Cơ khí Bùi Văn Ngọ — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Cơ khí Bùi Văn Ngọ: Nghiên cứu chế tạo tháp sấy lúa công suất lớn, dây chuyền xay xát – lau bóng gạo hiện đại xuất khẩu đi nhiều quốc gia trồng lúa trên thế giới.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/veam-corporation": {
+    "title": "VEAM (Máy động lực & Máy nông nghiệp VN) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "VEAM (Máy động lực & Máy nông nghiệp VN): Sản xuất động cơ diesel, máy xới đất, máy cày cỡ nhỏ và thiết bị cơ giới phục vụ rộng rãi cho nông hộ và hợp tác xã trên cả nước.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vikyno-vinappro": {
+    "title": "Vikyno (Công ty Động cơ & Máy NN Miền Nam) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vikyno (Công ty Động cơ & Máy NN Miền Nam): Cung cấp các dòng máy làm đất đa năng, máy phát điện, bơm tưới và động cơ diesel phục vụ canh tác lúa, rau màu và cây ăn trái.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/phan-tan-machinery": {
+    "title": "Cơ khí Phan Tấn — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Cơ khí Phan Tấn: Nổi tiếng với máy cuộn rơm tự hành giúp thu gom rơm rạ làm nấm rơm, thức ăn gia súc và phân hữu cơ thay vì đốt đồng gây ô nhiễm.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/sundrone-vietnam": {
+    "title": "SunDrone Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "SunDrone Việt Nam: Cung cấp các dòng máy bay phun thuốc, rải phân, khảo sát bản đồ nông nghiệp cùng dịch vụ hướng dẫn vận hành và hỗ trợ kỹ thuật toàn quốc.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/realtime-robotics-vietnam": {
+    "title": "Realtime Robotics (RtR Vietnam) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Realtime Robotics (RtR Vietnam): Tự chủ nghiên cứu, thiết kế và chế tạo máy bay không người lái công nghiệp và nông nghiệp tại Khu Công nghệ cao TP.HCM.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/john-deere-vietnam": {
+    "title": "John Deere (Máy kéo Nông nghiệp CNC) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "John Deere (Máy kéo Nông nghiệp CNC): Cung cấp máy kéo công suất lớn, nông cụ chuyên dụng và công nghệ định vị tự lái cho các đồn điền mía, cao su, chuối và cánh đồng lớn tại VN.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/iseki-vietnam": {
+    "title": "Iseki (Máy Nông nghiệp Nhật Bản) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Iseki (Máy Nông nghiệp Nhật Bản): Nổi tiếng với các dòng máy kéo gọn nhẹ, máy cấy lúa chính xác và thiết bị làm đất phù hợp với quy mô thửa ruộng tại Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/claas-vietnam": {
+    "title": "CLAAS (Máy Thu hoạch Công nghiệp Đức) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "CLAAS (Máy Thu hoạch Công nghiệp Đức): Cung cấp máy thu hoạch ngô sinh khối, máy gặt công suất lớn và thiết bị cơ giới hóa cho các trang trại bò sữa và cánh đồng công nghiệp tại VN.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/new-holland-agriculture": {
+    "title": "New Holland Agriculture — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "New Holland Agriculture: Cung cấp máy kéo đa dụng, máy thu hoạch mía cơ giới và công nghệ nông nghiệp chính xác phục vụ các vùng mía đường và trang trại lớn tại Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/binh-quan-group": {
+    "title": "Bình Quân Group — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Bình Quân Group: Chế tạo máy băm phụ phẩm nông nghiệp làm phân hữu cơ, máy ép cám viên, máy nghiền nông sản phục vụ hàng chục nghìn nông hộ và trang trại vừa nhỏ.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/stihl-vietnam": {
+    "title": "STIHL (Thiết bị Chăm sóc Vườn & Lâm nghiệp Đức) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "STIHL (Thiết bị Chăm sóc Vườn & Lâm nghiệp Đức): Cung cấp máy phun thuốc dạng sương, máy cắt cỏ, máy tỉa cành chạy xăng và pin công nghệ cao phục vụ chăm sóc vườn cây ăn trái, cà phê và cảnh quan.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/honda-power-products-vietnam": {
+    "title": "Honda Power Products Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Honda Power Products Việt Nam: Cung cấp động cơ 4 thì bền bỉ, máy bơm tưới, máy xới đất mini và máy cắt cỏ phục vụ rộng rãi nhà vườn cây ăn trái, rau màu trên toàn quốc.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/co-khi-an-giang": {
+    "title": "Cơ khí An Giang (AGMECO) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Cơ khí An Giang (AGMECO): Thiết kế và sản xuất thiết bị xay xát lúa gạo, băng tải nông sản và máy móc phục vụ cơ giới hóa nông nghiệp tại An Giang và ĐBSCL.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/may-nong-nghiep-trau-vang": {
+    "title": "Điện máy Trâu Vàng — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Điện máy Trâu Vàng: Phân phối máy xới đất mini, máy băm cỏ, máy gieo hạt, máy ép cám viên và máy ấp trứng giúp giảm sức lao động thủ công cho nhà nông.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/thaco-industries-agri": {
+    "title": "THACO INDUSTRIES (Cơ khí Nông nghiệp) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "THACO INDUSTRIES (Cơ khí Nông nghiệp): Nghiên cứu sản xuất rơ-moóc chở nông sản, thiết bị cơ giới hóa trồng trọt, băng tải nhà đóng gói và kết cấu thép phục vụ nông nghiệp công nghiệp.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/may-nong-nghiep-tuan-tu-3a": {
+    "title": "Công ty CPĐT Tuấn Tú (Thương hiệu 3A) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Công ty CPĐT Tuấn Tú (Thương hiệu 3A): Nghiên cứu và cung cấp các dòng máy băm cành cây, máy nghiền xơ dừa, máy trộn phân hữu cơ và máy chế biến thức ăn chăn nuôi thương hiệu 3A.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/thaibinh-seed": {
+    "title": "ThaiBinh Seed — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "ThaiBinh Seed: Sở hữu viện nghiên cứu giống hiện đại, chọn tạo nhiều giống lúa thuần, lúa lai chất lượng cao và ngô nếp được canh tác rộng rãi khắp Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/east-west-seed-vietnam": {
+    "title": "East-West Seed (Hai Mũi Tên Đỏ) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "East-West Seed (Hai Mũi Tên Đỏ): Nghiên cứu và cung ứng hạt giống rau quả nhiệt đới F1 (dưa leo, khổ qua, cà chua, ớt, bí đỏ) thích nghi khí hậu Việt Nam kèm chương trình tập huấn đồng ruộng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/hop-tri-summit": {
+    "title": "Hợp Trí (Hợp Trí Summit) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Hợp Trí (Hợp Trí Summit): Cung cấp giải pháp phòng trừ dịch hại, chế phẩm sinh học, phân bón lá chuyên dùng và tư vấn kỹ thuật cho cây ăn trái, cà phê, hồ tiêu và lúa gạo.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/phan-bon-dien-trang": {
+    "title": "Điền Trang (Phân hữu cơ & Vi sinh) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Điền Trang (Phân hữu cơ & Vi sinh): Nghiên cứu sản xuất phân hữu cơ vi sinh, chế phẩm nấm Trichoderma kiểm soát bệnh rễ và dinh dưỡng hữu cơ phục vụ nông nghiệp sạch, sầu riêng, rau màu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/dam-phu-my-pvfcco": {
+    "title": "Đạm Phú Mỹ (PVFCCo) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Đạm Phú Mỹ (PVFCCo): Ứng dụng công nghệ sản xuất NPK hóa học châu Âu giúp hạt phân đồng nhất dinh dưỡng, tích hợp vi lượng phục vụ nông nghiệp năng suất cao.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/dam-ca-mau-pvcfc": {
+    "title": "Đạm Cà Mau (PVCFC) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Đạm Cà Mau (PVCFC): Sản xuất Urê hạt đục giảm thất thoát đạm, NPK công nghệ Urê hóa lỏng và đẩy mạnh dòng phân hữu cơ vi sinh phục vụ nông nghiệp bền vững.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/yara-vietnam": {
+    "title": "Yara Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Yara Việt Nam: Cung cấp dòng phân bón tan hoàn toàn cho tưới nhỏ giọt (YaraTera), dinh dưỡng lá và công cụ số hóa hỗ trợ tối ưu năng suất cây ăn trái, cà phê.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/corteva-agriscience-vietnam": {
+    "title": "Corteva Agriscience Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Corteva Agriscience Việt Nam: Cung cấp hạt giống ngô lai Pioneer năng suất ổn định, thuốc BVTV công nghệ mới ít ảnh hưởng môi trường và chuyển giao kỹ thuật cho nông hộ.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/basf-agricultural-solutions-vietnam": {
+    "title": "BASF Agricultural Solutions Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "BASF Agricultural Solutions Việt Nam: Ứng dụng khoa học hóa học và sinh học tiên tiến giúp kiểm soát nấm bệnh, tăng sức chống chịu stress thời tiết cho lúa, cà phê và cây ăn trái.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/fmc-vietnam": {
+    "title": "FMC Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "FMC Việt Nam: Cung cấp giải pháp kiểm soát sâu hại thế hệ mới và mở rộng danh mục chế phẩm sinh học thân thiện thiên địch cho nông nghiệp Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/upl-vietnam": {
+    "title": "UPL Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "UPL Việt Nam: Phát triển giải pháp Natural Plant Protection (NPP) từ nguồn gốc tự nhiên, kích thích sinh học giúp giảm áp lực hóa chất và nâng cao chất lượng nông sản.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/adama-vietnam": {
+    "title": "ADAMA Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "ADAMA Việt Nam: Cung cấp giải pháp kiểm soát cỏ dại, nấm bệnh, sâu hại và tư vấn kỹ thuật giúp nông dân bảo vệ năng suất ổn định qua các mùa vụ.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vfc-vietnam-fumigation": {
+    "title": "VFC (Khử trùng Việt Nam) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "VFC (Khử trùng Việt Nam): Thành viên The PAN Group, cung cấp dịch vụ khử trùng kiểm dịch nông sản xuất khẩu, kiểm soát dịch hại và phân phối vật tư nông nghiệp chất lượng cao.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nong-duoc-hai": {
+    "title": "Nông dược HAI — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nông dược HAI: Nghiên cứu, gia công và phân phối rộng rãi thuốc BVTV, phân bón và giống cây trồng kết hợp hệ thống tư vấn kỹ thuật cho nhà nông cả nước.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/adc-group": {
+    "title": "ADC Group (Nông nghiệp & Lúa gạo) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "ADC Group (Nông nghiệp & Lúa gạo): Phát triển giải pháp chăm sóc cây trồng toàn diện đi đôi với mô hình liên kết sản xuất lúa gạo sạch chất lượng cao tại Đồng bằng Sông Cửu Long.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nong-duoc-tan-thanh": {
+    "title": "Tân Thành (Nông dược & Sinh học) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Tân Thành (Nông dược & Sinh học): Nổi bật với các dòng sản phẩm nguồn gốc sinh học giúp tăng sức đề kháng cây trồng, giảm tác động hóa học trên lúa và cây ăn trái miền Tây.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/hat-giong-trang-nong": {
+    "title": "Hạt giống Trang Nông — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Hạt giống Trang Nông: Nghiên cứu, chọn tạo và phân phối hàng trăm giống rau ăn lá, dưa hấu, khổ qua, cà chua, ớt và hoa phù hợp điều kiện khí hậu Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/hat-giong-chanh-phong": {
+    "title": "Hạt giống Chánh Phong — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Hạt giống Chánh Phong: Cung cấp các giống F1 nổi bật như dưa lưới, ớt hiểm, khổ qua, dưa leo và rau ăn lá cho nhà vườn chuyên canh và trang trại nhà màng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/ssc-giong-cay-trong-mien-nam": {
+    "title": "SSC (Giống cây trồng Miền Nam) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "SSC (Giống cây trồng Miền Nam): Thành viên Vinaseed/PAN Group, nghiên cứu chọn tạo và cung ứng các giống ngô lai, lúa thơm và hạt giống rau màu thích nghi khu vực phía Nam và Tây Nguyên.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/supe-lam-thao": {
+    "title": "Supe Lâm Thao — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Supe Lâm Thao: Ứng dụng đổi mới công nghệ phát triển các dòng phân bón hữu cơ khoáng và NPK chứa vi sinh vật có ích giúp cải tạo đất và tăng hiệu suất hấp thu lân.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/baconco-fertilizer": {
+    "title": "Baconco (Phân bón Con Cò) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Baconco (Phân bón Con Cò): Ứng dụng công nghệ phối trộn và tạo hạt tiên tiến (USP) cùng các dòng phân bón lá, phân hữu cơ giúp tối ưu hiệu quả dinh dưỡng cho cà phê, tiêu, lúa và trái cây.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/phan-bon-viet-nhat-jvf": {
+    "title": "Phân bón Việt Nhật (JVF) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Phân bón Việt Nhật (JVF): Sản xuất các dòng NPK chuyên dùng kiểm soát chất lượng nghiêm ngặt theo tiêu chuẩn Nhật Bản, phục vụ cây ăn trái, cà phê, lúa gạo và rau màu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/postmart-vietnam-post": {
+    "title": "Bưu điện Việt Nam (Nông sản Bưu điện) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Bưu điện Việt Nam (Nông sản Bưu điện): Hỗ trợ hàng chục nghìn hộ sản xuất nông nghiệp và hợp tác xã đưa đặc sản vùng miền lên sàn số, kết hợp mạng lưới vận chuyển phủ tận xã.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/felix-store-b2b": {
+    "title": "Felix.store — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Felix.store: Cung cấp giải pháp kết nối cung cầu B2B giữa hợp tác xã, nhà sản xuất nông sản Việt Nam với nhà mua sỉ, chuỗi cửa hàng và đối tác xuất khẩu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/organica-vietnam": {
+    "title": "Organica — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Organica: Vận hành trang trại hữu cơ chuẩn quốc tế tại Đồng Nai, Lâm Đồng, Ba Vì và chuỗi cửa hàng phân phối hàng trăm nông sản hữu cơ, sinh thái.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/dalat-gap": {
+    "title": "Đà Lạt GAP — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Đà Lạt GAP: Vận hành hệ thống nhà kính, sơ chế đóng gói lạnh và cung ứng rau củ sạch đạt chuẩn GlobalG.A.P. cho siêu thị, khách sạn cao cấp và xuất khẩu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/bac-tom": {
+    "title": "Bác Tôm — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Bác Tôm: Xây dựng mạng lưới liên kết trực tiếp với các hợp tác xã rau hữu cơ PGS, trái cây đặc sản và thực phẩm an toàn cung cấp cho đô thị Hà Nội.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/soi-bien": {
+    "title": "Sói Biển — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Sói Biển: Kết nối nông sản VietGAP, hữu cơ và đặc sản địa phương từ nhiều tỉnh thành đến hệ thống cửa hàng kiểm soát chất lượng chặt chẽ tại Hà Nội.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/farmers-market-vietnam": {
+    "title": "Farmers Market — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Farmers Market: Phân phối rau củ Đà Lạt, trái cây đặc sản chuẩn VietGAP/GlobalGAP và thực phẩm hữu cơ kết hợp đặt hàng trực tuyến giao nhanh nội đô.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/bach-hoa-xanh-sourcing": {
+    "title": "Bách Hóa Xanh (Chuỗi Thu mua Nông sản) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Bách Hóa Xanh (Chuỗi Thu mua Nông sản): Xây dựng trung tâm phân phối tươi sống và đội ngũ thu mua trực tiếp từ nhà vườn Lâm Đồng, ĐBSCL, miền Trung giúp rút ngắn chuỗi trung gian.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/saigon-coop-fresh": {
+    "title": "Saigon Co.op (Co.opmart Nông sản Việt) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Saigon Co.op (Co.opmart Nông sản Việt): Triển khai chương trình tiêu thụ nông sản sạch, ký kết hợp tác vùng nguyên liệu với nhiều tỉnh thành và kiểm soát truy xuất điện tử tại hệ thống Co.opmart.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/central-retail-vietnam-agri": {
+    "title": "Central Retail Việt Nam (GO! / Tops Market) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Central Retail Việt Nam (GO! / Tops Market): Triển khai các dự án thu mua trực tiếp không qua trung gian, tuần lễ nông sản địa phương và hỗ trợ hợp tác xã nâng chuẩn bao bì, truy xuất.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/aeon-vietnam-agri": {
+    "title": "AEON Việt Nam (Chuỗi Nông sản Chuẩn Nhật) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "AEON Việt Nam (Chuỗi Nông sản Chuẩn Nhật): Phối hợp cùng nhà cung cấp địa phương xây dựng nhãn hàng riêng TOPVALU và đưa chuối, thanh long, vải thiều, cà phê Việt vào hệ thống AEON Nhật Bản.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/ofi-olam-vietnam": {
+    "title": "ofi (Olam Food Ingredients Việt Nam) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "ofi (Olam Food Ingredients Việt Nam): Vận hành nhiều nhà máy chế biến hiện đại tại Việt Nam kèm nền tảng truy xuất số AtSource giúp theo dõi dấu chân môi trường và thu nhập nông hộ.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/louis-dreyfus-vietnam": {
+    "title": "Louis Dreyfus Company Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Louis Dreyfus Company Việt Nam: Đầu tư nhà máy chế biến cà phê, phát triển chuỗi cung ứng cà phê bền vững không phá rừng (EUDR) và cung ứng nguyên liệu nông sản tại Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nedcoffee-vietnam": {
+    "title": "Sucden / Nedcoffee Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Sucden / Nedcoffee Việt Nam: Vận hành nhà máy chế biến cà phê hiện đại tại Buôn Ma Thuột và đồng hành cùng nông dân xây dựng vườn cà phê thích ứng biến đổi khí hậu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vissan-food-chain": {
+    "title": "VISSAN — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "VISSAN: Đầu tư hệ thống giết mổ công nghiệp, chuỗi cung ứng lạnh và truy xuất nguồn gốc thịt tươi sống phục vụ hàng triệu gia đình Việt Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vinh-thanh-dat-vfood": {
+    "title": "Vĩnh Thành Đạt (V.Food) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vĩnh Thành Đạt (V.Food): Cung cấp trứng tươi tiệt trùng, trứng bổ sung dinh dưỡng (Omega-3, thảo dược) với hệ thống kiểm soát an toàn thực phẩm chặt chẽ cho siêu thị và F&B.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/cleverfood-vietnam": {
+    "title": "CleverFood — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "CleverFood: Phân phối rau củ sạch, trái cây đặc sản theo mùa và thực phẩm an toàn có nguồn gốc rõ ràng qua hệ thống cửa hàng và kênh giao hàng đô thị.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/tam-dat-huu-co": {
+    "title": "Tâm Đạt Hữu Cơ — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Tâm Đạt Hữu Cơ: Kết hợp tự sản xuất tại vùng rau hữu cơ với phân phối trực tiếp đến gia đình và trường học, lan tỏa mô hình canh tác không hóa chất.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/angimex-an-giang": {
+    "title": "Angimex (Xuất nhập khẩu An Giang) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Angimex (Xuất nhập khẩu An Giang): Hoạt động trong chuỗi giá trị lúa gạo từ vùng nguyên liệu An Giang, chế biến xay xát đến thương mại xuất khẩu và phân phối gạo nội địa.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/voso-viettel-post-agri": {
+    "title": "Viettel Post (Logistics Nông sản Tươi) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Viettel Post (Logistics Nông sản Tươi): Ứng dụng công nghệ chia chọn tự động, kho lạnh trung chuyển và mạng lưới bưu cục phủ rộng hỗ trợ hợp tác xã giao nhanh nông sản tươi khắp 63 tỉnh thành.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/may-say-hai-tan": {
+    "title": "Máy sấy Hai Tấn — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Máy sấy Hai Tấn: Nghiên cứu và sản xuất máy sấy lạnh, sấy thăng hoa và lò sấy công nghiệp tiết kiệm điện phục vụ chế biến trái cây, dược liệu, thủy hải sản và nông sản.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/may-say-sasaki-orgen": {
+    "title": "SASAKI (Orgen – Máy sấy lạnh Thông minh) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "SASAKI (Orgen – Máy sấy lạnh Thông minh): Phát triển máy sấy lạnh tuần hoàn khí kín tích hợp điều khiển thông minh và tiết kiệm năng lượng cho doanh nghiệp chế biến trái cây, dược liệu xuất khẩu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vina-nha-trang": {
+    "title": "Vina Nha Trang — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vina Nha Trang: Thiết kế và xuất khẩu dây chuyền chế biến ướt – khô cà phê, máy rang, máy tách màu, dây chuyền chế biến hồ tiêu và hạt điều đi hơn 30 quốc gia.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/transimex-cold-chain": {
+    "title": "Transimex (Chuỗi Kho lạnh & Logistics) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Transimex (Chuỗi Kho lạnh & Logistics): Đầu tư hệ thống kho lạnh hiện đại tại Khu Công nghệ cao TP.HCM, Đà Nẵng và nhiều tỉnh thành, hỗ trợ bảo quản trái cây, thủy sản và thực phẩm lạnh.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/gemadept-mekong-logistics": {
+    "title": "Gemadept (Mekong Logistics – Kho lạnh ĐBSCL) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Gemadept (Mekong Logistics – Kho lạnh ĐBSCL): Vận hành trung tâm kho lạnh Mekong Logistics tại Hậu Giang kết nối trực tiếp cảng biển giúp giảm chi phí bảo quản và vận chuyển nông – thủy sản miền Tây.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/lineage-emergent-cold-vietnam": {
+    "title": "Lineage Logistics (Kho lạnh Việt Nam) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Lineage Logistics (Kho lạnh Việt Nam): Cung cấp dịch vụ lưu trữ lạnh, cấp đông nhanh và phân phối chuỗi lạnh chuẩn toàn cầu cho ngành thủy sản, trái cây và thực phẩm tại Bắc – Nam.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/aj-total-vietnam": {
+    "title": "AJ Total Vietnam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "AJ Total Vietnam: Vận hành các tổ hợp kho lạnh quy mô lớn tại Long An và Hưng Yên giúp bảo quản tối ưu rau củ quả, trái cây xuất khẩu và hàng đông lạnh.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/dien-may-newsun": {
+    "title": "Điện máy NEWSUN — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Điện máy NEWSUN: Cung cấp tủ sấy nông sản, máy hút chân không, máy thái lát, máy chiết rót và dây chuyền sơ chế cho hợp tác xã và cơ sở chế biến thực phẩm vừa nhỏ.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/sancopack-postharvest": {
+    "title": "Sancopack (Giải pháp Bảo quản Nông sản) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Sancopack (Giải pháp Bảo quản Nông sản): Cung cấp túi biến đổi khí quyển (MAP), gói hút khí Ethylene, chế phẩm xử lý nấm sau thu hoạch và vật tư đóng gói lạnh cho sầu riêng, xoài, bưởi, hoa tươi.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/may-say-kenview": {
+    "title": "Máy sấy Kenview — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Máy sấy Kenview: Sản xuất máy sấy công nghiệp và bán công nghiệp tối ưu luồng khí nóng tuần hoàn phục vụ sấy trái cây, dược liệu, tinh bột và nông sản khô.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/traphaco-gacp-herbs": {
+    "title": "Traphaco (Chuỗi Dược liệu GACP-WHO) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Traphaco (Chuỗi Dược liệu GACP-WHO): Xây dựng dự án GreenPlan phát triển vùng trồng đinh lăng, atiso, rau đắng đất, bìm bìm chuẩn GACP-WHO kết hợp nhà máy chiết xuất dược liệu thông minh 4.0.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nam-duoc-herbs": {
+    "title": "Nam Dược (Vùng trồng Dược liệu Sạch) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nam Dược (Vùng trồng Dược liệu Sạch): Phát triển vùng trồng cát cánh, dây thìa canh, quất sạch chuẩn GACP-WHO tại Lào Cai, Nam Định kết hợp dây chuyền chiết xuất hiện đại.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/ladofoods-lam-dong": {
+    "title": "Ladofoods (Ladora Winery – Chế biến Nho & Nông sản) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Ladofoods (Ladora Winery – Chế biến Nho & Nông sản): Phát triển vùng trồng nho nguyên liệu công nghệ cao tại Ninh Thuận kết hợp nhà máy lên men, ủ lạnh chuẩn châu Âu tại Đà Lạt.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/tra-hung-phat": {
+    "title": "Trà Hùng Phát — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Trà Hùng Phát: Ứng dụng công nghệ sấy lạnh, trích ly và đóng gói tự động biến thảo dược bản địa (atiso, khổ qua, gừng, hoa cúc) thành dòng trà và đồ uống xuất khẩu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/betrimex-ben-tre": {
+    "title": "Betrimex (Xuất nhập khẩu Bến Tre) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Betrimex (Xuất nhập khẩu Bến Tre): Ứng dụng công nghệ tiệt trùng UHT Tetra Pak cho nước dừa, sữa dừa, dầu dừa ép lạnh và phát triển hàng chục nghìn hecta vườn dừa hữu cơ tại Bến Tre.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/luong-quoi-coconut": {
+    "title": "Lương Quới (Vietcoco) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Lương Quới (Vietcoco): Ứng dụng công nghệ ép lạnh, tách dầu ly tâm và tiệt trùng hiện đại sản xuất nước cốt dừa, dầu dừa tinh khiết, cơm dừa sấy xuất khẩu toàn cầu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/hoang-dat-cold-tech": {
+    "title": "Kho lạnh Hoàng Đạt — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Kho lạnh Hoàng Đạt: Cung cấp giải pháp thi công kho mát, kho đông sâu, hầm cấp đông nhanh cho hợp tác xã trái cây, vựa rau củ Đà Lạt và xưởng chế biến nông sản.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/an-phat-bioplastics": {
+    "title": "An Phát Bioplastics (Bao bì Sinh học Phân hủy) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "An Phát Bioplastics (Bao bì Sinh học Phân hủy): Phát triển màng phủ đất nông nghiệp tự hủy sinh học và bao bì đóng gói nông sản thân thiện môi trường, giúp giảm rác thải nhựa vi mô trên đồng ruộng.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/duoc-hau-giang-herbs": {
+    "title": "Dược Hậu Giang (DHG Pharma) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Dược Hậu Giang (DHG Pharma): Sở hữu nhà máy đạt chuẩn Japan-GMP và PIC/S-GMP tại Cần Thơ, phát triển các sản phẩm chăm sóc sức khỏe có nguồn gốc thảo dược tự nhiên.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vinamit-organic": {
+    "title": "Vinamit — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vinamit: Sở hữu trang trại hữu cơ chuẩn USDA/EU tại Bình Dương kết hợp công nghệ sấy chân không, sấy thăng hoa và lên men sinh học nâng tầm trái cây Việt.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/greenfeed-vietnam": {
+    "title": "GreenFeed Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "GreenFeed Việt Nam: Kết hợp công nghệ chọn giống heo GF24, nhà máy thức ăn chăn nuôi hiện đại, hệ thống trang trại an toàn sinh học và chuỗi thực phẩm sạch G Kitchen.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/cp-vietnam": {
+    "title": "C.P. Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "C.P. Việt Nam: Vận hành chuỗi thức ăn chăn nuôi, tôm giống công nghệ cao, trang trại chuồng kín tự động và nhà máy chế biến thực phẩm xuất khẩu quy mô lớn.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/dabaco-group": {
+    "title": "Tập đoàn Dabaco Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Tập đoàn Dabaco Việt Nam: Đầu tư chuỗi khép kín từ nghiên cứu con giống, nhà máy vắc-xin thú y, thức ăn chăn nuôi, trang trại tự động hóa đến chế biến thực phẩm.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/baf-vietnam": {
+    "title": "BAF Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "BAF Việt Nam: Xây dựng chuỗi trang trại chăn nuôi công nghệ cao chuẩn châu Âu, tự động hóa cấp thức ăn – làm mát – xử lý môi trường tuần hoàn và thịt heo ăn chay BaF Meat.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/mavin-group": {
+    "title": "Tập đoàn Mavin — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Tập đoàn Mavin: Vận hành chuỗi Từ Nông trại đến Bàn ăn tích hợp phần mềm quản trị ERP SAP, trại giống công nghệ cao, thức ăn chăn nuôi và thuốc thú y chuẩn GMP.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/masan-meatlife": {
+    "title": "Masan MEATLife (MEATDeli) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Masan MEATLife (MEATDeli): Ứng dụng công nghệ làm mát Oxy-Fresh 9 và chuỗi lạnh khép kín 0–4°C từ tổ hợp chế biến thịt công nghệ cao đến siêu thị giữ trọn độ tươi tự nhiên.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/de-heus-vietnam": {
+    "title": "De Heus Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "De Heus Việt Nam: Cung cấp giải pháp dinh dưỡng chính xác cho gia súc, gia cầm, thủy sản cùng đội ngũ chuyên gia hỗ trợ kỹ thuật và kết nối chuỗi cho trang trại độc lập.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/cargill-vietnam-agri": {
+    "title": "Cargill Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Cargill Việt Nam: Cung ứng thức ăn chăn nuôi và thủy sản công nghệ cao, giải pháp dinh dưỡng số hóa và các chương trình đào tạo thực hành nông nghiệp bền vững tại VN.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/skretting-vietnam": {
+    "title": "Skretting Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Skretting Việt Nam: Cung cấp thức ăn tôm cá chuyên biệt theo từng giai đoạn, dịch vụ xét nghiệm phòng lab và công cụ số hóa quản lý ao nuôi cho người nuôi thủy sản VN.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/grobest-vietnam": {
+    "title": "Grobest Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Grobest Việt Nam: Nghiên cứu thức ăn chức năng tăng đề kháng cho tôm cá và chuyển giao mô hình nuôi tôm công nghệ cao GRO Farm giúp tối ưu năng suất, giảm rủi ro dịch bệnh.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/minh-phu-seafood": {
+    "title": "Tập đoàn Thủy sản Minh Phú — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Tập đoàn Thủy sản Minh Phú: Phát triển công nghệ nuôi tôm sinh học MPBio không kháng sinh kết hợp chuỗi nhà máy chế biến tự động hóa và nuôi tôm rừng sinh thái tại Cà Mau, Kiên Giang.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vinh-hoan-corporation": {
+    "title": "Vĩnh Hoàn Corporation — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vĩnh Hoàn Corporation: Xây dựng chuỗi nuôi cá tra đạt chuẩn ASC/BAP, áp dụng công nghệ số quản trị ao nuôi và tận dụng tối đa phụ phẩm chế biến thành Collagen & Gelatin giá trị cao.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/sao-ta-fimex-vn": {
+    "title": "Thực phẩm Sao Ta (Fimex VN) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Thực phẩm Sao Ta (Fimex VN): Vận hành các vùng nuôi tôm công nghệ cao quy mô hàng trăm hecta tại Sóc Trăng kết hợp dây chuyền chế biến tinh phục vụ thị trường Nhật Bản, Mỹ, EU.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/camimex-group": {
+    "title": "Camimex Group — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Camimex Group: Liên kết hàng nghìn hộ dân Cà Mau nuôi tôm hữu cơ đạt chuẩn Naturland, EU Organic, bảo vệ rừng ngập mặn và xuất khẩu sang thị trường cao cấp châu Âu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/vemedim-vietnam": {
+    "title": "Vemedim — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Vemedim: Nghiên cứu và sản xuất hàng trăm sản phẩm thuốc thú y, men vi sinh xử lý nước ao nuôi đạt chuẩn WHO-GMP, xuất khẩu đi hơn 40 quốc gia.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/japfa-comfeed-vietnam": {
+    "title": "Japfa Comfeed Việt Nam — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Japfa Comfeed Việt Nam: Đầu tư hệ thống trại giống heo – gia cầm chuồng kín hiện đại, nhà máy thức ăn chăn nuôi tự động hóa và mạng lưới hợp tác chăn nuôi toàn quốc.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/navetco-vietnam": {
+    "title": "Navetco (Thuốc Thú y Trung ương) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Navetco (Thuốc Thú y Trung ương): Nghiên cứu và sản xuất vắc-xin phòng bệnh trọng yếu cho đàn gia súc, gia cầm (bao gồm vắc-xin dịch tả heo châu Phi) đạt chuẩn WHO-GMP.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/nam-viet-navico": {
+    "title": "Nam Việt (Navico) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Nam Việt (Navico): Sở hữu vùng nuôi cá tra công nghệ cao Bình Phú rộng lớn tại An Giang, tự chủ giống – thức ăn – chế biến và đầu tư hệ thống điện mặt trời áp mái.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/aquatex-bentre": {
+    "title": "Aquatex Bentre (Thủy sản Bến Tre) — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Aquatex Bentre (Thủy sản Bến Tre): Thành viên The PAN Group, tiên phong ứng dụng quy trình nuôi sạch đạt chuẩn ASC cho cá tra và khai thác nghêu bền vững chuẩn MSC xuất khẩu toàn cầu.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
+    "lastmod": "2026-12-19"
+  },
+  "san-agritech/sunjin-vina": {
+    "title": "Sunjin Vina — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây",
+    "description": "Sunjin Vina: Cung cấp thức ăn chăn nuôi công nghệ cao, chuyển giao kỹ thuật quản trị trại heo – gà hiện đại và hỗ trợ nông dân nâng cao năng suất đàn tại VN.",
     "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg",
     "lastmod": "2026-12-19"
   }
