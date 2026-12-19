@@ -298,13 +298,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               to="/about"
               aria-label={t('nav.aboutFull')}
               title={t('nav.aboutFull')}
-              className={`p-2 rounded-full transition flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
+              className={`px-2 sm:px-2.5 py-1.5 rounded-full transition inline-flex items-center gap-1 sm:gap-1.5 text-[11px] sm:text-xs font-semibold whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
                 location.pathname === '/about'
                   ? 'bg-forest-900 text-white dark:bg-emerald-600'
                   : 'text-forest-700 dark:text-emerald-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
               }`}
             >
-              <Home className="w-4 h-4" />
+              <Home className="w-4 h-4 shrink-0" />
+              <span>{t('nav.about')}</span>
             </Link>
           </div>
 
@@ -922,7 +923,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
                         {t('nav.agritech')}
                       </span>
-                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">36+</span>
+                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">200</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
                       {isEn ? 'Vietnam Agritech & high-tech farm directory' : 'Danh bạ công ty Agritech & nông nghiệp CNC Việt Nam'}
