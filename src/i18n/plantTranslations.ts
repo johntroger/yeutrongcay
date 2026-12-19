@@ -13596,6 +13596,357 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       warning: "Never dig wild rhizomes inside Nui Chua National Park."
     },
     tags: ["Vietnam Endemic", "Curcuma", "Nui Chua", "Dry Forest", "Zingiberaceae"]
+  },
+  // === ENDEMIC BATCH 8 (endemic-78..87) ===
+  "endemic-78": {
+    common_name: "Sa Huynh Wild Turmeric (Curcuma sahuynhensis)",
+    aliases: ["Sa Huynh curcuma", "Quang Ngai wild ginger"],
+    growth_time: "Dry-season dormant rhizome; vivid green-and-rose-magenta spikes bloom in May–August",
+    description: "A strictly Vietnam-endemic wild ginger described by J. Leong-Škorničková & N.S. Ly in 2015 from coastal Sa Huynh in Quang Ngai Province. Assessed as Endangered (EN) on the IUCN Red List due to its narrow coastal range and habitat loss, it produces vivid green-and-rose-magenta inflorescences at the start of the rainy season.",
+    quick_answer: "Curcuma sahuynhensis is an Endangered (IUCN EN) wild turmeric endemic to Quang Ngai (20–300 m), blooming vivid rose-magenta in May–August. It requires gritty sandy soil (pH 5.8–6.8) and bone-dry dormancy from December to April.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — coastal lowlands of Sa Huynh (Quang Ngai) and adjacent South-Central sites",
+      soil_ph: "Fast-draining sandy-gravelly soil with light organic matter, pH 5.8–6.8",
+      ecological_features: [
+        "Described in 2015 by J. Leong-Škorničková and Dr. Ly Ngoc Sam",
+        "Assessed as Endangered (EN) on the IUCN Red List under criteria B1ab(i,iii)+2ab(ii,iii)",
+        "Erect spike with bright green fertile bracts topped by vivid rose-magenta coma bracts",
+        "Rhizomes rest completely dormant during coastal dry seasons and sprout rapidly with early rains"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Use gritty sandy potting media", instruction: "Blend 40% coarse sand/pumice, 40% light loam, and 20% aged compost to prevent rhizome rot." },
+      { step: 2, title: "Water evenly during active rainy-season growth", instruction: "Provide 4–6 hours of bright sun and steady moisture from May to October for vibrant blooms." },
+      { step: 3, title: "Withhold water completely during dry dormancy", instruction: "Keep pots bone-dry from December through April once foliage naturally dies back." }
+    ],
+    faqs: [
+      { question: "Why is Curcuma sahuynhensis Endangered (EN)?", answer: "Its natural range is tightly restricted to coastal Sa Huynh (Quang Ngai), facing land conversion and wild harvesting pressure." },
+      { question: "How does it differ from Curcuma arida?", answer: "C. sahuynhensis occurs in Quang Ngai with deeper rose-magenta coma bracts, whereas C. arida inhabits drier coastal scrub in Ninh Thuan." }
+    ],
+    seasonality: {
+      north: "Grow in sunny summer pots; store rhizomes completely dry indoors during cold damp winters.",
+      central: "Native to Quang Ngai; peaks in bloom from May to August.",
+      south: "Suited to distinct wet/dry seasons; withhold water during dry dormancy.",
+      best_months: [5, 6, 7, 8],
+      warning: "IUCN Endangered (EN): never dig wild rhizomes from natural habitats."
+    },
+    tags: ["Vietnam Endemic", "Curcuma", "Sa Huynh", "IUCN EN", "Zingiberaceae"]
+  },
+  "endemic-79": {
+    common_name: "Vu Quang Wild Ginger (Zingiber vuquangense)",
+    aliases: ["Vu Quang forest ginger", "Ha Tinh wild zingiber"],
+    growth_time: "Perennial understory forest ginger; ground-hugging crimson-tinged cone spikes in summer–autumn",
+    description: "A strictly Vietnam-endemic forest ginger discovered in Vu Quang National Park (Ha Tinh Province, North-Central Vietnam) and published by N.S. Ly et al. in 2017. Growing along damp shaded forest streams in the Northern Truong Son range, it produces ground-level cone-shaped inflorescences with crimson-tinged bracts and cream-yellow flowers.",
+    quick_answer: "Zingiber vuquangense is a streamside ginger endemic to Vu Quang National Park (Ha Tinh, 150–600 m), published in 2017. It thrives under 50–70% canopy shade in moist humus soil (pH 5.2–6.2), blooming July–October.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — shaded streamside evergreen forests of Vu Quang National Park, Ha Tinh Province",
+      soil_ph: "Moist humus-rich forest loam with steady drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Discovered and described in 2017 by Vietnamese botanists (N.S. Ly et al.)",
+        "Cone-shaped inflorescences emerging directly at ground level with overlapping crimson-pink bracts",
+        "Arching glossy dark-green leafy stems 1–1.5 m tall stabilizing damp Truong Son stream banks",
+        "Highlights the extraordinary endemism of Vu Quang ASEAN Heritage Park"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Grow in shaded humus-rich forest mix", instruction: "Blend light loam, leaf mold, rinsed coco coir, and perlite under 60% canopy shade." },
+      { step: 2, title: "Maintain steady moisture through summer–autumn", instruction: "Water 3–4 times weekly in warm weather and mulch with dry leaves to keep rhizomes cool." },
+      { step: 3, title: "Ease watering during cool winters", instruction: "Reduce irrigation in cold months to keep dormant rhizomes free from rot." }
+    ],
+    faqs: [
+      { question: "Is Zingiber vuquangense used as culinary ginger?", answer: "No; it is a recently discovered endemic conservation species and should not be harvested for food." },
+      { question: "Can it grow in tropical shade gardens?", answer: "Yes, legally propagated divisions make lush foliage accents in humid shaded gardens." }
+    ],
+    seasonality: {
+      north: "Thrives spring–autumn in humid shade; shelter from severe winter frost.",
+      central: "Native to Vu Quang National Park (Ha Tinh); blooms July–October.",
+      south: "Grows smoothly year-round in shaded humid tropical gardens.",
+      best_months: [7, 8, 9, 10],
+      warning: "Never harvest wild rhizomes inside Vu Quang National Park."
+    },
+    tags: ["Vietnam Endemic", "Zingiber", "Vu Quang", "Ha Tinh", "Zingiberaceae"]
+  },
+  "endemic-80": {
+    common_name: "Unusual Bidoup Camellia (Camellia inusitata)",
+    aliases: ["Bidoupia camellia", "Bidoup white cloud-forest camellia"],
+    growth_time: "Slow-growing highland cloud-forest shrub; delicate nodding ivory-white blossoms in winter–spring",
+    description: "One of the most taxonomically extraordinary Camellia discoveries in Vietnam, strictly endemic to Bidoup-Nui Ba National Park (Lam Dong Province) and described by G. Orel, A.S. Curry & Luu Hong Truong in 2012. Its floral and staminal architecture is so distinctive that botanists erected a dedicated new section (Camellia sect. Bidoupia) for it.",
+    quick_answer: "Camellia inusitata is a unique cloud-forest camellia endemic solely to Bidoup-Nui Ba National Park (Lam Dong, 1,500–1,900 m), representing its own section Bidoupia (IUCN DD). Requires cool 14–22°C mist, 60% shade, and acidic soil (pH 4.5–5.5).",
+    botanical_details: {
+      family: "Theaceae (Tea Family)",
+      native_range: "Endemic to Vietnam — montane cloud forests of Bidoup-Nui Ba National Park, Lam Dong Province",
+      soil_ph: "Acidic montane pine-bark and leaf-mold forest loam with good drainage, pH 4.5–5.5",
+      ecological_features: [
+        "Described in 2012 by G. Orel, A.S. Curry, and Dr. Luu Hong Truong",
+        "Unique nodding ivory-white flower and stamen morphology warranting its own section (Bidoupia)",
+        "Listed as Data Deficient (DD) on IUCN Red List with an extremely localized highland range",
+        "Priceless evolutionary lineage for understanding Southeast Asian Theaceae phylogeny"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Prioritize in-situ and highland botanical garden care", instruction: "Suited primarily to cool mountain towns like Da Lat or climate-controlled conservation greenhouses." },
+      { step: 2, title: "Plant in airy acidic forest humus", instruction: "Combine 50% composted pine bark, 30% acidic basalt loam, and 20% pumice (pH 4.8–5.5)." },
+      { step: 3, title: "Provide 60% shade and soft water", instruction: "Protect from midday sun and dry wind; water evenly with rainwater or soft water." }
+    ],
+    faqs: [
+      { question: "Why is it named Camellia inusitata?", answer: "Latin for 'unusual', reflecting its singular floral structure that led botanists to establish section Bidoupia." },
+      { question: "Does Camellia inusitata have yellow flowers?", answer: "No, it produces delicate ivory-white nodding blossoms rather than golden-yellow blooms." }
+    ],
+    seasonality: {
+      north: "Suitable only for cool highland research stations such as Sa Pa or Tam Dao.",
+      central: "Native to Bidoup-Nui Ba (Lam Dong); blooms December–March.",
+      south: "Unsuitable for hot southern lowlands.",
+      best_months: [12, 1, 2, 3],
+      warning: "Strictly prohibit wild collecting inside Bidoup-Nui Ba National Park."
+    },
+    tags: ["Vietnam Endemic", "Camellia", "Bidoupia", "IUCN DD", "Theaceae"]
+  },
+  "endemic-81": {
+    common_name: "Rosmann’s Golden Camellia (Camellia rosmannii)",
+    aliases: ["Yen Tu golden camellia", "Rosmann yellow camellia"],
+    growth_time: "Evergreen woody shrub; deep golden waxy cupped flowers in winter",
+    description: "A strictly Vietnam-endemic golden camellia of northern mountain forests (described by Tran Ninh in 1998 from northeastern Vietnam including the Yen Tu region, Quang Ninh). Assessed as Critically Endangered (CR) on the IUCN Red List due to its extremely restricted range and ongoing illegal horticultural poaching.",
+    quick_answer: "Camellia rosmannii is a Critically Endangered (IUCN CR) golden camellia endemic to northeastern Vietnam (300–900 m). It prefers 50–70% shade, acidic humus soil (pH 4.8–5.6), and blooms golden-yellow in November–February.",
+    botanical_details: {
+      family: "Theaceae (Tea Family)",
+      native_range: "Endemic to Vietnam — humid mountain evergreen forests of northeastern Vietnam (Yen Tu, Quang Ninh and nearby Vinh Phuc)",
+      soil_ph: "Acidic humus-rich mountain forest loam with strong drainage, pH 4.8–5.6",
+      ecological_features: [
+        "Described in 1998 by Prof. Tran Ninh in honor of botanist J.C. Rosmann",
+        "Critically Endangered (CR) on the IUCN Red List (B1ab(iii,v)) due to tiny wild populations",
+        "Rich golden-yellow waxy cupped flowers blooming November–February against glossy dark leaves",
+        "Legal nursery cutting propagation is vital to curb illegal wild digging"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Source exclusively legal nursery-propagated plants", instruction: "Never purchase wild-dug trees of this IUCN CR species; choose legally rooted nursery cuttings." },
+      { step: 2, title: "Grow under 60% shade in acidic humus media", instruction: "Blend light loam, composted pine bark, organic compost, and rice-hull biochar (pH 4.8–5.6)." },
+      { step: 3, title: "Keep roots evenly moist and well-drained", instruction: "Mulch lightly and ensure rapid drainage during heavy monsoon rains." }
+    ],
+    faqs: [
+      { question: "Why is Camellia rosmannii Critically Endangered (CR)?", answer: "Its tiny wild range in northern Vietnam faces severe poaching for ornamental trade and flower harvesting." },
+      { question: "Does it tolerate cool northern winters?", answer: "Yes, cool northeastern winters naturally trigger abundant, long-lasting golden blooms." }
+    ],
+    seasonality: {
+      north: "Native to northeastern mountains (Quang Ninh); peak bloom November–February.",
+      central: "Grows ex situ in cool shaded foothill gardens under 60% shade.",
+      south: "Poorly suited to prolonged lowland heat; requires shaded cool microclimates.",
+      best_months: [11, 12, 1, 2],
+      warning: "Critically Endangered (IUCN CR): strictly never harvest wild plants."
+    },
+    tags: ["Vietnam Endemic", "Golden Camellia", "Yen Tu", "IUCN CR", "Theaceae"]
+  },
+  "endemic-82": {
+    common_name: "Vietnamese Karst Begonia (Begonia vietnamensis)",
+    aliases: ["Phong Nha limestone begonia", "Quang Binh karst begonia"],
+    growth_time: "Perennial limestone herb; glossy asymmetric green foliage year-round, blush-pink blooms in summer–autumn",
+    description: "Bearing Vietnam’s national epithet, this strictly endemic limestone begonia is native to the karst cliffs of Phong Nha-Ke Bang National Park (Quang Binh Province) and was described by H.Q. Nguyen & C.-I Peng in 2010. Assessed as Vulnerable (VU), it forms lush asymmetric glossy green foliage and delicate blush-pink flower clusters in shaded cavern-mouth crevices.",
+    quick_answer: "Begonia vietnamensis is a Vulnerable (IUCN VU) limestone begonia endemic to Phong Nha-Ke Bang National Park (Quang Binh, 100–500 m). Thrives at 70–85% humidity in airy alkaline mineral mix (pH 6.8–7.6), watered 2–3 times weekly.",
+    botanical_details: {
+      family: "Begoniaceae (Begonia Family)",
+      native_range: "Endemic to Vietnam — shaded damp limestone cliffs of Phong Nha-Ke Bang National Park, Quang Binh Province",
+      soil_ph: "Airy slightly alkaline limestone mineral mix (pumice, limestone grit, fine bark, moss), pH 6.8–7.6",
+      ecological_features: [
+        "Described in 2010 by H.Q. Nguyen and C.-I Peng from Phong Nha-Ke Bang",
+        "Assessed as Vulnerable (VU) due to specialized karst cave-mouth habitats",
+        "Glossy asymmetric emerald-olive leaves with subtle reddish venation under diffused light",
+        "Easily conserved ex situ through clean leaf-cutting propagation"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Use a gritty airy limestone substrate", instruction: "Mix 40% pumice/limestone grit, 30% fine bark, 20% chopped moss, and 10% vermicompost." },
+      { step: 2, title: "Provide cool humid shade", instruction: "Maintain in an airy terrarium or shaded corner at 20–26°C and 70–85% humidity, out of direct sun." },
+      { step: 3, title: "Water at the base and propagate from clean leaves", instruction: "Avoid overnight water droplets on blades; propagate legally from nursery leaf wedges." }
+    ],
+    faqs: [
+      { question: "Does Begonia vietnamensis thrive in terrariums?", answer: "Yes, glass terrariums accurately mirror the humid, diffused-light cave entrances of Phong Nha-Ke Bang." },
+      { question: "Why avoid misting leaves at night?", answer: "Standing water overnight in high humidity invites fungal spotting and petiole rot." }
+    ],
+    seasonality: {
+      north: "Thrives in terrariums or shaded spots spring–autumn; protect from dry winter drafts.",
+      central: "Native to Phong Nha-Ke Bang (Quang Binh); blooms June–October.",
+      south: "Grows steadily in cool rooms or LED-lit terrariums kept below 27°C.",
+      best_months: [6, 7, 8, 9, 10],
+      warning: "Vulnerable (VU): never collect wild plants from Phong Nha-Ke Bang World Heritage Site."
+    },
+    tags: ["Vietnam Endemic", "Begonia", "Phong Nha", "IUCN VU", "Begoniaceae"]
+  },
+  "endemic-83": {
+    common_name: "Ba Vi Mountain Begonia (Begonia baviensis)",
+    aliases: ["Ba Vi woodland begonia", "Mount Tan begonia"],
+    growth_time: "Perennial streamside herb; deeply veined dark-green foliage and pink-white flower clusters in summer–autumn",
+    description: "A classic strictly Vietnam-endemic woodland begonia originally described by F. Gagnepain in 1919 from Mount Ba Vi (Hanoi). Inhabiting mossy shaded mountain stream banks in northern evergreen forests, it displays deeply veined asymmetric dark-green foliage and graceful pendulous clusters of soft pink-and-white flowers.",
+    quick_answer: "Begonia baviensis is a montane streamside begonia endemic to Ba Vi National Park (Hanoi, 400–1,100 m), described in 1919. Prefers 60–75% shade, airy forest humus (pH 5.5–6.5), and blooms pink-white in June–October.",
+    botanical_details: {
+      family: "Begoniaceae (Begonia Family)",
+      native_range: "Endemic to Vietnam — damp mossy mountain streamsides of Ba Vi National Park (Hanoi) and nearby northern hills",
+      soil_ph: "Airy forest leaf-mold blend with fine pine bark and perlite, pH 5.5–6.5",
+      ecological_features: [
+        "Formally published in 1919 by F. Gagnepain from Mount Ba Vi specimens",
+        "Deeply veined dark-green asymmetric leaves with finely toothed margins",
+        "Pendulous clusters of soft pink-and-white flowers blooming during humid summer–autumn months",
+        "Signature understory endemic of Ba Vi National Park"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Pot in airy acidic leaf-mold mix", instruction: "Combine 40% leaf mold, 30% fine pine bark, 20% perlite, and 10% vermicompost." },
+      { step: 2, title: "Keep in cool shaded humidity", instruction: "Place on a north/east shaded patio or semi-open terrarium at 18–26°C away from direct midday sun." },
+      { step: 3, title: "Water cleanly and groom spent leaves", instruction: "Water 2–3 times weekly at the root zone and remove aging leaves to keep airflow crisp." }
+    ],
+    faqs: [
+      { question: "Is Begonia baviensis easier than karst begonias?", answer: "Slightly more forgiving because it thrives in standard airy acidic leaf-mold mix rather than strictly alkaline limestone grit." },
+      { question: "How is Begonia baviensis propagated?", answer: "Stem or leaf cuttings from legal nursery stock root easily on damp moss in spring and autumn." }
+    ],
+    seasonality: {
+      north: "Native to Ba Vi National Park (Hanoi); vigorous growth and blooms June–October.",
+      central: "Grow in cool shaded corners or terrariums sheltered from hot dry winds.",
+      south: "Maintains steady growth in cool indoor spaces or humid shade gardens.",
+      best_months: [6, 7, 8, 9, 10],
+      warning: "Do not collect wild plants inside Ba Vi National Park."
+    },
+    tags: ["Vietnam Endemic", "Begonia", "Ba Vi", "Hanoi", "Begoniaceae"]
+  },
+  "endemic-84": {
+    common_name: "Bogner’s Cast-Iron Plant (Aspidistra bogneri)",
+    aliases: ["Cuc Phuong aspidistra", "Ninh Binh cast-iron plant"],
+    growth_time: "Perennial limestone forest-floor herb; evergreen arching leaves and ground-level maroon bell flowers in spring–summer",
+    description: "A strictly Vietnam-endemic forest-floor perennial described by H.-J. Tillich in 2005 (honoring botanist Josef Bogner) from limestone forests in Cuc Phuong National Park (Ninh Binh). Exceptionally shade-tolerant, it forms arching glossy dark-green leaves with ground-level fleshy maroon-purple bell flowers speckled creamy-white inside.",
+    quick_answer: "Aspidistra bogneri is a deep-shade forest herb endemic to Cuc Phuong National Park (Ninh Binh, 150–500 m), published in 2005. Thrives in humus-limestone mix (pH 6.0–7.2), watered 2–3 times weekly, blooming March–June.",
+    botanical_details: {
+      family: "Asparagaceae (Asparagus Family)",
+      native_range: "Endemic to Vietnam — limestone evergreen forests of Cuc Phuong National Park (Ninh Binh) and nearby Hoa Binh",
+      soil_ph: "Humus-rich forest leaf mold mixed with fine limestone grit/perlite, pH 6.0–7.2",
+      ecological_features: [
+        "Described in 2005 by H.-J. Tillich honoring tropical botanist Josef Bogner",
+        "Fleshy ground-level bell flowers with deep maroon-purple exteriors and cream-speckled inner lobes",
+        "Outstanding tolerance of low light, ideal for shaded ex-situ botanical collections",
+        "Slow, steady rhizome growth with strong natural pest resistance"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Use loose humus mix in low indirect light", instruction: "Blend light loam, leaf mold, pumice, and light vermicompost; keep away from harsh direct sun." },
+      { step: 2, title: "Water moderately when the surface dries", instruction: "Water 2–3 times weekly in warm months and 1–2 times weekly in cool weather without waterlogging." },
+      { step: 3, title: "Keep rhizome crown clear to reveal blooms", instruction: "Avoid heavy gravel mulch so ground-level flowers emerge unobstructed in March–June." }
+    ],
+    faqs: [
+      { question: "Does Aspidistra bogneri handle air-conditioned indoor rooms?", answer: "Yes, it is one of Vietnam’s toughest deep-shade foliage perennials, thriving with soft indirect light." },
+      { question: "How does it differ from Aspidistra truongii?", answer: "A. bogneri is native to northern limestone forests (Cuc Phuong), whereas A. truongii is endemic to humid mountains of Hon Ba (Khanh Hoa)." }
+    ],
+    seasonality: {
+      north: "Native to Cuc Phuong National Park (Ninh Binh); evergreen year-round, blooming March–June.",
+      central: "Thrives indoors or on shaded breezy porches.",
+      south: "Stays lush year-round under deep garden shade or covered balconies.",
+      best_months: [3, 4, 5, 6],
+      warning: "Never dig wild rhizomes inside Cuc Phuong National Park."
+    },
+    tags: ["Vietnam Endemic", "Aspidistra", "Cuc Phuong", "Deep Shade", "Asparagaceae"]
+  },
+  "endemic-85": {
+    common_name: "Nui Chua Slender Palm (Pinanga nuichuensis)",
+    aliases: ["Nui Chua pinanga", "Ninh Thuan clustering palm"],
+    growth_time: "Slow-growing clustering understory palm (1.5–3 m); glossy red-to-purple-black fruit clusters in rainy season",
+    description: "A strictly Vietnam-endemic slender clustering understory palm discovered in Nui Chua National Park (Ninh Thuan Province) and described by A. Henderson, Ninh Khac Ban & Bui Van Thanh in 2010. Sheltered in humid evergreen montane forest pockets on Nui Chua’s granite peaks, it bears graceful pinnate fronds and branched clusters of glossy red-to-purple-black fruits.",
+    quick_answer: "Pinanga nuichuensis is a slender clustering palm endemic exclusively to Nui Chua National Park (Ninh Thuan, 600–1,000 m), published in 2010. Prefers 50–70% canopy shade and well-drained granite humus soil (pH 5.5–6.5).",
+    botanical_details: {
+      family: "Arecaceae (Palm Family)",
+      native_range: "Endemic to Vietnam — humid montane granite forests of Nui Chua National Park, Ninh Thuan Province",
+      soil_ph: "Gritty granite-derived humus soil with steady moisture and crisp drainage, pH 5.5–6.5",
+      ecological_features: [
+        "Described in 2010 by Andrew Henderson (NYBG), Ninh Khac Ban, and Bui Van Thanh",
+        "Slender ringed clustering green stems 1.5–3 m tall with arching pinnate leaves",
+        "Infrafoliar fruit clusters ripening from green to bright red and glossy purple-black",
+        "Ecological indicator of the rare humid summit cloud belt above Nui Chua’s coastal dry scrub"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Sow fresh seeds from legal conservation trees", instruction: "Palm seeds lose viability quickly when dried; clean pulp from legally sourced seeds and germinate in damp sand." },
+      { step: 2, title: "Grow in deep pots or shaded gardens under 60% canopy", instruction: "Use light loam, pine bark humus, coarse sand, and compost; shield foliage from harsh afternoon sun." },
+      { step: 3, title: "Maintain steady moisture and mild organic feeding", instruction: "Water 3–4 times weekly in warm weather and top-dress lightly with organic fertilizer every two months." }
+    ],
+    faqs: [
+      { question: "How does a humid-forest palm survive in arid Nui Chua?", answer: "Nui Chua’s steep elevation gradient creates cloud-fed humid evergreen islands at 600–1,000 m directly above the coastal dry scrub." },
+      { question: "Can Pinanga nuichuensis be grown in large indoor planters?", answer: "Yes, nursery-grown specimens make graceful accent palms in bright shaded lobbies with moderate humidity." }
+    ],
+    seasonality: {
+      north: "Grow in shaded pots spring–autumn; protect indoors from severe winter chill.",
+      central: "Native to Nui Chua summit forests (Ninh Thuan); flowers and fruits June–November.",
+      south: "Thrives year-round in shaded humid tropical landscapes.",
+      best_months: [6, 7, 8, 9, 10, 11],
+      warning: "Never harvest wild seeds or dig clumps inside Nui Chua Biosphere Reserve."
+    },
+    tags: ["Vietnam Endemic", "Pinanga", "Nui Chua", "Ninh Thuan", "Arecaceae"]
+  },
+  "endemic-86": {
+    common_name: "Phan Ke Loc’s Bulbophyllum (Bulbophyllum lockii)",
+    aliases: ["Lock’s bulbophyllum", "Hoa Binh miniature orchid"],
+    growth_time: "Slow-creeping miniature epiphyte; amber-yellow veined flowers in autumn–winter",
+    description: "A strictly Vietnam-endemic miniature epiphytic orchid recorded from northern Vietnam (Hoa Binh limestone highlands) and described by L. Averyanov & A. Averyanova in 2003 in honor of Prof. Phan Ke Loc. Its tiny glossy ovoid pseudobulbs creep over mossy bark, bearing upright scapes with amber-yellow blossoms intricately veined in reddish-brown; CITES Appendix II listed.",
+    quick_answer: "Bulbophyllum lockii is a miniature limestone-forest orchid endemic to northern Vietnam (Hoa Binh, 700–1,200 m), CITES Appendix II listed. Prefers 70–85% humidity, 50–60% shade, mossy wood mounts (water pH 5.5–6.2), blooming October–January.",
+    botanical_details: {
+      family: "Orchidaceae (Orchid Family)",
+      native_range: "Endemic to Vietnam — damp montane limestone evergreen forests of Hoa Binh and adjacent northern hills",
+      soil_ph: "Driftwood or cork mount padded with a thin layer of live moss, soft water pH 5.5–6.2",
+      ecological_features: [
+        "Described in 2003 by L. Averyanov & A. Averyanova honoring Prof. Phan Ke Loc",
+        "Compact creeping rhizomes with tiny glossy single-leafed pseudobulbs",
+        "Slender upright scapes carrying finely veined amber-yellow and reddish-brown blossoms",
+        "CITES Appendix II listed; highly sensitive to low humidity and harsh sun"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Mount legal lab-raised plants on mossy bark", instruction: "Never buy wild-collected orchids; attach nursery-raised divisions onto driftwood with a light moss pad." },
+      { step: 2, title: "Keep 70–85% humidity with gentle airflow", instruction: "Ideal for cool shade houses or ventilated orchidariums maintained at 16–25°C." },
+      { step: 3, title: "Mist daily with soft water and ultra-dilute feed", instruction: "Use rainwater or RO water to protect fine roots; feed quarter-strength fertilizer biweekly." }
+    ],
+    faqs: [
+      { question: "Can Bulbophyllum lockii grow in regular potting soil?", answer: "No; as a mossy-bark epiphyte, it requires cork/wood mounts or ultra-airy fine-bark baskets." },
+      { question: "Why do miniature Bulbophyllum pseudobulbs shrivel?", answer: "Low air humidity (below 55%) or root burn from overly concentrated fertilizers are the main causes." }
+    ],
+    seasonality: {
+      north: "Native to northern highlands (Hoa Binh); blooms late autumn to winter (October–January).",
+      central: "Suitable only for cool mountain microclimates or climate-controlled orchidariums.",
+      south: "Maintain in cooled humid orchidariums kept below 26°C.",
+      best_months: [10, 11, 12, 1],
+      warning: "CITES Appendix II listed: never harvest wild orchids from forests."
+    },
+    tags: ["Vietnam Endemic", "Bulbophyllum", "Miniature Orchid", "CITES II", "Orchidaceae"]
+  },
+  "endemic-87": {
+    common_name: "Vietnamese Dendrobium (Dendrobium vietnamense)",
+    aliases: ["Vietnam dendrobium", "Vietnamese highland dendrobium"],
+    growth_time: "Perennial epiphytic cane orchid; creamy-white blush-rose blossoms with golden throat in spring–early summer",
+    description: "Bearing Vietnam’s name in its epithet, this strictly endemic epiphytic orchid was formally described by L. Averyanov in 2005. Forming tidy leafy cane clusters on mossy highland forest branches at 600–1,400 m, it bears delicate creamy-white to blush-rose blossoms accented by a warm golden-orange throat; CITES Appendix II listed.",
+    quick_answer: "Dendrobium vietnamense is an epiphytic orchid endemic to Vietnam’s mountain forests (600–1,400 m), described in 2005 and CITES Appendix II listed. Thrives under 50% shade in airy pine bark (pH 5.5–6.2), blooming March–May.",
+    botanical_details: {
+      family: "Orchidaceae (Orchid Family)",
+      native_range: "Endemic to Vietnam — mid-elevation montane evergreen forests of northern and north-central Vietnam",
+      soil_ph: "Driftwood mount or slatted basket with medium pine bark and charcoal, water pH 5.5–6.2",
+      ecological_features: [
+        "Described in 2005 by Prof. Leonid Averyanov bearing Vietnam’s name",
+        "Slender clustered leafy canes thriving on airy mid-canopy mossy branches",
+        "Delicate creamy-white to pastel-rose tepals paired with a warm golden-orange throat",
+        "CITES Appendix II listed; best conserved through asymbiotic laboratory seed propagation"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Select legal lab-raised or nursery-divided stock", instruction: "Avoid wild-collected canes; choose established nursery seedlings grown in clean bark." },
+      { step: 2, title: "Mount airily or pot in slatted baskets under 50% shade", instruction: "Provide 3–4 hours of gentle morning sun and rapid root drying after watering." },
+      { step: 3, title: "Give a mild cool dry rest in winter", instruction: "Reduce watering and stop high-nitrogen feeds from December to February to trigger March–May flowering." }
+    ],
+    faqs: [
+      { question: "Can Dendrobium vietnamense grow on apartment balconies?", answer: "Yes, bright breezy east- or southeast-facing balconies suit legally propagated nursery plants well." },
+      { question: "Why reduce winter watering for highland Dendrobium?", answer: "A mild cool rest mimics mountain seasonality, ripening canes for stronger spring blooms." }
+    ],
+    seasonality: {
+      north: "Well-suited to northern climates; cool winters stimulate abundant March–May flowering.",
+      central: "Grows steadily in airy 50%-shaded gardens sheltered from hot dry winds.",
+      south: "Produces healthy canes in breezy shade; ease watering in the dry season to encourage spikes.",
+      best_months: [3, 4, 5],
+      warning: "CITES Appendix II listed: never harvest wild orchids from forests."
+    },
+    tags: ["Vietnam Endemic", "Dendrobium", "Orchid", "CITES II", "Orchidaceae"]
   }
 };
 
