@@ -931,7 +931,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
                         {t('nav.agritech')}
                       </span>
-                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">200</span>
+                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">500</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
                       {isEn ? 'Vietnam Agritech & high-tech farm directory' : 'Danh bạ công ty Agritech & nông nghiệp CNC Việt Nam'}

@@ -944,7 +944,7 @@ export const AgritechCatalogPage: React.FC = () => {
 
             {/* Pagination */}
             {totalPages > 1 && (
-              <div className="flex items-center justify-center gap-1.5 pt-4">
+              <div className="flex flex-wrap items-center justify-center gap-1.5 pt-4">
                 <button
                   type="button"
                   disabled={currentPage <= 1}
@@ -954,20 +954,45 @@ export const AgritechCatalogPage: React.FC = () => {
                 >
                   <ChevronLeft className="w-4 h-4" />
                 </button>
-                {Array.from({ length: totalPages }, (_, i) => i + 1).map((p) => (
-                  <button
-                    key={p}
-                    type="button"
-                    onClick={() => setPage(p)}
-                    className={`min-w-[36px] h-9 px-2.5 rounded-lg text-xs font-bold border transition-colors ${
-                      p === currentPage
-                        ? 'bg-herbal-600 text-white border-herbal-600'
-                        : 'bg-white dark:bg-charcoal-900 text-forest-800 dark:text-cream-100 border-forest-200 dark:border-forest-700 hover:border-herbal-500'
-                    }`}
-                  >
-                    {p}
-                  </button>
-                ))}
+                {(() => {
+                  const items: Array<number | 'ellipsis-left' | 'ellipsis-right'> = [];
+                  if (totalPages <= 7) {
+                    for (let p = 1; p <= totalPages; p += 1) items.push(p);
+                  } else {
+                    items.push(1);
+                    const start = Math.max(2, currentPage - 1);
+                    const end = Math.min(totalPages - 1, currentPage + 1);
+                    if (start > 2) items.push('ellipsis-left');
+                    for (let p = start; p <= end; p += 1) items.push(p);
+                    if (end < totalPages - 1) items.push('ellipsis-right');
+                    items.push(totalPages);
+                  }
+                  return items.map((item) =>
+                    typeof item === 'number' ? (
+                      <button
+                        key={item}
+                        type="button"
+                        onClick={() => setPage(item)}
+                        aria-current={item === currentPage ? 'page' : undefined}
+                        className={`min-w-[36px] h-9 px-2.5 rounded-lg text-xs font-bold border transition-colors ${
+                          item === currentPage
+                            ? 'bg-herbal-600 text-white border-herbal-600'
+                            : 'bg-white dark:bg-charcoal-900 text-forest-800 dark:text-cream-100 border-forest-200 dark:border-forest-700 hover:border-herbal-500'
+                        }`}
+                      >
+                        {item}
+                      </button>
+                    ) : (
+                      <span
+                        key={item}
+                        className="min-w-[28px] h-9 inline-flex items-center justify-center text-xs font-bold text-slate-400 dark:text-slate-500 select-none"
+                        aria-hidden="true"
+                      >
+                        …
+                      </span>
+                    ),
+                  );
+                })()}
                 <button
                   type="button"
                   disabled={currentPage >= totalPages}
