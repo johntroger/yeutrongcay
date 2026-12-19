@@ -2,6 +2,1878 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    "id": "bds-47",
+    "slug": "mua-dat-vuon-ven-do-10-dau-hieu-truoc-dat-coc",
+    "pillarId": "phap-ly-quy-hoach",
+    "comparisonTable": {
+      "headersVi": [
+        "Dấu hiệu",
+        "Đối chiếu",
+        "Khi chưa rõ"
+      ],
+      "rowsVi": [
+        [
+          "1–3",
+          "Người ký và hồ sơ",
+          "Xác minh đại diện"
+        ],
+        [
+          "4–6",
+          "Vị trí và lối đi",
+          "Kiểm tra thực địa"
+        ],
+        [
+          "7–9",
+          "Điều kiện giao dịch",
+          "Tra cứu từng vấn đề"
+        ],
+        [
+          "10",
+          "Điều khoản cọc",
+          "Tạm dừng chuyển tiền"
+        ]
+      ],
+      "headersEn": [
+        "Signs",
+        "Verify",
+        "If unresolved"
+      ],
+      "rowsEn": [
+        [
+          "1–3",
+          "Parties and records",
+          "Check authority"
+        ],
+        [
+          "4–6",
+          "Location and access",
+          "Inspect site"
+        ],
+        [
+          "7–9",
+          "Transaction conditions",
+          "Resolve separately"
+        ],
+        [
+          "10",
+          "Deposit terms",
+          "Pause payment"
+        ]
+      ]
+    },
+    "titleVi": "Mua đất vườn ven đô – 10 dấu hiệu cần kiểm tra trước khi đặt cọc",
+    "subtitleVi": "Mang theo một danh sách câu hỏi cho cả buổi xem đất và buổi xem hồ sơ.",
+    "excerptVi": "Kiểm tra người có quyền ký, ranh thửa, lối vào và điều khoản cọc khi mua đất vườn gần thành phố.",
+    "executiveSummaryVi": "Mỗi dấu hiệu cần đi kèm một việc xác minh và người chịu trách nhiệm. Đừng để thời hạn giữ giá thay thế thời gian cần thiết để kiểm tra quyền chuyển nhượng.",
+    "deepAnalysisVi": "Trước khi đi, lưu tin rao và yêu cầu thông tin đủ để nhận diện đúng thửa. Ba dấu hiệu đầu tiên là (1) người nhận tiền khác người đứng tên mà chưa rõ quyền đại diện, (2) chỉ được xem ảnh giấy chứng nhận đã che số thửa và (3) bên bán không giải thích được ai cùng có quyền đối với đất. Đề nghị xem hồ sơ đầy đủ trong môi trường phù hợp và đối chiếu căn cứ đại diện.\n\nTại vườn, chú ý (4) hàng rào lệch so với sơ đồ, (5) lối duy nhất đi qua đất người khác nhưng chưa rõ căn cứ sử dụng và (6) phần quảng cáo làm nhà nằm ngoài ranh đất ở trên hồ sơ. Đi trọn lối từ đường công cộng vào vườn. Nếu mốc giới còn nghi vấn, nhờ đơn vị chuyên môn đối chiếu trước khi tính giá theo diện tích.\n\nKhi rà hồ sơ, đánh dấu (7) thời hạn sử dụng còn lại chưa rõ, (8) có thông tin tranh chấp hoặc biện pháp hạn chế chưa được xác minh và (9) lời hứa chắc chắn tách thửa hay chuyển mục đích nhưng thiếu căn cứ. Điều 45 Luật Đất đai nêu các điều kiện về giấy chứng nhận, tranh chấp, thời hạn, kê biên và biện pháp khẩn cấp tạm thời [1]. Hỏi cơ quan có thẩm quyền về trường hợp cụ thể và kiểm tra cả điều kiện của bên nhận.\n\nDấu hiệu (10) là yêu cầu chuyển ngay tiền giữ chỗ trong khi giấy nhận tiền bỏ trống cách xử lý nếu hồ sơ không đạt. Điều 328 Bộ luật Dân sự quy định mục đích và hậu quả của đặt cọc [2]. Đề nghị ghi rõ thửa đất, nghĩa vụ được bảo đảm, điều kiện kiểm tra, thời hạn, cách hoàn hoặc xử lý tiền và chứng từ giao nhận. Đừng mặc định cứ phát hiện bất lợi là lấy lại được cọc.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lập hồ sơ",
+        "description": "Ghi số thửa, tờ bản đồ và người giao dịch."
+      },
+      {
+        "step": 2,
+        "title": "Đi thực địa",
+        "description": "Chụp mốc và lối đi khi được phép."
+      },
+      {
+        "step": 3,
+        "title": "Rà thỏa thuận",
+        "description": "Giao từng điểm chưa rõ cho người xác minh và đặt hạn trả lời."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Một dấu hiệu có chứng minh lừa đảo?",
+        "answer": "Chưa đủ. Đó là lý do cần tìm thêm bằng chứng trước khi quyết định."
+      },
+      {
+        "question": "Nếu chỉ mua một phần thửa?",
+        "answer": "Kiểm tra điều kiện tách thửa tại địa phương và khả năng đăng ký phần dự định nhận."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, rà soát ngày 19/12/2026. Nhờ người có chuyên môn xem hồ sơ cụ thể trước khi ký.",
+    "coverImageAltVi": "Hai người xem sơ đồ cạnh cọc ranh và đường vào vườn.",
+    "titleEn": "Buying garden land near a Vietnamese city – ten checks before a deposit",
+    "subtitleEn": "Take a checklist to both the site visit and the document review.",
+    "excerptEn": "Check signing authority, boundaries, access and deposit terms when choosing a garden near a city.",
+    "executiveSummaryEn": "Pair every warning sign with a verification task and a responsible person. A price deadline should leave time to check transfer rights.",
+    "deepAnalysisEn": "Save the listing and ask for enough information to identify the parcel. Watch for (1) a payment recipient with unclear authority who differs from the named holder, (2) only a cropped certificate hiding the parcel number and (3) uncertainty about joint holders. Arrange a suitable setting to review the complete records and verify representation.\n\nOn site, check for (4) fencing that differs from the plan, (5) sole access across another parcel without a clear basis and (6) an advertised home site outside the recorded residential area. Walk the entire route from the public road. Seek a professional boundary check before pricing disputed areas.\n\nDuring review flag (7) an unclear remaining term, (8) unresolved reports of disputes or restrictions and (9) unsupported guarantees of subdivision or conversion. Article 45 of the Land Law addresses certificates, disputes, term, enforcement and interim measures [1]. Consult the competent authority about this case and check the buyer’s eligibility too.\n\nSign (10) is immediate pressure to pay a reservation fee with no agreed outcome if checks fail. Civil Code Article 328 addresses the purpose and consequences of deposits [2]. Specify the parcel, secured obligation, checks, deadlines, payment outcomes and receipts. Finding a drawback does not automatically secure a refund.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Build a file",
+        "description": "Record parcel, map sheet and counterparties."
+      },
+      {
+        "step": 2,
+        "title": "Walk the site",
+        "description": "Photograph markers and access with permission."
+      },
+      {
+        "step": 3,
+        "title": "Review terms",
+        "description": "Assign each open question and a deadline."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does one sign prove fraud?",
+        "answer": "No. It calls for more evidence before deciding."
+      },
+      {
+        "question": "Buying only part?",
+        "answer": "Check local subdivision requirements and whether the proposed portion can be registered."
+      }
+    ],
+    "legalNoteEn": "Vietnam, reviewed 19 December 2026. Obtain professional review of the actual records before signing.",
+    "coverImageAltEn": "Two people reviewing a plan beside a boundary post and orchard lane.",
+    "keyMetrics": [
+      {
+        "value": "10",
+        "labelVi": "Dấu hiệu",
+        "labelEn": "Warning signs",
+        "noteVi": "Xác minh trước khi cọc.",
+        "noteEn": "Verify before paying."
+      },
+      {
+        "value": "4",
+        "labelVi": "Nhóm kiểm tra",
+        "labelEn": "Review groups",
+        "noteVi": "Từ người ký đến điều khoản.",
+        "noteEn": "From signatories to terms."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/mua-dat-vuon-ven-do-10-dau-hieu-truoc-dat-coc/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Đất ven đô"
+    ],
+    "references": [
+      {
+        "title": "Luật Đất đai, VBHN 44/VBHN-VPQH, Điều 45 và 218",
+        "source": "Văn phòng Quốc hội",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/1/469129-1774926486_v1_1775005859_signed.pdf",
+        "publishedDate": "2026-03-16"
+      },
+      {
+        "title": "Bộ luật Dân sự 91/2015/QH13, Điều 328",
+        "source": "Quốc hội",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-91-2015-qh13-18397-12965?format=pdf#page=85",
+        "publishedDate": "2015-11-24"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc",
+        "labelEn": "Check Access Routes and Access Rights Before Placing a Garden-Land Deposit",
+        "path": "/bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc"
+      },
+      {
+        "labelVi": "Chọn đất vườn 500, 1.000 hay 5.000 m² cho mục tiêu của gia đình?",
+        "labelEn": "Choosing a 500, 1,000 or 5,000 m² family garden",
+        "path": "/bds-da-dung/chon-dien-tich-dat-vuon-500-1000-5000-m2"
+      },
+      {
+        "labelVi": "Mua đất vườn bằng vốn vay – lấy gì trả nợ khi cây chưa cho thu hoạch?",
+        "labelEn": "Borrowing for garden land before the first harvest",
+        "path": "/bds-da-dung/vay-mua-dat-vuon-tra-no-truoc-thu-hoach"
+      }
+    ]
+  },
+  {
+    "id": "bds-48",
+    "slug": "camping-glamping-tren-dat-nong-nghiep",
+    "pillarId": "phap-ly-quy-hoach",
+    "comparisonTable": {
+      "headersVi": [
+        "Dự kiến",
+        "Cần mô tả",
+        "Câu hỏi"
+      ],
+      "rowsVi": [
+        [
+          "Dã ngoại",
+          "Giờ về và hoạt động",
+          "Đất dùng vào việc gì?"
+        ],
+        [
+          "Ngủ lều",
+          "Dịch vụ qua đêm",
+          "Loại hình lưu trú nào?"
+        ],
+        [
+          "Glamping",
+          "Sàn và hệ thống phụ trợ",
+          "Hạng mục nào cần thủ tục riêng?"
+        ]
+      ],
+      "headersEn": [
+        "Proposal",
+        "Describe",
+        "Ask"
+      ],
+      "rowsEn": [
+        [
+          "Day visit",
+          "Departure and activities",
+          "What land use applies?"
+        ],
+        [
+          "Overnight tent",
+          "Guest services",
+          "Which lodging category?"
+        ],
+        [
+          "Glamping",
+          "Decks and utilities",
+          "Which items require separate procedures?"
+        ]
+      ]
+    },
+    "titleVi": "Đất nông nghiệp có được kinh doanh camping và glamping không?",
+    "subtitleVi": "Phân biệt buổi dã ngoại, dịch vụ qua đêm và công trình phụ trợ.",
+    "excerptVi": "Đối chiếu mục đích sử dụng đất, sàn lều, hạ tầng và điều kiện kinh doanh lưu trú trước khi nhận đặt chỗ.",
+    "executiveSummaryVi": "Câu trả lời phụ thuộc vào thửa đất và cách vận hành. Lều tháo được chỉ là một chi tiết trong hồ sơ. Cần xem cả mục đích sử dụng đất, hạ tầng và dịch vụ bán cho khách.",
+    "deepAnalysisVi": "Hãy viết lại tin quảng cáo thành một lịch hoạt động. Khách tới lúc nào, có ngủ lại, dùng nhà vệ sinh nào, ai cung cấp bữa tối? Một buổi hái quả có mái che và một đêm nghỉ có giường, điện, nước dùng chung tên “camping” nhưng cần mô tả riêng khi hỏi cơ quan quản lý.\n\nĐiều 218 Luật Đất đai cho phép xem xét kết hợp đất nông nghiệp với thương mại, dịch vụ theo điều kiện luật định. Trường hợp thuộc khoản 4 phải lập phương án sử dụng đất trình phê duyệt [1]. Vẽ rõ phần vẫn sản xuất, phần phục vụ khách và cách khôi phục. Nếu dự kiến ngừng canh tác toàn khu, hãy làm rõ thủ tục sử dụng đất trước khi tính tiền lều.\n\nVẽ thêm sàn kê, cọc neo, đường xe, khu vệ sinh và đường thoát nước. Điều 99 của nghị định hướng dẫn đề cập quy mô, tính chất phù hợp và khả năng tháo dỡ công trình trên đất nông nghiệp dùng kết hợp [2]. Tách từng hạng mục để hỏi về xây dựng và môi trường. Một sàn cố định vẫn cần được xem xét dù phần vải lều có thể gấp lại.\n\nLuật Du lịch liệt kê bãi cắm trại du lịch trong các loại cơ sở lưu trú. Điều 49 nêu đăng ký kinh doanh, an ninh trật tự, phòng cháy chữa cháy, môi trường, an toàn thực phẩm và điều kiện tối thiểu về cơ sở vật chất, dịch vụ [3]. Mang sơ đồ và quy trình đón khách đến cơ quan du lịch để xác định loại hình thực tế, điều kiện hiện hành và thủ tục trước khi nhận khách.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Ghi dịch vụ",
+        "description": "Liệt kê từng khoản khách trả tiền."
+      },
+      {
+        "step": 2,
+        "title": "Khoanh vị trí",
+        "description": "Đánh dấu cả hạ tầng dùng chung và phần sản xuất."
+      },
+      {
+        "step": 3,
+        "title": "Xác minh",
+        "description": "Lưu kết quả rà soát theo từng hạng mục trước khi đặt thiết bị."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Khách tự mang lều thì sao?",
+        "answer": "Vẫn cần mô tả phí sử dụng địa điểm, thời gian ở và dịch vụ thực tế để được phân loại."
+      },
+      {
+        "question": "Chỉ mở cuối tuần có được tự động miễn?",
+        "answer": "Lịch mở cửa tự nó không xác định điều kiện miễn. Hãy kiểm tra theo hoạt động và địa điểm."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, rà soát ngày 19/12/2026. Đây là danh sách chuẩn bị làm việc với cơ quan có thẩm quyền, không xác nhận một thửa cụ thể đủ điều kiện.",
+    "coverImageAltVi": "Lều vải và ghế xếp dưới tán cây ăn trái.",
+    "titleEn": "Can agricultural land in Vietnam host a camping or glamping business?",
+    "subtitleEn": "Distinguish day visits, overnight stays and supporting structures.",
+    "excerptEn": "Check land use, tent decks, utilities and lodging requirements before accepting bookings.",
+    "executiveSummaryEn": "The answer depends on the parcel and operation. A removable tent is just one detail. Review land use, facilities and the service sold to guests.",
+    "deepAnalysisEn": "Turn the advert into a timetable. When do guests arrive, do they sleep over, which toilets do they use and who provides dinner? A sheltered picking visit and an overnight stay with beds, power and water might both be sold as camping. Describe them separately to authorities.\n\nArticle 218 of the Land Law provides for combining farming with commercial or service uses under statutory conditions. Cases within paragraph 4 require a land-use plan submitted for approval [1]. Map continuing production, guest space and restoration. If farming will cease across the site, clarify land procedures before pricing tents.\n\nAdd platforms, anchors, vehicle access, toilets and drains. Article 99 of the implementing decree addresses appropriate scale, character and removability of structures on agricultural land under combined use [2]. Review construction and environmental requirements item by item. A fixed deck needs consideration even if its tent folds away.\n\nThe Tourism Law lists tourist campsites among accommodation types. Article 49 covers business registration, security, fire protection, environment, food safety and minimum facilities and services [3]. Take the plan and guest procedure to the tourism authority to confirm classification, current conditions and pre-opening formalities.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "List services",
+        "description": "Itemise what guests pay for."
+      },
+      {
+        "step": 2,
+        "title": "Map uses",
+        "description": "Include shared infrastructure and cultivated areas."
+      },
+      {
+        "step": 3,
+        "title": "Verify",
+        "description": "Document findings for each item before ordering equipment."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What if guests bring tents?",
+        "answer": "Still describe site fees, duration and actual services for classification."
+      },
+      {
+        "question": "Are weekends automatically exempt?",
+        "answer": "Opening days alone do not establish an exemption. Check the activity and site."
+      }
+    ],
+    "legalNoteEn": "Vietnam, reviewed 19 December 2026. This checklist prepares an enquiry and does not establish eligibility for any parcel.",
+    "coverImageAltEn": "Canvas tent and folding chairs among fruit trees.",
+    "keyMetrics": [
+      {
+        "value": "3",
+        "labelVi": "Tình huống",
+        "labelEn": "Scenarios",
+        "noteVi": "Dã ngoại, ngủ lều và glamping.",
+        "noteEn": "Day trips, tents and glamping."
+      },
+      {
+        "value": "2",
+        "labelVi": "Góc độ pháp lý",
+        "labelEn": "Legal perspectives",
+        "noteVi": "Đất đai và lưu trú.",
+        "noteEn": "Land and accommodation."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/camping-glamping-tren-dat-nong-nghiep/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Camping và glamping"
+    ],
+    "references": [
+      {
+        "title": "Luật Đất đai, VBHN 44/VBHN-VPQH, Điều 45 và 218",
+        "source": "Văn phòng Quốc hội",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/1/469129-1774926486_v1_1775005859_signed.pdf",
+        "publishedDate": "2026-03-16"
+      },
+      {
+        "title": "VBHN 46/VBHN-BNNMT hướng dẫn Luật Đất đai, Điều 99",
+        "source": "Bộ Nông nghiệp và Môi trường",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf#page=106",
+        "publishedDate": "2026-04-03"
+      },
+      {
+        "title": "Luật Du lịch 09/2017/QH14, Điều 48 và 49",
+        "source": "Quốc hội",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-09-2017-qh14-24241-18448?format=pdf#page=25",
+        "publishedDate": "2017-06-19"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư",
+        "labelEn": "Combined Land Use and Land-Use Conversion: Distinguish Them Before Investing",
+        "path": "/bds-da-dung/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich"
+      },
+      {
+        "labelVi": "Chuẩn bị hồ sơ phương án sử dụng đất kết hợp: cần thu thập những gì?",
+        "labelEn": "Preparing a Combined Land-Use Plan: What Evidence Should You Gather?",
+        "path": "/bds-da-dung/chuan-bi-ho-so-phuong-an-su-dung-dat-ket-hop"
+      },
+      {
+        "labelVi": "Đất vườn có được đặt nhà gỗ, nhà container hay bungalow không?",
+        "labelEn": "Can you put a timber cabin, container home or bungalow on garden land in Vietnam?",
+        "path": "/bds-da-dung/nha-go-container-bungalow-tren-dat-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-49",
+    "slug": "ca-phe-vuon-cay-an-trai-tinh-diem-hoa-von",
+    "pillarId": "mo-hinh-dong-tien",
+    "comparisonTable": {
+      "headersVi": [
+        "Ngày mở mỗi tháng",
+        "Khách cần mỗi ngày",
+        "Lượt dùng mỗi ghế"
+      ],
+      "rowsVi": [
+        [
+          "8",
+          "60",
+          "3"
+        ],
+        [
+          "12",
+          "40",
+          "2"
+        ],
+        [
+          "16",
+          "30",
+          "1,5"
+        ]
+      ],
+      "headersEn": [
+        "Open days per month",
+        "Guests needed daily",
+        "Daily turns per seat"
+      ],
+      "rowsEn": [
+        [
+          "8",
+          "60",
+          "3"
+        ],
+        [
+          "12",
+          "40",
+          "2"
+        ],
+        [
+          "16",
+          "30",
+          "1.5"
+        ]
+      ]
+    },
+    "titleVi": "Mở quán cà phê trong vườn cây ăn trái cần bao nhiêu khách mỗi ngày?",
+    "subtitleVi": "Từ sơ đồ đón khách đến điểm hòa vốn của một quán nhỏ.",
+    "excerptVi": "Trong ví dụ mở 12 ngày mỗi tháng, 40 khách mỗi ngày đủ bù các khoản vận hành đã liệt kê nếu mỗi khách đóng góp 30.000 đồng.",
+    "executiveSummaryVi": "Trong ví dụ mở 12 ngày mỗi tháng, 40 khách mỗi ngày đủ bù các khoản vận hành đã liệt kê nếu mỗi khách đóng góp 30.000 đồng. Hãy kiểm tra cả những ngày mưa và số ghế thực sự phục vụ được.",
+    "deepAnalysisVi": "Phác tuyến khách từ cổng đến quầy, bàn dưới tán cây, điểm nhận trái và lối về. Trên cùng sơ đồ, vẽ đường xe đẩy từ vườn đến nơi sơ chế và đường thu gom rác. Thử mang một khay nước đi qua lúc xe hàng tới. Nếu hai tuyến giao nhau ở cửa hẹp, đổi giờ giao trước khi mua thêm bàn [1].\n\nGiả định đã có mặt bằng phù hợp. Dự toán ban đầu 90 triệu đồng gồm 35 triệu thiết bị, 20 triệu bàn ghế, 25 triệu cải thiện hạ tầng và 10 triệu vốn lưu động. Mỗi tháng chi cố định 14,4 triệu gồm 9 triệu công kể cả chủ, 3 triệu mặt bằng và 2,4 triệu điện nước cơ bản, bảo trì và quản lý. Thay toàn bộ bằng báo giá tại chỗ.\n\nGiả sử 10 khách đều mua đồ uống 40.000 đồng, 2 người mua thêm túi quả 30.000 đồng và 1 người trả thêm 40.000 đồng tham quan. Tổng thu 500.000 đồng. Trừ 200.000 đồng chi biến đổi cho cả nhóm gồm nguyên liệu, trái cây, bao bì và công tăng thêm, còn 300.000 đồng. Tính riêng chi phí quả nhà trồng và tránh ghi lại doanh thu nếu quả đã nằm trong vé.\n\nTheo cách tách chi cố định và biến đổi [2], cần 14,4 triệu chia 30.000, tức 480 lượt khách mỗi tháng. Nếu mưa khiến chỉ mở 8 ngày, cần 60 khách mỗi ngày. Với 20 ghế và mỗi khách ngồi một lần, phải phục vụ đủ ba lượt kín chỗ. Đếm khách theo giờ để phát hiện lúc thiếu ghế dù cả ngày còn nhiều bàn trống.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chạy thử tuyến",
+        "description": "Kiểm tra lúc nhận hàng và phục vụ trùng nhau."
+      },
+      {
+        "step": 2,
+        "title": "Đo từng hóa đơn",
+        "description": "Tách đồ uống, trái cây và vé."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm tra mùa mưa",
+        "description": "Tính lại với số ghế có mái và ngày thực mở."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Bán đủ 480 lượt đã thu hồi vốn chưa?",
+        "answer": "Mới bù chi vận hành nêu trên. Cần lập dòng tiền riêng cho khoản ban đầu."
+      },
+      {
+        "question": "Nếu khách chỉ mua nước?",
+        "answer": "Lấy giá nước trừ chi biến đổi mỗi ly rồi chia chi cố định cho phần còn lại."
+      }
+    ],
+    "legalNoteVi": "Giả định trước thuế, khấu hao và lãi vay, chưa tính mua đất. Xác minh điều kiện đất đai, xây dựng, kinh doanh và an toàn thực phẩm trước khi mở.",
+    "coverImageAltVi": "Nhân viên mang cà phê ra bàn bên giỏ cam trong vườn.",
+    "titleEn": "How many customers does an orchard café need each day?",
+    "subtitleEn": "From guest flow to break-even for a small café.",
+    "excerptEn": "In the example, opening 12 days monthly requires 40 guests per day to cover listed operating costs at VND 30,000 contribution each.",
+    "executiveSummaryEn": "In the example, opening 12 days monthly requires 40 guests per day to cover listed operating costs at VND 30,000 contribution each. Check rainy days and usable seating too.",
+    "deepAnalysisEn": "Sketch the route from gate to counter, shaded tables, fruit collection and exit. Add produce carts heading to preparation and the waste route. Carry a tray through during a delivery. If routes cross at a narrow door, change delivery times before buying tables [1].\n\nAssume suitable premises. A sample VND 90 million startup budget covers 35 million for equipment, 20 for furniture, 25 for site improvements and 10 for working capital. Monthly fixed costs of 14.4 million include 9 for labour including the owner, 3 for premises and 2.4 for basic utilities, upkeep and administration. Replace these with local quotes.\n\nAssume ten guests each buy a VND 40,000 drink, two add a VND 30,000 fruit bag and one adds a VND 40,000 tour. Receipts total VND 500,000. Ingredients, fruit, packaging and extra labour cost VND 200,000 for the group, leaving VND 300,000. Cost homegrown fruit and avoid recording it again if included in admission.\n\nSeparating fixed and variable costs [2] gives 14.4 million divided by 30,000, or 480 monthly visits. Rain reducing opening to eight days raises the target to 60 per day. With 20 seats and one seating per visitor that takes three full turns. Count arrivals hourly to detect peak shortages despite empty tables later.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Test routes",
+        "description": "Simulate simultaneous deliveries and service."
+      },
+      {
+        "step": 2,
+        "title": "Track receipts",
+        "description": "Separate drinks, fruit and tours."
+      },
+      {
+        "step": 3,
+        "title": "Test rainy periods",
+        "description": "Use sheltered seats and actual opening days."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Do 480 visits recover startup funds?",
+        "answer": "They only cover the listed running costs. Model startup recovery separately."
+      },
+      {
+        "question": "What if guests only buy drinks?",
+        "answer": "Subtract variable cost per drink from its price and divide fixed costs by the remainder."
+      }
+    ],
+    "legalNoteEn": "Illustrative figures exclude tax, depreciation, interest and land purchase. Verify land, construction, trading and food requirements before opening.",
+    "coverImageAltEn": "Server bringing coffee to an orchard table beside a basket of oranges.",
+    "keyMetrics": [
+      {
+        "value": "480",
+        "labelVi": "Lượt khách mỗi tháng",
+        "labelEn": "Monthly visits",
+        "noteVi": "Hòa vốn vận hành giả định.",
+        "noteEn": "Modelled operating break-even."
+      },
+      {
+        "value": "40",
+        "labelVi": "Khách mỗi ngày",
+        "labelEn": "Daily guests",
+        "noteVi": "Nếu mở 12 ngày.",
+        "noteEn": "If open 12 days."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/ca-phe-vuon-cay-an-trai-tinh-diem-hoa-von/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Cà phê sân vườn"
+    ],
+    "references": [
+      {
+        "title": "Agritourism: Entertainment",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/agritourism-entertainment",
+        "publishedDate": "2026-09-21"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Một khu vườn, nhiều nguồn thu – chọn hoạt động nào để làm cùng nhau?",
+        "labelEn": "One garden, several income streams – which activities fit together?",
+        "path": "/bds-da-dung/phoi-hop-nhieu-nguon-thu-trong-mot-vuon"
+      },
+      {
+        "labelVi": "Mở vườn cuối tuần khi chủ vườn vẫn đi làm văn phòng",
+        "labelEn": "Opening a weekend garden while working an office job",
+        "path": "/bds-da-dung/van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong"
+      }
+    ]
+  },
+  {
+    "id": "bds-50",
+    "slug": "thiet-ke-vuon-nghi-cuoi-tuan-1000-m2",
+    "pillarId": "kien-truc-sinh-thai",
+    "comparisonTable": {
+      "headersVi": [
+        "Mức (triệu đồng)",
+        "Cây và tưới",
+        "Lối đi và sinh hoạt",
+        "Dự phòng"
+      ],
+      "rowsVi": [
+        [
+          "Cơ bản 40",
+          "20",
+          "15",
+          "5"
+        ],
+        [
+          "Cân đối 80",
+          "35",
+          "35",
+          "10"
+        ],
+        [
+          "Mở rộng 150",
+          "55",
+          "75",
+          "20"
+        ]
+      ],
+      "headersEn": [
+        "Budget (million VND)",
+        "Plants and irrigation",
+        "Paths and seating",
+        "Reserve"
+      ],
+      "rowsEn": [
+        [
+          "Basic 40",
+          "20",
+          "15",
+          "5"
+        ],
+        [
+          "Balanced 80",
+          "35",
+          "35",
+          "10"
+        ],
+        [
+          "Expanded 150",
+          "55",
+          "75",
+          "20"
+        ]
+      ]
+    },
+    "titleVi": "Thiết kế vườn nghỉ cuối tuần 1.000 m² cho gia đình với ba mức ngân sách",
+    "subtitleVi": "Thử bố trí trên thửa 20 × 50 m trước khi mua cây và vật liệu.",
+    "excerptVi": "Bắt đầu bằng nơi cả nhà muốn ngồi vào buổi chiều, rồi nối nơi đó với cổng, luống rau và khu chăm cây.",
+    "executiveSummaryVi": "Bắt đầu bằng nơi cả nhà muốn ngồi vào buổi chiều, rồi nối nơi đó với cổng, luống rau và khu chăm cây. So sánh ba phương án bằng cả chi phí ban đầu lẫn việc phải làm giữa tuần.",
+    "deepAnalysisVi": "Trên giấy ô vuông, lấy cạnh mỗi ô dài 1 cm tương ứng 2 m ngoài thực địa. Vẽ hình 10 × 25 ô, mỗi ô bằng 4 m². Đánh dấu hướng nắng chiều, cây giữ lại và điểm tích nước. Theo nguyên tắc tỷ lệ trong thiết kế vườn [1], vẽ tán dự kiến khi cây lớn để thấy chỗ nào sẽ che mất luống rau.\n\nMột sơ đồ mẫu từ cổng vào gồm ba dải. Dải đầu sâu 10 m dành 80 m² cho chỗ ngồi di động và 120 m² cho lối vào, quay xe và dụng cụ. Dải giữa sâu 25 m có 360 m² cây ăn quả, 80 m² rau và 60 m² đường dạo. Dải cuối sâu 15 m có 200 m² cây lâu năm và 100 m² cho hồ hiện hữu cùng vùng đệm. Mỗi phần chỉ tính một lần.\n\nBảng dùng triệu đồng giả định cho lần bố trí đầu. Cột cây và tưới gồm cây giống, ống và phụ kiện. Cột lối đi và sinh hoạt gồm vật liệu, công lắp và bàn ghế rời. Ba mức là phương án thay thế nhau. Nếu đã có tán mát, thử chuyển tiền mua cây lớn sang cải thiện tưới và kiểm tra chi phí duy trì [2].\n\nCắm dây theo ranh các khu rồi cho cả nhà đi thử lúc nắng. Thử mang dụng cụ tới cuối vườn và quan sát từ chỗ người lớn ngồi. Bố trí kiểm soát tiếp cận mặt nước và giám sát trẻ riêng. Nếu chưa có hồ, giữ phần đó làm thảm cây trong khi đánh giá nhu cầu, địa chất và thủ tục. Ghi rõ ai kiểm tra nước tưới vào thứ tư.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đo và vẽ",
+        "description": "Đặt cổng, cây cũ và nguồn nước lên lưới 250 ô."
+      },
+      {
+        "step": 2,
+        "title": "Thử một cuối tuần",
+        "description": "Dùng ghế rời và dây đánh dấu trước khi thi công."
+      },
+      {
+        "step": 3,
+        "title": "Tách chi thường xuyên",
+        "description": "Xin giá công chăm, điện nước và thay cây mỗi năm."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Đất méo có dùng ba dải được không?",
+        "answer": "Giữ quan hệ giữa các khu, đo lại diện tích và điều chỉnh tuyến đi theo ranh thực."
+      },
+      {
+        "question": "Có dành chỗ xây nhà không?",
+        "answer": "Sơ đồ chỉ tính hoạt động ngoài trời. Muốn xây nhà cần rà riêng vị trí và thủ tục."
+      }
+    ],
+    "legalNoteVi": "Mức chi không bao gồm đất, nhà, đào hồ, công trình bảo vệ hoặc xử lý nền. Kiểm tra công năng được phép và yêu cầu an toàn tại chỗ.",
+    "coverImageAltVi": "Lối đi nối vườn rau, hồ nhỏ và bàn ăn dưới tán cây.",
+    "titleEn": "A 1,000 m² weekend garden for a family on three budgets",
+    "subtitleEn": "Test a layout on a 20 × 50 m parcel before ordering plants and materials.",
+    "excerptEn": "Start where the family wants to sit in the afternoon and connect that spot to the gate, beds and care area.",
+    "executiveSummaryEn": "Start where the family wants to sit in the afternoon and connect that spot to the gate, beds and care area. Compare upfront costs and weekday upkeep across three options.",
+    "deepAnalysisEn": "On graph paper let each 1 cm square represent 2 m on site. Draw a 10 by 25 grid with 4 m² per square. Mark afternoon sun, retained trees and wet spots. Following garden design principles of scale [1], draw mature canopies to reveal future shade over vegetables.\n\nA sample plan runs in three bands from the gate. The first 10 m uses 80 m² for movable seating and 120 m² for access, turning and tools. The middle 25 m has 360 m² of fruit trees, 80 m² of vegetables and 60 m² of paths. The final 15 m has 200 m² of perennials and 100 m² for an existing pond and buffer. Each area is counted once.\n\nThe table uses hypothetical millions of VND for initial setup. Plants and irrigation include stock, pipes and fittings. Paths and seating cover materials, installation and movable furniture. The three budgets are alternatives. With existing shade, consider redirecting mature-tree spending to irrigation and checking upkeep costs [2].\n\nMark zones with string and walk them in the heat. Carry tools to the far end and check sightlines from the seating area. Provide controlled water access and dedicated child supervision. If there is no pond, keep the area planted while assessing need, ground conditions and approvals. Name someone to check irrigation on Wednesday.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Measure and draw",
+        "description": "Plot the gate, retained trees and water on 250 squares."
+      },
+      {
+        "step": 2,
+        "title": "Trial a weekend",
+        "description": "Use loose chairs and string before building."
+      },
+      {
+        "step": 3,
+        "title": "Separate recurring costs",
+        "description": "Obtain annual estimates for care, utilities and replacement plants."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Can this fit an irregular site?",
+        "answer": "Preserve links between zones, remeasure areas and adapt routes to real boundaries."
+      },
+      {
+        "question": "Does the layout include a house?",
+        "answer": "It covers outdoor activities only. Review siting and approvals separately for a house."
+      }
+    ],
+    "legalNoteEn": "Budgets exclude land, housing, pond excavation, protective structures and ground works. Verify permitted uses and site safety needs.",
+    "coverImageAltEn": "Path connecting vegetable beds, a small pond and a shaded dining table.",
+    "keyMetrics": [
+      {
+        "value": "1000",
+        "labelVi": "Diện tích mẫu (m²)",
+        "labelEn": "Example area (m²)",
+        "noteVi": "Thửa hình chữ nhật.",
+        "noteEn": "Rectangular plot."
+      },
+      {
+        "value": "3",
+        "labelVi": "Mức đầu tư",
+        "labelEn": "Budgets",
+        "noteVi": "Chọn một phương án.",
+        "noteEn": "Choose one alternative."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/thiet-ke-vuon-nghi-cuoi-tuan-1000-m2/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Vườn nghỉ dưỡng"
+    ],
+    "references": [
+      {
+        "title": "Principles of Garden Design",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/principles-of-garden-design",
+        "publishedDate": "2025-01-23"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng",
+        "labelEn": "Planning Paths, Production Areas and Visitor Spaces on a Garden Property",
+        "path": "/bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon"
+      },
+      {
+        "labelVi": "Cân bằng nước tưới, cảnh quan và chi phí duy trì hồ sinh thái trong vườn",
+        "labelEn": "Balancing irrigation, scenery and upkeep in a garden pond",
+        "path": "/bds-da-dung/ho-sinh-thai-vuon-tru-nuoc-chi-phi"
+      },
+      {
+        "labelVi": "Đất vườn có được đặt nhà gỗ, nhà container hay bungalow không?",
+        "labelEn": "Can you put a timber cabin, container home or bungalow on garden land in Vietnam?",
+        "path": "/bds-da-dung/nha-go-container-bungalow-tren-dat-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-51",
+    "slug": "mo-vuon-chup-anh-theo-mua",
+    "pillarId": "thi-truong-khach-hang",
+    "comparisonTable": {
+      "headersVi": [
+        "Góc chụp",
+        "Thử tại chỗ",
+        "Khi cần đổi cảnh"
+      ],
+      "rowsVi": [
+        [
+          "Đường hoa",
+          "Độ rộng khi lùi",
+          "Chụp dọc lối"
+        ],
+        [
+          "Tán cây",
+          "Bóng trên mặt",
+          "Đổi giờ"
+        ],
+        [
+          "Giỏ quả",
+          "Vị trí đặt đạo cụ",
+          "Dùng bàn rời"
+        ]
+      ],
+      "headersEn": [
+        "Scene",
+        "Test",
+        "Alternative"
+      ],
+      "rowsEn": [
+        [
+          "Flower path",
+          "Room to step back",
+          "Shoot along path"
+        ],
+        [
+          "Canopy",
+          "Facial shadows",
+          "Change time"
+        ],
+        [
+          "Fruit basket",
+          "Prop position",
+          "Use movable table"
+        ]
+      ]
+    },
+    "titleVi": "Biến vườn thành điểm chụp ảnh – chọn góc đẹp mà vẫn giữ lối thu hoạch",
+    "subtitleVi": "Thử bán một khung giờ trước khi đầu tư nhiều tiểu cảnh.",
+    "excerptVi": "Chọn góc chụp theo mùa hoa, hướng sáng và chỗ đứng của cả người chụp lẫn khách.",
+    "executiveSummaryVi": "Chọn góc chụp theo mùa hoa, hướng sáng và chỗ đứng của cả người chụp lẫn khách. Công bố ảnh gần ngày mở cửa để khách biết khung cảnh thực tế.",
+    "deepAnalysisVi": "Đứng ở cổng, thử kể cho khách một hành trình ba cảnh. Bắt đầu bằng toàn cảnh con đường, dừng ở tán cây tạo bóng và kết thúc với chi tiết như giỏ quả. Ngắm qua điện thoại ở cả chiều dọc và ngang. Một góc đẹp nhưng buộc người chụp lùi xuống luống có thể sửa bằng cách xoay hướng máy hoặc đổi điểm đứng.\n\nChụp lại cùng một góc vào buổi sáng và chiều. Ghi ngày, giờ, vùng bị chói và đường xe đẩy. Sắp xếp để nhóm đợi ở ngoài khung hình, cách khu sản xuất. Khi thử tuyến, mời một người mang túi máy ảnh để phát hiện chỗ vướng. Tính cả công hướng dẫn và phục hồi cảnh sau mỗi nhóm [1].\n\nVí dụ vườn dành 150 phút trước giờ thu hoạch, mỗi nhóm chụp 35 phút và cần 10 phút chuyển lượt. Ba lượt dùng 135 phút, còn 15 phút dự phòng. Chỉ nhận một nhóm mỗi lượt nếu cả ba cảnh cùng nằm trên lối hẹp. Khi khách trễ, áp dụng quy tắc đã gửi lúc đặt để giữ giờ bàn giao cho đội vườn.\n\nĐể tìm khách, gửi bộ ảnh hiện trạng cho một nhóm nhiếp ảnh gia địa phương và hỏi khung giờ họ thật sự muốn đặt. Thử dùng ảnh vườn trống trong quảng cáo. Nếu dùng chân dung khách cho mục đích thương mại, thống nhất riêng phạm vi, thời hạn và thù lao theo Điều 32 Bộ luật Dân sự [2]. Kiểm tra cả quyền sử dụng ảnh của người chụp.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đi thử",
+        "description": "Đánh dấu vị trí máy và vị trí khách."
+      },
+      {
+        "step": 2,
+        "title": "Chụp mẫu",
+        "description": "Lưu ảnh có ngày để cập nhật khi hoa tàn."
+      },
+      {
+        "step": 3,
+        "title": "Nhận lịch",
+        "description": "Xác nhận số người, giờ kết thúc và phương án mưa."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Hết hoa có phải đóng cửa?",
+        "answer": "Gửi ảnh mới và đề nghị đổi cảnh hoặc đổi lịch theo thỏa thuận trước khi khách đi."
+      },
+      {
+        "question": "Khách mua vé đã đồng ý đăng ảnh chưa?",
+        "answer": "Không nên suy diễn từ vé. Xin phép riêng trước khi dùng ảnh nhận diện khách để quảng cáo."
+      }
+    ],
+    "legalNoteVi": "Ví dụ dành cho nhóm người lớn. Rà quy định về hoạt động tại địa điểm, quyền hình ảnh và bản quyền trước khi quảng bá. Phạm vi Việt Nam, ngày 19/12/2026.",
+    "coverImageAltVi": "Nhiếp ảnh gia chụp một cặp đôi dưới vòm hoa.",
+    "titleEn": "Opening a garden for photo sessions without blocking harvest routes",
+    "subtitleEn": "Test one time slot before investing in more sets.",
+    "excerptEn": "Choose locations by bloom, light and space for both photographer and guests.",
+    "executiveSummaryEn": "Choose locations by bloom, light and space for both photographer and guests. Publish recent pictures so visitors know what to expect.",
+    "deepAnalysisEn": "Plan three scenes from the gate. Begin with a wide path view, pause beneath a shaded canopy and finish with a detail such as a fruit basket. Try vertical and horizontal framing. If the photographer must back into a bed, turn the camera or move the viewpoint.\n\nPhotograph the same scene morning and afternoon. Note date, time, glare and cart routes. Keep waiting groups out of frame and away from production. Have someone carry a camera bag through the trial to identify pinch points. Include guidance and resetting time for every group [1].\n\nSuppose the garden has 150 minutes before picking. At 35 minutes shooting plus 10 minutes turnover, three sessions take 135 minutes, leaving 15 spare. Admit one group at a time if all scenes share a narrow path. Apply the agreed late policy to protect the handover to pickers.\n\nTo find customers, show recent samples to local photographers and ask which slots they would actually book. Try adverts using empty scenes. For commercial use of guest portraits, agree scope, duration and compensation separately under Civil Code Article 32 [2]. Also verify rights to the photographer’s work.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Walk through",
+        "description": "Mark camera and guest positions."
+      },
+      {
+        "step": 2,
+        "title": "Shoot samples",
+        "description": "Date pictures and refresh after flowering."
+      },
+      {
+        "step": 3,
+        "title": "Book",
+        "description": "Confirm group size, finish time and rain plan."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Must bookings stop after bloom?",
+        "answer": "Send updated photos and offer an agreed scene or date change before travel."
+      },
+      {
+        "question": "Does a ticket imply publication consent?",
+        "answer": "Do not infer it. Seek separate permission before advertising with identifiable portraits."
+      }
+    ],
+    "legalNoteEn": "The example covers adults. Review site permissions, image rights and copyright before promotion. Vietnam, 19 December 2026.",
+    "coverImageAltEn": "Photographer taking a couple’s portrait under a flowering arch.",
+    "keyMetrics": [
+      {
+        "value": "3",
+        "labelVi": "Lượt chụp",
+        "labelEn": "Sessions",
+        "noteVi": "Trong 150 phút ví dụ.",
+        "noteEn": "In a sample 150 minutes."
+      },
+      {
+        "value": "15",
+        "labelVi": "Phút dự phòng",
+        "labelEn": "Spare minutes",
+        "noteVi": "Sau ba lượt.",
+        "noteEn": "After three sessions."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/mo-vuon-chup-anh-theo-mua/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Chụp ảnh tại vườn"
+    ],
+    "references": [
+      {
+        "title": "Agritourism: Entertainment",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/agritourism-entertainment",
+        "publishedDate": "2026-09-21"
+      },
+      {
+        "title": "Bộ luật Dân sự 91/2015/QH13, Điều 32",
+        "source": "Quốc hội",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-91-2015-qh13-18397-12965?format=pdf#page=9",
+        "publishedDate": "2015-11-24"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+        "labelEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+        "path": "/bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the"
+      },
+      {
+        "labelVi": "Dùng TikTok, Facebook và Google Maps để khách tìm đúng cổng vườn",
+        "labelEn": "Helping guests find the garden gate with TikTok, Facebook and Google Maps",
+        "path": "/bds-da-dung/thu-hut-khach-den-vuon-tiktok-facebook-google-maps"
+      },
+      {
+        "labelVi": "Mở vườn cuối tuần khi chủ vườn vẫn đi làm văn phòng",
+        "labelEn": "Opening a weekend garden while working an office job",
+        "path": "/bds-da-dung/van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong"
+      }
+    ]
+  },
+  {
+    "id": "bds-52",
+    "slug": "nhan-nuoi-cay-an-qua-tu-xa-theo-mua",
+    "pillarId": "thi-truong-khach-hang",
+    "comparisonTable": {
+      "headersVi": [
+        "Gói",
+        "Quả giao",
+        "Điều cần chốt"
+      ],
+      "rowsVi": [
+        [
+          "Theo cây",
+          "Riêng cây đã chọn",
+          "Cây không có quả"
+        ],
+        [
+          "Chia theo lô",
+          "Theo sản lượng thực",
+          "Quy tắc chia"
+        ],
+        [
+          "Gói tối thiểu",
+          "Theo lượng cam kết",
+          "Cách bù thiếu"
+        ]
+      ],
+      "headersEn": [
+        "Package",
+        "Fruit source",
+        "Agree on"
+      ],
+      "rowsEn": [
+        [
+          "Single tree",
+          "Selected tree only",
+          "No yield"
+        ],
+        [
+          "Block share",
+          "Actual harvest",
+          "Allocation rule"
+        ],
+        [
+          "Minimum quantity",
+          "Committed amount",
+          "Shortfall remedy"
+        ]
+      ]
+    },
+    "titleVi": "Nhận nuôi cây ăn quả từ xa – khách trả tiền cho điều gì trong một mùa?",
+    "subtitleVi": "Tách phí chăm cây, quyền nhận quả và trải nghiệm tại vườn.",
+    "excerptVi": "Một cây có thể gắn với một gia đình qua nhật ký mùa vụ.",
+    "executiveSummaryVi": "Một cây có thể gắn với một gia đình qua nhật ký mùa vụ. Gói dịch vụ cần nói rõ quả đến từ cây nào, cách chia khi mất mùa và quyền nào kết thúc sau vụ.",
+    "deepAnalysisVi": "Một gia đình chọn cây bưởi B07 để theo dõi. Họ muốn biết trái trong hộp có thật sự từ B07 hay từ cả lô. Nếu vườn trộn quả lúc phân loại, hãy bán gói theo dõi một cây và nhận quả từ lô xác định. Chỉ hứa giao riêng khi có thể tách sọt, gắn mã và giữ liên kết qua khâu đóng hàng.\n\nCó thể tham khảo mô hình nông nghiệp được cộng đồng hỗ trợ, trong đó người sản xuất và người tham gia cùng chia sẻ lợi ích và rủi ro [1]. Với gói mẫu ở đây, khách mua dịch vụ cập nhật và quyền nhận sản phẩm theo điều khoản. Gói không chuyển quyền sở hữu cây, quyền sử dụng đất hoặc quyền quyết định cách chăm sóc.\n\nGửi ảnh cùng góc khi ra hoa, đậu quả và trước ngày hái. Kèm mã cây, ngày, thay đổi vừa thấy và mốc cập nhật kế tiếp. Nếu rụng quả, báo sớm và tách số quả đang có khỏi số dự báo đủ chuẩn giao. Ghi công chụp, trả lời, phân loại, hộp và cước vào ngân sách từng gói [2].\n\nGiả sử một lô có 8 gia đình cùng nhận phần bằng nhau. Sau phân loại còn 48 kg, mỗi phần là 6 kg. Nếu chỉ còn 24 kg, mỗi phần còn 3 kg theo cách chia thực thu. Nếu đã hứa mức tối thiểu 5 kg, vườn thiếu tổng cộng 16 kg. Thống nhất từ đầu phương án bù có thông báo nguồn, hoàn tiền hoặc lựa chọn khác khi khách đồng ý.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Gắn mã",
+        "description": "Liên kết cây, lô và danh sách người nhận."
+      },
+      {
+        "step": 2,
+        "title": "Lập lịch tin",
+        "description": "Đặt người phụ trách từng mốc ảnh."
+      },
+      {
+        "step": 3,
+        "title": "Chốt sau vụ",
+        "description": "Đối chiếu khối lượng, đơn giao và khoản xử lý thiếu."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Khách có được tự đến hái?",
+        "answer": "Chỉ đưa vào gói nếu đã quy định lịch, sức chứa và điều kiện tham quan."
+      },
+      {
+        "question": "Cây chết giữa vụ thì sao?",
+        "answer": "Lưu ảnh, báo gia đình và thực hiện phương án đổi cây hoặc hoàn trả đã thống nhất."
+      }
+    ],
+    "legalNoteVi": "Mô hình minh họa. Rà điều khoản cung cấp dịch vụ, bảo vệ người tiêu dùng và xử lý dữ liệu khách trước khi thu tiền.",
+    "coverImageAltVi": "Người trồng chụp ảnh quả bưởi cạnh thẻ gỗ trên cành.",
+    "titleEn": "Adopting a fruit tree from afar – what does a seasonal payment cover?",
+    "subtitleEn": "Separate tree care, fruit delivery and visits.",
+    "excerptEn": "A seasonal diary can connect a family with one tree.",
+    "executiveSummaryEn": "A seasonal diary can connect a family with one tree. Specify where fruit comes from, how shortages are handled and which rights end after harvest.",
+    "deepAnalysisEn": "A family follows pomelo tree B07. Will their box actually come from B07 or from the block? If fruit is pooled during grading, offer updates on one tree and fruit from a specified block. Promise single-tree delivery only with separate crates, codes and packing records.\n\nCommunity supported agriculture offers an example of growers and participants sharing benefits and risks [1]. In this sample package the customer buys updates and an agreed entitlement to produce. The package transfers no ownership of the tree, land-use rights or control over cultivation.\n\nPhotograph the same view at flowering, fruit set and before picking. Include tree code, date, observed changes and next update. Report fruit drop early and distinguish current counts from forecast deliverable fruit. Budget photography, replies, grading, boxes and freight per package [2].\n\nSuppose eight families take equal shares. With 48 kg after grading each receives 6 kg. With 24 kg each receives 3 kg under actual-yield sharing. If 5 kg each was guaranteed, the total shortfall is 16 kg. Agree in advance on disclosed replacement sources, refunds or another option accepted by the customer.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Assign codes",
+        "description": "Link tree, block and recipients."
+      },
+      {
+        "step": 2,
+        "title": "Schedule updates",
+        "description": "Assign each photo milestone."
+      },
+      {
+        "step": 3,
+        "title": "Close the season",
+        "description": "Reconcile weights, deliveries and shortfall remedies."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "May members pick their fruit?",
+        "answer": "Include this only with agreed slots, capacity and visit terms."
+      },
+      {
+        "question": "What if the tree dies?",
+        "answer": "Document it, notify the family and apply the agreed replacement or refund terms."
+      }
+    ],
+    "legalNoteEn": "Illustrative model. Review service terms, consumer protections and customer data handling before collecting fees.",
+    "coverImageAltEn": "Grower photographing a pomelo beside a wooden branch tag.",
+    "keyMetrics": [
+      {
+        "value": "8",
+        "labelVi": "Gia đình",
+        "labelEn": "Families",
+        "noteVi": "Cùng nhận phần theo lô.",
+        "noteEn": "Sharing one block."
+      },
+      {
+        "value": "16",
+        "labelVi": "Lượng thiếu (kg)",
+        "labelEn": "Shortfall (kg)",
+        "noteVi": "Nếu hứa 5 kg mỗi nhà và thu 24 kg.",
+        "noteEn": "With 5 kg promised each and 24 kg harvested."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/nhan-nuoi-cay-an-qua-tu-xa-theo-mua/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Nhận nuôi cây"
+    ],
+    "references": [
+      {
+        "title": "Community Supported Agriculture",
+        "source": "USDA National Agricultural Library",
+        "url": "https://www.nal.usda.gov/farms-and-agricultural-production-systems/community-supported-agriculture"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao",
+        "labelEn": "Harvest Lot Tracking from Garden to Delivered Order",
+        "path": "/bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang"
+      },
+      {
+        "labelVi": "Giỏ nông sản đặt trước từ vườn: lập lịch cung ứng và xử lý khi thiếu hàng",
+        "labelEn": "Preordered Produce Boxes: Supply Planning and Shortfalls",
+        "path": "/bds-da-dung/gio-nong-san-dat-truoc-lich-cung-ung"
+      },
+      {
+        "labelVi": "Xây dựng thương hiệu nông sản từ một khu vườn nhỏ",
+        "labelEn": "Building a produce brand from a small garden",
+        "path": "/bds-da-dung/xay-dung-thuong-hieu-nong-san-vuon-nho"
+      }
+    ]
+  },
+  {
+    "id": "bds-53",
+    "slug": "thu-hut-khach-den-vuon-tiktok-facebook-google-maps",
+    "pillarId": "thi-truong-khach-hang",
+    "comparisonTable": {
+      "headersVi": [
+        "Kênh",
+        "Nội dung thử",
+        "Dấu hiệu cần sửa"
+      ],
+      "rowsVi": [
+        [
+          "TikTok",
+          "Một hoạt động thực",
+          "Khách hiểu sai dịch vụ"
+        ],
+        [
+          "Facebook",
+          "Lịch và cách đặt",
+          "Nhiều người hỏi lại giá"
+        ],
+        [
+          "Google Maps",
+          "Ghim và ảnh cổng",
+          "Khách gọi vì đi lạc"
+        ]
+      ],
+      "headersEn": [
+        "Channel",
+        "Test",
+        "Signal to revise"
+      ],
+      "rowsEn": [
+        [
+          "TikTok",
+          "One real activity",
+          "Misunderstood offer"
+        ],
+        [
+          "Facebook",
+          "Schedule and booking",
+          "Repeated price questions"
+        ],
+        [
+          "Google Maps",
+          "Pin and gate photo",
+          "Calls from lost guests"
+        ]
+      ]
+    },
+    "titleVi": "Dùng TikTok, Facebook và Google Maps để khách tìm đúng cổng vườn",
+    "subtitleVi": "Theo một lượt hỏi từ video đầu tiên đến lúc khách thực sự tới vườn.",
+    "excerptVi": "Kết nối video giới thiệu, tin nhắn đặt chỗ và chỉ đường để đo số nhóm thực sự đến vườn.",
+    "executiveSummaryVi": "Thử giao cho mỗi kênh một việc. Video cho khách thấy trải nghiệm, Facebook trả lời câu hỏi và bản đồ giúp họ tìm đường. Đo kết quả bằng số nhóm đến theo lịch.",
+    "deepAnalysisVi": "Hãy nhờ một người chưa từng đến vườn tìm cổng bằng điện thoại. Họ dừng ở ngã rẽ nào? Ví dụ bản đồ dẫn đến giữa khu đất nhưng cổng đón khách nằm phía bên kia con kênh. Chụp mốc rẽ từ đường công cộng, kiểm tra lại vị trí ghim và gửi hướng tiếp cận cùng xác nhận đặt chỗ.\n\nVới TikTok, thử video dọc gồm ba cảnh quay trong cùng ngày. Bắt đầu ở lối vào, cho thấy việc khách được tự làm, kết thúc bằng hình ảnh sản phẩm mang về. Ghi ngày quay nếu cảnh phụ thuộc mùa vụ. Một tuần sau, thử mở đầu bằng hoạt động thay vì cổng và giữ nguyên lời mời đặt chỗ để dễ so sánh.\n\nTrên Facebook, chuẩn bị bài thông tin gồm ngày mở, giá theo người hay theo nhóm, thời lượng, điều kiện mưa và cách liên hệ. Dùng tin nhắn để xác nhận giờ và số người [1]. Khi đã kín, cập nhật bài và trả lời các yêu cầu còn chờ. Không yêu cầu khách để số điện thoại trong bình luận công khai.\n\nTrong báo cáo Hồ sơ doanh nghiệp Google, yêu cầu chỉ đường là một hành động trên bản đồ [2]. Đếm khách tới bằng sổ đón riêng. Ví dụ 30 nhóm hỏi, 12 nhóm đặt và 9 nhóm đến trong cùng đợt. Tỷ lệ đặt là 40% và tỷ lệ đến trên số đã đặt là 75%. Mỗi nhóm chỉ ghi một lần dù đã xem video rồi nhắn qua Facebook.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Thống nhất thông tin",
+        "description": "Dùng cùng tên, giờ và điểm đón trên các kênh."
+      },
+      {
+        "step": 2,
+        "title": "Thử đặt chỗ",
+        "description": "Nhờ một người tìm đường và gửi yêu cầu thử."
+      },
+      {
+        "step": 3,
+        "title": "Đối chiếu cuối tuần",
+        "description": "Ghép mã nhóm với lịch đến và nguồn khách tự khai."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Nhiều lượt xem nhưng ít khách thì sao?",
+        "answer": "Kiểm tra khoảng cách, ngày mở và giá có xuất hiện trước khi khách phải nhắn hay không."
+      },
+      {
+        "question": "Ghi kênh nào nếu khách dùng cả ba?",
+        "answer": "Hỏi họ biết vườn đầu tiên ở đâu và ghi riêng kênh chốt lịch."
+      }
+    ],
+    "legalNoteVi": "Tỷ lệ mẫu không phải chuẩn ngành. Kiểm tra điều kiện tạo hồ sơ, quyền riêng tư và sự đồng ý khi đăng hình khách.",
+    "coverImageAltVi": "Chủ vườn quay video bằng điện thoại đặt trên chân máy bên cổng.",
+    "titleEn": "Helping guests find the garden gate with TikTok, Facebook and Google Maps",
+    "subtitleEn": "Follow an enquiry from the first video to an actual visit.",
+    "excerptEn": "Connect video tours, booking messages and directions to track actual group visits.",
+    "executiveSummaryEn": "Give each channel one job. Video previews the visit, Facebook handles questions and the map helps with directions. Measure success in booked groups that arrive.",
+    "deepAnalysisEn": "Ask a first-time visitor to find the entrance by phone. Where do they hesitate? A map might point to the middle of the property while the entrance is across a canal. Photograph the turn from the public road, verify the pin and send approach instructions with booking confirmation.\n\nFor TikTok, try a vertical video with three scenes recorded on the same day. Start at the entrance, show what visitors do and finish with what they take home. Date seasonal scenes. A week later open with the activity instead, keeping the booking invitation constant for comparison.\n\nOn Facebook, prepare opening dates, per-person or group pricing, duration, rain terms and contact details. Use messages to confirm arrival time and headcount [1]. Update the post when full and answer pending requests. Avoid collecting phone numbers in public comments.\n\nIn Google Business Profile reporting, a directions request is a map interaction [2]. Use a separate arrival log. Suppose 30 groups enquire, 12 book and nine arrive in the same cohort. Booking conversion is 40% and attendance among bookings is 75%. Count each group once even if they watched a video and then messaged on Facebook.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Align details",
+        "description": "Use the same name, hours and meeting point."
+      },
+      {
+        "step": 2,
+        "title": "Test booking",
+        "description": "Have a newcomer navigate and send a test enquiry."
+      },
+      {
+        "step": 3,
+        "title": "Reconcile weekly",
+        "description": "Match group codes with attendance and self-reported discovery channel."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Many views but few visits?",
+        "answer": "Check whether distance, opening dates and price are visible before messaging."
+      },
+      {
+        "question": "Which channel gets credit if all three were used?",
+        "answer": "Ask where they first heard of the garden and log the booking channel separately."
+      }
+    ],
+    "legalNoteEn": "Sample rates are not benchmarks. Check profile eligibility, privacy and consent for guest images.",
+    "coverImageAltEn": "Grower filming with a phone on a tripod by the garden gate.",
+    "keyMetrics": [
+      {
+        "value": "40%",
+        "labelVi": "Tỷ lệ đặt",
+        "labelEn": "Booking rate",
+        "noteVi": "12 trong 30 nhóm hỏi.",
+        "noteEn": "12 of 30 enquiries."
+      },
+      {
+        "value": "75%",
+        "labelVi": "Tỷ lệ đến",
+        "labelEn": "Attendance",
+        "noteVi": "9 trong 12 nhóm đặt.",
+        "noteEn": "9 of 12 bookings."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/thu-hut-khach-den-vuon-tiktok-facebook-google-maps/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Quảng bá vườn"
+    ],
+    "references": [
+      {
+        "title": "How to manage your business Page and increase engagements",
+        "source": "Meta for Business",
+        "url": "https://secure.facebook.com/business/pages/manage?locale=en_GB"
+      },
+      {
+        "title": "Understand your Business Profile performance & insights",
+        "source": "Google Business Profile Help",
+        "url": "https://support.google.com/business/answer/9918094?hl=en-en"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Xây dựng thương hiệu nông sản từ một khu vườn nhỏ",
+        "labelEn": "Building a produce brand from a small garden",
+        "path": "/bds-da-dung/xay-dung-thuong-hieu-nong-san-vuon-nho"
+      },
+      {
+        "labelVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+        "labelEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+        "path": "/bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the"
+      },
+      {
+        "labelVi": "Biến vườn thành điểm chụp ảnh – chọn góc đẹp mà vẫn giữ lối thu hoạch",
+        "labelEn": "Opening a garden for photo sessions without blocking harvest routes",
+        "path": "/bds-da-dung/mo-vuon-chup-anh-theo-mua"
+      }
+    ]
+  },
+  {
+    "id": "bds-54",
+    "slug": "vay-mua-dat-vuon-tra-no-truoc-thu-hoach",
+    "pillarId": "tai-chinh-quan-tri",
+    "comparisonTable": {
+      "headersVi": [
+        "Tỷ lệ vay",
+        "Vốn tự có (triệu đồng)",
+        "Khoản vay (triệu đồng)",
+        "Trả tháng đầu ở 10%",
+        "Trả tháng đầu ở 13%"
+      ],
+      "rowsVi": [
+        [
+          "30%",
+          "840",
+          "360",
+          "6 triệu",
+          "6,9 triệu"
+        ],
+        [
+          "50%",
+          "600",
+          "600",
+          "10 triệu",
+          "11,5 triệu"
+        ],
+        [
+          "70%",
+          "360",
+          "840",
+          "14 triệu",
+          "16,1 triệu"
+        ]
+      ],
+      "headersEn": [
+        "Borrowed share",
+        "Own funds (million VND)",
+        "Loan (million VND)",
+        "Month one at 10%",
+        "Month one at 13%"
+      ],
+      "rowsEn": [
+        [
+          "30%",
+          "840",
+          "360",
+          "6 million",
+          "6.9 million"
+        ],
+        [
+          "50%",
+          "600",
+          "600",
+          "10 million",
+          "11.5 million"
+        ],
+        [
+          "70%",
+          "360",
+          "840",
+          "14 million",
+          "16.1 million"
+        ]
+      ]
+    },
+    "titleVi": "Mua đất vườn bằng vốn vay – lấy gì trả nợ khi cây chưa cho thu hoạch?",
+    "subtitleVi": "So sánh ba tỷ lệ vay với cùng một nguồn thu ngoài vườn.",
+    "excerptVi": "Trong ví dụ mua đất 1,2 tỷ đồng, gia đình còn 10 triệu đồng mỗi tháng cho trả nợ.",
+    "executiveSummaryVi": "Trong ví dụ mua đất 1,2 tỷ đồng, gia đình còn 10 triệu đồng mỗi tháng cho trả nợ. Vay một nửa giá đất vừa hết khoản này ở tháng đầu nếu lãi suất giả định là 10% một năm.",
+    "deepAnalysisVi": "Lập lịch tiền mặt từng tháng trước khi tính vụ bán đầu tiên [1]. Giả sử gia đình thực nhận 32 triệu đồng mỗi tháng từ việc ngoài vườn, dành 18 triệu sinh hoạt và 4 triệu chăm cây, chưa có khoản nợ khác. Trong 24 tháng giả định chưa thu hoạch, nguồn trả nợ hàng tháng là 10 triệu. Tiền dành cho cải tạo ban đầu và quỹ khẩn cấp được giữ riêng.\n\nBảng giả định trả gốc đều trong 120 tháng, lãi tính trên dư nợ đầu tháng theo lãi suất năm chia 12, không ân hạn. Với khoản vay 600 triệu, gốc mỗi tháng 5 triệu. Lãi tháng đầu ở mức 10% là 5 triệu. Tháng sau dư nợ 595 triệu, lãi xấp xỉ 4,96 triệu. Dùng lịch thực của bên cho vay khi so sánh vì quy ước ngày tính lãi có thể khác.\n\nThử hai cú sốc riêng. Nếu tháng đầu chịu lãi 13% thay cho 10%, khoản vay 600 triệu đòi 11,5 triệu, thiếu 1,5 triệu. Nếu thu nhập ngoài vườn giảm 20% còn 25,6 triệu, sau chi còn 3,6 triệu. Khi cả hai xảy ra ngay tháng đầu, thiếu 7,9 triệu. Không lấy mức thiếu tháng đầu nhân cả kỳ vì dư nợ giảm dần.\n\nNếu dự định dùng tiền bán quả từ tháng 25, thử giảm doanh thu dự kiến từ 8 xuống 4 triệu mỗi tháng trong vụ và trừ thêm 2 triệu chi hái, giao. Phần bổ sung còn 2 triệu thay vì 6 triệu. Ghi bằng 0 ở tháng không bán. Với lãi điều chỉnh, hỏi rõ căn cứ tính, biên độ và ngày điều chỉnh trong thỏa thuận [2].",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Tách tiền mua",
+        "description": "Trừ phí giao dịch và tiền cải tạo khỏi khoản có thể trả trước."
+      },
+      {
+        "step": 2,
+        "title": "Xin lịch trả",
+        "description": "So số tiền từng kỳ kể cả khi hết ưu đãi."
+      },
+      {
+        "step": 3,
+        "title": "Thử tháng xấu",
+        "description": "Ghi khoản thiếu và nguồn bù có thể sử dụng ngay."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "10% có phải lãi suất thị trường?",
+        "answer": "Đây là giả định tính toán. Xin báo giá có ngày và điều kiện cụ thể từ bên cho vay."
+      },
+      {
+        "question": "Vay 30% có chắc an toàn?",
+        "answer": "Trong tình huống thu nhập giảm, 3,6 triệu còn lại vẫn thấp hơn khoản trả 6 triệu ở lãi 10%."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, 19/12/2026. Mô phỏng chưa tính phí vay, bảo hiểm, thuế và chi phí giao dịch. Không xác nhận mục đích vay được duyệt hay tỷ lệ vay phù hợp cho từng người.",
+    "coverImageAltVi": "Hai người tính toán bên hiên nhìn ra hàng cây non.",
+    "titleEn": "Borrowing for garden land before the first harvest",
+    "subtitleEn": "Compare three borrowing levels against the same outside income.",
+    "excerptEn": "In this VND 1.2 billion purchase example, the household has VND 10 million monthly for debt service.",
+    "executiveSummaryEn": "In this VND 1.2 billion purchase example, the household has VND 10 million monthly for debt service. Borrowing half the price uses it all in month one at an assumed 10% annual rate.",
+    "deepAnalysisEn": "Build a monthly cash calendar before counting the first sale [1]. Assume VND 32 million monthly take-home income outside the garden, 18 million living expenses and 4 million crop care, with no other debt. During 24 assumed months without harvest, 10 million remains monthly for repayments. Initial improvements and emergency reserves are funded separately.\n\nAssume equal principal over 120 months, interest on opening balance at annual rate divided by 12 and no grace period. On a 600 million loan monthly principal is 5 million. First-month interest at 10% is 5 million. The next opening balance is 595 million and interest about 4.96 million. Use the lender’s actual schedule because day-count conventions can differ.\n\nTest two shocks separately. At 13% instead of 10% in month one, the 600 million loan requires 11.5 million, a 1.5 million gap. A 20% outside income drop to 25.6 million leaves 3.6 million after expenses. Both shocks together create a 7.9 million first-month gap. Do not multiply this gap across the term because principal declines.\n\nIf fruit sales are expected from month 25, cut projected monthly in-season sales from 8 to 4 million and deduct 2 million extra picking and delivery costs. The contribution drops from 6 to 2 million. Record zero in months without sales. For adjustable rates, establish the reference, margin and reset dates in the agreement [2].",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Separate funds",
+        "description": "Deduct transaction and improvement costs from available cash."
+      },
+      {
+        "step": 2,
+        "title": "Request a schedule",
+        "description": "Compare each payment including after promotions expire."
+      },
+      {
+        "step": 3,
+        "title": "Stress-test a bad month",
+        "description": "Record gaps and immediately available funds."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is 10% a market quote?",
+        "answer": "It is a modelling assumption. Request a dated offer with terms from the lender."
+      },
+      {
+        "question": "Is borrowing 30% necessarily safe?",
+        "answer": "With lower income, the remaining 3.6 million still falls short of 6 million due at 10%."
+      }
+    ],
+    "legalNoteEn": "Vietnam, 19 December 2026. Excludes loan fees, insurance, tax and transaction costs. The example establishes neither credit eligibility nor individual suitability.",
+    "coverImageAltEn": "Two people reviewing figures on a veranda overlooking young trees.",
+    "keyMetrics": [
+      {
+        "value": "120",
+        "labelVi": "Kỳ trả hàng tháng",
+        "labelEn": "Monthly payments",
+        "noteVi": "Trả gốc đều giả định.",
+        "noteEn": "Illustrative equal principal."
+      },
+      {
+        "value": "24",
+        "labelVi": "Tháng chưa thu hoạch",
+        "labelEn": "Months before harvest",
+        "noteVi": "Tình huống giả định.",
+        "noteEn": "Sample case."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/vay-mua-dat-vuon-tra-no-truoc-thu-hoach/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Vốn vay"
+    ],
+    "references": [
+      {
+        "title": "Twelve Steps to Cash Flow Budgeting, C3-15 (November 2025)",
+        "source": "Iowa State University Extension and Outreach",
+        "url": "https://www.extension.iastate.edu/agdm/wholefarm/pdf/c3-15.pdf#page=1"
+      },
+      {
+        "title": "Văn bản hợp nhất 06/VBHN-NHNN về hoạt động cho vay, Điều 13 khoản 5",
+        "source": "Ngân hàng Nhà nước Việt Nam · Thư Viện Pháp Luật",
+        "url": "https://thuvienphapluat.vn/van-ban/tien-te-ngan-hang/Van-ban-hop-nhat-06-VBHN-NHNN-2026-Thong-tu-hoat-dong-cho-vay-cua-to-chuc-tin-dung-doi-voi-khach-hang-692624.aspx",
+        "publishedDate": "2026-01-07"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt",
+        "labelEn": "Garden Contingency Reserves: Turn Risks into Cash Requirements",
+        "path": "/bds-da-dung/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat"
+      },
+      {
+        "labelVi": "Đầu tư đất vườn bao lâu hoàn vốn? Thử ba kịch bản dòng tiền",
+        "labelEn": "How long until a garden investment pays back? Three cash-flow scenarios",
+        "path": "/bds-da-dung/tinh-hoan-von-dat-vuon-ba-kich-ban"
+      }
+    ]
+  },
+  {
+    "id": "bds-55",
+    "slug": "hop-tac-khai-thac-vuon-chia-doanh-thu-loi-nhuan",
+    "pillarId": "van-hanh-hop-tac",
+    "comparisonTable": {
+      "headersVi": [
+        "Thực thu (triệu đồng mỗi vụ)",
+        "A người vận hành",
+        "A chủ vườn",
+        "B người vận hành",
+        "B chủ vườn"
+      ],
+      "rowsVi": [
+        [
+          "100",
+          "15",
+          "15",
+          "15",
+          "15"
+        ],
+        [
+          "80",
+          "12",
+          "−2",
+          "5",
+          "5"
+        ],
+        [
+          "60",
+          "9",
+          "−19",
+          "0",
+          "−10"
+        ]
+      ],
+      "headersEn": [
+        "Collections (million VND per season)",
+        "A operator",
+        "A owner",
+        "B operator",
+        "B owner"
+      ],
+      "rowsEn": [
+        [
+          "100",
+          "15",
+          "15",
+          "15",
+          "15"
+        ],
+        [
+          "80",
+          "12",
+          "−2",
+          "5",
+          "5"
+        ],
+        [
+          "60",
+          "9",
+          "−19",
+          "0",
+          "−10"
+        ]
+      ]
+    },
+    "titleVi": "Hợp tác khai thác đất vườn – chia doanh thu hay chia lợi nhuận?",
+    "subtitleVi": "So hai cách trả công cho người vận hành trên cùng một vụ thu hoạch.",
+    "excerptVi": "Muốn so tỷ lệ chia, trước hết phải thống nhất tiền nào được tính, chi phí nào được trừ và ai chịu khi lỗ.",
+    "executiveSummaryVi": "Muốn so tỷ lệ chia, trước hết phải thống nhất tiền nào được tính, chi phí nào được trừ và ai chịu khi lỗ. Thử cả một vụ bán tốt lẫn một vụ phải giảm giá.",
+    "deepAnalysisVi": "Chủ vườn góp quyền khai thác trong phạm vi được phép và thiết bị, người phụ trách kỹ thuật góp công quản lý vụ. Hai người cần ghi rõ ai mua vật tư, ai ký với khách và ai được quyết định giảm giá. Nếu giao kết hợp đồng hợp tác theo Điều 504 Bộ luật Dân sự, hợp đồng phải lập thành văn bản. Đối chiếu các nội dung tại Điều 505 [1].\n\nGiả sử một vụ đã thu đủ 100 triệu đồng sau hoàn hàng. Chi phí được hai bên duyệt là 70 triệu, gồm 25 triệu vật tư, 25 triệu lao động thuê ngoài, 12 triệu giao hàng và 8 triệu sử dụng thiết bị. Chủ vườn trả các khoản đó. Công quản lý của đối tác chỉ được trả qua phần chia. Lập bảng riêng cho vụ để tránh trừ cả chi phí của khu khác [2].\n\nPhương án A trả người vận hành 15% tiền bán thực thu. Phương án B trả 50% phần dương sau chi phí đã duyệt. Ở mức thu 100 triệu, cả hai cùng trả 15 triệu. Nếu chỉ thu 80 triệu mà chi vẫn 70 triệu, phương án A trả 12 triệu khiến chủ âm 2 triệu. Phương án B chia mỗi người 5 triệu.\n\nTrong ví dụ, khi lỗ, chủ chịu toàn bộ phần âm và phương án B không trả tiền quản lý. Nếu người vận hành cần thu nhập tối thiểu, thử tính lại với khoản cố định và thưởng theo kết quả. Mỗi lần quyết toán, đối chiếu phiếu cân, khoản đã thu, công nợ, hàng trả và chứng từ chi. Chốt trước cách giải quyết khoản phát sinh sau khi chia.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Kiểm kê",
+        "description": "Ghi tài sản, công việc và quyền quyết định của từng bên."
+      },
+      {
+        "step": 2,
+        "title": "Chạy ba mức thu",
+        "description": "Giữ nguyên chi phí để thấy ai chịu rủi ro giá."
+      },
+      {
+        "step": 3,
+        "title": "Hẹn ngày khóa sổ",
+        "description": "Quy định chứng từ và cách sửa sai lệch."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Đơn đã giao nhưng chưa thu tiền?",
+        "answer": "Trong ví dụ chỉ chia khi thu được tiền. Ghi riêng người theo dõi nợ và kỳ chia tiếp theo."
+      },
+      {
+        "question": "Có trừ công chủ vườn?",
+        "answer": "Hai bên cần định giá và ghi rõ trước vụ. Bảng này chưa trừ công chủ."
+      }
+    ],
+    "legalNoteVi": "Tỷ lệ giả định trước thuế, chưa tính giá trị đất và chi phí vốn. Rà quyền khai thác, nghĩa vụ với bên thứ ba và điều khoản rút khỏi hợp tác theo hồ sơ cụ thể. Phạm vi Việt Nam, ngày 19/12/2026.",
+    "coverImageAltVi": "Hai người đối chiếu sổ và các sọt trái cây tại vườn.",
+    "titleEn": "Sharing garden revenue or profit with an operating partner",
+    "subtitleEn": "Compare two ways to compensate the operator using the same harvest.",
+    "excerptEn": "Before comparing percentages, define eligible receipts, deductible costs and who covers losses.",
+    "executiveSummaryEn": "Before comparing percentages, define eligible receipts, deductible costs and who covers losses. Test both a good season and a discounted harvest.",
+    "deepAnalysisEn": "The owner provides permitted access and equipment while a specialist manages the crop. Record who buys inputs, signs with buyers and approves discounts. A cooperation contract under Vietnamese Civil Code Article 504 must be in writing. Check the contents in Article 505 [1].\n\nAssume a season collects VND 100 million after refunds. Approved costs total 70 million, comprising 25 for inputs, 25 for hired workers, 12 for deliveries and 8 for equipment use. The owner pays these. The operator receives only the agreed share for management. Budget the crop separately to exclude unrelated costs [2].\n\nOption A pays the operator 15% of net sales collected. Option B pays 50% of a positive balance after approved costs. At 100 million both pay 15 million. If receipts drop to 80 million and costs remain 70 million, A pays 12 million and the owner loses 2 million. B leaves 5 million each.\n\nHere the owner bears all losses and option B pays no management share in a loss. If the operator needs a minimum income, model a fixed payment plus a performance bonus. Reconcile weigh slips, collections, receivables, returns and receipts at settlement. Agree how later adjustments will be handled.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Inventory",
+        "description": "List assets, work and each party’s authority."
+      },
+      {
+        "step": 2,
+        "title": "Test three sales levels",
+        "description": "Hold costs constant to reveal price exposure."
+      },
+      {
+        "step": 3,
+        "title": "Set a closing date",
+        "description": "Specify supporting records and corrections."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Delivered but unpaid?",
+        "answer": "This example distributes only collected funds. Assign follow-up and a later settlement date."
+      },
+      {
+        "question": "Deduct owner labour?",
+        "answer": "Agree its value and treatment before the season. This table excludes owner labour."
+      }
+    ],
+    "legalNoteEn": "Hypothetical shares before tax, excluding land value and capital costs. Review use rights, third-party obligations and exit terms for the actual case. Vietnam, 19 December 2026.",
+    "coverImageAltEn": "Two partners checking a notebook against fruit crates.",
+    "keyMetrics": [
+      {
+        "value": "15%",
+        "labelVi": "Chia theo thực thu",
+        "labelEn": "Share of receipts",
+        "noteVi": "Giả định A.",
+        "noteEn": "Option A assumption."
+      },
+      {
+        "value": "50%",
+        "labelVi": "Chia phần dương",
+        "labelEn": "Positive balance share",
+        "noteVi": "Giả định B.",
+        "noteEn": "Option B assumption."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/hop-tac-khai-thac-vuon-chia-doanh-thu-loi-nhuan/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Hợp tác khai thác"
+    ],
+    "references": [
+      {
+        "title": "Bộ luật Dân sự 91/2015/QH13, Điều 504 và 505",
+        "source": "Quốc hội",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-91-2015-qh13-18397-12968?format=pdf#page=32",
+        "publishedDate": "2015-11-24"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Thuê người vận hành hay hợp tác khai thác đất vườn? Những điều cần thống nhất",
+        "labelEn": "Hiring a Garden Operator or Sharing Operations: What Must Be Agreed?",
+        "path": "/bds-da-dung/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon"
+      },
+      {
+        "labelVi": "Thuê đất vườn để khai thác: những điều cần làm rõ trước khi ký",
+        "labelEn": "Leasing Garden Land: What to Check Before Signing",
+        "path": "/bds-da-dung/kiem-tra-hop-dong-thue-dat-vuon"
+      },
+      {
+        "labelVi": "Thêm một hoạt động mới vào vườn: tính phần thu–chi thay đổi trước khi đầu tư",
+        "labelEn": "Adding a Garden Activity: Estimate the Changes in Revenue and Cost",
+        "path": "/bds-da-dung/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-56",
+    "slug": "van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong",
+    "pillarId": "van-hanh-hop-tac",
+    "comparisonTable": {
+      "headersVi": [
+        "Mốc",
+        "Người phụ trách",
+        "Kết quả cần có"
+      ],
+      "rowsVi": [
+        [
+          "Thứ tư",
+          "Người tại vườn",
+          "Tuyến có thể sử dụng"
+        ],
+        [
+          "Thứ sáu",
+          "Chủ vườn",
+          "Danh sách xác nhận"
+        ],
+        [
+          "Thứ bảy",
+          "Người trực",
+          "Quyết định mở hoặc hoãn"
+        ],
+        [
+          "Thứ hai",
+          "Chủ vườn",
+          "Việc cần đổi tuần sau"
+        ]
+      ],
+      "headersEn": [
+        "When",
+        "Lead",
+        "Output"
+      ],
+      "rowsEn": [
+        [
+          "Wednesday",
+          "Site contact",
+          "Available route"
+        ],
+        [
+          "Friday",
+          "Owner",
+          "Confirmed bookings"
+        ],
+        [
+          "Saturday",
+          "Duty lead",
+          "Open or postpone"
+        ],
+        [
+          "Monday",
+          "Owner",
+          "Changes for next week"
+        ]
+      ]
+    },
+    "titleVi": "Mở vườn cuối tuần khi chủ vườn vẫn đi làm văn phòng",
+    "subtitleVi": "Sắp lịch từ tối thứ tư đến sáng thứ hai để cả khách lẫn vườn đều có người phụ trách.",
+    "excerptVi": "Bắt đầu bằng một buổi đặt trước với giờ đóng cổng rõ ràng.",
+    "executiveSummaryVi": "Bắt đầu bằng một buổi đặt trước với giờ đóng cổng rõ ràng. Chỉ nhận lịch khi có người kiểm tra vườn giữa tuần và một người được quyền hoãn buổi đón khách.",
+    "deepAnalysisVi": "Thứ tư sau giờ làm, xem lịch thu hoạch và yêu cầu người ở gần vườn báo tình trạng lối đi, nước, khu vệ sinh và công việc đang làm. Nếu thứ bảy trùng ngày xe đến lấy hàng, ưu tiên giờ đã hẹn với bên mua. Đón khách làm phát sinh thêm việc điều phối giao thông, nhân sự và phục vụ [1].\n\nTối thứ sáu, gửi từng nhóm một tin có giờ đến, điểm đỗ được phép, tên người đón và số liên lạc. Nhắc khách chờ xác nhận nếu thời tiết xấu. Người trực tại chỗ kiểm tra lại tuyến trước khi mở. Nếu đường vào bị ngập hoặc không còn người phụ trách, kích hoạt phương án hoãn và báo từng nhóm trước lúc khởi hành.\n\nVí dụ thứ bảy có 4 giờ từ 7 đến 11 giờ. Dành 45 phút kiểm tra, 90 phút hướng dẫn, 30 phút giao sản phẩm và 45 phút dọn. Còn 30 phút dự phòng. Nếu hai người cùng làm suốt buổi, ngân sách lao động là 8 giờ công. Tính thêm thời gian lái xe và trả lời tin nhắn khi đánh giá có nên nhận tuần kế tiếp [2].\n\nTrước khi rời vườn, bàn giao số dụng cụ, tình trạng tưới, việc chưa xong và thời điểm cần trả lời khách. Sáng thứ hai, so lịch dự kiến với giờ thực tế. Nếu phải giải quyết việc tồn trong giờ làm văn phòng, thử giảm nhóm hoặc chuyển một đầu việc cho người trực trước khi mở thêm buổi.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lập danh sách trực",
+        "description": "Ghi người thay thế và giới hạn quyết định."
+      },
+      {
+        "step": 2,
+        "title": "Thử một buổi",
+        "description": "Ghi cả thời gian trước và sau khi khách rời đi."
+      },
+      {
+        "step": 3,
+        "title": "Chốt lịch tiếp",
+        "description": "Chỉ mở thêm khi việc giữa tuần đã có người nhận."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có nên nhận khách vãng lai?",
+        "answer": "Trong buổi thử chỉ nhận đặt trước để đo đúng công phục vụ và tránh quá tải."
+      },
+      {
+        "question": "Khách tới trễ có kéo dài giờ đóng?",
+        "answer": "Thông báo trước giờ kết thúc và lựa chọn đổi lịch để bảo vệ thời gian bàn giao."
+      }
+    ],
+    "legalNoteVi": "Lịch mẫu không quy định sức chứa. Xác minh điều kiện đón khách và lập phương án an toàn phù hợp địa điểm.",
+    "coverImageAltVi": "Chủ vườn mở cổng tre đón một gia đình vào vườn.",
+    "titleEn": "Opening a weekend garden while working an office job",
+    "subtitleEn": "Plan from Wednesday evening to Monday morning so guests and crops both have cover.",
+    "excerptEn": "Start with one pre-booked session and a firm closing time.",
+    "executiveSummaryEn": "Start with one pre-booked session and a firm closing time. Accept bookings only with midweek site cover and someone authorised to postpone.",
+    "deepAnalysisEn": "After work on Wednesday, check harvest dates and ask a local contact about paths, water, toilets and current work. If a truck is due on Saturday, protect the agreed collection time. Visitors add traffic, staffing and service demands [1].\n\nOn Friday evening send each group its arrival time, permitted parking, host and contact number. Ask them to await confirmation in poor weather. The on-site lead checks the route before opening. If a required section is flooded or staffing falls through, postpone and contact each group before departure.\n\nA sample Saturday runs from 7 to 11 am. Allocate 45 minutes to checks, 90 to guiding, 30 to handing over produce and 45 to cleanup. That leaves 30 minutes spare. Two people present throughout use eight staff-hours. Add driving and messaging time when deciding whether to repeat [2].\n\nBefore leaving, hand over tool counts, irrigation status, unfinished tasks and customer response deadlines. On Monday compare planned and actual hours. If follow-up spills into office time, reduce group size or reassign a task before adding another session.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Arrange cover",
+        "description": "Name a substitute and decision limits."
+      },
+      {
+        "step": 2,
+        "title": "Trial one session",
+        "description": "Log setup and post-visit work."
+      },
+      {
+        "step": 3,
+        "title": "Schedule again",
+        "description": "Expand only when weekday duties are assigned."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Take walk-ins?",
+        "answer": "Use bookings only in the trial to measure staffing and avoid overload."
+      },
+      {
+        "question": "Extend closing for late arrivals?",
+        "answer": "Share finish times and rescheduling options in advance to protect handover."
+      }
+    ],
+    "legalNoteEn": "This timetable sets no capacity standard. Verify visitor requirements and prepare a site-specific safety plan.",
+    "coverImageAltEn": "Host opening a bamboo gate for a visiting family.",
+    "keyMetrics": [
+      {
+        "value": "4",
+        "labelVi": "Giờ mở ca",
+        "labelEn": "Shift hours",
+        "noteVi": "Từ 7 đến 11 giờ.",
+        "noteEn": "7 to 11 am."
+      },
+      {
+        "value": "8",
+        "labelVi": "Giờ công",
+        "labelEn": "Staff-hours",
+        "noteVi": "Hai người trực cả ca.",
+        "noteEn": "Two people for the shift."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Vườn cuối tuần"
+    ],
+    "references": [
+      {
+        "title": "Agritourism: Entertainment",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/agritourism-entertainment",
+        "publishedDate": "2026-09-21"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn",
+        "labelEn": "Garden Continuity Plans for Heavy Rain, Power Loss and Staff Absence",
+        "path": "/bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi"
+      },
+      {
+        "labelVi": "Một khu vườn, nhiều nguồn thu – chọn hoạt động nào để làm cùng nhau?",
+        "labelEn": "One garden, several income streams – which activities fit together?",
+        "path": "/bds-da-dung/phoi-hop-nhieu-nguon-thu-trong-mot-vuon"
+      }
+    ]
+  },
+  {
     "id": "bds-37",
     "slug": "chon-dien-tich-dat-vuon-500-1000-5000-m2",
     "pillarId": "tai-chinh-quan-tri",
