@@ -116,6 +116,12 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/san-agritech',
+        'changefreq' => 'weekly',
+        'priority'   => '0.9',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/about',
         'changefreq' => 'monthly',
         'priority'   => '0.8',
@@ -261,6 +267,27 @@ if (file_exists($monetizationMetaFile)) {
                 echo "    <priority>0.8</priority>\n";
                 echo "  </url>\n";
             }
+        }
+    }
+}
+
+// Xuất các hồ sơ công ty Agritech & Nông nghiệp công nghệ cao
+$agritechMetaFile = __DIR__ . '/agritech_metadata.json';
+if (file_exists($agritechMetaFile)) {
+    $agritechData = json_decode(file_get_contents($agritechMetaFile), true);
+    if (is_array($agritechData)) {
+        foreach ($agritechData as $routeKey => $meta) {
+            if ($routeKey === 'san-agritech') continue;
+            $loc = $baseUrl . '/' . ltrim($routeKey, '/');
+            $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
+                ? $meta['lastmod']
+                : $today;
+            echo "  <url>\n";
+            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
+            echo "    <lastmod>" . $lastmod . "</lastmod>\n";
+            echo "    <changefreq>monthly</changefreq>\n";
+            echo "    <priority>0.7</priority>\n";
+            echo "  </url>\n";
         }
     }
 }

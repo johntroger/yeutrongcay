@@ -23,10 +23,11 @@ async function importTsModule(relativePath) {
 }
 
 export async function loadEditorialData() {
-  const [estateMod, categoriesMod, monetizationArticlesMod, imageUrlMod] = await Promise.all([
+  const [estateMod, categoriesMod, monetizationArticlesMod, agritechMod, imageUrlMod] = await Promise.all([
     importTsModule('src/data/multiUseEstate/articles.ts'),
     importTsModule('src/data/monetization/categories.ts'),
     importTsModule('src/data/monetization/articles/index.ts'),
+    importTsModule('src/data/agritech/index.ts'),
     importTsModule('src/utils/imageUrl.ts'),
   ]);
 
@@ -34,6 +35,7 @@ export async function loadEditorialData() {
     estateArticles: estateMod.ESTATE_ARTICLES || [],
     monetizationCategories: categoriesMod.MONETIZATION_CATEGORIES || [],
     monetizationArticles: monetizationArticlesMod.ALL_FULL_ARTICLES || [],
+    agritechCompanies: agritechMod.agritechCompanies || [],
     resolveAbsoluteImageUrl: imageUrlMod.resolveAbsoluteImageUrl,
   };
 }

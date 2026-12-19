@@ -41,6 +41,15 @@ if (!empty($route)) {
             }
         }
     }
+    if (!$monetizationItem) {
+        $agritechMetaFile = __DIR__ . '/agritech_metadata.json';
+        if (file_exists($agritechMetaFile)) {
+            $agritechData = json_decode(file_get_contents($agritechMetaFile), true);
+            if (!empty($agritechData[$route])) {
+                $monetizationItem = $agritechData[$route];
+            }
+        }
+    }
 }
 
 $plant = null;

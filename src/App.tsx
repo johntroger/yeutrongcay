@@ -32,6 +32,8 @@ const MyGardenModal = lazy(() => import('./components/MyGardenModal.tsx').then((
 const MonetizationArticlePage = lazy(() => import('./pages/monetization/MonetizationArticlePage.tsx').then((m) => ({ default: m.MonetizationArticlePage })));
 const MultiUseEstatePage = lazy(() => import('./pages/MultiUseEstatePage.tsx').then((m) => ({ default: m.MultiUseEstatePage })));
 const MultiUseEstateArticlePage = lazy(() => import('./pages/MultiUseEstateArticlePage.tsx').then((m) => ({ default: m.MultiUseEstateArticlePage })));
+const AgritechCatalogPage = lazy(() => import('./pages/AgritechCatalogPage.tsx').then((m) => ({ default: m.AgritechCatalogPage })));
+const AgritechDetailPage = lazy(() => import('./pages/AgritechDetailPage.tsx').then((m) => ({ default: m.AgritechDetailPage })));
 
 // Loading fallback chuẩn botanical cho Suspense
 function PageLoadingFallback({ isEn }: { isEn: boolean }) {
@@ -456,6 +458,10 @@ export default function App() {
             <Route path="/kiem-tien-tu-vuon" element={<MonetizationPage />} />
             <Route path="/bds-da-dung" element={<MultiUseEstatePage />} />
             <Route path="/bds-da-dung/:slug" element={<MultiUseEstateArticlePage />} />
+            <Route path="/san-agritech" element={<AgritechCatalogPage />} />
+            <Route path="/san-agritech/:slug" element={<AgritechDetailPage />} />
+            <Route path="/agritech" element={<Navigate to="/san-agritech" replace />} />
+            <Route path="/cong-ty-agritech" element={<Navigate to="/san-agritech" replace />} />
             <Route path="/web3-sandbox" element={<Web3Page />} />
             <Route path="/lien-he" element={<ContactPage />} />
             <Route path="/about" element={<AboutPage />} />

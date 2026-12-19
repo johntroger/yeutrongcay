@@ -7,6 +7,7 @@ export async function generateMetadataFiles() {
     estateArticles,
     monetizationCategories,
     monetizationArticles,
+    agritechCompanies,
     resolveAbsoluteImageUrl,
   } = await loadEditorialData();
 
@@ -67,18 +68,40 @@ export async function generateMetadataFiles() {
     };
   }
 
+  const agritechMetadata = {
+    'san-agritech': {
+      title: `Sàn Agritech Việt Nam (${agritechCompanies.length}+ Công Ty Nông Nghiệp Công Nghệ Cao) | Yêu Trồng Cây`,
+      description:
+        'Tra cứu các công ty Agritech và nông nghiệp công nghệ cao uy tín tại Việt Nam: IoT nông trại thông minh, nhà màng thủy canh, drone nông nghiệp, sinh học, truy xuất nguồn gốc, chuỗi cung ứng B2B và chuỗi lạnh.',
+      image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
+    },
+  };
+
+  for (const company of agritechCompanies) {
+    const routeKey = `san-agritech/${company.slug}`;
+    agritechMetadata[routeKey] = {
+      title: `${company.name} — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây`,
+      description: `${company.name}: ${company.excerpt}`,
+      image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
+      lastmod: company.verifiedAt,
+    };
+  }
+
   const bdsOutPath = path.join(REPO_ROOT, 'api', 'bds_metadata.json');
   const monetizationOutPath = path.join(REPO_ROOT, 'api', 'monetization_metadata.json');
+  const agritechOutPath = path.join(REPO_ROOT, 'api', 'agritech_metadata.json');
 
   await Promise.all([
     fs.writeFile(bdsOutPath, `${JSON.stringify(bdsMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(monetizationOutPath, `${JSON.stringify(monetizationMetadata, null, 2)}\n`, 'utf8'),
+    fs.writeFile(agritechOutPath, `${JSON.stringify(agritechMetadata, null, 2)}\n`, 'utf8'),
   ]);
 
   return {
     bdsCount: Object.keys(bdsMetadata).length,
     monetizationCategoryCount: Object.keys(monetizationMetadata.categories).length,
     monetizationArticleCount: Object.keys(monetizationMetadata.articles).length,
+    agritechCount: Object.keys(agritechMetadata).length,
   };
 }
 
@@ -89,7 +112,7 @@ if (isDirectRun) {
   generateMetadataFiles()
     .then((summary) => {
       console.log(
-        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}`
+        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}, Agritech=${summary.agritechCount}`
       );
     })
     .catch((err) => {

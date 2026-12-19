@@ -267,7 +267,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     isPathActive('/kiem-tien-tu-vuon') ||
     MONETIZATION_CATEGORIES.some((cat) => location.pathname === `/${cat.slug}` || location.pathname.startsWith(`/${cat.slug}/`));
   const navLinkClass = (active: boolean) =>
-    `relative h-11 px-2 xl:px-3 inline-flex items-center gap-1.5 xl:gap-2 text-[13px] font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-2 after:right-2 xl:after:left-3 xl:after:right-3 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
+    `relative h-11 px-1.5 xl:px-3 inline-flex items-center gap-1 xl:gap-2 text-xs xl:text-[13px] font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-1.5 after:right-1.5 xl:after:left-3 xl:after:right-3 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
       active
         ? 'text-white after:bg-herbal-400'
         : 'text-white/85 hover:text-white after:bg-transparent hover:after:bg-white/40'
@@ -907,6 +907,31 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
               </Link>
 
+              {/* Sàn Agritech & Nông Nghiệp CNC */}
+              <Link
+                to="/san-agritech"
+                onClick={() => setIsMenuOpen(false)}
+                className="p-3 rounded-2xl bg-forest-50/60 hover:bg-forest-100/80 dark:bg-charcoal-800/80 dark:hover:bg-charcoal-700 border border-forest-100 dark:border-forest-700/60 flex items-center justify-between transition group"
+              >
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-9 h-9 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                    <Cpu className="w-4 h-4 text-white" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
+                        {t('nav.agritech')}
+                      </span>
+                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">36+</span>
+                    </div>
+                    <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
+                      {isEn ? 'Vietnam Agritech & high-tech farm directory' : 'Danh bạ công ty Agritech & nông nghiệp CNC Việt Nam'}
+                    </p>
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
+              </Link>
+
               {/* Trạm Đổi Cây & Hạt Giống */}
               <Link
                 to="/trao-doi-cay"
@@ -1312,6 +1337,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </div>
               </div>
             </div>
+
+            <Link to="/san-agritech" className={navLinkClass(isPathActive('/san-agritech'))} title={t('nav.agritechFull')}>
+              <Cpu className={navIconClass} />
+              <span>{t('nav.agritech')}</span>
+            </Link>
 
             <Link to="/web3-sandbox" className={navLinkClass(isPathActive('/web3-sandbox'))} title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}>
               <ShieldCheck className={navIconClass} />
