@@ -12806,6 +12806,445 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Sarus crane",
           "Melaleuca forest"
       ]
+  },
+  // === ENDEMIC BATCH 6 (endemic-58..67) ===
+  "endemic-58": {
+      "common_name": "Lovely Vietnamese Dendrobium (Dendrobium amabile)",
+      "aliases": [
+          "Kieu Tim orchid",
+          "Lovely dendrobium"
+      ],
+      "description": "One of Vietnam’s most celebrated native orchids, endemic to central Vietnam and the Central Highlands (originally published by J. de Loureiro in 1790 in Flora Cochinchinensis). Produces cascading pendulous trusses of luminous rose-lilac blossoms with a rich golden-orange throat; CITES Appendix II listed.",
+      "quick_answer": "Dendrobium amabile (Kieu Tim) is an iconic orchid endemic to central Vietnam and the Central Highlands (400–1,400 m elevation), producing cascading rose-lilac clusters with golden-orange throats in April–June. CITES Appendix II protected; grow only legal nursery stock.",
+      "growth_time": "Perennial cane orchid; blooms April–June",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Choose lab-raised or nursery-divided plants",
+              "instruction": "Widely propagated in nurseries; never buy wild-stripped central Vietnam plants."
+          },
+          {
+              "step": 2,
+              "title": "Pot in airy medium bark and charcoal",
+              "instruction": "Provide 50–60% filtered sun and rapid drainage."
+          },
+          {
+              "step": 3,
+              "title": "Give a drier bright winter rest",
+              "instruction": "Reduce watering mildly from December to February to trigger abundant spring flower trusses."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Dendrobium amabile suitable for city balconies?",
+              "answer": "Yes—nursery-acclimated plants thrive on breezy balconies with 3–4 hours of morning light."
+          },
+          {
+              "question": "How does it differ from Dendrobium thyrsiflorum?",
+              "answer": "D. amabile has rose-lilac tinted petals and angled canes, whereas D. thyrsiflorum has pure white petals."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Dendrobium",
+          "Kieu Tim",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-59": {
+      "common_name": "Sander Cymbidium Orchid (Cymbidium sanderae)",
+      "aliases": [
+          "Sander cymbidium",
+          "Da Lat crimson-lip cymbidium"
+      ],
+      "description": "A legendary highland orchid 100% endemic to the Da Lat Plateau (Lam Dong, Vietnam), collected by Wilhelm Micholitz in 1904 and published in 1905. Luminous waxy white petals contrast dramatically with bold deep crimson-magenta bars on the lip—a foundational parent of modern hybrid Cymbidiums.",
+      "quick_answer": "Cymbidium sanderae is strictly endemic to Da Lat highland forests (1,200–1,600 m), celebrated since 1904 for waxy white petals and bold crimson lip bars. CITES Appendix II protected; grow only legal lab-propagated stock.",
+      "growth_time": "Perennial highland orchid; spring blooming (Feb–Apr)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Select legal mericlones or nursery divisions",
+              "instruction": "Never acquire wild-collected plants from Lam Dong."
+          },
+          {
+              "step": 2,
+              "title": "Provide cool highland nights (14–22°C)",
+              "instruction": "Day–night temperature drops trigger reliable spring spikes."
+          },
+          {
+              "step": 3,
+              "title": "Pot in airy medium bark under 50–60% light",
+              "instruction": "Keep roots well-aerated and ease nitrogen before blooming."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does it differ from Cymbidium erythrostylum?",
+              "answer": "C. sanderae blooms in spring with bold crimson lip bars, while C. erythrostylum blooms in autumn with a vivid red column."
+          },
+          {
+              "question": "Who does \"sanderae\" honor?",
+              "answer": "It honors the historic Sander & Sons nursery, which sponsored the 1904 expedition."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Cymbidium",
+          "Da Lat",
+          "CITES II",
+          "Orchidaceae"
+      ]
+  },
+  "endemic-60": {
+      "common_name": "Phan Golden Camellia (Camellia phanii)",
+      "aliases": [
+          "Tam Dao Phan camellia",
+          "Phan yellow camellia"
+      ],
+      "description": "A golden camellia 100% endemic to Tam Dao National Park (northern Vietnam), published in 2007 by Naotoshi Hakoda and Tran Ninh honoring Vietnamese botanist Prof. Phan Ke Loc. Bears glossy oblong-elliptic leaves and luminous waxy golden-yellow blooms in misty northern mountain winters.",
+      "quick_answer": "Camellia phanii is strictly endemic to Tam Dao National Park (400–1,000 m elevation), published in 2007. Cold-hardy in northern winters with bright golden blooms from November to February; grow only legal nursery cuttings.",
+      "growth_time": "Evergreen montane understory shrub",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Select legal buffer-zone nursery cuttings",
+              "instruction": "Never collect wild plants inside Tam Dao National Park."
+          },
+          {
+              "step": 2,
+              "title": "Provide 50–60% shade from summer midday sun",
+              "instruction": "Cold-tolerant in winter yet requires filtered light during hot summers."
+          },
+          {
+              "step": 3,
+              "title": "Use acidic airy loam-humus media (pH 5.0–5.8)",
+              "instruction": "Ensure brisk drainage with steady moderate moisture."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does it differ from Camellia tamdaoensis?",
+              "answer": "Both are Tam Dao endemics separated by leaf dimensions, ovary indumentum, and stamen structure."
+          },
+          {
+              "question": "Can it grow in northern midlands?",
+              "answer": "Yes—legally propagated stock adapts well with 50–60% shade and airy acidic soil."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Tam Dao",
+          "Theaceae"
+      ]
+  },
+  "endemic-61": {
+      "common_name": "Son Thai Golden Camellia (Camellia sonthaiensis)",
+      "aliases": [
+          "Son Thai yellow camellia",
+          "Khanh Hoa golden camellia"
+      ],
+      "description": "A golden camellia 100% endemic to Khanh Hoa Province (Son Thai, Khanh Vinh District along the humid mountain corridor linking Nha Trang and Da Lat), published in 2015 by Luu Hong Truong, Luong Van Dung et al. Thrives beneath humid montane forests with luminous waxy yellow flowers.",
+      "quick_answer": "Camellia sonthaiensis is strictly endemic to Son Thai montane forests (Khanh Hoa, 500–1,000 m), published in 2015. Requires watershed forest protection and legal nursery propagation only.",
+      "growth_time": "Evergreen understory small tree",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Safeguard Khanh Vinh watershed forests",
+              "instruction": "Never collect wild plants along the Son Thai – Khanh Le corridor."
+          },
+          {
+              "step": 2,
+              "title": "Maintain 50–65% shade and humid airflow",
+              "instruction": "Mimic cool humid coastal mountain understories."
+          },
+          {
+              "step": 3,
+              "title": "Grow in acidic airy leaf-mold substrate",
+              "instruction": "Use light loam, leaf mold, and fine bark (pH 5.0–5.8)."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Where was Camellia sonthaiensis discovered?",
+              "answer": "In Son Thai Commune, Khanh Vinh District, Khanh Hoa Province, published in Annales Botanici Fennici in 2015."
+          },
+          {
+              "question": "Are there other endemic golden camellias in Khanh Hoa?",
+              "answer": "Yes—Camellia krempfii from Hon Ba Nature Reserve (endemic-44)."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Khanh Hoa",
+          "Theaceae"
+      ]
+  },
+  "endemic-62": {
+      "common_name": "Pu Hoat Golden Camellia (Camellia puhoatensis)",
+      "aliases": [
+          "Pu Hoat yellow camellia",
+          "Nghe An golden camellia"
+      ],
+      "description": "A golden camellia 100% endemic to Pu Hoat Nature Reserve (Que Phong District, Nghe An Province, within the Western Nghe An UNESCO Biosphere Reserve), published in 2017 by Ly Ngoc Sam, Luong Van Dung et al. A flagship endemic of north-central Vietnam’s montane forests.",
+      "quick_answer": "Camellia puhoatensis is strictly endemic to Pu Hoat Nature Reserve (Nghe An, 400–1,000 m), published in 2017. Protected inside the Western Nghe An UNESCO Biosphere Reserve; grow only legal nursery cuttings.",
+      "growth_time": "Evergreen understory shrub",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Refuse wild-harvested Pu Hoat plants",
+              "instruction": "Source cuttings solely from authorized local conservation nurseries."
+          },
+          {
+              "step": 2,
+              "title": "Shade 50–65% against dry summer winds",
+              "instruction": "Mulch root zones and shelter from hot Foehn winds."
+          },
+          {
+              "step": 3,
+              "title": "Grow in acidic humus-rich well-drained soil",
+              "instruction": "Use aerated loam with leaf mold (pH 5.0–5.8)."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is it inside a UNESCO Biosphere Reserve?",
+              "answer": "Yes—Pu Hoat Nature Reserve is a core zone of the Western Nghe An Biosphere Reserve."
+          },
+          {
+              "question": "What other Nghe An endemic is featured?",
+              "answer": "See Rhapis puhuongensis (endemic-37) from Pu Huong Nature Reserve."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Golden camellia",
+          "Pu Hoat",
+          "Nghe An",
+          "Theaceae"
+      ]
+  },
+  "endemic-63": {
+      "common_name": "Vietnamese Giant Elephant Ear (Alocasia vietnamensis)",
+      "aliases": [
+          "Vietnamese alocasia",
+          "Ruffled leaf alocasia"
+      ],
+      "description": "A dramatic ornamental aroid 100% endemic to central Vietnam rainforests, published in 2013 by Vietnamese aroid specialist Nguyen Van Du and R. de Kok. Prized globally among aroid collectors for large glossy dark-green sagittate leaves with deeply ruffled wavy margins and bold pale veins.",
+      "quick_answer": "Alocasia vietnamensis is an ornamental elephant-ear aroid strictly endemic to central Vietnam rainforests (100–700 m), published in 2013. Famous for glossy ruffled arrow-shaped leaves; easily grown from legal corms (sap contains irritating calcium oxalate—do not ingest).",
+      "growth_time": "Perennial corm-forming aroid; matures in 6–12 months",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source legal nursery corms or divisions",
+              "instruction": "Never dig wild tubers from central Vietnam forests."
+          },
+          {
+              "step": 2,
+              "title": "Use chunky airy aroid mix",
+              "instruction": "Blend 40% pine bark, 25% perlite/pumice, 25% coco chunks, and 10% worm castings (pH 5.8–6.5)."
+          },
+          {
+              "step": 3,
+              "title": "Grow in 50–60% bright shade & handle sap safely",
+              "instruction": "Wear gloves when pruning—sap contains calcium oxalate crystals irritating to skin and pets."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Alocasia vietnamensis toxic if ingested?",
+              "answer": "Yes—like all Alocasia species, calcium oxalate crystals irritate skin and mouths; keep away from children and pets."
+          },
+          {
+              "question": "How do I propagate it at home?",
+              "answer": "Sprout harvested underground corms in damp sphagnum moss inside a bright clear container (3–5 weeks)."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Alocasia",
+          "Aroids",
+          "Central Vietnam",
+          "Araceae"
+      ]
+  },
+  "endemic-64": {
+      "common_name": "Ta Dung Begonia (Begonia tadungensis)",
+      "aliases": [
+          "Dak Nong begonia",
+          "Ta Dung forest begonia"
+      ],
+      "description": "A shade-loving forest begonia 100% endemic to Ta Dung National Park (Dak Nong Province, Central Highlands of Vietnam), described by Vietnamese botanist Do Van Truong. Clings to mossy streamside rocks beneath highland cloud forests with glossy dark-green red-backed leaves and delicate pale pink-to-white blossoms.",
+      "quick_answer": "Begonia tadungensis is strictly endemic to mossy streamside rocks in Ta Dung National Park (Dak Nong, 900–1,500 m elevation). Strictly protected inside Ta Dung National Park.",
+      "growth_time": "Perennial cloud-forest understory herb",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect Ta Dung streamside microhabitats",
+              "instruction": "Never collect wild plants or leaves inside Ta Dung National Park."
+          },
+          {
+              "step": 2,
+              "title": "Research ex-situ conservation in cool terrariums",
+              "instruction": "Permitted institutions maintain stock at 18–25°C, 75–85% RH in airy sphagnum-perlite media."
+          },
+          {
+              "step": 3,
+              "title": "Avoid direct sun and waterlogged roots",
+              "instruction": "Provide dim filtered light and light even moisture."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Where is Ta Dung National Park?",
+              "answer": "Located in Dak Nong Province in the southern Central Highlands, featuring misty montane forests up to nearly 2,000 m."
+          },
+          {
+              "question": "How does it differ from Begonia melanobullata?",
+              "answer": "B. tadungensis has smooth glossy leaves on acidic highland streamside rocks, whereas B. melanobullata has black-spiked leaves on northern karst limestone."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Begonia",
+          "Ta Dung",
+          "Dak Nong",
+          "Begoniaceae"
+      ]
+  },
+  "endemic-65": {
+      "common_name": "Hanh Wax Plant (Hoya hanhiae)",
+      "aliases": [
+          "Hanh hoya",
+          "Central Vietnam wax plant"
+      ],
+      "description": "A stunning epiphytic wax plant 100% endemic to central Vietnam humid forests, published in 2012 by Pham Van The and Leonid Averyanov. Produces hemispherical umbels of velvety star-shaped pale-pink to creamy-white blossoms surrounding a jewel-like ruby-red corona; easily propagated from legal cuttings.",
+      "quick_answer": "Hoya hanhiae is an epiphytic wax vine strictly endemic to central Vietnam (200–900 m), published in 2012. Famous for fragrant velvety pink-white umbels with a ruby-red corona; thrives in hanging balcony pots from legal cuttings.",
+      "growth_time": "Perennial succulent vine; blooms spring–autumn",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Acquire legal nursery stem cuttings",
+              "instruction": "Widely propagated by Hoya growers; never collect wild forest vines."
+          },
+          {
+              "step": 2,
+              "title": "Pot in ultra-chunky hanging basket media",
+              "instruction": "Mix fine bark, coco husk chips, and perlite (4:4:2, pH 6.0–6.8) for fast drainage."
+          },
+          {
+              "step": 3,
+              "title": "Give 3–4h morning sun & never cut old peduncles",
+              "instruction": "Leave bare flower spurs intact after blooming—future umbels rebloom from the exact same peduncle."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does it differ from Hoya lockii?",
+              "answer": "Hoya lockii has reflexed pure-white flowers on shrubby stems, while Hoya hanhiae is a trailing vine with velvety pink-white blooms and a ruby-red center."
+          },
+          {
+              "question": "Why keep bare flower peduncles?",
+              "answer": "Hoyas repeatedly rebloom from the same peduncles over multiple seasons."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Hoya",
+          "Wax plant",
+          "Balcony",
+          "Apocynaceae"
+      ]
+  },
+  "endemic-66": {
+      "common_name": "Xuan Son Cast-Iron Plant (Aspidistra xuansonensis)",
+      "aliases": [
+          "Xuan Son aspidistra",
+          "Phu Tho cast-iron plant"
+      ],
+      "description": "A shade-tolerant cast-iron plant 100% endemic to Xuan Son National Park (Phu Tho Province, northern Vietnam), described by botanist Nikolay Vislobokov in 2016. Forms lush dark-green lanceolate foliage in deep limestone forest shade and produces intriguing purple-maroon star-lobed ground-level blossoms.",
+      "quick_answer": "Aspidistra xuansonensis is a shade-loving rhizomatous plant strictly endemic to Xuan Son National Park (Phu Tho, 300–700 m), published in 2016. Noted for purple-maroon star-shaped flowers emerging right at the mossy soil surface.",
+      "growth_time": "Long-lived deep-shade perennial",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect wild stands in Xuan Son National Park",
+              "instruction": "Never dig wild rhizomes inside Xuan Son protected limestone forests."
+          },
+          {
+              "step": 2,
+              "title": "Grow legal divisions in deep indoor shade",
+              "instruction": "Thrives in low light with airy humus-rich soil (pH 6.2–7.2) and moderate watering."
+          },
+          {
+              "step": 3,
+              "title": "Keep rhizome crown unburied for ground-level blooms",
+              "instruction": "Avoid heavy gravel mulch so purple-maroon flowers can emerge cleanly at soil level."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does Vietnam have so many localized endemic Aspidistra species?",
+              "answer": "Ground-level flowers and short-range seed dispersal isolate populations on separate limestone massifs, driving high local endemism."
+          },
+          {
+              "question": "What other Phu Tho endemic is featured?",
+              "answer": "See Cycas fugax (endemic-38), the Critically Endangered Phu Tho subterranean cycad."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Aspidistra",
+          "Xuan Son",
+          "Phu Tho",
+          "Asparagaceae"
+      ]
+  },
+  "endemic-67": {
+      "common_name": "Bidoup Mountain Fan Palm (Licuala bidoupensis)",
+      "aliases": [
+          "Bidoup licuala",
+          "Highland fan palm"
+      ],
+      "description": "A compact montane understory fan palm 100% endemic to Bidoup–Nui Ba National Park (Lam Dong, Central Highlands of Vietnam), published in 2008 by Andrew Henderson, Ninh Khac Ban, and Nguyen Quoc Dung. Bears circular deeply pleated glossy dark-green palmate leaves adapted to cool misty highland cloud forests.",
+      "quick_answer": "Licuala bidoupensis is a cool-adapted understory fan palm strictly endemic to Bidoup–Nui Ba National Park (Lam Dong, 1,400–1,800 m), published in 2008. Strictly protected inside the Langbiang UNESCO Biosphere Reserve.",
+      "growth_time": "Slow-growing montane fan palm (1–2 m)",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect Bidoup cloud-forest understories",
+              "instruction": "Never dig wild palms or cut fronds inside Bidoup–Nui Ba National Park."
+          },
+          {
+              "step": 2,
+              "title": "Distinguish from Licuala robinsoniana",
+              "instruction": "L. bidoupensis inhabits cool 1,400–1,800 m highland cloud forests, whereas L. robinsoniana grows at 100–800 m in Khanh Hoa."
+          },
+          {
+              "step": 3,
+              "title": "Highland botanical garden cultivation only",
+              "instruction": "Legal seed-grown stock requires cool humid 60–70% shade and acidic humus soil (pH 4.8–5.8)."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Who discovered Licuala bidoupensis?",
+              "answer": "Andrew Henderson (NYBG), Ninh Khac Ban, and Nguyen Quoc Dung (IEBR) published it in 2008."
+          },
+          {
+              "question": "What other Bidoup endemics are featured?",
+              "answer": "Explore Pinus krempfii (endemic-01), Coelogyne mooreana (endemic-14), and Magnolia bidoupensis (endemic-54)."
+          }
+      ],
+      "tags": [
+          "VN endemic",
+          "Licuala",
+          "Bidoup",
+          "Lam Dong",
+          "Arecaceae"
+      ]
   }
 };
 
