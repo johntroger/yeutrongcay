@@ -16,6 +16,7 @@ import { ECOSYSTEM_DETAIL_PATHS } from './config/ecosystemRegistry.ts';
 const CategoryPage = lazy(() => import('./pages/CategoryPage.tsx').then((m) => ({ default: m.CategoryPage })));
 const SwapPage = lazy(() => import('./pages/SwapPage.tsx').then((m) => ({ default: m.SwapPage })));
 const ClinicPage = lazy(() => import('./pages/ClinicPage.tsx').then((m) => ({ default: m.ClinicPage })));
+const DiseaseDetailPage = lazy(() => import('./pages/DiseaseDetailPage.tsx').then((m) => ({ default: m.DiseaseDetailPage })));
 const MonetizationPage = lazy(() => import('./pages/MonetizationPage.tsx').then((m) => ({ default: m.MonetizationPage })));
 const Web3Page = lazy(() => import('./pages/Web3Page.tsx').then((m) => ({ default: m.Web3Page })));
 const ContactPage = lazy(() => import('./pages/ContactPage.tsx').then((m) => ({ default: m.ContactPage })));
@@ -457,6 +458,8 @@ export default function App() {
             <Route path="/khu-vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
             <Route path="/trao-doi-cay" element={<SwapPage currentUser={currentUser} />} />
             <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} />} />
+            <Route path="/bac-si-cay-trong/:slug" element={<DiseaseDetailPage />} />
+            <Route path="/benh-cay/:slug" element={<DiseaseDetailPage />} />
             <Route path="/kiem-tien-tu-vuon" element={<MonetizationPage />} />
             <Route path="/bds-da-dung" element={<MultiUseEstatePage />} />
             <Route path="/bds-da-dung/:slug" element={<MultiUseEstateArticlePage />} />

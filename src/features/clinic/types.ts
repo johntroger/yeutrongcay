@@ -90,6 +90,12 @@ export interface ClinicHistoryRecord {
 
 export interface PlantDiseaseEntry {
   id: string;
+  slug: string;
+  imageUrl: string;
+  imageAltVi: string;
+  imageAltEn: string;
+  imageCredit: string;
+  imageLicense: string;
   nameVi: string;
   nameEn: string;
   scientificName: string;
@@ -131,6 +137,12 @@ export interface OrganicRecipeIngredient {
 
 export interface OrganicRecipe {
   id: string;
+  slug: string;
+  imageUrl: string;
+  imageAltVi: string;
+  imageAltEn: string;
+  imageCredit: string;
+  imageLicense: string;
   nameVi: string;
   nameEn: string;
   categoryLabelVi: string;

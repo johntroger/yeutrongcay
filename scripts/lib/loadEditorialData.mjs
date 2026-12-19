@@ -38,6 +38,7 @@ export async function loadEditorialData() {
     categoriesMod,
     monetizationArticlesMod,
     agritechMod,
+    clinicDiseasesMod,
     imageUrlMod,
     agritechNewsCatalog,
   ] = await Promise.all([
@@ -45,6 +46,7 @@ export async function loadEditorialData() {
     importTsModule('src/data/monetization/categories.ts'),
     importTsModule('src/data/monetization/articles/index.ts'),
     importTsModule('src/data/agritech/index.ts'),
+    importTsModule('src/data/plantDiseases.ts'),
     importTsModule('src/utils/imageUrl.ts'),
     readJsonSafe('src/data/agritechNewsCatalog.json', { items: [] }),
   ]);
@@ -54,6 +56,7 @@ export async function loadEditorialData() {
     monetizationCategories: categoriesMod.MONETIZATION_CATEGORIES || [],
     monetizationArticles: monetizationArticlesMod.ALL_FULL_ARTICLES || [],
     agritechCompanies: agritechMod.agritechCompanies || [],
+    clinicDiseases: clinicDiseasesMod.PLANT_DISEASES || [],
     agritechNewsItems: Array.isArray(agritechNewsCatalog?.items) ? agritechNewsCatalog.items : [],
     resolveAbsoluteImageUrl: imageUrlMod.resolveAbsoluteImageUrl,
   };

@@ -8,6 +8,7 @@ export async function generateMetadataFiles() {
     monetizationCategories,
     monetizationArticles,
     agritechCompanies,
+    clinicDiseases,
     agritechNewsItems,
     resolveAbsoluteImageUrl,
   } = await loadEditorialData();
@@ -133,16 +134,31 @@ export async function generateMetadataFiles() {
     };
   }
 
+  const clinicDiseasesMetadata = {};
+  for (const disease of clinicDiseases) {
+    if (!disease?.slug) continue;
+    const routeKey = `bac-si-cay-trong/${disease.slug}`;
+    clinicDiseasesMetadata[routeKey] = {
+      title: `${disease.nameVi} (${disease.scientificName}) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây`,
+      description: `${disease.visualSignsVi?.[0] || ''} ${disease.causeVi || ''}`.trim(),
+      image: resolveAbsoluteImageUrl(disease.imageUrl, '/banner-bg-hero.jpg'),
+      imageCredit: disease.imageCredit || '',
+      imageLicense: disease.imageLicense || '',
+    };
+  }
+
   const bdsOutPath = path.join(REPO_ROOT, 'api', 'bds_metadata.json');
   const monetizationOutPath = path.join(REPO_ROOT, 'api', 'monetization_metadata.json');
   const agritechOutPath = path.join(REPO_ROOT, 'api', 'agritech_metadata.json');
   const agritechNewsOutPath = path.join(REPO_ROOT, 'api', 'agritech_news_metadata.json');
+  const clinicDiseasesOutPath = path.join(REPO_ROOT, 'api', 'clinic_diseases_metadata.json');
 
   await Promise.all([
     fs.writeFile(bdsOutPath, `${JSON.stringify(bdsMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(monetizationOutPath, `${JSON.stringify(monetizationMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(agritechOutPath, `${JSON.stringify(agritechMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(agritechNewsOutPath, `${JSON.stringify(agritechNewsMetadata, null, 2)}\n`, 'utf8'),
+    fs.writeFile(clinicDiseasesOutPath, `${JSON.stringify(clinicDiseasesMetadata, null, 2)}\n`, 'utf8'),
   ]);
 
   return {
@@ -151,6 +167,7 @@ export async function generateMetadataFiles() {
     monetizationArticleCount: Object.keys(monetizationMetadata.articles).length,
     agritechCount: Object.keys(agritechMetadata).length,
     agritechNewsCount: Object.keys(agritechNewsMetadata).length,
+    clinicDiseasesCount: Object.keys(clinicDiseasesMetadata).length,
   };
 }
 
@@ -161,7 +178,7 @@ if (isDirectRun) {
   generateMetadataFiles()
     .then((summary) => {
       console.log(
-        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}, Agritech=${summary.agritechCount}, AgritechNews=${summary.agritechNewsCount}`
+        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}, Agritech=${summary.agritechCount}, AgritechNews=${summary.agritechNewsCount}, ClinicDiseases=${summary.clinicDiseasesCount}`
       );
     })
     .catch((err) => {

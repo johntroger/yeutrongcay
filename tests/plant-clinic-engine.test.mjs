@@ -1,5 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { PLANT_DISEASES } from '../src/data/plantDiseases.ts';
 import { ORGANIC_RECIPES } from '../src/data/organicRecipes.ts';
 import {
@@ -183,4 +185,32 @@ test('Offline Follow-Up Q&A & Encyclopedia Matching', () => {
 
   const matchedPlants = findRelatedEncyclopediaPlants('Ổi Lê', SEED_PLANTS, 3);
   assert.ok(matchedPlants.length > 0, 'Should match Guava in SEED_PLANTS');
+});
+
+test('Clinic Image & Dedicated URL Integrity: All 32 diseases + 6 recipes have unique slugs, existing WebP covers, and credit/license', () => {
+  const seenSlugs = new Set();
+  const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+  for (const d of PLANT_DISEASES) {
+    assert.ok(slugPattern.test(d.slug), `Invalid disease slug: ${d.slug}`);
+    assert.ok(!seenSlugs.has(d.slug), `Duplicate disease slug: ${d.slug}`);
+    seenSlugs.add(d.slug);
+
+    assert.ok(d.imageUrl.startsWith('/images/clinic/diseases/') && d.imageUrl.endsWith('.webp'), `Invalid disease imageUrl: ${d.imageUrl}`);
+    const absPath = path.resolve('public', d.imageUrl.replace(/^\/+/, ''));
+    assert.ok(fs.existsSync(absPath), `Missing disease image file: ${absPath}`);
+    assert.ok(fs.statSync(absPath).size >= 5000, `Disease image too small: ${absPath}`);
+    assert.ok(d.imageAltVi.length > 5 && d.imageAltEn.length > 5, `Missing image alt on ${d.id}`);
+    assert.ok(d.imageCredit.length > 3 && d.imageLicense.length > 2, `Missing credit/license on ${d.id}`);
+  }
+
+  for (const r of ORGANIC_RECIPES) {
+    assert.ok(slugPattern.test(r.slug), `Invalid recipe slug: ${r.slug}`);
+    assert.ok(r.imageUrl.startsWith('/images/clinic/recipes/') && r.imageUrl.endsWith('.webp'), `Invalid recipe imageUrl: ${r.imageUrl}`);
+    const absPath = path.resolve('public', r.imageUrl.replace(/^\/+/, ''));
+    assert.ok(fs.existsSync(absPath), `Missing recipe image file: ${absPath}`);
+    assert.ok(fs.statSync(absPath).size >= 5000, `Recipe image too small: ${absPath}`);
+    assert.ok(r.imageAltVi.length > 5 && r.imageAltEn.length > 5, `Missing recipe image alt on ${r.id}`);
+    assert.ok(r.imageCredit.length > 3 && r.imageLicense.length > 2, `Missing credit/license on ${r.id}`);
+  }
 });

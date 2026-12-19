@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   AlertTriangle,
   ArrowRight,
@@ -705,6 +706,21 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
             {dosageResult && (
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
                 <div className="lg:col-span-6 space-y-3">
+                  {/* Recipe Cover Visual + Attribution */}
+                  <div className="rounded-2xl overflow-hidden border border-forest-100 dark:border-slate-700 bg-cream-100 dark:bg-charcoal-800">
+                    <img
+                      src={dosageResult.recipe.imageUrl}
+                      alt={isEn ? dosageResult.recipe.imageAltEn : dosageResult.recipe.imageAltVi}
+                      className="w-full h-44 sm:h-52 object-cover"
+                    />
+                    <div className="px-3 py-1.5 bg-white dark:bg-charcoal-900 border-t border-forest-100 dark:border-slate-700 flex items-center justify-between gap-2 text-[10px] text-slate-500 dark:text-slate-400">
+                      <span className="truncate">{dosageResult.recipe.imageCredit}</span>
+                      <span className="px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-semibold shrink-0">
+                        {dosageResult.recipe.imageLicense}
+                      </span>
+                    </div>
+                  </div>
+
                   <div className="p-3.5 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2.5">
                     <div className="flex items-center justify-between gap-2 flex-wrap">
                       <label className="text-xs font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5">
@@ -1060,20 +1076,29 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 const firstRecipe = ORGANIC_RECIPES.find(
                   (r) => r.id === disease.recommendedRecipeIds[0]
                 );
+                const isAiImage = disease.imageLicense.toLowerCase().includes('ai-generated');
                 return (
                   <article
                     key={disease.id}
                     className="group bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 hover:border-herbal-500 dark:hover:border-emerald-600 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between"
                   >
                     <div>
-                      {/* E-Commerce Visual Card Header */}
-                      <div
-                        onClick={() => setActiveDisease(disease)}
-                        className={`cursor-pointer p-4 bg-gradient-to-br ${meta.headerBg} border-b border-forest-100/80 dark:border-slate-800 space-y-2.5`}
+                      {/* E-Commerce Photo Cover Header */}
+                      <Link
+                        to={`/bac-si-cay-trong/${disease.slug}`}
+                        className="block relative aspect-[3/2] bg-charcoal-900 overflow-hidden"
                       >
-                        <div className="flex items-center justify-between gap-2">
+                        <img
+                          src={disease.imageUrl}
+                          alt={isEn ? disease.imageAltEn : disease.imageAltVi}
+                          loading="lazy"
+                          className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950/75 via-transparent to-charcoal-950/20" />
+
+                        <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
                           <span
-                            className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${meta.badge}`}
+                            className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold border shadow-sm ${meta.badge}`}
                           >
                             {meta.icon}
                             <span>{meta.short}</span>
@@ -1083,19 +1108,19 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                             {disease.contagious && (
                               <span
                                 title={isEn ? 'Contagious — quarantine pot' : 'Có lây lan — cần cách ly'}
-                                className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-600 text-white flex items-center gap-0.5"
+                                className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-600 text-white flex items-center gap-0.5 shadow-sm"
                               >
                                 <Flame className="w-2.5 h-2.5" />
                                 <span>{isEn ? 'Isolate' : 'Cách ly'}</span>
                               </span>
                             )}
                             <span
-                              className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                              className={`px-2 py-0.5 rounded-full text-[10px] font-bold shadow-sm ${
                                 disease.severity === 'high'
-                                  ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300'
+                                  ? 'bg-rose-100 text-rose-800'
                                   : disease.severity === 'medium'
-                                  ? 'bg-amber-100 text-amber-900 dark:bg-amber-950/70 dark:text-amber-300'
-                                  : 'bg-sky-100 text-sky-800 dark:bg-sky-950/70 dark:text-sky-300'
+                                  ? 'bg-amber-100 text-amber-900'
+                                  : 'bg-sky-100 text-sky-800'
                               }`}
                             >
                               {disease.severity === 'high'
@@ -1113,21 +1138,33 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                           </div>
                         </div>
 
-                        <div>
+                        <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2">
+                          <span className="px-2 py-0.5 rounded-md bg-charcoal-950/70 text-[10px] text-white/90 font-medium backdrop-blur-sm">
+                            {isAiImage
+                              ? isEn
+                                ? 'AI Illustration'
+                                : 'Minh họa AI'
+                              : isEn
+                              ? 'Real Photo'
+                              : 'Ảnh thực tế'}
+                          </span>
+                          <span className="text-[10px] text-emerald-200 font-semibold">
+                            {disease.organicProtocolVi.length} {isEn ? 'H15 steps' : 'bước H15'}
+                          </span>
+                        </div>
+                      </Link>
+
+                      {/* Card Body */}
+                      <div className="p-4 space-y-2.5">
+                        <Link to={`/bac-si-cay-trong/${disease.slug}`} className="block">
                           <h3 className="font-serif font-bold text-base text-forest-950 dark:text-cream-50 group-hover:text-herbal-700 dark:group-hover:text-emerald-400 transition leading-snug">
                             {isEn ? disease.nameEn : disease.nameVi}
                           </h3>
                           <p className="text-[11px] italic text-slate-500 dark:text-slate-400 truncate mt-0.5">
                             {disease.scientificName}
                           </p>
-                        </div>
-                      </div>
+                        </Link>
 
-                      {/* Card Body */}
-                      <div
-                        onClick={() => setActiveDisease(disease)}
-                        className="cursor-pointer p-4 space-y-3"
-                      >
                         <p className="text-xs text-slate-700 dark:text-slate-300 line-clamp-2 leading-relaxed">
                           {isEn ? disease.visualSignsEn[0] : disease.visualSignsVi[0]}
                         </p>
@@ -1147,17 +1184,6 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                               +{disease.commonHosts.length - 3}
                             </span>
                           )}
-                        </div>
-
-                        {/* Protocol Metadata Strip */}
-                        <div className="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 pt-1">
-                          <span className="flex items-center gap-1 font-medium text-emerald-700 dark:text-emerald-400">
-                            <ShieldCheck className="w-3.5 h-3.5" />
-                            {disease.organicProtocolVi.length} {isEn ? 'H15 steps' : 'bước H15'}
-                          </span>
-                          <span>
-                            {disease.recoveryTimeline.length} {isEn ? 'milestones' : 'mốc phục hồi'}
-                          </span>
                         </div>
                       </div>
                     </div>
@@ -1183,14 +1209,13 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                       )}
 
                       <div className="flex items-center gap-1.5">
-                        <button
-                          type="button"
-                          onClick={() => setActiveDisease(disease)}
+                        <Link
+                          to={`/bac-si-cay-trong/${disease.slug}`}
                           className="flex-1 py-2 px-3 rounded-xl bg-forest-900 dark:bg-emerald-600 hover:opacity-95 text-white text-xs font-semibold flex items-center justify-center gap-1 transition"
                         >
-                          <span>{isEn ? 'View Protocol' : 'Xem phác đồ'}</span>
+                          <span>{isEn ? 'View Guide' : 'Xem chi tiết'}</span>
                           <ArrowRight className="w-3.5 h-3.5" />
-                        </button>
+                        </Link>
                         <button
                           type="button"
                           onClick={() => onUseDiseaseInStudio(disease)}
@@ -1216,57 +1241,69 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 return (
                   <article
                     key={disease.id}
-                    className="bg-white dark:bg-charcoal-900 rounded-2xl p-4 border border-forest-100 dark:border-slate-800 hover:border-herbal-500 shadow-sm transition flex flex-col md:flex-row md:items-center justify-between gap-4"
+                    className="bg-white dark:bg-charcoal-900 rounded-2xl p-3.5 border border-forest-100 dark:border-slate-800 hover:border-herbal-500 shadow-sm transition flex flex-col md:flex-row md:items-center justify-between gap-4"
                   >
-                    <div
-                      onClick={() => setActiveDisease(disease)}
-                      className="cursor-pointer flex-1 min-w-0 space-y-1.5"
-                    >
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <span
-                          className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold border ${meta.badge}`}
-                        >
-                          {meta.icon}
-                          <span>{meta.short}</span>
-                        </span>
-                        <span
-                          className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                            disease.severity === 'high'
-                              ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300'
-                              : disease.severity === 'medium'
-                              ? 'bg-amber-100 text-amber-900 dark:bg-amber-950/70 dark:text-amber-300'
-                              : 'bg-sky-100 text-sky-800 dark:bg-sky-950/70 dark:text-sky-300'
-                          }`}
-                        >
-                          {disease.severity === 'high'
-                            ? isEn
-                              ? 'High Risk'
-                              : 'Nguy cơ cao'
-                            : disease.severity === 'medium'
-                            ? isEn
-                              ? 'Moderate'
-                              : 'Trung bình'
-                            : isEn
-                            ? 'Mild'
-                            : 'Mức nhẹ'}
-                        </span>
-                        {disease.contagious && (
-                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-600 text-white">
-                            {isEn ? 'Quarantine' : 'Cần cách ly'}
+                    <div className="flex items-start gap-3.5 flex-1 min-w-0">
+                      <Link
+                        to={`/bac-si-cay-trong/${disease.slug}`}
+                        className="w-24 sm:w-32 aspect-[3/2] rounded-xl overflow-hidden shrink-0 bg-charcoal-900"
+                      >
+                        <img
+                          src={disease.imageUrl}
+                          alt={isEn ? disease.imageAltEn : disease.imageAltVi}
+                          loading="lazy"
+                          className="w-full h-full object-cover hover:scale-105 transition duration-300"
+                        />
+                      </Link>
+                      <div className="flex-1 min-w-0 space-y-1.5">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span
+                            className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold border ${meta.badge}`}
+                          >
+                            {meta.icon}
+                            <span>{meta.short}</span>
                           </span>
-                        )}
+                          <span
+                            className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                              disease.severity === 'high'
+                                ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300'
+                                : disease.severity === 'medium'
+                                ? 'bg-amber-100 text-amber-900 dark:bg-amber-950/70 dark:text-amber-300'
+                                : 'bg-sky-100 text-sky-800 dark:bg-sky-950/70 dark:text-sky-300'
+                            }`}
+                          >
+                            {disease.severity === 'high'
+                              ? isEn
+                                ? 'High Risk'
+                                : 'Nguy cơ cao'
+                              : disease.severity === 'medium'
+                              ? isEn
+                                ? 'Moderate'
+                                : 'Trung bình'
+                              : isEn
+                              ? 'Mild'
+                              : 'Mức nhẹ'}
+                          </span>
+                          {disease.contagious && (
+                            <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-600 text-white">
+                              {isEn ? 'Quarantine' : 'Cần cách ly'}
+                            </span>
+                          )}
+                        </div>
+
+                        <Link to={`/bac-si-cay-trong/${disease.slug}`} className="block">
+                          <h3 className="font-serif font-bold text-base text-forest-950 dark:text-cream-50 hover:text-herbal-700 dark:hover:text-emerald-400">
+                            {isEn ? disease.nameEn : disease.nameVi}{' '}
+                            <span className="font-sans font-normal italic text-xs text-slate-500 dark:text-slate-400">
+                              ({disease.scientificName})
+                            </span>
+                          </h3>
+                        </Link>
+
+                        <p className="text-xs text-slate-700 dark:text-slate-300 line-clamp-2">
+                          {isEn ? disease.visualSignsEn[0] : disease.visualSignsVi[0]}
+                        </p>
                       </div>
-
-                      <h3 className="font-serif font-bold text-base text-forest-950 dark:text-cream-50">
-                        {isEn ? disease.nameEn : disease.nameVi}{' '}
-                        <span className="font-sans font-normal italic text-xs text-slate-500 dark:text-slate-400">
-                          ({disease.scientificName})
-                        </span>
-                      </h3>
-
-                      <p className="text-xs text-slate-700 dark:text-slate-300 line-clamp-2">
-                        {isEn ? disease.visualSignsEn[0] : disease.visualSignsVi[0]}
-                      </p>
                     </div>
 
                     <div className="flex flex-wrap md:flex-col items-center md:items-end gap-2 shrink-0">
@@ -1280,14 +1317,13 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                           <span>{isEn ? 'Calculate Mix' : 'Tính liều pha'}</span>
                         </button>
                       )}
-                      <button
-                        type="button"
-                        onClick={() => setActiveDisease(disease)}
+                      <Link
+                        to={`/bac-si-cay-trong/${disease.slug}`}
                         className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold flex items-center gap-1"
                       >
-                        <span>{isEn ? 'View Protocol' : 'Xem phác đồ'}</span>
+                        <span>{isEn ? 'View Guide' : 'Xem chi tiết'}</span>
                         <ArrowRight className="w-3.5 h-3.5" />
-                      </button>
+                      </Link>
                     </div>
                   </article>
                 );

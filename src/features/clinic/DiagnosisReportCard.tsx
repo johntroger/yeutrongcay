@@ -35,6 +35,7 @@ import type {
   ExtendedDiagnosisResult,
 } from './types.ts';
 import { ORGANIC_RECIPES } from '../../data/organicRecipes.ts';
+import { PLANT_DISEASES } from '../../data/plantDiseases.ts';
 import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
 
 export interface QuickDemoPreset {
@@ -282,6 +283,9 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
   const linkedRecipes = ORGANIC_RECIPES.filter((r) =>
     (diagnosis.recommended_recipe_ids || []).includes(r.id)
   );
+  const matchedDiseaseProfile = diagnosis.disease_id
+    ? PLANT_DISEASES.find((d) => d.id === diagnosis.disease_id)
+    : undefined;
 
   return (
     <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-4 sm:p-6 border border-emerald-200 dark:border-emerald-800/80 shadow-sm space-y-4 text-xs">
@@ -381,6 +385,28 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
 
       {/* Root Cause & Visual Signs */}
       <div className="space-y-2">
+        {matchedDiseaseProfile && (
+          <Link
+            to={`/bac-si-cay-trong/${matchedDiseaseProfile.slug}`}
+            className="flex items-center gap-3 p-2.5 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 hover:border-herbal-500 transition group"
+          >
+            <img
+              src={matchedDiseaseProfile.imageUrl}
+              alt={isEn ? matchedDiseaseProfile.imageAltEn : matchedDiseaseProfile.imageAltVi}
+              className="w-16 h-12 rounded-xl object-cover shrink-0"
+            />
+            <div className="min-w-0 flex-1">
+              <p className="text-[11px] font-bold text-forest-950 dark:text-cream-50 group-hover:text-herbal-700 dark:group-hover:text-emerald-400 truncate">
+                {isEn ? 'Compare visual reference & full guide' : 'Xem ảnh đối chiếu & hồ sơ bệnh chi tiết'}
+              </p>
+              <p className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
+                /bac-si-cay-trong/{matchedDiseaseProfile.slug}
+              </p>
+            </div>
+            <ArrowRight className="w-4 h-4 text-herbal-600 dark:text-emerald-400 shrink-0" />
+          </Link>
+        )}
+
         <p className="text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
           <strong className="text-forest-950 dark:text-cream-50">
             {isEn ? 'Root Cause: ' : 'Nguyên nhân gốc rễ: '}

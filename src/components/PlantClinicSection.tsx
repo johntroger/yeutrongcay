@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { AlertTriangle } from 'lucide-react';
 import type { ClinicQuestion, GardenPlant, UserProfile } from '../types/index.ts';
 import type {
@@ -73,10 +74,18 @@ interface PlantClinicSectionProps {
 
 export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({ currentUser }) => {
   const { isEn } = useLanguage();
+  const [searchParams] = useSearchParams();
   const sectionRef = useRef<HTMLElement>(null);
 
   // Navigation & Core State
-  const [activeTab, setActiveTab] = useState<ClinicTabId>('studio');
+  const initialTabParam = searchParams.get('tab');
+  const [activeTab, setActiveTab] = useState<ClinicTabId>(
+    initialTabParam === 'encyclopedia' ||
+      initialTabParam === 'history' ||
+      initialTabParam === 'community'
+      ? initialTabParam
+      : 'studio'
+  );
   const [selectedRecipeId, setSelectedRecipeId] = useState<string>(ORGANIC_RECIPES[0].id);
   const [calculatorOpenTrigger, setCalculatorOpenTrigger] = useState<number>(0);
 

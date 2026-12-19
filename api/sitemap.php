@@ -350,4 +350,21 @@ if (file_exists($agritechNewsMetaFile)) {
     }
 }
 
+// Xuất các hồ sơ bệnh cây chi tiết (/bac-si-cay-trong/:slug)
+$clinicMetaFile = __DIR__ . '/clinic_diseases_metadata.json';
+if (file_exists($clinicMetaFile)) {
+    $clinicData = json_decode(file_get_contents($clinicMetaFile), true);
+    if (is_array($clinicData)) {
+        foreach ($clinicData as $routeKey => $meta) {
+            $loc = $baseUrl . '/' . ltrim($routeKey, '/');
+            echo "  <url>\n";
+            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
+            echo "    <lastmod>" . $today . "</lastmod>\n";
+            echo "    <changefreq>monthly</changefreq>\n";
+            echo "    <priority>0.8</priority>\n";
+            echo "  </url>\n";
+        }
+    }
+}
+
 echo '</urlset>' . "\n";

@@ -62,6 +62,17 @@ if (!empty($route)) {
             }
         }
     }
+    if (!$monetizationItem) {
+        $clinicMetaFile = __DIR__ . '/clinic_diseases_metadata.json';
+        if (file_exists($clinicMetaFile)) {
+            $clinicData = json_decode(file_get_contents($clinicMetaFile), true);
+            $clinicRouteKey = preg_replace('#^benh-cay/#', 'bac-si-cay-trong/', $route);
+            if (!empty($clinicData[$clinicRouteKey])) {
+                $monetizationItem = $clinicData[$clinicRouteKey];
+                $route = $clinicRouteKey;
+            }
+        }
+    }
 }
 
 $plant = null;
