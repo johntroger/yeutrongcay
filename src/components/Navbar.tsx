@@ -25,7 +25,8 @@ import {
   Home,
   Landmark,
   Coffee,
-  BookOpen
+  BookOpen,
+  Flower2
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -65,7 +66,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   void onOpenMyGarden;
   const navigate = useNavigate();
   const location = useLocation();
-  const { language, toggleLanguage, t, isEn } = useLanguage();
+  const { language, setLanguage, toggleLanguage, t, isEn } = useLanguage();
   const { toggleTheme, isDark } = useTheme();
   const [isListening, setIsListening] = useState(false);
   const [speechNotice, setSpeechNotice] = useState<string | null>(null);
@@ -238,8 +239,23 @@ export const Navbar: React.FC<NavbarProps> = ({
     }
   };
 
+  // Trạng thái active cho menu desktop
+  const isPathActive = (path: string) =>
+    location.pathname === path || location.pathname.startsWith(path + '/');
+  const isLibraryActive = LIBRARY_MENU_ORDER.some((id) => {
+    const cat = ECOSYSTEM_CATEGORIES[id];
+    return cat ? isPathActive(cat.dedicatedPath) : false;
+  });
+  const navLinkClass = (active: boolean) =>
+    `relative h-11 px-2 xl:px-3 inline-flex items-center gap-1.5 xl:gap-2 text-[13px] font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-herbal-500 rounded-md after:absolute after:left-2 after:right-2 xl:after:left-3 xl:after:right-3 after:bottom-0 after:h-0.5 after:rounded-full after:transition-colors ${
+      active
+        ? 'text-forest-950 dark:text-white after:bg-herbal-600'
+        : 'text-forest-800/75 dark:text-gray-300 hover:text-forest-950 dark:hover:text-white after:bg-transparent hover:after:bg-forest-200 dark:hover:after:bg-forest-700'
+    }`;
+  const navIconClass = 'hidden xl:block w-4 h-4 text-forest-500 dark:text-herbal-400 shrink-0';
+
   return (
-    <header className="sticky top-0 z-40 bg-cream-100 dark:bg-charcoal-900/95 backdrop-blur-md border-b border-forest-100 dark:border-forest-900 shadow-sm transition-colors duration-200">
+    <header className="sticky top-0 z-40 bg-white/90 dark:bg-charcoal-900/90 backdrop-blur-md border-b border-forest-100 dark:border-forest-900 transition-colors duration-200">
       <div className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 relative">
         <div className="flex items-center justify-between h-14 sm:h-16 gap-2 sm:gap-4">
           
@@ -262,10 +278,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               to="/about"
               aria-label={t('nav.aboutFull')}
               title={t('nav.aboutFull')}
-              className={`p-2 rounded-xl border transition shadow-2xs flex items-center justify-center ${
+              className={`p-2 rounded-full transition flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
                 location.pathname === '/about'
-                  ? 'bg-forest-900 text-white border-forest-950 dark:bg-emerald-600 dark:border-emerald-500'
-                  : 'bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-800 dark:text-emerald-300 border-forest-200 dark:border-forest-800'
+                  ? 'bg-forest-900 text-white dark:bg-emerald-600'
+                  : 'text-forest-700 dark:text-emerald-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
               }`}
             >
               <Home className="w-4 h-4" />
@@ -273,7 +289,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Desktop Search Bar with Voice & Quick Autocomplete (md+) */}
-          <div ref={searchContainerRef} className="hidden md:flex flex-1 max-w-md lg:max-w-xl items-center relative">
+          <div ref={searchContainerRef} className="hidden md:flex flex-1 max-w-md lg:max-w-xl xl:max-w-2xl items-center relative">
             <Search className="w-4 h-4 text-forest-700 dark:text-forest-400 absolute left-3.5 pointer-events-none" />
             <input
               type="text"
@@ -301,10 +317,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                 }
               }}
               placeholder={t('common.searchPlaceholder')}
-              className={`w-full pl-10 pr-10 py-2.5 bg-white dark:bg-charcoal-800 border rounded-full text-sm text-charcoal-900 dark:text-cream-50 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none transition shadow-inner ${
+              className={`w-full pl-10 pr-10 py-2.5 bg-forest-50/70 hover:bg-forest-50 focus:bg-white dark:bg-charcoal-800 dark:focus:bg-charcoal-800 border rounded-full text-sm text-charcoal-900 dark:text-cream-50 placeholder:text-forest-700/50 dark:placeholder:text-gray-500 focus:outline-none transition ${
                 isListening
                   ? 'border-red-500 ring-2 ring-red-400/50'
-                  : 'border-forest-100 dark:border-forest-800 focus:ring-2 focus:ring-herbal-500 focus:border-transparent'
+                  : 'border-transparent dark:border-forest-800 focus:border-herbal-500 focus:ring-4 focus:ring-herbal-500/15'
               }`}
             />
             <button
@@ -411,7 +427,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Desktop Utilities (lg+ screens): Ko-fi, language, theme, account */}
-          <div className="hidden lg:flex items-center gap-2 shrink-0 [&>*]:whitespace-nowrap">
+          <div className="hidden lg:flex items-center gap-1 shrink-0 [&>*]:whitespace-nowrap">
 
             {/* Mời tôi cà phê (Ko-fi) */}
             <a
@@ -420,56 +436,63 @@ export const Navbar: React.FC<NavbarProps> = ({
               rel="noopener noreferrer"
               title={t('nav.buyCoffeeFull')}
               aria-label={t('nav.buyCoffeeFull')}
-              className="px-3 py-2 rounded-xl text-xs font-bold bg-[#72a4f2] hover:bg-[#5b93ec] text-white flex items-center gap-1.5 shadow-sm transition shrink-0 whitespace-nowrap"
+              className="px-3 py-2 rounded-full text-[13px] font-semibold text-terracotta-600 hover:text-terracotta-700 hover:bg-terracotta-50 dark:text-terracotta-500 dark:hover:bg-white/5 flex items-center gap-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-500"
             >
               <Coffee className="w-4 h-4 shrink-0" />
               <span>{t('nav.buyCoffee')}</span>
             </a>
 
-            {/* Language Switcher Button (VI / EN) */}
-            <button
-              onClick={toggleLanguage}
-              title={isEn ? 'Switch to Vietnamese' : 'Chuyển sang Tiếng Anh'}
-              aria-label="Toggle language"
-              className="px-2.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 border border-forest-200 dark:border-forest-800 flex items-center gap-1.5 transition shadow-2xs shrink-0"
+            {/* Language Switcher: segmented VI | EN */}
+            <div
+              role="group"
+              aria-label={isEn ? 'Language' : 'Ngôn ngữ'}
+              className="ml-1 flex items-center p-0.5 rounded-full bg-forest-50 dark:bg-charcoal-800 text-[11px] font-bold tracking-wide"
             >
-              <Globe className="w-3.5 h-3.5 text-herbal-600 dark:text-herbal-400 shrink-0" />
-              <span className="font-mono text-xs tracking-wider flex items-center gap-0.5">
-                <span className={language === 'vi' ? 'text-forest-950 dark:text-white font-bold underline decoration-herbal-500 underline-offset-2' : 'text-forest-400 dark:text-gray-400 font-normal'}>VI</span>
-                <span className="text-forest-300 dark:text-gray-600">/</span>
-                <span className={language === 'en' ? 'text-forest-950 dark:text-white font-bold underline decoration-herbal-500 underline-offset-2' : 'text-forest-400 dark:text-gray-400 font-normal'}>EN</span>
-              </span>
-            </button>
+              {(['vi', 'en'] as const).map((lng) => (
+                <button
+                  key={lng}
+                  type="button"
+                  onClick={() => setLanguage(lng)}
+                  aria-pressed={language === lng}
+                  title={lng === 'vi' ? 'Tiếng Việt' : 'English'}
+                  className={`px-2.5 py-1 rounded-full transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
+                    language === lng
+                      ? 'bg-white dark:bg-forest-700 text-forest-950 dark:text-white shadow-sm'
+                      : 'text-forest-700/60 dark:text-gray-400 hover:text-forest-900 dark:hover:text-white'
+                  }`}
+                >
+                  {lng.toUpperCase()}
+                </button>
+              ))}
+            </div>
 
             {/* Theme Toggle Button (Light / Dark) */}
             <button
               onClick={toggleTheme}
               title={isDark ? (isEn ? 'Switch to Light Mode' : 'Chuyển sang Giao diện Sáng') : (isEn ? 'Switch to Dark Mode' : 'Chuyển sang Giao diện Tối')}
               aria-label="Toggle dark mode"
-              className="p-2 rounded-xl text-xs font-bold bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-800 dark:text-amber-400 border border-forest-200 dark:border-forest-800 flex items-center transition shadow-2xs shrink-0"
+              className="p-2 rounded-full text-forest-700 dark:text-amber-400 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500"
             >
-              {isDark ? (
-                <Sun className="w-4 h-4 text-amber-400" />
-              ) : (
-                <Moon className="w-4 h-4 text-forest-700" />
-              )}
+              {isDark ? <Sun className="w-[18px] h-[18px]" /> : <Moon className="w-[18px] h-[18px]" />}
             </button>
+
+            <span className="w-px h-6 bg-forest-100 dark:bg-forest-800 mx-1.5" aria-hidden="true" />
 
             {/* User Profile / Login */}
             {currentUser ? (
               <div className="relative" ref={userMenuRef}>
                 <button
                   onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
-                  className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 flex items-center gap-2 border border-forest-200 dark:border-forest-800 transition shadow-2xs"
+                  className="pl-1 pr-2.5 py-1 rounded-full text-[13px] font-semibold text-forest-900 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500"
                   title="Tài khoản của tôi"
                 >
                   <img
                     src={currentUser.avatar_url}
                     alt={currentUser.name}
-                    className="w-5 h-5 rounded-full object-cover ring-1 ring-emerald-500/50"
+                    className="w-7 h-7 rounded-full object-cover ring-2 ring-white dark:ring-charcoal-900 shadow-sm"
                   />
-                  <span className="max-w-[110px] truncate">{currentUser.name}</span>
-                  <ChevronDown className="w-3.5 h-3.5 text-gray-500" />
+                  <span className="hidden xl:inline max-w-[120px] truncate">{currentUser.name}</span>
+                  <ChevronDown className="w-3.5 h-3.5 text-forest-700/60" />
                 </button>
 
                 {/* Dropdown Menu */}
@@ -537,9 +560,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             ) : (
               <button
                 onClick={onOpenAuth}
-                className="px-4 py-2 rounded-xl text-xs font-bold bg-forest-900 dark:bg-emerald-600 hover:bg-forest-800 dark:hover:bg-emerald-500 text-white flex items-center gap-1.5 shadow-md transition active:scale-[0.98]"
+                className="px-4 py-2 rounded-full text-[13px] font-semibold text-forest-900 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center gap-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500"
               >
-                <User className="w-4 h-4 text-emerald-300 dark:text-white" />
+                <User className="w-4 h-4" />
                 <span>{t('nav.login')}</span>
               </button>
             )}
@@ -555,9 +578,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               rel="noopener noreferrer"
               title={t('nav.buyCoffeeFull')}
               aria-label={t('nav.buyCoffeeFull')}
-              className="px-2 py-1.5 rounded-xl text-[11px] font-bold bg-[#72a4f2] hover:bg-[#5b93ec] text-white flex items-center gap-1 transition shadow-2xs whitespace-nowrap"
+              className="px-2 py-1.5 rounded-full text-xs font-semibold text-terracotta-600 dark:text-terracotta-500 hover:bg-terracotta-50 dark:hover:bg-white/5 flex items-center gap-1 transition whitespace-nowrap"
             >
-              <Coffee className="w-3.5 h-3.5 shrink-0" />
+              <Coffee className="w-4 h-4 shrink-0" />
               <span className="hidden sm:inline">{t('nav.buyCoffee')}</span>
             </a>
 
@@ -565,17 +588,17 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               onClick={toggleLanguage}
               title={isEn ? 'Tiếng Việt' : 'English'}
-              className="px-2 py-1.5 rounded-xl text-[11px] font-bold bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 border border-forest-200 dark:border-forest-800 flex items-center gap-1 transition shadow-2xs"
+              className="px-2 py-1.5 rounded-full text-[11px] font-bold bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 flex items-center gap-1 transition"
             >
-              <Globe className="w-3.5 h-3.5 text-herbal-600 dark:text-herbal-400" />
-              <span className="font-mono uppercase">{language}</span>
+              <Globe className="w-3.5 h-3.5 text-forest-700 dark:text-herbal-400" />
+              <span className="uppercase tracking-wide">{language}</span>
             </button>
 
             {/* Quick Dark Mode Toggle */}
             <button
               onClick={toggleTheme}
               title={isDark ? 'Light' : 'Dark'}
-              className="p-1.5 rounded-xl text-xs bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-charcoal-700 text-forest-800 dark:text-amber-400 border border-forest-200 dark:border-forest-800 flex items-center transition shadow-2xs"
+              className="p-1.5 rounded-full text-xs text-forest-700 dark:text-amber-400 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center transition"
             >
               {isDark ? (
                 <Sun className="w-4 h-4 text-amber-400" />
@@ -588,19 +611,19 @@ export const Navbar: React.FC<NavbarProps> = ({
             {currentUser ? (
               <Link
                 to={`/${userHandle}`}
-                className="p-1 rounded-xl border border-herbal-200 dark:border-forest-800 bg-herbal-50 dark:bg-charcoal-800 flex items-center"
+                className="p-0.5 rounded-full flex items-center hover:ring-2 hover:ring-forest-100 dark:hover:ring-forest-800 transition"
                 title="Hồ sơ cá nhân & NFT Gallery của tôi"
               >
                 <img
                   src={currentUser.avatar_url}
                   alt={currentUser.name}
-                  className="w-6 h-6 rounded-full object-cover"
+                  className="w-7 h-7 rounded-full object-cover"
                 />
               </Link>
             ) : (
               <button
                 onClick={onOpenAuth}
-                className="p-1.5 rounded-xl bg-forest-900 dark:bg-herbal-600 text-white"
+                className="p-1.5 rounded-full text-forest-800 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800"
                 title={t('nav.login')}
               >
                 <User className="w-4 h-4" />
@@ -611,16 +634,16 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-label="Toggle dropdown menu"
-              className={`px-2.5 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 transition shadow-2xs border ${
+              className={`px-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition ${
                 isMenuOpen
-                  ? 'bg-forest-900 text-white border-forest-950 dark:bg-emerald-600 dark:border-emerald-700'
-                  : 'bg-white dark:bg-charcoal-800 text-forest-900 dark:text-cream-100 border-forest-200 dark:border-forest-800 hover:bg-forest-50 dark:hover:bg-charcoal-700'
+                  ? 'bg-forest-900 text-white dark:bg-emerald-600'
+                  : 'bg-forest-900 text-white hover:bg-forest-800 dark:bg-emerald-600 dark:hover:bg-emerald-500'
               }`}
             >
               {isMenuOpen ? (
                 <X className="w-4 h-4 text-white" />
               ) : (
-                <Menu className="w-4 h-4 text-forest-700 dark:text-forest-300" />
+                <Menu className="w-4 h-4 text-white" />
               )}
               <span className="text-xs font-bold">Menu</span>
             </button>
@@ -631,138 +654,98 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Desktop Navigation Row (lg+ screens): hàng 2 của header */}
         <nav
           aria-label={isEn ? 'Main navigation' : 'Điều hướng chính'}
-          className="hidden lg:flex items-center gap-1.5 xl:gap-2 pb-2.5 flex-wrap [&>*]:whitespace-nowrap [&>a]:px-2.5 xl:[&>a]:px-3 [&>a>:first-child]:hidden xl:[&>a>:first-child]:block"
+          className="hidden lg:flex items-center h-11 -mx-2 xl:-mx-3"
         >
-            {/* Thư viện cây: dropdown 10 danh mục (mở khi rê chuột hoặc focus bàn phím) */}
-            <div className="relative group">
-              <button
-                type="button"
-                aria-haspopup="true"
-                className="px-3 py-2 rounded-xl text-xs font-semibold bg-lime-50 hover:bg-lime-100 dark:bg-lime-950/40 dark:hover:bg-lime-900/60 text-lime-900 dark:text-lime-300 flex items-center gap-1.5 border border-lime-200 dark:border-lime-800/60 transition shadow-2xs"
-              >
-                <BookOpen className="w-4 h-4 text-lime-600 dark:text-lime-400" />
-                <span>{isEn ? 'Plant Library' : 'Thư Viện Cây'}</span>
-                <ChevronDown className="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
-              </button>
-              <div className="absolute left-0 top-full pt-2 z-50 hidden group-hover:block group-focus-within:block">
-                <div className="w-[440px] grid grid-cols-2 gap-1 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-xl">
+          {/* Nhóm 1: tra cứu nội dung */}
+          <div className="relative group">
+            <button
+              type="button"
+              aria-haspopup="true"
+              className={navLinkClass(isLibraryActive)}
+            >
+              <BookOpen className={navIconClass} />
+              <span>{isEn ? 'Plant Library' : 'Thư Viện Cây'}</span>
+              <ChevronDown className="w-3.5 h-3.5 opacity-60 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+            </button>
+            <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+              <div className="w-[600px] p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)]">
+                <div className="grid grid-cols-2 gap-0.5">
                   {LIBRARY_MENU_ORDER.map((id) => {
                     const cat = ECOSYSTEM_CATEGORIES[id];
                     if (!cat) return null;
+                    const active = isPathActive(cat.dedicatedPath);
                     return (
                       <Link
                         key={id}
                         to={cat.dedicatedPath}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="px-3 py-2 rounded-xl text-xs font-semibold text-forest-900 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center gap-2 transition"
+                        className={`p-2.5 rounded-xl flex items-start gap-3 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
+                          active ? 'bg-forest-50 dark:bg-charcoal-800' : 'hover:bg-forest-50 dark:hover:bg-charcoal-800'
+                        }`}
                       >
-                        <span className="text-base leading-none" aria-hidden="true">{cat.icon}</span>
-                        <span className="truncate">{isEn ? cat.labelEn : cat.labelVi}</span>
+                        <span className="w-9 h-9 shrink-0 rounded-lg bg-forest-50 dark:bg-charcoal-800 flex items-center justify-center text-lg leading-none" aria-hidden="true">{cat.icon}</span>
+                        <span className="min-w-0">
+                          <span className="block text-[13px] font-semibold text-forest-950 dark:text-cream-50">{isEn ? cat.labelEn : cat.labelVi}</span>
+                          <span className="block text-xs text-forest-700/70 dark:text-gray-400 truncate">{isEn ? cat.summaryEn : cat.summaryVi}</span>
+                        </span>
                       </Link>
                     );
                   })}
                 </div>
               </div>
             </div>
+          </div>
 
-            {/* Đặc hữu Việt Nam */}
-            <Link
-              to="/dac-huu-viet-nam"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/40 dark:hover:bg-rose-900/60 text-rose-900 dark:text-rose-300 flex items-center gap-1.5 border border-rose-200 dark:border-rose-800/60 transition shadow-2xs"
-              title={isEn ? 'Vietnamese endemic plant profiles' : 'Hồ sơ thực vật đặc hữu Việt Nam'}
-            >
-              <span className="text-sm leading-none" aria-hidden="true">🏵️</span>
-              <span>{isEn ? 'VN Endemics' : 'Đặc Hữu VN'}</span>
-            </Link>
+          <Link to="/dac-huu-viet-nam" className={navLinkClass(isPathActive('/dac-huu-viet-nam'))} title={isEn ? 'Vietnamese endemic plant profiles' : 'Hồ sơ thực vật đặc hữu Việt Nam'}>
+            <Flower2 className={navIconClass} />
+            <span>{isEn ? 'VN Endemics' : 'Đặc Hữu VN'}</span>
+          </Link>
 
-            {/* Lịch nông vụ 3 miền */}
-            <Link
-              to="/lich-nong-vu"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/40 dark:hover:bg-sky-900/60 text-sky-900 dark:text-sky-300 flex items-center gap-1.5 border border-sky-200 dark:border-sky-800/60 transition shadow-2xs"
-              title={isEn ? 'Urban planting calendar for 3 regions' : 'Lịch nông vụ đô thị 3 miền'}
-            >
-              <Calendar className="w-4 h-4 text-sky-600 dark:text-sky-400" />
-              <span>{isEn ? 'Planting Calendar' : 'Lịch Nông Vụ'}</span>
-            </Link>
+          <Link to="/lich-nong-vu" className={navLinkClass(isPathActive('/lich-nong-vu'))} title={isEn ? 'Urban planting calendar for 3 regions' : 'Lịch nông vụ đô thị 3 miền'}>
+            <Calendar className={navIconClass} />
+            <span>{isEn ? 'Planting Calendar' : 'Lịch Nông Vụ'}</span>
+          </Link>
 
-            <span className="hidden xl:block w-px h-6 bg-forest-200 dark:bg-forest-800 mx-1" aria-hidden="true" />
+          <span className="w-px h-5 bg-forest-100 dark:bg-forest-800 mx-1.5 xl:mx-2" aria-hidden="true" />
 
-            {/* Swap Map Link */}
-            <Link
-              to="/trao-doi-cay"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/40 dark:hover:bg-emerald-900/60 text-emerald-900 dark:text-emerald-300 flex items-center gap-1.5 border border-emerald-200 dark:border-emerald-800/60 transition shadow-2xs"
-              title={t('nav.swapFull')}
-            >
-              <MapPin className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-              <span>{t('nav.swap')}</span>
-            </Link>
+          {/* Nhóm 2: công cụ & cộng đồng */}
+          <Link to="/trao-doi-cay" className={navLinkClass(isPathActive('/trao-doi-cay'))} title={t('nav.swapFull')}>
+            <MapPin className={navIconClass} />
+            <span>{t('nav.swap')}</span>
+          </Link>
 
-            {/* Clinic */}
-            <Link
-              to="/bac-si-cay-trong"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 flex items-center gap-1.5 border border-forest-200 dark:border-forest-800 transition shadow-2xs"
-              title={t('nav.clinicFull')}
-            >
-              <HeartHandshake className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
-              <span>{t('nav.clinic')}</span>
-            </Link>
+          <Link to="/bac-si-cay-trong" className={navLinkClass(isPathActive('/bac-si-cay-trong'))} title={t('nav.clinicFull')}>
+            <HeartHandshake className={navIconClass} />
+            <span>{t('nav.clinic')}</span>
+          </Link>
 
-            {/* Bất Động Sản Đa Dụng (Thay thế Lịch Nông Vụ trên menu chính) */}
-            <Link
-              to="/bds-da-dung"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/60 text-teal-900 dark:text-teal-300 flex items-center gap-1.5 border border-teal-200 dark:border-teal-800/60 transition shadow-2xs shrink-0"
-              title={t('nav.multiUseEstateFull')}
-            >
-              <Landmark className="w-4 h-4 text-teal-600 dark:text-teal-400" />
-              <span>{t('nav.multiUseEstate')}</span>
-            </Link>
+          <Link to="/bds-da-dung" className={navLinkClass(isPathActive('/bds-da-dung'))} title={t('nav.multiUseEstateFull')}>
+            <Landmark className={navIconClass} />
+            <span>{t('nav.multiUseEstate')}</span>
+          </Link>
 
-            {/* Kinh Tế Xanh (Kiếm Tiền Từ Vườn) */}
-            <Link
-              to="/kiem-tien-tu-vuon"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-2.5 xl:px-3 py-2 rounded-xl text-xs font-semibold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/40 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-300 flex items-center gap-1.5 border border-amber-200 dark:border-amber-800/60 transition shadow-2xs shrink-0"
-              title={t('nav.monetizationFull')}
-            >
-              <Coins className="w-4 h-4 text-amber-600 dark:text-amber-400" />
-              <span>{t('nav.monetization')}</span>
-            </Link>
+          <Link to="/kiem-tien-tu-vuon" className={navLinkClass(isPathActive('/kiem-tien-tu-vuon'))} title={t('nav.monetizationFull')}>
+            <Coins className={navIconClass} />
+            <span>{t('nav.monetization')}</span>
+          </Link>
 
-            {/* Vườn Số Cá Nhân (MS4) */}
-            <Link
-              to="/vuon-cua-toi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white flex items-center gap-1.5 shadow-sm transition"
-              title={t('nav.myGardenFull')}
-            >
-              <Leaf className="w-4 h-4 text-herbal-400 dark:text-white" />
-              <span>{t('nav.myGarden')}</span>
-            </Link>
+          <Link to="/web3-sandbox" className={navLinkClass(isPathActive('/web3-sandbox'))} title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}>
+            <ShieldCheck className={navIconClass} />
+            <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
+          </Link>
 
-            {/* Web3 Hộ Chiếu Cây Trồng (MS8) */}
-            <Link
-              to="/web3-sandbox"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-orange-50 hover:bg-orange-100 dark:bg-orange-950/40 dark:hover:bg-orange-900/60 text-orange-900 dark:text-orange-300 flex items-center gap-1.5 border border-orange-200 dark:border-orange-800/60 transition shadow-2xs"
-              title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}
-            >
-              <ShieldCheck className="w-4 h-4 text-orange-600 dark:text-orange-400" />
-              <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
-            </Link>
+          {/* CTA duy nhất của header */}
+          <Link
+            to="/vuon-cua-toi"
+            className={`ml-auto mr-2 xl:mr-3 px-3.5 py-1.5 rounded-full text-[13px] font-semibold flex items-center gap-1.5 whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-herbal-500 ${
+              isPathActive('/vuon-cua-toi')
+                ? 'bg-herbal-600 text-white'
+                : 'bg-forest-900 hover:bg-forest-800 text-white dark:bg-emerald-600 dark:hover:bg-emerald-500'
+            }`}
+            title={t('nav.myGardenFull')}
+          >
+            <Leaf className="w-4 h-4 text-herbal-400 dark:text-white" />
+            <span>{t('nav.myGarden')}</span>
+          </Link>
         </nav>
 
         {/* Backdrop Overlay when mobile menu is open */}
