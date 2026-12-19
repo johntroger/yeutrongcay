@@ -1,0 +1,13 @@
+const y="ytc_clinic_history_v1",g="ytc_clinic_upvoted_answers_v1";function c(){if(typeof localStorage>"u")return[];try{const t=localStorage.getItem(y);if(!t)return[];const n=JSON.parse(t);return Array.isArray(n)?n:[]}catch{return[]}}function s(t){if(!(typeof localStorage>"u"))try{localStorage.setItem(y,JSON.stringify(t.slice(0,25)))}catch(n){console.warn("Unable to save clinic history to localStorage:",n)}}function h(t){const n=c().filter(e=>e.id!==t.id),i=[t,...n].slice(0,25);return s(i),i}function p(t,n){const i=c().map(e=>e.id===t?{...e,...n}:e);return s(i),i}function S(t){const n=c().filter(i=>i.id!==t);return s(n),n}function $(t,n){const i=c().map(e=>{var f;if(e.id!==t)return e;const r=e.completedMilestones.includes(n)?e.completedMilestones.filter(u=>u!==n):[...e.completedMilestones,n].sort((u,d)=>u-d),o=((f=e.diagnosis.recovery_timeline)==null?void 0:f.length)||4,l=r.length>=o?"recovered":r.length>0?"monitoring":"treating";return{...e,completedMilestones:r,status:l}});return s(i),i}function m(t,n){return p(t,{status:n})}function R(t,n){const i=n==="en",{diagnosis:e}=t,a=e.organic_prescription.map((o,l)=>`${l+1}. ${o}`).join(`
+`),r=(e.recovery_timeline||[]).map(o=>`- ${o.day}: ${o.action}`).join(`
+`);return i?["YEU TRONG CAY - URBAN PLANT CLINIC PRESCRIPTION",`Date: ${t.createdAt}`,`Plant: ${t.plantName||"Potted Plant"} (${t.region})`,`Diagnosis: ${e.disease_name}${e.scientific_name?` (${e.scientific_name})`:""}`,`Confidence: ${e.confidence}% | Severity: ${e.severity.toUpperCase()}`,"","Primary Cause:",e.primary_cause,"","H15 Organic Treatment Protocol:",a,r?`
+14-Day Recovery Plan:
+${r}`:"",e.safety_note?`
+Safety & PHI Note: ${e.safety_note}`:"",`
+Long-Term Prevention: ${e.prevention}`].filter(Boolean).join(`
+`):["PHIẾU KHÁM BÁC SĨ CÂY TRỒNG - YEUTRONGECAY.COM",`Ngày khám: ${t.createdAt}`,`Cây trồng: ${t.plantName||"Cây ban công"} (Khu vực: ${t.region})`,`Chẩn đoán: ${e.disease_name}${e.scientific_name?` (${e.scientific_name})`:""}`,`Độ khớp: ${e.confidence}% | Mức độ: ${e.severity==="high"?"Nguy cơ cao":e.severity==="medium"?"Trung bình":"Nhẹ"}`,"","Nguyên nhân gốc rễ:",e.primary_cause,"","Phác đồ xử lý hữu cơ chuẩn H15:",a,r?`
+Lộ trình theo dõi hồi phục:
+${r}`:"",e.safety_note?`
+Lưu ý an toàn & cách ly thu hoạch: ${e.safety_note}`:"",`
+Phòng ngừa lâu dài: ${e.prevention}`].filter(Boolean).join(`
+`)}function _(){if(typeof localStorage>"u")return[];try{const t=localStorage.getItem(g);if(!t)return[];const n=JSON.parse(t);return Array.isArray(n)?n.filter(i=>typeof i=="string"):[]}catch{return[]}}function C(t){const n=_();if(n.includes(t))return n;const i=[...n,t];if(typeof localStorage<"u")try{localStorage.setItem(g,JSON.stringify(i))}catch{}return i}export{_ as a,S as d,R as f,c as g,C as m,h as s,$ as t,m as u};

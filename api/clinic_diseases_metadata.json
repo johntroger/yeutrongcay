@@ -1,0 +1,226 @@
+{
+  "bac-si-cay-trong/rep-sap-trang-bong": {
+    "title": "Rệp Sáp Trắng Bông (Planococcus citri / Pseudococcidae) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Cụm bông sáp trắng xốp bám dày ở nách lá, gân dưới lá và cuống hoa/quả non. Ban công kín gió, thiếu nắng sáng trực tiếp kết hợp kiến cộng sinh tha rệp non từ chậu này sang chậu khác.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/rep-sap-trang-bong.webp",
+    "imageCredit": "Jeffrey W. Lotz, Florida Department of Agriculture and Consumer Services, Bugwoo · Wikimedia Commons",
+    "imageLicense": "CC BY 3.0 us"
+  },
+  "bac-si-cay-trong/nhen-do-hai-la-nang-nong": {
+    "title": "Nhện Đỏ Hại Lá Nắng Nóng (Tetranychus urticae) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Mặt trên lá xuất hiện hàng nghìn chấm trắng vàng li ti như mũi kim châm, lá mất độ bóng. Thời tiết nắng nóng, độ ẩm không khí thấp (< 50%) trên ban công hướng Tây hoặc sân thượng bê tông tích nhiệt.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/nhen-do-hai-la-nang-nong.webp",
+    "imageCredit": "Gilles San Martin · Wikimedia Commons",
+    "imageLicense": "CC BY-SA 2.0"
+  },
+  "bac-si-cay-trong/bo-tri-hai-dot-non-nu-hoa": {
+    "title": "Bọ Trĩ Hại Đọt Non & Nụ Hoa (Scirtothrips dorsalis / Frankliniella occidentalis) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Lá non mới nhú bị xoăn tít, dày cứng, mép lá cong lên hình lòng thuyền. Bọ trĩ siêu nhỏ (1–1.5mm) ẩn trong khe nụ hoa, đọt non và đất chậu; phát triển bùng phát vào mùa khô nắng ấm.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/bo-tri-hai-dot-non-nu-hoa.webp",
+    "imageCredit": "Frank Peairs, Colorado State University, Bugwood.org · Wikimedia Commons",
+    "imageLicense": "CC BY 3.0"
+  },
+  "bac-si-cay-trong/rep-vung-rep-muoi-dot-non": {
+    "title": "Rệp Vừng / Rệp Muội Đọt Non (Aphis gossypii / Myzus persicae) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Từng đám côn trùng thân mềm màu xanh lục, đen hoặc vàng bám dày đặc quanh ngọn non và nụ hoa. Bón dư đạm tạo nhiều chồi non mọng nước hoặc gió mùa giao mùa mang rệp có cánh đáp xuống ban công.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/rep-vung-rep-muoi-dot-non.webp",
+    "imageCredit": "S. Rae from Scotland, UK · Wikimedia Commons",
+    "imageLicense": "CC BY 2.0"
+  },
+  "bac-si-cay-trong/bo-phan-trang-truyen-virus": {
+    "title": "Bọ Phấn Trắng Truyền Virus (Bemisia tabaci / Trialeurodes vaporariorum) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Khi chạm hoặc rung nhẹ tán lá, hàng loạt bướm nhỏ màu trắng bay vọt lên rồi đậu lại mặt dưới lá. Môi trường ấm kín gió, mật độ trồng dày khiến bọ phấn sinh sản liên tục và di trú giữa các chậu.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/bo-phan-trang-truyen-virus.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/sau-ve-bua-duc-duong-ham-la": {
+    "title": "Sâu Vẽ Bùa Đục Đường Hầm Lá (Phyllocnistis citrella / Liriomyza spp.) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Trên phiến lá non có các đường ngoằn ngoèo màu trắng bạc như nét vẽ bùa ẩn dưới lớp biểu bì. Bướm đêm nhỏ đẻ trứng lên đọt non mới nhú; sâu non chui thẳng vào giữa hai lớp biểu bì lá để ăn mô diệp lục.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/sau-ve-bua-duc-duong-ham-la.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/rep-vay-nau-vay-oc-bam-than": {
+    "title": "Rệp Vảy Nâu / Vảy Ốc Bám Thân (Coccus hesperidum / Diaspididae) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Các vảy tròn hoặc bầu dục màu nâu, xám hoặc trắng đục bám chặt như vỏ ốc nhỏ dọc thân gỗ và gân lá. Tán cây rậm rạp thiếu nắng và ít lưu thông gió; rệp vảy trưởng thành có giáp sáp cứng nên thuốc phun thông thường khó thấm.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/rep-vay-nau-vay-oc-bam-than.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/ruoi-vang-duc-trai-non": {
+    "title": "Ruồi Vàng Đục Trái Non (Bactrocera dorsalis) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Trên vỏ quả xanh xuất hiện vết chấm kim nhỏ rỉ giọt nhựa trong hoặc hơi vàng. Ruồi cái chích đẻ trứng trực tiếp vào dưới vỏ quả non khi quả bắt đầu chuyển từ giai đoạn đậu trái sang lớn nhanh.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/ruoi-vang-duc-trai-non.webp",
+    "imageCredit": "Wikimedia Commons Contributor · Wikimedia Commons",
+    "imageLicense": "Public domain"
+  },
+  "bac-si-cay-trong/muoi-nam-gia-the-gioi-an-re": {
+    "title": "Muỗi Nấm Giá Thể & Giòi Ăn Rễ Tơ (Bradysia spp. / Sciaridae) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Rất nhiều ruồi/muỗi đen nhỏ li ti bay lượn sát mặt đất chậu, đặc biệt khi tưới nước. Mặt đất ẩm liên tục và chứa nhiều chất hữu cơ tươi chưa hoai mục (bã cà phê, vỏ trái cây, phân chuồng ướt) thu hút muỗi nấm đẻ trứng.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/muoi-nam-gia-the-gioi-an-re.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/ung-nuoc-thoi-re-pythium-phytophthora": {
+    "title": "Úng Nước & Thối Rễ Nấm Pythium / Phytophthora (Pythium spp. / Phytophthora spp.) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Lá héo rũ mềm nhũn ngay cả khi đất trong chậu vẫn ướt đẫm nước. Giá thể đất thịt nén chặt thiếu xốp, lỗ thoát nước đáy chậu bị bít hoặc tưới đẫm hàng ngày khiến rễ thiếu oxy ngạt thở tạo điều kiện cho nấm nước Pythium tấn công.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/ung-nuoc-thoi-re-pythium-phytophthora.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/nam-phan-trang-thuc-vat": {
+    "title": "Nấm Phấn Trắng Thực Vật (Podosphaera pannosa / Erysiphales) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Lớp bột phấn màu trắng xám như rắc bột mì phủ từng mảng trên mặt trên lá non, cuống hoa và nụ. Thời tiết giao mùa đêm lạnh ngày ấm, độ ẩm không khí cao nhưng lá thiếu gió lưu thông hoặc bị tưới ướt tán vào chiều tối.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/nam-phan-trang-thuc-vat.webp",
+    "imageCredit": "Dmitry Brant · Wikimedia Commons",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  "bac-si-cay-trong/than-thu-nam-dom-nau-chay-la": {
+    "title": "Thán Thư & Nấm Đốm Nâu Cháy Lá (Colletotrichum gloeosporioides) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Đốm tròn màu nâu sẫm hoặc đen hơi lõm xuống, xung quanh có quầng vàng rõ rệt. Bào tử nấm Colletotrichum bắn lên theo giọt nước mưa hoặc nước tưới văng từ đất mặt lên lá và giữ ẩm qua đêm.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/than-thu-nam-dom-nau-chay-la.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/nam-gi-sat-mat-duoi-la": {
+    "title": "Nấm Gỉ Sắt Mặt Dưới Lá (Puccinia spp. / Phakopsora spp.) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Mặt dưới lá nổi nhiều ổ mụn nhỏ li ti màu cam, vàng rỉ sắt hoặc nâu đỏ (quệt tay lên dính bụi cam). Độ ẩm không khí cao kèm sương đêm kéo dài giúp bào tử nấm gỉ sắt nảy mầm trên mặt lá ẩm.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/nam-gi-sat-mat-duoi-la.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/nam-suong-mai-vang-o-ban-co": {
+    "title": "Nấm Sương Mai Vàng Ô Bàn Cờ (Pseudoperonospora / Peronospora belbahrii) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Mặt trên lá xuất hiện mảng vàng có đường viền góc cạnh sắc nét bị chặn bởi các đường gân lá (dạng ô bàn cờ). Thủy nấm giả (Oomycete) phát triển bùng phát khi trời mưa dầm, sương mù lạnh (Miền Bắc mùa đông xuân) hoặc ban công ẩm kéo dài.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/nam-suong-mai-vang-o-ban-co.webp",
+    "imageCredit": "Christian Hummert ( Ixitixel ) · Wikimedia Commons",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  "bac-si-cay-trong/nam-muoi-den-bo-hong-phu-mat-la": {
+    "title": "Nấm Muội Đen Bồ Hóng Phủ Mặt Lá (Capnodium spp. / Fumago spp.) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Mặt trên lá và cành bị phủ lớp màng bột màu đen như muội than hoặc nhọ nồi. Nấm hoại sinh không ăn mô lá trực tiếp mà sống nhờ mật ngọt do rệp sáp, rệp vảy, rệp vừng và kiến thải ra; che ánh sáng khiến cây quang hợp kém.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/nam-muoi-den-bo-hong-phu-mat-la.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/chet-rap-cay-con-lo-co-re": {
+    "title": "Chết Rạp Cây Con (Lở Cổ Rễ) (Rhizoctonia solani / Pythium ultimum) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Cây con đang xanh tốt đột ngột ngã rạp ngang sát mặt đất như bị cắt. Gieo hạt quá dày, giá thể chưa xử lý mầm bệnh, tưới phun sương liên tục trong không gian thiếu nắng gió.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/chet-rap-cay-con-lo-co-re.webp",
+    "imageCredit": "Edward L. Barnard, Florida Department of Agriculture and Consumer Services, Bugw · Wikimedia Commons",
+    "imageLicense": "CC BY 3.0 us"
+  },
+  "bac-si-cay-trong/heo-xanh-vi-khuan-mach-dan": {
+    "title": "Héo Xanh Vi Khuẩn Mạch Dẫn (Ralstonia solanacearum) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Cây đang tươi xanh (lá chưa kịp chuyển vàng) đột ngột héo rũ toàn thân vào buổi trưa nắng, chiều tối có thể hơi hồi lại 1–2 ngày đầu rồi héo chết hẳn. Vi khuẩn Ralstonia xâm nhập từ đất bị nhiễm bệnh qua vết thương rễ (do tuyến trùng hoặc xới đất mạnh) và làm tắc nghẽn hoàn toàn mạch dẫn nước.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/heo-xanh-vi-khuan-mach-dan.webp",
+    "imageCredit": "Scot Nelson · Wikimedia Commons",
+    "imageLicense": "CC0"
+  },
+  "bac-si-cay-trong/dom-la-vi-khuan-loang-nuoc": {
+    "title": "Đốm Lá Vi Khuẩn Loang Nước (Xanthomonas campestris / Pseudomonas syringae) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Đốm nhỏ góc cạnh có vẻ sũng nước (nhìn xuyên sáng thấy trong mờ như thấm dầu) rồi chuyển nâu đen. Vi khuẩn lây lan cực nhanh qua giọt nước mưa gió bão, nước tưới phun từ trên xuống hoặc qua tay/kéo chạm vào lá ướt.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/dom-la-vi-khuan-loang-nuoc.webp",
+    "imageCredit": "USDAgov · Wikimedia Commons",
+    "imageLicense": "Public domain"
+  },
+  "bac-si-cay-trong/virus-kham-xoan-dau-lan": {
+    "title": "Virus Khảm & Xoăn Đầu Lân (Bọ Phấn Truyền) (Tomato Yellow Leaf Curl Virus (TYLCV) / Begomovirus) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Ngọn non chùn lại thành búi dày, lá non xoăn dúm nhỏ hơn bình thường nhiều lần (xoăn đầu lân). Virus thực vật truyền từ cây bệnh qua cây khỏe do bọ phấn trắng, rệp vừng hoặc bọ trĩ chích hút; virus nằm trong nhựa cây nên không có thuốc phun diệt khỏi được.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/virus-kham-xoan-dau-lan.webp",
+    "imageCredit": "Kembangraps · Wikimedia Commons",
+    "imageLicense": "CC0"
+  },
+  "bac-si-cay-trong/thieu-dam-huu-co-vang-la-gia": {
+    "title": "Thiếu Đạm Hữu Cơ (Vàng Lá Già Tầng Dưới) (Foliar Macronutrient Chlorosis (N)) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Các lá già ở tầng gốc chuyển màu vàng nhạt đồng đều cả phiến lá lẫn gân lá rồi rụng dần. Đất chậu nhỏ trồng lâu ngày cạn kiệt đạm hữu cơ hoặc tưới quá nhiều nước làm rửa trôi dinh dưỡng khỏi đáy chậu.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/thieu-dam-huu-co-vang-la-gia.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/vang-la-gan-xanh-thieu-sat-magie": {
+    "title": "Vàng Lá Gân Xanh (Thiếu Vi Lượng Sắt / Magie) (Fe / Mg Micronutrient Immobilization) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Phiến lá chuyển màu vàng chanh hoặc trắng ngà trong khi hệ thống gân lá vẫn giữ màu xanh đậm nổi hình mạng lưới rất rõ. Đất chậu bị kiềm hóa (pH > 7.2) do tưới nước máy có nhiều canxi/clo lâu ngày hoặc rải vôi quá tay khiến rễ không hấp thụ được sắt và magie.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/vang-la-gan-xanh-thieu-sat-magie.webp",
+    "imageCredit": "Reznil · Wikimedia Commons",
+    "imageLicense": "Public domain"
+  },
+  "bac-si-cay-trong/thoi-dit-qua-thieu-canxi": {
+    "title": "Thối Đít Quả (Thiếu Canxi & Tưới Thất Thường) (Physiological Calcium Disorder) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Phần đáy quả (phía đối diện cuống) xuất hiện mảng tròn sũng nước rồi chuyển màu nâu đen phẳng lì như miếng da thuộc. Không hẳn đất thiếu Canxi hoàn toàn mà do tưới nước thất thường (lúc khô rang lúc tưới ngập) khiến dòng nhựa không vận chuyển được Canxi lên đỉnh quả đang phát triển.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/thoi-dit-qua-thieu-canxi.webp",
+    "imageCredit": "A13ean · Wikimedia Commons",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  "bac-si-cay-trong/chay-mep-la-gia-thieu-kali": {
+    "title": "Cháy Mép Lá Già & Trái Nhạt (Thiếu Kali) (Foliar Marginal Scorch (K)) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Mép ngoài của các lá già tầng dưới chuyển vàng rồi cháy nâu khô giòn chạy dọc viền lá, phần giữa lá vẫn xanh. Cây bước vào giai đoạn nuôi hoa và trái tiêu tốn rất nhiều Kali (K) nhưng chỉ được bón phân đạm hoặc chưa bổ sung nguồn Kali hữu cơ.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/chay-mep-la-gia-thieu-kali.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/chay-nang-soc-nhiet-ban-cong": {
+    "title": "Cháy Nắng & Sốc Nhiệt Ban Công (Solar Radiation & Thermal Necrosis) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Các mảng lớn khô trắng bệch như tờ giấy hoặc nâu xám xuất hiện đúng tại bề mặt lá/quả hứng ánh nắng trực tiếp buổi trưa. Chuyển cây từ nơi râm mát ra nắng gắt đột ngột hoặc nhiệt bức xạ phản chiếu từ tường gạch/sàn bê tông ban công hướng Tây vượt 38–42°C.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/chay-nang-soc-nhiet-ban-cong.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/xot-phan-ngo-doc-muoi-dinh-duong": {
+    "title": "Xót Phân & Ngộ Độc Muối Dinh Dưỡng (Osmotic Root Salt Stress) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Chóp lá và mép lá (cả lá non lẫn lá già) đột ngột cháy đen hoặc nâu khô giòn chỉ 1–3 ngày sau khi bón phân. Bón quá liều phân NPK hóa học, phân cá/phân gà chưa ủ hoai, hoặc bón phân khi đất chậu đang khô ráo.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/xot-phan-ngo-doc-muoi-dinh-duong.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/vuon-than-yeu-rung-la-thieu-nang": {
+    "title": "Vươn Thân Yếu & Rụng Lá Do Thiếu Nắng (Photosynthetic Photon Deficit) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Thân cây vươn dài bất thường nhưng mảnh yếu, đốt thân kéo dài thưa thớt và nghiêng đổ về phía cửa sổ/ban công. Cường độ ánh sáng tại logia hoặc trong phòng thấp hơn ngưỡng quang hợp tối thiểu của loài cây (đặc biệt cây rau quả và sen đá cần 4–6 giờ nắng trực tiếp).",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/vuon-than-yeu-rung-la-thieu-nang.webp",
+    "imageCredit": "Kamal Ratna Tuladhar · Wikimedia Commons",
+    "imageLicense": "CC BY-SA 3.0"
+  },
+  "bac-si-cay-trong/nhen-trang-hai-ngon-ot-rau": {
+    "title": "Nhện Trắng Hại Ngọn Ớt / Rau (Bạc Mặt Dưới Lá) (Polyphagotarsonemus latus) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Lá non mới ra bị thu nhỏ lại, mép lá cụp cong XUỐNG dưới (khác bọ trĩ thường cong lên). Loài nhện siêu nhỏ mắt thường không thấy được, tiết độc tố khi chích nhựa làm biến dạng mô non của ớt và hoa.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/nhen-trang-hai-ngon-ot-rau.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/oc-sen-sen-tran-gam-la-dem": {
+    "title": "Ốc Sên & Sên Trần Gặm Lá Đêm (Gastropoda / Lissachatina fulica) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Phiến lá và trái dâu tây có vết gặm nham nhở lỗ lớn không đều, cây con bị cắn cụt qua một đêm. Đáy chậu ẩm ướt, nhiều khay đọng nước hoặc lá mục trên mặt chậu tạo nơi trú ẩn ban ngày cho ốc sên.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/oc-sen-sen-tran-gam-la-dem.webp",
+    "imageCredit": "BeKay · Wikimedia Commons",
+    "imageLicense": "CC BY-SA 4.0"
+  },
+  "bac-si-cay-trong/sau-xanh-an-la-sau-khoang-dem": {
+    "title": "Sâu Xanh Ăn Lá & Sâu Khoang Đêm (Spodoptera litura / Plutella xylostella) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Lá bị ăn thủng lỗ lớn hoặc mất từng mảng, nặng có thể trơ lại mỗi cọng gân lá. Bướm trắng hoặc ngài đêm bay đến ban công đẻ trứng thành ổ nhỏ dưới mặt lá vào chiều tối.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/sau-xanh-an-la-sau-khoang-dem.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  },
+  "bac-si-cay-trong/benh-dom-den-rung-la-hoa-hong": {
+    "title": "Bệnh Đốm Đen Rụng Lá Hoa Hồng (Diplocarpon rosae) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Đốm tròn màu đen tuyền có mép viền tưa ra như lông vũ trên mặt trên lá. Bào tử nấm Diplocarpon rosae tồn tại trên lá rụng dưới gốc chậu, nảy mầm khi mặt lá bị ẩm ướt liên tục trên 6 giờ.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/benh-dom-den-rung-la-hoa-hong.webp",
+    "imageCredit": "Stephen James McWilliam · Wikimedia Commons",
+    "imageLicense": "CC BY 4.0"
+  },
+  "bac-si-cay-trong/thoi-nhun-co-than-canh": {
+    "title": "Thối Nhũn Cổ Thân & Cành (Nấm Phytophthora / Erwinia) (Phytophthora spp. / Pectobacterium carotovorum) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Vùng gốc thân sát mặt đất hoặc thân mọng nước chuyển màu nâu đen/vàng trong mờ, sờ vào mềm nhũn và có thể có mùi hôi. Đọng nước tại kẽ lá hoặc cổ thân quá lâu trong thời tiết nồm ẩm/mưa dầm, hoặc trồng thân chậu quá sâu trong giá thể bí ẩm.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/thoi-nhun-co-than-canh.webp",
+    "imageCredit": "Mary Ann Hansen, Virginia Polytechnic Institute and State University, Bugwood.or · Wikimedia Commons",
+    "imageLicense": "CC BY 3.0 us"
+  },
+  "bac-si-cay-trong/benh-phu-ne-mo-la-mun-nuoc": {
+    "title": "Bệnh Phù Nề Mô Lá (Mụn Nước Dưới Lá) (Physiological Turgor Rupture) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây",
+    "description": "Mặt dưới lá xuất hiện các mụn nước nhỏ màu xanh nhạt, sau vỡ ra hóa lớp vảy sần sùi màu nâu gỗ (thường bị nhầm với rệp vảy hoặc nấm gỉ sắt). Mất cân bằng nước: rễ hút nước liên tục từ đất ẩm ấm trong khi độ ẩm không khí cao, thiếu nắng và gió khiến tế bào lá trương vỡ.",
+    "image": "https://yeutrongcay.com/images/clinic/diseases/benh-phu-ne-mo-la-mun-nuoc.webp",
+    "imageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "imageLicense": "AI-generated editorial illustration"
+  }
+}

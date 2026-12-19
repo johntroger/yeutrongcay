@@ -1,0 +1,703 @@
+{
+  "bds-da-dung": {
+    "title": "Bất Động Sản Đa Dụng & Sinh Thái (Luật Đất Đai 2024) | Yêu Trồng Cây",
+    "description": "Chuyên trang Bất động sản đa dụng: pháp lý, mô hình khai thác, kiến trúc sinh thái, kinh tế vườn rừng, tài chính, phát triển khách hàng và hợp tác vận hành.",
+    "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg"
+  },
+  "bds-da-dung/xay-kho-nha-so-che-dat-nong-nghiep": {
+    "title": "Đất nông nghiệp có được xây kho, nhà sơ chế và nhà điều hành? | Yêu Trồng Cây",
+    "description": "Tên “nhà kho” trên bản vẽ chưa đủ để kết luận được xây.",
+    "image": "https://yeutrongcay.com/images/editorial/xay-kho-nha-so-che-dat-nong-nghiep/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/he-thong-tuoi-tu-dong-cho-vuon": {
+    "title": "Thiết kế tưới tự động cho nhà vườn – Nhỏ giọt, phun mưa hay thêm cảm biến? | Yêu Trồng Cây",
+    "description": "Cảm biến giúp quyết định khi nào tưới, còn đầu nhỏ giọt hay béc phun quyết định cách đưa nước đến cây.",
+    "image": "https://yeutrongcay.com/images/editorial/he-thong-tuoi-tu-dong-cho-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-cay-an-qua-ket-hop-nuoi-ga": {
+    "title": "Vườn cây ăn quả kết hợp nuôi gà thả vườn – Tính cả diện tích phải tách riêng | Yêu Trồng Cây",
+    "description": "Lãi từ đàn gà phải bù được phần thu nhập cây trái bị mất và chi phí ngăn cách.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-cay-an-qua-ket-hop-nuoi-ga/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/hieu-qua-moi-met-vuong-10-mo-hinh-vuon": {
+    "title": "Một mét vuông đất vườn tạo ra bao nhiêu tiền mỗi năm? So sánh 10 mô hình | Yêu Trồng Cây",
+    "description": "Trên cùng 1.000 m², bán vé có thể tạo doanh thu cao nhưng đòi hỏi nhiều giờ phục vụ.",
+    "image": "https://yeutrongcay.com/images/editorial/hieu-qua-moi-met-vuong-10-mo-hinh-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-rau-gia-vi-thao-moc-nha-hang": {
+    "title": "Vườn rau gia vị cao cấp cho nhà hàng – Lên lịch cắt theo đơn từ 300 đến 1.000 m² | Yêu Trồng Cây",
+    "description": "Đầu bếp đặt một ký húng có thể cần đúng mùi, độ dài ngọn và cỡ lá.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-rau-gia-vi-thao-moc-nha-hang/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vietgap-huu-co-gia-ban-hoa-von": {
+    "title": "VietGAP hay hữu cơ – Khách có trả đủ để bù chi phí chứng nhận? | Yêu Trồng Cây",
+    "description": "Khách hỏi về chứng nhận có thể chỉ muốn đủ điều kiện nhập hàng.",
+    "image": "https://yeutrongcay.com/images/editorial/vietgap-huu-co-gia-ban-hoa-von/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/giam-that-thoat-sau-thu-hoach": {
+    "title": "Giảm thất thoát sau thu hoạch – Một sọt quả bị mất giá ở khâu nào? | Yêu Trồng Cây",
+    "description": "Thiếu hàng lúc giao có thể bắt đầu từ khi hái hoặc lúc xếp thùng.",
+    "image": "https://yeutrongcay.com/images/editorial/giam-that-thoat-sau-thu-hoach/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/kho-lanh-mini-mua-thue-dung-chung": {
+    "title": "Kho lạnh mini tại vườn – Bán ngay, thuê, dùng chung hay tự đầu tư? | Yêu Trồng Cây",
+    "description": "Kho lạnh cần đủ hàng đúng thời điểm và đủ giá trị có thể giữ lại.",
+    "image": "https://yeutrongcay.com/images/editorial/kho-lanh-mini-mua-thue-dung-chung/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/dua-nong-san-vao-sieu-thi": {
+    "title": "Đưa nông sản nhà vườn vào siêu thị và chuỗi thực phẩm sạch | Yêu Trồng Cây",
+    "description": "Một đơn lớn có thể giúp giảm chi phí giao từng nhà nhưng giữ tiền vốn lâu hơn.",
+    "image": "https://yeutrongcay.com/images/editorial/dua-nong-san-vao-sieu-thi/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/kpi-nha-vuon-15-chi-so": {
+    "title": "15 chỉ số KPI cho nhà vườn – Bảng theo dõi hiệu quả hằng tháng | Yêu Trồng Cây",
+    "description": "Một tháng bán được nhiều hơn vẫn có thể thiếu tiền trả công.",
+    "image": "https://yeutrongcay.com/images/editorial/kpi-nha-vuon-15-chi-so/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/mua-dat-vuon-co-nha-hay-dat-trong": {
+    "title": "Mua đất vườn có nhà hay đất trống? So tổng chi phí sở hữu 10 năm | Yêu Trồng Cây",
+    "description": "Giá mua thấp nhất có thể đi kèm thời gian chờ dài nhất.",
+    "image": "https://yeutrongcay.com/images/editorial/mua-dat-vuon-co-nha-hay-dat-trong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/chuyen-dat-cay-lau-nam-sang-dat-o": {
+    "title": "Chuyển đất trồng cây lâu năm sang đất ở – Điều kiện, thủ tục và cách dự tính tiền sử dụng đất | Yêu Trồng Cây",
+    "description": "Cùng ghi đất trồng cây lâu năm nhưng hai thửa có thể khác căn cứ tính tiền.",
+    "image": "https://yeutrongcay.com/images/editorial/chuyen-dat-cay-lau-nam-sang-dat-o/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/thiet-ke-vuon-khong-rac-thai": {
+    "title": "Thiết kế vườn hướng tới không rác thải – Đưa phụ phẩm trở lại đúng chỗ | Yêu Trồng Cây",
+    "description": "Một đống lá ở cuối vườn có thể khiến người làm phải đẩy xe hai lần.",
+    "image": "https://yeutrongcay.com/images/editorial/thiet-ke-vuon-khong-rac-thai/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cam-nang-bat-dong-san-da-dung-tu-a-den-z": {
+    "title": "Cẩm nang BĐS đa dụng từ A đến Z – Từ mảnh đất đến tài sản tạo dòng tiền bền vững | Yêu Trồng Cây",
+    "description": "Bắt đầu bằng một ngày làm vườn và kết thúc bằng kế hoạch chuyển giao.",
+    "image": "https://yeutrongcay.com/images/editorial/cam-nang-bat-dong-san-da-dung-tu-a-den-z/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-dac-san-bao-ton-giong-dia-phuong": {
+    "title": "Vườn đặc sản 3.000 m² – Bán quả và giữ giống cây địa phương | Yêu Trồng Cây",
+    "description": "Hai cây cùng tên địa phương có thể đến từ hai nguồn khác nhau.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-dac-san-bao-ton-giong-dia-phuong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cho-thue-cay-canh-van-phong": {
+    "title": "Cho thuê cây văn phòng từ nhà vườn – Cần bao nhiêu chậu để hòa vốn? | Yêu Trồng Cây",
+    "description": "Một chậu đặt ở sảnh tạo tiền thuê nhưng có thể cần thêm cây thay thế trong vườn.",
+    "image": "https://yeutrongcay.com/images/editorial/cho-thue-cay-canh-van-phong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/ban-nong-san-truc-tuyen-chi-phi-hoan-hang": {
+    "title": "Bán nông sản trực tuyến – 100 đơn còn bao nhiêu sau phí và hoàn hàng? | Yêu Trồng Cây",
+    "description": "Một đơn hoàn có thể làm mất cả tiền quả lẫn hai lượt cước.",
+    "image": "https://yeutrongcay.com/images/editorial/ban-nong-san-truc-tuyen-chi-phi-hoan-hang/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cong-dong-khach-hang-nha-vuon-zalo-facebook": {
+    "title": "Xây dựng cộng đồng khách hàng nhà vườn trên Zalo và Facebook | Yêu Trồng Cây",
+    "description": "Khách mua xong một giỏ quả thường muốn biết lúc nào có lứa tiếp theo.",
+    "image": "https://yeutrongcay.com/images/editorial/cong-dong-khach-hang-nha-vuon-zalo-facebook/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/hop-tac-xa-ho-kinh-doanh-cong-ty-nha-vuon": {
+    "title": "Nhà vườn nên chọn hộ kinh doanh, hợp tác xã hay công ty TNHH? | Yêu Trồng Cây",
+    "description": "Hãy ghi tên người sẽ ký hợp đồng, bỏ vốn và chịu thiệt hại khi đơn hàng bị trả.",
+    "image": "https://yeutrongcay.com/images/editorial/hop-tac-xa-ho-kinh-doanh-cong-ty-nha-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/chuyen-giao-nha-vuon-the-he-tiep-theo": {
+    "title": "Chuyển giao nhà vườn cho thế hệ tiếp theo – Kế hoạch năm năm | Yêu Trồng Cây",
+    "description": "Người con muốn giữ vườn chưa chắc muốn quản lý từng đơn hàng.",
+    "image": "https://yeutrongcay.com/images/editorial/chuyen-giao-nha-vuon-the-he-tiep-theo/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/mot-ha-dat-vuon-5-mo-hinh-dong-tien-10-nam": {
+    "title": "Có 1 ha đất vườn nên làm gì? So sánh 5 mô hình và dòng tiền 10 năm | Yêu Trồng Cây",
+    "description": "Cùng một hecta, phương án thu tiền sớm nhất có thể cần nhiều công nhất.",
+    "image": "https://yeutrongcay.com/images/editorial/mot-ha-dat-vuon-5-mo-hinh-dong-tien-10-nam/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/dat-vuon-het-thoi-han-su-dung": {
+    "title": "Đất vườn hết thời hạn sử dụng có bị thu hồi không? | Yêu Trồng Cây",
+    "description": "Ngày hết hạn trên giấy chứng nhận chưa đủ để kết luận đất sẽ bị thu hồi.",
+    "image": "https://yeutrongcay.com/images/editorial/dat-vuon-het-thoi-han-su-dung/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/tach-thua-dat-vuon-dieu-kien-chi-phi": {
+    "title": "Tách thửa đất vườn cần điều kiện gì và phải dự trù những chi phí nào? | Yêu Trồng Cây",
+    "description": "Hai thửa mới có thể đủ diện tích trên giấy nhưng một thửa vẫn thiếu lối ra.",
+    "image": "https://yeutrongcay.com/images/editorial/tach-thua-dat-vuon-dieu-kien-chi-phi/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/dien-mat-troi-doc-lap-cho-vuon": {
+    "title": "Thiết kế vườn không cần điện lưới – Điện mặt trời, lưu trữ và lịch tưới | Yêu Trồng Cây",
+    "description": "Thử đổi giờ bơm trước khi mua thêm pin lưu trữ.",
+    "image": "https://yeutrongcay.com/images/editorial/dien-mat-troi-doc-lap-cho-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-tiep-can-nguoi-cao-tuoi-khuyet-tat": {
+    "title": "Thiết kế vườn cho người cao tuổi và người khuyết tật từ lối vào đến luống rau | Yêu Trồng Cây",
+    "description": "Hãy để người sẽ làm vườn chọn vị trí luống đầu tiên.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-tiep-can-nguoi-cao-tuoi-khuyet-tat/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/trong-cay-lay-go-xen-cay-an-qua": {
+    "title": "Trồng cây lấy gỗ xen cây ăn quả và cây ngắn ngày – Kế hoạch 20 năm | Yêu Trồng Cây",
+    "description": "Giá gỗ cao chỉ có ý nghĩa khi thân cây đạt quy cách người mua cần.",
+    "image": "https://yeutrongcay.com/images/editorial/trong-cay-lay-go-xen-cay-an-qua/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cho-thue-vuon-rieng-trong-ngay": {
+    "title": "Cho thuê vườn nghỉ trong ngày – Một nhóm khách có đủ bù chi phí? | Yêu Trồng Cây",
+    "description": "Bán quyền sử dụng riêng cả khu vườn làm thay đổi cách tính giá.",
+    "image": "https://yeutrongcay.com/images/editorial/cho-thue-vuon-rieng-trong-ngay/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/bao-hiem-nong-nghiep-tai-san-nha-vuon": {
+    "title": "Bảo hiểm nông nghiệp và tài sản nhà vườn – Rủi ro nào có thể chuyển giao? | Yêu Trồng Cây",
+    "description": "Một trận bão có thể làm gãy cây, tốc mái kho và hỏng máy bơm.",
+    "image": "https://yeutrongcay.com/images/editorial/bao-hiem-nong-nghiep-tai-san-nha-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/ban-nong-san-cho-nha-hang-khach-san": {
+    "title": "Bán nông sản cho nhà hàng, khách sạn – Từ mẫu thử đến đơn hàng đều đặn | Yêu Trồng Cây",
+    "description": "Đầu bếp có thể thích mẫu rau nhưng bộ phận mua hàng còn cần lịch giao, quy cách và chứng từ.",
+    "image": "https://yeutrongcay.com/images/editorial/ban-nong-san-cho-nha-hang-khach-san/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/thue-nhan-cong-thoi-vu-nha-vuon": {
+    "title": "Thuê nhân công thời vụ cho nhà vườn – Tính đơn giá và nghiệm thu công việc | Yêu Trồng Cây",
+    "description": "Hãy đo thời gian làm việc trên một hàng cây để đo cả thời gian đi lại, gom sọt và phân loại.",
+    "image": "https://yeutrongcay.com/images/editorial/thue-nhan-cong-thoi-vu-nha-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/chia-dat-vuon-5000m2-nhieu-nguon-thu": {
+    "title": "Có 5.000 m² đất vườn, chia thế nào để tạo nhiều nguồn thu? | Yêu Trồng Cây",
+    "description": "Giữ 2.000 m² cây ăn quả làm trục chính, thử rau ngắn ngày và cây giống để có nguồn thu sớm.",
+    "image": "https://yeutrongcay.com/images/editorial/chia-dat-vuon-5000m2-nhieu-nguon-thu/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/khoan-gieng-nuoc-duoi-dat-vuon": {
+    "title": "Khoan giếng trên đất vườn cần kê khai, đăng ký hay xin phép? | Yêu Trồng Cây",
+    "description": "Một giếng vừa cấp nước cho gia đình vừa tưới cây kinh doanh cần được xem xét theo cả hai mục đích.",
+    "image": "https://yeutrongcay.com/images/editorial/khoan-gieng-nuoc-duoi-dat-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/thiet-ke-vuon-chiu-han-thoi-tiet-cuc-doan": {
+    "title": "Thiết kế vườn thích ứng với hạn hán và thời tiết cực đoan | Yêu Trồng Cây",
+    "description": "Một sơ đồ tốt cho thấy cây nào được tưới trước khi thiếu nước và nước thừa đi đâu khi mưa lớn.",
+    "image": "https://yeutrongcay.com/images/editorial/thiet-ke-vuon-chiu-han-thoi-tiet-cuc-doan/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/tre-lay-mang-canh-quan-trai-nghiem": {
+    "title": "Trồng tre lấy măng kết hợp cảnh quan và trải nghiệm sinh thái | Yêu Trồng Cây",
+    "description": "Hãy vẽ đường thu măng trước khi chọn mật độ tre.",
+    "image": "https://yeutrongcay.com/images/editorial/tre-lay-mang-canh-quan-trai-nghiem/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/tin-chi-carbon-cho-chu-vuon-nho": {
+    "title": "Chủ vườn nhỏ có thể kiếm tiền từ tín chỉ carbon không? | Yêu Trồng Cây",
+    "description": "Số cây trong vườn chưa cho biết chủ vườn sẽ bán được bao nhiêu tín chỉ.",
+    "image": "https://yeutrongcay.com/images/editorial/tin-chi-carbon-cho-chu-vuon-nho/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/dau-tu-nha-mang-nha-luoi-dat-vuon": {
+    "title": "Đầu tư nhà màng, nhà lưới trên đất vườn khi nào đáng tiền? | Yêu Trồng Cây",
+    "description": "Hãy tính số tiền tăng thêm so với trồng ngoài trời trước khi chọn kết cấu.",
+    "image": "https://yeutrongcay.com/images/editorial/dau-tu-nha-mang-nha-luoi-dat-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/hop-qua-nong-san-cao-cap-theo-mua": {
+    "title": "Thiết kế hộp quà nông sản cao cấp theo mùa từ chính khu vườn | Yêu Trồng Cây",
+    "description": "Một đơn quà tặng có thể thiếu hàng dù cả vườn đang trĩu quả.",
+    "image": "https://yeutrongcay.com/images/editorial/hop-qua-nong-san-cao-cap-theo-mua/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/lien-ket-nha-vuon-ban-hang-tour": {
+    "title": "Liên kết nhiều nhà vườn để cùng bán hàng và tổ chức tour trải nghiệm | Yêu Trồng Cây",
+    "description": "Ba vườn có thể cùng nhận một đơn hàng mà vẫn truy được từng sọt quả.",
+    "image": "https://yeutrongcay.com/images/editorial/lien-ket-nha-vuon-ban-hang-tour/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/chi-phi-san-xuat-moi-kg-moi-met-vuong": {
+    "title": "Tính chi phí sản xuất thực tế trên mỗi kg nông sản và mỗi mét vuông đất | Yêu Trồng Cây",
+    "description": "Chia chi phí cho lượng hàng bán được giúp nhìn thấy tác động của hao hụt.",
+    "image": "https://yeutrongcay.com/images/editorial/chi-phi-san-xuat-moi-kg-moi-met-vuong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/sop-van-hanh-vuon-vang-mat-30-ngay": {
+    "title": "Chuẩn hóa quy trình vận hành vườn bằng SOP để chủ vườn có thể vắng mặt 30 ngày | Yêu Trồng Cây",
+    "description": "Một quy trình chỉ thật sự hữu ích khi người thay ca có thể làm theo và biết lúc nào phải dừng.",
+    "image": "https://yeutrongcay.com/images/editorial/sop-van-hanh-vuon-vang-mat-30-ngay/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/mot-ty-mua-hay-thue-dat-vuon-10-nam": {
+    "title": "Có 1 tỷ đồng nên mua hay thuê đất làm vườn? So sánh trong 10 năm | Yêu Trồng Cây",
+    "description": "So tiền thuê, lợi suất của vốn chưa dùng và giá trị đất sau 10 năm với cùng 1 tỷ đồng ban đầu.",
+    "image": "https://yeutrongcay.com/images/editorial/mot-ty-mua-hay-thue-dat-vuon-10-nam/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/gop-von-mua-chung-dat-vuon": {
+    "title": "Góp vốn mua chung đất vườn – thống nhất gì trước khi chuyển tiền? | Yêu Trồng Cây",
+    "description": "Thử giải quyết trước tình huống một người muốn rút vốn khi hai người còn lại đang đầu tư hệ tưới.",
+    "image": "https://yeutrongcay.com/images/editorial/gop-von-mua-chung-dat-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/kiem-tra-dat-vuon-trong-quy-hoach": {
+    "title": "Đất vườn nằm trong quy hoạch – kiểm tra gì trước khi đầu tư? | Yêu Trồng Cây",
+    "description": "Tra cứu quyết định phê duyệt, bản đồ và tình trạng thực hiện khi thửa đất có đường dự kiến đi qua.",
+    "image": "https://yeutrongcay.com/images/editorial/kiem-tra-dat-vuon-trong-quy-hoach/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-uom-cay-giong-thuong-mai-quy-mo-nho": {
+    "title": "Mở vườn ươm cây giống thương mại trên 300, 500 hay 1.000 m² đất nhàn rỗi? | Yêu Trồng Cây",
+    "description": "So diện tích các khu trong vườn ươm và tính số cây cần bán để bù chi phí một lứa 1.000 bầu.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-uom-cay-giong-thuong-mai-quy-mo-nho/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/trong-duoc-lieu-gung-nghe-duoi-tan-cay": {
+    "title": "Trồng dược liệu dưới tán cây ăn trái – chọn gừng hay nghệ và bán cho ai? | Yêu Trồng Cây",
+    "description": "Hỏi người mua cần củ tươi hay nguyên liệu đã sơ chế trước khi chọn cây.",
+    "image": "https://yeutrongcay.com/images/editorial/trong-duoc-lieu-gung-nghe-duoi-tan-cay/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/thu-nuoc-mua-tuoi-tu-chay-dat-vuon": {
+    "title": "Thu nước mưa và tưới tự chảy cho đất vườn – tính lượng nước và kiểm tra áp lực | Yêu Trồng Cây",
+    "description": "Tính riêng lượng hứng từ mái, chỗ trống trong bồn và chênh cao từ mặt nước đến đầu tưới.",
+    "image": "https://yeutrongcay.com/images/editorial/thu-nuoc-mua-tuoi-tu-chay-dat-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cho-thue-vuon-to-chuc-workshop-thu-cong": {
+    "title": "Cho thuê vườn tổ chức workshop thủ công – nghệ nhân cần gì ở một địa điểm? | Yêu Trồng Cây",
+    "description": "Tính phí thuê vườn cho lớp đan giỏ, bao gồm giờ chuẩn bị, thu dọn và phương án mưa.",
+    "image": "https://yeutrongcay.com/images/editorial/cho-thue-vuon-to-chuc-workshop-thu-cong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/garden-membership-the-thanh-vien-nha-vuon": {
+    "title": "Garden Membership – bán bao nhiêu thẻ thành viên để vườn vẫn phục vụ tốt? | Yêu Trồng Cây",
+    "description": "Một trăm thẻ bán trước có thể tạo ra hàng trăm lượt đến cùng mùa.",
+    "image": "https://yeutrongcay.com/images/editorial/garden-membership-the-thanh-vien-nha-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/lam-vuon-khi-nghi-huu-chon-quy-mo": {
+    "title": "Làm vườn khi nghỉ hưu – chọn 500, 1.000 hay 2.000 m² theo sức và ngân sách? | Yêu Trồng Cây",
+    "description": "So giờ tự chăm và tiền thuê người hỗ trợ ở ba quy mô vườn khi nghỉ hưu.",
+    "image": "https://yeutrongcay.com/images/editorial/lam-vuon-khi-nghi-huu-chon-quy-mo/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/khi-nao-thu-hep-chuyen-doi-kinh-doanh-vuon": {
+    "title": "Khi nào nên dừng, thu hẹp hoặc chuyển đổi mô hình kinh doanh đất vườn? | Yêu Trồng Cây",
+    "description": "Hãy thử bỏ một ca bán hàng khỏi lịch và gạch đi đúng những khoản chi sẽ biến mất.",
+    "image": "https://yeutrongcay.com/images/editorial/khi-nao-thu-hep-chuyen-doi-kinh-doanh-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/dinh-gia-dat-vuon-cay-lau-nam-nha-ha-tang": {
+    "title": "Định giá đất vườn có sẵn cây lâu năm, nhà và hạ tầng – khoản nào dễ tính hai lần? | Yêu Trồng Cây",
+    "description": "Trước khi cộng giá nhà hay vườn cây, hãy hỏi mức giá dùng để so sánh đã bao gồm những gì.",
+    "image": "https://yeutrongcay.com/images/editorial/dinh-gia-dat-vuon-cay-lau-nam-nha-ha-tang/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/mua-vuon-cay-an-trai-ban-giao-tai-san-mua-vu": {
+    "title": "Mua đất có vườn cây ăn trái – ai được hái vụ đang trên cành? | Yêu Trồng Cây",
+    "description": "Cách kiểm kê cây, thiết bị và nghĩa vụ giao quả khi chủ cũ đã nhận tiền ứng của thương lái.",
+    "image": "https://yeutrongcay.com/images/editorial/mua-vuon-cay-an-trai-ban-giao-tai-san-mua-vu/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/hang-rao-xanh-dai-cay-chan-gio": {
+    "title": "Thiết kế hàng rào xanh và đai cây chắn gió cho đất vườn | Yêu Trồng Cây",
+    "description": "Một hàng rào che tầm nhìn tốt vẫn có thể để gió lùa qua cổng.",
+    "image": "https://yeutrongcay.com/images/editorial/hang-rao-xanh-dai-cay-chan-gio/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/dat-vuon-doi-doc-duong-dong-muc-chong-xoi-mon": {
+    "title": "Đất vườn đồi dốc – bố trí theo đường đồng mức để hạn chế xói mòn | Yêu Trồng Cây",
+    "description": "Nhận diện vệt xói, bố trí hàng cây và tìm điểm nước tập trung trên sườn dốc.",
+    "image": "https://yeutrongcay.com/images/editorial/dat-vuon-doi-doc-duong-dong-muc-chong-xoi-mon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cai-tao-vuon-cay-gia-coi-ghep-hay-trong-moi": {
+    "title": "Vườn cây ăn trái già cỗi – giữ lại, ghép cải tạo hay trồng mới? | Yêu Trồng Cây",
+    "description": "Cây ít quả, cây sai giống và cây suy kiệt cần ba cách xem xét khác nhau.",
+    "image": "https://yeutrongcay.com/images/editorial/cai-tao-vuon-cay-gia-coi-ghep-hay-trong-moi/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-rung-thuc-pham-food-forest-2000-m2": {
+    "title": "Vườn rừng thực phẩm 2.000 m² – từ ô trồng đầu tiên đến năm thứ mười | Yêu Trồng Cây",
+    "description": "Một vườn rừng thực phẩm kết hợp nhiều tầng cây trên cùng mặt đất.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-rung-thuc-pham-food-forest-2000-m2/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/tiec-ngoai-troi-trong-vuon-chi-phi-hoa-von": {
+    "title": "Tổ chức tiệc ngoài trời trong vườn – tính chi phí và điểm hòa vốn cho 20, 40, 60 khách | Yêu Trồng Cây",
+    "description": "So sánh chi phí tiệc vườn cho 20, 40 và 60 khách, kể cả khi phải thuê thêm mái che.",
+    "image": "https://yeutrongcay.com/images/editorial/tiec-ngoai-troi-trong-vuon-chi-phi-hoa-von/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/team-building-xanh-tai-vuon-cho-doanh-nghiep": {
+    "title": "Team building xanh tại vườn – thiết kế buổi trải nghiệm cho doanh nghiệp | Yêu Trồng Cây",
+    "description": "Hỏi người đặt chương trình muốn đồng nghiệp làm được gì khi trở về văn phòng.",
+    "image": "https://yeutrongcay.com/images/editorial/team-building-xanh-tai-vuon-cho-doanh-nghiep/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/garden-coworking-khong-gian-lam-viec-trong-vuon": {
+    "title": "Garden Coworking – thử mở chỗ làm việc giữa vườn trước khi đầu tư cả khu | Yêu Trồng Cây",
+    "description": "Tính số lượt đặt bàn cần có để bù chi phí khi một phần chỗ ngồi bị nắng chiều.",
+    "image": "https://yeutrongcay.com/images/editorial/garden-coworking-khong-gian-lam-viec-trong-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/ho-so-tai-san-so-dat-vuon-ma-qr": {
+    "title": "Lập hồ sơ tài sản số cho đất vườn bằng bản đồ, mã QR và nhật ký đầu tư | Yêu Trồng Cây",
+    "description": "Dùng mã ổn định để nối vật ngoài vườn với bản đồ, ảnh, chi phí và lần kiểm tra gần nhất.",
+    "image": "https://yeutrongcay.com/images/editorial/ho-so-tai-san-so-dat-vuon-ma-qr/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/mua-dat-vuon-ven-do-10-dau-hieu-truoc-dat-coc": {
+    "title": "Mua đất vườn ven đô – 10 dấu hiệu cần kiểm tra trước khi đặt cọc | Yêu Trồng Cây",
+    "description": "Kiểm tra người có quyền ký, ranh thửa, lối vào và điều khoản cọc khi mua đất vườn gần thành phố.",
+    "image": "https://yeutrongcay.com/images/editorial/mua-dat-vuon-ven-do-10-dau-hieu-truoc-dat-coc/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/camping-glamping-tren-dat-nong-nghiep": {
+    "title": "Đất nông nghiệp có được kinh doanh camping và glamping không? | Yêu Trồng Cây",
+    "description": "Đối chiếu mục đích sử dụng đất, sàn lều, hạ tầng và điều kiện kinh doanh lưu trú trước khi nhận đặt chỗ.",
+    "image": "https://yeutrongcay.com/images/editorial/camping-glamping-tren-dat-nong-nghiep/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/ca-phe-vuon-cay-an-trai-tinh-diem-hoa-von": {
+    "title": "Mở quán cà phê trong vườn cây ăn trái cần bao nhiêu khách mỗi ngày? | Yêu Trồng Cây",
+    "description": "Trong ví dụ mở 12 ngày mỗi tháng, 40 khách mỗi ngày đủ bù các khoản vận hành đã liệt kê nếu mỗi khách đóng góp 30.000 đồng.",
+    "image": "https://yeutrongcay.com/images/editorial/ca-phe-vuon-cay-an-trai-tinh-diem-hoa-von/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/thiet-ke-vuon-nghi-cuoi-tuan-1000-m2": {
+    "title": "Thiết kế vườn nghỉ cuối tuần 1.000 m² cho gia đình với ba mức ngân sách | Yêu Trồng Cây",
+    "description": "Bắt đầu bằng nơi cả nhà muốn ngồi vào buổi chiều, rồi nối nơi đó với cổng, luống rau và khu chăm cây.",
+    "image": "https://yeutrongcay.com/images/editorial/thiet-ke-vuon-nghi-cuoi-tuan-1000-m2/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/mo-vuon-chup-anh-theo-mua": {
+    "title": "Biến vườn thành điểm chụp ảnh – chọn góc đẹp mà vẫn giữ lối thu hoạch | Yêu Trồng Cây",
+    "description": "Chọn góc chụp theo mùa hoa, hướng sáng và chỗ đứng của cả người chụp lẫn khách.",
+    "image": "https://yeutrongcay.com/images/editorial/mo-vuon-chup-anh-theo-mua/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/nhan-nuoi-cay-an-qua-tu-xa-theo-mua": {
+    "title": "Nhận nuôi cây ăn quả từ xa – khách trả tiền cho điều gì trong một mùa? | Yêu Trồng Cây",
+    "description": "Một cây có thể gắn với một gia đình qua nhật ký mùa vụ.",
+    "image": "https://yeutrongcay.com/images/editorial/nhan-nuoi-cay-an-qua-tu-xa-theo-mua/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/thu-hut-khach-den-vuon-tiktok-facebook-google-maps": {
+    "title": "Dùng TikTok, Facebook và Google Maps để khách tìm đúng cổng vườn | Yêu Trồng Cây",
+    "description": "Kết nối video giới thiệu, tin nhắn đặt chỗ và chỉ đường để đo số nhóm thực sự đến vườn.",
+    "image": "https://yeutrongcay.com/images/editorial/thu-hut-khach-den-vuon-tiktok-facebook-google-maps/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vay-mua-dat-vuon-tra-no-truoc-thu-hoach": {
+    "title": "Mua đất vườn bằng vốn vay – lấy gì trả nợ khi cây chưa cho thu hoạch? | Yêu Trồng Cây",
+    "description": "Trong ví dụ mua đất 1,2 tỷ đồng, gia đình còn 10 triệu đồng mỗi tháng cho trả nợ.",
+    "image": "https://yeutrongcay.com/images/editorial/vay-mua-dat-vuon-tra-no-truoc-thu-hoach/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/hop-tac-khai-thac-vuon-chia-doanh-thu-loi-nhuan": {
+    "title": "Hợp tác khai thác đất vườn – chia doanh thu hay chia lợi nhuận? | Yêu Trồng Cây",
+    "description": "Muốn so tỷ lệ chia, trước hết phải thống nhất tiền nào được tính, chi phí nào được trừ và ai chịu khi lỗ.",
+    "image": "https://yeutrongcay.com/images/editorial/hop-tac-khai-thac-vuon-chia-doanh-thu-loi-nhuan/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong": {
+    "title": "Mở vườn cuối tuần khi chủ vườn vẫn đi làm văn phòng | Yêu Trồng Cây",
+    "description": "Bắt đầu bằng một buổi đặt trước với giờ đóng cổng rõ ràng.",
+    "image": "https://yeutrongcay.com/images/editorial/van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/chon-dien-tich-dat-vuon-500-1000-5000-m2": {
+    "title": "Chọn đất vườn 500, 1.000 hay 5.000 m² cho mục tiêu của gia đình? | Yêu Trồng Cây",
+    "description": "Trừ diện tích không thể canh tác, đo công chăm một ô nhỏ rồi đối chiếu với số giờ gia đình có mặt.",
+    "image": "https://yeutrongcay.com/images/editorial/chon-dien-tich-dat-vuon-500-1000-5000-m2/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/nha-go-container-bungalow-tren-dat-vuon": {
+    "title": "Đất vườn có được đặt nhà gỗ, nhà container hay bungalow không? | Yêu Trồng Cây",
+    "description": "Chưa thể kết luận chỉ từ vật liệu hoặc khả năng di dời.",
+    "image": "https://yeutrongcay.com/images/editorial/nha-go-container-bungalow-tren-dat-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cai-tao-vuon-bo-hoang-12-thang": {
+    "title": "Cải tạo vườn bỏ hoang trong 12 tháng, bắt đầu từ một ô đất nhỏ | Yêu Trồng Cây",
+    "description": "Từ khảo sát hiện trạng đến thử một vụ và quyết định có nên mở rộng khu trồng.",
+    "image": "https://yeutrongcay.com/images/editorial/cai-tao-vuon-bo-hoang-12-thang/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cho-thue-luong-rau-vuon-gia-dinh": {
+    "title": "Cho gia đình thành phố thuê luống rau thế nào để đủ chi phí? | Yêu Trồng Cây",
+    "description": "Mỗi gia đình cần biết phần việc của mình, ai tưới khi họ vắng nhà và khi nào luống được bàn giao lại.",
+    "image": "https://yeutrongcay.com/images/editorial/cho-thue-luong-rau-vuon-gia-dinh/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-giao-duc-trai-nghiem-truong-hoc": {
+    "title": "Cách tổ chức và tính chi phí một buổi gieo hạt cho học sinh tại vườn | Yêu Trồng Cây",
+    "description": "Chọn một mục tiêu học tập có thể quan sát, chạy thử tuyến di chuyển với giáo viên và tính chi phí theo cả lớp trước khi báo giá từng em.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-giao-duc-trai-nghiem-truong-hoc/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/ho-sinh-thai-vuon-tru-nuoc-chi-phi": {
+    "title": "Cân bằng nước tưới, cảnh quan và chi phí duy trì hồ sinh thái trong vườn | Yêu Trồng Cây",
+    "description": "Xác định lượng nước có thể rút theo mùa, chừa phần cần giữ và lập sổ chi cho bơm, kiểm tra bờ và xử lý bùn.",
+    "image": "https://yeutrongcay.com/images/editorial/ho-sinh-thai-vuon-tru-nuoc-chi-phi/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-cay-an-trai-ket-hop-nuoi-ong": {
+    "title": "Kết hợp nuôi ong trong vườn cây ăn trái cần chuẩn bị gì trước mùa hoa? | Yêu Trồng Cây",
+    "description": "Tách mục tiêu hỗ trợ thụ phấn khỏi mục tiêu bán mật.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-cay-an-trai-ket-hop-nuoi-ong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/xay-dung-thuong-hieu-nong-san-vuon-nho": {
+    "title": "Xây dựng thương hiệu nông sản từ một khu vườn nhỏ | Yêu Trồng Cây",
+    "description": "Chọn một mặt hàng, mô tả đúng quy cách và giữ cùng cách nhận diện từ lúc đặt đến khi giao.",
+    "image": "https://yeutrongcay.com/images/editorial/xay-dung-thuong-hieu-nong-san-vuon-nho/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/tinh-hoan-von-dat-vuon-ba-kich-ban": {
+    "title": "Đầu tư đất vườn bao lâu hoàn vốn? Thử ba kịch bản dòng tiền | Yêu Trồng Cây",
+    "description": "Thử ba kịch bản từ cùng khoản cải tạo 180 triệu đồng và xem điều gì xảy ra nếu phải thay máy sớm.",
+    "image": "https://yeutrongcay.com/images/editorial/tinh-hoan-von-dat-vuon-ba-kich-ban/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/phoi-hop-nhieu-nguon-thu-trong-mot-vuon": {
+    "title": "Một khu vườn, nhiều nguồn thu – chọn hoạt động nào để làm cùng nhau? | Yêu Trồng Cây",
+    "description": "Kiểm tra ba thứ có thể bị tính hai lần khi mở thêm dịch vụ. Đó là giờ của người phụ trách, sản phẩm dùng chung và tiền khách đã trả trong gói.",
+    "image": "https://yeutrongcay.com/images/editorial/phoi-hop-nhieu-nguon-thu-trong-mot-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/kiem-tra-hop-dong-thue-dat-vuon": {
+    "title": "Thuê đất vườn để khai thác: những điều cần làm rõ trước khi ký | Yêu Trồng Cây",
+    "description": "Lập hồ sơ về bên cho thuê, phạm vi sử dụng và tài sản sẽ bàn giao.",
+    "image": "https://yeutrongcay.com/images/editorial/kiem-tra-hop-dong-thue-dat-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/phu-dat-vuon-cay-lau-nam-chon-vat-lieu": {
+    "title": "Phủ đất trong vườn cây lâu năm: chọn vật liệu, tính công và theo dõi hiệu quả | Yêu Trồng Cây",
+    "description": "Thử trên vài vùng giống nhau và ghi công bổ sung sau mưa, sau tưới.",
+    "image": "https://yeutrongcay.com/images/editorial/phu-dat-vuon-cay-lau-nam-chon-vat-lieu/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc": {
+    "title": "Quản lý tán cây trong vườn đa tầng: ánh sáng, lối chăm sóc và giới hạn can thiệp | Yêu Trồng Cây",
+    "description": "Ghi thay đổi bóng râm và đường làm việc trước khi quyết định can thiệp lên cây.",
+    "image": "https://yeutrongcay.com/images/editorial/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon": {
+    "title": "Bố trí khu tập kết và đóng gói nông sản tại vườn | Yêu Trồng Cây",
+    "description": "Vẽ đường di chuyển của nông sản, thùng bẩn, bao bì và người giao hàng.",
+    "image": "https://yeutrongcay.com/images/editorial/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang": {
+    "title": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao | Yêu Trồng Cây",
+    "description": "Thử truy một đơn hàng về khu thu hoạch và tìm các đơn khác dùng cùng lô.",
+    "image": "https://yeutrongcay.com/images/editorial/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/gio-nong-san-dat-truoc-lich-cung-ung": {
+    "title": "Giỏ nông sản đặt trước từ vườn: lập lịch cung ứng và xử lý khi thiếu hàng | Yêu Trồng Cây",
+    "description": "Chốt số giỏ theo lượng thu có thể giao và thống nhất cách thay hàng trước khi nhận tiền.",
+    "image": "https://yeutrongcay.com/images/editorial/gio-nong-san-dat-truoc-lich-cung-ung/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/vuon-hoa-cat-canh-trai-nghiem-cam-hoa": {
+    "title": "Vườn hoa cắt cành kết hợp trải nghiệm cắm hoa: thử mô hình ở quy mô nhỏ | Yêu Trồng Cây",
+    "description": "Lập sổ cành theo ngày và tính riêng phần dành cho bán hoa, lớp học và hao hụt.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-hoa-cat-canh-trai-nghiem-cam-hoa/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/chon-kenh-ban-nong-san-quan-an-cua-hang-khach-le": {
+    "title": "Bán nông sản cho quán ăn, cửa hàng hay khách lẻ: chọn kênh theo năng lực vườn | Yêu Trồng Cây",
+    "description": "So tiền thực thu và công phục vụ trên cùng lượng hàng đạt yêu cầu.",
+    "image": "https://yeutrongcay.com/images/editorial/chon-kenh-ban-nong-san-quan-an-cua-hang-khach-le/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon": {
+    "title": "Thêm một hoạt động mới vào vườn: tính phần thu–chi thay đổi trước khi đầu tư | Yêu Trồng Cây",
+    "description": "Tính phần thay đổi so với hiện trạng và kiểm tra việc mới có làm mất nguồn thu đang có không.",
+    "image": "https://yeutrongcay.com/images/editorial/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/lap-lich-bao-tri-ha-tang-dat-vuon": {
+    "title": "Lập lịch bảo trì hạ tầng vườn: đường đi, hệ tưới, hàng rào và thiết bị | Yêu Trồng Cây",
+    "description": "Gắn mỗi tài sản với người kiểm tra, điều kiện dừng và bằng chứng mở lại.",
+    "image": "https://yeutrongcay.com/images/editorial/lap-lich-bao-tri-ha-tang-dat-vuon/cover.webp",
+    "lastmod": "2026-12-13"
+  },
+  "bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc": {
+    "title": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc | Yêu Trồng Cây",
+    "description": "Đường đi được hôm khảo sát chưa chứng minh quyền sử dụng lối đi hoặc khả năng đưa xe, vật tư và khách vào vườn. Bài đề xuất lập sơ đồ tiếp cận, bộ câu hỏi pháp lý và danh sách điểm phải xác minh trước đặt cọc; không tự kết luận lối đi hợp pháp từ ảnh, lời kể hoặc bản đồ phổ thông.",
+    "image": "https://yeutrongcay.com/images/editorial/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc": {
+    "title": "Đất vườn đọng nước sau mưa: ghi nhận gì trước khi cải tạo thoát nước? | Yêu Trồng Cây",
+    "description": "Một vũng nước sau mưa chưa đủ để quyết định đào mương hoặc lắp ống. Lập nhật ký cùng điểm quan sát, phân biệt nước mặt với tình trạng đất bên dưới và kiểm tra ảnh hưởng ra ngoài khu đất. Bài chỉ hướng dẫn thu thập dữ liệu an toàn, không đưa kích thước mương hay thời gian rút nước chuẩn cho mọi vườn.",
+    "image": "https://yeutrongcay.com/images/editorial/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong": {
+    "title": "Lập lịch chăm sóc và thu hoạch cho vườn đa tầng: tránh dồn công | Yêu Trồng Cây",
+    "description": "Một lịch vườn tốt phải nhìn thấy cả việc định kỳ, mùa thu hoạch và người thay. Lập bảng công theo vùng, ghi công chuẩn bị–di chuyển–dọn và kiểm tra tổng giờ trước khi nhận thêm lớp hoặc trồng thêm cây. Lịch trong bài là cách tổ chức, không phải lịch mùa vụ hay định mức công chung cho mọi loài.",
+    "image": "https://yeutrongcay.com/images/editorial/lich-cham-soc-thu-hoach-vuon-da-tang-tranh-don-cong/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach": {
+    "title": "Vườn cây ăn quả kết hợp tự hái: tổ chức thu hoạch và giới hạn khách | Yêu Trồng Cây",
+    "description": "Tự hái là một hoạt động có thêm yêu cầu phục vụ khách, kiểm soát khu vực và ghi nhận sản phẩm. Kiểm tra quả sẵn, tuyến đi, người hướng dẫn, vệ sinh và cách cân–tính tiền trước khi mở lịch. Ví dụ tồn quả trong bài chỉ minh họa phân bổ hàng, không xác định sức chứa hoặc chứng minh an toàn thực phẩm.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-cay-an-qua-tu-hai-thu-hoach-gioi-han-khach/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the": {
+    "title": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế | Yêu Trồng Cây",
+    "description": "Một vòng tròn bán kính quanh vườn không phải thị trường đã được chứng minh. Tách nhóm khách theo nhu cầu, phương tiện và khả năng dành thời gian; hỏi chuyến đi gần nhất, khảo sát tuyến thực tế và ghi lựa chọn thay thế. Dùng kết quả để sửa sản phẩm và cách tiếp cận, không nhân dân số với một tỷ lệ mua tự đặt.",
+    "image": "https://yeutrongcay.com/images/editorial/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra": {
+    "title": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận | Yêu Trồng Cây",
+    "description": "Giá vé cần được đối chiếu với chi phí, sức chứa đã kiểm tra và lựa chọn của khách. Ví dụ trong bài dùng số giả định để tính mức đủ bù các khoản đã liệt kê; đây không phải giá thị trường, lợi nhuận ròng hay số khách nên nhận. Khi kết quả đòi nhiều người hơn khả năng phục vụ, phải sửa phương án.",
+    "image": "https://yeutrongcay.com/images/editorial/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/mua-thiet-bi-thue-may-thue-dich-vu-cho-vuon": {
+    "title": "Mua thiết bị, thuê máy hay thuê dịch vụ cho vườn: so sánh theo mức sử dụng | Yêu Trồng Cây",
+    "description": "Thiết bị rẻ khi mua chưa chắc có chi phí thấp khi dùng ít. Tách chi phí sở hữu theo năm, chi phí theo giờ và tiền cần trả đúng thời điểm; so các phương án có cùng phạm vi công việc. Ví dụ dùng thiết bị A giả định để học tính, không phải báo giá hoặc khuyến nghị chọn máy thực tế.",
+    "image": "https://yeutrongcay.com/images/editorial/mua-thiet-bi-thue-may-thue-dich-vu-cho-vuon/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat": {
+    "title": "Lập quỹ dự phòng cho đất vườn: từ danh sách rủi ro đến nhu cầu tiền mặt | Yêu Trồng Cây",
+    "description": "Quỹ dự phòng cần gắn với kịch bản và thời gian thiếu tiền cụ thể. Tách tiền vận hành thường xuyên, khoản giữ cho nghĩa vụ với khách và tiền tự do sử dụng; tránh tính trùng cùng chi phí ở nhiều kịch bản. Ví dụ trong bài chỉ minh họa nhu cầu bổ sung và không đưa mức quỹ chuẩn cho mọi vườn.",
+    "image": "https://yeutrongcay.com/images/editorial/lap-quy-du-phong-dat-vuon-rui-ro-nhu-cau-tien-mat/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong": {
+    "title": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường | Yêu Trồng Cây",
+    "description": "Nhật ký từ xa cần nối công việc, vị trí, thời gian và người chịu trách nhiệm; ảnh chỉ là một phần bằng chứng. Tách việc định kỳ với báo cáo bất thường, có đầu mối thay và xác nhận đã tiếp nhận. Bài đề xuất mẫu ghi chép đơn giản, không cam kết phát hiện mọi lỗi hoặc thay kiểm tra tại vườn.",
+    "image": "https://yeutrongcay.com/images/editorial/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi": {
+    "title": "Kế hoạch vận hành khi mưa lớn, mất điện hoặc thiếu người chăm vườn | Yêu Trồng Cây",
+    "description": "Một kế hoạch dự phòng cần dễ tìm, có người thay và được chạy thử trong điều kiện an toàn. Chuẩn bị sơ đồ, liên hệ, việc chăm thiết yếu, thông báo khách và điều kiện kiểm tra trước mở lại. Bài là khung tổ chức ứng phó, không hướng dẫn cứu hộ, sửa điện, chống sạt hoặc xử lý công trình.",
+    "image": "https://yeutrongcay.com/images/editorial/ke-hoach-van-hanh-vuon-mua-lon-mat-dien-thieu-nguoi/cover.jpg",
+    "lastmod": "2026-12-05"
+  },
+  "bds-da-dung/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich": {
+    "title": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư | Yêu Trồng Cây",
+    "description": "Sử dụng đất kết hợp đa mục đích và chuyển mục đích sử dụng đất là hai trường hợp khác nhau. Hãy mô tả việc thực sự định làm, đối chiếu mục đích sử dụng đang có và chuyển câu hỏi pháp lý đến đúng cơ quan tại địa phương. Bài viết giúp chuẩn bị buổi làm việc ban đầu, không xác nhận một thửa đất đủ điều kiện khai thác.",
+    "image": "https://yeutrongcay.com/images/editorial/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/chuan-bi-ho-so-phuong-an-su-dung-dat-ket-hop": {
+    "title": "Chuẩn bị hồ sơ phương án sử dụng đất kết hợp: cần thu thập những gì? | Yêu Trồng Cây",
+    "description": "Một bộ tài liệu làm việc tốt phải nối được giấy tờ thửa đất với vị trí và nội dung hoạt động dự kiến. Bài hướng dẫn tổ chức dữ liệu theo nhóm, quản lý phiên bản sơ đồ và lập danh sách câu hỏi trước khi hoàn thiện hồ sơ theo thủ tục địa phương. Không coi bộ tài liệu này là mẫu đơn nộp sẵn.",
+    "image": "https://yeutrongcay.com/images/editorial/chuan-bi-ho-so-phuong-an-su-dung-dat-ket-hop/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung": {
+    "title": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng | Yêu Trồng Cây",
+    "description": "Ngân sách nước phải dùng cùng đơn vị, cùng khoảng thời gian và có dữ liệu theo mùa. Tách nhu cầu cây trồng với vệ sinh, vận hành và hoạt động đón khách; không coi dung tích bồn là năng lực cấp nước. Ví dụ trong bài chỉ minh họa phép tính, không phải định mức tưới hoặc thiết kế hệ thống.",
+    "image": "https://yeutrongcay.com/images/editorial/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon": {
+    "title": "Bố trí lối đi, khu sản xuất và khu đón khách trên đất vườn đa dụng | Yêu Trồng Cây",
+    "description": "Mặt bằng cần phục vụ cả ngày làm vườn bình thường lẫn thời điểm có khách. Hãy vẽ riêng luồng người, vật tư, thu hoạch và rác; tìm điểm giao cắt, kiểm tra khả năng tiếp cận và chạy thử trước khi đầu tư. Sơ đồ minh họa không phải bản thiết kế xây dựng hay chứng nhận an toàn.",
+    "image": "https://yeutrongcay.com/images/editorial/bo-tri-loi-di-khu-san-xuat-khu-don-khach-dat-vuon/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau": {
+    "title": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú | Yêu Trồng Cây",
+    "description": "Bắt đầu bằng một trải nghiệm có nội dung rõ và nhóm khách cụ thể. Phỏng vấn, thử quy trình trong phạm vi được phép và ghi cả chi phí phục vụ lẫn lý do không đặt chỗ. Nhu cầu tham quan ban ngày không tự chứng minh nhu cầu lưu trú; một buổi đông khách cũng chưa đủ làm cơ sở xây thêm phòng.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon": {
+    "title": "Kết hợp vườn ươm, vườn sản xuất và hướng dẫn làm vườn: tổ chức ra sao? | Yêu Trồng Cây",
+    "description": "Ba hoạt động có thể chia sẻ nguồn lực nhưng cần tách lịch, dòng vật liệu và sổ theo dõi. Bài đề xuất quản lý cây theo lô, dùng bàn thực hành riêng và tính chi phí từng hoạt động trước khi cộng doanh thu. Không lấy việc đa dạng nguồn thu làm bằng chứng mô hình chắc chắn hiệu quả.",
+    "image": "https://yeutrongcay.com/images/editorial/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam": {
+    "title": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra | Yêu Trồng Cây",
+    "description": "Cây trồng xen cần phù hợp cả điều kiện sinh trưởng lẫn lịch vận hành của vườn chính. Ghi ánh sáng, nước, đường chăm sóc và đầu ra; sàng lọc điều kiện không đạt trước khi chấm ưu tiên. Thử ở quy mô chăm được, có vùng đối chiếu và tiêu chí dừng; không suy tăng năng suất chỉ từ số tầng cây.",
+    "image": "https://yeutrongcay.com/images/editorial/chon-cay-trong-xen-trong-vuon-cay-lau-nam/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan": {
+    "title": "Chuyển vườn đơn canh sang vườn đa tầng theo từng giai đoạn | Yêu Trồng Cây",
+    "description": "Chuyển đổi vườn nên bắt đầu từ mục tiêu và điểm yếu đang có, không từ yêu cầu phải đủ một số tầng tán. Lập đường cơ sở, chọn khu thử, theo dõi công–nước–thu hoạch và xác định cổng quyết định. Giữ phương án tiếp tục chăm vườn hiện tại để so sánh, không ghi thu nhập carbon chưa có cơ sở vào dòng tiền.",
+    "image": "https://yeutrongcay.com/images/editorial/chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung": {
+    "title": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn | Yêu Trồng Cây",
+    "description": "Dòng tiền trả lời có đủ tiền vào đúng thời điểm, khác với lợi nhuận. Ví dụ 12 tháng trong bài dùng toàn bộ số giả định để minh họa tồn đầu kỳ, thu, chi và mức thiếu vốn lớn nhất trước bổ sung. Ghi riêng công chủ vườn chưa trả và chi phí cơ hội; không lấy tiền góp hoặc vay làm doanh thu.",
+    "image": "https://yeutrongcay.com/images/editorial/lap-bang-dong-tien-12-thang-dat-vuon-da-dung/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon": {
+    "title": "Thuê người vận hành hay hợp tác khai thác đất vườn? Những điều cần thống nhất | Yêu Trồng Cây",
+    "description": "Tên gọi hợp tác không thay thế việc xác định quan hệ và nghĩa vụ thực tế. So sánh thuê làm việc với cùng tổ chức khai thác theo vốn, quyền và rủi ro; chuẩn bị bảng công việc, quy tắc ghi nhận tiền, bàn giao tài sản và xử lý khi dừng. Các đề mục là checklist thảo luận, không phải hợp đồng mẫu.",
+    "image": "https://yeutrongcay.com/images/editorial/thue-nguoi-van-hanh-hay-hop-tac-khai-thac-dat-vuon/cover.jpg",
+    "lastmod": "2026-12-04"
+  },
+  "bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh": {
+    "title": "Khảo sát hiện trạng đất vườn: 6 nhóm dữ liệu trước khi lập mô hình đa dụng | Yêu Trồng Cây",
+    "description": "Một khu vườn đẹp chưa đủ để chọn mô hình khai thác. Hướng dẫn lập sơ đồ hiện trạng, kiểm tra nguồn nước, lấy mẫu đất theo vùng và ghi rõ những dữ liệu còn thiếu trước khi thiết kế.",
+    "image": "https://yeutrongcay.com/images/editorial/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh/cover.jpg",
+    "lastmod": "2026-12-03"
+  },
+  "bds-da-dung/dieu-218-luat-dat-dai-2024-su-dung-dat-da-muc-dich": {
+    "title": "Giải Mã Điều 218 Luật Đất Đai 2024: Khung Pháp Lý Chuẩn Cho BĐS Đa Dụng & Farmstay | Yêu Trồng Cây",
+    "description": "Bước ngoặt pháp lý giúp chủ đất nông nghiệp, đất ở và đất lâm nghiệp khai thác đa công năng hợp pháp thông qua Phương án sử dụng đất kết hợp (Mẫu số 15).",
+    "image": "https://yeutrongcay.com/images/editorial/dieu-218-luat-dat-dai-2024-su-dung-dat-da-muc-dich/cover.jpg",
+    "lastmod": "2026-12-01"
+  },
+  "bds-da-dung/mo-hinh-farmstay-duoc-lieu-ket-hop-retreat-dong-tien-da-tang": {
+    "title": "Mô Hình Farmstay Dược Liệu & Retreat: Cấu Trúc Dòng Tiền Đa Tầng Bền Vững | Yêu Trồng Cây",
+    "description": "Thay vì phụ thuộc 100% vào công suất phòng cuối tuần, mô hình BĐS đa dụng lấy dược liệu làm trục trung tâm tạo ra 4 nguồn thu bổ trợ quanh năm.",
+    "image": "https://yeutrongcay.com/images/editorial/mo-hinh-farmstay-duoc-lieu-ket-hop-retreat-dong-tien-da-tang/cover.jpg",
+    "lastmod": "2026-12-01"
+  },
+  "bds-da-dung/quy-hoach-permaculture-nha-lap-ghep-agrivoltaics-dung-luat": {
+    "title": "Kiến Trúc Sinh Thái: Quy Hoạch Permaculture, Nhà Lắp Ghép & Điện Mặt Trời Agrivoltaics | Yêu Trồng Cây",
+    "description": "Cách thiết kế hạ tầng xanh giúp giảm 35% chi phí vận hành dài hạn, chống ngập úng, giữ ẩm đất và tuân thủ nghiêm ngặt quy định không bê tông hóa đất nông nghiệp.",
+    "image": "https://yeutrongcay.com/images/editorial/quy-hoach-permaculture-nha-lap-ghep-agrivoltaics-dung-luat/cover.jpg",
+    "lastmod": "2026-12-01"
+  },
+  "bds-da-dung/kinh-te-vuon-rung-lay-ngan-nuoi-dai-va-tin-chi-carbon": {
+    "title": "Kinh Tế Vườn – Rừng Đa Tầng: Chiến Lược Lấy Ngắn Nuôi Dài & Giá Trị Carbon | Yêu Trồng Cây",
+    "description": "Bài toán sống còn của đất lớn (1–10 ha): làm sao có dòng tiền ngay từ tháng thứ 4 trong khi chờ tán rừng và cây ăn trái trưởng thành, đồng thời tích lũy tài sản sinh khối.",
+    "image": "https://yeutrongcay.com/images/editorial/kinh-te-vuon-rung-lay-ngan-nuoi-dai-va-tin-chi-carbon/cover.jpg",
+    "lastmod": "2026-12-01"
+  },
+  "bds-da-dung/bai-toan-capex-opex-va-due-diligence-truoc-khi-mua-dat-da-dung": {
+    "title": "Bài Toán Tài Chính CAPEX/OPEX & Bộ Khung Thẩm Định (Due Diligence) BĐS Đa Dụng | Yêu Trồng Cây",
+    "description": "Đừng dùng tư duy \"lướt sóng đất nền\" để làm BĐS đa dụng. Nắm chắc công thức phân bổ vốn (45% đất – 35% hạ tầng & cây – 20% vốn lưu động) để không đứt gánh giữa đường.",
+    "image": "https://yeutrongcay.com/images/editorial/bai-toan-capex-opex-va-due-diligence-truoc-khi-mua-dat-da-dung/cover.jpg",
+    "lastmod": "2026-12-01"
+  }
+}
