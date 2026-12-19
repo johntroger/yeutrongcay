@@ -4,6 +4,66 @@
     "description": "Chuyên trang Bất động sản đa dụng: pháp lý, mô hình khai thác, kiến trúc sinh thái, kinh tế vườn rừng, tài chính, phát triển khách hàng và hợp tác vận hành.",
     "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg"
   },
+  "bds-da-dung/mot-ty-mua-hay-thue-dat-vuon-10-nam": {
+    "title": "Có 1 tỷ đồng nên mua hay thuê đất làm vườn? So sánh trong 10 năm | Yêu Trồng Cây",
+    "description": "So tiền thuê, lợi suất của vốn chưa dùng và giá trị đất sau 10 năm với cùng 1 tỷ đồng ban đầu.",
+    "image": "https://yeutrongcay.com/images/editorial/mot-ty-mua-hay-thue-dat-vuon-10-nam/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/gop-von-mua-chung-dat-vuon": {
+    "title": "Góp vốn mua chung đất vườn – thống nhất gì trước khi chuyển tiền? | Yêu Trồng Cây",
+    "description": "Thử giải quyết trước tình huống một người muốn rút vốn khi hai người còn lại đang đầu tư hệ tưới.",
+    "image": "https://yeutrongcay.com/images/editorial/gop-von-mua-chung-dat-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/kiem-tra-dat-vuon-trong-quy-hoach": {
+    "title": "Đất vườn nằm trong quy hoạch – kiểm tra gì trước khi đầu tư? | Yêu Trồng Cây",
+    "description": "Tra cứu quyết định phê duyệt, bản đồ và tình trạng thực hiện khi thửa đất có đường dự kiến đi qua.",
+    "image": "https://yeutrongcay.com/images/editorial/kiem-tra-dat-vuon-trong-quy-hoach/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-uom-cay-giong-thuong-mai-quy-mo-nho": {
+    "title": "Mở vườn ươm cây giống thương mại trên 300, 500 hay 1.000 m² đất nhàn rỗi? | Yêu Trồng Cây",
+    "description": "So diện tích các khu trong vườn ươm và tính số cây cần bán để bù chi phí một lứa 1.000 bầu.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-uom-cay-giong-thuong-mai-quy-mo-nho/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/trong-duoc-lieu-gung-nghe-duoi-tan-cay": {
+    "title": "Trồng dược liệu dưới tán cây ăn trái – chọn gừng hay nghệ và bán cho ai? | Yêu Trồng Cây",
+    "description": "Hỏi người mua cần củ tươi hay nguyên liệu đã sơ chế trước khi chọn cây.",
+    "image": "https://yeutrongcay.com/images/editorial/trong-duoc-lieu-gung-nghe-duoi-tan-cay/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/thu-nuoc-mua-tuoi-tu-chay-dat-vuon": {
+    "title": "Thu nước mưa và tưới tự chảy cho đất vườn – tính lượng nước và kiểm tra áp lực | Yêu Trồng Cây",
+    "description": "Tính riêng lượng hứng từ mái, chỗ trống trong bồn và chênh cao từ mặt nước đến đầu tưới.",
+    "image": "https://yeutrongcay.com/images/editorial/thu-nuoc-mua-tuoi-tu-chay-dat-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/cho-thue-vuon-to-chuc-workshop-thu-cong": {
+    "title": "Cho thuê vườn tổ chức workshop thủ công – nghệ nhân cần gì ở một địa điểm? | Yêu Trồng Cây",
+    "description": "Tính phí thuê vườn cho lớp đan giỏ, bao gồm giờ chuẩn bị, thu dọn và phương án mưa.",
+    "image": "https://yeutrongcay.com/images/editorial/cho-thue-vuon-to-chuc-workshop-thu-cong/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/garden-membership-the-thanh-vien-nha-vuon": {
+    "title": "Garden Membership – bán bao nhiêu thẻ thành viên để vườn vẫn phục vụ tốt? | Yêu Trồng Cây",
+    "description": "Một trăm thẻ bán trước có thể tạo ra hàng trăm lượt đến cùng mùa.",
+    "image": "https://yeutrongcay.com/images/editorial/garden-membership-the-thanh-vien-nha-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/lam-vuon-khi-nghi-huu-chon-quy-mo": {
+    "title": "Làm vườn khi nghỉ hưu – chọn 500, 1.000 hay 2.000 m² theo sức và ngân sách? | Yêu Trồng Cây",
+    "description": "So giờ tự chăm và tiền thuê người hỗ trợ ở ba quy mô vườn khi nghỉ hưu.",
+    "image": "https://yeutrongcay.com/images/editorial/lam-vuon-khi-nghi-huu-chon-quy-mo/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/khi-nao-thu-hep-chuyen-doi-kinh-doanh-vuon": {
+    "title": "Khi nào nên dừng, thu hẹp hoặc chuyển đổi mô hình kinh doanh đất vườn? | Yêu Trồng Cây",
+    "description": "Hãy thử bỏ một ca bán hàng khỏi lịch và gạch đi đúng những khoản chi sẽ biến mất.",
+    "image": "https://yeutrongcay.com/images/editorial/khi-nao-thu-hep-chuyen-doi-kinh-doanh-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
   "bds-da-dung/dinh-gia-dat-vuon-cay-lau-nam-nha-ha-tang": {
     "title": "Định giá đất vườn có sẵn cây lâu năm, nhà và hạ tầng – khoản nào dễ tính hai lần? | Yêu Trồng Cây",
     "description": "Trước khi cộng giá nhà hay vườn cây, hãy hỏi mức giá dùng để so sánh đã bao gồm những gì.",
