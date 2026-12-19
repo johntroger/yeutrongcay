@@ -23,7 +23,8 @@ import {
   Settings,
   Coins,
   Home,
-  Landmark
+  Landmark,
+  Coffee
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -406,7 +407,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Desktop Action Links (lg+ screens) */}
-          <div className="hidden lg:flex items-center gap-2">
+          <div className="hidden lg:flex items-center gap-1.5 2xl:gap-2 xl:[&>*]:whitespace-nowrap">
             
             {/* Swap Map Link */}
             <Link
@@ -479,6 +480,19 @@ export const Navbar: React.FC<NavbarProps> = ({
               <ShieldCheck className="w-4 h-4 text-orange-600 dark:text-orange-400" />
               <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
             </Link>
+
+            {/* Mời tôi cà phê (Ko-fi) */}
+            <a
+              href="https://ko-fi.com/N0X82CP8UB"
+              target="_blank"
+              rel="noopener noreferrer"
+              title={t('nav.buyCoffeeFull')}
+              aria-label={t('nav.buyCoffeeFull')}
+              className="p-2 2xl:px-3 rounded-xl text-xs font-bold bg-[#72a4f2] hover:bg-[#5b93ec] text-white flex items-center gap-1.5 shadow-sm transition shrink-0 whitespace-nowrap"
+            >
+              <Coffee className="w-4 h-4 shrink-0" />
+              <span className="hidden 2xl:inline">{t('nav.buyCoffee')}</span>
+            </a>
 
             {/* Language Switcher Button (VI / EN) */}
             <button
@@ -602,6 +616,19 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Mobile & Tablet Compact Action Area (< lg screens) */}
           <div className="flex lg:hidden items-center gap-1.5">
             
+            {/* Mời tôi cà phê (Ko-fi) */}
+            <a
+              href="https://ko-fi.com/N0X82CP8UB"
+              target="_blank"
+              rel="noopener noreferrer"
+              title={t('nav.buyCoffeeFull')}
+              aria-label={t('nav.buyCoffeeFull')}
+              className="px-2 py-1.5 rounded-xl text-[11px] font-bold bg-[#72a4f2] hover:bg-[#5b93ec] text-white flex items-center gap-1 transition shadow-2xs whitespace-nowrap"
+            >
+              <Coffee className="w-3.5 h-3.5 shrink-0" />
+              <span className="hidden sm:inline">{t('nav.buyCoffee')}</span>
+            </a>
+
             {/* Quick Language Toggle */}
             <button
               onClick={toggleLanguage}
