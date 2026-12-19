@@ -54834,6 +54834,1188 @@ export const SEED_PLANTS: Plant[] = [
       "Orchidaceae"
     ],
     "image_sha256": "1e041796164d7fa169bb6a097283f253c7ba26ef3585dad5df0035b4ee0bda9f"
+  },
+  {
+    "id": "endemic-88",
+    "slug": "tue-chevalier-cycas-chevalieri",
+    "common_name": "Tuế Chevalier (Tuế Trường Sơn)",
+    "common_name_en": "Chevalier’s Cycad (Cycas chevalieri)",
+    "scientific_name": "Cycas chevalieri",
+    "aliases": [
+      "Thiên tuế Chevalier",
+      "Tuế Bắc Trung Bộ",
+      "Truong Son cycad"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tue-chevalier-cycas-chevalieri.webp",
+    "image_credit": "C T Johansson (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 4,
+    "growth_time": "Cổ thực vật sinh trưởng rất chậm; thân ngầm phân nhánh tạo bụi lá lược xanh bóng quanh năm",
+    "container_suitable": true,
+    "description": "Loài cổ thực vật thuộc họ Tuế đặc hữu 100% dải Trường Sơn Bắc – Trung Bộ Việt Nam (Nghệ An, Hà Tĩnh, Quảng Bình, Quảng Trị), được nhà thực vật học J. Leandri mô tả khoa học năm 1931 để vinh danh Auguste Chevalier. Khác với thiên tuế thân cột cao, loài có thân ngầm phân nhánh sát đất thích nghi tầng dưới rừng rậm; hiện xếp hạng Sắp bị đe dọa (IUCN NT) và thuộc Phụ lục II CITES.",
+    "description_en": "A strictly Vietnam-endemic understory cycad native to the North-Central Truong Son forests (Nghe An, Ha Tinh, Quang Binh, Quang Tri), formally described by J. Leandri in 1931 in honor of botanist Auguste Chevalier. Forming subterranean branching stems topped by lush glossy pinnate fronds, it is listed as Near Threatened (IUCN NT) and CITES Appendix II.",
+    "quick_answer": "Tuế Chevalier (Cycas chevalieri) là loài cổ thực vật đặc hữu Bắc Trung Bộ Việt Nam (độ cao 100–700 m), xếp hạng IUCN NT và CITES Phụ lục II. Cây ưa bóng bán phần 40–60%, đất cát mùn thoát nước nhanh pH 5.5–6.5, tưới vừa phải 1–2 lần/tuần và tuyệt đối không khai thác cây rừng.",
+    "botanical_details": {
+      "family": "Cycadaceae (Họ Tuế)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh và rừng thứ sinh Bắc Trung Bộ (Nghệ An, Hà Tĩnh, Quảng Bình, Quảng Trị)",
+      "soil_ph": "Đất thịt pha cát sỏi hoặc đất đồi mùn thoát nước cực tốt, pH 5.5–6.5",
+      "ecological_features": [
+        "Mô tả khoa học từ năm 1931 bởi J. Leandri, vinh danh nhà thực vật học Auguste Chevalier",
+        "Xếp hạng Sắp bị đe dọa (IUCN NT) và thuộc Phụ lục II CITES về kiểm soát buôn bán quốc tế",
+        "Thân ngầm phân nhánh sát đất tạo tán lá lược xanh bóng dài 1,2–2 m, thích nghi tốt dưới tán rừng",
+        "Rễ san hô cộng sinh vi khuẩn lam cố định đạm giúp cây sinh tồn trên nền đất đồi nghèo dinh dưỡng"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chỉ sưu tầm cây gieo hạt có giấy tờ hợp pháp",
+        "instruction": "Tuyệt đối không mua củ tuế đào từ rừng Bắc Trung Bộ; chọn cây gieo hạt nhân tạo từ vườn bảo tồn hợp pháp."
+      },
+      {
+        "step": 2,
+        "title": "Trồng đất cát sỏi cực thoát nước dưới tán nắng dịu",
+        "instruction": "Phối trộn 40% cát hạt thô/đá pumice, 40% đất thịt nhẹ và 20% phân hữu cơ hoai; đặt nơi che nắng 40–50%."
+      },
+      {
+        "step": 3,
+        "title": "Tưới ít để tránh thối củ và bón hữu cơ chậm tan",
+        "instruction": "Tưới 1–2 lần/tuần khi mặt đất khô ráo; chỉ bón lượng nhỏ phân hữu cơ vào đầu mùa mưa khi cây chuẩn bị bật đợt lá mới."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tuế Chevalier có khác Thiên Tuế thường (Cycas revoluta) không?",
+        "answer": "Khác biệt hoàn toàn: C. chevalieri là loài bản địa 100% của rừng Trường Sơn Việt Nam, thân ngầm phân nhánh sát đất và chịu râm tán rừng tốt hơn nhiều so với C. revoluta."
+      },
+      {
+        "question": "Lưu ý an toàn khi trồng các loài Tuế trong sân vườn gia đình?",
+        "answer": "Tất cả các loài chi Cycas đều chứa độc tố cycasin trong hạt và mô non; cần đặt xa tầm tay trẻ nhỏ và vật nuôi."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển ổn định trong chậu lớn hoặc vườn đồi thoát nước tốt, bật đợt lá mới tháng 4–6.",
+      "central": "Vùng phân bố bản địa tại Bắc Trung Bộ (Nghệ An – Quảng Trị); sinh trưởng mạnh đầu mùa mưa.",
+      "south": "Thích nghi rất tốt ở vườn nhiệt đới có nắng sáng dịu và đất cát pha thoát nước nhanh.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Thuộc IUCN NT và Phụ lục II CITES: nghiêm cấm đào củ hoang dã trong rừng tự nhiên."
+    },
+    "related_plant_ids": [
+      "endemic-25",
+      "endemic-26",
+      "endemic-38"
+    ],
+    "reference_sources": [
+      {
+        "title": "Cycas chevalieri Leandri — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Cycas chevalieri — The IUCN Red List of Threatened Species (Near Threatened, NT)",
+        "organization": "IUCN / Cycad Specialist Group",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "CITES Appendices I, II and III (Cycadaceae — Appendix II)",
+        "organization": "CITES Secretariat",
+        "url": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NT",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "II",
+      "distribution_provinces": [
+        "Nghệ An",
+        "Hà Tĩnh",
+        "Quảng Bình",
+        "Quảng Trị"
+      ],
+      "distribution_provinces_en": [
+        "Nghe An",
+        "Ha Tinh",
+        "Quang Binh",
+        "Quang Tri"
+      ],
+      "elevation_range_m": "100–700 m (rừng thường xanh đồi núi Bắc Trung Bộ)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cổ thực vật đặc hữu Bắc Trung Bộ (IUCN NT, CITES II); bảo tồn nguyên vị và chỉ nhân giống hợp pháp bằng hạt vườn ươm.",
+      "conservation_note_en": "North-Central Vietnam endemic cycad (IUCN NT, CITES Appendix II); conserve in situ and use only legally seed-grown stock."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Tuế Chevalier",
+      "IUCN NT",
+      "CITES II",
+      "Cycadaceae"
+    ],
+    "image_sha256": "fec1f4078ab07e28cc941354c3b516f1759bc5d7ddf29872feb323c8c6305616"
+  },
+  {
+    "id": "endemic-89",
+    "slug": "tra-hoa-vang-bu-gia-map-camellia-bugiamapensis",
+    "common_name": "Trà Hoa Vàng Bù Gia Mập",
+    "common_name_en": "Bu Gia Map Golden Camellia (Camellia bugiamapensis)",
+    "scientific_name": "Camellia bugiamapensis",
+    "aliases": [
+      "Chè hoa vàng Bù Gia Mập",
+      "Trà vàng Bình Phước",
+      "Bu Gia Map yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-bu-gia-map-camellia-bugiamapensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây gỗ nhỏ thường xanh ven suối; nở hoa vàng sáp rực rỡ vào mùa Khô mát",
+    "container_suitable": true,
+    "description": "Loài Trà Hoa Vàng đặc hữu 100% Vườn Quốc gia Bù Gia Mập (tỉnh Bình Phước, Đông Nam Bộ), được G. Orel, A.S. Curry, Lưu Hồng Trường & Nguyễn Quốc Đạt công bố khoa học năm 2014. Với số lượng cá thể trưởng thành ngoài tự nhiên được ước tính cực kỳ ít ỏi (dưới 50 cây tại vùng phân bố hẹp ven suối), loài được đánh giá ở mức **Cực kỳ nguy cấp (CR)** và là biểu tượng bảo tồn hàng đầu của VQG Bù Gia Mập.",
+    "description_en": "A strictly Vietnam-endemic golden camellia discovered in Bu Gia Map National Park (Binh Phuoc Province, southeastern Vietnam) and published by G. Orel, A.S. Curry, Luu Hong Truong & Nguyen Quoc Dat in 2014. With fewer than 50 mature wild trees estimated along shaded streamside slopes, it is assessed as Critically Endangered (CR).",
+    "quick_answer": "Trà Hoa Vàng Bù Gia Mập (Camellia bugiamapensis) là loài trà Cực kỳ nguy cấp (IUCN CR) đặc hữu duy nhất tại VQG Bù Gia Mập (Bình Phước, độ cao 300–800 m). Cây ưa tán rừng ven suối che 50–70% nắng, đất bazan chua pH 4.8–5.8, nở hoa vàng tươi tháng 11–2.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu Việt Nam — chỉ ghi nhận ven khe suối trong rừng thường xanh Vườn Quốc gia Bù Gia Mập, tỉnh Bình Phước",
+      "soil_ph": "Đất đỏ bazan giàu mùn lá ven suối, chua nhẹ và thoát nước tốt, pH 4.8–5.8",
+      "ecological_features": [
+        "Công bố khoa học năm 2014 bởi nhóm tác giả Úc – Việt Nam (Orel, Curry, Lưu Hồng Trường, Nguyễn Quốc Đạt)",
+        "Đánh giá Cực kỳ nguy cấp (CR) do quần thể hoang dã vô cùng nhỏ bé (ước tính dưới 50 cá thể trưởng thành)",
+        "Cây gỗ nhỏ cao đến 6–7 m, thích nghi tốt khí hậu nhiệt đới nóng ẩm Đông Nam Bộ hơn các loài trà núi cao",
+        "Hoa vàng rực cánh sáp dày nở vào mùa khô mát (tháng 11 – tháng 2)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tuyệt đối bảo vệ quần thể gốc, chỉ dùng giống bảo tồn hợp pháp",
+        "instruction": "Không mua bán cây khai thác rừng; ủng hộ các chương trình nhân giống giâm cành bảo tồn có kiểm soát của VQG Bù Gia Mập và viện nghiên cứu."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dưới tán che 60% trên nền đất bazan chua giàu mùn",
+        "instruction": "Trộn đất đỏ bazan/đất thịt nhẹ với vỏ thông ủ mục, phân trùn quế và lá mục giữ pH 5.0–5.6."
+      },
+      {
+        "step": 3,
+        "title": "Tưới giữ ẩm đều mùa khô và chắn gió nóng",
+        "instruction": "Phủ mùn giữ ẩm mát gốc suốt mùa khô Nam Bộ, tưới 3–4 lần/tuần nhưng đảm bảo thoát nước nhanh không úng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Trà Hoa Vàng Bù Gia Mập có trồng được ở khí hậu nóng miền Nam không?",
+        "answer": "Phù hợp hơn nhiều so với các loài trà vùng cao vì phân bố gốc ở độ cao 300–800 m tại Bình Phước, miễn có tán cây lớn che nắng 60% và giữ ẩm gốc tốt."
+      },
+      {
+        "question": "Vì sao Trà Hoa Vàng Bù Gia Mập có nguy cơ tuyệt chủng rất cao?",
+        "answer": "Do diện tích phân bố cực hẹp chỉ gói gọn trong một số tiểu khu ven suối của VQG Bù Gia Mập với số lượng cá thể trưởng thành dưới 50 cây."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng bảo tồn trong nhà lưới che 60%, giữ ấm tránh rét đậm dưới 10°C.",
+      "central": "Phù hợp khu vực Nam Tây Nguyên và duyên hải có tán râm mát.",
+      "south": "Vùng phân bố bản địa tại VQG Bù Gia Mập (Bình Phước); hoa nở đẹp tháng 11–2.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Cực kỳ nguy cấp (CR): nghiêm cấm tuyệt đối mọi hành vi xâm hại cây hoang dã tại VQG Bù Gia Mập."
+    },
+    "related_plant_ids": [
+      "endemic-10",
+      "endemic-70",
+      "endemic-81"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia bugiamapensis Orel, Curry, Luu & Q.D.Nguyen — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Camellia bugiamapensis (Theaceae), a new critically endangered species from southern Vietnam (2014)",
+        "author": "G. Orel, A. S. Curry, H. T. Luu & Q. D. Nguyen",
+        "organization": "VQG Bù Gia Mập / VAST Vietnam",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "CR",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Bình Phước"
+      ],
+      "distribution_provinces_en": [
+        "Binh Phuoc"
+      ],
+      "elevation_range_m": "300–800 m (rừng thường xanh ven suối VQG Bù Gia Mập)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cực kỳ nguy cấp (CR) đặc hữu VQG Bù Gia Mập (dưới 50 cá thể trưởng thành); bảo vệ tuyệt đối sinh cảnh ven suối và nhân giống bảo tồn khoa học.",
+      "conservation_note_en": "Critically Endangered (CR) endemic of Bu Gia Map National Park (<50 mature trees); enforce strict protection and scientific ex-situ propagation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Bù Gia Mập",
+      "IUCN CR",
+      "Theaceae"
+    ],
+    "image_sha256": "8e8cde90983c58f6ffcf85cba4bd41d659d90f7e6ee23f3908134198f809cead"
+  },
+  {
+    "id": "endemic-90",
+    "slug": "tra-hoa-vang-nghe-an-camellia-ngheanensis",
+    "common_name": "Trà Hoa Vàng Nghệ An",
+    "common_name_en": "Nghe An Golden Camellia (Camellia ngheanensis)",
+    "scientific_name": "Camellia ngheanensis",
+    "aliases": [
+      "Chè hoa vàng Nghệ An",
+      "Trà vàng Kỳ Sơn – Quế Phong",
+      "Nghe An yellow camellia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/tra-hoa-vang-nghe-an-camellia-ngheanensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây bụi gỗ thường xanh lâu năm; nở hoa vàng nhiều cánh nổi bật vào mùa Đông",
+    "container_suitable": true,
+    "description": "Loài Trà Hoa Vàng đặc hữu 100% miền Tây tỉnh Nghệ An (Bắc Trung Bộ), được nhóm nhà thực vật học Việt Nam (Đỗ Ngọc Đài, Lương Văn Dũng, Lý Ngọc Sâm, Lê Thị Hương & Nguyễn Danh Hùng) công bố khoa học năm 2019. Cây mọc dưới tán rừng thường xanh ẩm vùng núi, nổi bật với hoa vàng rực nhiều cánh dày và phiến lá lớn gân nổi rõ, tiếp tục khẳng định Nghệ An là một trong những \"thủ phủ\" đa dạng Trà Hoa Vàng quan trọng nhất Việt Nam.",
+    "description_en": "A strictly Vietnam-endemic golden camellia native to western Nghe An Province (North-Central Vietnam), described by Vietnamese botanists N.D. Do, V.D. Luong, N.S. Ly, T.H. Le & D.H. Nguyen in 2019. Inhabiting humid mountain evergreen forest understories, it bears luminous multi-petaled yellow flowers framed by large leathery leaves.",
+    "quick_answer": "Trà Hoa Vàng Nghệ An (Camellia ngheanensis) là loài trà hoa vàng đặc hữu miền Tây Nghệ An (độ cao 400–1.000 m), công bố năm 2019. Cây ưa tán rừng mát ẩm che 50–70% nắng, đất rừng chua pH 4.8–5.6, nở hoa vàng đẹp vào tháng 11–2.",
+    "botanical_details": {
+      "family": "Theaceae (Họ Chè)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm miền Tây tỉnh Nghệ An (khu vực Pù Hoạt / Bắc Trung Bộ)",
+      "soil_ph": "Đất rừng chua giàu mùn lá mục, tơi thoát nước tốt, pH 4.8–5.6",
+      "ecological_features": [
+        "Công bố khoa học năm 2019 bởi nhóm nhà thực vật học Việt Nam (Đỗ Ngọc Đài, Lương Văn Dũng, Lý Ngọc Sâm và cộng sự)",
+        "Hoa vàng sáng có nhiều cánh xếp dày dạng bát và chùm nhị vàng nổi bật nở giữa mùa đông",
+        "Lá thuôn lớn dày bóng, gân bên nổi rõ ở mặt dưới, chịu bóng râm tán rừng rất tốt",
+        "Cùng với C. quephongensis và C. puhoatensis tạo nên quần hệ trà hoa vàng đặc hữu quý giá của Nghệ An"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Ưu tiên giống giâm cành từ vườn bảo tồn địa phương",
+        "instruction": "Chọn cây nhân giống hợp pháp đã khỏe rễ trong bầu đất chua, không mua cây đánh bầu từ rừng tự nhiên."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dưới tán che 60% tránh gió Lào khô nóng",
+        "instruction": "Cây ưa tiểu khí hậu ẩm mát ven khe suối; cần lớp cây che bóng và chắn gió khô vào mùa hè miền Trung."
+      },
+      {
+        "step": 3,
+        "title": "Bón hữu cơ định kỳ và phủ mùn giữ ẩm gốc",
+        "instruction": "Bổ sung phân hữu cơ hoai mục đầu và cuối mùa mưa, tưới đều 2–3 lần/tuần không để ngập úng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nghệ An hiện có bao nhiêu loài Trà Hoa Vàng đặc hữu đã được giới thiệu trên Yêu Trồng Cây?",
+        "answer": "Hiện đã có ba loài đặc hữu riêng biệt tại Nghệ An: C. puhoatensis (endemic-62), C. quephongensis (endemic-71) và C. ngheanensis (endemic-90)."
+      },
+      {
+        "question": "Nên tưới nước gì cho Trà Hoa Vàng trồng chậu?",
+        "answer": "Tốt nhất là nước mưa hoặc nước giếng/máy đã khử clo có độ pH hơi chua đến trung tính (5.5–6.5) để tránh làm tăng độ kiềm của đất."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển khỏe trong vườn râm mát miền núi và trung du Bắc Bộ.",
+      "central": "Vùng phân bố bản địa tại miền Tây Nghệ An; nở hoa rộ tháng 11–2.",
+      "south": "Chỉ phù hợp vườn râm mát ẩm cao có che nắng 65%.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Nghiêm cấm thu hái hoa và bứng cây hoang dã trong rừng phòng hộ Nghệ An."
+    },
+    "related_plant_ids": [
+      "endemic-71",
+      "endemic-62",
+      "endemic-89"
+    ],
+    "reference_sources": [
+      {
+        "title": "Camellia ngheanensis N.D.Do et al. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Camellia ngheanensis (sect. Chrysantha: Theaceae), a new species from Central Vietnam (Phytotaxa, 2019)",
+        "author": "N. D. Do, V. D. Luong, N. S. Ly, T. H. Le & D. H. Nguyen",
+        "organization": "Phytotaxa / IPNI",
+        "url": "https://www.ipni.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Nghệ An"
+      ],
+      "distribution_provinces_en": [
+        "Nghe An"
+      ],
+      "elevation_range_m": "400–1.000 m (rừng thường xanh ẩm miền Tây Nghệ An)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu hẹp miền Tây Nghệ An; phát triển vùng nhân giống hợp pháp để bảo vệ nguồn gen rừng tự nhiên.",
+      "conservation_note_en": "Narrowly endemic to western Nghe An; promote legal nursery propagation to protect wild forest stands."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Trà hoa vàng",
+      "Nghệ An",
+      "Theaceae"
+    ],
+    "image_sha256": "d43d40abb046b07db63a26ce59f901ceae2a57b8d2f6657fbec5f002b7b9fbea"
+  },
+  {
+    "id": "endemic-91",
+    "slug": "lan-hoang-thao-dak-lak-dendrobium-daklakense",
+    "common_name": "Lan Hoàng Thảo Đắk Lắk",
+    "common_name_en": "Dak Lak Dendrobium (Dendrobium daklakense)",
+    "scientific_name": "Dendrobium daklakense",
+    "aliases": [
+      "Hoàng thảo Đắk Lắk",
+      "Nhất điểm hoàng Đắk Lắk",
+      "Dak Lak orchid"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/lan-hoang-thao-dak-lak-dendrobium-daklakense.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Phong lan thân đứng nhỏ gọn; nở hoa trắng sáp môi vàng cam nổi bật vào mùa Xuân – đầu Hè",
+    "container_suitable": true,
+    "description": "Loài phong lan Hoàng Thảo đặc hữu 100% Tây Nguyên Việt Nam (mẫu chuẩn tại tỉnh Đắk Lắk), được Nguyễn Thiện Tịch, A. Schuiteman & J.J. Vermeulen công bố khoa học năm 2010. Cây có dáng nhỏ gọn thuộc nhóm thân phủ lông đen mịn, nổi bật với những bông hoa cánh trắng sáp tinh khiết tương phản sắc nét cùng môi hoa màu vàng cam rực rỡ; thuộc Phụ lục II CITES.",
+    "description_en": "A strictly Vietnam-endemic epiphytic orchid native to Dak Lak Province in the Central Highlands, described by Nguyen Thien Tich, A. Schuiteman & J.J. Vermeulen in 2010. Compact in stature, it bears crisp waxy white blossoms dramatically contrasted by a vivid golden-orange lip; CITES Appendix II listed.",
+    "quick_answer": "Lan Hoàng Thảo Đắk Lắk (Dendrobium daklakense) là loài phong lan đặc hữu cao nguyên Đắk Lắk (độ cao 600–1.200 m), công bố năm 2010 và thuộc Phụ lục II CITES. Cây ưa nắng sáng che lưới 50%, giá thể vỏ thông thoáng pH 5.5–6.2, nở hoa trắng họng cam vào tháng 3–5.",
+    "botanical_details": {
+      "family": "Orchidaceae (Họ Phong Lan)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh và rừng bán rụng lá cao nguyên Đắk Lắk (Tây Nguyên)",
+      "soil_ph": "Ghép gỗ lũa hoặc chậu nan nhỏ với vỏ thông cỡ trung thoáng rễ, nước tưới pH 5.5–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2010 bởi nhà nghiên cứu lan Việt Nam Nguyễn Thiện Tịch cùng A. Schuiteman & J.J. Vermeulen",
+        "Thuộc nhóm Hoàng Thảo hoa bền (sect. Formosae) với cánh trắng sáp dày và môi vàng cam đậm rất nổi bật",
+        "Thân giả hành gọn, lá xanh đậm, ưa môi trường thông gió mạnh và thoát nước nhanh",
+        "Thuộc Phụ lục II CITES; chỉ trồng cây nhân giống gieo hạt vô trùng hợp pháp"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn cây gieo hạt phòng lab hoặc thuần vườn hợp pháp",
+        "instruction": "Tuyệt đối không mua lan bóc rừng Tây Nguyên; chọn cây gieo hạt đã bám rễ chắc trên giá thể vỏ thông sạch."
+      },
+      {
+        "step": 2,
+        "title": "Ghép gỗ hoặc trồng chậu nhỏ cực thoáng rễ",
+        "instruction": "Đặt dưới lưới che 50% có nắng sáng dịu 3–4 giờ và gió lưu thông đều; không trồng chậu quá to giữ ẩm lâu gây thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Giảm nước nhẹ mùa khô để kích hoa bền đẹp",
+        "instruction": "Tưới đều mùa mưa sinh trưởng, giảm nhẹ lượng nước vào tháng 12–2 để thân chín và bung hoa trắng môi cam vào tháng 3–5."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Hoa Lan Hoàng Thảo Đắk Lắk giữ tươi được bao lâu?",
+        "answer": "Nhờ kết cấu cánh sáp dày đặc trưng của nhóm Formosae, hoa thường bền tươi từ 3–5 tuần nếu tránh tưới nước trực tiếp lên cánh hoa."
+      },
+      {
+        "question": "Loài này có trồng được ở TP.HCM hay Hà Nội không?",
+        "answer": "Cây gieo hạt thuần vườn thích nghi khá tốt ở ban công thoáng gió có lưới che nắng 50%, tránh nắng gắt chiều và mưa dầm kéo dài."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng tốt ở vườn thoáng có che mưa lạnh mùa đông; nở hoa tháng 3–5.",
+      "central": "Vùng phân bố bản địa tại Tây Nguyên (Đắk Lắk); hoa nở rộ tháng 3–5.",
+      "south": "Phát triển khỏe trong vườn lan thoáng gió, nhớ giảm ẩm nhẹ cuối năm để kích hoa.",
+      "best_months": [
+        3,
+        4,
+        5
+      ],
+      "warning": "Thuộc Phụ lục II CITES: nghiêm cấm thu hái lan hoang dã từ rừng Đắk Lắk."
+    },
+    "related_plant_ids": [
+      "endemic-58",
+      "endemic-87",
+      "endemic-53"
+    ],
+    "reference_sources": [
+      {
+        "title": "Dendrobium daklakense Tich, Schuit. & J.J.Verm. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Dendrobium daklakense (Orchidaceae), a new species from Vietnam (Malesian Orchid Journal, 2010)",
+        "author": "N. T. Tich, A. Schuiteman & J. J. Vermeulen",
+        "organization": "Naturalis / Plazi / IPNI",
+        "url": "https://www.ipni.org/"
+      },
+      {
+        "title": "CITES Appendices I, II and III (Orchidaceae — Appendix II)",
+        "organization": "CITES Secretariat",
+        "url": "https://cites.org/eng/app/appendices.php"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "II",
+      "distribution_provinces": [
+        "Đắk Lắk"
+      ],
+      "distribution_provinces_en": [
+        "Dak Lak"
+      ],
+      "elevation_range_m": "600–1.200 m (rừng cao nguyên Đắk Lắk)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu cao nguyên Đắk Lắk (CITES II); bảo tồn nguồn gen bằng gieo hạt vô trùng và không tiêu thụ lan rừng.",
+      "conservation_note_en": "Endemic to Dak Lak highlands (CITES Appendix II); conserve via asymbiotic seed propagation and reject wild-collected stock."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Hoàng thảo",
+      "Đắk Lắk",
+      "CITES II",
+      "Orchidaceae"
+    ],
+    "image_sha256": "6fc108277292cd562fd8a4bf992499cc41bc0116d0bd6eac50509e4817efe97d"
+  },
+  {
+    "id": "endemic-92",
+    "slug": "la-non-bach-ma-licuala-bachmaensis",
+    "common_name": "Lá Nón Bạch Mã",
+    "common_name_en": "Bach Ma Fan Palm (Licuala bachmaensis)",
+    "scientific_name": "Licuala bachmaensis",
+    "aliases": [
+      "Cọ quạt Bạch Mã",
+      "Lá nón Huế",
+      "Bach Ma licuala"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/la-non-bach-ma-licuala-bachmaensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cọ quạt tầng dưới sinh trưởng chậm (cao 1–2,5 m); tán lá xòe tròn xếp ly bóng đẹp quanh năm",
+    "container_suitable": true,
+    "description": "Loài cọ quạt Lá Nón đặc hữu 100% miền Trung Việt Nam (mẫu chuẩn tại Vườn Quốc gia Bạch Mã, tỉnh Thừa Thiên Huế), được Andrew Henderson, Ninh Khắc Bản & Nguyễn Quốc Dũng công bố khoa học năm 2008. Sống trong rừng mưa thường xanh có lượng mưa cao bậc nhất Việt Nam, loài nổi bật với tán lá tròn xòe xếp ly xanh ngọc bóng mượt mang vẻ đẹp kiến trúc nhiệt đới tinh tế.",
+    "description_en": "A strictly Vietnam-endemic understory fan palm described in 2008 by Andrew Henderson, Ninh Khac Ban & Nguyen Quoc Dung from Bach Ma National Park (Thua Thien Hue, central Vietnam). Thriving in one of Vietnam’s wettest evergreen rainforests, it forms sculptural circular pleated emerald-green palmate fronds.",
+    "quick_answer": "Lá Nón Bạch Mã (Licuala bachmaensis) là loài cọ quạt tầng dưới đặc hữu VQG Bạch Mã (Thừa Thiên Huế, độ cao 200–1.200 m), công bố năm 2008. Cây ưa bóng râm 60–75%, đất mùn rừng chua nhẹ pH 5.0–6.0, độ ẩm cao và tưới đều 3–4 lần/tuần.",
+    "botanical_details": {
+      "family": "Arecaceae (Họ Cau)",
+      "native_range": "Đặc hữu Việt Nam — rừng mưa thường xanh Vườn Quốc gia Bạch Mã, tỉnh Thừa Thiên Huế và vùng giáp ranh Đà Nẵng",
+      "soil_ph": "Đất mùn lá rừng giàu hữu cơ, ẩm đều nhưng thoát nước tốt, pH 5.0–6.0",
+      "ecological_features": [
+        "Công bố khoa học năm 2008 bởi Andrew Henderson (NYBG), Ninh Khắc Bản và Nguyễn Quốc Dũng",
+        "Phiến lá tròn xẻ thùy hình quạt xếp nếp sâu bóng mượt, cuống lá mảnh có gai nhỏ ở gốc",
+        "Thích nghi hoàn hảo với khí hậu mưa ẩm quanh năm của dãy núi Bạch Mã (lượng mưa trên 3.500 mm/năm)",
+        "Đóng vai trò quan trọng trong tầng thảm thực vật giữ nước và chống xói mòn đầu nguồn miền Trung"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhân giống bảo tồn từ hạt chín tươi vườn thực vật",
+        "instruction": "Chỉ dùng hạt thu hợp pháp từ cây bảo tồn, gieo ngay trong cát trộn mùn ẩm ở nhiệt độ 24–28°C (hạt nảy mầm chậm sau 2–4 tháng)."
+      },
+      {
+        "step": 2,
+        "title": "Trồng chậu sâu hoặc vườn râm che nắng 65–75%",
+        "instruction": "Dùng hỗn hợp đất thịt nhẹ, vỏ thông mục, xơ dừa xử lý và đá perlite; tránh tuyệt đối nắng trưa gắt làm cháy mép lá quạt."
+      },
+      {
+        "step": 3,
+        "title": "Duy trì ẩm độ cao và tưới nước mềm đều đặn",
+        "instruction": "Tưới 3–4 lần/tuần vào mùa nóng, phun sương tăng ẩm không khí nếu trồng hiên nhà hoặc sảnh râm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Lá Nón Bạch Mã khác gì Lá Nón Bidoup?",
+        "answer": "L. bachmaensis phân bố ở rừng mưa ẩm trung độ Bạch Mã (Huế) nên chịu ấm tốt hơn một chút so với L. bidoupensis đặc hữu rừng mây lạnh 1.400–1.800 m ở Lâm Đồng."
+      },
+      {
+        "question": "Vì sao không nên cắt lá Lá Nón ngoài rừng làm nón hay trang trí?",
+        "answer": "Cọ tầng dưới sinh trưởng rất chậm; việc chặt lá non hoặc bứng cây làm suy kiệt nhanh quần thể đặc hữu hẹp trong rừng đặc dụng."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu râm ẩm rất đẹp mùa xuân – thu; che gió rét khô mùa đông.",
+      "central": "Vùng phân bố bản địa tại VQG Bạch Mã (Thừa Thiên Huế); sinh trưởng xanh tốt quanh năm.",
+      "south": "Thích nghi tốt dưới tán vườn nhiệt đới râm ẩm nhiều cây xanh.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Nghiêm cấm chặt lá hoặc khai thác cây con tự nhiên trong VQG Bạch Mã."
+    },
+    "related_plant_ids": [
+      "endemic-93",
+      "endemic-67",
+      "endemic-43"
+    ],
+    "reference_sources": [
+      {
+        "title": "Licuala bachmaensis A.J.Hend., N.K.Ban & N.Q.Dung — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "New species of Licuala (Palmae) from Vietnam (Palms, 2008)",
+        "author": "A. Henderson, N. K. Ban & N. Q. Dung",
+        "organization": "New York Botanical Garden / IEBR",
+        "url": "https://www.ipni.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thừa Thiên Huế",
+        "Đà Nẵng"
+      ],
+      "distribution_provinces_en": [
+        "Thua Thien Hue",
+        "Da Nang"
+      ],
+      "elevation_range_m": "200–1.200 m (rừng mưa thường xanh VQG Bạch Mã)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu VQG Bạch Mã và vùng giáp ranh; ưu tiên bảo tồn nguyên vị tầng dưới rừng mưa miền Trung.",
+      "conservation_note_en": "Endemic to Bach Ma National Park and adjacent ridges; prioritize in-situ rainforest understory conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Lá nón",
+      "Bạch Mã",
+      "Cọ quạt",
+      "Arecaceae"
+    ],
+    "image_sha256": "33d0364bf1f042f74d5a91d9d5b4fea4239a69068b6cb88d29bfa13985a69897"
+  },
+  {
+    "id": "endemic-93",
+    "slug": "la-non-dakrong-licuala-dakrongensis",
+    "common_name": "Lá Nón Đakrông",
+    "common_name_en": "Dakrong Fan Palm (Licuala dakrongensis)",
+    "scientific_name": "Licuala dakrongensis",
+    "aliases": [
+      "Cọ quạt Đakrông",
+      "Lá nón Quảng Trị",
+      "Dakrong licuala"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/la-non-dakrong-licuala-dakrongensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cọ bụi tầng dưới sinh trưởng chậm (cao 1–2 m); tán lá quạt xếp ly gọn đẹp quanh năm",
+    "container_suitable": true,
+    "description": "Loài cọ quạt Lá Nón đặc hữu 100% Khu Bảo tồn Thiên nhiên Đakrông (tỉnh Quảng Trị, Bắc Trung Bộ), được A. Henderson, Ninh Khắc Bản & Bùi Văn Thanh phát hiện và công bố khoa học năm 2010. Cây mọc thành khóm gọn ven khe suối đá ẩm dưới tán rừng thường xanh dãy Trường Sơn, góp phần khẳng định giá trị đa dạng sinh học đặc sắc của hành lang xanh Đakrông – Phong Điền.",
+    "description_en": "A strictly Vietnam-endemic understory fan palm discovered in Dakrong Nature Reserve (Quang Tri Province, central Vietnam) and published by A. Henderson, Ninh Khac Ban & Bui Van Thanh in 2010. Forming compact rosettes of broad pleated fan-shaped dark-green leaves along shaded rocky stream ravines, it is a botanical jewel of the central Truong Son corridor.",
+    "quick_answer": "Lá Nón Đakrông (Licuala dakrongensis) là loài cọ quạt tầng dưới đặc hữu Khu BTTN Đakrông (Quảng Trị, độ cao 200–700 m), công bố năm 2010. Cây ưa bóng râm 60–70%, đất mùn rừng ẩm thoát nước tốt pH 5.0–6.0 và tưới đều 3 lần/tuần.",
+    "botanical_details": {
+      "family": "Arecaceae (Họ Cau)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ven suối Khu Bảo tồn Thiên nhiên Đakrông, tỉnh Quảng Trị",
+      "soil_ph": "Đất mùn rừng ẩm pha sỏi suối thoáng rễ, pH 5.0–6.0",
+      "ecological_features": [
+        "Công bố khoa học năm 2010 bởi Andrew Henderson (NYBG), Ninh Khắc Bản và Bùi Văn Thanh",
+        "Dáng bụi gọn thấp, tán lá quạt xẻ thùy hình nêm xếp ly sâu rất đẹp mắt",
+        "Phân bố hẹp tại hành lang rừng ẩm Đakrông (Quảng Trị), nhạy cảm với mất tán che rừng",
+        "Rất có giá trị trong bảo tồn nguồn gen họ Cau bản địa khu vực Trường Sơn Trung"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sử dụng cây gieo hạt hợp pháp từ vườn bảo tồn",
+        "instruction": "Tuyệt đối không đào bới bụi cọ trong Khu BTTN Đakrông; ươm hạt tươi từ cây mẹ bảo tồn trong cát ẩm sạch."
+      },
+      {
+        "step": 2,
+        "title": "Trồng nơi râm mát chắn gió nóng mùa hè",
+        "instruction": "Đặt dưới tán cây lớn hoặc lưới che 65% tránh gió Lào khô nóng; dùng giá thể mùn vỏ thông và đá perlite thoát nước tốt."
+      },
+      {
+        "step": 3,
+        "title": "Giữ ẩm gốc ổn định và bón hữu cơ vi sinh nhẹ",
+        "instruction": "Tưới 3 lần/tuần khi mặt chậu hơi se, bổ sung phân hữu cơ hoai mục 2–3 tháng/lần."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Lá Nón Đakrông có trồng được trong nhà làm cây nội thất không?",
+        "answer": "Cây nhân giống hợp pháp có thể trồng chậu ở sảnh sáng tán xạ hoặc hiên râm thoáng gió có độ ẩm trên 60%, tránh điều hòa thổi khô trực tiếp."
+      },
+      {
+        "question": "Điểm đặc biệt của hành lang rừng Đakrông là gì?",
+        "answer": "Đây là khu vực chuyển tiếp sinh thái Trường Sơn Bắc – Trung cực kỳ giàu loài đặc hữu hẹp của Việt Nam, từ họ Cau, Trà đến Gừng và Lan."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển tốt mùa xuân – thu trong vườn râm ẩm; che chắn rét khô mùa đông.",
+      "central": "Vùng phân bố bản địa tại Khu BTTN Đakrông (Quảng Trị); sinh trưởng tốt nhất mùa mưa mát tháng 8–12.",
+      "south": "Thích nghi tốt dưới tán vườn râm mát giàu ẩm độ quanh năm.",
+      "best_months": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Nghiêm cấm thu hái hạt hoặc bứng cây hoang dã trong Khu BTTN Đakrông."
+    },
+    "related_plant_ids": [
+      "endemic-92",
+      "endemic-67",
+      "endemic-43"
+    ],
+    "reference_sources": [
+      {
+        "title": "Licuala dakrongensis A.J.Hend., N.K.Ban & B.V.Thanh — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Licuala dakrongensis — GBIF & New York Botanical Garden Type Record (2010)",
+        "author": "A. Henderson, N. K. Ban & B. V. Thanh",
+        "organization": "GBIF / NYBG / IEBR",
+        "url": "https://www.gbif.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Quảng Trị"
+      ],
+      "distribution_provinces_en": [
+        "Quang Tri"
+      ],
+      "elevation_range_m": "200–700 m (rừng thường xanh ven suối Khu BTTN Đakrông)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu hẹp Khu BTTN Đakrông (Quảng Trị); bảo vệ nguyên vẹn độ che phủ tán rừng ven suối.",
+      "conservation_note_en": "Narrowly endemic to Dakrong Nature Reserve (Quang Tri); protect streamside forest canopy integrity."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Lá nón",
+      "Đakrông",
+      "Quảng Trị",
+      "Arecaceae"
+    ],
+    "image_sha256": "0b53032278ebb269c7f2ab2c4dea077e3064a187a59a6328720385374dc0c174"
+  },
+  {
+    "id": "endemic-94",
+    "slug": "nua-dut-quang-amorphophallus-interruptus",
+    "common_name": "Nưa Đứt Quãng (Nưa Đá Vôi Bắc Bộ)",
+    "common_name_en": "Interrupted Karst Voodoo Lily (Amorphophallus interruptus)",
+    "scientific_name": "Amorphophallus interruptus",
+    "aliases": [
+      "Khoai nưa đá vôi",
+      "Nưa Hà Nam – Ninh Bình",
+      "Northern Vietnam amorphophallus"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/nua-dut-quang-amorphophallus-interruptus.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây có củ ngủ nghỉ mùa đông; trổ bông mo điêu khắc màu kem – tím rượu vang vào cuối Xuân",
+    "container_suitable": true,
+    "description": "Loài Nưa thân củ thuộc họ Ráy (Araceae) đặc hữu 100% các dãy núi đá vôi miền Bắc Việt Nam (Hà Nội, Hà Nam, Ninh Bình), được A. Engler & K. Gehrmann mô tả khoa học từ năm 1911. Do sinh cảnh núi đá vôi bị thu hẹp nghiêm trọng bởi hoạt động khai thác đá và phát triển hạ tầng, loài hiện bị Sách Đỏ IUCN xếp ở mức báo động cao nhất: **Cực kỳ nguy cấp (CR)**.",
+    "description_en": "A strictly Vietnam-endemic tuberous arum native to limestone karst hills of northern Vietnam (Hanoi, Ha Nam, Ninh Binh), originally described by A. Engler & K. Gehrmann in 1911. Assessed as Critically Endangered (CR) on the IUCN Red List due to severe habitat loss from limestone quarrying and infrastructure expansion.",
+    "quick_answer": "Nưa Đứt Quãng (Amorphophallus interruptus) là loài họ Ráy Cực kỳ nguy cấp (IUCN CR) đặc hữu núi đá vôi miền Bắc Việt Nam (độ cao 50–400 m). Cây ngủ nghỉ củ mùa đông (tháng 11–3), nở bông mo độc đáo vào tháng 4–6; ưa giá thể khoáng đá vôi tơi thoáng pH 6.5–7.5.",
+    "botanical_details": {
+      "family": "Araceae (Họ Ráy)",
+      "native_range": "Đặc hữu Việt Nam — rừng trên núi đá vôi thấp khu vực Hà Nội (Chùa Hương), Hà Nam và Ninh Bình",
+      "soil_ph": "Đất mùn khe đá vôi giàu khoáng, cực kỳ thoát nước, pH 6.5–7.5",
+      "ecological_features": [
+        "Mô tả khoa học từ năm 1911 bởi hai nhà thực vật học Đức A. Engler & K. Gehrmann",
+        "Xếp hạng Cực kỳ nguy cấp (CR) trên Sách Đỏ IUCN do diện tích phân bố cực nhỏ và nạn khai thác đá vôi",
+        "Bông mo mang cấu trúc điêu khắc ấn tượng với mo màu kem lục phớt tím rượu vang ở gốc bao quanh trục bông thanh mảnh",
+        "Chu kỳ ngủ nghỉ rõ rệt: rụng lá ngủ củ suốt mùa đông khô lạnh và trổ hoa trước khi bật tán lá xẻ kép mùa hè"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tuyệt đối không đào củ rừng, chỉ bảo tồn từ củ con nhân tạo",
+        "instruction": "Là loài IUCN CR cực hiếm, cần bảo vệ tuyệt đối các quần thể còn sót lại trên núi đá vôi Bắc Bộ và chỉ nghiên cứu từ củ nhân giống vườn thực vật."
+      },
+      {
+        "step": 2,
+        "title": "Trồng chậu sâu với giá thể khoáng đá vôi thoát nước tức thì",
+        "instruction": "Phối trộn 40% đá pumice/đá vôi vụn, 30% vỏ thông nhỏ, 20% đất thịt nhẹ và 10% phân trùn quế để tránh thối củ."
+      },
+      {
+        "step": 3,
+        "title": "Giữ khô hoàn toàn trong kỳ ngủ nghỉ mùa đông",
+        "instruction": "Khi lá tàn tự nhiên vào tháng 11, ngưng tưới tuyệt đối và bảo quản củ khô thoáng mát cho tới khi mầm mới thức giấc vào tháng 4."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nưa Đứt Quãng có ăn được như khoai nưa trồng không?",
+        "answer": "Tuyệt đối không: đây là loài Cực kỳ nguy cấp (CR) cần bảo tồn khẩn cấp, đồng thời mô tươi họ Ráy chứa tinh thể canxi oxalat gây ngứa rát mạnh."
+      },
+      {
+        "question": "Tại sao gọi là Nưa Đứt Quãng (interruptus)?",
+        "answer": "Tên loài \"interruptus\" mô tả đặc điểm cấu trúc giải phẫu của trục bông hoa có khoảng trống/đứt quãng đặc trưng giữa vùng hoa đực và hoa cái."
+      }
+    ],
+    "seasonality": {
+      "north": "Vùng phân bố bản địa trên núi đá vôi Bắc Bộ; nở hoa tháng 4–6, ngủ nghỉ củ tháng 11–3.",
+      "central": "Chỉ phù hợp nuôi nghiên cứu trong chậu khoáng râm mát, cắt nước mùa nghỉ.",
+      "south": "Cần giữ củ khô ráo hoàn toàn trong pha ngủ nghỉ để tránh thối củ vì nóng ẩm.",
+      "best_months": [
+        4,
+        5,
+        6
+      ],
+      "warning": "Cực kỳ nguy cấp (IUCN CR): nghiêm cấm tuyệt đối việc đào củ hoang dã trên núi đá vôi."
+    },
+    "related_plant_ids": [
+      "endemic-63",
+      "endemic-72",
+      "endemic-84"
+    ],
+    "reference_sources": [
+      {
+        "title": "Amorphophallus interruptus Engl. & Gehrm. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Amorphophallus interruptus — The IUCN Red List of Threatened Species (Critically Endangered, CR)",
+        "organization": "IUCN Red List / VAST Vietnam",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "CR",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Hà Nội",
+        "Hà Nam",
+        "Ninh Bình"
+      ],
+      "distribution_provinces_en": [
+        "Hanoi",
+        "Ha Nam",
+        "Ninh Binh"
+      ],
+      "elevation_range_m": "50–400 m (núi đá vôi thấp miền Bắc Việt Nam)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cực kỳ nguy cấp (IUCN CR) đặc hữu núi đá vôi Bắc Bộ; cần bảo vệ khẩn cấp sinh cảnh đá vôi trước khai thác khoáng sản.",
+      "conservation_note_en": "Critically Endangered (IUCN CR) northern Vietnam karst endemic; urgently protect remaining limestone hills from quarrying."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Nưa đá vôi",
+      "IUCN CR",
+      "Họ Ráy",
+      "Araceae"
+    ],
+    "image_sha256": "a4531e787695b65530009cd7d58036713ba7c358d4c9fd08b63b37a8270bf72d"
+  },
+  {
+    "id": "endemic-95",
+    "slug": "nghe-phu-yen-curcuma-pambrosima",
+    "common_name": "Nghệ Phú Yên (Nghệ Pambrosima)",
+    "common_name_en": "Phu Yen Wild Turmeric (Curcuma pambrosima)",
+    "scientific_name": "Curcuma pambrosima",
+    "aliases": [
+      "Nghệ rừng Phú Yên",
+      "Nghệ thơm Phú Yên",
+      "Phu Yen curcuma"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/nghe-phu-yen-curcuma-pambrosima.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân rễ ngủ nghỉ mùa khô; trổ cụm hoa trắng phớt hồng thanh nhã vào đầu mùa Mưa",
+    "container_suitable": true,
+    "description": "Loài nghệ dại đặc hữu 100% miền Trung Việt Nam (mẫu chuẩn tại tỉnh Phú Yên), được Jana Leong-Škorničková & Lý Ngọc Sâm mô tả khoa học năm 2010. Xếp hạng Thiếu dữ liệu (IUCN DD) do cần thêm khảo sát ngoài tự nhiên, cây mọc dưới tán rừng thưa và ven rừng đất cát pha, nổi bật với cụm hoa lá bắc xanh non chuyển trắng phớt hồng rất thanh tao.",
+    "description_en": "A strictly Vietnam-endemic wild ginger described by J. Leong-Škorničková & N.S. Ly in 2010 from Phu Yen Province in south-central Vietnam. Listed as Data Deficient (IUCN DD) pending further field surveys, it emerges in open forest edges with graceful pale-green bracts topped by white-and-blush-pink coma bracts.",
+    "quick_answer": "Nghệ Phú Yên (Curcuma pambrosima) là loài nghệ dại đặc hữu Nam Trung Bộ (Phú Yên, độ cao 100–500 m), công bố năm 2010 và xếp hạng IUCN DD. Cây ưa nắng bán phần, đất cát mùn thoát nước nhanh pH 5.8–6.8, nở hoa tháng 5–8 và nghỉ khô từ tháng 12 đến tháng 4.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thưa và ven rừng thường xanh tỉnh Phú Yên (Nam Trung Bộ)",
+      "soil_ph": "Đất cát pha mùn rừng thoát nước nhanh, giàu hữu cơ vừa phải, pH 5.8–6.8",
+      "ecological_features": [
+        "Mô tả khoa học năm 2010 bởi J. Leong-Škorničková và TS. Lý Ngọc Sâm",
+        "Xếp hạng Thiếu dữ liệu (DD) trên Sách Đỏ IUCN, cần bổ sung nghiên cứu hiện trạng quần thể tự nhiên",
+        "Cụm hoa nổi bật với lá bắc đỉnh màu trắng tinh đến hồng phấn dịu và bông hoa nhỏ trắng điểm sọc vàng",
+        "Thân rễ có chu kỳ ngủ nghỉ mùa khô rõ rệt, bật chồi mạnh khi mùa mưa Nam Trung Bộ bắt đầu"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Trồng trong giá thể cát pha mùn thoát nước nhanh",
+        "instruction": "Trộn 35% cát thô/đá pumice, 45% đất thịt nhẹ và 20% phân hữu cơ hoai để củ luôn khô thoáng."
+      },
+      {
+        "step": 2,
+        "title": "Tưới ẩm đều và đón nắng sáng dịu mùa mưa",
+        "instruction": "Từ tháng 5 đến tháng 10 đặt dưới tán nắng nhẹ 50%, tưới đều 3 lần/tuần giúp cụm hoa bền và củ phát triển tốt."
+      },
+      {
+        "step": 3,
+        "title": "Ngưng tưới hoàn toàn vào mùa ngủ nghỉ cuối năm",
+        "instruction": "Khi tán lá úa vàng tự nhiên vào cuối thu, giữ chậu khô ráo hoàn toàn đến khi trời ấm và mưa đầu mùa trở lại."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nghệ Phú Yên có khác Nghệ Sa Huỳnh và Nghệ Khô Hạn không?",
+        "answer": "Cả ba đều là loài đặc hữu độc lập của Nam Trung Bộ: C. pambrosima (Phú Yên) có lá bắc đỉnh trắng phớt hồng dịu, C. sahuynhensis (Quảng Ngãi) có đỉnh hồng cánh sen đậm, còn C. arida (Ninh Thuận) thích nghi vùng bán khô hạn."
+      },
+      {
+        "question": "Tại sao IUCN xếp Nghệ Phú Yên ở mức Thiếu dữ liệu (DD)?",
+        "answer": "Vì loài mới được phát hiện năm 2010 tại phạm vi hẹp và chưa có đủ dữ liệu điều tra dài hạn về quy mô quần thể ngoài tự nhiên."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu nắng sáng mùa hè, giữ củ khô ráo hoàn toàn trong nhà suốt mùa đông.",
+      "central": "Vùng phân bố bản địa tại Phú Yên; hoa nở đẹp nhất tháng 5–8.",
+      "south": "Thích nghi tốt với chu kỳ mùa mưa – khô Nam Bộ; nhớ cắt nước kỳ ngủ nghỉ.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Không khai thác củ hoang dã ngoài tự nhiên; ưu tiên bảo tồn và khảo sát khoa học."
+    },
+    "related_plant_ids": [
+      "endemic-78",
+      "endemic-77",
+      "endemic-79"
+    ],
+    "reference_sources": [
+      {
+        "title": "Curcuma pambrosima Škorničk. & N.S.Lý — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Curcuma pambrosima — The IUCN Red List of Threatened Species (Data Deficient, DD)",
+        "organization": "IUCN Red List / Hue University",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "DD",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Phú Yên"
+      ],
+      "distribution_provinces_en": [
+        "Phu Yen"
+      ],
+      "elevation_range_m": "100–500 m (rừng thưa và ven rừng tỉnh Phú Yên)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu tỉnh Phú Yên (IUCN DD); cần tăng cường điều tra thực địa và nhân giống bảo tồn ngoại vị.",
+      "conservation_note_en": "Endemic to Phu Yen Province (IUCN DD); encourage field population surveys and legal ex-situ conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Nghệ Phú Yên",
+      "IUCN DD",
+      "Họ Gừng",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "660444a4022fac60d7c51cc72cb1a14ad01789c23d689dbc4105c5b358e87699"
+  },
+  {
+    "id": "endemic-96",
+    "slug": "cam-cu-thua-thien-hue-hoya-thuathienhuensis",
+    "common_name": "Cẩm Cù Thừa Thiên Huế",
+    "common_name_en": "Thua Thien Hue Wax Plant (Hoya thuathienhuensis)",
+    "scientific_name": "Hoya thuathienhuensis",
+    "aliases": [
+      "Lan cẩm cù Huế",
+      "Hoya Thừa Thiên Huế",
+      "Annamite hoya"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/cam-cu-thua-thien-hue-hoya-thuathienhuensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Dây leo biểu sinh đa niên; nở cụm hoa tán hình cầu trắng kem phớt hồng vào mùa Hè – Thu",
+    "container_suitable": true,
+    "description": "Loài Cẩm Cù biểu sinh đặc hữu 100% dãy Trường Sơn Trung (mẫu chuẩn tại tỉnh Thừa Thiên Huế), được Trần Thế Bách, Michele Rodda & Nadhanielle Simonsson mô tả khoa học năm 2011. Cây leo bám trên thân gỗ phủ rêu trong rừng thường xanh ẩm mát, cho cụm hoa tán hình cầu cân đối gồm hàng chục bông hoa sáp hình sao màu trắng kem ánh hồng phấn rất quyến rũ.",
+    "description_en": "A strictly Vietnam-endemic epiphytic wax plant native to the Annamite mountain forests of Thua Thien Hue Province (described by Tran The Bach, Michele Rodda & N. Simonsson in 2011). Climbing mossy rainforest trunks, it bears spherical umbels of glossy star-shaped creamy-white to blush-pink waxy flowers.",
+    "quick_answer": "Cẩm Cù Thừa Thiên Huế (Hoya thuathienhuensis) là loài dây leo đặc hữu dãy Trường Sơn tỉnh Thừa Thiên Huế (độ cao 500–1.200 m), công bố năm 2011. Cây ưa nắng sáng che lưới 50–60%, giá thể vỏ thông thoáng pH 5.8–6.5, nở hoa tháng 5–9.",
+    "botanical_details": {
+      "family": "Apocynaceae (Họ Trúc Đào)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm vùng núi dãy Trường Sơn thuộc tỉnh Thừa Thiên Huế",
+      "soil_ph": "Vỏ thông cỡ nhỏ, đá pumice/perlite và xơ dừa xử lý thoát nước cực nhanh, pH 5.8–6.5",
+      "ecological_features": [
+        "Công bố khoa học năm 2011 bởi TS. Trần Thế Bách (IEBR), Michele Rodda và N. Simonsson",
+        "Dây leo thanh mảnh với cặp lá bầu dục dày bóng xanh thẫm chịu ẩm độ rừng mưa miền Trung",
+        "Cụm hoa tán hình cầu tròn đẹp mắt với cánh hoa sáp trắng kem phớt hồng và tràng phụ ánh hồng nhạt",
+        "Giữ nguyên cuống hoa cũ sau mỗi đợt nở để cây tiếp tục ra hoa lặp lại các mùa sau"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Trồng chậu treo nhỏ với giá thể biểu sinh cực thoáng",
+        "instruction": "Dùng hỗn hợp 50% vỏ thông nhỏ, 30% đá pumice/perlite và 20% mụn dừa đã xả chát; không trồng chậu quá lớn."
+      },
+      {
+        "step": 2,
+        "title": "Đặt dưới ánh sáng tán xạ dịu và thông gió tốt",
+        "instruction": "Treo dưới lưới che 50–60% hoặc ban công hướng Đông mát gió; tránh nắng gắt chiều làm cháy lá."
+      },
+      {
+        "step": 3,
+        "title": "Tưới khi bề mặt giá thể ráo và giữ lại cựa hoa",
+        "instruction": "Tưới đẫm 2–3 lần/tuần mùa nóng, để giá thể thoáng ráo giữa các lần tưới và tuyệt đối không cắt bỏ cuống hoa cũ."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Cẩm Cù Thừa Thiên Huế có dễ giâm cành từ cây thuần vườn không?",
+        "answer": "Rất dễ: cắt đoạn thân 2–3 mắt lá từ cây mẹ hợp pháp giâm vào rêu ẩm hoặc đá perlite trong môi trường ẩm râm, rễ ra sau 2–3 tuần."
+      },
+      {
+        "question": "Cẩm Cù Thừa Thiên Huế có mùi hương không?",
+        "answer": "Cũng như nhiều loài Hoya rừng mưa Việt Nam, hoa tỏa hương thơm ngọt dịu nhẹ nhất vào chiều tối để thu hút côn trùng thụ phấn."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu treo râm mát rất tốt mùa xuân – thu, chắn gió rét mùa đông.",
+      "central": "Vùng phân bố bản địa tại núi rừng Thừa Thiên Huế; hoa nở đẹp tháng 5–9.",
+      "south": "Phát triển khỏe trong vườn lan thoáng gió che lưới 60%.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Không thu hái dây cẩm cù hoang dã trong rừng phòng hộ và VQG khu vực Thừa Thiên Huế."
+    },
+    "related_plant_ids": [
+      "endemic-73",
+      "endemic-65",
+      "endemic-18"
+    ],
+    "reference_sources": [
+      {
+        "title": "Hoya thuathienhuensis T.B.Tran, Rodda & Simonsson — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Hoya thuathienhuensis (Apocynaceae), a new species from central Vietnam (Blumea, 2011)",
+        "author": "T. B. Tran, M. Rodda & N. Simonsson",
+        "organization": "Naturalis Biodiversity Center / Blumea",
+        "url": "https://www.naturalis.nl/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thừa Thiên Huế"
+      ],
+      "distribution_provinces_en": [
+        "Thua Thien Hue"
+      ],
+      "elevation_range_m": "500–1.200 m (rừng thường xanh ẩm dãy Trường Sơn Trung)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu dãy Trường Sơn tại Thừa Thiên Huế; khuyến khích nhân giống giâm cành hợp pháp từ bộ sưu tập vườn ươm.",
+      "conservation_note_en": "Endemic to the Annamite mountains in Thua Thien Hue; promote legal nursery stem-cutting propagation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Cẩm cù",
+      "Thừa Thiên Huế",
+      "Hoya",
+      "Apocynaceae"
+    ],
+    "image_sha256": "47191af61e425ffabf767997e41c4e64c86361847c4a2888d98434e298a2777d"
+  },
+  {
+    "id": "endemic-97",
+    "slug": "toi-rung-loc-aspidistra-locii",
+    "common_name": "Tỏi Rừng Lộc (Tỏi Rừng Quảng Nam)",
+    "common_name_en": "Phan Ke Loc’s Cast-Iron Plant (Aspidistra locii)",
+    "scientific_name": "Aspidistra locii",
+    "aliases": [
+      "Tỏi rừng Quảng Nam",
+      "Tỏi rừng Đà Nẵng",
+      "Loc’s aspidistra"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/toi-rung-loc-aspidistra-locii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo tầng đáy rừng bền bỉ; lá xanh bóng quanh năm, hoa hình sao tím nâu sát mặt đất mùa Xuân – Hè",
+    "container_suitable": true,
+    "description": "Loài Tỏi Rừng đặc hữu 100% miền Trung Việt Nam (Quảng Nam – Đà Nẵng), được N. Arnautov & J. Bogner mô tả khoa học năm 2004 để vinh danh GS. Phan Kế Lộc. Cây mọc thành khóm xanh mướt trên nền mùn ẩm dưới tán rừng thường xanh miền Trung, cho những bông hoa hình chuông – sao màu tím nâu điểm vân kem vàng nở sát mặt đất cực kỳ độc đáo và chịu râm xuất sắc.",
+    "description_en": "A strictly Vietnam-endemic forest-floor perennial native to Quang Nam and Da Nang mountains in central Vietnam, described by N. Arnautov & J. Bogner in 2004 in honor of Prof. Phan Ke Loc. Forming lush glossy dark-green tufts, it produces unusual ground-level fleshy star-bell flowers in deep purplish-brown with pale cream-yellow markings.",
+    "quick_answer": "Tỏi Rừng Lộc (Aspidistra locii) là loài cây tầng đáy rừng đặc hữu Quảng Nam – Đà Nẵng (độ cao 300–1.000 m), công bố năm 2004. Cây cực kỳ chịu râm, ưa đất mùn lá tơi thoáng pH 5.5–6.5, tưới 2–3 lần/tuần và ra hoa sát mặt đất tháng 3–6.",
+    "botanical_details": {
+      "family": "Asparagaceae (Họ Măng Tây)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh núi thấp và trung bình khu vực Quảng Nam và Đà Nẵng",
+      "soil_ph": "Đất mùn lá rừng giàu hữu cơ, tơi xốp và thoát nước tốt, pH 5.5–6.5",
+      "ecological_features": [
+        "Mô tả khoa học năm 2004 trên tạp chí Willdenowia bởi N. Arnautov & J. Bogner, vinh danh GS. Phan Kế Lộc",
+        "Hoa thịt mọc sát mặt đất màu tím nâu đậm điểm vân kem vàng, thụ phấn nhờ côn trùng tầng thảm mục",
+        "Tán lá mác xanh bóng rủ mềm, chịu ánh sáng yếu xuất sắc cho không gian nội thất hoặc vườn râm",
+        "Sức sống bền bỉ, nhân giống bảo tồn dễ dàng bằng tách thân rễ từ cây thuần vườn"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Trồng chậu đất mùn tơi xốp ở góc ánh sáng gián tiếp",
+        "instruction": "Phối trộn đất thịt nhẹ, mùn lá mục, xơ dừa xử lý và đá perlite (3:3:2:2); đặt nơi râm mát tránh nắng trưa trực tiếp."
+      },
+      {
+        "step": 2,
+        "title": "Tưới nước điều độ khi bề mặt đất se khô",
+        "instruction": "Tưới 2–3 lần/tuần mùa nóng và giảm nhẹ mùa mưa mát; không để đĩa lót đọng nước lâu gây úng rễ."
+      },
+      {
+        "step": 3,
+        "title": "Giữ bề mặt thân rễ thông thoáng để đón hoa sát đất",
+        "instruction": "Tránh lấp sỏi dày quanh gốc để dễ quan sát hoa chuông – sao nở vào tháng 3–6; tách bụi khi chậu thật đầy."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tỏi Rừng Lộc có sống tốt trong căn hộ ít nắng không?",
+        "answer": "Rất phù hợp: giống các loài Cast-Iron Plant khác, cây giữ lá xanh bóng bền bỉ trong không gian ánh sáng yếu đến trung bình."
+      },
+      {
+        "question": "Tại sao nhiều loài thực vật đặc hữu Việt Nam mang tên \"locii\" hoặc \"lockii\"?",
+        "answer": "Nhằm vinh danh GS.TS. Phan Kế Lộc — một trong những nhà thực vật học hàng đầu Việt Nam có đóng góp to lớn trong khám phá và bảo tồn hệ thực vật bản địa."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu nội thất râm mát rất khỏe quanh năm, tránh gió rét buốt trực tiếp.",
+      "central": "Vùng phân bố bản địa tại Quảng Nam – Đà Nẵng; hoa nở đẹp tháng 3–6.",
+      "south": "Phát triển xanh mướt quanh năm dưới tán vườn râm hoặc ban công khuất nắng.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Không thu hái thân rễ hoang dã trong rừng phòng hộ Quảng Nam – Đà Nẵng."
+    },
+    "related_plant_ids": [
+      "endemic-84",
+      "endemic-74",
+      "endemic-66"
+    ],
+    "reference_sources": [
+      {
+        "title": "Aspidistra locii Arnautov & Bogner — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Aspidistra locii (Convallariaceae), an unusual new species from Vietnam (Willdenowia, 2004)",
+        "author": "N. Arnautov & J. Bogner",
+        "organization": "Botanic Garden and Botanical Museum Berlin (BGBM)",
+        "url": "https://www.bgbm.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Quảng Nam",
+        "Đà Nẵng"
+      ],
+      "distribution_provinces_en": [
+        "Quang Nam",
+        "Da Nang"
+      ],
+      "elevation_range_m": "300–1.000 m (rừng thường xanh Quảng Nam – Đà Nẵng)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu rừng ẩm miền Trung (Quảng Nam – Đà Nẵng); bảo tồn nguyên vị và nhân giống qua tách thân rễ từ vườn thực vật hợp pháp.",
+      "conservation_note_en": "Endemic to central Vietnam forests (Quang Nam–Da Nang); maintain in-situ conservation and propagate via legal rhizome division."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Tỏi rừng",
+      "Quảng Nam",
+      "Chịu râm",
+      "Asparagaceae"
+    ],
+    "image_sha256": "94ae32a5d16fee14dbc4b7718c5499272e10b6c612158bd11d214db6c95626b6"
   }
 ];
 

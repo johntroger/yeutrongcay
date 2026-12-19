@@ -13947,6 +13947,357 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       warning: "CITES Appendix II listed: never harvest wild orchids from forests."
     },
     tags: ["Vietnam Endemic", "Dendrobium", "Orchid", "CITES II", "Orchidaceae"]
+  },
+  // === ENDEMIC BATCH 9 (endemic-88..97) ===
+  "endemic-88": {
+    common_name: "Chevalier’s Cycad (Cycas chevalieri)",
+    aliases: ["Truong Son cycad", "North-Central Vietnam cycad"],
+    growth_time: "Very slow-growing understory cycad; branching subterranean stems with glossy pinnate fronds year-round",
+    description: "A strictly Vietnam-endemic understory cycad native to the North-Central Truong Son forests (Nghe An, Ha Tinh, Quang Binh, Quang Tri), formally described by J. Leandri in 1931 in honor of botanist Auguste Chevalier. Forming subterranean branching stems topped by lush glossy pinnate fronds, it is listed as Near Threatened (IUCN NT) and CITES Appendix II.",
+    quick_answer: "Cycas chevalieri is a North-Central Vietnam endemic cycad (100–700 m), IUCN Near Threatened (NT) and CITES Appendix II listed. Prefers 40–60% shade, fast-draining sandy-humus soil (pH 5.5–6.5), and light watering 1–2 times weekly.",
+    botanical_details: {
+      family: "Cycadaceae (Cycad Family)",
+      native_range: "Endemic to Vietnam — evergreen hill forests of Nghe An, Ha Tinh, Quang Binh, and Quang Tri",
+      soil_ph: "Fast-draining sandy-gravelly forest loam, pH 5.5–6.5",
+      ecological_features: [
+        "Described in 1931 by J. Leandri honoring botanist Auguste Chevalier",
+        "Assessed as Near Threatened (IUCN NT) and CITES Appendix II listed",
+        "Branching subterranean stems supporting arching 1.2–2 m glossy pinnate fronds",
+        "Coralloid roots host nitrogen-fixing cyanobacteria adapted to lean hillside soils"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Use only legally seed-grown nursery plants", instruction: "Never purchase wild-dug cycads from North-Central forests; choose documented seed-grown stock." },
+      { step: 2, title: "Plant in fast-draining gritty mix under filtered shade", instruction: "Blend 40% coarse sand/pumice, 40% light loam, and 20% aged compost under 40–50% shade." },
+      { step: 3, title: "Water sparingly and feed gently before new flushes", instruction: "Water 1–2 times weekly once soil dries; apply light organic fertilizer at early monsoon." }
+    ],
+    faqs: [
+      { question: "How does Cycas chevalieri differ from Cycas revoluta?", answer: "C. chevalieri is 100% native to Vietnam’s Truong Son forests, forming branching subterranean stems with higher shade tolerance." },
+      { question: "Is Cycas chevalieri safe around pets and children?", answer: "No; all Cycas species contain cycasin toxins in seeds and young tissues—place safely away from children and pets." }
+    ],
+    seasonality: {
+      north: "Thrives in large well-drained pots or hillside gardens; new leaf flushes emerge April–June.",
+      central: "Native to North-Central Vietnam (Nghe An–Quang Tri); active growth peaks early rainy season.",
+      south: "Adapts smoothly to bright filtered tropical gardens with crisp drainage.",
+      best_months: [4, 5, 6, 7],
+      warning: "IUCN NT & CITES Appendix II: strictly prohibit wild cycad collection."
+    },
+    tags: ["Vietnam Endemic", "Cycad", "IUCN NT", "CITES II", "Cycadaceae"]
+  },
+  "endemic-89": {
+    common_name: "Bu Gia Map Golden Camellia (Camellia bugiamapensis)",
+    aliases: ["Bu Gia Map yellow camellia", "Binh Phuoc golden camellia"],
+    growth_time: "Evergreen streamside small tree; bright waxy golden flowers in cool dry season",
+    description: "A strictly Vietnam-endemic golden camellia discovered in Bu Gia Map National Park (Binh Phuoc Province, southeastern Vietnam) and published by G. Orel, A.S. Curry, Luu Hong Truong & Nguyen Quoc Dat in 2014. With fewer than 50 mature wild trees estimated along shaded streamside slopes, it is assessed as Critically Endangered (CR).",
+    quick_answer: "Camellia bugiamapensis is a Critically Endangered (IUCN CR) golden camellia endemic exclusively to Bu Gia Map National Park (Binh Phuoc, 300–800 m). Thrives under 50–70% canopy shade in acidic basalt soil (pH 4.8–5.8), blooming November–February.",
+    botanical_details: {
+      family: "Theaceae (Tea Family)",
+      native_range: "Endemic to Vietnam — streamside evergreen forests of Bu Gia Map National Park, Binh Phuoc Province",
+      soil_ph: "Acidic humus-rich basalt streamside loam with steady drainage, pH 4.8–5.8",
+      ecological_features: [
+        "Published in 2014 by G. Orel, A.S. Curry, Luu Hong Truong, and Nguyen Quoc Dat",
+        "Critically Endangered (CR) with fewer than 50 mature wild individuals estimated",
+        "Small evergreen tree up to 6–7 m adapted to warm lowland humid forests of southeastern Vietnam",
+        "Luminous golden-yellow waxy cupped flowers blooming November–February"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Protect wild stands and source only legal conservation stock", instruction: "Never acquire wild-dug plants; support controlled nursery cutting propagation programs." },
+      { step: 2, title: "Grow under 60% shade in acidic basalt humus", instruction: "Blend basalt/light loam, composted pine bark, vermicompost, and leaf mold (pH 5.0–5.6)." },
+      { step: 3, title: "Mulch roots and keep evenly moist through dry season", instruction: "Water 3–4 times weekly in dry heat while maintaining crisp root drainage." }
+    ],
+    faqs: [
+      { question: "Does Camellia bugiamapensis tolerate warm southern climates?", answer: "Better than highland camellias because it originates at 300–800 m in Binh Phuoc, provided it receives 60% shade and steady root moisture." },
+      { question: "Why is it Critically Endangered (CR)?", answer: "Its entire wild population is confined to a few streamside pockets inside Bu Gia Map National Park with under 50 mature trees." }
+    ],
+    seasonality: {
+      north: "Grow ex situ in shaded greenhouses; shield from cold snaps below 10°C.",
+      central: "Suitable for shaded lower Central Highlands and southern coastal foothill gardens.",
+      south: "Native to Bu Gia Map National Park (Binh Phuoc); blooms peak November–February.",
+      best_months: [11, 12, 1, 2],
+      warning: "Critically Endangered (CR): strictly never disturb wild trees in Bu Gia Map."
+    },
+    tags: ["Vietnam Endemic", "Golden Camellia", "Bu Gia Map", "IUCN CR", "Theaceae"]
+  },
+  "endemic-90": {
+    common_name: "Nghe An Golden Camellia (Camellia ngheanensis)",
+    aliases: ["Nghe An yellow camellia", "Western Nghe An camellia"],
+    growth_time: "Evergreen woody shrub; multi-petaled bright yellow flowers in winter",
+    description: "A strictly Vietnam-endemic golden camellia native to western Nghe An Province (North-Central Vietnam), described by Vietnamese botanists N.D. Do, V.D. Luong, N.S. Ly, T.H. Le & D.H. Nguyen in 2019. Inhabiting humid mountain evergreen forest understories, it bears luminous multi-petaled yellow flowers framed by large leathery leaves.",
+    quick_answer: "Camellia ngheanensis is a golden camellia endemic to western Nghe An (400–1,000 m), published in 2019. Prefers 50–70% forest shade and acidic humus soil (pH 4.8–5.6), blooming golden-yellow in November–February.",
+    botanical_details: {
+      family: "Theaceae (Tea Family)",
+      native_range: "Endemic to Vietnam — humid mountain evergreen forests of western Nghe An Province",
+      soil_ph: "Acidic humus-rich forest loam with crisp drainage, pH 4.8–5.6",
+      ecological_features: [
+        "Described in 2019 by Vietnamese botanists N.D. Do, V.D. Luong, N.S. Ly, T.H. Le & D.H. Nguyen",
+        "Bright multi-petaled bowl-shaped golden blossoms opening during cool winter months",
+        "Large glossy leathery leaves with prominent lower venation thriving in deep forest shade",
+        "Part of Nghe An’s remarkable endemic golden camellia diversity alongside C. puhoatensis and C. quephongensis"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Choose legally rooted nursery cuttings", instruction: "Select established nursery-propagated saplings in acidic pots rather than wild-dug plants." },
+      { step: 2, title: "Shelter under 60% shade away from hot dry winds", instruction: "Provide humid microclimates and windbreaks during dry summer foehn winds." },
+      { step: 3, title: "Feed organically and mulch the root zone", instruction: "Apply aged compost at monsoon transitions and water 2–3 times weekly without waterlogging." }
+    ],
+    faqs: [
+      { question: "How many endemic Nghe An golden camellias are featured here?", answer: "Three distinct Nghe An endemics are documented: C. puhoatensis (endemic-62), C. quephongensis (endemic-71), and C. ngheanensis (endemic-90)." },
+      { question: "What water quality is best for potted golden camellias?", answer: "Rainwater or soft dechlorinated water (pH 5.5–6.5) prevents alkaline soil drift." }
+    ],
+    seasonality: {
+      north: "Thrives in shaded humid hillside gardens of northern midlands.",
+      central: "Native to western Nghe An; peak blooms occur November–February.",
+      south: "Requires deeply shaded humid microclimates with 65% shade cloth.",
+      best_months: [11, 12, 1, 2],
+      warning: "Do not harvest wild flowers or dig saplings in protected Nghe An forests."
+    },
+    tags: ["Vietnam Endemic", "Golden Camellia", "Nghe An", "Theaceae"]
+  },
+  "endemic-91": {
+    common_name: "Dak Lak Dendrobium (Dendrobium daklakense)",
+    aliases: ["Dak Lak orchid", "Central Highlands Formosae dendrobium"],
+    growth_time: "Compact epiphytic cane orchid; long-lasting waxy white blooms with orange lip in spring–early summer",
+    description: "A strictly Vietnam-endemic epiphytic orchid native to Dak Lak Province in the Central Highlands, described by Nguyen Thien Tich, A. Schuiteman & J.J. Vermeulen in 2010. Compact in stature, it bears crisp waxy white blossoms dramatically contrasted by a vivid golden-orange lip; CITES Appendix II listed.",
+    quick_answer: "Dendrobium daklakense is an epiphytic orchid endemic to Dak Lak (600–1,200 m), published in 2010 and CITES Appendix II listed. Thrives under 50% shade in airy pine bark (water pH 5.5–6.2), blooming white-and-orange in March–May.",
+    botanical_details: {
+      family: "Orchidaceae (Orchid Family)",
+      native_range: "Endemic to Vietnam — highland evergreen and semi-deciduous forests of Dak Lak Province",
+      soil_ph: "Driftwood mount or small slatted basket with medium pine bark, water pH 5.5–6.2",
+      ecological_features: [
+        "Described in 2010 by Nguyen Thien Tich, A. Schuiteman & J.J. Vermeulen",
+        "Member of section Formosae with thick waxy white tepals and a striking golden-orange lip",
+        "Compact leafy canes thriving with brisk airflow and fast-drying aerial roots",
+        "CITES Appendix II listed; propagate strictly via asymbiotic laboratory seed culture"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Acquire only legally lab-raised seedlings", instruction: "Never buy wild-stripped Central Highlands orchids; choose clean bark-established lab stock." },
+      { step: 2, title: "Mount airily or pot tightly under 50% shade", instruction: "Offer 3–4 hours of gentle morning sun and brisk airflow; avoid oversized wet pots." },
+      { step: 3, title: "Ease watering in winter to initiate spring spikes", instruction: "Water regularly in rainy growth months and reduce slightly December–February for March–May blooms." }
+    ],
+    faqs: [
+      { question: "How long do Dendrobium daklakense flowers last?", answer: "Thick waxy Formosae petals stay fresh 3–5 weeks when kept dry from overhead misting." },
+      { question: "Can it grow on urban balconies?", answer: "Yes, nursery-raised seedlings adapt nicely to bright breezy balconies with 50% shade." }
+    ],
+    seasonality: {
+      north: "Grows well in ventilated shade houses sheltered from cold winter rain; blooms March–May.",
+      central: "Native to Dak Lak (Central Highlands); peaks in bloom March–May.",
+      south: "Thrives in airy orchid houses; ease watering late in the year to encourage spikes.",
+      best_months: [3, 4, 5],
+      warning: "CITES Appendix II listed: never harvest wild orchids from Dak Lak forests."
+    },
+    tags: ["Vietnam Endemic", "Dendrobium", "Dak Lak", "CITES II", "Orchidaceae"]
+  },
+  "endemic-92": {
+    common_name: "Bach Ma Fan Palm (Licuala bachmaensis)",
+    aliases: ["Bach Ma licuala", "Hue understory fan palm"],
+    growth_time: "Slow-growing understory fan palm (1–2.5 m); circular pleated emerald fronds year-round",
+    description: "A strictly Vietnam-endemic understory fan palm described in 2008 by Andrew Henderson, Ninh Khac Ban & Nguyen Quoc Dung from Bach Ma National Park (Thua Thien Hue, central Vietnam). Thriving in one of Vietnam’s wettest evergreen rainforests, it forms sculptural circular pleated emerald-green palmate fronds.",
+    quick_answer: "Licuala bachmaensis is an understory fan palm endemic to Bach Ma National Park (Thua Thien Hue, 200–1,200 m), published in 2008. Prefers 60–75% shade, moist acidic forest humus (pH 5.0–6.0), and regular watering 3–4 times weekly.",
+    botanical_details: {
+      family: "Arecaceae (Palm Family)",
+      native_range: "Endemic to Vietnam — wet evergreen rainforests of Bach Ma National Park (Thua Thien Hue) and adjacent Da Nang",
+      soil_ph: "Moist acidic leaf-mold forest loam with steady drainage, pH 5.0–6.0",
+      ecological_features: [
+        "Published in 2008 by Andrew Henderson (NYBG), Ninh Khac Ban, and Nguyen Quoc Dung",
+        "Sculptural circular deeply pleated emerald-green fan fronds on slender spiny petioles",
+        "Adapted to Bach Ma’s high-rainfall mountain climate (>3,500 mm/year)",
+        "Vital understory component stabilizing headwater soils in central Vietnam"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Germinate fresh seeds from legal conservation trees", instruction: "Sow cleaned fresh seeds in warm damp sand-humus (24–28°C); germination takes 2–4 months." },
+      { step: 2, title: "Grow under 65–75% shade in airy humus soil", instruction: "Blend light loam, pine bark humus, rinsed coco coir, and perlite; shield from midday sun." },
+      { step: 3, title: "Maintain high humidity and soft-water irrigation", instruction: "Water 3–4 times weekly in warm seasons and mist surrounding air if kept on shaded patios." }
+    ],
+    faqs: [
+      { question: "How does Licuala bachmaensis differ from Licuala bidoupensis?", answer: "L. bachmaensis grows in warmer wet mid-elevation forests of Bach Ma (Hue), whereas L. bidoupensis is restricted to cool 1,400–1,800 m Bidoup cloud forests." },
+      { question: "Why avoid harvesting wild fan-palm fronds?", answer: "Slow-growing understory palms recover poorly from defoliation, threatening localized endemic stands." }
+    ],
+    seasonality: {
+      north: "Thrives in shaded humid pots spring–autumn; shelter from dry cold winter winds.",
+      central: "Native to Bach Ma National Park (Thua Thien Hue); lush year-round.",
+      south: "Adapts well beneath shaded humid tropical garden canopies.",
+      best_months: [5, 6, 7, 8, 9, 10],
+      warning: "Never cut fronds or dig wild palms inside Bach Ma National Park."
+    },
+    tags: ["Vietnam Endemic", "Licuala", "Bach Ma", "Fan Palm", "Arecaceae"]
+  },
+  "endemic-93": {
+    common_name: "Dakrong Fan Palm (Licuala dakrongensis)",
+    aliases: ["Dakrong licuala", "Quang Tri fan palm"],
+    growth_time: "Slow-growing compact understory fan palm (1–2 m); pleated dark-green wedge-segmented leaves year-round",
+    description: "A strictly Vietnam-endemic understory fan palm discovered in Dakrong Nature Reserve (Quang Tri Province, central Vietnam) and published by A. Henderson, Ninh Khac Ban & Bui Van Thanh in 2010. Forming compact rosettes of broad pleated fan-shaped dark-green leaves along shaded rocky stream ravines, it is a botanical jewel of the central Truong Son corridor.",
+    quick_answer: "Licuala dakrongensis is a compact fan palm endemic to Dakrong Nature Reserve (Quang Tri, 200–700 m), published in 2010. Prefers 60–70% shade, moist acidic forest humus (pH 5.0–6.0), and watering 3 times weekly.",
+    botanical_details: {
+      family: "Arecaceae (Palm Family)",
+      native_range: "Endemic to Vietnam — shaded rocky streamside forests of Dakrong Nature Reserve, Quang Tri Province",
+      soil_ph: "Moist forest humus mixed with fine stream grit, pH 5.0–6.0",
+      ecological_features: [
+        "Published in 2010 by Andrew Henderson (NYBG), Ninh Khac Ban, and Bui Van Thanh",
+        "Compact clustering habit with broad pleated wedge-segmented fan leaves",
+        "Narrowly confined to the Dakrong–Phong Dien humid forest corridor",
+        "Highly sensitive to canopy opening and dry winds"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Propagate legally from botanical-garden seeds", instruction: "Never dig wild rosettes from Dakrong Nature Reserve; sow fresh legal seeds in clean damp sand." },
+      { step: 2, title: "Grow in deep shade sheltered from hot dry winds", instruction: "Maintain under 65% shade cloth or canopy trees in airy pine-bark humus and perlite." },
+      { step: 3, title: "Keep evenly moist and feed gently", instruction: "Water 3 times weekly when surface dries slightly; top-dress with mild organic compost every 2–3 months." }
+    ],
+    faqs: [
+      { question: "Can Licuala dakrongensis be kept indoors?", answer: "Legally grown specimens suit bright shaded lobbies with >60% humidity away from dry air-conditioning drafts." },
+      { question: "Why is the Dakrong corridor botanically important?", answer: "It bridges Northern and Central Truong Son ecosystems, harboring numerous micro-endemic palms, camellias, gingers, and orchids." }
+    ],
+    seasonality: {
+      north: "Thrives spring–autumn in humid shade; shield from dry winter chills.",
+      central: "Native to Dakrong Nature Reserve (Quang Tri); grows strongest August–December.",
+      south: "Flourishes year-round in shaded humid tropical gardens.",
+      best_months: [8, 9, 10, 11, 12],
+      warning: "Never harvest wild seeds or plants inside Dakrong Nature Reserve."
+    },
+    tags: ["Vietnam Endemic", "Licuala", "Dakrong", "Quang Tri", "Arecaceae"]
+  },
+  "endemic-94": {
+    common_name: "Interrupted Karst Voodoo Lily (Amorphophallus interruptus)",
+    aliases: ["Northern Vietnam amorphophallus", "Karst voodoo lily"],
+    growth_time: "Winter-dormant tuberous arum; sculptural cream-and-maroon spathe blooms in late spring",
+    description: "A strictly Vietnam-endemic tuberous arum native to limestone karst hills of northern Vietnam (Hanoi, Ha Nam, Ninh Binh), originally described by A. Engler & K. Gehrmann in 1911. Assessed as Critically Endangered (CR) on the IUCN Red List due to severe habitat loss from limestone quarrying and infrastructure expansion.",
+    quick_answer: "Amorphophallus interruptus is a Critically Endangered (IUCN CR) karst arum endemic to northern Vietnam (50–400 m). Dormant in winter (Nov–Mar), it blooms in April–June and requires gritty alkaline limestone mix (pH 6.5–7.5).",
+    botanical_details: {
+      family: "Araceae (Arum Family)",
+      native_range: "Endemic to Vietnam — low limestone karst forests of Hanoi (Huong Son), Ha Nam, and Ninh Binh",
+      soil_ph: "Ultra-draining mineral-rich limestone crevice humus, pH 6.5–7.5",
+      ecological_features: [
+        "Published in 1911 by German botanists A. Engler & K. Gehrmann",
+        "Critically Endangered (CR) on the IUCN Red List due to limestone quarrying and narrow range",
+        "Sculptural pale cream-green spathe flushed maroon at the base surrounding a slender spadix",
+        "Strict seasonal cycle: dry winter tuber dormancy followed by late-spring flowering before leaf emergence"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Protect wild karst hills and use only legal research offsets", instruction: "Never dig tubers of this IUCN CR species; conserve exclusively via botanical-garden offsets." },
+      { step: 2, title: "Pot deeply in ultra-airy limestone grit mix", instruction: "Combine 40% pumice/limestone grit, 30% fine bark, 20% light loam, and 10% vermicompost." },
+      { step: 3, title: "Keep completely dry during winter dormancy", instruction: "Stop watering once foliage dies down in November; store tubers dry and cool until April sprouting." }
+    ],
+    faqs: [
+      { question: "Is Amorphophallus interruptus edible?", answer: "Absolutely not: it is Critically Endangered (CR) and raw Araceae tissues contain irritating calcium oxalate crystals." },
+      { question: "Why is it named interruptus?", answer: "The epithet describes a characteristic sterile gap interrupting the male and female floral zones along the spadix." }
+    ],
+    seasonality: {
+      north: "Native to northern limestone karsts; blooms April–June and rests dry November–March.",
+      central: "Keep only in shaded mineral research pots with strict dry dormancy.",
+      south: "Requires completely dry cool storage during dormancy to prevent tuber rot.",
+      best_months: [4, 5, 6],
+      warning: "Critically Endangered (IUCN CR): strictly never dig wild tubers."
+    },
+    tags: ["Vietnam Endemic", "Amorphophallus", "IUCN CR", "Karst", "Araceae"]
+  },
+  "endemic-95": {
+    common_name: "Phu Yen Wild Turmeric (Curcuma pambrosima)",
+    aliases: ["Phu Yen curcuma", "South-Central wild ginger"],
+    growth_time: "Dry-season dormant rhizome; pale green and white-blush-pink inflorescences in early rainy season",
+    description: "A strictly Vietnam-endemic wild ginger described by J. Leong-Škorničková & N.S. Ly in 2010 from Phu Yen Province in south-central Vietnam. Listed as Data Deficient (IUCN DD) pending further field surveys, it emerges in open forest edges with graceful pale-green bracts topped by white-and-blush-pink coma bracts.",
+    quick_answer: "Curcuma pambrosima is a Data Deficient (IUCN DD) wild ginger endemic to Phu Yen (100–500 m), published in 2010. Prefers filtered sun, fast-draining sandy-humus soil (pH 5.8–6.8), blooming May–August with dry dormancy December–April.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — open forest margins and evergreen woodlands of Phu Yen Province",
+      soil_ph: "Fast-draining sandy forest humus with moderate organic matter, pH 5.8–6.8",
+      ecological_features: [
+        "Described in 2010 by J. Leong-Škorničková and Dr. Ly Ngoc Sam",
+        "Listed as Data Deficient (IUCN DD), needing further wild population assessments",
+        "Graceful pale-green fertile bracts crowned by white-to-soft-blush coma bracts and yellow-marked white flowers",
+        "Distinct dry-season rhizome dormancy followed by early-monsoon flowering"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Pot in fast-draining sandy-humus media", instruction: "Blend 35% coarse sand/pumice, 45% light loam, and 20% aged compost." },
+      { step: 2, title: "Water evenly under 50% filtered sun in rainy months", instruction: "Irrigate 3 times weekly from May to October to support lush foliage and blooms." },
+      { step: 3, title: "Keep completely dry during seasonal dormancy", instruction: "Withhold water from December to April after foliage naturally yellows." }
+    ],
+    faqs: [
+      { question: "How does Curcuma pambrosima differ from Curcuma sahuynhensis?", answer: "C. pambrosima (Phu Yen) has white-to-soft-blush coma bracts, whereas C. sahuynhensis (Quang Ngai) displays vivid deep rose-magenta coma bracts." },
+      { question: "Why is it listed as Data Deficient (DD)?", answer: "Discovered only in 2010 from a narrow area, its full wild population trend still requires field monitoring." }
+    ],
+    seasonality: {
+      north: "Grow in bright summer pots and store dry indoors over cold winters.",
+      central: "Native to Phu Yen Province; blooms peak May–August.",
+      south: "Suited to wet/dry seasonality; withhold irrigation during dry dormancy.",
+      best_months: [5, 6, 7, 8],
+      warning: "Avoid digging wild rhizomes; support field conservation surveys."
+    },
+    tags: ["Vietnam Endemic", "Curcuma", "Phu Yen", "IUCN DD", "Zingiberaceae"]
+  },
+  "endemic-96": {
+    common_name: "Thua Thien Hue Wax Plant (Hoya thuathienhuensis)",
+    aliases: ["Hue hoya", "Annamite wax vine"],
+    growth_time: "Perennial epiphytic vine; spherical creamy-white blush-pink waxy flower umbels in summer–autumn",
+    description: "A strictly Vietnam-endemic epiphytic wax plant native to the Annamite mountain forests of Thua Thien Hue Province (described by Tran The Bach, Michele Rodda & N. Simonsson in 2011). Climbing mossy rainforest trunks, it bears spherical umbels of glossy star-shaped creamy-white to blush-pink waxy flowers.",
+    quick_answer: "Hoya thuathienhuensis is an epiphytic wax vine endemic to Thua Thien Hue (500–1,200 m), published in 2011. Prefers 50–60% filtered shade and airy bark media (pH 5.8–6.5), blooming May–September.",
+    botanical_details: {
+      family: "Apocynaceae (Dogbane Family)",
+      native_range: "Endemic to Vietnam — humid Annamite mountain evergreen forests of Thua Thien Hue Province",
+      soil_ph: "Airy bark mix of fine pine bark, pumice/perlite, and rinsed coco chips, pH 5.8–6.5",
+      ecological_features: [
+        "Published in 2011 by Dr. Tran The Bach (IEBR), Michele Rodda, and N. Simonsson",
+        "Slender climbing vine with glossy dark-green elliptic leaves adapted to central mountain rain",
+        "Balanced spherical umbels of waxy creamy-white blush-pink star blossoms",
+        "Old peduncles re-bloom repeatedly and must be left intact after flowering"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Grow snug in an airy hanging bark basket", instruction: "Blend 50% fine pine bark, 30% pumice/perlite, and 20% rinsed coco coir chips." },
+      { step: 2, title: "Provide bright filtered shade and gentle breezes", instruction: "Hang under 50–60% shade cloth or an east-facing balcony shielded from harsh afternoon sun." },
+      { step: 3, title: "Dry slightly between waterings and keep spent spurs", instruction: "Water 2–3 times weekly in warm months and never prune off old flower peduncles." }
+    ],
+    faqs: [
+      { question: "Is Hoya thuathienhuensis easy to root from nursery cuttings?", answer: "Yes, 2–3 node cuttings from legal nursery plants root in damp moss or perlite within 2–3 weeks." },
+      { question: "Are the flowers fragrant?", answer: "Like many Vietnamese rainforest Hoyas, blossoms emit a soft sweet fragrance strongest in the evening." }
+    ],
+    seasonality: {
+      north: "Thrives in shaded hanging baskets spring–autumn; protect from cold winter winds.",
+      central: "Native to Thua Thien Hue mountains; blooms peak May–September.",
+      south: "Grows steadily in breezy 60%-shaded orchid houses.",
+      best_months: [5, 6, 7, 8, 9],
+      warning: "Do not collect wild vines from protected forests in Thua Thien Hue."
+    },
+    tags: ["Vietnam Endemic", "Hoya", "Thua Thien Hue", "Wax Plant", "Apocynaceae"]
+  },
+  "endemic-97": {
+    common_name: "Phan Ke Loc’s Cast-Iron Plant (Aspidistra locii)",
+    aliases: ["Quang Nam aspidistra", "Loc’s cast-iron plant"],
+    growth_time: "Perennial shade foliage herb; glossy arching evergreen leaves and ground-level purple-brown star-bell flowers in spring–summer",
+    description: "A strictly Vietnam-endemic forest-floor perennial native to Quang Nam and Da Nang mountains in central Vietnam, described by N. Arnautov & J. Bogner in 2004 in honor of Prof. Phan Ke Loc. Forming lush glossy dark-green tufts, it produces unusual ground-level fleshy star-bell flowers in deep purplish-brown with pale cream-yellow markings.",
+    quick_answer: "Aspidistra locii is a deep-shade forest herb endemic to Quang Nam and Da Nang (300–1,000 m), published in 2004. Thrives in loose humus mix (pH 5.5–6.5), watered 2–3 times weekly, blooming near soil level in March–June.",
+    botanical_details: {
+      family: "Asparagaceae (Asparagus Family)",
+      native_range: "Endemic to Vietnam — humid low-to-mid-elevation evergreen forests of Quang Nam and Da Nang",
+      soil_ph: "Loose humus-rich forest leaf mold with crisp drainage, pH 5.5–6.5",
+      ecological_features: [
+        "Published in 2004 in Willdenowia by N. Arnautov & J. Bogner honoring Prof. Phan Ke Loc",
+        "Ground-level fleshy purplish-brown star-bell flowers marked cream-yellow inside",
+        "Outstanding low-light resilience suited to shaded indoor or courtyard containers",
+        "Easily maintained ex situ via clean rhizome division from legal collections"
+      ]
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Pot in loose humus mix in indirect light", instruction: "Blend light loam, leaf mold, buffered coco coir, and perlite (3:3:2:2) out of harsh direct sun." },
+      { step: 2, title: "Water moderately as topsoil dries", instruction: "Irrigate 2–3 times weekly in warm seasons and avoid standing water in saucers." },
+      { step: 3, title: "Keep rhizome surface exposed for ground blooms", instruction: "Avoid thick gravel mulch so March–June flowers open clearly at soil level." }
+    ],
+    faqs: [
+      { question: "Does Aspidistra locii thrive in low-light apartments?", answer: "Yes, its deep-shade rainforest origin makes it exceptionally tough in low-to-medium indirect light." },
+      { question: "Why are several Vietnamese endemics named locii or lockii?", answer: "They honor Prof. Phan Ke Loc, a pioneering Vietnamese botanist who contributed greatly to documenting Vietnam’s flora." }
+    ],
+    seasonality: {
+      north: "Reliable shaded indoor container plant year-round; shield from cold drafts.",
+      central: "Native to Quang Nam and Da Nang; ground-level blooms peak March–June.",
+      south: "Stays glossy and lush year-round under deep garden shade.",
+      best_months: [3, 4, 5, 6],
+      warning: "Never dig wild rhizomes from Quang Nam–Da Nang protected forests."
+    },
+    tags: ["Vietnam Endemic", "Aspidistra", "Quang Nam", "Deep Shade", "Asparagaceae"]
   }
 };
 
