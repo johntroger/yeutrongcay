@@ -7722,6 +7722,381 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       "quick_answer": "Cassia fistula is a medium tree (8–15m) enduring 38°C heat in 6–8h sun and pH 5.5–7.8 soils. It delivers striking golden-blossom landscaping, bee forage, dense tool-handle hardwood, and pharmacopeial medicinal pod pulp.",
       "tags": ["Farmstay landscape", "Medicinal pod", "Toolwood", "Drought tolerant", "Bee forage", "ICRAF MPTS"]
   },
+  // === MULTIPURPOSE BATCH 2 (mpts-21..28) ===
+  "mpts-21": {
+      "common_name": "Leucaena (White Leadtree / Alley-Cropping Nitrogen Fixer)",
+      "aliases": [
+          "Bình linh",
+          "Bồ kết dại",
+          "Ipil-ipil",
+          "White leadtree"
+      ],
+      "description": "ICRAF flagship nitrogen-fixing alley-cropping tree: forms Rhizobium nodules, coppices rapidly after pruning, and yields 22–28% protein foliage, rich green mulch, and high-calorific fuelwood.",
+      "growth_time": "4–6 months",
+      "quick_answer": "Leucaena leucocephala is a fast-growing legume tree (5–12m) thriving in 6–8h full sun and neutral-to-alkaline pH 5.5–8.0 soils. It fixes atmospheric nitrogen vigorously and tolerates 4–6 prunings/year after 6 months for green mulch, fodder, and fuelwood.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Hot-water seed scarification and Rhizobium inoculation",
+              "instruction": "Soak seeds in 80°C water for 2–3 minutes, then cool water for 12–24 hours; mix soil from beneath healthy Leucaena roots to introduce native Rhizobium."
+          },
+          {
+              "step": 2,
+              "title": "Establish contour alley-cropping hedgerows",
+              "instruction": "Direct-sow 2cm deep in contour rows spaced 4–6m apart (25–50cm in-row), avoiding strongly acidic soils below pH 5.0 unless limed."
+          },
+          {
+              "step": 3,
+              "title": "Prune regularly before mature pod set",
+              "instruction": "Once 1.5–2m tall (5–6 months), coppice at 50–80cm height every 6–10 weeks to harvest green mulch and prevent invasive seed spread."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How should Leucaena foliage be fed safely given its mimosine content?",
+              "answer": "Keep Leucaena under 20–30% of dry-matter rations for cattle or goats, or wilt/ensile leaves first to avoid mimosine toxicity."
+          },
+          {
+              "question": "How do farmers prevent Leucaena from becoming invasive?",
+              "answer": "Maintain regular 6–10 week pruning cycles before seed pods ripen, or plant low-seeding high-biomass ICRAF hybrids."
+          }
+      ],
+      "tags": [
+          "Nitrogen fixing",
+          "Alley cropping",
+          "Green manure",
+          "Livestock fodder",
+          "Drought tolerant",
+          "ICRAF MPTS"
+      ]
+  },
+  "mpts-22": {
+      "common_name": "Flemingia (Contour Hedgerow & Slow-Mulch Nitrogen Fixer)",
+      "aliases": [
+          "Cốt khí lá to",
+          "Cóp",
+          "Large-leaf flemingia"
+      ],
+      "description": "Premier ICRAF and VAFS contour-hedgerow legume for acidic upland slopes in Vietnam: thrives down to pH 4.5, fixes nitrogen via Bradyrhizobium, and yields slow-decomposing mulch that suppresses weeds and conserves soil moisture.",
+      "growth_time": "5–6 months",
+      "quick_answer": "Flemingia macrophylla is a woody perennial legume shrub (1.5–3m) tolerating acidic soils (pH 4.5–6.5) and 6–8h full sun. It fixes nitrogen, forms erosion-stopping contour terraces, and yields slow-decomposing mulch lasting 3–5 months across 3–4 annual prunings.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Pre-soak seeds and mark slope contour lines",
+              "instruction": "Soak seeds in 50°C water for 10 minutes then cool water for 12 hours, and prepare contour trenches spaced 4–6m apart along the slope."
+          },
+          {
+              "step": 2,
+              "title": "Sow staggered double-row erosion barriers",
+              "instruction": "Plant two staggered rows 30cm apart with 20–25cm spacing, 2cm deep, weeding lightly during the first 2 months."
+          },
+          {
+              "step": 3,
+              "title": "Prune for durable orchard and coffee mulch",
+              "instruction": "After 6–8 months, prune at 40–50cm height 3–4 times yearly and lay branches around coffee, tea, or fruit trees to retain moisture and suppress weeds."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Flemingia mulch differ from pigeon pea or Leucaena mulch?",
+              "answer": "Its higher tannin and lignin content slows decomposition, creating a durable 3–5 month surface mulch that suppresses weeds and retains dry-season moisture."
+          },
+          {
+              "question": "Can Flemingia grow under partial orchard shade?",
+              "answer": "Yes. It tolerates light shade better than many legumes, making it ideal for intercropping with coffee, tea, and macadamia on upland slopes."
+          }
+      ],
+      "tags": [
+          "Erosion control",
+          "Nitrogen fixing",
+          "Acid soil tolerant",
+          "Long-lasting mulch",
+          "Contour hedgerow",
+          "ICRAF MPTS"
+      ]
+  },
+  "mpts-23": {
+      "common_name": "May Chang (Litsea cubeba — Citral Oil & Pioneer NTFP Tree)",
+      "aliases": [
+          "Màng tang",
+          "Sơn kê tiêu",
+          "Tiêu rừng",
+          "Mountain pepper"
+      ],
+      "description": "Native Vietnamese pioneer Lauraceae tree prized for high-citral (60–80%) fruit essential oil, forest pepper spice, traditional medicine, and rapid restoration of degraded highland watersheds.",
+      "growth_time": "3–4 years",
+      "quick_answer": "Litsea cubeba is a native small pioneer tree (5–10m) thriving in 6–8h full sun and acidic highland soils (pH 4.5–6.0). Fruiting from year 3–4, its berries yield 60–80% citral essential oil while rapidly reforesting degraded mountain watersheds.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Wash oily fruit pulp and sow fresh seeds promptly",
+              "instruction": "Harvest ripe black berries in Aug–Sep, rub with wood ash or moist sand to remove the oily pericarp, and sow immediately before viability drops."
+          },
+          {
+              "step": 2,
+              "title": "Plant agroforestry rows with balanced male-to-female ratio",
+              "instruction": "Transplant 30–40cm seedlings at 3x3m or 3x4m spacing at the onset of rains, maintaining roughly 1 male tree per 8–10 females for pollination."
+          },
+          {
+              "step": 3,
+              "title": "Harvest ripe fruits sustainably without cutting main limbs",
+              "instruction": "Pick fruits from year 3–4 when turning dark purple-black (Jul–Sep) for peak citral distillation, avoiding destructive branch felling."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why does male-to-female tree ratio matter in Litsea cubeba plantations?",
+              "answer": "Litsea cubeba is dioecious (male and female flowers grow on separate trees); keeping roughly 1 male per 8–10 females ensures reliable pollination and fruit yield."
+          },
+          {
+              "question": "What multipurpose value does May Chang offer beyond essential oil?",
+              "answer": "Dried berries serve as aromatic Northwest Vietnam forest pepper spice, roots are used in traditional medicine, and fast canopy growth restores degraded slopes while providing early-spring bee forage."
+          }
+      ],
+      "tags": [
+          "NTFP",
+          "Citral essential oil",
+          "Pioneer tree",
+          "Forest spice",
+          "VAFS",
+          "ICRAF MPTS"
+      ]
+  },
+  "mpts-24": {
+      "common_name": "Chinese Soapberry (Sapindus mukorossi — Saponin NTFP Tree)",
+      "aliases": [
+          "Bồ hòn",
+          "Mộc hoạn tử",
+          "Soapnut tree",
+          "Reetha"
+      ],
+      "description": "Native Asian deciduous canopy tree whose fruit pericarp contains 10–15% natural saponins for biodegradable detergents and shampoos, while supplying shade, bee forage, timber, and watershed stability.",
+      "growth_time": "6–8 years",
+      "quick_answer": "Sapindus mukorossi is a native canopy tree (15–20m) thriving in 6–8h full sun and deep well-drained pH 5.5–7.5 soils. Bearing from year 6–8 for over 50 years, its pericarp yields 10–15% natural saponins for zero-chemical household bio-detergents.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Scarify hard seeds before nursery sowing",
+              "instruction": "Lightly file a small spot on the hard seed coat near the hilum without nicking the embryo, then soak in 40°C water for 24 hours before potting."
+          },
+          {
+              "step": 2,
+              "title": "Plant wide-spaced farm boundary or food-forest rows",
+              "instruction": "Dig 50x50x50cm pits enriched with 10–15kg compost and space 40–60cm saplings 6x6m or 8x8m apart, intercropping legumes in early years."
+          },
+          {
+              "step": 3,
+              "title": "Harvest golden-brown fruits and dry saponin shells",
+              "instruction": "Collect mature fruits in Oct–Dec, remove hard black seeds, and dry the shells thoroughly for bio-detergent decoctions or enzyme fermentation."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Are soapnuts edible and safe for human skin?",
+              "answer": "Never eat soapnuts—high saponin levels irritate the digestive tract—but external washes for laundry, dishes, and hair are gentle and 100% biodegradable."
+          },
+          {
+              "question": "How long does a mature Sapindus mukorossi tree keep bearing?",
+              "answer": "Trees live 50–70+ years, yielding consistent annual soapnut crops for decades with minimal inputs after establishment."
+          }
+      ],
+      "tags": [
+          "NTFP",
+          "Natural saponin",
+          "Circular economy",
+          "Shade canopy",
+          "Bee forage",
+          "ICRAF MPTS"
+      ]
+  },
+  "mpts-25": {
+      "common_name": "Coast She-Oak (Casuarina equisetifolia — Coastal Windbreak & Frankia N-Fixer)",
+      "aliases": [
+          "Phi lao",
+          "Dương liễu",
+          "Horsetail she-oak",
+          "Whistling pine"
+      ],
+      "description": "Vietnam premier coastal shelterbelt and sand-dune stabilizer: fixes nitrogen on barren beach sands via Frankia actinorhizal symbiosis, resists salt spray and typhoons, and yields high-calorific fuelwood and poles.",
+      "growth_time": "3–5 years",
+      "quick_answer": "Casuarina equisetifolia is a 15–25m coastal windbreak tree thriving in 7–8h sun and sandy pH 5.0–8.5 soils. Its roots symbiotically host Frankia actinobacteria to fix nitrogen on barren dunes, forming typhoon shelterbelts in 3–4 years while yielding dense fuelwood and poles.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Raise seedlings inoculated with Frankia soil",
+              "instruction": "Sow fine seeds in clean moist sand beds and blend 5–10% soil from beneath healthy Casuarina stands into potting mix to establish nitrogen-fixing Frankia nodules."
+          },
+          {
+              "step": 2,
+              "title": "Establish staggered multi-row coastal shelterbelts",
+              "instruction": "Plant 3–5 staggered rows at 2x2m or 2x3m perpendicular to prevailing winds at the start of the rainy season, setting rootballs 10–15cm deeper on shifting dunes."
+          },
+          {
+              "step": 3,
+              "title": "Thin selectively and diversify inner rows",
+              "instruction": "After 4–5 years, thin 25–30% for poles and fuelwood to maintain aerodynamic 30–40% windbreak porosity, adding native Calophyllum or Acacia along inner edges."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Casuarina fix nitrogen despite not being a legume?",
+              "answer": "It is an actinorhizal tree: its roots form nodules with soil actinobacteria of the genus Frankia, enabling vigorous growth on nutrient-poor coastal sands."
+          },
+          {
+              "question": "Does Casuarina litter affect adjacent vegetable crops?",
+              "answer": "Yes—dense needle litter contains phenolic allelopathic compounds and roots draw moisture strongly; leave a 3–5m buffer or root-pruning trench beside crop beds."
+          }
+      ],
+      "tags": [
+          "Coastal windbreak",
+          "Dune stabilization",
+          "Frankia N-fixer",
+          "Salt tolerant",
+          "VAFS",
+          "ICRAF MPTS"
+      ]
+  },
+  "mpts-26": {
+      "common_name": "Siamese Rough Bush (Streblus asper — Living Hedge, Fodder & Medicinal Tree)",
+      "aliases": [
+          "Cây duối",
+          "Hoàng anh mộc",
+          "Toothbrush tree",
+          "Siamese rough bush"
+      ],
+      "description": "Iconic Vietnamese native evergreen Moraceae tree: tolerates heavy hedging into dense living fences and windbreaks, provides dry-season livestock fodder, traditional dental-care twigs, medicinal bark, and prized heritage bonsai.",
+      "growth_time": "2–3 years",
+      "quick_answer": "Streblus asper is a drought-hardy native evergreen tree (4–12m) thriving in 6–8h full sun and pH 5.5–7.8 soils. Heavy pruning shapes impenetrable living farm hedges in 2–3 years while supplying dry-season fodder, edible sweet berries, and traditional medicinal twigs.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Propagate from fresh ripe berries or semi-hardwood cuttings",
+              "instruction": "Wash seeds from ripe yellow berries (Jun–Aug) and sow immediately in sandy loam, or root 20–25cm semi-hardwood cuttings during humid spring weather."
+          },
+          {
+              "step": 2,
+              "title": "Plant tight staggered perimeter hedge rows",
+              "instruction": "Space saplings 40–50cm apart in 1–2 staggered boundary lines; water during the first 1–2 months, after which established plants endure severe drought."
+          },
+          {
+              "step": 3,
+              "title": "Clip regularly to thicken canopy and harvest fodder",
+              "instruction": "Pinch tips at 60cm height to promote dense lateral branching; trim 2–3 times yearly and feed pruned leafy shoots to goats or cattle."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Are ripe Streblus asper berries edible?",
+              "answer": "Yes—sweet golden-yellow berries are safe to eat and attract insect-eating birds that naturally protect surrounding orchards."
+          },
+          {
+              "question": "Why does Streblus asper root bark require medical caution?",
+              "answer": "Root bark contains potent cardiac glycosides (such as strebloside) that can be toxic if self-dosed internally; use only externally or under qualified herbalist guidance."
+          }
+      ],
+      "tags": [
+          "Living fence",
+          "Drought tolerant",
+          "Dust barrier",
+          "Livestock fodder",
+          "Native bonsai",
+          "ICRAF MPTS"
+      ]
+  },
+  "mpts-27": {
+      "common_name": "Black Canarium (Canarium tramdenum — Emergent Food-Forest & Oil-Fruit Tree)",
+      "aliases": [
+          "Trám đen",
+          "Ô lãm",
+          "Chinese black olive"
+      ],
+      "description": "Flagship Northern Vietnam emergent food-forest canopy tree (20–30 m): prized for oleic-acid-rich (~40%) edible black drupes, aromatic resin, durable timber, and deep-rooted watershed stabilization.",
+      "growth_time": "5–8 years (grafted)",
+      "quick_answer": "Canarium tramdenum is a native emergent tree (20–30m) thriving in 6–8h sun and deep acidic hill soils (pH 4.5–6.2). Grafted female trees fruit in 4–5 years, yielding black drupes rich in ~40% oleic acid and polyphenols while anchoring multi-strata food forests.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Select grafted female saplings with 5–10% male pollinators",
+              "instruction": "Because Canarium tramdenum is dioecious, plant grafted female cultivars for guaranteed fruiting in 4–5 years alongside 5–10% male trees for pollination."
+          },
+          {
+              "step": 2,
+              "title": "Space wide 8x8m emergent canopy pits with nurse crops",
+              "instruction": "Prepare 60x60x60cm composted pits at 8x8m to 10x10m spacing; provide 30% shade in year one and intercrop pigeon pea or Tephrosia for soil cover."
+          },
+          {
+              "step": 3,
+              "title": "Harvest purple-black drupes and steep in 60–70°C water",
+              "instruction": "Pick ripe waxy purple-black fruits in Aug–Oct; soften flesh in 60–70°C warm water for 15–20 minutes (never boiling 100°C water, which hardens the pulp)."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why do seed-grown black canarium trees take longer or fail to fruit?",
+              "answer": "Seedlings take 8–10 years to mature and roughly half are non-fruiting male trees; grafted female saplings ensure reliable yields in 4–5 years."
+          },
+          {
+              "question": "Which understory crops pair well beneath Canarium tramdenum?",
+              "answer": "Its high, airy emergent canopy pairs well with tea, purple cardamom (Amomum), ginger, turmeric, and shade-loving medicinal herbs."
+          }
+      ],
+      "tags": [
+          "Emergent canopy",
+          "Northern specialty",
+          "Omega-9 fruit oil",
+          "Native timber",
+          "VAFS",
+          "ICRAF MPTS"
+      ]
+  },
+  "mpts-28": {
+      "common_name": "Indochina Dragonplum (Dracontomelon duperreanum — Canopy & Culinary Fruit Tree)",
+      "aliases": [
+          "Cây sấu",
+          "Sấu trắng",
+          "Long cóc",
+          "Indochina dragonplum"
+      ],
+      "description": "Iconic Vietnamese native evergreen canopy tree (20–30 m): wind-firm deep roots and dense shade canopy, prized sour culinary drupes for soups and summer syrups, useful timber, medicinal leaves, and long-lived carbon sequestration.",
+      "growth_time": "5–7 years",
+      "quick_answer": "Dracontomelon duperreanum is a native evergreen canopy tree (20–30m) thriving in 6–8h sun and deep alluvial or hillside soils (pH 5.0–7.0). Fruiting from year 5–7 (Jun–Sep), it delivers iconic sour culinary fruits, storm-resistant shade, and century-scale carbon storage.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Source grafted thick-flesh cultivars or fresh ripe seeds",
+              "instruction": "Collect ripe yellow fruits in Aug–Sep for fresh sowing, or select grafted thick-pulp selections to begin fruiting within 4–5 years."
+          },
+          {
+              "step": 2,
+              "title": "Plant wide-spaced pits and train a straight storm-firm trunk",
+              "instruction": "Plant in 60x60x60cm composted pits spaced 7x7m to 10x10m apart, pruning lower limbs below 2.5m during the first 3 years for balanced wind resistance."
+          },
+          {
+              "step": 3,
+              "title": "Harvest firm green culinary fruits and intercrop understory",
+              "instruction": "Pick mature-green fruits in Jun–Aug before pits harden for soups, sugared syrups, or frozen export, while growing shade-tolerant herbs beneath the canopy."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Does Dracontomelon duperreanum fruit well in Southern Vietnam?",
+              "answer": "It grows vigorously for shade in the South, but yields best in Northern/North-Central Vietnam and cooler highlands where mild winter chill stimulates heavier flowering."
+          },
+          {
+              "question": "Why is it favored as a food-forest and estate anchor tree?",
+              "answer": "Deep buttressed roots resist typhoons, dense evergreen foliage cools microclimates significantly, and trees produce culinary fruit for decades with low maintenance."
+          }
+      ],
+      "tags": [
+          "Emergent canopy",
+          "Shade tree",
+          "Culinary fruit",
+          "Wind-firm",
+          "Carbon sink",
+          "ICRAF MPTS"
+      ]
+  },
   "endemic-01": {
       "common_name": "Krempf's Pine (Flat-Needled Pine)",
       "aliases": [
