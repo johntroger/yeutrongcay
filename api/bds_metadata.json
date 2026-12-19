@@ -4,6 +4,66 @@
     "description": "Chuyên trang Bất động sản đa dụng: pháp lý, mô hình khai thác, kiến trúc sinh thái, kinh tế vườn rừng, tài chính, phát triển khách hàng và hợp tác vận hành.",
     "image": "https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg"
   },
+  "bds-da-dung/xay-kho-nha-so-che-dat-nong-nghiep": {
+    "title": "Đất nông nghiệp có được xây kho, nhà sơ chế và nhà điều hành? | Yêu Trồng Cây",
+    "description": "Tên “nhà kho” trên bản vẽ chưa đủ để kết luận được xây.",
+    "image": "https://yeutrongcay.com/images/editorial/xay-kho-nha-so-che-dat-nong-nghiep/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/he-thong-tuoi-tu-dong-cho-vuon": {
+    "title": "Thiết kế tưới tự động cho nhà vườn – Nhỏ giọt, phun mưa hay thêm cảm biến? | Yêu Trồng Cây",
+    "description": "Cảm biến giúp quyết định khi nào tưới, còn đầu nhỏ giọt hay béc phun quyết định cách đưa nước đến cây.",
+    "image": "https://yeutrongcay.com/images/editorial/he-thong-tuoi-tu-dong-cho-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-cay-an-qua-ket-hop-nuoi-ga": {
+    "title": "Vườn cây ăn quả kết hợp nuôi gà thả vườn – Tính cả diện tích phải tách riêng | Yêu Trồng Cây",
+    "description": "Lãi từ đàn gà phải bù được phần thu nhập cây trái bị mất và chi phí ngăn cách.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-cay-an-qua-ket-hop-nuoi-ga/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/hieu-qua-moi-met-vuong-10-mo-hinh-vuon": {
+    "title": "Một mét vuông đất vườn tạo ra bao nhiêu tiền mỗi năm? So sánh 10 mô hình | Yêu Trồng Cây",
+    "description": "Trên cùng 1.000 m², bán vé có thể tạo doanh thu cao nhưng đòi hỏi nhiều giờ phục vụ.",
+    "image": "https://yeutrongcay.com/images/editorial/hieu-qua-moi-met-vuong-10-mo-hinh-vuon/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vuon-rau-gia-vi-thao-moc-nha-hang": {
+    "title": "Vườn rau gia vị cao cấp cho nhà hàng – Lên lịch cắt theo đơn từ 300 đến 1.000 m² | Yêu Trồng Cây",
+    "description": "Đầu bếp đặt một ký húng có thể cần đúng mùi, độ dài ngọn và cỡ lá.",
+    "image": "https://yeutrongcay.com/images/editorial/vuon-rau-gia-vi-thao-moc-nha-hang/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/vietgap-huu-co-gia-ban-hoa-von": {
+    "title": "VietGAP hay hữu cơ – Khách có trả đủ để bù chi phí chứng nhận? | Yêu Trồng Cây",
+    "description": "Khách hỏi về chứng nhận có thể chỉ muốn đủ điều kiện nhập hàng.",
+    "image": "https://yeutrongcay.com/images/editorial/vietgap-huu-co-gia-ban-hoa-von/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/giam-that-thoat-sau-thu-hoach": {
+    "title": "Giảm thất thoát sau thu hoạch – Một sọt quả bị mất giá ở khâu nào? | Yêu Trồng Cây",
+    "description": "Thiếu hàng lúc giao có thể bắt đầu từ khi hái hoặc lúc xếp thùng.",
+    "image": "https://yeutrongcay.com/images/editorial/giam-that-thoat-sau-thu-hoach/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/kho-lanh-mini-mua-thue-dung-chung": {
+    "title": "Kho lạnh mini tại vườn – Bán ngay, thuê, dùng chung hay tự đầu tư? | Yêu Trồng Cây",
+    "description": "Kho lạnh cần đủ hàng đúng thời điểm và đủ giá trị có thể giữ lại.",
+    "image": "https://yeutrongcay.com/images/editorial/kho-lanh-mini-mua-thue-dung-chung/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/dua-nong-san-vao-sieu-thi": {
+    "title": "Đưa nông sản nhà vườn vào siêu thị và chuỗi thực phẩm sạch | Yêu Trồng Cây",
+    "description": "Một đơn lớn có thể giúp giảm chi phí giao từng nhà nhưng giữ tiền vốn lâu hơn.",
+    "image": "https://yeutrongcay.com/images/editorial/dua-nong-san-vao-sieu-thi/cover.webp",
+    "lastmod": "2026-12-19"
+  },
+  "bds-da-dung/kpi-nha-vuon-15-chi-so": {
+    "title": "15 chỉ số KPI cho nhà vườn – Bảng theo dõi hiệu quả hằng tháng | Yêu Trồng Cây",
+    "description": "Một tháng bán được nhiều hơn vẫn có thể thiếu tiền trả công.",
+    "image": "https://yeutrongcay.com/images/editorial/kpi-nha-vuon-15-chi-so/cover.webp",
+    "lastmod": "2026-12-19"
+  },
   "bds-da-dung/mua-dat-vuon-co-nha-hay-dat-trong": {
     "title": "Mua đất vườn có nhà hay đất trống? So tổng chi phí sở hữu 10 năm | Yêu Trồng Cây",
     "description": "Giá mua thấp nhất có thể đi kèm thời gian chờ dài nhất.",

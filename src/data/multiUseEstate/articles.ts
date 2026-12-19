@@ -2,6 +2,2274 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    "id": "bds-107",
+    "slug": "xay-kho-nha-so-che-dat-nong-nghiep",
+    "pillarId": "phap-ly-quy-hoach",
+    "comparisonTable": {
+      "headersVi": [
+        "Công năng",
+        "Câu hỏi cần xác minh"
+      ],
+      "rowsVi": [
+        [
+          "Kho",
+          "Chứa thiết bị của ai?"
+        ],
+        [
+          "Sơ chế",
+          "Phân loại hay chế biến sâu?"
+        ],
+        [
+          "Điều hành",
+          "Có phục vụ riêng việc sản xuất?"
+        ],
+        [
+          "Lưu trú",
+          "Đất và công trình có phù hợp để ở?"
+        ]
+      ],
+      "headersEn": [
+        "Use",
+        "Question to verify"
+      ],
+      "rowsEn": [
+        [
+          "Store",
+          "Whose equipment?"
+        ],
+        [
+          "Packing",
+          "Grading or further processing?"
+        ],
+        [
+          "Office",
+          "Only for production management?"
+        ],
+        [
+          "Accommodation",
+          "Are residential uses permitted?"
+        ]
+      ]
+    },
+    "titleVi": "Đất nông nghiệp có được xây kho, nhà sơ chế và nhà điều hành?",
+    "subtitleVi": "Kiểm tra công năng, diện tích được dùng và thủ tục xây dựng trước khi đặt khung nhà.",
+    "excerptVi": "Tên “nhà kho” trên bản vẽ chưa đủ để kết luận được xây.",
+    "executiveSummaryVi": "Tên “nhà kho” trên bản vẽ chưa đủ để kết luận được xây. Hãy lập danh sách việc diễn ra trong từng gian và đối chiếu với loại đất, quy định của tỉnh và hồ sơ xây dựng.",
+    "deepAnalysisVi": "Một chủ vườn định làm mái che 60 m² gồm 30 m² chứa sọt và máy, 20 m² phân loại quả, 10 m² đặt bàn làm việc. Khi vẽ mặt bằng, hãy ghi rõ hàng của vườn hay nhận sơ chế thuê, có bán lẻ tại chỗ hay không và ai sử dụng phòng cuối. Nếu có bếp, giường hoặc dự định cho khách ở, phải đưa nhu cầu này vào hồ sơ hỏi cơ quan chức năng.\n\nKhoản 3 Điều 178 Luật Đất đai giao UBND cấp tỉnh quy định diện tích được sử dụng để xây công trình phục vụ trực tiếp sản xuất nông nghiệp. Đất trồng lúa phải đối chiếu riêng Điều 182 [1]. Trong quy định về đất trồng lúa, khoản 6 Điều 3 văn bản hợp nhất 59/VBHN-BNNMT nêu công trình sơ chế, bảo quản và kho vật tư, máy móc [2]. Không lấy danh mục riêng đó làm giấy phép chung cho đất trồng cây lâu năm.\n\nTra quyết định còn hiệu lực của tỉnh theo địa bàn và loại đất. Ghi số văn bản, diện tích thửa đủ điều kiện, cách tính diện tích công trình và phần đã sử dụng. Nếu địa phương xác định mức tổng cộng 80 m² cho hồ sơ giả định và đã có 25 m² phải tính vào đó thì chỉ còn 55 m². Mái che dự kiến vượt 5 m² ngay cả trước khi xét công năng.\n\nTiếp theo, đối chiếu Điều 43 Luật Xây dựng. Nguyên tắc là có giấy phép trước khi khởi công trừ trường hợp thuộc diện miễn. Điểm g khoản 2 có điều kiện về công trình và khu vực, khoản 3 còn quy định thông báo khởi công và ngoại lệ [3]. Đề nghị xác định cấp công trình, vị trí quy hoạch, hồ sơ thiết kế và nghĩa vụ thông báo cụ thể trước khi ký hợp đồng thi công.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Vẽ đủ hiện trạng",
+        "description": "Đánh dấu cả kho cũ, đường vào và chỗ thoát nước."
+      },
+      {
+        "step": 2,
+        "title": "Hỏi theo từng gian",
+        "description": "Mang sơ đồ, giấy chứng nhận và mô tả quy trình sản xuất."
+      },
+      {
+        "step": 3,
+        "title": "Chốt trước đặt cọc",
+        "description": "Lưu căn cứ về đất, xây dựng, môi trường và phòng cháy liên quan."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Làm khung tháo lắp thì được miễn?",
+        "answer": "Cần xác định loại công trình và điều kiện áp dụng. Vật liệu không tự quyết định."
+      },
+      {
+        "question": "Có thể ở lại trong kho?",
+        "answer": "Phải kiểm tra riêng điều kiện sử dụng làm nơi ở trước khi thay đổi công năng."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, rà soát 19/12/2026. Các diện tích chỉ minh họa phép tính, không phải hạn mức của một tỉnh.",
+    "coverImageAltVi": "Bàn phân loại quả dưới mái che bên kho dụng cụ trong vườn",
+    "titleEn": "Can you build a store, packing shed or office on agricultural land in Vietnam?",
+    "subtitleEn": "Check the use, land allowance and construction procedure before ordering a frame.",
+    "excerptEn": "Calling a building a shed does not establish permission.",
+    "executiveSummaryEn": "Calling a building a shed does not establish permission. List the activities in each bay and check the land class, provincial rules and construction requirements.",
+    "deepAnalysisEn": "A grower proposes 60 m² under cover, with 30 for crates and equipment, 20 for grading and 10 for desk work. Mark whether produce is from the farm or processed for others, whether retail is planned and who uses the last room. Disclose any kitchen, beds or visitor accommodation when consulting officials.\n\nArticle 178(3) of the Land Law leaves the area for facilities directly serving agricultural production to provincial rules. Rice land requires a separate Article 182 check [1]. In the rice land regulations, Article 3(6) of consolidated text 59/VBHN-BNNMT includes preliminary handling, storage and equipment stores [2]. That definition does not authorise construction on perennial cropland.\n\nFind the current provincial decision for the location and land type. Record its number, eligible area, measurement method and existing structures. If officials determine an illustrative allowance of 80 m² and 25 already count, only 55 remain. The proposed roof exceeds that by 5 m² even before reviewing use.\n\nNext check Construction Law Article 43. A permit is generally required before starting unless an exemption applies. Point g of clause 2 includes structure and location conditions. Clause 3 addresses start notices and exceptions [3]. Confirm classification, planning location, design records and notice obligations before commissioning work.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map the site",
+        "description": "Include old stores, access and drainage."
+      },
+      {
+        "step": 2,
+        "title": "Ask by bay",
+        "description": "Bring a sketch, land certificate and production description."
+      },
+      {
+        "step": 3,
+        "title": "Verify before deposits",
+        "description": "Keep applicable land, building, environmental and fire records."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does a removable frame qualify?",
+        "answer": "Check classification and conditions. Material alone cannot decide."
+      },
+      {
+        "question": "Can I live in the store?",
+        "answer": "Check residential permissions separately before changing use."
+      }
+    ],
+    "legalNoteEn": "Vietnam, reviewed 19 December 2026. Areas illustrate arithmetic only and are not provincial limits.",
+    "coverImageAltEn": "Fruit sorting table beside an orchard tool shed",
+    "keyMetrics": [
+      {
+        "value": "3",
+        "labelVi": "Gian dự kiến",
+        "labelEn": "Proposed bays",
+        "noteVi": "Sơ đồ mẫu",
+        "noteEn": "Example layout"
+      },
+      {
+        "value": "55 m²",
+        "labelVi": "Phần còn lại",
+        "labelEn": "Remaining area",
+        "noteVi": "Chỉ minh họa",
+        "noteEn": "Illustrative only"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/xay-kho-nha-so-che-dat-nong-nghiep/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Công trình nông nghiệp",
+      "Nhà sơ chế"
+    ],
+    "references": [
+      {
+        "title": "Luật Đất đai – 44/VBHN-VPQH",
+        "source": "Văn phòng Quốc hội",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/1/469129-1774926486_v1_1775005859_signed.pdf",
+        "publishedDate": "2026-03-16"
+      },
+      {
+        "title": "59/VBHN-BNNMT – Quy định chi tiết về đất trồng lúa, Điều 3",
+        "source": "Bộ Nông nghiệp và Môi trường",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/59-vbhn-bnnmt.pdf",
+        "publishedDate": "2026-06-02"
+      },
+      {
+        "title": "Luật Xây dựng – 146/VBHN-VPQH, Điều 43",
+        "source": "Văn phòng Quốc hội",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/146-vbhn-vpqh.signed.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư",
+        "labelEn": "Combined Land Use and Land-Use Conversion: Distinguish Them Before Investing",
+        "path": "/bds-da-dung/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich"
+      },
+      {
+        "labelVi": "Chuẩn bị hồ sơ phương án sử dụng đất kết hợp: cần thu thập những gì?",
+        "labelEn": "Preparing a Combined Land-Use Plan: What Evidence Should You Gather?",
+        "path": "/bds-da-dung/chuan-bi-ho-so-phuong-an-su-dung-dat-ket-hop"
+      },
+      {
+        "labelVi": "Bố trí khu tập kết và đóng gói nông sản tại vườn",
+        "labelEn": "Planning an On-Farm Produce Collection and Packing Area",
+        "path": "/bds-da-dung/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-108",
+    "slug": "he-thong-tuoi-tu-dong-cho-vuon",
+    "pillarId": "kien-truc-sinh-thai",
+    "comparisonTable": {
+      "headersVi": [
+        "Kiểu tưới",
+        "1.000 m²",
+        "5.000 m²",
+        "1 ha"
+      ],
+      "rowsVi": [
+        [
+          "Thủ công",
+          "3 → 11,5",
+          "8 → 40,5",
+          "13 → 72,5"
+        ],
+        [
+          "Nhỏ giọt hẹn giờ",
+          "14 → 6",
+          "48 → 22",
+          "82 → 40"
+        ],
+        [
+          "Phun mưa hẹn giờ",
+          "12 → 6,5",
+          "41 → 25,5",
+          "70 → 47,5"
+        ],
+        [
+          "Nhỏ giọt cảm biến",
+          "20 → 5",
+          "60 → 18,6",
+          "100 → 34"
+        ]
+      ],
+      "headersEn": [
+        "System",
+        "1,000 m²",
+        "5,000 m²",
+        "1 ha"
+      ],
+      "rowsEn": [
+        [
+          "Manual",
+          "3 → 11.5",
+          "8 → 40.5",
+          "13 → 72.5"
+        ],
+        [
+          "Timed drip",
+          "14 → 6",
+          "48 → 22",
+          "82 → 40"
+        ],
+        [
+          "Timed sprinkler",
+          "12 → 6.5",
+          "41 → 25.5",
+          "70 → 47.5"
+        ],
+        [
+          "Sensor drip",
+          "20 → 5",
+          "60 → 18.6",
+          "100 → 34"
+        ]
+      ]
+    },
+    "titleVi": "Thiết kế tưới tự động cho nhà vườn – Nhỏ giọt, phun mưa hay thêm cảm biến?",
+    "subtitleVi": "So bốn phương án cho 1.000 m², 5.000 m² và 1 ha bằng cả tiền đầu tư lẫn giờ công.",
+    "excerptVi": "Cảm biến giúp quyết định khi nào tưới, còn đầu nhỏ giọt hay béc phun quyết định cách đưa nước đến cây.",
+    "executiveSummaryVi": "Cảm biến giúp quyết định khi nào tưới, còn đầu nhỏ giọt hay béc phun quyết định cách đưa nước đến cây. Hãy so từng lớp thiết bị trên cùng một lịch chăm.",
+    "deepAnalysisVi": "Bắt đầu từ sơ đồ nguồn, cao độ, loại cây và các khu có thể chạy riêng. Phun mưa cần xem ảnh hưởng của gió. Nhỏ giọt cần tính chất lượng nước và công bảo dưỡng đầu tưới [1]. Với luống xen cây lâu năm, đo lượng nước thực nhận ở đầu, giữa và cuối mỗi khu trước khi mua bộ điều khiển.\n\nBảng giả định đã có nguồn và bơm phù hợp. Mỗi ô ghi vốn lắp đặt rồi đến chi vận hành năm, triệu đồng. Ở 1.000 m², theo thứ tự bảng, điện nước là 3, 2, 3 và 1,8 triệu. Bảo trì là 0,5, 1, 1 và 1,7 triệu. Công lần lượt 160, 60, 50 và 30 giờ với giá 50.000 đồng mỗi giờ. Phương án cảm biến dùng cùng kiểu tưới nhỏ giọt.\n\nĐể thử độ nhạy theo quy mô, ở 5.000 m² nhân tiền điện nước với 5, bảo trì và giờ công với 3. Ở 1 ha nhân lần lượt với 10, 5 và 5. Đây là giả định để lập ngân sách, cần thay bằng số đo tại vườn. Với 1.000 m², thêm cảm biến tốn hơn nhỏ giọt hẹn giờ 6 triệu và giảm chi 1 triệu mỗi năm, mất sáu năm mới bù vốn tăng thêm nếu không phải thay sớm.\n\nChọn điểm đo đại diện cho từng nhóm đất và vùng rễ [2]. Đọc cảm biến cùng lúc với kiểm tra thực địa trước và sau tưới. Nếu một điểm báo khô liên tục, kiểm tra vị trí đo và đầu tưới gần đó trước khi kéo dài giờ cho cả vườn. Thử chế độ điều khiển tại chỗ khi mất kết nối.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Ghi hiện trạng",
+        "description": "Đo công và tiền điện nước một chu kỳ."
+      },
+      {
+        "step": 2,
+        "title": "Thử một khu",
+        "description": "Đối chiếu nước nhận giữa các hàng."
+      },
+      {
+        "step": 3,
+        "title": "Nghiệm thu",
+        "description": "Yêu cầu lịch bảo trì và hướng dẫn khi mất mạng."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có nên lắp cùng một cấu hình?",
+        "answer": "Tách các khu khác đất, độ dốc và nhu cầu cây."
+      },
+      {
+        "question": "Giá trên đã gồm máy bơm?",
+        "answer": "Chưa. Xin báo giá riêng nếu nguồn hoặc bơm phải nâng cấp."
+      }
+    ],
+    "legalNoteVi": "Mô phỏng trước thuế và lãi vay. Nhờ đơn vị chuyên môn tính thủy lực, điện và bảo vệ thiết bị.",
+    "coverImageAltVi": "Người làm vườn chỉnh bộ tưới cạnh cây ăn trái và luống rau phun mưa",
+    "titleEn": "Planning garden irrigation – drip, sprinklers or sensor control?",
+    "subtitleEn": "Compare four options across 1,000 m², 5,000 m² and one hectare using capital and labour.",
+    "excerptEn": "Sensors inform timing while emitters and sprinklers deliver water.",
+    "executiveSummaryEn": "Sensors inform timing while emitters and sprinklers deliver water. Compare each equipment layer against the same care schedule.",
+    "deepAnalysisEn": "Map sources, elevation, crops and independent zones. Sprinklers require attention to wind. Drip requires water quality and emitter maintenance checks [1]. Measure actual delivery at the start, middle and end of each zone before buying controls.\n\nAssume an adequate source and pump. Each cell gives installation then annual operating cost in million VND. At 1,000 m², utilities in table order are 3, 2, 3 and 1.8 million. Maintenance costs 0.5, 1, 1 and 1.7 million. Labour takes 160, 60, 50 and 30 hours at VND 50,000 each. The sensor option uses drip.\n\nFor a scale test at 5,000 m² multiply utilities by five and maintenance and hours by three. At one hectare use ten, five and five respectively. Replace these budgeting assumptions with site readings. At 1,000 m² sensors add 6 million over timed drip and save 1 million annually, giving six years to recover the increment if replacement is unnecessary.\n\nSelect representative soil and root-zone monitoring points [2]. Compare readings with field checks before and after watering. A persistently dry reading calls for checking the sensor site and nearby emitter before extending every zone. Test local control during network loss.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Baseline",
+        "description": "Measure time and utilities for one cycle."
+      },
+      {
+        "step": 2,
+        "title": "Pilot one zone",
+        "description": "Compare delivery across rows."
+      },
+      {
+        "step": 3,
+        "title": "Commission",
+        "description": "Request maintenance and offline instructions."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "One setup everywhere?",
+        "answer": "Separate soils, slopes and crop needs."
+      },
+      {
+        "question": "Is the pump included?",
+        "answer": "No. Quote source and pump upgrades separately."
+      }
+    ],
+    "legalNoteEn": "Before tax and financing. Obtain professional hydraulic, electrical and protection design.",
+    "coverImageAltEn": "Grower adjusting controls beside fruit trees and a sprinkler-irrigated plot",
+    "keyMetrics": [
+      {
+        "value": "4",
+        "labelVi": "Phương án tưới",
+        "labelEn": "Irrigation options",
+        "noteVi": "Cùng nguồn cấp",
+        "noteEn": "Same supply"
+      },
+      {
+        "value": "3",
+        "labelVi": "Quy mô",
+        "labelEn": "Sizes",
+        "noteVi": "Đến 1 ha",
+        "noteEn": "Up to one hectare"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/he-thong-tuoi-tu-dong-cho-vuon/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Tưới nhỏ giọt",
+      "Cảm biến"
+    ],
+    "references": [
+      {
+        "title": "Choosing an Irrigation Method – Chapter 7",
+        "source": "FAO",
+        "url": "https://www.fao.org/4/s8684e/s8684e08.htm"
+      },
+      {
+        "title": "Soil moisture sensors for irrigation scheduling",
+        "source": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-for-irrigation-scheduling"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+        "labelEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+        "path": "/bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Thu nước mưa và tưới tự chảy cho đất vườn – tính lượng nước và kiểm tra áp lực",
+        "labelEn": "Harvesting rainwater for gravity irrigation – checking yield and pressure",
+        "path": "/bds-da-dung/thu-nuoc-mua-tuoi-tu-chay-dat-vuon"
+      },
+      {
+        "labelVi": "Thiết kế vườn không cần điện lưới – Điện mặt trời, lưu trữ và lịch tưới",
+        "labelEn": "Off-grid gardens – solar power, storage and irrigation schedules",
+        "path": "/bds-da-dung/dien-mat-troi-doc-lap-cho-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-109",
+    "slug": "vuon-cay-an-qua-ket-hop-nuoi-ga",
+    "pillarId": "kinh-te-vuon-rung",
+    "comparisonTable": {
+      "headersVi": [
+        "Phương án",
+        "Thu",
+        "Chi",
+        "Còn lại"
+      ],
+      "rowsVi": [
+        [
+          "Chỉ cây",
+          "270",
+          "180",
+          "90"
+        ],
+        [
+          "Hai khu",
+          "385",
+          "285",
+          "100"
+        ],
+        [
+          "Thức ăn tăng 20%",
+          "385",
+          "297",
+          "88"
+        ]
+      ],
+      "headersEn": [
+        "Option",
+        "Receipts",
+        "Costs",
+        "Balance"
+      ],
+      "rowsEn": [
+        [
+          "Fruit only",
+          "270",
+          "180",
+          "90"
+        ],
+        [
+          "Separate zones",
+          "385",
+          "285",
+          "100"
+        ],
+        [
+          "Feed up 20%",
+          "385",
+          "297",
+          "88"
+        ]
+      ]
+    },
+    "titleVi": "Vườn cây ăn quả kết hợp nuôi gà thả vườn – Tính cả diện tích phải tách riêng",
+    "subtitleVi": "So một hecta cây ăn quả với phương án dành riêng một phần đất cho đàn gà.",
+    "excerptVi": "Lãi từ đàn gà phải bù được phần thu nhập cây trái bị mất và chi phí ngăn cách.",
+    "executiveSummaryVi": "Lãi từ đàn gà phải bù được phần thu nhập cây trái bị mất và chi phí ngăn cách. Hãy thử phương án hai khu riêng trước khi tính chuyện tận dụng bóng cây.",
+    "deepAnalysisVi": "Với 10.000 m² giả định, phương án A có 9.000 m² cây và 1.000 m² phụ trợ. Phương án B còn 7.500 m² cây, dành 1.500 m² cho khu nuôi, đường riêng và khoảng cách ly, giữ phần phụ trợ cũ. Không dùng diện tích này để suy ra số gà có thể nuôi. Xác minh vùng được phép chăn nuôi và phân loại quy mô tại địa phương [1].\n\nLuật Chăn nuôi quy định việc kê khai với UBND cấp xã tại Điều 54. Đối chiếu loại, số lượng, thời điểm và mẫu kê khai hiện hành. Điều 56 yêu cầu chuồng nuôi nông hộ tách biệt nơi ở, thực hiện vệ sinh phòng dịch và xử lý chất thải [1]. Hỏi thú y địa phương về yêu cầu áp dụng, phương án phòng bệnh và đầu mối báo bất thường trước khi nhập đàn.\n\nTách lối tiếp cận, dụng cụ và nước chảy từ khu nuôi khỏi nguồn tưới, nơi thu hái và đóng gói. Hướng dẫn của FDA khuyến cáo loại vật nuôi khỏi vùng trồng và vườn quả trong thời gian sinh trưởng và thu hoạch [2]. Nếu thấy dấu nhiễm bẩn, dừng thu tại vùng liên quan, cách ly lô nghi ngờ và xin đánh giá chuyên môn. Không lấy tiền tiết kiệm phân bón làm nguồn thu mặc định.\n\nVí dụ một năm, triệu đồng. Thu quả của A là 270, chi 180. B thu quả 225, chi 150. Gà thu 160, chi 135 gồm con giống 30, thức ăn 60, công 20, thú y và xử lý chất thải 10, phân bổ chuồng và rào 15. B còn 100, hơn A 10. Nếu thức ăn tăng 20% và giá bán giữ nguyên, B chỉ còn 88, thấp hơn A 2 [3].",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Kiểm tra địa bàn",
+        "description": "Đối chiếu quy định và yêu cầu thú y trước đầu tư."
+      },
+      {
+        "step": 2,
+        "title": "Vẽ ranh",
+        "description": "Kiểm tra hướng nước và lối vận chuyển riêng."
+      },
+      {
+        "step": 3,
+        "title": "So phần tăng thêm",
+        "description": "Trừ thu nhập quả bị mất và chi ngăn cách."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có tính gà nhặt quả rụng là lợi ích?",
+        "answer": "Không đưa giả định này vào dự toán vì phải kiểm soát nhiễm bẩn."
+      },
+      {
+        "question": "Đất quá hẹp để tách thì sao?",
+        "answer": "Giữ phương án cây thuần hoặc khảo sát địa điểm nuôi khác."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, rà soát 19/12/2026. Hướng dẫn FDA dùng tham khảo. Số liệu chưa gồm đất, thuế và vốn vay.",
+    "coverImageAltVi": "Gà trên bãi cỏ dưới tán cây cạnh hàng rào ngăn khu rau",
+    "titleEn": "Fruit and free-range chickens – count the land needed for separation",
+    "subtitleEn": "Compare a hectare of orchard with reserving a separate poultry area.",
+    "excerptEn": "Poultry earnings must cover displaced fruit income and separation costs.",
+    "executiveSummaryEn": "Poultry earnings must cover displaced fruit income and separation costs. Model distinct zones before relying on orchard shade.",
+    "deepAnalysisEn": "On an illustrative 10,000 m² site, A has 9,000 m² of fruit and 1,000 of support space. B keeps support space, reduces fruit to 7,500 and reserves 1,500 for poultry, separate access and a buffer. This area cannot determine flock size. Check local permitted zones and scale classification [1].\n\nArticle 54 of Vietnam’s Livestock Law addresses declaration to the commune authority. Check current species, number, timing and form requirements. Article 56 requires household housing for livestock to be separate from human dwellings, with hygiene, disease prevention and waste controls [1]. Confirm applicable measures and reporting contacts with local veterinary services before stocking.\n\nSeparate access, tools and poultry runoff from irrigation sources, harvesting and packing. FDA guidance advises excluding domestic animals from growing fields and orchards during growing and harvest seasons [2]. On signs of contamination, stop affected harvesting, segregate suspect lots and seek expert assessment. Do not assume fertiliser savings.\n\nAnnual example in million VND. A receives 270 for fruit and spends 180. B receives 225 and spends 150 on fruit. Poultry receipts are 160 against 135 in costs including stock 30, feed 60, labour 20, veterinary and waste services 10, housing and fence allocation 15. B retains 100, beating A by 10. With feed up 20% and sales unchanged, B retains 88, trailing A by 2 [3].",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Check location",
+        "description": "Verify rules and veterinary requirements."
+      },
+      {
+        "step": 2,
+        "title": "Map boundaries",
+        "description": "Check drainage and separate transport."
+      },
+      {
+        "step": 3,
+        "title": "Compare increments",
+        "description": "Deduct lost fruit income and separation costs."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Count fallen fruit as feed savings?",
+        "answer": "Exclude that assumption due to contamination concerns."
+      },
+      {
+        "question": "Too little room?",
+        "answer": "Keep fruit alone or assess another poultry site."
+      }
+    ],
+    "legalNoteEn": "Vietnam, reviewed 19 December 2026. FDA guidance is contextual. Figures exclude land, tax and borrowing.",
+    "coverImageAltEn": "Chickens on grass under trees beside a fenced vegetable area",
+    "keyMetrics": [
+      {
+        "value": "1 ha",
+        "labelVi": "Khu đất mẫu",
+        "labelEn": "Example site",
+        "noteVi": "So hai phương án",
+        "noteEn": "Two alternatives"
+      },
+      {
+        "value": "20%",
+        "labelVi": "Tăng chi thức ăn",
+        "labelEn": "Feed cost rise",
+        "noteVi": "Kịch bản thử",
+        "noteEn": "Stress test"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/vuon-cay-an-qua-ket-hop-nuoi-ga/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Chăn nuôi",
+      "Đất vườn"
+    ],
+    "references": [
+      {
+        "title": "Luật Chăn nuôi – 148/VBHN-VPQH, Điều 12, 54–56",
+        "source": "Văn phòng Quốc hội",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/148-vbhn-vpqh.signed.pdf"
+      },
+      {
+        "title": "Guide to Minimize Microbial Food Safety Hazards Fact Sheet",
+        "source": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/food/produce-plant-products-guidance-documents-regulatory-information/guide-minimize-microbial-food-safety-hazards-fact-sheet"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      },
+      {
+        "labelVi": "Bảo hiểm nông nghiệp và tài sản nhà vườn – Rủi ro nào có thể chuyển giao?",
+        "labelEn": "Farm and property insurance – which garden risks can be transferred?",
+        "path": "/bds-da-dung/bao-hiem-nong-nghiep-tai-san-nha-vuon"
+      },
+      {
+        "labelVi": "Giảm thất thoát sau thu hoạch – Một sọt quả bị mất giá ở khâu nào?",
+        "labelEn": "Reducing postharvest losses – where does a crate lose value?",
+        "path": "/bds-da-dung/giam-that-thoat-sau-thu-hoach"
+      }
+    ]
+  },
+  {
+    "id": "bds-110",
+    "slug": "hieu-qua-moi-met-vuong-10-mo-hinh-vuon",
+    "pillarId": "tai-chinh-quan-tri",
+    "comparisonTable": {
+      "headersVi": [
+        "Mô hình",
+        "Vốn + lưu động",
+        "Chờ",
+        "Giờ",
+        "Thu",
+        "Chi",
+        "Lãi thấp · cơ sở · cao",
+        "Hoàn vốn cơ sở"
+      ],
+      "rowsVi": [
+        [
+          "Cây ăn quả",
+          "120 + 20",
+          "2",
+          "600",
+          "110",
+          "75",
+          "13 · 35 · 57",
+          "4,98"
+        ],
+        [
+          "Rau lá",
+          "60 + 18",
+          "0",
+          "1400",
+          "160",
+          "130",
+          "-2 · 30 · 62",
+          "2,17"
+        ],
+        [
+          "Rau gia vị",
+          "80 + 24",
+          "0",
+          "1800",
+          "210",
+          "165",
+          "3 · 45 · 87",
+          "1,96"
+        ],
+        [
+          "Ươm giống",
+          "150 + 45",
+          "1",
+          "1900",
+          "280",
+          "210",
+          "14 · 70 · 126",
+          "3,29"
+        ],
+        [
+          "Hoa cắt cành",
+          "100 + 35",
+          "0",
+          "1500",
+          "200",
+          "160",
+          "0 · 40 · 80",
+          "2,70"
+        ],
+        [
+          "Dược liệu",
+          "70 + 25",
+          "1",
+          "750",
+          "120",
+          "95",
+          "1 · 25 · 49",
+          "3,97"
+        ],
+        [
+          "Cho thuê cây",
+          "240 + 60",
+          "0",
+          "2100",
+          "300",
+          "220",
+          "20 · 80 · 140",
+          "2,88"
+        ],
+        [
+          "Cho thuê luống",
+          "100 + 15",
+          "0",
+          "850",
+          "130",
+          "85",
+          "19 · 45 · 71",
+          "2,09"
+        ],
+        [
+          "Trải nghiệm",
+          "300 + 70",
+          "1",
+          "2700",
+          "360",
+          "265",
+          "23 · 95 · 167",
+          "3,96"
+        ],
+        [
+          "Đa tầng",
+          "160 + 30",
+          "2",
+          "1000",
+          "175",
+          "115",
+          "25 · 60 · 95",
+          "4,50"
+        ]
+      ],
+      "headersEn": [
+        "Model",
+        "Capital + float",
+        "Wait",
+        "Hours",
+        "Sales",
+        "Cost",
+        "Profit L · M · H",
+        "Payback M"
+      ],
+      "rowsEn": [
+        [
+          "Fruit",
+          "120 + 20",
+          "2",
+          "600",
+          "110",
+          "75",
+          "13 · 35 · 57",
+          "4.98"
+        ],
+        [
+          "Leafy greens",
+          "60 + 18",
+          "0",
+          "1400",
+          "160",
+          "130",
+          "-2 · 30 · 62",
+          "2.17"
+        ],
+        [
+          "Herbs",
+          "80 + 24",
+          "0",
+          "1800",
+          "210",
+          "165",
+          "3 · 45 · 87",
+          "1.96"
+        ],
+        [
+          "Nursery",
+          "150 + 45",
+          "1",
+          "1900",
+          "280",
+          "210",
+          "14 · 70 · 126",
+          "3.29"
+        ],
+        [
+          "Cut flowers",
+          "100 + 35",
+          "0",
+          "1500",
+          "200",
+          "160",
+          "0 · 40 · 80",
+          "2.70"
+        ],
+        [
+          "Medicinal crops",
+          "70 + 25",
+          "1",
+          "750",
+          "120",
+          "95",
+          "1 · 25 · 49",
+          "3.97"
+        ],
+        [
+          "Plant rental",
+          "240 + 60",
+          "0",
+          "2100",
+          "300",
+          "220",
+          "20 · 80 · 140",
+          "2.88"
+        ],
+        [
+          "Bed rental",
+          "100 + 15",
+          "0",
+          "850",
+          "130",
+          "85",
+          "19 · 45 · 71",
+          "2.09"
+        ],
+        [
+          "Visits",
+          "300 + 70",
+          "1",
+          "2700",
+          "360",
+          "265",
+          "23 · 95 · 167",
+          "3.96"
+        ],
+        [
+          "Layered garden",
+          "160 + 30",
+          "2",
+          "1000",
+          "175",
+          "115",
+          "25 · 60 · 95",
+          "4.50"
+        ]
+      ]
+    },
+    "titleVi": "Một mét vuông đất vườn tạo ra bao nhiêu tiền mỗi năm? So sánh 10 mô hình",
+    "subtitleVi": "Ba kịch bản giá bán trên cùng diện tích, có tính đường đi, giờ công và thời gian chờ thu.",
+    "excerptVi": "Trên cùng 1.000 m², bán vé có thể tạo doanh thu cao nhưng đòi hỏi nhiều giờ phục vụ.",
+    "executiveSummaryVi": "Trên cùng 1.000 m², bán vé có thể tạo doanh thu cao nhưng đòi hỏi nhiều giờ phục vụ. Hãy đọc lợi nhuận cùng số vốn bị giữ và số giờ gia đình có thể dành cho vườn.",
+    "deepAnalysisVi": "Bảng dùng 1.000 m² đất cho từng phương án độc lập, gồm 200 m² đường, nước và phụ trợ. Toàn bộ số tiền trong bảng tính bằng nghìn đồng trên mỗi m² đất, nên cũng chính là triệu đồng cho cả khu. Thu, chi và lãi là số một năm ổn định. Giờ là tổng công một năm của cả khu. Chờ là số năm đầu chưa thu tiền. Cột cuối tính bằng năm từ lúc đầu tư.\n\nCột vốn gồm tài sản và chi thiết lập trước thu, sau dấu cộng là vốn lưu động phải giữ. Giả định chi thiết lập đã gồm công, vật tư và chăm sóc trong thời gian chờ. Phân bổ đều phần vốn đầu tiên trong mười năm hoạt động, giá trị cuối bằng không. Chi năm gồm khoản phân bổ này, vật tư, công kể cả công nhà giá 40.000 đồng mỗi giờ, điện nước, bảo trì và bán hàng [1]. Không cộng giá trị đất tăng vào thu. Cả mười phương án đều giả định có sẵn đất phù hợp và đủ điều kiện hoạt động.\n\nBa mức lãi theo thứ tự thận trọng, cơ sở và thuận lợi. Giữ nguyên lượng bán, thay giá bình quân bằng 80%, 100% và 120% giá cơ sở, trừ cùng chi phí. Với rau lá, thu 160, chi 130, lãi lần lượt âm 2, dương 30 và 62 nghìn đồng mỗi m². Nếu mất mùa, cần thay cả lượng và biến phí. Vườn đa tầng chỉ tính một lần diện tích, cộng doanh thu các sản phẩm thực sự bán được. Cây cho thuê chỉ tính tiền dịch vụ, không cộng giá bán cây vẫn đang cho thuê.\n\nHoàn vốn đơn giản bằng số năm chờ cộng tổng hai khoản vốn chia cho lãi năm cộng lại phần phân bổ không chi tiền [2]. Vườn quả cần 2 + 140 ÷ (35 + 12), xấp xỉ 4,98 năm. Nếu mẫu số không dương, kịch bản không tự bù vốn. Với 1.000 giờ rảnh mỗi năm, trong bảng chỉ vườn quả, dược liệu, thuê luống và đa tầng vừa giới hạn. Vẫn phải kiểm tra lịch cao điểm. Vườn quả chịu rủi ro mùa vụ, rau và hoa cần bán nhanh, vườn ươm và cây cho thuê bị giữ vốn trong hàng tồn, dịch vụ phụ thuộc số lượt đặt. Trước khi nhân đôi quy mô, thử bán thêm một đợt và ghi lượng khách thực trả.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đo diện tích gộp",
+        "description": "Ghi cả đường và kho. Đừng chia thu của cả khu cho riêng phần luống."
+      },
+      {
+        "step": 2,
+        "title": "Thay số thu",
+        "description": "Lấy lượng được nhận nhân giá thực thu theo từng hạng và cộng theo năm."
+      },
+      {
+        "step": 3,
+        "title": "Thử giới hạn",
+        "description": "Lọc theo vốn, người trực và thời gian chờ rồi thử với công cụ ROI bên dưới, kiểm tra cách công cụ tính chi phí."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Tại sao lãi cao nhưng hoàn vốn chậm?",
+        "answer": "Phải bù vốn ban đầu, tiền lưu động bị giữ và thời gian chờ thu."
+      },
+      {
+        "question": "Có lấy số này định giá đất?",
+        "answer": "Đây là so sánh vận hành. Cần phân tích giao dịch và hồ sơ tài sản riêng."
+      }
+    ],
+    "legalNoteVi": "Số liệu do ban biên tập giả định, chưa tính tiền đất, thuế, lãi vay, thay tài sản hay chiết khấu. Không phải lợi suất khảo sát.",
+    "coverImageAltVi": "Toàn cảnh vườn có luống hoa, rau, cây ăn quả và khu ươm",
+    "titleEn": "What can a square metre of garden earn? Ten models compared",
+    "subtitleEn": "Three price scenarios on equal land including paths, labour and the wait for revenue.",
+    "excerptEn": "On 1,000 m² visitor tickets can generate substantial revenue but demand long hosting hours.",
+    "executiveSummaryEn": "On 1,000 m² visitor tickets can generate substantial revenue but demand long hosting hours. Compare profit with tied-up capital and available family time.",
+    "deepAnalysisEn": "Each independent option uses 1,000 m² including 200 for paths, water and support. Monetary entries are thousand VND per gross m², numerically equal to million VND for the plot. Revenue, cost and profit cover one stable year. Hours cover the entire site annually. Wait is years before receipts. The final column gives years from investment.\n\nCapital covers assets and pre-revenue establishment including labour, supplies and care during the wait. The second amount is tied-up working capital. Allocate the first over ten operating years with no residual. Annual expense includes that allocation, inputs, labour including family time at VND 40,000 per hour, utilities, maintenance and sales [1]. Exclude appreciation. All options assume suitable land already held and authorised uses.\n\nProfits run from cautious through base to favourable. Hold quantities constant, apply 80%, 100% and 120% of base price and subtract unchanged costs. Greens at 160 revenue and 130 expense earn −2, 30 and 62 thousand VND per m². For crop failures change volumes and variable expenses too. Count layered land once and add actual product sales. Plant rental counts fees without sale proceeds for plants still on hire.\n\nSimple payback equals waiting years plus both capital amounts divided by annual profit with noncash allocation added back [2]. Fruit takes 2 + 140 ÷ (35 + 12), about 4.98 years. A nonpositive denominator means no operating recovery. Only fruit, medicinal crops, bed rental and layered gardens fit 1,000 available hours, still subject to peak scheduling. Fruit faces seasonal exposure, greens and flowers need rapid sales, nursery and rental stock tie up funds and services depend on bookings. Test another paid batch before doubling capacity.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Measure gross area",
+        "description": "Include paths and stores. Avoid dividing whole-site sales by bed area."
+      },
+      {
+        "step": 2,
+        "title": "Replace revenue",
+        "description": "Multiply accepted volume by realised price by grade and sum the year."
+      },
+      {
+        "step": 3,
+        "title": "Test constraints",
+        "description": "Filter by funds, staffing and wait, then check the assumptions in the ROI tool below."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Why slow recovery despite profit?",
+        "answer": "Initial outlay, tied-up funds and delayed receipts all matter."
+      },
+      {
+        "question": "Use this to value land?",
+        "answer": "This compares operations. Property records and comparable sales need separate analysis."
+      }
+    ],
+    "legalNoteEn": "Editorial assumptions excluding land, taxes, interest, replacements and discounting. These are not observed yields.",
+    "coverImageAltEn": "Overview of flower beds, vegetables, fruit trees and a nursery",
+    "keyMetrics": [
+      {
+        "value": "10",
+        "labelVi": "Mô hình",
+        "labelEn": "Models",
+        "noteVi": "Cùng 1.000 m²",
+        "noteEn": "Same 1,000 m²"
+      },
+      {
+        "value": "30",
+        "labelVi": "Kịch bản",
+        "labelEn": "Scenarios",
+        "noteVi": "Ba mức giá",
+        "noteEn": "Three prices"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 7,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/hieu-qua-moi-met-vuong-10-mo-hinh-vuon/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Lợi nhuận mỗi m²",
+      "Hoàn vốn"
+    ],
+    "references": [
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      },
+      {
+        "title": "Preparing a Business Plan – Greenhouse Floriculture Example, Cash Flow Summary",
+        "source": "Government of British Columbia",
+        "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/farm-management/farm-business-management/business-planning-guides/business_planning_guide_-_greenhouse_floriculture.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Tính chi phí sản xuất thực tế trên mỗi kg nông sản và mỗi mét vuông đất",
+        "labelEn": "Calculating production cost per kilogram and per square metre",
+        "path": "/bds-da-dung/chi-phi-san-xuat-moi-kg-moi-met-vuong"
+      },
+      {
+        "labelVi": "Đầu tư đất vườn bao lâu hoàn vốn? Thử ba kịch bản dòng tiền",
+        "labelEn": "How long until a garden investment pays back? Three cash-flow scenarios",
+        "path": "/bds-da-dung/tinh-hoan-von-dat-vuon-ba-kich-ban"
+      },
+      {
+        "labelVi": "Có 1 ha đất vườn nên làm gì? So sánh 5 mô hình và dòng tiền 10 năm",
+        "labelEn": "What to do with one hectare? Five garden businesses over ten years",
+        "path": "/bds-da-dung/mot-ha-dat-vuon-5-mo-hinh-dong-tien-10-nam"
+      },
+      {
+        "labelVi": "15 chỉ số KPI cho nhà vườn – Bảng theo dõi hiệu quả hằng tháng",
+        "labelEn": "Fifteen garden KPIs – a monthly operating scorecard",
+        "path": "/bds-da-dung/kpi-nha-vuon-15-chi-so"
+      }
+    ]
+  },
+  {
+    "id": "bds-111",
+    "slug": "vuon-rau-gia-vi-thao-moc-nha-hang",
+    "pillarId": "mo-hinh-dong-tien",
+    "comparisonTable": {
+      "headersVi": [
+        "m²",
+        "Bếp",
+        "Kg tháng",
+        "Chi cố định triệu",
+        "Dư triệu"
+      ],
+      "rowsVi": [
+        [
+          "300",
+          "4",
+          "64",
+          "3,3",
+          "0,22"
+        ],
+        [
+          "600",
+          "8",
+          "128",
+          "5,5",
+          "1,54"
+        ],
+        [
+          "1.000",
+          "12",
+          "192",
+          "8,8",
+          "1,76"
+        ]
+      ],
+      "headersEn": [
+        "m²",
+        "Kitchens",
+        "Monthly kg",
+        "Fixed million VND",
+        "Balance million"
+      ],
+      "rowsEn": [
+        [
+          "300",
+          "4",
+          "64",
+          "3.3",
+          "0.22"
+        ],
+        [
+          "600",
+          "8",
+          "128",
+          "5.5",
+          "1.54"
+        ],
+        [
+          "1,000",
+          "12",
+          "192",
+          "8.8",
+          "1.76"
+        ]
+      ]
+    },
+    "titleVi": "Vườn rau gia vị cao cấp cho nhà hàng – Lên lịch cắt theo đơn từ 300 đến 1.000 m²",
+    "subtitleVi": "Từ mẫu lá đầu bếp duyệt đến lượng rau đủ giao hai buổi mỗi tuần.",
+    "excerptVi": "Đầu bếp đặt một ký húng có thể cần đúng mùi, độ dài ngọn và cỡ lá.",
+    "executiveSummaryVi": "Đầu bếp đặt một ký húng có thể cần đúng mùi, độ dài ngọn và cỡ lá. Chốt mẫu trước khi quyết định dành bao nhiêu luống cho từng giống.",
+    "deepAnalysisVi": "Mang hai mẫu húng quế và sweet basil, kèm tên giống nếu biết, để bếp thử đúng món. Hỏi bạc hà dùng pha đồ uống hay trang trí, hương thảo và cỏ xạ hương cần cành hay lá rời. Lưu ảnh mẫu đã duyệt cùng khối lượng mỗi gói và giờ nhận ngoài giờ bếp bận [1].\n\nỞ vườn thử 300 m², dành 150 m² cho hai loại húng theo đơn, 45 cho bạc hà có ranh riêng, 30 thử cây khác và 75 cho đường, sơ chế và luống nghỉ. Bạc hà có thể lan mạnh [2]. Chia từng giống thành nhóm thu thứ Ba và thứ Sáu. Đây là lịch giao, không phải yêu cầu cắt lại cùng cây sau ba ngày. Ghi thời gian hồi phục từng lứa.\n\nVí dụ mỗi tuần mỗi bếp nhận 4 kg, giá bình quân 120.000 đồng mỗi kg, biến phí 65.000 gồm giống, công cắt, vật tư, gói và giao. Ở 300 m², chi cố định tháng 3,3 triệu gồm công quản lý và phân bổ thiết bị. Với bốn tuần giao, cần bán 60 kg, tương đương 15 kg mỗi tuần để hòa vốn [3]. Bốn bếp nhận đủ thì còn 220.000 đồng tháng đó.\n\nBảng giữ nguyên giá và biến phí ở ba quy mô. Lượng bán là chỉ tiêu cần kiểm chứng, không phải năng suất suy ra từ diện tích. Khi một bếp nghỉ, hỏi bếp khác trước khi cắt. Chỉ mở thêm luống sau khi đối chiếu số ký đạt mẫu và đơn mua lại qua nhiều lứa.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chốt mẫu",
+        "description": "Gắn ảnh, giống và quy cách với từng bếp."
+      },
+      {
+        "step": 2,
+        "title": "Cân sau chọn",
+        "description": "Tách lượng cắt khỏi lượng đủ chuẩn bán."
+      },
+      {
+        "step": 3,
+        "title": "Chốt lịch tuần",
+        "description": "Xác nhận từng loại trước khi cắt."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có thay thế hai loại húng?",
+        "answer": "Chỉ thay khi bếp đã thử và đồng ý."
+      },
+      {
+        "question": "Mở rộng theo diện tích hay đơn?",
+        "answer": "Dùng đơn lặp lại và tỷ lệ đạt mẫu đo được."
+      }
+    ],
+    "legalNoteVi": "Giá giả định chưa gồm đất, thuế, vốn vay. Xác minh yêu cầu an toàn thực phẩm và hồ sơ giao nhận.",
+    "coverImageAltVi": "Người trồng hái rau gia vị vào giỏ giữa những luống xanh",
+    "titleEn": "Premium herbs for restaurants – scheduling a 300 to 1,000 m² garden",
+    "subtitleEn": "Turn chef-approved samples into two reliable weekly deliveries.",
+    "excerptEn": "A chef ordering a kilo of basil may need a specific aroma, shoot length and leaf size.",
+    "executiveSummaryEn": "A chef ordering a kilo of basil may need a specific aroma, shoot length and leaf size. Confirm samples before allocating beds.",
+    "deepAnalysisEn": "Bring samples of Thai and sweet basil with cultivar names when available for a dish test. Ask whether mint goes into drinks or garnishes and whether rosemary and thyme are needed as sprigs or leaves. Save approved photos, pack weights and delivery windows outside service rushes [1].\n\nOn 300 m² reserve 150 for the two basils by demand, 45 for contained mint, 30 for other trials and 75 for access, handling and resting beds. Mint can spread aggressively [2]. Group each variety for Tuesday and Friday dispatch. These are delivery slots, not instructions to recut a plant after three days. Log actual recovery.\n\nAssume each kitchen takes 4 kg weekly at VND 120,000 per kg. Variable cost of 65,000 covers stock, cutting labour, supplies, packing and dispatch. At 300 m² monthly fixed management and equipment cost is 3.3 million. Four delivery weeks need 60 kg or 15 kg weekly to break even [3]. Four kitchens taking their full share leave 220,000 that month.\n\nThe table holds price and unit cost constant. Volumes are sales targets to test, not yields inferred from land size. If a kitchen closes, check alternative orders before cutting. Expand only after matching accepted weights and reorders across harvests.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Approve samples",
+        "description": "Link photos, variety and grade to each kitchen."
+      },
+      {
+        "step": 2,
+        "title": "Weigh after grading",
+        "description": "Separate harvest and accepted weight."
+      },
+      {
+        "step": 3,
+        "title": "Confirm weekly",
+        "description": "Verify each item before cutting."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Swap basil varieties?",
+        "answer": "Only after chef testing and consent."
+      },
+      {
+        "question": "Scale by area or orders?",
+        "answer": "Use repeat orders and measured acceptance."
+      }
+    ],
+    "legalNoteEn": "Illustrative prices exclude land, tax and finance. Verify food safety and delivery records.",
+    "coverImageAltEn": "Grower harvesting herbs into a basket between green beds",
+    "keyMetrics": [
+      {
+        "value": "2",
+        "labelVi": "Buổi giao mỗi tuần",
+        "labelEn": "Weekly deliveries",
+        "noteVi": "Lịch mẫu",
+        "noteEn": "Example schedule"
+      },
+      {
+        "value": "60 kg",
+        "labelVi": "Hòa vốn tháng",
+        "labelEn": "Monthly break-even",
+        "noteVi": "Vườn 300 m²",
+        "noteEn": "300 m² garden"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/vuon-rau-gia-vi-thao-moc-nha-hang/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Rau gia vị",
+      "Nhà hàng"
+    ],
+    "references": [
+      {
+        "title": "Fresh Produce Direct Market Sales Considerations – Supplying Local Restaurants",
+        "source": "Utah State University Extension",
+        "url": "https://extension.usu.edu/apec/research/fresh-produce-direct-market-sales-considerations"
+      },
+      {
+        "title": "Growing herbs in home gardens",
+        "source": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bán nông sản cho nhà hàng, khách sạn – Từ mẫu thử đến đơn hàng đều đặn",
+        "labelEn": "Selling to restaurants and hotels – from samples to recurring orders",
+        "path": "/bds-da-dung/ban-nong-san-cho-nha-hang-khach-san"
+      },
+      {
+        "labelVi": "Giỏ nông sản đặt trước từ vườn: lập lịch cung ứng và xử lý khi thiếu hàng",
+        "labelEn": "Preordered Produce Boxes: Supply Planning and Shortfalls",
+        "path": "/bds-da-dung/gio-nong-san-dat-truoc-lich-cung-ung"
+      },
+      {
+        "labelVi": "Thiết kế tưới tự động cho nhà vườn – Nhỏ giọt, phun mưa hay thêm cảm biến?",
+        "labelEn": "Planning garden irrigation – drip, sprinklers or sensor control?",
+        "path": "/bds-da-dung/he-thong-tuoi-tu-dong-cho-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-112",
+    "slug": "vietgap-huu-co-gia-ban-hoa-von",
+    "pillarId": "thi-truong-khach-hang",
+    "comparisonTable": {
+      "headersVi": [
+        "Kg hưởng giá tăng mỗi năm",
+        "Cần thêm đồng mỗi kg"
+      ],
+      "rowsVi": [
+        [
+          "3.000",
+          "6.000"
+        ],
+        [
+          "6.000",
+          "3.000"
+        ],
+        [
+          "9.000",
+          "2.000"
+        ]
+      ],
+      "headersEn": [
+        "Annual premium kg",
+        "Required extra VND per kg"
+      ],
+      "rowsEn": [
+        [
+          "3,000",
+          "6,000"
+        ],
+        [
+          "6,000",
+          "3,000"
+        ],
+        [
+          "9,000",
+          "2,000"
+        ]
+      ]
+    },
+    "titleVi": "VietGAP hay hữu cơ – Khách có trả đủ để bù chi phí chứng nhận?",
+    "subtitleVi": "Tính mức giá cần tăng trên lượng thực sự bán được rồi khảo sát bằng lựa chọn cụ thể.",
+    "excerptVi": "Khách hỏi về chứng nhận có thể chỉ muốn đủ điều kiện nhập hàng.",
+    "executiveSummaryVi": "Khách hỏi về chứng nhận có thể chỉ muốn đủ điều kiện nhập hàng. Hãy tách cơ hội mở kênh bán khỏi mức giá tăng thêm cho mỗi kg.",
+    "deepAnalysisVi": "VietGAP trồng trọt theo TCVN 11892-1:2026 chú trọng truy xuất theo lô, đối chiếu sản lượng và tách hàng được chứng nhận [1]. Hỏi tổ chức chứng nhận về phạm vi cây, địa điểm, thời hạn và cách chuyển đổi hồ sơ đang có. Không tự kết luận hiệu lực một giấy cũ chỉ từ năm in trên tiêu chuẩn.\n\nHữu cơ có yêu cầu riêng theo tiêu chuẩn áp dụng và quy định về chứng nhận, ghi nhãn [2]. Nhật ký giảm đầu vào hoặc lời kể về cách chăm không tự chứng minh quyền ghi nhãn hữu cơ. Với từng lựa chọn, xin báo giá đánh giá, kiểm nghiệm, giám sát, công ghi chép và chi phí chuyển đổi. Hỏi bên mua chính xác họ chấp nhận hồ sơ nào.\n\nVí dụ ngân sách tăng thêm mỗi năm gồm 8 triệu đánh giá và kiểm nghiệm, 6 triệu công hồ sơ, 4 triệu phân khu và bao bì. Nếu chỉ 6.000 kg bán được giá tăng, cần thêm 3.000 đồng mỗi kg để bù 18 triệu [3]. Bảng so độ nhạy cho cùng ngân sách, không gán giá này cho một chứng nhận cụ thể. Nếu chuyển đổi làm giảm lượng bán, cộng phần đóng góp đã mất vào tử số.\n\nCho khách xem hai phương án giả định cùng giống, trọng lượng, ngày giao, khác hồ sơ và giá. Có lựa chọn không mua. Hỏi cửa hàng về giá nhập ròng, bếp ăn về điều kiện duyệt và hộ gia đình về tần suất mua lại. So câu trả lời với đề nghị mua bằng văn bản và đơn thật khi đã đủ điều kiện. Không quảng cáo lô chưa được chứng nhận như hàng đã đạt.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lập hai hồ sơ",
+        "description": "Tách báo giá VietGAP và hữu cơ theo cùng diện tích."
+      },
+      {
+        "step": 2,
+        "title": "Thử mức giá",
+        "description": "Ghi cả số người từ chối ở từng mức."
+      },
+      {
+        "step": 3,
+        "title": "Đo phần tăng",
+        "description": "Trừ chiết khấu và chi phí duy trì mỗi năm."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có mức tăng chung cho mọi loại quả?",
+        "answer": "Không thể suy ra từ bảng. Cần dữ liệu từng kênh và từng mùa."
+      },
+      {
+        "question": "Không tăng giá có đáng làm?",
+        "answer": "So phần đóng góp từ lượng bán mới và đơn giữ được với chi tăng thêm."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, rà soát 19/12/2026. Minh họa hòa vốn, chưa phải khảo sát mức sẵn lòng trả.",
+    "coverImageAltVi": "Chủ vườn và người mua so hai bó rau bên quầy",
+    "titleEn": "VietGAP or organic – will buyers cover the cost of certification?",
+    "subtitleEn": "Calculate the necessary premium on eligible sales and test it with concrete buyer choices.",
+    "excerptEn": "A certificate enquiry can be an entry condition.",
+    "executiveSummaryEn": "A certificate enquiry can be an entry condition. Separate access to a new outlet from a higher price per kilogram.",
+    "deepAnalysisEn": "Crop VietGAP under TCVN 11892-1:2026 emphasises lot traceability, volume reconciliation and separation of certified goods [1]. Ask the certifier about crops, sites, validity and transition arrangements. Do not infer an existing certificate’s status solely from the standard year.\n\nOrganic production has separate applicable standards, certification and labelling requirements [2]. Reduced-input records or a growing story alone cannot establish organic labelling rights. Request assessment, testing, monitoring, recordkeeping and transition costs. Ask buyers which documents they accept.\n\nSuppose annual incremental cost includes 8 million for assessment and tests, 6 million for records and 4 million for separation and packaging. If just 6,000 kg command a premium, the required increase is VND 3,000 per kg to recover 18 million [3]. The sensitivity table is not a quote for either scheme. Add lost contribution to the numerator if transition reduces sales.\n\nShow hypothetical alternatives matching variety, weight and delivery, varying documentation and price. Include a no-purchase option. Ask stores for net buying prices, kitchens for approval criteria and families about repeat frequency. Compare responses with written offers and actual orders once eligible. Never market an uncertified lot as certified.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Build two files",
+        "description": "Quote both paths on the same area."
+      },
+      {
+        "step": 2,
+        "title": "Test prices",
+        "description": "Count refusals at each level."
+      },
+      {
+        "step": 3,
+        "title": "Measure uplift",
+        "description": "Deduct discounts and ongoing costs."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "One premium for all fruit?",
+        "answer": "This table cannot establish one. Collect seasonal channel data."
+      },
+      {
+        "question": "Worth it without a premium?",
+        "answer": "Compare new and retained contribution with extra costs."
+      }
+    ],
+    "legalNoteEn": "Vietnam, reviewed 19 December 2026. Break-even illustration, not a willingness-to-pay survey.",
+    "coverImageAltEn": "Grower and buyer comparing two bunches of greens",
+    "keyMetrics": [
+      {
+        "value": "18",
+        "labelVi": "Triệu đồng mỗi năm",
+        "labelEn": "Million VND yearly",
+        "noteVi": "Chi tăng giả định",
+        "noteEn": "Assumed extra cost"
+      },
+      {
+        "value": "3 000 đ",
+        "labelVi": "Giá tăng mỗi kg",
+        "labelEn": "Extra VND per kg",
+        "noteVi": "Khi bán 6.000 kg",
+        "noteEn": "At 6,000 kg"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/vietgap-huu-co-gia-ban-hoa-von/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "VietGAP",
+      "Hữu cơ"
+    ],
+    "references": [
+      {
+        "title": "VietGAP 2026 yêu cầu truy xuất nông sản đến từng lô hàng",
+        "source": "Bộ Khoa học và Công nghệ",
+        "url": "https://mst.gov.vn/vietgap-2026-yeu-cau-truy-xuat-nong-san-den-tung-lo-hang-197260922214759151.htm",
+        "publishedDate": "2026-09-24"
+      },
+      {
+        "title": "Nghị định 109/2018/NĐ-CP về nông nghiệp hữu cơ, Điều 11",
+        "source": "Chính phủ",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-109-2018-nd-cp-27215-23650?format=pdf",
+        "publishedDate": "2018-08-29"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao",
+        "labelEn": "Harvest Lot Tracking from Garden to Delivered Order",
+        "path": "/bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang"
+      },
+      {
+        "labelVi": "Đưa nông sản nhà vườn vào siêu thị và chuỗi thực phẩm sạch",
+        "labelEn": "Getting garden produce into supermarkets and fresh food chains",
+        "path": "/bds-da-dung/dua-nong-san-vao-sieu-thi"
+      },
+      {
+        "labelVi": "Xây dựng thương hiệu nông sản từ một khu vườn nhỏ",
+        "labelEn": "Building a produce brand from a small garden",
+        "path": "/bds-da-dung/xay-dung-thuong-hieu-nong-san-vuon-nho"
+      }
+    ]
+  },
+  {
+    "id": "bds-113",
+    "slug": "giam-that-thoat-sau-thu-hoach",
+    "pillarId": "van-hanh-hop-tac",
+    "comparisonTable": {
+      "headersVi": [
+        "Điểm cân",
+        "Kg còn",
+        "Kg loại thêm",
+        "Ghi chú"
+      ],
+      "rowsVi": [
+        [
+          "Hái",
+          "1.000",
+          "0",
+          "Đã trừ bì"
+        ],
+        [
+          "Về bàn",
+          "960",
+          "40",
+          "Dập"
+        ],
+        [
+          "Đóng xong",
+          "850",
+          "110",
+          "Phân hạng"
+        ],
+        [
+          "Khách nhận",
+          "800",
+          "50",
+          "Bị trả"
+        ]
+      ],
+      "headersEn": [
+        "Checkpoint",
+        "Kg left",
+        "New rejects kg",
+        "Note"
+      ],
+      "rowsEn": [
+        [
+          "Picking",
+          "1,000",
+          "0",
+          "Net weight"
+        ],
+        [
+          "Sorting table",
+          "960",
+          "40",
+          "Bruising"
+        ],
+        [
+          "Packed",
+          "850",
+          "110",
+          "Grading"
+        ],
+        [
+          "Accepted",
+          "800",
+          "50",
+          "Returned"
+        ]
+      ]
+    },
+    "titleVi": "Giảm thất thoát sau thu hoạch – Một sọt quả bị mất giá ở khâu nào?",
+    "subtitleVi": "Cân cùng một lô bốn lần và tính hiệu quả khi tỷ lệ mất hàng giảm từ 20% xuống 10%.",
+    "excerptVi": "Thiếu hàng lúc giao có thể bắt đầu từ khi hái hoặc lúc xếp thùng.",
+    "executiveSummaryVi": "Thiếu hàng lúc giao có thể bắt đầu từ khi hái hoặc lúc xếp thùng. Một sổ cân theo lô giúp xác định nơi đáng thử cải tiến đầu tiên.",
+    "deepAnalysisVi": "Chọn một lô xoài cùng giống và cùng ngày hái. Ghi yêu cầu độ chín của bên mua, thời điểm hái, lúc chuyển vào chỗ râm và giờ xe chạy. Đánh dấu sọt, ghi khối lượng bì và cân cùng một cách tại mỗi điểm. Theo dõi riêng vết dập và thời gian chờ vì chất lượng quả có thể thay đổi sau khi rời vườn [1].\n\nBảng là nhật ký mẫu, mỗi dòng cân tiếp lượng còn lại từ dòng trước. Ghi thêm mã lô, lý do, ảnh và người xác nhận. Giả định toàn bộ phần bị loại không bán được và cuối ngày không còn tồn. Nếu 40 kg loại B vẫn bán được, ghi doanh thu hạng B và tách khỏi mất hàng hoàn toàn.\n\nHao hụt lớn nhất trong ví dụ nằm ở khâu phân loại. Mở hai sọt có cùng nguồn để xem lỗi có sẵn trên cây hay do cọ sát. Thử thay vách ngăn trên một nhóm, giữ cùng tuyến, cỡ quả và thời gian giao. FAO lưu ý tránh quả xê dịch, ép quá chặt và thiếu thông thoáng trong bao gói [2]. Kiểm lại khi khách mở thùng.\n\nNếu cùng thu 1.000 kg mà bán được 900 thay vì 800 kg, tỷ lệ hao hụt giảm 10 điểm phần trăm. Với giá 25.000 đồng mỗi kg và chi bán thêm 5.000 đồng mỗi kg cứu được, 100 kg mang lại 2 triệu trước chi cải tiến. Trừ 1,2 triệu tiền vật liệu và công thử, còn 800.000 đồng. Cần cứu ít nhất 60 kg để bù chi thử [3].",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đặt mã",
+        "description": "Giữ mã từ lúc hái đến khi khách ký nhận."
+      },
+      {
+        "step": 2,
+        "title": "Thử một thay đổi",
+        "description": "So hai nhóm cùng độ chín và tuyến."
+      },
+      {
+        "step": 3,
+        "title": "Chốt sau giao",
+        "description": "Ghi hàng trả, bán hạ hạng và tồn riêng."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có cộng phần trăm từng khâu?",
+        "answer": "Nếu mẫu số khác nhau, hãy cộng kg mất rồi chia lượng đầu."
+      },
+      {
+        "question": "Giảm một nửa hao hụt có tăng gấp đôi tiền bán?",
+        "answer": "Không. Lượng bán mẫu tăng 100 trên 800 kg, tức 12,5%."
+      }
+    ],
+    "legalNoteVi": "Không đưa quả nghi mất an toàn trở lại kênh thực phẩm để đạt chỉ tiêu. Số liệu giả định cho một lô.",
+    "coverImageAltVi": "Hai người cân và phân loại xoài dưới mái che",
+    "titleEn": "Reducing postharvest losses – where does a crate lose value?",
+    "subtitleEn": "Weigh one lot four times and model a drop in losses from 20% to 10%.",
+    "excerptEn": "A delivery shortfall can start at picking or packing.",
+    "executiveSummaryEn": "A delivery shortfall can start at picking or packing. Lot weights reveal where a change is worth testing first.",
+    "deepAnalysisEn": "Choose one mango variety picked on one day. Record requested maturity, picking time, transfer to shade and departure. Label crates, record tare and weigh consistently at each point. Track bruising and delays separately as quality can change after dispatch [1].\n\nThe sample log carries remaining weight forward from each row. Add lot ID, reason, photo and verifier. Assume all rejects are unsaleable and no inventory remains. If 40 kg of grade B still sell, record their revenue separately from total loss.\n\nGrading has the largest recorded loss. Open two crates from the same source to distinguish field defects from rubbing. Test dividers in one group, holding route, fruit size and delivery time constant. FAO advises limiting movement, compression and inadequate ventilation [2]. Recheck at unpacking.\n\nSelling 900 instead of 800 kg from 1,000 kg reduces loss by ten percentage points. At VND 25,000 per kg less 5,000 extra selling cost per recovered kg, 100 kg contribute 2 million before improvements. Subtract 1.2 million for materials and trial labour to leave 800,000. Recover at least 60 kg to pay for the trial [3].",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Identify",
+        "description": "Keep one lot code through acceptance."
+      },
+      {
+        "step": 2,
+        "title": "Change one factor",
+        "description": "Match maturity and route."
+      },
+      {
+        "step": 3,
+        "title": "Reconcile",
+        "description": "Separate returns, downgrades and inventory."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Add stage percentages?",
+        "answer": "For different denominators sum lost kg and divide by initial weight."
+      },
+      {
+        "question": "Does halving loss double sales?",
+        "answer": "No. Volume rises 100 on 800 kg, or 12.5%."
+      }
+    ],
+    "legalNoteEn": "Never return suspect fruit to food channels to meet targets. Figures model one lot.",
+    "coverImageAltEn": "Two workers weighing and grading mangoes under cover",
+    "keyMetrics": [
+      {
+        "value": "4",
+        "labelVi": "Điểm cân",
+        "labelEn": "Weighing points",
+        "noteVi": "Cùng một lô",
+        "noteEn": "Single lot"
+      },
+      {
+        "value": "60 kg",
+        "labelVi": "Lượng cần cứu",
+        "labelEn": "Recovery target",
+        "noteVi": "Đủ bù chi thử",
+        "noteEn": "Trial break-even"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/giam-that-thoat-sau-thu-hoach/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Hao hụt",
+      "Thu hoạch"
+    ],
+    "references": [
+      {
+        "title": "Processing of Fresh-Cut Tropical Fruits and Vegetables – A Technical Guide",
+        "source": "FAO",
+        "url": "https://www.fao.org/4/i1909e/i1909e00.pdf"
+      },
+      {
+        "title": "Fresh produce packaging",
+        "source": "FAO",
+        "url": "https://www.fao.org/4/x5014e/X5014e06.htm"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bố trí khu tập kết và đóng gói nông sản tại vườn",
+        "labelEn": "Planning an On-Farm Produce Collection and Packing Area",
+        "path": "/bds-da-dung/bo-tri-khu-tap-ket-dong-goi-nong-san-tai-vuon"
+      },
+      {
+        "labelVi": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao",
+        "labelEn": "Harvest Lot Tracking from Garden to Delivered Order",
+        "path": "/bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang"
+      },
+      {
+        "labelVi": "Kho lạnh mini tại vườn – Bán ngay, thuê, dùng chung hay tự đầu tư?",
+        "labelEn": "Small farm cold storage – sell now, hire, share or buy?",
+        "path": "/bds-da-dung/kho-lanh-mini-mua-thue-dung-chung"
+      }
+    ]
+  },
+  {
+    "id": "bds-114",
+    "slug": "kho-lanh-mini-mua-thue-dung-chung",
+    "pillarId": "tai-chinh-quan-tri",
+    "comparisonTable": {
+      "headersVi": [
+        "Phương án",
+        "Cố định triệu năm",
+        "Biến phí đồng mỗi kg",
+        "Tổng đồng mỗi kg"
+      ],
+      "rowsVi": [
+        [
+          "Bán ngay",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Thuê",
+          "0",
+          "1.500",
+          "1.500"
+        ],
+        [
+          "Chung",
+          "18",
+          "800",
+          "1.100"
+        ],
+        [
+          "Riêng",
+          "36",
+          "500",
+          "1.100"
+        ]
+      ],
+      "headersEn": [
+        "Option",
+        "Fixed million VND yearly",
+        "Variable VND per kg",
+        "Total VND per kg"
+      ],
+      "rowsEn": [
+        [
+          "Sell now",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Hire",
+          "0",
+          "1,500",
+          "1,500"
+        ],
+        [
+          "Share",
+          "18",
+          "800",
+          "1,100"
+        ],
+        [
+          "Own",
+          "36",
+          "500",
+          "1,100"
+        ]
+      ]
+    },
+    "titleVi": "Kho lạnh mini tại vườn – Bán ngay, thuê, dùng chung hay tự đầu tư?",
+    "subtitleVi": "So chi phí mỗi kg với phần tiền thực sự giữ được nhờ bảo quản.",
+    "excerptVi": "Kho lạnh cần đủ hàng đúng thời điểm và đủ giá trị có thể giữ lại.",
+    "executiveSummaryVi": "Kho lạnh cần đủ hàng đúng thời điểm và đủ giá trị có thể giữ lại. Tính cả hai trước khi hỏi giá máy.",
+    "deepAnalysisVi": "Vẽ lịch nhập và xuất theo ngày. Nếu mỗi ngày vào 500 kg và mỗi lô ở ba ngày, có lúc phải chứa 1.500 kg khi xuất trước nhập, chưa kể khoảng trống cho luồng khí và xử lý hàng. Chốt với kỹ sư về nhiệt độ hàng lúc vào, thời gian kéo nhiệt, độ ẩm và khả năng bảo quản chung. FAO lưu ý khả năng chịu lạnh khác nhau giữa các nhóm nông sản [1].\n\nGiả định xử lý 60.000 kg mỗi năm với thời gian lưu tương đương. Bán ngay là mốc không phát sinh chi lạnh. Thuê ngoài 1.500 đồng mỗi kg gồm giao nhận. Dùng chung đóng 18 triệu cố định và 800 đồng mỗi kg. Kho riêng giá lắp 240 triệu, phân bổ 10 năm không giá trị cuối, bảo trì và quản lý 12 triệu mỗi năm, điện 400 và công 100 đồng mỗi kg [2].\n\nỞ sản lượng này, kho chung và kho riêng cùng tốn 66 triệu mỗi năm nếu tính cả phân bổ. Dòng tiền chi của kho riêng là 42 triệu, tiết kiệm 24 triệu so với dùng chung. Thu hồi vốn đơn giản mất 10 năm. Nếu phương án thay thế thực sự là thuê ngoài, tiết kiệm 48 triệu và mất 5 năm. Không trừ khấu hao lần thứ hai khi tính khoản tiền tiết kiệm [3].\n\nNếu chỉ qua kho 30.000 kg, chi phí riêng lên 1.700 đồng mỗi kg, dùng chung 1.400 đồng. Ngay cả với 60.000 kg, nếu phần tăng thu ròng trước chi lạnh chỉ 900 đồng mỗi kg, tức 54 triệu, thì dùng chung hoặc sở hữu đều kém bán ngay 12 triệu sau phân bổ. Kiểm tra bằng lô đối chứng, cùng hạng và cùng thời điểm thu hoạch.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đo nhu cầu",
+        "description": "Ghi tồn đỉnh và kg qua kho cả năm riêng biệt."
+      },
+      {
+        "step": 2,
+        "title": "Thử thuê",
+        "description": "Ghi giá bán ròng, lượng được nhận và phí tăng thêm."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm tra rủi ro",
+        "description": "Yêu cầu phương án mất điện và điều khoản hư hàng."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có nhân số ngày với kg qua kho?",
+        "answer": "Chỉ khi tính theo kg-ngày. Bảng dùng phí trọn một lượt lưu."
+      },
+      {
+        "question": "Kho chung cần thỏa thuận gì?",
+        "answer": "Lịch cao điểm, quyền ưu tiên, vệ sinh và trách nhiệm khi mất lạnh."
+      }
+    ],
+    "legalNoteVi": "Mô phỏng trước thuế, lãi, mặt bằng và thay máy. Không dùng ví dụ làm thông số bảo quản thực phẩm.",
+    "coverImageAltVi": "Người làm vườn kiểm tra thiết bị đo cạnh kho lạnh chứa các sọt quả",
+    "titleEn": "Small farm cold storage – sell now, hire, share or buy?",
+    "subtitleEn": "Compare cost per kilogram with the value actually preserved.",
+    "excerptEn": "A cold room needs sufficient throughput at the right time and enough recoverable value.",
+    "executiveSummaryEn": "A cold room needs sufficient throughput at the right time and enough recoverable value. Estimate both before pricing equipment.",
+    "deepAnalysisEn": "Map arrivals and dispatches. At 500 kg per day held three days, peak inventory reaches 1,500 kg with dispatch before intake, before allowing airflow and handling space. Specify incoming temperature, cooling time, humidity and product compatibility with an engineer. FAO notes differences in chilling sensitivity [1].\n\nAssume 60,000 kg annually with equal holding periods. Immediate sale has no storage cost. Rental costs VND 1,500 per kg including handling and transport. Sharing costs 18 million annually plus 800 per kg. Own installation costs 240 million allocated over ten years with no residual, annual maintenance and management 12 million, electricity 400 and labour 100 per kg [2].\n\nAt this volume both shared and owned storage cost 66 million annually including allocation. Owned cash expense is 42 million, saving 24 million against sharing. Simple payback takes ten years. Against outside rental it saves 48 million and takes five years. Do not deduct depreciation again from cash savings [3].\n\nAt 30,000 kg own cost rises to 1,700 per kg and sharing to 1,400. Even at 60,000 kg, if incremental value before storage is just 900 per kg or 54 million, both sharing and ownership trail immediate sale by 12 million after allocation. Test matched lots of equal grade and harvest date.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Measure demand",
+        "description": "Separate peak inventory from annual throughput."
+      },
+      {
+        "step": 2,
+        "title": "Trial rental",
+        "description": "Record net price, acceptance and extra charges."
+      },
+      {
+        "step": 3,
+        "title": "Review risks",
+        "description": "Specify outage response and spoilage liability."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Multiply by days?",
+        "answer": "Only for kg-day tariffs. The table covers one stay."
+      },
+      {
+        "question": "What to agree when sharing?",
+        "answer": "Peak slots, priority, sanitation and cooling failure liability."
+      }
+    ],
+    "legalNoteEn": "Excludes tax, interest, premises and replacements. Not a food storage specification.",
+    "coverImageAltEn": "Grower checking a meter beside fruit crates at a cold room",
+    "keyMetrics": [
+      {
+        "value": "60 t",
+        "labelVi": "Lượng qua kho",
+        "labelEn": "Throughput",
+        "noteVi": "Mỗi năm giả định",
+        "noteEn": "Annual example"
+      },
+      {
+        "value": "4",
+        "labelVi": "Phương án",
+        "labelEn": "Options",
+        "noteVi": "Gồm bán ngay",
+        "noteEn": "Includes immediate sale"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/kho-lanh-mini-mua-thue-dung-chung/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Kho lạnh",
+      "Bảo quản"
+    ],
+    "references": [
+      {
+        "title": "Small-Scale Postharvest Handling Practices – Temperature and Relative Humidity Control",
+        "source": "FAO",
+        "url": "https://www.fao.org/4/ae075e/ae075e13.htm"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      },
+      {
+        "title": "Preparing a Business Plan – Greenhouse Floriculture Example, Cash Flow Summary",
+        "source": "Government of British Columbia",
+        "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/farm-management/farm-business-management/business-planning-guides/business_planning_guide_-_greenhouse_floriculture.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Mua thiết bị, thuê máy hay thuê dịch vụ cho vườn: so sánh theo mức sử dụng",
+        "labelEn": "Buy Equipment, Rent Machinery or Hire a Garden Service: Compare Actual Use",
+        "path": "/bds-da-dung/mua-thiet-bi-thue-may-thue-dich-vu-cho-vuon"
+      },
+      {
+        "labelVi": "Giảm thất thoát sau thu hoạch – Một sọt quả bị mất giá ở khâu nào?",
+        "labelEn": "Reducing postharvest losses – where does a crate lose value?",
+        "path": "/bds-da-dung/giam-that-thoat-sau-thu-hoach"
+      },
+      {
+        "labelVi": "Thêm một hoạt động mới vào vườn: tính phần thu–chi thay đổi trước khi đầu tư",
+        "labelEn": "Adding a Garden Activity: Estimate the Changes in Revenue and Cost",
+        "path": "/bds-da-dung/tinh-thu-chi-thay-doi-khi-them-hoat-dong-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-115",
+    "slug": "dua-nong-san-vao-sieu-thi",
+    "pillarId": "thi-truong-khach-hang",
+    "comparisonTable": {
+      "headersVi": [
+        "Kênh",
+        "Kg trả tiền",
+        "Thu ròng triệu",
+        "Chi triệu",
+        "Dư triệu"
+      ],
+      "rowsVi": [
+        [
+          "Trực tiếp",
+          "500",
+          "19",
+          "15",
+          "4"
+        ],
+        [
+          "Chuỗi",
+          "475",
+          "15,295",
+          "12",
+          "3,295"
+        ]
+      ],
+      "headersEn": [
+        "Channel",
+        "Paid kg",
+        "Net revenue million VND",
+        "Costs million",
+        "Balance million"
+      ],
+      "rowsEn": [
+        [
+          "Direct",
+          "500",
+          "19",
+          "15",
+          "4"
+        ],
+        [
+          "Chain",
+          "475",
+          "15.295",
+          "12",
+          "3.295"
+        ]
+      ]
+    },
+    "titleVi": "Đưa nông sản nhà vườn vào siêu thị và chuỗi thực phẩm sạch",
+    "subtitleVi": "Chuẩn bị hồ sơ chào hàng và tính số tiền còn lại sau chiết khấu, hàng trả và công nợ.",
+    "excerptVi": "Một đơn lớn có thể giúp giảm chi phí giao từng nhà nhưng giữ tiền vốn lâu hơn.",
+    "executiveSummaryVi": "Một đơn lớn có thể giúp giảm chi phí giao từng nhà nhưng giữ tiền vốn lâu hơn. Trước khi nhận lịch giao đều, hãy xin quy cách và điều kiện thanh toán bằng văn bản.",
+    "deepAnalysisVi": "Bắt đầu bằng kênh chính thức của bên mua. Ví dụ Saigon Co.op hướng dẫn chuẩn bị hồ sơ theo biểu mẫu và mẫu sản phẩm để chào trực tiếp [1]. Xin danh mục cập nhật đúng ngành hàng. Chuẩn bị thông tin chủ thể bán, hồ sơ an toàn thực phẩm áp dụng, chứng nhận còn hiệu lực nếu yêu cầu, bảng giá và lịch cung ứng theo tuần. Mỗi chuỗi có thể yêu cầu khác nhau.\n\nVới hàng thuộc diện ghi nhãn, đối chiếu Điều 42 Nghị định 37/2026/NĐ-CP về tên hàng, tên và địa chỉ bên chịu trách nhiệm, xuất xứ và nội dung bắt buộc riêng theo nhóm hàng [2]. Gắn mã lô với ngày thu và ca đóng. Thử truy một gói về đúng vườn và tìm các điểm bán nhận cùng lô. Thống nhất riêng mã hàng của chuỗi, trọng lượng tịnh và dung sai.\n\nSo cùng 500 kg đã làm, giá thành 20.000 đồng mỗi kg. Bán trực tiếp hết với giá 38.000 đồng mỗi kg, tốn 5 triệu công bán, gói và vận chuyển. Chuỗi nhận 475 kg giá 35.000, chiết khấu giả định 8% trên phần nhận, 25 kg trả không thu hồi, chi đóng, giao và nhận lại 2 triệu. Thu sau chiết khấu 15,295 triệu, còn 3,295 triệu so với 4 triệu trực tiếp [3].\n\nNếu giao mỗi tuần và bốn lô chưa được thanh toán, vườn phải ứng 48 triệu cho kênh chuỗi khi trả đầu vào ngay. Hỏi rõ kỳ hạn bắt đầu từ giao hàng, nghiệm thu hay hóa đơn hợp lệ. Chốt hạn báo lỗi, ảnh bằng chứng, phí khuyến mại và ai chịu chi phí hàng tồn trước khi mở thêm điểm.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Trước gặp",
+        "description": "Mang mẫu, bảng quy cách và lịch hàng thiếu theo mùa."
+      },
+      {
+        "step": 2,
+        "title": "Trước giao",
+        "description": "Chốt nhãn, mã lô, cửa nhận và người ký."
+      },
+      {
+        "step": 3,
+        "title": "Sau giao",
+        "description": "Khớp lượng nhận với hóa đơn và hạn thanh toán."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có phải chuỗi nào cũng yêu cầu VietGAP?",
+        "answer": "Hỏi trực tiếp tiêu chí từng mặt hàng và phân biệt với nghĩa vụ pháp luật."
+      },
+      {
+        "question": "Nên nhận ngay toàn chuỗi?",
+        "answer": "Thử vài điểm rồi đánh giá tỷ lệ trả và tiền về thực tế."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, rà soát 19/12/2026. Số liệu không phải chính sách thương mại của Saigon Co.op hay chuỗi cụ thể, chưa tính thuế và lãi.",
+    "coverImageAltVi": "Người giao và nhân viên siêu thị kiểm tra rau tại cửa nhận hàng",
+    "titleEn": "Getting garden produce into supermarkets and fresh food chains",
+    "subtitleEn": "Prepare a supplier submission and estimate earnings after discounts, returns and payment delays.",
+    "excerptEn": "A large order can reduce doorstep delivery costs while tying up cash longer.",
+    "executiveSummaryEn": "A large order can reduce doorstep delivery costs while tying up cash longer. Get specifications and payment terms in writing before accepting a regular schedule.",
+    "deepAnalysisEn": "Start with the buyer’s official channel. Saigon Co.op, for example, requests completed forms and a product sample for direct offers [1]. Obtain the current category checklist. Prepare seller details, applicable food safety records, requested valid certifications, prices and weekly availability. Requirements vary by chain.\n\nFor goods subject to labelling, check Article 42 of Decree 37/2026 for product name, responsible party name and address, origin and category-specific requirements [2]. Link lots to harvest date and packing shift. Trace one pack back to source and identify all stores receiving the lot. Agree on retailer codes, net weight and tolerances separately.\n\nCompare 500 kg produced at VND 20,000 per kg. Direct sales clear all at 38,000 per kg with 5 million selling, packing and delivery costs. A chain accepts 475 kg at 35,000 less an assumed 8% on accepted goods. Returns of 25 kg have no recovery. Packing, dispatch and returns cost 2 million. Net receipts of 15.295 million leave 3.295 million versus 4 million direct [3].\n\nWith weekly shipments and four unsettled lots the chain needs 48 million advanced if inputs are paid immediately. Confirm whether terms start on delivery, acceptance or valid invoicing. Agree rejection deadlines, photo evidence, promotions and unsold stock responsibility before adding stores.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Before meeting",
+        "description": "Bring samples, specifications and seasonal gaps."
+      },
+      {
+        "step": 2,
+        "title": "Before dispatch",
+        "description": "Confirm labelling, lot codes, receiving point and signatory."
+      },
+      {
+        "step": 3,
+        "title": "After delivery",
+        "description": "Match acceptance to invoice and due date."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is VietGAP universal?",
+        "answer": "Confirm each buyer’s criteria separately from statutory obligations."
+      },
+      {
+        "question": "Start chain-wide?",
+        "answer": "Pilot stores and assess returns and collections first."
+      }
+    ],
+    "legalNoteEn": "Vietnam, reviewed 19 December 2026. Figures are hypothetical, unrelated to any chain’s terms, before tax and interest.",
+    "coverImageAltEn": "Supplier and supermarket worker inspecting greens at receiving",
+    "keyMetrics": [
+      {
+        "value": "500 kg",
+        "labelVi": "Khối lượng gửi",
+        "labelEn": "Shipped weight",
+        "noteVi": "Mỗi lô mẫu",
+        "noteEn": "Per sample lot"
+      },
+      {
+        "value": "5%",
+        "labelVi": "Tỷ lệ trả",
+        "labelEn": "Return rate",
+        "noteVi": "Kênh chuỗi giả định",
+        "noteEn": "Example chain"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/dua-nong-san-vao-sieu-thi/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Siêu thị",
+      "Nhà cung cấp"
+    ],
+    "references": [
+      {
+        "title": "Chào hàng trực tiếp",
+        "source": "Saigon Co.op",
+        "url": "https://saigonco-op.com.vn/lien-he-chao-hang/chao-hang-truc-tiep"
+      },
+      {
+        "title": "Nghị định 37/2026/NĐ-CP – Điều 42 về nhãn hàng hóa",
+        "source": "Chính phủ",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/2/10/cong-bao-so-93-ngay-09-02-46991signed-17707184340321150294299.pdf",
+        "publishedDate": "2026-01-23"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Bán nông sản cho nhà hàng, khách sạn – Từ mẫu thử đến đơn hàng đều đặn",
+        "labelEn": "Selling to restaurants and hotels – from samples to recurring orders",
+        "path": "/bds-da-dung/ban-nong-san-cho-nha-hang-khach-san"
+      },
+      {
+        "labelVi": "VietGAP hay hữu cơ – Khách có trả đủ để bù chi phí chứng nhận?",
+        "labelEn": "VietGAP or organic – will buyers cover the cost of certification?",
+        "path": "/bds-da-dung/vietgap-huu-co-gia-ban-hoa-von"
+      },
+      {
+        "labelVi": "Bán nông sản trực tuyến – 100 đơn còn bao nhiêu sau phí và hoàn hàng?",
+        "labelEn": "Selling produce online – what remains from 100 orders after fees and returns?",
+        "path": "/bds-da-dung/ban-nong-san-truc-tuyen-chi-phi-hoan-hang"
+      }
+    ]
+  },
+  {
+    "id": "bds-116",
+    "slug": "kpi-nha-vuon-15-chi-so",
+    "pillarId": "van-hanh-hop-tac",
+    "comparisonTable": {
+      "headersVi": [
+        "Nhóm",
+        "Chỉ số",
+        "Công thức tháng",
+        "Kết quả"
+      ],
+      "rowsVi": [
+        [
+          "Sản xuất",
+          "Năng suất",
+          "2.000 ÷ 800",
+          "2,5 kg mỗi m²"
+        ],
+        [
+          "Sản xuất",
+          "Hạng A",
+          "1.600 ÷ 2.000",
+          "80%"
+        ],
+        [
+          "Sản xuất",
+          "Loại bỏ",
+          "200 ÷ 2.000",
+          "10%"
+        ],
+        [
+          "Tài chính",
+          "Thu mỗi m²",
+          "54 triệu ÷ 1.000",
+          "54.000 đ"
+        ],
+        [
+          "Tài chính",
+          "Lãi mỗi m²",
+          "12 triệu ÷ 1.000",
+          "12.000 đ"
+        ],
+        [
+          "Tài chính",
+          "Tiền thuần",
+          "45 − 40",
+          "5 triệu đ"
+        ],
+        [
+          "Lao động",
+          "Giờ mỗi kg",
+          "300 ÷ 1.800",
+          "0,167 giờ"
+        ],
+        [
+          "Lao động",
+          "Thu mỗi người",
+          "54 triệu ÷ 3",
+          "18 triệu đ"
+        ],
+        [
+          "Lao động",
+          "Tỷ trọng công",
+          "12 ÷ 42",
+          "28,57%"
+        ],
+        [
+          "Khách",
+          "Mua lại",
+          "32 ÷ 100",
+          "32%"
+        ],
+        [
+          "Khách",
+          "Giá trị đơn",
+          "54 triệu ÷ 180",
+          "300.000 đ"
+        ],
+        [
+          "Khách",
+          "Đơn khiếu nại",
+          "6 ÷ 180",
+          "3,33%"
+        ],
+        [
+          "Tài nguyên",
+          "Nước mỗi kg",
+          "90.000 ÷ 1.800",
+          "50 lít"
+        ],
+        [
+          "Tài nguyên",
+          "Điện mỗi kg",
+          "360 ÷ 1.800",
+          "0,2 kWh"
+        ],
+        [
+          "Tài nguyên",
+          "Tận dụng phụ phẩm",
+          "225 ÷ 300",
+          "75%"
+        ]
+      ],
+      "headersEn": [
+        "Group",
+        "Measure",
+        "Monthly formula",
+        "Result"
+      ],
+      "rowsEn": [
+        [
+          "Production",
+          "Yield",
+          "2,000 ÷ 800",
+          "2.5 kg per m²"
+        ],
+        [
+          "Production",
+          "Grade A",
+          "1,600 ÷ 2,000",
+          "80%"
+        ],
+        [
+          "Production",
+          "Rejected",
+          "200 ÷ 2,000",
+          "10%"
+        ],
+        [
+          "Finance",
+          "Revenue per m²",
+          "54 million ÷ 1,000",
+          "VND 54,000"
+        ],
+        [
+          "Finance",
+          "Profit per m²",
+          "12 million ÷ 1,000",
+          "VND 12,000"
+        ],
+        [
+          "Finance",
+          "Net cash",
+          "45 − 40",
+          "VND 5 million"
+        ],
+        [
+          "Labour",
+          "Hours per kg",
+          "300 ÷ 1,800",
+          "0.167 h"
+        ],
+        [
+          "Labour",
+          "Revenue per worker",
+          "54 million ÷ 3",
+          "VND 18 million"
+        ],
+        [
+          "Labour",
+          "Labour cost share",
+          "12 ÷ 42",
+          "28.57%"
+        ],
+        [
+          "Customers",
+          "Repeat",
+          "32 ÷ 100",
+          "32%"
+        ],
+        [
+          "Customers",
+          "Order value",
+          "54 million ÷ 180",
+          "VND 300,000"
+        ],
+        [
+          "Customers",
+          "Orders with complaints",
+          "6 ÷ 180",
+          "3.33%"
+        ],
+        [
+          "Resources",
+          "Water per kg",
+          "90,000 ÷ 1,800",
+          "50 L"
+        ],
+        [
+          "Resources",
+          "Energy per kg",
+          "360 ÷ 1,800",
+          "0.2 kWh"
+        ],
+        [
+          "Resources",
+          "Residue reuse",
+          "225 ÷ 300",
+          "75%"
+        ]
+      ]
+    },
+    "titleVi": "15 chỉ số KPI cho nhà vườn – Bảng theo dõi hiệu quả hằng tháng",
+    "subtitleVi": "Từ một sổ thu hoạch, bảng công và nhật ký bán hàng đến quyết định tháng tới.",
+    "excerptVi": "Một tháng bán được nhiều hơn vẫn có thể thiếu tiền trả công.",
+    "executiveSummaryVi": "Một tháng bán được nhiều hơn vẫn có thể thiếu tiền trả công. Đặt doanh thu, lợi nhuận và dòng tiền cạnh nhau để biết việc nào cần xử lý trước.",
+    "deepAnalysisVi": "Khóa sổ đúng ngày cuối tháng. Ví dụ vườn 1.000 m² có 800 m² thu hoạch, thu 2.000 kg, trong đó 1.600 kg đạt hạng A và 200 kg hạng B đều bán hết, 200 kg loại bỏ. Không tồn đầu hay cuối kỳ. Năng suất chia diện tích thu hoạch, hiệu quả tài chính chia toàn bộ đất. Điện, nước và giờ công chia lượng bán được.\n\nDoanh thu 54 triệu, tổng chi phí 42 triệu gồm 12 triệu công cho 300 giờ của ba người và 2 triệu phân bổ thiết bị. Lợi nhuận vận hành là 12 triệu [1]. Thực thu 45 triệu, thực trả 40 triệu, dòng tiền thuần hoạt động chỉ 5 triệu [2]. Chín triệu khách còn nợ giải thích chênh lệch sau khi cộng lại hai triệu phân bổ. Giả định không có khoản dồn tích khác.\n\nCó 180 đơn hoàn thành, sáu đơn bị khiếu nại dù mỗi đơn có thể nhận nhiều tin. Trong 100 khách mua tháng trước có 32 người quay lại tháng này. Đồng hồ ghi 90 m³ nước tưới và 360 kWh điện. Cân riêng 300 kg phụ phẩm phát sinh, trong đó tận dụng 225 kg. Phụ phẩm gồm cả phần tỉa nên không dùng thay cho số kg quả bị loại.\n\nSao chép bảng thành các cột tháng trước, tháng này, mục tiêu và người xử lý. Khi nước mỗi kg tăng, kiểm tra cả đồng hồ lẫn sản lượng trước khi đổi lịch tưới. Khi thu tiền thấp nhưng lãi cao, đối chiếu hóa đơn đến hạn. Với mẫu số bằng không, ghi chưa tính được, tránh điền số không. So các tháng cùng giai đoạn vụ.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Giao người ghi",
+        "description": "Chốt ai cân hàng, đọc đồng hồ và đối soát đơn."
+      },
+      {
+        "step": 2,
+        "title": "Chốt kỳ",
+        "description": "Kiểm tra tổng các hạng, tồn kho và công nợ."
+      },
+      {
+        "step": 3,
+        "title": "Chọn hành động",
+        "description": "Mỗi tháng giao một việc có ngày đánh giá lại."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Cần theo cả 15 ngay?",
+        "answer": "Bắt đầu với tiền thuần, lượng bán, hao hụt và giờ công rồi mở rộng."
+      },
+      {
+        "question": "Có nhiều vụ khác nhau thì sao?",
+        "answer": "Tách mã vụ và cộng số gốc trước khi tính lại tỷ lệ toàn vườn."
+      }
+    ],
+    "legalNoteVi": "Dữ liệu giả lập một tháng trước thuế và lãi vay, không phải chuẩn năng suất ngành.",
+    "coverImageAltVi": "Chủ vườn xem biểu đồ trong sổ bên cân và sọt trái cây",
+    "titleEn": "Fifteen garden KPIs – a monthly operating scorecard",
+    "subtitleEn": "Turn harvest records, timesheets and sales logs into next month’s decisions.",
+    "excerptEn": "A higher sales month can still leave payroll short.",
+    "executiveSummaryEn": "A higher sales month can still leave payroll short. Compare revenue, profit and cash flow to identify the next action.",
+    "deepAnalysisEn": "Close at month end. A 1,000 m² garden harvests 2,000 kg from 800 m². All 1,600 kg of grade A and 200 kg of B sell, while 200 kg are discarded. No opening or closing inventory. Yield uses harvested land, financial measures use gross land, and utilities and hours use sold weight.\n\nRevenue is 54 million VND. Expenses of 42 million include 12 million for 300 hours by three workers and 2 million equipment allocation. Operating profit is 12 million [1]. Collections of 45 million and payments of 40 million leave only 5 million cash [2]. Receivables of 9 million reconcile the difference after adding back 2 million allocation. Assume no other accruals.\n\nThere are 180 completed orders, six with complaints regardless of message count. Of 100 previous-month buyers, 32 return this month. Meters show 90 m³ irrigation water and 360 kWh. Weigh 300 kg of residues separately, of which 225 are reused. Residues include prunings, so they differ from rejected fruit.\n\nCopy the table with prior month, current month, target and owner columns. If water per kg rises, check both meters and output before changing irrigation. For high profit but weak collections review due invoices. Mark a zero denominator unavailable instead of reporting zero. Compare similar crop stages.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Assign data owners",
+        "description": "Name weighers, meter readers and order reviewers."
+      },
+      {
+        "step": 2,
+        "title": "Close period",
+        "description": "Reconcile grades, inventory and receivables."
+      },
+      {
+        "step": 3,
+        "title": "Act",
+        "description": "Assign one monthly improvement with a review date."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Start all fifteen?",
+        "answer": "Start with cash, sales volume, losses and hours."
+      },
+      {
+        "question": "Multiple crops?",
+        "answer": "Code crops separately and sum raw counts before recalculating ratios."
+      }
+    ],
+    "legalNoteEn": "One simulated month before tax and interest. These are not industry benchmarks.",
+    "coverImageAltEn": "Grower reviewing a notebook chart beside a scale and fruit crate",
+    "keyMetrics": [
+      {
+        "value": "15",
+        "labelVi": "Chỉ số",
+        "labelEn": "Indicators",
+        "noteVi": "Năm nhóm",
+        "noteEn": "Five groups"
+      },
+      {
+        "value": "1",
+        "labelVi": "Tháng mẫu",
+        "labelEn": "Sample month",
+        "noteVi": "Chốt cùng kỳ",
+        "noteEn": "Same closing date"
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 6,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/kpi-nha-vuon-15-chi-so/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "KPI",
+      "Quản trị"
+    ],
+    "references": [
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      },
+      {
+        "title": "Preparing a Business Plan – Greenhouse Floriculture Example, Cash Flow Summary",
+        "source": "Government of British Columbia",
+        "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/farm-management/farm-business-management/business-planning-guides/business_planning_guide_-_greenhouse_floriculture.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Tính chi phí sản xuất thực tế trên mỗi kg nông sản và mỗi mét vuông đất",
+        "labelEn": "Calculating production cost per kilogram and per square metre",
+        "path": "/bds-da-dung/chi-phi-san-xuat-moi-kg-moi-met-vuong"
+      },
+      {
+        "labelVi": "Xây dựng cộng đồng khách hàng nhà vườn trên Zalo và Facebook",
+        "labelEn": "Building a garden customer community on Zalo and Facebook",
+        "path": "/bds-da-dung/cong-dong-khach-hang-nha-vuon-zalo-facebook"
+      },
+      {
+        "labelVi": "Giảm thất thoát sau thu hoạch – Một sọt quả bị mất giá ở khâu nào?",
+        "labelEn": "Reducing postharvest losses – where does a crate lose value?",
+        "path": "/bds-da-dung/giam-that-thoat-sau-thu-hoach"
+      },
+      {
+        "labelVi": "Một mét vuông đất vườn tạo ra bao nhiêu tiền mỗi năm? So sánh 10 mô hình",
+        "labelEn": "What can a square metre of garden earn? Ten models compared",
+        "path": "/bds-da-dung/hieu-qua-moi-met-vuong-10-mo-hinh-vuon"
+      }
+    ]
+  },
+  {
     "id": "bds-97",
     "slug": "mua-dat-vuon-co-nha-hay-dat-trong",
     "pillarId": "tai-chinh-quan-tri",
