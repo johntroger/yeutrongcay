@@ -269,7 +269,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Desktop Search Bar with Voice & Quick Autocomplete (md+) */}
-          <div ref={searchContainerRef} className="hidden md:flex flex-1 max-w-md items-center relative">
+          <div ref={searchContainerRef} className="hidden md:flex flex-1 max-w-md lg:max-w-xl items-center relative">
             <Search className="w-4 h-4 text-forest-700 dark:text-forest-400 absolute left-3.5 pointer-events-none" />
             <input
               type="text"
@@ -406,80 +406,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             )}
           </div>
 
-          {/* Desktop Action Links (lg+ screens) */}
-          <div className="hidden lg:flex items-center gap-1.5 2xl:gap-2 xl:[&>*]:whitespace-nowrap">
-            
-            {/* Swap Map Link */}
-            <Link
-              to="/trao-doi-cay"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/40 dark:hover:bg-emerald-900/60 text-emerald-900 dark:text-emerald-300 flex items-center gap-1.5 border border-emerald-200 dark:border-emerald-800/60 transition shadow-2xs"
-              title={t('nav.swapFull')}
-            >
-              <MapPin className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-              <span>{t('nav.swap')}</span>
-            </Link>
-
-            {/* Clinic */}
-            <Link
-              to="/bac-si-cay-trong"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 flex items-center gap-1.5 border border-forest-200 dark:border-forest-800 transition shadow-2xs"
-              title={t('nav.clinicFull')}
-            >
-              <HeartHandshake className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
-              <span>{t('nav.clinic')}</span>
-            </Link>
-
-            {/* Bất Động Sản Đa Dụng (Thay thế Lịch Nông Vụ trên menu chính) */}
-            <Link
-              to="/bds-da-dung"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/60 text-teal-900 dark:text-teal-300 flex items-center gap-1.5 border border-teal-200 dark:border-teal-800/60 transition shadow-2xs shrink-0"
-              title={t('nav.multiUseEstateFull')}
-            >
-              <Landmark className="w-4 h-4 text-teal-600 dark:text-teal-400" />
-              <span>{t('nav.multiUseEstate')}</span>
-            </Link>
-
-            {/* Kinh Tế Xanh (Kiếm Tiền Từ Vườn) */}
-            <Link
-              to="/kiem-tien-tu-vuon"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-2.5 xl:px-3 py-2 rounded-xl text-xs font-semibold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/40 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-300 flex items-center gap-1.5 border border-amber-200 dark:border-amber-800/60 transition shadow-2xs shrink-0"
-              title={t('nav.monetizationFull')}
-            >
-              <Coins className="w-4 h-4 text-amber-600 dark:text-amber-400" />
-              <span>{t('nav.monetization')}</span>
-            </Link>
-
-            {/* Vườn Số Cá Nhân (MS4) */}
-            <Link
-              to="/vuon-cua-toi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white flex items-center gap-1.5 shadow-sm transition"
-              title={t('nav.myGardenFull')}
-            >
-              <Leaf className="w-4 h-4 text-herbal-400 dark:text-white" />
-              <span>{t('nav.myGarden')}</span>
-            </Link>
-
-            {/* Web3 Hộ Chiếu Cây Trồng (MS8) */}
-            <Link
-              to="/web3-sandbox"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-3 py-2 rounded-xl text-xs font-semibold bg-orange-50 hover:bg-orange-100 dark:bg-orange-950/40 dark:hover:bg-orange-900/60 text-orange-900 dark:text-orange-300 flex items-center gap-1.5 border border-orange-200 dark:border-orange-800/60 transition shadow-2xs"
-              title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}
-            >
-              <ShieldCheck className="w-4 h-4 text-orange-600 dark:text-orange-400" />
-              <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
-            </Link>
+          {/* Desktop Utilities (lg+ screens): Ko-fi, language, theme, account */}
+          <div className="hidden lg:flex items-center gap-2 shrink-0 [&>*]:whitespace-nowrap">
 
             {/* Mời tôi cà phê (Ko-fi) */}
             <a
@@ -488,10 +416,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               rel="noopener noreferrer"
               title={t('nav.buyCoffeeFull')}
               aria-label={t('nav.buyCoffeeFull')}
-              className="p-2 2xl:px-3 rounded-xl text-xs font-bold bg-[#72a4f2] hover:bg-[#5b93ec] text-white flex items-center gap-1.5 shadow-sm transition shrink-0 whitespace-nowrap"
+              className="px-3 py-2 rounded-xl text-xs font-bold bg-[#72a4f2] hover:bg-[#5b93ec] text-white flex items-center gap-1.5 shadow-sm transition shrink-0 whitespace-nowrap"
             >
               <Coffee className="w-4 h-4 shrink-0" />
-              <span className="hidden 2xl:inline">{t('nav.buyCoffee')}</span>
+              <span>{t('nav.buyCoffee')}</span>
             </a>
 
             {/* Language Switcher Button (VI / EN) */}
@@ -695,6 +623,84 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
         </div>
+
+        {/* Desktop Navigation Row (lg+ screens): hàng 2 của header */}
+        <nav
+          aria-label={isEn ? 'Main navigation' : 'Điều hướng chính'}
+          className="hidden lg:flex items-center gap-2 pb-2.5 flex-wrap [&>*]:whitespace-nowrap"
+        >
+            {/* Swap Map Link */}
+            <Link
+              to="/trao-doi-cay"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/40 dark:hover:bg-emerald-900/60 text-emerald-900 dark:text-emerald-300 flex items-center gap-1.5 border border-emerald-200 dark:border-emerald-800/60 transition shadow-2xs"
+              title={t('nav.swapFull')}
+            >
+              <MapPin className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+              <span>{t('nav.swap')}</span>
+            </Link>
+
+            {/* Clinic */}
+            <Link
+              to="/bac-si-cay-trong"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 flex items-center gap-1.5 border border-forest-200 dark:border-forest-800 transition shadow-2xs"
+              title={t('nav.clinicFull')}
+            >
+              <HeartHandshake className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
+              <span>{t('nav.clinic')}</span>
+            </Link>
+
+            {/* Bất Động Sản Đa Dụng (Thay thế Lịch Nông Vụ trên menu chính) */}
+            <Link
+              to="/bds-da-dung"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/60 text-teal-900 dark:text-teal-300 flex items-center gap-1.5 border border-teal-200 dark:border-teal-800/60 transition shadow-2xs shrink-0"
+              title={t('nav.multiUseEstateFull')}
+            >
+              <Landmark className="w-4 h-4 text-teal-600 dark:text-teal-400" />
+              <span>{t('nav.multiUseEstate')}</span>
+            </Link>
+
+            {/* Kinh Tế Xanh (Kiếm Tiền Từ Vườn) */}
+            <Link
+              to="/kiem-tien-tu-vuon"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2.5 xl:px-3 py-2 rounded-xl text-xs font-semibold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/40 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-300 flex items-center gap-1.5 border border-amber-200 dark:border-amber-800/60 transition shadow-2xs shrink-0"
+              title={t('nav.monetizationFull')}
+            >
+              <Coins className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+              <span>{t('nav.monetization')}</span>
+            </Link>
+
+            {/* Vườn Số Cá Nhân (MS4) */}
+            <Link
+              to="/vuon-cua-toi"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white flex items-center gap-1.5 shadow-sm transition"
+              title={t('nav.myGardenFull')}
+            >
+              <Leaf className="w-4 h-4 text-herbal-400 dark:text-white" />
+              <span>{t('nav.myGarden')}</span>
+            </Link>
+
+            {/* Web3 Hộ Chiếu Cây Trồng (MS8) */}
+            <Link
+              to="/web3-sandbox"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-orange-50 hover:bg-orange-100 dark:bg-orange-950/40 dark:hover:bg-orange-900/60 text-orange-900 dark:text-orange-300 flex items-center gap-1.5 border border-orange-200 dark:border-orange-800/60 transition shadow-2xs"
+              title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}
+            >
+              <ShieldCheck className="w-4 h-4 text-orange-600 dark:text-orange-400" />
+              <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
+            </Link>
+        </nav>
 
         {/* Backdrop Overlay when mobile menu is open */}
         {isMenuOpen && (

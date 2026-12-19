@@ -828,7 +828,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
       {/* E-Commerce Marketplace Layout: Left Sticky Sidebar + Right Product Catalog */}
       <div className="flex flex-col lg:flex-row gap-5 items-start">
         {/* Desktop Sticky Left Filter Sidebar */}
-        <aside className="hidden lg:block w-[280px] xl:w-[296px] shrink-0 lg:sticky lg:top-24 bg-white dark:bg-charcoal-900 rounded-3xl p-5 border border-forest-100 dark:border-slate-800 shadow-sm max-h-[calc(100vh-7rem)] overflow-y-auto">
+        <aside className="hidden lg:block w-[280px] xl:w-[296px] shrink-0 lg:sticky lg:top-32 bg-white dark:bg-charcoal-900 rounded-3xl p-5 border border-forest-100 dark:border-slate-800 shadow-sm max-h-[calc(100vh-9rem)] overflow-y-auto">
           {renderSidebarContent()}
         </aside>
 

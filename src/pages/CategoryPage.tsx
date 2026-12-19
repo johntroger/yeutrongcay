@@ -278,7 +278,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({
         {/* GIAO DIỆN 2 CỘT CHUẨN THƯƠNG MẠI ĐIỆN TỬ */}
         <div className="flex flex-col lg:flex-row gap-8 items-start">
           {/* CỘT TRÁI: BỘ LỌC SIDEBAR CỐ ĐỊNH (DESKTOP STICKY) */}
-          <aside className="hidden lg:block w-72 xl:w-80 shrink-0 sticky top-24 self-start max-h-[calc(100vh-7rem)] overflow-y-auto overscroll-contain pr-1">
+          <aside className="hidden lg:block w-72 xl:w-80 shrink-0 sticky top-32 self-start max-h-[calc(100vh-9rem)] overflow-y-auto overscroll-contain pr-1">
             <PlantFilterBar
               filters={filters}
               onFilterChange={handleFilterChange}

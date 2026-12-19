@@ -555,7 +555,7 @@ export const MonetizationArticlePage: React.FC = () => {
             {/* BLOCK 1: DIRECT ANSWER BOX (AEO OPTIMIZED) */}
             <section
               id="direct-answer"
-              className="scroll-mt-16 bg-gradient-to-r from-emerald-50 to-teal-50 dark:from-emerald-950/40 dark:to-teal-950/30 border-l-4 border-emerald-500 rounded-r-2xl p-5 sm:p-7 shadow-sm"
+              className="scroll-mt-16 lg:scroll-mt-32 bg-gradient-to-r from-emerald-50 to-teal-50 dark:from-emerald-950/40 dark:to-teal-950/30 border-l-4 border-emerald-500 rounded-r-2xl p-5 sm:p-7 shadow-sm"
             >
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mb-2">
                 <Sparkles className="w-4 h-4" />
@@ -568,7 +568,7 @@ export const MonetizationArticlePage: React.FC = () => {
 
             {/* BLOCK 1.5: EMBEDDED INTERACTIVE WIDGET (IF PILLAR / APPLICABLE) */}
             {article.interactiveEngineId && (
-              <section id="interactive-engine" className="scroll-mt-16 no-print">
+              <section id="interactive-engine" className="scroll-mt-16 lg:scroll-mt-32 no-print">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2">
                   <Sparkles className="w-4 h-4" />
                   <span>{isEn ? 'Interactive Simulation Engine' : 'Bộ Công Cụ Tính Toán Tương Tác'}</span>
@@ -580,7 +580,7 @@ export const MonetizationArticlePage: React.FC = () => {
             )}
 
             {/* BLOCK 2: SCIENTIFIC DATA & METRICS (GEO OPTIMIZED) */}
-            <section id="scientific-data" className="scroll-mt-16 space-y-6">
+            <section id="scientific-data" className="scroll-mt-16 lg:scroll-mt-32 space-y-6">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-1">
                 <Wrench className="w-4 h-4" />
                 <span>{isEn ? 'Empirical Benchmarks & Botanical Taxonomy' : 'Thông Số Khoa Học & Danh Pháp Thực Vật'}</span>
@@ -676,7 +676,7 @@ export const MonetizationArticlePage: React.FC = () => {
             </section>
 
             {/* BLOCK 3: STANDARD SOP STEPS (HOWTO SCHEMA OPTIMIZED) */}
-            <section id="standard-sop" className="scroll-mt-16 print-card space-y-6">
+            <section id="standard-sop" className="scroll-mt-16 lg:scroll-mt-32 print-card space-y-6">
               <div className="print-header flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
                 <div>
                   <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
@@ -753,7 +753,7 @@ export const MonetizationArticlePage: React.FC = () => {
             {/* BLOCK 3.5: DEEP-DIVE CONTENT */}
             <section
               id="deep-content"
-              className="scroll-mt-16 prose dark:prose-invert max-w-none text-slate-700 dark:text-slate-300 leading-relaxed"
+              className="scroll-mt-16 lg:scroll-mt-32 prose dark:prose-invert max-w-none text-slate-700 dark:text-slate-300 leading-relaxed"
             >
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2">
                 <BookOpen className="w-4 h-4" />
@@ -774,7 +774,7 @@ export const MonetizationArticlePage: React.FC = () => {
 
             {/* BLOCK 3.6: EQUIPMENT BILL OF MATERIALS (BOM) */}
             {article.equipmentBOM && article.equipmentBOM.length > 0 && (
-              <section id="equipment-bom" className="scroll-mt-16 space-y-4">
+              <section id="equipment-bom" className="scroll-mt-16 lg:scroll-mt-32 space-y-4">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 mb-1">
                   <Wrench className="w-4 h-4" />
                   <span>{isEn ? 'Bill of Materials & Estimated Costs' : 'Bảng Kê Vật Tư & Thiết Bị Thực Tế'}</span>
@@ -829,7 +829,7 @@ export const MonetizationArticlePage: React.FC = () => {
             )}
 
             {/* BLOCK 4: FAQ SCHEMA & ACCORDION */}
-            <section id="faq-schema" className="scroll-mt-16 space-y-4">
+            <section id="faq-schema" className="scroll-mt-16 lg:scroll-mt-32 space-y-4">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
                 <HelpCircle className="w-4 h-4" />
                 <span>{isEn ? 'Frequently Asked Questions' : 'Câu Hỏi Thường Gặp & Giải Đáp Khoa Học'}</span>
@@ -858,7 +858,7 @@ export const MonetizationArticlePage: React.FC = () => {
 
             {/* BLOCK 5: RELATED FIELD GUIDES (INTERNAL LINK MESH) */}
             {relatedArticles.length > 0 && (
-              <section id="related-guides" className="scroll-mt-16 pt-8 border-t border-slate-200 dark:border-slate-800 no-print">
+              <section id="related-guides" className="scroll-mt-16 lg:scroll-mt-32 pt-8 border-t border-slate-200 dark:border-slate-800 no-print">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="text-lg font-bold text-slate-900 dark:text-white">
                     {isEn ? 'Related Guides in this Category' : 'Cẩm Nang Cùng Chuyên Mục'}

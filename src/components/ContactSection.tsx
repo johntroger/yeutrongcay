@@ -97,7 +97,7 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-cream-100 border-t border-forest-100 scroll-mt-20">
+    <section id="contact" className="py-20 bg-cream-100 border-t border-forest-100 scroll-mt-20 lg:scroll-mt-32">
       <div className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8">
         
         {/* Section Header */}
