@@ -2,6 +2,1919 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    "id": "bds-57",
+    "slug": "dinh-gia-dat-vuon-cay-lau-nam-nha-ha-tang",
+    "pillarId": "tai-chinh-quan-tri",
+    "comparisonTable": {
+      "headersVi": [
+        "Khoản (triệu đồng)",
+        "Mốc đất trống",
+        "Mốc có tưới"
+      ],
+      "rowsVi": [
+        [
+          "Đất theo mẫu",
+          "1.200",
+          "1.200"
+        ],
+        [
+          "Nhà",
+          "180",
+          "180"
+        ],
+        [
+          "Tưới cộng thêm",
+          "45",
+          "0"
+        ],
+        [
+          "Cây",
+          "75",
+          "75"
+        ],
+        [
+          "Tổng",
+          "1.500",
+          "1.455"
+        ]
+      ],
+      "headersEn": [
+        "Item (million VND)",
+        "Bare baseline",
+        "Irrigated baseline"
+      ],
+      "rowsEn": [
+        [
+          "Comparable",
+          "1,200",
+          "1,200"
+        ],
+        [
+          "House",
+          "180",
+          "180"
+        ],
+        [
+          "Extra irrigation",
+          "45",
+          "0"
+        ],
+        [
+          "Trees",
+          "75",
+          "75"
+        ],
+        [
+          "Total",
+          "1,500",
+          "1,455"
+        ]
+      ]
+    },
+    "titleVi": "Định giá đất vườn có sẵn cây lâu năm, nhà và hạ tầng – khoản nào dễ tính hai lần?",
+    "subtitleVi": "Tách tiền mua đất, giá trị sử dụng còn lại và khoản phải chi sau bàn giao.",
+    "excerptVi": "Trước khi cộng giá nhà hay vườn cây, hãy hỏi mức giá dùng để so sánh đã bao gồm những gì.",
+    "executiveSummaryVi": "Trước khi cộng giá nhà hay vườn cây, hãy hỏi mức giá dùng để so sánh đã bao gồm những gì. Lập thêm một bảng tiền mặt cho ngày nhận vườn.",
+    "deepAnalysisVi": "Hai mảnh đất cùng diện tích nhưng một bên có cổng, đường nội bộ và giếng đang dùng. Nếu lấy giá của bên đã hoàn thiện làm nền rồi cộng lại toàn bộ tiền làm đường và giếng, người mua đã tính trùng. Ghi ngày, vị trí, quyền sử dụng, lối vào, nguồn nước và tài sản đi kèm từng mẫu. Tách giá rao khỏi giá giao dịch có thể xác minh.\n\nChia hồ sơ thành đất, nhà, hệ tưới và cây. Với nhà, đối chiếu hồ sơ và chi phí sửa phần còn dùng được. Với máy bơm, chạy thử cùng người có chuyên môn và xin báo giá thay thế tương đương. Với cây, ghi giống, số cây cho quả, phiếu bán từng vụ và công chăm. Giữ cột chi phí lịch sử riêng như cách phân biệt giá vốn và giá trị thị trường trong bảng tài sản nông trại [1].\n\nVí dụ giả định cho một lần mua, đơn vị triệu đồng. Mốc đất trống tương đương là 1.200. Người mua tạm phân bổ thêm 180 cho nhà, 45 cho tưới và 75 cho vườn đang cho quả dựa trên mức sử dụng dự kiến. Tổng để thảo luận là 1.500. Nếu mốc 1.200 thực ra đã gồm hệ tưới tương đương, tổng sau loại trùng còn 1.455. Các khoản này chỉ dùng để thử phép tính.\n\nNếu dự định chi thêm 30 triệu cải tạo sau mua, ghi khoản đó vào dòng tiền. Khi giá chốt là 1.455 triệu, cần chuẩn bị 1.485 triệu trước thuế, phí và vốn vận hành. Đừng cộng thêm toàn bộ tiền bán quả tương lai nếu ngân sách 75 triệu cho cây đã phản ánh khả năng cho thu nhập. Đối với thẩm định giá bất động sản theo pháp luật về giá, tham khảo Thông tư 42/2024/TT-BTC và trao đổi với đơn vị đủ điều kiện. Chuẩn mực này loại trừ trường hợp định giá đất theo pháp luật về đất đai [2].",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Ghi phạm vi",
+        "description": "Đánh dấu tài sản đã nằm trong từng giá so sánh."
+      },
+      {
+        "step": 2,
+        "title": "Kiểm tra hiện trạng",
+        "description": "Ghi phần giữ lại, cần sửa và phải thay."
+      },
+      {
+        "step": 3,
+        "title": "Tính tiền cần có",
+        "description": "Tách giá mua, phí và vốn sau nhận vườn."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có dùng nguyên hóa đơn xây nhà?",
+        "answer": "Hóa đơn cho biết tiền đã chi. Kiểm tra thêm hồ sơ, hao mòn và công năng người mua cần."
+      },
+      {
+        "question": "Vườn chưa có phiếu bán thì sao?",
+        "answer": "Ghi phần thu nhập chưa xác minh và so thêm trường hợp không trả thêm cho năng suất được quảng cáo."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, ngày 19/12/2026. Tình huống giả định phục vụ sàng lọc, không phải báo giá hay chứng thư thẩm định.",
+    "coverImageAltVi": "Người xem vườn cầm sổ bên máy bơm và nhà mái ngói.",
+    "titleEn": "Valuing an established garden property without counting assets twice",
+    "subtitleEn": "Separate land, remaining usefulness and spending after handover.",
+    "excerptEn": "Before adding a house or orchard, ask what the comparable price already includes.",
+    "executiveSummaryEn": "Before adding a house or orchard, ask what the comparable price already includes. Prepare a separate cash budget for taking over the site.",
+    "deepAnalysisEn": "Two parcels have equal areas but one includes a gate, internal road and working well. Using that improved property as the baseline and adding the full road and well costs again duplicates value. Record date, location, tenure, access, water and included assets for each comparison. Distinguish asking prices from verifiable transactions.\n\nSeparate land, buildings, irrigation and trees. Check building records and repairs to usable areas. Have a specialist test the pump and price an equivalent replacement. Record cultivars, productive trees, seasonal sales slips and labour. Keep historical costs separate, following the distinction between cost and market values in farm balance sheets [1].\n\nIn a hypothetical purchase, all amounts are in millions of VND. Comparable bare land is set at 1,200. The buyer tentatively allows 180 for the house, 45 for irrigation and 75 for productive trees based on intended use. The discussion total is 1,500. If the 1,200 baseline already includes equivalent irrigation, the corrected total is 1,455. These inputs illustrate the calculation only.\n\nPut a further VND 30 million for planned improvements in the cash budget. At a closing price of 1,455 million, prepare 1,485 million before taxes, fees and working capital. Avoid adding all future fruit sales if the 75 million allowance already reflects earning potential. For a real estate appraisal under Vietnamese price legislation, consult Circular 42/2024/TT-BTC and a qualified provider. The standard excludes land valuation under land legislation [2].",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Define scope",
+        "description": "Tick items included in each comparable."
+      },
+      {
+        "step": 2,
+        "title": "Inspect",
+        "description": "List what stays, needs repair or requires replacement."
+      },
+      {
+        "step": 3,
+        "title": "Budget cash",
+        "description": "Separate purchase, fees and post-handover funds."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Use the original building invoice?",
+        "answer": "It records spending. Also check documentation, wear and intended use."
+      },
+      {
+        "question": "No sales slips?",
+        "answer": "Flag unverified earnings and test a case with no premium for advertised yield."
+      }
+    ],
+    "legalNoteEn": "Vietnam, 19 December 2026. This screening example is neither a price quote nor a valuation certificate.",
+    "coverImageAltEn": "Buyer holding a notebook beside a pump and tiled house.",
+    "keyMetrics": [
+      {
+        "value": "4",
+        "labelVi": "Nhóm tài sản",
+        "labelEn": "Asset groups",
+        "noteVi": "Đất, nhà, tưới và cây.",
+        "noteEn": "Land, house, irrigation and trees."
+      },
+      {
+        "value": "45",
+        "labelVi": "Khoản trùng (triệu đồng)",
+        "labelEn": "Overlap (million VND)",
+        "noteVi": "Tưới đã có trong mốc thứ hai.",
+        "noteEn": "Irrigation in second baseline."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/dinh-gia-dat-vuon-cay-lau-nam-nha-ha-tang/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Định giá đất vườn"
+    ],
+    "references": [
+      {
+        "title": "Your Balance Sheet, C3-20 (February 2025)",
+        "source": "Iowa State University Extension and Outreach",
+        "url": "https://www.extension.iastate.edu/Agdm/wholefarm/html/c3-20.html"
+      },
+      {
+        "title": "Thông tư 42/2024/TT-BTC – Chuẩn mực thẩm định giá Việt Nam về thẩm định giá bất động sản",
+        "source": "Bộ Tài chính",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-42-2024-tt-btc-42093-50553?format=pdf",
+        "publishedDate": "2024-06-20"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Mua đất vườn ven đô – 10 dấu hiệu cần kiểm tra trước khi đặt cọc",
+        "labelEn": "Buying garden land near a Vietnamese city – ten checks before a deposit",
+        "path": "/bds-da-dung/mua-dat-vuon-ven-do-10-dau-hieu-truoc-dat-coc"
+      },
+      {
+        "labelVi": "Mua đất có vườn cây ăn trái – ai được hái vụ đang trên cành?",
+        "labelEn": "Buying an orchard – who can pick the fruit already on the trees?",
+        "path": "/bds-da-dung/mua-vuon-cay-an-trai-ban-giao-tai-san-mua-vu"
+      },
+      {
+        "labelVi": "Đầu tư đất vườn bao lâu hoàn vốn? Thử ba kịch bản dòng tiền",
+        "labelEn": "How long until a garden investment pays back? Three cash-flow scenarios",
+        "path": "/bds-da-dung/tinh-hoan-von-dat-vuon-ba-kich-ban"
+      }
+    ]
+  },
+  {
+    "id": "bds-58",
+    "slug": "mua-vuon-cay-an-trai-ban-giao-tai-san-mua-vu",
+    "pillarId": "phap-ly-quy-hoach",
+    "comparisonTable": {
+      "headersVi": [
+        "Hạng mục",
+        "Căn cứ",
+        "Điểm cần chốt"
+      ],
+      "rowsVi": [
+        [
+          "Đất",
+          "Giấy tờ và sơ đồ",
+          "Người ký"
+        ],
+        [
+          "Cây",
+          "Danh sách theo hàng",
+          "Quyền giao"
+        ],
+        [
+          "Vụ quả",
+          "Phiếu ứng và hợp đồng",
+          "Người giao hàng"
+        ],
+        [
+          "Thiết bị",
+          "Hóa đơn hoặc hợp đồng thuê",
+          "Giữ hay trả"
+        ]
+      ],
+      "headersEn": [
+        "Item",
+        "Evidence",
+        "Resolve"
+      ],
+      "rowsEn": [
+        [
+          "Land",
+          "Records and plan",
+          "Signatory"
+        ],
+        [
+          "Trees",
+          "Row inventory",
+          "Authority to transfer"
+        ],
+        [
+          "Crop",
+          "Advance receipt and contract",
+          "Delivery obligation"
+        ],
+        [
+          "Equipment",
+          "Invoice or lease",
+          "Keep or return"
+        ]
+      ]
+    },
+    "titleVi": "Mua đất có vườn cây ăn trái – ai được hái vụ đang trên cành?",
+    "subtitleVi": "Đối chiếu quyền sử dụng đất, tài sản, hợp đồng bán quả và ngày giao vườn.",
+    "excerptVi": "Cách kiểm kê cây, thiết bị và nghĩa vụ giao quả khi chủ cũ đã nhận tiền ứng của thương lái.",
+    "executiveSummaryVi": "Tách ba câu hỏi trước khi trả tiền. Ai có quyền chuyển nhượng đất, ai có quyền giao cây và thiết bị, ai đang có thỏa thuận với người mua vụ quả?",
+    "deepAnalysisVi": "Giả sử bên bán đã nhận tiền ứng của thương lái cho hai hàng bưởi nhưng dự kiến giao vườn trước ngày hái. Chìa khóa cổng không cho biết ai phải giao quả. Xin bản thỏa thuận, phiếu nhận tiền, sơ đồ hai hàng và thông tin về số lượng, tiêu chuẩn, thời hạn giao.\n\nĐối chiếu giấy chứng nhận, thửa thực tế, người có quyền ký và các điều kiện chuyển nhượng tại Điều 45 Luật Đất đai [1]. Lập danh mục riêng cho cây, hệ tưới, máy thuê và dụng cụ của người quản lý. Hỏi ai trồng cây, ai góp vốn và có hợp đồng thuê hoặc hợp tác nào còn hiệu lực. Đánh dấu tài sản chưa đủ căn cứ để giao.\n\nĐiều 109 và 224 Bộ luật Dân sự là căn cứ để xem xét hoa lợi, thỏa thuận và thời điểm thu được hoa lợi [2]. Đừng tự quyết chỉ dựa vào ngày ký. Nếu người bán tiếp tục thu, ghi phạm vi vào vườn, công chăm và trách nhiệm khi rụng quả. Nếu muốn bên mua tiếp nhận nghĩa vụ, làm rõ sự đồng ý cần thiết với thương lái trước khi thay người thực hiện.\n\nNgày giao, hai bên đi theo từng hàng và chụp ảnh có ngày. Với hàng B01 và B02, ghi người giữ tiền ứng, người cân quả và nơi lưu phiếu. Với máy bơm, chụp số máy, ghi tình trạng chạy và phụ kiện. Mỗi mục còn thiếu cần người phụ trách và hạn xử lý trước khi ký xác nhận hoàn tất.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lập bản đồ",
+        "description": "Khoanh hàng đã bán trước và khu đang cho thuê."
+      },
+      {
+        "step": 2,
+        "title": "Đối chiếu ba bên",
+        "description": "Xác nhận người giữ tiền và người phải giao quả."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm kê tại chỗ",
+        "description": "Kèm ảnh, số máy và danh sách việc còn mở."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có cần ghi cây chưa cho quả?",
+        "answer": "Có. Ghi mã hàng, giống nếu biết và tình trạng để tránh tranh cãi khi thay cây."
+      },
+      {
+        "question": "Máy đặt sẵn có thuộc giá mua?",
+        "answer": "Xem thỏa thuận và quyền sở hữu. Máy của nhà thầu có thể phải trả lại."
+      }
+    ],
+    "legalNoteVi": "Việt Nam, ngày 19/12/2026. Khi quyền tài sản hoặc hợp đồng còn tranh chấp, cần người có chuyên môn rà hồ sơ trước khi thanh toán.",
+    "coverImageAltVi": "Hai người bàn giao chìa khóa bên các sọt quả trong vườn.",
+    "titleEn": "Buying an orchard – who can pick the fruit already on the trees?",
+    "subtitleEn": "Reconcile land rights, assets, fruit contracts and handover dates.",
+    "excerptEn": "Inventory trees, equipment and delivery obligations when a trader has already paid an advance.",
+    "executiveSummaryEn": "Before paying, establish who can transfer land rights, who can hand over trees and equipment, and who has commitments to the fruit buyer.",
+    "deepAnalysisEn": "Suppose the seller accepted an advance for two pomelo rows and will hand over the garden before harvest. Gate keys do not tell you who must supply the fruit. Request the agreement, receipt, row map, quantities, grade and delivery date.\n\nCheck the certificate, physical parcel, signing authority and transfer conditions in Article 45 of the Land Law [1]. Inventory trees, irrigation, hired machinery and the manager’s tools separately. Ask who planted, contributed funds or holds continuing leases or partnerships. Flag assets whose transfer is unverified.\n\nCivil Code Articles 109 and 224 address natural yields, agreements and when yields are obtained [2]. Do not rely on the signing date alone. If the seller harvests, document access, upkeep and losses from fruit drop. If the buyer is to take over obligations, establish the necessary consent with the trader before changing performance.\n\nOn handover day walk each row together and take dated photos. For B01 and B02 record who holds the advance, who weighs fruit and where slips are kept. Photograph pump serial numbers and log operation and accessories. Assign an owner and deadline to every gap before signing off completion.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map commitments",
+        "description": "Mark presold rows and rented areas."
+      },
+      {
+        "step": 2,
+        "title": "Reconcile parties",
+        "description": "Confirm who holds funds and who delivers."
+      },
+      {
+        "step": 3,
+        "title": "Inspect together",
+        "description": "Attach photos, serials and open items."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "List immature trees?",
+        "answer": "Yes. Record row, known cultivar and condition before replacement."
+      },
+      {
+        "question": "Is installed equipment included?",
+        "answer": "Check terms and ownership. Contractor equipment may need to be returned."
+      }
+    ],
+    "legalNoteEn": "Vietnam, 19 December 2026. Seek professional review of disputed assets or contracts before payment.",
+    "coverImageAltEn": "Two people exchanging keys beside fruit crates in an orchard.",
+    "keyMetrics": [
+      {
+        "value": "3",
+        "labelVi": "Câu hỏi",
+        "labelEn": "Questions",
+        "noteVi": "Đất, tài sản và vụ quả.",
+        "noteEn": "Land, assets and crop."
+      },
+      {
+        "value": "2",
+        "labelVi": "Hàng bưởi",
+        "labelEn": "Pomelo rows",
+        "noteVi": "Đã ứng tiền trong ví dụ.",
+        "noteEn": "Advance received in example."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/mua-vuon-cay-an-trai-ban-giao-tai-san-mua-vu/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Bàn giao vườn"
+    ],
+    "references": [
+      {
+        "title": "Luật Đất đai – 44/VBHN-VPQH, Điều 45",
+        "source": "Văn phòng Quốc hội",
+        "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-vpqh-469129.htm",
+        "publishedDate": "2026-03-16"
+      },
+      {
+        "title": "Bộ luật Dân sự 91/2015/QH13, Điều 109 và 224",
+        "source": "Quốc hội",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-91-2015-qh13-18397-12965?format=pdf",
+        "publishedDate": "2015-11-24"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Mua đất vườn ven đô – 10 dấu hiệu cần kiểm tra trước khi đặt cọc",
+        "labelEn": "Buying garden land near a Vietnamese city – ten checks before a deposit",
+        "path": "/bds-da-dung/mua-dat-vuon-ven-do-10-dau-hieu-truoc-dat-coc"
+      },
+      {
+        "labelVi": "Hợp tác khai thác đất vườn – chia doanh thu hay chia lợi nhuận?",
+        "labelEn": "Sharing garden revenue or profit with an operating partner",
+        "path": "/bds-da-dung/hop-tac-khai-thac-vuon-chia-doanh-thu-loi-nhuan"
+      },
+      {
+        "labelVi": "Lập hồ sơ tài sản số cho đất vườn bằng bản đồ, mã QR và nhật ký đầu tư",
+        "labelEn": "Building a digital garden asset register with maps, QR codes and investment logs",
+        "path": "/bds-da-dung/ho-so-tai-san-so-dat-vuon-ma-qr"
+      }
+    ]
+  },
+  {
+    "id": "bds-59",
+    "slug": "hang-rao-xanh-dai-cay-chan-gio",
+    "pillarId": "kien-truc-sinh-thai",
+    "comparisonTable": {
+      "headersVi": [
+        "Vị trí",
+        "Dấu hiệu",
+        "Điều chỉnh thử"
+      ],
+      "rowsVi": [
+        [
+          "Cổng",
+          "Gió tập trung",
+          "Cụm cây lệch trục"
+        ],
+        [
+          "Chân đai",
+          "Hở dưới tán",
+          "Bổ sung tầng thấp"
+        ],
+        [
+          "Luống sát rào",
+          "Thiếu nắng",
+          "Tăng khoảng lùi"
+        ]
+      ],
+      "headersEn": [
+        "Position",
+        "Clue",
+        "Trial adjustment"
+      ],
+      "rowsEn": [
+        [
+          "Gate",
+          "Wind funnel",
+          "Offset planting"
+        ],
+        [
+          "Base",
+          "Open lower crowns",
+          "Low shrubs"
+        ],
+        [
+          "Adjacent beds",
+          "Lost light",
+          "Increase setback"
+        ]
+      ]
+    },
+    "titleVi": "Thiết kế hàng rào xanh và đai cây chắn gió cho đất vườn",
+    "subtitleVi": "Tìm hướng gió gây hại, vị trí cổng và chỗ cần giữ nắng trước khi chọn cây.",
+    "excerptVi": "Một hàng rào che tầm nhìn tốt vẫn có thể để gió lùa qua cổng.",
+    "executiveSummaryVi": "Một hàng rào che tầm nhìn tốt vẫn có thể để gió lùa qua cổng. Vẽ cả hướng gió, khoảng trống dưới tán và lối bảo trì trên cùng sơ đồ.",
+    "deepAnalysisVi": "Đừng bắt đầu từ chiều dài chu vi đất. Hỏi khu nào cần bảo vệ và vào mùa nào. Ghi hướng cành bị quật, vị trí giàn đổ và nơi lá non bị rách sau từng đợt gió. Đối chiếu với dữ liệu gió địa phương vì một vết gãy đơn lẻ chưa đủ để suy ra hướng gió chính.\n\nHướng dẫn của USDA nêu năm yếu tố gồm độ liên tục, chiều cao, độ dày tán, hướng và chiều dài [1]. Ưu tiên đặt đai gần vuông góc với hướng gió gây hại khi mặt bằng cho phép. Nếu gió thường tới từ tây, thử vẽ đai chạy bắc–nam phía tây khu trồng rồi kiểm tra bóng chiều trên luống rau.\n\nMột cổng mở thẳng vào luống ươm tạo khoảng hở đáng lưu ý. Thử đặt một cụm cây lùi vào trong, lệch trục cổng để che bớt khe, vẫn giữ tầm nhìn và đường quay xe. Nơi có đủ đất, bố trí cây bụi thấp dưới khoảng trống của cây cao. Đánh giá độ kín đúng mùa cần chắn vì cây có thể rụng lá theo mùa [1].\n\nTrước khi trồng cả tuyến, đo đoạn thử, ghi chi phí cây, tưới, công tỉa và số cây phải dặm. So ảnh cùng góc qua các đợt gió tương tự. Nếu khu sau đai ít hư hại hơn nhưng luống sát rào thiếu sáng hoặc khó tưới, điều chỉnh khoảng lùi trước khi kéo dài đai.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đánh dấu hướng",
+        "description": "Ghi mùa gió và vị trí cây bị hại."
+      },
+      {
+        "step": 2,
+        "title": "Dựng sơ đồ",
+        "description": "Vẽ tán trưởng thành, cổng và đường xe."
+      },
+      {
+        "step": 3,
+        "title": "Theo dõi khe hở",
+        "description": "Kiểm tra cây chết và tán sau tỉa."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có cần trồng kín bốn cạnh?",
+        "answer": "Tùy hướng gió và nhu cầu riêng tư. Kiểm tra ánh sáng trước khi khép các cạnh còn lại."
+      },
+      {
+        "question": "Đai càng kín càng tốt?",
+        "answer": "Mật độ làm thay đổi vùng được che phía sau. Chọn theo mục tiêu và mùa cần bảo vệ [1]."
+      }
+    ],
+    "legalNoteVi": "Nhờ địa phương tư vấn loài phù hợp, ranh giới và khoảng cách tới đường điện. Đai cây không bảo đảm an toàn khi có bão.",
+    "coverImageAltVi": "Dải cây cao và cây bụi ven luống rau xanh.",
+    "titleEn": "Designing a living fence and windbreak for a garden",
+    "subtitleEn": "Locate damaging winds, gateways and sunny beds before selecting plants.",
+    "excerptEn": "A screen that blocks the view may still funnel wind through the gate.",
+    "executiveSummaryEn": "A screen that blocks the view may still funnel wind through the gate. Map wind, gaps beneath crowns and maintenance access together.",
+    "deepAnalysisEn": "Start with the crop and season needing protection. After windy spells record bent branches, fallen trellises and torn leaves. Compare with local wind records because a single broken limb cannot establish prevailing direction.\n\nUSDA identifies continuity, height, density, orientation and length [1]. Where feasible orient the belt roughly perpendicular to damaging winds. For winds from the west sketch a north–south belt west of the crop, then check afternoon shade on vegetable beds.\n\nA gate aligned with nursery beds creates a significant gap. Sketch an offset planting inside the entrance while preserving sightlines and turning room. Where space permits, use shrubs beneath open lower crowns. Evaluate density during the actual protection season because some species shed leaves [1].\n\nBefore extending the belt, measure a trial section and log plants, irrigation, pruning labour and replacements. Compare photographs after similar winds. If damage decreases but nearby beds lose light or become difficult to water, adjust the setback before extending.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map direction",
+        "description": "Record season and damaged plants."
+      },
+      {
+        "step": 2,
+        "title": "Sketch the site",
+        "description": "Include mature crowns, gates and vehicle routes."
+      },
+      {
+        "step": 3,
+        "title": "Monitor gaps",
+        "description": "Check losses and crowns after pruning."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Enclose all four sides?",
+        "answer": "Consider wind and privacy. Check light before closing other sides."
+      },
+      {
+        "question": "Is denser always better?",
+        "answer": "Density changes the shelter pattern downwind. Match it to purpose and season [1]."
+      }
+    ],
+    "legalNoteEn": "Seek local advice on species, boundaries and utility clearance. Windbreaks cannot guarantee storm safety.",
+    "coverImageAltEn": "Tall trees and shrubs bordering vegetable beds.",
+    "keyMetrics": [
+      {
+        "value": "5",
+        "labelVi": "Yếu tố thiết kế",
+        "labelEn": "Design factors",
+        "noteVi": "Theo hướng dẫn USDA.",
+        "noteEn": "From USDA guidance."
+      },
+      {
+        "value": "1",
+        "labelVi": "Đoạn thử",
+        "labelEn": "Trial section",
+        "noteVi": "Theo dõi trước khi trồng dài.",
+        "noteEn": "Observe before extending."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/hang-rao-xanh-dai-cay-chan-gio/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Đai chắn gió"
+    ],
+    "references": [
+      {
+        "title": "Windbreaks: An Agroforestry Practice (April 2022)",
+        "source": "USDA National Agroforestry Center",
+        "url": "https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an25w01.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Quản lý tán cây trong vườn đa tầng: ánh sáng, lối chăm sóc và giới hạn can thiệp",
+        "labelEn": "Managing Canopies in a Multi-Layer Orchard",
+        "path": "/bds-da-dung/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc"
+      },
+      {
+        "labelVi": "Thiết kế vườn nghỉ cuối tuần 1.000 m² cho gia đình với ba mức ngân sách",
+        "labelEn": "A 1,000 m² weekend garden for a family on three budgets",
+        "path": "/bds-da-dung/thiet-ke-vuon-nghi-cuoi-tuan-1000-m2"
+      },
+      {
+        "labelVi": "Đất vườn đồi dốc – bố trí theo đường đồng mức để hạn chế xói mòn",
+        "labelEn": "Planning contour rows to reduce erosion on sloping garden land",
+        "path": "/bds-da-dung/dat-vuon-doi-doc-duong-dong-muc-chong-xoi-mon"
+      }
+    ]
+  },
+  {
+    "id": "bds-60",
+    "slug": "dat-vuon-doi-doc-duong-dong-muc-chong-xoi-mon",
+    "pillarId": "kien-truc-sinh-thai",
+    "comparisonTable": {
+      "headersVi": [
+        "Dấu vết",
+        "Đánh dấu",
+        "Cần kiểm tra"
+      ],
+      "rowsVi": [
+        [
+          "Bùn loang",
+          "Vùng đất trống",
+          "Lớp phủ"
+        ],
+        [
+          "Rãnh giữa hàng",
+          "Hướng hàng",
+          "Cao độ"
+        ],
+        [
+          "Dòng tập trung",
+          "Tuyến vào và ra",
+          "Lưu vực và điểm xả"
+        ]
+      ],
+      "headersEn": [
+        "Evidence",
+        "Map",
+        "Review"
+      ],
+      "rowsEn": [
+        [
+          "Sediment sheet",
+          "Bare patch",
+          "Cover"
+        ],
+        [
+          "Rill",
+          "Row direction",
+          "Elevation"
+        ],
+        [
+          "Concentrated flow",
+          "Entry and exit",
+          "Catchment and outlet"
+        ]
+      ]
+    },
+    "titleVi": "Đất vườn đồi dốc – bố trí theo đường đồng mức để hạn chế xói mòn",
+    "subtitleVi": "Phân biệt nước chảy tràn trên mặt với dòng tập trung trước khi bố trí hàng cây.",
+    "excerptVi": "Nhận diện vệt xói, bố trí hàng cây và tìm điểm nước tập trung trên sườn dốc.",
+    "executiveSummaryVi": "Đường đồng mức nối những điểm cùng cao độ. Hàng canh tác gần đồng mức có thể làm chậm dòng chảy mặt, nhưng các đường nước tập trung cần được đánh giá riêng.",
+    "deepAnalysisVi": "Sau mưa, khi lối đi đã an toàn, quan sát từ vị trí ổn định. Ghi vệt bùn mỏng loang rộng, rãnh nhỏ giữa hàng và nơi nước từ đường phía trên dồn xuống. Đánh dấu cả nơi nước rời vườn. Một đoạn đất bị khoét ngay dưới miệng cống cần được xem xét từ nguồn nước phía trên.\n\nTrên bản đồ cao độ, thử đặt hàng cây gần đường đồng mức thay vì chạy thẳng từ đỉnh xuống chân dốc. Theo NRCS, các gờ và rãnh canh tác gần đồng mức làm đổi hướng hoặc vận tốc nước, giúp hạn chế xói mòn mặt và rãnh nhỏ [1]. Kiểm tra cao độ thực địa vì một hàng nhìn ngang bằng mắt vẫn có thể dồn nước về một đầu.\n\nNếu nhiều vệt nhỏ nhập thành một dòng, đánh dấu hành lang đó trước khi chia lô. Mương phủ cỏ theo hướng dẫn NRCS là tuyến dẫn nước có hình dạng được thiết kế và điểm xả ổn định [2]. Để chuyên môn đánh giá lưu vực, lưu lượng và nơi tiếp nhận. Tránh tự đắp bờ chặn ngang hoặc chuyển nước sang đất liền kề.\n\nChọn một dải thử còn lớp phủ mặt đất. Chụp ba điểm cố định ở đầu, giữa và cuối hàng sau từng trận mưa, ghi thời lượng mưa nếu biết. Nếu cuối hàng xuất hiện rãnh sâu thêm, dừng mở rộng và rà lại cao độ, đường xe cùng điểm xả. Phân biệt thay đổi do trận mưa lớn hơn với thay đổi do cách bố trí.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Khảo sát",
+        "description": "Ghi dấu nước từ ngoài ranh vào vườn."
+      },
+      {
+        "step": 2,
+        "title": "Đối chiếu",
+        "description": "So sơ đồ hàng cây với đường nước."
+      },
+      {
+        "step": 3,
+        "title": "Theo dõi",
+        "description": "Chụp lại ba vị trí sau mưa."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Đường đồng mức có phải bậc thang?",
+        "answer": "Đường đồng mức mô tả cao độ. Tạo bậc thang làm thay đổi địa hình và cần thiết kế riêng."
+      },
+      {
+        "question": "Có dùng một khoảng cách cho mọi đồi?",
+        "answer": "Khoảng cách cần xét độ dốc, đất, mưa, lớp phủ và thiết bị tại chỗ."
+      }
+    ],
+    "legalNoteVi": "Đây là hướng dẫn quan sát. Khi có nứt đất hoặc dấu hiệu trượt, tránh tiếp cận khu nghi mất ổn định và yêu cầu đánh giá chuyên môn.",
+    "coverImageAltVi": "Các dải cây uốn theo sườn đồi giữa hàng cây ăn trái.",
+    "titleEn": "Planning contour rows to reduce erosion on sloping garden land",
+    "subtitleEn": "Distinguish sheet flow from concentrated runoff before laying out rows.",
+    "excerptEn": "Identify erosion, plan planting rows and locate concentrated runoff on slopes.",
+    "executiveSummaryEn": "Contours connect points at equal elevation. Rows near the contour can slow surface flow, while concentrated runoff needs separate assessment.",
+    "deepAnalysisEn": "After rain, once access is safe, observe from stable ground. Map thin sediment sheets, small rills between rows and runoff entering from an uphill road. Mark where water leaves the site. Scour below a culvert calls for checking the uphill source.\n\nOn a surveyed plan sketch rows near contours instead of straight downhill. NRCS describes how near-contour ridges and furrows change runoff direction or speed, reducing sheet and rill erosion [1]. Verify elevations on site because a visually level row can still drain towards one end.\n\nWhere small flows merge, reserve that corridor before subdividing beds. An NRCS grassed waterway is a shaped conveyance with a stable outlet [2]. Have a specialist assess catchment, flow and receiving area. Avoid improvised cross-banks or diverting runoff onto neighbouring land.\n\nChoose a trial strip retaining ground cover. Photograph the start, middle and end after rain and record storm duration where known. If a rill deepens at the row end, pause expansion and review grades, tracks and outlets. Account for differences in rainfall when comparing layouts.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Survey",
+        "description": "Map incoming runoff from outside."
+      },
+      {
+        "step": 2,
+        "title": "Compare",
+        "description": "Overlay planting rows and drainage."
+      },
+      {
+        "step": 3,
+        "title": "Monitor",
+        "description": "Revisit three photo points after rain."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is a contour a terrace?",
+        "answer": "A contour describes elevation. Terracing reshapes the land and needs separate design."
+      },
+      {
+        "question": "One spacing for every hill?",
+        "answer": "Spacing depends on slope, soil, rainfall, cover and local machinery."
+      }
+    ],
+    "legalNoteEn": "This is an observation guide. Stay away from suspected instability or ground cracks and seek professional assessment.",
+    "coverImageAltEn": "Curved planting strips following a hillside between orchard rows.",
+    "keyMetrics": [
+      {
+        "value": "3",
+        "labelVi": "Điểm chụp",
+        "labelEn": "Photo points",
+        "noteVi": "Đầu, giữa và cuối hàng.",
+        "noteEn": "Start, middle and end."
+      },
+      {
+        "value": "2",
+        "labelVi": "Kiểu dòng chảy",
+        "labelEn": "Flow patterns",
+        "noteVi": "Chảy tràn và tập trung.",
+        "noteEn": "Sheet and concentrated flow."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/dat-vuon-doi-doc-duong-dong-muc-chong-xoi-mon/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Đường đồng mức"
+    ],
+    "references": [
+      {
+        "title": "Contour Farming, Code 330 (October 2017)",
+        "source": "USDA NRCS",
+        "url": "https://www.nrcs.usda.gov/sites/default/files/2022-09/Contour_Farming_330_Overview_Oct_2017.pdf"
+      },
+      {
+        "title": "Grassed Waterway, Code 412 (September 2020)",
+        "source": "USDA NRCS",
+        "url": "https://www.nrcs.usda.gov/sites/default/files/2022-09/Grassed_Waterway_412_Overview_9_2020.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Đất vườn đọng nước sau mưa: ghi nhận gì trước khi cải tạo thoát nước?",
+        "labelEn": "Ponding After Rain: What to Record Before Altering Garden Drainage",
+        "path": "/bds-da-dung/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc"
+      },
+      {
+        "labelVi": "Phủ đất trong vườn cây lâu năm: chọn vật liệu, tính công và theo dõi hiệu quả",
+        "labelEn": "Mulching an Orchard: Materials, Labour and Monitoring",
+        "path": "/bds-da-dung/phu-dat-vuon-cay-lau-nam-chon-vat-lieu"
+      },
+      {
+        "labelVi": "Thiết kế hàng rào xanh và đai cây chắn gió cho đất vườn",
+        "labelEn": "Designing a living fence and windbreak for a garden",
+        "path": "/bds-da-dung/hang-rao-xanh-dai-cay-chan-gio"
+      }
+    ]
+  },
+  {
+    "id": "bds-61",
+    "slug": "cai-tao-vuon-cay-gia-coi-ghep-hay-trong-moi",
+    "pillarId": "kinh-te-vuon-rung",
+    "comparisonTable": {
+      "headersVi": [
+        "Hiện trạng",
+        "Phương án xem xét",
+        "Kiểm tra trước"
+      ],
+      "rowsVi": [
+        [
+          "Tán rậm, quả bán được",
+          "Giữ và chỉnh tán",
+          "Sức cành"
+        ],
+        [
+          "Gốc khỏe, giống khó bán",
+          "Ghép thử",
+          "Tương hợp"
+        ],
+        [
+          "Suy thân rễ",
+          "Đánh giá trồng lại",
+          "Nguyên nhân suy"
+        ]
+      ],
+      "headersEn": [
+        "Condition",
+        "Consider",
+        "Check first"
+      ],
+      "rowsEn": [
+        [
+          "Crowded canopy, saleable crop",
+          "Retain and prune",
+          "Branch health"
+        ],
+        [
+          "Healthy stock, weak demand",
+          "Trial topworking",
+          "Compatibility"
+        ],
+        [
+          "Trunk or root decline",
+          "Assess replacement",
+          "Underlying cause"
+        ]
+      ]
+    },
+    "titleVi": "Vườn cây ăn trái già cỗi – giữ lại, ghép cải tạo hay trồng mới?",
+    "subtitleVi": "Phân loại từng hàng theo sức cây, chất lượng quả và thời gian mất thu.",
+    "excerptVi": "Cây ít quả, cây sai giống và cây suy kiệt cần ba cách xem xét khác nhau.",
+    "executiveSummaryVi": "Cây ít quả, cây sai giống và cây suy kiệt cần ba cách xem xét khác nhau. Lập bản đồ từng nhóm trước khi quyết định thay cả vườn.",
+    "deepAnalysisVi": "Chọn một hàng còn bán được quả và một hàng có nhiều quả bị loại. So sánh giống, tưới, độ che tán, số lần thu và lý do bị trả hàng. Nếu cùng giống nhưng hàng thấp bị úng thường xuyên, cần kiểm tra đất và nước trước khi mua cây mới.\n\nGiữ lại cây khi bộ khung còn phù hợp và đầu ra vẫn có. Ví dụ hướng dẫn phục hồi táo già của Đại học Maine chia công việc chỉnh tán thành nhiều năm [1]. Với vườn nhiệt đới, dùng nguyên tắc làm từng phần và theo dõi phản ứng. Lịch và mức cắt cần xác định riêng cho loài, tuổi và mùa tại vườn.\n\nNếu gốc khỏe nhưng giống khó bán, ghép cải tạo có thể thay giống trên cây đang có [2]. Quy trình ghép nhãn của Khuyến nông Việt Nam đặt điều kiện cụ thể về tuổi, sức khỏe cây và khả năng tưới tiêu [3]. Đừng áp ngưỡng của nhãn cho xoài. Nhờ kỹ thuật viên xác nhận tính tương hợp và nguồn cành ghép trước khi thử.\n\nVới cây có dấu hiệu suy rễ hoặc hư thân, cần chẩn đoán trước khi trồng lại. Ghi ba khoản cho mỗi phương án gồm công xử lý ban đầu, chi chăm đến vụ bán tiếp theo và khoản thu bị mất trong lúc chờ. Giữ một hàng đối chiếu nếu điều kiện sức khỏe cây cho phép, rồi so sản lượng đạt chuẩn và công mỗi lần hái.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Gắn mã hàng",
+        "description": "Nối phiếu bán với hàng đã hái."
+      },
+      {
+        "step": 2,
+        "title": "Xin chẩn đoán",
+        "description": "Ghi cây phù hợp và cây cần loại khỏi thử nghiệm."
+      },
+      {
+        "step": 3,
+        "title": "So sau vụ",
+        "description": "Ghi quả đạt chuẩn, công và chi phí."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có ghép toàn bộ cùng lúc?",
+        "answer": "Thử trên nhóm nhỏ trước để đánh giá công chăm và thời gian mất thu."
+      },
+      {
+        "question": "Giá bán cao hơn có đủ để đổi giống?",
+        "answer": "So cả tỷ lệ quả được nhận và lượng khách thực sự đặt."
+      }
+    ],
+    "legalNoteVi": "Mỗi loài cần quy trình riêng. Công việc trên cao, xử lý cây bệnh và cắt cành lớn cần người có chuyên môn.",
+    "coverImageAltVi": "Người làm vườn kiểm tra chồi ghép trên thân xoài.",
+    "titleEn": "Ageing orchards – retain, topwork or replant?",
+    "subtitleEn": "Sort rows by tree health, fruit quality and income gaps.",
+    "excerptEn": "Low yield, an unsuitable cultivar and declining health call for different reviews.",
+    "executiveSummaryEn": "Low yield, an unsuitable cultivar and declining health call for different reviews. Map each group before replacing an entire orchard.",
+    "deepAnalysisEn": "Compare a row with saleable fruit against one with frequent rejects. Check cultivar, watering, shade, picking rounds and rejection reasons. If the same cultivar performs poorly in a waterlogged low spot, assess drainage and soil before buying replacements.\n\nRetain trees with a useful structure and continuing demand. The University of Maine example spreads old apple renovation over several years [1]. For tropical orchards adopt the staged review principle. Determine timing and cut intensity for the particular species, age and local season.\n\nWhere healthy stock carries an unpopular variety, topworking can change the cultivar on an established tree [2]. Vietnam’s longan guidance specifies age, health and irrigation conditions [3]. Do not transfer longan thresholds to mango. Have a technician verify compatibility and scion sources before a trial.\n\nFor suspected root decline or trunk damage, obtain a diagnosis before replanting. Record initial work, upkeep until the next sale and receipts forgone during the wait. Retain a comparison row if plant health allows, then compare marketable output and labour per pick.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Code rows",
+        "description": "Link sales slips to harvest rows."
+      },
+      {
+        "step": 2,
+        "title": "Seek diagnosis",
+        "description": "Mark eligible trees and exclusions."
+      },
+      {
+        "step": 3,
+        "title": "Review after harvest",
+        "description": "Record saleable fruit, labour and costs."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Topwork everything together?",
+        "answer": "Start small to measure care and income gaps."
+      },
+      {
+        "question": "Does a higher price justify switching?",
+        "answer": "Check acceptance rates and actual orders too."
+      }
+    ],
+    "legalNoteEn": "Use species-specific guidance. Seek trained help for work at height, diseased trees and large limbs.",
+    "coverImageAltEn": "Grower inspecting a grafted shoot on a mango tree.",
+    "keyMetrics": [
+      {
+        "value": "3",
+        "labelVi": "Phương án",
+        "labelEn": "Options",
+        "noteVi": "Giữ, ghép hoặc thay.",
+        "noteEn": "Retain, graft or replace."
+      },
+      {
+        "value": "2",
+        "labelVi": "Hàng so sánh",
+        "labelEn": "Comparison rows",
+        "noteVi": "Đối chiếu chất lượng quả.",
+        "noteEn": "Compare fruit quality."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/cai-tao-vuon-cay-gia-coi-ghep-hay-trong-moi/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Ghép cải tạo"
+    ],
+    "references": [
+      {
+        "title": "Bulletin #2409, Renovating Old Apple Trees",
+        "source": "University of Maine Cooperative Extension",
+        "url": "https://extension.umaine.edu/publications/2409e/"
+      },
+      {
+        "title": "Grafting Terminology: Topworking",
+        "source": "University of Florida IFAS",
+        "url": "https://propg.ifas.ufl.edu/06-grafting/01-terms/13-graftingterms-topworking.html"
+      },
+      {
+        "title": "Quy trình ghép đoạn chồi non áp dụng trong cải tạo vườn nhãn tạp",
+        "source": "Khuyến nông Việt Nam",
+        "url": "https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/quy-trinh-ghep-doan-choi-non-ap-dung-trong-cai-tao-vuon-nhan-tap-15158.html",
+        "publishedDate": "2016-12-27"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Cải tạo vườn bỏ hoang trong 12 tháng, bắt đầu từ một ô đất nhỏ",
+        "labelEn": "Reclaiming an overgrown garden in 12 months, one plot at a time",
+        "path": "/bds-da-dung/cai-tao-vuon-bo-hoang-12-thang"
+      },
+      {
+        "labelVi": "Chuyển vườn đơn canh sang vườn đa tầng theo từng giai đoạn",
+        "labelEn": "Converting a Single-Crop Orchard to a Multi-Layer Garden in Stages",
+        "path": "/bds-da-dung/chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan"
+      },
+      {
+        "labelVi": "Quản lý tán cây trong vườn đa tầng: ánh sáng, lối chăm sóc và giới hạn can thiệp",
+        "labelEn": "Managing Canopies in a Multi-Layer Orchard",
+        "path": "/bds-da-dung/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc"
+      }
+    ]
+  },
+  {
+    "id": "bds-62",
+    "slug": "vuon-rung-thuc-pham-food-forest-2000-m2",
+    "pillarId": "kinh-te-vuon-rung",
+    "comparisonTable": {
+      "headersVi": [
+        "Năm",
+        "Thu (triệu)",
+        "Giờ công",
+        "Chi khác (triệu)",
+        "Còn (triệu)"
+      ],
+      "rowsVi": [
+        [
+          "1",
+          "10",
+          "400",
+          "35",
+          "−45"
+        ],
+        [
+          "3",
+          "36",
+          "440",
+          "18",
+          "−4"
+        ],
+        [
+          "5",
+          "65",
+          "500",
+          "22",
+          "18"
+        ],
+        [
+          "10",
+          "80",
+          "600",
+          "30",
+          "20"
+        ]
+      ],
+      "headersEn": [
+        "Year",
+        "Sales (m)",
+        "Hours",
+        "Other costs (m)",
+        "Balance (m)"
+      ],
+      "rowsEn": [
+        [
+          "1",
+          "10",
+          "400",
+          "35",
+          "−45"
+        ],
+        [
+          "3",
+          "36",
+          "440",
+          "18",
+          "−4"
+        ],
+        [
+          "5",
+          "65",
+          "500",
+          "22",
+          "18"
+        ],
+        [
+          "10",
+          "80",
+          "600",
+          "30",
+          "20"
+        ]
+      ]
+    },
+    "titleVi": "Vườn rừng thực phẩm 2.000 m² – từ ô trồng đầu tiên đến năm thứ mười",
+    "subtitleVi": "Vẽ tán cây tương lai trước khi lấp đầy khoảng trống hôm nay.",
+    "excerptVi": "Một vườn rừng thực phẩm kết hợp nhiều tầng cây trên cùng mặt đất.",
+    "executiveSummaryVi": "Một vườn rừng thực phẩm kết hợp nhiều tầng cây trên cùng mặt đất. Dành chỗ cho lối thu hoạch và nguồn nước trước, sau đó thử từng tổ hợp cây theo ánh sáng thực tế.",
+    "deepAnalysisVi": "Trên thửa giả định 40 × 50 m, chia chiều dài thành bốn dải. Từ cổng vào, dành 5 m cho tập kết và dụng cụ, 10 m cho cây ngắn ngày cần sáng, 30 m cho các cụm cây lâu năm xen tầng thấp và 5 m cho vùng đệm, nước. Diện tích lần lượt là 200, 400, 1.200 và 200 m². Các lối nhỏ nằm trong từng dải. Không cộng lại phần đất dưới tán.\n\nỞ nơi ấm có nước phù hợp, thử phác tầng trên bằng mít, khoảng còn sáng bằng chuối hoặc đu đủ và ô thấp bằng gừng hoặc nghệ. Đây là danh sách để sàng lọc, chưa phải công thức trồng chung. Đối chiếu đất, thoát nước, nắng và kích thước tán trưởng thành [1]. Cẩm nang nông lâm kết hợp Việt Nam có ví dụ về cây chịu bóng dưới tán [2].\n\nNăm 1, làm một ô thử gần nước và bấm giờ tưới. Năm 3, chụp lại cùng góc để chuyển cây cần sáng khỏi chỗ tán giao nhau. Năm 5, thử đẩy xe lúc mang sọt đầy và điều chỉnh lối hái. Năm 10, so giá trị thu được theo từng cụm với công tỉa, thay cây và thu gom. Đây là mốc rà soát do ban biên tập đề xuất, không phải lịch cho trái.\n\nBảng mô phỏng riêng từng năm, đơn vị triệu đồng. Công quy đổi giả định 50.000 đồng mỗi giờ gồm cả công nhà. Chi khác gồm giống, vật tư, tưới, giao hàng và thay cây. Ví dụ năm 5 thu 65, trừ 500 giờ công tương đương 25 và 22 chi khác, còn 18. Phải ghi đủ các năm xen giữa mới tính được hoàn vốn [3].",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Vẽ hai sơ đồ",
+        "description": "So tán lúc trồng và tán khi trưởng thành."
+      },
+      {
+        "step": 2,
+        "title": "Theo dõi tầng thấp",
+        "description": "Ghi số giờ nắng và sản lượng từng ô."
+      },
+      {
+        "step": 3,
+        "title": "Rà hàng năm",
+        "description": "Điền chi phí thực và doanh thu đã thu tiền."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có phải đủ bảy tầng?",
+        "answer": "Chỉ chọn tầng có đủ ánh sáng, nước và người chăm."
+      },
+      {
+        "question": "Có thể cộng bốn dòng để tính lãi mười năm?",
+        "answer": "Không. Sáu năm còn lại chưa có trong bảng."
+      }
+    ],
+    "legalNoteVi": "Toàn bộ số liệu là giả định trước thuế và lãi vay, chưa tính tiền đất, công trình lớn và khấu hao. Kiểm tra loại đất và điều kiện từng vùng.",
+    "coverImageAltVi": "Lối đi dưới tán mít và chuối trong vườn nhiều tầng.",
+    "titleEn": "A 2,000 m² food forest from the first plot to year ten",
+    "subtitleEn": "Draw future crowns before filling today’s open spaces.",
+    "excerptEn": "A food forest layers plants on shared ground.",
+    "executiveSummaryEn": "A food forest layers plants on shared ground. Reserve harvest access and water first, then trial combinations under actual light.",
+    "deepAnalysisEn": "On a hypothetical 40 by 50 m parcel divide the length into four strips. From the gate reserve 5 m for staging and tools, 10 m for short-cycle sun crops, 30 m for perennial clusters with understory and 5 m for buffers and water. Areas are 200, 400, 1,200 and 200 m². Internal paths sit within each strip. Never add the understory footprint twice.\n\nIn a warm site with suitable water, sketch jackfruit above, banana or papaya in bright openings and ginger or turmeric below. These are candidates to screen, not a planting prescription. Check soil, drainage, sunlight and mature crown spread [1]. Vietnam’s agroforestry handbook includes examples of understory crops [2].\n\nIn year 1 start near water and time irrigation. In year 3 repeat photographs and relocate light-demanding crops as crowns overlap. In year 5 test a loaded cart and adjust picking paths. In year 10 compare cluster receipts with pruning, replacement and collection work. These are editorial review points, not expected fruiting dates.\n\nThe table models individual years in millions of VND. Labour including family time is valued at an assumed VND 50,000 per hour. Other costs include stock, supplies, irrigation, delivery and replacements. In year 5 receipts of 65 less 500 hours worth 25 and other costs of 22 leave 18. Record intervening years before estimating payback [3].",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Draw two plans",
+        "description": "Compare young and mature crowns."
+      },
+      {
+        "step": 2,
+        "title": "Monitor understory",
+        "description": "Record sunlight hours and plot yields."
+      },
+      {
+        "step": 3,
+        "title": "Review annually",
+        "description": "Enter actual costs and collected sales."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Are seven layers necessary?",
+        "answer": "Choose only layers supported by light, water and labour."
+      },
+      {
+        "question": "Do four rows give ten-year profit?",
+        "answer": "No. Six years are missing from the table."
+      }
+    ],
+    "legalNoteEn": "Illustrations exclude tax, interest, land, major structures and depreciation. Check local conditions and land classification.",
+    "coverImageAltEn": "Path beneath jackfruit and banana in a layered garden.",
+    "keyMetrics": [
+      {
+        "value": "2000",
+        "labelVi": "Diện tích (m²)",
+        "labelEn": "Area (m²)",
+        "noteVi": "Thửa mẫu 40 × 50 m.",
+        "noteEn": "Example 40 × 50 m."
+      },
+      {
+        "value": "4",
+        "labelVi": "Mốc rà soát",
+        "labelEn": "Review points",
+        "noteVi": "Năm 1, 3, 5 và 10.",
+        "noteEn": "Years 1, 3, 5 and 10."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/vuon-rung-thuc-pham-food-forest-2000-m2/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Food Forest"
+    ],
+    "references": [
+      {
+        "title": "Planning a Food Forest",
+        "source": "University of Florida IFAS",
+        "url": "https://gardeningsolutions.ifas.ufl.edu/design/types-of-gardens/planning-a-food-forest/"
+      },
+      {
+        "title": "Cẩm nang ngành lâm nghiệp – Sản xuất nông lâm kết hợp ở Việt Nam",
+        "source": "Bộ Nông nghiệp và Phát triển nông thôn",
+        "url": "https://agro.gov.vn/images/2007/04/San%20xuat%20nong%20lam%20ket%20hop%20o%20Viet%20Nam.pdf"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      },
+      {
+        "labelVi": "Chuyển vườn đơn canh sang vườn đa tầng theo từng giai đoạn",
+        "labelEn": "Converting a Single-Crop Orchard to a Multi-Layer Garden in Stages",
+        "path": "/bds-da-dung/chuyen-vuon-don-canh-sang-vuon-da-tang-theo-giai-doan"
+      },
+      {
+        "labelVi": "Vườn cây ăn trái già cỗi – giữ lại, ghép cải tạo hay trồng mới?",
+        "labelEn": "Ageing orchards – retain, topwork or replant?",
+        "path": "/bds-da-dung/cai-tao-vuon-cay-gia-coi-ghep-hay-trong-moi"
+      }
+    ]
+  },
+  {
+    "id": "bds-63",
+    "slug": "tiec-ngoai-troi-trong-vuon-chi-phi-hoa-von",
+    "pillarId": "mo-hinh-dong-tien",
+    "comparisonTable": {
+      "headersVi": [
+        "Khách",
+        "Thu (triệu đồng)",
+        "Tổng chi (triệu)",
+        "Còn (triệu)"
+      ],
+      "rowsVi": [
+        [
+          "20",
+          "9",
+          "13",
+          "−4"
+        ],
+        [
+          "40",
+          "18",
+          "18",
+          "0"
+        ],
+        [
+          "60",
+          "27",
+          "23",
+          "4"
+        ]
+      ],
+      "headersEn": [
+        "Guests",
+        "Sales (million VND)",
+        "Costs (m)",
+        "Balance (m)"
+      ],
+      "rowsEn": [
+        [
+          "20",
+          "9",
+          "13",
+          "−4"
+        ],
+        [
+          "40",
+          "18",
+          "18",
+          "0"
+        ],
+        [
+          "60",
+          "27",
+          "23",
+          "4"
+        ]
+      ]
+    },
+    "titleVi": "Tổ chức tiệc ngoài trời trong vườn – tính chi phí và điểm hòa vốn cho 20, 40, 60 khách",
+    "subtitleVi": "Kiểm tra sức chứa trước khi nhận số khách cần để hòa vốn.",
+    "excerptVi": "So sánh chi phí tiệc vườn cho 20, 40 và 60 khách, kể cả khi phải thuê thêm mái che.",
+    "executiveSummaryVi": "Trong ví dụ này, 40 khách vừa đủ bù chi phí đã tính. Nếu mặt bằng chỉ đáp ứng được 20 khách, hãy đổi gói dịch vụ hoặc giá thuê thay vì kê thêm bàn.",
+    "deepAnalysisVi": "Vẽ tuyến từ điểm xuống xe đến bàn tiệc, khu vệ sinh và lối thoát. Thử đi cùng lúc với người mang khay, kiểm tra nơi xếp hàng và đường tiếp cận khẩn cấp. Đánh giá riêng phương án trú mưa khi khách dồn về một mái che. Hướng dẫn HSE nhấn mạnh việc xem xét từng khu vực, lối vào và lối ra [1]. Số ghế thuê không xác lập sức chứa an toàn.\n\nGiả sử một buổi thu 450.000 đồng mỗi khách. Chi biến đổi 250.000 đồng gồm 200.000 tiền ăn uống, 30.000 vật dụng bàn tiệc và 20.000 công tăng theo khách. Chi cố định 8 triệu đồng gồm trang trí 2 triệu, thuê thiết bị 2,5 triệu, nhân sự trực 2 triệu, vệ sinh và phân bổ mặt bằng 1,5 triệu. Mức đóng góp 200.000 đồng mỗi khách cho điểm hòa vốn 40 khách [2].\n\nỞ mức 60 khách, bảng giả định thiết bị và nhân sự vẫn đủ. Nếu phải thuê thêm mái che và người trực hết 3 triệu đồng, số dư từ 4 triệu chỉ còn 1 triệu. Hỏi nhà cung cấp mốc tăng giá theo số bàn và giờ làm. Với nhóm 20 người, tính thử phí thuê riêng để bù phần thiếu 4 triệu rồi hỏi khách trước khi giữ ngày.\n\nKhi hợp tác với đơn vị tổ chức, ghi ai nhận cọc, ai ký với bên ăn uống, ai có quyền dừng buổi tiệc và ai chịu phí hủy. Chốt giờ ngừng âm thanh, hướng loa, quy trình báo hàng xóm và dọn sau tiệc. Nếu chỉ cho thuê địa điểm, lập lại bảng theo phí thuê thực nhận và phần việc vườn chịu [3].",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Khảo sát",
+        "description": "Rà cả phương án trời khô và trời mưa."
+      },
+      {
+        "step": 2,
+        "title": "Lấy báo giá",
+        "description": "Hỏi phí lắp, tháo, giao và quá giờ."
+      },
+      {
+        "step": 3,
+        "title": "Chốt trách nhiệm",
+        "description": "Ghi người quyết định hoãn và cách báo khách."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Thêm 2 triệu chi cố định thì sao?",
+        "answer": "Với mức đóng góp không đổi, cần 50 khách. Rà lại sức chứa trước khi báo giá."
+      },
+      {
+        "question": "Có tính tiền cọc vào doanh thu lần nữa?",
+        "answer": "Nếu cọc được trừ vào giá tiệc, chỉ tính tổng giá tiệc một lần."
+      }
+    ],
+    "legalNoteVi": "Ví dụ trước thuế, lãi vay và đầu tư ban đầu. Các quy mô chỉ để tính toán. Rà điều kiện đất đai, tổ chức sự kiện, thực phẩm, tiếng ồn và phòng cháy tại địa phương.",
+    "coverImageAltVi": "Khách ngồi quanh bàn tiệc dưới mái che giữa vườn.",
+    "titleEn": "Garden parties for 20, 40 or 60 guests – costs and break-even",
+    "subtitleEn": "Check capacity before accepting the headcount needed to break even.",
+    "excerptEn": "Compare garden events for 20, 40 and 60 guests and test the cost of extra shelter.",
+    "executiveSummaryEn": "In this example 40 guests cover the listed costs. If the site can accommodate only 20, revise the package or venue fee rather than squeezing in more tables.",
+    "deepAnalysisEn": "Map drop-off, dining, toilets and exits. Walk alongside a server carrying a tray and check queues and emergency access. Assess rainy conditions separately when guests gather under one roof. HSE guidance highlights individual zones, entrances and exits [1]. Rented chair numbers do not establish safe capacity.\n\nAssume VND 450,000 per guest. Variable cost of 250,000 includes 200,000 catering, 30,000 table supplies and 20,000 extra service labour. Fixed costs of 8 million include 2 million decoration, 2.5 million equipment hire, 2 million core staff and 1.5 million cleaning and allocated venue cost. A contribution of 200,000 per guest gives break-even at 40 [2].\n\nAt 60 guests the table assumes existing equipment and staff suffice. An extra VND 3 million for shelter and staffing reduces the 4 million balance to 1 million. Ask vendors where charges increase by table count or hours. For 20 guests, test a separate venue fee to cover the 4 million shortfall before reserving a date.\n\nWith an event partner, specify who collects deposits, contracts caterers, stops the event and bears cancellation costs. Set sound cutoffs, speaker direction, neighbour communication and cleanup. For venue-only hire, rebuild the budget using actual rent received and garden responsibilities [3].",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Survey",
+        "description": "Review dry and rainy layouts."
+      },
+      {
+        "step": 2,
+        "title": "Get quotes",
+        "description": "Check setup, removal, delivery and overtime."
+      },
+      {
+        "step": 3,
+        "title": "Assign decisions",
+        "description": "Name the postponement lead and guest notification method."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What if fixed cost rises by 2 million?",
+        "answer": "At unchanged contribution, 50 guests are needed. Review capacity before quoting."
+      },
+      {
+        "question": "Count the deposit as extra revenue?",
+        "answer": "If credited to the final bill, count the event price only once."
+      }
+    ],
+    "legalNoteEn": "Examples exclude tax, financing and startup investment. Headcounts are modelling inputs only. Verify local land, event, food, noise and fire requirements.",
+    "coverImageAltEn": "Guests at tables beneath an orchard canopy.",
+    "keyMetrics": [
+      {
+        "value": "40",
+        "labelVi": "Khách hòa vốn",
+        "labelEn": "Break-even guests",
+        "noteVi": "Theo dự toán giả định.",
+        "noteEn": "Illustrative budget."
+      },
+      {
+        "value": "8",
+        "labelVi": "Chi cố định (triệu đồng)",
+        "labelEn": "Fixed costs (million VND)",
+        "noteVi": "Cho một buổi mẫu.",
+        "noteEn": "One sample event."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/tiec-ngoai-troi-trong-vuon-chi-phi-hoa-von/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Tiệc ngoài trời"
+    ],
+    "references": [
+      {
+        "title": "Assess crowd safety risks and identify hazards",
+        "source": "Health and Safety Executive, UK",
+        "url": "https://www.hse.gov.uk/event-safety/crowd-management-ASSESS.htm"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      },
+      {
+        "title": "Agritourism: Entertainment",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/agritourism-entertainment",
+        "publishedDate": "2026-09-21"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Mở quán cà phê trong vườn cây ăn trái cần bao nhiêu khách mỗi ngày?",
+        "labelEn": "How many customers does an orchard café need each day?",
+        "path": "/bds-da-dung/ca-phe-vuon-cay-an-trai-tinh-diem-hoa-von"
+      },
+      {
+        "labelVi": "Biến vườn thành điểm chụp ảnh – chọn góc đẹp mà vẫn giữ lối thu hoạch",
+        "labelEn": "Opening a garden for photo sessions without blocking harvest routes",
+        "path": "/bds-da-dung/mo-vuon-chup-anh-theo-mua"
+      },
+      {
+        "labelVi": "Mở vườn cuối tuần khi chủ vườn vẫn đi làm văn phòng",
+        "labelEn": "Opening a weekend garden while working an office job",
+        "path": "/bds-da-dung/van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong"
+      }
+    ]
+  },
+  {
+    "id": "bds-64",
+    "slug": "team-building-xanh-tai-vuon-cho-doanh-nghiep",
+    "pillarId": "thi-truong-khach-hang",
+    "comparisonTable": {
+      "headersVi": [
+        "Phút",
+        "Nhiệm vụ",
+        "Kết quả"
+      ],
+      "rowsVi": [
+        [
+          "0–10",
+          "Nhận vai",
+          "Biết người phụ trách"
+        ],
+        [
+          "10–40",
+          "Trồng",
+          "Chậu có mã"
+        ],
+        [
+          "40–60",
+          "Đổi khay",
+          "Ghi điểm mơ hồ"
+        ],
+        [
+          "60–80",
+          "Thảo luận",
+          "Một thay đổi"
+        ],
+        [
+          "80–90",
+          "Dọn",
+          "Bàn giao cây"
+        ]
+      ],
+      "headersEn": [
+        "Minutes",
+        "Task",
+        "Output"
+      ],
+      "rowsEn": [
+        [
+          "0–10",
+          "Assign roles",
+          "Named lead"
+        ],
+        [
+          "10–40",
+          "Plant",
+          "Coded pots"
+        ],
+        [
+          "40–60",
+          "Exchange",
+          "Ambiguities logged"
+        ],
+        [
+          "60–80",
+          "Discuss",
+          "One change"
+        ],
+        [
+          "80–90",
+          "Clean up",
+          "Care assigned"
+        ]
+      ]
+    },
+    "titleVi": "Team building xanh tại vườn – thiết kế buổi trải nghiệm cho doanh nghiệp",
+    "subtitleVi": "Dùng một nhiệm vụ trồng cây để các nhóm luyện giao việc và phản hồi.",
+    "excerptVi": "Hỏi người đặt chương trình muốn đồng nghiệp làm được gì khi trở về văn phòng.",
+    "executiveSummaryVi": "Hỏi người đặt chương trình muốn đồng nghiệp làm được gì khi trở về văn phòng. Từ câu trả lời đó, chọn một việc có thể quan sát và dành thời gian thảo luận sau khi làm.",
+    "deepAnalysisVi": "Nếu mục tiêu là bàn giao rõ ràng, thử giao cho mỗi nhóm một khay cây giống và phiếu chăm sóc trống. Nhóm đầu trồng vào chậu, ghi mã cây và việc cần làm tiếp. Nhóm sau chỉ đọc phiếu để tìm đúng chậu và mô tả bước kế tiếp. Khi có hai cách hiểu, đánh dấu câu gây nhầm thay vì chấm điểm tốc độ.\n\nLịch thử 90 phút cho 12 người lớn chia ba nhóm bốn người. Dành 10 phút làm quen, 30 phút thực hành, 20 phút đổi khay, 20 phút thảo luận và 10 phút dọn. Bố trí vai trò ghi chép hoặc đối chiếu tại bàn cho người không tiện làm việc ngoài luống. Kiểm tra lối đi, khu rửa tay, mái che và số người hướng dẫn tại chỗ [1].\n\nTheo mô hình học qua trải nghiệm [2], người hướng dẫn hỏi nhóm nhận đã thiếu thông tin nào, nhóm giao đã mặc định điều gì và điều đó có giống công việc hằng ngày không. Kết thúc bằng một thay đổi cụ thể, chẳng hạn mỗi phiếu bàn giao công việc có tên người nhận và hạn xác nhận.\n\nGửi doanh nghiệp báo giá tách phí thiết kế, hướng dẫn, vật tư mỗi người và vận chuyển chậu. Ghi rõ ai chăm cây sau buổi học. Nếu cây ở lại, hẹn ngày gửi ảnh và người chịu trách nhiệm. Đo số phiếu nhóm sau hiểu đúng ngay lần đọc đầu, tránh suy diễn thành mức tăng năng suất của doanh nghiệp.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Hỏi mục tiêu",
+        "description": "Xin một ví dụ bàn giao hay sai ở công ty."
+      },
+      {
+        "step": 2,
+        "title": "Tập trước",
+        "description": "Để người chưa biết việc thử đọc phiếu."
+      },
+      {
+        "step": 3,
+        "title": "Gửi tổng kết",
+        "description": "Ghi nhận điểm cần sửa và người theo dõi."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Trời mưa có làm được?",
+        "answer": "Chỉ chuyển sang khu có mái đã kiểm tra và đủ chỗ. Nếu thiếu điều kiện thì dời lịch."
+      },
+      {
+        "question": "Có cần tặng cây mang về?",
+        "answer": "Có thể để cây lại và hẹn cập nhật nếu người tham gia không tiện chăm."
+      }
+    ],
+    "legalNoteVi": "Sĩ số và thời lượng là ví dụ thiết kế. Thống nhất nhu cầu tiếp cận, an toàn, chụp ảnh và trách nhiệm với đơn vị đặt chương trình.",
+    "coverImageAltVi": "Nhóm đồng nghiệp cùng trồng cây vào chậu tại bàn ngoài vườn.",
+    "titleEn": "Designing a garden team-building session for a company",
+    "subtitleEn": "Use a planting task to practise handovers and feedback.",
+    "excerptEn": "Ask the organiser what colleagues should do back at work.",
+    "executiveSummaryEn": "Ask the organiser what colleagues should do back at work. Choose an observable task around that answer and reserve time for reflection.",
+    "deepAnalysisEn": "For clearer handovers, give each group seedlings and a blank care card. The first team pots plants and records codes and next actions. The second relies on the card to find the pot and explain what comes next. When interpretations differ, mark the ambiguous phrase instead of scoring speed.\n\nA 90-minute trial for 12 adults uses three groups of four. Allow 10 minutes for orientation, 30 for planting, 20 for swapping trays, 20 for discussion and 10 for cleanup. Offer seated recording or checking roles for people unable to work in beds. Check access, washing, shelter and local staffing [1].\n\nDrawing on experiential learning [2], ask what information receivers lacked, what senders assumed and where this occurs at work. Close with a specific change, such as putting a named recipient and acknowledgement deadline on each handover.\n\nQuote design, facilitation, materials per participant and pot transport separately. Assign aftercare. If plants stay, agree a photo date and responsible person. Count cards understood on first reading without extrapolating to company productivity.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Ask the goal",
+        "description": "Request one recurring handover problem."
+      },
+      {
+        "step": 2,
+        "title": "Rehearse",
+        "description": "Have a newcomer test the card."
+      },
+      {
+        "step": 3,
+        "title": "Report",
+        "description": "List the change and follow-up owner."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Can it run in rain?",
+        "answer": "Use an assessed shelter with enough room or reschedule."
+      },
+      {
+        "question": "Must everyone take a plant?",
+        "answer": "Leave plants with the garden and schedule updates when participants cannot care for them."
+      }
+    ],
+    "legalNoteEn": "Numbers and timing illustrate session design. Agree accessibility, safety, photography and responsibilities with the organiser.",
+    "coverImageAltEn": "Coworkers potting seedlings at a garden table.",
+    "keyMetrics": [
+      {
+        "value": "90",
+        "labelVi": "Phút",
+        "labelEn": "Minutes",
+        "noteVi": "Gồm cả dọn dẹp.",
+        "noteEn": "Includes cleanup."
+      },
+      {
+        "value": "12",
+        "labelVi": "Người tham gia",
+        "labelEn": "Participants",
+        "noteVi": "Ba nhóm mẫu.",
+        "noteEn": "Three sample groups."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/team-building-xanh-tai-vuon-cho-doanh-nghiep/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Team building xanh"
+    ],
+    "references": [
+      {
+        "title": "Agritourism: Entertainment",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/agritourism-entertainment",
+        "publishedDate": "2026-09-21"
+      },
+      {
+        "title": "Experiential Learning Model (May 2020)",
+        "source": "University of Wisconsin–Madison Extension",
+        "url": "https://4h.extension.wisc.edu/files/2020/09/Experiential_Learning_Model-FINAL.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Cách tổ chức và tính chi phí một buổi gieo hạt cho học sinh tại vườn",
+        "labelEn": "Hosting school visits at a garden, from seed lessons to session costs",
+        "path": "/bds-da-dung/vuon-giao-duc-trai-nghiem-truong-hoc"
+      },
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Mở vườn cuối tuần khi chủ vườn vẫn đi làm văn phòng",
+        "labelEn": "Opening a weekend garden while working an office job",
+        "path": "/bds-da-dung/van-hanh-vuon-cuoi-tuan-khi-di-lam-van-phong"
+      }
+    ]
+  },
+  {
+    "id": "bds-65",
+    "slug": "garden-coworking-khong-gian-lam-viec-trong-vuon",
+    "pillarId": "mo-hinh-dong-tien",
+    "comparisonTable": {
+      "headersVi": [
+        "Kịch bản",
+        "Lượt bán được tối đa mỗi tháng",
+        "Tỷ lệ cần để hòa vốn"
+      ],
+      "rowsVi": [
+        [
+          "Đủ hai ca",
+          "144",
+          "55,6%"
+        ],
+        [
+          "Chiều mất ba bàn",
+          "108",
+          "74,1%"
+        ],
+        [
+          "Chỉ ca sáng",
+          "72",
+          "Không đạt với chi phí cũ"
+        ]
+      ],
+      "headersEn": [
+        "Scenario",
+        "Monthly sessions available",
+        "Required occupancy"
+      ],
+      "rowsEn": [
+        [
+          "Both sessions",
+          "144",
+          "55.6%"
+        ],
+        [
+          "Three afternoon desks lost",
+          "108",
+          "74.1%"
+        ],
+        [
+          "Mornings only",
+          "72",
+          "Unattainable at current costs"
+        ]
+      ]
+    },
+    "titleVi": "Garden Coworking – thử mở chỗ làm việc giữa vườn trước khi đầu tư cả khu",
+    "subtitleVi": "Một chỗ ngồi đẹp cần vượt qua bài thử họp trực tuyến, nắng chiều và tiếng máy bơm.",
+    "excerptVi": "Tính số lượt đặt bàn cần có để bù chi phí khi một phần chỗ ngồi bị nắng chiều.",
+    "executiveSummaryVi": "Mở thử theo ca nửa ngày. Đếm những chỗ thực sự dùng được trong từng ca và ghi riêng lý do khách không muốn quay lại.",
+    "deepAnalysisVi": "Đặt máy ở ba vị trí vào giờ khách dự kiến làm việc. Mở một trang nhiều chữ, thử nhìn màn hình khi nắng đổi hướng và quay thử camera để kiểm tra ngược sáng. OSHA lưu ý ánh sáng chói và phản xạ làm giảm khả năng quan sát màn hình [1]. Thử xoay bàn trước khi chi tiền lắp rèm.\n\nCho nhiều người cùng gọi video thử bằng dữ liệu mẫu, đúng lúc máy bơm hoặc thiết bị làm vườn hoạt động. Ghi nơi mất tiếng, chỗ người đi qua lọt vào hình và bàn bị mưa tạt. Chia chỗ yên tĩnh với nơi được gọi điện. Chỉ đưa điểm cấp điện đã được chuyên môn đánh giá vào sơ đồ phục vụ.\n\nGiả sử mở 6 bàn, mỗi ngày 2 ca, 12 ngày mỗi tháng. Công suất lý thuyết là 144 lượt bàn. Thu 100.000 đồng mỗi lượt và tốn 20.000 đồng nước uống, vệ sinh và vật tư. Chi cố định 6,4 triệu mỗi tháng gồm 3 triệu công trực, 1 triệu mạng và điện nền, 2,4 triệu mặt bằng và bảo trì. Cần bán 80 lượt, khoảng 55,6% công suất [2].\n\nNếu ba bàn bị nắng cả ca chiều mỗi ngày, chỉ còn 108 lượt bán được và cần lấp khoảng 74,1%. Hỏi khách muốn quay lại ca nào, rồi so số lần đặt lại có trả tiền với phản hồi ban đầu. Nếu khách chỉ thích buổi sáng, tính lại lịch trực và chi phí trước khi nhân đôi số bàn.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Thử từng chỗ",
+        "description": "Ghi độ chói, tiếng ồn và gián đoạn cuộc gọi."
+      },
+      {
+        "step": 2,
+        "title": "Mở ca thử",
+        "description": "Công bố quy tắc gọi điện và xử lý mất mạng."
+      },
+      {
+        "step": 3,
+        "title": "Đếm đặt lại",
+        "description": "So theo khung giờ và số bàn thực dùng."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có tính chỗ ngồi quán cà phê?",
+        "answer": "Chỉ tính khi dành riêng được cho người đặt trong suốt ca."
+      },
+      {
+        "question": "Nếu mất mạng giữa ca?",
+        "answer": "Áp dụng điều kiện đổi lịch hoặc hoàn phí đã thông báo trước khi bán."
+      }
+    ],
+    "legalNoteVi": "Giả định chưa tính thuế, lãi vay và đầu tư ban đầu. Kiểm tra điều kiện kinh doanh, công trình, điện và bảo mật trước khi mở.",
+    "coverImageAltVi": "Hai người dùng máy tính xách tay ở hiên nhìn ra vườn.",
+    "titleEn": "Garden coworking – testing outdoor desks before fitting out a whole site",
+    "subtitleEn": "A scenic desk must pass a video call, afternoon glare and pump noise test.",
+    "excerptEn": "Calculate the bookings needed to cover costs when afternoon sun takes desks out of service.",
+    "executiveSummaryEn": "Pilot half-day sessions. Count desks that actually work in each session and record why guests might not return.",
+    "deepAnalysisEn": "Set up at three spots at expected working hours. Read a text-heavy screen, check reflections as the sun moves and test camera backlighting. OSHA notes that glare and reflections impair screen visibility [1]. Try turning desks before paying for blinds.\n\nHave several people test video calls with sample data while pumps or gardening equipment run. Note audio dropouts, passers-by in camera view and windblown rain. Separate quiet desks from call areas. Include only professionally assessed power points in the guest plan.\n\nAssume six desks, two sessions daily and 12 days monthly. Theoretical capacity is 144 desk sessions. Charge VND 100,000 each with 20,000 for drinks, cleaning and supplies. Monthly fixed costs of 6.4 million cover staffing of 3 million, connectivity and basic power of 1 million and premises and maintenance of 2.4 million. Break-even is 80 sessions, about 55.6% capacity [2].\n\nIf sun rules out three desks every afternoon, only 108 sessions remain and required occupancy rises to about 74.1%. Ask which session guests would repeat and compare paid rebookings with initial feedback. If only mornings appeal, recalculate staffing and costs before doubling desks.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Test desks",
+        "description": "Log glare, noise and call interruptions."
+      },
+      {
+        "step": 2,
+        "title": "Pilot sessions",
+        "description": "Publish call rules and outage remedies."
+      },
+      {
+        "step": 3,
+        "title": "Count rebookings",
+        "description": "Compare by time and usable desks."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Count café seats?",
+        "answer": "Only if reserved for the full session."
+      },
+      {
+        "question": "What if connectivity fails?",
+        "answer": "Use rescheduling or refund terms disclosed before sale."
+      }
+    ],
+    "legalNoteEn": "Figures exclude tax, interest and setup. Check trading, building, electrical and privacy requirements before opening.",
+    "coverImageAltEn": "Two people working on laptops overlooking an orchard.",
+    "keyMetrics": [
+      {
+        "value": "80",
+        "labelVi": "Lượt hòa vốn",
+        "labelEn": "Break-even sessions",
+        "noteVi": "Mỗi tháng giả định.",
+        "noteEn": "Per model month."
+      },
+      {
+        "value": "6",
+        "labelVi": "Bàn thử",
+        "labelEn": "Trial desks",
+        "noteVi": "Hai ca mỗi ngày.",
+        "noteEn": "Two sessions daily."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/garden-coworking-khong-gian-lam-viec-trong-vuon/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Garden coworking"
+    ],
+    "references": [
+      {
+        "title": "Computer Workstations – Workstation Environment",
+        "source": "OSHA",
+        "url": "https://www.osha.gov/etools/computer-workstations/workstation-environment"
+      },
+      {
+        "title": "Budgeting for Agricultural Decision Making",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/budgeting-for-agricultural-decision-making",
+        "publishedDate": "2019-03-29"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Mở quán cà phê trong vườn cây ăn trái cần bao nhiêu khách mỗi ngày?",
+        "labelEn": "How many customers does an orchard café need each day?",
+        "path": "/bds-da-dung/ca-phe-vuon-cay-an-trai-tinh-diem-hoa-von"
+      },
+      {
+        "labelVi": "Khách nào có thể đến vườn? Khảo sát thời gian di chuyển và lựa chọn thay thế",
+        "labelEn": "Who Can Reach Your Garden? Research Travel Time and Visitor Alternatives",
+        "path": "/bds-da-dung/khao-sat-khach-den-vuon-thoi-gian-di-chuyen-lua-chon-thay-the"
+      },
+      {
+        "labelVi": "Một khu vườn, nhiều nguồn thu – chọn hoạt động nào để làm cùng nhau?",
+        "labelEn": "One garden, several income streams – which activities fit together?",
+        "path": "/bds-da-dung/phoi-hop-nhieu-nguon-thu-trong-mot-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-66",
+    "slug": "ho-so-tai-san-so-dat-vuon-ma-qr",
+    "pillarId": "van-hanh-hop-tac",
+    "comparisonTable": {
+      "headersVi": [
+        "Mã",
+        "Hồ sơ gốc",
+        "Sự kiện cần lưu"
+      ],
+      "rowsVi": [
+        [
+          "CAY-017",
+          "Giống và khu",
+          "Ngày trồng"
+        ],
+        [
+          "BOM-002",
+          "Số máy và bảo hành",
+          "Thay van"
+        ],
+        [
+          "KHO-001",
+          "Sơ đồ và hồ sơ",
+          "Sửa mái"
+        ]
+      ],
+      "headersEn": [
+        "Code",
+        "Master record",
+        "Event"
+      ],
+      "rowsEn": [
+        [
+          "CAY-017",
+          "Cultivar and zone",
+          "Planting date"
+        ],
+        [
+          "BOM-002",
+          "Serial and warranty",
+          "Valve replacement"
+        ],
+        [
+          "KHO-001",
+          "Plan and records",
+          "Roof repair"
+        ]
+      ]
+    },
+    "titleVi": "Lập hồ sơ tài sản số cho đất vườn bằng bản đồ, mã QR và nhật ký đầu tư",
+    "subtitleVi": "Từ một cây bưởi và máy bơm đến hồ sơ có thể bàn giao cho người khác.",
+    "excerptVi": "Dùng mã ổn định để nối vật ngoài vườn với bản đồ, ảnh, chi phí và lần kiểm tra gần nhất.",
+    "executiveSummaryVi": "Dùng mã ổn định để nối vật ngoài vườn với bản đồ, ảnh, chi phí và lần kiểm tra gần nhất. Thử bàn giao cho người chưa từng lập sổ để biết dữ liệu nào còn thiếu.",
+    "deepAnalysisVi": "Chia sơ đồ thành khu A, B và C. Đánh mã CAY-017 cho cây bưởi, BOM-002 cho máy bơm và KHO-001 cho kho. Lưu vị trí hiện tại ở cột riêng để khi chuyển máy từ A sang B vẫn giữ nguyên lịch sử. Cách đánh dấu vùng sản xuất và ghi vị trí thu hoạch trong truy xuất nông sản [1] cũng hữu ích khi nối một lô quả với khu trồng.\n\nDùng hai bảng. Bảng tài sản có mỗi mã một dòng, kèm ngày nhận, người phụ trách, tình trạng và liên kết hồ sơ. Bảng sự kiện thêm một dòng mỗi lần trồng, sửa, di chuyển hoặc thanh lý. Nếu trả giả định 600.000 đồng thay van, ghi một lần vào sự kiện của BOM-002 và đính kèm hóa đơn. Khi thay cả máy, đóng mã cũ rồi tạo mã mới.\n\nIn mã đọc bằng mắt cạnh QR trên cọc riêng. Có thể cho QR dẫn đến trang thông tin được phép chia sẻ, theo nguyên tắc nối mã nhận diện với nội dung trực tuyến [2]. Dùng điện thoại chưa đăng nhập để thử quyền xem. Tách hóa đơn, tọa độ nhạy cảm và giấy tờ đất khỏi trang công khai. Giữ bản sao ngoại tuyến và thử khôi phục [3].\n\nTrong Vườn của tôi, thử ghi cây và nhật ký chăm sóc rồi xuất bản sao JSON. Giữ sổ thiết bị và công trình riêng, dùng chung mã để đối chiếu. Nếu muốn tìm hiểu hộ chiếu cây, thử Web3 Sandbox với dữ liệu mẫu trên mạng thử nghiệm. Hộ chiếu thử nghiệm không xác nhận quyền sở hữu đất hay tài sản. Cuối tháng, nhờ người khác tìm đúng cây và lần sửa máy gần nhất.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lập danh mục",
+        "description": "Thử trước với một cây, một máy và một công trình."
+      },
+      {
+        "step": 2,
+        "title": "Kiểm tra mã",
+        "description": "Quét bằng thiết bị khác và kiểm tra trang đích."
+      },
+      {
+        "step": 3,
+        "title": "Thử khôi phục",
+        "description": "Mở bản sao ở nơi riêng và đối chiếu số dòng."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "QR phai màu thì sao?",
+        "answer": "Tra bằng mã chữ trên cọc hoặc bản đồ rồi in lại cùng mã."
+      },
+      {
+        "question": "Cây mới trồng đúng hố cũ có dùng lại mã?",
+        "answer": "Tạo mã cây mới và giữ mã vị trí để so lịch sử hai cây."
+      }
+    ],
+    "legalNoteVi": "Cấu trúc sổ là đề xuất quản lý nội bộ. Bản đồ vườn và mã tự đặt không thay thế hồ sơ địa chính, chứng từ hay chuẩn định danh thương mại.",
+    "coverImageAltVi": "Người làm vườn dùng điện thoại quét thẻ QR bên cây có múi.",
+    "titleEn": "Building a digital garden asset register with maps, QR codes and investment logs",
+    "subtitleEn": "Start with one pomelo tree and a pump, then build records another person can use.",
+    "excerptEn": "Use stable identifiers to link physical assets to a map, photos, costs and the last inspection.",
+    "executiveSummaryEn": "Use stable identifiers to link physical assets to a map, photos, costs and the last inspection. Have someone unfamiliar with the register test the handover.",
+    "deepAnalysisEn": "Divide the map into A, B and C. Assign CAY-017 to a pomelo, BOM-002 to a pump and KHO-001 to a shed. Store current location separately so moving the pump from A to B preserves its history. Mapping production zones and recording harvest locations for traceability [1] also helps connect a fruit lot to its source.\n\nUse two tables. The asset table has one row per code with acquisition date, custodian, condition and record link. The event table adds a row for every planting, repair, move or disposal. For an illustrative VND 600,000 valve replacement, record one BOM-002 event and attach the invoice. When replacing the entire pump retire its code and issue another.\n\nPrint the code beside a QR symbol on a separate stake. The QR may lead to a shareable page, following the idea of linking identifiers to online content [2]. Check visibility with a signed-out phone. Keep invoices, sensitive locations and land documents off public pages. Retain an offline copy and test restoration [3].\n\nIn My Garden try recording a plant and care diary, then export a JSON backup. Keep a separate equipment and building register using matching codes. To explore plant passports, try Web3 Sandbox with sample testnet data. A test passport does not establish land or asset ownership. At month end have someone else find the tree and latest pump repair.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Start small",
+        "description": "Trial a tree, a machine and a structure."
+      },
+      {
+        "step": 2,
+        "title": "Check codes",
+        "description": "Scan with another device and inspect the destination."
+      },
+      {
+        "step": 3,
+        "title": "Test recovery",
+        "description": "Open a separate copy and compare row counts."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What if QR fades?",
+        "answer": "Use the printed code or map and reprint the same identifier."
+      },
+      {
+        "question": "Reuse a code for a replacement tree?",
+        "answer": "Give it a new tree code and keep the location reference to compare histories."
+      }
+    ],
+    "legalNoteEn": "This is an internal register design. Garden maps and custom codes do not replace cadastral records, documents or commercial identification standards.",
+    "coverImageAltEn": "Grower scanning a QR tag beside a citrus tree.",
+    "keyMetrics": [
+      {
+        "value": "2",
+        "labelVi": "Bảng dữ liệu",
+        "labelEn": "Data tables",
+        "noteVi": "Tài sản và sự kiện.",
+        "noteEn": "Assets and events."
+      },
+      {
+        "value": "3",
+        "labelVi": "Mã mẫu",
+        "labelEn": "Sample codes",
+        "noteVi": "Cây, máy bơm và kho.",
+        "noteEn": "Tree, pump and shed."
+      }
+    ],
+    "authorName": "Ban Biên Tập Yêu Trồng Cây",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-19",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/ho-so-tai-san-so-dat-vuon-ma-qr/cover.webp",
+    "coverImageCredit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Ảnh minh họa AI. Mã trên thẻ chỉ dùng để minh họa.",
+    "coverImageCaptionEn": "AI illustration with a mock QR tag.",
+    "tags": [
+      "Đất vườn đa dụng",
+      "Hồ sơ tài sản số"
+    ],
+    "references": [
+      {
+        "title": "Before and After Harvest Contamination",
+        "source": "Penn State Extension",
+        "url": "https://extension.psu.edu/before-and-after-harvest-contamination",
+        "publishedDate": "2019-05-06"
+      },
+      {
+        "title": "Redirection: from scan to content",
+        "source": "GS1",
+        "url": "https://ref.gs1.org/docs/2024/redirection-from-scan-to-content"
+      },
+      {
+        "title": "Protecting Your Networks from Ransomware – backup checklist",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/sites/default/files/publications/protecting_your_networks_from_ransomware.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn của tôi",
+        "labelEn": "My Garden",
+        "path": "/vuon-cua-toi"
+      },
+      {
+        "labelVi": "Web3 Sandbox",
+        "labelEn": "Web3 Sandbox",
+        "path": "/web3-sandbox"
+      },
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Lập lịch bảo trì hạ tầng vườn: đường đi, hệ tưới, hàng rào và thiết bị",
+        "labelEn": "A Maintenance Calendar for Garden Infrastructure",
+        "path": "/bds-da-dung/lap-lich-bao-tri-ha-tang-dat-vuon"
+      },
+      {
+        "labelVi": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao",
+        "labelEn": "Harvest Lot Tracking from Garden to Delivered Order",
+        "path": "/bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang"
+      }
+    ]
+  },
+  {
     "id": "bds-47",
     "slug": "mua-dat-vuon-ven-do-10-dau-hieu-truoc-dat-coc",
     "pillarId": "phap-ly-quy-hoach",
