@@ -50,6 +50,18 @@ if (!empty($route)) {
             }
         }
     }
+    if (!$monetizationItem) {
+        $agritechNewsMetaFile = __DIR__ . '/agritech_news_metadata.json';
+        if (file_exists($agritechNewsMetaFile)) {
+            $agritechNewsData = json_decode(file_get_contents($agritechNewsMetaFile), true);
+            $newsRouteKey = in_array($route, ['tin-agritech', 'tin-tuc-agritech', 'tin-tuc-nong-nghiep-cnc'], true)
+                ? 'tin-nong-nghiep-cnc'
+                : $route;
+            if (!empty($agritechNewsData[$newsRouteKey])) {
+                $monetizationItem = $agritechNewsData[$newsRouteKey];
+            }
+        }
+    }
 }
 
 $plant = null;

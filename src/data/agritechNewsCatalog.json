@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-19T09:29:55.450Z",
+  "count": 1,
+  "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-19",
+      "published_at": "2026-12-19T16:30:00+07:00",
+      "reading_minutes": 6,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-19",
+      "period_range": {
+        "from": "2026-12-19",
+        "to": "2026-12-19"
+      },
+      "focus_tags": [
+        "truy-xuat-chuoi-lanh",
+        "iot-cam-bien-tu-dong",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 2,
+      "vi": {
+        "title": "Tin Nông nghiệp CNC 19/12: Truy xuất số đạt 19,2%, Yield Lab đóng vòng đầu 50 triệu EUR",
+        "excerpt": "Hệ thống truy xuất nguồn gốc nông sản Việt Nam mới có 19,2% sản phẩm gắn dữ liệu thực tế; Đề án 1 triệu ha lúa đạt 420.800 ha. Quốc tế: Yield Lab Europe chốt vòng đầu 50 triệu EUR và vốn AgriFoodTech thượng nguồn tăng 7%.",
+        "tldr": "Tại hội nghị tổng kết năm 2026, Bộ Nông nghiệp và Môi trường ghi nhận xuất khẩu ước đạt 75 tỷ USD, Đề án 1 triệu ha lúa đạt 420.800 ha nhưng hệ thống truy xuất nguồn gốc mới có 161.504/840.058 sản phẩm (19,2%) có dữ liệu thực tế. Ở quốc tế, The Yield Lab Europe chốt vòng đầu 50 triệu EUR cho Fund II; báo cáo AgFunder cho thấy vốn toàn cầu năm 2025 đi ngang ở mức 16,2 tỷ USD nhưng nhóm thượng nguồn tăng 7% lên 9 tỷ USD.",
+        "seo_title": "Tin Nông nghiệp CNC 19/12/2026 | Truy xuất số & vốn AgriFoodTech",
+        "seo_description": "Hệ thống truy xuất nguồn gốc Việt Nam mới đạt 19,2% dữ liệu thực tế; lúa phát thải thấp đạt 420.800 ha. Quốc tế: Yield Lab chốt 50 triệu EUR và vốn thượng nguồn tăng 7%.",
+        "kpi_strip": [
+          {
+            "label": "Sản phẩm có dữ liệu truy xuất",
+            "value": "19.2%",
+            "change": "161.504 / 840.058 sản phẩm (đến 20/11/2026)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Lúa phát thải thấp ĐBSCL",
+            "value": "420.8k ha",
+            "change": "Hơn 175.000 hộ nông dân tham gia",
+            "trend": "up"
+          },
+          {
+            "label": "Xuất khẩu NLTS 2026 (ước)",
+            "value": "$75B",
+            "change": "Mục tiêu 2027: 78–80 tỷ USD",
+            "trend": "up"
+          },
+          {
+            "label": "Vốn AgriFoodTech thượng nguồn",
+            "value": "$9.0B",
+            "change": "Tăng 7% so với năm trước (số liệu 2025)",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "AgriTech news, Dec 19: Vietnam traceability hits 19.2%, Yield Lab closes EUR 50M",
+        "excerpt": "Only 19.2% of products registered on Vietnam's traceability portal carry live data as the low-emission rice scheme reaches 420,800 ha. Globally, Yield Lab Europe closes EUR 50M and upstream AgriFoodTech funding rises 7%.",
+        "tldr": "Vietnam's Ministry of Agriculture and Environment estimated 2026 exports at $75B and low-emission rice at 420,800 ha, while live traceability data covers 161,504 of 840,058 registered products (19.2%). Globally, The Yield Lab Europe held a EUR 50M first close for Fund II, and AgFunder reported 2025 funding flat at $16.2B with upstream deals rising 7% to $9B.",
+        "seo_title": "AgriTech news, Dec 19, 2026 | Traceability & AgriFoodTech capital",
+        "seo_description": "Vietnam's live traceability data stands at 19.2% as low-emission rice reaches 420,800 ha. Globally, Yield Lab Europe closes EUR 50M and upstream funding rises 7%.",
+        "kpi_strip": [
+          {
+            "label": "Products with live traceability data",
+            "value": "19.2%",
+            "change": "161,504 / 840,058 registered (as of Nov 20, 2026)",
+            "trend": "neutral"
+          },
+          {
+            "label": "Mekong low-emission rice area",
+            "value": "420.8k ha",
+            "change": "Over 175,000 participating households",
+            "trend": "up"
+          },
+          {
+            "label": "Vietnam agri-exports 2026 (est.)",
+            "value": "$75B",
+            "change": "2027 target: $78B–$80B",
+            "trend": "up"
+          },
+          {
+            "label": "Global upstream AgriFoodTech funding",
+            "value": "$9.0B",
+            "change": "Up 7% YoY (2025 full-year data)",
+            "trend": "up"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "slug": "mau-tin-nong-nghiep-cnc-template",
+  "published_at": "2026-12-19T08:00:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-19",
+    "period_range": {
+      "from": "2026-12-19",
+      "to": "2026-12-19"
+    },
+    "focus_tags": [
+      "iot-cam-bien-tu-dong",
+      "nha-mang-thuy-canh"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Chỉ số mẫu: Diện tích tưới tiết kiệm",
+          "en": "Sample KPI: Precision Irrigation Share"
+        },
+        "value": "34.2%",
+        "change": {
+          "vi": "Số liệu minh họa bản nháp",
+          "en": "Illustrative draft figure"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Chỉ số mẫu: Giảm lượng nước tưới",
+          "en": "Sample KPI: Water Use Reduction"
+        },
+        "value": "-22.0%",
+        "change": {
+          "vi": "Ví dụ giả định so với tưới thủ công",
+          "en": "Assumed example vs. manual watering"
+        },
+        "trend": "down"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "mau-ty-trong-ung-dung-agritech-vn",
+      "type": "bar",
+      "title": {
+        "vi": "Biểu đồ mẫu: Tỷ trọng quan tâm giải pháp Nông nghiệp CNC",
+        "en": "Sample Chart: Share of Interest in High-Tech Agriculture Solutions"
+      },
+      "subtitle": {
+        "vi": "Số liệu minh họa cho gói mẫu chuẩn — thay bằng số liệu thật khi xuất bản",
+        "en": "Illustrative figures for the starter template — replace with verified data before publishing"
+      },
+      "unit": {
+        "vi": "% (minh họa)",
+        "en": "% (illustrative)"
+      },
+      "x_labels": {
+        "vi": [
+          "IoT & Cảm biến",
+          "Nhà màng thủy canh",
+          "AI & Drone",
+          "Truy xuất nguồn gốc"
+        ],
+        "en": [
+          "IoT & Sensors",
+          "Hydroponic Greenhouses",
+          "AI & Drones",
+          "Traceability"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Tỷ trọng minh họa",
+            "en": "Illustrative Share"
+          },
+          "values": [32, 28, 24, 16]
+        }
+      ],
+      "source": {
+        "vi": "Gói mẫu chuẩn Yêu Trồng Cây (số liệu minh họa).",
+        "en": "Yeu Trong Cay starter template (illustrative figures)."
+      },
+      "as_of": "2026-12-19"
+    }
+  ],
+  "title": {
+    "vi": "Gói mẫu chuẩn bản tin Tin Nông nghiệp Công nghệ cao (Draft)",
+    "en": "Standard High-Tech Agriculture News Briefing Template (Draft)"
+  },
+  "excerpt": {
+    "vi": "Gói mẫu chuẩn dùng làm khung tham chiếu khi sản xuất bản tin Nông nghiệp Công nghệ cao theo chu kỳ Ngày, Tuần, Tháng, Năm trên Yêu Trồng Cây.",
+    "en": "Starter reference package for producing Daily, Weekly, Monthly, and Annual High-Tech Agriculture News briefings on Yeu Trong Cay."
+  },
+  "tldr": {
+    "vi": "Đây là gói mẫu (status: draft) minh họa cấu trúc chuẩn của meta.json, body.vi.html, body.en.html và thẻ neo biểu đồ data-ytc-chart cho chuyên mục /tin-nong-nghiep-cnc.",
+    "en": "This draft template demonstrates the standard structure of meta.json, body.vi.html, body.en.html, and data-ytc-chart anchors for the /tin-nong-nghiep-cnc hub."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Làm sao để xuất bản một bản tin Nông nghiệp CNC mới?",
+        "a": "Sao chép thư mục mẫu, đổi slug theo đúng chu kỳ, thay toàn bộ nội dung/số liệu/nguồn thật, đổi status sang ready và chạy npm run publish:agritech-news."
+      }
+    ],
+    "en": [
+      {
+        "q": "How do I publish a new High-Tech Agriculture news briefing?",
+        "a": "Copy the template folder, rename the slug to match the cadence, replace all text/data/citations with verified sources, set status to ready, and run npm run publish:agritech-news."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Thẻ HTML nào được dùng để nhúng biểu đồ JSON vào thân bài Tin Nông nghiệp CNC?",
+      "options": [
+        "Thẻ canvas tự vẽ bằng script",
+        "Thẻ figure với thuộc tính data-ytc-chart",
+        "Ảnh chụp biểu đồ tĩnh không có dữ liệu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mỗi biểu đồ trong meta.json được nhúng vào cả body.vi.html và body.en.html bằng thẻ <figure data-ytc-chart=\"<id>\"></figure>."
+    },
+    "en": {
+      "prompt": "Which HTML element embeds a declarative JSON chart into a High-Tech Agriculture briefing?",
+      "options": [
+        "A custom canvas tag drawn with scripts",
+        "A figure tag with the data-ytc-chart attribute",
+        "A static screenshot image with no data table"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each chart declared in meta.json is anchored in both body.vi.html and body.en.html using <figure data-ytc-chart=\"<id>\"></figure>."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://yeutrongcay.com/tin-nong-nghiep-cnc",
+        "title": "Quy chuẩn Tin Nông nghiệp Công nghệ cao — Yêu Trồng Cây",
+        "publisher": "Yêu Trồng Cây",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "url": "https://yeutrongcay.com/san-agritech",
+        "title": "Sàn Agritech & Nông nghiệp Công nghệ cao Việt Nam",
+        "publisher": "Yêu Trồng Cây",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://yeutrongcay.com/tin-nong-nghiep-cnc",
+        "title": "High-Tech Agriculture News Editorial Standard — Yeu Trong Cay",
+        "publisher": "Yeu Trong Cay",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "url": "https://yeutrongcay.com/san-agritech",
+        "title": "Vietnam Agritech & High-Tech Agriculture Directory",
+        "publisher": "Yeu Trong Cay",
+        "accessed_at": "2026-12-19"
+      }
+    ]
+  }
+}

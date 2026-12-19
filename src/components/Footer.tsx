@@ -184,6 +184,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
                 </Link>
               </li>
               <li>
+                <Link to="/tin-nong-nghiep-cnc" className="hover:text-herbal-400 transition flex items-center gap-1 font-semibold text-emerald-200">
+                  <span>{t('footer.linkAgritechNews')}</span>
+                  <ArrowUpRight className="w-3 h-3 text-emerald-400 opacity-70" />
+                </Link>
+              </li>
+              <li>
                 <Link to="/lich-nong-vu" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition flex items-center gap-1">
                   <span>{t('footer.linkSeasonalCalendar')}</span>
                   <ArrowUpRight className="w-3 h-3 text-emerald-400 opacity-70" />

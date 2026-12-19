@@ -122,6 +122,36 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/tin-nong-nghiep-cnc',
+        'changefreq' => 'daily',
+        'priority'   => '0.9',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/tin-nong-nghiep-cnc/theo-ngay',
+        'changefreq' => 'daily',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/tin-nong-nghiep-cnc/theo-tuan',
+        'changefreq' => 'weekly',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/tin-nong-nghiep-cnc/theo-thang',
+        'changefreq' => 'monthly',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/tin-nong-nghiep-cnc/theo-nam',
+        'changefreq' => 'yearly',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/about',
         'changefreq' => 'monthly',
         'priority'   => '0.8',
@@ -287,6 +317,34 @@ if (file_exists($agritechMetaFile)) {
             echo "    <lastmod>" . $lastmod . "</lastmod>\n";
             echo "    <changefreq>monthly</changefreq>\n";
             echo "    <priority>0.7</priority>\n";
+            echo "  </url>\n";
+        }
+    }
+}
+
+// Xuất các bản tin Nông nghiệp Công nghệ cao
+$agritechNewsMetaFile = __DIR__ . '/agritech_news_metadata.json';
+if (file_exists($agritechNewsMetaFile)) {
+    $agritechNewsData = json_decode(file_get_contents($agritechNewsMetaFile), true);
+    if (is_array($agritechNewsData)) {
+        $skipNewsKeys = [
+            'tin-nong-nghiep-cnc',
+            'tin-nong-nghiep-cnc/theo-ngay',
+            'tin-nong-nghiep-cnc/theo-tuan',
+            'tin-nong-nghiep-cnc/theo-thang',
+            'tin-nong-nghiep-cnc/theo-nam',
+        ];
+        foreach ($agritechNewsData as $routeKey => $meta) {
+            if (in_array($routeKey, $skipNewsKeys, true)) continue;
+            $loc = $baseUrl . '/' . ltrim($routeKey, '/');
+            $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
+                ? $meta['lastmod']
+                : $today;
+            echo "  <url>\n";
+            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
+            echo "    <lastmod>" . $lastmod . "</lastmod>\n";
+            echo "    <changefreq>weekly</changefreq>\n";
+            echo "    <priority>0.8</priority>\n";
             echo "  </url>\n";
         }
     }

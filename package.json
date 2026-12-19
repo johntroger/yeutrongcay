@@ -7,6 +7,8 @@
     "dev": "vite",
     "generate:metadata": "node scripts/generateMetadata.mjs",
     "validate:content": "node scripts/validateEditorialContent.mjs",
+    "check:agritech-news": "node scripts/publish-agritech-news.mjs --check --include-drafts",
+    "publish:agritech-news": "node scripts/publish-agritech-news.mjs --apply",
     "build": "npm run generate:metadata && tsc && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",

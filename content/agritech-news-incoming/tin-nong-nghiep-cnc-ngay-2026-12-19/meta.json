@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-19",
+  "published_at": "2026-12-19T16:30:00+07:00",
+  "reading_minutes": 6,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-19",
+    "period_range": {
+      "from": "2026-12-19",
+      "to": "2026-12-19"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "iot-cam-bien-tu-dong",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Sản phẩm có dữ liệu truy xuất",
+          "en": "Products with live traceability data"
+        },
+        "value": "19.2%",
+        "change": {
+          "vi": "161.504 / 840.058 sản phẩm (đến 20/11/2026)",
+          "en": "161,504 / 840,058 registered (as of Nov 20, 2026)"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Lúa phát thải thấp ĐBSCL",
+          "en": "Mekong low-emission rice area"
+        },
+        "value": "420.8k ha",
+        "change": {
+          "vi": "Hơn 175.000 hộ nông dân tham gia",
+          "en": "Over 175,000 participating households"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Xuất khẩu NLTS 2026 (ước)",
+          "en": "Vietnam agri-exports 2026 (est.)"
+        },
+        "value": "$75B",
+        "change": {
+          "vi": "Mục tiêu 2027: 78–80 tỷ USD",
+          "en": "2027 target: $78B–$80B"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Vốn AgriFoodTech thượng nguồn",
+          "en": "Global upstream AgriFoodTech funding"
+        },
+        "value": "$9.0B",
+        "change": {
+          "vi": "Tăng 7% so với năm trước (số liệu 2025)",
+          "en": "Up 7% YoY (2025 full-year data)"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "truy-xuat-nong-san-vn-2026",
+      "type": "donut",
+      "title": {
+        "vi": "Cơ cấu sản phẩm trên hệ thống truy xuất nguồn gốc nông sản Việt Nam",
+        "en": "Vietnam agricultural traceability system registration vs. live data"
+      },
+      "subtitle": {
+        "vi": "Tính đến ngày 20/11/2026; phần chưa có dữ liệu được tính từ tổng đăng ký trừ số đã cập nhật",
+        "en": "As of Nov 20, 2026; pending figure derived by subtracting live-data records from total registrations"
+      },
+      "unit": {
+        "vi": "sản phẩm",
+        "en": "products"
+      },
+      "x_labels": {
+        "vi": [
+          "Có dữ liệu truy xuất thực tế",
+          "Đăng ký nhưng chưa có dữ liệu"
+        ],
+        "en": [
+          "With live traceability data",
+          "Registered without live data"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Số lượng sản phẩm",
+            "en": "Product count"
+          },
+          "values": [
+            161504,
+            678554
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Báo cáo tổng kết 2026 của Bộ Nông nghiệp và Môi trường (qua Tạp chí Nông nghiệp Hữu cơ VN, 19/12/2026)",
+        "en": "Vietnam Ministry of Agriculture & Environment 2026 review (via Organic Agriculture VN Magazine, Dec 19, 2026)"
+      },
+      "as_of": "2026-11-20"
+    },
+    {
+      "id": "xuat-khau-nhom-hang-chu-luc-2026",
+      "type": "bar",
+      "title": {
+        "vi": "Ước tính kim ngạch xuất khẩu 3 nhóm hàng nông, lâm, thủy sản chủ lực năm 2026",
+        "en": "Estimated 2026 export value of top three Vietnam agro-forestry-fishery groups"
+      },
+      "subtitle": {
+        "vi": "Tổng kim ngạch toàn ngành ước đạt 75 tỷ USD, thặng dư thương mại trên 21 tỷ USD",
+        "en": "Total sector exports estimated at $75B with a trade surplus exceeding $21B"
+      },
+      "unit": {
+        "vi": "tỷ USD",
+        "en": "USD billion"
+      },
+      "x_labels": {
+        "vi": [
+          "Lâm sản",
+          "Thủy sản",
+          "Rau quả"
+        ],
+        "en": [
+          "Forestry products",
+          "Seafood",
+          "Fruits & vegetables"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Kim ngạch ước tính 2026",
+            "en": "2026 estimated exports"
+          },
+          "values": [
+            19.3,
+            12.4,
+            10.1
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Báo cáo tổng kết 2026 của Bộ Nông nghiệp và Môi trường (16/12/2026)",
+        "en": "Vietnam Ministry of Agriculture & Environment 2026 review (Dec 16, 2026)"
+      },
+      "as_of": "2026-12-16"
+    }
+  ],
+  "title": {
+    "vi": "Tin Nông nghiệp CNC 19/12: Truy xuất số đạt 19,2%, Yield Lab đóng vòng đầu 50 triệu EUR",
+    "en": "AgriTech news, Dec 19: Vietnam traceability hits 19.2%, Yield Lab closes EUR 50M"
+  },
+  "excerpt": {
+    "vi": "Hệ thống truy xuất nguồn gốc nông sản Việt Nam mới có 19,2% sản phẩm gắn dữ liệu thực tế; Đề án 1 triệu ha lúa đạt 420.800 ha. Quốc tế: Yield Lab Europe chốt vòng đầu 50 triệu EUR và vốn AgriFoodTech thượng nguồn tăng 7%.",
+    "en": "Only 19.2% of products registered on Vietnam's traceability portal carry live data as the low-emission rice scheme reaches 420,800 ha. Globally, Yield Lab Europe closes EUR 50M and upstream AgriFoodTech funding rises 7%."
+  },
+  "tldr": {
+    "vi": "Tại hội nghị tổng kết năm 2026, Bộ Nông nghiệp và Môi trường ghi nhận xuất khẩu ước đạt 75 tỷ USD, Đề án 1 triệu ha lúa đạt 420.800 ha nhưng hệ thống truy xuất nguồn gốc mới có 161.504/840.058 sản phẩm (19,2%) có dữ liệu thực tế. Ở quốc tế, The Yield Lab Europe chốt vòng đầu 50 triệu EUR cho Fund II; báo cáo AgFunder cho thấy vốn toàn cầu năm 2025 đi ngang ở mức 16,2 tỷ USD nhưng nhóm thượng nguồn tăng 7% lên 9 tỷ USD.",
+    "en": "Vietnam's Ministry of Agriculture and Environment estimated 2026 exports at $75B and low-emission rice at 420,800 ha, while live traceability data covers 161,504 of 840,058 registered products (19.2%). Globally, The Yield Lab Europe held a EUR 50M first close for Fund II, and AgFunder reported 2025 funding flat at $16.2B with upstream deals rising 7% to $9B."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Vì sao tỷ lệ dữ liệu truy xuất nguồn gốc thực tế mới đạt 19,2%?",
+        "a": "Theo báo cáo tổng kết năm 2026 của Bộ Nông nghiệp và Môi trường (số liệu chốt ngày 20/11/2026), đã có 840.058 sản phẩm đăng ký tài khoản trên hệ thống nhưng mới 161.504 sản phẩm cập nhật dữ liệu chuỗi thực tế. Điều này cho thấy khoảng cách lớn giữa khâu đăng ký hành chính và vận hành dữ liệu số xuyên suốt vùng trồng – đóng gói – chế biến."
+      },
+      {
+        "q": "Dữ liệu vốn 16,2 tỷ USD của AgFunder đo cho năm nào?",
+        "a": "Báo cáo Global AgriFoodTech Investment Report 2026 của AgFunder tổng hợp số liệu đầu tư trọn năm 2025. Theo đó, vốn toàn cầu giảm nhẹ 3% so với năm trước nhưng phân khúc thượng nguồn (công nghệ trực tiếp trên nông trại và sản xuất) tăng 7% lên 9 tỷ USD."
+      }
+    ],
+    "en": [
+      {
+        "q": "Why does live traceability data stand at 19.2% in Vietnam?",
+        "a": "According to the Ministry of Agriculture and Environment 2026 review (cutoff Nov 20, 2026), 840,058 products are registered on the national system, but only 161,504 contain active traceability records. This highlights a gap between administrative sign-up and end-to-end farm-to-packing digital logging."
+      },
+      {
+        "q": "Which period does AgFunder's $16.2B funding figure cover?",
+        "a": "AgFunder's Global AgriFoodTech Investment Report 2026 analyzes full-year 2025 investment data. Overall funding edged down 3% year over year, while upstream farm and production technologies rose 7% to $9B."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Tính đến ngày 20/11/2026, có bao nhiêu sản phẩm trên hệ thống truy xuất nguồn gốc nông sản Việt Nam đã đăng ký nhưng CHƯA có dữ liệu thực tế?",
+      "options": [
+        "161.504 sản phẩm",
+        "678.554 sản phẩm",
+        "840.058 sản phẩm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lấy tổng số đăng ký 840.058 trừ đi 161.504 sản phẩm đã có dữ liệu thực tế sẽ được 678.554 sản phẩm chưa cập nhật dữ liệu (tương đương khoảng 80,8%).",
+      "diagnosticTag": "traceability-gap"
+    },
+    "en": {
+      "prompt": "As of November 20, 2026, how many products on Vietnam's agricultural traceability system were registered WITHOUT live traceability data?",
+      "options": [
+        "161,504 products",
+        "678,554 products",
+        "840,058 products"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtracting 161,504 products with live data from 840,058 total registrations leaves 678,554 products without live data (about 80.8%).",
+      "diagnosticTag": "traceability-gap"
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "publisher": "Tạp chí Nông nghiệp Hữu cơ Việt Nam",
+        "url": "https://nongnghiephuuco.vn/nong-nghiep-viet-nam-nam-2026-tu-tang-truong-san-luong-den-tang-truong-gia-tri-19200.html",
+        "title": "Nông nghiệp Việt Nam năm 2026: Từ tăng trưởng sản lượng đến tăng trưởng giá trị",
+        "published_at": "2026-12-19",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "Báo Nhân Dân",
+        "url": "https://nhandan.vn/tang-cuong-trien-khai-de-an-phat-trien-mot-trieu-ha-lua-chat-luong-cao-phat-thai-thap-post995435.html",
+        "title": "Tăng cường triển khai Đề án phát triển một triệu ha lúa chất lượng cao, phát thải thấp",
+        "published_at": "2026-10-15",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "AgFunderNews",
+        "url": "https://agfundernews.com/the-yield-lab-europe-hits-e50m-first-close-for-fund-two-having-a-piece-of-software-is-no-longer-a-moat",
+        "title": "The Yield Lab Europe hits €50m first close for Fund II",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "AgFunderNews",
+        "url": "https://agfundernews.com/agrifoodtech-funding-is-flat-the-interesting-part-is-where-it-isnt",
+        "title": "AgriFoodTech funding is flat — the interesting part is where it isn't",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "OECD / FAO",
+        "url": "https://www.oecd.org/en/publications/2026/06/oecd-fao-agricultural-outlook-2026-2035_5610f218/full-report.html",
+        "title": "OECD-FAO Agricultural Outlook 2026–2035",
+        "published_at": "2026-06",
+        "accessed_at": "2026-12-19"
+      }
+    ],
+    "en": [
+      {
+        "publisher": "Vietnam Organic Agriculture Magazine",
+        "url": "https://nongnghiephuuco.vn/nong-nghiep-viet-nam-nam-2026-tu-tang-truong-san-luong-den-tang-truong-gia-tri-19200.html",
+        "title": "Vietnam agriculture in 2026: From output growth to value growth",
+        "published_at": "2026-12-19",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "Nhan Dan Newspaper",
+        "url": "https://nhandan.vn/tang-cuong-trien-khai-de-an-phat-trien-mot-trieu-ha-lua-chat-luong-cao-phat-thai-thap-post995435.html",
+        "title": "Accelerating the one-million-hectare high-quality, low-emission rice scheme",
+        "published_at": "2026-10-15",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "AgFunderNews",
+        "url": "https://agfundernews.com/the-yield-lab-europe-hits-e50m-first-close-for-fund-two-having-a-piece-of-software-is-no-longer-a-moat",
+        "title": "The Yield Lab Europe hits €50m first close for Fund II",
+        "published_at": "2026-12-17",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "AgFunderNews",
+        "url": "https://agfundernews.com/agrifoodtech-funding-is-flat-the-interesting-part-is-where-it-isnt",
+        "title": "AgriFoodTech funding is flat — the interesting part is where it isn't",
+        "accessed_at": "2026-12-19"
+      },
+      {
+        "publisher": "OECD / FAO",
+        "url": "https://www.oecd.org/en/publications/2026/06/oecd-fao-agricultural-outlook-2026-2035_5610f218/full-report.html",
+        "title": "OECD-FAO Agricultural Outlook 2026–2035",
+        "published_at": "2026-06",
+        "accessed_at": "2026-12-19"
+      }
+    ]
+  },
+  "seo": {
+    "title": {
+      "vi": "Tin Nông nghiệp CNC 19/12/2026 | Truy xuất số & vốn AgriFoodTech",
+      "en": "AgriTech news, Dec 19, 2026 | Traceability & AgriFoodTech capital"
+    },
+    "description": {
+      "vi": "Hệ thống truy xuất nguồn gốc Việt Nam mới đạt 19,2% dữ liệu thực tế; lúa phát thải thấp đạt 420.800 ha. Quốc tế: Yield Lab chốt 50 triệu EUR và vốn thượng nguồn tăng 7%.",
+      "en": "Vietnam's live traceability data stands at 19.2% as low-emission rice reaches 420,800 ha. Globally, Yield Lab Europe closes EUR 50M and upstream funding rises 7%."
+    }
+  }
+}

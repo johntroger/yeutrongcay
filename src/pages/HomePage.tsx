@@ -17,6 +17,7 @@ import { plantReviewService } from '../services/plantReviewService.ts';
 import { HomeHero } from '../components/home/HomeHero.tsx';
 import { HomeCategoryGrid } from '../components/home/HomeCategoryGrid.tsx';
 import { HomeLatestArticles } from '../components/home/HomeLatestArticles.tsx';
+import { HomeAgritechNews } from '../components/home/HomeAgritechNews.tsx';
 import {
   Filter,
   Sparkles,
@@ -628,6 +629,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             />
             <HomeCategoryGrid categories={ecosystemCategories} countByCategory={countByCategory} />
             <HomeLatestArticles />
+            <HomeAgritechNews />
           </div>
         )}
 

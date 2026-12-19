@@ -8,6 +8,7 @@ export async function generateMetadataFiles() {
     monetizationCategories,
     monetizationArticles,
     agritechCompanies,
+    agritechNewsItems,
     resolveAbsoluteImageUrl,
   } = await loadEditorialData();
 
@@ -87,14 +88,61 @@ export async function generateMetadataFiles() {
     };
   }
 
+  const agritechNewsMetadata = {
+    'tin-nong-nghiep-cnc': {
+      title: 'Tin Tức Nông Nghiệp Công Nghệ Cao — Ngày, Tuần, Tháng, Năm | Yêu Trồng Cây',
+      description:
+        'Tổng hợp và phân tích Tin tức Nông nghiệp Công nghệ cao & Agritech theo chu kỳ Ngày, Tuần, Tháng, Năm: IoT, nhà màng thủy canh, AI, drone, sinh học và chuỗi lạnh kèm biểu đồ tương tác.',
+      image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
+    },
+    'tin-nong-nghiep-cnc/theo-ngay': {
+      title: 'Bản Tin Nông Nghiệp Công Nghệ Cao Theo Ngày | Yêu Trồng Cây',
+      description:
+        'Cập nhật nhanh diễn biến Nông nghiệp Công nghệ cao & Agritech Việt Nam và quốc tế hằng ngày kèm biểu đồ dữ liệu chuẩn hóa.',
+      image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
+    },
+    'tin-nong-nghiep-cnc/theo-tuan': {
+      title: 'Bản Tin Nông Nghiệp Công Nghệ Cao Theo Tuần | Yêu Trồng Cây',
+      description:
+        'Tổng kết tuần Nông nghiệp Công nghệ cao: xu hướng IoT, nhà màng thủy canh, drone, công nghệ sinh học và chính sách nông nghiệp xanh.',
+      image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
+    },
+    'tin-nong-nghiep-cnc/theo-thang': {
+      title: 'Báo Cáo Nông Nghiệp Công Nghệ Cao Theo Tháng | Yêu Trồng Cây',
+      description:
+        'Phân tích tháng về thị trường Agritech, so sánh cùng kỳ và yếu tố mùa vụ kèm biểu đồ tương tác đa chiều.',
+      image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
+    },
+    'tin-nong-nghiep-cnc/theo-nam': {
+      title: 'Toàn Cảnh Nông Nghiệp Công Nghệ Cao Theo Năm | Yêu Trồng Cây',
+      description:
+        'Báo cáo tổng kết năm về xu hướng đầu tư, công nghệ và chính sách Nông nghiệp Công nghệ cao tại Việt Nam và thế giới.',
+      image: resolveAbsoluteImageUrl('/yeutrongcay-nong-nghiep-so.jpg'),
+    },
+  };
+
+  for (const item of agritechNewsItems) {
+    if (!item?.slug) continue;
+    const routeKey = `tin-nong-nghiep-cnc/${item.slug}`;
+    const viMeta = item.vi || {};
+    agritechNewsMetadata[routeKey] = {
+      title: `${viMeta.seo_title || viMeta.title || item.slug} | Yêu Trồng Cây`,
+      description: viMeta.seo_description || viMeta.excerpt || viMeta.tldr || '',
+      image: resolveAbsoluteImageUrl(item.featured_image, '/yeutrongcay-nong-nghiep-so.jpg'),
+      lastmod: typeof item.published_at === 'string' ? item.published_at.slice(0, 10) : undefined,
+    };
+  }
+
   const bdsOutPath = path.join(REPO_ROOT, 'api', 'bds_metadata.json');
   const monetizationOutPath = path.join(REPO_ROOT, 'api', 'monetization_metadata.json');
   const agritechOutPath = path.join(REPO_ROOT, 'api', 'agritech_metadata.json');
+  const agritechNewsOutPath = path.join(REPO_ROOT, 'api', 'agritech_news_metadata.json');
 
   await Promise.all([
     fs.writeFile(bdsOutPath, `${JSON.stringify(bdsMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(monetizationOutPath, `${JSON.stringify(monetizationMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(agritechOutPath, `${JSON.stringify(agritechMetadata, null, 2)}\n`, 'utf8'),
+    fs.writeFile(agritechNewsOutPath, `${JSON.stringify(agritechNewsMetadata, null, 2)}\n`, 'utf8'),
   ]);
 
   return {
@@ -102,6 +150,7 @@ export async function generateMetadataFiles() {
     monetizationCategoryCount: Object.keys(monetizationMetadata.categories).length,
     monetizationArticleCount: Object.keys(monetizationMetadata.articles).length,
     agritechCount: Object.keys(agritechMetadata).length,
+    agritechNewsCount: Object.keys(agritechNewsMetadata).length,
   };
 }
 
@@ -112,7 +161,7 @@ if (isDirectRun) {
   generateMetadataFiles()
     .then((summary) => {
       console.log(
-        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}, Agritech=${summary.agritechCount}`
+        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}, Agritech=${summary.agritechCount}, AgritechNews=${summary.agritechNewsCount}`
       );
     })
     .catch((err) => {

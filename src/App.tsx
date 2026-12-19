@@ -34,6 +34,8 @@ const MultiUseEstatePage = lazy(() => import('./pages/MultiUseEstatePage.tsx').t
 const MultiUseEstateArticlePage = lazy(() => import('./pages/MultiUseEstateArticlePage.tsx').then((m) => ({ default: m.MultiUseEstateArticlePage })));
 const AgritechCatalogPage = lazy(() => import('./pages/AgritechCatalogPage.tsx').then((m) => ({ default: m.AgritechCatalogPage })));
 const AgritechDetailPage = lazy(() => import('./pages/AgritechDetailPage.tsx').then((m) => ({ default: m.AgritechDetailPage })));
+const AgritechNewsPage = lazy(() => import('./pages/AgritechNewsPage.tsx').then((m) => ({ default: m.AgritechNewsPage })));
+const AgritechNewsDetailPage = lazy(() => import('./pages/AgritechNewsDetailPage.tsx').then((m) => ({ default: m.AgritechNewsDetailPage })));
 
 // Loading fallback chuẩn botanical cho Suspense
 function PageLoadingFallback({ isEn }: { isEn: boolean }) {
@@ -462,6 +464,15 @@ export default function App() {
             <Route path="/san-agritech/:slug" element={<AgritechDetailPage />} />
             <Route path="/agritech" element={<Navigate to="/san-agritech" replace />} />
             <Route path="/cong-ty-agritech" element={<Navigate to="/san-agritech" replace />} />
+            <Route path="/tin-nong-nghiep-cnc" element={<AgritechNewsPage />} />
+            <Route path="/tin-nong-nghiep-cnc/theo-ngay" element={<AgritechNewsPage cadenceFilter="daily" />} />
+            <Route path="/tin-nong-nghiep-cnc/theo-tuan" element={<AgritechNewsPage cadenceFilter="weekly" />} />
+            <Route path="/tin-nong-nghiep-cnc/theo-thang" element={<AgritechNewsPage cadenceFilter="monthly" />} />
+            <Route path="/tin-nong-nghiep-cnc/theo-nam" element={<AgritechNewsPage cadenceFilter="yearly" />} />
+            <Route path="/tin-nong-nghiep-cnc/:slug" element={<AgritechNewsDetailPage />} />
+            <Route path="/tin-agritech" element={<Navigate to="/tin-nong-nghiep-cnc" replace />} />
+            <Route path="/tin-tuc-agritech" element={<Navigate to="/tin-nong-nghiep-cnc" replace />} />
+            <Route path="/tin-tuc-nong-nghiep-cnc" element={<Navigate to="/tin-nong-nghiep-cnc" replace />} />
             <Route path="/web3-sandbox" element={<Web3Page />} />
             <Route path="/lien-he" element={<ContactPage />} />
             <Route path="/about" element={<AboutPage />} />

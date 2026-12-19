@@ -1,3 +1,4 @@
+import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
@@ -22,13 +23,30 @@ async function importTsModule(relativePath) {
   return import(dataUrl);
 }
 
+async function readJsonSafe(relativePath, fallback) {
+  try {
+    const raw = await fs.readFile(path.join(REPO_ROOT, relativePath), 'utf8');
+    return JSON.parse(raw);
+  } catch {
+    return fallback;
+  }
+}
+
 export async function loadEditorialData() {
-  const [estateMod, categoriesMod, monetizationArticlesMod, agritechMod, imageUrlMod] = await Promise.all([
+  const [
+    estateMod,
+    categoriesMod,
+    monetizationArticlesMod,
+    agritechMod,
+    imageUrlMod,
+    agritechNewsCatalog,
+  ] = await Promise.all([
     importTsModule('src/data/multiUseEstate/articles.ts'),
     importTsModule('src/data/monetization/categories.ts'),
     importTsModule('src/data/monetization/articles/index.ts'),
     importTsModule('src/data/agritech/index.ts'),
     importTsModule('src/utils/imageUrl.ts'),
+    readJsonSafe('src/data/agritechNewsCatalog.json', { items: [] }),
   ]);
 
   return {
@@ -36,6 +54,7 @@ export async function loadEditorialData() {
     monetizationCategories: categoriesMod.MONETIZATION_CATEGORIES || [],
     monetizationArticles: monetizationArticlesMod.ALL_FULL_ARTICLES || [],
     agritechCompanies: agritechMod.agritechCompanies || [],
+    agritechNewsItems: Array.isArray(agritechNewsCatalog?.items) ? agritechNewsCatalog.items : [],
     resolveAbsoluteImageUrl: imageUrlMod.resolveAbsoluteImageUrl,
   };
 }
