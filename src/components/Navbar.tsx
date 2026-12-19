@@ -26,7 +26,13 @@ import {
   Landmark,
   Coffee,
   BookOpen,
-  Flower2
+  Flower2,
+  Sprout,
+  FlaskConical,
+  Hammer,
+  Recycle,
+  Wheat,
+  Cpu
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -34,8 +40,19 @@ import { useTheme } from '../context/ThemeContext.tsx';
 import { getUsernameFromEmail } from '../services/plantPassportRegistryService.ts';
 import { searchPlantsList } from '../utils/searchUtils.ts';
 import { getCategoryConfig, getPlantDetailPath, ECOSYSTEM_CATEGORIES } from '../config/ecosystemRegistry.ts';
+import { MONETIZATION_CATEGORIES } from '../data/monetization/categories.ts';
 
 // Thứ tự danh mục trong menu "Thư viện cây" (hàng 2 header desktop)
+// Icon cho 6 chuyên mục Kinh Tế Xanh (khớp trường icon trong categories.ts)
+const GREEN_ECONOMY_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
+  Sprout,
+  FlaskConical,
+  Hammer,
+  Recycle,
+  Wheat,
+  Cpu,
+};
+
 const LIBRARY_MENU_ORDER: PlantCategory[] = ['herb', 'fruit', 'ornamental', 'endemic', 'multipurpose', 'forest', 'space', 'culinary', 'preservation', 'recycle'];
 
 interface NavbarProps {
@@ -246,13 +263,16 @@ export const Navbar: React.FC<NavbarProps> = ({
     const cat = ECOSYSTEM_CATEGORIES[id];
     return cat ? isPathActive(cat.dedicatedPath) : false;
   });
+  const isGreenEconomyActive =
+    isPathActive('/kiem-tien-tu-vuon') ||
+    MONETIZATION_CATEGORIES.some((cat) => location.pathname === `/${cat.slug}` || location.pathname.startsWith(`/${cat.slug}/`));
   const navLinkClass = (active: boolean) =>
-    `relative h-11 px-2 xl:px-3 inline-flex items-center gap-1.5 xl:gap-2 text-[13px] font-medium whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-herbal-500 rounded-md after:absolute after:left-2 after:right-2 xl:after:left-3 xl:after:right-3 after:bottom-0 after:h-0.5 after:rounded-full after:transition-colors ${
+    `relative h-11 px-2 xl:px-3 inline-flex items-center gap-1.5 xl:gap-2 text-[13px] font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-2 after:right-2 xl:after:left-3 xl:after:right-3 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
       active
-        ? 'text-forest-950 dark:text-white after:bg-herbal-600'
-        : 'text-forest-800/75 dark:text-gray-300 hover:text-forest-950 dark:hover:text-white after:bg-transparent hover:after:bg-forest-200 dark:hover:after:bg-forest-700'
+        ? 'text-white after:bg-herbal-400'
+        : 'text-white/85 hover:text-white after:bg-transparent hover:after:bg-white/40'
     }`;
-  const navIconClass = 'hidden xl:block w-4 h-4 text-forest-500 dark:text-herbal-400 shrink-0';
+  const navIconClass = 'hidden xl:block w-4 h-4 text-herbal-400 shrink-0';
 
   return (
     <header className="sticky top-0 z-40 bg-white/90 dark:bg-charcoal-900/90 backdrop-blur-md border-b border-forest-100 dark:border-forest-900 transition-colors duration-200">
@@ -651,102 +671,6 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         </div>
 
-        {/* Desktop Navigation Row (lg+ screens): hàng 2 của header */}
-        <nav
-          aria-label={isEn ? 'Main navigation' : 'Điều hướng chính'}
-          className="hidden lg:flex items-center h-11 -mx-2 xl:-mx-3"
-        >
-          {/* Nhóm 1: tra cứu nội dung */}
-          <div className="relative group">
-            <button
-              type="button"
-              aria-haspopup="true"
-              className={navLinkClass(isLibraryActive)}
-            >
-              <BookOpen className={navIconClass} />
-              <span>{isEn ? 'Plant Library' : 'Thư Viện Cây'}</span>
-              <ChevronDown className="w-3.5 h-3.5 opacity-60 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
-            </button>
-            <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
-              <div className="w-[600px] p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)]">
-                <div className="grid grid-cols-2 gap-0.5">
-                  {LIBRARY_MENU_ORDER.map((id) => {
-                    const cat = ECOSYSTEM_CATEGORIES[id];
-                    if (!cat) return null;
-                    const active = isPathActive(cat.dedicatedPath);
-                    return (
-                      <Link
-                        key={id}
-                        to={cat.dedicatedPath}
-                        className={`p-2.5 rounded-xl flex items-start gap-3 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
-                          active ? 'bg-forest-50 dark:bg-charcoal-800' : 'hover:bg-forest-50 dark:hover:bg-charcoal-800'
-                        }`}
-                      >
-                        <span className="w-9 h-9 shrink-0 rounded-lg bg-forest-50 dark:bg-charcoal-800 flex items-center justify-center text-lg leading-none" aria-hidden="true">{cat.icon}</span>
-                        <span className="min-w-0">
-                          <span className="block text-[13px] font-semibold text-forest-950 dark:text-cream-50">{isEn ? cat.labelEn : cat.labelVi}</span>
-                          <span className="block text-xs text-forest-700/70 dark:text-gray-400 truncate">{isEn ? cat.summaryEn : cat.summaryVi}</span>
-                        </span>
-                      </Link>
-                    );
-                  })}
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <Link to="/dac-huu-viet-nam" className={navLinkClass(isPathActive('/dac-huu-viet-nam'))} title={isEn ? 'Vietnamese endemic plant profiles' : 'Hồ sơ thực vật đặc hữu Việt Nam'}>
-            <Flower2 className={navIconClass} />
-            <span>{isEn ? 'VN Endemics' : 'Đặc Hữu VN'}</span>
-          </Link>
-
-          <Link to="/lich-nong-vu" className={navLinkClass(isPathActive('/lich-nong-vu'))} title={isEn ? 'Urban planting calendar for 3 regions' : 'Lịch nông vụ đô thị 3 miền'}>
-            <Calendar className={navIconClass} />
-            <span>{isEn ? 'Planting Calendar' : 'Lịch Nông Vụ'}</span>
-          </Link>
-
-          <span className="w-px h-5 bg-forest-100 dark:bg-forest-800 mx-1.5 xl:mx-2" aria-hidden="true" />
-
-          {/* Nhóm 2: công cụ & cộng đồng */}
-          <Link to="/trao-doi-cay" className={navLinkClass(isPathActive('/trao-doi-cay'))} title={t('nav.swapFull')}>
-            <MapPin className={navIconClass} />
-            <span>{t('nav.swap')}</span>
-          </Link>
-
-          <Link to="/bac-si-cay-trong" className={navLinkClass(isPathActive('/bac-si-cay-trong'))} title={t('nav.clinicFull')}>
-            <HeartHandshake className={navIconClass} />
-            <span>{t('nav.clinic')}</span>
-          </Link>
-
-          <Link to="/bds-da-dung" className={navLinkClass(isPathActive('/bds-da-dung'))} title={t('nav.multiUseEstateFull')}>
-            <Landmark className={navIconClass} />
-            <span>{t('nav.multiUseEstate')}</span>
-          </Link>
-
-          <Link to="/kiem-tien-tu-vuon" className={navLinkClass(isPathActive('/kiem-tien-tu-vuon'))} title={t('nav.monetizationFull')}>
-            <Coins className={navIconClass} />
-            <span>{t('nav.monetization')}</span>
-          </Link>
-
-          <Link to="/web3-sandbox" className={navLinkClass(isPathActive('/web3-sandbox'))} title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}>
-            <ShieldCheck className={navIconClass} />
-            <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
-          </Link>
-
-          {/* CTA duy nhất của header */}
-          <Link
-            to="/vuon-cua-toi"
-            className={`ml-auto mr-2 xl:mr-3 px-3.5 py-1.5 rounded-full text-[13px] font-semibold flex items-center gap-1.5 whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-herbal-500 ${
-              isPathActive('/vuon-cua-toi')
-                ? 'bg-herbal-600 text-white'
-                : 'bg-forest-900 hover:bg-forest-800 text-white dark:bg-emerald-600 dark:hover:bg-emerald-500'
-            }`}
-            title={t('nav.myGardenFull')}
-          >
-            <Leaf className="w-4 h-4 text-herbal-400 dark:text-white" />
-            <span>{t('nav.myGarden')}</span>
-          </Link>
-        </nav>
 
         {/* Backdrop Overlay when mobile menu is open */}
         {isMenuOpen && (
@@ -1246,6 +1170,168 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
             </div>
           )}
+        </div>
+      </div>
+      {/* Hàng 2: dải điều hướng xanh rừng toàn chiều rộng (lg+) */}
+      <div className="hidden lg:block bg-forest-900 dark:bg-forest-950 border-t border-forest-950/40">
+        <div className="max-w-[1560px] mx-auto px-8">
+          {/* Desktop Navigation Row (lg+ screens): hàng 2 của header */}
+          <nav
+            aria-label={isEn ? 'Main navigation' : 'Điều hướng chính'}
+            className="relative flex items-center h-11 -mx-2 xl:-mx-3"
+          >
+            {/* Nhóm 1: tra cứu nội dung */}
+            <div className="relative group">
+              <button
+                type="button"
+                aria-haspopup="true"
+                className={navLinkClass(isLibraryActive)}
+              >
+                <BookOpen className={navIconClass} />
+                <span>{isEn ? 'Plant Library' : 'Thư Viện Cây'}</span>
+                <ChevronDown className="w-3.5 h-3.5 opacity-60 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+              </button>
+              <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+                <div className="w-[600px] p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)]">
+                  <div className="grid grid-cols-2 gap-0.5">
+                    {LIBRARY_MENU_ORDER.map((id) => {
+                      const cat = ECOSYSTEM_CATEGORIES[id];
+                      if (!cat) return null;
+                      const active = isPathActive(cat.dedicatedPath);
+                      return (
+                        <Link
+                          key={id}
+                          to={cat.dedicatedPath}
+                          className={`p-2.5 rounded-xl flex items-start gap-3 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
+                            active ? 'bg-forest-50 dark:bg-charcoal-800' : 'hover:bg-forest-50 dark:hover:bg-charcoal-800'
+                          }`}
+                        >
+                          <span className="w-9 h-9 shrink-0 rounded-lg bg-forest-50 dark:bg-charcoal-800 flex items-center justify-center text-lg leading-none" aria-hidden="true">{cat.icon}</span>
+                          <span className="min-w-0">
+                            <span className="block text-[13px] font-semibold text-forest-950 dark:text-cream-50">{isEn ? cat.labelEn : cat.labelVi}</span>
+                            <span className="block text-xs text-forest-700/70 dark:text-gray-400 truncate">{isEn ? cat.summaryEn : cat.summaryVi}</span>
+                          </span>
+                        </Link>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <Link to="/dac-huu-viet-nam" className={navLinkClass(isPathActive('/dac-huu-viet-nam'))} title={isEn ? 'Vietnamese endemic plant profiles' : 'Hồ sơ thực vật đặc hữu Việt Nam'}>
+              <Flower2 className={navIconClass} />
+              <span>{isEn ? 'VN Endemics' : 'Đặc Hữu VN'}</span>
+            </Link>
+
+            <Link to="/lich-nong-vu" className={navLinkClass(isPathActive('/lich-nong-vu'))} title={isEn ? 'Urban planting calendar for 3 regions' : 'Lịch nông vụ đô thị 3 miền'}>
+              <Calendar className={navIconClass} />
+              <span>{isEn ? 'Planting Calendar' : 'Lịch Nông Vụ'}</span>
+            </Link>
+
+            <span className="w-px h-5 bg-white/20 mx-1.5 xl:mx-2" aria-hidden="true" />
+
+            {/* Nhóm 2: công cụ & cộng đồng */}
+            <Link to="/trao-doi-cay" className={navLinkClass(isPathActive('/trao-doi-cay'))} title={t('nav.swapFull')}>
+              <MapPin className={navIconClass} />
+              <span>{t('nav.swap')}</span>
+            </Link>
+
+            <Link to="/bac-si-cay-trong" className={navLinkClass(isPathActive('/bac-si-cay-trong'))} title={t('nav.clinicFull')}>
+              <HeartHandshake className={navIconClass} />
+              <span>{t('nav.clinic')}</span>
+            </Link>
+
+            <Link to="/bds-da-dung" className={navLinkClass(isPathActive('/bds-da-dung'))} title={t('nav.multiUseEstateFull')}>
+              <Landmark className={navIconClass} />
+              <span>{t('nav.multiUseEstate')}</span>
+            </Link>
+
+            {/* Kinh Tế Xanh: mega menu toàn chiều rộng, 6 chuyên mục x 5 chủ đề */}
+            <div className="group">
+              <Link
+                to="/kiem-tien-tu-vuon"
+                aria-haspopup="true"
+                className={navLinkClass(isGreenEconomyActive)}
+                title={t('nav.monetizationFull')}
+              >
+                <Coins className={navIconClass} />
+                <span>{t('nav.monetization')}</span>
+                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+              </Link>
+              <div className="absolute left-2 right-2 xl:left-3 xl:right-3 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+                <div className="p-5 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_20px_48px_-16px_rgba(15,46,30,0.35)]">
+                  <div className="grid grid-cols-3 gap-x-6 gap-y-5">
+                    {MONETIZATION_CATEGORIES.map((cat) => {
+                      const Icon = GREEN_ECONOMY_ICONS[cat.icon] || Coins;
+                      const catPath = `/${cat.slug}`;
+                      return (
+                        <div key={cat.slug} className="min-w-0">
+                          <Link
+                            to={catPath}
+                            className="flex items-start gap-2.5 rounded-lg p-1.5 -m-1.5 group/cat focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500"
+                          >
+                            <span className="w-8 h-8 shrink-0 rounded-lg bg-herbal-100 dark:bg-emerald-800 text-forest-800 dark:text-white flex items-center justify-center">
+                              <Icon className="w-4 h-4" />
+                            </span>
+                            <span className="min-w-0">
+                              <span className={`block text-[13px] font-bold leading-snug group-hover/cat:text-herbal-700 dark:group-hover/cat:text-herbal-400 ${isPathActive(catPath) ? 'text-herbal-700 dark:text-herbal-400' : 'text-forest-950 dark:text-cream-50'}`}>
+                                {isEn ? cat.titleEn : cat.titleVi}
+                              </span>
+                            </span>
+                          </Link>
+                          {cat.subcategories && (
+                            <ul className="mt-2 ml-[42px] space-y-0.5">
+                              {cat.subcategories.map((sub) => (
+                                <li key={sub.slug}>
+                                  <Link
+                                    to={`${catPath}?topic=${sub.slug}`}
+                                    className="block py-0.5 text-[13px] text-forest-800 dark:text-gray-300 hover:text-herbal-700 dark:hover:text-herbal-400 hover:underline underline-offset-2 truncate focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 rounded"
+                                  >
+                                    {isEn ? sub.titleEn : sub.titleVi}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                  <div className="mt-5 pt-4 border-t border-forest-100 dark:border-forest-800 flex items-center justify-between gap-4">
+                    <p className="text-[13px] text-forest-800 dark:text-gray-300">
+                      {isEn ? 'Calculators, model matcher and the full guide library for growing an income from your garden.' : 'Công cụ tính lãi, gợi ý mô hình và toàn bộ thư viện hướng dẫn kiếm thu nhập từ vườn.'}
+                    </p>
+                    <Link
+                      to="/kiem-tien-tu-vuon"
+                      className="shrink-0 px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-forest-900 hover:bg-forest-800 text-white dark:bg-emerald-600 dark:hover:bg-emerald-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-herbal-500"
+                    >
+                      {isEn ? 'Open Green Economy hub' : 'Mở trang Kinh Tế Xanh'}
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <Link to="/web3-sandbox" className={navLinkClass(isPathActive('/web3-sandbox'))} title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}>
+              <ShieldCheck className={navIconClass} />
+              <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
+            </Link>
+
+            {/* CTA duy nhất của header */}
+            <Link
+              to="/vuon-cua-toi"
+              className={`ml-auto mr-2 xl:mr-3 px-3.5 py-1.5 rounded-full text-[13px] font-semibold flex items-center gap-1.5 whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-forest-900 focus-visible:ring-white ${
+                isPathActive('/vuon-cua-toi')
+                  ? 'bg-white text-forest-950'
+                  : 'bg-herbal-500 hover:bg-herbal-400 text-forest-950'
+              }`}
+              title={t('nav.myGardenFull')}
+            >
+              <Leaf className="w-4 h-4" />
+              <span>{t('nav.myGarden')}</span>
+            </Link>
+          </nav>
         </div>
       </div>
     </header>
