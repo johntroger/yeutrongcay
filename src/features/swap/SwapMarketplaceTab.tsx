@@ -431,7 +431,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
   return (
     <div className="flex flex-col lg:flex-row gap-6 items-start">
       {/* Desktop Sticky Left Filter Sidebar */}
-      <aside className="hidden lg:block w-72 shrink-0 sticky top-20 self-start bg-white dark:bg-charcoal-900 rounded-3xl p-5 border border-forest-100 dark:border-slate-800 shadow-sm max-h-[calc(100vh-6rem)] overflow-y-auto">
+      <aside className="hidden lg:block w-72 shrink-0 sticky top-32 self-start bg-white dark:bg-charcoal-900 rounded-3xl p-5 border border-forest-100 dark:border-slate-800 shadow-sm max-h-[calc(100vh-9rem)] overflow-y-auto">
         {renderSidebarContent()}
       </aside>
 
@@ -646,7 +646,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                 <div
                   key={offer.id}
                   id={`swap-offer-${offer.id}`}
-                  className={`bg-white dark:bg-charcoal-900 rounded-3xl overflow-hidden border border-forest-100 dark:border-slate-800 shadow-sm hover:shadow-md transition flex group scroll-mt-24 ${
+                  className={`bg-white dark:bg-charcoal-900 rounded-3xl overflow-hidden border border-forest-100 dark:border-slate-800 shadow-sm hover:shadow-md transition flex group scroll-mt-24 lg:scroll-mt-32 ${
                     viewMode === 'list' ? 'flex-col sm:flex-row' : 'flex-col'
                   } ${isFulfilled ? 'opacity-80' : ''}`}
                 >

@@ -20,7 +20,7 @@ export const ArticleReferencesBlock: React.FC<ArticleReferencesBlockProps> = ({
   return (
     <section
       id="references"
-      className={`scroll-mt-16 rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3 ${className}`}
+      className={`scroll-mt-16 lg:scroll-mt-32 rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3 ${className}`}
     >
       <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
         <BookOpen className="w-4 h-4" />

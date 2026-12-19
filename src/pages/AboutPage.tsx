@@ -843,7 +843,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* 2. Origin Story & "Verdant Clarity" Design Philosophy */}
-      <section id="origin-story" className="py-16 lg:py-24 scroll-mt-20">
+      <section id="origin-story" className="py-16 lg:py-24 scroll-mt-20 lg:scroll-mt-32">
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Visual Sculpture Plate (5 cols) */}
@@ -953,7 +953,7 @@ export const AboutPage: React.FC = () => {
       {/* 3. Interactive Atlas of the 7 Ecological Domains */}
       <section
         id="seven-domains"
-        className="py-16 lg:py-24 bg-white dark:bg-charcoal-900 border-y border-forest-100 dark:border-forest-800/80 scroll-mt-20"
+        className="py-16 lg:py-24 bg-white dark:bg-charcoal-900 border-y border-forest-100 dark:border-forest-800/80 scroll-mt-20 lg:scroll-mt-32"
       >
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-10">
@@ -1117,7 +1117,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* 4. The Living Toolkit: 6 Interactive Stations (Asymmetric Bento Layout) */}
-      <section id="living-toolkit" className="py-16 lg:py-24 scroll-mt-20">
+      <section id="living-toolkit" className="py-16 lg:py-24 scroll-mt-20 lg:scroll-mt-32">
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50">
@@ -1323,7 +1323,7 @@ export const AboutPage: React.FC = () => {
       {/* 5. 5-Class Digital Asset Ledger & Human-Centric Technical Engineering */}
       <section
         id="digital-architecture"
-        className="py-16 lg:py-24 bg-white dark:bg-charcoal-900 border-t border-forest-100 dark:border-forest-800/80 scroll-mt-20"
+        className="py-16 lg:py-24 bg-white dark:bg-charcoal-900 border-t border-forest-100 dark:border-forest-800/80 scroll-mt-20 lg:scroll-mt-32"
       >
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="max-w-3xl">
@@ -1463,7 +1463,7 @@ export const AboutPage: React.FC = () => {
       {/* 6. Community Ethics & Biodiversity Conservation Charter */}
       <section
         id="ethical-charter"
-        className="py-16 lg:py-20 bg-forest-950 text-white scroll-mt-20"
+        className="py-16 lg:py-20 bg-forest-950 text-white scroll-mt-20 lg:scroll-mt-32"
       >
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-10">
@@ -1537,7 +1537,7 @@ export const AboutPage: React.FC = () => {
       {/* 7. VNEconomics Ecosystem Directory */}
       <section
         id="vneconomics-ecosystem"
-        className="py-16 lg:py-24 bg-white dark:bg-charcoal-900 border-b border-forest-100 dark:border-forest-800/80 scroll-mt-20"
+        className="py-16 lg:py-24 bg-white dark:bg-charcoal-900 border-b border-forest-100 dark:border-forest-800/80 scroll-mt-20 lg:scroll-mt-32"
       >
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
@@ -1622,7 +1622,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* 8. FAQ Accordion & Closing Invitation */}
-      <section id="about-faq" className="py-16 lg:py-24 scroll-mt-20">
+      <section id="about-faq" className="py-16 lg:py-24 scroll-mt-20 lg:scroll-mt-32">
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* FAQ Column (7 cols) */}
