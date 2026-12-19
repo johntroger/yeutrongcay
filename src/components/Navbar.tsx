@@ -24,14 +24,18 @@ import {
   Coins,
   Home,
   Landmark,
-  Coffee
+  Coffee,
+  BookOpen
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useTheme } from '../context/ThemeContext.tsx';
 import { getUsernameFromEmail } from '../services/plantPassportRegistryService.ts';
 import { searchPlantsList } from '../utils/searchUtils.ts';
-import { getCategoryConfig, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
+import { getCategoryConfig, getPlantDetailPath, ECOSYSTEM_CATEGORIES } from '../config/ecosystemRegistry.ts';
+
+// Thứ tự danh mục trong menu "Thư viện cây" (hàng 2 header desktop)
+const LIBRARY_MENU_ORDER: PlantCategory[] = ['herb', 'fruit', 'ornamental', 'endemic', 'multipurpose', 'forest', 'space', 'culinary', 'preservation', 'recycle'];
 
 interface NavbarProps {
   onModeChange?: (mode: PlantCategory) => void;
@@ -627,8 +631,67 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Desktop Navigation Row (lg+ screens): hàng 2 của header */}
         <nav
           aria-label={isEn ? 'Main navigation' : 'Điều hướng chính'}
-          className="hidden lg:flex items-center gap-2 pb-2.5 flex-wrap [&>*]:whitespace-nowrap"
+          className="hidden lg:flex items-center gap-1.5 xl:gap-2 pb-2.5 flex-wrap [&>*]:whitespace-nowrap [&>a]:px-2.5 xl:[&>a]:px-3 [&>a>:first-child]:hidden xl:[&>a>:first-child]:block"
         >
+            {/* Thư viện cây: dropdown 10 danh mục (mở khi rê chuột hoặc focus bàn phím) */}
+            <div className="relative group">
+              <button
+                type="button"
+                aria-haspopup="true"
+                className="px-3 py-2 rounded-xl text-xs font-semibold bg-lime-50 hover:bg-lime-100 dark:bg-lime-950/40 dark:hover:bg-lime-900/60 text-lime-900 dark:text-lime-300 flex items-center gap-1.5 border border-lime-200 dark:border-lime-800/60 transition shadow-2xs"
+              >
+                <BookOpen className="w-4 h-4 text-lime-600 dark:text-lime-400" />
+                <span>{isEn ? 'Plant Library' : 'Thư Viện Cây'}</span>
+                <ChevronDown className="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+              </button>
+              <div className="absolute left-0 top-full pt-2 z-50 hidden group-hover:block group-focus-within:block">
+                <div className="w-[440px] grid grid-cols-2 gap-1 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-xl">
+                  {LIBRARY_MENU_ORDER.map((id) => {
+                    const cat = ECOSYSTEM_CATEGORIES[id];
+                    if (!cat) return null;
+                    return (
+                      <Link
+                        key={id}
+                        to={cat.dedicatedPath}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-3 py-2 rounded-xl text-xs font-semibold text-forest-900 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center gap-2 transition"
+                      >
+                        <span className="text-base leading-none" aria-hidden="true">{cat.icon}</span>
+                        <span className="truncate">{isEn ? cat.labelEn : cat.labelVi}</span>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+
+            {/* Đặc hữu Việt Nam */}
+            <Link
+              to="/dac-huu-viet-nam"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/40 dark:hover:bg-rose-900/60 text-rose-900 dark:text-rose-300 flex items-center gap-1.5 border border-rose-200 dark:border-rose-800/60 transition shadow-2xs"
+              title={isEn ? 'Vietnamese endemic plant profiles' : 'Hồ sơ thực vật đặc hữu Việt Nam'}
+            >
+              <span className="text-sm leading-none" aria-hidden="true">🏵️</span>
+              <span>{isEn ? 'VN Endemics' : 'Đặc Hữu VN'}</span>
+            </Link>
+
+            {/* Lịch nông vụ 3 miền */}
+            <Link
+              to="/lich-nong-vu"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-2 rounded-xl text-xs font-semibold bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/40 dark:hover:bg-sky-900/60 text-sky-900 dark:text-sky-300 flex items-center gap-1.5 border border-sky-200 dark:border-sky-800/60 transition shadow-2xs"
+              title={isEn ? 'Urban planting calendar for 3 regions' : 'Lịch nông vụ đô thị 3 miền'}
+            >
+              <Calendar className="w-4 h-4 text-sky-600 dark:text-sky-400" />
+              <span>{isEn ? 'Planting Calendar' : 'Lịch Nông Vụ'}</span>
+            </Link>
+
+            <span className="hidden xl:block w-px h-6 bg-forest-200 dark:bg-forest-800 mx-1" aria-hidden="true" />
+
             {/* Swap Map Link */}
             <Link
               to="/trao-doi-cay"
