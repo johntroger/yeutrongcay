@@ -50251,6 +50251,1010 @@ export const SEED_PLANTS: Plant[] = [
       "Arecaceae",
       "Trường Sơn"
     ]
+  },
+  {
+    "id": "forest-23",
+    "slug": "vuon-quoc-gia-chu-mom-ray",
+    "common_name": "Vườn Quốc Gia Chư Mom Ray (Vườn Di Sản ASEAN Ngã Ba Đông Dương)",
+    "common_name_en": "Chu Mom Ray National Park (Indochina Crossroads ASEAN Heritage Park)",
+    "scientific_name": "Chu Mom Ray National Park - ASEAN Heritage Park (Kon Tum)",
+    "aliases": [
+      "VQG Chư Mom Ray",
+      "Rừng nguyên sinh Chư Mom Ray",
+      "Vườn Di sản ASEAN Chư Mom Ray"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Tọa lạc tại huyện Sa Thầy và Ngọc Hồi (tỉnh Kon Tum) với diện tích 56.621 ha, Vườn Quốc Gia Chư Mom Ray là vườn quốc gia duy nhất tại Việt Nam nằm sát ngã ba biên giới Việt Nam – Lào – Campuchia. Được công nhận là Vườn Di sản ASEAN từ năm 2004, nơi đây sở hữu độ đa dạng sinh học bậc nhất Tây Nguyên với hơn 1.890 loài thực vật và 1.000 loài động vật.",
+    "description_en": "Spanning 56,621 ha across Sa Thay and Ngoc Hoi (Kon Tum), Chu Mom Ray is Vietnam's only national park bordering the Vietnam–Laos–Cambodia tri-border. Designated an ASEAN Heritage Park in 2004, it anchors Central Highlands biodiversity with over 1,890 plant species and 1,000 wildlife species.",
+    "quick_answer": "Vườn Quốc Gia Chư Mom Ray rộng 56.621 ha tại Kon Tum là Vườn Di sản ASEAN (2004) nằm sát ngã ba biên giới Việt Nam – Lào – Campuchia. Nơi đây bảo tồn rừng kín thường xanh, đồng cỏ Đăk Rô Gia và các loài quý hiếm như bò tót, chà vá chân nâu; mùa khô tháng 11 đến tháng 4 thuận lợi nhất để khảo sát sinh thái.",
+    "image_url": "/images/forest/vuon-quoc-gia-chu-mom-ray.webp",
+    "image_credit": "Violetbonmua · Wikimedia Commons",
+    "image_license": "CC BY-SA 3.0",
+    "image_sha256": "e8cb7e9edc761afcec6fed0069cfee0caedc25e4568ea0fc1e2665b1cea5251f",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái rừng mưa nhiệt đới & rừng bán rụng lá hình thành hàng nghìn năm",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Không áp dụng trực tiếp; du khách miền Bắc thường bay đến Pleiku rồi di chuyển đường bộ sang Kon Tum.",
+      "central": "Thuộc vùng Bắc Tây Nguyên; mùa khô từ tháng 11 đến tháng 4 năm sau nắng ráo, thuận lợi trekking và quan sát động vật hoang dã.",
+      "south": "Mùa mưa từ tháng 5 đến tháng 10 nhiều thác nước và suối lớn nhưng đường rừng trơn trượt, có vắt rừng.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "warning": "Khu vực nằm sát biên giới quốc gia và có nhiều phân khu bảo vệ nghiêm ngặt; mọi hoạt động tham quan, nghiên cứu bắt buộc đăng ký với Ban Quản lý VQG và tuân thủ quy định biên phòng."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Rừng Kín Thường Xanh, Rừng Khộp & Đồng Cỏ Thứ Sinh Tây Nguyên",
+      "native_range": "Huyện Sa Thầy và Ngọc Hồi, tỉnh Kon Tum, Tây Nguyên, Việt Nam",
+      "active_compounds": [
+        "Quần thể cây gỗ quý họ Dầu (Dipterocarpaceae), Trắc (Dalbergia cochinchinensis) và Kim giao",
+        "Hành lang sinh cảnh xuyên biên giới của Bò tót (Bos gaurus) và Bò rừng (Bos javanicus)",
+        "Quần thể Chà vá chân nâu (Pygathrix nemaeus) và Vượn đen má vàng Bắc (Nomascus annamensis)"
+      ],
+      "soil_ph": "Đất đỏ bazan và feralit vàng đỏ trên núi đá granite pH 4.8 - 6.0",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Vườn Di Sản ASEAN cấp khu vực (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Bảo vệ hành lang đa dạng sinh học xuyên biên giới Đông Dương",
+        "instruction": "Kết nối sinh cảnh rừng tự nhiên giữa Chư Mom Ray (Việt Nam) với VQG Virachey (Campuchia) và Khu bảo tồn Đông Am Pham (Lào) giúp quần thể thú lớn di cư an toàn."
+      },
+      {
+        "step": 2,
+        "title": "Tuần tra bảo vệ đồng cỏ Đăk Rô Gia và thung lũng Ya Book",
+        "instruction": "Duy trì bãi ăn tự nhiên và các điểm liếm muối khoáng phục vụ đàn bò tót, mang lớn và hươu nai hoang dã, đồng thời ngăn chặn bẫy dây."
+      },
+      {
+        "step": 3,
+        "title": "Cứu hộ, phục hồi và tái thả động vật hoang dã bản địa",
+        "instruction": "Vận hành Trung tâm Bảo tồn Đa dạng sinh học và Du lịch sinh thái Chư Mom Ray để tiếp nhận, chăm sóc và tái thả các loài linh trưởng, rùa quý về rừng tự nhiên."
+      },
+      {
+        "step": 4,
+        "title": "Gắn kết cộng đồng bản địa Gia Rai, Rơ Măm bảo vệ rừng",
+        "instruction": "Triển khai chính sách chi trả dịch vụ môi trường rừng (PFES) và phát triển du lịch sinh thái cộng đồng nhằm giảm áp lực khai thác lâm sản."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vườn Quốc Gia Chư Mom Ray có điểm gì đặc biệt nhất so với các VQG khác ở Việt Nam?",
+        "answer": "Đây là vườn quốc gia duy nhất ở Việt Nam tiếp giáp ngã ba biên giới Việt Nam – Lào – Campuchia, hội tụ nhiều kiểu rừng từ rừng kín thường xanh đến đồng cỏ và sở hữu tỉ lệ loài quý hiếm rất cao."
+      },
+      {
+        "question": "Du khách có thể tham quan VQG Chư Mom Ray vào thời điểm nào đẹp nhất?",
+        "answer": "Mùa khô Tây Nguyên từ tháng 11 đến tháng 4 năm sau là lý tưởng nhất để đi bộ dưới tán rừng, ngắm thác 7 tầng và tìm hiểu trung tâm cứu hộ động vật."
+      }
+    ],
+    "monetization_tips": [
+      "Phát triển du lịch sinh thái nghiên cứu đa dạng sinh học, trekking rừng già, chi trả dịch vụ môi trường rừng (PFES) và nông sản sạch vùng đệm Kon Tum."
+    ],
+    "tags": [
+      "vqg chư mom ray",
+      "vườn di sản asean",
+      "kon tum",
+      "tây nguyên",
+      "bảo tồn thú lớn"
+    ],
+    "forest_spec": {
+      "center_lat": 14.4667,
+      "center_lng": 107.6333,
+      "radius_km": 15,
+      "total_area_m2": 566210000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 56621,
+      "province": "Kon Tum",
+      "unesco_or_status": "Vườn Di Sản ASEAN (ASEAN Heritage Park 2004)"
+    },
+    "related_plant_ids": [
+      "forest-25",
+      "forest-13",
+      "forest-14"
+    ],
+    "reference_sources": [
+      {
+        "title": "Chu Mom Ray National Park - ASEAN Heritage Parks Directory",
+        "author": "ASEAN Centre for Biodiversity (ACB)",
+        "organization": "ASEAN Centre for Biodiversity",
+        "verification_type": "ecology",
+        "url": "https://aseanbiodiversity.org/"
+      },
+      {
+        "title": "IUCN Red List - Gaur (Bos gaurus) & Northern Yellow-cheeked Gibbon",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ]
+  },
+  {
+    "id": "forest-24",
+    "slug": "vuon-quoc-gia-vu-quang",
+    "common_name": "Vườn Quốc Gia Vũ Quang (Vườn Di Sản ASEAN & Cái Nôi Phát Hiện Sao La)",
+    "common_name_en": "Vu Quang National Park (ASEAN Heritage Park & Birthplace of the Saola)",
+    "scientific_name": "Vu Quang National Park - Northern Truong Son ASEAN Heritage Park",
+    "aliases": [
+      "VQG Vũ Quang",
+      "Rừng Vũ Quang Hà Tĩnh",
+      "Cái nôi phát hiện Sao la"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Trải rộng hơn 55.029 ha trên dãy Bắc Trường Sơn thuộc tỉnh Hà Tĩnh, Vườn Quốc Gia Vũ Quang đi vào lịch sử sinh học thế giới năm 1992 khi là nơi phát hiện ra loài Sao la (Pseudoryx nghetinhensis) — kỳ lân châu Á — cùng Mang lớn (Muntiacus vuquangensis). Được công nhận là Vườn Di sản ASEAN năm 2019, nơi đây bảo vệ rừng mưa nguyên sinh đầu nguồn lưu vực sông Ngàn Trươi – Ngàn Sâu.",
+    "description_en": "Covering 55,029 ha in the Northern Truong Son range of Ha Tinh, Vu Quang National Park made zoological history in 1992 with the discovery of the Saola (Pseudoryx nghetinhensis) and Giant Muntjac (Muntiacus vuquangensis). Designated an ASEAN Heritage Park in 2019, it safeguards primeval watershed forests along the Ngan Truoi – Ngan Sau basin.",
+    "quick_answer": "Vườn Quốc Gia Vũ Quang rộng 55.029 ha tại Hà Tĩnh là Vườn Di sản ASEAN (2019) và là nơi phát hiện chấn động loài Sao la (1992) cùng Mang lớn trên dãy Bắc Trường Sơn. Với hơn 1.820 loài thực vật và 94 loài thú, thời điểm thích hợp nhất để tham quan sinh thái là mùa khô từ tháng 3 đến tháng 8.",
+    "image_url": "/images/forest/vuon-quoc-gia-vu-quang.webp",
+    "image_credit": "Đông Sơn · Wikimedia Commons",
+    "image_license": "CC BY-SA 3.0",
+    "image_sha256": "f0b3ab801d17b3a9b9695220dcb314a93e8d1f411d03725113649cc20e5e40a2",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái rừng mưa Bắc Trường Sơn nguyên sinh hàng nghìn năm",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Thuận tiện di chuyển theo quốc lộ hoặc đường sắt Bắc – Nam đến Hà Tĩnh.",
+      "central": "Từ tháng 3 đến tháng 8 trời khô ráo, thích hợp tham quan hồ Ngàn Trươi và khám phá rừng; tháng 9 đến tháng 11 thường có mưa lớn, lũ quét Bắc Trung Bộ.",
+      "south": "Không áp dụng trực tiếp.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Tuyệt đối không săn bắt, đặt bẫy hay xâm nhập trái phép vùng lõi bảo tồn thú quý hiếm Trường Sơn; mùa mưa tháng 9–11 dễ sạt lở và lũ quét suối rừng."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Rừng Mưa Nhiệt Đới Bắc Trường Sơn & Lưu Vực Đầu Nguồn",
+      "native_range": "Huyện Vũ Quang, Hương Khê và Hương Sơn, tỉnh Hà Tĩnh, Bắc Trung Bộ, Việt Nam",
+      "active_compounds": [
+        "Sinh cảnh lịch sử của Sao la (Pseudoryx nghetinhensis) và Mang lớn (Muntiacus vuquangensis)",
+        "Quần thể Trà hoa vàng Vũ Quang (Camellia vuquangensis), Pơ-mu (Fokienia hodginsii) và Dẻ tùng",
+        "Đa dạng linh trưởng quý gồm Chà vá chân nâu (Pygathrix nemaeus) và Vượn đen má trắng"
+      ],
+      "soil_ph": "Đất feralit vàng đỏ phát triển trên đá phiến sét và granite pH 4.5 - 5.8",
+      "ideal_temp": "16°C - 32°C",
+      "pot_size": "Vườn Di Sản ASEAN Bắc Trường Sơn (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Gỡ bẫy và tuần tra bảo vệ sinh cảnh Sao la – Mang lớn",
+        "instruction": "Phối hợp kiểm lâm và các đội tuần tra rừng chuyên trách (SMART patrol) rà quét bẫy dây hàng năm nhằm bảo vệ các loài móng guốc đặc hữu Trường Sơn."
+      },
+      {
+        "step": 2,
+        "title": "Bảo tồn nguồn gen thực vật đặc hữu và cây thuốc Bắc Trường Sơn",
+        "instruction": "Khoanh nuôi bảo vệ các loài đặc hữu mới phát hiện như Trà hoa vàng Vũ Quang, các loài lan rừng và cây gỗ quý Pơ-mu trên đai cao trên 1.000m."
+      },
+      {
+        "step": 3,
+        "title": "Điều tiết nguồn nước cho hồ Ngàn Trươi – Cẩm Trang",
+        "instruction": "Duy trì độ che phủ rừng đầu nguồn trên 90% giúp chống xói mòn, giữ ổn định nguồn nước tưới tiêu và phòng chống lũ cho hạ du tỉnh Hà Tĩnh."
+      },
+      {
+        "step": 4,
+        "title": "Phát triển sinh kế vùng đệm và giáo dục bảo tồn học đường",
+        "instruction": "Hỗ trợ người dân trồng cam Vũ Quang hữu cơ, nuôi ong mật rừng bền vững và tổ chức chương trình truyền thông bảo vệ rừng cho cộng đồng địa phương."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao Vườn Quốc Gia Vũ Quang nổi tiếng trong giới khoa học sinh học toàn cầu?",
+        "answer": "Năm 1992, các nhà khoa học Việt Nam và WWF đã phát hiện loài Sao la (Pseudoryx nghetinhensis) tại Vũ Quang — phát hiện thú lớn mới đầu tiên trên thế giới sau hơn 50 năm, tiếp sau đó là Mang lớn và nhiều loài đặc hữu khác."
+      },
+      {
+        "question": "Hệ sinh thái hồ Ngàn Trươi có nằm trong không gian sinh thái VQG Vũ Quang không?",
+        "answer": "Hồ Ngàn Trươi tiếp giáp trực tiếp vùng lõi rừng nguyên sinh VQG Vũ Quang, tạo nên cảnh quan sông núi hoang sơ và đóng vai trò điều tiết thủy lợi trọng yếu của Hà Tĩnh."
+      }
+    ],
+    "monetization_tips": [
+      "Du lịch sinh thái hồ Ngàn Trươi – thác Thang Đày, bảo tồn đa dạng sinh học và đặc sản cam bù, mật ong rừng vùng đệm Vũ Quang."
+    ],
+    "tags": [
+      "vqg vũ quang",
+      "vườn di sản asean",
+      "sao la",
+      "hà tĩnh",
+      "bắc trường sơn"
+    ],
+    "forest_spec": {
+      "center_lat": 18.2944,
+      "center_lng": 105.425,
+      "radius_km": 15,
+      "total_area_m2": 550290000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 55029,
+      "province": "Hà Tĩnh",
+      "unesco_or_status": "Vườn Di Sản ASEAN (ASEAN Heritage Park 2019)"
+    },
+    "related_plant_ids": [
+      "forest-03",
+      "forest-08",
+      "forest-15"
+    ],
+    "reference_sources": [
+      {
+        "title": "Vu Quang National Park - ASEAN Heritage Park Profile (2019)",
+        "author": "ASEAN Centre for Biodiversity (ACB)",
+        "organization": "ASEAN Centre for Biodiversity",
+        "verification_type": "ecology",
+        "url": "https://aseanbiodiversity.org/"
+      },
+      {
+        "title": "IUCN Red List - Saola (Pseudoryx nghetinhensis) & Giant Muntjac (Muntiacus vuquangensis)",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ]
+  },
+  {
+    "id": "forest-25",
+    "slug": "vuon-quoc-gia-kon-ka-kinh",
+    "common_name": "Vườn Quốc Gia Kon Ka Kinh (Vườn Di Sản ASEAN & Vùng Lõi UNESCO Kon Hà Nừng)",
+    "common_name_en": "Kon Ka Kinh National Park (ASEAN Heritage Park & Kon Ha Nung UNESCO Core)",
+    "scientific_name": "Kon Ka Kinh National Park - UNESCO Kon Ha Nung Biosphere Core",
+    "aliases": [
+      "VQG Kon Ka Kinh",
+      "Nóc nhà Gia Lai",
+      "Khu DTSQ Kon Hà Nừng"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Nằm trên cao nguyên Gia Lai với diện tích 41.780 ha và đỉnh Kon Ka Kinh cao 1.748m, Vườn Quốc Gia Kon Ka Kinh được công nhận là Vườn Di sản ASEAN năm 2003 và là Vùng lõi trọng yếu của Khu Dự trữ Sinh quyển Thế giới Cao nguyên Kon Hà Nừng (UNESCO 2021). Nơi đây nổi tiếng với kiểu rừng hỗn giao lá rộng – lá kim Pơ-mu độc đáo cùng quần thể Chà vá chân xám và chim Khướu Kon Ka Kinh đặc hữu.",
+    "description_en": "Covering 41,780 ha in Gia Lai around the 1,748m Kon Ka Kinh peak, Kon Ka Kinh National Park is an ASEAN Heritage Park (2003) and the primary core zone of the UNESCO Kon Ha Nung Plateau Biosphere Reserve (2021). It protects unique broadleaf–conifer Fokienia forests, Grey-shanked Doucs, and the endemic Chestnut-eared Laughingthrush.",
+    "quick_answer": "Vườn Quốc Gia Kon Ka Kinh rộng 41.780 ha tại Gia Lai (đỉnh cao 1.748m) là Vườn Di sản ASEAN (2003) và vùng lõi Khu Dự trữ Sinh quyển Thế giới UNESCO Kon Hà Nừng (2021). Đây là sinh cảnh trọng yếu của Chà vá chân xám cực kỳ nguy cấp và loài chim Khướu Kon Ka Kinh đặc hữu; đẹp nhất từ tháng 11 đến tháng 4.",
+    "image_url": "/images/forest/vuon-quoc-gia-kon-ka-kinh.webp",
+    "image_credit": "Christoph Moning · Wikimedia Commons",
+    "image_license": "CC BY 4.0",
+    "image_sha256": "dfad3a7ad340ba541cf6439dbbf85b1a8c09ca28e5b54bcc9d5c05072cee3b30",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái rừng hỗn giao á nhiệt đới núi cao hình thành hàng nghìn năm",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Không áp dụng trực tiếp; di chuyển đường hàng không đến sân bay Pleiku (cách vườn khoảng 50 km).",
+      "central": "Mùa khô từ tháng 11 đến tháng 4 năm sau trời trong, mát mẻ, rất lý tưởng để chinh phục đỉnh 1.748m và xem chim.",
+      "south": "Mùa mưa từ tháng 5 đến tháng 10 sương mù dày và nhiều vắt; nhiệt độ ban đêm trên đỉnh núi có thể xuống dưới 12°C.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "warning": "Đường trekking lên đỉnh Kon Ka Kinh dốc và thay đổi nhiệt độ nhanh; bắt buộc có hướng dẫn viên kiểm lâm đi cùng và không gây ồn làm xáo trộn đàn Chà vá chân xám."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Rừng Hỗn Giao Lá Rộng – Lá Kim Núi Cao (Montane Forest)",
+      "native_range": "Huyện Mang Yang, Đak Đoa và K'Bang, tỉnh Gia Lai, Tây Nguyên, Việt Nam",
+      "active_compounds": [
+        "Quần thể rừng hỗn giao Pơ-mu (Fokienia hodginsii) – Thông nàng (Dacrycarpus imbricatus) diện tích ~2.000 ha",
+        "Sinh cảnh trọng điểm của Chà vá chân xám (Pygathrix cinerea) — loài linh trưởng cực kỳ nguy cấp (CR)",
+        "Loài chim đặc hữu Khướu Kon Ka Kinh (Ianthocincla konkakinhensis) phát hiện năm 1999"
+      ],
+      "soil_ph": "Đất mùn vàng đỏ trên núi cao giàu hữu cơ pH 4.5 - 5.5",
+      "ideal_temp": "14°C - 26°C",
+      "pot_size": "Vùng Lõi Khu DTSQ Thế Giới UNESCO Kon Hà Nừng (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Bảo tồn quần thể Chà vá chân xám (Pygathrix cinerea) hàng đầu thế giới",
+        "instruction": "Duy trì mạng lưới giám sát bẫy ảnh và bảo vệ nghiêm ngặt các dải rừng tán liền mạch phục vụ đàn Chà vá chân xám di chuyển kiếm ăn."
+      },
+      {
+        "step": 2,
+        "title": "Bảo vệ kiểu rừng hỗn giao lá rộng – lá kim quý hiếm bậc nhất Việt Nam",
+        "instruction": "Ngăn chặn tuyệt đối khai thác Pơ-mu, Trắc và các loài cây hạt trần cổ thụ trên độ cao 1.200–1.748m vốn giữ vai trò bọt biển trữ nước cho lưu vực sông Ba."
+      },
+      {
+        "step": 3,
+        "title": "Nghiên cứu và bảo vệ các loài chim đặc hữu vùng Cao nguyên Trung phần",
+        "instruction": "Quản lý bền vững các tuyến quan sát chim (birdwatching) có kiểm soát, bảo vệ sinh cảnh làm tổ của Khướu Kon Ka Kinh và Khướu ngọc linh."
+      },
+      {
+        "step": 4,
+        "title": "Phát triển mô hình sinh kế xanh cùng đồng bào Ba Na vùng đệm",
+        "instruction": "Kết hợp chi trả dịch vụ môi trường rừng, trồng dược liệu dưới tán rừng vùng đệm và du lịch văn hóa cộng đồng làng Ba Na."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "VQG Kon Ka Kinh có vai trò gì trong Khu Dự trữ Sinh quyển Cao nguyên Kon Hà Nừng?",
+        "answer": "Cùng với Khu BTTN Kon Chư Răng, VQG Kon Ka Kinh là vùng lõi bảo tồn nghiêm ngặt quan trọng nhất của Khu Dự trữ Sinh quyển Thế giới Cao nguyên Kon Hà Nừng (rộng hơn 413.000 ha) được UNESCO công nhận năm 2021."
+      },
+      {
+        "question": "Loài chim Khướu Kon Ka Kinh có sống ở nơi nào khác ngoài khu vực này không?",
+        "answer": "Khướu Kon Ka Kinh (Ianthocincla konkakinhensis) là loài chim đặc hữu cực kỳ hẹp, được phát hiện lần đầu tại VQG Kon Ka Kinh năm 1999 và chỉ phân bố giới hạn ở một số dãy núi cao Bắc Tây Nguyên."
+      }
+    ],
+    "monetization_tips": [
+      "Du lịch sinh thái birdwatching quốc tế, trekking đỉnh 1.748m, thác 95 và phát triển cà phê, mật ong, dược liệu dưới tán rừng vùng đệm Gia Lai."
+    ],
+    "tags": [
+      "vqg kon ka kinh",
+      "kon hà nừng",
+      "unesco",
+      "chà vá chân xám",
+      "gia lai"
+    ],
+    "forest_spec": {
+      "center_lat": 14.2333,
+      "center_lng": 108.3333,
+      "radius_km": 12,
+      "total_area_m2": 417800000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 41780,
+      "province": "Gia Lai",
+      "unesco_or_status": "Vườn Di Sản ASEAN (2003) & Vùng Lõi Khu DTSQ UNESCO Kon Hà Nừng (2021)"
+    },
+    "related_plant_ids": [
+      "forest-23",
+      "forest-13",
+      "forest-14"
+    ],
+    "reference_sources": [
+      {
+        "title": "Kon Ha Nung Plateau Biosphere Reserve - UNESCO MAB (2021)",
+        "author": "UNESCO Man and the Biosphere (MAB)",
+        "organization": "UNESCO",
+        "verification_type": "ecology",
+        "url": "https://en.unesco.org/biosphere"
+      },
+      {
+        "title": "IUCN Red List - Grey-shanked Douc (Pygathrix cinerea) & Chestnut-eared Laughingthrush",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ]
+  },
+  {
+    "id": "forest-26",
+    "slug": "khu-bao-ton-thien-nhien-pu-luong",
+    "common_name": "Khu Bảo Tồn Thiên Nhiên Pù Luông (Rừng Karst Đá Vôi & Thung Lũng Bậc Thang)",
+    "common_name_en": "Pu Luong Nature Reserve (Limestone Karst Forest & Terraced Valleys)",
+    "scientific_name": "Pu Luong Nature Reserve - Limestone Karst Ecosystem (Thanh Hoa)",
+    "aliases": [
+      "Khu BTTN Pù Luông",
+      "Pù Luông Thanh Hóa",
+      "Rừng nguyên sinh Pù Luông"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Trải rộng 17.662 ha trên địa bàn hai huyện Bá Thước và Quan Hóa (tỉnh Thanh Hóa), Khu Bảo Tồn Thiên Nhiên Pù Luông (thành lập năm 1999) sở hữu hệ sinh thái rừng kín thường xanh trên núi đá vôi lớn nhất khu vực Bắc Trung Bộ, nối liền sinh cảnh với VQG Cúc Phương. Nơi đây nổi bật với đỉnh Pù Luông cao 1.700m, thung lũng ruộng bậc thang bản Đôn – Kho Mường và là nơi trú ngụ của loài Voọc mông trắng cực kỳ nguy cấp.",
+    "description_en": "Spanning 17,662 ha across Ba Thuoc and Quan Hoa (Thanh Hoa), Pu Luong Nature Reserve (established 1999) safeguards the largest lowland-to-montane limestone karst forest in North-Central Vietnam, forming a biodiversity corridor with Cuc Phuong. Famous for its 1,700m peak and terraced valleys, it shelters the critically endangered Delacour's langur.",
+    "quick_answer": "Khu Bảo Tồn Thiên Nhiên Pù Luông rộng 17.662 ha tại Thanh Hóa là khu rừng nguyên sinh trên núi đá vôi tiêu biểu, nối liền hành lang sinh thái với VQG Cúc Phương và bảo tồn loài Voọc mông trắng đặc hữu. Hai mùa đẹp nhất để trải nghiệm sinh thái là tháng 5–6 và tháng 9–10 khi lúa chín rực rỡ.",
+    "image_url": "/images/forest/khu-bao-ton-thien-nhien-pu-luong.webp",
+    "image_credit": "Milomaskirovka · Wikimedia Commons",
+    "image_license": "CC0",
+    "image_sha256": "00b8f641ac9c24a02f5000dfa998ef9d50a7bbd5dc42b81f319b9e3428125484",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái rừng karst núi đá vôi và thung lũng canh tác bền vững nhiều thế kỷ",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Cách Hà Nội khoảng 170–210 km; đẹp nhất vào mùa lúa chín cuối tháng 5–6 và tháng 9–10 hoặc mùa săn mây tháng 11–2.",
+      "central": "Thuộc vùng núi phía Tây Bắc Thanh Hóa, khí hậu mát mẻ quanh năm nhờ tán rừng rậm và độ cao địa hình.",
+      "south": "Không áp dụng trực tiếp.",
+      "best_months": [
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Đường đèo dốc hẹp và dễ có sương mù dày vào sáng sớm; tuân thủ nguyên tắc du lịch không rác thải nhựa và không tự ý vào phân khu bảo vệ nghiêm ngặt."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Rừng Kín Thường Xanh Trên Núi Đá Vôi (Limestone Karst Forest)",
+      "native_range": "Huyện Bá Thước và Quan Hóa, tỉnh Thanh Hóa, Việt Nam",
+      "active_compounds": [
+        "Hơn 1.100 loài thực vật bậc cao gồm Nghiến (Excentrodendron tonkinense), Trai lý và Lan hài đá vôi",
+        "Sinh cảnh karst quan trọng của Voọc mông trắng (Trachypithecus delacouri) đặc hữu Việt Nam",
+        "Hệ thống hang động karst Kho Mường và suối thác Hiêu giàu khoáng chất đá vôi"
+      ],
+      "soil_ph": "Đất đỏ nâu phát triển trên đá vôi karst giàu canxi pH 6.2 - 7.5",
+      "ideal_temp": "15°C - 28°C",
+      "pot_size": "Khu Bảo Tồn Thiên Nhiên Quốc Gia (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Duy trì hành lang xanh karst kết nối Pù Luông – Ngọc Sơn – Cúc Phương",
+        "instruction": "Bảo vệ liên tục dải rừng trên núi đá vôi phía Tây Bắc giúp trao đổi nguồn gen tự nhiên cho các loài linh trưởng và thực vật karst quý hiếm."
+      },
+      {
+        "step": 2,
+        "title": "Bảo vệ nghiêm ngặt rừng nguyên sinh và hang dơi bản Kho Mường",
+        "instruction": "Kiểm soát lượng khách tham quan hang động, nghiêm cấm khai thác gỗ Nghiến, săn bắt động vật hoang dã và bẻ nhũ đá tự nhiên."
+      },
+      {
+        "step": 3,
+        "title": "Phát triển du lịch sinh thái cộng đồng gắn với văn hóa Thái – Mường",
+        "instruction": "Khuyến khích mô hình nhà sàn sinh thái sử dụng vật liệu tre luồng bản địa, bảo tồn guồng nước truyền thống và ruộng bậc thang cổ."
+      },
+      {
+        "step": 4,
+        "title": "Canh tác nông nghiệp hữu cơ và nông lâm kết hợp vùng đệm",
+        "instruction": "Phát triển giống lúa nếp nương, vịt Cổ Lũng, măng rừng và dược liệu bền vững nhằm nâng cao thu nhập mà không lấn chiếm đất rừng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Pù Luông có phải là một phần của hệ sinh thái rừng núi đá vôi giống Cúc Phương không?",
+        "answer": "Đúng vậy, Pù Luông nằm trên cùng dải núi đá vôi Tây Bắc kéo dài xuống Cúc Phương và Ngọc Sơn – Ngổ Luông, tạo thành hành lang bảo tồn karst cực kỳ giá trị ở miền Bắc."
+      },
+      {
+        "question": "Nên đi Pù Luông vào tháng mấy để ngắm ruộng bậc thang và thác Hiêu đẹp nhất?",
+        "answer": "Hai vụ lúa chín rộ vào cuối tháng 5 – đầu tháng 6 và cuối tháng 9 – tháng 10 là thời điểm đẹp nhất, thời tiết mát mẻ và thác Hiêu nhiều nước trong xanh."
+      }
+    ],
+    "monetization_tips": [
+      "Du lịch sinh thái cộng đồng bản Đôn – bản Hiêu – Kho Mường, trekking đỉnh Pù Luông 1.700m và đặc sản lúa nếp, dệt thổ cẩm, vịt Cổ Lũng."
+    ],
+    "tags": [
+      "pù luông",
+      "thanh hóa",
+      "rừng đá vôi",
+      "voọc mông trắng",
+      "du lịch sinh thái"
+    ],
+    "forest_spec": {
+      "center_lat": 20.453,
+      "center_lng": 105.197,
+      "radius_km": 10,
+      "total_area_m2": 176620000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 17662,
+      "province": "Thanh Hóa",
+      "unesco_or_status": "Khu Bảo Tồn Thiên Nhiên Quốc Gia (Thành lập 1999)"
+    },
+    "related_plant_ids": [
+      "forest-01",
+      "forest-29",
+      "forest-07"
+    ],
+    "reference_sources": [
+      {
+        "title": "IUCN Red List - Delacour's Langur (Trachypithecus delacouri)",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "Hệ thống Khu Bảo tồn Thiên nhiên Việt Nam - Pù Luông",
+        "author": "Bộ Nông nghiệp và Phát triển Nông thôn (MARD)",
+        "organization": "Bộ Nông nghiệp & PTNT Việt Nam",
+        "verification_type": "ecology",
+        "url": "https://www.mard.gov.vn/"
+      }
+    ]
+  },
+  {
+    "id": "forest-27",
+    "slug": "khu-du-tru-thien-nhien-dong-nai",
+    "common_name": "Khu Bảo Tồn Thiên Nhiên - Văn Hóa Đồng Nai (Rừng Mã Đà & Hồ Trị An UNESCO)",
+    "common_name_en": "Dong Nai Culture and Nature Reserve (Ma Da Forest & Tri An Lake UNESCO Core)",
+    "scientific_name": "Dong Nai Culture and Nature Reserve - UNESCO World Biosphere Core",
+    "aliases": [
+      "Khu BTTN-VH Đồng Nai",
+      "Rừng Mã Đà",
+      "Khu DTSQ Đồng Nai",
+      "Hồ Trị An"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Với tổng diện tích 100.571 ha (gồm khoảng 68.051 ha rừng đặc dụng Mã Đà và 32.520 ha mặt nước hồ Trị An), Khu Bảo tồn Thiên nhiên – Văn hóa Đồng Nai cùng VQG Cát Tiên hợp thành Vùng lõi của Khu Dự trữ Sinh quyển Thế giới Đồng Nai (UNESCO 2011). Đây là một trong những sinh cảnh cuối cùng tại Việt Nam còn duy trì quần thể Voi châu Á hoang dã cùng hơn 1.500 loài thực vật và 1.800 loài động vật.",
+    "description_en": "Spanning 100,571 ha (68,051 ha of Ma Da forest and 32,520 ha of Tri An Reservoir), Dong Nai Culture and Nature Reserve joins Cat Tien National Park as the core zone of the UNESCO Dong Nai World Biosphere Reserve (2011). It is one of Vietnam's last strongholds for wild Asian elephants alongside over 1,500 plant species.",
+    "quick_answer": "Khu Bảo tồn Thiên nhiên – Văn hóa Đồng Nai rộng 100.571 ha (gồm rừng Mã Đà và 32.520 ha hồ Trị An) là vùng lõi Khu Dự trữ Sinh quyển Thế giới Đồng Nai (UNESCO 2011). Nơi đây bảo tồn quần thể Voi châu Á, Bò tót hoang dã và rừng họ Dầu đất thấp; mùa khô từ tháng 12 đến tháng 4 thuận lợi nhất để khám phá.",
+    "image_url": "/images/forest/khu-du-tru-thien-nhien-dong-nai.webp",
+    "image_credit": "Phương Huy · Wikimedia Commons",
+    "image_license": "CC BY-SA 4.0",
+    "image_sha256": "76052d6e8d254fbfd9481e503113842e3d08ebb900019648931f48d9ace41ddf",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái rừng mưa đất thấp họ Dầu và vùng đất ngập nước hồ Trị An",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Không áp dụng trực tiếp.",
+      "central": "Không áp dụng trực tiếp.",
+      "south": "Cách TP.HCM chỉ khoảng 70–90 km; mùa khô tháng 12 đến tháng 4 nắng đẹp, đường xuyên rừng Mã Đà khô ráo, thích hợp đạp xe sinh thái và chèo SUP hồ Trị An.",
+      "best_months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "warning": "Tuyệt đối tuân thủ biển cảnh báo hành lang Voi châu Á hoang dã, không tự ý cắm trại gần khu vực voi di chuyển và không xả rác hay đốt lửa trái phép trong rừng Mã Đà."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Rừng Mưa Đất Thấp Họ Dầu (Lowland Dipterocarp) & Hồ Nước Ngọt",
+      "native_range": "Huyện Vĩnh Cửu, tỉnh Đồng Nai, Đông Nam Bộ, Việt Nam",
+      "active_compounds": [
+        "Quần thể cây gỗ lớn họ Dầu: Dầu rái (Dipterocarpus alatus), Sao đen (Hopea odorata), Gõ đỏ (Afzelia xylocarpa)",
+        "Sinh cảnh trọng yếu bảo tồn quần thể Voi châu Á (Elephas maximus) và Bò tót (Bos gaurus) lớn tại miền Nam",
+        "Hệ sinh thái đất ngập nước nội địa hồ Trị An (32.520 ha) điều hòa khí hậu và cấp nước cho vùng Đông Nam Bộ"
+      ],
+      "soil_ph": "Đất đỏ bazan và đất xám trên phù sa cổ pH 4.8 - 6.2",
+      "ideal_temp": "23°C - 34°C",
+      "pot_size": "Vùng Lõi Khu DTSQ Thế Giới Đồng Nai UNESCO (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Vận hành hàng rào điện tử mềm bảo vệ hành lang Voi châu Á",
+        "instruction": "Duy trì hệ thống hàng rào điện an toàn dài hàng chục km kết hợp đội phản ứng nhanh nhằm giảm xung đột giữa đàn voi hoang dã và nông hộ vùng đệm."
+      },
+      {
+        "step": 2,
+        "title": "Bảo vệ nghiêm ngặt lõi rừng Mã Đà và kết nối sinh cảnh với VQG Cát Tiên",
+        "instruction": "Giữ nguyên vẹn hành lang rừng họ Dầu liền mạch, nghiêm cấm chuyển đổi đất rừng và kiểm soát chặt giao thông cắt ngang vùng lõi."
+      },
+      {
+        "step": 3,
+        "title": "Quản lý bền vững nguồn lợi thủy sản và chất lượng nước hồ Trị An",
+        "instruction": "Kiểm soát đánh bắt theo mùa sinh sản, chống ô nhiễm mặt hồ nhằm bảo vệ nguồn nước sinh hoạt cho hàng triệu cư dân Đồng Nai, Bình Dương và TP.HCM."
+      },
+      {
+        "step": 4,
+        "title": "Kết hợp giáo dục lịch sử Chiến khu Đ với du lịch sinh thái ít phát thải",
+        "instruction": "Tổ chức các tuyến đạp xe xuyên rừng Mã Đà, tham quan di tích Trung ương Cục miền Nam và tìm hiểu đa dạng sinh học dành cho học sinh, sinh viên."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Khu BTTN-VH Đồng Nai có liên quan gì đến Vườn Quốc Gia Cát Tiên?",
+        "answer": "Hai đơn vị này nằm liền kề nhau và cùng tạo thành Vùng lõi rộng hơn 171.759 ha của Khu Dự trữ Sinh quyển Thế giới Đồng Nai được UNESCO công nhận năm 2011."
+      },
+      {
+        "question": "Hồ Trị An có nằm trong phạm vi quản lý của Khu Bảo tồn không?",
+        "answer": "Có, toàn bộ hơn 32.520 ha mặt nước hồ Trị An với hàng chục đảo lớn nhỏ (như Đảo Ó, Đảo Đồng Trường) là một phần hữu cơ thuộc Khu Bảo tồn Thiên nhiên – Văn hóa Đồng Nai."
+      }
+    ],
+    "monetization_tips": [
+      "Du lịch sinh thái đạp xe rừng Mã Đà, trải nghiệm hồ Trị An có kiểm soát, giáo dục môi trường và phát triển bưởi Tân Triều, nông sản xanh vùng đệm Đồng Nai."
+    ],
+    "tags": [
+      "khu bttn đồng nai",
+      "rừng mã đà",
+      "hồ trị an",
+      "unesco",
+      "voi châu á"
+    ],
+    "forest_spec": {
+      "center_lat": 11.2833,
+      "center_lng": 107.0667,
+      "radius_km": 18,
+      "total_area_m2": 1005710000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 100571,
+      "province": "Đồng Nai",
+      "unesco_or_status": "Vùng Lõi Khu DTSQ Thế Giới Đồng Nai (UNESCO 2011)"
+    },
+    "related_plant_ids": [
+      "forest-02",
+      "forest-10",
+      "forest-14"
+    ],
+    "reference_sources": [
+      {
+        "title": "Dong Nai Biosphere Reserve - UNESCO MAB Programme (2011)",
+        "author": "UNESCO Man and the Biosphere (MAB)",
+        "organization": "UNESCO",
+        "verification_type": "ecology",
+        "url": "https://en.unesco.org/biosphere"
+      },
+      {
+        "title": "IUCN Red List - Asian Elephant (Elephas maximus) & Gaur (Bos gaurus)",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ]
+  },
+  {
+    "id": "forest-28",
+    "slug": "khu-bao-ton-thien-nhien-son-tra",
+    "common_name": "Khu Bảo Tồn Thiên Nhiên Sơn Trà (Lá Phổi Xanh Đà Nẵng & Thủ Phủ Chà Vá Chân Nâu)",
+    "common_name_en": "Son Tra Nature Reserve (Da Nang Coastal Forest & Red-shanked Douc Stronghold)",
+    "scientific_name": "Son Tra Nature Reserve - Coastal Peninsula Tropical Forest (Da Nang)",
+    "aliases": [
+      "Bán đảo Sơn Trà",
+      "Khu BTTN Sơn Trà",
+      "Thủ phủ Chà vá chân nâu"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Nằm ngay trong lòng thành phố Đà Nẵng với diện tích khoảng 4.370 ha, Khu Bảo Tồn Thiên Nhiên Sơn Trà là hệ sinh thái rừng tự nhiên gắn liền với biển cực kỳ hiếm có trên thế giới. Được ví như lá phổi xanh điều hòa khí hậu và chắn bão cho Đà Nẵng, Sơn Trà bảo tồn hơn 1.000 loài thực vật, rạn san hô ven bờ và là thủ phủ quan trọng bậc nhất thế giới của loài Voọc chà vá chân nâu (Pygathrix nemaeus).",
+    "description_en": "Covering 4,370 ha right inside Da Nang City, Son Tra Nature Reserve is a rare urban coastal-mountain tropical forest. Acting as Da Nang's green lung and storm shield, it protects over 1,000 plant species, coastal coral reefs, and one of the world's most accessible wild populations of the critically endangered Red-shanked Douc langur (Pygathrix nemaeus).",
+    "quick_answer": "Khu Bảo Tồn Thiên Nhiên Sơn Trà rộng 4.370 ha tại Đà Nẵng là hệ sinh thái rừng gắn liền với biển hiếm có, nơi sinh sống của quần thể Voọc chà vá chân nâu cực kỳ nguy cấp cùng hơn 1.000 loài thực vật. Thời điểm đẹp nhất để quan sát thiên nhiên là mùa nắng từ tháng 3 đến tháng 8.",
+    "image_url": "/images/forest/khu-bao-ton-thien-nhien-son-tra.webp",
+    "image_credit": "Christophe95 · Wikimedia Commons",
+    "image_license": "CC BY-SA 4.0",
+    "image_sha256": "deabf150b67dafb37e32ea4668f358839aa1a3f77c097756cffae59c7befaddc",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái rừng mưa ven biển bán đảo với cây Đa nghìn năm di sản",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Không áp dụng trực tiếp; rất dễ kết hợp khi đến Đà Nẵng.",
+      "central": "Mùa khô từ tháng 3 đến tháng 8 trời trong, biển xanh, thuận lợi quan sát Voọc chà vá chân nâu vào sáng sớm (6h–8h) và chiều mát (15h–17h).",
+      "south": "Không áp dụng trực tiếp.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Tuyệt đối KHÔNG cho khỉ vàng hoặc động vật hoang dã ăn để tránh làm mất tập tính kiếm ăn tự nhiên; giữ khoảng cách, không bay flycam gần đàn Voọc chà vá chân nâu và lưu ý đường đèo dốc cấm xe tay ga trên một số tuyến."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Rừng Mưa Nhiệt Đới Ven Biển & Rạn San Hô Bán Đảo",
+      "native_range": "Quận Sơn Trà, thành phố Đà Nẵng, Duyên hải Nam Trung Bộ, Việt Nam",
+      "active_compounds": [
+        "Quần thể Voọc chà vá chân nâu (Pygathrix nemaeus) — loài linh trưởng Cực kỳ nguy cấp (IUCN CR)",
+        "Cây Đa di sản Sơn Trà (Ficus benghalensis) ước tính hơn 800 năm tuổi với hàng chục rễ phụ đồ sộ",
+        "Hệ sinh thái chuyển tiếp rừng – biển với hơn 1.000 loài thực vật bậc cao và rạn san hô ven bờ"
+      ],
+      "soil_ph": "Đất feralit vàng đỏ trên đá granite ven biển pH 5.0 - 6.5",
+      "ideal_temp": "20°C - 33°C",
+      "pot_size": "Khu Bảo Tồn Thiên Nhiên Ven Biển Đô Thị (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Bảo vệ sinh cảnh và cầu dây sinh thái cho Voọc chà vá chân nâu",
+        "instruction": "Giữ nguyên độ che phủ rừng tự nhiên, hạn chế chia cắt tán cây và bố trí các tuyến di chuyển an toàn giúp đàn voọc kiếm ăn qua các tuyến đường tuần tra."
+      },
+      {
+        "step": 2,
+        "title": "Thực hành quan sát linh trưởng có trách nhiệm (Ethical Wildlife Viewing)",
+        "instruction": "Sử dụng ống nhòm từ khoảng cách tối thiểu 30–50m, mặc trang phục màu trầm, tắt âm thanh lớn và tuyệt đối không cho động vật hoang dã ăn."
+      },
+      {
+        "step": 3,
+        "title": "Bảo vệ rạn san hô, thảm cỏ biển và hệ thực vật ven bờ bán đảo",
+        "instruction": "Kiểm soát rác thải nhựa đại dương, ngăn chặn khai thác san hô trái phép tại Bãi Nam, Bãi Rạng và Hòn Sụp."
+      },
+      {
+        "step": 4,
+        "title": "Phát triển giáo dục bảo tồn đô thị và khoa học công dân",
+        "instruction": "Đồng hành cùng các nhóm bảo tồn bản địa (như GreenViet) tổ chức hành trình 'Tôi yêu Sơn Trà' nâng cao nhận thức bảo vệ rừng cho người dân Đà Nẵng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao Voọc chà vá chân nâu ở Sơn Trà được mệnh danh là 'Nữ hoàng các loài linh trưởng'?",
+        "answer": "Loài Pygathrix nemaeus sở hữu bộ lông ngũ sắc rực rỡ độc đáo nhất trong họ khỉ lá và thuộc danh mục Cực kỳ nguy cấp (CR) của IUCN; Sơn Trà là một trong rất ít nơi trên thế giới có thể quan sát loài này gần trung tâm đô thị."
+      },
+      {
+        "question": "Vì sao Ban quản lý bán đảo Sơn Trà nghiêm cấm du khách cho khỉ ăn?",
+        "answer": "Cho khỉ ăn đồ ăn công nghiệp làm chúng mất bản năng tìm thức ăn trong rừng, tràn ra đường giao thông gây tai nạn, trở nên hung dữ với du khách và dễ lây truyền bệnh giữa người và linh trưởng."
+      }
+    ],
+    "monetization_tips": [
+      "Du lịch sinh thái xem linh trưởng có trách nhiệm (ethical primate watching), nhiếp ảnh thiên nhiên và giáo dục môi trường đô thị Đà Nẵng."
+    ],
+    "tags": [
+      "bán đảo sơn trà",
+      "chà vá chân nâu",
+      "đà nẵng",
+      "bảo tồn linh trưởng",
+      "rừng ven biển"
+    ],
+    "forest_spec": {
+      "center_lat": 16.12,
+      "center_lng": 108.28,
+      "radius_km": 5,
+      "total_area_m2": 43700000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 4370,
+      "province": "Đà Nẵng",
+      "unesco_or_status": "Khu Bảo Tồn Thiên Nhiên Bán Đảo Sơn Trà (Thủ Phủ Chà Vá Chân Nâu)"
+    },
+    "related_plant_ids": [
+      "forest-22",
+      "forest-15",
+      "forest-21"
+    ],
+    "reference_sources": [
+      {
+        "title": "IUCN Red List - Red-shanked Douc (Pygathrix nemaeus)",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "Đa dạng sinh học và bảo tồn hệ sinh thái Bán đảo Sơn Trà",
+        "author": "Viện Sinh thái và Tài nguyên Sinh vật (IEBR)",
+        "organization": "Viện Hàn lâm KH&CN Việt Nam",
+        "verification_type": "ecology",
+        "url": "https://iebr.ac.vn/"
+      }
+    ]
+  },
+  {
+    "id": "forest-29",
+    "slug": "khu-bao-ton-dat-ngap-nuoc-van-long",
+    "common_name": "Khu Bảo Tồn Thiên Nhiên Đất Ngập Nước Vân Long (Khu Ramsar Thứ 9 & Voọc Mông Trắng)",
+    "common_name_en": "Van Long Wetland Nature Reserve (Vietnam's 9th Ramsar Site & Delacour's Langur)",
+    "scientific_name": "Van Long Wetland Nature Reserve - Ramsar Site #2360 (Ninh Binh)",
+    "aliases": [
+      "Đầm Vân Long",
+      "Khu Ramsar Vân Long",
+      "Vịnh không sóng Ninh Bình"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Nằm tại huyện Gia Viễn (tỉnh Ninh Bình) với diện tích 2.484 ha, Khu Bảo Tồn Thiên Nhiên Đất Ngập Nước Vân Long là khu bảo tồn đất ngập nước nội địa lớn nhất vùng đồng bằng châu thổ Bắc Bộ và được công nhận là Khu Ramsar thứ 9 của Việt Nam năm 2019 (Ramsar Site #2360). Được mệnh danh là 'vịnh không sóng', nơi đây lưu giữ quần thể Voọc mông trắng (Trachypithecus delacouri) lớn nhất và có khả năng sinh tồn bền vững nhất trên thế giới.",
+    "description_en": "Spanning 2,484 ha in Gia Vien (Ninh Binh), Van Long is the largest inland karst wetland nature reserve in the Red River Delta and Vietnam's 9th Ramsar Wetland of International Importance (2019, Site #2360). Known as the 'waveless bay', its sheer limestone cliffs harbor the world's largest viable wild population of Delacour's langur (Trachypithecus delacouri).",
+    "quick_answer": "Khu Bảo Tồn Thiên Nhiên Đất Ngập Nước Vân Long rộng 2.484 ha tại Ninh Bình là Khu Ramsar thứ 9 của Việt Nam (2019) và là vùng đất ngập nước lớn nhất đồng bằng Bắc Bộ. Nơi đây bảo tồn quần thể Voọc mông trắng đặc hữu lớn nhất thế giới; mùa chim di cư tháng 11 đến tháng 4 và mùa sen tháng 5–6 đẹp nhất.",
+    "image_url": "/images/forest/khu-bao-ton-dat-ngap-nuoc-van-long.webp",
+    "image_credit": "Hòa Nguyễn · Wikimedia Commons",
+    "image_license": "CC BY 2.0",
+    "image_sha256": "7a52c96d0db4ec3fa0e2c6e3e2b59f5613f3b63af919f18c672c1b829ba31b7c",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái đầm lầy ngập nước chân núi đá vôi hình thành cùng hệ thống đê sông Đáy",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Cách Hà Nội chỉ khoảng 80 km; tháng 11 đến tháng 4 là mùa chim di cư phương Bắc về trú đông, tháng 5–6 rực rỡ hoa sen và dễ quan sát Voọc mông trắng chiều muộn.",
+      "central": "Thuận tiện kết hợp tuyến du lịch sinh thái Cúc Phương – Tràng An – Vân Long.",
+      "south": "Không áp dụng trực tiếp.",
+      "best_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Chỉ sử dụng đò chèo tay không động cơ khi vào đầm, giữ im lặng tuyệt đối khi quan sát Voọc mông trắng trên vách đá và không ngắt sen hay xả rác xuống mặt nước."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Đất Ngập Nước Karst Nội Địa (Inland Karst Wetland - Ramsar)",
+      "native_range": "Huyện Gia Viễn, tỉnh Ninh Bình, Đồng bằng sông Hồng, Việt Nam",
+      "active_compounds": [
+        "Quần thể Voọc mông trắng (Trachypithecus delacouri) đặc hữu Việt Nam lớn nhất toàn cầu (>180 cá thể)",
+        "Hệ thực vật thủy sinh phong phú gồm rong đuôi chó, sen súng, cỏ lác và thực vật đặc hữu trên vách đá vôi",
+        "Điểm dừng chân trọng yếu của hàng chục nghìn cá thể chim nước di cư như cò trắng, cò bợ, diệc và vạc"
+      ],
+      "soil_ph": "Đất bùn ngập nước giàu phù sa và canxi cacbonat đá vôi pH 6.8 - 7.8",
+      "ideal_temp": "15°C - 33°C",
+      "pot_size": "Khu Ramsar Thế Giới Thứ 9 Của Việt Nam (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Duy trì mô hình du lịch đò chèo tay không tiếng ồn động cơ",
+        "instruction": "Vận hành 100% thuyền nan chèo tay do người dân địa phương điều khiển giúp giữ mặt nước phẳng lặng như gương và không làm hoảng sợ đàn voọc, chim nước."
+      },
+      {
+        "step": 2,
+        "title": "Bảo vệ và giám sát quần thể Voọc mông trắng đặc hữu trên vách karst",
+        "instruction": "Phối hợp chặt chẽ giữa kiểm lâm, Hội Bảo tồn Linh trưởng và cộng đồng 7 xã vùng đệm ngăn chặn săn bắn, khai thác đá vôi xâm lấn sinh cảnh."
+      },
+      {
+        "step": 3,
+        "title": "Kiểm soát thực vật ngoại lai xâm hại và duy trì mực nước đầm lầy",
+        "instruction": "Định kỳ vớt bèo tây, cỏ xâm hại và điều tiết thủy văn hợp lý để bảo vệ thảm rong thủy sinh tự nhiên làm nguồn thức ăn cho chim nước."
+      },
+      {
+        "step": 4,
+        "title": "Phát triển sinh kế cộng đồng gắn với bảo tồn đất ngập nước Ramsar",
+        "instruction": "Chia sẻ công bằng doanh thu dịch vụ đò sinh thái, thủ công mỹ nghệ cói – thêu ren và nông sản sạch cho các hộ dân vùng đệm Gia Viễn."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao đầm Vân Long được gọi là 'Vịnh không sóng' và được công nhận là Khu Ramsar?",
+        "answer": "Do được bao bọc bởi hệ thống đê sông Đáy và các dãy núi đá vôi kín gió, mặt đầm phẳng lặng như tấm gương khổng lồ phản chiếu núi non; năm 2019 Vân Long trở thành Khu Ramsar thứ 9 của Việt Nam nhờ giá trị bảo tồn Voọc mông trắng và đất ngập nước karst độc đáo."
+      },
+      {
+        "question": "Khung giờ nào trong ngày dễ quan sát Voọc mông trắng tại Vân Long nhất?",
+        "answer": "Khoảng 15h30 đến 17h30 chiều là thời điểm đàn Voọc mông trắng thường xuống các vách đá thấp gần mặt nước kiếm ăn và chuẩn bị về hang ngủ, rất dễ quan sát bằng ống nhòm từ đò chèo tay."
+      }
+    ],
+    "monetization_tips": [
+      "Du lịch sinh thái đò chèo tay ít phát thải, tour xem Voọc mông trắng và chim di cư cùng làng nghề thêu ren, nông sản vùng đệm Ninh Bình."
+    ],
+    "tags": [
+      "đầm vân long",
+      "ramsar",
+      "ninh bình",
+      "voọc mông trắng",
+      "đất ngập nước"
+    ],
+    "forest_spec": {
+      "center_lat": 20.4,
+      "center_lng": 105.875,
+      "radius_km": 4,
+      "total_area_m2": 24840000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 2484,
+      "province": "Ninh Bình",
+      "unesco_or_status": "Khu Ramsar Thế Giới Thứ 9 Của Việt Nam (Ramsar Site #2360, 2019)"
+    },
+    "related_plant_ids": [
+      "forest-01",
+      "forest-18",
+      "forest-26"
+    ],
+    "reference_sources": [
+      {
+        "title": "Van Long Wetland Nature Reserve - Ramsar Sites Information Service (#2360)",
+        "author": "Ramsar Convention Secretariat",
+        "organization": "Ramsar Convention",
+        "verification_type": "ecology",
+        "url": "https://rsis.ramsar.org/ris/2360"
+      },
+      {
+        "title": "IUCN Red List - Delacour's Langur (Trachypithecus delacouri)",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ]
+  },
+  {
+    "id": "forest-30",
+    "slug": "khu-bao-ton-dat-ngap-nuoc-lang-sen",
+    "common_name": "Khu Bảo Tồn Đất Ngập Nước Láng Sen (Khu Ramsar Thứ 7 & Rừng Tràm Đồng Tháp Mười)",
+    "common_name_en": "Lang Sen Wetland Reserve (Vietnam's 7th Ramsar Site & Dong Thap Muoi Melaleuca)",
+    "scientific_name": "Lang Sen Wetland Reserve - Ramsar Site #2227 (Long An)",
+    "aliases": [
+      "Khu Bảo tồn Láng Sen",
+      "Khu Ramsar Láng Sen",
+      "Đồng Tháp Mười thu nhỏ"
+    ],
+    "category": "forest",
+    "nft_class": "geo_forest_10000m2",
+    "description": "Tọa lạc tại vùng trũng nội địa huyện Tân Hưng (tỉnh Long An) với diện tích 5.030 ha, Khu Bảo Tồn Đất Ngập Nước Láng Sen được công nhận là Khu Ramsar thứ 7 của Việt Nam năm 2015 (Ramsar Site #2227). Được ví như 'Đồng Tháp Mười thu nhỏ' còn giữ nguyên nét hoang sơ, Láng Sen hội tụ hệ sinh thái rừng tràm, đầm sen súng, đồng cỏ năng ngập nước theo mùa, quần thể lúa ma bản địa và là sinh cảnh quan trọng của Sếu đầu đỏ.",
+    "description_en": "Covering 5,030 ha in Tan Hung (Long An), Lang Sen Wetland Reserve was designated Vietnam's 7th Ramsar Wetland of International Importance in 2015 (Site #2227). Preserving the original character of Dong Thap Muoi, it combines Melaleuca forests, ancient riverbeds, lotus swamps, seasonal sedge grasslands, wild rice (Oryza rufipogon), and vital habitat for the Sarus crane.",
+    "quick_answer": "Khu Bảo Tồn Đất Ngập Nước Láng Sen rộng 5.030 ha tại Long An là Khu Ramsar thứ 7 của Việt Nam (2015), lưu giữ nguyên vẹn hệ sinh thái Đồng Tháp Mười với rừng tràm, đồng cỏ ngập nước, lúa ma và sinh cảnh của Sếu đầu đỏ. Mùa nước nổi từ tháng 8 đến tháng 11 là thời điểm sinh động nhất.",
+    "image_url": "/images/forest/khu-bao-ton-dat-ngap-nuoc-lang-sen.webp",
+    "image_credit": "Quoilp · Wikimedia Commons",
+    "image_license": "Public domain",
+    "image_sha256": "00fb4724423bb8caf4c5cb80859cebea9f4af5ab35a188b558e43d8c149da9a1",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "Hệ sinh thái đầm lầy đất phèn ngập nước theo mùa vùng trũng Đồng Tháp Mười",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Không áp dụng trực tiếp.",
+      "central": "Không áp dụng trực tiếp.",
+      "south": "Mùa nước nổi từ tháng 8 đến tháng 11 đầm sen súng nở rộ, cá đồng và chim nước về dày đặc; mùa khô tháng 1 đến tháng 4 là thời điểm quan sát Sếu đầu đỏ kiếm củ năng kim.",
+      "best_months": [
+        8,
+        9,
+        10,
+        11,
+        1,
+        2,
+        3
+      ],
+      "warning": "Mùa khô từ tháng 2 đến tháng 4 đất phèn và lớp thực bì tràm rất dễ bắt lửa; tuyệt đối không mang nguồn lửa vào khu bảo tồn và tuân thủ quy định điều tiết nước phòng cháy rừng."
+    },
+    "botanical_details": {
+      "family": "Hệ sinh thái Đất Ngập Nước Phèn Nội Địa & Rừng Tràm (Freshwater Swamp - Ramsar)",
+      "native_range": "Huyện Tân Hưng, tỉnh Long An, Đồng bằng sông Cửu Long, Việt Nam",
+      "active_compounds": [
+        "Quần thể Tràm cừ (Melaleuca cajuputi), Lúa ma hoang dại (Oryza rufipogon) và Cỏ năng kim (Eleocharis dulcis)",
+        "Sinh cảnh kiếm ăn và trú ngụ của Sếu đầu đỏ (Antigone antigone), Giang sen và Cò ốc",
+        "Hệ thống lòng sông cổ và đầm lầy ngập lũ theo mùa lưu giữ nguồn gen thủy sản nước ngọt đặc hữu sông Mekong"
+      ],
+      "soil_ph": "Đất phèn tiềm tàng và phèn hoạt động vùng trũng Đồng Tháp Mười pH 3.8 - 5.2",
+      "ideal_temp": "24°C - 35°C",
+      "pot_size": "Khu Ramsar Thế Giới Thứ 7 Của Việt Nam (Không trồng chậu)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Điều tiết chế độ thủy văn mô phỏng chu kỳ lũ – kiệt tự nhiên Mekong",
+        "instruction": "Quản lý hệ thống cống đập hợp lý để đón phù sa, giống cá tự nhiên vào mùa nước nổi và rút nước đúng nhịp mùa khô nhằm tái sinh đồng cỏ năng kim cho sếu."
+      },
+      {
+        "step": 2,
+        "title": "Bảo tồn nguồn gen Lúa ma (Oryza rufipogon) và rừng tràm bản địa",
+        "instruction": "Khoanh vùng bảo vệ các quần thể lúa ma hoang dại quý giá — nguồn gen chịu phèn, chịu ngập quan trọng cho công tác lai tạo giống lúa thích ứng biến đổi khí hậu."
+      },
+      {
+        "step": 3,
+        "title": "Phòng chống cháy rừng tràm và kiểm soát sinh vật ngoại lai mùa khô",
+        "instruction": "Trực canh chòi lửa 24/7 cao điểm mùa khô, cắt tỉa băng cản lửa và ngăn chặn cây mai dương (Mimosa pigra) lấn át đồng cỏ bản địa."
+      },
+      {
+        "step": 4,
+        "title": "Phát triển sinh kế mùa nước nổi bền vững cùng cộng đồng Tân Hưng",
+        "instruction": "Khuyến khích mô hình lúa – cá, nuôi ong mật hoa tràm, thu hái sen súng và du lịch sinh thái có kiểm soát giảm áp lực đánh bắt tận diệt."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Khu Bảo Tồn Láng Sen khác gì so với Vườn Quốc Gia Tràm Chim?",
+        "answer": "Cả hai đều là Khu Ramsar tiêu biểu của Đồng Tháp Mười, nhưng Láng Sen nổi bật với hệ thống lòng sông cổ tự nhiên, thảm sen súng nguyên sơ, quần thể lúa ma hoang dại lớn và ít chịu tác động du lịch đại trà hơn."
+      },
+      {
+        "question": "Tại sao quần thể Lúa ma tại Láng Sen có ý nghĩa khoa học đặc biệt?",
+        "answer": "Lúa ma (Oryza rufipogon) là tổ tiên hoang dại của lúa trồng, mang nhiều gen quý kháng sâu bệnh, chịu phèn và chịu ngập sâu cực kỳ quan trọng cho an ninh lương thực tương lai."
+      }
+    ],
+    "monetization_tips": [
+      "Du lịch sinh thái mùa nước nổi, mật ong hoa tràm, tinh dầu tràm nguyên chất, trà tim sen và mô hình sinh kế thuận thiên Đồng Tháp Mười."
+    ],
+    "tags": [
+      "láng sen",
+      "ramsar",
+      "long an",
+      "đồng tháp mười",
+      "sếu đầu đỏ",
+      "rừng tràm"
+    ],
+    "forest_spec": {
+      "center_lat": 10.7833,
+      "center_lng": 105.7333,
+      "radius_km": 6,
+      "total_area_m2": 50300000,
+      "unit_area_m2": 10000,
+      "max_nft_supply": 5030,
+      "province": "Long An",
+      "unesco_or_status": "Khu Ramsar Thế Giới Thứ 7 Của Việt Nam (Ramsar Site #2227, 2015)"
+    },
+    "related_plant_ids": [
+      "forest-09",
+      "forest-11",
+      "forest-12"
+    ],
+    "reference_sources": [
+      {
+        "title": "Lang Sen Wetland Reserve - Ramsar Sites Information Service (#2227)",
+        "author": "Ramsar Convention Secretariat",
+        "organization": "Ramsar Convention",
+        "verification_type": "ecology",
+        "url": "https://rsis.ramsar.org/ris/2227"
+      },
+      {
+        "title": "IUCN Red List - Sarus Crane (Antigone antigone) & Wild Rice Conservation",
+        "author": "IUCN Red List of Threatened Species",
+        "organization": "IUCN",
+        "verification_type": "ecology",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ]
   }
 ];
 

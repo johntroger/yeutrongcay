@@ -730,6 +730,14 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
 
   'forest-21': 'khu-bao-ton-sinh-thai',
   'forest-22': 'khu-bao-ton-sinh-thai',
+  'forest-23': 'rung-nguyen-sinh',
+  'forest-24': 'rung-nguyen-sinh',
+  'forest-25': 'rung-nguyen-sinh',
+  'forest-26': 'khu-bao-ton-sinh-thai',
+  'forest-27': 'khu-bao-ton-sinh-thai',
+  'forest-28': 'khu-bao-ton-sinh-thai',
+  'forest-29': 'vung-ngap-nuoc-rung-ngap-man',
+  'forest-30': 'vung-ngap-nuoc-rung-ngap-man',
 
   // Multipurpose Trees & Shrubs (mpts-01..28)
   'mpts-01': 'co-dinh-dam-cai-tao-dat',

@@ -12403,6 +12403,409 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Arecaceae",
           "Rainforest palm"
       ]
+  },
+  // === FOREST & ECO-RESERVES BATCH (forest-23..30) ===
+  "forest-23": {
+      "common_name": "Chu Mom Ray National Park (Indochina Crossroads ASEAN Heritage Park)",
+      "aliases": [
+          "Chu Mom Ray NP",
+          "Kon Tum Primeval Forest",
+          "ASEAN Heritage Park Chu Mom Ray"
+      ],
+      "description": "Spanning 56,621 ha across Sa Thay and Ngoc Hoi (Kon Tum), Chu Mom Ray is Vietnam's only national park bordering the Vietnam–Laos–Cambodia tri-border. Designated an ASEAN Heritage Park in 2004, it anchors Central Highlands biodiversity with over 1,890 plant species and 1,000 wildlife species.",
+      "growth_time": "Primeval tropical evergreen & semi-deciduous forest formed over millennia",
+      "quick_answer": "Chu Mom Ray National Park covers 56,621 ha in Kon Tum as an ASEAN Heritage Park (2004) at the Vietnam–Laos–Cambodia tri-border. It protects evergreen rainforests, Dak Ro Gia grasslands, gaur, and red-shanked doucs; the dry season from November to April is best for eco-surveys.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Safeguard the transboundary Indochina biodiversity corridor",
+              "instruction": "Maintain ecological connectivity between Chu Mom Ray (Vietnam), Virachey National Park (Cambodia), and Dong Am Pham (Laos) for large-mammal migration."
+          },
+          {
+              "step": 2,
+              "title": "Patrol Dak Ro Gia grasslands and Ya Book valley mineral licks",
+              "instruction": "Protect natural grazing meadows and salt licks supporting wild gaur, giant muntjac, and deer while removing illegal snares."
+          },
+          {
+              "step": 3,
+              "title": "Rescue, rehabilitate, and release native wildlife",
+              "instruction": "Operate the Chu Mom Ray Biodiversity Conservation and Rescue Center to rehabilitate confiscated primates and turtles back into the wild."
+          },
+          {
+              "step": 4,
+              "title": "Partner with indigenous Gia Rai and Ro Mam communities",
+              "instruction": "Deploy Payments for Forest Environmental Services (PFES) and community ecotourism to reduce pressure on core forest resources."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What makes Chu Mom Ray unique among Vietnam's national parks?",
+              "answer": "It is the only Vietnamese national park bordering the tri-junction of Vietnam, Laos, and Cambodia, uniting diverse forest types and high concentrations of threatened large mammals."
+          },
+          {
+              "question": "When is the best time to visit Chu Mom Ray National Park?",
+              "answer": "The Central Highlands dry season from November to April offers clear trails for forest trekking, waterfall viewing, and visiting the wildlife rescue center."
+          }
+      ],
+      "tags": [
+          "Chu Mom Ray NP",
+          "ASEAN Heritage Park",
+          "Kon Tum",
+          "Central Highlands",
+          "Wildlife corridor"
+      ]
+  },
+  "forest-24": {
+      "common_name": "Vu Quang National Park (ASEAN Heritage Park & Birthplace of the Saola)",
+      "aliases": [
+          "Vu Quang NP",
+          "Ha Tinh Rainforest",
+          "Saola Discovery Sanctuary"
+      ],
+      "description": "Covering 55,029 ha in the Northern Truong Son range of Ha Tinh, Vu Quang National Park made zoological history in 1992 with the discovery of the Saola (Pseudoryx nghetinhensis) and Giant Muntjac (Muntiacus vuquangensis). Designated an ASEAN Heritage Park in 2019, it safeguards primeval watershed forests along the Ngan Truoi – Ngan Sau basin.",
+      "growth_time": "Ancient Northern Truong Son primeval rainforest watershed",
+      "quick_answer": "Vu Quang National Park covers 55,029 ha in Ha Tinh as an ASEAN Heritage Park (2019), famed for the landmark 1992 discovery of the Saola and Giant Muntjac in the Northern Truong Son range. Home to 1,820+ plant species and 94 mammal species, dry months from March to August are best for visiting.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Conduct SMART patrols and snare removal for Truong Son ungulates",
+              "instruction": "Coordinate rangers and dedicated snare-removal teams year-round to protect endemic ungulates including Saola and Giant Muntjac."
+          },
+          {
+              "step": 2,
+              "title": "Conserve endemic Northern Truong Son flora and medicinal plants",
+              "instruction": "Protect newly described endemics such as Camellia vuquangensis, wild orchids, and highland Fokienia conifers above 1,000m elevation."
+          },
+          {
+              "step": 3,
+              "title": "Regulate watershed flows for the Ngan Truoi – Cam Trang reservoir",
+              "instruction": "Maintain over 90% natural forest cover to prevent erosion, stabilize irrigation supply, and buffer Ha Tinh lowlands against flash floods."
+          },
+          {
+              "step": 4,
+              "title": "Support buffer-zone livelihoods and conservation education",
+              "instruction": "Promote organic Vu Quang citrus, sustainable forest beekeeping, and school biodiversity programs across buffer communities."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Vu Quang National Park globally famous in biological science?",
+              "answer": "In 1992, Vietnamese scientists and WWF discovered the Saola (Pseudoryx nghetinhensis) here — the first large mammal new to science in over 50 years, followed by the Giant Muntjac."
+          },
+          {
+              "question": "Is Ngan Truoi Lake connected to the Vu Quang National Park ecosystem?",
+              "answer": "Yes, Ngan Truoi reservoir borders the park's primeval core forest, forming a dramatic mountain-lake landscape and vital irrigation watershed for Ha Tinh."
+          }
+      ],
+      "tags": [
+          "Vu Quang NP",
+          "ASEAN Heritage Park",
+          "Saola",
+          "Ha Tinh",
+          "Northern Truong Son"
+      ]
+  },
+  "forest-25": {
+      "common_name": "Kon Ka Kinh National Park (ASEAN Heritage Park & Kon Ha Nung UNESCO Core)",
+      "aliases": [
+          "Kon Ka Kinh NP",
+          "Roof of Gia Lai",
+          "Kon Ha Nung Biosphere"
+      ],
+      "description": "Covering 41,780 ha in Gia Lai around the 1,748m Kon Ka Kinh peak, Kon Ka Kinh National Park is an ASEAN Heritage Park (2003) and the primary core zone of the UNESCO Kon Ha Nung Plateau Biosphere Reserve (2021). It protects unique broadleaf–conifer Fokienia forests, Grey-shanked Doucs, and the endemic Chestnut-eared Laughingthrush.",
+      "growth_time": "Subtropical montane mixed broadleaf–conifer forest formed over millennia",
+      "quick_answer": "Kon Ka Kinh National Park spans 41,780 ha in Gia Lai (peak 1,748m) as an ASEAN Heritage Park (2003) and core zone of the UNESCO Kon Ha Nung Biosphere Reserve (2021). It shelters critically endangered Grey-shanked Doucs and the endemic Chestnut-eared Laughingthrush; November to April is best to visit.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect a global stronghold of the Grey-shanked Douc (Pygathrix cinerea)",
+              "instruction": "Maintain camera-trap monitoring and unbroken forest canopies essential for critically endangered Grey-shanked Douc troops."
+          },
+          {
+              "step": 2,
+              "title": "Preserve Vietnam's rare montane broadleaf–conifer mixed forest",
+              "instruction": "Strictly prohibit logging of ancient Fokienia hodginsii and Dalbergia trees between 1,200m and 1,748m that regulate the Ba River headwaters."
+          },
+          {
+              "step": 3,
+              "title": "Conserve endemic Central Highlands montane birdlife",
+              "instruction": "Manage low-impact birdwatching trails to safeguard nesting habitats of the endemic Chestnut-eared Laughingthrush (Ianthocincla konkakinhensis)."
+          },
+          {
+              "step": 4,
+              "title": "Build green livelihoods with indigenous Ba Na buffer communities",
+              "instruction": "Combine PFES payments, shade-grown medicinal plants, and Ba Na cultural ecotourism to sustain long-term forest stewardship."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "What role does Kon Ka Kinh play in the UNESCO Kon Ha Nung Biosphere Reserve?",
+              "answer": "Together with Kon Chu Rang Nature Reserve, Kon Ka Kinh forms the strictly protected core zone of the 413,000+ ha Kon Ha Nung Plateau Biosphere Reserve designated by UNESCO in 2021."
+          },
+          {
+              "question": "Where else does the Chestnut-eared Laughingthrush live?",
+              "answer": "First described from Kon Ka Kinh in 1999, Ianthocincla konkakinhensis is a range-restricted endemic confined to a few high mountain massifs in Vietnam's Northern Central Highlands."
+          }
+      ],
+      "tags": [
+          "Kon Ka Kinh NP",
+          "Kon Ha Nung",
+          "UNESCO Biosphere",
+          "Grey-shanked Douc",
+          "Gia Lai"
+      ]
+  },
+  "forest-26": {
+      "common_name": "Pu Luong Nature Reserve (Limestone Karst Forest & Terraced Valleys)",
+      "aliases": [
+          "Pu Luong Reserve",
+          "Pu Luong Thanh Hoa",
+          "Karst Valley Sanctuary"
+      ],
+      "description": "Spanning 17,662 ha across Ba Thuoc and Quan Hoa (Thanh Hoa), Pu Luong Nature Reserve (established 1999) safeguards the largest lowland-to-montane limestone karst forest in North-Central Vietnam, forming a biodiversity corridor with Cuc Phuong. Famous for its 1,700m peak and terraced valleys, it shelters the critically endangered Delacour's langur.",
+      "growth_time": "Ancient limestone karst forest and centuries-old terraced valleys",
+      "quick_answer": "Pu Luong Nature Reserve covers 17,662 ha in Thanh Hoa, protecting primeval limestone karst forest linked ecologically to Cuc Phuong National Park and sheltering the endemic Delacour's langur. The most scenic periods for ecotourism are the golden rice harvests in May–June and September–October.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Maintain the Pu Luong – Ngoc Son – Cuc Phuong karst corridor",
+              "instruction": "Keep northwestern limestone forest corridors connected to ensure genetic exchange for endangered karst primates and endemic flora."
+          },
+          {
+              "step": 2,
+              "title": "Protect primary karst canopy and Kho Muong bat caves",
+              "instruction": "Regulate cave visitor numbers and strictly ban logging of ironwood (Excentrodendron tonkinense), poaching, and stalactite damage."
+          },
+          {
+              "step": 3,
+              "title": "Advance Thai and Muong community-based ecotourism",
+              "instruction": "Encourage low-impact bamboo stilt ecolodges, traditional waterwheels, and heritage terraced rice landscapes."
+          },
+          {
+              "step": 4,
+              "title": "Support buffer-zone organic agroforestry",
+              "instruction": "Develop heirloom upland sticky rice, Co Lung duck, sustainable bamboo shoots, and medicinal herbs to protect core forest boundaries."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Is Pu Luong ecologically connected to Cuc Phuong National Park?",
+              "answer": "Yes, Pu Luong sits along the same northwest limestone karst belt stretching through Ngoc Son – Ngo Luong to Cuc Phuong, forming a vital northern karst conservation corridor."
+          },
+          {
+              "question": "When is the best time to see Pu Luong's terraced fields and Hieu Waterfall?",
+              "answer": "Late May to early June and late September to October coincide with golden rice harvests, mild weather, and clear flowing streams at Hieu Waterfall."
+          }
+      ],
+      "tags": [
+          "Pu Luong",
+          "Thanh Hoa",
+          "Limestone karst",
+          "Delacour's langur",
+          "Ecotourism"
+      ]
+  },
+  "forest-27": {
+      "common_name": "Dong Nai Culture and Nature Reserve (Ma Da Forest & Tri An Lake UNESCO Core)",
+      "aliases": [
+          "Dong Nai Reserve",
+          "Ma Da Forest",
+          "Dong Nai Biosphere",
+          "Tri An Lake"
+      ],
+      "description": "Spanning 100,571 ha (68,051 ha of Ma Da forest and 32,520 ha of Tri An Reservoir), Dong Nai Culture and Nature Reserve joins Cat Tien National Park as the core zone of the UNESCO Dong Nai World Biosphere Reserve (2011). It is one of Vietnam's last strongholds for wild Asian elephants alongside over 1,500 plant species.",
+      "growth_time": "Lowland dipterocarp rainforest and Tri An freshwater wetland",
+      "quick_answer": "Dong Nai Culture and Nature Reserve spans 100,571 ha (including Ma Da forest and 32,520 ha of Tri An Lake) as a core zone of the UNESCO Dong Nai World Biosphere Reserve (2011). It protects wild Asian elephants, gaur, and lowland dipterocarp forests; December to April is ideal for visiting.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Maintain soft electric fences to protect Asian elephant corridors",
+              "instruction": "Operate safe solar-powered electric fencing and rapid-response teams to prevent human–elephant conflict along buffer farmlands."
+          },
+          {
+              "step": 2,
+              "title": "Safeguard the Ma Da dipterocarp core linked to Cat Tien",
+              "instruction": "Preserve contiguous lowland Dipterocarpus and Hopea forest corridors while strictly preventing land conversion and unmanaged road cuts."
+          },
+          {
+              "step": 3,
+              "title": "Manage Tri An Reservoir water quality and fisheries sustainably",
+              "instruction": "Enforce seasonal spawning closures and pollution controls to protect drinking water for millions across Dong Nai, Binh Duong, and Ho Chi Minh City."
+          },
+          {
+              "step": 4,
+              "title": "Pair War Zone D heritage with low-emission forest ecotourism",
+              "instruction": "Promote guided cycling through Ma Da forest, heritage visits, and hands-on biodiversity education for students."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How is Dong Nai Nature Reserve connected to Cat Tien National Park?",
+              "answer": "Both sit adjacent to each other and jointly form the 171,759 ha core conservation zone of the UNESCO Dong Nai World Biosphere Reserve designated in 2011."
+          },
+          {
+              "question": "Is Tri An Reservoir part of the reserve?",
+              "answer": "Yes, over 32,520 ha of Tri An Lake and its forested islands (including O Island and Dong Truong Island) are an integral wetland component of the reserve."
+          }
+      ],
+      "tags": [
+          "Dong Nai Reserve",
+          "Ma Da Forest",
+          "Tri An Lake",
+          "UNESCO Biosphere",
+          "Asian Elephant"
+      ]
+  },
+  "forest-28": {
+      "common_name": "Son Tra Nature Reserve (Da Nang Coastal Forest & Red-shanked Douc Stronghold)",
+      "aliases": [
+          "Son Tra Peninsula",
+          "Son Tra Reserve",
+          "Red-shanked Douc Sanctuary"
+      ],
+      "description": "Covering 4,370 ha right inside Da Nang City, Son Tra Nature Reserve is a rare urban coastal-mountain tropical forest. Acting as Da Nang's green lung and storm shield, it protects over 1,000 plant species, coastal coral reefs, and one of the world's most accessible wild populations of the critically endangered Red-shanked Douc langur (Pygathrix nemaeus).",
+      "growth_time": "Coastal peninsula tropical forest with 800-year heritage banyan trees",
+      "quick_answer": "Son Tra Nature Reserve covers 4,370 ha in Da Nang as a rare coastal-mountain tropical forest harboring critically endangered Red-shanked Douc langurs and over 1,000 plant species. The dry season from March to August offers the best visibility for responsible wildlife viewing.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Protect forest canopies and wildlife crossings for Red-shanked Doucs",
+              "instruction": "Maintain unbroken natural forest cover and safe arboreal crossing points so langur troops can forage safely across patrol roads."
+          },
+          {
+              "step": 2,
+              "title": "Practice ethical wildlife viewing with binoculars",
+              "instruction": "Observe from at least 30–50m away, wear muted colors, keep silent, avoid drones near troops, and never feed wild monkeys."
+          },
+          {
+              "step": 3,
+              "title": "Safeguard coastal coral reefs and seagrass beds",
+              "instruction": "Eliminate marine plastic waste and prohibit illegal coral harvesting around Bai Nam, Bai Rang, and Hon Sup."
+          },
+          {
+              "step": 4,
+              "title": "Engage citizens in urban forest conservation",
+              "instruction": "Collaborate with local conservation groups to run public wildlife education walks that build long-term civic stewardship in Da Nang."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is the Red-shanked Douc called the 'Queen of Primates'?",
+              "answer": "Pygathrix nemaeus displays vivid five-colored fur and is listed as Critically Endangered (IUCN CR); Son Tra is one of the very few places on Earth where it can be observed near a major city."
+          },
+          {
+              "question": "Why is feeding wild macaques strictly prohibited on Son Tra Peninsula?",
+              "answer": "Feeding processed food destroys natural foraging instincts, draws monkeys onto steep roads where traffic accidents occur, increases aggression, and risks disease transmission."
+          }
+      ],
+      "tags": [
+          "Son Tra Peninsula",
+          "Red-shanked Douc",
+          "Da Nang",
+          "Primate conservation",
+          "Coastal forest"
+      ]
+  },
+  "forest-29": {
+      "common_name": "Van Long Wetland Nature Reserve (Vietnam's 9th Ramsar Site & Delacour's Langur)",
+      "aliases": [
+          "Van Long Wetland",
+          "Van Long Ramsar Site",
+          "Waveless Bay Ninh Binh"
+      ],
+      "description": "Spanning 2,484 ha in Gia Vien (Ninh Binh), Van Long is the largest inland karst wetland nature reserve in the Red River Delta and Vietnam's 9th Ramsar Wetland of International Importance (2019, Site #2360). Known as the 'waveless bay', its sheer limestone cliffs harbor the world's largest viable wild population of Delacour's langur (Trachypithecus delacouri).",
+      "growth_time": "Inland limestone karst wetland formed along the Day River dike system",
+      "quick_answer": "Van Long Wetland Nature Reserve spans 2,484 ha in Ninh Binh as Vietnam's 9th Ramsar Wetland (2019) and the largest inland karst wetland in the Northern Delta. It protects the world's largest wild population of endemic Delacour's langurs; November–April (migratory birds) and May–June (lotus) are best.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Keep ecotourism 100% engine-free with hand-rowed sampans",
+              "instruction": "Operate quiet locally rowed bamboo boats so mirror-still waters remain undisturbed for waterbirds and cliff-dwelling langurs."
+          },
+          {
+              "step": 2,
+              "title": "Monitor and safeguard the world's largest Delacour's langur population",
+              "instruction": "Partner rangers, primate conservation NGOs, and seven buffer communes to stop poaching and prevent limestone quarrying near core cliffs."
+          },
+          {
+              "step": 3,
+              "title": "Control invasive aquatic weeds and regulate marsh water levels",
+              "instruction": "Periodically clear water hyacinth and manage hydrology to sustain submerged aquatic vegetation feeding thousands of migratory waterbirds."
+          },
+          {
+              "step": 4,
+              "title": "Share Ramsar ecotourism benefits equitably with local households",
+              "instruction": "Connect boat-rowing cooperatives, traditional embroidery crafts, and clean buffer-zone agriculture to long-term wetland stewardship."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "Why is Van Long called the 'Waveless Bay' and designated a Ramsar Site?",
+              "answer": "Sheltered by dikes and limestone peaks, its still surface reflects cliffs like a giant mirror; Ramsar designated it Vietnam's 9th international wetland in 2019 for its karst wetland ecology and Delacour's langur stronghold."
+          },
+          {
+              "question": "What time of day is best to spot Delacour's langurs at Van Long?",
+              "answer": "Between 3:30 PM and 5:30 PM, troops frequently descend onto lower limestone ledges near the water to forage before roosting, visible via binoculars from quiet rowboats."
+          }
+      ],
+      "tags": [
+          "Van Long Wetland",
+          "Ramsar Site",
+          "Ninh Binh",
+          "Delacour's langur",
+          "Karst wetland"
+      ]
+  },
+  "forest-30": {
+      "common_name": "Lang Sen Wetland Reserve (Vietnam's 7th Ramsar Site & Dong Thap Muoi Melaleuca)",
+      "aliases": [
+          "Lang Sen Reserve",
+          "Lang Sen Ramsar Site",
+          "Miniature Dong Thap Muoi"
+      ],
+      "description": "Covering 5,030 ha in Tan Hung (Long An), Lang Sen Wetland Reserve was designated Vietnam's 7th Ramsar Wetland of International Importance in 2015 (Site #2227). Preserving the original character of Dong Thap Muoi, it combines Melaleuca forests, ancient riverbeds, lotus swamps, seasonal sedge grasslands, wild rice (Oryza rufipogon), and vital habitat for the Sarus crane.",
+      "growth_time": "Seasonally inundated acid-sulfate Melaleuca wetland of Dong Thap Muoi",
+      "quick_answer": "Lang Sen Wetland Reserve covers 5,030 ha in Long An as Vietnam's 7th Ramsar Site (2015), preserving pristine Dong Thap Muoi Melaleuca forests, seasonal grasslands, native wild rice, and Sarus crane habitat. The Mekong flood season from August to November is its most vibrant period.",
+      "how_to_grow_steps": [
+          {
+              "step": 1,
+              "title": "Regulate hydrology to mirror natural Mekong flood–dry cycles",
+              "instruction": "Operate sluice gates to welcome nutrient-rich floodwaters and wild fish in August–November while draining seasonally to regenerate Eleocharis tubers for cranes."
+          },
+          {
+              "step": 2,
+              "title": "Conserve wild rice (Oryza rufipogon) and native Melaleuca stands",
+              "instruction": "Protect native wild rice populations carrying vital flood- and acid-sulfate-tolerance genes for climate-resilient rice breeding."
+          },
+          {
+              "step": 3,
+              "title": "Prevent dry-season peat fires and invasive Mimosa pigra spread",
+              "instruction": "Maintain 24/7 dry-season fire watchtowers, firebreaks, and manual removal of invasive giant sensitive plant across grasslands."
+          },
+          {
+              "step": 4,
+              "title": "Promote nature-based flood-season livelihoods in Tan Hung",
+              "instruction": "Support rice–fish models, Melaleuca blossom honey, sustainable lotus harvesting, and low-impact wetland ecotourism."
+          }
+      ],
+      "faqs": [
+          {
+              "question": "How does Lang Sen differ from Tram Chim National Park?",
+              "answer": "Both are flagship Dong Thap Muoi Ramsar sites, but Lang Sen features intact ancient river channels, expansive wild lotus swamps, rich wild rice stands, and lower mass-tourism pressure."
+          },
+          {
+              "question": "Why are wild rice populations in Lang Sen scientifically important?",
+              "answer": "Oryza rufipogon is the wild ancestor of cultivated Asian rice and holds valuable genetic traits for pest resistance, acid-sulfate tolerance, and deep-flood adaptation."
+          }
+      ],
+      "tags": [
+          "Lang Sen",
+          "Ramsar Site",
+          "Long An",
+          "Dong Thap Muoi",
+          "Sarus crane",
+          "Melaleuca forest"
+      ]
   }
 };
 
