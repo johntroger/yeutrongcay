@@ -235,3 +235,21 @@ test('Lazy Simplified Chinese content overlays under public/i18n/zh/ are complet
     `bds.zh.json must cover all ${expectedBdsCount} BDS articles`,
   );
 });
+
+test('PLANT_ENGLISH_MAP contains ZERO Vietnamese diacritics', () => {
+  const ptTxt = fs.readFileSync(path.join(ROOT, 'src', 'i18n', 'plantTranslations.ts'), 'utf8');
+  const startIdx = ptTxt.indexOf('export const PLANT_ENGLISH_MAP');
+  const endIdx = ptTxt.indexOf('export function localizePlant');
+  assert.ok(startIdx !== -1 && endIdx !== -1, 'PLANT_ENGLISH_MAP markers must exist');
+
+  const lines = ptTxt.slice(startIdx, endIdx).split(/\r?\n/);
+  const baseLine = ptTxt.slice(0, startIdx).split(/\r?\n/).length;
+  const bad = [];
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    if (l.trim().startsWith('//') || l.trim().startsWith('*')) continue;
+    VN_DIACRITIC_RE.lastIndex = 0;
+    if (VN_DIACRITIC_RE.test(l)) bad.push(`L${baseLine + i}: ${l.trim().slice(0, 80)}`);
+  }
+  assert.equal(bad.length, 0, `PLANT_ENGLISH_MAP still has Vietnamese diacritics:\n${bad.slice(0, 10).join('\n')}`);
+});

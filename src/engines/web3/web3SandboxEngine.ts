@@ -492,7 +492,7 @@ export const WEB3_MISSIONS: Web3MissionItem[] = [
     id: 'faucet',
     order: 3,
     titleVi: 'Chuẩn Bị Gas Testnet 0đ',
-    titleEn: 'Prepare 0đ Testnet Gas',
+    titleEn: 'Prepare Free Testnet Gas',
     descVi: 'Sao chép địa chỉ ví & kiểm tra trạm Faucet 5 mạng Testnet',
     descEn: 'Copy wallet address & inspect 5-chain Testnet Faucets',
     targetTab: 'faucet',

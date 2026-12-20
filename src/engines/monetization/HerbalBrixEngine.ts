@@ -57,14 +57,14 @@ export function calculateHerbalSyrupRecipe(input: HerbalBrixInput): HerbalBrixRe
   const ingredients: IngredientBreakdown[] = [
     {
       nameVi: 'Lá húng chanh tươi',
-      nameEn: 'Fresh Indian Borage (Húng chanh)',
+      nameEn: 'Fresh Indian Borage (Cuban Oregano)',
       weightGrams: herbWeight,
       preparationNoteVi: 'Hái sáng sớm, rửa sạch bụi mịn PM2.5, ngâm muối 0.9% 15 phút, để ráo nước tuyệt đối, thái sợi nhỏ.',
       preparationNoteEn: 'Harvested at dawn, rinsed thoroughly, soaked in 0.9% saline, dried completely, finely chopped.',
     },
     {
       nameVi: 'Quất tươi chín xanh',
-      nameEn: 'Fresh Green Calamondin (Quất)',
+      nameEn: 'Fresh Green Calamondin (Kumquat)',
       weightGrams: quatWeight,
       preparationNoteVi: 'Rửa sạch, thái đôi, nạo sạch hạt để siro không bị đắng chát khi chưng.',
       preparationNoteEn: 'Washed, halved, and completely deseeded to prevent bitterness.',

@@ -1167,16 +1167,16 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                 <span>{mintMode === 'onchain' ? 'Đang gửi giao dịch lên blockchain...' : 'Đang đợi ví ký xác nhận...'}</span>
               </>
             ) : !wallet?.isConnected ? (
-              <span>Vui lòng kết nối ví để {mintMode === 'onchain' ? 'Đúc NFT On-chain' : 'Ký Số Cấp Hộ Chiếu'}</span>
+              <span>{mintMode === 'onchain' ? tx({ vi: "Vui lòng kết nối ví để Đúc NFT On-chain", en: "Please connect your wallet to mint an on-chain NFT", zh: "请连接钱包以铸造链上 NFT" }) : tx({ vi: "Vui lòng kết nối ví để Ký Số Cấp Hộ Chiếu", en: "Please connect your wallet to sign your passport", zh: "请连接钱包以签署植物护照" })}</span>
             ) : mintMode === 'onchain' ? (
               <>
                 <Sparkles className="w-4 h-4" />
-                <span>{isEn ? `Mint Real On-chain ${currentNftConfig.shortName} NFT (0đ)` : `Đúc ${currentNftConfig.certificateTitle} On-Chain Thật (0đ)`}</span>
+                <span>{tx({ vi: `Đúc ${currentNftConfig.certificateTitle} On-Chain Thật (0đ)`, en: `Mint Real On-chain ${currentNftConfig.shortName} NFT (Free)`, zh: `铸造真实链上 ${currentNftConfig.shortName} NFT（免费）` })}</span>
               </>
             ) : (
               <>
                 <Award className="w-4 h-4" />
-                <span>{isEn ? `Cryptographically Sign ${currentNftConfig.shortName} (0đ Gas)` : `Ký Số Mật Mã Cấp ${currentNftConfig.certificateTitle} (0đ Gas)`}</span>
+                <span>{tx({ vi: `Ký Số Mật Mã Cấp ${currentNftConfig.certificateTitle} (0đ Gas)`, en: `Cryptographically Sign ${currentNftConfig.shortName} (Free Gas)`, zh: `密码学签署 ${currentNftConfig.shortName}（免 Gas）` })}</span>
               </>
             )}
           </button>

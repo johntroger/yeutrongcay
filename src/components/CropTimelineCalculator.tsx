@@ -376,7 +376,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
           <div className="flex-1 space-y-1">
             <div className="flex items-center justify-between text-xs text-forest-300 font-semibold">
               <span>{tx({ vi: "Tiến trình vụ gieo:", en: "Cycle Progress:", zh: "播种进度：" })}</span>
-              <span>{timeline.daysRemaining > 0 ? (isEn ? `Còn ${timeline.daysRemaining} ngày` : `Còn ${timeline.daysRemaining} ngày nữa`) : (tx({ vi: "Đã đến ngày hái!", en: "Ready to harvest!", zh: "已到采摘期！" }))}</span>
+              <span>{timeline.daysRemaining > 0 ? tx({ vi: `Còn ${timeline.daysRemaining} ngày nữa`, en: `${timeline.daysRemaining} days left`, zh: `剩余 ${timeline.daysRemaining} 天` }) : (tx({ vi: "Đã đến ngày hái!", en: "Ready to harvest!", zh: "已到采摘期！" }))}</span>
             </div>
             <div className="w-full h-2 bg-forest-800 rounded-full overflow-hidden">
               <div

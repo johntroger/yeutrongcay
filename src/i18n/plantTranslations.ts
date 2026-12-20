@@ -2984,7 +2984,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
     faqs: [
       { question: 'Does a desktop Buddhist Pine need outdoor sun?', answer: 'It adapts well to bright rooms, and giving it 1-2 mornings of gentle window sun each weekend keeps new shoots lush and compact.' }
     ],
-    monetization_tips: ['Design rock-clasping Tùng Bồng Lai penjing trays on Bat Trang ceramics ($12-$40) as executive gifts.'],
+    monetization_tips: ['Design rock-clasping Tung Bong Lai penjing trays on Bat Trang ceramics ($12-$40) as executive gifts.'],
     tags: ['Tea Table Bonsai', 'Longevity Symbol', 'Noble Conifer', 'Zen Penjing']
   },
 
@@ -5466,7 +5466,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Rustic Southern Field Greens Soup"
       ],
       "description": "A comforting, mineral-dense soup capturing the soul of Southern Vietnamese rural cooking. Blends over 7 tender backyard and wild-foraged greens with hand-pounded sweet freshwater river shrimp.",
-      "quick_answer": "Sauté pounded river shrimp with shallots, bring pure water to a rolling boil, and drop in fresh garden greens for 1 minute before serving over steamed jasmine rice.",
+      "quick_answer": "Saute pounded river shrimp with shallots, bring pure water to a rolling boil, and drop in fresh garden greens for 1 minute before serving over steamed jasmine rice.",
       "growth_time": "20-minute cook time; ancestral cooling soul food",
       "seasonality": {
           "north": "Cooling summer soup dispelling sticky sweltering heat waves",
@@ -5503,8 +5503,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           },
           {
               "step": 2,
-              "title": "Pound River Shrimp and Sauté",
-              "instruction": "Pound freshwater river shrimp in a stone mortar; sauté briefly in shallot oil until fragrant."
+              "title": "Pound River Shrimp and Saute",
+              "instruction": "Pound freshwater river shrimp in a stone mortar; saute briefly in shallot oil until fragrant."
           },
           {
               "step": 3,
@@ -6320,7 +6320,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Winter-Proof Balcony Garden"
       ],
       "description": "An aerodynamic green windbreak blueprint sheltering high-rise apartments from chilling winter Northeast monsoons. Uses flexible, wind-resistant bamboo screens combined with micro-wind glass baffles to maintain warm living loggias.",
-      "quick_answer": "Arranges hedge bamboo (Trúc quân tử) along outer balcony edges to reduce wind shear gusts by 60%, creating a warm haven for delicate jasmine and kitchen herbs inside.",
+      "quick_answer": "Arranges hedge bamboo (Truc quan tu) along outer balcony edges to reduce wind shear gusts by 60%, creating a warm haven for delicate jasmine and kitchen herbs inside.",
       "growth_time": "4 hours setup; establishes a permanent living windbreak shield",
       "seasonality": {
           "north": "Peak protective efficiency from November through March cold snaps",
@@ -6357,7 +6357,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           {
               "step": 2,
               "title": "Plant Flexible Screening Bamboo",
-              "instruction": "Plant Trúc quân tử or Trúc cần câu to form an elegant living screen that diffuses gusting winds."
+              "instruction": "Plant Truc quan tu or Truc can cau to form an elegant living screen that diffuses gusting winds."
           },
           {
               "step": 3,
@@ -7191,7 +7191,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Ca Mau Melaleuca Forest",
           "Mui Ca Mau Biosphere Reserve Core"
       ],
-      "description": "Vast ancient peat swamp Melaleuca wetlands at the southernmost tip of Vietnam covering 8,527 hectares (85,270,000 m²). UNESCO Biosphere Core (2009) world-famous for the centuries-old intangible heritage of wild honey harvesting (Gác Kèo Ong).",
+      "description": "Vast ancient peat swamp Melaleuca wetlands at the southernmost tip of Vietnam covering 8,527 hectares (85,270,000 m²). UNESCO Biosphere Core (2009) world-famous for the centuries-old intangible heritage of wild honey harvesting (Gac Keo Ong).",
       "quick_answer": "Protects an irreplaceable ancient peat swamp Melaleuca forest. Each NFT sponsors 10,000 m² (1 ha) of pristine Ca Mau wetland peat forest.",
       "growth_time": "Ancient flooded peat swamp forest preserved perpetually",
       "seasonality": {
@@ -7213,7 +7213,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "active_compounds": [
               "Vast Ancient Carbon-Rich Peat Soil Substratum",
               "White-Flowering Melaleuca Trees Yielding Pure Forest Honey",
-              "National Intangible Heritage of Wild Honey Luring (Gác Kèo Ong)",
+              "National Intangible Heritage of Wild Honey Luring (Gac Keo Ong)",
               "Rich Aquatic Delta Fauna and Flora Guilds"
           ],
           "soil_ph": "3.8 - 4.8 (Characteristic acidic peat marsh soils)",
@@ -7565,7 +7565,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-01": {
       "common_name": "Pigeon Pea (Multipurpose Nitrogen Fixer)",
-      "aliases": ["Đậu cọc rào", "Đậu săng", "Mộc đậu", "Pigeon pea"],
+      "aliases": ["Dau coc rao", "Dau sang", "Moc dau", "Pigeon pea"],
       "description": "A woody perennial legume that fixes atmospheric nitrogen, breaks compacted subsoils with deep taproots, and yields protein-rich edible seeds, fodder, and green manure.",
       "growth_time": "4–6 months",
       "quick_answer": "Pigeon pea (Cajanus cajan) is a multipurpose woody perennial shrub living 3–5 years, thriving in full sun (6–8h daily) and pH 5.0–7.5 soils. It fixes atmospheric nitrogen, breaks hardpan subsoils, yields edible seeds in 120–150 days, and provides continuous chop-and-drop mulch biomass.",
@@ -7573,7 +7573,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-02": {
       "common_name": "Gliricidia (Quickstick / Mother of Cocoa)",
-      "aliases": ["Cây đỗ mai", "Muồng hoa đào", "Hồng mai", "Quickstick"],
+      "aliases": ["Cay do mai", "Muong hoa dao", "Hong mai", "Quickstick"],
       "description": "A flagship ICRAF multipurpose tree: large stem cuttings root directly into living fences, pepper stakes, and coffee shade while supplying nectar and nitrogen-rich mulch.",
       "growth_time": "6–12 months",
       "quick_answer": "Gliricidia sepium is a fast-growing nitrogen-fixing tree reaching 6–10m in full sun (6–8h/day) and pH 5.0–7.5 soils. Thick stem cuttings (3–5cm) root within 2–3 weeks, yielding nitrogen-rich green manure, bee forage, and living support stakes.",
@@ -7581,7 +7581,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-03": {
       "common_name": "Vegetable Hummingbird (Sesbania)",
-      "aliases": ["So đũa trắng", "So đũa đỏ", "Agati", "Hummingbird tree"],
+      "aliases": ["So dua trang", "So dua do", "Agati", "Hummingbird tree"],
       "description": "Fast-growing tropical woody perennial producing edible blossoms, high-protein fodder, medicinal bark, and rapid nitrogen fixation for wet or mildly acid soils.",
       "growth_time": "4–6 months",
       "quick_answer": "Sesbania grandiflora is one of the fastest-growing nitrogen-fixing trees, needing 6–8h full sun and pH 5.5–8.0. Within 4–6 months from seed, it produces edible flowers while fixing soil nitrogen, stabilizing pond banks, and yielding high-protein forage.",
@@ -7589,7 +7589,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-04": {
       "common_name": "White Hoarypea (Soil-Building Contour Shrub)",
-      "aliases": ["Cốt khí trắng", "Muồng cốt khí", "Cây phân xanh cốt khí", "White tephrosia"],
+      "aliases": ["Cot khi trang", "Muong cot khi", "Cay phan xanh cot khi", "White tephrosia"],
       "description": "A hardy native agroforestry shrub prioritized by VAFS for acidic sloping lands (pH 4.5+): fixes nitrogen, arrests soil erosion along contours, and supplies dense green mulch.",
       "growth_time": "4–5 months",
       "quick_answer": "Tephrosia candida is an acid-tolerant woody legume (pH 4.5–7.0) thriving in 6–8h full sun. Planted along contour lines per VAFS agroforestry guidelines, it halts slope erosion, fixes substantial atmospheric nitrogen, and yields 2–3 annual prunings of green mulch.",
@@ -7597,7 +7597,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-05": {
       "common_name": "Siamese Cassia (Kassod Windbreak Tree)",
-      "aliases": ["Muồng xiêm", "Muồng lá me", "Kassod tree", "Cassia siamea"],
+      "aliases": ["Muong xiem", "Muong la me", "Kassod tree", "Cassia siamea"],
       "description": "A drought-hardy Southeast Asian timber and windbreak tree widely planted across Vietnam highlands to shelter coffee farms while producing durable dark heartwood and dense mulch.",
       "growth_time": "3–5 years",
       "quick_answer": "Senna siamea is a native 12–20m timber and windbreak tree thriving in 7–8h full sun and pH 5.5–7.5 soils. Unlike many legumes, it does not nodulate for N2 fixation; instead it acts as a vigorous nutrient pump, windbreak, coppicing fuelwood, and dense heartwood producer.",
@@ -7605,7 +7605,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-06": {
       "common_name": "Cassia Cinnamon (Native NTFP Tree)",
-      "aliases": ["Quế Ngọc Trà", "Quế Văn Yên", "Quế Thanh Hóa", "Chinese cassia"],
+      "aliases": ["Que Ngoc Tra", "Que Van Yen", "Que Thanh Hoa", "Chinese cassia"],
       "description": "Vietnam flagship multipurpose native tree: yields high-value medicinal bark, essential oil distilled from annual leaf/twig thinnings, watershed protection, and long-term timber.",
       "growth_time": "5–10 years",
       "quick_answer": "Cassia cinnamon (Cinnamomum cassia) is a native evergreen thriving in acidic pH 4.5–6.0 hill soils, needing light shade for the first 2 years. Thinned twigs and leaves yield cinnamaldehyde essential oil from year 4, with prime bark harvest from years 7–12.",
@@ -7613,7 +7613,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-07": {
       "common_name": "Star Anise (Highland Spice & Medicinal Tree)",
-      "aliases": ["Hoa hồi", "Bát giác hồi hương", "Tai vị", "Star anise"],
+      "aliases": ["Hoa hoi", "Bat giac hoi huong", "Tai vi", "Star anise"],
       "description": "An iconic evergreen spice tree of Northeast Vietnam yielding two annual star anise harvests, trans-anethole oil, shikimic acid, and multi-decade slope protection.",
       "growth_time": "6–8 years",
       "quick_answer": "Star anise (Illicium verum) is an evergreen highland tree suited to cool 15–26°C climates and pH 4.5–6.0 soils, requiring shade during its first 3–4 years. Fruit harvests begin in years 6–7 with two crops annually over a 60–80 year lifespan.",
@@ -7621,7 +7621,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-08": {
       "common_name": "Oil-Seed Camellia (Edible Oil & Firebreak Shrub)",
-      "aliases": ["Cây sở", "Trà dầu", "Sở trắng", "Tea-oil camellia"],
+      "aliases": ["Cay so", "Tra dau", "So trang", "Tea-oil camellia"],
       "description": "A prized native evergreen yielding olive-grade oleic cooking oil, saponin-rich seed cake for organic snail control, winter bee forage, and effective forest firebreak belts.",
       "growth_time": "4–6 years",
       "quick_answer": "Oil-seed camellia (Camellia oleifera) thrives in acidic pH 4.5–6.0 hill soils with 5–7h sun. Seeds yield 75–85% oleic oil, the residual cake acts as organic molluscicide, winter flowers feed bees, and thick evergreen leaves form effective forest firebreaks.",
@@ -7629,7 +7629,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-09": {
       "common_name": "Cajeput Tree (Wetland & Essential Oil MPTS)",
-      "aliases": ["Tràm gió", "Tràm cừ", "Cajeput", "Swamp tea-tree"],
+      "aliases": ["Tram gio", "Tram cu", "Cajeput", "Swamp tea-tree"],
       "description": "A resilient wetland multipurpose tree native to Vietnam: harvests cajeput leaves for cineole oil, yields abundant honeybee nectar, provides rot-resistant poles, and rehabilitates acid sulfate soils.",
       "growth_time": "2–4 years",
       "quick_answer": "Melaleuca cajuputi tolerates severe acid sulfate soils (pH 3.5–6.5), seasonal flooding, and 6–8h full sun. Leaf harvests for 1,8-cineole oil start in year 2, flowers sustain honeybees, and coppiced stems regrow rapidly.",
@@ -7637,7 +7637,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-10": {
       "common_name": "Alexandrian Laurel (Tamanu Oil & Coastal Windbreak)",
-      "aliases": ["Cây mù u", "Hồ đồng", "Tamanu", "Kamani"],
+      "aliases": ["Cay mu u", "Ho dong", "Tamanu", "Kamani"],
       "description": "A salt- and wind-tolerant coastal native yielding high-value Tamanu skin-healing oil from its nuts, fragrant bee blossoms, boat-building timber, and resilient coastal shelterbelts.",
       "growth_time": "4–6 years",
       "quick_answer": "Calophyllum inophyllum is a salt- and storm-hardy evergreen thriving in 6–8h sun and pH 5.5–8.0 coastal or alluvial soils. Nuts from year 4–5 yield Tamanu oil (rich in calophyllolide) for skin repair while sheltering coastal farms.",
@@ -7645,7 +7645,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-11": {
       "common_name": "Honey Locust (Saponin Pod & Living Barrier Tree)",
-      "aliases": ["Cây bồ kết", "Chùm kết", "Tạo giác", "Asian honey locust"],
+      "aliases": ["Cay bo ket", "Chum ket", "Tao giac", "Asian honey locust"],
       "description": "A thorny native multipurpose tree yielding saponin-rich pods for herbal haircare and bio-detergents, medicinal spines, durable wood, and impenetrable living farm boundaries.",
       "growth_time": "4–6 years",
       "quick_answer": "Gleditsia fera is a deciduous native tree thriving in 6–8h full sun and pH 5.5–7.5 soils. From year 4–5, pods yield up to 10% natural saponins for herbal shampoos while branched trunk spines form effective living farm security hedges.",
@@ -7653,7 +7653,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-12": {
       "common_name": "Neem Tree (Bio-Pesticide & Arid Land Reclaimer)",
-      "aliases": ["Cây neem", "Sầu đâu Ấn Độ", "Xoan chịu hạn", "Neem"],
+      "aliases": ["Cay neem", "Sau dau An Do", "Xoan chiu han", "Neem"],
       "description": "A premier arid-zone multipurpose tree: seeds and leaves yield azadirachtin bio-pesticide, thrives in semi-arid sandy soils, provides termite-resistant timber, and supplies edible shoots in Southern Vietnam.",
       "growth_time": "3–5 years",
       "quick_answer": "Neem (Azadirachta indica) endures 40°C heat, extreme drought, and pH 5.5–8.5 soils in 7–8h full sun. Seed kernels yield azadirachtin oil for organic pest control against aphids and thrips while reforesting drylands.",
@@ -7661,7 +7661,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-13": {
       "common_name": "Tea Shrub (Contour Soil Binder & Polyphenol Crop)",
-      "aliases": ["Cây chè xanh", "Trà xanh", "Chè trung du", "Tea plant"],
+      "aliases": ["Cay che xanh", "Tra xanh", "Che trung du", "Tea plant"],
       "description": "A classic evergreen woody shrub of Vietnamese midlands: planted along contour terraces to bind sloping soils, yielding EGCG-rich tea leaves, winter bee pollen, and seed oil.",
       "growth_time": "2–3 years",
       "quick_answer": "Camellia sinensis is an acid-loving woody shrub (pH 4.5–5.5) thriving in 4–6h filtered sun. Planted in contour hedgerows beneath shade trees like macadamia or legumes, it prevents hillside erosion while yielding EGCG-rich tea flushes for decades.",
@@ -7669,7 +7669,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-14": {
       "common_name": "Tropical Hibiscus (Living Hedge & Herbal Blossom Shrub)",
-      "aliases": ["Bông bụt", "Phù tang", "Chu cận", "Shoe-flower"],
+      "aliases": ["Bong but", "Phu tang", "Chu can", "Shoe-flower"],
       "description": "An accessible urban-to-rural multipurpose shrub: cuttings root effortlessly into dust-trapping living fences while supplying anthocyanin-rich tea petals, fodder leaves, and pollinator nectar.",
       "growth_time": "3–4 months",
       "quick_answer": "Hibiscus rosa-sinensis is a fast-rooting woody shrub thriving in 5–7h sun and pH 6.0–7.0 soils. Stem cuttings (15–20cm) root in 2 weeks to form dust-filtering hedges while producing edible tea petals, nutritious fodder foliage, and pollinator habitat.",
@@ -7677,7 +7677,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-15": {
       "common_name": "Macadamia (Agroforestry Nut & Windbreak Tree)",
-      "aliases": ["Cây mắc ca", "Hạt macadamia", "Hoàng hậu hạt khô", "Queensland nut"],
+      "aliases": ["Cay mac ca", "Hat macadamia", "Hoang hau hat kho", "Queensland nut"],
       "description": "A flagship ICRAF & VAFS agroforestry species in Vietnam highlands: yields high-value macadamia nuts, shelters coffee and tea from wind and frost, and converts hard shells into biochar.",
       "growth_time": "4–5 years",
       "quick_answer": "Macadamia integrifolia grows 10–15m tall in pH 5.0–6.5 deep soils and 6–8h sun, needing cool 12–18°C winters for flower induction. Grafted trees bear nuts from year 4–5 while serving as windbreaks and shade rows in coffee or tea farms.",
@@ -7685,7 +7685,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-16": {
       "common_name": "Michelia / Gioi Tree (Spice Seed & Timber MPTS)",
-      "aliases": ["Cây giổi xanh", "Giổi ăn hạt", "Michelia mediocris", "Vàng đen Tây Bắc"],
+      "aliases": ["Cay gioi xanh", "Gioi an hat", "Michelia mediocris", "Vang den Tay Bac"],
       "description": "A model VAFS short-term-for-long-term native species: grafted trees yield prized aromatic Gioi spice seeds annually from year 6–7 while accumulating high-grade timber and forest carbon.",
       "growth_time": "6–8 years",
       "quick_answer": "Magnolia mediocris is a native timber and spice tree thriving in deep pH 4.5–6.5 soils with 30–40% shade for its first 2 years. Grafted trees begin yielding high-value aromatic seeds from year 6–7 without felling, pairing annual income with long-term timber.",
@@ -7693,7 +7693,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-17": {
       "common_name": "Chinese White Olive (Edible Fruit & Resin Tree)",
-      "aliases": ["Cây trám trắng", "Cà na rừng", "Thanh quả", "Chinese olive"],
+      "aliases": ["Cay tram trang", "Ca na rung", "Thanh qua", "Chinese olive"],
       "description": "A windfirm native canopy tree with deep anchoring roots: yields culinary and throat-soothing fruits, industrial elemi resin, durable timber, and multi-decade hillside protection.",
       "growth_time": "5–7 years",
       "quick_answer": "Canarium album is a storm-resilient native tree reaching 15–25m in 6–8h sun and pH 5.0–6.8 soils. Grafted varieties fruit in 4–5 years for culinary and medicinal preserves while providing elemi resin and deep-rooted slope stability.",
@@ -7701,7 +7701,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-18": {
       "common_name": "Taraw Palm (Slope Binder & Eco-Thatch Palm)",
-      "aliases": ["Cây cọ trung du", "Cọ xẻ", "Lá cọ", "Taraw palm"],
+      "aliases": ["Cay co trung du", "Co xe", "La co", "Taraw palm"],
       "description": "An iconic palm of Northern Vietnam hills: dense fibrous roots anchor steep slopes against landslides, fan leaves provide cooling eco-thatch for farmstays, and fruits yield traditional delicacies.",
       "growth_time": "5–8 years",
       "quick_answer": "Livistona saribus thrives in acidic pH 4.5–6.5 soils and 5–8h sun (seedlings tolerate partial shade). Its dense fibrous root mat prevents hill landslides while regular pruning from year 4–5 supplies cooling eco-thatch leaves and edible autumn fruits.",
@@ -7709,7 +7709,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-19": {
       "common_name": "Red Silk-Cotton Tree (Fiber, Medicinal & Avian Magnet)",
-      "aliases": ["Cây gạo", "Mộc miên", "Pơ lang", "Red silk cotton"],
+      "aliases": ["Cay gao", "Moc mien", "Po lang", "Red silk cotton"],
       "description": "An iconic emergent heritage tree of Vietnam: yields buoyant kapok-like pillow fibers, medicinal blossoms, and spring nectar that attracts insect-eating birds to protect surrounding crops.",
       "growth_time": "5–8 years",
       "quick_answer": "Bombax ceiba is an emergent deciduous tree reaching 15–25m in 7–8h sun and pH 5.5–7.5 soils. Its prolific spring blossoms draw insectivorous birds for natural orchard pest control while supplying silky pillow fibers and dried medicinal flowers.",
@@ -7717,7 +7717,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
   "mpts-20": {
       "common_name": "Golden Shower Tree (Ornamental Canopy & Medicinal Pod)",
-      "aliases": ["Bò cạp vàng", "Osaka vàng", "Mai dây", "Golden shower tree"],
+      "aliases": ["Bo cap vang", "Osaka vang", "Mai day", "Golden shower tree"],
       "description": "A drought-hardy ornamental and agroforestry tree famed for cascading golden summer blooms, pharmacopeial laxative fruit pulp, dense hardwood for tool handles, and light dappled shade.",
       "growth_time": "3–5 years",
       "quick_answer": "Cassia fistula is a medium tree (8–15m) enduring 38°C heat in 6–8h sun and pH 5.5–7.8 soils. It delivers striking golden-blossom landscaping, bee forage, dense tool-handle hardwood, and pharmacopeial medicinal pod pulp.",
@@ -7727,8 +7727,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "mpts-21": {
       "common_name": "Leucaena (White Leadtree / Alley-Cropping Nitrogen Fixer)",
       "aliases": [
-          "Bình linh",
-          "Bồ kết dại",
+          "Binh linh",
+          "Bo ket dai",
           "Ipil-ipil",
           "White leadtree"
       ],
@@ -7774,8 +7774,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "mpts-22": {
       "common_name": "Flemingia (Contour Hedgerow & Slow-Mulch Nitrogen Fixer)",
       "aliases": [
-          "Cốt khí lá to",
-          "Cóp",
+          "Cot khi la to",
+          "Cop",
           "Large-leaf flemingia"
       ],
       "description": "Premier ICRAF and VAFS contour-hedgerow legume for acidic upland slopes in Vietnam: thrives down to pH 4.5, fixes nitrogen via Bradyrhizobium, and yields slow-decomposing mulch that suppresses weeds and conserves soil moisture.",
@@ -7820,9 +7820,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "mpts-23": {
       "common_name": "May Chang (Litsea cubeba — Citral Oil & Pioneer NTFP Tree)",
       "aliases": [
-          "Màng tang",
-          "Sơn kê tiêu",
-          "Tiêu rừng",
+          "Mang tang",
+          "Son ke tieu",
+          "Tieu rung",
           "Mountain pepper"
       ],
       "description": "Native Vietnamese pioneer Lauraceae tree prized for high-citral (60–80%) fruit essential oil, forest pepper spice, traditional medicine, and rapid restoration of degraded highland watersheds.",
@@ -7867,8 +7867,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "mpts-24": {
       "common_name": "Chinese Soapberry (Sapindus mukorossi — Saponin NTFP Tree)",
       "aliases": [
-          "Bồ hòn",
-          "Mộc hoạn tử",
+          "Bo hon",
+          "Moc hoan tu",
           "Soapnut tree",
           "Reetha"
       ],
@@ -7915,7 +7915,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       "common_name": "Coast She-Oak (Casuarina equisetifolia — Coastal Windbreak & Frankia N-Fixer)",
       "aliases": [
           "Phi lao",
-          "Dương liễu",
+          "Duong lieu",
           "Horsetail she-oak",
           "Whistling pine"
       ],
@@ -7961,8 +7961,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "mpts-26": {
       "common_name": "Siamese Rough Bush (Streblus asper — Living Hedge, Fodder & Medicinal Tree)",
       "aliases": [
-          "Cây duối",
-          "Hoàng anh mộc",
+          "Cay duoi",
+          "Hoang anh moc",
           "Toothbrush tree",
           "Siamese rough bush"
       ],
@@ -8008,8 +8008,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "mpts-27": {
       "common_name": "Black Canarium (Canarium tramdenum — Emergent Food-Forest & Oil-Fruit Tree)",
       "aliases": [
-          "Trám đen",
-          "Ô lãm",
+          "Tram den",
+          "O lam",
           "Chinese black olive"
       ],
       "description": "Flagship Northern Vietnam emergent food-forest canopy tree (20–30 m): prized for oleic-acid-rich (~40%) edible black drupes, aromatic resin, durable timber, and deep-rooted watershed stabilization.",
@@ -8054,9 +8054,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "mpts-28": {
       "common_name": "Indochina Dragonplum (Dracontomelon duperreanum — Canopy & Culinary Fruit Tree)",
       "aliases": [
-          "Cây sấu",
-          "Sấu trắng",
-          "Long cóc",
+          "Cay sau",
+          "Sau trang",
+          "Long coc",
           "Indochina dragonplum"
       ],
       "description": "Iconic Vietnamese native evergreen canopy tree (20–30 m): wind-firm deep roots and dense shade canopy, prized sour culinary drupes for soups and summer syrups, useful timber, medicinal leaves, and long-lived carbon sequestration.",
@@ -8101,17 +8101,17 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-01": {
       "common_name": "Krempf's Pine (Flat-Needled Pine)",
       "aliases": [
-          "Thông hai lá dẹt",
-          "Thông Krempf",
-          "Sụ",
+          "Thong hai la det",
+          "Thong Krempf",
+          "Su",
           "Flat-needled pine"
       ],
       "description": "A botanical living fossil and the only pine on Earth with flat lanceolate needles; strictly endemic to misty montane forests of Lam Dong and Khanh Hoa, Vietnam.",
       "growth_time": "Centuries-old relic conifer",
       "quick_answer": "Pinus krempfii is the world only flat-needled pine (needles 2–4mm wide), strictly endemic to 1,200–2,000m cloud forests in Lam Dong and Khanh Hoa on acidic pH 4.5–5.8 soils. Listed as Vulnerable (IUCN), wild extraction is strictly prohibited.",
       "botanical_details": {
-          "family": "Pinaceae (Họ Thông)",
-          "native_range": "Đặc hữu 100% Việt Nam — Cao nguyên Lâm Viên (Lâm Đồng, Khánh Hòa)",
+          "family": "Pinaceae (Ho Thong)",
+          "native_range": "Dac huu 100% Viet Nam — Cao nguyen Lam Vien (Lam Dong, Khanh Hoa)",
           "active_compounds": [
               "Alpha-pinene & Limonene (oleoresin)",
               "Resin diterpenoids",
@@ -8148,9 +8148,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Không phân bố tự nhiên ngoài miền Bắc; nhiệt độ mùa hè nóng ẩm đồng bằng không phù hợp.",
-          "central": "Vùng lõi đặc hữu duy nhất tại Khánh Hòa (Hòn Bà) và vùng giáp ranh cao nguyên.",
-          "south": "Phân bố chính tại VQG Bidoup – Núi Bà, Đà Lạt (Lâm Đồng) ở đai cao 1.200–2.000m.",
+          "north": "Khong phan bo tu nhien ngoai mien Bac; nhiet do mua he nong am dong bang khong phu hop.",
+          "central": "Vung loi dac huu duy nhat tai Khanh Hoa (Hon Ba) va vung giap ranh cao nguyen.",
+          "south": "Phan bo chinh tai VQG Bidoup – Nui Ba, Da Lat (Lam Dong) o dai cao 1.200–2.000m.",
           "best_months": [
               2,
               3,
@@ -8158,7 +8158,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Loài cổ thực vật Sách Đỏ (VU) đặc hữu hẹp của Việt Nam; nghiêm cấm chặt hạ, trích nhựa hoặc thu hái hạt giống trái phép trong rừng đặc dụng."
+          "warning": "Loai co thuc vat Sach Do (VU) dac huu hep cua Viet Nam; nghiem cam chat ha, trich nhua hoac thu hai hat giong trai phep trong rung dac dung."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8172,16 +8172,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-02": {
       "common_name": "Poilane's Catkin Yew",
       "aliases": [
-          "Dẻ tùng Poilane",
-          "Sam bông Kon Tum",
+          "De tung Poilane",
+          "Sam bong Kon Tum",
           "Poilane's catkin yew"
       ],
       "description": "A rare endangered conifer of the yew family strictly endemic to misty montane forests around Ngoc Linh massif in Central Vietnam, distinguished by pale stomatal bands beneath its leaves.",
       "growth_time": "Very slow montane growth",
       "quick_answer": "Amentotaxus poilanei is an evergreen yew relative strictly endemic to Ngoc Linh mountain forests at 1,500–2,300m on humid acidic soils (pH 4.5–5.5). It is globally threatened and strictly protected from wild harvesting.",
       "botanical_details": {
-          "family": "Taxaceae (Họ Thanh Tùng)",
-          "native_range": "Đặc hữu 100% Việt Nam — Khối núi Ngọc Linh (Kon Tum, Quảng Nam)",
+          "family": "Taxaceae (Ho Thanh Tung)",
+          "native_range": "Dac huu 100% Viet Nam — Khoi nui Ngoc Linh (Kon Tum, Quang Nam)",
           "active_compounds": [
               "Biflavonoids (Amentoflavone)",
               "Taxaceae-type trace taxanes",
@@ -8218,9 +8218,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Không phân bố tại miền Bắc (miền Bắc có loài khác cùng chi).",
-          "central": "Vùng phân bố duy nhất tại khối núi Ngọc Linh (Kon Tum, Quảng Nam) ở độ cao trên 1.500m.",
-          "south": "Không phân bố tự nhiên tại đồng bằng Nam Bộ.",
+          "north": "Khong phan bo tai mien Bac (mien Bac co loai khac cung chi).",
+          "central": "Vung phan bo duy nhat tai khoi nui Ngoc Linh (Kon Tum, Quang Nam) o do cao tren 1.500m.",
+          "south": "Khong phan bo tu nhien tai dong bang Nam Bo.",
           "best_months": [
               2,
               3,
@@ -8228,7 +8228,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Nghiêm cấm chặt hạ, khai thác gỗ hoặc đào bứng cây rừng tự nhiên; thuộc danh mục bảo tồn ưu tiên cao của Sách Đỏ Việt Nam."
+          "warning": "Nghiem cam chat ha, khai thac go hoac dao bung cay rung tu nhien; thuoc danh muc bao ton uu tien cao cua Sach Do Viet Nam."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8242,16 +8242,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-03": {
       "common_name": "Huu Lien Cypress (Vietnamese Golden Cypress)",
       "aliases": [
-          "Hoàng đàn Lạng Sơn",
-          "Hoàng đàn tuyết",
+          "Hoang dan Lang Son",
+          "Hoang dan tuyet",
           "Huu Lien cypress"
       ],
       "description": "Critically Endangered (CR) conifer strictly endemic to northern Vietnamese limestone cliffs, famous for intensely fragrant rot-resistant heartwood and strictly protected under Decree 84 Group IA.",
       "growth_time": "Slow-growing karst conifer",
       "quick_answer": "Cupressus tonkinensis is a Critically Endangered (CR), Group IA protected conifer clinging to alkaline pH 6.8–8.0 limestone karsts at 300–900m in Lang Son, Vietnam. Wild logging or collection is strictly illegal.",
       "botanical_details": {
-          "family": "Cupressaceae (Họ Hoàng Đàn)",
-          "native_range": "Đặc hữu 100% Việt Nam — Vách đá vôi Lạng Sơn (Hữu Liên) & núi đá vôi Bắc Bộ",
+          "family": "Cupressaceae (Ho Hoang Dan)",
+          "native_range": "Dac huu 100% Viet Nam — Vach da voi Lang Son (Huu Lien) & nui da voi Bac Bo",
           "active_compounds": [
               "Cedrol & Cedrene (aromatic wood oil)",
               "Thujopsene",
@@ -8288,9 +8288,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Đặc hữu hẹp vùng núi đá vôi Hữu Liên (Lạng Sơn) và khu vực lân cận.",
-          "central": "Không phân bố tự nhiên ngoài miền Bắc.",
-          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "north": "Dac huu hep vung nui da voi Huu Lien (Lang Son) va khu vuc lan can.",
+          "central": "Khong phan bo tu nhien ngoai mien Bac.",
+          "south": "Khong phan bo tu nhien tai mien Nam.",
           "best_months": [
               2,
               3,
@@ -8298,7 +8298,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Thuộc Nhóm IA Nghị định 84/2021/NĐ-CP và CR (IUCN): mọi hành vi khai thác, vận chuyển, mua bán gỗ hoặc cây Hoàng đàn tự nhiên trái phép đều bị truy cứu trách nhiệm hình sự."
+          "warning": "Thuoc Nhom IA Nghi dinh 84/2021/ND-CP va CR (IUCN): moi hanh vi khai thac, van chuyen, mua ban go hoac cay Hoang dan tu nhien trai phep deu bi truy cuu trach nhiem hinh su."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8312,16 +8312,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-04": {
       "common_name": "Ha Long Cycad (Karst Island Cycad)",
       "aliases": [
-          "Tuế Hạ Long",
-          "Tuế Cát Bà",
-          "Vạn tuế đá vôi Hạ Long"
+          "Tue Ha Long",
+          "Tue Cat Ba",
+          "Van tue da voi Ha Long"
       ],
       "description": "An ancient cycad strictly endemic to steep limestone sea cliffs of Ha Long Bay and Cat Ba Archipelago, thriving in salt spray and alkaline crevices.",
       "growth_time": "Slow karst perennial",
       "quick_answer": "Cycas tropophylla is strictly endemic to Ha Long Bay and Cat Ba limestone cliffs, enduring alkaline pH 7.0–8.2 crevices, salt spray, and intense sun. Protected under CITES Appendix II within World Heritage park boundaries.",
       "botanical_details": {
-          "family": "Cycadaceae (Họ Tuế)",
-          "native_range": "Đặc hữu 100% Việt Nam — Đảo đá vôi Vịnh Hạ Long (Quảng Ninh) & Cát Bà (Hải Phòng)",
+          "family": "Cycadaceae (Ho Tue)",
+          "native_range": "Dac huu 100% Viet Nam — Dao da voi Vinh Ha Long (Quang Ninh) & Cat Ba (Hai Phong)",
           "active_compounds": [
               "Cycasin (cycad glycoside)",
               "Macrozamin",
@@ -8358,9 +8358,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Vùng phân bố duy nhất trên Trái Đất tại Vịnh Hạ Long (Quảng Ninh) và Đảo Cát Bà (Hải Phòng).",
-          "central": "Không phân bố tự nhiên tại miền Trung.",
-          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "north": "Vung phan bo duy nhat tren Trai Dat tai Vinh Ha Long (Quang Ninh) va Dao Cat Ba (Hai Phong).",
+          "central": "Khong phan bo tu nhien tai mien Trung.",
+          "south": "Khong phan bo tu nhien tai mien Nam.",
           "best_months": [
               2,
               3,
@@ -8368,7 +8368,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Toàn bộ hạt và thân các loài Tuế chứa cycasin và BMAA độc với gan, thần kinh người và thú cưng; nghiêm cấm đào bứng mẫu tự nhiên."
+          "warning": "Toan bo hat va than cac loai Tue chua cycasin va BMAA doc voi gan, than kinh nguoi va thu cung; nghiem cam dao bung mau tu nhien."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8382,16 +8382,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-05": {
       "common_name": "Coastal Elongate Cycad",
       "aliases": [
-          "Tuế thân cao",
-          "Tuế bờ biển",
-          "Tuế Nam Trung Bộ"
+          "Tue than cao",
+          "Tue bo bien",
+          "Tue Nam Trung Bo"
       ],
       "description": "A tall-trunked cycad strictly endemic to Vietnam driest coastal granite hills from Quang Ngai to Ninh Thuan, enduring 38°C heat and prolonged drought.",
       "growth_time": "Slow-growing arid coastal cycad",
       "quick_answer": "Cycas elongata is strictly endemic to dry coastal granite hills from Quang Ngai to Ninh Thuan (including Nui Chua NP) on pH 5.8–7.5 sandy soils. Listed as Vulnerable (IUCN) and CITES Appendix II.",
       "botanical_details": {
-          "family": "Cycadaceae (Họ Tuế)",
-          "native_range": "Đặc hữu 100% Việt Nam — Dải đồi cát & đá granite ven biển từ Quảng Ngãi đến Ninh Thuận",
+          "family": "Cycadaceae (Ho Tue)",
+          "native_range": "Dac huu 100% Viet Nam — Dai doi cat & da granite ven bien tu Quang Ngai den Ninh Thuan",
           "active_compounds": [
               "Cycasin",
               "Macrozamin",
@@ -8428,9 +8428,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Không phân bố tự nhiên tại miền Bắc.",
-          "central": "Vùng phân bố đặc hữu duy nhất: Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận.",
-          "south": "Không phân bố tự nhiên tại Nam Bộ.",
+          "north": "Khong phan bo tu nhien tai mien Bac.",
+          "central": "Vung phan bo dac huu duy nhat: Quang Ngai, Binh Dinh, Phu Yen, Khanh Hoa, Ninh Thuan.",
+          "south": "Khong phan bo tu nhien tai Nam Bo.",
           "best_months": [
               2,
               3,
@@ -8438,7 +8438,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Chứa độc tố cycasin ở hạt và lá; thuộc Phụ lục II CITES và Danh lục Đỏ IUCN (VU), cấm đào bứng tự nhiên."
+          "warning": "Chua doc to cycasin o hat va la; thuoc Phu luc II CITES va Danh luc Do IUCN (VU), cam dao bung tu nhien."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8452,16 +8452,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-06": {
       "common_name": "Cuc Phuong Golden Camellia",
       "aliases": [
-          "Kim hoa trà Cúc Phương",
-          "Chè hoa vàng lá lớn",
+          "Kim hoa tra Cuc Phuong",
+          "Che hoa vang la lon",
           "Cuc Phuong yellow camellia"
       ],
       "description": "A famed golden-flowered camellia strictly endemic to Cuc Phuong limestone forests in northern Vietnam, legally propagated ex-situ via cuttings for conservation gardens and polyphenol-rich floral tea.",
       "growth_time": "3–5 years (propagated)",
       "quick_answer": "Camellia flava is strictly endemic to northern Vietnam limestone forest understories, thriving in 50% filtered shade and humus-rich pH 5.5–6.8 soil. Cultivate only legally propagated nursery cuttings; never collect wild forest plants.",
       "botanical_details": {
-          "family": "Theaceae (Họ Chè)",
-          "native_range": "Đặc hữu 100% Việt Nam — Rừng đá vôi Cúc Phương (Ninh Bình) & Hòa Bình",
+          "family": "Theaceae (Ho Che)",
+          "native_range": "Dac huu 100% Viet Nam — Rung da voi Cuc Phuong (Ninh Binh) & Hoa Binh",
           "active_compounds": [
               "EGCG & tea polyphenols",
               "Camellia saponins",
@@ -8498,9 +8498,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Vùng bản địa đặc hữu tại Ninh Bình (VQG Cúc Phương), Hòa Bình, Thanh Hóa.",
-          "central": "Có thể trồng thuần dưới tán vườn râm mát từ Thanh Hóa đến Nghệ An.",
-          "south": "Chỉ hợp vùng cao nguyên mát (Lâm Đồng) do cây cần nhiệt độ mát phân hóa nụ hoa.",
+          "north": "Vung ban dia dac huu tai Ninh Binh (VQG Cuc Phuong), Hoa Binh, Thanh Hoa.",
+          "central": "Co the trong thuan duoi tan vuon ram mat tu Thanh Hoa den Nghe An.",
+          "south": "Chi hop vung cao nguyen mat (Lam Dong) do cay can nhiet do mat phan hoa nu hoa.",
           "best_months": [
               2,
               3,
@@ -8508,7 +8508,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Không mua bán hoặc tiếp tay đào bứng cây mẹ ngoài tự nhiên; nước trà hoa vàng pha loãng vừa phải, tránh uống đặc lúc đói."
+          "warning": "Khong mua ban hoac tiep tay dao bung cay me ngoai tu nhien; nuoc tra hoa vang pha loang vua phai, tranh uong dac luc doi."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8522,16 +8522,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-07": {
       "common_name": "Vietnamese Rose Camellia (Hai Duong)",
       "aliases": [
-          "Hoa hải đường ta",
-          "Hải đường đỏ",
-          "Hải đường Tam Đảo"
+          "Hoa hai duong ta",
+          "Hai duong do",
+          "Hai duong Tam Dao"
       ],
       "description": "Vietnam beloved Lunar New Year courtyard flower is scientifically a strictly Vietnamese endemic camellia originating from northern mountain forests like Tam Dao, prized for stem-clasping leaves and crimson-pink winter blooms.",
       "growth_time": "2–3 years",
       "quick_answer": "Camellia amplexicaulis is a strictly Vietnamese endemic shrub thriving in 3–4h morning sun and acidic pH 5.0–6.5 humus soil. Widely propagated legally in nurseries, potted specimens bloom reliably in crimson-pink during Lunar New Year.",
       "botanical_details": {
-          "family": "Theaceae (Họ Chè)",
-          "native_range": "Đặc hữu 100% Việt Nam — Nguồn gốc Tam Đảo (Vĩnh Phúc) & miền núi phía Bắc, thuần hóa vườn cổ truyền",
+          "family": "Theaceae (Ho Che)",
+          "native_range": "Dac huu 100% Viet Nam — Nguon goc Tam Dao (Vinh Phuc) & mien nui phia Bac, thuan hoa vuon co truyen",
           "active_compounds": [
               "Petal anthocyanins",
               "Leaf catechins & polyphenols",
@@ -8568,9 +8568,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Phát triển tuyệt vời khắp đồng bằng & trung du Bắc Bộ; nở hoa rực rỡ dịp Tết.",
-          "central": "Trồng tốt từ Thanh Hóa đến Thừa Thiên Huế nơi có hiên mát tránh gió Lào.",
-          "south": "Thích hợp vùng cao nguyên Đà Lạt – Bảo Lộc; ở TP.HCM cần che mát và giữ ẩm cao.",
+          "north": "Phat trien tuyet voi khap dong bang & trung du Bac Bo; no hoa ruc ro dip Tet.",
+          "central": "Trong tot tu Thanh Hoa den Thua Thien Hue noi co hien mat tranh gio Lao.",
+          "south": "Thich hop vung cao nguyen Da Lat – Bao Loc; o TP.HCM can che mat va giu am cao.",
           "best_months": [
               2,
               3,
@@ -8578,7 +8578,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Quần thể tự nhiên trong rừng Tam Đảo rất ít; chỉ mua cây giống chiết/giâm cành từ các làng hoa truyền thống, không đào cây rừng."
+          "warning": "Quan the tu nhien trong rung Tam Dao rat it; chi mua cay giong chiet/giam canh tu cac lang hoa truyen thong, khong dao cay rung."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8592,15 +8592,15 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-08": {
       "common_name": "Tam Dao Golden Camellia",
       "aliases": [
-          "Trà vàng Tam Đảo",
-          "Kim hoa trà Tam Đảo"
+          "Tra vang Tam Dao",
+          "Kim hoa tra Tam Dao"
       ],
       "description": "A rare golden-flowered camellia strictly endemic to the Tam Dao mountain range, celebrated for waxy golden blooms, potent antioxidant polyphenols, and local ex-situ conservation farming.",
       "growth_time": "3–4 years (propagated)",
       "quick_answer": "Camellia tamdaoensis is strictly endemic to Tam Dao National Park (400–1,100m), preferring acidic humus pH 4.8–6.0 and 60% shade. Only legally propagated buffer-zone nursery stock should be grown.",
       "botanical_details": {
-          "family": "Theaceae (Họ Chè)",
-          "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc Gia Tam Đảo (Vĩnh Phúc, Thái Nguyên, Tuyên Quang)",
+          "family": "Theaceae (Ho Che)",
+          "native_range": "Dac huu 100% Viet Nam — Vuon Quoc Gia Tam Dao (Vinh Phuc, Thai Nguyen, Tuyen Quang)",
           "active_compounds": [
               "Camellianin A & B",
               "High-concentration polyphenols & catechins",
@@ -8637,9 +8637,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Vùng đặc hữu bản địa tại dãy Tam Đảo (Vĩnh Phúc, Thái Nguyên, Tuyên Quang).",
-          "central": "Có thể thử nghiệm tại vùng núi mát ẩm Bắc Trung Bộ.",
-          "south": "Chỉ phù hợp cao nguyên mát Lâm Đồng.",
+          "north": "Vung dac huu ban dia tai day Tam Dao (Vinh Phuc, Thai Nguyen, Tuyen Quang).",
+          "central": "Co the thu nghiem tai vung nui mat am Bac Trung Bo.",
+          "south": "Chi phu hop cao nguyen mat Lam Dong.",
           "best_months": [
               2,
               3,
@@ -8647,7 +8647,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Ảnh minh họa thực vật học dùng để nhận diện hình thái; nghiêm cấm mọi hành vi xâm nhập VQG Tam Đảo đào bứng cây rừng."
+          "warning": "Anh minh hoa thuc vat hoc dung de nhan dien hinh thai; nghiem cam moi hanh vi xam nhap VQG Tam Dao dao bung cay rung."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8661,15 +8661,15 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-09": {
       "common_name": "Hakoda's Golden Camellia",
       "aliases": [
-          "Trà Hakoda",
-          "Trà hoa vàng Ninh-Hakoda"
+          "Tra Hakoda",
+          "Tra hoa vang Ninh-Hakoda"
       ],
       "description": "A narrow endemic golden camellia of Tam Dao named after botanist Naotoshi Hakoda, distinguished by large cup-shaped golden blossoms and leathery oblong leaves.",
       "growth_time": "4–5 years",
       "quick_answer": "Camellia hakodae is a narrow Tam Dao endemic thriving in acidic humus (pH 4.8–6.0) under 60–70% forest shade. Due to tiny wild numbers, priority is placed on in-situ protection and scientific propagation.",
       "botanical_details": {
-          "family": "Theaceae (Họ Chè)",
-          "native_range": "Đặc hữu 100% Việt Nam — Vùng núi Tam Đảo (Vĩnh Phúc)",
+          "family": "Theaceae (Ho Che)",
+          "native_range": "Dac huu 100% Viet Nam — Vung nui Tam Dao (Vinh Phuc)",
           "active_compounds": [
               "Floral polyphenols & flavonoids",
               "Epicatechin",
@@ -8706,9 +8706,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Chỉ ghi nhận tự nhiên tại vùng núi Tam Đảo (Vĩnh Phúc).",
-          "central": "Không phân bố tự nhiên tại miền Trung.",
-          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "north": "Chi ghi nhan tu nhien tai vung nui Tam Dao (Vinh Phuc).",
+          "central": "Khong phan bo tu nhien tai mien Trung.",
+          "south": "Khong phan bo tu nhien tai mien Nam.",
           "best_months": [
               2,
               3,
@@ -8716,7 +8716,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Quần thể hoang dã cực kỳ hạn chế; không khai thác mẫu vật tự nhiên dưới mọi hình thức. Ảnh trong bài là minh họa thực vật học."
+          "warning": "Quan the hoang da cuc ky han che; khong khai thac mau vat tu nhien duoi moi hinh thuc. Anh trong bai la minh hoa thuc vat hoc."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8730,15 +8730,15 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-10": {
       "common_name": "Cat Tien Golden Camellia",
       "aliases": [
-          "Trà vàng Cát Tiên",
-          "Kim hoa trà Cát Tiên"
+          "Tra vang Cat Tien",
+          "Kim hoa tra Cat Tien"
       ],
       "description": "A remarkable golden camellia strictly endemic to lowland tropical rainforests of Cat Tien National Park, proving golden camellias also thrive in warm southern Vietnamese ecosystems.",
       "growth_time": "4–5 years",
       "quick_answer": "Camellia cattienensis is strictly endemic to lowland forests (120–300m) in Cat Tien National Park, thriving in warm 22–32°C shaded pH 5.0–6.5 soils. Strictly protected within the UNESCO biosphere reserve.",
       "botanical_details": {
-          "family": "Theaceae (Họ Chè)",
-          "native_range": "Đặc hữu 100% Việt Nam — Vườn Quốc Gia Cát Tiên (Đồng Nai, Lâm Đồng)",
+          "family": "Theaceae (Ho Che)",
+          "native_range": "Dac huu 100% Viet Nam — Vuon Quoc Gia Cat Tien (Dong Nai, Lam Dong)",
           "active_compounds": [
               "Plant polyphenols",
               "Petal flavonoids",
@@ -8775,9 +8775,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Không phân bố tự nhiên tại miền Bắc.",
-          "central": "Không phân bố tự nhiên tại miền Trung.",
-          "south": "Vùng phân bố duy nhất tại Vườn Quốc Gia Cát Tiên (Đồng Nai / giáp Lâm Đồng).",
+          "north": "Khong phan bo tu nhien tai mien Bac.",
+          "central": "Khong phan bo tu nhien tai mien Trung.",
+          "south": "Vung phan bo duy nhat tai Vuon Quoc Gia Cat Tien (Dong Nai / giap Lam Dong).",
           "best_months": [
               2,
               3,
@@ -8785,7 +8785,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Nằm trong vùng lõi Vườn Quốc Gia Cát Tiên — nghiêm cấm tuyệt đối khai thác mẫu vật tự nhiên. Ảnh dùng trong bài là minh họa thực vật học."
+          "warning": "Nam trong vung loi Vuon Quoc Gia Cat Tien — nghiem cam tuyet doi khai thac mau vat tu nhien. Anh dung trong bai la minh hoa thuc vat hoc."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8799,16 +8799,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-11": {
       "common_name": "Vietnamese Slipper Orchid",
       "aliases": [
-          "Hài Việt Nam",
-          "Lan hài Thái Nguyên",
+          "Hai Viet Nam",
+          "Lan hai Thai Nguyen",
           "Paph. vietnamense"
       ],
       "description": "The globally celebrated slipper orchid bearing Vietnam name, discovered in Thai Nguyen in 1998; Critically Endangered (CR), Group IA protected, and CITES Appendix I listed.",
       "growth_time": "4–6 years from lab flask",
       "quick_answer": "Paphiopedilum vietnamense is strictly endemic to mossy limestone crevices (pH 6.5–7.5, 350–550m) in Thai Nguyen under 70% shade. Listed as CR, Group IA, and CITES Appendix I—wild collection and trade are strictly illegal.",
       "botanical_details": {
-          "family": "Orchidaceae (Họ Phong Lan)",
-          "native_range": "Đặc hữu 100% Việt Nam — Núi đá vôi Thái Nguyên",
+          "family": "Orchidaceae (Ho Phong Lan)",
+          "native_range": "Dac huu 100% Viet Nam — Nui da voi Thai Nguyen",
           "active_compounds": [
               "Pink-magenta petal anthocyanins",
               "Orchid trace alkaloids",
@@ -8845,9 +8845,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Vùng phân bố duy nhất trên Trái Đất tại vùng núi đá vôi tỉnh Thái Nguyên.",
-          "central": "Không phân bố tự nhiên tại miền Trung.",
-          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "north": "Vung phan bo duy nhat tren Trai Dat tai vung nui da voi tinh Thai Nguyen.",
+          "central": "Khong phan bo tu nhien tai mien Trung.",
+          "south": "Khong phan bo tu nhien tai mien Nam.",
           "best_months": [
               2,
               3,
@@ -8855,7 +8855,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "CITES Phụ lục I & Nhóm IA Nghị định 84/2021/NĐ-CP: nghiêm cấm tuyệt đối mọi hành vi khai thác, vận chuyển, buôn bán cây tự nhiên."
+          "warning": "CITES Phu luc I & Nhom IA Nghi dinh 84/2021/ND-CP: nghiem cam tuyet doi moi hanh vi khai thac, van chuyen, buon ban cay tu nhien."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8869,16 +8869,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-12": {
       "common_name": "Delanat's Slipper Orchid",
       "aliases": [
-          "Lan hài hồng",
-          "Hài Nha Trang",
-          "Hài Delenatii"
+          "Lan hai hong",
+          "Hai Nha Trang",
+          "Hai Delenatii"
       ],
       "description": "A world-renowned pink-pouched slipper orchid strictly endemic to mossy granite ridges in south-central Vietnam, uniquely preferring acidic humus rather than limestone.",
       "growth_time": "3–4 years (CITES flasked)",
       "quick_answer": "Paphiopedilum delenatii is strictly endemic to 600–1,500m granite mountains in south-central Vietnam, preferring acidic pH 5.5–6.5 humus and 60% shade. Grow only CITES-certified lab-propagated seedlings; wild collection is banned.",
       "botanical_details": {
-          "family": "Orchidaceae (Họ Phong Lan)",
-          "native_range": "Đặc hữu 100% Việt Nam — Rừng đá granite ẩm Khánh Hòa, Ninh Thuận, Lâm Đồng",
+          "family": "Orchidaceae (Ho Phong Lan)",
+          "native_range": "Dac huu 100% Viet Nam — Rung da granite am Khanh Hoa, Ninh Thuan, Lam Dong",
           "active_compounds": [
               "Rose-pink anthocyanins",
               "Light floral monoterpenes",
@@ -8915,9 +8915,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Trồng thuần được trong vườn lan có che nắng và giữ ấm nhẹ khi rét dưới 12°C.",
-          "central": "Vùng bản địa gốc tại Khánh Hòa, Ninh Thuận (khối núi ven biển cao trên 600m).",
-          "south": "Vùng bản địa tại Lâm Đồng; ở vùng nóng cần tiểu khí hậu mát ẩm.",
+          "north": "Trong thuan duoc trong vuon lan co che nang va giu am nhe khi ret duoi 12°C.",
+          "central": "Vung ban dia goc tai Khanh Hoa, Ninh Thuan (khoi nui ven bien cao tren 600m).",
+          "south": "Vung ban dia tai Lam Dong; o vung nong can tieu khi hau mat am.",
           "best_months": [
               2,
               3,
@@ -8925,7 +8925,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Quần thể hoang dã xếp hạng Nguy cấp (EN), Nhóm IA (Nghị định 84/2021) và CITES Phụ lục I; cấm khai thác cây rừng tự nhiên."
+          "warning": "Quan the hoang da xep hang Nguy cap (EN), Nhom IA (Nghi dinh 84/2021) va CITES Phu luc I; cam khai thac cay rung tu nhien."
       },
       "tags": [
           "Strictly VN endemic",
@@ -8939,16 +8939,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-13": {
       "common_name": "Canh's Slipper Orchid",
       "aliases": [
-          "Hài Cảnh",
-          "Lan hài Điện Biên",
+          "Hai Canh",
+          "Lan hai Dien Bien",
           "Paph. canhii"
       ],
       "description": "Discovered in 2010 in Dien Bien and placed in its own distinct subgenus Megastaminodium due to its oversized staminode; strictly endemic and Critically Endangered (CR).",
       "growth_time": "Very slow micro-endemic",
       "quick_answer": "Paphiopedilum canhii is a micro-endemic restricted to 1,100–1,500m limestone cliffs in Dien Bien (pH 6.8–7.8). Listed as CR, Group IA, and CITES Appendix I—wild collection is strictly forbidden.",
       "botanical_details": {
-          "family": "Orchidaceae (Họ Phong Lan)",
-          "native_range": "Đặc hữu 100% Việt Nam — Vách đá vôi vùng núi cao Điện Biên",
+          "family": "Orchidaceae (Ho Phong Lan)",
+          "native_range": "Dac huu 100% Viet Nam — Vach da voi vung nui cao Dien Bien",
           "active_compounds": [
               "Pale-violet petal anthocyanins",
               "Montane UV-protective flavonoids",
@@ -8985,9 +8985,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Vùng phân bố duy nhất tại vùng núi đá vôi tỉnh Điện Biên ở độ cao 1.100–1.500m.",
-          "central": "Không phân bố tự nhiên tại miền Trung.",
-          "south": "Không phân bố tự nhiên tại miền Nam.",
+          "north": "Vung phan bo duy nhat tai vung nui da voi tinh Dien Bien o do cao 1.100–1.500m.",
+          "central": "Khong phan bo tu nhien tai mien Trung.",
+          "south": "Khong phan bo tu nhien tai mien Nam.",
           "best_months": [
               2,
               3,
@@ -8995,7 +8995,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Cực kỳ nguy cấp (CR), Nhóm IA (Nghị định 84/2021) và CITES Phụ lục I; nghiêm cấm khai thác, tàng trữ và buôn bán trái phép."
+          "warning": "Cuc ky nguy cap (CR), Nhom IA (Nghi dinh 84/2021) va CITES Phu luc I; nghiem cam khai thac, tang tru va buon ban trai phep."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9009,16 +9009,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-14": {
       "common_name": "Moore's Coelogyne (Snow Orchid)",
       "aliases": [
-          "Thanh đạm Tuyết Ngọc",
-          "Thanh đạm Đà Lạt",
+          "Thanh dam Tuyet Ngoc",
+          "Thanh dam Da Lat",
           "Moore's Coelogyne"
       ],
       "description": "The snow-white orchid jewel strictly endemic to misty Langbiang cloud forests near Da Lat, bearing fragrant pure-white blooms with glowing golden-yellow throats.",
       "growth_time": "2–3 years (nursery stock)",
       "quick_answer": "Coelogyne mooreana is strictly endemic to Da Lat-Langbiang cloud forests (1,300–2,000m), thriving in cool 12–24°C air, 50% shade, and pH 5.5–6.5 pine bark. Grow only nursery-propagated divisions.",
       "botanical_details": {
-          "family": "Orchidaceae (Họ Phong Lan)",
-          "native_range": "Đặc hữu 100% Việt Nam — Cao nguyên Lâm Viên / Langbiang (Lâm Đồng)",
+          "family": "Orchidaceae (Ho Phong Lan)",
+          "native_range": "Dac huu 100% Viet Nam — Cao nguyen Lam Vien / Langbiang (Lam Dong)",
           "active_compounds": [
               "Natural phenanthrenes & stilbenoids",
               "Sweet floral monoterpenes",
@@ -9055,9 +9055,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Trồng tốt vào mùa thu–đông–xuân, mùa hè cần che mát và thông gió mạnh.",
-          "central": "Hợp vùng núi cao mát ẩm Tây Nguyên.",
-          "south": "Vùng bản địa đặc hữu tại cao nguyên Lâm Viên – Bidoup (Lâm Đồng).",
+          "north": "Trong tot vao mua thu–dong–xuan, mua he can che mat va thong gio manh.",
+          "central": "Hop vung nui cao mat am Tay Nguyen.",
+          "south": "Vung ban dia dac huu tai cao nguyen Lam Vien – Bidoup (Lam Dong).",
           "best_months": [
               2,
               3,
@@ -9065,7 +9065,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Không khai thác mẫu rừng tự nhiên trong VQG Bidoup – Núi Bà; tránh nhiệt độ nóng >30°C kéo dài làm thối nhũn giả hành."
+          "warning": "Khong khai thac mau rung tu nhien trong VQG Bidoup – Nui Ba; tranh nhiet do nong >30°C keo dai lam thoi nhun gia hanh."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9079,16 +9079,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-15": {
       "common_name": "Tran Tuan's Dendrobium",
       "aliases": [
-          "Lan Trần Tuấn",
-          "Hoàng thảo Trần Tuấn",
+          "Lan Tran Tuan",
+          "Hoang thao Tran Tuan",
           "Dendrobium trantuanii"
       ],
       "description": "A miniature epiphytic orchid strictly endemic to northwestern Vietnam named after Vietnamese botanist Tran Trong Tuan, famed for compressed silvery pseudobulbs bearing disproportionately large rose-lilac flowers.",
       "growth_time": "2–3 years (nursery stock)",
       "quick_answer": "Dendrobium trantuanii is strictly endemic to northwestern Vietnam forests (600–1,200m), thriving in 50% filtered sun and cool winter rest. Only cultivate legally propagated keikis or lab-raised seedlings.",
       "botanical_details": {
-          "family": "Orchidaceae (Họ Phong Lan)",
-          "native_range": "Đặc hữu 100% Việt Nam — Rừng núi Tây Bắc (Sơn La, Hòa Bình, Điện Biên)",
+          "family": "Orchidaceae (Ho Phong Lan)",
+          "native_range": "Dac huu 100% Viet Nam — Rung nui Tay Bac (Son La, Hoa Binh, Dien Bien)",
           "active_compounds": [
               "Trace dendrobine-type alkaloids",
               "Bibenzyls (Gigantol)",
@@ -9125,9 +9125,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Vùng bản địa đặc hữu tại Tây Bắc (Sơn La, Hòa Bình, Điện Biên, Lai Châu).",
-          "central": "Trồng thuần được ở vùng có mùa đông se lạnh.",
-          "south": "Khó ra hoa tại vùng nóng quanh năm nếu không có nhiệt độ đêm hạ mát mùa đông.",
+          "north": "Vung ban dia dac huu tai Tay Bac (Son La, Hoa Binh, Dien Bien, Lai Chau).",
+          "central": "Trong thuan duoc o vung co mua dong se lanh.",
+          "south": "Kho ra hoa tai vung nong quanh nam neu khong co nhiet do dem ha mat mua dong.",
           "best_months": [
               2,
               3,
@@ -9135,7 +9135,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Thuộc Phụ lục II CITES và nhóm thực vật rừng cần kiểm soát; nghiêm cấm bóc tách lan rừng tự nhiên."
+          "warning": "Thuoc Phu luc II CITES va nhom thuc vat rung can kiem soat; nghiem cam boc tach lan rung tu nhien."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9149,17 +9149,17 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-16": {
       "common_name": "Vietnamese Ginseng (Ngoc Linh Ginseng)",
       "aliases": [
-          "Sâm Khu 5",
-          "Sâm đốt trúc",
-          "Thuốc giấu Xê Đăng",
-          "Quốc bảo Việt Nam"
+          "Sam Khu 5",
+          "Sam dot truc",
+          "Thuoc giau Xe Dang",
+          "Quoc bao Viet Nam"
       ],
       "description": "Vietnam national medicinal treasure discovered on Mt. Ngoc Linh in 1973, containing uniquely high levels of Majonoside-R2 saponins; wild roots are strictly protected under Group IA.",
       "growth_time": "5–7 years under old-growth canopy",
       "quick_answer": "Vietnamese Ginseng (Panax vietnamensis var. vietnamensis) is strictly endemic to Mt. Ngoc Linh at 1,200–2,100m beneath 70–85% forest shade in acidic pH 4.8–6.0 humus. Wild extraction is banned under Group IA; use only legally cultivated canopy-grown roots.",
       "botanical_details": {
-          "family": "Araliaceae (Họ Nhân Sâm / Ngũ Gia Bì)",
-          "native_range": "Đặc hữu 100% Việt Nam — Núi Ngọc Linh (Kon Tum, Quảng Nam)",
+          "family": "Araliaceae (Ho Nhan Sam / Ngu Gia Bi)",
+          "native_range": "Dac huu 100% Viet Nam — Nui Ngoc Linh (Kon Tum, Quang Nam)",
           "active_compounds": [
               "Majonoside-R2 (>50% total saponins)",
               "Ginsenosides Rb1, Rg1, Rd",
@@ -9196,9 +9196,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Miền Bắc có loài khác là Tam thất hoang / Sâm Lai Châu (var. fuscidiscus), không phải thứ var. vietnamensis.",
-          "central": "Vùng đặc hữu duy nhất tại khối núi Ngọc Linh (Kon Tum & Quảng Nam).",
-          "south": "Không phân bố tự nhiên tại đồng bằng Nam Bộ.",
+          "north": "Mien Bac co loai khac la Tam that hoang / Sam Lai Chau (var. fuscidiscus), khong phai thu var. vietnamensis.",
+          "central": "Vung dac huu duy nhat tai khoi nui Ngoc Linh (Kon Tum & Quang Nam).",
+          "south": "Khong phan bo tu nhien tai dong bang Nam Bo.",
           "best_months": [
               2,
               3,
@@ -9206,7 +9206,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Sâm Ngọc Linh tự nhiên thuộc Nhóm IA (Nghị định 84/2021): nghiêm cấm khai thác, buôn bán sâm rừng; người cao huyết áp hoặc đang xuất huyết cần hỏi ý kiến bác sĩ trước khi dùng."
+          "warning": "Sam Ngoc Linh tu nhien thuoc Nhom IA (Nghi dinh 84/2021): nghiem cam khai thac, buon ban sam rung; nguoi cao huyet ap hoac dang xuat huyet can hoi y kien bac si truoc khi dung."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9220,16 +9220,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-17": {
       "common_name": "Thorel's Pitcher Plant",
       "aliases": [
-          "Cây nắp ấm Thorel",
-          "Bình nước Thorel",
+          "Cay nap am Thorel",
+          "Binh nuoc Thorel",
           "Thorel's pitcher plant"
       ],
       "description": "A carnivorous pitcher plant strictly endemic to seasonally wet grasslands of Lo Go-Xa Mat National Park (Tay Ninh), rediscovered in 2011 after being feared extinct for over a century.",
       "growth_time": "2–3 years (tissue culture)",
       "quick_answer": "Nepenthes thorelii is strictly endemic to seasonally inundated acidic sandy grasslands (pH 4.2–5.5) in Tay Ninh under 6–8h sun. Protected under CITES Appendix II and national park rules after its 2011 rediscovery.",
       "botanical_details": {
-          "family": "Nepenthaceae (Họ Nắp Ấm)",
-          "native_range": "Đặc hữu 100% Việt Nam — Trảng cỏ ngập mùa VQG Lò Gò – Xa Mát (Tây Ninh)",
+          "family": "Nepenthaceae (Ho Nap Am)",
+          "native_range": "Dac huu 100% Viet Nam — Trang co ngap mua VQG Lo Go – Xa Mat (Tay Ninh)",
           "active_compounds": [
               "Nepenthesin (protease enzyme)",
               "Plumbagin",
@@ -9266,9 +9266,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Không phân bố tự nhiên; mùa đông lạnh cần giữ ấm trên 16°C nếu nuôi trong nhà kính.",
-          "central": "Không phân bố tự nhiên tại miền Trung.",
-          "south": "Vùng phân bố duy nhất trên thế giới tại tỉnh Tây Ninh (VQG Lò Gò – Xa Mát).",
+          "north": "Khong phan bo tu nhien; mua dong lanh can giu am tren 16°C neu nuoi trong nha kinh.",
+          "central": "Khong phan bo tu nhien tai mien Trung.",
+          "south": "Vung phan bo duy nhat tren the gioi tai tinh Tay Ninh (VQG Lo Go – Xa Mat).",
           "best_months": [
               2,
               3,
@@ -9276,7 +9276,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Từng suýt tuyệt chủng trong 100 năm; tuyệt đối không khai thác mẫu tự nhiên. Cây ăn thịt không được bón phân trực tiếp vào gốc kẻo cháy rễ."
+          "warning": "Tung suyt tuyet chung trong 100 nam; tuyet doi khong khai thac mau tu nhien. Cay an thit khong duoc bon phan truc tiep vao goc keo chay re."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9290,16 +9290,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-18": {
       "common_name": "Lock's Wax Plant",
       "aliases": [
-          "Lan cẩm cù Lock",
-          "Cẩm cù Bạch Mã",
+          "Lan cam cu Lock",
+          "Cam cu Bach Ma",
           "Hoya lockii"
       ],
       "description": "A critically rare epiphytic wax plant strictly endemic to Thua Thien Hue rainforests, described in 2012 in honor of Prof. Phan Ke Loc and famed for porcelain-white fragrant umbels.",
       "growth_time": "1–2 years (nursery cutting)",
       "quick_answer": "Hoya lockii is strictly endemic to moist forests (500–900m) of Thua Thien Hue, preferring 50–60% filtered shade and airy pH 5.5–6.5 bark media. Critically Endangered in the wild; grow only nursery-propagated cuttings.",
       "botanical_details": {
-          "family": "Apocynaceae (Họ Trúc Đào / Thiên Lý)",
-          "native_range": "Đặc hữu 100% Việt Nam — Rừng ẩm Thừa Thiên Huế (vùng Bạch Mã – A Lưới)",
+          "family": "Apocynaceae (Ho Truc Dao / Thien Ly)",
+          "native_range": "Dac huu 100% Viet Nam — Rung am Thua Thien Hue (vung Bach Ma – A Luoi)",
           "active_compounds": [
               "Latex triterpenes & beta-amyrin",
               "Waxy petal flavonoids",
@@ -9336,9 +9336,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Trồng thuần trong giàn mát, giữ ấm tránh rét đậm dưới 12°C vào mùa đông.",
-          "central": "Vùng bản địa đặc hữu tại Thừa Thiên Huế (khối rừng ẩm Bạch Mã – Trường Sơn).",
-          "south": "Thích nghi tốt dưới lưới lan che nắng 60% và thoáng gió.",
+          "north": "Trong thuan trong gian mat, giu am tranh ret dam duoi 12°C vao mua dong.",
+          "central": "Vung ban dia dac huu tai Thua Thien Hue (khoi rung am Bach Ma – Truong Son).",
+          "south": "Thich nghi tot duoi luoi lan che nang 60% va thoang gio.",
           "best_months": [
               2,
               3,
@@ -9346,7 +9346,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Nhựa mủ trắng họ Trúc đào có thể gây kích ứng nhẹ da nhạy cảm hoặc thú cưng nếu nhai lá; bảo vệ tuyệt đối quần thể rừng Thừa Thiên Huế."
+          "warning": "Nhua mu trang ho Truc dao co the gay kich ung nhe da nhay cam hoac thu cung neu nhai la; bao ve tuyet doi quan the rung Thua Thien Hue."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9360,16 +9360,16 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-19": {
       "common_name": "Nikolai's Cast-Iron Plant",
       "aliases": [
-          "Tỏi rừng Nikolai",
-          "Lan tỏi rễ chống",
+          "Toi rung Nikolai",
+          "Lan toi re chong",
           "Aspidistra nikolaii"
       ],
       "description": "An extraordinary understory species strictly endemic to Thua Thien Hue Green Corridor, standing up to 1m on stilt roots and bearing mysterious deep violet-black bell flowers at ground level.",
       "growth_time": "1–2 years (nursery division)",
       "quick_answer": "Aspidistra nikolaii is strictly endemic to Thua Thien Hue shaded rainforests (75–90% shade, pH 5.5–6.8 humus). Noted for stilt roots and dark violet ground blooms, it adapts well to shaded patios from legal nursery divisions.",
       "botanical_details": {
-          "family": "Asparagaceae (Họ Măng Tây)",
-          "native_range": "Đặc hữu 100% Việt Nam — Hành lang Xanh Thừa Thiên Huế",
+          "family": "Asparagaceae (Ho Mang Tay)",
+          "native_range": "Dac huu 100% Viet Nam — Hanh lang Xanh Thua Thien Hue",
           "active_compounds": [
               "Steroidal saponins",
               "Trace aspidistrin",
@@ -9406,9 +9406,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Trồng tốt trong nhà kính râm mát hoặc hiên nhà kín gió mùa đông.",
-          "central": "Vùng bản địa đặc hữu tại Thừa Thiên Huế (hành lang rừng ẩm Trường Sơn).",
-          "south": "Phát triển khỏe dưới bóng râm tán cây lớn hoặc trong nhà.",
+          "north": "Trong tot trong nha kinh ram mat hoac hien nha kin gio mua dong.",
+          "central": "Vung ban dia dac huu tai Thua Thien Hue (hanh lang rung am Truong Son).",
+          "south": "Phat trien khoe duoi bong ram tan cay lon hoac trong nha.",
           "best_months": [
               2,
               3,
@@ -9416,7 +9416,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Không ăn lá hay thân rễ; giữ nguyên môi trường rừng Hành lang Xanh để bảo vệ hàng loạt loài Aspidistra đặc hữu của Việt Nam."
+          "warning": "Khong an la hay than re; giu nguyen moi truong rung Hanh lang Xanh de bao ve hang loat loai Aspidistra dac huu cua Viet Nam."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9430,7 +9430,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-20": {
       "common_name": "Sizemore's Whiskered Begonia",
       "aliases": [
-          "Thu hải đường râu trắng",
+          "Thu hai duong rau trang",
           "Begonia longiciliata",
           "Sizemore's begonia"
       ],
@@ -9438,8 +9438,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       "growth_time": "4–6 months (leaf cutting)",
       "quick_answer": "Begonia sizemoreae is strictly endemic to shaded northern Vietnamese limestone karsts, thriving in 70–85% shade, 65–80% humidity, and airy pH 6.2–7.5 media. Easily propagated legally from cultivated leaf cuttings.",
       "botanical_details": {
-          "family": "Begoniaceae (Họ Thu Hải Đường)",
-          "native_range": "Đặc hữu 100% Việt Nam — Vách đá vôi ẩm Bắc Bộ",
+          "family": "Begoniaceae (Ho Thu Hai Duong)",
+          "native_range": "Dac huu 100% Viet Nam — Vach da voi am Bac Bo",
           "active_compounds": [
               "Trace protective cucurbitacins",
               "Underside anthocyanins",
@@ -9476,9 +9476,9 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           }
       ],
       "seasonality": {
-          "north": "Phát triển bản địa tại các khe đá vôi ẩm miền Bắc, tránh gió khô hanh mùa đông.",
-          "central": "Trồng tốt trong terrarium hoặc hiên ẩm có che nắng.",
-          "south": "Thích nghi trong môi trường nhà mát 20–28°C, độ ẩm ổn định.",
+          "north": "Phat trien ban dia tai cac khe da voi am mien Bac, tranh gio kho hanh mua dong.",
+          "central": "Trong tot trong terrarium hoac hien am co che nang.",
+          "south": "Thich nghi trong moi truong nha mat 20–28°C, do am on dinh.",
           "best_months": [
               2,
               3,
@@ -9486,7 +9486,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
               10,
               11
           ],
-          "warning": "Chứa axit oxalic và cucurbitacin nhẹ trong thân lá — không ăn và tránh xa tầm gặm của chó mèo; không khai thác mẫu từ vách đá vôi tự nhiên."
+          "warning": "Chua axit oxalic va cucurbitacin nhe trong than la — khong an va tranh xa tam gam cua cho meo; khong khai thac mau tu vach da voi tu nhien."
       },
       "tags": [
           "Strictly VN endemic",
@@ -9500,8 +9500,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-21": {
       "common_name": "Ha Long Fan Palm",
       "aliases": [
-          "Cọ Hạ Long",
-          "Cọ quạt Hạ Long",
+          "Co Ha Long",
+          "Co quat Ha Long",
           "Ha Long fan palm"
       ],
       "description": "A fan palm that grows wild only in crevices of limestone cliffs on the islands of Ha Long Bay; first collected in 1999 and described as a new species in 2000.",
@@ -9617,8 +9617,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-23": {
       "common_name": "Cat Tien Pinanga Palm",
       "aliases": [
-          "Cau chuột Cát Tiên",
-          "Cau rừng Cát Tiên",
+          "Cau chuot Cat Tien",
+          "Cau rung Cat Tien",
           "Cat Tien pinanga palm"
       ],
       "description": "A small clustering palm forming dense clumps under seasonally flooded forest in Cat Tien National Park; described in 2008 from a specimen collected beside the Dong Nai River.",
@@ -9676,8 +9676,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-24": {
       "common_name": "Fansipan Fir",
       "aliases": [
-          "Vân sam Fansipan",
-          "Vân sam phan si păng",
+          "Van sam Fansipan",
+          "Van sam phan si pang",
           "Abies fansipanensis"
       ],
       "description": "A fir found only on the eastern flank of Mt Fansipan (Lao Cai) in a narrow band at 2,600–2,800 m; described in 1997 and assessed as Critically Endangered by IUCN.",
@@ -9741,7 +9741,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-25": {
       "common_name": "Lindström's Cycad",
       "aliases": [
-          "Tuế Lindström",
+          "Tue Lindstrom",
           "Epicycas lindstromii"
       ],
       "description": "A cycad with an underground stem, endemic to the dry coastal belt of southern Vietnam; described in 1997 from Tuy Phong (Binh Thuan) and assessed as Endangered by IUCN.",
@@ -9804,8 +9804,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-26": {
       "common_name": "Hai Van Cycad",
       "aliases": [
-          "Thiên tuế Hải Vân",
-          "Cycas aculeata K.D.Hill & T.H.Nguyên"
+          "Thien tue Hai Van",
+          "Cycas aculeata K.D.Hill & T.H.Nguyen"
       ],
       "description": "An underground-stemmed cycad known from a single site on the southern slopes of the Hai Van Pass; new leaves are orange and the petioles bear sharp spines. Described in 2004 and assessed as Endangered by IUCN.",
       "growth_time": "Slow-growing perennial; no published growth data",
@@ -9868,8 +9868,8 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   "endemic-27": {
       "common_name": "Ba Na Agarwood Tree",
       "aliases": [
-          "Dó Bà Nà",
-          "Trầm Bà Nà",
+          "Do Ba Na",
+          "Tram Ba Na",
           "Aquilaria banaense",
           "Aquilaria banaensae"
       ],
@@ -9912,7 +9912,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           },
           {
               "question": "Is the correct name banaensis or banaense?",
-              "answer": "Sources use Aquilaria banaensis, A. banaense and A. banaensae. World Flora Online uses A. banaensis, first published in 1986 in the Bulletin du Muséum National d'Histoire Naturelle (Paris)."
+              "answer": "Sources use Aquilaria banaensis, A. banaense and A. banaensae. World Flora Online uses A. banaensis, first published in 1986 in the Bulletin du Museum National d'Histoire Naturelle (Paris)."
           }
       ],
       "seasonality": {
@@ -9931,7 +9931,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "CITES II"
       ]
   },
-  // === PRESERVATION (Bảo Quản Rau - Củ - Quả) ===
+  // === PRESERVATION (Bao Quan Rau - Cu - Qua) ===
   "pres-01": {
       "common_name": "Keeping Leafy Greens Crisp for 10–14 Days (Lettuce, Mustard Greens, Water Spinach)",
       "aliases": [
@@ -11420,7 +11420,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       "faqs": [
           {
               "question": "Where does the name \"braianensis\" come from?",
-              "answer": "It honors Mount Braian in Di Linh (Lam Dong), where the type specimen was collected by Eugène Poilane and published by F. Gagnepain in 1938."
+              "answer": "It honors Mount Braian in Di Linh (Lam Dong), where the type specimen was collected by Eugene Poilane and published by F. Gagnepain in 1938."
           },
           {
               "question": "Can Braian Magnolia grow in apartment pots?",
@@ -12190,7 +12190,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
           "Ochre dendrobium",
           "Kon Ha Nung dendrobium"
       ],
-      "description": "An epiphytic Dendrobium orchid 100% endemic to Vietnam, published by É. De Wildeman in 1906 from northern Vietnam material and also documented in Central Highlands forests (Gia Lai / Kon Ha Nung). Bears vibrant clusters of warm ochre-yellow to golden-orange flowers with fine reddish-brown lip veining; CITES Appendix II listed.",
+      "description": "An epiphytic Dendrobium orchid 100% endemic to Vietnam, published by E. De Wildeman in 1906 from northern Vietnam material and also documented in Central Highlands forests (Gia Lai / Kon Ha Nung). Bears vibrant clusters of warm ochre-yellow to golden-orange flowers with fine reddish-brown lip veining; CITES Appendix II listed.",
       "quick_answer": "Dendrobium ochraceum is an epiphytic cane orchid strictly endemic to northern Vietnam mountains and Gia Lai (Kon Ha Nung, 600–1,500 m), blooming in warm ochre-yellow clusters each spring. Protected under CITES Appendix II.",
       "growth_time": "Perennial cane orchid; spring blooming (Feb–May)",
       "how_to_grow_steps": [
@@ -13504,7 +13504,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       native_range: "Endemic to Vietnam — highland ridges of Langbiang and Bidoup-Nui Ba National Park, Lam Dong Province",
       soil_ph: "Acidic pine-bark, peat moss, and montane humus soil with crisp drainage, pH 4.5–5.5",
       ecological_features: [
-        "Formally published in 1930 in Flore Générale de l’Indo-Chine",
+        "Formally published in 1930 in Flore Generale de l’Indo-Chine",
         "Woody shrub or small tree 1.5–4 m tall with leathery whorled leaves resilient to mountain mist and wind",
         "Terminal trusses of 5–10 funnel-bell-shaped pale pink to rose blossoms peaking in February–April",
         "Key ecological indicator species of Lam Vien Plateau mossy elfin forests"
@@ -13567,14 +13567,14 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
     common_name: "Arid-Forest Wild Turmeric (Curcuma arida)",
     aliases: ["Nui Chua wild ginger", "Ninh Thuan arid turmeric"],
     growth_time: "Dry-season dormant rhizomatous ginger; pastel pink-and-green inflorescences emerge at the onset of seasonal rains",
-    description: "A strictly Vietnam-endemic wild ginger adapted to the semi-arid coastal scrub forests of south-central Vietnam (notably Nui Chua National Park, Ninh Thuan and Khanh Hoa), described by J. Leong-Škorničková & N.S. Ly in 2015. Its subterranean rhizomes stay dormant through scorching dry months before bursting into delicate green-and-pastel-pink inflorescences at the onset of seasonal rains.",
+    description: "A strictly Vietnam-endemic wild ginger adapted to the semi-arid coastal scrub forests of south-central Vietnam (notably Nui Chua National Park, Ninh Thuan and Khanh Hoa), described by J. Leong-Skornickova & N.S. Ly in 2015. Its subterranean rhizomes stay dormant through scorching dry months before bursting into delicate green-and-pastel-pink inflorescences at the onset of seasonal rains.",
     quick_answer: "Curcuma arida is a wild ginger endemic to the semi-arid coastal scrub of Nui Chua National Park (Ninh Thuan, Khanh Hoa, 50–400 m), described in 2015. Dormant in the dry season (Dec–Apr), it blooms pastel pink-lavender in May–August in gritty sandy soil (pH 6.0–7.2).",
     botanical_details: {
       family: "Zingiberaceae (Ginger Family)",
       native_range: "Endemic to Vietnam — semi-arid coastal scrub forests of Nui Chua National Park (Ninh Thuan) and adjacent Khanh Hoa",
       soil_ph: "Gritty sandy-gravelly mineral soil with ultra-fast drainage, pH 6.0–7.2",
       ecological_features: [
-        "Described in 2015 by J. Leong-Škorničková (Singapore Botanic Gardens) and Dr. Ly Ngoc Sam",
+        "Described in 2015 by J. Leong-Skornickova (Singapore Botanic Gardens) and Dr. Ly Ngoc Sam",
         "Remarkably adapted to Vietnam’s driest coastal semi-arid scrub ecosystem at Nui Chua",
         "Strictly seasonal two-phase cycle: complete dry-season dormancy followed by rapid early-monsoon flowering",
         "Overlapping pale green lower bracts topped by pastel pink-lavender coma bracts and creamy-yellow flowers"
@@ -13603,14 +13603,14 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
     common_name: "Sa Huynh Wild Turmeric (Curcuma sahuynhensis)",
     aliases: ["Sa Huynh curcuma", "Quang Ngai wild ginger"],
     growth_time: "Dry-season dormant rhizome; vivid green-and-rose-magenta spikes bloom in May–August",
-    description: "A strictly Vietnam-endemic wild ginger described by J. Leong-Škorničková & N.S. Ly in 2015 from coastal Sa Huynh in Quang Ngai Province. Assessed as Endangered (EN) on the IUCN Red List due to its narrow coastal range and habitat loss, it produces vivid green-and-rose-magenta inflorescences at the start of the rainy season.",
+    description: "A strictly Vietnam-endemic wild ginger described by J. Leong-Skornickova & N.S. Ly in 2015 from coastal Sa Huynh in Quang Ngai Province. Assessed as Endangered (EN) on the IUCN Red List due to its narrow coastal range and habitat loss, it produces vivid green-and-rose-magenta inflorescences at the start of the rainy season.",
     quick_answer: "Curcuma sahuynhensis is an Endangered (IUCN EN) wild turmeric endemic to Quang Ngai (20–300 m), blooming vivid rose-magenta in May–August. It requires gritty sandy soil (pH 5.8–6.8) and bone-dry dormancy from December to April.",
     botanical_details: {
       family: "Zingiberaceae (Ginger Family)",
       native_range: "Endemic to Vietnam — coastal lowlands of Sa Huynh (Quang Ngai) and adjacent South-Central sites",
       soil_ph: "Fast-draining sandy-gravelly soil with light organic matter, pH 5.8–6.8",
       ecological_features: [
-        "Described in 2015 by J. Leong-Škorničková and Dr. Ly Ngoc Sam",
+        "Described in 2015 by J. Leong-Skornickova and Dr. Ly Ngoc Sam",
         "Assessed as Endangered (EN) on the IUCN Red List under criteria B1ab(i,iii)+2ab(ii,iii)",
         "Erect spike with bright green fertile bracts topped by vivid rose-magenta coma bracts",
         "Rhizomes rest completely dormant during coastal dry seasons and sprout rapidly with early rains"
@@ -14199,14 +14199,14 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
     common_name: "Phu Yen Wild Turmeric (Curcuma pambrosima)",
     aliases: ["Phu Yen curcuma", "South-Central wild ginger"],
     growth_time: "Dry-season dormant rhizome; pale green and white-blush-pink inflorescences in early rainy season",
-    description: "A strictly Vietnam-endemic wild ginger described by J. Leong-Škorničková & N.S. Ly in 2010 from Phu Yen Province in south-central Vietnam. Listed as Data Deficient (IUCN DD) pending further field surveys, it emerges in open forest edges with graceful pale-green bracts topped by white-and-blush-pink coma bracts.",
+    description: "A strictly Vietnam-endemic wild ginger described by J. Leong-Skornickova & N.S. Ly in 2010 from Phu Yen Province in south-central Vietnam. Listed as Data Deficient (IUCN DD) pending further field surveys, it emerges in open forest edges with graceful pale-green bracts topped by white-and-blush-pink coma bracts.",
     quick_answer: "Curcuma pambrosima is a Data Deficient (IUCN DD) wild ginger endemic to Phu Yen (100–500 m), published in 2010. Prefers filtered sun, fast-draining sandy-humus soil (pH 5.8–6.8), blooming May–August with dry dormancy December–April.",
     botanical_details: {
       family: "Zingiberaceae (Ginger Family)",
       native_range: "Endemic to Vietnam — open forest margins and evergreen woodlands of Phu Yen Province",
       soil_ph: "Fast-draining sandy forest humus with moderate organic matter, pH 5.8–6.8",
       ecological_features: [
-        "Described in 2010 by J. Leong-Škorničková and Dr. Ly Ngoc Sam",
+        "Described in 2010 by J. Leong-Skornickova and Dr. Ly Ngoc Sam",
         "Listed as Data Deficient (IUCN DD), needing further wild population assessments",
         "Graceful pale-green fertile bracts crowned by white-to-soft-blush coma bracts and yellow-marked white flowers",
         "Distinct dry-season rhizome dormancy followed by early-monsoon flowering"
@@ -14303,7 +14303,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
 };
 
 /**
- * Hàm địa phương hóa dữ liệu cây trồng:
+ * Ham dia phuong hoa du lieu cay trong:
  * - Khi lang === 'en': Thay thế toàn bộ dữ liệu văn bản bằng tiếng Anh chuẩn.
  * - Khi lang === 'vi': Giữ nguyên dữ liệu tiếng Việt gốc.
  */
