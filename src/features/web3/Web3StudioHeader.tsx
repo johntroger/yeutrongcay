@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import {
   ShieldCheck,
   Sparkles,
@@ -50,60 +51,83 @@ interface Web3StudioHeaderProps {
   onOpenActivityDrawer: () => void;
 }
 
+export const WEB3_TAB_PATHS: Record<Web3StudioTabId, string> = {
+  learn: '/web3-sandbox/hoc-vien-quiz',
+  faucet: '/web3-sandbox/tram-gas-0d',
+  mint: '/web3-sandbox/duc-ho-chieu-nft',
+  verify: '/web3-sandbox/tra-cuu-sha256',
+  escrow: '/web3-sandbox/escrow-doi-cay',
+  defi: '/web3-sandbox/agri-defi-dao',
+};
+
 const STUDIO_TABS: Array<{
   id: Web3StudioTabId;
   labelVi: string;
   labelEn: string;
+  labelZh: string;
   badgeVi: string;
   badgeEn: string;
+  badgeZh: string;
   icon: React.ComponentType<{ className?: string }>;
 }> = [
   {
     id: 'learn',
     labelVi: '1. Học Viện & Quiz',
     labelEn: '1. Academy & Quiz',
+    labelZh: '1. 学院与测验',
     badgeVi: '+15 ❤️',
     badgeEn: '+15 ❤️',
+    badgeZh: '+15 ❤️',
     icon: BookOpen
   },
   {
     id: 'faucet',
     labelVi: '2. Trạm Gas 0đ',
     labelEn: '2. Free Gas Faucets',
+    labelZh: '2. 免费 Gas 水龙头',
     badgeVi: '5 Mạng',
     badgeEn: '5 Chains',
+    badgeZh: '5 条链',
     icon: Droplets
   },
   {
     id: 'mint',
     labelVi: '3. Đúc Hộ Chiếu NFT',
     labelEn: '3. Mint Passport',
+    labelZh: '3. 铸造植物护照',
     badgeVi: 'ERC-721',
     badgeEn: 'ERC-721',
+    badgeZh: 'ERC-721',
     icon: Award
   },
   {
     id: 'verify',
     labelVi: '4. Tra Cứu & SHA-256',
     labelEn: '4. Verify & SHA-256',
+    labelZh: '4. 验证与 SHA-256',
     badgeVi: 'Không cần ví',
     badgeEn: 'No Wallet',
+    badgeZh: '免钱包',
     icon: SearchCheck
   },
   {
     id: 'escrow',
     labelVi: '5. Escrow Đổi Cây',
     labelEn: '5. Swap Escrow',
+    labelZh: '5. 交换托管合约',
     badgeVi: 'Cách ly 7d',
     badgeEn: '7d Safe',
+    badgeZh: '7 天隔离',
     icon: FileCheck2
   },
   {
     id: 'defi',
     labelVi: '6. Agri-DeFi & DAO',
     labelEn: '6. Agri-DeFi & DAO',
+    labelZh: '6. Agri-DeFi 与 DAO',
     badgeVi: 'APY 12.5%',
     badgeEn: '12.5% APY',
+    badgeZh: 'APY 12.5%',
     icon: Coins
   }
 ];
@@ -376,9 +400,9 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
           const Icon = tab.icon;
           const isActive = activeTab === tab.id;
           return (
-            <button
+            <Link
               key={tab.id}
-              type="button"
+              to={WEB3_TAB_PATHS[tab.id]}
               role="tab"
               aria-selected={isActive}
               onClick={() => onTabChange(tab.id)}
@@ -389,7 +413,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
               }`}
             >
               <Icon className="w-3.5 h-3.5" />
-              <span>{isEn ? tab.labelEn : tab.labelVi}</span>
+              <span>{tx({ vi: tab.labelVi, en: tab.labelEn, zh: tab.labelZh })}</span>
               <span
                 className={`px-1.5 py-0.5 rounded-full text-[10px] font-extrabold ${
                   isActive
@@ -397,9 +421,9 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                     : 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300'
                 }`}
               >
-                {isEn ? tab.badgeEn : tab.badgeVi}
+                {tx({ vi: tab.badgeVi, en: tab.badgeEn, zh: tab.badgeZh })}
               </span>
-            </button>
+            </Link>
           );
         })}
       </div>

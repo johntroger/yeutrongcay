@@ -56,7 +56,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
 
   const handleCopyShareLink = (tokenId: string) => {
     const origin = typeof window !== 'undefined' ? window.location.origin : 'https://yeutrongcay.com';
-    const url = `${origin}/web3-sandbox?tab=verify&token=${encodeURIComponent(tokenId)}`;
+    const url = `${origin}/web3-sandbox/tra-cuu-sha256?token=${encodeURIComponent(tokenId)}`;
     navigator.clipboard?.writeText(url).catch(() => {});
     setCopiedId(tokenId);
     setTimeout(() => setCopiedId(null), 1500);
@@ -83,7 +83,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
         name: `${p.plant_name} - Botanical Passport #${p.token_id}`,
         description: `Updated Growth Milestone Stage ${targetStage}/3 on yeutrongcay.com`,
         image: p.image_url,
-        external_url: `https://yeutrongcay.com/web3-sandbox?tab=verify&token=${p.token_id}`,
+        external_url: `https://yeutrongcay.com/web3-sandbox/tra-cuu-sha256?token=${p.token_id}`,
         attributes: [
           { trait_type: 'Species', value: p.plant_name },
           { trait_type: 'Scientific Name', value: p.scientific_name },

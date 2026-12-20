@@ -449,7 +449,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
           name: `${finalDisplayName} - Botanical Passport #${effectiveTokenId}`,
           description: `Chung chi Thuc Vat So & Ho Chieu Sinh Truong yeutrongcay.com cho cay ${finalDisplayName}. Lop tai san: ${selectedAssetClass}.`,
           image: plantImg,
-          external_url: `https://yeutrongcay.com/web3-sandbox?tab=verify&token=${effectiveTokenId}`,
+          external_url: `https://yeutrongcay.com/web3-sandbox/tra-cuu-sha256?token=${effectiveTokenId}`,
           attributes: [
             { trait_type: 'Species', value: plantNameVi },
             { trait_type: 'Scientific Name', value: scientificName },

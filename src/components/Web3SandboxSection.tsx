@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { AlertCircle, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useWallet } from '../context/WalletContext.tsx';
@@ -27,6 +27,7 @@ import {
   Web3StudioHeader,
   Web3ActivityDrawer,
   Web3VerifyExplorerTab,
+  WEB3_TAB_PATHS,
   type Web3StudioTabId
 } from '../features/web3';
 import type { Web3TestnetPassport } from '../types/index.ts';
@@ -36,9 +37,16 @@ import { tx } from '../utils/localeUtils.ts';
 
 const VALID_STUDIO_TABS: Web3StudioTabId[] = ['learn', 'faucet', 'mint', 'verify', 'escrow', 'defi'];
 
-export const Web3SandboxSection: React.FC = () => {
+interface Web3SandboxSectionProps {
+  initialTab?: Web3StudioTabId;
+}
+
+export const Web3SandboxSection: React.FC<Web3SandboxSectionProps> = ({
+  initialTab = 'learn'
+}) => {
   const { isEn } = useLanguage();
-  const [searchParams, setSearchParams] = useSearchParams();
+  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const mintSlugParam = searchParams.get('mint');
   const tokenParam = searchParams.get('token');
   const tabParam = searchParams.get('tab') as Web3StudioTabId | null;
@@ -64,7 +72,7 @@ export const Web3SandboxSection: React.FC = () => {
     if (tabParam && VALID_STUDIO_TABS.includes(tabParam)) return tabParam;
     if (mintSlugParam) return 'mint';
     if (tokenParam) return 'verify';
-    return 'learn';
+    return initialTab;
   });
 
   useEffect(() => {
@@ -74,15 +82,24 @@ export const Web3SandboxSection: React.FC = () => {
       setActiveTab('mint');
     } else if (tokenParam) {
       setActiveTab('verify');
+    } else {
+      setActiveTab(initialTab);
     }
-  }, [tabParam, mintSlugParam, tokenParam]);
+  }, [initialTab, tabParam, mintSlugParam, tokenParam]);
 
-  const handleTabChange = (nextTab: Web3StudioTabId) => {
+  const handleTabChange = (nextTab: Web3StudioTabId, extraParams?: Record<string, string>) => {
     setActiveTab(nextTab);
-    const nextParams = new URLSearchParams(searchParams);
-    nextParams.set('tab', nextTab);
-    if (nextTab !== 'verify') nextParams.delete('token');
-    setSearchParams(nextParams, { replace: true });
+    const nextParams = new URLSearchParams();
+    if (nextTab === 'mint' && mintSlugParam) {
+      nextParams.set('mint', mintSlugParam);
+    }
+    if (extraParams) {
+      Object.entries(extraParams).forEach(([k, v]) => {
+        if (v) nextParams.set(k, v);
+      });
+    }
+    const qs = nextParams.toString();
+    navigate(`${WEB3_TAB_PATHS[nextTab]}${qs ? `?${qs}` : ''}`);
   };
 
   // Persistent Studio Store (Missions, Quiz, Activity Ledger, Sandbox DAO votes)
@@ -958,11 +975,7 @@ export const Web3SandboxSection: React.FC = () => {
               loadOwnedPassports();
             }}
             onInspectExistingPassport={(tid) => {
-              const nextParams = new URLSearchParams(searchParams);
-              nextParams.set('tab', 'verify');
-              nextParams.set('token', tid);
-              setSearchParams(nextParams, { replace: true });
-              setActiveTab('verify');
+              handleTabChange('verify', { token: tid });
             }}
           />
         )}

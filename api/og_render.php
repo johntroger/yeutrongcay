@@ -135,10 +135,47 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini 2.5 đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
     $pageUrl = "{$baseUrl}/bac-si-cay-trong";
     $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
-} elseif ($route === 'web3-sandbox' || $route === 'web3' || $route === 'vuon-uom-web3') {
-    $pageTitle = 'Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số (100% Testnet) | Yêu Trồng Cây';
-    $cleanDesc = 'Thực hành Web3 an toàn 0đ tiền thật: trắc nghiệm chống lừa đảo, vòi Faucet 5 mạng Testnet, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, tra cứu SHA-256 không cần ví, mô phỏng Escrow 7 ngày và Agri-DeFi ReFi DAO.';
-    $pageUrl = "{$baseUrl}/web3-sandbox";
+} elseif (
+    $route === 'web3-sandbox' ||
+    $route === 'web3' ||
+    $route === 'vuon-uom-web3' ||
+    $route === 'web3-sandbox/hoc-vien-quiz' ||
+    $route === 'web3-sandbox/tram-gas-0d' ||
+    $route === 'web3-sandbox/duc-ho-chieu-nft' ||
+    $route === 'web3-sandbox/tra-cuu-sha256' ||
+    $route === 'web3-sandbox/escrow-doi-cay' ||
+    $route === 'web3-sandbox/agri-defi-dao'
+) {
+    $web3OgMap = [
+        'web3-sandbox/hoc-vien-quiz' => [
+            'title' => 'Học Viện Web3 & Quiz Chống Lừa Đảo — Hộ Chiếu Cây | Yêu Trồng Cây',
+            'desc'  => 'Học Web3 an toàn 0đ tiền thật: lộ trình 6 bước, bài kiểm tra chống lừa đảo Seed Phrase & Mainnet (+15 Trái Tim) và từ điển 12 thuật ngữ nhà vườn.',
+        ],
+        'web3-sandbox/tram-gas-0d' => [
+            'title' => 'Trạm Gas 0đ & Vòi Faucet 5 Mạng Testnet — Hộ Chiếu Cây | Yêu Trồng Cây',
+            'desc'  => 'Nhận ETH, BaseETH, tBNB, POL, ArbETH miễn phí 0đ trên 5 mạng Testnet từ Google Cloud, Coinbase, Alchemy, Chainlink và kiểm tra mức gas khả dụng.',
+        ],
+        'web3-sandbox/duc-ho-chieu-nft' => [
+            'title' => 'Đúc Hộ Chiếu Cây Dynamic NFT ERC-721 | Yêu Trồng Cây',
+            'desc'  => 'Ký số EIP-191 0đ gas hoặc đúc NFT ERC-721 on-chain cho cây trồng, bản vẽ ban công, sáng chế xanh, bí phương và lô rừng 10.000 m².',
+        ],
+        'web3-sandbox/tra-cuu-sha256' => [
+            'title' => 'Tra Cứu Sổ Cái & Kiểm Chứng SHA-256 (Không Cần Ví) | Yêu Trồng Cây',
+            'desc'  => 'Băm ảnh/dữ liệu SHA-256 trực tiếp trên trình duyệt, đo hiệu ứng tuyết lở (Avalanche Effect), tra cứu sổ cái hộ chiếu và gọi RPC ownerOf không cần cài ví.',
+        ],
+        'web3-sandbox/escrow-doi-cay' => [
+            'title' => 'Mô Phỏng Escrow Đổi Cây & Cách Ly 7 Ngày — Hộ Chiếu Cây | Yêu Trồng Cây',
+            'desc'  => 'Thực hành hợp đồng thông minh ký quỹ Escrow khi trao đổi cây giống: khóa cọc, checklist cách ly 7 ngày, nghiệm thu hoàn cọc và xử lý tranh chấp rệp sáp.',
+        ],
+        'web3-sandbox/agri-defi-dao' => [
+            'title' => 'Agri-DeFi, Staking Hạt Giống & ReFi DAO — Hộ Chiếu Cây | Yêu Trồng Cây',
+            'desc'  => 'Mô phỏng Staking hạt giống APY 12.5%, biểu đồ lãi kép 12 tháng, ước tính bù trừ CO₂ tại 4 khu rừng Việt Nam và biểu quyết 3 đề xuất DAO cộng đồng.',
+        ],
+    ];
+    $pageTitle = $web3OgMap[$route]['title'] ?? 'Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số (100% Testnet) | Yêu Trồng Cây';
+    $cleanDesc = $web3OgMap[$route]['desc'] ?? 'Thực hành Web3 an toàn 0đ tiền thật: trắc nghiệm chống lừa đảo, vòi Faucet 5 mạng Testnet, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, tra cứu SHA-256 không cần ví, mô phỏng Escrow 7 ngày và Agri-DeFi ReFi DAO.';
+    $canonicalWeb3 = ($route === 'web3' || $route === 'vuon-uom-web3') ? 'web3-sandbox' : $route;
+    $pageUrl = "{$baseUrl}{$localePrefix}/{$canonicalWeb3}";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif (
     $route === 'trao-doi-cay' ||

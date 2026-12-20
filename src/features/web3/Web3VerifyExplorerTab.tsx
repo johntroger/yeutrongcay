@@ -477,7 +477,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                 item.burn_tx_hash || item.transaction_hash,
                 item.network
               );
-              const shareUrl = `${typeof window !== 'undefined' ? window.location.origin : 'https://yeutrongcay.com'}/web3-sandbox?tab=verify&token=${encodeURIComponent(item.token_id)}`;
+              const shareUrl = `${typeof window !== 'undefined' ? window.location.origin : 'https://yeutrongcay.com'}/web3-sandbox/tra-cuu-sha256?token=${encodeURIComponent(item.token_id)}`;
 
               return (
                 <div

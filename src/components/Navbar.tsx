@@ -38,7 +38,11 @@ import {
   MessageSquare,
   Compass,
   GitCompare,
-  Bookmark
+  Bookmark,
+  Droplets,
+  Award,
+  SearchCheck,
+  FileCheck2
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -312,6 +316,72 @@ export const Navbar: React.FC<NavbarProps> = ({
       descEn: 'Quarantine log, packing & ban checker',
       descZh: '隔离清单、邮寄打包与合规核查',
       icon: ShieldCheck,
+    },
+  ];
+  const isWeb3Active =
+    isPathActive('/web3-sandbox') ||
+    isPathActive('/web3') ||
+    isPathActive('/vuon-uom-web3');
+  const web3MenuItems = [
+    {
+      to: '/web3-sandbox/hoc-vien-quiz',
+      labelVi: 'Học Viện & Quiz',
+      labelEn: 'Academy & Quiz',
+      labelZh: '学院与测验',
+      descVi: 'Lộ trình 6 bước & Quiz chống lừa đảo (+15 ❤️)',
+      descEn: '6-step roadmap & anti-phishing quiz (+15 ❤️)',
+      descZh: '6 步路线图与防钓鱼测验（+15 爱心）',
+      icon: BookOpen,
+    },
+    {
+      to: '/web3-sandbox/tram-gas-0d',
+      labelVi: 'Trạm Gas 0đ',
+      labelEn: 'Free Gas Faucets',
+      labelZh: '免费 Gas 水龙头',
+      descVi: 'Nhận coin Testnet miễn phí trên 5 mạng EVM',
+      descEn: 'Claim free testnet gas on 5 EVM chains',
+      descZh: '在 5 条 EVM 测试网领取免费 Gas',
+      icon: Droplets,
+    },
+    {
+      to: '/web3-sandbox/duc-ho-chieu-nft',
+      labelVi: 'Đúc Hộ Chiếu NFT',
+      labelEn: 'Mint Passport NFT',
+      labelZh: '铸造植物护照',
+      descVi: 'Ký EIP-191 0đ hoặc đúc ERC-721 on-chain',
+      descEn: 'Gasless EIP-191 or on-chain ERC-721 mint',
+      descZh: '免 Gas EIP-191 或链上 ERC-721 铸造',
+      icon: Award,
+    },
+    {
+      to: '/web3-sandbox/tra-cuu-sha256',
+      labelVi: 'Tra Cứu & SHA-256',
+      labelEn: 'Verify & SHA-256',
+      labelZh: '验证与 SHA-256',
+      descVi: 'Kiểm chứng ảnh & gọi ownerOf không cần ví',
+      descEn: 'Hash check & RPC ownerOf without a wallet',
+      descZh: '免钱包哈希校验与链上 ownerOf 查询',
+      icon: SearchCheck,
+    },
+    {
+      to: '/web3-sandbox/escrow-doi-cay',
+      labelVi: 'Escrow Đổi Cây',
+      labelEn: 'Swap Escrow Lab',
+      labelZh: '交换托管合约',
+      descVi: 'Mô phỏng khóa cọc, cách ly 7 ngày & tranh chấp',
+      descEn: 'Deposit lock, 7-day quarantine & disputes',
+      descZh: '押金锁定、7 天隔离与争议仲裁模拟',
+      icon: FileCheck2,
+    },
+    {
+      to: '/web3-sandbox/agri-defi-dao',
+      labelVi: 'Agri-DeFi & DAO',
+      labelEn: 'Agri-DeFi & DAO',
+      labelZh: 'Agri-DeFi 与 DAO',
+      descVi: 'Staking hạt giống 12.5%, ReFi Carbon & DAO',
+      descEn: '12.5% APY seed staking, ReFi & DAO voting',
+      descZh: '12.5% 年化质押、森林碳汇与 DAO 投票',
+      icon: Coins,
     },
   ];
   const isClinicActive =
@@ -1302,29 +1372,45 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
               </Link>
 
-              {/* Web3 Sandbox */}
-              <Link
-                to="/web3-sandbox"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setIsMenuOpen(false)}
-                className="p-3 rounded-2xl bg-forest-50/60 hover:bg-forest-100/80 dark:bg-charcoal-800/80 dark:hover:bg-charcoal-700 border border-forest-100 dark:border-forest-700/60 flex items-center justify-between transition group"
-              >
-                <div className="flex items-center gap-3 min-w-0">
-                  <div className="w-9 h-9 rounded-xl bg-terracotta-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                    <ShieldCheck className="w-4 h-4 text-white" />
+              {/* Web3 Sandbox / Hộ Chiếu Cây */}
+              <div className="rounded-2xl bg-forest-50/60 dark:bg-charcoal-800/80 border border-forest-100 dark:border-forest-700/60 overflow-hidden">
+                <Link
+                  to="/web3-sandbox"
+                  onClick={() => setIsMenuOpen(false)}
+                  className="p-3 hover:bg-forest-100/80 dark:hover:bg-charcoal-700 flex items-center justify-between transition group"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-9 h-9 rounded-xl bg-terracotta-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                      <ShieldCheck className="w-4 h-4 text-white" />
+                    </div>
+                    <div className="min-w-0">
+                      <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 block truncate">
+                        {t('nav.web3Full')}
+                      </span>
+                      <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
+                        {tx({ vi: "Hộ chiếu số & bảo tồn cây bản địa", en: "Digital passport & heritage plant certificate", zh: "植物护照与濒危植物证书" })}
+                      </p>
+                    </div>
                   </div>
-                  <div className="min-w-0">
-                    <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 block truncate">
-                      {t('nav.web3Full')}
-                    </span>
-                    <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {tx({ vi: "Hộ chiếu số & bảo tồn cây bản địa", en: "Digital passport & heritage plant certificate", zh: "植物护照与濒危植物证书" })}
-                    </p>
-                  </div>
+                  <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
+                </Link>
+                <div className="grid grid-cols-2 gap-1.5 px-3 pb-3 pt-1 border-t border-forest-100/80 dark:border-forest-700/50">
+                  {web3MenuItems.map((item) => {
+                    const IconComp = item.icon;
+                    return (
+                      <Link
+                        key={item.to}
+                        to={item.to}
+                        onClick={() => setIsMenuOpen(false)}
+                        className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 text-[11px] font-semibold text-forest-900 dark:text-cream-100 hover:border-herbal-500 flex items-center gap-1.5 truncate"
+                      >
+                        <IconComp className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400 shrink-0" />
+                        <span className="truncate">{isZh ? item.labelZh : isEn ? item.labelEn : item.labelVi}</span>
+                      </Link>
+                    );
+                  })}
                 </div>
-                <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
-              </Link>
+              </div>
               {/* Giới Thiệu Nền Tảng (/about) */}
               <Link
                 to="/about"
@@ -1663,10 +1749,51 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
             </div>
 
-            <Link to="/web3-sandbox" className={navLinkClass(isPathActive('/web3-sandbox'))} title={tx({ vi: 'Hộ chiếu cây trồng số & Web3 Sandbox', en: 'Web3 Plant Passport & Genetic Provenance Sandbox', zh: '数字植物护照与 Web3 Sandbox' })}>
-              <ShieldCheck className={navIconClass} />
-              <span>{tx({ vi: 'Hộ Chiếu Cây', en: 'Web3', zh: 'Web3 护照' })}</span>
-            </Link>
+            {/* Hộ Chiếu Cây: dropdown 6 mục riêng */}
+            <div className="relative group">
+              <Link
+                to="/web3-sandbox"
+                aria-haspopup="true"
+                className={navLinkClass(isWeb3Active)}
+                title={tx({ vi: 'Hộ chiếu cây trồng số & Web3 Sandbox', en: 'Web3 Plant Passport & Genetic Provenance Sandbox', zh: '数字植物护照与 Web3 Sandbox' })}
+              >
+                <ShieldCheck className={navIconClass} />
+                <span>{tx({ vi: 'Hộ Chiếu Cây', en: 'Web3', zh: 'Web3 护照' })}</span>
+                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+              </Link>
+              <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+                <div className="w-80 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
+                  {web3MenuItems.map((item) => {
+                    const IconComp = item.icon;
+                    const itemActive =
+                      location.pathname === item.to ||
+                      (item.to === '/web3-sandbox/hoc-vien-quiz' &&
+                        location.pathname === '/web3-sandbox');
+                    return (
+                      <Link
+                        key={item.to}
+                        to={item.to}
+                        className={`flex items-start gap-2.5 p-2.5 rounded-xl transition-colors ${
+                          itemActive
+                            ? 'bg-herbal-50 dark:bg-emerald-950/60 text-herbal-700 dark:text-herbal-300'
+                            : 'hover:bg-forest-50 dark:hover:bg-charcoal-800 text-forest-950 dark:text-cream-100'
+                        }`}
+                      >
+                        <IconComp className="w-4 h-4 text-herbal-600 dark:text-herbal-400 mt-0.5 shrink-0" />
+                        <div>
+                          <div className="text-xs font-bold">
+                            {isZh ? item.labelZh : isEn ? item.labelEn : item.labelVi}
+                          </div>
+                          <div className="text-[11px] text-forest-600 dark:text-slate-400">
+                            {isZh ? item.descZh : isEn ? item.descEn : item.descVi}
+                          </div>
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
 
             {/* CTA duy nhất của header */}
             <Link

@@ -486,7 +486,13 @@ export default function App() {
             <Route path="/tin-agritech" element={<Navigate to="/tin-nong-nghiep-cnc" replace />} />
             <Route path="/tin-tuc-agritech" element={<Navigate to="/tin-nong-nghiep-cnc" replace />} />
             <Route path="/tin-tuc-nong-nghiep-cnc" element={<Navigate to="/tin-nong-nghiep-cnc" replace />} />
-            <Route path="/web3-sandbox" element={<Web3Page />} />
+            <Route path="/web3-sandbox" element={<Web3Page initialTab="learn" />} />
+            <Route path="/web3-sandbox/hoc-vien-quiz" element={<Web3Page initialTab="learn" />} />
+            <Route path="/web3-sandbox/tram-gas-0d" element={<Web3Page initialTab="faucet" />} />
+            <Route path="/web3-sandbox/duc-ho-chieu-nft" element={<Web3Page initialTab="mint" />} />
+            <Route path="/web3-sandbox/tra-cuu-sha256" element={<Web3Page initialTab="verify" />} />
+            <Route path="/web3-sandbox/escrow-doi-cay" element={<Web3Page initialTab="escrow" />} />
+            <Route path="/web3-sandbox/agri-defi-dao" element={<Web3Page initialTab="defi" />} />
             <Route path="/lien-he" element={<ContactPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/founder" element={<FounderPage />} />

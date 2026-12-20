@@ -193,6 +193,42 @@ $staticPages = [
         'priority'   => '0.7',
         'lastmod'    => $today,
     ],
+    [
+        'loc'        => $baseUrl . '/web3-sandbox/hoc-vien-quiz',
+        'changefreq' => 'weekly',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/web3-sandbox/tram-gas-0d',
+        'changefreq' => 'weekly',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/web3-sandbox/duc-ho-chieu-nft',
+        'changefreq' => 'weekly',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/web3-sandbox/tra-cuu-sha256',
+        'changefreq' => 'weekly',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/web3-sandbox/escrow-doi-cay',
+        'changefreq' => 'weekly',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/web3-sandbox/agri-defi-dao',
+        'changefreq' => 'weekly',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
 ];
 
 require_once __DIR__ . '/url_helper.php';
