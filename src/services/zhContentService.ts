@@ -57,6 +57,11 @@ export interface ZhPlantOverlay {
   faqs?: { question: string; answer: string }[];
   monetization_tips?: string[];
   tags?: string[];
+  endemic_spec?: {
+    elevation_range_m?: string;
+    distribution_provinces?: string[];
+    conservation_note?: string;
+  };
 }
 
 export interface ZhDiseaseOverlay {

@@ -56,7 +56,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
   const location = useLocation();
-  const { language, t, isEn } = useLanguage();
+  const { language, t, isEn, isZh } = useLanguage();
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [isReportModalOpen, setIsReportModalOpen] = useState(false);
   const [isShareModalOpen, setIsShareModalOpen] = useState(false);
@@ -930,7 +930,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 {plantCollections.map((col) => {
                   const companionPlants = SEED_PLANTS.filter(
                     (p) => col.plantIds.includes(p.id) && p.id !== plant.id
-                  );
+                  ).map((p) => localizePlant(p, language));
                   return (
                     <div
                       key={col.id}
@@ -1257,7 +1257,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   </span>
                 </h2>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300">
-                  100% Native to Vietnam
+                  {tx({ vi: '100% Đặc hữu Việt Nam', en: '100% Native to Vietnam', zh: '100% 越南特有' })}
                 </span>
               </div>
 
@@ -1300,7 +1300,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   </span>
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {(isEn ? (plant.endemic_spec.distribution_provinces_en || plant.endemic_spec.distribution_provinces) : plant.endemic_spec.distribution_provinces).map((loc, idx) => (
+                  {((!isZh && isEn) ? (plant.endemic_spec.distribution_provinces_en || plant.endemic_spec.distribution_provinces) : plant.endemic_spec.distribution_provinces).map((loc, idx) => (
                     <span key={idx} className="px-2.5 py-1 rounded-full bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-700 text-xs font-medium text-forest-800 dark:text-forest-200">
                       {loc}
                     </span>
@@ -1316,7 +1316,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                       ? (tx({ vi: "Lưu ý Gây Trồng Hợp Pháp & Bảo Tồn Nguồn Gen", en: "Legal Ex-Situ Propagation Notice", zh: "合法易地繁育与种质资源保护提示" }))
                       : (tx({ vi: "Cảnh Báo Nghiêm Cấm Khai Thác & Buôn Bán Mẫu Vật Tự Nhiên", en: "Strict Anti-Poaching & Conservation Notice", zh: "严禁采挖与买卖野生标本警示" }))}
                   </p>
-                  <p>{isEn ? (plant.endemic_spec.conservation_note_en || plant.endemic_spec.conservation_note) : plant.endemic_spec.conservation_note}</p>
+                  <p>{(!isZh && isEn) ? (plant.endemic_spec.conservation_note_en || plant.endemic_spec.conservation_note) : plant.endemic_spec.conservation_note}</p>
                 </div>
               </div>
             </section>
@@ -1421,7 +1421,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
           <section className="bg-white rounded-3xl p-6 sm:p-8 border border-forest-100 shadow-sm space-y-4">
             <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 border-b border-forest-50 pb-3 flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-herbal-600" />
-              <span>{isEn ? `5. Frequently Asked Questions about ${plant.common_name}` : `5. Câu Hỏi Thường Gặp Về Cây ${plant.common_name} (FAQs)`}</span>
+              <span>{tx({ vi: `5. Câu Hỏi Thường Gặp Về Cây ${plant.common_name} (FAQs)`, en: `5. Frequently Asked Questions about ${plant.common_name}`, zh: `5. 关于${plant.common_name}的常见问题` })}</span>
             </h2>
 
             <div className="space-y-3">
