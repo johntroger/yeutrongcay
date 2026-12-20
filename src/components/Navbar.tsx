@@ -280,10 +280,190 @@ export const Navbar: React.FC<NavbarProps> = ({
         ? 'text-white after:bg-herbal-400'
         : 'text-white/85 hover:text-white after:bg-transparent hover:after:bg-white/40'
     }`;
-  const navIconClass = 'hidden xl:block w-4 h-4 text-herbal-400 shrink-0';
+  const navIconClass = 'hidden 2xl:block w-4 h-4 text-herbal-400 shrink-0';
 
   return (
     <header className="sticky top-0 z-40 bg-white/90 dark:bg-charcoal-900/90 backdrop-blur-md border-b border-forest-100 dark:border-forest-900 transition-colors duration-200">
+      {/* Dải tiện ích mobile/tablet (< lg): Ko-fi, VI/EN, tìm kiếm */}
+      <div className="lg:hidden bg-forest-900 dark:bg-forest-950">
+        <div className="px-3 sm:px-6 py-2 flex items-center gap-1.5 min-[400px]:gap-2">
+          <a
+            href="https://ko-fi.com/N0X82CP8UB"
+            target="_blank"
+            rel="noopener noreferrer"
+            title={t('nav.buyCoffeeFull')}
+            aria-label={t('nav.buyCoffeeFull')}
+            className="shrink-0 pl-1 pr-3 py-1 rounded-full bg-white/10 hover:bg-white/15 border border-white/15 text-white text-[13px] font-semibold flex items-center gap-1.5 whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          >
+            <span className="w-6 h-6 rounded-full bg-terracotta-500 flex items-center justify-center" aria-hidden="true">
+              <Coffee className="w-3.5 h-3.5 text-white" />
+            </span>
+            <span>{t('nav.buyCoffee')}</span>
+          </a>
+
+          <div
+            role="group"
+            aria-label={isEn ? 'Language' : 'Ngôn ngữ'}
+            className="shrink-0 flex items-center p-0.5 rounded-full bg-white/10 border border-white/15 text-xs font-bold"
+          >
+            {(['vi', 'en'] as const).map((lng) => (
+              <button
+                key={lng}
+                type="button"
+                onClick={() => setLanguage(lng)}
+                aria-pressed={language === lng}
+                title={lng === 'vi' ? 'Tiếng Việt' : 'English'}
+                className={`px-2.5 py-1 rounded-full flex items-center gap-1 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
+                  language === lng ? 'bg-white text-forest-900' : 'text-white/80 hover:text-white'
+                }`}
+              >
+                {lng === 'en' && <Globe className="hidden min-[400px]:block w-3.5 h-3.5" />}
+                {lng.toUpperCase()}
+              </button>
+            ))}
+          </div>
+
+        {/* Mobile Search Bar (< md screens) */}
+        <div ref={mobileSearchRef} className="flex md:hidden flex-1 min-w-0 flex-col relative">
+          <div className="flex flex-1 items-center relative">
+            <Search className="w-4 h-4 text-forest-700 dark:text-forest-400 absolute left-3 pointer-events-none" />
+            <input
+              type="text"
+              value={searchQuery}
+              onFocus={() => setIsSearchFocused(true)}
+              onChange={(e) => {
+                onSearchChange(e.target.value);
+                if (location.pathname !== '/' && e.target.value.trim()) {
+                  navigate('/');
+                }
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') {
+                  if (e.nativeEvent.isComposing || e.keyCode === 229) {
+                    return;
+                  }
+                  setIsSearchFocused(false);
+                  if (location.pathname !== '/') {
+                    navigate('/');
+                  }
+                  setTimeout(() => {
+                    const el = document.getElementById('search-results');
+                    if (el) el.scrollIntoView({ behavior: 'smooth' });
+                  }, 100);
+                }
+              }}
+              placeholder={isEn ? 'Search' : 'Tìm kiếm'}
+              className={`w-full pl-9 pr-8 py-2 bg-white dark:bg-charcoal-800 border rounded-full text-[13px] text-charcoal-900 dark:text-cream-100 placeholder:text-forest-700/55 dark:placeholder:text-gray-500 focus:outline-none ${
+                isListening
+                  ? 'border-red-500 ring-2 ring-red-400/50'
+                  : 'border-transparent focus:ring-2 focus:ring-herbal-400'
+              }`}
+            />
+            <button
+              type="button"
+              onClick={handleVoiceSearch}
+              title={isListening ? (isEn ? 'Stop listening' : 'Dừng nghe') : t('common.voiceSearch')}
+              className={`absolute right-1.5 p-1 rounded-full transition ${
+                isListening
+                  ? 'bg-red-500 text-white animate-pulse shadow-md ring-2 ring-red-300'
+                  : 'text-forest-700 dark:text-forest-400 hover:bg-forest-50 dark:hover:bg-charcoal-700'
+              }`}
+            >
+              <Mic className="w-3.5 h-3.5" />
+            </button>
+
+            {/* Bảng Gợi Ý Tìm Kiếm Nhanh Autocomplete (Mobile) */}
+            {isSearchFocused && searchQuery.trim().length >= 1 && (
+              <div className="fixed left-3 right-3 top-[52px] bg-white dark:bg-charcoal-900 rounded-2xl shadow-2xl border border-forest-100 dark:border-forest-800 p-2 z-50 overflow-hidden animate-in fade-in slide-in-from-top-1">
+                <div className="px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-forest-600 dark:text-forest-400 border-b border-forest-50 dark:border-forest-800 flex items-center justify-between">
+                  <span>{isEn ? 'Matching Plants' : 'Gợi ý cây trồng phù hợp'}</span>
+                  <span className="text-[9px] text-gray-400 font-normal">
+                    {quickMatches.length} {isEn ? 'found' : 'kết quả'}
+                  </span>
+                </div>
+
+                {quickMatches.length > 0 ? (
+                  <div className="py-1 max-h-56 overflow-y-auto divide-y divide-forest-50 dark:divide-forest-900/40">
+                    {quickMatches.map((plant: Plant) => (
+                      <Link
+                        key={plant.id}
+                        to={getPlantDetailPath(plant)}
+                        onClick={() => {
+                          setIsSearchFocused(false);
+                        }}
+                        className="flex items-center gap-2.5 p-2 rounded-xl hover:bg-forest-50 dark:hover:bg-charcoal-800 transition"
+                      >
+                        <img
+                          src={plant.image_url}
+                          alt={plant.common_name}
+                          className="w-8 h-8 rounded-lg object-cover bg-forest-100 dark:bg-charcoal-700 shrink-0 border border-forest-200/60 dark:border-forest-700/60"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <p className="text-xs font-bold text-forest-900 dark:text-cream-100 truncate">
+                            {plant.common_name}
+                          </p>
+                          <p className="text-[10px] italic text-forest-600 dark:text-forest-400 truncate">
+                            {plant.scientific_name}
+                          </p>
+                        </div>
+                        <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 shrink-0 font-medium capitalize">
+                          {plant.category === 'fruit'
+                            ? (isEn ? 'Fruit' : 'Ăn trái')
+                            : plant.category === 'herb'
+                            ? (isEn ? 'Herb' : 'Thảo dược')
+                            : (isEn ? 'Ornamental' : 'Cây cảnh')}
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="p-3 text-center text-xs text-gray-500 dark:text-gray-400">
+                    <p>{isEn ? `No plants found for "${searchQuery}"` : `Không tìm thấy giống cây nào khớp với "${searchQuery}"`}</p>
+                  </div>
+                )}
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsSearchFocused(false);
+                    if (location.pathname !== '/') navigate('/');
+                    setTimeout(() => {
+                      const el = document.getElementById('search-results');
+                      if (el) el.scrollIntoView({ behavior: 'smooth' });
+                    }, 100);
+                  }}
+                  className="w-full mt-1 py-1.5 px-2.5 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 flex items-center justify-between transition"
+                >
+                  <span>{isEn ? `View all results for "${searchQuery}"` : `Xem toàn bộ kết quả cho "${searchQuery}"`}</span>
+                  <span className="text-xs font-mono">↵</span>
+                </button>
+              </div>
+            )}
+          </div>
+
+          {/* Thông báo trạng thái giọng nói (Mobile) */}
+          {speechNotice && (
+            <div className="mt-1.5 p-2 rounded-xl bg-forest-950/95 dark:bg-charcoal-950/95 text-white text-[11px] shadow-2xl border border-forest-700/80 backdrop-blur-md z-50 flex items-center justify-between gap-2 animate-in fade-in slide-in-from-top-1">
+              <div className="flex items-center gap-1.5 min-w-0">
+                {isListening ? (
+                  <span className="w-2 h-2 rounded-full bg-red-500 animate-ping shrink-0" />
+                ) : (
+                  <MicOff className="w-3 h-3 text-amber-400 shrink-0" />
+                )}
+                <span className="truncate">{speechNotice}</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setSpeechNotice(null)}
+                className="text-gray-400 hover:text-white shrink-0 p-0.5"
+              >
+                <X className="w-3 h-3" />
+              </button>
+            </div>
+          )}
+        </div>
+        </div>
+      </div>
       <div className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 relative">
         <div className="flex items-center justify-between h-14 sm:h-16 gap-2 sm:gap-4">
           
@@ -598,31 +778,8 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Mobile & Tablet Compact Action Area (< lg screens) */}
-          <div className="flex lg:hidden items-center gap-1.5">
+          <div className="flex lg:hidden items-center gap-2">
             
-            {/* Mời tôi cà phê (Ko-fi) */}
-            <a
-              href="https://ko-fi.com/N0X82CP8UB"
-              target="_blank"
-              rel="noopener noreferrer"
-              title={t('nav.buyCoffeeFull')}
-              aria-label={t('nav.buyCoffeeFull')}
-              className="px-2 py-1.5 rounded-full text-xs font-semibold text-terracotta-600 dark:text-terracotta-500 hover:bg-terracotta-50 dark:hover:bg-white/5 flex items-center gap-1 transition whitespace-nowrap"
-            >
-              <Coffee className="w-4 h-4 shrink-0" />
-              <span className="hidden sm:inline">{t('nav.buyCoffee')}</span>
-            </a>
-
-            {/* Quick Language Toggle */}
-            <button
-              onClick={toggleLanguage}
-              title={isEn ? 'Tiếng Việt' : 'English'}
-              className="px-2 py-1.5 rounded-full text-[11px] font-bold bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 flex items-center gap-1 transition"
-            >
-              <Globe className="w-3.5 h-3.5 text-forest-700 dark:text-herbal-400" />
-              <span className="uppercase tracking-wide">{language}</span>
-            </button>
-
             {/* Quick Dark Mode Toggle */}
             <button
               onClick={toggleTheme}
@@ -640,20 +797,21 @@ export const Navbar: React.FC<NavbarProps> = ({
             {currentUser ? (
               <Link
                 to={`/${userHandle}`}
-                className="p-0.5 rounded-full flex items-center hover:ring-2 hover:ring-forest-100 dark:hover:ring-forest-800 transition"
+                className="p-0.5 rounded-xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-800 flex items-center hover:bg-forest-50 transition"
                 title="Hồ sơ cá nhân & NFT Gallery của tôi"
               >
                 <img
                   src={currentUser.avatar_url}
                   alt={currentUser.name}
-                  className="w-7 h-7 rounded-full object-cover"
+                  className="w-9 h-9 rounded-[10px] object-cover"
                 />
               </Link>
             ) : (
               <button
                 onClick={onOpenAuth}
-                className="p-1.5 rounded-full text-forest-800 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800"
+                className="w-10 h-10 rounded-xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-800 flex items-center justify-center text-forest-800 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-700"
                 title={t('nav.login')}
+                aria-label={t('nav.login')}
               >
                 <User className="w-4 h-4" />
               </button>
@@ -663,18 +821,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-label="Toggle dropdown menu"
-              className={`px-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition ${
+              aria-expanded={isMenuOpen}
+              className={`w-10 h-10 rounded-xl border flex items-center justify-center transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
                 isMenuOpen
-                  ? 'bg-forest-900 text-white dark:bg-emerald-600'
-                  : 'bg-forest-900 text-white hover:bg-forest-800 dark:bg-emerald-600 dark:hover:bg-emerald-500'
+                  ? 'bg-forest-900 border-forest-900 text-white dark:bg-emerald-600 dark:border-emerald-600'
+                  : 'bg-white dark:bg-charcoal-800 border-forest-100 dark:border-forest-800 text-forest-900 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-700'
               }`}
             >
-              {isMenuOpen ? (
-                <X className="w-4 h-4 text-white" />
-              ) : (
-                <Menu className="w-4 h-4 text-white" />
-              )}
-              <span className="text-xs font-bold">Menu</span>
+              {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
 
@@ -1093,145 +1247,6 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         )}
 
-        {/* Mobile Search Bar (< md screens) */}
-        <div ref={mobileSearchRef} className="flex md:hidden px-1 pb-2.5 w-full flex-col relative">
-          <div className="flex flex-1 items-center relative">
-            <Search className="w-3.5 h-3.5 text-forest-700 dark:text-forest-400 absolute left-3 pointer-events-none" />
-            <input
-              type="text"
-              value={searchQuery}
-              onFocus={() => setIsSearchFocused(true)}
-              onChange={(e) => {
-                onSearchChange(e.target.value);
-                if (location.pathname !== '/' && e.target.value.trim()) {
-                  navigate('/');
-                }
-              }}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter') {
-                  if (e.nativeEvent.isComposing || e.keyCode === 229) {
-                    return;
-                  }
-                  setIsSearchFocused(false);
-                  if (location.pathname !== '/') {
-                    navigate('/');
-                  }
-                  setTimeout(() => {
-                    const el = document.getElementById('search-results');
-                    if (el) el.scrollIntoView({ behavior: 'smooth' });
-                  }, 100);
-                }
-              }}
-              placeholder={t('common.searchPlaceholder')}
-              className={`w-full pl-8 pr-8 py-2 bg-white dark:bg-charcoal-800 border rounded-full text-xs text-charcoal-900 dark:text-cream-100 placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none shadow-inner ${
-                isListening
-                  ? 'border-red-500 ring-2 ring-red-400/50'
-                  : 'border-forest-100 dark:border-forest-800 focus:ring-2 focus:ring-herbal-500'
-              }`}
-            />
-            <button
-              type="button"
-              onClick={handleVoiceSearch}
-              title={isListening ? (isEn ? 'Stop listening' : 'Dừng nghe') : t('common.voiceSearch')}
-              className={`absolute right-1.5 p-1 rounded-full transition ${
-                isListening
-                  ? 'bg-red-500 text-white animate-pulse shadow-md ring-2 ring-red-300'
-                  : 'text-forest-700 dark:text-forest-400 hover:bg-forest-50 dark:hover:bg-charcoal-700'
-              }`}
-            >
-              <Mic className="w-3.5 h-3.5" />
-            </button>
-
-            {/* Bảng Gợi Ý Tìm Kiếm Nhanh Autocomplete (Mobile) */}
-            {isSearchFocused && searchQuery.trim().length >= 1 && (
-              <div className="absolute top-full left-0 right-0 mt-1 bg-white dark:bg-charcoal-900 rounded-2xl shadow-2xl border border-forest-100 dark:border-forest-800 p-2 z-50 overflow-hidden animate-in fade-in slide-in-from-top-1">
-                <div className="px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-forest-600 dark:text-forest-400 border-b border-forest-50 dark:border-forest-800 flex items-center justify-between">
-                  <span>{isEn ? 'Matching Plants' : 'Gợi ý cây trồng phù hợp'}</span>
-                  <span className="text-[9px] text-gray-400 font-normal">
-                    {quickMatches.length} {isEn ? 'found' : 'kết quả'}
-                  </span>
-                </div>
-
-                {quickMatches.length > 0 ? (
-                  <div className="py-1 max-h-56 overflow-y-auto divide-y divide-forest-50 dark:divide-forest-900/40">
-                    {quickMatches.map((plant: Plant) => (
-                      <Link
-                        key={plant.id}
-                        to={getPlantDetailPath(plant)}
-                        onClick={() => {
-                          setIsSearchFocused(false);
-                        }}
-                        className="flex items-center gap-2.5 p-2 rounded-xl hover:bg-forest-50 dark:hover:bg-charcoal-800 transition"
-                      >
-                        <img
-                          src={plant.image_url}
-                          alt={plant.common_name}
-                          className="w-8 h-8 rounded-lg object-cover bg-forest-100 dark:bg-charcoal-700 shrink-0 border border-forest-200/60 dark:border-forest-700/60"
-                        />
-                        <div className="min-w-0 flex-1">
-                          <p className="text-xs font-bold text-forest-900 dark:text-cream-100 truncate">
-                            {plant.common_name}
-                          </p>
-                          <p className="text-[10px] italic text-forest-600 dark:text-forest-400 truncate">
-                            {plant.scientific_name}
-                          </p>
-                        </div>
-                        <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 shrink-0 font-medium capitalize">
-                          {plant.category === 'fruit'
-                            ? (isEn ? 'Fruit' : 'Ăn trái')
-                            : plant.category === 'herb'
-                            ? (isEn ? 'Herb' : 'Thảo dược')
-                            : (isEn ? 'Ornamental' : 'Cây cảnh')}
-                        </span>
-                      </Link>
-                    ))}
-                  </div>
-                ) : (
-                  <div className="p-3 text-center text-xs text-gray-500 dark:text-gray-400">
-                    <p>{isEn ? `No plants found for "${searchQuery}"` : `Không tìm thấy giống cây nào khớp với "${searchQuery}"`}</p>
-                  </div>
-                )}
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setIsSearchFocused(false);
-                    if (location.pathname !== '/') navigate('/');
-                    setTimeout(() => {
-                      const el = document.getElementById('search-results');
-                      if (el) el.scrollIntoView({ behavior: 'smooth' });
-                    }, 100);
-                  }}
-                  className="w-full mt-1 py-1.5 px-2.5 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 flex items-center justify-between transition"
-                >
-                  <span>{isEn ? `View all results for "${searchQuery}"` : `Xem toàn bộ kết quả cho "${searchQuery}"`}</span>
-                  <span className="text-xs font-mono">↵</span>
-                </button>
-              </div>
-            )}
-          </div>
-
-          {/* Thông báo trạng thái giọng nói (Mobile) */}
-          {speechNotice && (
-            <div className="mt-1.5 p-2 rounded-xl bg-forest-950/95 dark:bg-charcoal-950/95 text-white text-[11px] shadow-2xl border border-forest-700/80 backdrop-blur-md z-50 flex items-center justify-between gap-2 animate-in fade-in slide-in-from-top-1">
-              <div className="flex items-center gap-1.5 min-w-0">
-                {isListening ? (
-                  <span className="w-2 h-2 rounded-full bg-red-500 animate-ping shrink-0" />
-                ) : (
-                  <MicOff className="w-3 h-3 text-amber-400 shrink-0" />
-                )}
-                <span className="truncate">{speechNotice}</span>
-              </div>
-              <button
-                type="button"
-                onClick={() => setSpeechNotice(null)}
-                className="text-gray-400 hover:text-white shrink-0 p-0.5"
-              >
-                <X className="w-3 h-3" />
-              </button>
-            </div>
-          )}
-        </div>
       </div>
       {/* Hàng 2: dải điều hướng xanh rừng toàn chiều rộng (lg+) */}
       <div className="hidden lg:block bg-forest-900 dark:bg-forest-950 border-t border-forest-950/40">
