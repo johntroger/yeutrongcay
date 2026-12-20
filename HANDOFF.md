@@ -21,6 +21,7 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-20 · Claude · Header (người dùng yêu cầu): thêm chữ "Yêu Trồng Cây" (font serif) cạnh logo trong `src/components/Navbar.tsx`; chữ "Giới Thiệu" cạnh icon nhà chỉ hiện từ 420px đến dưới 1024px và từ 1280px để đủ chỗ.
 - [x] 2026-12-20 · Claude · Báo trước sửa header mobile/tablet (< lg, người dùng yêu cầu theo ảnh mẫu) trong `src/components/Navbar.tsx`: dải xanh trên cùng có Ko-fi (đủ chữ), VI/EN dạng gạt và ô tìm kiếm mobile (gợi ý tìm kiếm hiện toàn chiều rộng); hàng trắng chỉ còn logo, Giới Thiệu, sáng/tối, avatar, nút menu vuông. Desktop: icon hàng menu chỉ hiện từ 2xl vì sau khi thêm Sàn/Tin Agritech hàng menu tràn 10px ở 1280px.
 - [x] 2026-12-20 · Codex · Tiếp nhận quy chuẩn Tin Nông nghiệp Công nghệ cao và sản xuất bản tin ngày 20/12/2026; gói nguồn tại `content/agritech-news-incoming/tin-nong-nghiep-cnc-ngay-2026-12-20/`, nội dung xuất bản qua pipeline Agritech News.
 
