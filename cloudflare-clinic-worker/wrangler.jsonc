@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "yeutrongcay-clinic-ai",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-10-01",
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "ALLOWED_ORIGINS": "https://yeutrongcay.com,https://www.yeutrongcay.com,http://localhost:5173"
+  }
+}

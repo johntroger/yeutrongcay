@@ -46,6 +46,8 @@ jobs:
         run: npm test
 
       - name: 8. Build Vite SPA
+        env:
+          VITE_CLINIC_CF_AI_URL: ${{ vars.VITE_CLINIC_CF_AI_URL || 'https://yeutrongcay-clinic-ai.nttu-kts-johntroger.workers.dev' }}
         run: npm run build
 
       - name: 9. Assemble Production Payload

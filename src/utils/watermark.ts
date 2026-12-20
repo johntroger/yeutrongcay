@@ -110,3 +110,62 @@ export async function applyWatermarkAndStripExif(
     reader.readAsDataURL(file);
   });
 }
+
+/**
+ * Tẩy sạch EXIF GPS và xuất ảnh WebP nguyên bản (KHÔNG đóng banner watermark)
+ * để phục vụ phân tích thị giác Canvas CV và Vision AI chính xác nhất.
+ */
+export async function stripExifCleanWebp(
+  file: File,
+  maxDimension: number = 1280,
+  quality: number = 0.86
+): Promise<File> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onerror = () => reject(new Error('Không thể đọc tệp ảnh'));
+    reader.onload = () => {
+      const img = new Image();
+      img.onerror = () => reject(new Error('Ảnh không hợp lệ hoặc bị lỗi'));
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        if (!ctx) {
+          return reject(new Error('Không thể khởi tạo môi trường vẽ 2D'));
+        }
+
+        let width = img.width;
+        let height = img.height;
+        if (width > maxDimension || height > maxDimension) {
+          if (width > height) {
+            height = Math.round((height * maxDimension) / width);
+            width = maxDimension;
+          } else {
+            width = Math.round((width * maxDimension) / height);
+            height = maxDimension;
+          }
+        }
+
+        canvas.width = width;
+        canvas.height = height;
+        ctx.drawImage(img, 0, 0, width, height);
+
+        canvas.toBlob(
+          (blob) => {
+            if (!blob) {
+              return reject(new Error('Không thể xuất tệp ảnh WebP sạch'));
+            }
+            resolve(
+              new File([blob], `ai_clean_${Date.now()}.webp`, {
+                type: 'image/webp',
+              })
+            );
+          },
+          'image/webp',
+          quality
+        );
+      };
+      img.src = reader.result as string;
+    };
+    reader.readAsDataURL(file);
+  });
+}

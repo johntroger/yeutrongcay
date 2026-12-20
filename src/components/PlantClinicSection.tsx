@@ -4,10 +4,12 @@ import { AlertTriangle } from 'lucide-react';
 import type { ClinicQuestion, GardenPlant, UserProfile } from '../types/index.ts';
 import type {
   AffectedPart,
+  ClinicCloudflareQuota,
   ClinicDiagnosisProvider,
   ClinicFollowUpMessage,
   ClinicHistoryRecord,
   ClinicRegion,
+  ClinicScanMode,
   ExtendedDiagnosisResult,
   GrowingSpace,
   PlantDiseaseEntry,
@@ -31,6 +33,7 @@ import {
 import {
   askFollowUpPlantDoctor,
   diagnoseWithUserAI,
+  fetchCloudflareClinicQuota,
   getUserAIConfig,
   UserAIConfig,
 } from '../services/userAIService.ts';
@@ -69,7 +72,7 @@ import { AIKeyModal } from './AIKeyModal.tsx';
 import { ReportModal } from './ReportModal.tsx';
 import { ShareModal } from './ShareModal.tsx';
 import { checkCommunityModeration } from '../utils/moderation.ts';
-import { applyWatermarkAndStripExif } from '../utils/watermark.ts';
+import { applyWatermarkAndStripExif, stripExifCleanWebp } from '../utils/watermark.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -113,6 +116,11 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
 
   // AI & Diagnostic Result State
   const [userAIConfig, setUserAIConfig] = useState<UserAIConfig>(() => getUserAIConfig());
+  const [scanMode, setScanMode] = useState<ClinicScanMode>(() => {
+    const cfg = getUserAIConfig();
+    return cfg.provider !== 'offline' && Boolean(cfg.apiKey) ? 'byok' : 'standard';
+  });
+  const [cloudflareQuota, setCloudflareQuota] = useState<ClinicCloudflareQuota | null>(null);
   const [isKeyModalOpen, setIsKeyModalOpen] = useState(false);
   const [isScanning, setIsScanning] = useState(false);
   const [visionDiagnosis, setVisionDiagnosis] = useState<ExtendedDiagnosisResult | null>(null);
@@ -170,6 +178,12 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
           setGardenPlants(plants);
         }
       })
+      .catch(() => {
+        // Silent offline fallback
+      });
+
+    fetchCloudflareClinicQuota(currentUser?.id)
+      .then((q) => setCloudflareQuota(q))
       .catch(() => {
         // Silent offline fallback
       });
@@ -243,10 +257,13 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
       }
 
       try {
-        const watermarkedFile = await applyWatermarkAndStripExif(rawFile, {
-          authorName: currentUser?.name || (tx({ vi: "Chủ Vườn Phố", en: "Urban Gardener", zh: "都市园丁" })),
-          brandText: 'yeutrongcay.com',
-        });
+        const [watermarkedFile, cleanFile] = await Promise.all([
+          applyWatermarkAndStripExif(rawFile, {
+            authorName: currentUser?.name || (tx({ vi: "Chủ Vườn Phố", en: "Urban Gardener", zh: "都市园丁" })),
+            brandText: 'yeutrongcay.com',
+          }),
+          stripExifCleanWebp(rawFile, 1280, 0.86).catch(() => undefined),
+        ]);
 
         const photoId = `photo-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
         const previewUrl = URL.createObjectURL(watermarkedFile);
@@ -257,6 +274,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
             id: photoId,
             previewUrl,
             file: watermarkedFile,
+            cleanFile,
             isUploading: true,
           },
         ]);
@@ -334,9 +352,15 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         wateringHabit,
         sunlightLevel,
         growingSpace,
-        files: photosRef.current.map((p) => p.file),
+        files: photosRef.current.map((p) => p.cleanFile || p.file),
         lang: tx({ vi: "vi", en: "en", zh: "zh" }),
+        scanMode,
+        userId: currentUser?.id,
       });
+
+      if (res.quota) {
+        setCloudflareQuota(res.quota);
+      }
 
       if (res.success && res.diagnosis) {
         setVisionDiagnosis(res.diagnosis);
@@ -791,6 +815,11 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
                 isScanning={isScanning}
                 isSubmittingCommunity={isSubmittingCommunity}
                 hasVisionKey={isByokActive}
+                scanMode={scanMode}
+                onScanModeChange={setScanMode}
+                cloudflareQuota={cloudflareQuota}
+                isAuthenticated={Boolean(currentUser?.id && currentUser.id !== 'usr-local-me')}
+                onOpenKeyModal={() => setIsKeyModalOpen(true)}
                 onRunDiagnosis={() => runDiagnosisWithOverrides()}
                 onSubmitToCommunity={handleSubmitToCommunity}
                 catalogPlants={SEED_PLANTS}

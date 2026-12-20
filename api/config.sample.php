@@ -42,5 +42,13 @@ return [
         'public_url'        => 'https://YOUR_R2_PUBLIC_URL',
         'access_key_id'     => 'YOUR_R2_ACCESS_KEY_ID',
         'secret_access_key' => 'YOUR_R2_SECRET_ACCESS_KEY'
+    ],
+    'clinic_ai' => [
+        // Khóa bí mật chia sẻ giữa Plesk PHP và Cloudflare Worker (trùng với wrangler secret CLINIC_CF_AI_SECRET)
+        'hmac_secret'        => 'THAY_BANG_CHUOI_BI_MAT_HMAC_32_KY_TU',
+        // Van an toàn tổng lượt/ngày toàn web để giữ trong quỹ 10,000 Neurons miễn phí
+        'global_daily_limit' => 85,
+        // Giới hạn tối đa mỗi IP/ngày để chống tạo tài khoản rác
+        'ip_daily_limit'     => 12
     ]
 ];

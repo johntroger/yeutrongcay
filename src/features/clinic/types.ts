@@ -35,6 +35,78 @@ export interface DifferentialDiagnosis {
   distinguishTip: string;
 }
 
+export type ClinicScanMode = 'standard' | 'cloudflare' | 'byok';
+
+export interface LeafVisualMetrics {
+  chlorosisRatio: number; // 0..1: yellow leaf area ratio
+  necrosisRatio: number; // 0..1: brown/black spots ratio
+  whitePatchRatio: number; // 0..1: powdery white / cottony / bleached area ratio
+  rustOrangeRatio: number; // 0..1: orange/rust pustules ratio
+  stippleDensity: number; // 0..1: high-frequency fine yellow/pale stippling
+  edgeScorchRatio: number; // 0..1: marginal scorch/brown tip indicator
+}
+
+export interface LeafVisualAnalysis {
+  photoCount: number;
+  blurScore: number;
+  brightness: number;
+  foliageRatio: number;
+  isBlurry: boolean;
+  isTooDark: boolean;
+  isOverexposed: boolean;
+  isLikelyPlant: boolean;
+  qualityScore: number; // 0..1
+  qualityFlags: string[];
+  metrics: LeafVisualMetrics;
+}
+
+export interface ClinicEvidenceCandidate {
+  diseaseId: string;
+  nameVi: string;
+  nameEn: string;
+  scientificName: string;
+  category: DiseaseCategory;
+  totalScore: number; // 0..1
+  ruleScore: number; // 0..1
+  visualScore: number; // 0..1
+  matchedClues: string[];
+  negatedClues: string[];
+  recommendedRecipeIds: string[];
+}
+
+export interface ClinicEvidencePack {
+  generatedAt: string;
+  signalStrength: 'low' | 'medium' | 'high';
+  signalConflict: boolean;
+  conflictReasonVi?: string;
+  conflictReasonEn?: string;
+  fusionWeights: { rule: number; visual: number };
+  visualAnalysis?: LeafVisualAnalysis;
+  candidates: ClinicEvidenceCandidate[];
+  allowedRecipeIds: string[];
+  vietnamUrbanContext: {
+    region: ClinicRegion;
+    growingSpace: GrowingSpace;
+    sunlight: SunlightLevel;
+    watering: WateringHabit;
+    plantHint: string;
+  };
+}
+
+export interface ClinicCloudflareQuota {
+  authenticated: boolean;
+  eligible: boolean;
+  tier: number;
+  badgeTitle: string;
+  karmaPoints: number;
+  dailyLimit: number;
+  usedToday: number;
+  remainingToday: number;
+  globalRemaining: number;
+  resetAt: string;
+  workerConfigured: boolean;
+}
+
 export interface ExtendedDiagnosisResult extends AIVisionDiagnosisResult {
   disease_id?: string;
   scientific_name?: string;
@@ -46,6 +118,11 @@ export interface ExtendedDiagnosisResult extends AIVisionDiagnosisResult {
   recommended_recipe_ids?: string[];
   clarifying_questions?: string[];
   safety_note?: string;
+  scan_mode?: ClinicScanMode;
+  evidence_pack?: ClinicEvidencePack;
+  verification_note?: string;
+  signal_conflict?: boolean;
+  ai_confirmed_prescreening?: boolean;
 }
 
 export interface ClinicDiagnosticInput {
@@ -58,6 +135,7 @@ export interface ClinicDiagnosticInput {
   wateringHabit?: WateringHabit;
   sunlightLevel?: SunlightLevel;
   growingSpace?: GrowingSpace;
+  visualAnalysis?: LeafVisualAnalysis;
   lang: 'vi' | 'en' | 'zh';
 }
 
@@ -68,7 +146,11 @@ export interface ClinicFollowUpMessage {
   createdAt: string;
 }
 
-export type ClinicDiagnosisProvider = 'user_gemini' | 'user_openai' | 'builtin_engine';
+export type ClinicDiagnosisProvider =
+  | 'user_gemini'
+  | 'user_openai'
+  | 'cloudflare_ai'
+  | 'builtin_engine';
 
 export interface ClinicHistoryRecord {
   id: string;

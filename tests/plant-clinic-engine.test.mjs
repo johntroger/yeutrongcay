@@ -5,9 +5,14 @@ import path from 'node:path';
 import { PLANT_DISEASES } from '../src/data/plantDiseases.ts';
 import { ORGANIC_RECIPES } from '../src/data/organicRecipes.ts';
 import {
+  CLINIC_SYMPTOMS,
   answerFollowUpOffline,
+  buildClinicEvidencePack,
   calculateOrganicDosage,
   findRelatedEncyclopediaPlants,
+  matchKeywordWithNegation,
+  normalizeVietnamese,
+  resolveDiseaseFromAIOutput,
   runRuleBasedDiagnosis,
 } from '../src/engines/clinic/diagnosticEngine.ts';
 import { SEED_PLANTS } from '../src/data/plants.ts';
@@ -213,4 +218,106 @@ test('Clinic Image & Dedicated URL Integrity: All 32 diseases + 6 recipes have u
     assert.ok(r.imageAltVi.length > 5 && r.imageAltEn.length > 5, `Missing recipe image alt on ${r.id}`);
     assert.ok(r.imageCredit.length > 3 && r.imageLicense.length > 2, `Missing credit/license on ${r.id}`);
   }
+});
+
+test('Rule Engine v2: Zero orphan symptomIds, Vietnamese negation, Late Fusion & AI disease mapping', () => {
+  // 1. Zero orphan symptomIds in PLANT_DISEASES
+  const validSymptomIds = new Set(CLINIC_SYMPTOMS.map((s) => s.id));
+  for (const d of PLANT_DISEASES) {
+    for (const sid of d.symptomIds) {
+      assert.ok(
+        validSymptomIds.has(sid),
+        `Orphan symptomId "${sid}" on disease "${d.id}" is missing from CLINIC_SYMPTOMS`
+      );
+    }
+  }
+
+  // 2. Vietnamese & English negation awareness
+  assert.equal(
+    matchKeywordWithNegation(normalizeVietnamese('Lá có rệp sáp trắng nhưng không có kiến đen'), 'kien den'),
+    'negated'
+  );
+  assert.equal(
+    matchKeywordWithNegation(normalizeVietnamese('Lá có rệp sáp trắng nhưng không có kiến đen'), 'rep sap'),
+    'positive'
+  );
+  assert.equal(
+    matchKeywordWithNegation(normalizeVietnamese('No spider mite webbing seen'), 'spider mite'),
+    'negated'
+  );
+
+  // 3. Adaptive Late Fusion + Evidence Pack with visual telemetry
+  const { pack } = buildClinicEvidencePack({
+    plantName: 'Hoa hồng',
+    region: 'south',
+    affectedParts: ['leaf_upper'],
+    symptomIds: ['white_powder'],
+    description: 'Mặt lá có lớp phấn trắng',
+    growingSpace: 'balcony',
+    visualAnalysis: {
+      photoCount: 1,
+      blurScore: 180,
+      brightness: 135,
+      foliageRatio: 0.62,
+      isBlurry: false,
+      isTooDark: false,
+      isOverexposed: false,
+      isLikelyPlant: true,
+      qualityScore: 1,
+      qualityFlags: ['sharp', 'good_lighting', 'foliage_detected'],
+      metrics: {
+        chlorosisRatio: 0.04,
+        necrosisRatio: 0.02,
+        whitePatchRatio: 0.26,
+        rustOrangeRatio: 0.0,
+        stippleDensity: 0.05,
+        edgeScorchRatio: 0.03,
+      },
+    },
+    lang: 'vi',
+  });
+
+  assert.equal(pack.candidates.length, 5);
+  assert.equal(pack.candidates[0].diseaseId, 'powdery_mildew');
+  assert.ok(pack.candidates[0].visualScore > 0.4);
+  assert.equal(pack.signalConflict, false);
+
+  // 4. Signal conflict detection (pest symptoms vs strong nutrient chlorosis visual)
+  const { pack: conflictPack } = buildClinicEvidencePack({
+    plantName: 'Cà chua',
+    region: 'south',
+    affectedParts: ['leaf_lower'],
+    symptomIds: ['white_cotton', 'sticky_ants'],
+    description: 'Bông sáp trắng và kiến đen',
+    visualAnalysis: {
+      photoCount: 1,
+      blurScore: 200,
+      brightness: 130,
+      foliageRatio: 0.7,
+      isBlurry: false,
+      isTooDark: false,
+      isOverexposed: false,
+      isLikelyPlant: true,
+      qualityScore: 1,
+      qualityFlags: ['sharp', 'good_lighting', 'foliage_detected'],
+      metrics: {
+        chlorosisRatio: 0.55,
+        necrosisRatio: 0.01,
+        whitePatchRatio: 0.01,
+        rustOrangeRatio: 0.0,
+        stippleDensity: 0.02,
+        edgeScorchRatio: 0.02,
+      },
+    },
+    lang: 'vi',
+  });
+  assert.equal(conflictPack.signalConflict, true);
+
+  // 5. Reverse mapping from Vision LLM output back to canonical disease entry
+  const byId = resolveDiseaseFromAIOutput('spider_mites', 'Two-Spotted Spider Mites');
+  assert.equal(byId?.id, 'spider_mites');
+  const bySci = resolveDiseaseFromAIOutput(undefined, 'Unknown Label', 'Tetranychus urticae');
+  assert.equal(bySci?.id, 'spider_mites');
+  const outside = resolveDiseaseFromAIOutput('other', 'Totally Unknown Exotic Fungus', 'Exoticus fakeus');
+  assert.equal(outside, undefined);
 });

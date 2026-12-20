@@ -4,17 +4,21 @@ import type { Plant } from '../../types/index.ts';
 import type {
   AffectedPart,
   ClinicDiagnosticInput,
+  ClinicEvidenceCandidate,
+  ClinicEvidencePack,
   ClinicSymptomOption,
   DifferentialDiagnosis,
   DosageCalculationResult,
   ExtendedDiagnosisResult,
+  GrowingSpace,
   PlantDiseaseEntry,
   SunlightLevel,
   WateringHabit,
 } from '../../features/clinic/types.ts';
+import { scoreVisualFitForDisease } from './leafVisionAnalyzer.ts';
 import { tx } from '../../utils/localeUtils.ts';
 
-function normalizeVietnamese(str: string): string {
+export function normalizeVietnamese(str: string): string {
   if (!str) return '';
   return str
     .toLowerCase()
@@ -23,6 +27,102 @@ function normalizeVietnamese(str: string): string {
     .replace(/đ/g, 'd')
     .replace(/Đ/g, 'd')
     .trim();
+}
+
+const NEGATION_TOKENS = new Set([
+  'khong',
+  'chua',
+  'chang',
+  'het',
+  'no',
+  'not',
+  'without',
+  'never',
+  'none',
+]);
+
+function escapeRegex(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/**
+ * Check if normalized keyword matches on token boundaries and whether it is negated
+ * by a preceding negation marker within 3 tokens (e.g., "khong co kien", "not yellow").
+ */
+export function matchKeywordWithNegation(
+  normText: string,
+  kwNorm: string
+): 'positive' | 'negated' | 'none' {
+  if (!normText || !kwNorm || kwNorm.length < 2) return 'none';
+  const pattern = new RegExp(`(?:^|[^a-z0-9])${escapeRegex(kwNorm)}(?:$|[^a-z0-9])`, 'g');
+  let match: RegExpExecArray | null;
+  let foundPositive = false;
+  let foundNegated = false;
+
+  while ((match = pattern.exec(normText)) !== null) {
+    const startIdx = match.index;
+    const prefix = normText.slice(Math.max(0, startIdx - 32), startIdx).trim();
+    const prevTokens = prefix.split(/[^a-z0-9]+/).filter(Boolean).slice(-3);
+    const isNegated = prevTokens.some((tok) => NEGATION_TOKENS.has(tok));
+    if (isNegated) {
+      foundNegated = true;
+    } else {
+      foundPositive = true;
+    }
+  }
+
+  if (foundPositive) return 'positive';
+  if (foundNegated) return 'negated';
+  return 'none';
+}
+
+function getSpaceRiskBoost(entry: PlantDiseaseEntry, space?: GrowingSpace): number {
+  if (!space || space === 'unknown') return 0;
+  if (space === 'rooftop') {
+    if (
+      entry.id === 'spider_mites' ||
+      entry.id === 'sunburn_heat_stress' ||
+      entry.id === 'thrips' ||
+      entry.id === 'underwatering_wilting' ||
+      entry.id === 'calcium_blossom_end_rot'
+    ) {
+      return 1;
+    }
+  }
+  if (space === 'indoor') {
+    if (
+      entry.id === 'low_light_etiolation' ||
+      entry.id === 'root_rot' ||
+      entry.id === 'fungus_gnats' ||
+      entry.id === 'mealybug' ||
+      entry.id === 'scale_insects'
+    ) {
+      return 1;
+    }
+  }
+  if (space === 'balcony') {
+    if (
+      entry.id === 'mealybug' ||
+      entry.id === 'powdery_mildew' ||
+      entry.id === 'aphids' ||
+      entry.id === 'whiteflies' ||
+      entry.id === 'sooty_mold'
+    ) {
+      return 0.7;
+    }
+  }
+  if (space === 'garden') {
+    if (
+      entry.id === 'snails_slugs' ||
+      entry.id === 'caterpillars' ||
+      entry.id === 'fruit_flies' ||
+      entry.id === 'damping_off' ||
+      entry.id === 'bacterial_wilt'
+    ) {
+      return 1;
+    }
+  }
+  return 0;
 }
 
 export const CLINIC_SYMPTOMS: ClinicSymptomOption[] = [
@@ -122,6 +222,60 @@ export const CLINIC_SYMPTOMS: ClinicSymptomOption[] = [
     labelEn: 'Premature flower, bud, or fruit drop',
     category: 'pest',
   },
+  {
+    id: 'fine_webbing',
+    labelVi: 'Mạng tơ siêu mịn ở nách lá / mặt dưới lá',
+    labelEn: 'Fine gossamer silk webbing on leaf axils',
+    category: 'pest',
+  },
+  {
+    id: 'silvery_scars',
+    labelVi: 'Vết sẹo bạc bóng / xám đồng trên lá non',
+    labelEn: 'Silvery-bronze scarred streaks on young leaves',
+    category: 'pest',
+  },
+  {
+    id: 'small_bugs',
+    labelVi: 'Thấy rầy, rệp, bọ nhỏ di chuyển / bay khi rung lá',
+    labelEn: 'Tiny bugs, aphids, or whiteflies flying when shaken',
+    category: 'pest',
+  },
+  {
+    id: 'yellow_spots',
+    labelVi: 'Đốm vàng loang lổ / khảm loang xanh-vàng',
+    labelEn: 'Mottled yellow spots or mosaic pattern',
+    category: 'bacterial_viral',
+  },
+  {
+    id: 'crusty_bumps',
+    labelVi: 'Vảy cứng nâu / mụn sần bám chặt trên thân cành',
+    labelEn: 'Hard brown scaly bumps stuck on stems/branches',
+    category: 'pest',
+  },
+  {
+    id: 'fruit_rot_puncture',
+    labelVi: 'Vết châm nhỏ trên quả, bên trong thối / có dòi',
+    labelEn: 'Tiny puncture stings on fruit with internal rot',
+    category: 'pest',
+  },
+  {
+    id: 'black_soot',
+    labelVi: 'Lớp muội đen như bồ hóng phủ trên mặt lá',
+    labelEn: 'Black sooty dust coating upper leaf surfaces',
+    category: 'fungal',
+  },
+  {
+    id: 'bleached_patches',
+    labelVi: 'Mảng bạc trắng / cháy khô mặt lá hướng nắng',
+    labelEn: 'Bleached white-tan sun-facing patches on leaves',
+    category: 'environmental',
+  },
+  {
+    id: 'leggy_weak',
+    labelVi: 'Thân vươn dài yếu ớt, đốt lá thưa, lá nhỏ nhạt',
+    labelEn: 'Leggy stretched weak stems with sparse pale leaves',
+    category: 'environmental',
+  },
 ];
 
 export const AFFECTED_PARTS_OPTIONS: Array<{
@@ -172,33 +326,71 @@ export const SPACE_OPTIONS: Array<{
 
 interface ScoredDisease {
   entry: PlantDiseaseEntry;
-  score: number;
+  totalScore: number; // normalized 0..1
+  ruleScore: number; // normalized 0..1
+  visualScore: number; // normalized 0..1
   matchedSignals: number;
+  matchedClues: string[];
+  negatedClues: string[];
+}
+
+function round3(val: number): number {
+  return Math.round(val * 1000) / 1000;
+}
+
+function clamp01(val: number): number {
+  return Math.max(0, Math.min(1, val));
+}
+
+function computeFusionWeights(
+  input: ClinicDiagnosticInput,
+  hasTextOrSymptomSignal: boolean
+): { rule: number; visual: number } {
+  const va = input.visualAnalysis;
+  if (!va || !va.isLikelyPlant) {
+    return { rule: 1.0, visual: 0.0 };
+  }
+  if (!hasTextOrSymptomSignal) {
+    return va.qualityScore < 0.55 ? { rule: 0.4, visual: 0.6 } : { rule: 0.25, visual: 0.75 };
+  }
+  if (va.isBlurry || va.isTooDark || va.isOverexposed) {
+    return { rule: 0.78, visual: 0.22 };
+  }
+  return { rule: 0.65, visual: 0.35 };
 }
 
 function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInput): ScoredDisease {
-  let score = 0;
   let matchedSignals = 0;
+  const matchedClues: string[] = [];
+  const negatedClues: string[] = [];
 
-  // 1. Symptom ID overlap (+28 per exact symptom match)
+  // 1. Symptom ID overlap (Overlap Coefficient to eliminate length bias)
   const symptomSet = new Set(input.symptomIds);
+  let symMatches = 0;
   for (const sym of entry.symptomIds) {
     if (symptomSet.has(sym)) {
-      score += 28;
+      symMatches++;
       matchedSignals++;
+      matchedClues.push(`symptom:${sym}`);
     }
   }
+  const symDenom = Math.max(1, Math.min(input.symptomIds.length || 1, entry.symptomIds.length || 1));
+  const symScore = input.symptomIds.length > 0 ? clamp01(symMatches / symDenom) : 0;
 
-  // 2. Affected part overlap (+14 per match)
+  // 2. Affected part overlap (Overlap Coefficient)
   const partSet = new Set(input.affectedParts);
+  let partMatches = 0;
   for (const part of entry.affectedParts) {
     if (partSet.has(part)) {
-      score += 14;
+      partMatches++;
       matchedSignals++;
+      matchedClues.push(`part:${part}`);
     }
   }
+  const partDenom = Math.max(1, Math.min(input.affectedParts.length || 1, entry.affectedParts.length || 1));
+  const partScore = input.affectedParts.length > 0 ? clamp01(partMatches / partDenom) : 0;
 
-  // 3. Free-text keyword matching across description, plantName, customSymptoms
+  // 3. Free-text keyword matching with Vietnamese/English negation & token boundaries
   const combinedRaw = [
     input.plantName || '',
     input.description || '',
@@ -207,26 +399,40 @@ function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInpu
     .join(' ')
     .trim();
 
-  if (combinedRaw.length > 0) {
-    const rawLower = combinedRaw.toLowerCase();
-    const normText = normalizeVietnamese(combinedRaw);
-    let kwMatches = 0;
+  let kwScore = 0;
+  let hostScore = 0;
+  let negationPenalty = 0;
+  const fullNorm = normalizeVietnamese(combinedRaw);
+
+  if (fullNorm.length > 0) {
+    let kwPositive = 0;
+    let kwNegated = 0;
+    const seenKwNorm = new Set<string>();
 
     for (const kw of entry.keywords) {
       const kwNorm = normalizeVietnamese(kw);
-      if (rawLower.includes(kw.toLowerCase()) || (kwNorm.length >= 3 && normText.includes(kwNorm))) {
-        kwMatches++;
+      if (kwNorm.length < 2 || seenKwNorm.has(kwNorm)) continue;
+      seenKwNorm.add(kwNorm);
+
+      const status = matchKeywordWithNegation(fullNorm, kwNorm);
+      if (status === 'positive') {
+        kwPositive++;
+        if (matchedClues.length < 10) matchedClues.push(`kw:${kw}`);
+      } else if (status === 'negated') {
+        kwNegated++;
+        if (negatedClues.length < 6) negatedClues.push(`not:${kw}`);
       }
     }
 
-    if (kwMatches > 0) {
-      // Cap keyword contribution so verbose descriptions don't overpower explicit symptoms
-      const kwPoints = Math.min(kwMatches * 14, 56);
-      score += kwPoints;
-      matchedSignals += kwMatches;
+    if (kwPositive > 0) {
+      kwScore = clamp01(kwPositive / 3); // 3 distinct keyword hits saturate keyword component
+      matchedSignals += kwPositive;
+    }
+    if (kwNegated > 0) {
+      negationPenalty = Math.min(0.22, kwNegated * 0.08);
     }
 
-    // 4. Host plant match (+10)
+    // 4. Host plant match
     const plantNorm = normalizeVietnamese(input.plantName || '');
     if (plantNorm.length >= 2) {
       const hasHostMatch = entry.commonHosts.some((host) => {
@@ -234,79 +440,267 @@ function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInpu
         return plantNorm.includes(hostNorm) || hostNorm.includes(plantNorm);
       });
       if (hasHostMatch) {
-        score += 10;
+        hostScore = 1;
+        matchedClues.push(`host:${input.plantName}`);
       }
     }
   }
 
-  // 5. Environmental alignment
-  if (
-    input.wateringHabit &&
-    input.wateringHabit !== 'unknown' &&
-    entry.riskEnvironment.watering?.includes(input.wateringHabit)
-  ) {
-    score += 10;
-    matchedSignals++;
+  // 5. Environmental alignment (watering + sunlight + growingSpace + region)
+  let envHits = 0;
+  let envSlots = 0;
+  if (input.wateringHabit && input.wateringHabit !== 'unknown') {
+    envSlots++;
+    if (entry.riskEnvironment.watering?.includes(input.wateringHabit)) {
+      envHits++;
+      matchedSignals++;
+      matchedClues.push(`watering:${input.wateringHabit}`);
+    }
   }
-  if (
-    input.sunlightLevel &&
-    input.sunlightLevel !== 'unknown' &&
-    entry.riskEnvironment.sunlight?.includes(input.sunlightLevel)
-  ) {
-    score += 10;
-    matchedSignals++;
+  if (input.sunlightLevel && input.sunlightLevel !== 'unknown') {
+    envSlots++;
+    if (entry.riskEnvironment.sunlight?.includes(input.sunlightLevel)) {
+      envHits++;
+      matchedSignals++;
+      matchedClues.push(`sunlight:${input.sunlightLevel}`);
+    }
   }
-  if (entry.riskEnvironment.regions?.includes(input.region)) {
-    score += 2;
+  if (input.growingSpace && input.growingSpace !== 'unknown') {
+    envSlots++;
+    const spBoost = getSpaceRiskBoost(entry, input.growingSpace);
+    if (spBoost > 0) {
+      envHits += spBoost;
+      matchedSignals++;
+      matchedClues.push(`space:${input.growingSpace}`);
+    }
+  }
+  const regionTinyBoost = entry.riskEnvironment.regions?.includes(input.region) ? 0.02 : 0;
+  const envScore = envSlots > 0 ? clamp01(envHits / envSlots) : 0;
+
+  // 6. Pathognomonic disambiguation bonuses (only when not negated)
+  let pathognomonicBonus = 0;
+  const checkCue = (cues: string[], bonus: number) => {
+    for (const cue of cues) {
+      if (matchKeywordWithNegation(fullNorm, cue) === 'positive') {
+        pathognomonicBonus = Math.max(pathognomonicBonus, bonus);
+        break;
+      }
+    }
+  };
+  if (entry.id === 'iron_magnesium_chlorosis') checkCue(['gan xanh', 'green vein'], 0.16);
+  if (entry.id === 'calcium_blossom_end_rot') checkCue(['dit qua', 'day qua', 'blossom end'], 0.18);
+  if (entry.id === 'sunburn_heat_stress') checkCue(['chay nang', 'sunburn', 'bac trang'], 0.14);
+  if (entry.id === 'fertilizer_burn') checkCue(['xot phan', 'bon phan', 'fertilizer burn'], 0.16);
+  if (entry.id === 'spider_mites') checkCue(['nhen do', 'to nhen', 'spider mite'], 0.16);
+  if (entry.id === 'powdery_mildew') checkCue(['phan trang', 'powdery'], 0.15);
+  if (entry.id === 'mealybug') checkCue(['rep sap', 'mealybug'], 0.15);
+
+  const rawRuleScore =
+    0.42 * symScore +
+    0.16 * partScore +
+    0.20 * kwScore +
+    0.08 * hostScore +
+    0.14 * envScore +
+    regionTinyBoost +
+    pathognomonicBonus -
+    negationPenalty;
+
+  const ruleScore = round3(clamp01(rawRuleScore));
+
+  // 7. Layer 2: Canvas Leaf Visual Fit (0..1)
+  const visualFit = scoreVisualFitForDisease(entry.id, entry.category, input.visualAnalysis);
+  if (visualFit.matchedVisualClues.length > 0) {
+    matchedClues.push(...visualFit.matchedVisualClues);
+    if (visualFit.score >= 0.25) {
+      matchedSignals++;
+    }
   }
 
-  // Extra disambiguation bonuses for strongly distinctive clues
-  const fullNorm = normalizeVietnamese(`${input.plantName || ''} ${input.description || ''}`);
-  if (entry.id === 'iron_magnesium_chlorosis' && (fullNorm.includes('gan xanh') || fullNorm.includes('green vein'))) {
-    score += 22;
-  }
-  if (entry.id === 'calcium_blossom_end_rot' && (fullNorm.includes('dit qua') || fullNorm.includes('day qua') || fullNorm.includes('blossom end'))) {
-    score += 26;
-  }
-  if (entry.id === 'sunburn_heat_stress' && (fullNorm.includes('chay nang') || fullNorm.includes('sunburn') || fullNorm.includes('bac trang'))) {
-    score += 20;
-  }
-  if (entry.id === 'fertilizer_burn' && (fullNorm.includes('xot phan') || fullNorm.includes('bon phan') || fullNorm.includes('fertilizer burn'))) {
-    score += 24;
-  }
-  if (entry.id === 'spider_mites' && (fullNorm.includes('nhen do') || fullNorm.includes('to nhen') || fullNorm.includes('spider mite'))) {
-    score += 22;
-  }
-  if (entry.id === 'powdery_mildew' && (fullNorm.includes('phan trang') || fullNorm.includes('powdery'))) {
-    score += 20;
-  }
-  if (entry.id === 'mealybug' && (fullNorm.includes('rep sap') || fullNorm.includes('mealybug'))) {
-    score += 20;
+  return {
+    entry,
+    totalScore: ruleScore,
+    ruleScore,
+    visualScore: visualFit.score,
+    matchedSignals,
+    matchedClues,
+    negatedClues,
+  };
+}
+
+/**
+ * Build structured Evidence Pack (Top 5 candidates + fusion weights + conflict detection)
+ * used both for free reference diagnosis and Grounded BYOK / Cloudflare Vision AI.
+ */
+export function buildClinicEvidencePack(input: ClinicDiagnosticInput): {
+  pack: ClinicEvidencePack;
+  ranked: ScoredDisease[];
+} {
+  const hasTextOrSymptomSignal =
+    input.symptomIds.length > 0 ||
+    input.affectedParts.length > 0 ||
+    Boolean(input.description && input.description.trim().length > 2) ||
+    Boolean(input.plantName && input.plantName.trim().length > 1);
+
+  const weights = computeFusionWeights(input, hasTextOrSymptomSignal);
+  const scored = PLANT_DISEASES.map((entry) => scoreDiseaseEntry(entry, input));
+
+  // Identify Top 2 from Rule layer and Top 2 from Visual layer for consensus & conflict detection
+  const topRuleIds = [...scored]
+    .sort((a, b) => b.ruleScore - a.ruleScore)
+    .slice(0, 2)
+    .filter((x) => x.ruleScore >= 0.22)
+    .map((x) => x.entry.id);
+
+  const topVisualSorted = [...scored]
+    .sort((a, b) => b.visualScore - a.visualScore)
+    .filter((x) => x.visualScore >= 0.28);
+  const topVisualIds = topVisualSorted.slice(0, 2).map((x) => x.entry.id);
+
+  // Adaptive Late Fusion + Consensus Bonus (+0.08)
+  for (const item of scored) {
+    const consensusBonus =
+      weights.visual > 0 &&
+      topRuleIds.includes(item.entry.id) &&
+      topVisualIds.includes(item.entry.id)
+        ? 0.08
+        : 0;
+    item.totalScore = round3(
+      clamp01(weights.rule * item.ruleScore + weights.visual * item.visualScore + consensusBonus)
+    );
   }
 
-  return { entry, score, matchedSignals };
+  scored.sort((a, b) => b.totalScore - a.totalScore);
+
+  // Detect signal conflict when Rule top #1 and Visual top #1 strongly disagree across categories
+  const topRule = [...scored].sort((a, b) => b.ruleScore - a.ruleScore)[0];
+  const topVisual = topVisualSorted[0];
+  let signalConflict = false;
+  let conflictReasonVi: string | undefined;
+  let conflictReasonEn: string | undefined;
+
+  if (
+    topRule &&
+    topVisual &&
+    topRule.ruleScore >= 0.35 &&
+    topVisual.visualScore >= 0.42 &&
+    topRule.visualScore < topVisual.visualScore - 0.15 &&
+    topRule.entry.id !== topVisual.entry.id &&
+    topRule.entry.category !== topVisual.entry.category
+  ) {
+    signalConflict = true;
+    conflictReasonVi = `Triệu chứng bạn mô tả nghiêng về "${topRule.entry.nameVi}", nhưng sắc độ ảnh lá lại có dấu hiệu gần với "${topVisual.entry.nameVi}". Cây có thể bị đồng nhiễm hoặc góc chụp chưa rõ vết bệnh chính.`;
+    conflictReasonEn = `Described symptoms point toward "${topRule.entry.nameEn}", while leaf color telemetry aligns closer to "${topVisual.entry.nameEn}". Consider co-infection or inspect the leaf underside.`;
+  }
+
+  const topScore = scored[0]?.totalScore ?? 0;
+  const signalStrength: 'low' | 'medium' | 'high' =
+    topScore >= 0.55 && (scored[0]?.matchedSignals ?? 0) >= 2
+      ? 'high'
+      : topScore >= 0.25 && (scored[0]?.matchedSignals ?? 0) >= 1
+      ? 'medium'
+      : 'low';
+
+  const candidates: ClinicEvidenceCandidate[] = scored.slice(0, 5).map((item) => ({
+    diseaseId: item.entry.id,
+    nameVi: item.entry.nameVi,
+    nameEn: item.entry.nameEn,
+    scientificName: item.entry.scientificName,
+    category: item.entry.category,
+    totalScore: item.totalScore,
+    ruleScore: item.ruleScore,
+    visualScore: item.visualScore,
+    matchedClues: item.matchedClues.slice(0, 8),
+    negatedClues: item.negatedClues.slice(0, 4),
+    recommendedRecipeIds: item.entry.recommendedRecipeIds,
+  }));
+
+  const pack: ClinicEvidencePack = {
+    generatedAt: new Date().toISOString(),
+    signalStrength,
+    signalConflict,
+    conflictReasonVi,
+    conflictReasonEn,
+    fusionWeights: weights,
+    visualAnalysis: input.visualAnalysis,
+    candidates,
+    allowedRecipeIds: ORGANIC_RECIPES.map((r) => r.id),
+    vietnamUrbanContext: {
+      region: input.region,
+      growingSpace: input.growingSpace || 'unknown',
+      sunlight: input.sunlightLevel || 'unknown',
+      watering: input.wateringHabit || 'unknown',
+      plantHint: input.plantName || '',
+    },
+  };
+
+  return { pack, ranked: scored };
+}
+
+/**
+ * Map a Vision LLM output back to a canonical disease entry in PLANT_DISEASES
+ * so H15 recipe links and encyclopedia links stay accurately synchronized.
+ */
+export function resolveDiseaseFromAIOutput(
+  matchedDiseaseId?: string,
+  diseaseName?: string,
+  scientificName?: string
+): PlantDiseaseEntry | undefined {
+  if (matchedDiseaseId && matchedDiseaseId !== 'other') {
+    const exact = PLANT_DISEASES.find((d) => d.id === matchedDiseaseId);
+    if (exact) return exact;
+  }
+
+  const nameNorm = normalizeVietnamese(diseaseName || '');
+  const sciNorm = normalizeVietnamese(scientificName || '');
+
+  if (sciNorm.length >= 4) {
+    const bySci = PLANT_DISEASES.find((d) => {
+      const dSci = normalizeVietnamese(d.scientificName);
+      return dSci.includes(sciNorm) || sciNorm.includes(dSci.split('/')[0].trim());
+    });
+    if (bySci) return bySci;
+  }
+
+  if (nameNorm.length >= 3) {
+    const byName = PLANT_DISEASES.find((d) => {
+      const vi = normalizeVietnamese(d.nameVi);
+      const en = normalizeVietnamese(d.nameEn);
+      return (
+        vi === nameNorm ||
+        en === nameNorm ||
+        nameNorm.includes(vi) ||
+        vi.includes(nameNorm) ||
+        nameNorm.includes(en) ||
+        en.includes(nameNorm)
+      );
+    });
+    if (byName) return byName;
+  }
+
+  return undefined;
 }
 
 export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDiagnosisResult {
   const isEn = input.lang !== 'vi';
-  const scored = PLANT_DISEASES.map((entry) => scoreDiseaseEntry(entry, input)).sort(
-    (a, b) => b.score - a.score
-  );
+  const { pack, ranked } = buildClinicEvidencePack(input);
 
-  const top = scored[0];
-  const runnerUps = scored.slice(1, 3).filter((item) => item.score > 12);
+  const top = ranked[0];
+  const runnerUps = ranked.slice(1, 3).filter((item) => item.totalScore >= 0.14);
 
-  // Calibrate confidence honestly based on actual signal strength
-  const isLowConfidence = top.score < 22 || top.matchedSignals === 0;
+  // Calibrate confidence honestly based on normalized signal strength
+  const isLowConfidence = pack.signalStrength === 'low';
   const rawConfidence = isLowConfidence
-    ? Math.max(42, Math.min(54, 40 + Math.round(top.score * 0.5)))
-    : Math.min(92, 56 + Math.round(top.score * 0.35));
+    ? Math.max(42, Math.min(54, 40 + Math.round(top.totalScore * 55)))
+    : Math.min(92, 54 + Math.round(top.totalScore * 42));
 
   const primaryEntry = top.entry;
 
   const differentialDiagnoses: DifferentialDiagnosis[] = runnerUps.map((candidate) => {
-    const ratio = top.score > 0 ? candidate.score / top.score : 0.4;
-    const altLikelihood = Math.max(15, Math.min(rawConfidence - 6, Math.round(rawConfidence * ratio * 0.85)));
+    const ratio = top.totalScore > 0 ? candidate.totalScore / top.totalScore : 0.4;
+    const altLikelihood = Math.max(
+      15,
+      Math.min(rawConfidence - 6, Math.round(rawConfidence * ratio * 0.85))
+    );
     const distinguishTip = isEn
       ? candidate.entry.visualSignsEn[0] || candidate.entry.causeEn
       : candidate.entry.visualSignsVi[0] || candidate.entry.causeVi;
@@ -320,13 +714,15 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
   });
 
   const baseCause = isEn ? primaryEntry.causeEn : primaryEntry.causeVi;
-  const lowConfidencePrefix = tx({ vi: "Chẩn đoán sơ bộ do thông tin đầu vào còn ít (hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá để tăng độ chính xác). ", en: "Preliminary low-signal estimate (add a leaf photo, affected plant part, or detailed symptom description for sharper accuracy). ", zh: "初步低信号估计（添加叶子照片、受影响的植物部位或详细的症状描述以获得更高准确度）。" });
+  const lowConfidencePrefix = tx({
+    vi: 'Chẩn đoán sơ bộ tham khảo do thông tin đầu vào còn ít (hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá để tăng độ chính xác). ',
+    en: 'Preliminary low-signal reference estimate (add a leaf photo, affected plant part, or detailed symptom description for sharper accuracy). ',
+    zh: '由于输入信息较少，此为初步参考估计（请添加叶片照片、受影响部位或详细症状描述以提高准确度）。',
+  });
 
   return {
     disease_id: primaryEntry.id,
-    disease_name: isEn
-      ? `${primaryEntry.nameEn}`
-      : `${primaryEntry.nameVi}`,
+    disease_name: isEn ? `${primaryEntry.nameEn}` : `${primaryEntry.nameVi}`,
     scientific_name: primaryEntry.scientificName,
     category: primaryEntry.category,
     confidence: rawConfidence,
@@ -347,7 +743,14 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
       : primaryEntry.clarifyingQuestionsVi,
     safety_note: isEn ? primaryEntry.safetyNoteEn : primaryEntry.safetyNoteVi,
     prevention: isEn ? primaryEntry.preventionEn : primaryEntry.preventionVi,
-    disclaimer: tx({ vi: "Chẩn đoán từ Động cơ Nông học 32 bệnh tích hợp sẵn (100% hữu cơ chuẩn H15). Với ca phức tạp, bạn có thể gắn Gemini API Key miễn phí để AI soi trực tiếp tế bào ảnh lá hoặc hỏi thêm Hội Quán.", en: "Built-in 32-Disorder Agronomic Engine (100% H15 Organic). For complex or ambiguous leaf photos, connect a free Gemini API key or post to the Community Clinic.", zh: "内置 32 种病害农艺引擎（100% H15 有机）。对于复杂或模糊的叶片照片，请连接免费的 Gemini API 密钥或发布到社区诊所。" }),
+    scan_mode: 'standard',
+    evidence_pack: pack,
+    signal_conflict: pack.signalConflict,
+    disclaimer: tx({
+      vi: 'Kết quả tham khảo từ Thuật toán Nông học 32 bệnh + Phân tích sắc độ lá cục bộ (100% hữu cơ chuẩn H15). Để xác thực sâu hơn trên ảnh thực tế, hãy chọn chế độ AI Thị Giác Cộng Đồng hoặc gắn Gemini/OpenAI Key cá nhân.',
+      en: 'Reference estimate from our 32-Disorder Agronomic Engine + local leaf color telemetry (100% H15 Organic). For deeper visual verification on your photos, switch to Community Vision AI or connect your personal Gemini/OpenAI key.',
+      zh: '本结果为 32 种病害农艺引擎与本地叶片色彩分析的参考评估（100% H15 有机）。如需深度图像核验，请切换至社区视觉 AI 或绑定个人 Gemini/OpenAI 密钥。',
+    }),
   };
 }
 

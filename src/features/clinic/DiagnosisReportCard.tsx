@@ -307,10 +307,12 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           <div>
             <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
               {usedProvider === 'user_gemini'
-                ? tx({ vi: "Gemini Vision Cá Nhân", en: "Personal Gemini Vision", zh: "个人 Gemini 视觉" })
+                ? tx({ vi: "Gemini Vision Cá Nhân (Grounded)", en: "Personal Gemini Vision (Grounded)", zh: "个人 Gemini 视觉（初筛校验）" })
                 : usedProvider === 'user_openai'
-                ? tx({ vi: "OpenAI Vision Cá Nhân", en: "Personal OpenAI Vision", zh: "个人 OpenAI 视觉" })
-                : tx({ vi: "Động Cơ Nông Học 32 Bệnh", en: "Built-in 32-Disorder Engine", zh: "内置 32 种病害引擎" })}
+                ? tx({ vi: "OpenAI Vision Cá Nhân (Grounded)", en: "Personal OpenAI Vision (Grounded)", zh: "个人 OpenAI 视觉（初筛校验）" })
+                : usedProvider === 'cloudflare_ai'
+                ? tx({ vi: "AI Thị Giác Cộng Đồng (Cloudflare)", en: "Community Vision AI (Cloudflare)", zh: "社区视觉 AI（Cloudflare）" })
+                : tx({ vi: "Động Cơ Nông Học 32 Bệnh (Tham Khảo)", en: "Built-in 32-Disorder Engine (Reference)", zh: "内置 32 种病害引擎（参考）" })}
             </span>
             <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50 leading-snug">
               {diagnosis.disease_name}
@@ -357,6 +359,74 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           <span>
             {tx({ vi: "Độ tin cậy đang ở mức tham khảo sơ bộ vì bạn mới nhập ít dữ liệu. Hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá rõ nét.", en: "Signal strength is low because few symptoms or notes were provided. Select more symptoms, upload leaf photos, or check the clarifying questions below.", zh: "由于提供的症状或备注较少，信号强度较低。请选择更多症状、上传叶片照片，或查看下方的澄清问题。" })}
           </span>
+        </div>
+      )}
+
+      {/* Algorithm Pre-Screening & AI Verification Telemetry */}
+      {(diagnosis.verification_note || diagnosis.signal_conflict || diagnosis.evidence_pack?.visualAnalysis) && (
+        <div className="p-3 rounded-2xl bg-forest-50/70 dark:bg-charcoal-800/80 border border-forest-100 dark:border-slate-700 space-y-2">
+          <div className="flex flex-wrap items-center justify-between gap-1.5">
+            <span className="text-[11px] font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
+              <ShieldCheck className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
+              {tx({
+                vi: 'Đối Chiếu Thuật Toán Sơ Khám & Thị Giác',
+                en: 'Pre-Screening Algorithm & Vision Verification',
+                zh: '农艺初筛算法与视觉核验',
+              })}
+            </span>
+            {usedProvider && usedProvider !== 'builtin_engine' && (
+              <span
+                className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                  diagnosis.ai_confirmed_prescreening
+                    ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300'
+                    : 'bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300'
+                }`}
+              >
+                {diagnosis.ai_confirmed_prescreening
+                  ? tx({ vi: 'AI xác nhận sơ khám', en: 'AI confirmed pre-screening', zh: 'AI 确认初筛结果' })
+                  : tx({ vi: 'AI điều chỉnh từ ảnh', en: 'AI refined from photo', zh: 'AI 依据图像修正' })}
+              </span>
+            )}
+          </div>
+
+          {diagnosis.verification_note && (
+            <p className="text-[11px] text-slate-700 dark:text-slate-300 leading-relaxed">
+              {diagnosis.verification_note}
+            </p>
+          )}
+
+          {diagnosis.signal_conflict && diagnosis.evidence_pack && (
+            <div className="p-2 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-[11px] text-amber-900 dark:text-amber-200 flex items-start gap-1.5">
+              <AlertTriangle className="w-3.5 h-3.5 text-amber-600 shrink-0 mt-0.5" />
+              <span>
+                {isEn
+                  ? diagnosis.evidence_pack.conflictReasonEn
+                  : diagnosis.evidence_pack.conflictReasonVi}
+              </span>
+            </div>
+          )}
+
+          {diagnosis.evidence_pack?.visualAnalysis && (
+            <div className="flex flex-wrap gap-1.5 pt-0.5">
+              <span className="px-2 py-0.5 rounded-lg bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-[10px] text-slate-700 dark:text-slate-300">
+                {diagnosis.evidence_pack.visualAnalysis.isBlurry
+                  ? tx({ vi: 'Ảnh hơi mờ', en: 'Slightly blurry', zh: '图像偏模糊' })
+                  : tx({ vi: 'Ảnh sắc nét', en: 'Sharp photo', zh: '图像清晰' })}
+              </span>
+              <span className="px-2 py-0.5 rounded-lg bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-[10px] text-amber-700 dark:text-amber-300">
+                {tx({ vi: 'Vàng lá', en: 'Chlorosis', zh: '黄化' })}:{' '}
+                {Math.round(diagnosis.evidence_pack.visualAnalysis.metrics.chlorosisRatio * 100)}%
+              </span>
+              <span className="px-2 py-0.5 rounded-lg bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-[10px] text-rose-700 dark:text-rose-300">
+                {tx({ vi: 'Đốm nâu/đen', en: 'Necrosis', zh: '褐黑斑' })}:{' '}
+                {Math.round(diagnosis.evidence_pack.visualAnalysis.metrics.necrosisRatio * 100)}%
+              </span>
+              <span className="px-2 py-0.5 rounded-lg bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-[10px] text-slate-600 dark:text-slate-300">
+                {tx({ vi: 'Mảng trắng', en: 'White coat', zh: '白斑/粉' })}:{' '}
+                {Math.round(diagnosis.evidence_pack.visualAnalysis.metrics.whitePatchRatio * 100)}%
+              </span>
+            </div>
+          )}
         </div>
       )}
 

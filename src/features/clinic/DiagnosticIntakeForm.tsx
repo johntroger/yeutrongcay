@@ -15,11 +15,17 @@ import {
   Sparkles,
   Send,
   AlertCircle,
+  Cloud,
+  Key,
+  Cpu,
+  Lock,
 } from 'lucide-react';
 import type { GardenPlant, Plant } from '../../types/index.ts';
 import type {
   AffectedPart,
+  ClinicCloudflareQuota,
   ClinicRegion,
+  ClinicScanMode,
   GrowingSpace,
   SunlightLevel,
   WateringHabit,
@@ -39,6 +45,7 @@ export interface UploadedClinicPhoto {
   previewUrl: string;
   serverUrl?: string;
   file: File;
+  cleanFile?: File;
   isUploading: boolean;
   uploadFailed?: boolean;
 }
@@ -69,6 +76,11 @@ interface DiagnosticIntakeFormProps {
   isScanning: boolean;
   isSubmittingCommunity: boolean;
   hasVisionKey: boolean;
+  scanMode: ClinicScanMode;
+  onScanModeChange: (mode: ClinicScanMode) => void;
+  cloudflareQuota: ClinicCloudflareQuota | null;
+  isAuthenticated: boolean;
+  onOpenKeyModal: () => void;
   onRunDiagnosis: () => void;
   onSubmitToCommunity: () => void;
   catalogPlants: Plant[];
@@ -102,6 +114,11 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
   isScanning,
   isSubmittingCommunity,
   hasVisionKey,
+  scanMode,
+  onScanModeChange,
+  cloudflareQuota,
+  isAuthenticated,
+  onOpenKeyModal,
   onRunDiagnosis,
   onSubmitToCommunity,
   catalogPlants,
@@ -549,8 +566,153 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
         </div>
       </div>
 
-      {/* Primary Action Buttons */}
-      <div className="pt-3 border-t border-forest-100 dark:border-slate-800 space-y-2">
+      {/* Scan Mode Selector (3 Tiers: Standard / Cloudflare Member / BYOK Pro) */}
+      <div className="pt-3 border-t border-forest-100 dark:border-slate-800 space-y-2.5">
+        <div className="flex items-center justify-between gap-2">
+          <span className="text-[11px] font-bold text-forest-900 dark:text-cream-100">
+            {tx({
+              vi: '6. Chế độ phân tích chẩn đoán:',
+              en: '6. Diagnostic Analysis Mode:',
+              zh: '6. 诊断分析模式：',
+            })}
+          </span>
+          <span className="text-[10px] text-slate-500 dark:text-slate-400">
+            {tx({
+              vi: 'Tất cả đều qua lớp Thuật toán 32 bệnh',
+              en: 'All modes grounded by 32-Disorder Engine',
+              zh: '所有模式均经过 32 种病害引擎初筛',
+            })}
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+          {/* Mode 1: Standard */}
+          <button
+            type="button"
+            onClick={() => onScanModeChange('standard')}
+            className={`p-2.5 rounded-2xl border text-left transition space-y-1 ${
+              scanMode === 'standard'
+                ? 'border-herbal-600 bg-herbal-50/70 dark:bg-emerald-950/40 dark:border-emerald-500 ring-1 ring-herbal-500/30'
+                : 'border-forest-100 dark:border-slate-700 bg-cream-50/60 dark:bg-charcoal-800/60 hover:border-herbal-400'
+            }`}
+          >
+            <div className="flex items-center justify-between gap-1">
+              <span className="inline-flex items-center gap-1 text-[11px] font-bold text-forest-950 dark:text-cream-50">
+                <Cpu className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
+                {tx({ vi: 'Bình thường', en: 'Standard', zh: '标准模式' })}
+              </span>
+              <span className="px-1.5 py-0.5 rounded-md bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 text-[9px] font-bold">
+                {tx({ vi: 'Miễn phí', en: 'Free', zh: '免费' })}
+              </span>
+            </div>
+            <p className="text-[10px] text-slate-600 dark:text-slate-400 leading-snug">
+              {tx({
+                vi: 'Thuật toán 32 bệnh + Quét sắc độ lá tức thì (<30ms). Dùng tham khảo không giới hạn.',
+                en: '32-disease rules + instant leaf color scan (<30ms). Unlimited reference use.',
+                zh: '32 种病害算法 + 即时叶色扫描（<30ms），无限次参考。',
+              })}
+            </p>
+          </button>
+
+          {/* Mode 2: Cloudflare Community Vision AI */}
+          <button
+            type="button"
+            onClick={() => onScanModeChange('cloudflare')}
+            className={`p-2.5 rounded-2xl border text-left transition space-y-1 ${
+              scanMode === 'cloudflare'
+                ? 'border-sky-600 bg-sky-50/80 dark:bg-sky-950/40 dark:border-sky-500 ring-1 ring-sky-500/30'
+                : 'border-forest-100 dark:border-slate-700 bg-cream-50/60 dark:bg-charcoal-800/60 hover:border-sky-400'
+            }`}
+          >
+            <div className="flex items-center justify-between gap-1">
+              <span className="inline-flex items-center gap-1 text-[11px] font-bold text-forest-950 dark:text-cream-50">
+                <Cloud className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />
+                {tx({ vi: 'AI Cộng Đồng', en: 'Community AI', zh: '社区视觉 AI' })}
+              </span>
+              {!isAuthenticated ? (
+                <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-[9px] font-bold">
+                  <Lock className="w-2.5 h-2.5" />
+                  {tx({ vi: 'Thành viên', en: 'Members', zh: '会员' })}
+                </span>
+              ) : (
+                <span className="px-1.5 py-0.5 rounded-md bg-sky-100 dark:bg-sky-900/60 text-sky-800 dark:text-sky-300 text-[9px] font-bold">
+                  {cloudflareQuota
+                    ? `${cloudflareQuota.remainingToday}/${cloudflareQuota.dailyLimit}`
+                    : '2/2'}
+                </span>
+              )}
+            </div>
+            <p className="text-[10px] text-slate-600 dark:text-slate-400 leading-snug">
+              {!isAuthenticated
+                ? tx({
+                    vi: 'Cloudflare Vision AI. Đăng nhập để nhận 2–10 lượt/ngày theo điểm Trái Tim.',
+                    en: 'Cloudflare Vision AI. Sign in for 2–10 daily scans by Hearts tier.',
+                    zh: 'Cloudflare 视觉 AI。登录按爱心等级享每日 2–10 次额度。',
+                  })
+                : tx({
+                    vi: `Cloudflare AI • Hạng ${cloudflareQuota?.badgeTitle || 'Trái Tim Yêu Vườn'} (${cloudflareQuota?.remainingToday ?? 2}/${cloudflareQuota?.dailyLimit ?? 2} lượt hôm nay).`,
+                    en: `Cloudflare AI • Tier ${cloudflareQuota?.tier ?? 2} (${cloudflareQuota?.remainingToday ?? 2}/${cloudflareQuota?.dailyLimit ?? 2} scans left today).`,
+                    zh: `Cloudflare AI • 等级 ${cloudflareQuota?.tier ?? 2}（今日剩余 ${cloudflareQuota?.remainingToday ?? 2}/${cloudflareQuota?.dailyLimit ?? 2} 次）。`,
+                  })}
+            </p>
+          </button>
+
+          {/* Mode 3: BYOK Pro */}
+          <button
+            type="button"
+            onClick={() => onScanModeChange('byok')}
+            className={`p-2.5 rounded-2xl border text-left transition space-y-1 ${
+              scanMode === 'byok'
+                ? 'border-amber-600 bg-amber-50/80 dark:bg-amber-950/40 dark:border-amber-500 ring-1 ring-amber-500/30'
+                : 'border-forest-100 dark:border-slate-700 bg-cream-50/60 dark:bg-charcoal-800/60 hover:border-amber-400'
+            }`}
+          >
+            <div className="flex items-center justify-between gap-1">
+              <span className="inline-flex items-center gap-1 text-[11px] font-bold text-forest-950 dark:text-cream-50">
+                <Key className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                {tx({ vi: 'Chuyên sâu', en: 'Pro BYOK', zh: '专业密钥' })}
+              </span>
+              <span
+                className={`px-1.5 py-0.5 rounded-md text-[9px] font-bold ${
+                  hasVisionKey
+                    ? 'bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300'
+                    : 'bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-300'
+                }`}
+              >
+                {hasVisionKey
+                  ? tx({ vi: 'Đã gắn Key', en: 'Ready', zh: '已配置' })
+                  : tx({ vi: 'Cần Key', en: 'Setup', zh: '需密钥' })}
+              </span>
+            </div>
+            <p className="text-[10px] text-slate-600 dark:text-slate-400 leading-snug">
+              {tx({
+                vi: 'Gemini 2.5 / GPT-4o cá nhân kết hợp Hồ sơ Sơ khám, soi tới 3 ảnh sắc nét.',
+                en: 'Personal Gemini 2.5 / GPT-4o grounded with Evidence Pack, up to 3 HD photos.',
+                zh: '个人 Gemini 2.5 / GPT-4o 结合初筛档案，支持 3 张高清叶照。',
+              })}
+            </p>
+          </button>
+        </div>
+
+        {scanMode === 'byok' && !hasVisionKey && (
+          <div className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 text-[11px] text-amber-900 dark:text-amber-200">
+            <span>
+              {tx({
+                vi: 'Bạn chưa nhập Gemini / OpenAI API Key cho chế độ Chuyên sâu.',
+                en: 'Connect your free Gemini or OpenAI API key to run Pro BYOK Vision.',
+                zh: '您尚未绑定 Gemini 或 OpenAI API 密钥。',
+              })}
+            </span>
+            <button
+              type="button"
+              onClick={onOpenKeyModal}
+              className="px-2.5 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-bold text-[10px] shrink-0"
+            >
+              {tx({ vi: 'Cài Key ngay', en: 'Setup Key', zh: '立即配置' })}
+            </button>
+          </div>
+        )}
+
         <button
           type="button"
           onClick={onRunDiagnosis}
@@ -568,11 +730,23 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             <>
               <Sparkles className="w-4 h-4" />
               <span>
-                {hasVisionKey && photos.length > 0
-                  ? isEn
-                    ? `Scan ${photos.length} Photo(s) with Vision AI`
-                    : `Quét ${photos.length} Ảnh Bằng AI Thị Giác`
-                  : tx({ vi: "Chẩn Đoán Ngay (Miễn Phí Tức Thì)", en: "Run Instant Organic Diagnosis (Free)", zh: "立即免费诊断" })}
+                {scanMode === 'byok' && hasVisionKey
+                  ? tx({
+                      vi: `Chẩn Đoán Chuyên Sâu BYOK${photos.length > 0 ? ` (${photos.length} ảnh)` : ''}`,
+                      en: `Run Grounded BYOK Diagnosis${photos.length > 0 ? ` (${photos.length} photo${photos.length > 1 ? 's' : ''})` : ''}`,
+                      zh: `运行专业 BYOK 诊断${photos.length > 0 ? `（${photos.length} 张图）` : ''}`,
+                    })
+                  : scanMode === 'cloudflare'
+                  ? tx({
+                      vi: 'Khám AI Thị Giác Cộng Đồng (Cloudflare)',
+                      en: 'Run Community Vision AI (Cloudflare)',
+                      zh: '运行社区视觉 AI 诊断（Cloudflare）',
+                    })
+                  : tx({
+                      vi: 'Chẩn Đoán Tham Khảo (Miễn Phí Tức Thì)',
+                      en: 'Run Instant Reference Diagnosis (Free)',
+                      zh: '立即免费参考诊断',
+                    })}
               </span>
             </>
           )}
