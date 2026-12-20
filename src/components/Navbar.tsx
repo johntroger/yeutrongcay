@@ -46,6 +46,21 @@ import { CADENCE_META, getCadenceLabel } from '../services/agritechNewsService.t
 import type { NewsCadence } from '../types/agritechNews.ts';
 
 // Thứ tự danh mục trong menu "Thư viện cây" (hàng 2 header desktop)
+// Trái tim hai màu đỏ - xanh trong logo yeutrongcay, vẽ lại dạng vector cho sắc nét
+const BrandHeart: React.FC<{ className?: string }> = ({ className }) => (
+  <svg viewBox="0 0 32 30" className={className} aria-hidden="true">
+    <defs>
+      <clipPath id="ytc-heart-clip">
+        <path d="M16 29C13.6 27 2 19.2 2 10.2 2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 19.2 18.4 27 16 29Z" />
+      </clipPath>
+    </defs>
+    <g clipPath="url(#ytc-heart-clip)">
+      <rect x="0" y="0" width="32" height="30" fill="#6cbf3f" />
+      <path d="M0 0H16C14.2 6 18.4 11 16.6 17.5 15.6 21.2 14.4 25 16 30H0Z" fill="#e53935" />
+    </g>
+  </svg>
+);
+
 // Icon cho 6 chuyên mục Kinh Tế Xanh (khớp trường icon trong categories.ts)
 const GREEN_ECONOMY_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   Sprout,
@@ -475,28 +490,33 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="flex items-center gap-2 cursor-pointer py-1 shrink-0 group/brand"
               title={t('common.siteName') + ' - ' + t('common.tagline')}
             >
-              <img
-                src="/logo.jpg"
-                alt={t('common.siteName') + ' - ' + t('common.tagline')}
-                className="h-9 sm:h-10 md:h-11 w-auto object-contain hover:opacity-95 transition rounded-lg"
-              />
-              <span className="font-serif font-bold text-lg sm:text-xl leading-none text-forest-900 dark:text-cream-50 whitespace-nowrap group-hover/brand:text-herbal-700 dark:group-hover/brand:text-herbal-400 transition-colors">
-                Yêu Trồng Cây
+              {/* Biểu tượng trái tim đỏ - xanh lấy từ logo yeutrongcay */}
+              <span className="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800 flex items-center justify-center shadow-[0_1px_2px_rgba(15,46,30,0.06)]">
+                <BrandHeart className="w-6 h-6 sm:w-7 sm:h-7" />
               </span>
+              <span className="flex flex-col justify-center min-w-0">
+                <span className="font-serif font-bold text-[19px] sm:text-xl leading-[1.1] text-forest-900 dark:text-cream-50 whitespace-nowrap group-hover/brand:text-herbal-700 dark:group-hover/brand:text-herbal-400 transition-colors">
+                  Yêu Trồng Cây
+                </span>
+                <span className="text-[11px] leading-tight text-forest-700/70 dark:text-gray-400 whitespace-nowrap">
+                  Design your life
+                </span>
+              </span>
+              <span className="sr-only">{t('common.siteName') + ' - ' + t('common.tagline')}</span>
             </Link>
 
             <Link
               to="/about"
               aria-label={t('nav.aboutFull')}
               title={t('nav.aboutFull')}
-              className={`px-2 sm:px-2.5 py-1.5 rounded-full transition inline-flex items-center gap-1 sm:gap-1.5 text-[11px] sm:text-xs font-semibold whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
+              className={`hidden lg:inline-flex px-2 sm:px-2.5 py-1.5 rounded-full transition items-center gap-1 sm:gap-1.5 text-[11px] sm:text-xs font-semibold whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
                 location.pathname === '/about'
                   ? 'bg-forest-900 text-white dark:bg-emerald-600'
                   : 'text-forest-700 dark:text-emerald-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
               }`}
             >
               <Home className="w-4 h-4 shrink-0" />
-              <span className="hidden min-[420px]:inline lg:hidden xl:inline">{t('nav.about')}</span>
+              <span className="hidden xl:inline">{t('nav.about')}</span>
             </Link>
           </div>
 
@@ -787,7 +807,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               onClick={toggleTheme}
               title={isDark ? 'Light' : 'Dark'}
-              className="p-1.5 rounded-full text-xs text-forest-700 dark:text-amber-400 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center transition"
+              aria-label="Toggle dark mode"
+              className="w-10 h-10 rounded-xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-800 flex items-center justify-center text-forest-700 dark:text-amber-400 hover:bg-forest-50 dark:hover:bg-charcoal-700 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500"
             >
               {isDark ? (
                 <Sun className="w-4 h-4 text-amber-400" />
@@ -800,13 +821,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             {currentUser ? (
               <Link
                 to={`/${userHandle}`}
-                className="p-0.5 rounded-xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-800 flex items-center hover:bg-forest-50 transition"
+                className="w-10 h-10 p-0.5 rounded-xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-800 flex items-center justify-center hover:bg-forest-50 transition overflow-hidden"
                 title="Hồ sơ cá nhân & NFT Gallery của tôi"
               >
                 <img
                   src={currentUser.avatar_url}
                   alt={currentUser.name}
-                  className="w-9 h-9 rounded-[10px] object-cover"
+                  className="w-full h-full rounded-[9px] object-cover"
                 />
               </Link>
             ) : (
