@@ -1404,7 +1404,7 @@ export const AboutPage: React.FC = () => {
                 {tx({ vi: "2. Nói không với săn bắt cây rừng Sách Đỏ", en: "2. Zero Tolerance for Wild Forest Poaching", zh: "2. 对偷猎野生森林零容忍" })}
               </h3>
               <p className="text-xs sm:text-sm text-forest-200/90 leading-relaxed">
-                {tx({ vi: "Nghiêm cấm mọi hành vi khai thác tận diệt, mua bán các loài thực vật hoang dã nguy cấp thuộc Sách Đỏ Việt Nam, Phụ lục CITES và Nghị định 84/2021/NĐ-CP. Yêu cây là bảo vệ cây sống giữa rừng già.", en: "We strictly prohibit trading, uprooting, or listing endangered wild flora protected under the Vietnam Red Data Book, CITES Appendices, and Decree 84/2021/ND-CP. Conservation means keeping wild species thriving in their native habitats.", zh: "We strictly prohibit trading, uprooting, or listing endangered wild flora protected under the Vietnam Red Data Book, CITES Appendices, and Decree 84/2021/ND-CP. Conservation means keeping wild species thriving in their native habitats." })}
+                {tx({ vi: "Nghiêm cấm mọi hành vi khai thác tận diệt, mua bán các loài thực vật hoang dã nguy cấp thuộc Sách Đỏ Việt Nam, Phụ lục CITES và Nghị định 84/2021/NĐ-CP. Yêu cây là bảo vệ cây sống giữa rừng già.", en: "We strictly prohibit trading, uprooting, or listing endangered wild flora protected under the Vietnam Red Data Book, CITES Appendices, and Decree 84/2021/ND-CP. Conservation means keeping wild species thriving in their native habitats.", zh: "我们严禁交易、盗挖或发布受《越南红皮书》、《CITES 附录》及第 84/2021/ND-CP 号法令保护的濒危野生植物。真正的爱树是守护它们在原生林中生生不息。" })}
               </p>
             </div>
 
