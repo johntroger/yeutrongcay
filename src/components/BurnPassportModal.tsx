@@ -22,8 +22,7 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
   chainId,
   onBurnSuccess
 }) => {
-  const { language } = useLanguage();
-  const isEn = language === 'en';
+  const { isEn } = useLanguage();
 
   const [burnReason, setBurnReason] = useState<string>('Không ưng ý ảnh hiện tại, đốt bỏ để chụp lại ảnh mới đẹp hơn');
   const [isBurning, setIsBurning] = useState(false);

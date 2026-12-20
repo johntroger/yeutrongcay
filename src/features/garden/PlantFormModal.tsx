@@ -15,7 +15,7 @@ interface PlantFormModalProps {
   initialZone?: GardenZoneId;
   initialSeedId?: string;
   gardenName: string;
-  language: 'vi' | 'en';
+  language: 'vi' | 'en' | 'zh';
   isEn: boolean;
   onSubmitPlant: (
     payload: Partial<GardenPlant>,

@@ -20,6 +20,16 @@ require_once __DIR__ . '/url_helper.php';
 $baseUrl = 'https://yeutrongcay.com';
 $slug = isset($_GET['slug']) ? preg_replace('/[^a-z0-9\-]/', '', strtolower($_GET['slug'])) : '';
 $route = isset($_GET['route']) ? trim(preg_replace('/[^a-z0-9\-\/]/', '', strtolower($_GET['route'])), '/') : '';
+$rawLang = isset($_GET['lang']) ? strtolower(trim($_GET['lang'])) : '';
+if ($rawLang === '' && preg_match('#^(en|zh)(?:/(.*))?$#', $route, $m)) {
+    $rawLang = $m[1];
+    $route = isset($m[2]) ? trim($m[2], '/') : '';
+}
+$lang = in_array($rawLang, ['en', 'zh'], true) ? $rawLang : 'vi';
+$htmlLang = $lang === 'zh' ? 'zh-CN' : $lang;
+$ogLocale = $lang === 'zh' ? 'zh_CN' : ($lang === 'en' ? 'en_US' : 'vi_VN');
+$siteName = $lang === 'zh' ? 'YeuTrongCay' : ($lang === 'en' ? 'Yeu Trong Cay' : 'Yêu Trồng Cây');
+$localePrefix = $lang === 'vi' ? '' : "/{$lang}";
 
 $monetizationItem = null;
 if (!empty($route)) {
@@ -167,9 +177,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
         }
     }
 } elseif ($monetizationItem) {
-    $pageTitle = htmlspecialchars($monetizationItem['title'] ?? 'Yêu Trồng Cây', ENT_QUOTES, 'UTF-8');
-    $cleanDesc = htmlspecialchars($monetizationItem['description'] ?? '', ENT_QUOTES, 'UTF-8');
-    $pageUrl = "{$baseUrl}/{$route}";
+    $titleVal = ($lang !== 'vi' && !empty($monetizationItem['titleEn'])) ? $monetizationItem['titleEn'] : ($monetizationItem['title'] ?? $siteName);
+    $descVal = ($lang !== 'vi' && !empty($monetizationItem['descriptionEn'])) ? $monetizationItem['descriptionEn'] : ($monetizationItem['description'] ?? '');
+    $pageTitle = htmlspecialchars($titleVal, ENT_QUOTES, 'UTF-8');
+    $cleanDesc = htmlspecialchars($descVal, ENT_QUOTES, 'UTF-8');
+    $pageUrl = "{$baseUrl}{$localePrefix}/{$route}";
     $rawImage = trim((string)($monetizationItem['image'] ?? ''));
     if ($rawImage === '') {
         $resolvedImage = "{$baseUrl}/banner-bg-hero.jpg";
@@ -182,38 +194,68 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     }
     $ogImageUrl = htmlspecialchars($resolvedImage, ENT_QUOTES, 'UTF-8');
 } elseif ($plant) {
-    $commonName = htmlspecialchars($plant['common_name'] ?? 'Loài Cây', ENT_QUOTES, 'UTF-8');
+    $commonRaw = ($lang !== 'vi' && !empty($plant['common_name_en'])) ? $plant['common_name_en'] : ($plant['common_name'] ?? ($lang !== 'vi' ? 'Plant' : 'Loài Cây'));
+    $commonName = htmlspecialchars($commonRaw, ENT_QUOTES, 'UTF-8');
     $sciName = htmlspecialchars($plant['scientific_name'] ?? '', ENT_QUOTES, 'UTF-8');
-    $descRaw = $plant['description'] ?? 'Cẩm nang cây trồng và chăm sóc ban công đô thị.';
-    
-    // Bổ sung công dụng nếu có
-    if (!empty($plant['medical_info']['uses']) && is_array($plant['medical_info']['uses'])) {
-        $descRaw .= ' Công dụng nổi bật: ' . implode(', ', array_slice($plant['medical_info']['uses'], 0, 3)) . '.';
+    if ($lang !== 'vi') {
+        $descRaw = !empty($plant['description_en']) ? $plant['description_en'] : 'Native botanical profile and urban gardening guide.';
+        $pageTitle = "{$commonName} ({$sciName}) - Care & Growing Guide | {$siteName}";
+    } else {
+        $descRaw = $plant['description'] ?? 'Cẩm nang cây trồng và chăm sóc ban công đô thị.';
+        // Bổ sung công dụng nếu có
+        if (!empty($plant['medical_info']['uses']) && is_array($plant['medical_info']['uses'])) {
+            $descRaw .= ' Công dụng nổi bật: ' . implode(', ', array_slice($plant['medical_info']['uses'], 0, 3)) . '.';
+        }
+        $pageTitle = "{$commonName} ({$sciName}) - Cẩm Nang Trồng & Chăm Sóc | Yêu Trồng Cây";
     }
-    
     $cleanDesc = htmlspecialchars(mb_substr(strip_tags($descRaw), 0, 240, 'UTF-8'), ENT_QUOTES, 'UTF-8');
-    $pageTitle = "{$commonName} ({$sciName}) - Cẩm Nang Trồng & Chăm Sóc | Yêu Trồng Cây";
-    $pageUrl = getPlantCanonicalUrl($baseUrl, $plant['category'] ?? 'herb', $slug);
+    $basePlantUrl = getPlantCanonicalUrl($baseUrl, $plant['category'] ?? 'herb', $slug);
+    $plantPath = parse_url($basePlantUrl, PHP_URL_PATH) ?: "/cay/{$slug}";
+    $pageUrl = $baseUrl . $localePrefix . $plantPath;
     $ogImageUrl = "{$baseUrl}/api/og_image.php?slug={$slug}";
 } else {
     // Giá trị mặc định nếu là trang chủ hoặc không tìm thấy slug
-    $pageTitle = "Yêu Trồng Cây - Cẩm Nang Thực Vật Bản Địa & Bác Sĩ Cây 3s";
-    $cleanDesc = "Nền tảng sinh thái thực vật bản địa Việt Nam: Tủ thuốc xanh gia đình, cây ăn trái sân thượng, chẩn đoán bệnh lá AI 3 giây và trạm trao đổi giống cây.";
-    $pageUrl = $baseUrl . '/';
+    if ($lang === 'zh') {
+        $pageTitle = "YeuTrongCay — 越南本土植物百科、阳台园艺与绿色经济";
+        $cleanDesc = "探索越南本土药用植物、阳台果树、观赏盆景与绿色经济实用指南。";
+    } elseif ($lang === 'en') {
+        $pageTitle = "YeuTrongCay — Native Plant Encyclopedia & Urban Gardening";
+        $cleanDesc = "Explore native Vietnamese medicinal herbs, balcony fruit trees, AI plant diagnostics, and green economy guides.";
+    } else {
+        $pageTitle = "Yêu Trồng Cây - Cẩm Nang Thực Vật Bản Địa & Bác Sĩ Cây 3s";
+        $cleanDesc = "Nền tảng sinh thái thực vật bản địa Việt Nam: Tủ thuốc xanh gia đình, cây ăn trái sân thượng, chẩn đoán bệnh lá AI 3 giây và trạm trao đổi giống cây.";
+    }
+    $pageUrl = $baseUrl . ($localePrefix !== '' ? $localePrefix . '/' : '/');
     $ogImageUrl = "{$baseUrl}/public/banner-bg-hero.jpg";
 }
+$baseRoutePath = parse_url($pageUrl, PHP_URL_PATH) ?: '/';
+$baseRoutePath = preg_replace('#^/(?:en|zh)(?=/|$)#i', '', $baseRoutePath);
+if ($baseRoutePath === '' || $baseRoutePath === false) {
+    $baseRoutePath = '/';
+}
+$hrefVi = $baseUrl . $baseRoutePath;
+$hrefEn = $baseUrl . ($baseRoutePath === '/' ? '/en/' : '/en' . $baseRoutePath);
+$hrefZh = $baseUrl . ($baseRoutePath === '/' ? '/zh/' : '/zh' . $baseRoutePath);
+$ctaLabel = $lang === 'zh'
+    ? '点击查看详情 — yeutrongcay.com'
+    : ($lang === 'en' ? 'Open full guide on yeutrongcay.com' : 'Bấm vào đây để xem chi tiết trên yeutrongcay.com');
 ?>
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="<?php echo $htmlLang; ?>">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?php echo $pageTitle; ?></title>
   <meta name="description" content="<?php echo $cleanDesc; ?>">
+  <link rel="canonical" href="<?php echo $pageUrl; ?>">
+  <link rel="alternate" hreflang="vi" href="<?php echo $hrefVi; ?>">
+  <link rel="alternate" hreflang="en" href="<?php echo $hrefEn; ?>">
+  <link rel="alternate" hreflang="zh-Hans" href="<?php echo $hrefZh; ?>">
+  <link rel="alternate" hreflang="x-default" href="<?php echo $hrefVi; ?>">
 
   <!-- OpenGraph / Facebook / Zalo -->
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Yêu Trồng Cây">
+  <meta property="og:site_name" content="<?php echo $siteName; ?>">
   <meta property="og:url" content="<?php echo $pageUrl; ?>">
   <meta property="og:title" content="<?php echo $pageTitle; ?>">
   <meta property="og:description" content="<?php echo $cleanDesc; ?>">
@@ -223,7 +265,7 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="<?php echo $pageTitle; ?>">
-  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale" content="<?php echo $ogLocale; ?>">
 
   <!-- Twitter Summary Large Image -->
   <meta name="twitter:card" content="summary_large_image">
@@ -243,6 +285,6 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
   <h1><?php echo $pageTitle; ?></h1>
   <p><?php echo $cleanDesc; ?></p>
   <p><img src="<?php echo $ogImageUrl; ?>" alt="<?php echo $pageTitle; ?>" style="max-width: 600px; height: auto; border-radius: 8px;"></p>
-  <p><a href="<?php echo $pageUrl; ?>">Bấm vào đây để xem chi tiết trên yeutrongcay.com</a></p>
+  <p><a href="<?php echo $pageUrl; ?>"><?php echo $ctaLabel; ?></a></p>
 </body>
 </html>

@@ -9,7 +9,7 @@ interface FooterProps {
 }
 
 export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) => {
-  const { t } = useLanguage();
+  const { t, tx } = useLanguage();
 
   return (
     <footer className="bg-forest-950 text-white border-t border-forest-900 pt-16 pb-12">
@@ -22,7 +22,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
             <Link to="/" target="_blank" rel="noopener noreferrer" className="bg-white p-2.5 rounded-2xl inline-block shadow-sm hover:opacity-95 transition">
               <img
                 src="/logo.jpg"
-                alt="Yêu Trồng Cây - Design your life"
+                alt={tx({
+                  vi: 'Yêu Trồng Cây - Design your life',
+                  en: 'Yeu Trong Cay - Design your green life',
+                  zh: 'YeuTrongCay - 打造您的绿色生活',
+                })}
                 className="h-10 w-auto object-contain"
               />
             </Link>
@@ -51,7 +55,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
               <a
                 href="mailto:yeutrongcay@gmail.com"
                 className="text-forest-300 hover:text-emerald-400 transition flex items-center gap-1.5"
-                title="Gửi thư điện tử tới Yêu Trồng Cây"
+                title={tx({
+                  vi: 'Gửi thư điện tử tới Yêu Trồng Cây',
+                  en: 'Email Yeu Trong Cay',
+                  zh: '发送邮件至 YeuTrongCay',
+                })}
               >
                 <Mail className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                 <span className="font-mono text-xs">yeutrongcay@gmail.com</span>
@@ -63,7 +71,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-8 h-8 rounded-xl bg-forest-900 hover:bg-blue-600 text-forest-300 hover:text-white flex items-center justify-center transition border border-forest-800"
-                  title="Facebook Yêu Trồng Cây"
+                  title={tx({
+                    vi: 'Facebook Yêu Trồng Cây',
+                    en: 'Yeu Trong Cay on Facebook',
+                    zh: 'YeuTrongCay Facebook',
+                  })}
                 >
                   <Facebook className="w-4 h-4" />
                 </a>
@@ -73,7 +85,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-8 h-8 rounded-xl bg-forest-900 hover:bg-red-600 text-forest-300 hover:text-white flex items-center justify-center transition border border-forest-800"
-                  title="Kênh YouTube @yeutrongcay"
+                  title={tx({
+                    vi: 'Kênh YouTube @yeutrongcay',
+                    en: 'YouTube Channel @yeutrongcay',
+                    zh: 'YouTube 频道 @yeutrongcay',
+                  })}
                 >
                   <Youtube className="w-4 h-4" />
                 </a>

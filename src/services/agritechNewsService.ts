@@ -117,9 +117,9 @@ export const FOCUS_TAG_ORDER: AgritechNewsFocusTag[] = [
 
 function localizeRecord(
   rec: AgritechNewsCatalogRecord,
-  lang: 'vi' | 'en',
+  lang: 'vi' | 'en' | 'zh',
 ): LocalizedAgritechNewsItem {
-  const loc = lang === 'en' ? rec.en || rec.vi : rec.vi;
+  const loc = lang !== 'vi' ? rec.en || rec.vi : rec.vi;
   return {
     slug: rec.slug,
     published_at: rec.published_at,
@@ -142,7 +142,7 @@ function localizeRecord(
   };
 }
 
-export function getAgritechNewsList(lang: 'vi' | 'en'): LocalizedAgritechNewsItem[] {
+export function getAgritechNewsList(lang: 'vi' | 'en' | 'zh'): LocalizedAgritechNewsItem[] {
   const catalog = rawCatalog as AgritechNewsCatalogFile;
   const items = Array.isArray(catalog?.items) ? catalog.items : [];
   return items
@@ -152,7 +152,7 @@ export function getAgritechNewsList(lang: 'vi' | 'en'): LocalizedAgritechNewsIte
 
 export function getAgritechNewsBySlug(
   slug: string,
-  lang: 'vi' | 'en',
+  lang: 'vi' | 'en' | 'zh',
 ): LocalizedAgritechNewsItem | undefined {
   return getAgritechNewsList(lang).find((item) => item.slug === slug);
 }
@@ -161,7 +161,7 @@ const bodyCache = new Map<string, AgritechNewsBodyPayload>();
 
 export async function fetchAgritechNewsBody(
   slug: string,
-  lang: 'vi' | 'en',
+  lang: 'vi' | 'en' | 'zh',
 ): Promise<AgritechNewsBodyLocale | null> {
   try {
     let payload = bodyCache.get(slug);
@@ -205,12 +205,12 @@ export function searchAgritechNews(
 
 export function getCadenceLabel(
   cadence: NewsCadence,
-  lang: 'vi' | 'en',
+  lang: 'vi' | 'en' | 'zh',
   short = false,
 ): string {
   const m = CADENCE_META[cadence];
-  if (short) return lang === 'en' ? m.shortEn : m.shortVi;
-  return lang === 'en' ? m.en : m.vi;
+  if (short) return lang !== 'vi' ? m.shortEn : m.shortVi;
+  return lang !== 'vi' ? m.en : m.vi;
 }
 
 const QUIZ_CLAIMED_KEY = 'ytc_agritech_news_quiz_claimed';

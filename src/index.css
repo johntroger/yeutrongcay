@@ -16,6 +16,15 @@
   body {
     @apply bg-cream-100 dark:bg-charcoal-950 text-charcoal-900 dark:text-cream-100 font-sans transition-colors duration-200;
   }
+
+  html[lang="zh-CN"] body {
+    font-feature-settings: normal;
+    line-break: strict;
+  }
+
+  html[lang="zh-CN"] .italic {
+    font-style: normal;
+  }
 }
 
 /* Hiệu ứng xuất hiện mượt cho thẻ cây khi đổi bộ lọc */

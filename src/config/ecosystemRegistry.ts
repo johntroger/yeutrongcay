@@ -742,3 +742,50 @@ export function getPlantDetailPath(
   const basePath = ECOSYSTEM_CATEGORIES[category]?.dedicatedPath || '/thao-duoc';
   return slug ? `${basePath}/${slug}` : basePath;
 }
+
+/**
+ * Simplified Chinese labels & summaries for the 10 botanical library categories.
+ * Used on /zh/ routes (ZERO Vietnamese diacritics).
+ */
+export const CATEGORY_ZH_LABELS: Record<PlantCategory, { label: string; summary: string }> = {
+  herb: {
+    label: '本土药用草药',
+    summary: '家庭常用草药、烹饪香草与传统民俗参考方',
+  },
+  fruit: {
+    label: '阳台果树',
+    summary: '适合屋顶与阳台盆栽的高产矮化果树品种',
+  },
+  ornamental: {
+    label: '观赏植物与盆景',
+    summary: '空气净化绿植、禅意盆景与风水植物',
+  },
+  space: {
+    label: '都市种植空间',
+    summary: '阳台、露台与垂吊绿植空间布局与设计图纸',
+  },
+  recycle: {
+    label: '循环利用与 DIY',
+    summary: '旧物改造自浇水花盆、厨余堆肥与循环园艺',
+  },
+  culinary: {
+    label: '草本食疗与饮品',
+    summary: '花草茶、草本糖浆与天然药食同源配方',
+  },
+  forest: {
+    label: '森林与国家公园',
+    summary: '越南国家公园与生物圈保护区生态档案',
+  },
+  multipurpose: {
+    label: '多用途树木 (MPTS)',
+    summary: '兼具经济、遮荫、固土与生态价值的农林树种',
+  },
+  endemic: {
+    label: '越南特有植物',
+    summary: '濒危与特有植物种质档案与保护分级',
+  },
+  preservation: {
+    label: '蔬果采后保鲜',
+    summary: '家庭与农场果蔬保鲜、冷链与贮藏技术',
+  },
+};

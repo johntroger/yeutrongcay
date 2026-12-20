@@ -14306,7 +14306,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
  * - Khi lang === 'en': Thay thế toàn bộ dữ liệu văn bản bằng tiếng Anh chuẩn.
  * - Khi lang === 'vi': Giữ nguyên dữ liệu tiếng Việt gốc.
  */
-export function localizePlant(plant: Plant, lang: 'vi' | 'en'): Plant {
+export function localizePlant(plant: Plant, lang: 'vi' | 'en' | 'zh'): Plant {
   if (lang === 'vi') return plant;
 
   // 1. Kiểm tra nếu cây có dữ liệu dịch tự động ngầm từ Database MySQL

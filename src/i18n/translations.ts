@@ -1,3 +1,5 @@
+import { zh } from './translations.zh.ts';
+
 export type TranslationKey = string;
 
 export const translations = {
@@ -52,6 +54,7 @@ export const translations = {
       language: 'Ngôn ngữ',
       languageVi: 'Tiếng Việt',
       languageEn: 'English',
+      languageZh: '中文',
     },
     nav: {
       home: 'Trang Chủ',
@@ -497,6 +500,7 @@ export const translations = {
       language: 'Language',
       languageVi: 'Vietnamese',
       languageEn: 'English',
+      languageZh: '中文',
     },
     nav: {
       home: 'Home',
@@ -516,7 +520,7 @@ export const translations = {
       web3Full: 'Plant Passport Web3 Sandbox',
       myGarden: 'My Garden',
       buyCoffee: 'Buy me a coffee',
-      buyCoffeeFull: 'Support Yêu Trồng Cây on Ko-fi',
+      buyCoffeeFull: 'Support Yeu Trong Cay on Ko-fi',
       myGardenShort: 'Digital Garden',
       myGardenFull: 'My Digital Garden & Photo Journal',
       monetization: 'Green Economy',
@@ -890,4 +894,5 @@ export const translations = {
       defaultDesc: 'Vietnam\'s leading guide to native medicinal herbs, balcony fruit trees, and calming bonsai.',
     },
   },
+  zh,
 };

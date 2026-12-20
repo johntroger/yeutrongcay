@@ -1,0 +1,149 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {
+  detectPathnameLanguage,
+  isEnPathname,
+  isZhPathname,
+  stripLocalePrefix,
+  withEnPrefix,
+  withLocalePrefix,
+  withZhPrefix,
+} from '../src/utils/localeUtils.ts';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+
+const VN_DIACRITIC_RE =
+  /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸĐ]/g;
+const CJK_RE = /[\u4e00-\u9fff]/;
+
+function extractObjectKeys(obj, prefix = '') {
+  const keys = [];
+  for (const [k, v] of Object.entries(obj)) {
+    const full = prefix ? `${prefix}.${k}` : k;
+    if (v && typeof v === 'object' && !Array.isArray(v)) {
+      keys.push(...extractObjectKeys(v, full));
+    } else {
+      keys.push(full);
+    }
+  }
+  return keys.sort();
+}
+
+test('localeUtils detects and prefixes /, /en/, and /zh/ routes correctly', () => {
+  assert.equal(isEnPathname('/en'), true);
+  assert.equal(isEnPathname('/en/thao-duoc'), true);
+  assert.equal(isEnPathname('/enterprise'), false);
+
+  assert.equal(isZhPathname('/zh'), true);
+  assert.equal(isZhPathname('/zh/thao-duoc'), true);
+  assert.equal(isZhPathname('/zhao'), false);
+
+  assert.equal(detectPathnameLanguage('/'), 'vi');
+  assert.equal(detectPathnameLanguage('/thao-duoc'), 'vi');
+  assert.equal(detectPathnameLanguage('/en/thao-duoc'), 'en');
+  assert.equal(detectPathnameLanguage('/zh/thao-duoc'), 'zh');
+
+  assert.equal(stripLocalePrefix('/zh/thao-duoc'), '/thao-duoc');
+  assert.equal(stripLocalePrefix('/en/'), '/');
+  assert.equal(withEnPrefix('/'), '/en/');
+  assert.equal(withZhPrefix('/'), '/zh/');
+  assert.equal(withEnPrefix('/thao-duoc'), '/en/thao-duoc');
+  assert.equal(withZhPrefix('/en/thao-duoc'), '/zh/thao-duoc');
+  assert.equal(withLocalePrefix('/zh/about', 'vi'), '/about');
+});
+
+test('translations.zh.ts has full key parity with vi/en, CJK characters, and ZERO Vietnamese diacritics', async () => {
+  const { translations } = await import('../src/i18n/translations.ts');
+
+  const viKeys = extractObjectKeys(translations.vi);
+  const enKeys = extractObjectKeys(translations.en);
+  const zhKeys = extractObjectKeys(translations.zh);
+
+  assert.deepEqual(enKeys, viKeys, 'EN dictionary keys must match VI keys');
+  assert.deepEqual(zhKeys, viKeys, 'ZH dictionary keys must match VI keys');
+
+  const collectStrings = (node) =>
+    typeof node === 'string'
+      ? [node]
+      : node && typeof node === 'object'
+        ? Object.values(node).flatMap(collectStrings)
+        : [];
+
+  // Language Purity Matrix:
+  // 1. VI: may contain English, MUST contain ZERO CJK (except autonym common.languageZh)
+  const viChecked = structuredClone(translations.vi);
+  delete viChecked.common.languageZh;
+  const viText = collectStrings(viChecked).join('\n');
+  assert.equal(CJK_RE.test(viText), false, 'VI dictionary must not contain CJK characters');
+
+  // 2. EN: English ONLY — ZERO Vietnamese diacritics and ZERO CJK (except autonym common.languageZh)
+  const enChecked = structuredClone(translations.en);
+  delete enChecked.common.languageZh;
+  const enText = collectStrings(enChecked).join('\n');
+  const enVnMatches = enText.match(VN_DIACRITIC_RE) || [];
+  assert.equal(enVnMatches.length, 0, `EN dictionary contains Vietnamese chars: ${enVnMatches.slice(0, 10).join(', ')}`);
+  assert.equal(CJK_RE.test(enText), false, 'EN dictionary must not contain CJK characters');
+
+  // 3. ZH: Simplified Chinese + optional English — ZERO Vietnamese diacritics (except autonym common.languageVi)
+  const zhWithoutViLabel = structuredClone(translations.zh);
+  delete zhWithoutViLabel.common.languageVi;
+  const zhText = collectStrings(zhWithoutViLabel).join('\n');
+  assert.ok(CJK_RE.test(zhText), 'ZH dictionary must contain Simplified Chinese CJK characters');
+  const zhVnMatches = zhText.match(VN_DIACRITIC_RE) || [];
+  assert.equal(zhVnMatches.length, 0, `ZH dictionary contains Vietnamese chars: ${zhVnMatches.slice(0, 10).join(', ')}`);
+});
+
+test('GFW-safe bootstrap, BrowserRouter basename, hreflang, CJK CSS, and SSR are wired', () => {
+  const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const mainTsx = fs.readFileSync(path.join(ROOT, 'src', 'main.tsx'), 'utf8');
+  const useSeoTs = fs.readFileSync(path.join(ROOT, 'src', 'utils', 'useSEO.ts'), 'utf8');
+  const indexCss = fs.readFileSync(path.join(ROOT, 'src', 'index.css'), 'utf8');
+  const ogPhp = fs.readFileSync(path.join(ROOT, 'api', 'og_render.php'), 'utf8');
+  const htaccess = fs.readFileSync(path.join(ROOT, 'public', '.htaccess'), 'utf8');
+  const policyMd = fs.readFileSync(path.join(ROOT, '.agents', 'rules', 'trilingual-content-policy.md'), 'utf8');
+
+  assert.ok(indexHtml.includes('/^\\/zh(\\/|$)/i') && indexHtml.includes('/^\\/en(\\/|$)/i'), 'index.html must detect /zh/ and /en/');
+  assert.ok(indexHtml.includes('"zh-Hans"'), 'index.html JSON-LD inLanguage must include zh-Hans');
+  assert.ok(mainTsx.includes("isZhPathname() ? '/zh' : isEnPathname() ? '/en' : '/'"), 'main.tsx must set BrowserRouter basename');
+  assert.ok(useSeoTs.includes("upsertHreflang('zh-Hans'") && useSeoTs.includes("upsertHreflang('en'"), 'useSEO.ts must emit hreflang links');
+  assert.ok(indexCss.includes('html[lang="zh-CN"] body'), 'index.css must include CJK typography rules');
+  assert.ok(ogPhp.includes('hreflang="zh-Hans"') && ogPhp.includes('$lang === \'zh\''), 'og_render.php must support zh and hreflang');
+  assert.ok(htaccess.includes('(?:(en|zh)/)?'), '.htaccess must support optional /en/ and /zh/ prefixes for crawlers');
+  assert.ok(policyMd.includes('Language Purity Matrix'), 'trilingual-content-policy.md must define Language Purity Matrix');
+});
+
+test('Inline tx({ vi, en, zh }) calls obey the Language Purity Matrix', () => {
+  const hasVn = (s) =>
+    /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸĐ]/.test(
+      s,
+    );
+  const hasCjk = (s) => CJK_RE.test(s);
+
+  const walk = (dir) => {
+    let out = [];
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) out = out.concat(walk(p));
+      else if (/\.(ts|tsx)$/.test(e.name)) out.push(p);
+    }
+    return out;
+  };
+
+  const txRe =
+    /tx\(\{\s*vi:\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')\s*,\s*en:\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')(?:\s*,\s*zh:\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'))?\s*,?\s*\}\)/g;
+
+  const violations = [];
+  for (const fp of walk(path.join(ROOT, 'src'))) {
+    const txt = fs.readFileSync(fp, 'utf8');
+    let m;
+    while ((m = txRe.exec(txt)) !== null) {
+      const [, viStr, enStr, zhStr] = m;
+      if (hasCjk(viStr)) violations.push(`VI has CJK in ${path.basename(fp)}: ${viStr}`);
+      if (hasVn(enStr) || hasCjk(enStr)) violations.push(`EN impure in ${path.basename(fp)}: ${enStr}`);
+      if (zhStr && hasVn(zhStr)) violations.push(`ZH has VN in ${path.basename(fp)}: ${zhStr}`);
+    }
+  }
+  assert.deepEqual(violations, []);
+});

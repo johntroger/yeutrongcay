@@ -42,7 +42,7 @@ import { useLanguage } from '../context/LanguageContext.tsx';
 import { useTheme } from '../context/ThemeContext.tsx';
 import { getUsernameFromEmail } from '../services/plantPassportRegistryService.ts';
 import { searchPlantsList } from '../utils/searchUtils.ts';
-import { getCategoryConfig, getPlantDetailPath, ECOSYSTEM_CATEGORIES } from '../config/ecosystemRegistry.ts';
+import { getCategoryConfig, getPlantDetailPath, ECOSYSTEM_CATEGORIES, CATEGORY_ZH_LABELS } from '../config/ecosystemRegistry.ts';
 import { MONETIZATION_CATEGORIES } from '../data/monetization/categories.ts';
 import { BrandHeart } from './brand/BrandHeart.tsx';
 import { CADENCE_META, getCadenceLabel } from '../services/agritechNewsService.ts';
@@ -89,7 +89,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   void onOpenMyGarden;
   const navigate = useNavigate();
   const location = useLocation();
-  const { language, setLanguage, toggleLanguage, t, isEn } = useLanguage();
+  const { language, setLanguage, toggleLanguage, t, tx, isEn, isZh } = useLanguage();
   const { toggleTheme, isDark } = useTheme();
   const [isListening, setIsListening] = useState(false);
   const [speechNotice, setSpeechNotice] = useState<string | null>(null);
@@ -184,7 +184,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       const recognition = new SpeechRecognition();
       recognitionRef.current = recognition;
 
-      recognition.lang = language === 'vi' ? 'vi-VN' : 'en-US';
+      recognition.lang = language === 'vi' ? 'vi-VN' : language === 'zh' ? 'zh-CN' : 'en-US';
       recognition.continuous = false;
       recognition.interimResults = true;
       recognition.maxAlternatives = 1;
@@ -344,22 +344,22 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           <div
             role="group"
-            aria-label={isEn ? 'Language' : 'Ngôn ngữ'}
+            aria-label={tx({ vi: 'Ngôn ngữ', en: 'Language', zh: '切换语言' })}
             className="shrink-0 flex items-center p-0.5 rounded-full bg-white/10 border border-white/15 text-xs font-bold"
           >
-            {(['vi', 'en'] as const).map((lng) => (
+            {(['vi', 'en', 'zh'] as const).map((lng) => (
               <button
                 key={lng}
                 type="button"
                 onClick={() => setLanguage(lng)}
                 aria-pressed={language === lng}
-                title={lng === 'vi' ? 'Tiếng Việt' : 'English'}
-                className={`px-2.5 py-1 rounded-full flex items-center gap-1 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
+                title={lng === 'vi' ? 'Tiếng Việt' : lng === 'zh' ? '简体中文' : 'English'}
+                className={`px-2 py-1 rounded-full flex items-center gap-1 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
                   language === lng ? 'bg-white text-forest-900' : 'text-white/80 hover:text-white'
                 }`}
               >
-                {lng === 'en' && <Globe className="hidden min-[400px]:block w-3.5 h-3.5" />}
-                {lng.toUpperCase()}
+                {lng === 'en' && <Globe className="hidden min-[440px]:block w-3 h-3" />}
+                {lng === 'zh' ? '中文' : lng.toUpperCase()}
               </button>
             ))}
           </div>
@@ -700,26 +700,26 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span>{t('nav.buyCoffee')}</span>
             </a>
 
-            {/* Language Switcher: segmented VI | EN */}
+            {/* Language Switcher: segmented VI | EN | 中文 */}
             <div
               role="group"
-              aria-label={isEn ? 'Language' : 'Ngôn ngữ'}
+              aria-label={tx({ vi: 'Ngôn ngữ', en: 'Language', zh: '切换语言' })}
               className="ml-1 flex items-center p-0.5 rounded-full bg-forest-50 dark:bg-charcoal-800 text-[11px] font-bold tracking-wide"
             >
-              {(['vi', 'en'] as const).map((lng) => (
+              {(['vi', 'en', 'zh'] as const).map((lng) => (
                 <button
                   key={lng}
                   type="button"
                   onClick={() => setLanguage(lng)}
                   aria-pressed={language === lng}
-                  title={lng === 'vi' ? 'Tiếng Việt' : 'English'}
-                  className={`px-2.5 py-1 rounded-full transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
+                  title={lng === 'vi' ? 'Tiếng Việt' : lng === 'zh' ? '简体中文' : 'English'}
+                  className={`px-2 py-1 rounded-full transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
                     language === lng
                       ? 'bg-white dark:bg-forest-700 text-forest-950 dark:text-white shadow-sm'
                       : 'text-forest-700/60 dark:text-gray-400 hover:text-forest-900 dark:hover:text-white'
                   }`}
                 >
-                  {lng.toUpperCase()}
+                  {lng === 'zh' ? '中文' : lng.toUpperCase()}
                 </button>
               ))}
             </div>
@@ -1290,7 +1290,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 className="w-full px-3 py-2 rounded-xl bg-forest-50/70 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 text-xs font-semibold flex items-center justify-center gap-1.5 border border-forest-200/70 dark:border-forest-700 transition"
               >
                 <Globe className="w-3.5 h-3.5 text-forest-700 dark:text-forest-300 shrink-0" />
-                <span>{language === 'vi' ? 'Tiếng Việt' : 'English'}</span>
+                <span>{language === 'vi' ? 'Tiếng Việt' : language === 'zh' ? '简体中文' : 'English'}</span>
               </button>
 
               <button
@@ -1319,7 +1319,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="max-w-[1560px] mx-auto px-4 xl:px-6 2xl:px-8">
           {/* Desktop Navigation Row (lg+ screens): hàng 2 của header */}
           <nav
-            aria-label={isEn ? 'Main navigation' : 'Điều hướng chính'}
+            aria-label={tx({ vi: 'Điều hướng chính', en: 'Main navigation', zh: '主导航' })}
             className="relative flex items-center h-11 -mx-1.5 xl:-mx-2 2xl:-mx-3"
           >
             {/* Nhóm 1: tra cứu nội dung */}
@@ -1330,7 +1330,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 className={navLinkClass(isLibraryActive)}
               >
                 <BookOpen className={navIconClass} />
-                <span>{isEn ? 'Plant Library' : 'Thư Viện Cây'}</span>
+                <span>{tx({ vi: 'Thư Viện Cây', en: 'Plant Library', zh: '植物库' })}</span>
                 <ChevronDown className="w-3.5 h-3.5 opacity-60 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </button>
               <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
@@ -1340,6 +1340,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       const cat = ECOSYSTEM_CATEGORIES[id];
                       if (!cat) return null;
                       const active = isPathActive(cat.dedicatedPath);
+                      const zhCat = CATEGORY_ZH_LABELS[id];
                       return (
                         <Link
                           key={id}
@@ -1350,8 +1351,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                         >
                           <span className="w-9 h-9 shrink-0 rounded-lg bg-forest-50 dark:bg-charcoal-800 flex items-center justify-center text-lg leading-none" aria-hidden="true">{cat.icon}</span>
                           <span className="min-w-0">
-                            <span className="block text-[13px] font-semibold text-forest-950 dark:text-cream-50">{isEn ? cat.labelEn : cat.labelVi}</span>
-                            <span className="block text-xs text-forest-700/70 dark:text-gray-400 truncate">{isEn ? cat.summaryEn : cat.summaryVi}</span>
+                            <span className="block text-[13px] font-semibold text-forest-950 dark:text-cream-50">{isZh ? zhCat.label : isEn ? cat.labelEn : cat.labelVi}</span>
+                            <span className="block text-xs text-forest-700/70 dark:text-gray-400 truncate">{isZh ? zhCat.summary : isEn ? cat.summaryEn : cat.summaryVi}</span>
                           </span>
                         </Link>
                       );
@@ -1361,14 +1362,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
             </div>
 
-            <Link to="/dac-huu-viet-nam" className={navLinkClass(isPathActive('/dac-huu-viet-nam'))} title={isEn ? 'Vietnamese endemic plant profiles' : 'Hồ sơ thực vật đặc hữu Việt Nam'}>
+            <Link to="/dac-huu-viet-nam" className={navLinkClass(isPathActive('/dac-huu-viet-nam'))} title={tx({ vi: 'Hồ sơ thực vật đặc hữu Việt Nam', en: 'Vietnamese endemic plant profiles', zh: '越南特有植物档案' })}>
               <Flower2 className={navIconClass} />
-              <span>{isEn ? 'VN Endemics' : 'Đặc Hữu VN'}</span>
+              <span>{tx({ vi: 'Đặc Hữu VN', en: 'VN Endemics', zh: '越南特有' })}</span>
             </Link>
 
-            <Link to="/lich-nong-vu" className={navLinkClass(isPathActive('/lich-nong-vu'))} title={isEn ? 'Urban planting calendar for 3 regions' : 'Lịch nông vụ đô thị 3 miền'}>
+            <Link to="/lich-nong-vu" className={navLinkClass(isPathActive('/lich-nong-vu'))} title={tx({ vi: 'Lịch nông vụ đô thị 3 miền', en: 'Urban planting calendar for 3 regions', zh: '越南三地区都市农事历' })}>
               <Calendar className={navIconClass} />
-              <span>{isEn ? 'Planting Calendar' : 'Lịch Nông Vụ'}</span>
+              <span>{tx({ vi: 'Lịch Nông Vụ', en: 'Planting Calendar', zh: '农事历' })}</span>
             </Link>
 
             <span className="w-px h-5 bg-white/20 mx-1.5 xl:mx-2" aria-hidden="true" />
@@ -1490,7 +1491,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                       to="/kiem-tien-tu-vuon"
                       className="shrink-0 px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-forest-900 hover:bg-forest-800 text-white dark:bg-emerald-600 dark:hover:bg-emerald-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-herbal-500"
                     >
-                      {isEn ? 'Open Green Economy hub' : 'Mở trang Kinh Tế Xanh'}
+                      {tx({
+                        vi: 'Mở trang Kinh Tế Xanh',
+                        en: 'Open Green Economy hub',
+                        zh: '打开绿色经济中心',
+                      })}
                     </Link>
                   </div>
                 </div>
@@ -1553,9 +1558,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
             </div>
 
-            <Link to="/web3-sandbox" className={navLinkClass(isPathActive('/web3-sandbox'))} title={isEn ? 'Web3 Plant Passport & Genetic Provenance Sandbox' : 'Hộ chiếu cây trồng số & Web3 Sandbox'}>
+            <Link to="/web3-sandbox" className={navLinkClass(isPathActive('/web3-sandbox'))} title={tx({ vi: 'Hộ chiếu cây trồng số & Web3 Sandbox', en: 'Web3 Plant Passport & Genetic Provenance Sandbox', zh: '数字植物护照与 Web3 Sandbox' })}>
               <ShieldCheck className={navIconClass} />
-              <span>{isEn ? 'Web3' : 'Hộ Chiếu Cây'}</span>
+              <span>{tx({ vi: 'Hộ Chiếu Cây', en: 'Web3', zh: 'Web3 护照' })}</span>
             </Link>
 
             {/* CTA duy nhất của header */}

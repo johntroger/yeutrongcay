@@ -47,7 +47,7 @@
       "name": "Yêu Trồng Cây",
       "url": "https://yeutrongcay.com/",
       "description": "Nền tảng tri thức thực vật bản địa, bác sĩ cây trồng và cộng đồng trao đổi giống cây Việt Nam",
-      "inLanguage": ["vi", "en"],
+      "inLanguage": ["vi", "en", "zh-Hans"],
       "publisher": { "@id": "https://yeutrongcay.com/#organization" }
     }
     </script>
@@ -61,22 +61,48 @@
       "logo": "https://yeutrongcay.com/logo.jpg"
     }
     </script>
-    <!-- Google Fonts hỗ trợ 100% Tiếng Việt có dấu không lỗi font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Google tag (gtag.js) - Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N2LQSJLPCY"></script>
+    <!-- Bootstrap đa ngôn ngữ (GFW-safe: không tải Google Fonts / GA4 trên nhánh /zh/) -->
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+      (function () {
+        var p = window.location.pathname || '';
+        var isZh = /^\/zh(\/|$)/i.test(p);
+        var isEn = /^\/en(\/|$)/i.test(p);
+        if (isZh) {
+          document.documentElement.lang = 'zh-CN';
+          document.title = 'YeuTrongCay — 越南本土植物百科、阳台园艺与绿色经济';
+          return;
+        }
+        if (isEn) {
+          document.documentElement.lang = 'en';
+          document.title = 'YeuTrongCay — Native Plant Encyclopedia & Urban Gardening';
+        }
+        var pre1 = document.createElement('link');
+        pre1.rel = 'preconnect';
+        pre1.href = 'https://fonts.googleapis.com';
+        document.head.appendChild(pre1);
 
-      // Cấu hình GA4 Yêu Trồng Cây (SPA tự gửi page_view sau khi useSEO cập nhật đúng document.title)
-      gtag('config', 'G-N2LQSJLPCY', {
-        send_page_view: false
-      });
+        var pre2 = document.createElement('link');
+        pre2.rel = 'preconnect';
+        pre2.href = 'https://fonts.gstatic.com';
+        pre2.crossOrigin = 'anonymous';
+        document.head.appendChild(pre2);
+
+        var fontCss = document.createElement('link');
+        fontCss.rel = 'stylesheet';
+        fontCss.href = 'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap';
+        document.head.appendChild(fontCss);
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
+        window.gtag('js', new Date());
+        window.gtag('config', 'G-N2LQSJLPCY', { send_page_view: false });
+        var ga = document.createElement('script');
+        ga.async = true;
+        ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-N2LQSJLPCY';
+        document.head.appendChild(ga);
+      })();
     </script>
   </head>
   <body class="bg-cream-100 text-charcoal-900 antialiased selection:bg-herbal-500 selection:text-white min-h-screen">

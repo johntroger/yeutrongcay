@@ -161,7 +161,7 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
   },
 };
 
-export function localizeClinicQuestion(q: ClinicQuestion, lang: 'vi' | 'en'): ClinicQuestion {
+export function localizeClinicQuestion(q: ClinicQuestion, lang: 'vi' | 'en' | 'zh'): ClinicQuestion {
   if (lang === 'vi') return q;
   const enData = CLINIC_ENGLISH_MAP[q.id];
   if (!enData) return q;
@@ -177,7 +177,7 @@ export function localizeClinicQuestion(q: ClinicQuestion, lang: 'vi' | 'en'): Cl
   };
 }
 
-export function localizeSwapOffer(offer: SwapOffer, lang: 'vi' | 'en'): SwapOffer {
+export function localizeSwapOffer(offer: SwapOffer, lang: 'vi' | 'en' | 'zh'): SwapOffer {
   if (lang === 'vi') return offer;
   const enData = SWAP_ENGLISH_MAP[offer.id];
   if (!enData) return offer;

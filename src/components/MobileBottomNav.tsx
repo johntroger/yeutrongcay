@@ -8,40 +8,40 @@ interface MobileBottomNavProps {
 }
 
 export const MobileBottomNav: React.FC<MobileBottomNavProps> = () => {
-  const { isEn } = useLanguage();
+  const { tx } = useLanguage();
 
   const navItems = [
     {
       to: '/',
-      label: isEn ? 'Home' : 'Trang Chủ',
+      label: tx({ vi: 'Trang Chủ', en: 'Home', zh: '首页' }),
       icon: Home,
       exact: true
     },
     {
       to: '/bac-si-cay-trong',
-      label: isEn ? 'Clinic' : 'Bệnh Cây',
+      label: tx({ vi: 'Bệnh Cây', en: 'Clinic', zh: '植物医生' }),
       icon: Stethoscope
     },
     {
       to: '/trao-doi-cay',
-      label: isEn ? 'Swap' : 'Đổi Cây',
+      label: tx({ vi: 'Đổi Cây', en: 'Swap', zh: '换苗' }),
       icon: RefreshCw
     },
     {
       to: '/web3-sandbox',
-      label: isEn ? 'Passport' : 'Hộ Chiếu',
+      label: tx({ vi: 'Hộ Chiếu', en: 'Passport', zh: '护照' }),
       icon: ShieldCheck
     },
     {
       to: '/vuon-cua-toi',
-      label: isEn ? 'Garden' : 'Vườn Tôi',
+      label: tx({ vi: 'Vườn Tôi', en: 'Garden', zh: '花园' }),
       icon: Sprout
     }
   ];
 
   return (
     <nav
-      aria-label="Mobile Navigation"
+      aria-label={tx({ vi: 'Điều hướng di động', en: 'Mobile Navigation', zh: '移动端导航' })}
       className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 dark:bg-charcoal-900/95 backdrop-blur-md border-t border-forest-100 dark:border-forest-800 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] px-2 py-1.5 transition-colors"
       style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 6px)' }}
     >
