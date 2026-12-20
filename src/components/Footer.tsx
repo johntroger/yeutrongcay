@@ -293,7 +293,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenContact }) 
             <Link
               to="/admin"
               className="hover:text-emerald-400 transition flex items-center gap-1 opacity-70 hover:opacity-100"
-              title="Cổng quản trị viên & kiểm duyệt"
+              title={tx({ vi: "Cổng quản trị viên & kiểm duyệt", en: "Admin & Moderation Portal", zh: "管理员与审核入口" })}
             >
               <ShieldCheck className="w-3.5 h-3.5" />
               <span>Admin</span>

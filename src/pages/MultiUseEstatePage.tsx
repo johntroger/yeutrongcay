@@ -189,7 +189,7 @@ export const MultiUseEstatePage: React.FC = () => {
               </p>
             </div>
             <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
-              <p className="text-2xl font-extrabold font-mono text-emerald-300">Đ.218</p>
+              <p className="text-2xl font-extrabold font-mono text-emerald-300">{tx({ vi: "Đ.218", en: "Art. 218", zh: "第218条" })}</p>
               <p className="text-xs text-forest-200 mt-1">
                 {tx({ vi: "Luật Đất đai 2024 & NĐ 102", en: "Land Law 2024 & Decree 102", zh: "2024土地法与第102号法令" })}
               </p>

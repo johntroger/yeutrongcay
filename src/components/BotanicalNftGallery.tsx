@@ -133,7 +133,7 @@ export const BotanicalNftGallery: React.FC<BotanicalNftGalleryProps> = ({
               <div className="px-3.5 py-2 rounded-2xl bg-forest-950/80 border border-emerald-500/40 text-xs space-y-0.5 shadow-inner">
                 <div className="text-[10px] text-gray-400 flex items-center gap-1">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>Ví MetaMask liên kết:</span>
+                  <span>{tx({ vi: "Ví MetaMask liên kết:", en: "Linked MetaMask wallet:", zh: "已连接 MetaMask 钱包：" })}</span>
                 </div>
                 <div className="font-mono font-bold text-emerald-300">
                   {wallet.address.slice(0, 6)}...{wallet.address.slice(-4)}
@@ -178,7 +178,7 @@ export const BotanicalNftGallery: React.FC<BotanicalNftGalleryProps> = ({
           </div>
           <div className="bg-forest-950/60 p-3 rounded-2xl border border-forest-800">
             <span className="text-[11px] text-gray-400 block">{tx({ vi: "Chống Trùng Lặp", en: "Anti-Duplication", zh: "防重复" })}</span>
-            <span className="text-xs font-semibold text-teal-300">Bật (Active Shield)</span>
+            <span className="text-xs font-semibold text-teal-300">{tx({ vi: "Bật (Active Shield)", en: "Active Shield", zh: "已开启（Active Shield）" })}</span>
           </div>
         </div>
 
@@ -374,7 +374,7 @@ export const BotanicalNftGallery: React.FC<BotanicalNftGalleryProps> = ({
                     {/* Tiến trình sinh trưởng / phát triển theo lớp NFT */}
                     <div className="space-y-1.5 pt-1">
                       <div className="flex items-center justify-between text-[11px]">
-                        <span className="text-gray-500 dark:text-gray-400 font-medium">Tiến trình {classConfig.shortName}:</span>
+                        <span className="text-gray-500 dark:text-gray-400 font-medium">{tx({ vi: `Tiến trình ${classConfig.shortName}:`, en: `${classConfig.shortName} progress:`, zh: `${classConfig.shortName} 进度：` })}</span>
                         <span className="font-bold text-amber-600 dark:text-amber-400">
                           {item.evolution_stage}/3 - {stageLabel}
                         </span>
@@ -386,7 +386,7 @@ export const BotanicalNftGallery: React.FC<BotanicalNftGalleryProps> = ({
                       </div>
                       {nftClass === 'geo_forest_10000m2' && (
                         <div className="text-[10px] text-emerald-600 dark:text-emerald-400 font-mono flex items-center gap-1 pt-0.5">
-                          <span>🌲 10.000 m² (1 ha) bảo tồn sinh thái</span>
+                          <span>{tx({ vi: "🌲 10.000 m² (1 ha) bảo tồn sinh thái", en: "🌲 10,000 m² (1 ha) conservation lot", zh: "🌲 10,000 m²（1公顷）生态保护地块" })}</span>
                         </div>
                       )}
                     </div>
@@ -396,12 +396,12 @@ export const BotanicalNftGallery: React.FC<BotanicalNftGalleryProps> = ({
                       <div className="flex items-center justify-between text-gray-500 dark:text-gray-400">
                         <span className="flex items-center gap-1 font-mono">
                           <Layers className="w-3 h-3 text-emerald-500" />
-                          <span>Mã SHA-256 Ảnh Cây:</span>
+                          <span>{tx({ vi: "Mã SHA-256 Ảnh Cây:", en: "Image SHA-256 Hash:", zh: "植物图片 SHA-256：" })}</span>
                         </span>
                         <button
                           onClick={() => handleCopySha(item.image_sha256)}
                           className="hover:text-forest-900 dark:hover:text-white transition flex items-center gap-1 cursor-pointer"
-                          title="Sao chép mã SHA-256"
+                          title={tx({ vi: "Sao chép mã SHA-256", en: "Copy SHA-256 hash", zh: "复制 SHA-256 哈希" })}
                         >
                           {copiedSha === item.image_sha256 ? (
                             <Check className="w-3 h-3 text-emerald-500" />

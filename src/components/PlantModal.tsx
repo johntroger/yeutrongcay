@@ -1,4 +1,5 @@
 import React from 'react';
+import { tx } from '../utils/localeUtils.ts';
 import { Plant } from '../types/index.ts';
 import { X, Sun, Droplets, AlertTriangle, ShieldCheck, Coins, HelpCircle, Calendar } from 'lucide-react';
 
@@ -47,7 +48,7 @@ export const PlantModal: React.FC<PlantModalProps> = ({ plant, onClose }) => {
               </h2>
               {plant.aliases.length > 0 && (
                 <p className="text-xs text-white/80 mt-1">
-                  Địa phương gọi là: {plant.aliases.join(' • ')}
+                  {tx({ vi: "Địa phương gọi là:", en: "Also known as:", zh: "别名：" })} {plant.aliases.join(' • ')}
                 </p>
               )}
             </div>
@@ -59,7 +60,7 @@ export const PlantModal: React.FC<PlantModalProps> = ({ plant, onClose }) => {
           
           {/* Overview */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-forest-700 mb-2">Đặc điểm sinh học</h4>
+            <h4 className="text-xs font-bold uppercase tracking-wider text-forest-700 mb-2">{tx({ vi: "Đặc điểm sinh học", en: "Botanical Overview", zh: "植物学特征" })}</h4>
             <p className="text-sm text-charcoal-900 leading-relaxed font-sans">
               {plant.description}
             </p>
@@ -69,23 +70,23 @@ export const PlantModal: React.FC<PlantModalProps> = ({ plant, onClose }) => {
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 p-4 rounded-2xl bg-forest-50/70 border border-forest-100 text-xs">
             <div>
               <span className="text-forest-700 block mb-1 flex items-center gap-1">
-                <Sun className="w-3.5 h-3.5 text-amber-500" /> Ánh sáng
+                <Sun className="w-3.5 h-3.5 text-amber-500" /> {tx({ vi: "Ánh sáng", en: "Sunlight", zh: "光照" })}
               </span>
               <span className="font-semibold text-forest-950">
-                {plant.sunlight === 'full_sun' ? 'Nắng đầy đủ' : plant.sunlight === 'partial_shade' ? 'Nắng tán xạ' : 'Trong nhà'}
+                {plant.sunlight === 'full_sun' ? tx({ vi: "Nắng đầy đủ", en: "Full Sun", zh: "全日照" }) : plant.sunlight === 'partial_shade' ? tx({ vi: "Nắng tán xạ", en: "Partial Shade", zh: "半阴/散射光" }) : tx({ vi: "Trong nhà", en: "Indoor", zh: "室内" })}
               </span>
             </div>
             <div>
               <span className="text-forest-700 block mb-1 flex items-center gap-1">
-                <Droplets className="w-3.5 h-3.5 text-blue-500" /> Nhu cầu nước
+                <Droplets className="w-3.5 h-3.5 text-blue-500" /> {tx({ vi: "Nhu cầu nước", en: "Watering", zh: "浇水需求" })}
               </span>
               <span className="font-semibold text-forest-950">
-                {plant.watering === 'daily' ? 'Hàng ngày' : plant.watering === 'moderate' ? 'Vừa phải (2-3 ngày)' : 'Chịu hạn'}
+                {plant.watering === 'daily' ? tx({ vi: "Hàng ngày", en: "Daily", zh: "每日" }) : plant.watering === 'moderate' ? tx({ vi: "Vừa phải (2-3 ngày)", en: "Moderate (2-3 days)", zh: "适中 (2-3天)" }) : tx({ vi: "Chịu hạn", en: "Drought tolerant", zh: "耐旱" })}
               </span>
             </div>
             <div>
               <span className="text-forest-700 block mb-1 flex items-center gap-1">
-                <Calendar className="w-3.5 h-3.5 text-herbal-600" /> Thu hoạch
+                <Calendar className="w-3.5 h-3.5 text-herbal-600" /> {tx({ vi: "Thu hoạch", en: "Harvest", zh: "生长/采收" })}
               </span>
               <span className="font-semibold text-forest-950">{plant.growth_time}</span>
             </div>
@@ -96,7 +97,7 @@ export const PlantModal: React.FC<PlantModalProps> = ({ plant, onClose }) => {
             <div className="space-y-4 pt-2 border-t border-forest-100">
               <h4 className="text-sm font-bold text-forest-900 flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-herbal-600" />
-                <span>Công Dụng Trị Liệu & Bài Thuốc Dân Gian</span>
+                <span>{tx({ vi: "Công Dụng Trị Liệu & Bài Thuốc Dân Gian", en: "Therapeutic Uses & Traditional Reference", zh: "传统用途与参考" })}</span>
               </h4>
 
               {/* Uses list */}
@@ -112,7 +113,7 @@ export const PlantModal: React.FC<PlantModalProps> = ({ plant, onClose }) => {
               {/* Folk Remedies */}
               {plant.medical_info.folk_remedies && (
                 <div className="bg-forest-50/50 p-4 rounded-2xl border border-forest-100 text-xs space-y-2">
-                  <span className="font-bold text-forest-900 block">Kinh nghiệm chế biến / bài thuốc:</span>
+                  <span className="font-bold text-forest-900 block">{tx({ vi: "Kinh nghiệm chế biến / bài thuốc:", en: "Traditional preparation / notes:", zh: "传统用法 / 备忘：" })}</span>
                   {plant.medical_info.folk_remedies.map((remedy, i) => (
                     <p key={i} className="text-charcoal-800 leading-relaxed pl-2 border-l-2 border-herbal-500">
                       {remedy}
@@ -126,7 +127,7 @@ export const PlantModal: React.FC<PlantModalProps> = ({ plant, onClose }) => {
                 <div className="bg-amber-50 p-3.5 rounded-2xl border border-amber-200 text-xs text-amber-950 flex items-start gap-2.5">
                   <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold block mb-0.5">Lưu ý an toàn / Đối tượng kiêng kỵ:</span>
+                    <span className="font-bold block mb-0.5">{tx({ vi: "Lưu ý an toàn / Đối tượng kiêng kỵ:", en: "Safety & Contraindications:", zh: "安全提示与禁忌：" })}</span>
                     <span>{plant.medical_info.toxicity_warning}</span>
                   </div>
                 </div>

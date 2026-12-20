@@ -46,7 +46,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
     try {
       if (!currentConfig) {
         // Chưa có cấu hình Firebase -> Hỏi người dùng hoặc cho phép đăng nhập thử nghiệm
-        throw new Error('Chưa cấu hình Firebase. Vui lòng bấm vào biểu tượng bánh răng để dán cấu hình Firebase của bạn, hoặc dùng chế độ Thử Nghiệm.');
+        throw new Error(tx({ vi: 'Chưa cấu hình Firebase. Vui lòng bấm vào biểu tượng bánh răng để dán cấu hình Firebase của bạn, hoặc dùng chế độ Thử Nghiệm.', en: 'Firebase is not configured yet. Click the gear icon to paste your Firebase config, or continue in demo mode.', zh: '尚未配置 Firebase。请点击齿轮图标粘贴配置，或使用演示模式继续。' }));
       }
 
       const user = await loginWithGoogle();
@@ -56,9 +56,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
       const e = err as { message?: string; code?: string };
       console.error('Google Auth Error:', err);
       if (e.code === 'auth/popup-closed-by-user') {
-        setErrorMsg('Bạn đã đóng cửa sổ đăng nhập Google.');
+        setErrorMsg(tx({ vi: 'Bạn đã đóng cửa sổ đăng nhập Google.', en: 'Google sign-in popup was closed.', zh: '您已关闭 Google 登录窗口。' }));
       } else {
-        setErrorMsg(e.message || 'Lỗi khi đăng nhập Google.');
+        setErrorMsg(e.message || tx({ vi: 'Lỗi khi đăng nhập Google.', en: 'Google sign-in failed.', zh: 'Google 登录失败。' }));
       }
     } finally {
       setIsLoading(false);
@@ -93,7 +93,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
       }
 
       if (!password || password.length < 6) {
-        setErrorMsg('Mật khẩu tối thiểu 6 ký tự.');
+        setErrorMsg(tx({ vi: 'Mật khẩu tối thiểu 6 ký tự.', en: 'Password must be at least 6 characters.', zh: '密码至少需要 6 个字符。' }));
         setIsLoading(false);
         return;
       }
@@ -111,11 +111,11 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
       const e = err as { message?: string; code?: string };
       console.error('Email Auth Error:', err);
       if (e.code === 'auth/user-not-found' || e.code === 'auth/wrong-password') {
-        setErrorMsg('Email hoặc mật khẩu không chính xác.');
+        setErrorMsg(tx({ vi: 'Email hoặc mật khẩu không chính xác.', en: 'Invalid email or password.', zh: '邮箱或密码不正确。' }));
       } else if (e.code === 'auth/email-already-in-use') {
-        setErrorMsg('Email này đã được đăng ký. Vui lòng chuyển sang Đăng Nhập.');
+        setErrorMsg(tx({ vi: 'Email này đã được đăng ký. Vui lòng chuyển sang Đăng Nhập.', en: 'This email is already registered. Please switch to Sign In.', zh: '该邮箱已注册，请切换至登录。' }));
       } else {
-        setErrorMsg(e.message || 'Lỗi xác thực email.');
+        setErrorMsg(e.message || tx({ vi: 'Lỗi xác thực email.', en: 'Email authentication failed.', zh: '邮箱验证失败。' }));
       }
     } finally {
       setIsLoading(false);

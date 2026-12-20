@@ -634,7 +634,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         )}
 
         {/* Hệ Sinh Thái Tiện Ích Chuyên Sâu (Compact Quick Ribbon) */}
-        <section aria-label="Tiện ích chuyên sâu" className="w-full">
+        <section aria-label={tx({ vi: "Tiện ích chuyên sâu", en: "Quick Ecosystem Tools", zh: "核心生态工具" })} className="w-full">
           <div className="flex items-center justify-between mb-2.5 px-0.5">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />

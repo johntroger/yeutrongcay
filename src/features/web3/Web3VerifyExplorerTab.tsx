@@ -503,7 +503,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                           </span>
                         ) : (
                           <span className="px-2 py-0.5 rounded-full bg-emerald-950/85 text-emerald-300 font-bold text-[10px] border border-emerald-500/40">
-                            {item.is_onchain ? 'ERC-721 On-chain' : 'EIP-191 0đ'}
+                            {item.is_onchain ? 'ERC-721 On-chain' : tx({ vi: 'EIP-191 0đ', en: 'EIP-191 FREE', zh: 'EIP-191 免费' })}
                           </span>
                         )}
                       </div>

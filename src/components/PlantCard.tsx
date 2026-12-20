@@ -125,7 +125,11 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
         <div className="absolute top-3 right-3 flex items-center gap-1.5">
           {heartSummary.total_reviews > 0 ? (
             <div
-              title={`${heartSummary.average_hearts.toFixed(1)} / 5 tim (${heartSummary.total_reviews} đánh giá)`}
+              title={tx({
+                vi: `${heartSummary.average_hearts.toFixed(1)} / 5 tim (${heartSummary.total_reviews} đánh giá)`,
+                en: `${heartSummary.average_hearts.toFixed(1)} / 5 hearts (${heartSummary.total_reviews} reviews)`,
+                zh: `${heartSummary.average_hearts.toFixed(1)} / 5 心（${heartSummary.total_reviews} 条评价）`,
+              })}
               className="px-2.5 py-1 rounded-full text-xs font-bold bg-white/95 dark:bg-charcoal-900/95 backdrop-blur-md text-rose-600 dark:text-rose-400 shadow-sm flex items-center gap-1 border border-rose-200/50 dark:border-rose-900/50"
             >
               <BrandHeart className="w-3.5 h-3.5" />
@@ -221,7 +225,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
                 </div>
                 <div className="flex items-center gap-1.5">
                   <MapPin className="w-3.5 h-3.5 text-rose-500 shrink-0" />
-                  <span className="truncate">Tâm ±{plant.forest_spec.radius_km}km</span>
+                  <span className="truncate">{tx({ vi: `Tâm ±${plant.forest_spec.radius_km}km`, en: `Radius ±${plant.forest_spec.radius_km}km`, zh: `半径 ±${plant.forest_spec.radius_km}km` })}</span>
                 </div>
               </>
             ) : (

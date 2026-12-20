@@ -127,7 +127,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
                 tx.mode === 'onchain'
                   ? 'ON-CHAIN'
                   : tx.mode === 'signature'
-                  ? 'EIP-191 0đ'
+                  ? txLang({ vi: 'EIP-191 0đ', en: 'EIP-191 FREE', zh: 'EIP-191 免费' })
                   : 'SANDBOX';
 
               const explorerUrl =

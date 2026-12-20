@@ -259,7 +259,7 @@ export const SubstrateMixerWidget: React.FC = () => {
                 {analysis.ec} <span className="text-xs font-normal text-charcoal-500">mS/cm</span>
               </p>
               <span className="text-[10px] text-herbal-700 dark:text-herbal-400">
-                {analysis.ec <= 0.8 ? '✓ Đạt chuẩn (<0.8)' : '⚠️ Hơi cao với cành non'}
+                {analysis.ec <= 0.8 ? tx({ vi: "✓ Đạt chuẩn (<0.8)", en: "✓ Optimal (<0.8)", zh: "✓ 达标 (<0.8)" }) : tx({ vi: "⚠️ Hơi cao với cành non", en: "⚠️ High for cuttings", zh: "⚠️ 对嫩枝偏高" })}
               </span>
             </div>
 
@@ -271,7 +271,7 @@ export const SubstrateMixerWidget: React.FC = () => {
                 {analysis.ph}
               </p>
               <span className="text-[10px] text-herbal-700 dark:text-herbal-400">
-                {analysis.ph >= 5.8 && analysis.ph <= 6.8 ? '✓ Vùng trung tính lý tưởng' : '⚠️ Cần cân bằng'}
+                {analysis.ph >= 5.8 && analysis.ph <= 6.8 ? tx({ vi: "✓ Vùng trung tính lý tưởng", en: "✓ Ideal range (5.8–6.8)", zh: "✓ 理想范围 (5.8–6.8)" }) : tx({ vi: "⚠️ Cần cân bằng", en: "⚠️ Needs balancing", zh: "⚠️ 需要调节" })}
               </span>
             </div>
 
@@ -283,7 +283,7 @@ export const SubstrateMixerWidget: React.FC = () => {
                 {analysis.airPorosityPercent}%
               </p>
               <span className="text-[10px] text-herbal-700 dark:text-herbal-400">
-                {analysis.airPorosityPercent >= 25 ? '✓ Rễ thở tốt (>=25%)' : '⚠️ Dễ bị úng bí'}
+                {analysis.airPorosityPercent >= 25 ? tx({ vi: "✓ Rễ thở tốt (>=25%)", en: "✓ Good aeration (≥25%)", zh: "✓ 透气良好 (≥25%)" }) : tx({ vi: "⚠️ Dễ bị úng bí", en: "⚠️ Risk of waterlogging", zh: "⚠️ 易积水闷根" })}
               </span>
             </div>
 
@@ -295,7 +295,7 @@ export const SubstrateMixerWidget: React.FC = () => {
                 {analysis.waterRetentionPercent}%
               </p>
               <span className="text-[10px] text-herbal-700 dark:text-herbal-400">
-                {analysis.waterRetentionPercent >= 50 ? '✓ Ẩm đều mao dẫn' : '⚠️ Thoát nước quá nhanh'}
+                {analysis.waterRetentionPercent >= 50 ? tx({ vi: "✓ Ẩm đều mao dẫn", en: "✓ Even moisture", zh: "✓ 毛细保湿均匀" }) : tx({ vi: "⚠️ Thoát nước quá nhanh", en: "⚠️ Drains too fast", zh: "⚠️ 排水过快" })}
               </span>
             </div>
           </div>

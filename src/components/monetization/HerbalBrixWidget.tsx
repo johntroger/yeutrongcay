@@ -1,11 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import {
-  Printer,
-  Sparkles,
-  Thermometer,
-  Clock,
-  Scale
-} from 'lucide-react';
+import { Printer, Sparkles, Thermometer, Clock, Scale } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import {
   calculateHerbalSyrupRecipe,
@@ -30,7 +24,6 @@ export const HerbalBrixWidget: React.FC = () => {
 
   return (
     <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-6 sm:p-8 border border-forest-100 dark:border-forest-800 shadow-sm transition-all print:border-none print:shadow-none print:p-0">
-      {/* Header Widget */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-forest-50 dark:border-forest-800/80 print:hidden">
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-semibold mb-2 border border-amber-200 dark:border-amber-800">
@@ -54,7 +47,6 @@ export const HerbalBrixWidget: React.FC = () => {
         </button>
       </div>
 
-      {/* Input Slider: Số gam lá hái thực tế */}
       <div className="py-6 border-b border-forest-50 dark:border-forest-800 print:hidden">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
           <label className="text-xs sm:text-sm font-bold text-forest-900 dark:text-cream-100 flex items-center gap-2">
@@ -71,21 +63,12 @@ export const HerbalBrixWidget: React.FC = () => {
               onChange={(e) => setHerbGrams(Number(e.target.value) || 50)}
               className="w-24 px-3 py-1.5 rounded-xl border border-forest-200 dark:border-forest-700 bg-cream-50 dark:bg-charcoal-800 text-forest-950 dark:text-cream-50 font-mono text-sm font-bold text-center focus:outline-none focus:ring-2 focus:ring-herbal-500"
             />
-            <span className="text-xs font-semibold text-charcoal-600 dark:text-forest-300">gam</span>
+            <span className="text-xs font-semibold text-charcoal-600 dark:text-forest-300">g</span>
           </div>
         </div>
 
-        <input
-          type="range"
-          min="100"
-          max="2000"
-          step="50"
-          value={herblGrams}
-          onChange={(e) => setHerbGrams(Number(e.target.value))}
-          className="w-full accent-herbal-600 h-2 bg-cream-200 dark:bg-charcoal-700 rounded-lg cursor-pointer"
-        />
+        <input type="range" min="100" max="2000" step="50" value={herblGrams} onChange={(e) => setHerbGrams(Number(e.target.value))} className="w-full accent-herbal-600 h-2 bg-cream-200 dark:bg-charcoal-700 rounded-lg cursor-pointer" />
 
-        {/* Nút bấm nhanh */}
         <div className="flex flex-wrap gap-2 mt-3">
           {[200, 300, 500, 800, 1000].map((quickGrams) => (
             <button
@@ -97,15 +80,13 @@ export const HerbalBrixWidget: React.FC = () => {
                   : 'bg-cream-100 dark:bg-charcoal-800 text-forest-900 dark:text-cream-100 hover:bg-forest-100'
               }`}
             >
-              {quickGrams}g ({quickGrams / 500} mẻ)
+              {quickGrams}g ({quickGrams / 500} {tx({ vi: "mẻ", en: "batch", zh: "批" })})
             </button>
           ))}
         </div>
       </div>
 
-      {/* Kết quả nguyên liệu nhảy số tự động */}
       <div className="py-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
-        {/* Cột trái: Bảng nguyên liệu chi tiết (7 cols) */}
         <div className="lg:col-span-7 space-y-4">
           <h4 className="font-serif font-bold text-base text-forest-950 dark:text-cream-50 flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-amber-600" />
@@ -132,32 +113,29 @@ export const HerbalBrixWidget: React.FC = () => {
             ))}
           </div>
 
-          {/* Snapshot thành phẩm */}
           <div className="grid grid-cols-3 gap-3 pt-2">
             <div className="p-3 rounded-2xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800 text-center">
-              <span className="text-[11px] text-charcoal-600 dark:text-forest-300">Thể Tích Thu Được</span>
+              <span className="text-[11px] text-charcoal-600 dark:text-forest-300">{tx({ vi: "Thể Tích Thu Được", en: "Finished Volume", zh: "成品体积" })}</span>
               <p className="text-base font-bold text-forest-950 dark:text-cream-50 font-mono mt-0.5">
                 ~{recipe.estimatedFinishedVolumeMl} <span className="text-xs font-normal">ml</span>
               </p>
             </div>
             <div className="p-3 rounded-2xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800 text-center">
-              <span className="text-[11px] text-charcoal-600 dark:text-forest-300">Số Hũ 200ml</span>
+              <span className="text-[11px] text-charcoal-600 dark:text-forest-300">{tx({ vi: "Số Hũ 200ml", en: "200ml Jars", zh: "200ml 瓶数" })}</span>
               <p className="text-base font-bold text-herbal-600 font-mono mt-0.5">
-                {recipe.jarsCount200ml} <span className="text-xs font-normal">hũ</span>
+                {recipe.jarsCount200ml} <span className="text-xs font-normal">{tx({ vi: "hũ", en: "jars", zh: "瓶" })}</span>
               </p>
             </div>
             <div className="p-3 rounded-2xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800 text-center">
-              <span className="text-[11px] text-charcoal-600 dark:text-forest-300">Hạn Bảo Quản</span>
+              <span className="text-[11px] text-charcoal-600 dark:text-forest-300">{tx({ vi: "Hạn Bảo Quản", en: "Shelf Life", zh: "参考保质期" })}</span>
               <p className="text-base font-bold text-blue-600 font-mono mt-0.5">
-                {recipe.shelfLifeMonths} <span className="text-xs font-normal">tháng</span>
+                {recipe.shelfLifeMonths} <span className="text-xs font-normal">{tx({ vi: "tháng", en: "months", zh: "个月" })}</span>
               </p>
             </div>
           </div>
         </div>
 
-        {/* Cột phải: Đo khúc xạ kế Brix & Kiểm soát nhiệt độ (5 cols) */}
         <div className="lg:col-span-5 space-y-5">
-          {/* Đồng hồ Brix */}
           <div className="p-5 rounded-2xl bg-amber-50/60 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800">
             <div className="flex items-center justify-between mb-2">
               <span className="text-xs font-bold uppercase tracking-wider text-amber-900 dark:text-amber-200 flex items-center gap-1.5">
@@ -169,7 +147,6 @@ export const HerbalBrixWidget: React.FC = () => {
               </span>
             </div>
 
-            {/* Vạch đo Brix trực quan */}
             <div className="w-full h-3 bg-amber-200/80 dark:bg-charcoal-700 rounded-full overflow-hidden relative my-2">
               <div
                 className="h-full bg-gradient-to-r from-amber-400 via-herbal-500 to-amber-600 transition-all duration-500 rounded-full"
@@ -177,19 +154,26 @@ export const HerbalBrixWidget: React.FC = () => {
               />
             </div>
             <div className="flex justify-between text-[10px] text-charcoal-600 dark:text-forest-300 font-mono">
-              <span>55°Bx (Loãng, dễ thiu)</span>
-              <span className="font-bold text-herbal-700 dark:text-herbal-400">★ 62-65°Bx (Vùng Tự Bảo Quản)</span>
-              <span>75°Bx (Lại đường)</span>
+              <span>{tx({ vi: "55°Bx (Loãng, dễ thiu)", en: "55°Bx (Too dilute)", zh: "55°Bx（过稀易变质）" })}</span>
+              <span className="font-bold text-herbal-700 dark:text-herbal-400">{tx({ vi: "★ 62-65°Bx (Vùng Tự Bảo Quản)", en: "★ 62–65°Bx (Target Range)", zh: "★ 62–65°Bx（目标范围）" })}</span>
+              <span>{tx({ vi: "75°Bx (Lại đường)", en: "75°Bx (Crystallizes)", zh: "75°Bx（易结晶返砂）" })}</span>
             </div>
 
             <p className="text-xs text-charcoal-700 dark:text-forest-200 mt-3 leading-relaxed">
               {recipe.predictedBrix >= 62 && recipe.predictedBrix <= 66
-                ? '✓ Đạt ngưỡng áp suất thẩm thấu vàng! Các tế bào vi khuẩn và nấm men tự nhiên bị bất hoạt, siro để được 6 tháng ở nhiệt độ phòng mà không cần chất bảo quản.'
-                : 'Đang ở ngưỡng cần kiểm soát lửa vừa phải để tránh đường bị cô đặc quá mức.'}
+                ? tx({
+                    vi: "✓ Đạt ngưỡng áp suất thẩm thấu mục tiêu. Vẫn cần tiệt trùng chai lọ, kiểm soát vệ sinh và bảo quản mát; Brix không thay thế kiểm định an toàn thực phẩm.",
+                    en: "✓ Reaches target soluble sugar range. Sterile jars, hygiene, pH, and cool storage are still required; Brix alone does not certify food safety.",
+                    zh: "✓ 达到目标可溶性糖度范围。仍需做好瓶罐灭菌、卫生、pH 与冷藏保存；仅凭 Brix 不能作为食品安全认证。",
+                  })
+                : tx({
+                    vi: "Đang ở ngưỡng cần kiểm soát lửa vừa phải để tránh đường bị cô đặc quá mức.",
+                    en: "Monitor heat carefully to keep syrup from diluting or over-crystallizing.",
+                    zh: "请控制中小火候，避免糖浆过稀或过度结晶。",
+                  })}
             </p>
           </div>
 
-          {/* Quy trình kiểm soát 2 mốc nhiệt độ vàng */}
           <div className="p-4 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800 space-y-3">
             <h5 className="font-bold text-xs uppercase tracking-wider text-forest-900 dark:text-cream-50 flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-herbal-600" />
@@ -201,9 +185,9 @@ export const HerbalBrixWidget: React.FC = () => {
                 88°
               </span>
               <div>
-                <p className="font-bold text-xs text-forest-950 dark:text-cream-50">Chưng cách thủy liu riu (85°C - 90°C)</p>
+                <p className="font-bold text-xs text-forest-950 dark:text-cream-50">{tx({ vi: "Chưng cách thủy liu riu (85°C - 90°C)", en: "Gentle double-boiling (85°C–90°C)", zh: "隔水小火慢炖（85°C–90°C）" })}</p>
                 <p className="text-[11px] text-charcoal-600 dark:text-forest-300">
-                  Không đun sôi sùng sục làm bay hơi tinh dầu carvacrol. Chưng 90 phút đến khi đường sánh óng.
+                  {tx({ vi: "Không đun sôi sùng sục làm bay hơi tinh dầu carvacrol. Chưng 90 phút đến khi đường sánh óng.", en: "Avoid rolling boils that evaporate carvacrol oils. Simmer gently for ~90 minutes until glossy.", zh: "避免剧烈沸腾导致香芹酚等精油挥发，慢炖约 90 分钟至浓稠。" })}
                 </p>
               </div>
             </div>
@@ -213,9 +197,9 @@ export const HerbalBrixWidget: React.FC = () => {
                 45°
               </span>
               <div>
-                <p className="font-bold text-xs text-forest-950 dark:text-cream-50">Châm mật ong rừng (&lt; 45°C)</p>
+                <p className="font-bold text-xs text-forest-950 dark:text-cream-50">{tx({ vi: "Châm mật ong rừng (< 45°C)", en: "Stir in honey (< 45°C)", zh: "加入蜂蜜（< 45°C）" })}</p>
                 <p className="text-[11px] text-charcoal-600 dark:text-forest-300">
-                  TUYỆT ĐỐI KHÔNG nấu sôi mật ong. Chờ siro nguội ấm tay mới khuấy mật ong để bảo vệ enzyme sống.
+                  {tx({ vi: "TUYỆT ĐỐI KHÔNG nấu sôi mật ong. Chờ siro nguội ấm tay mới khuấy mật ong. Lưu ý: không dùng mật ong cho trẻ dưới 12 tháng tuổi.", en: "NEVER boil honey. Let syrup cool warm before stirring in honey. Never give honey to infants under 12 months.", zh: "切勿煮沸蜂蜜，待糖浆温热后再拌入。注意：严禁给 12 个月以下婴儿食用蜂蜜。" })}
                 </p>
               </div>
             </div>

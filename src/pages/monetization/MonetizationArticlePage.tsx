@@ -798,7 +798,7 @@ export const MonetizationArticlePage: React.FC = () => {
                             {isEn ? bom.itemEn : bom.itemVi}
                           </td>
                           <td className="p-3.5 font-bold text-emerald-600 dark:text-emerald-400 whitespace-nowrap">
-                            {bom.estCostVnd.toLocaleString('vi-VN')} đ
+                            {bom.estCostVnd.toLocaleString('vi-VN')} VND
                           </td>
                           <td className="p-3.5 text-slate-500 dark:text-slate-400">
                             {isEn ? bom.whereToBuyEn : bom.whereToBuyVi}

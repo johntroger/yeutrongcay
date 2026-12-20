@@ -69,7 +69,7 @@ const STUDIO_TABS: Array<{
   {
     id: 'faucet',
     labelVi: '2. Trạm Gas 0đ',
-    labelEn: '2. 0đ Gas Faucets',
+    labelEn: '2. Free Gas Faucets',
     badgeVi: '5 Mạng',
     badgeEn: '5 Chains',
     icon: Droplets
@@ -242,7 +242,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                   )}
                   {TESTNET_NETWORK_CATALOG.map((net) => (
                     <option key={net.id} value={net.chainIdHex}>
-                      {net.shortName} (0đ)
+                      {net.shortName} ({tx({ vi: "0đ", en: "Free", zh: "免费" })})
                     </option>
                   ))}
                 </select>

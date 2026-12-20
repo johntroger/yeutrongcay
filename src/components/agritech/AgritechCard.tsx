@@ -38,6 +38,13 @@ const typeEnMap: Record<AgritechCompanyType, string> = {
   'Đa quốc gia tại VN': 'Global in VN',
 };
 
+const typeZhMap: Record<AgritechCompanyType, string> = {
+  'Tập đoàn Nông nghiệp CNC': '高科技农业集团',
+  'Startup Agritech': 'Agritech 创企',
+  'Giải pháp & Thiết bị': '方案与设备',
+  'Đa quốc gia tại VN': '在越跨国企业',
+};
+
 const monogramColors = [
   'bg-forest-700',
   'bg-emerald-600',
@@ -118,7 +125,7 @@ export const AgritechCard: React.FC<AgritechCardProps> = ({ company: rawCompany 
   const excerptText = isEn ? company.excerptEn : company.excerpt;
   const solutionsList = isEn ? company.solutionsEn : company.solutions;
   const host = getHost(company.officialUrl).replace(/^www\./, '');
-  const typeLabel = isEn ? typeEnMap[company.companyType] : company.companyType;
+  const typeLabel = language === 'zh' ? typeZhMap[company.companyType] : isEn ? typeEnMap[company.companyType] : company.companyType;
 
   const TypeIcon =
     company.companyType === 'Đa quốc gia tại VN'

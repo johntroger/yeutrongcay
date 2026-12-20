@@ -356,7 +356,15 @@ export const AgritechCatalogPage: React.FC = () => {
   );
 
   const regionLabel = (r: AgritechRegion) => {
-    if (!isEn) return r;
+    if (language === 'vi') return r;
+    if (language === 'zh') {
+      if (r === 'TP.HCM & Đông Nam Bộ') return '胡志明市与东南部';
+      if (r === 'Hà Nội & ĐB Sông Hồng') return '河内与红河三角洲';
+      if (r === 'Tây Nguyên & Lâm Đồng') return '西原与林同省';
+      if (r === 'ĐB Sông Cửu Long') return '湄公河三角洲';
+      if (r === 'Miền Trung') return '越南中部';
+      return '越南全国';
+    }
     if (r === 'TP.HCM & Đông Nam Bộ') return 'HCMC & Southeast';
     if (r === 'Hà Nội & ĐB Sông Hồng') return 'Hanoi & Red River Delta';
     if (r === 'Tây Nguyên & Lâm Đồng') return 'Central Highlands & Lam Dong';
@@ -366,7 +374,13 @@ export const AgritechCatalogPage: React.FC = () => {
   };
 
   const typeLabel = (t: AgritechCompanyType) => {
-    if (!isEn) return t;
+    if (language === 'vi') return t;
+    if (language === 'zh') {
+      if (t === 'Tập đoàn Nông nghiệp CNC') return '高科技农业集团';
+      if (t === 'Startup Agritech') return 'Agritech 创企';
+      if (t === 'Giải pháp & Thiết bị') return '方案与设备';
+      return '在越跨国企业';
+    }
     if (t === 'Tập đoàn Nông nghiệp CNC') return 'High-Tech Agri Group';
     if (t === 'Startup Agritech') return 'Agritech Startup';
     if (t === 'Giải pháp & Thiết bị') return 'Solutions & Equipment';
@@ -374,6 +388,11 @@ export const AgritechCatalogPage: React.FC = () => {
   };
 
   const sizeLabel = (s: AgritechCompanySize) => {
+    if (language === 'zh') {
+      if (s === 'Large (200+)') return '大型企业 (200+ 人)';
+      if (s === 'Mid-size (50–200)') return '中型企业 (50–200 人)';
+      return '初创/SME (< 50 人)';
+    }
     if (isEn) return s;
     if (s === 'Large (200+)') return 'Quy mô lớn (200+ nhân sự)';
     if (s === 'Mid-size (50–200)') return 'Quy mô vừa (50–200 nhân sự)';

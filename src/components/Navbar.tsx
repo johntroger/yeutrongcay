@@ -739,7 +739,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <button
                   onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
                   className="pl-1 pr-2.5 py-1 rounded-full text-[13px] font-semibold text-forest-900 dark:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center gap-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500"
-                  title="Tài khoản của tôi"
+                  title={tx({ vi: "Tài khoản của tôi", en: "My Account", zh: "我的账户" })}
                 >
                   <img
                     src={currentUser.avatar_url}
@@ -755,7 +755,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   <div className="absolute right-0 mt-2 w-60 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-xl py-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
                     <div className="px-4 py-2.5 border-b border-forest-100 dark:border-forest-800">
                       <p className="font-bold text-xs text-forest-950 dark:text-white truncate">{currentUser.name}</p>
-                      <p className="text-[10px] text-gray-500 dark:text-gray-400 truncate">{currentUser.email || 'Thành viên Yêu Trồng Cây'}</p>
+                      <p className="text-[10px] text-gray-500 dark:text-gray-400 truncate">{currentUser.email || tx({ vi: 'Thành viên Yêu Trồng Cây', en: 'Yeu Trong Cay Member', zh: 'YeuTrongCay 成员' })}</p>
                       <span className="inline-block mt-1 px-2 py-0.5 rounded-full text-[9px] font-bold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60">
                         {currentUser.badge}
                       </span>
@@ -925,7 +925,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         {currentUser.name}
                       </p>
                       <p className="text-[10px] text-forest-600 dark:text-forest-400 truncate">
-                        {currentUser.email || 'Thành viên Yêu Trồng Cây'}
+                        {currentUser.email || tx({ vi: 'Thành viên Yêu Trồng Cây', en: 'Yeu Trong Cay Member', zh: 'YeuTrongCay 成员' })}
                       </p>
                     </div>
                   </div>

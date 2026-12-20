@@ -16,24 +16,30 @@ const HUBS = [
     icon: Coins,
     vi: 'Kinh Tế Xanh',
     en: 'Green Economy',
+    zh: '绿色经济',
     descVi: 'Vườn ươm, chế biến dược liệu, setup ban công, rau mầm, nông nghiệp thông minh.',
     descEn: 'Nurseries, herbal processing, balcony setups, microgreens, smart farming.',
+    descZh: '苗圃育苗、草药加工、阳台设计、微菜种植与智慧农业。',
   },
   {
     to: '/bds-da-dung',
     icon: Building2,
     vi: 'BĐS Đa Dụng',
     en: 'Multi-use Estates',
+    zh: '多用途生态地产',
     descVi: 'Pháp lý đất vườn, mô hình khai thác, kiến trúc sinh thái và tài chính.',
     descEn: 'Garden land law, operating models, eco-architecture and finance.',
+    descZh: '农地法规、运营模式、生态建筑与财务评估。',
   },
   {
     to: '/lich-nong-vu',
     icon: CalendarDays,
     vi: 'Lịch Nông Vụ',
     en: 'Seasonal Calendar',
+    zh: '农事历',
     descVi: 'Lịch gieo trồng 12 tháng cho ba miền Bắc, Trung, Nam.',
     descEn: '12-month planting calendar for northern, central and southern Vietnam.',
+    descZh: '越南北部、中部、南部 12 个月种植农事历。',
   },
 ];
 
@@ -48,9 +54,11 @@ export const HomeCategoryGrid: React.FC<HomeCategoryGridProps> = ({ categories, 
             {tx({ vi: "Khám phá theo chuyên mục", en: "Explore by topic", zh: "按主题探索" })}
           </h2>
           <p className="mt-1 text-sm text-forest-700 dark:text-forest-300">
-            {isEn
-              ? `${categories.length} encyclopedia categories and 3 in-depth hubs.`
-              : `${categories.length} chuyên mục bách khoa và 3 chuyên trang chuyên sâu.`}
+            {tx({
+              vi: `${categories.length} chuyên mục bách khoa và 3 chuyên trang chuyên sâu.`,
+              en: `${categories.length} encyclopedia categories and 3 in-depth hubs.`,
+              zh: `${categories.length} 个百科分类与 3 大专题中心。`,
+            })}
           </p>
         </div>
       </div>
@@ -96,10 +104,12 @@ export const HomeCategoryGrid: React.FC<HomeCategoryGridProps> = ({ categories, 
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="flex items-center gap-1.5 font-serif text-base font-bold">
-                    {isEn ? hub.en : hub.vi}
+                    {tx({ vi: hub.vi, en: hub.en, zh: hub.zh })}
                     <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden="true" />
                   </span>
-                  <span className="mt-0.5 block text-[13px] leading-relaxed text-forest-100">{isEn ? hub.descEn : hub.descVi}</span>
+                  <span className="mt-0.5 block text-[13px] leading-relaxed text-forest-100/85">
+                    {tx({ vi: hub.descVi, en: hub.descEn, zh: hub.descZh })}
+                  </span>
                 </span>
               </Link>
             </li>

@@ -1,8 +1,13 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import { tx } from '../../utils/localeUtils.ts';
+import {
+  getZhBdsArticle,
+  getZhMonetizationArticle,
+  getZhMonetizationCategory,
+} from '../../services/zhContentService.ts';
 
 interface MetaEntry {
   title: string;
@@ -25,18 +30,14 @@ const TITLE_SUFFIX = / \| Yêu Trồng Cây$/;
 
 const toSameOrigin = (url?: string) => (url && url.startsWith(SITE_ORIGIN) ? url.slice(SITE_ORIGIN.length) : url);
 
-/**
- * Nạp danh sách bài từ metadata đã sinh sẵn (api/*_metadata.json) trong một chunk riêng,
- * để trang chủ không phải kéo toàn bộ nội dung bài viết vào bundle chính.
- */
 async function loadLatestArticles(limit: number): Promise<LatestArticle[]> {
   const [monetization, estate] = await Promise.all([
     import('../../../api/monetization_metadata.json'),
     import('../../../api/bds_metadata.json'),
   ]);
 
-  const mCategories = (monetization.default as any).categories as Record<string, MetaEntry>;
-  const mArticles = (monetization.default as any).articles as Record<string, MetaEntry>;
+  const mCategories = (monetization.default as Record<string, Record<string, MetaEntry>>).categories || {};
+  const mArticles = (monetization.default as Record<string, Record<string, MetaEntry>>).articles || {};
   const estateEntries = estate.default as unknown as Record<string, MetaEntry>;
 
   const items: LatestArticle[] = [];
@@ -67,7 +68,6 @@ async function loadLatestArticles(limit: number): Promise<LatestArticle[]> {
     });
   }
 
-  // Mới nhất trước, nhưng mỗi chuyên mục tối đa 2 bài để trang chủ phủ được nhiều chủ đề
   items.sort((a, b) => b.lastmod.localeCompare(a.lastmod));
   const perSection = new Map<string, number>();
   const picked: LatestArticle[] = [];
@@ -88,7 +88,7 @@ const formatDate = (iso: string, isEn: boolean) => {
 };
 
 export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) => {
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
   const [articles, setArticles] = useState<LatestArticle[] | null>(null);
 
   useEffect(() => {
@@ -101,7 +101,37 @@ export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) 
     };
   }, [limit]);
 
-  if (articles && articles.length === 0) return null;
+  const localizedArticles = useMemo(() => {
+    if (!articles) return null;
+    if (language === 'vi') return articles;
+    return articles.map((item) => {
+      const parts = item.path.replace(/^\//, '').split('/');
+      if (parts[0] === 'bds-da-dung' && parts[1]) {
+        const zh = language === 'zh' ? getZhBdsArticle(parts[1]) : undefined;
+        return {
+          ...item,
+          title: zh?.title || (language === 'zh' ? '多用途生态地产深度指南' : 'Multi-Use Ecological Estate Guide'),
+          description: zh?.excerpt || (language === 'zh' ? '点击阅读完整中文分析与实践要点。' : 'Open to read the full English analysis.'),
+          sectionLabel: language === 'zh' ? '多用途生态地产' : 'Multi-Use Estate',
+        };
+      }
+      if (parts.length >= 2) {
+        const catSlug = parts[0];
+        const slug = parts[1];
+        const zhCat = language === 'zh' ? getZhMonetizationCategory(catSlug) : undefined;
+        const zhArt = language === 'zh' ? getZhMonetizationArticle(slug) : undefined;
+        return {
+          ...item,
+          title: zhArt?.title || (language === 'zh' ? '绿色经济实操指南' : 'Green Economy Field Guide'),
+          description: zhArt?.excerpt || (language === 'zh' ? '点击阅读完整中文步骤与参考数据。' : 'Open to read the full English guide.'),
+          sectionLabel: zhCat?.title || (language === 'zh' ? '绿色经济' : 'Green Economy'),
+        };
+      }
+      return item;
+    });
+  }, [articles, language, zhContentRev]);
+
+  if (localizedArticles && localizedArticles.length === 0) return null;
 
   return (
     <section aria-labelledby="home-latest-title" className="space-y-5">
@@ -111,7 +141,7 @@ export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) 
             {tx({ vi: "Bài viết chuyên sâu mới cập nhật", en: "Latest in-depth guides", zh: "最新深度指南" })}
           </h2>
           <p className="mt-1 text-sm text-forest-700 dark:text-forest-300">
-            {tx({ vi: "Hướng dẫn thực hành có dẫn nguồn về kinh tế xanh và bất động sản đa dụng.", en: "Practical, source-backed guides on green economy and multi-use estates (in Vietnamese).", zh: "关于绿色经济和多用途生态地产的实用、有据可查的指南（越南语）。" })}
+            {tx({ vi: "Hướng dẫn thực hành có dẫn nguồn về kinh tế xanh và bất động sản đa dụng.", en: "Practical, source-backed guides on green economy and multi-use estates.", zh: "关于绿色经济和多用途生态地产的实用、有据可查的指南。" })}
           </p>
         </div>
         <Link
@@ -124,7 +154,7 @@ export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) 
       </div>
 
       <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {(articles ?? Array.from({ length: limit }, () => null)).map((article, idx) => (
+        {(localizedArticles ?? Array.from({ length: limit }, () => null)).map((article, idx) => (
           <li key={article?.path ?? `skeleton-${idx}`}>
             {article ? (
               <Link

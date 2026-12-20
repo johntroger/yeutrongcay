@@ -636,11 +636,11 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             onChange={(e) => handleLedgerSelect(e.target.value)}
             className="px-3 py-1.5 bg-forest-50 dark:bg-forest-950 text-emerald-700 dark:text-emerald-300 rounded-xl text-xs font-mono font-bold border border-forest-200 dark:border-emerald-700/80 focus:outline-none focus:ring-1 focus:ring-emerald-500 cursor-pointer shadow-xs"
           >
-            <option value="Ethereum Sepolia">Ethereum Sepolia Testnet (0đ)</option>
-            <option value="Base Sepolia">Base Sepolia L2 Testnet (0đ)</option>
-            <option value="BNB Smart Chain Testnet">BNB Chain Testnet (0đ)</option>
-            <option value="Polygon Amoy">Polygon Amoy Testnet (0đ)</option>
-            <option value="Arbitrum Sepolia">Arbitrum Sepolia L2 (0đ)</option>
+            <option value="Ethereum Sepolia">Ethereum Sepolia Testnet ({tx({ vi: "0đ", en: "Free", zh: "免费" })})</option>
+            <option value="Base Sepolia">Base Sepolia L2 Testnet ({tx({ vi: "0đ", en: "Free", zh: "免费" })})</option>
+            <option value="BNB Smart Chain Testnet">BNB Chain Testnet ({tx({ vi: "0đ", en: "Free", zh: "免费" })})</option>
+            <option value="Polygon Amoy">Polygon Amoy Testnet ({tx({ vi: "0đ", en: "Free", zh: "免费" })})</option>
+            <option value="Arbitrum Sepolia">Arbitrum Sepolia L2 ({tx({ vi: "0đ", en: "Free", zh: "免费" })})</option>
           </select>
         </div>
       </div>
