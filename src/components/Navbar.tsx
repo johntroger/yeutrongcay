@@ -472,7 +472,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <Link
               to="/"
               onClick={() => onModeChange?.('herb')}
-              className="flex items-center cursor-pointer py-1 shrink-0"
+              className="flex items-center gap-2 cursor-pointer py-1 shrink-0 group/brand"
               title={t('common.siteName') + ' - ' + t('common.tagline')}
             >
               <img
@@ -480,6 +480,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 alt={t('common.siteName') + ' - ' + t('common.tagline')}
                 className="h-9 sm:h-10 md:h-11 w-auto object-contain hover:opacity-95 transition rounded-lg"
               />
+              <span className="font-serif font-bold text-lg sm:text-xl leading-none text-forest-900 dark:text-cream-50 whitespace-nowrap group-hover/brand:text-herbal-700 dark:group-hover/brand:text-herbal-400 transition-colors">
+                Yêu Trồng Cây
+              </span>
             </Link>
 
             <Link
@@ -493,7 +496,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               }`}
             >
               <Home className="w-4 h-4 shrink-0" />
-              <span>{t('nav.about')}</span>
+              <span className="hidden min-[420px]:inline lg:hidden xl:inline">{t('nav.about')}</span>
             </Link>
           </div>
 
