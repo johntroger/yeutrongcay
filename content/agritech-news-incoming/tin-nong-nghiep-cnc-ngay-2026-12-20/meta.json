@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-20",
+  "published_at": "2026-12-20T09:30:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-20",
+    "period_range": {
+      "from": "2026-12-20",
+      "to": "2026-12-20"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "ai-drone-robot",
+      "nha-mang-thuy-canh",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Mục tiêu chiến dịch Đắk Lắk",
+          "en": "Dak Lak campaign target"
+        },
+        "value": "10,000 ha",
+        "change": {
+          "vi": "Mục tiêu, không phải kết quả",
+          "en": "Target, not a result"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Mục tiêu tiếp cận Agri-AI",
+          "en": "Agri-AI outreach target"
+        },
+        "value": "100,000",
+        "change": {
+          "vi": "Nông dân, mục tiêu dự án",
+          "en": "Farmers, project target"
+        },
+        "trend": "neutral"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "muc-tieu-agri-ai",
+      "type": "bar",
+      "title": {
+        "vi": "Mục tiêu dự án Agri-AI tại Việt Nam",
+        "en": "Agri-AI project targets in Vietnam"
+      },
+      "subtitle": {
+        "vi": "Mục tiêu, không phải kết quả; hai nhóm có thể chồng lấp",
+        "en": "Targets, not results; the groups may overlap"
+      },
+      "unit": {
+        "vi": "nông dân",
+        "en": "farmers"
+      },
+      "x_labels": {
+        "vi": [
+          "Tiếp cận",
+          "Đào tạo chuyên sâu"
+        ],
+        "en": [
+          "Outreach",
+          "In-depth training"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Mục tiêu dự án",
+            "en": "Project target"
+          },
+          "values": [
+            100000,
+            15000
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Edufarmers, công bố ngày 16/12/2026",
+        "en": "Edufarmers, published December 16, 2026"
+      },
+      "as_of": "2026-12-16"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 20/12: Đắk Lắk phát động số hóa vùng trồng, nhìn ra nhà kính tự động",
+    "en": "December 20: Dak Lak crop traceability campaign and an automated greenhouse"
+  },
+  "excerpt": {
+    "vi": "Đắk Lắk phát động chiến dịch vùng trồng; bản tin nhìn thêm dự án AI khuyến nông và công nghệ nông trại tại Mỹ.",
+    "en": "Dak Lak launches a crop traceability campaign; we also examine farm AI and US agricultural technologies."
+  },
+  "tldr": {
+    "vi": "Chiến dịch 10.000 ha và mục tiêu AI là kế hoạch, không phải kết quả. Các ví dụ quốc tế được ghi rõ ngày công bố gốc.",
+    "en": "The 10,000-hectare campaign and AI targets are plans, not results. International examples retain their original publication dates."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Chiến dịch Đắk Lắk đã số hóa đủ 10.000 ha chưa?",
+        "a": "Nguồn tin mô tả 10.000 ha là mục tiêu chiến dịch, không xác nhận diện tích đã hoàn thành."
+      },
+      {
+        "q": "Trợ lý AI có thay thế cán bộ khuyến nông không?",
+        "a": "Edufarmers cho biết công cụ bổ trợ và chuyển câu hỏi cần chuyên môn cho cán bộ phù hợp."
+      }
+    ],
+    "en": [
+      {
+        "q": "Have all 10,000 hectares in Dak Lak already been digitized?",
+        "a": "The report identifies 10,000 hectares as the campaign target; it does not establish the area completed."
+      },
+      {
+        "q": "Does the AI assistant replace agricultural extension officers?",
+        "a": "Edufarmers says it complements them and refers questions requiring expertise."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Con số 10.000 ha trong chiến dịch Đắk Lắk là gì?",
+      "options": [
+        "Mục tiêu chiến dịch",
+        "Diện tích đã xác nhận hoàn thành",
+        "Diện tích nhà kính tại Mỹ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đây là mục tiêu chiến dịch, không phải kết quả đã xác nhận."
+    },
+    "en": {
+      "prompt": "What does 10,000 hectares represent in the Dak Lak campaign?",
+      "options": [
+        "The campaign target",
+        "The area confirmed complete",
+        "The area of the US greenhouse"
+      ],
+      "correctIndex": 0,
+      "explanation": "The figure is a campaign target, not a confirmed achievement."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://www.baodaklak.vn/kinh-te/nong-nghiep-nong-thon/202612/ra-mat-htx-nong-nghiep-cong-nghe-cao-dala-va-trung-tam-kiem-nghiem-bazan-lab-9a33904/",
+        "title": "Ra mắt HTX DaLa và Trung tâm kiểm nghiệm Bazan Lab",
+        "publisher": "Báo Đắk Lắk",
+        "accessed_at": "2026-12-20"
+      },
+      {
+        "url": "https://edufarmers.org/field-notes/edufarmers-has-officially-launches-agri-ai-assistant-in-viet-nam-to-support-100000-rice-and-coffee-farmers",
+        "title": "Agri-AI Assistant in Viet Nam",
+        "publisher": "Edufarmers",
+        "accessed_at": "2026-12-20"
+      },
+      {
+        "url": "https://griffin.uga.edu/2026/10/cea-day-held-at-uga-griffin/",
+        "title": "CEA Day Held at UGA Griffin",
+        "publisher": "University of Georgia",
+        "accessed_at": "2026-12-20"
+      },
+      {
+        "url": "https://apnews.com/article/climate-rock-weathering-agriculture-lime-basalt-farming-8bd4a5d24b36ac4d7a097ec2ef57cf44",
+        "title": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
+        "publisher": "Associated Press",
+        "accessed_at": "2026-12-20"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://www.baodaklak.vn/kinh-te/nong-nghiep-nong-thon/202612/ra-mat-htx-nong-nghiep-cong-nghe-cao-dala-va-trung-tam-kiem-nghiem-bazan-lab-9a33904/",
+        "title": "DaLa cooperative and Bazan Lab launch",
+        "publisher": "Dak Lak newspaper",
+        "accessed_at": "2026-12-20"
+      },
+      {
+        "url": "https://edufarmers.org/field-notes/edufarmers-has-officially-launches-agri-ai-assistant-in-viet-nam-to-support-100000-rice-and-coffee-farmers",
+        "title": "Agri-AI Assistant in Viet Nam",
+        "publisher": "Edufarmers",
+        "accessed_at": "2026-12-20"
+      },
+      {
+        "url": "https://griffin.uga.edu/2026/10/cea-day-held-at-uga-griffin/",
+        "title": "CEA Day Held at UGA Griffin",
+        "publisher": "University of Georgia",
+        "accessed_at": "2026-12-20"
+      },
+      {
+        "url": "https://apnews.com/article/climate-rock-weathering-agriculture-lime-basalt-farming-8bd4a5d24b36ac4d7a097ec2ef57cf44",
+        "title": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
+        "publisher": "Associated Press",
+        "accessed_at": "2026-12-20"
+      }
+    ]
+  }
+}
