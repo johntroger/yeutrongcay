@@ -37,6 +37,7 @@ import type {
 import { ORGANIC_RECIPES } from '../../data/organicRecipes.ts';
 import { PLANT_DISEASES } from '../../data/plantDiseases.ts';
 import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface QuickDemoPreset {
   id: string;
@@ -181,12 +182,10 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
         </div>
         <div className="space-y-1 max-w-sm">
           <h3 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
-            {isEn ? 'Analyzing Plant Pathology...' : 'Đang Đối Chiếu Triệu Chứng & Bệnh Lý...'}
+            {tx({ vi: "Đang Đối Chiếu Triệu Chứng & Bệnh Lý...", en: "Analyzing Plant Pathology...", zh: "正在分析植物病理..." })}
           </h3>
           <p className="text-xs text-slate-600 dark:text-slate-300">
-            {isEn
-              ? 'Cross-checking leaf lesions, context signals, and H15 organic treatment protocols.'
-              : 'Hệ thống đang phân tích vị trí tổn thương, ngữ cảnh tưới nắng và đối chiếu phác đồ hữu cơ chuẩn H15.'}
+            {tx({ vi: "Hệ thống đang phân tích vị trí tổn thương, ngữ cảnh tưới nắng và đối chiếu phác đồ hữu cơ chuẩn H15.", en: "Cross-checking leaf lesions, context signals, and H15 organic treatment protocols.", zh: "正在交叉对比叶片病斑、环境信号与 H15 有机处理方案。" })}
           </p>
         </div>
       </div>
@@ -203,12 +202,10 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             </div>
             <div>
               <h2 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
-                {isEn ? 'Clinical Diagnostic Report' : 'Hồ Sơ Chẩn Đoán & Phác Đồ H15'}
+                {tx({ vi: "Hồ Sơ Chẩn Đoán & Phác Đồ H15", en: "Clinical Diagnostic Report", zh: "临床诊断报告" })}
               </h2>
               <p className="text-xs text-slate-600 dark:text-slate-300">
-                {isEn
-                  ? 'Select symptoms or upload leaf photos on the left to receive your organic treatment plan.'
-                  : 'Chọn triệu chứng hoặc tải ảnh lá bên trái để nhận chẩn đoán phân biệt & phác đồ sinh học.'}
+                {tx({ vi: "Chọn triệu chứng hoặc tải ảnh lá bên trái để nhận chẩn đoán phân biệt & phác đồ sinh học.", en: "Select symptoms or upload leaf photos on the left to receive your organic treatment plan.", zh: "请在左侧选择症状或上传叶片照片以获取有机治疗方案。" })}
               </p>
             </div>
           </div>
@@ -218,24 +215,18 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             {[
               {
                 num: '01',
-                title: isEn ? 'Differential Match' : 'Chẩn đoán phân biệt',
-                desc: isEn
-                  ? 'Top primary match + alternative causes & quick field test.'
-                  : 'Chỉ rõ bệnh chính + 2 khả năng dễ nhầm và cách phân biệt.',
+                title: tx({ vi: "Chẩn đoán phân biệt", en: "Differential Match", zh: "差异匹配" }),
+                desc: tx({ vi: "Chỉ rõ bệnh chính + 2 khả năng dễ nhầm và cách phân biệt.", en: "Top primary match + alternative causes & quick field test.", zh: "首要匹配 + 潜在病因与快速田间测试。" }),
               },
               {
                 num: '02',
-                title: isEn ? 'H15 Organic Protocol' : 'Phác đồ hữu cơ H15',
-                desc: isEn
-                  ? 'Zero toxic chemicals; direct link to exact ml dosage calculator.'
-                  : '100% sinh học an toàn, nối thẳng máy tính pha chế ml chuẩn.',
+                title: tx({ vi: "Phác đồ hữu cơ H15", en: "H15 Organic Protocol", zh: "H15 有机方案" }),
+                desc: tx({ vi: "100% sinh học an toàn, nối thẳng máy tính pha chế ml chuẩn.", en: "Zero toxic chemicals; direct link to exact ml dosage calculator.", zh: "零毒性化学品；直接连接精准 ml 剂量计算器。" }),
               },
               {
                 num: '03',
-                title: isEn ? '14-Day Recovery' : 'Lộ trình 14 ngày',
-                desc: isEn
-                  ? 'Day-by-day checklist saved to Health Log or Garden Diary.'
-                  : 'Mốc chăm sóc Ngày 1–14, lưu Sổ khám & Nhật ký vườn số.',
+                title: tx({ vi: "Lộ trình 14 ngày", en: "14-Day Recovery", zh: "14天康复期" }),
+                desc: tx({ vi: "Mốc chăm sóc Ngày 1–14, lưu Sổ khám & Nhật ký vườn số.", en: "Day-by-day checklist saved to Health Log or Garden Diary.", zh: "每日检查清单已保存至健康日志或花园日记。" }),
               },
             ].map((item) => (
               <div
@@ -259,7 +250,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           <p className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
             <span>
-              {isEn ? 'Try a sample urban garden case in 1 click:' : 'Thử nhanh ca bệnh mẫu chỉ với 1 chạm:'}
+              {tx({ vi: "Thử nhanh ca bệnh mẫu chỉ với 1 chạm:", en: "Try a sample urban garden case in 1 click:", zh: "一键体验城市花园样病例：" })}
             </span>
           </p>
           <div className="flex flex-wrap gap-2">
@@ -302,7 +293,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             className="px-2.5 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-[10px] shrink-0 flex items-center gap-1"
           >
             <Key className="w-3 h-3" />
-            <span>{isEn ? 'Check Key' : 'Kiểm tra Key'}</span>
+            <span>{tx({ vi: "Kiểm tra Key", en: "Check Key", zh: "检查密钥" })}</span>
           </button>
         </div>
       )}
@@ -316,16 +307,10 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           <div>
             <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
               {usedProvider === 'user_gemini'
-                ? isEn
-                  ? 'Personal Gemini Vision'
-                  : 'Gemini Vision Cá Nhân'
+                ? tx({ vi: "Gemini Vision Cá Nhân", en: "Personal Gemini Vision", zh: "个人 Gemini 视觉" })
                 : usedProvider === 'user_openai'
-                ? isEn
-                  ? 'Personal OpenAI Vision'
-                  : 'OpenAI Vision Cá Nhân'
-                : isEn
-                ? 'Built-in 32-Disorder Engine'
-                : 'Động Cơ Nông Học 32 Bệnh'}
+                ? tx({ vi: "OpenAI Vision Cá Nhân", en: "Personal OpenAI Vision", zh: "个人 OpenAI 视觉" })
+                : tx({ vi: "Động Cơ Nông Học 32 Bệnh", en: "Built-in 32-Disorder Engine", zh: "内置 32 种病害引擎" })}
             </span>
             <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50 leading-snug">
               {diagnosis.disease_name}
@@ -340,7 +325,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
 
         <div className="flex flex-wrap items-center gap-1.5">
           <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-600 text-white">
-            {diagnosis.confidence}% {isEn ? 'Match' : 'Khớp'}
+            {diagnosis.confidence}% {tx({ vi: "Khớp", en: "Match", zh: "匹配" })}
           </span>
           <span
             className={`px-2.5 py-1 rounded-full text-[11px] font-bold ${
@@ -352,20 +337,14 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             }`}
           >
             {diagnosis.severity === 'high'
-              ? isEn
-                ? 'High Risk'
-                : 'Nguy cơ cao'
+              ? tx({ vi: "Nguy cơ cao", en: "High Risk", zh: "高风险" })
               : diagnosis.severity === 'medium'
-              ? isEn
-                ? 'Moderate'
-                : 'Trung bình'
-              : isEn
-              ? 'Mild'
-              : 'Mức độ nhẹ'}
+              ? tx({ vi: "Trung bình", en: "Moderate", zh: "中等" })
+              : tx({ vi: "Mức độ nhẹ", en: "Mild", zh: "轻度" })}
           </span>
           {diagnosis.contagious && (
             <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-rose-50 text-rose-700 dark:bg-rose-950/40 dark:text-rose-300 border border-rose-200 dark:border-rose-800">
-              {isEn ? 'Quarantine Recommended' : 'Cần cách ly chậu'}
+              {tx({ vi: "Cần cách ly chậu", en: "Quarantine Recommended", zh: "建议隔离" })}
             </span>
           )}
         </div>
@@ -376,9 +355,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
         <div className="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800 text-[11px] text-sky-900 dark:text-sky-200 flex items-start gap-2">
           <HelpCircle className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
           <span>
-            {isEn
-              ? 'Signal strength is low because few symptoms or notes were provided. Select more symptoms, upload leaf photos, or check the clarifying questions below.'
-              : 'Độ tin cậy đang ở mức tham khảo sơ bộ vì bạn mới nhập ít dữ liệu. Hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá rõ nét.'}
+            {tx({ vi: "Độ tin cậy đang ở mức tham khảo sơ bộ vì bạn mới nhập ít dữ liệu. Hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá rõ nét.", en: "Signal strength is low because few symptoms or notes were provided. Select more symptoms, upload leaf photos, or check the clarifying questions below.", zh: "由于提供的症状或备注较少，信号强度较低。请选择更多症状、上传叶片照片，或查看下方的澄清问题。" })}
           </span>
         </div>
       )}
@@ -397,7 +374,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             />
             <div className="min-w-0 flex-1">
               <p className="text-[11px] font-bold text-forest-950 dark:text-cream-50 group-hover:text-herbal-700 dark:group-hover:text-emerald-400 truncate">
-                {isEn ? 'Compare visual reference & full guide' : 'Xem ảnh đối chiếu & hồ sơ bệnh chi tiết'}
+                {tx({ vi: "Xem ảnh đối chiếu & hồ sơ bệnh chi tiết", en: "Compare visual reference & full guide", zh: "对比视觉参考与完整指南" })}
               </p>
               <p className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
                 /bac-si-cay-trong/{matchedDiseaseProfile.slug}
@@ -409,7 +386,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
 
         <p className="text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
           <strong className="text-forest-950 dark:text-cream-50">
-            {isEn ? 'Root Cause: ' : 'Nguyên nhân gốc rễ: '}
+            {tx({ vi: "Nguyên nhân gốc rễ: ", en: "Root Cause: ", zh: "根本原因：" })}
           </strong>
           {diagnosis.primary_cause}
         </p>
@@ -433,9 +410,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
       {diagnosis.differential_diagnoses && diagnosis.differential_diagnoses.length > 0 && (
         <div className="p-3 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2">
           <p className="font-bold text-forest-900 dark:text-cream-100 text-[11px]">
-            {isEn
-              ? 'Differential Possibilities (Rule Out Similar Issues):'
-              : 'Chẩn Đoán Phân Biệt (Các khả năng dễ nhầm lẫn):'}
+            {tx({ vi: "Chẩn Đoán Phân Biệt (Các khả năng dễ nhầm lẫn):", en: "Differential Possibilities (Rule Out Similar Issues):", zh: "差异可能性（排除相似问题）：" })}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {diagnosis.differential_diagnoses.map((diff, i) => (
@@ -465,9 +440,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
         <p className="font-bold text-forest-950 dark:text-emerald-300 text-xs flex items-center gap-1.5">
           <ShieldAlert className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
           <span>
-            {isEn
-              ? 'Organic Treatment Protocol (100% H15 Compliant):'
-              : 'Phác Đồ Điều Trị Sinh Học Hữu Cơ (Chuẩn H15):'}
+            {tx({ vi: "Phác Đồ Điều Trị Sinh Học Hữu Cơ (Chuẩn H15):", en: "Organic Treatment Protocol (100% H15 Compliant):", zh: "有机治疗方案（100% 符合 H15 标准）：" })}
           </span>
         </p>
         <ol className="list-decimal list-inside space-y-1.5 text-xs text-slate-800 dark:text-slate-200 leading-relaxed">
@@ -486,7 +459,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           <div className="pt-2 border-t border-emerald-200/70 dark:border-emerald-800/60 flex flex-wrap items-center gap-1.5">
             <span className="text-[10px] font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1">
               <Beaker className="w-3.5 h-3.5" />
-              {isEn ? 'Calculate Exact Dosage:' : 'Tính liều pha cho bình xịt:'}
+              {tx({ vi: "Tính liều pha cho bình xịt:", en: "Calculate Exact Dosage:", zh: "计算准确剂量：" })}
             </span>
             {linkedRecipes.map((rec) => (
               <button
@@ -507,7 +480,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
         <div className="space-y-1.5">
           <p className="font-bold text-forest-900 dark:text-cream-100 text-[11px] flex items-center gap-1.5">
             <CalendarClock className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-            <span>{isEn ? '14-Day Recovery Milestones:' : 'Lộ Trình Theo Dõi Hồi Phục 14 Ngày:'}</span>
+            <span>{tx({ vi: "Lộ Trình Theo Dõi Hồi Phục 14 Ngày:", en: "14-Day Recovery Milestones:", zh: "14天康复里程碑：" })}</span>
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
             {diagnosis.recovery_timeline.map((m, idx) => (
@@ -534,7 +507,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           {diagnosis.clarifying_questions && diagnosis.clarifying_questions.length > 0 && (
             <div>
               <p className="font-bold text-amber-900 dark:text-amber-300">
-                {isEn ? 'Verify at the pot:' : 'Câu hỏi tự kiểm chứng tại chậu:'}
+                {tx({ vi: "Câu hỏi tự kiểm chứng tại chậu:", en: "Verify at the pot:", zh: "在盆栽处验证：" })}
               </p>
               <ul className="list-disc list-inside text-amber-900/90 dark:text-amber-200/90 space-y-0.5">
                 {diagnosis.clarifying_questions.map((q, i) => (
@@ -545,12 +518,12 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           )}
           {diagnosis.safety_note && (
             <p className="text-amber-950 dark:text-amber-200">
-              <strong>{isEn ? 'Safety & Harvest Note: ' : 'An toàn & Cách ly thu hoạch: '}</strong>
+              <strong>{tx({ vi: "An toàn & Cách ly thu hoạch: ", en: "Safety & Harvest Note: ", zh: "安全与采收须知：" })}</strong>
               {diagnosis.safety_note}
             </p>
           )}
           <p className="text-slate-700 dark:text-slate-300">
-            <strong>{isEn ? 'Long-term Prevention: ' : 'Phòng ngừa lâu dài: '}</strong>
+            <strong>{tx({ vi: "Phòng ngừa lâu dài: ", en: "Long-term Prevention: ", zh: "长期预防：" })}</strong>
             {diagnosis.prevention}
           </p>
         </div>
@@ -562,9 +535,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           <p className="font-bold text-forest-900 dark:text-cream-100 text-[11px] flex items-center gap-1.5">
             <Sprout className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
             <span>
-              {isEn
-                ? 'Care Guides in Botanical Encyclopedia:'
-                : 'Hồ sơ kỹ thuật chăm sóc loài liên quan:'}
+              {tx({ vi: "Hồ sơ kỹ thuật chăm sóc loài liên quan:", en: "Care Guides in Botanical Encyclopedia:", zh: "植物百科中的护理指南：" })}
             </span>
           </p>
           <div className="flex flex-wrap gap-2">
@@ -593,10 +564,10 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
         <div className="flex items-center justify-between">
           <span className="font-bold text-forest-950 dark:text-cream-50 text-xs flex items-center gap-1.5">
             <MessageCircle className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-            <span>{isEn ? 'Ask Follow-Up Questions' : 'Hỏi Tiếp Bác Sĩ Cây Trồng'}</span>
+            <span>{tx({ vi: "Hỏi Tiếp Bác Sĩ Cây Trồng", en: "Ask Follow-Up Questions", zh: "提出后续问题" })}</span>
           </span>
           <span className="text-[10px] text-slate-500 dark:text-slate-400">
-            {isEn ? 'H15 Organic Assistant' : 'Trợ lý sinh học H15'}
+            {tx({ vi: "Trợ lý sinh học H15", en: "H15 Organic Assistant", zh: "H15 有机助手" })}
           </span>
         </div>
 
@@ -639,9 +610,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             value={followUpInput}
             onChange={(e) => setFollowUpInput(e.target.value)}
             placeholder={
-              isEn
-                ? 'Ask about alternatives, watering, or fruit safety...'
-                : 'Hỏi thêm về chế phẩm thay thế, liều tưới hoặc độ an toàn...'
+              tx({ vi: "Hỏi thêm về chế phẩm thay thế, liều tưới hoặc độ an toàn...", en: "Ask about alternatives, watering, or fruit safety...", zh: "询问替代方案、浇水或果实安全性..." })
             }
             className="flex-1 px-3 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-herbal-500"
           />
@@ -686,21 +655,19 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
                 ) : (
                   <Check className="w-3.5 h-3.5" />
                 )}
-                <span>{isEn ? 'Confirm Save to Diary' : 'Lưu vào Nhật Ký'}</span>
+                <span>{tx({ vi: "Lưu vào Nhật Ký", en: "Confirm Save to Diary", zh: "确认保存至日记" })}</span>
               </button>
             </div>
           ) : (
             <div className="flex items-center justify-between gap-2 text-[11px]">
               <span className="text-slate-700 dark:text-slate-200">
-                {isEn
-                  ? 'You have no plants in My Garden yet.'
-                  : 'Bạn chưa thêm chậu cây nào vào Vườn Số.'}
+                {tx({ vi: "Bạn chưa thêm chậu cây nào vào Vườn Số.", en: "You have no plants in My Garden yet.", zh: "你的我的花园中还没有植物。" })}
               </span>
               <Link
                 to="/vuon-cua-toi"
                 className="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-semibold"
               >
-                {isEn ? 'Open My Garden →' : 'Mở Vườn Của Tôi →'}
+                {tx({ vi: "Mở Vườn Của Tôi →", en: "Open My Garden →", zh: "打开我的花园 →" })}
               </Link>
             </div>
           )}
@@ -714,7 +681,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             {diarySavedMessage}
           </span>
           <Link to="/vuon-cua-toi" className="underline">
-            {isEn ? 'View Garden →' : 'Xem Vườn →'}
+            {tx({ vi: "Xem Vườn →", en: "View Garden →", zh: "查看花园 →" })}
           </Link>
         </div>
       )}
@@ -733,12 +700,12 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           {isSavedToHistory ? (
             <>
               <BookmarkCheck className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Saved in Log' : 'Đã lưu Sổ Khám'}</span>
+              <span>{tx({ vi: "Đã lưu Sổ Khám", en: "Saved in Log", zh: "已保存至日志" })}</span>
             </>
           ) : (
             <>
               <BookmarkPlus className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Save to Log' : 'Lưu Sổ Khám'}</span>
+              <span>{tx({ vi: "Lưu Sổ Khám", en: "Save to Log", zh: "保存至日志" })}</span>
             </>
           )}
         </button>
@@ -749,7 +716,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           className="py-2 px-2.5 rounded-xl bg-herbal-50 dark:bg-emerald-950/40 hover:bg-herbal-100 dark:hover:bg-emerald-950/70 text-herbal-700 dark:text-emerald-300 border border-herbal-500/40 dark:border-emerald-700 font-semibold text-[11px] flex items-center justify-center gap-1.5 transition"
         >
           <Sprout className="w-3.5 h-3.5" />
-          <span>{isEn ? 'Garden Diary' : 'Ghi Nhật Ký Vườn'}</span>
+          <span>{tx({ vi: "Ghi Nhật Ký Vườn", en: "Garden Diary", zh: "花园日记" })}</span>
         </button>
 
         <button
@@ -758,7 +725,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           className="py-2 px-2.5 rounded-xl bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-slate-800 text-forest-900 dark:text-cream-100 border border-slate-200 dark:border-slate-700 font-semibold text-[11px] flex items-center justify-center gap-1.5 transition"
         >
           <Check className="w-3.5 h-3.5 text-herbal-600" />
-          <span>{isEn ? 'Copy to Form' : 'Chèn vào mô tả'}</span>
+          <span>{tx({ vi: "Chèn vào mô tả", en: "Copy to Form", zh: "复制到表单" })}</span>
         </button>
 
         <button
@@ -769,12 +736,12 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           {copiedPrescription ? (
             <>
               <CheckCheck className="w-3.5 h-3.5 text-emerald-600" />
-              <span className="text-emerald-600">{isEn ? 'Copied' : 'Đã sao chép'}</span>
+              <span className="text-emerald-600">{tx({ vi: "Đã sao chép", en: "Copied", zh: "已复制" })}</span>
             </>
           ) : (
             <>
               <Copy className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Copy Rx' : 'Chép phác đồ'}</span>
+              <span>{tx({ vi: "Chép phác đồ", en: "Copy Rx", zh: "复制处方" })}</span>
             </>
           )}
         </button>
@@ -785,7 +752,7 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
           className="py-2 px-2.5 rounded-xl bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-slate-800 text-forest-900 dark:text-cream-100 border border-slate-200 dark:border-slate-700 font-semibold text-[11px] flex items-center justify-center gap-1.5 transition"
         >
           <Printer className="w-3.5 h-3.5" />
-          <span>{isEn ? 'Print Card' : 'In phiếu khám'}</span>
+          <span>{tx({ vi: "In phiếu khám", en: "Print Card", zh: "打印卡片" })}</span>
         </button>
 
         <div className="flex items-center gap-1.5">
@@ -795,12 +762,12 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
             className="flex-1 py-2 px-2 rounded-xl bg-amber-50 dark:bg-amber-950/30 hover:bg-amber-100 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-semibold text-[11px] flex items-center justify-center gap-1 transition"
           >
             <Share2 className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Share' : 'Chia sẻ'}</span>
+            <span>{tx({ vi: "Chia sẻ", en: "Share", zh: "分享" })}</span>
           </button>
           <button
             type="button"
             onClick={onResetScan}
-            title={isEn ? 'New Scan' : 'Khám ca mới'}
+            title={tx({ vi: "Khám ca mới", en: "New Scan", zh: "新扫描" })}
             className="p-2 rounded-xl bg-slate-100 dark:bg-charcoal-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition"
           >
             <RefreshCw className="w-3.5 h-3.5" />

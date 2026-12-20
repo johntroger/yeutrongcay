@@ -5,6 +5,7 @@ import { SwapOffer } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { ShieldCheck, MapPin, Navigation } from 'lucide-react';
 import { getFuzzedH8Coordinates, normalizeSwapImage } from '../engines/swap/swapEngine.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 function escapeHtml(raw: string | undefined | null): string {
   return String(raw ?? '')
@@ -134,10 +135,10 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
 
       const offerTypeLabel =
         offer.offer_type === 'giveaway'
-          ? isEn ? '🎁 Free Giveaway' : '🎁 Tặng Miễn Phí (0đ)'
+          ? tx({ vi: "🎁 Tặng Miễn Phí (0đ)", en: "🎁 Free Giveaway", zh: "🎁 免费赠送 (¥0)" })
           : offer.offer_type === 'exchange'
-          ? isEn ? '🔄 Plant Swap' : '🔄 Trao Đổi Cây'
-          : isEn ? '🔍 Seeking Variety' : '🔍 Cần Tìm Giống';
+          ? tx({ vi: "🔄 Trao Đổi Cây", en: "🔄 Plant Swap", zh: "🔄 植物交换站" })
+          : tx({ vi: "🔍 Cần Tìm Giống", en: "🔍 Seeking Variety", zh: "🔍 寻找品种" });
 
       const safeImgUrl = normalizeSwapImage(offer.image_url);
       const isLogoImg = safeImgUrl.includes('logo.jpg') || safeImgUrl.includes('logo-sharpened.png');
@@ -165,7 +166,7 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
             📍 ${safeLocation}
           </p>
           <p style="margin: 0 0 8px 0; font-size: 10px; color: #4b5563;">
-            ${safeItemType} • ${isFulfilled ? (isEn ? 'Fulfilled' : 'Đã hết suất') : `${isEn ? 'Available' : 'Còn'} ${qtyAvail}/${qtyTotal}`} • ${safeUserName}
+            ${safeItemType} • ${isFulfilled ? (tx({ vi: "Đã hết suất", en: "Fulfilled", zh: "已兑完" })) : `${tx({ vi: "Còn", en: "Available", zh: "剩余" })} ${qtyAvail}/${qtyTotal}`} • ${safeUserName}
           </p>
           <button id="btn-view-offer-${safeOfferId}" style="
             width: 100%;
@@ -178,7 +179,7 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
             font-weight: 600;
             cursor: pointer;
           ">
-            ${isEn ? 'View Details & Request →' : 'Xem Chi Tiết & Nhận Giống →'}
+            ${tx({ vi: "Xem Chi Tiết & Nhận Giống →", en: "View Details & Request →", zh: "查看详情与申请 →" })}
           </button>
         </div>
       `;
@@ -244,7 +245,7 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping" />
             <h3 className="font-serif font-bold text-base sm:text-lg text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <MapPin className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-              <span>{isEn ? 'Interactive 63-Province Plant Swap Map' : 'Bản Đồ Số Trạm Đổi Cây 63 Tỉnh/Thành'}</span>
+              <span>{tx({ vi: "Bản Đồ Số Trạm Đổi Cây 63 Tỉnh/Thành", en: "Interactive 63-Province Plant Swap Map", zh: "全国 63 省市互动植物交换站地图" })}</span>
             </h3>
           </div>
           <p className="text-xs text-forest-700 dark:text-slate-300 mt-0.5">
@@ -257,14 +258,14 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
         <div className="flex items-center gap-1.5 flex-wrap">
           <span className="text-[11px] font-semibold text-gray-500 dark:text-slate-400 hidden sm:inline mr-1">
             <Navigation className="w-3 h-3 inline mr-1" />
-            {isEn ? 'Zoom:' : 'Phóng tới:'}
+            {tx({ vi: "Phóng tới:", en: "Zoom:", zh: "缩放至：" })}
           </span>
           <button
             type="button"
             onClick={() => handleFlyTo('north')}
             className="px-2.5 py-1 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-slate-700 text-forest-900 dark:text-cream-100 text-xs font-medium border border-forest-200 dark:border-slate-700 transition flex items-center gap-1.5"
           >
-            <span>{isEn ? 'North' : 'Bắc'}</span>
+            <span>{tx({ vi: "Bắc", en: "North", zh: "越南北部" })}</span>
             <span className="px-1.5 py-0.2 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-[10px] font-bold">{clusterStats.north}</span>
           </button>
           <button
@@ -272,7 +273,7 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
             onClick={() => handleFlyTo('central')}
             className="px-2.5 py-1 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-slate-700 text-forest-900 dark:text-cream-100 text-xs font-medium border border-forest-200 dark:border-slate-700 transition flex items-center gap-1.5"
           >
-            <span>{isEn ? 'Central' : 'Trung'}</span>
+            <span>{tx({ vi: "Trung", en: "Central", zh: "越南中部" })}</span>
             <span className="px-1.5 py-0.2 rounded-full bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300 text-[10px] font-bold">{clusterStats.central}</span>
           </button>
           <button
@@ -280,7 +281,7 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
             onClick={() => handleFlyTo('south')}
             className="px-2.5 py-1 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-slate-700 text-forest-900 dark:text-cream-100 text-xs font-medium border border-forest-200 dark:border-slate-700 transition flex items-center gap-1.5"
           >
-            <span>{isEn ? 'South' : 'Nam'}</span>
+            <span>{tx({ vi: "Nam", en: "South", zh: "越南南部" })}</span>
             <span className="px-1.5 py-0.2 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 text-[10px] font-bold">{clusterStats.south}</span>
           </button>
           <button
@@ -288,7 +289,7 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
             onClick={() => handleFlyTo('all')}
             className="px-2.5 py-1 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-medium hover:bg-forest-800 dark:hover:bg-emerald-500 transition flex items-center gap-1.5"
           >
-            <span>{isEn ? 'All Vietnam' : 'Toàn Quốc'}</span>
+            <span>{tx({ vi: "Toàn Quốc", en: "All Vietnam", zh: "全国" })}</span>
             <span className="px-1.5 py-0.2 rounded-full bg-white/20 text-white text-[10px] font-bold">{clusterStats.total}</span>
           </button>
         </div>
@@ -302,28 +303,26 @@ export const InteractiveSwapMap: React.FC<InteractiveSwapMapProps> = ({
         <div className="flex items-center gap-4 flex-wrap">
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-full bg-emerald-600 border border-white shadow-xs" />
-            <span>{isEn ? 'Free Giveaway (0đ)' : 'Tặng Miễn Phí (0đ)'}</span>
+            <span>{tx({ vi: "Tặng Miễn Phí (0đ)", en: "Free Giveaway ($0)", zh: "免费赠送 (¥0)" })}</span>
           </div>
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-full bg-blue-600 border border-white shadow-xs" />
-            <span>{isEn ? 'Direct Exchange' : 'Trao Đổi Cây'}</span>
+            <span>{tx({ vi: "Trao Đổi Cây", en: "Direct Exchange", zh: "直接交换" })}</span>
           </div>
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-full bg-amber-600 border border-white shadow-xs" />
-            <span>{isEn ? 'Seeking Variety' : 'Cần Tìm Giống'}</span>
+            <span>{tx({ vi: "Cần Tìm Giống", en: "Seeking Variety", zh: "寻找品种" })}</span>
           </div>
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-full bg-slate-500 border border-white shadow-xs" />
-            <span>{isEn ? 'Fulfilled' : 'Đã hết suất'}</span>
+            <span>{tx({ vi: "Đã hết suất", en: "Fulfilled", zh: "已兑完" })}</span>
           </div>
         </div>
 
         <div className="flex items-center gap-1.5 text-forest-600 dark:text-slate-400 text-[11px]">
           <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
           <span>
-            {isEn
-              ? 'Privacy Standard H8: Pin locations are fuzzed to district centers—no private home GPS stored.'
-              : 'Chuẩn bảo mật H8: Tọa độ đã làm mờ theo tâm Quận/Huyện—tuyệt đối không lưu GPS nhà riêng.'}
+            {tx({ vi: "Chuẩn bảo mật H8: Tọa độ đã làm mờ theo tâm Quận/Huyện—tuyệt đối không lưu GPS nhà riêng.", en: "Privacy Standard H8: Pin locations are fuzzed to district centers—no private home GPS stored.", zh: "H8 隐私标准：定位已模糊至区县中心，绝不存储私人家庭 GPS。" })}
           </span>
         </div>
       </div>

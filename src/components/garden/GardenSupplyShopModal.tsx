@@ -17,6 +17,7 @@ import {
 import { GardenCareItemType } from '../../types/index.ts';
 import { GARDEN_ECO_ITEMS, playGardenSound } from '../../services/gardenGameService.ts';
 import { BrandHeart } from '../brand/BrandHeart.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface GardenSupplyShopModalProps {
   isOpen: boolean;
@@ -81,7 +82,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
       });
     } else {
       setNotice({
-        text: res.message || (isEn ? 'Transaction failed' : 'Đổi vật phẩm không thành công'),
+        text: res.message || (tx({ vi: "Đổi vật phẩm không thành công", en: "Transaction failed", zh: "交易失败" })),
         isError: true
       });
     }
@@ -92,7 +93,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
     if (!onSellSeeds) return;
     if (availableSeeds <= 0) {
       setNotice({
-        text: isEn ? 'You have no seeds in your backpack to sell!' : 'Bạn chưa có hạt giống nào trong balo để bán!',
+        text: tx({ vi: "Bạn chưa có hạt giống nào trong balo để bán!", en: "You have no seeds in your backpack to sell!", zh: "你的背包里没有可出售的种子！" }),
         isError: true
       });
       return;
@@ -124,7 +125,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
       setSellQty(1);
     } else {
       setNotice({
-        text: res.message || (isEn ? 'Sale failed' : 'Giao dịch thu mua thất bại'),
+        text: res.message || (tx({ vi: "Giao dịch thu mua thất bại", en: "Sale failed", zh: "出售失败" })),
         isError: true
       });
     }
@@ -168,15 +169,13 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
             </div>
             <div>
               <h3 className="text-lg md:text-xl font-extrabold text-white tracking-tight flex items-center gap-2">
-                <span>{isEn ? 'Eco Urban Garden Shop & Exchange' : 'Cửa Hàng Sinh Thái & Sàn Nông Sản'}</span>
+                <span>{tx({ vi: "Cửa Hàng Sinh Thái & Sàn Nông Sản", en: "Eco Urban Garden Shop & Exchange", zh: "生态城市花园商店与交易所" })}</span>
                 <span className="text-[10px] uppercase font-mono tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-2 py-0.5 rounded-full hidden sm:inline">
                   2 Chiều Trao Đổi
                 </span>
               </h3>
               <p className="text-xs text-emerald-300/80">
-                {isEn 
-                  ? 'Buy essential care supplies with Hearts, or sell harvested seeds for Hearts / EXP'
-                  : 'Mua vật tư chăm sóc bằng Tim, hoặc bán hạt giống thu hoạch để đổi lấy Tim & Điểm EXP'}
+                {tx({ vi: "Mua vật tư chăm sóc bằng Tim, hoặc bán hạt giống thu hoạch để đổi lấy Tim & Điểm EXP", en: "Buy essential care supplies with Hearts, or sell harvested seeds for Hearts / EXP", zh: "用园艺爱心值购买必需品，或出售收获的种子换取爱心值/经验" })}
               </p>
             </div>
           </div>
@@ -203,7 +202,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
             }`}
           >
             <ShoppingBag className="w-4 h-4" />
-            <span>{isEn ? '1. Buy Eco-Supplies (Care Items)' : '1. Mua Vật Tư Chăm Sóc (Bằng Tim)'}</span>
+            <span>{tx({ vi: "1. Mua Vật Tư Chăm Sóc (Bằng Tim)", en: "1. Buy Eco-Supplies (Care Items)", zh: "1. 购买生态用品 (护理道具)" })}</span>
           </button>
 
           <button
@@ -218,7 +217,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
             }`}
           >
             <Sprout className="w-4 h-4 text-lime-400" />
-            <span>{isEn ? '2. Sell Harvest Seeds (Get Hearts/EXP)' : '2. Bán Hạt Giống (Đổi Tim/EXP)'}</span>
+            <span>{tx({ vi: "2. Bán Hạt Giống (Đổi Tim/EXP)", en: "2. Sell Harvest Seeds (Get Hearts/EXP)", zh: "2. 出售收获种子 (获取爱心值/经验)" })}</span>
             {availableSeeds > 0 && (
               <span className="text-[10px] font-mono bg-lime-500/30 text-lime-200 px-1.5 py-0.2 rounded-full border border-lime-400/40">
                 {availableSeeds}
@@ -234,14 +233,14 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
             <div className="flex items-center gap-1.5 bg-rose-500/20 border border-rose-500/30 px-3 py-1 rounded-xl">
               <BrandHeart className="w-3.5 h-3.5" />
               <span className="font-extrabold text-rose-200">{totalHearts.toLocaleString()}</span>
-              <span className="text-[11px] text-rose-300/70">{isEn ? 'Hearts' : 'Tim'}</span>
+              <span className="text-[11px] text-rose-300/70">{tx({ vi: "Tim", en: "Hearts", zh: "园艺爱心值" })}</span>
             </div>
 
             {/* Số dư Hạt Giống */}
             <div className="flex items-center gap-1.5 bg-lime-500/20 border border-lime-500/30 px-3 py-1 rounded-xl">
               <Sprout className="w-3.5 h-3.5 text-lime-400" />
               <span className="font-extrabold text-lime-200">{availableSeeds.toLocaleString()}</span>
-              <span className="text-[11px] text-lime-300/70">{isEn ? 'Seeds in Bag' : 'Hạt Giống'}</span>
+              <span className="text-[11px] text-lime-300/70">{tx({ vi: "Hạt Giống", en: "Seeds in Bag", zh: "背包种子" })}</span>
             </div>
           </div>
 
@@ -322,7 +321,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                             : 'bg-stone-800 text-stone-500 border border-stone-700 cursor-not-allowed'
                         }`}
                       >
-                        <span>{isEn ? 'Buy 1x' : 'Đổi 1x'}</span>
+                        <span>{tx({ vi: "Đổi 1x", en: "Buy 1x", zh: "购买 1x" })}</span>
                         <span className="text-[10px] opacity-80">({item.heart_price}💖)</span>
                       </button>
 
@@ -335,7 +334,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                             : 'bg-stone-800 text-stone-500 border border-stone-700 cursor-not-allowed'
                         }`}
                       >
-                        <span>{isEn ? 'Buy 5x' : 'Đổi 5x'}</span>
+                        <span>{tx({ vi: "Đổi 5x", en: "Buy 5x", zh: "购买 5x" })}</span>
                         <span className="text-[10px] opacity-80">({item.heart_price * 5}💖)</span>
                       </button>
                     </div>
@@ -353,12 +352,10 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                 </div>
                 <div className="flex-1 text-xs space-y-1">
                   <h4 className="font-bold text-amber-200 text-sm">
-                    {isEn ? 'Eco-Exchange: Sell Harvested Seeds' : 'Trạm Thu Mua Hạt Giống Bản Địa Từ Khu Vườn'}
+                    {tx({ vi: "Trạm Thu Mua Hạt Giống Bản Địa Từ Khu Vườn", en: "Eco-Exchange: Sell Harvested Seeds", zh: "生态交易所：出售收获的种子" })}
                   </h4>
                   <p className="text-stone-300 leading-relaxed">
-                    {isEn
-                      ? 'Every time your mature plants are harvested, they produce valuable seeds. You can sell them here to replenish Hearts for supplies, boost Garden EXP, or stake in Web3 DeFi.'
-                      : 'Mỗi khi cây trong vườn đạt độ chín muồi và được thu hoạch, cây sẽ kết tinh ra những hạt giống quý. Bạn có thể bán hạt giống tại đây để quy đổi lấy Tim mua vật tư hoặc lấy Điểm EXP tăng cấp vườn.'}
+                    {tx({ vi: "Mỗi khi cây trong vườn đạt độ chín muồi và được thu hoạch, cây sẽ kết tinh ra những hạt giống quý. Bạn có thể bán hạt giống tại đây để quy đổi lấy Tim mua vật tư hoặc lấy Điểm EXP tăng cấp vườn.", en: "Every time your mature plants are harvested, they produce valuable seeds. You can sell them here to replenish Hearts for supplies, boost Garden EXP, or stake in Web3 DeFi.", zh: "每当成熟植物被收获时，它们会产出宝贵的种子。你可以在这里出售种子以补充护理所需的园艺爱心值、提升花园经验，或在 Web3 DeFi 中质押。" })}
                   </p>
                 </div>
               </div>
@@ -366,7 +363,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
               {/* 1. Chọn loại phần thưởng quy đổi */}
               <div>
                 <label className="text-xs font-bold uppercase tracking-wider text-stone-300 block mb-2.5">
-                  {isEn ? '1. Select Reward Type:' : '1. Chọn Loại Phần Thưởng Muốn Nhận:'}
+                  {tx({ vi: "1. Chọn Loại Phần Thưởng Muốn Nhận:", en: "1. Select Reward Type:", zh: "1. 选择奖励类型：" })}
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {/* Option 1: Đổi lấy Trái Tim */}
@@ -383,13 +380,13 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                     </div>
                     <div>
                       <div className="font-extrabold text-sm text-white flex items-center gap-1.5">
-                        <span>{isEn ? 'Hearts Reward' : 'Đổi Lấy Trái Tim ❤️'}</span>
+                        <span>{tx({ vi: "Đổi Lấy Trái Tim ❤️", en: "Hearts Reward", zh: "园艺爱心值奖励" })}</span>
                         <span className="text-[10px] bg-rose-500/20 text-rose-300 px-1.5 py-0.5 rounded font-mono font-bold">
                           1 Hạt = 2 Tim
                         </span>
                       </div>
                       <p className="text-[11px] text-stone-400 mt-0.5">
-                        {isEn ? 'Use Hearts to buy water, fertilizer, soil in shop.' : 'Dùng Tim để mua nước, phân bón, đất mùn trong cửa hàng.'}
+                        {tx({ vi: "Dùng Tim để mua nước, phân bón, đất mùn trong cửa hàng.", en: "Use Hearts to buy water, fertilizer, soil in shop.", zh: "使用园艺爱心值在商店购买水、肥料和土壤。" })}
                       </p>
                     </div>
                   </div>
@@ -408,13 +405,13 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                     </div>
                     <div>
                       <div className="font-extrabold text-sm text-white flex items-center gap-1.5">
-                        <span>{isEn ? 'Garden EXP' : 'Đổi Điểm Kinh Nghiệm ⭐'}</span>
+                        <span>{tx({ vi: "Đổi Điểm Kinh Nghiệm ⭐", en: "Garden EXP", zh: "花园经验值" })}</span>
                         <span className="text-[10px] bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded font-mono font-bold">
                           1 Hạt = 5 EXP
                         </span>
                       </div>
                       <p className="text-[11px] text-stone-400 mt-0.5">
-                        {isEn ? 'Boost your garden level and elevate your community karma tier.' : 'Tăng nhanh cấp độ khu vườn và thăng hạng tín nhiệm cộng đồng.'}
+                        {tx({ vi: "Tăng nhanh cấp độ khu vườn và thăng hạng tín nhiệm cộng đồng.", en: "Boost your garden level and elevate your community karma tier.", zh: "提升你的花园等级并提高社区 Karma 积分层级。" })}
                       </p>
                     </div>
                   </div>
@@ -425,7 +422,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
               <div className="p-4 rounded-2xl bg-stone-950/60 border border-stone-800 space-y-3">
                 <div className="flex items-center justify-between text-xs">
                   <label className="font-bold uppercase tracking-wider text-stone-300">
-                    {isEn ? '2. Quantity to Sell:' : '2. Số Lượng Hạt Giống Muốn Bán:'}
+                    {tx({ vi: "2. Số Lượng Hạt Giống Muốn Bán:", en: "2. Quantity to Sell:", zh: "2. 出售数量：" })}
                   </label>
                   <span className="text-stone-400 font-mono text-[11px]">
                     {isEn ? `Available: ${availableSeeds} Seeds` : `Trong balo: ${availableSeeds} Hạt`}
@@ -466,7 +463,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                       disabled={availableSeeds <= 0}
                       className="py-1.5 px-3 rounded-lg bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-200 border border-emerald-500/40 text-xs font-bold transition cursor-pointer"
                     >
-                      {isEn ? 'Max' : 'Tất cả'} ({availableSeeds})
+                      {tx({ vi: "Tất cả", en: "Max", zh: "全部" })} ({availableSeeds})
                     </button>
                   </div>
                 </div>
@@ -506,7 +503,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                   <Sprout className="w-4 h-4" />
                   <span>
                     {isSelling
-                      ? (isEn ? 'Processing exchange...' : 'Đang thực hiện quy đổi...')
+                      ? (tx({ vi: "Đang thực hiện quy đổi...", en: "Processing exchange...", zh: "正在处理交易..." }))
                       : (isEn 
                           ? `Confirm Sell ${sellQty} Seeds (+${previewReward} ${sellRewardType === 'hearts' ? 'Hearts' : 'EXP'})` 
                           : `Xác Nhận Bán ${sellQty} Hạt Giống (Nhận +${previewReward} ${sellRewardType === 'hearts' ? 'Tim ❤️' : 'EXP ⭐'})`
@@ -521,9 +518,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                 <div className="flex items-center gap-2">
                   <TrendingUp className="w-4 h-4 text-emerald-400 shrink-0" />
                   <span>
-                    {isEn 
-                      ? '💡 Tip: You can also stake these seeds in the Web3 DeFi Vault to earn 12.5% APY yield on Sepolia testnet.' 
-                      : '💡 Mẹo sinh thái: Bạn cũng có thể giữ lại hạt giống này để gửi vào Web3 DeFi Green Vault nhận lãi suất APY 12.5% trên mạng blockchain Sepolia!'}
+                    {tx({ vi: "💡 Mẹo sinh thái: Bạn cũng có thể giữ lại hạt giống này để gửi vào Web3 DeFi Green Vault nhận lãi suất APY 12.5% trên mạng blockchain Sepolia!", en: "💡 Tip: You can also stake these seeds in the Web3 DeFi Vault to earn 12.5% APY yield on Sepolia testnet.", zh: "💡 提示：你也可以将这些种子质押在 Web3 DeFi 金库中，在 Sepolia Testnet 上获得 12.5% 的年化收益率。" })}
                   </span>
                 </div>
               </div>
@@ -534,13 +529,13 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
         {/* Footer */}
         <div className="p-4 bg-stone-950 border-t border-stone-800 flex items-center justify-between text-xs text-stone-400">
           <span>
-            {isEn ? '💡 Earn more Hearts by reviewing plants or answering clinic queries.' : '💡 Kiếm thêm Tim bằng cách trả lời bệnh cây hoặc chia sẻ kinh nghiệm.'}
+            {tx({ vi: "💡 Kiếm thêm Tim bằng cách trả lời bệnh cây hoặc chia sẻ kinh nghiệm.", en: "💡 Earn more Hearts by reviewing plants or answering clinic queries.", zh: "💡 通过评估植物或回答诊所问题赚取更多园艺爱心值。" })}
           </span>
           <button
             onClick={onClose}
             className="px-4 py-2 bg-stone-800 hover:bg-stone-700 text-stone-200 rounded-xl transition-colors font-medium cursor-pointer"
           >
-            {isEn ? 'Close' : 'Đóng'}
+            {tx({ vi: "Đóng", en: "Close", zh: "关闭" })}
           </button>
         </div>
       </div>

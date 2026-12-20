@@ -3,6 +3,7 @@ import { ArrowLeftRight, GitCompare, MapPin, Plus, Sparkles, CheckCircle2 } from
 import type { SwapOffer } from '../../types/index.ts';
 import type { SwapMatchResult } from './types.ts';
 import { computeSmartSwapMatches, normalizeSwapImage } from '../../engines/swap/swapEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface SwapMatcherTabProps {
   offers: SwapOffer[];
@@ -63,7 +64,7 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
               {roleLabel}
             </span>
             <span className="text-[10px] text-slate-500 dark:text-slate-400">
-              {offer.quantity_available ?? 1} {isEn ? 'left' : 'suất'}
+              {offer.quantity_available ?? 1} {tx({ vi: "suất", en: "left", zh: "剩余" })}
             </span>
           </div>
           <h4 className="text-xs sm:text-sm font-bold text-forest-950 dark:text-cream-50 line-clamp-1">
@@ -75,7 +76,7 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
           </p>
           {offer.wanted_in_return && (
             <p className="text-[11px] text-blue-700 dark:text-blue-300 line-clamp-1">
-              {isEn ? 'Wants:' : 'Cần:'} {offer.wanted_in_return}
+              {tx({ vi: "Cần:", en: "Wants:", zh: "需要：" })} {offer.wanted_in_return}
             </p>
           )}
         </div>
@@ -91,13 +92,11 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
           <div className="flex items-center gap-2">
             <GitCompare className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <h2 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Smart Plant Swap Pair Matcher' : 'Bộ Máy Khớp Cặp Đổi Cây Thông Minh'}
+              {tx({ vi: "Bộ Máy Khớp Cặp Đổi Cây Thông Minh", en: "Smart Plant Swap Pair Matcher", zh: "智能植物交换匹配器" })}
             </h2>
           </div>
           <p className="text-xs text-slate-600 dark:text-slate-300 max-w-2xl">
-            {isEn
-              ? 'Automatically pairs "Free Giveaway" & "Direct Swap" listings with matching "Seeking" posts or reciprocal swap wishes across regions and postal shipping.'
-              : 'Tự động đối chiếu tin "Tặng / Đổi" với các tin "Cần Tìm" hoặc nhu cầu đổi chéo 2 chiều theo loài cây, khu vực H8 và khả năng ship bưu điện.'}
+            {tx({ vi: "Tự động đối chiếu tin \"Tặng / Đổi\" với các tin \"Cần Tìm\" hoặc nhu cầu đổi chéo 2 chiều theo loài cây, khu vực H8 và khả năng ship bưu điện.", en: "Automatically pairs \"Free Giveaway\" & \"Direct Swap\" listings with matching \"Seeking\" posts or reciprocal swap wishes across regions and postal shipping.", zh: "跨地区及邮政快递，自动将“免费赠送”与“直接交换”列表同匹配的“寻找”帖子或双向交换愿望进行配对。" })}
           </p>
         </div>
 
@@ -107,7 +106,7 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
           className="px-4 py-2.5 rounded-2xl bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold flex items-center gap-1.5 shrink-0 shadow-xs transition self-start lg:self-auto"
         >
           <Plus className="w-4 h-4" />
-          <span>{isEn ? 'Post a "Seeking Variety" Request' : 'Đăng Tin "Cần Tìm Giống" Để Khớp'}</span>
+          <span>{tx({ vi: "Đăng Tin \"Cần Tìm Giống\" Để Khớp", en: "Post a \"Seeking Variety\" Request", zh: "发布“寻找品种”请求" })}</span>
         </button>
       </div>
 
@@ -140,10 +139,10 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
           onChange={(e) => setRegionFilter(e.target.value as any)}
           className="px-3 py-1.5 rounded-xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs font-semibold text-forest-900 dark:text-cream-100"
         >
-          <option value="all">{isEn ? 'All Regions' : 'Tất cả vùng miền'}</option>
-          <option value="north">{isEn ? 'North' : 'Miền Bắc'}</option>
-          <option value="central">{isEn ? 'Central' : 'Miền Trung'}</option>
-          <option value="south">{isEn ? 'South' : 'Miền Nam'}</option>
+          <option value="all">{tx({ vi: "Tất cả vùng miền", en: "All Regions", zh: "所有地区" })}</option>
+          <option value="north">{tx({ vi: "Miền Bắc", en: "North", zh: "越南北部" })}</option>
+          <option value="central">{tx({ vi: "Miền Trung", en: "Central", zh: "越南中部" })}</option>
+          <option value="south">{tx({ vi: "Miền Nam", en: "South", zh: "越南南部" })}</option>
         </select>
       </div>
 
@@ -160,15 +159,15 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
                   <span className="px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-xs font-bold flex items-center gap-1">
                     <Sparkles className="w-3.5 h-3.5" />
                     <span>
-                      {match.score}% {isEn ? 'Match' : 'Độ khớp'}
+                      {match.score}% {tx({ vi: "Độ khớp", en: "Match", zh: "匹配度" })}
                     </span>
                   </span>
                   <span className="text-xs font-semibold text-forest-800 dark:text-slate-300">
                     {match.matchType === 'give_to_seek'
-                      ? isEn ? 'Giveaway / Swap ↔ Seeker' : 'Có nguồn giống ↔ Đang cần tìm'
+                      ? tx({ vi: "Có nguồn giống ↔ Đang cần tìm", en: "Giveaway / Swap ↔ Seeker", zh: "赠送/交换 ↔ 寻找" })
                       : match.matchType === 'mutual_exchange'
-                      ? isEn ? 'Reciprocal 2-Way Exchange' : 'Đổi giống chéo 2 chiều'
-                      : isEn ? 'Same Category & Area' : 'Cùng nhóm cây & khu vực'}
+                      ? tx({ vi: "Đổi giống chéo 2 chiều", en: "Reciprocal 2-Way Exchange", zh: "双向互换" })
+                      : tx({ vi: "Cùng nhóm cây & khu vực", en: "Same Category & Area", zh: "相同分类与区域" })}
                   </span>
                 </div>
 
@@ -177,7 +176,7 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
                   onClick={() => onOpenOfferDetail(match.counterpartOffer)}
                   className="px-3.5 py-1.5 rounded-xl bg-forest-900 dark:bg-emerald-600 hover:bg-forest-800 dark:hover:bg-emerald-500 text-white text-xs font-semibold transition"
                 >
-                  {isEn ? 'Connect Now →' : 'Kết nối ngay →'}
+                  {tx({ vi: "Kết nối ngay →", en: "Connect Now →", zh: "立即连接 →" })}
                 </button>
               </div>
 
@@ -185,8 +184,8 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
                 {renderOfferMiniCard(
                   match.primaryOffer,
                   match.primaryOffer.offer_type === 'seek'
-                    ? isEn ? 'Seeker' : 'Người cần tìm'
-                    : isEn ? 'Garden A' : 'Nhà vườn A'
+                    ? tx({ vi: "Người cần tìm", en: "Seeker", zh: "求购者" })
+                    : tx({ vi: "Nhà vườn A", en: "Garden A", zh: "花园 A" })
                 )}
                 <div className="flex items-center justify-center shrink-0 py-1">
                   <div className="w-9 h-9 rounded-full bg-emerald-50 dark:bg-emerald-950 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-400 flex items-center justify-center">
@@ -196,8 +195,8 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
                 {renderOfferMiniCard(
                   match.counterpartOffer,
                   match.counterpartOffer.offer_type === 'giveaway'
-                    ? isEn ? 'Free Donor' : 'Nhà vườn tặng'
-                    : isEn ? 'Garden B' : 'Nhà vườn B'
+                    ? tx({ vi: "Nhà vườn tặng", en: "Free Donor", zh: "赠送者" })
+                    : tx({ vi: "Nhà vườn B", en: "Garden B", zh: "花园 B" })
                 )}
               </div>
 
@@ -219,19 +218,17 @@ export const SwapMatcherTab: React.FC<SwapMatcherTabProps> = ({
         <div className="text-center py-14 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-8">
           <GitCompare className="w-10 h-10 text-forest-400 mx-auto mb-3" />
           <h4 className="text-base font-bold text-forest-950 dark:text-cream-50 mb-1">
-            {isEn ? 'No pairs match this filter yet' : 'Chưa có cặp khớp nào theo bộ lọc này'}
+            {tx({ vi: "Chưa có cặp khớp nào theo bộ lọc này", en: "No pairs match this filter yet", zh: "暂无符合此筛选的配对" })}
           </h4>
           <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">
-            {isEn
-              ? 'Post what variety you are looking for so the matcher can pair you automatically!'
-              : 'Hãy đăng tin giống cây bạn đang cần tìm để hệ thống tự động ghép cặp!'}
+            {tx({ vi: "Hãy đăng tin giống cây bạn đang cần tìm để hệ thống tự động ghép cặp!", en: "Post what variety you are looking for so the matcher can pair you automatically!", zh: "发布你正在寻找的品种，系统将为你自动匹配！" })}
           </p>
           <button
             type="button"
             onClick={onOpenCreateSeek}
             className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold"
           >
-            {isEn ? '+ Post Seeking Request' : '+ Đăng Tin Cần Tìm'}
+            {tx({ vi: "+ Đăng Tin Cần Tìm", en: "+ Post Seeking Request", zh: "+ 发布求购需求" })}
           </button>
         </div>
       )}

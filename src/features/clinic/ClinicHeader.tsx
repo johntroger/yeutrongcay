@@ -11,6 +11,7 @@ import {
   Zap,
 } from 'lucide-react';
 import type { UserAIConfig } from '../../services/userAIService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export type ClinicTabId = 'studio' | 'encyclopedia' | 'history' | 'community';
 
@@ -54,27 +55,27 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
     {
       id: 'studio',
       to: CLINIC_TAB_PATHS.studio,
-      label: isEn ? 'AI Clinic Studio' : 'Phòng Khám AI',
+      label: tx({ vi: "Phòng Khám AI", en: "AI Clinic Studio", zh: "AI 诊所工作室" }),
       icon: <Sparkles className="w-3.5 h-3.5" />,
     },
     {
       id: 'encyclopedia',
       to: CLINIC_TAB_PATHS.encyclopedia,
-      label: isEn ? 'Atlas & H15 Mixer' : 'Kho Bệnh & Pha Chế',
+      label: tx({ vi: "Kho Bệnh & Pha Chế", en: "Atlas & H15 Mixer", zh: "图集与 H15 调配" }),
       icon: <BookOpen className="w-3.5 h-3.5" />,
       badge: diseaseCount,
     },
     {
       id: 'history',
       to: CLINIC_TAB_PATHS.history,
-      label: isEn ? 'Health Log' : 'Sổ Khám Bệnh',
+      label: tx({ vi: "Sổ Khám Bệnh", en: "Health Log", zh: "健康日志" }),
       icon: <ClipboardList className="w-3.5 h-3.5" />,
       badge: historyCount > 0 ? historyCount : undefined,
     },
     {
       id: 'community',
       to: CLINIC_TAB_PATHS.community,
-      label: isEn ? 'Community Club' : 'Hội Quán Nhà Vườn',
+      label: tx({ vi: "Hội Quán Nhà Vườn", en: "Community Club", zh: "园艺俱乐部" }),
       icon: <MessageSquare className="w-3.5 h-3.5" />,
       badge: communityCount,
     },
@@ -82,20 +83,12 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
 
   const activeHeading =
     activeTab === 'encyclopedia'
-      ? isEn
-        ? 'Disease Atlas & H15 Remedy Mixer'
-        : 'Kho Bệnh & Pha Chế Hữu Cơ H15'
+      ? tx({ vi: "Kho Bệnh & Pha Chế Hữu Cơ H15", en: "Disease Atlas & H15 Remedy Mixer", zh: "病害图谱与 H15 有机配方" })
       : activeTab === 'history'
-      ? isEn
-        ? 'Plant Health & Recovery Log'
-        : 'Sổ Khám Bệnh & Theo Dõi 14 Ngày'
+      ? tx({ vi: "Sổ Khám Bệnh & Theo Dõi 14 Ngày", en: "Plant Health & Recovery Log", zh: "植物健康与康复日志" })
       : activeTab === 'community'
-      ? isEn
-        ? 'Community Gardeners Clinic Club'
-        : 'Hội Quán Nhà Vườn & Ca Bệnh Thực Tế'
-      : isEn
-      ? 'Urban Plant Doctor Clinic'
-      : 'Bác Sĩ Cây Trồng Đô Thị';
+      ? tx({ vi: "Hội Quán Nhà Vườn & Ca Bệnh Thực Tế", en: "Community Gardeners Clinic Club", zh: "社区园艺诊所俱乐部" })
+      : tx({ vi: "Bác Sĩ Cây Trồng Đô Thị", en: "Urban Plant Doctor Clinic", zh: "城市植物医生诊所" });
 
   return (
     <div className="mb-5 space-y-4">
@@ -113,7 +106,7 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
                 </h1>
                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-[11px] font-semibold border border-emerald-200 dark:border-emerald-800">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-                  <span>{isEn ? '100% H15 Organic' : 'Chuẩn Sinh Học H15'}</span>
+                  <span>{tx({ vi: "Chuẩn Sinh Học H15", en: "100% H15 Organic", zh: "100% H15 有机" })}</span>
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
@@ -151,12 +144,8 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
               <Key className="w-3.5 h-3.5" />
               <span>
                 {isByokActive
-                  ? isEn
-                    ? 'AI Key Connected'
-                    : 'Đã Gắn Key AI'
-                  : isEn
-                  ? 'Connect Vision AI (Optional)'
-                  : 'Gắn Key AI Soi Ảnh (Tùy chọn)'}
+                  ? tx({ vi: "Đã Gắn Key AI", en: "AI Key Connected", zh: "AI 密钥已连接" })
+                  : tx({ vi: "Gắn Key AI Soi Ảnh (Tùy chọn)", en: "Connect Vision AI (Optional)", zh: "连接 Vision AI (可选)" })}
               </span>
             </button>
           </div>
@@ -164,7 +153,7 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
       </div>
 
       {/* 4-Tab Navigation Strip (Real SEO Links) */}
-      <nav aria-label={isEn ? 'Plant Doctor sections' : 'Các mục Bác Sĩ Cây Trồng'} className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
+      <nav aria-label={tx({ vi: "Các mục Bác Sĩ Cây Trồng", en: "Plant Doctor sections", zh: "植物医生栏目" })} className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
         <div className="bg-cream-200 dark:bg-charcoal-800 p-1.5 rounded-2xl inline-flex items-center gap-1 border border-forest-100 dark:border-slate-700 min-w-max">
           {tabs.map((tab) => {
             const isActive = activeTab === tab.id;

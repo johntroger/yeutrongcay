@@ -20,6 +20,7 @@ import {
   Sparkles,
   RotateCcw
 } from 'lucide-react';
+import { tx } from '../utils/localeUtils.ts';
 
 interface CategoryPageProps {
   category: PlantCategory;
@@ -251,9 +252,9 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({
             className="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-forest-900 text-white dark:bg-herbal-700 text-xs font-semibold shadow-xs hover:bg-forest-950 transition"
           >
             <Filter className="w-4 h-4" />
-            <span>{isEn ? 'Open Filter Sidebar' : 'Mở Bộ Lọc Chuyên Mục'}</span>
+            <span>{tx({ vi: "Mở Bộ Lọc Chuyên Mục", en: "Open Filter Sidebar", zh: "打开筛选侧边栏" })}</span>
             <span className="ml-1 px-2 py-0.5 rounded-full bg-white/20 text-[11px]">
-              {categoryPlants.length} {isEn ? 'plants' : 'cây'}
+              {categoryPlants.length} {tx({ vi: "cây", en: "plants", zh: "株植物" })}
             </span>
           </button>
         </div>
@@ -307,7 +308,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({
 
               <div className="self-start sm:self-auto flex items-center gap-2 text-xs font-semibold text-forest-800 dark:text-cream-100 bg-white dark:bg-charcoal-900 px-3.5 py-2 rounded-xl border border-forest-100 dark:border-forest-800 shadow-2xs">
                 <Filter className="w-4 h-4 text-herbal-600 dark:text-herbal-400" />
-                <span>{isEn ? 'Independent Category' : 'Chuyên mục độc lập'}</span>
+                <span>{tx({ vi: "Chuyên mục độc lập", en: "Independent Category", zh: "独立分类" })}</span>
               </div>
             </div>
 
@@ -349,19 +350,17 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({
               <div className="text-center py-16 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-forest-800 p-8 max-w-md mx-auto shadow-sm">
                 <Sparkles className="w-10 h-10 text-herbal-600 dark:text-herbal-400 mx-auto mb-3" />
                 <h3 className="text-base font-bold text-forest-900 dark:text-cream-50 mb-1">
-                  {isEn ? 'No matching plants found' : 'Không tìm thấy cây phù hợp'}
+                  {tx({ vi: "Không tìm thấy cây phù hợp", en: "No matching plants found", zh: "未找到匹配的植物" })}
                 </h3>
                 <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">
-                  {isEn
-                    ? 'Try removing some filter conditions or resetting the tags.'
-                    : 'Thử bỏ bớt một số điều kiện lọc hoặc đặt lại bộ lọc để xem toàn bộ danh mục.'}
+                  {tx({ vi: "Thử bỏ bớt một số điều kiện lọc hoặc đặt lại bộ lọc để xem toàn bộ danh mục.", en: "Try removing some filter conditions or resetting the tags.", zh: "请尝试减少筛选条件或重置标签。" })}
                 </p>
                 <button
                   onClick={handleResetFilters}
                   className="px-4 py-2 bg-forest-900 dark:bg-herbal-700 text-white rounded-xl text-xs font-medium hover:bg-forest-950 transition flex items-center gap-1.5 mx-auto"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Reset all filters' : 'Đặt lại toàn bộ bộ lọc'}</span>
+                  <span>{tx({ vi: "Đặt lại toàn bộ bộ lọc", en: "Reset all filters", zh: "重置所有筛选" })}</span>
                 </button>
               </div>
             )}

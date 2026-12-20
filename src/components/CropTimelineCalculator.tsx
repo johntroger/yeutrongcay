@@ -19,6 +19,7 @@ import { useLanguage } from '../context/LanguageContext.tsx';
 import { buildGoogleCalendarUrl } from '../utils/agriculturalCalendarUtils.ts';
 import { GardenPlant } from '../types/index.ts';
 import { addGardenPlant } from '../services/apiService.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface CropTimelineCalculatorProps {
   onNotify?: (title: string, desc: string, actionUrl?: string, actionLabel?: string) => void;
@@ -129,12 +130,12 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
 
       if (onNotify) {
         onNotify(
-          isEn ? 'Added Crop to Garden!' : 'Đã thêm kế hoạch vào Vườn! 🌱',
+          tx({ vi: "Đã thêm kế hoạch vào Vườn! 🌱", en: "Added Crop to Garden!", zh: "已将计划添加至花园！🌱" }),
           isEn
             ? `Track "${timeline.preset.name_en}" towards harvest on ${timeline.formattedHarvestDate}.`
             : `Đã đưa "${timeline.preset.name_vi}" vào theo dõi với ngày hái dự kiến ${timeline.formattedHarvestDate}.`,
           '/vuon-cua-toi',
-          isEn ? 'View Garden' : 'Xem vườn ngay'
+          tx({ vi: "Xem vườn ngay", en: "View Garden", zh: "查看花园" })
         );
       }
     } catch (err) {
@@ -150,15 +151,13 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
         <div className="space-y-1">
           <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 text-xs font-bold">
             <Clock className="w-3.5 h-3.5 text-emerald-600" />
-            <span>{isEn ? 'Harvest & Crop Schedule Calculator' : 'Máy Tính Mùa Vụ & Đếm Ngược Thu Hoạch'}</span>
+            <span>{tx({ vi: "Máy Tính Mùa Vụ & Đếm Ngược Thu Hoạch", en: "Harvest & Crop Schedule Calculator", zh: "农事与收获倒计时计算器" })}</span>
           </div>
           <h3 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Calculate Sowing & Harvest Timeline' : 'Tính Lịch Gieo Hạt, Ra Hoa & Ngày Thu Hoạch'}
+            {tx({ vi: "Tính Lịch Gieo Hạt, Ra Hoa & Ngày Thu Hoạch", en: "Calculate Sowing & Harvest Timeline", zh: "计算播种、开花与收获日期" })}
           </h3>
           <p className="text-xs text-charcoal-600 dark:text-charcoal-300">
-            {isEn
-              ? 'Predict exact germination, vegetative bloom, and harvest milestones for your balcony crops.'
-              : 'Dự báo chính xác ngày nảy mầm, bón thúc, ra hoa và ngày thu hoạch tối ưu cho vườn phố.'}
+            {tx({ vi: "Dự báo chính xác ngày nảy mầm, bón thúc, ra hoa và ngày thu hoạch tối ưu cho vườn phố.", en: "Predict exact germination, vegetative bloom, and harvest milestones for your balcony crops.", zh: "为您的阳台作物精准预测发芽、追肥、开花和最佳收获日期。" })}
           </p>
         </div>
 
@@ -173,7 +172,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
             }`}
           >
             <Sprout className="w-3.5 h-3.5" />
-            <span>{isEn ? 'From Sowing Date' : 'Tính từ ngày gieo'}</span>
+            <span>{tx({ vi: "Tính từ ngày gieo", en: "From Sowing Date", zh: "从播种日期算起" })}</span>
           </button>
 
           <button
@@ -185,7 +184,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
             }`}
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Target Harvest Date' : 'Đón ngày thu hoạch'}</span>
+            <span>{tx({ vi: "Đón ngày thu hoạch", en: "Target Harvest Date", zh: "目标收获日期" })}</span>
           </button>
         </div>
       </div>
@@ -193,7 +192,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
       {/* 1. Crop Selector Pills */}
       <div className="space-y-2">
         <label className="text-xs font-bold text-forest-900 dark:text-cream-100 block">
-          {isEn ? '1. Select Crop to Plan:' : '1. Chọn loại cây muốn tính lịch vụ:'}
+          {tx({ vi: "1. Chọn loại cây muốn tính lịch vụ:", en: "1. Select Crop to Plan:", zh: "1. 选择要计算的作物类型：" })}
         </label>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
           {CROP_PRESETS.map((crop) => {
@@ -237,14 +236,14 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
               <Calendar className="w-4 h-4 text-emerald-600" />
               <span>
                 {calcMode === 'forward'
-                  ? (isEn ? '2. Choose Sowing / Planting Date:' : '2. Chọn ngày bạn bắt đầu gieo hạt / trồng cây:')
-                  : (isEn ? '2. Choose Target Harvest Date (Tet / Event):' : '2. Chọn ngày bạn muốn thu hoạch (Đón Tết / Lễ):')}
+                  ? (tx({ vi: "2. Chọn ngày bạn bắt đầu gieo hạt / trồng cây:", en: "2. Choose Sowing / Planting Date:", zh: "2. 选择开始播种/种植日期：" }))
+                  : (tx({ vi: "2. Chọn ngày bạn muốn thu hoạch (Đón Tết / Lễ):", en: "2. Choose Target Harvest Date (Tet / Event):", zh: "2. 选择期望收获日期（迎新春/节日）：" }))}
               </span>
             </span>
             <p className="text-[11px] text-charcoal-500 dark:text-charcoal-400">
               {calcMode === 'forward'
-                ? (isEn ? 'We will calculate all future milestone dates and final harvest.' : 'Hệ thống sẽ tính ngày nảy mầm, ngày ra hoa và ngày hái quả dự kiến.')
-                : (isEn ? 'We will calculate the latest date you must sow seeds to be on time.' : 'Hệ thống sẽ tính ngày muộn nhất bạn phải gieo hạt để kịp ngày hái.')}
+                ? (tx({ vi: "Hệ thống sẽ tính ngày nảy mầm, ngày ra hoa và ngày hái quả dự kiến.", en: "We will calculate all future milestone dates and final harvest.", zh: "系统将计算预计的发芽日、开花日和采摘日。" }))
+                : (tx({ vi: "Hệ thống sẽ tính ngày muộn nhất bạn phải gieo hạt để kịp ngày hái.", en: "We will calculate the latest date you must sow seeds to be on time.", zh: "系统将计算您必须播种的最晚日期以准时采摘。" }))}
             </p>
           </div>
 
@@ -269,7 +268,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
         {/* Quick Shortcuts */}
         <div className="flex items-center gap-2 flex-wrap pt-2 border-t border-forest-100 dark:border-forest-800 text-xs">
           <span className="text-[11px] text-charcoal-500 dark:text-charcoal-400 font-semibold">
-            {isEn ? 'Quick presets:' : 'Chọn nhanh:'}
+            {tx({ vi: "Chọn nhanh:", en: "Quick presets:", zh: "快捷预设：" })}
           </span>
 
           {calcMode === 'forward' ? (
@@ -278,13 +277,13 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
                 onClick={() => setSowingDateInput(todayStr)}
                 className="px-2.5 py-1 rounded-lg bg-white dark:bg-charcoal-800 border border-forest-200 dark:border-forest-700 text-forest-800 dark:text-forest-200 text-[11px] font-medium hover:bg-forest-100 transition"
               >
-                {isEn ? 'Today' : 'Hôm nay'}
+                {tx({ vi: "Hôm nay", en: "Today", zh: "今天" })}
               </button>
               <button
                 onClick={() => handleQuickSetDays(7)}
                 className="px-2.5 py-1 rounded-lg bg-white dark:bg-charcoal-800 border border-forest-200 dark:border-forest-700 text-forest-800 dark:text-forest-200 text-[11px] font-medium hover:bg-forest-100 transition"
               >
-                {isEn ? 'Next week' : 'Tuần tới (+7 ngày)'}
+                {tx({ vi: "Tuần tới (+7 ngày)", en: "Next week", zh: "下周（+7天）" })}
               </button>
             </>
           ) : (
@@ -293,19 +292,19 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
                 onClick={handleQuickSetTet}
                 className="px-2.5 py-1 rounded-lg bg-amber-100 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-700 text-amber-900 dark:text-amber-200 text-[11px] font-bold hover:bg-amber-200 transition flex items-center gap-1"
               >
-                <span>🧧 {isEn ? 'Lunar New Year (Tet)' : 'Đón Tết Nguyên Đán'}</span>
+                <span>🧧 {tx({ vi: "Đón Tết Nguyên Đán", en: "Lunar New Year (Tet)", zh: "迎接农历新年" })}</span>
               </button>
               <button
                 onClick={() => handleQuickSetDays(60)}
                 className="px-2.5 py-1 rounded-lg bg-white dark:bg-charcoal-800 border border-forest-200 dark:border-forest-700 text-forest-800 dark:text-forest-200 text-[11px] font-medium hover:bg-forest-100 transition"
               >
-                {isEn ? 'In 60 days' : 'Sau 60 ngày'}
+                {tx({ vi: "Sau 60 ngày", en: "In 60 days", zh: "60天后" })}
               </button>
               <button
                 onClick={() => handleQuickSetDays(90)}
                 className="px-2.5 py-1 rounded-lg bg-white dark:bg-charcoal-800 border border-forest-200 dark:border-forest-700 text-forest-800 dark:text-forest-200 text-[11px] font-medium hover:bg-forest-100 transition"
               >
-                {isEn ? 'In 90 days' : 'Sau 90 ngày'}
+                {tx({ vi: "Sau 90 ngày", en: "In 90 days", zh: "90天后" })}
               </button>
             </>
           )}
@@ -317,7 +316,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
         <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2.5">
           <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
           <div className="space-y-1">
-            <h5 className="font-bold">{isEn ? 'Time Constraint Warning:' : 'Lưu Ý Tiến Độ Vụ Mùa:'}</h5>
+            <h5 className="font-bold">{tx({ vi: "Lưu Ý Tiến Độ Vụ Mùa:", en: "Time Constraint Warning:", zh: "作物周期注意事项：" })}</h5>
             <p className="leading-relaxed">{timeline.warningMessage}</p>
           </div>
         </div>
@@ -328,7 +327,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="space-y-1">
             <span className="text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider">
-              {isEn ? 'Crop Cycle Summary' : 'Tổng Quan Chu Kỳ Sinh Trưởng'}
+              {tx({ vi: "Tổng Quan Chu Kỳ Sinh Trưởng", en: "Crop Cycle Summary", zh: "生长周期总览" })}
             </span>
             <h4 className="text-xl sm:text-2xl font-serif font-bold text-cream-50 flex items-center gap-2">
               <span>{timeline.preset.icon}</span>
@@ -344,7 +343,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
           <div className="grid grid-cols-2 gap-3 shrink-0">
             <div className="p-3 rounded-2xl bg-forest-800/80 border border-forest-700/60 text-center">
               <span className="text-[10px] font-bold text-emerald-400 block uppercase">
-                {isEn ? 'Sowing Date' : 'Ngày Bắt Đầu'}
+                {tx({ vi: "Ngày Bắt Đầu", en: "Sowing Date", zh: "开始日期" })}
               </span>
               <span className="text-sm font-bold text-white font-mono">
                 {timeline.formattedSowingDate}
@@ -353,7 +352,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
 
             <div className="p-3 rounded-2xl bg-emerald-600/40 border border-emerald-500/60 text-center">
               <span className="text-[10px] font-bold text-emerald-300 block uppercase">
-                {isEn ? 'Harvest Date' : 'Ngày Thu Hoạch'}
+                {tx({ vi: "Ngày Thu Hoạch", en: "Harvest Date", zh: "收获日期" })}
               </span>
               <span className="text-sm font-bold text-cream-50 font-mono">
                 {timeline.formattedHarvestDate}
@@ -376,8 +375,8 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
         <div className="pt-2 border-t border-forest-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex-1 space-y-1">
             <div className="flex items-center justify-between text-xs text-forest-300 font-semibold">
-              <span>{isEn ? 'Cycle Progress:' : 'Tiến trình vụ gieo:'}</span>
-              <span>{timeline.daysRemaining > 0 ? (isEn ? `Còn ${timeline.daysRemaining} ngày` : `Còn ${timeline.daysRemaining} ngày nữa`) : (isEn ? 'Ready to harvest!' : 'Đã đến ngày hái!')}</span>
+              <span>{tx({ vi: "Tiến trình vụ gieo:", en: "Cycle Progress:", zh: "播种进度：" })}</span>
+              <span>{timeline.daysRemaining > 0 ? (isEn ? `Còn ${timeline.daysRemaining} ngày` : `Còn ${timeline.daysRemaining} ngày nữa`) : (tx({ vi: "Đã đến ngày hái!", en: "Ready to harvest!", zh: "已到采摘期！" }))}</span>
             </div>
             <div className="w-full h-2 bg-forest-800 rounded-full overflow-hidden">
               <div
@@ -391,10 +390,10 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
             <button
               onClick={handleAddHarvestToCalendar}
               className="px-3 py-1.5 rounded-xl bg-forest-800 hover:bg-forest-700 text-cream-100 text-xs font-bold transition flex items-center gap-1.5 border border-forest-700"
-              title={isEn ? 'Add Harvest Date to Google Calendar' : 'Thêm ngày thu hoạch vào Google Calendar'}
+              title={tx({ vi: "Thêm ngày thu hoạch vào Google Calendar", en: "Add Harvest Date to Google Calendar", zh: "将收获日期添加到 Google 日历" })}
             >
               <CalendarPlus className="w-3.5 h-3.5 text-emerald-400" />
-              <span>{isEn ? 'Calendar' : 'Nhắc Lịch'}</span>
+              <span>{tx({ vi: "Nhắc Lịch", en: "Calendar", zh: "日程提醒" })}</span>
             </button>
 
             <button
@@ -402,7 +401,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
               className="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition flex items-center gap-1.5 shadow-2xs"
             >
               <Sprout className="w-3.5 h-3.5" />
-              <span>{isEn ? '+ Garden' : '+ Lưu Vào Vườn'}</span>
+              <span>{tx({ vi: "+ Lưu Vào Vườn", en: "+ Garden", zh: "+ 保存到花园" })}</span>
             </button>
           </div>
         </div>
@@ -412,7 +411,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
       <div className="space-y-3">
         <h4 className="text-xs font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
           <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-          <span>{isEn ? 'Detailed Growth Milestones:' : 'Lộ Trình Các Cột Mốc Sinh Trưởng Chi Tiết:'}</span>
+          <span>{tx({ vi: "Lộ Trình Các Cột Mốc Sinh Trưởng Chi Tiết:", en: "Detailed Growth Milestones:", zh: "详细生长里程碑：" })}</span>
         </h4>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -425,7 +424,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
                 <div className="flex items-center justify-between">
                   <span className="text-lg">{m.icon}</span>
                   <span className="text-[10px] font-bold font-mono px-2 py-0.5 rounded-full bg-forest-100 dark:bg-charcoal-800 text-emerald-700 dark:text-emerald-400">
-                    +{m.daysOffset} {isEn ? 'days' : 'ngày'}
+                    +{m.daysOffset} {tx({ vi: "ngày", en: "days", zh: "天" })}
                   </span>
                 </div>
 
@@ -444,7 +443,7 @@ export const CropTimelineCalculator: React.FC<CropTimelineCalculatorProps> = ({ 
               </div>
 
               <div className="pt-2 border-t border-forest-100/80 dark:border-forest-800/80 text-[11px] text-forest-800 dark:text-forest-300 leading-snug">
-                <span className="font-bold text-emerald-700 dark:text-emerald-400">💡 {isEn ? 'Care Tip: ' : 'Mẹo chăm: '}</span>
+                <span className="font-bold text-emerald-700 dark:text-emerald-400">💡 {tx({ vi: "Mẹo chăm: ", en: "Care Tip: ", zh: "养护小贴士：" })}</span>
                 <span>{isEn ? m.care_tip_en : m.care_tip_vi}</span>
               </div>
             </div>

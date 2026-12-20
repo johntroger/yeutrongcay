@@ -32,6 +32,7 @@ import {
   WATERING_OPTIONS,
 } from '../../engines/clinic/diagnosticEngine.ts';
 import { searchPlantsList } from '../../utils/searchUtils.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface UploadedClinicPhoto {
   id: string;
@@ -159,13 +160,13 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
           <div className="sm:col-span-5">
             <label className="block font-bold text-forest-900 dark:text-cream-100 text-xs mb-1.5 flex items-center gap-1">
               <MapPin className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-              <span>{isEn ? '1. Climate Region:' : '1. Khu vực khí hậu:'}</span>
+              <span>{tx({ vi: "1. Khu vực khí hậu:", en: "1. Climate Region:", zh: "1. 气候区域：" })}</span>
             </label>
             <div className="grid grid-cols-3 gap-1.5">
               {[
-                { id: 'north' as const, label: isEn ? 'North' : 'Miền Bắc' },
-                { id: 'central' as const, label: isEn ? 'Central' : 'Miền Trung' },
-                { id: 'south' as const, label: isEn ? 'South' : 'Miền Nam' },
+                { id: 'north' as const, label: tx({ vi: "Miền Bắc", en: "North", zh: "越南北部" }) },
+                { id: 'central' as const, label: tx({ vi: "Miền Trung", en: "Central", zh: "越南中部" }) },
+                { id: 'south' as const, label: tx({ vi: "Miền Nam", en: "South", zh: "越南南部" }) },
               ].map((r) => (
                 <button
                   key={r.id}
@@ -186,7 +187,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
           <div className="sm:col-span-7 relative">
             <label className="block font-bold text-forest-900 dark:text-cream-100 text-xs mb-1.5 flex items-center gap-1">
               <Search className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-              <span>{isEn ? '2. Plant Species (Autocomplete):' : '2. Tên cây trồng (gợi ý từ kho):'}</span>
+              <span>{tx({ vi: "2. Tên cây trồng (gợi ý từ kho):", en: "2. Plant Species (Autocomplete):", zh: "2. 植物品种（自动完成）：" })}</span>
             </label>
             <input
               type="text"
@@ -198,9 +199,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
                 setShowAutocomplete(true);
               }}
               placeholder={
-                isEn
-                  ? 'e.g. Tomato, Guava, Rose, Ming Aralia...'
-                  : 'VD: Ổi lê, Cà chua bi, Hoa hồng, Đinh lăng...'
+                tx({ vi: "VD: Ổi lê, Cà chua bi, Hoa hồng, Đinh lăng...", en: "e.g. Tomato, Guava, Rose, Ming Aralia...", zh: "例如：番茄、番石榴、月季、南洋杉..." })
               }
               className="w-full px-3.5 py-2 bg-cream-100/70 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-forest-950 dark:text-cream-100 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-herbal-500"
             />
@@ -244,7 +243,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
           <div className="flex items-center gap-1.5 flex-wrap">
             <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 flex items-center gap-1 mr-1">
               <Sprout className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-              {isEn ? 'From My Garden:' : 'Chọn nhanh từ Vườn của tôi:'}
+              {tx({ vi: "Chọn nhanh từ Vườn của tôi:", en: "From My Garden:", zh: "来自我的花园：" })}
             </span>
             {gardenPlants.slice(0, 5).map((gp) => (
               <button
@@ -273,9 +272,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             <span className="flex items-center gap-1.5">
               <SlidersHorizontal className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
               <span>
-                {isEn
-                  ? '3. Affected Plant Part & Growing Context'
-                  : '3. Bộ phận bị bệnh & Ngữ cảnh tưới/nắng'}
+                {tx({ vi: "3. Bộ phận bị bệnh & Ngữ cảnh tưới/nắng", en: "3. Affected Plant Part & Growing Context", zh: "3. 受影响的植物部分与生长环境" })}
               </span>
             </span>
             {showContextPanel ? (
@@ -290,7 +287,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
               {/* Affected Parts */}
               <div>
                 <p className="text-[11px] font-semibold text-slate-600 dark:text-slate-300 mb-1.5">
-                  {isEn ? 'Where do symptoms appear?' : 'Vị trí biểu hiện (chọn nhiều):'}
+                  {tx({ vi: "Vị trí biểu hiện (chọn nhiều):", en: "Where do symptoms appear?", zh: "症状出现在哪里？" })}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   {AFFECTED_PARTS_OPTIONS.map((part) => {
@@ -317,7 +314,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 <div>
                   <label className="block text-[10px] font-semibold text-slate-500 dark:text-slate-400 mb-1">
-                    {isEn ? 'Watering' : 'Thói quen tưới'}
+                    {tx({ vi: "Thói quen tưới", en: "Watering", zh: "浇水习惯" })}
                   </label>
                   <select
                     value={wateringHabit}
@@ -334,7 +331,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
 
                 <div>
                   <label className="block text-[10px] font-semibold text-slate-500 dark:text-slate-400 mb-1">
-                    {isEn ? 'Sunlight' : 'Ánh sáng'}
+                    {tx({ vi: "Ánh sáng", en: "Sunlight", zh: "光照" })}
                   </label>
                   <select
                     value={sunlightLevel}
@@ -351,14 +348,14 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
 
                 <div>
                   <label className="block text-[10px] font-semibold text-slate-500 dark:text-slate-400 mb-1">
-                    {isEn ? 'Location' : 'Không gian'}
+                    {tx({ vi: "Không gian", en: "Location", zh: "空间位置" })}
                   </label>
                   <select
                     value={growingSpace}
                     onChange={(e) => onSpaceChange(e.target.value as GrowingSpace)}
                     className="w-full px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-[11px] text-forest-950 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-herbal-500"
                   >
-                    <option value="unknown">{isEn ? 'Unsure' : 'Chưa rõ'}</option>
+                    <option value="unknown">{tx({ vi: "Chưa rõ", en: "Unsure", zh: "不确定" })}</option>
                     {SPACE_OPTIONS.map((opt) => (
                       <option key={opt.id} value={opt.id}>
                         {isEn ? opt.labelEn : opt.labelVi}
@@ -375,7 +372,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
         <div>
           <div className="flex items-center justify-between mb-1.5">
             <label className="block font-bold text-forest-900 dark:text-cream-100 text-xs">
-              {isEn ? '4. Observed Symptoms:' : '4. Triệu chứng quan sát được:'}
+              {tx({ vi: "4. Triệu chứng quan sát được:", en: "4. Observed Symptoms:", zh: "4. 观察到的症状：" })}
             </label>
             {selectedSymptomIds.length > 0 && (
               <button
@@ -415,11 +412,11 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
         <div>
           <div className="flex items-center justify-between mb-1">
             <label className="block font-bold text-forest-900 dark:text-cream-100 text-xs">
-              {isEn ? '5. Additional Notes (potting mix, recent feeds, timing):' : '5. Mô tả thêm (giá thể, phân mới bón, thời gian bị):'}
+              {tx({ vi: "5. Mô tả thêm (giá thể, phân mới bón, thời gian bị):", en: "5. Additional Notes (potting mix, recent feeds, timing):", zh: "5. 补充描述（基质、近期追肥、发病时间）：" })}
             </label>
             {draftSaved && (
               <span className="text-[10px] font-medium text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
-                <Check className="w-3 h-3" /> {isEn ? 'Draft saved' : 'Đã lưu nháp'}
+                <Check className="w-3 h-3" /> {tx({ vi: "Đã lưu nháp", en: "Draft saved", zh: "草稿已保存" })}
               </span>
             )}
           </div>
@@ -428,9 +425,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             value={description}
             onChange={(e) => onDescriptionChange(e.target.value)}
             placeholder={
-              isEn
-                ? 'e.g. Lower leaves turned yellow after heavy rain; soil feels soggy and smells sour...'
-                : 'VD: Lá tầng dưới vàng rũ sau mưa, chạm đất thấy sũng nước hoặc mới bón phân tuần trước...'
+              tx({ vi: "VD: Lá tầng dưới vàng rũ sau mưa, chạm đất thấy sũng nước hoặc mới bón phân tuần trước...", en: "e.g. Lower leaves turned yellow after heavy rain; soil feels soggy and smells sour...", zh: "例：大雨后下部叶片黄化下垂，土壤积水且有酸味..." })
             }
             className="w-full px-3.5 py-2 bg-cream-100/70 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-forest-950 dark:text-cream-100 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-herbal-500"
           />
@@ -453,7 +448,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
                 onClick={() => fileInputRef.current?.click()}
                 className="text-[11px] font-semibold text-herbal-600 dark:text-emerald-400 hover:underline"
               >
-                + {isEn ? 'Add angle' : 'Thêm góc ảnh'}
+                + {tx({ vi: "Thêm góc ảnh", en: "Add angle", zh: "添加角度" })}
               </button>
             )}
           </div>
@@ -491,14 +486,10 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             >
               <Upload className="w-6 h-6 text-slate-400 dark:text-slate-500 mb-1" />
               <p className="text-xs font-bold text-forest-900 dark:text-cream-100">
-                {isEn
-                  ? 'Upload, drop, or paste up to 3 photos (leaf top, underside, soil collar)'
-                  : 'Chạm, kéo thả hoặc dán tối đa 3 ảnh (mặt trên, mặt dưới lá, cổ rễ)'}
+                {tx({ vi: "Chạm, kéo thả hoặc dán tối đa 3 ảnh (mặt trên, mặt dưới lá, cổ rễ)", en: "Upload, drop, or paste up to 3 photos (leaf top, underside, soil collar)", zh: "点击、拖放或粘贴最多3张照片（叶面、叶背、根颈）" })}
               </p>
               <p className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5">
-                {isEn
-                  ? 'Auto EXIF GPS strip • Watermarked WebP • Max 5MB/photo'
-                  : 'Tự động tẩy tọa độ GPS bảo mật • Chuyển WebP • Tối đa 5MB/ảnh'}
+                {tx({ vi: "Tự động tẩy tọa độ GPS bảo mật • Chuyển WebP • Tối đa 5MB/ảnh", en: "Auto EXIF GPS strip • Watermarked WebP • Max 5MB/photo", zh: "自动清除 GPS 定位隐私 • WebP 转换 • 单张最大 5MB" })}
               </p>
             </div>
           ) : (
@@ -520,22 +511,16 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
                   )}
                   <span className="absolute left-1.5 bottom-1.5 px-1.5 py-0.5 rounded-md bg-charcoal-900/75 text-white text-[9px] font-semibold">
                     {idx === 0
-                      ? isEn
-                        ? 'Angle 1'
-                        : 'Góc 1'
+                      ? tx({ vi: "Góc 1", en: "Angle 1", zh: "角度 1" })
                       : idx === 1
-                      ? isEn
-                        ? 'Angle 2'
-                        : 'Góc 2'
-                      : isEn
-                      ? 'Angle 3'
-                      : 'Góc 3'}
-                    {photo.uploadFailed ? (isEn ? ' (Local)' : ' (Cục bộ)') : ''}
+                      ? tx({ vi: "Góc 2", en: "Angle 2", zh: "角度 2" })
+                      : tx({ vi: "Góc 3", en: "Angle 3", zh: "角度 3" })}
+                    {photo.uploadFailed ? (tx({ vi: " (Cục bộ)", en: " (Local)", zh: "（本地）" })) : ''}
                   </span>
                   <button
                     type="button"
                     onClick={() => onRemovePhoto(photo.id)}
-                    aria-label={isEn ? 'Remove photo' : 'Xóa ảnh'}
+                    aria-label={tx({ vi: "Xóa ảnh", en: "Remove photo", zh: "删除照片" })}
                     className="absolute right-1.5 top-1.5 p-1 rounded-full bg-charcoal-900/75 hover:bg-rose-600 text-white transition"
                   >
                     <CloseIcon className="w-3.5 h-3.5" />
@@ -549,7 +534,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
                   className="rounded-2xl border-2 border-dashed border-slate-200 dark:border-slate-700 hover:border-herbal-500 flex flex-col items-center justify-center aspect-[4/3] text-slate-500 dark:text-slate-400 hover:text-herbal-600 transition text-[11px] font-semibold gap-1"
                 >
                   <Upload className="w-4 h-4" />
-                  <span>{isEn ? 'Add Photo' : 'Thêm ảnh'}</span>
+                  <span>{tx({ vi: "Thêm ảnh", en: "Add Photo", zh: "添加照片" })}</span>
                 </button>
               )}
             </div>
@@ -576,7 +561,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             <>
               <Loader2 className="w-4 h-4 animate-spin" />
               <span>
-                {isEn ? 'Analyzing Symptoms & Pathology...' : 'Đang Phân Tích Bệnh Lý Cây Trồng...'}
+                {tx({ vi: "Đang Phân Tích Bệnh Lý Cây Trồng...", en: "Analyzing Symptoms & Pathology...", zh: "正在分析作物病理..." })}
               </span>
             </>
           ) : (
@@ -587,9 +572,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
                   ? isEn
                     ? `Scan ${photos.length} Photo(s) with Vision AI`
                     : `Quét ${photos.length} Ảnh Bằng AI Thị Giác`
-                  : isEn
-                  ? 'Run Instant Organic Diagnosis (Free)'
-                  : 'Chẩn Đoán Ngay (Miễn Phí Tức Thì)'}
+                  : tx({ vi: "Chẩn Đoán Ngay (Miễn Phí Tức Thì)", en: "Run Instant Organic Diagnosis (Free)", zh: "立即免费诊断" })}
               </span>
             </>
           )}
@@ -607,9 +590,7 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             <Send className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
           )}
           <span>
-            {isEn
-              ? 'Post Case to Community Gardeners Club'
-              : 'Đăng Ca Bệnh Hỏi Thêm Cộng Đồng Nhà Vườn'}
+            {tx({ vi: "Đăng Ca Bệnh Hỏi Thêm Cộng Đồng Nhà Vườn", en: "Post Case to Community Gardeners Club", zh: "发布案例至园丁社群求助" })}
           </span>
         </button>
       </div>

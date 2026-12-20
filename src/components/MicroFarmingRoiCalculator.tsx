@@ -41,6 +41,7 @@ import {
   deleteScenario,
   SavedEconomicScenario
 } from '../services/greenEconomyStoreService.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 export type FarmingModelKey = GreenModelId;
 
@@ -272,20 +273,14 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold border border-emerald-200 dark:border-emerald-800 mb-2">
             <Calculator className="w-3.5 h-3.5" />
             <span>
-              {isEn
-                ? 'Transparent Pilot Cost & Break-Even Simulator'
-                : 'Bộ Mô Phỏng Chi Phí Thử Nghiệm & Điểm Hòa Vốn'}
+              {tx({ vi: "Bộ Mô Phỏng Chi Phí Thử Nghiệm & Điểm Hòa Vốn", en: "Transparent Pilot Cost & Break-Even Simulator", zh: "透明试点成本与盈亏模拟器" })}
             </span>
           </div>
           <h3 className="text-2xl sm:text-3xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn
-              ? 'Calculate Pilot Assumptions Before Scaling'
-              : 'Tính Thử Chi Phí, Hao Hụt & Dòng Tiền 12 Tháng'}
+            {tx({ vi: "Tính Thử Chi Phí, Hao Hụt & Dòng Tiền 12 Tháng", en: "Calculate Pilot Assumptions Before Scaling", zh: "在扩展规模前计算试点假设" })}
           </h3>
           <p className="text-xs sm:text-sm text-forest-700 dark:text-slate-300 mt-1 max-w-2xl">
-            {isEn
-              ? 'Every metric below is a transparent reference assumption with explicit spoilage, packaging, and weekly labor checks—not guaranteed returns.'
-              : 'Mọi con số đều là giả định tham khảo có tính đủ hao hụt, bao bì, công chăm sóc và rủi ro — giúp bạn kiểm tra sức chịu tải trước khi làm lô đầu.'}
+            {tx({ vi: "Mọi con số đều là giả định tham khảo có tính đủ hao hụt, bao bì, công chăm sóc và rủi ro — giúp bạn kiểm tra sức chịu tải trước khi làm lô đầu.", en: "Every metric below is a transparent reference assumption with explicit spoilage, packaging, and weekly labor checks—not guaranteed returns.", zh: "以下每个指标均为透明参考假设，包含明确的损耗、包装和每周人工检查，不保证收益。" })}
           </p>
         </div>
 
@@ -298,12 +293,8 @@ export const MicroFarmingRoiCalculator: React.FC<
             <BookmarkPlus className="w-3.5 h-3.5" />
             <span>
               {scenarioSavedToast
-                ? isEn
-                  ? 'Saved!'
-                  : 'Đã lưu!'
-                : isEn
-                ? 'Save Scenario'
-                : 'Lưu Kịch Bản'}
+                ? tx({ vi: "Đã lưu!", en: "Saved!", zh: "已保存！" })
+                : tx({ vi: "Lưu Kịch Bản", en: "Save Scenario", zh: "保存方案" })}
             </span>
           </button>
 
@@ -313,7 +304,7 @@ export const MicroFarmingRoiCalculator: React.FC<
             className="px-3 py-2 rounded-2xl bg-cream-50 dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-slate-800 text-forest-800 dark:text-slate-200 border border-forest-100 dark:border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition"
           >
             <Printer className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Print' : 'In Tóm Tắt'}</span>
+            <span>{tx({ vi: "In Tóm Tắt", en: "Print", zh: "打印摘要" })}</span>
           </button>
         </div>
       </div>
@@ -323,9 +314,7 @@ export const MicroFarmingRoiCalculator: React.FC<
         <label className="text-xs font-bold uppercase tracking-wider text-forest-700 dark:text-slate-300 flex items-center gap-1.5">
           <Layers className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
           <span>
-            {isEn
-              ? 'Step 1: Select 1 of 7 Urban Green Economy Models'
-              : 'Bước 1: Chọn 1 Trong 7 Mô Hình Kinh Tế Vườn Đô Thị'}
+            {tx({ vi: "Bước 1: Chọn 1 Trong 7 Mô Hình Kinh Tế Vườn Đô Thị", en: "Step 1: Select 1 of 7 Urban Green Economy Models", zh: "第一步：选择 7 种城市绿色经济模型之一" })}
           </span>
         </label>
 
@@ -397,9 +386,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <label className="text-xs font-bold uppercase tracking-wider text-forest-700 dark:text-slate-300 flex items-center gap-1.5">
             <TrendingUp className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
             <span>
-              {isEn
-                ? 'Step 2: Adjust Space, Spoilage Risk & Weekly Hours'
-                : 'Bước 2: Tùy Chỉnh Diện Tích, Hao Hụt & Quỹ Giờ Chăm Sóc'}
+              {tx({ vi: "Bước 2: Tùy Chỉnh Diện Tích, Hao Hụt & Quỹ Giờ Chăm Sóc", en: "Step 2: Adjust Space, Spoilage Risk & Weekly Hours", zh: "第二步：调整空间、损耗风险与每周工时" })}
             </span>
           </label>
 
@@ -434,7 +421,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="space-y-2">
             <div className="flex items-center justify-between text-xs sm:text-sm">
               <label htmlFor={areaInputId} className="font-bold text-forest-950 dark:text-cream-100">
-                {isEn ? 'Available Space:' : 'Diện tích bố trí:'}
+                {tx({ vi: "Diện tích bố trí:", en: "Available Space:", zh: "可用空间：" })}
               </label>
               <span className="px-2.5 py-0.5 rounded-xl bg-forest-900 dark:bg-emerald-700 text-white font-bold text-xs">
                 {areaSqm} m²
@@ -456,7 +443,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="space-y-2">
             <div className="flex items-center justify-between text-xs sm:text-sm">
               <label htmlFor={unitsInputId} className="font-bold text-forest-950 dark:text-cream-100">
-                {isEn ? 'Batch / Scale:' : 'Quy mô thử nghiệm:'}
+                {tx({ vi: "Quy mô thử nghiệm:", en: "Batch / Scale:", zh: "批次/规模：" })}
               </label>
               <span className="px-2.5 py-0.5 rounded-xl bg-forest-900 dark:bg-emerald-700 text-white font-bold text-xs">
                 {unitCount} {isEn ? activeModel.unitLabelEn : activeModel.unitLabelVi}
@@ -478,10 +465,10 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="space-y-2">
             <div className="flex items-center justify-between text-xs sm:text-sm">
               <label htmlFor={lossInputId} className="font-bold text-forest-950 dark:text-cream-100">
-                {isEn ? 'Assumed Spoilage / Loss Rate:' : 'Tỷ lệ hao hụt giả định:'}
+                {tx({ vi: "Tỷ lệ hao hụt giả định:", en: "Assumed Spoilage / Loss Rate:", zh: "假设损耗/流失率：" })}
               </label>
               <span className="px-2.5 py-0.5 rounded-xl bg-amber-600 text-white font-bold text-xs">
-                {lossRatePct}% ({isEn ? 'eff.' : 'thực'}: {simulation.effectiveLossPct}%)
+                {lossRatePct}% ({tx({ vi: "thực", en: "eff.", zh: "实际" })}: {simulation.effectiveLossPct}%)
               </span>
             </div>
             <input
@@ -500,10 +487,10 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="space-y-2">
             <div className="flex items-center justify-between text-xs sm:text-sm">
               <label htmlFor={hoursInputId} className="font-bold text-forest-950 dark:text-cream-100">
-                {isEn ? 'Your Weekly Time Budget:' : 'Quỹ thời gian rảnh mỗi tuần:'}
+                {tx({ vi: "Quỹ thời gian rảnh mỗi tuần:", en: "Your Weekly Time Budget:", zh: "您每周的空闲时间：" })}
               </label>
               <span className="px-2.5 py-0.5 rounded-xl bg-forest-900 dark:bg-emerald-700 text-white font-bold text-xs">
-                {hoursPerWeek} {isEn ? 'hrs/wk' : 'giờ/tuần'}
+                {hoursPerWeek} {tx({ vi: "giờ/tuần", en: "hrs/wk", zh: "小时/周" })}
               </span>
             </div>
             <input
@@ -530,9 +517,7 @@ export const MicroFarmingRoiCalculator: React.FC<
                 className="w-4 h-4 rounded text-herbal-600 border-slate-300"
               />
               <span className="text-xs font-semibold text-forest-900 dark:text-cream-100">
-                {isEn
-                  ? 'Self-compost organic nutrients (-20% input OPEX)'
-                  : 'Tự ủ phân hữu cơ tuần hoàn (-20% chi phí vật tư)'}
+                {tx({ vi: "Tự ủ phân hữu cơ tuần hoàn (-20% chi phí vật tư)", en: "Self-compost organic nutrients (-20% input OPEX)", zh: "自制循环有机营养液（减少 20% 物料运营成本）" })}
               </span>
             </label>
 
@@ -544,9 +529,7 @@ export const MicroFarmingRoiCalculator: React.FC<
                 className="w-4 h-4 rounded text-herbal-600 border-slate-300"
               />
               <span className="text-xs font-semibold text-forest-900 dark:text-cream-100">
-                {isEn
-                  ? 'Include packaging & local handoff costs'
-                  : 'Tính đủ chi phí bao bì, tem nhãn & giao nhận'}
+                {tx({ vi: "Tính đủ chi phí bao bì, tem nhãn & giao nhận", en: "Include packaging & local handoff costs", zh: "包含包装、标签和交付成本" })}
               </span>
             </label>
           </div>
@@ -554,7 +537,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-slate-300">
             <Clock className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
             <span>
-              {isEn ? 'Est. workload:' : 'Công việc ước tính:'}{' '}
+              {tx({ vi: "Công việc ước tính:", en: "Est. workload:", zh: "预计工作量：" })}{' '}
               <strong
                 className={
                   simulation.capacityStatus === 'overloaded'
@@ -564,7 +547,7 @@ export const MicroFarmingRoiCalculator: React.FC<
                     : 'text-emerald-700 dark:text-emerald-400'
                 }
               >
-                ~{simulation.requiredHoursPerWeek} {isEn ? 'hrs/wk' : 'giờ/tuần'}
+                ~{simulation.requiredHoursPerWeek} {tx({ vi: "giờ/tuần", en: "hrs/wk", zh: "小时/周" })}
               </strong>
             </span>
           </div>
@@ -577,7 +560,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <AlertTriangle className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
           <div className="space-y-1 text-xs text-amber-950 dark:text-amber-200">
             <p className="font-bold">
-              {isEn ? 'Scenario Reality Checks' : 'Cảnh Báo Rủi Ro & Giới Hạn Vận Hành'}
+              {tx({ vi: "Cảnh Báo Rủi Ro & Giới Hạn Vận Hành", en: "Scenario Reality Checks", zh: "方案风险警告与运营限制" })}
             </p>
             <ul className="list-disc pl-4 space-y-0.5">
               {(isEn ? simulation.warningsEn : simulation.warningsVi).map((w, i) => (
@@ -593,9 +576,7 @@ export const MicroFarmingRoiCalculator: React.FC<
         <label className="text-xs font-bold uppercase tracking-wider text-forest-700 dark:text-slate-300 flex items-center gap-1.5">
           <DollarSign className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
           <span>
-            {isEn
-              ? 'Step 3: Hypothetical Monthly Output & 12-Month Payback Curve'
-              : 'Bước 3: Kết Quả Giả Định & Dòng Tiền Tích Lũy 12 Tháng'}
+            {tx({ vi: "Bước 3: Kết Quả Giả Định & Dòng Tiền Tích Lũy 12 Tháng", en: "Step 3: Hypothetical Monthly Output & 12-Month Payback Curve", zh: "第三步：假定月产量与 12 个月投资回收曲线" })}
           </span>
         </label>
 
@@ -603,7 +584,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="p-5 rounded-3xl bg-forest-50/70 dark:bg-charcoal-800/90 border border-forest-100 dark:border-slate-700 flex flex-col justify-between">
             <div>
               <span className="text-[11px] font-bold text-forest-600 dark:text-slate-400 uppercase tracking-wider block mb-1">
-                {isEn ? 'Est. Starter Outlay (CAPEX)' : 'Chi Phí Khởi Tạo Giả Định'}
+                {tx({ vi: "Chi Phí Khởi Tạo Giả Định", en: "Est. Starter Outlay (CAPEX)", zh: "预计初始投入 (CAPEX)" })}
               </span>
               <h4 className="text-2xl sm:text-3xl font-serif font-black text-forest-950 dark:text-cream-50">
                 {formatMoney(simulation.capexVnd)}
@@ -614,20 +595,20 @@ export const MicroFarmingRoiCalculator: React.FC<
             </div>
             <div className="mt-3 pt-2.5 border-t border-forest-100 dark:border-slate-700 text-[11px] text-forest-700 dark:text-slate-300 flex items-center gap-1">
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-              <span>{isEn ? 'Start smaller to reduce upfront risk' : 'Có thể chia làm nhiều đợt nhỏ'}</span>
+              <span>{tx({ vi: "Có thể chia làm nhiều đợt nhỏ", en: "Start smaller to reduce upfront risk", zh: "从小规模开始以降低前期风险" })}</span>
             </div>
           </div>
 
           <div className="p-5 rounded-3xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 flex flex-col justify-between">
             <div>
               <span className="text-[11px] font-bold text-emerald-800 dark:text-emerald-300 uppercase tracking-wider block mb-1">
-                {isEn ? 'Monthly Value (After Loss)' : 'Giá Trị Thực / Tháng (Sau Hao Hụt)'}
+                {tx({ vi: "Giá Trị Thực / Tháng (Sau Hao Hụt)", en: "Monthly Value (After Loss)", zh: "每月实际价值（扣除损耗后）" })}
               </span>
               <h4 className="text-2xl sm:text-3xl font-serif font-black text-emerald-900 dark:text-emerald-300">
                 {formatMoney(simulation.effectiveMonthlyValueVnd)}
               </h4>
               <p className="text-[11px] text-emerald-800/80 dark:text-emerald-400 mt-1">
-                {isEn ? 'Recurring cost:' : 'Chi phí tháng:'} ~{formatMoney(simulation.monthlyOpexVnd)}
+                {tx({ vi: "Chi phí tháng:", en: "Recurring cost:", zh: "每月成本：" })} ~{formatMoney(simulation.monthlyOpexVnd)}
               </p>
             </div>
             <div className="mt-3 pt-2.5 border-t border-emerald-200 dark:border-emerald-800/60 text-[11px] text-emerald-900 dark:text-emerald-200 flex items-center gap-1">
@@ -641,7 +622,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="p-5 rounded-3xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 flex flex-col justify-between">
             <div>
               <span className="text-[11px] font-bold text-amber-900 dark:text-amber-300 uppercase tracking-wider block mb-1">
-                {isEn ? 'Est. Net Diff / Month' : 'Chênh Lệch Ròng / Tháng (Chưa Trừ Công)'}
+                {tx({ vi: "Chênh Lệch Ròng / Tháng (Chưa Trừ Công)", en: "Est. Net Diff / Month", zh: "每月净差额（未扣除人工）" })}
               </span>
               <h4
                 className={`text-2xl sm:text-3xl font-serif font-black ${
@@ -653,14 +634,14 @@ export const MicroFarmingRoiCalculator: React.FC<
                 {formatMoney(simulation.monthlyNetVnd)}
               </h4>
               <p className="text-[11px] text-amber-800/80 dark:text-amber-400 mt-1">
-                {isEn ? 'Est. value per work hr:' : 'Quy đổi mỗi giờ công:'}{' '}
+                {tx({ vi: "Quy đổi mỗi giờ công:", en: "Est. value per work hr:", zh: "每工作小时折合价值：" })}{' '}
                 <strong>{formatMoney(simulation.netPerHourVnd)}/h</strong>
               </p>
             </div>
             <div className="mt-3 pt-2.5 border-t border-amber-200 dark:border-amber-800/60 text-[11px] text-amber-900 dark:text-amber-200 flex items-center gap-1">
               <TrendingUp className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
               <span>
-                {isEn ? '12-mo ref:' : 'Tham chiếu 12 tháng:'} {formatMoney(simulation.annualNetVnd)}
+                {tx({ vi: "Tham chiếu 12 tháng:", en: "12-mo ref:", zh: "12 个月参考：" })} {formatMoney(simulation.annualNetVnd)}
               </span>
             </div>
           </div>
@@ -668,22 +649,20 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="p-5 rounded-3xl bg-terracotta-50/70 dark:bg-terracotta-950/30 border border-terracotta-200 dark:border-terracotta-800 flex flex-col justify-between">
             <div>
               <span className="text-[11px] font-bold text-terracotta-900 dark:text-terracotta-300 uppercase tracking-wider block mb-1">
-                {isEn ? 'Hypothetical Break-Even' : 'Điểm Hòa Vốn Vật Tư (Giả Định)'}
+                {tx({ vi: "Điểm Hòa Vốn Vật Tư (Giả Định)", en: "Hypothetical Break-Even", zh: "假设盈亏平衡点" })}
               </span>
               <h4 className="text-2xl sm:text-3xl font-serif font-black text-terracotta-900 dark:text-terracotta-300">
                 {simulation.paybackMonths !== null
-                  ? `${simulation.paybackMonths} ${isEn ? 'mos' : 'tháng'}`
-                  : isEn
-                  ? 'Not reached'
-                  : 'Chưa hòa vốn'}
+                  ? `${simulation.paybackMonths} ${tx({ vi: "tháng", en: "mos", zh: "个月" })}`
+                  : tx({ vi: "Chưa hòa vốn", en: "Not reached", zh: "未达到" })}
               </h4>
               <p className="text-[11px] text-terracotta-800/80 dark:text-terracotta-400 mt-1">
-                {isEn ? 'Excludes owner hourly labor' : 'Chưa tính chi phí công lao động bản thân'}
+                {tx({ vi: "Chưa tính chi phí công lao động bản thân", en: "Excludes owner hourly labor", zh: "不含自身人工成本" })}
               </p>
             </div>
             <div className="mt-3 pt-2.5 border-t border-terracotta-200 dark:border-terracotta-800/60 text-[11px] text-terracotta-900 dark:text-terracotta-200 flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5 text-terracotta-600 shrink-0" />
-              <span>{isEn ? 'Verify on 1–2 pilot cycles first' : 'Kiểm chứng sau 1–2 mẻ đầu'}</span>
+              <span>{tx({ vi: "Kiểm chứng sau 1–2 mẻ đầu", en: "Verify on 1–2 pilot cycles first", zh: "请先经过 1-2 轮测试验证" })}</span>
             </div>
           </div>
         </div>
@@ -693,9 +672,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="lg:col-span-7 p-5 rounded-3xl bg-cream-50 dark:bg-charcoal-800/70 border border-forest-100 dark:border-slate-700">
             <div className="flex items-center justify-between mb-3">
               <h4 className="text-xs font-bold uppercase tracking-wider text-forest-800 dark:text-slate-200">
-                {isEn
-                  ? 'Cumulative 12-Month Cashflow Curve (Reference Only)'
-                  : 'Đường Dòng Tiền Tích Lũy 12 Tháng (Giả Định Tham Khảo)'}
+                {tx({ vi: "Đường Dòng Tiền Tích Lũy 12 Tháng (Giả Định Tham Khảo)", en: "Cumulative 12-Month Cashflow Curve (Reference Only)", zh: "12个月累计现金流曲线 (仅供参考)" })}
               </h4>
               <span className="text-[11px] text-slate-500 dark:text-slate-400">
                 M0 = -{formatMoney(simulation.capexVnd)}
@@ -706,7 +683,7 @@ export const MicroFarmingRoiCalculator: React.FC<
               viewBox={`0 0 ${chartData.width} ${chartData.height}`}
               className="w-full h-40 overflow-visible"
               role="img"
-              aria-label={isEn ? '12-month cumulative cashflow chart' : 'Biểu đồ dòng tiền tích lũy 12 tháng'}
+              aria-label={tx({ vi: "Biểu đồ dòng tiền tích lũy 12 tháng", en: "12-month cumulative cashflow chart", zh: "12个月累计现金流图表" })}
             >
               {/* Zero line */}
               <line
@@ -724,7 +701,7 @@ export const MicroFarmingRoiCalculator: React.FC<
                 y={chartData.zeroY - 5}
                 className="fill-slate-400 dark:fill-slate-500 text-[10px]"
               >
-                0 ₫ ({isEn ? 'Break-even' : 'Hòa vốn'})
+                0 ₫ ({tx({ vi: "Hòa vốn", en: "Break-even", zh: "盈亏平衡" })})
               </text>
 
               {/* Curve */}
@@ -768,7 +745,7 @@ export const MicroFarmingRoiCalculator: React.FC<
           <div className="lg:col-span-5 p-5 rounded-3xl bg-cream-50 dark:bg-charcoal-800/70 border border-forest-100 dark:border-slate-700 space-y-3">
             <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-forest-800 dark:text-slate-200">
               <Info className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
-              <span>{isEn ? 'Explicit Modeling Assumptions' : 'Giả Định Mô Hình Minh Bạch'}</span>
+              <span>{tx({ vi: "Giả Định Mô Hình Minh Bạch", en: "Explicit Modeling Assumptions", zh: "建模假设说明" })}</span>
             </div>
             <ul className="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed list-disc pl-4">
               {(isEn ? simulation.assumptionsEn : simulation.assumptionsVi).map((a, idx) => (
@@ -792,7 +769,7 @@ export const MicroFarmingRoiCalculator: React.FC<
         <div className="p-6 rounded-3xl bg-cream-50 dark:bg-charcoal-800/80 border border-forest-100 dark:border-slate-700 space-y-4">
           <h4 className="font-serif font-bold text-base text-forest-950 dark:text-cream-50 flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
-            <span>{isEn ? 'Suggested First-Batch Checklist' : 'Các Bước Bắt Đầu Lô Thử Nghiệm'}</span>
+            <span>{tx({ vi: "Các Bước Bắt Đầu Lô Thử Nghiệm", en: "Suggested First-Batch Checklist", zh: "首批测试步骤建议" })}</span>
           </h4>
           <ol className="space-y-2 text-xs text-slate-700 dark:text-slate-300 list-decimal pl-4">
             {(isEn ? activeModel.pilotChecklistEn : activeModel.pilotChecklistVi).map((step, i) => (
@@ -802,7 +779,7 @@ export const MicroFarmingRoiCalculator: React.FC<
 
           <div className="p-3.5 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 text-xs space-y-2">
             <span className="font-bold text-forest-900 dark:text-cream-100 block">
-              {isEn ? 'Typical starter focus:' : 'Nhóm giống / đối tượng gợi ý:'}
+              {tx({ vi: "Nhóm giống / đối tượng gợi ý:", en: "Typical starter focus:", zh: "推荐首选品种/方向：" })}
             </span>
             <div className="flex flex-wrap gap-1.5">
               {(isEn ? activeModel.recommendedSpeciesEn : activeModel.recommendedSpeciesVi).map((sp) => (
@@ -822,7 +799,7 @@ export const MicroFarmingRoiCalculator: React.FC<
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-300 flex items-center gap-1.5">
                 <ShoppingBag className="w-4 h-4" />
-                <span>{isEn ? 'Starter Equipment List' : 'Danh Mục Vật Tư Tham Khảo'}</span>
+                <span>{tx({ vi: "Danh Mục Vật Tư Tham Khảo", en: "Starter Equipment List", zh: "参考物资清单" })}</span>
               </span>
               <span className="text-xs font-serif text-amber-300 font-bold">
                 ~{formatMoney(simulation.capexVnd)}
@@ -845,7 +822,7 @@ export const MicroFarmingRoiCalculator: React.FC<
                 to={`/${activeModel.categorySlug}`}
                 className="py-2.5 px-4 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-forest-950 font-bold text-xs flex items-center gap-1.5 transition shadow-sm"
               >
-                <span>{isEn ? 'Open Silo Guides' : 'Vào Chuyên Mục'}</span>
+                <span>{tx({ vi: "Vào Chuyên Mục", en: "Open Silo Guides", zh: "进入专栏" })}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             )}
@@ -857,7 +834,7 @@ export const MicroFarmingRoiCalculator: React.FC<
                 className="py-2.5 px-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs flex items-center gap-1.5 transition border border-white/15"
               >
                 <Calculator className="w-3.5 h-3.5 text-emerald-300" />
-                <span>{isEn ? 'Open Technical Tool' : 'Mở Công Cụ Kỹ Thuật'}</span>
+                <span>{tx({ vi: "Mở Công Cụ Kỹ Thuật", en: "Open Technical Tool", zh: "打开技术工具" })}</span>
               </button>
             )}
 
@@ -866,14 +843,14 @@ export const MicroFarmingRoiCalculator: React.FC<
               className="py-2.5 px-3.5 rounded-2xl bg-forest-800 hover:bg-forest-700 text-white font-bold text-xs flex items-center gap-1.5 transition"
             >
               <Leaf className="w-3.5 h-3.5 text-emerald-300" />
-              <span>{isEn ? 'My Garden' : 'Vườn Của Tôi'}</span>
+              <span>{tx({ vi: "Vườn Của Tôi", en: "My Garden", zh: "我的花园" })}</span>
             </Link>
 
             <Link
               to="/trao-doi-cay"
               className="py-2.5 px-3.5 rounded-2xl bg-forest-800 hover:bg-forest-700 text-white font-bold text-xs flex items-center gap-1.5 transition"
             >
-              <span>{isEn ? 'Plant Swap' : 'Trạm Đổi Cây'}</span>
+              <span>{tx({ vi: "Trạm Đổi Cây", en: "Plant Swap", zh: "植物交换站" })}</span>
             </Link>
 
             <button
@@ -882,7 +859,7 @@ export const MicroFarmingRoiCalculator: React.FC<
               className="py-2.5 px-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs flex items-center gap-1.5 transition border border-white/15"
             >
               <Share2 className="w-3.5 h-3.5 text-emerald-300" />
-              <span>{isEn ? 'Share' : 'Chia Sẻ'}</span>
+              <span>{tx({ vi: "Chia Sẻ", en: "Share", zh: "分享" })}</span>
             </button>
           </div>
         </div>
@@ -893,7 +870,7 @@ export const MicroFarmingRoiCalculator: React.FC<
         <div className="pt-4 border-t border-forest-100 dark:border-slate-800 space-y-3 print:hidden">
           <div className="flex items-center justify-between">
             <h4 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Saved Pilot Scenarios (Local Device)' : 'Kịch Bản Đã Lưu Để So Sánh'} ({savedScenarios.length})
+              {tx({ vi: "Kịch Bản Đã Lưu Để So Sánh", en: "Saved Pilot Scenarios (Local Device)", zh: "已保存的对比方案" })} ({savedScenarios.length})
             </h4>
           </div>
 
@@ -901,11 +878,11 @@ export const MicroFarmingRoiCalculator: React.FC<
             <table className="w-full text-left text-xs">
               <thead className="bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300 font-bold">
                 <tr>
-                  <th className="p-3">{isEn ? 'Scenario' : 'Kịch bản'}</th>
-                  <th className="p-3">{isEn ? 'Outlay' : 'Khởi tạo'}</th>
-                  <th className="p-3">{isEn ? 'Net / mo' : 'Ròng / tháng'}</th>
-                  <th className="p-3">{isEn ? 'Payback' : 'Hòa vốn'}</th>
-                  <th className="p-3 text-right">{isEn ? 'Actions' : 'Thao tác'}</th>
+                  <th className="p-3">{tx({ vi: "Kịch bản", en: "Scenario", zh: "方案" })}</th>
+                  <th className="p-3">{tx({ vi: "Khởi tạo", en: "Outlay", zh: "初始投入" })}</th>
+                  <th className="p-3">{tx({ vi: "Ròng / tháng", en: "Net / mo", zh: "净收益 / 月" })}</th>
+                  <th className="p-3">{tx({ vi: "Hòa vốn", en: "Payback", zh: "回本周期" })}</th>
+                  <th className="p-3 text-right">{tx({ vi: "Thao tác", en: "Actions", zh: "操作" })}</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-forest-50 dark:divide-slate-800">
@@ -923,7 +900,7 @@ export const MicroFarmingRoiCalculator: React.FC<
                       {formatMoney(scn.monthlyNetVnd)}
                     </td>
                     <td className="p-3 text-slate-600 dark:text-slate-300">
-                      {scn.paybackMonths !== null ? `${scn.paybackMonths} ${isEn ? 'mos' : 'tháng'}` : '—'}
+                      {scn.paybackMonths !== null ? `${scn.paybackMonths} ${tx({ vi: "tháng", en: "mos", zh: "个月" })}` : '—'}
                     </td>
                     <td className="p-3 text-right space-x-2 whitespace-nowrap">
                       <button
@@ -932,13 +909,13 @@ export const MicroFarmingRoiCalculator: React.FC<
                         className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-bold hover:bg-emerald-100"
                       >
                         <RotateCcw className="w-3 h-3" />
-                        <span>{isEn ? 'Load' : 'Nạp lại'}</span>
+                        <span>{tx({ vi: "Nạp lại", en: "Load", zh: "加载" })}</span>
                       </button>
                       <button
                         type="button"
                         onClick={() => handleDeleteScenario(scn.id)}
                         className="inline-flex items-center p-1 rounded-lg text-slate-400 hover:text-rose-600"
-                        aria-label={isEn ? 'Delete scenario' : 'Xóa kịch bản'}
+                        aria-label={tx({ vi: "Xóa kịch bản", en: "Delete scenario", zh: "删除方案" })}
                       >
                         <Trash2 className="w-3.5 h-3.5" />
                       </button>
@@ -969,7 +946,7 @@ export const MicroFarmingRoiCalculator: React.FC<
               }% hao hụt).`
         }
         url="https://yeutrongcay.com/kiem-tien-tu-vuon"
-        badge={isEn ? 'Green Economy Pilot' : 'Kinh Tế Xanh Đô Thị'}
+        badge={tx({ vi: "Kinh Tế Xanh Đô Thị", en: "Green Economy Pilot", zh: "绿色经济试点" })}
       />
     </div>
   );

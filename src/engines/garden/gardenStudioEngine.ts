@@ -21,6 +21,7 @@ import {
   matchGardenPlantToSeedPlant,
   evaluatePlantSeasonality
 } from '../../utils/gardenSeasonalIntegration.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export type GardenZoneId =
   | 'balcony_sunny'
@@ -729,7 +730,7 @@ export function buildGardenCareIcs(
   forecastDays: GardenForecastDay[],
   isEn: boolean
 ): string {
-  const safeGarden = (gardenName || (isEn ? 'My Digital Garden' : 'Vườn Số Của Tôi'))
+  const safeGarden = (gardenName || (tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" })))
     .replace(/[\r\n,;]/g, ' ')
     .trim();
   const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
@@ -754,10 +755,10 @@ export function buildGardenCareIcs(
 
     const descParts: string[] = [];
     if (waterNames) {
-      descParts.push((isEn ? 'Water: ' : 'Tưới nước: ') + waterNames);
+      descParts.push((tx({ vi: "Tưới nước: ", en: "Water: ", zh: "浇水：" })) + waterNames);
     }
     if (fertNames) {
-      descParts.push((isEn ? 'Feed: ' : 'Bón phân: ') + fertNames);
+      descParts.push((tx({ vi: "Bón phân: ", en: "Feed: ", zh: "施肥：" })) + fertNames);
     }
     descParts.push('https://yeutrongcay.com/vuon-cua-toi');
 

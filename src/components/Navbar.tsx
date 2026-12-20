@@ -44,6 +44,7 @@ import { getUsernameFromEmail } from '../services/plantPassportRegistryService.t
 import { searchPlantsList } from '../utils/searchUtils.ts';
 import { getCategoryConfig, getPlantDetailPath, ECOSYSTEM_CATEGORIES, CATEGORY_ZH_LABELS } from '../config/ecosystemRegistry.ts';
 import { MONETIZATION_CATEGORIES } from '../data/monetization/categories.ts';
+import { overlayZhMonetizationCategory } from '../services/zhContentService.ts';
 import { BrandHeart } from './brand/BrandHeart.tsx';
 import { CADENCE_META, getCadenceLabel } from '../services/agritechNewsService.ts';
 import type { NewsCadence } from '../types/agritechNews.ts';
@@ -89,7 +90,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   void onOpenMyGarden;
   const navigate = useNavigate();
   const location = useLocation();
-  const { language, setLanguage, toggleLanguage, t, tx, isEn, isZh } = useLanguage();
+  const { language, setLanguage, toggleLanguage, t, tx, isEn, isZh, zhContentRev: _zhRev } = useLanguage();
   const { toggleTheme, isDark } = useTheme();
   const [isListening, setIsListening] = useState(false);
   const [speechNotice, setSpeechNotice] = useState<string | null>(null);
@@ -172,9 +173,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
     if (!SpeechRecognition) {
       setSpeechNotice(
-        isEn
-          ? 'Voice search requires Web Speech API. Please open in Chrome, Edge, Safari, or CocCoc.'
-          : 'Trình duyệt hiện tại chưa hỗ trợ Web Speech API. Vui lòng mở trang trên Google Chrome, Edge, Safari hoặc Cốc Cốc để tìm bằng giọng nói.'
+        tx({ vi: "Trình duyệt hiện tại chưa hỗ trợ Web Speech API. Vui lòng mở trang trên Google Chrome, Edge, Safari hoặc Cốc Cốc để tìm bằng giọng nói.", en: "Voice search requires Web Speech API. Please open in Chrome, Edge, Safari, or CocCoc.", zh: "语音搜索需要 Web Speech API。请在 Chrome、Edge、Safari 或 CocCoc 中打开。" })
       );
       setTimeout(() => setSpeechNotice(null), 5000);
       return;
@@ -192,9 +191,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       recognition.onstart = () => {
         setIsListening(true);
         setSpeechNotice(
-          isEn
-            ? 'Listening... Speak a plant name (e.g. "Indian Borage", "Tomato")'
-            : 'Đang lắng nghe... Hãy nói tên cây hoặc bệnh lá (ví dụ: "Húng chanh", "Rệp sáp")'
+          tx({ vi: "Đang lắng nghe... Hãy nói tên cây hoặc bệnh lá (ví dụ: \"Húng chanh\", \"Rệp sáp\")", en: "Listening... Speak a plant name (e.g. \"Indian Borage\", \"Tomato\")", zh: "正在聆听... 请说出植物名称（例如“印度琉璃苣”、“番茄”）" })
         );
       };
 
@@ -222,21 +219,15 @@ export const Navbar: React.FC<NavbarProps> = ({
         setIsListening(false);
         if (event.error === 'not-allowed' || event.error === 'permission-denied') {
           setSpeechNotice(
-            isEn
-              ? 'Microphone permission denied. Please allow microphone access in your browser.'
-              : 'Quyền truy cập Micro bị từ chối. Vui lòng bật cấp quyền Micro trên trình duyệt.'
+            tx({ vi: "Quyền truy cập Micro bị từ chối. Vui lòng bật cấp quyền Micro trên trình duyệt.", en: "Microphone permission denied. Please allow microphone access in your browser.", zh: "麦克风权限被拒绝。请在浏览器中允许访问麦克风。" })
           );
         } else if (event.error === 'no-speech') {
           setSpeechNotice(
-            isEn
-              ? 'No speech detected. Please speak closer to your microphone.'
-              : 'Chưa nghe thấy giọng nói. Vui lòng thử nói lại gần micro hơn.'
+            tx({ vi: "Chưa nghe thấy giọng nói. Vui lòng thử nói lại gần micro hơn.", en: "No speech detected. Please speak closer to your microphone.", zh: "未检测到语音。请靠近麦克风说话。" })
           );
         } else {
           setSpeechNotice(
-            isEn
-              ? 'Could not recognize speech. Please try again or type keywords.'
-              : 'Không thể nhận diện giọng nói lúc này. Vui lòng thử lại.'
+            tx({ vi: "Không thể nhận diện giọng nói lúc này. Vui lòng thử lại.", en: "Could not recognize speech. Please try again or type keywords.", zh: "无法识别语音。请重试或输入关键词。" })
           );
         }
         setTimeout(() => setSpeechNotice(null), 4500);
@@ -254,9 +245,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       console.warn('SpeechRecognition start failed:', err);
       setIsListening(false);
       setSpeechNotice(
-        isEn
-          ? 'Failed to access microphone. Please check your browser permissions.'
-          : 'Không thể khởi động micro. Vui lòng kiểm tra quyền thiết bị trên trình duyệt.'
+        tx({ vi: "Không thể khởi động micro. Vui lòng kiểm tra quyền thiết bị trên trình duyệt.", en: "Failed to access microphone. Please check your browser permissions.", zh: "无法访问麦克风。请检查浏览器权限。" })
       );
       setTimeout(() => setSpeechNotice(null), 4500);
     }
@@ -393,7 +382,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   }, 100);
                 }
               }}
-              placeholder={isEn ? 'Search' : 'Tìm kiếm'}
+              placeholder={tx({ vi: "Tìm kiếm", en: "Search", zh: "搜索" })}
               className={`w-full pl-9 pr-8 py-2 bg-white dark:bg-charcoal-800 border rounded-full text-[13px] text-charcoal-900 dark:text-cream-100 placeholder:text-forest-700/55 dark:placeholder:text-gray-500 focus:outline-none ${
                 isListening
                   ? 'border-red-500 ring-2 ring-red-400/50'
@@ -403,7 +392,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={handleVoiceSearch}
-              title={isListening ? (isEn ? 'Stop listening' : 'Dừng nghe') : t('common.voiceSearch')}
+              title={isListening ? (tx({ vi: "Dừng nghe", en: "Stop listening", zh: "停止聆听" })) : t('common.voiceSearch')}
               className={`absolute right-1.5 p-1 rounded-full transition ${
                 isListening
                   ? 'bg-red-500 text-white animate-pulse shadow-md ring-2 ring-red-300'
@@ -417,9 +406,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             {isSearchFocused && searchQuery.trim().length >= 1 && (
               <div className="fixed left-3 right-3 top-[52px] bg-white dark:bg-charcoal-900 rounded-2xl shadow-2xl border border-forest-100 dark:border-forest-800 p-2 z-50 overflow-hidden animate-in fade-in slide-in-from-top-1">
                 <div className="px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-forest-600 dark:text-forest-400 border-b border-forest-50 dark:border-forest-800 flex items-center justify-between">
-                  <span>{isEn ? 'Matching Plants' : 'Gợi ý cây trồng phù hợp'}</span>
+                  <span>{tx({ vi: "Gợi ý cây trồng phù hợp", en: "Matching Plants", zh: "匹配植物" })}</span>
                   <span className="text-[9px] text-gray-400 font-normal">
-                    {quickMatches.length} {isEn ? 'found' : 'kết quả'}
+                    {quickMatches.length} {tx({ vi: "kết quả", en: "found", zh: "个结果" })}
                   </span>
                 </div>
 
@@ -449,10 +438,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                         </div>
                         <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 shrink-0 font-medium capitalize">
                           {plant.category === 'fruit'
-                            ? (isEn ? 'Fruit' : 'Ăn trái')
+                            ? (tx({ vi: "Ăn trái", en: "Fruit", zh: "果树" }))
                             : plant.category === 'herb'
-                            ? (isEn ? 'Herb' : 'Thảo dược')
-                            : (isEn ? 'Ornamental' : 'Cây cảnh')}
+                            ? (tx({ vi: "Thảo dược", en: "Herb", zh: "草药" }))
+                            : (tx({ vi: "Cây cảnh", en: "Ornamental", zh: "观赏植物" }))}
                         </span>
                       </Link>
                     ))}
@@ -584,7 +573,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               type="button"
               onClick={handleVoiceSearch}
-              title={isListening ? (isEn ? 'Stop listening' : 'Dừng nghe') : t('common.voiceSearch')}
+              title={isListening ? (tx({ vi: "Dừng nghe", en: "Stop listening", zh: "停止聆听" })) : t('common.voiceSearch')}
               className={`absolute right-2.5 p-1.5 rounded-full transition ${
                 isListening
                   ? 'bg-red-500 text-white animate-pulse shadow-md ring-2 ring-red-300'
@@ -619,9 +608,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             {isSearchFocused && searchQuery.trim().length >= 1 && (
               <div className="absolute top-full left-0 right-0 mt-2 bg-white dark:bg-charcoal-900 rounded-2xl shadow-2xl border border-forest-100 dark:border-forest-800 p-2 z-50 overflow-hidden animate-in fade-in slide-in-from-top-1">
                 <div className="px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-forest-600 dark:text-forest-400 border-b border-forest-50 dark:border-forest-800 flex items-center justify-between">
-                  <span>{isEn ? 'Matching Plants' : 'Gợi ý giống cây phù hợp'}</span>
+                  <span>{tx({ vi: "Gợi ý giống cây phù hợp", en: "Matching Plants", zh: "匹配植物品种" })}</span>
                   <span className="text-[10px] text-gray-400 font-normal">
-                    {quickMatches.length} {isEn ? 'found' : 'kết quả'}
+                    {quickMatches.length} {tx({ vi: "kết quả", en: "found", zh: "个结果" })}
                   </span>
                 </div>
 
@@ -661,7 +650,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 ) : (
                   <div className="p-4 text-center text-xs text-gray-500 dark:text-gray-400">
                     <p>{isEn ? `No plants found matching "${searchQuery}"` : `Không tìm thấy giống cây nào khớp với "${searchQuery}"`}</p>
-                    <p className="text-[10px] mt-1 text-forest-400">{isEn ? 'Tip: Try common names like "oi", "chanh", "dinh lang"' : 'Gợi ý: Thử tìm theo tên như "ổi", "chanh", "đinh lăng", "tía tô"'}</p>
+                    <p className="text-[10px] mt-1 text-forest-400">{tx({ vi: "Gợi ý: Thử tìm theo tên như \"ổi\", \"chanh\", \"đinh lăng\", \"tía tô\"", en: "Tip: Try common names like \"oi\", \"chanh\", \"dinh lang\"", zh: "提示：尝试通用名称，如“番石榴”、“柠檬”、“福参”、“紫苏”" })}</p>
                   </div>
                 )}
 
@@ -727,7 +716,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Theme Toggle Button (Light / Dark) */}
             <button
               onClick={toggleTheme}
-              title={isDark ? (isEn ? 'Switch to Light Mode' : 'Chuyển sang Giao diện Sáng') : (isEn ? 'Switch to Dark Mode' : 'Chuyển sang Giao diện Tối')}
+              title={isDark ? (tx({ vi: "Chuyển sang Giao diện Sáng", en: "Switch to Light Mode", zh: "切换到浅色模式" })) : (tx({ vi: "Chuyển sang Giao diện Tối", en: "Switch to Dark Mode", zh: "切换到深色模式" }))}
               aria-label="Toggle dark mode"
               className="p-2 rounded-full text-forest-700 dark:text-amber-400 hover:bg-forest-50 dark:hover:bg-charcoal-800 flex items-center transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500"
             >
@@ -903,7 +892,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="flex items-center justify-between pb-2.5 border-b border-forest-100 dark:border-forest-800 text-xs font-bold text-forest-900 dark:text-cream-100">
               <span className="flex items-center gap-1.5">
                 <Sparkles className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                <span>{isEn ? 'Features Menu' : 'Menu Chức Năng Yêu Trồng Cây'}</span>
+                <span>{tx({ vi: "Menu Chức Năng Yêu Trồng Cây", en: "Features Menu", zh: "YeuTrongCay 功能菜单" })}</span>
               </span>
               <button
                 onClick={() => setIsMenuOpen(false)}
@@ -964,10 +953,10 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div className="p-3.5 bg-forest-50/70 dark:bg-charcoal-800/80 rounded-2xl border border-forest-100 dark:border-forest-700/80 flex items-center justify-between gap-3">
                 <div className="min-w-0">
                   <p className="font-bold text-xs text-forest-950 dark:text-cream-50 truncate">
-                    {isEn ? 'Urban Garden Community' : 'Cộng Đồng Yêu Trồng Cây'}
+                    {tx({ vi: "Cộng Đồng Yêu Trồng Cây", en: "Urban Garden Community", zh: "YeuTrongCay 社区" })}
                   </p>
                   <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                    {isEn ? 'Log in to manage garden & NFT Passports' : 'Đăng nhập để theo dõi vườn & bộ sưu tập'}
+                    {tx({ vi: "Đăng nhập để theo dõi vườn & bộ sưu tập", en: "Log in to manage garden & NFT Passports", zh: "登录以管理花园和植物护照" })}
                   </p>
                 </div>
                 <button
@@ -1005,7 +994,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">MS4</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Pots, care tasks & growth comparison' : 'Quản lý chậu, lịch tưới & nhật ký trước/sau'}
+                      {tx({ vi: "Quản lý chậu, lịch tưới & nhật ký trước/sau", en: "Pots, care tasks & growth comparison", zh: "花盆管理、护理任务与生长对比" })}
                     </p>
                   </div>
                 </div>
@@ -1031,7 +1020,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">AI 3s</span>
                       </div>
                       <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                        {isEn ? 'Instant vision diagnosis & organic recipes' : 'Chẩn đoán ảnh bệnh & phác đồ hữu cơ H15'}
+                        {tx({ vi: "Chẩn đoán ảnh bệnh & phác đồ hữu cơ H15", en: "Instant vision diagnosis & organic recipes", zh: "即时视觉诊断与有机配方" })}
                       </p>
                     </div>
                   </div>
@@ -1075,7 +1064,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">Chuyên sâu</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Multi-purpose land law, eco-farmstay & ROI models' : 'Pháp lý Điều 218, farmstay sinh thái & dòng tiền'}
+                      {tx({ vi: "Pháp lý Điều 218, farmstay sinh thái & dòng tiền", en: "Multi-purpose land law, eco-farmstay & ROI models", zh: "多用途土地法、生态农庄与投资回报模型" })}
                     </p>
                   </div>
                 </div>
@@ -1097,12 +1086,12 @@ export const Navbar: React.FC<NavbarProps> = ({
                   <div className="min-w-0">
                     <div className="flex items-center gap-1.5">
                       <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
-                        {isEn ? 'Seasonal Calendar' : 'Lịch Nông Vụ 3 Miền'}
+                        {tx({ vi: "Lịch Nông Vụ 3 Miền", en: "Seasonal Calendar", zh: "农事历 3 区域" })}
                       </span>
                       <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">12 Tháng</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Monthly sowing schedule, weather & pest alerts' : 'Thời khóa biểu gieo trồng, tưới nước & phòng sâu bệnh'}
+                      {tx({ vi: "Thời khóa biểu gieo trồng, tưới nước & phòng sâu bệnh", en: "Monthly sowing schedule, weather & pest alerts", zh: "每月播种排班、天气与病虫害预警" })}
                     </p>
                   </div>
                 </div>
@@ -1129,7 +1118,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">Thu nhập</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Garden monetization, propagation ROI & urban business models' : 'Mô hình kinh tế vườn, nhân giống & tạo thu nhập'}
+                      {tx({ vi: "Mô hình kinh tế vườn, nhân giống & tạo thu nhập", en: "Garden monetization, propagation ROI & urban business models", zh: "花园商业化、繁殖 ROI 与都市商业模式" })}
                     </p>
                   </div>
                 </div>
@@ -1154,7 +1143,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">500</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Vietnam Agritech & high-tech farm directory' : 'Danh bạ công ty Agritech & nông nghiệp CNC Việt Nam'}
+                      {tx({ vi: "Danh bạ công ty Agritech & nông nghiệp CNC Việt Nam", en: "Vietnam Agritech & high-tech farm directory", zh: "Agritech 目录与高新农业名录" })}
                     </p>
                   </div>
                 </div>
@@ -1177,11 +1166,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                         {t('nav.agritechNews')}
                       </span>
                       <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">
-                        {isEn ? '4 Cadences' : '4 Kỳ'}
+                        {tx({ vi: "4 Kỳ", en: "4 Cadences", zh: "4 周期" })}
                       </span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Daily, weekly, monthly & annual Agritech news' : 'Bản tin Agritech Ngày, Tuần, Tháng, Năm kèm biểu đồ'}
+                      {tx({ vi: "Bản tin Agritech Ngày, Tuần, Tháng, Năm kèm biểu đồ", en: "Daily, weekly, monthly & annual Agritech news", zh: "每日、每周、每月与每年 Agritech 资讯及图表" })}
                     </p>
                   </div>
                 </div>
@@ -1208,7 +1197,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">Bản đồ</span>
                     </div>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? '3-region interactive plant seed swap map' : 'Bản đồ tương tác trao đổi hạt giống 3 miền'}
+                      {tx({ vi: "Bản đồ tương tác trao đổi hạt giống 3 miền", en: "3-region interactive plant seed swap map", zh: "3 区域互动植物种子交换地图" })}
                     </p>
                   </div>
                 </div>
@@ -1232,7 +1221,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       {t('nav.contactFull')}
                     </span>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Send inquiries to editorial & conservationists' : 'Liên hệ ban biên tập & trạm bảo tồn cây'}
+                      {tx({ vi: "Liên hệ ban biên tập & trạm bảo tồn cây", en: "Send inquiries to editorial & conservationists", zh: "向编辑部与保护区发送咨询" })}
                     </p>
                   </div>
                 </div>
@@ -1256,7 +1245,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       {t('nav.web3Full')}
                     </span>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Digital passport & heritage plant certificate' : 'Hộ chiếu số & bảo tồn cây bản địa'}
+                      {tx({ vi: "Hộ chiếu số & bảo tồn cây bản địa", en: "Digital passport & heritage plant certificate", zh: "植物护照与濒危植物证书" })}
                     </p>
                   </div>
                 </div>
@@ -1277,7 +1266,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       {t('nav.aboutFull')}
                     </span>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Mission, 7 domains & platform architecture' : 'Sứ mệnh, 7 chuyên mục & kiến trúc nền tảng'}
+                      {tx({ vi: "Sứ mệnh, 7 chuyên mục & kiến trúc nền tảng", en: "Mission, 7 domains & platform architecture", zh: "使命、7 个领域与平台架构" })}
                     </p>
                   </div>
                 </div>
@@ -1300,12 +1289,12 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {isDark ? (
                   <>
                     <Sun className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-                    <span>{isEn ? 'Light Mode' : 'Giao diện Sáng'}</span>
+                    <span>{tx({ vi: "Giao diện Sáng", en: "Light Mode", zh: "浅色模式" })}</span>
                   </>
                 ) : (
                   <>
                     <Moon className="w-3.5 h-3.5 text-forest-700 dark:text-forest-300 shrink-0" />
-                    <span>{isEn ? 'Dark Mode' : 'Giao diện Tối'}</span>
+                    <span>{tx({ vi: "Giao diện Tối", en: "Dark Mode", zh: "深色模式" })}</span>
                   </>
                 )}
               </button>
@@ -1447,7 +1436,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div className="absolute left-2 right-2 xl:left-3 xl:right-3 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="p-5 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_20px_48px_-16px_rgba(15,46,30,0.35)]">
                   <div className="grid grid-cols-3 gap-x-6 gap-y-5">
-                    {MONETIZATION_CATEGORIES.map((cat) => {
+                    {MONETIZATION_CATEGORIES.map((rawCat) => {
+                      const cat = overlayZhMonetizationCategory(rawCat, language);
                       const Icon = GREEN_ECONOMY_ICONS[cat.icon] || Coins;
                       const catPath = `/${cat.slug}`;
                       return (
@@ -1485,7 +1475,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   </div>
                   <div className="mt-5 pt-4 border-t border-forest-100 dark:border-forest-800 flex items-center justify-between gap-4">
                     <p className="text-[13px] text-forest-800 dark:text-gray-300">
-                      {isEn ? 'Calculators, model matcher and the full guide library for growing an income from your garden.' : 'Công cụ tính lãi, gợi ý mô hình và toàn bộ thư viện hướng dẫn kiếm thu nhập từ vườn.'}
+                      {tx({ vi: "Công cụ tính lãi, gợi ý mô hình và toàn bộ thư viện hướng dẫn kiếm thu nhập từ vườn.", en: "Calculators, model matcher and the full guide library for growing an income from your garden.", zh: "计算器、模式匹配器和完整的花园收益指南库。" })}
                     </p>
                     <Link
                       to="/kiem-tien-tu-vuon"
@@ -1532,10 +1522,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                     <Newspaper className="w-4 h-4 text-herbal-600 dark:text-herbal-400 mt-0.5 shrink-0" />
                     <div>
                       <div className="text-xs font-bold">
-                        {isEn ? 'All High-Tech Agri News' : 'Tất cả Tin Nông nghiệp CNC'}
+                        {tx({ vi: "Tất cả Tin Nông nghiệp CNC", en: "All High-Tech Agri News", zh: "所有高新农业资讯" })}
                       </div>
                       <div className="text-[11px] text-forest-600 dark:text-slate-400">
-                        {isEn ? 'Daily, Weekly, Monthly & Annual Charts' : 'Tổng hợp Ngày – Tuần – Tháng – Năm'}
+                        {tx({ vi: "Tổng hợp Ngày – Tuần – Tháng – Năm", en: "Daily, Weekly, Monthly & Annual Charts", zh: "综合日、周、月、年图表" })}
                       </div>
                     </div>
                   </Link>

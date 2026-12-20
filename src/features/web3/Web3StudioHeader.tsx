@@ -26,6 +26,7 @@ import {
 } from '../../engines/web3/web3SandboxEngine.ts';
 import type { Web3StudioTabId } from './types.ts';
 import { BrandHeart } from '../../components/brand/BrandHeart.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface Web3StudioHeaderProps {
   isEn: boolean;
@@ -146,19 +147,15 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
             <div className="space-y-1.5">
               <div className="flex flex-wrap items-center gap-2">
                 <h1 className="text-xl sm:text-2xl lg:text-[28px] font-serif font-bold text-forest-950 dark:text-cream-50 tracking-tight">
-                  {isEn
-                    ? 'Botanical Web3 Studio & Digital Plant Passport Lab'
-                    : 'Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số'}
+                  {tx({ vi: "Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số", en: "Botanical Web3 Studio & Digital Plant Passport Lab", zh: "植物学 Web3 工作室与数字植物护照实验室" })}
                 </h1>
                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300 text-[11px] font-semibold border border-emerald-200 dark:border-emerald-800">
                   <Sparkles className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-                  <span>{isEn ? '100% Testnet · 0đ Real Money' : '100% Testnet · 0đ Tiền Thật'}</span>
+                  <span>{tx({ vi: "100% Testnet · 0đ Tiền Thật", en: "100% Testnet · $0 Real Money", zh: "100% Testnet · ¥0 真金白银" })}</span>
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
-                {isEn
-                  ? 'Practice Web3 safely without risking real money: verify SHA-256 plant DNA without a wallet, mint evolving ERC-721 passports, test 7-day biosecurity Escrow swaps, and explore Agri-DeFi & ReFi DAO.'
-                  : 'Thực hành Web3 an toàn 0đ tiền thật: kiểm chứng vân tay SHA-256 không cần ví, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, thử hợp đồng Escrow cách ly 7 ngày và trải nghiệm Agri-DeFi & ReFi DAO.'}
+                {tx({ vi: "Thực hành Web3 an toàn 0đ tiền thật: kiểm chứng vân tay SHA-256 không cần ví, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, thử hợp đồng Escrow cách ly 7 ngày và trải nghiệm Agri-DeFi & ReFi DAO.", en: "Practice Web3 safely without risking real money: verify SHA-256 plant DNA without a wallet, mint evolving ERC-721 passports, test 7-day biosecurity Escrow swaps, and explore Agri-DeFi & ReFi DAO.", zh: "安全练习 Web3 零风险：验证免钱包 SHA-256 植物 DNA，铸造演进式 ERC-721 护照，测试 7 天生物安全托管交换，并探索 Agri-DeFi 与 ReFi DAO。" })}
               </p>
             </div>
           </div>
@@ -170,7 +167,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
               {karmaBadgeIcon ? <span className="text-base leading-none">{karmaBadgeIcon}</span> : <BrandHeart className="w-4 h-4" />}
               <div>
                 <span className="text-[10px] text-rose-700 dark:text-rose-300 font-medium block leading-none">
-                  {isEn ? 'Garden Hearts' : 'Trái Tim Yêu Vườn'}
+                  {tx({ vi: "Trái Tim Yêu Vườn", en: "Garden Hearts", zh: "园艺爱心值" })}
                 </span>
                 <span className="font-bold text-rose-600 dark:text-rose-400 font-mono text-xs leading-tight">
                   +{karmaTotal} ❤️
@@ -183,13 +180,13 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                 {wallet.isMainnetDanger && (
                   <div className="px-3 py-1.5 rounded-2xl bg-rose-500/15 border border-rose-500/40 text-rose-700 dark:text-rose-300 text-xs flex items-center gap-1.5">
                     <AlertCircle className="w-3.5 h-3.5 shrink-0" />
-                    <span className="font-bold">{isEn ? 'MAINNET BLOCKED' : 'CẢNH BÁO TIỀN THẬT'}</span>
+                    <span className="font-bold">{tx({ vi: "CẢNH BÁO TIỀN THẬT", en: "MAINNET BLOCKED", zh: "主网已阻止" })}</span>
                     <button
                       type="button"
                       onClick={onSwitchToSafeTestnet}
                       className="ml-1 px-2 py-0.5 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-bold text-[10px] cursor-pointer"
                     >
-                      {isEn ? 'Switch Testnet' : 'Đổi Testnet 0đ'}
+                      {tx({ vi: "Đổi Testnet 0đ", en: "Switch Testnet", zh: "切换 Testnet ¥0" })}
                     </button>
                   </div>
                 )}
@@ -204,8 +201,8 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                     type="button"
                     onClick={onCopyAddress}
                     className="text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-300 transition cursor-pointer"
-                    title={isEn ? 'Copy wallet address' : 'Sao chép địa chỉ ví'}
-                    aria-label={isEn ? 'Copy wallet address' : 'Sao chép địa chỉ ví'}
+                    title={tx({ vi: "Sao chép địa chỉ ví", en: "Copy wallet address", zh: "复制钱包地址" })}
+                    aria-label={tx({ vi: "Sao chép địa chỉ ví", en: "Copy wallet address", zh: "复制钱包地址" })}
                   >
                     {copiedAddress ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Copy className="w-3.5 h-3.5" />}
                   </button>
@@ -218,8 +215,8 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                     type="button"
                     onClick={onRefreshBalance}
                     className="text-emerald-600 dark:text-emerald-400 hover:rotate-180 transition duration-300 cursor-pointer"
-                    title={isEn ? 'Refresh balance' : 'Làm mới số dư'}
-                    aria-label={isEn ? 'Refresh balance' : 'Làm mới số dư'}
+                    title={tx({ vi: "Làm mới số dư", en: "Refresh balance", zh: "刷新余额" })}
+                    aria-label={tx({ vi: "Làm mới số dư", en: "Refresh balance", zh: "刷新余额" })}
                   >
                     <RefreshCw className="w-3 h-3" />
                   </button>
@@ -227,7 +224,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
 
                 {/* 5-Chain Testnet Selector */}
                 <select
-                  aria-label={isEn ? 'Select Testnet Network' : 'Chọn mạng Testnet'}
+                  aria-label={tx({ vi: "Chọn mạng Testnet", en: "Select Testnet Network", zh: "选择 Testnet 网络" })}
                   value={
                     TESTNET_NETWORK_CATALOG.find(
                       (n) =>
@@ -241,7 +238,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                   className="px-3 py-2 rounded-2xl bg-white dark:bg-charcoal-800 text-forest-900 dark:text-emerald-300 border border-forest-200 dark:border-slate-700 text-xs font-semibold cursor-pointer focus:outline-none focus:ring-2 focus:ring-emerald-500"
                 >
                   {!wallet.isCorrectNetwork && (
-                    <option value="">{isEn ? 'Unsupported Network' : 'Mạng chưa hỗ trợ'}</option>
+                    <option value="">{tx({ vi: "Mạng chưa hỗ trợ", en: "Unsupported Network", zh: "不支持的网络" })}</option>
                   )}
                   {TESTNET_NETWORK_CATALOG.map((net) => (
                     <option key={net.id} value={net.chainIdHex}>
@@ -254,8 +251,8 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                   type="button"
                   onClick={onDisconnectWallet}
                   className="p-2 rounded-2xl bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 hover:bg-rose-100 dark:hover:bg-rose-900 border border-rose-200 dark:border-rose-900 transition cursor-pointer"
-                  title={isEn ? 'Disconnect wallet' : 'Ngắt kết nối ví'}
-                  aria-label={isEn ? 'Disconnect wallet' : 'Ngắt kết nối ví'}
+                  title={tx({ vi: "Ngắt kết nối ví", en: "Disconnect wallet", zh: "断开钱包" })}
+                  aria-label={tx({ vi: "Ngắt kết nối ví", en: "Disconnect wallet", zh: "断开钱包" })}
                 >
                   <LogOut className="w-4 h-4" />
                 </button>
@@ -268,7 +265,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                   className="px-3.5 py-2 rounded-2xl bg-white dark:bg-charcoal-800 hover:bg-forest-50 dark:hover:bg-slate-800 text-forest-900 dark:text-cream-100 border border-forest-200 dark:border-slate-700 font-semibold text-xs flex items-center gap-1.5 shadow-xs transition cursor-pointer"
                 >
                   <Compass className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-                  <span>{isEn ? 'Explore Without Wallet' : 'Khám Phá Không Cần Ví'}</span>
+                  <span>{tx({ vi: "Khám Phá Không Cần Ví", en: "Explore Without Wallet", zh: "免钱包探索" })}</span>
                 </button>
 
                 <button
@@ -280,16 +277,10 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
                   <Wallet className="w-4 h-4" />
                   <span>
                     {isConnecting
-                      ? isEn
-                        ? 'Connecting...'
-                        : 'Đang Kết Nối...'
+                      ? tx({ vi: "Đang Kết Nối...", en: "Connecting...", zh: "连接中..." })
                       : hasInstalledWallet
-                      ? isEn
-                        ? 'Connect Wallet (0đ)'
-                        : 'Kết Nối Ví Web3 (0đ)'
-                      : isEn
-                      ? 'Connect Wallet'
-                      : 'Kết Nối Ví Thật'}
+                      ? tx({ vi: "Kết Nối Ví Web3 (0đ)", en: "Connect Wallet ($0)", zh: "连接钱包 (¥0)" })
+                      : tx({ vi: "Kết Nối Ví Thật", en: "Connect Wallet", zh: "连接钱包" })}
                   </span>
                 </button>
               </div>
@@ -302,7 +293,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
           {/* KPI 1: Web3 Learning Roadmap */}
           <div className="rounded-2xl bg-white/85 dark:bg-charcoal-800/80 border border-forest-100 dark:border-slate-700 px-3.5 py-2.5">
             <div className="flex items-center justify-between text-[11px] font-medium text-slate-500 dark:text-slate-400">
-              <span>{isEn ? 'Studio Roadmap' : 'Lộ Trình Web3'}</span>
+              <span>{tx({ vi: "Lộ Trình Web3", en: "Studio Roadmap", zh: "工作室路线图" })}</span>
               <span className="font-mono font-bold text-herbal-700 dark:text-emerald-400">
                 {missionProgress.completedCount}/{missionProgress.totalCount}
               </span>
@@ -325,12 +316,12 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
             className="text-left rounded-2xl bg-white/85 dark:bg-charcoal-800/80 border border-forest-100 dark:border-slate-700 hover:border-emerald-400 px-3.5 py-2.5 transition cursor-pointer"
           >
             <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-              {isEn ? 'Verified Plant Passports' : 'Hộ Chiếu Độc Bản Cộng Đồng'}
+              {tx({ vi: "Hộ Chiếu Độc Bản Cộng Đồng", en: "Verified Plant Passports", zh: "已验证植物护照" })}
             </p>
             <p className="text-lg sm:text-xl font-bold text-forest-950 dark:text-cream-50">
               {registryCount}{' '}
               <span className="text-xs font-normal text-herbal-700 dark:text-emerald-400">
-                {isEn ? 'active NFTs' : 'tài sản hợp lệ'}
+                {tx({ vi: "tài sản hợp lệ", en: "active NFTs", zh: "活跃 NFT" })}
               </span>
             </p>
           </button>
@@ -338,7 +329,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
           {/* KPI 3: Gas & Execution Readiness */}
           <div className="rounded-2xl bg-white/85 dark:bg-charcoal-800/80 border border-forest-100 dark:border-slate-700 px-3.5 py-2.5">
             <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-              {isEn ? 'Sandbox Mode & Gas' : 'Trạng Thái Thực Hành'}
+              {tx({ vi: "Trạng Thái Thực Hành", en: "Sandbox Mode & Gas", zh: "沙盒模式与 Gas" })}
             </p>
             {wallet?.isConnected && gasStatus ? (
               <p className="text-xs sm:text-sm font-bold text-emerald-700 dark:text-emerald-400 mt-0.5 line-clamp-2">
@@ -346,7 +337,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
               </p>
             ) : (
               <p className="text-xs sm:text-sm font-bold text-forest-800 dark:text-cream-100 mt-0.5">
-                {isEn ? 'Wallet-Free Practice Ready' : 'Sẵn Sàng Học Không Cần Ví'}
+                {tx({ vi: "Sẵn Sàng Học Không Cần Ví", en: "Wallet-Free Practice Ready", zh: "免钱包练习就绪" })}
               </p>
             )}
           </div>
@@ -359,12 +350,12 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
           >
             <div>
               <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-                {isEn ? 'Activity Ledger' : 'Nhật Ký Giao Dịch'}
+                {tx({ vi: "Nhật Ký Giao Dịch", en: "Activity Ledger", zh: "活动账本" })}
               </p>
               <p className="text-lg sm:text-xl font-bold text-terracotta-600 dark:text-terracotta-400">
                 {txCount}{' '}
                 <span className="text-xs font-normal text-slate-500">
-                  {isEn ? 'records' : 'bản ghi'}
+                  {tx({ vi: "bản ghi", en: "records", zh: "条记录" })}
                 </span>
               </p>
             </div>
@@ -378,7 +369,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
       {/* Horizontal Accessible 6-Tab Strip */}
       <div
         role="tablist"
-        aria-label={isEn ? 'Web3 Sandbox Studio Tabs' : 'Các khu vực thực hành Web3'}
+        aria-label={tx({ vi: "Các khu vực thực hành Web3", en: "Web3 Sandbox Studio Tabs", zh: "Web3 沙盒工作室标签页" })}
         className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none"
       >
         {STUDIO_TABS.map((tab) => {

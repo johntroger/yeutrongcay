@@ -31,6 +31,8 @@ import {
   AgritechRegion,
 } from '../types/agritech.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
+import { overlayZhAgritechCategory, overlayZhAgritechCompany } from '../services/zhContentService.ts';
 
 const REGION_OPTIONS: AgritechRegion[] = [
   'TP.HCM & Đông Nam Bộ',
@@ -182,14 +184,14 @@ const GroupTitle: React.FC<{
         onClick={onClear}
         className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 hover:text-herbal-700 dark:hover:text-herbal-400"
       >
-        {isEn ? 'Clear' : 'Bỏ chọn'}
+        {tx({ vi: "Bỏ chọn", en: "Clear", zh: "清除" })}
       </button>
     ) : null}
   </div>
 );
 
 export const AgritechCatalogPage: React.FC = () => {
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const [showAllCats, setShowAllCats] = useState(false);
@@ -285,8 +287,16 @@ export const AgritechCatalogPage: React.FC = () => {
     return map;
   }, [filters.q]);
 
+  const localizedCategories = useMemo(
+    () => agritechCategories.map((c) => overlayZhAgritechCategory(c, language)),
+    [language, zhContentRev],
+  );
+  const localizedCompanies = useMemo(
+    () => agritechCompanies.map((c) => overlayZhAgritechCompany(c, language)),
+    [language, zhContentRev],
+  );
   const filteredCompanies = useMemo(() => {
-    const list = agritechCompanies.filter((c) =>
+    const list = localizedCompanies.filter((c) =>
       matchesFilters(c, filters, Boolean(searchMap.get(c.id))),
     );
     const sorted = [...list];
@@ -302,7 +312,7 @@ export const AgritechCatalogPage: React.FC = () => {
       sorted.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || a.id - b.id);
     }
     return sorted;
-  }, [filters, searchMap, sortBy]);
+  }, [filters, searchMap, sortBy, localizedCompanies]);
 
   const counts = useMemo(() => {
     const cat: Record<string, number> = {};
@@ -392,7 +402,7 @@ export const AgritechCatalogPage: React.FC = () => {
   };
 
   const catName = (slug: string) => {
-    const found = agritechCategories.find((c) => c.slug === slug);
+    const found = localizedCategories.find((c) => c.slug === slug);
     return found ? (isEn ? found.shortNameEn : found.shortName) : slug;
   };
 
@@ -440,8 +450,8 @@ export const AgritechCatalogPage: React.FC = () => {
   const clearGroup = (key: 'cat' | 'region' | 'type' | 'size') => updateParams((p) => p.delete(key));
 
   const visibleCats = showAllCats
-    ? agritechCategories
-    : agritechCategories.filter((c, i) => i < 6 || filters.cat.includes(c.slug));
+    ? localizedCategories
+    : localizedCategories.filter((c, i) => i < 6 || filters.cat.includes(c.slug));
 
   const jsonLd = useMemo(
     () => [
@@ -451,9 +461,7 @@ export const AgritechCatalogPage: React.FC = () => {
         name: isEn
           ? `Vietnam Agritech & High-Tech Agriculture Directory (${agritechCompanies.length}+)`
           : `Sàn Agritech & Công Ty Nông Nghiệp Công Nghệ Cao Việt Nam (${agritechCompanies.length}+)`,
-        description: isEn
-          ? 'Curated directory of Vietnam’s leading Agritech startups, smart farming IoT firms, greenhouse & irrigation builders, agri-drone providers, biotech companies, traceability platforms, and high-tech farms.'
-          : 'Tổng hợp các công ty Agritech và nông nghiệp công nghệ cao uy tín tại Việt Nam: IoT nông trại thông minh, nhà màng thủy canh, drone nông nghiệp, sinh học, truy xuất nguồn gốc, chuỗi cung ứng B2B và bảo quản sau thu hoạch.',
+        description: tx({ vi: "Tổng hợp các công ty Agritech và nông nghiệp công nghệ cao uy tín tại Việt Nam: IoT nông trại thông minh, nhà màng thủy canh, drone nông nghiệp, sinh học, truy xuất nguồn gốc, chuỗi cung ứng B2B và bảo quản sau thu hoạch.", en: "Curated directory of Vietnam’s leading Agritech startups, smart farming IoT firms, greenhouse & irrigation builders, agri-drone providers, biotech companies, traceability platforms, and high-tech farms.", zh: "精选越南领先的 Agritech 初创企业、智慧农业物联网公司、温室与灌溉建设商、农业无人机供应商、生物技术公司、溯源平台及高科技农场目录。" }),
         url: 'https://yeutrongcay.com/san-agritech',
         numberOfItems: agritechCompanies.length,
       },
@@ -461,11 +469,11 @@ export const AgritechCatalogPage: React.FC = () => {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: isEn ? 'Home' : 'Trang chủ', item: 'https://yeutrongcay.com/' },
+          { '@type': 'ListItem', position: 1, name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }), item: 'https://yeutrongcay.com/' },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'Agritech Directory' : 'Sàn Agritech Việt Nam',
+            name: tx({ vi: "Sàn Agritech Việt Nam", en: "Agritech Directory", zh: "Agritech 目录" }),
             item: 'https://yeutrongcay.com/san-agritech',
           },
         ],
@@ -491,7 +499,7 @@ export const AgritechCatalogPage: React.FC = () => {
       <div className="flex items-center justify-between pb-3 border-b border-forest-100 dark:border-forest-800">
         <div className="flex items-center gap-2 font-extrabold text-xs uppercase tracking-wider text-forest-950 dark:text-cream-50">
           <Filter className="w-4 h-4 text-herbal-600 dark:text-herbal-400" />
-          <span>{isEn ? 'AGRITECH FILTERS' : 'BỘ LỌC AGRITECH'}</span>
+          <span>{tx({ vi: "BỘ LỌC AGRITECH", en: "AGRITECH FILTERS", zh: "AGRITECH 筛选" })}</span>
         </div>
         {hasActiveFilters && (
           <button
@@ -499,7 +507,7 @@ export const AgritechCatalogPage: React.FC = () => {
             onClick={handleClearFilters}
             className="text-[10px] font-bold text-rose-600 dark:text-rose-400 hover:underline"
           >
-            {isEn ? 'Reset all' : 'Xóa tất cả'}
+            {tx({ vi: "Xóa tất cả", en: "Reset all", zh: "重置全部" })}
           </button>
         )}
       </div>
@@ -556,9 +564,7 @@ export const AgritechCatalogPage: React.FC = () => {
                 className={`w-3.5 h-3.5 transition-transform ${showAllCats ? 'rotate-180' : ''}`}
               />
               {showAllCats
-                ? isEn
-                  ? 'Show less'
-                  : 'Thu gọn'
+                ? tx({ vi: "Thu gọn", en: "Show less", zh: "收起" })
                 : isEn
                   ? `Show all ${agritechCategories.length} categories`
                   : `Xem đủ ${agritechCategories.length} lĩnh vực`}
@@ -652,14 +658,12 @@ export const AgritechCatalogPage: React.FC = () => {
           <div className="flex items-center justify-between text-xs font-extrabold">
             <span className="flex items-center gap-1.5">
               <Cpu className="w-3.5 h-3.5 text-herbal-300" />
-              <span>{isEn ? 'Smart Agriculture Hub' : 'Nông Nghiệp Thông Minh'}</span>
+              <span>{tx({ vi: "Nông Nghiệp Thông Minh", en: "Smart Agriculture Hub", zh: "智慧农业" })}</span>
             </span>
             <ChevronRight className="w-3.5 h-3.5 text-white" />
           </div>
           <p className="text-[11px] text-forest-100 leading-snug">
-            {isEn
-              ? 'Hands-on guides on IoT sensors, drip automation, and smart farm setups.'
-              : 'Cẩm nang chuyên sâu về cảm biến IoT, tưới tự động và tự động hóa vườn.'}
+            {tx({ vi: "Cẩm nang chuyên sâu về cảm biến IoT, tưới tự động và tự động hóa vườn.", en: "Hands-on guides on IoT sensors, drip automation, and smart farm setups.", zh: "关于物联网传感器、滴灌自动化和智能农场搭建的实用指南。" })}
           </p>
         </Link>
         <Link
@@ -669,14 +673,12 @@ export const AgritechCatalogPage: React.FC = () => {
           <div className="flex items-center justify-between text-xs font-extrabold">
             <span className="flex items-center gap-1.5">
               <Coins className="w-3.5 h-3.5 text-amber-300" />
-              <span>{isEn ? 'Green Economy Studio' : 'Kinh Tế Xanh & ROI'}</span>
+              <span>{tx({ vi: "Kinh Tế Xanh & ROI", en: "Green Economy Studio", zh: "绿色经济与投资回报" })}</span>
             </span>
             <ChevronRight className="w-3.5 h-3.5 text-white" />
           </div>
           <p className="text-[11px] text-emerald-100 leading-snug">
-            {isEn
-              ? 'Model matcher, ROI simulators, and 144+ urban agribusiness guides.'
-              : 'Công cụ tính lãi, gợi ý mô hình và thư viện cẩm nang kiếm tiền từ vườn.'}
+            {tx({ vi: "Công cụ tính lãi, gợi ý mô hình và thư viện cẩm nang kiếm tiền từ vườn.", en: "Model matcher, ROI simulators, and 144+ urban agribusiness guides.", zh: "模型匹配器、ROI 模拟器及 144+ 城市农业指南。" })}
           </p>
         </Link>
       </div>
@@ -701,11 +703,11 @@ export const AgritechCatalogPage: React.FC = () => {
             aria-label="Breadcrumb"
           >
             <Link to="/" className="hover:text-herbal-700 dark:hover:text-herbal-400 transition-colors">
-              {isEn ? 'Home' : 'Trang chủ'}
+              {tx({ vi: "Trang chủ", en: "Home", zh: "首页" })}
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
             <span className="font-semibold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Vietnam Agritech Directory' : 'Sàn Agritech Việt Nam'}
+              {tx({ vi: "Sàn Agritech Việt Nam", en: "Vietnam Agritech Directory", zh: "越南 Agritech 目录" })}
             </span>
           </nav>
 
@@ -720,14 +722,10 @@ export const AgritechCatalogPage: React.FC = () => {
                 </span>
               </div>
               <h1 className="text-2xl sm:text-3xl font-black text-forest-950 dark:text-cream-50 tracking-tight">
-                {isEn
-                  ? 'Vietnam Agritech & High-Tech Agriculture Hub'
-                  : 'Sàn Agritech & Công Ty Nông Nghiệp Công Nghệ Cao Việt Nam'}
+                {tx({ vi: "Sàn Agritech & Công Ty Nông Nghiệp Công Nghệ Cao Việt Nam", en: "Vietnam Agritech & High-Tech Agriculture Hub", zh: "越南 Agritech 与高科技农业中心" })}
               </h1>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed">
-                {isEn
-                  ? 'Explore Vietnam’s leading Agritech startups, IoT & greenhouse providers, agri-drone networks, biotech seed firms, traceability platforms, B2B supply chains, and high-tech producers — complete with summaries and official websites.'
-                  : 'Tổng hợp các công ty Agritech và nông nghiệp công nghệ cao hàng đầu tại Việt Nam: IoT nông trại, nhà màng thủy canh, drone nông nghiệp, giống & sinh học, AI truy xuất nguồn gốc, chuỗi cung ứng B2B, trang trại CNC và bảo quản sau thu hoạch.'}
+                {tx({ vi: "Tổng hợp các công ty Agritech và nông nghiệp công nghệ cao hàng đầu tại Việt Nam: IoT nông trại, nhà màng thủy canh, drone nông nghiệp, giống & sinh học, AI truy xuất nguồn gốc, chuỗi cung ứng B2B, trang trại CNC và bảo quản sau thu hoạch.", en: "Explore Vietnam’s leading Agritech startups, IoT & greenhouse providers, agri-drone networks, biotech seed firms, traceability platforms, B2B supply chains, and high-tech producers — complete with summaries and official websites.", zh: "探索越南领先的 Agritech 初创企业、物联网与温室供应商、农业无人机网络、生物种子企业、溯源平台、B2B 供应链及高科技生产商 —— 提供完整摘要与官方网站。" })}
               </p>
             </div>
 
@@ -740,9 +738,7 @@ export const AgritechCatalogPage: React.FC = () => {
                   value={searchInput}
                   onChange={(e) => setSearchInput(e.target.value)}
                   placeholder={
-                    isEn
-                      ? 'Search company, tech, crop, region...'
-                      : 'Tìm tên công ty, giải pháp, cây trồng, vùng...'
+                    tx({ vi: "Tìm tên công ty, giải pháp, cây trồng, vùng...", en: "Search company, tech, crop, region...", zh: "搜索公司、技术、作物、地区..." })
                   }
                   className="w-full pl-10 pr-9 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 bg-cream-100 dark:bg-charcoal-800 focus:bg-white dark:focus:bg-charcoal-900 focus:border-herbal-600 focus:ring-2 focus:ring-herbal-100 dark:focus:ring-emerald-900 text-xs sm:text-sm text-forest-950 dark:text-cream-50 placeholder:text-slate-400 outline-none transition-all"
                 />
@@ -754,14 +750,14 @@ export const AgritechCatalogPage: React.FC = () => {
                       updateParams((p) => p.delete('q'));
                     }}
                     className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-forest-900 dark:hover:text-cream-50"
-                    aria-label={isEn ? 'Clear search' : 'Xóa tìm kiếm'}
+                    aria-label={tx({ vi: "Xóa tìm kiếm", en: "Clear search", zh: "清空搜索" })}
                   >
                     <X className="w-4 h-4" />
                   </button>
                 )}
               </div>
               <div className="flex flex-wrap items-center gap-1.5 mt-2 text-[11px] text-slate-500 dark:text-slate-400">
-                <span className="font-semibold">{isEn ? 'Popular:' : 'Phổ biến:'}</span>
+                <span className="font-semibold">{tx({ vi: "Phổ biến:", en: "Popular:", zh: "热门：" })}</span>
                 {['MimosaTEK', 'Dalat Hasfarm', 'AgriDrone', 'Netafim', 'Kamereo', 'Tép Bạc', 'Enfarm'].map(
                   (kw) => (
                     <button
@@ -838,7 +834,7 @@ export const AgritechCatalogPage: React.FC = () => {
                   className="lg:hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-forest-200 dark:border-forest-700 bg-white dark:bg-charcoal-800 text-xs font-bold text-forest-900 dark:text-cream-100 hover:bg-forest-50"
                 >
                   <SlidersHorizontal className="w-3.5 h-3.5 text-herbal-600" />
-                  <span>{isEn ? 'Filters' : 'Bộ lọc'}</span>
+                  <span>{tx({ vi: "Bộ lọc", en: "Filters", zh: "筛选" })}</span>
                   {activeChips.length > 0 && (
                     <span className="px-1.5 rounded-full bg-herbal-600 text-white text-[10px]">
                       {activeChips.length}
@@ -846,7 +842,7 @@ export const AgritechCatalogPage: React.FC = () => {
                   )}
                 </button>
                 <p className="text-xs text-slate-600 dark:text-slate-300">
-                  {isEn ? 'Showing ' : 'Hiển thị '}
+                  {tx({ vi: "Hiển thị ", en: "Showing ", zh: "显示 " })}
                   <strong className="text-forest-950 dark:text-cream-50 tabular-nums">
                     {filteredCompanies.length}
                   </strong>
@@ -879,10 +875,10 @@ export const AgritechCatalogPage: React.FC = () => {
                     type="button"
                     onClick={copyLink}
                     className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-forest-200 dark:border-forest-700 hover:border-herbal-500 text-[11px] font-semibold text-forest-800 dark:text-cream-100 hover:text-herbal-700 bg-white dark:bg-charcoal-800 transition-colors"
-                    title={isEn ? 'Copy filtered link' : 'Sao chép đường dẫn bộ lọc'}
+                    title={tx({ vi: "Sao chép đường dẫn bộ lọc", en: "Copy filtered link", zh: "复制筛选链接" })}
                   >
                     <Link2 className="w-3.5 h-3.5" />
-                    <span>{copied ? (isEn ? 'Copied!' : 'Đã chép!') : isEn ? 'Share' : 'Chia sẻ'}</span>
+                    <span>{copied ? (tx({ vi: "Đã chép!", en: "Copied!", zh: "已复制！" })) : tx({ vi: "Chia sẻ", en: "Share", zh: "分享" })}</span>
                   </button>
                 )}
               </div>
@@ -908,7 +904,7 @@ export const AgritechCatalogPage: React.FC = () => {
                   className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
                 >
                   <RotateCcw className="w-3 h-3" />
-                  <span>{isEn ? 'Clear all' : 'Xóa bộ lọc'}</span>
+                  <span>{tx({ vi: "Xóa bộ lọc", en: "Clear all", zh: "清除全部" })}</span>
                 </button>
               </div>
             )}
@@ -924,12 +920,10 @@ export const AgritechCatalogPage: React.FC = () => {
               <div className="bg-white dark:bg-charcoal-900 border border-forest-200/80 dark:border-forest-800 rounded-2xl p-10 text-center space-y-3">
                 <Globe2 className="w-10 h-10 text-slate-300 dark:text-slate-600 mx-auto" />
                 <h3 className="text-base font-extrabold text-forest-950 dark:text-cream-50">
-                  {isEn ? 'No matching companies found' : 'Không tìm thấy công ty phù hợp'}
+                  {tx({ vi: "Không tìm thấy công ty phù hợp", en: "No matching companies found", zh: "未找到匹配的公司" })}
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto">
-                  {isEn
-                    ? 'Try broadening your search keywords or clearing some filters.'
-                    : 'Hãy thử đổi từ khóa tìm kiếm hoặc bỏ bớt một số bộ lọc ở cột bên trái.'}
+                  {tx({ vi: "Hãy thử đổi từ khóa tìm kiếm hoặc bỏ bớt một số bộ lọc ở cột bên trái.", en: "Try broadening your search keywords or clearing some filters.", zh: "请尝试更改搜索关键词或清除部分筛选条件。" })}
                 </p>
                 <button
                   type="button"
@@ -937,7 +931,7 @@ export const AgritechCatalogPage: React.FC = () => {
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-herbal-600 hover:bg-herbal-700 text-white text-xs font-bold transition-colors"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Reset all filters' : 'Đặt lại tất cả bộ lọc'}</span>
+                  <span>{tx({ vi: "Đặt lại tất cả bộ lọc", en: "Reset all filters", zh: "重置所有筛选" })}</span>
                 </button>
               </div>
             )}
@@ -1007,9 +1001,7 @@ export const AgritechCatalogPage: React.FC = () => {
 
             {/* Editorial Disclaimer */}
             <div className="pt-2 text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
-              {isEn
-                ? 'Note: Profiles are curated from publicly available official company websites for reference and ecosystem discovery. Yêu Trồng Cây does not act as a broker or endorse commercial guarantees. Please verify current pricing, specifications, and contracts directly with each provider.'
-                : 'Lưu ý biên tập: Hồ sơ doanh nghiệp được tổng hợp từ website chính thức công khai nhằm mục đích tham khảo và kết nối tri thức hệ sinh thái. Yêu Trồng Cây không môi giới hay cam kết hiệu quả đầu tư; vui lòng xác minh báo giá, thông số kỹ thuật và hợp đồng trực tiếp với từng đơn vị.'}
+              {tx({ vi: "Lưu ý biên tập: Hồ sơ doanh nghiệp được tổng hợp từ website chính thức công khai nhằm mục đích tham khảo và kết nối tri thức hệ sinh thái. Yêu Trồng Cây không môi giới hay cam kết hiệu quả đầu tư; vui lòng xác minh báo giá, thông số kỹ thuật và hợp đồng trực tiếp với từng đơn vị.", en: "Note: Profiles are curated from publicly available official company websites for reference and ecosystem discovery. Yeu Trong Cay does not act as a broker or endorse commercial guarantees. Please verify current pricing, specifications, and contracts directly with each provider.", zh: "编者注：企业档案收集自公开的官方公司网站，仅供参考和生态系统发现。YeuTrongCay 不担任经纪人或提供商业担保。请直接与各服务商核实当前价格、规格和合同。" })}
             </div>
           </div>
         </div>
@@ -1027,7 +1019,7 @@ export const AgritechCatalogPage: React.FC = () => {
           >
             <div className="flex items-center justify-between mb-4">
               <span className="font-extrabold text-sm text-forest-950 dark:text-cream-50">
-                {isEn ? 'Filter Companies' : 'Lọc Công Ty Agritech'}
+                {tx({ vi: "Lọc Công Ty Agritech", en: "Filter Companies", zh: "筛选公司" })}
               </span>
               <button
                 type="button"

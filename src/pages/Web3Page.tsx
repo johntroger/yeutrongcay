@@ -11,6 +11,7 @@ import {
 import { Web3SandboxSection } from '../components/Web3SandboxSection.tsx';
 import { useSEO } from '../utils/useSEO.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 export const Web3Page: React.FC = () => {
   const { t, isEn } = useLanguage();
@@ -79,9 +80,7 @@ export const Web3Page: React.FC = () => {
       {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
-        name: isEn
-          ? 'Botanical Web3 Studio & Digital Plant Passport Lab'
-          : 'Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số',
+        name: tx({ vi: "Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số", en: "Botanical Web3 Studio & Digital Plant Passport Lab", zh: "植物学 Web3 工作室与数字植物护照实验室" }),
         url: 'https://yeutrongcay.com/web3-sandbox',
         applicationCategory: 'EducationalApplication',
         operatingSystem: 'All',
@@ -90,9 +89,7 @@ export const Web3Page: React.FC = () => {
           price: '0',
           priceCurrency: 'VND'
         },
-        description: isEn
-          ? '0đ Testnet Web3 botanical sandbox: security quiz, 5-chain faucets, Dynamic ERC-721 Plant Passports, wallet-free SHA-256 verifier, 7-day biosecurity Escrow simulator, and Agri-DeFi & ReFi DAO.'
-          : 'Môi trường thực hành Web3 thực vật 0đ trên Testnet: trắc nghiệm chống lừa đảo, vòi Faucet 5 mạng, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, tra cứu SHA-256 không cần ví, mô phỏng Escrow 7 ngày và Agri-DeFi ReFi DAO.'
+        description: tx({ vi: "Môi trường thực hành Web3 thực vật 0đ trên Testnet: trắc nghiệm chống lừa đảo, vòi Faucet 5 mạng, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, tra cứu SHA-256 không cần ví, mô phỏng Escrow 7 ngày và Agri-DeFi ReFi DAO.", en: "$0 Testnet Web3 botanical sandbox: security quiz, 5-chain faucets, Dynamic ERC-721 Plant Passports, wallet-free SHA-256 verifier, 7-day biosecurity Escrow simulator, and Agri-DeFi & ReFi DAO.", zh: "¥0 Testnet Web3植物沙盒：安全测试、5链水龙头、动态ERC-721植物护照、免钱包SHA-256验证器、7天生物安全托管模拟器及Agri-DeFi与ReFi DAO。" })
       },
       {
         '@context': 'https://schema.org',
@@ -101,13 +98,13 @@ export const Web3Page: React.FC = () => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/'
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'Botanical Web3 Studio' : 'Hộ Chiếu Cây Trồng & Web3 Sandbox',
+            name: tx({ vi: "Hộ Chiếu Cây Trồng & Web3 Sandbox", en: "Botanical Web3 Studio", zh: "植物Web3工作室" }),
             item: 'https://yeutrongcay.com/web3-sandbox'
           }
         ]
@@ -115,12 +112,10 @@ export const Web3Page: React.FC = () => {
       {
         '@context': 'https://schema.org',
         '@type': 'LearningResource',
-        name: isEn
-          ? 'Web3 & Digital Plant Passport Academy (100% Testnet)'
-          : 'Học Viện Web3 & Hộ Chiếu Thực Vật Số (100% Testnet)',
+        name: tx({ vi: "Học Viện Web3 & Hộ Chiếu Thực Vật Số (100% Testnet)", en: "Web3 & Digital Plant Passport Academy (100% Testnet)", zh: "Web3与数字植物护照学院 (100% Testnet)" }),
         educationalLevel: 'Beginner',
         isAccessibleForFree: true,
-        inLanguage: isEn ? 'en' : 'vi',
+        inLanguage: tx({ vi: "vi", en: "en", zh: "zh" }),
         url: 'https://yeutrongcay.com/web3-sandbox'
       },
       {
@@ -140,12 +135,8 @@ export const Web3Page: React.FC = () => {
   );
 
   useSEO({
-    title: isEn
-      ? 'Botanical Web3 Studio & Digital Plant Passport (100% Testnet) | Yeu Trong Cay'
-      : 'Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số (100% Testnet) | Yêu Trồng Cây',
-    description: isEn
-      ? 'Learn Web3 safely at 0 cost: verify SHA-256 plant DNA without a wallet, claim 5-chain testnet faucets, mint Dynamic ERC-721 Plant Passports, and simulate 7-day Escrow & Agri-DeFi.'
-      : 'Thực hành Web3 0đ tiền thật: kiểm chứng vân tay SHA-256 không cần ví, trạm Faucet 5 mạng Testnet, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, mô phỏng Escrow 7 ngày và Agri-DeFi DAO.',
+    title: tx({ vi: "Phòng Lab Web3 Thực Vật & Hộ Chiếu Cây Trồng Số (100% Testnet) | Yêu Trồng Cây", en: "Botanical Web3 Studio & Digital Plant Passport (100% Testnet) | Yeu Trong Cay", zh: "植物Web3工作室与数字植物护照 (100% Testnet) | YeuTrongCay" }),
+    description: tx({ vi: "Thực hành Web3 0đ tiền thật: kiểm chứng vân tay SHA-256 không cần ví, trạm Faucet 5 mạng Testnet, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, mô phỏng Escrow 7 ngày và Agri-DeFi DAO.", en: "Learn Web3 safely at 0 cost: verify SHA-256 plant DNA without a wallet, claim 5-chain testnet faucets, mint Dynamic ERC-721 Plant Passports, and simulate 7-day Escrow & Agri-DeFi.", zh: "零成本安全学习Web3：无需钱包验证SHA-256植物DNA、领取5条Testnet水龙头、铸造动态ERC-721植物护照，以及模拟7天托管与Agri-DeFi。" }),
     canonicalUrl: 'https://yeutrongcay.com/web3-sandbox',
     ogImage: 'https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg',
     ogType: 'website',
@@ -171,9 +162,7 @@ export const Web3Page: React.FC = () => {
           <span className="font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1">
             <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
             <span>
-              {isEn
-                ? 'Botanical Web3 Studio & Plant Passport'
-                : 'Phòng Lab Web3 & Hộ Chiếu Cây Trồng Số'}
+              {tx({ vi: "Phòng Lab Web3 & Hộ Chiếu Cây Trồng Số", en: "Botanical Web3 Studio & Plant Passport", zh: "植物Web3工作室与植物护照" })}
             </span>
           </span>
         </nav>
@@ -189,9 +178,7 @@ export const Web3Page: React.FC = () => {
             <div className="flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-herbal-600 dark:text-emerald-400" />
               <h2 className="font-serif font-bold text-lg sm:text-xl text-forest-950 dark:text-cream-50">
-                {isEn
-                  ? 'Frequently Asked Questions — Botanical Web3 Studio'
-                  : 'Câu Hỏi Thường Gặp Về Web3 Sandbox & Hộ Chiếu Cây Số'}
+                {tx({ vi: "Câu Hỏi Thường Gặp Về Web3 Sandbox & Hộ Chiếu Cây Số", en: "Frequently Asked Questions — Botanical Web3 Studio", zh: "常见问题 — 植物Web3工作室" })}
               </h2>
             </div>
 

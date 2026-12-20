@@ -7,6 +7,7 @@ import { SEED_PLANTS } from '../../data/plants.ts';
 import { localizePlant } from '../../i18n/plantTranslations.ts';
 import { applyWatermarkAndStripExif } from '../../utils/watermark.ts';
 import { uploadPlantImage } from '../../services/apiService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface PlantFormModalProps {
   isOpen: boolean;
@@ -78,7 +79,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
       setSpeciesName(editingPlant.species_name || '');
       setZoneId(initialZone);
       setPlantedDate(editingPlant.planted_date || new Date().toISOString().split('T')[0]);
-      setPotType(editingPlant.pot_type || (isEn ? 'Smart Planter 35cm' : 'Chậu nhựa thông minh 35cm'));
+      setPotType(editingPlant.pot_type || (tx({ vi: "Chậu nhựa thông minh 35cm", en: "Smart Planter 35cm", zh: "35cm 智能种植盆" })));
       setStatus(editingPlant.current_status || 'healthy');
       setWateringInterval(editingPlant.watering_interval_days || 1);
       setFertilizingInterval(editingPlant.fertilizing_interval_days || 14);
@@ -110,7 +111,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
         setZoneId(initialZone);
       }
       setPlantedDate(new Date().toISOString().split('T')[0]);
-      setPotType(isEn ? 'Smart Planter 35cm' : 'Chậu nhựa thông minh 35cm');
+      setPotType(tx({ vi: "Chậu nhựa thông minh 35cm", en: "Smart Planter 35cm", zh: "35cm 智能种植盆" }));
       setStatus('healthy');
       setFertilizingInterval(14);
       setNotes('');
@@ -162,19 +163,19 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
     setIsUploading(true);
     try {
       const cleanFile = await applyWatermarkAndStripExif(file, {
-        authorName: gardenName || (isEn ? 'Urban Garden' : 'Vườn Phố'),
+        authorName: gardenName || (tx({ vi: "Vườn Phố", en: "Urban Garden", zh: "都市花园" })),
         brandText: 'yeutrongcay.com'
       });
       const res = await uploadPlantImage(cleanFile);
       if (res.success && res.url) {
         setCoverUrl(res.url);
       } else if (onNotify) {
-        onNotify(isEn ? 'Image upload failed.' : 'Tải ảnh đại diện thất bại.');
+        onNotify(tx({ vi: "Tải ảnh đại diện thất bại.", en: "Image upload failed.", zh: "图片上传失败。" }));
       }
     } catch (err) {
       console.warn('Upload plant cover error:', err);
       if (onNotify) {
-        onNotify(isEn ? 'Failed to process cover image.' : 'Không thể xử lý ảnh đại diện.');
+        onNotify(tx({ vi: "Không thể xử lý ảnh đại diện.", en: "Failed to process cover image.", zh: "无法处理封面图片。" }));
       }
     } finally {
       setIsUploading(false);
@@ -185,7 +186,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
     e.preventDefault();
     if (!customName.trim()) {
       if (onNotify) {
-        onNotify(isEn ? 'Please enter a name for your plant.' : 'Vui lòng nhập tên cho chậu cây.');
+        onNotify(tx({ vi: "Vui lòng nhập tên cho chậu cây.", en: "Please enter a name for your plant.", zh: "请输入植物名称。" }));
       }
       return;
     }
@@ -198,7 +199,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
         custom_name: customName.trim(),
         species_name: speciesName.trim() || SEED_PLANTS.find((p) => p.id === selectedSeedId)?.scientific_name,
         planted_date: plantedDate,
-        pot_type: potType.trim() || (isEn ? 'Smart Planter 35cm' : 'Chậu nhựa thông minh 35cm'),
+        pot_type: potType.trim() || (tx({ vi: "Chậu nhựa thông minh 35cm", en: "Smart Planter 35cm", zh: "35cm 智能种植盆" })),
         current_status: status,
         watering_interval_days: Math.max(1, Number(wateringInterval) || 1),
         fertilizing_interval_days: Math.max(3, Number(fertilizingInterval) || 14),
@@ -228,8 +229,8 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
             <Leaf className="w-5 h-5 text-herbal-600" />
             <span>
               {isEdit
-                ? isEn ? 'Edit Potted Plant' : 'Chỉnh Sửa Hồ Sơ Chậu Cây'
-                : isEn ? 'Add New Plant to Garden' : 'Thêm Cây Mới Vào Vườn'}
+                ? tx({ vi: "Chỉnh Sửa Hồ Sơ Chậu Cây", en: "Edit Potted Plant", zh: "编辑盆栽档案" })
+                : tx({ vi: "Thêm Cây Mới Vào Vườn", en: "Add New Plant to Garden", zh: "添加新植物到花园" })}
             </span>
           </h3>
           <button
@@ -248,7 +249,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
               <label className="font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
                 <span>
-                  {isEn ? 'Link to Botanical Catalog (Auto-fills care cycle)' : 'Gắn với Danh Mục Chuẩn Hóa (Tự điền chu kỳ)'}
+                  {tx({ vi: "Gắn với Danh Mục Chuẩn Hóa (Tự điền chu kỳ)", en: "Link to Botanical Catalog (Auto-fills care cycle)", zh: "关联植物图鉴（自动填充护理周期）" })}
                 </span>
               </label>
               {selectedSeedId && (
@@ -257,7 +258,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
                   onClick={() => setSelectedSeedId('')}
                   className="text-[11px] text-rose-600 dark:text-rose-400 font-semibold hover:underline cursor-pointer"
                 >
-                  {isEn ? 'Clear match' : 'Bỏ liên kết'}
+                  {tx({ vi: "Bỏ liên kết", en: "Clear match", zh: "清除匹配" })}
                 </button>
               )}
             </div>
@@ -269,9 +270,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
                 value={speciesSearch}
                 onChange={(e) => setSpeciesSearch(e.target.value)}
                 placeholder={
-                  isEn
-                    ? 'Search plant name or scientific name (e.g. guava, basil, rose)...'
-                    : 'Tìm tên cây không dấu hoặc tên khoa học (VD: oi le, hung chanh, dau tay)...'
+                  tx({ vi: "Tìm tên cây không dấu hoặc tên khoa học (VD: oi le, hung chanh, dau tay)...", en: "Search plant name or scientific name (e.g. guava, basil, rose)...", zh: "搜索植物名或学名（例如：番石榴、罗勒、玫瑰）..." })
                 }
                 className="w-full pl-8 pr-3 py-2 rounded-xl border border-forest-200 dark:border-forest-700 bg-white dark:bg-charcoal-900 text-forest-950 dark:text-cream-100"
               />
@@ -308,12 +307,12 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Your Plant Name *' : 'Tên chậu cây của bạn *'}
+                {tx({ vi: "Tên chậu cây của bạn *", en: "Your Plant Name *", zh: "您的植物名称 *" })}
               </label>
               <input
                 type="text"
                 required
-                placeholder={isEn ? 'e.g. Balcony Guava Tree' : 'VD: Chậu Ổi Lê Ban Công'}
+                placeholder={tx({ vi: "VD: Chậu Ổi Lê Ban Công", en: "e.g. Balcony Guava Tree", zh: "例如：阳台番石榴树" })}
                 value={customName}
                 onChange={(e) => setCustomName(e.target.value)}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
@@ -322,7 +321,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
 
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Species / Scientific Name' : 'Tên khoa học (nếu có)'}
+                {tx({ vi: "Tên khoa học (nếu có)", en: "Species / Scientific Name", zh: "品种 / 学名" })}
               </label>
               <input
                 type="text"
@@ -338,7 +337,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Balcony Micro-Zone' : 'Vị trí tiểu khí hậu trong vườn'}
+                {tx({ vi: "Vị trí tiểu khí hậu trong vườn", en: "Balcony Micro-Zone", zh: "阳台小气候区域" })}
               </label>
               <select
                 value={zoneId}
@@ -355,18 +354,18 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
 
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Current Growth Status' : 'Trạng thái sinh trưởng'}
+                {tx({ vi: "Trạng thái sinh trưởng", en: "Current Growth Status", zh: "当前生长状态" })}
               </label>
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value as PlantGrowthStatus)}
                 className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               >
-                <option value="healthy">{isEn ? 'Healthy & Thriving' : 'Xanh tốt ổn định'}</option>
-                <option value="flowering">{isEn ? 'Flowering' : 'Đang trổ hoa'}</option>
-                <option value="fruiting">{isEn ? 'Fruiting' : 'Đang đậu quả'}</option>
-                <option value="recovering">{isEn ? 'Recovering' : 'Đang hồi sức'}</option>
-                <option value="dormant">{isEn ? 'Dormant' : 'Nghỉ / Ngủ đông'}</option>
+                <option value="healthy">{tx({ vi: "Xanh tốt ổn định", en: "Healthy & Thriving", zh: "健康茂盛" })}</option>
+                <option value="flowering">{tx({ vi: "Đang trổ hoa", en: "Flowering", zh: "开花中" })}</option>
+                <option value="fruiting">{tx({ vi: "Đang đậu quả", en: "Fruiting", zh: "结果中" })}</option>
+                <option value="recovering">{tx({ vi: "Đang hồi sức", en: "Recovering", zh: "恢复中" })}</option>
+                <option value="dormant">{tx({ vi: "Nghỉ / Ngủ đông", en: "Dormant", zh: "休眠中" })}</option>
               </select>
             </div>
           </div>
@@ -375,7 +374,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Date Planted' : 'Ngày bắt đầu trồng'}
+                {tx({ vi: "Ngày bắt đầu trồng", en: "Date Planted", zh: "种植日期" })}
               </label>
               <input
                 type="date"
@@ -387,7 +386,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
 
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Container / Pot Type' : 'Loại chậu / giá thể'}
+                {tx({ vi: "Loại chậu / giá thể", en: "Container / Pot Type", zh: "花盆 / 基质类型" })}
               </label>
               <input
                 type="text"
@@ -414,35 +413,35 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
           <div className="grid grid-cols-2 gap-3">
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Watering Cycle (days)' : 'Chu kỳ tưới (ngày/lần)'}
+                {tx({ vi: "Chu kỳ tưới (ngày/lần)", en: "Watering Cycle (days)", zh: "浇水周期 (天)" })}
               </label>
               <select
                 value={wateringInterval}
                 onChange={(e) => setWateringInterval(Number(e.target.value))}
                 className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               >
-                <option value={1}>{isEn ? 'Every day (1d)' : 'Mỗi ngày (1 ngày)'}</option>
-                <option value={2}>{isEn ? 'Every 2 days' : '2 ngày / lần'}</option>
-                <option value={3}>{isEn ? 'Every 3 days' : '3 ngày / lần'}</option>
-                <option value={5}>{isEn ? 'Every 5 days (Drought-tolerant)' : '5 ngày / lần (Chịu hạn)'}</option>
-                <option value={7}>{isEn ? 'Weekly (7 days)' : '7 ngày / lần'}</option>
+                <option value={1}>{tx({ vi: "Mỗi ngày (1 ngày)", en: "Every day (1d)", zh: "每天 (1天)" })}</option>
+                <option value={2}>{tx({ vi: "2 ngày / lần", en: "Every 2 days", zh: "每 2 天" })}</option>
+                <option value={3}>{tx({ vi: "3 ngày / lần", en: "Every 3 days", zh: "每 3 天" })}</option>
+                <option value={5}>{tx({ vi: "5 ngày / lần (Chịu hạn)", en: "Every 5 days (Drought-tolerant)", zh: "每 5 天 (耐旱)" })}</option>
+                <option value={7}>{tx({ vi: "7 ngày / lần", en: "Weekly (7 days)", zh: "每周 (7天)" })}</option>
               </select>
             </div>
 
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Fertilizing Cycle (days)' : 'Chu kỳ bón phân (ngày/lần)'}
+                {tx({ vi: "Chu kỳ bón phân (ngày/lần)", en: "Fertilizing Cycle (days)", zh: "施肥周期 (天)" })}
               </label>
               <select
                 value={fertilizingInterval}
                 onChange={(e) => setFertilizingInterval(Number(e.target.value))}
                 className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               >
-                <option value={7}>{isEn ? 'Every 7 days' : '7 ngày / lần'}</option>
-                <option value={10}>{isEn ? 'Every 10 days' : '10 ngày / lần'}</option>
-                <option value={14}>{isEn ? 'Every 14 days' : '14 ngày / lần'}</option>
-                <option value={21}>{isEn ? 'Every 21 days' : '21 ngày / lần'}</option>
-                <option value={30}>{isEn ? 'Monthly (30 days)' : '30 ngày / lần'}</option>
+                <option value={7}>{tx({ vi: "7 ngày / lần", en: "Every 7 days", zh: "每 7 天" })}</option>
+                <option value={10}>{tx({ vi: "10 ngày / lần", en: "Every 10 days", zh: "每 10 天" })}</option>
+                <option value={14}>{tx({ vi: "14 ngày / lần", en: "Every 14 days", zh: "每 14 天" })}</option>
+                <option value={21}>{tx({ vi: "21 ngày / lần", en: "Every 21 days", zh: "每 21 天" })}</option>
+                <option value={30}>{tx({ vi: "30 ngày / lần", en: "Monthly (30 days)", zh: "每月 (30天)" })}</option>
               </select>
             </div>
           </div>
@@ -450,7 +449,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
           {/* Cover Upload + Live Preview */}
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-              {isEn ? 'Plant Photo (Auto EXIF Strip & Watermark H7)' : 'Ảnh đại diện cây (Tự tẩy EXIF & đóng dấu H7)'}
+              {tx({ vi: "Ảnh đại diện cây (Tự tẩy EXIF & đóng dấu H7)", en: "Plant Photo (Auto EXIF Strip & Watermark H7)", zh: "植物照片 (自动清除 EXIF 并添加 H7 水印)" })}
             </label>
             <div className="flex flex-wrap items-center gap-3">
               <input
@@ -471,7 +470,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
                 ) : (
                   <Upload className="w-3.5 h-3.5 text-herbal-600" />
                 )}
-                <span>{isEn ? 'Upload Photo' : 'Tải ảnh thật từ vườn'}</span>
+                <span>{tx({ vi: "Tải ảnh thật từ vườn", en: "Upload Photo", zh: "上传花园实拍" })}</span>
               </button>
 
               {coverUrl && (
@@ -482,7 +481,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
                     className="w-10 h-10 rounded-xl object-cover border border-forest-200 dark:border-forest-700"
                   />
                   <span className="text-[11px] text-emerald-600 font-semibold flex items-center gap-1">
-                    <Check className="w-3 h-3" /> {isEn ? 'Ready' : 'Ảnh sẵn sàng'}
+                    <Check className="w-3 h-3" /> {tx({ vi: "Ảnh sẵn sàng", en: "Ready", zh: "就绪" })}
                   </span>
                 </div>
               )}
@@ -492,16 +491,14 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
           {/* Notes */}
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-              {isEn ? 'Care Notes & Substrate Mix' : 'Ghi chú giống & công thức giá thể'}
+              {tx({ vi: "Ghi chú giống & công thức giá thể", en: "Care Notes & Substrate Mix", zh: "养护笔记与配土方案" })}
             </label>
             <textarea
               rows={2}
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder={
-                isEn
-                  ? 'e.g. Air-layered cutting, coco coir + perlite + worm castings...'
-                  : 'VD: Chiết từ cây mẹ, trộn giá thể xơ dừa + đá bọt + phân trùn quế...'
+                tx({ vi: "VD: Chiết từ cây mẹ, trộn giá thể xơ dừa + đá bọt + phân trùn quế...", en: "e.g. Air-layered cutting, coco coir + perlite + worm castings...", zh: "例如：高压条插，椰糠 + 珍珠岩 + 蚯蚓粪..." })
               }
               className="w-full px-3.5 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
             />
@@ -513,7 +510,7 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
               onClick={onClose}
               className="px-4 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-800 dark:text-forest-300 cursor-pointer"
             >
-              {isEn ? 'Cancel' : 'Hủy'}
+              {tx({ vi: "Hủy", en: "Cancel", zh: "取消" })}
             </button>
             <button
               type="submit"
@@ -521,10 +518,10 @@ export const PlantFormModal: React.FC<PlantFormModalProps> = ({
               className="px-6 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 disabled:opacity-50 text-white text-xs font-bold shadow-md cursor-pointer"
             >
               {isSaving
-                ? isEn ? 'Saving...' : 'Đang lưu...'
+                ? tx({ vi: "Đang lưu...", en: "Saving...", zh: "正在保存..." })
                 : isEdit
-                ? isEn ? 'Save Changes' : 'Lưu Thay Đổi'
-                : isEn ? 'Save to Garden' : 'Lưu Vào Vườn'}
+                ? tx({ vi: "Lưu Thay Đổi", en: "Save Changes", zh: "保存更改" })
+                : tx({ vi: "Lưu Vào Vườn", en: "Save to Garden", zh: "保存到花园" })}
             </button>
           </div>
         </form>

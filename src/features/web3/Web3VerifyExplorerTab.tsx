@@ -33,6 +33,7 @@ import {
   computeHexHammingDiff
 } from '../../engines/web3/web3SandboxEngine.ts';
 import type { Web3MissionId } from '../../engines/web3/web3SandboxEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface Web3VerifyExplorerTabProps {
   isEn: boolean;
@@ -168,7 +169,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
     if (Number.isNaN(numericId) || numericId <= 0) {
       setOnChainChecks((prev) => ({
         ...prev,
-        [key]: { exists: false, owner: null, error: isEn ? 'Off-chain signature record' : 'Bản ghi ký số EIP-191' }
+        [key]: { exists: false, owner: null, error: tx({ vi: "Bản ghi ký số EIP-191", en: "Off-chain signature record", zh: "链下签名记录" }) }
       }));
       return;
     }
@@ -205,19 +206,15 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
             </div>
             <div>
               <h2 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-white">
-                {isEn
-                  ? 'SHA-256 Plant DNA Fingerprint & Tamper Lab (No Wallet Required)'
-                  : 'Phòng Thí Nghiệm Vân Tay SHA-256 & Phát Hiện Sửa Ảnh (Không Cần Ví)'}
+                {tx({ vi: "Phòng Thí Nghiệm Vân Tay SHA-256 & Phát Hiện Sửa Ảnh (Không Cần Ví)", en: "SHA-256 Plant DNA Fingerprint & Tamper Lab (No Wallet Required)", zh: "SHA-256 植物 DNA 指纹与防篡改实验室 (无需钱包)" })}
               </h2>
               <p className="text-xs text-slate-600 dark:text-slate-300">
-                {isEn
-                  ? 'Test how any 1-character change flips ~50% of SHA-256 bits (Avalanche Effect) and check against the live community registry.'
-                  : 'Thử thay đổi 1 ký tự hoặc tải ảnh lên để thấy ~50% bit SHA-256 đảo chiều (Avalanche Effect) và kiểm tra trùng lặp ngay lập tức.'}
+                {tx({ vi: "Thử thay đổi 1 ký tự hoặc tải ảnh lên để thấy ~50% bit SHA-256 đảo chiều (Avalanche Effect) và kiểm tra trùng lặp ngay lập tức.", en: "Test how any 1-character change flips ~50% of SHA-256 bits (Avalanche Effect) and check against the live community registry.", zh: "测试任意 1 个字符的更改如何翻转 ~50% 的 SHA-256 位（雪崩效应），并对照实时社区注册表进行检查。" })}
               </p>
             </div>
           </div>
           <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 self-start sm:self-auto">
-            {isEn ? '100% Client-side WebCrypto' : 'Chạy Trực Tiếp Trên Trình Duyệt'}
+            {tx({ vi: "Chạy Trực Tiếp Trên Trình Duyệt", en: "100% Client-side WebCrypto", zh: "100% 客户端 WebCrypto" })}
           </span>
         </div>
 
@@ -226,11 +223,11 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
           <div className="lg:col-span-6 space-y-3 p-4 rounded-2xl bg-cream-50/80 dark:bg-charcoal-950/60 border border-forest-100 dark:border-slate-800">
             <div className="flex items-center justify-between gap-2">
               <label className="text-xs font-bold text-forest-900 dark:text-cream-50">
-                {isEn ? 'Original Plant Record / Photo:' : 'Dữ Liệu Hoặc Ảnh Cây Gốc (Bản A):'}
+                {tx({ vi: "Dữ Liệu Hoặc Ảnh Cây Gốc (Bản A):", en: "Original Plant Record / Photo:", zh: "原始植物记录/照片：" })}
               </label>
               <label className="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold flex items-center gap-1.5 cursor-pointer transition">
                 <Upload className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Hash Local Image' : 'Băm Ảnh Thật'}</span>
+                <span>{tx({ vi: "Băm Ảnh Thật", en: "Hash Local Image", zh: "哈希本地图像" })}</span>
                 <input type="file" accept="image/*" onChange={handleFileShaTest} className="hidden" />
               </label>
             </div>
@@ -250,7 +247,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                     }}
                     className="text-[11px] text-rose-600 hover:underline cursor-pointer"
                   >
-                    {isEn ? 'Reset to text sample' : 'Quay lại mẫu văn bản'}
+                    {tx({ vi: "Quay lại mẫu văn bản", en: "Reset to text sample", zh: "重置为文本样本" })}
                   </button>
                 </div>
               </div>
@@ -275,7 +272,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                   className="hover:text-emerald-600 flex items-center gap-1 cursor-pointer"
                 >
                   {copiedText === hashA ? <Check className="w-3 h-3 text-emerald-500" /> : <Copy className="w-3 h-3" />}
-                  <span>{isEn ? 'Copy' : 'Chép'}</span>
+                  <span>{tx({ vi: "Chép", en: "Copy", zh: "复制" })}</span>
                 </button>
               </div>
               <p className="text-[11px] font-mono text-emerald-700 dark:text-emerald-300 break-all">{hashA}</p>
@@ -302,9 +299,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                 <>
                   <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    {isEn
-                      ? 'Unique SHA-256 fingerprint — Not yet claimed in the global registry.'
-                      : 'Mã SHA-256 độc bản — Chưa có ai đăng ký trên sổ cái toàn cầu.'}
+                    {tx({ vi: "Mã SHA-256 độc bản — Chưa có ai đăng ký trên sổ cái toàn cầu.", en: "Unique SHA-256 fingerprint — Not yet claimed in the global registry.", zh: "唯一 SHA-256 指纹 — 全局注册表中尚未认领。" })}
                   </span>
                 </>
               )}
@@ -315,10 +310,10 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
           <div className="lg:col-span-6 space-y-3 p-4 rounded-2xl bg-cream-50/80 dark:bg-charcoal-950/60 border border-forest-100 dark:border-slate-800">
             <div className="flex items-center justify-between gap-2">
               <label className="text-xs font-bold text-forest-900 dark:text-cream-50">
-                {isEn ? 'Modified Record (Test 1-char Tamper):' : 'Dữ Liệu Thử Sửa Đổi 1 Ký Tự (Bản B):'}
+                {tx({ vi: "Dữ Liệu Thử Sửa Đổi 1 Ký Tự (Bản B):", en: "Modified Record (Test 1-char Tamper):", zh: "修改记录（测试1字符篡改）：" })}
               </label>
               <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-800">
-                {isEn ? 'Avalanche Comparator' : 'So Sánh Tuyết Lở'}
+                {tx({ vi: "So Sánh Tuyết Lở", en: "Avalanche Comparator", zh: "雪崩比较器" })}
               </span>
             </div>
 
@@ -340,7 +335,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
             <div className="p-3.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-slate-700 space-y-2">
               <div className="flex items-center justify-between text-xs">
                 <span className="font-bold text-forest-900 dark:text-cream-50">
-                  {isEn ? 'Bit-Level Difference (Hamming Distance):' : 'Độ Sai Khác Ở Mức Bit (Hamming Distance):'}
+                  {tx({ vi: "Độ Sai Khác Ở Mức Bit (Hamming Distance):", en: "Bit-Level Difference (Hamming Distance):", zh: "比特级差异（汉明距离）：" })}
                 </span>
                 <span className="font-mono font-extrabold text-terracotta-600 dark:text-terracotta-400">
                   {avalancheDiff.differingBits}/{avalancheDiff.totalBits} bits ({avalancheDiff.diffPercent}%)
@@ -354,12 +349,8 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
               </div>
               <p className="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">
                 {avalancheDiff.diffPercent === 0
-                  ? isEn
-                    ? 'Identical inputs produce the exact same SHA-256 hash (0% bit difference).'
-                    : 'Dữ liệu giống hệt nhau tạo ra cùng 1 mã SHA-256 (0% bit khác).'
-                  : isEn
-                  ? 'Even a tiny 1-character change flips ~50% of all 256 bits, proving why falsified plant photos are caught immediately.'
-                  : 'Chỉ cần khác 1 dấu chấm hay 1 pixel, khoảng ~50% tổng số bit bị đảo lộn — giúp phát hiện ảnh chỉnh sửa tức thì.'}
+                  ? tx({ vi: "Dữ liệu giống hệt nhau tạo ra cùng 1 mã SHA-256 (0% bit khác).", en: "Identical inputs produce the exact same SHA-256 hash (0% bit difference).", zh: "相同的输入会产生完全相同的 SHA-256 哈希（0% 比特差异）。" })
+                  : tx({ vi: "Chỉ cần khác 1 dấu chấm hay 1 pixel, khoảng ~50% tổng số bit bị đảo lộn — giúp phát hiện ảnh chỉnh sửa tức thì.", en: "Even a tiny 1-character change flips ~50% of all 256 bits, proving why falsified plant photos are caught immediately.", zh: "哪怕只有 1 个字符的微小改动也会翻转约 50% 的 256 位比特，证明了为什么伪造的植物照片会被立即识破。" })}
               </p>
             </div>
           </div>
@@ -373,9 +364,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
             <h2 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-white flex items-center gap-2">
               <Sparkles className="w-5 h-5 text-amber-500" />
               <span>
-                {isEn
-                  ? 'Community Plant Passport Explorer & Live RPC Verifier'
-                  : 'Sổ Cái Hộ Chiếu Cộng Đồng & Tra Cứu On-Chain Trực Tiếp'}
+                {tx({ vi: "Sổ Cái Hộ Chiếu Cộng Đồng & Tra Cứu On-Chain Trực Tiếp", en: "Community Plant Passport Explorer & Live RPC Verifier", zh: "社区植物护照浏览器与实时 RPC 验证器" })}
               </span>
             </h2>
             <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
@@ -392,7 +381,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
             className="px-4 py-2 rounded-2xl bg-forest-900 dark:bg-emerald-600 hover:bg-forest-800 dark:hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-xs transition cursor-pointer self-start md:self-auto"
           >
             <RefreshCw className={`w-3.5 h-3.5 ${isSyncing ? 'animate-spin' : ''}`} />
-            <span>{isEn ? 'Sync Blockscout & Cloud' : 'Đồng Bộ Blockscout & Cloud'}</span>
+            <span>{tx({ vi: "Đồng Bộ Blockscout & Cloud", en: "Sync Blockscout & Cloud", zh: "同步 Blockscout 与云端" })}</span>
           </button>
         </div>
 
@@ -404,9 +393,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={
-                isEn
-                  ? 'Search by token ID (#3), plant name, scientific name, SHA-256, or wallet...'
-                  : 'Tìm theo Token ID (#3), tên cây, tên khoa học, mã SHA-256, ví hoặc @username...'
+                tx({ vi: "Tìm theo Token ID (#3), tên cây, tên khoa học, mã SHA-256, ví hoặc @username...", en: "Search by token ID (#3), plant name, scientific name, SHA-256, or wallet...", zh: "按 Token ID (#3)、植物名称、学名、SHA-256 或钱包搜索..." })
               }
               className="md:col-span-8 px-4 py-2.5 rounded-2xl bg-cream-50 dark:bg-charcoal-950 border border-forest-200 dark:border-slate-700 text-xs text-forest-950 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
             />
@@ -417,9 +404,9 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
               }
               className="md:col-span-4 px-3.5 py-2.5 rounded-2xl bg-cream-50 dark:bg-charcoal-950 border border-forest-200 dark:border-slate-700 text-xs font-semibold text-forest-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
             >
-              <option value="all">{isEn ? 'All Statuses' : 'Tất cả trạng thái'}</option>
-              <option value="ACTIVE_ORIGINAL">{isEn ? 'Active Original Only' : 'Chỉ Độc Bản Đang Hiệu Lực'}</option>
-              <option value="BURNED_RELEASED">{isEn ? 'Burned / Released' : 'Đã Hóa Vàng (Burned)'}</option>
+              <option value="all">{tx({ vi: "Tất cả trạng thái", en: "All Statuses", zh: "所有状态" })}</option>
+              <option value="ACTIVE_ORIGINAL">{tx({ vi: "Chỉ Độc Bản Đang Hiệu Lực", en: "Active Original Only", zh: "仅有效独占版" })}</option>
+              <option value="BURNED_RELEASED">{tx({ vi: "Đã Hóa Vàng (Burned)", en: "Burned / Released", zh: "已销毁 / 已释放" })}</option>
             </select>
           </div>
 
@@ -434,7 +421,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                   : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300 border-forest-100 dark:border-slate-700'
               }`}
             >
-              {isEn ? 'All Classes' : 'Tất Cả'} ({allPassports.length})
+              {tx({ vi: "Tất Cả", en: "All Classes", zh: "所有类别" })} ({allPassports.length})
             </button>
             {NFT_ASSET_CLASSES_LIST.map((cls) => (
               <button
@@ -457,7 +444,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
         {filteredPassports.length === 0 ? (
           <div className="p-8 rounded-2xl bg-cream-50 dark:bg-charcoal-950/60 border border-forest-100 dark:border-slate-800 text-center space-y-2">
             <p className="text-sm font-bold text-forest-900 dark:text-white">
-              {isEn ? 'No matching passports found' : 'Không tìm thấy hộ chiếu nào khớp bộ lọc'}
+              {tx({ vi: "Không tìm thấy hộ chiếu nào khớp bộ lọc", en: "No matching passports found", zh: "未找到符合条件的植物护照" })}
             </p>
             <button
               type="button"
@@ -468,7 +455,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
               }}
               className="px-4 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-bold cursor-pointer"
             >
-              {isEn ? 'Reset Filters' : 'Xóa Bộ Lọc'}
+              {tx({ vi: "Xóa Bộ Lọc", en: "Reset Filters", zh: "重置筛选" })}
             </button>
           </div>
         ) : (
@@ -512,7 +499,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                         {isBurned ? (
                           <span className="px-2 py-0.5 rounded-full bg-rose-950/90 text-rose-300 font-bold text-[10px] border border-rose-500/50 flex items-center gap-1">
                             <Flame className="w-3 h-3" />
-                            <span>{isEn ? 'BURNED' : 'ĐÃ HÓA VÀNG'}</span>
+                            <span>{tx({ vi: "ĐÃ HÓA VÀNG", en: "BURNED", zh: "已销毁" })}</span>
                           </span>
                         ) : (
                           <span className="px-2 py-0.5 rounded-full bg-emerald-950/85 text-emerald-300 font-bold text-[10px] border border-emerald-500/40">
@@ -541,7 +528,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                       <div className="text-[11px] space-y-1">
                         <div className="flex items-center justify-between">
                           <span className="text-slate-500 dark:text-slate-400">
-                            {isEn ? 'Stage:' : 'Giai đoạn:'}
+                            {tx({ vi: "Giai đoạn:", en: "Stage:", zh: "阶段：" })}
                           </span>
                           <span className="font-bold text-forest-900 dark:text-amber-300">
                             {item.evolution_stage}/3 · {stageLabel}
@@ -549,7 +536,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                         </div>
                         <div className="flex items-center justify-between">
                           <span className="text-slate-500 dark:text-slate-400">
-                            {isEn ? 'Owner:' : 'Chủ sở hữu:'}
+                            {tx({ vi: "Chủ sở hữu:", en: "Owner:", zh: "所有者：" })}
                           </span>
                           <span className="font-mono text-forest-800 dark:text-emerald-300">
                             {isBurned
@@ -568,7 +555,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                           type="button"
                           onClick={() => handleCopy(item.image_sha256)}
                           className="hover:text-emerald-600 shrink-0 cursor-pointer"
-                          title={isEn ? 'Copy SHA-256' : 'Sao chép SHA-256'}
+                          title={tx({ vi: "Sao chép SHA-256", en: "Copy SHA-256", zh: "复制 SHA-256" })}
                         >
                           {copiedText === item.image_sha256 ? (
                             <Check className="w-3 h-3 text-emerald-500" />
@@ -609,7 +596,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                         ) : (
                           <ShieldCheck className="w-3 h-3" />
                         )}
-                        <span>{isEn ? 'Verify ownerOf' : 'Kiểm Tra On-Chain'}</span>
+                        <span>{tx({ vi: "Kiểm Tra On-Chain", en: "Verify ownerOf", zh: "验证 ownerOf" })}</span>
                       </button>
 
                       <button
@@ -618,7 +605,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                         className="py-2 px-2.5 rounded-xl bg-white dark:bg-charcoal-800 border border-forest-200 dark:border-slate-700 hover:border-emerald-400 text-forest-800 dark:text-cream-100 text-[11px] font-bold flex items-center justify-center gap-1 cursor-pointer transition"
                       >
                         <Printer className="w-3 h-3" />
-                        <span>{isEn ? 'Certificate' : 'Chứng Nhận'}</span>
+                        <span>{tx({ vi: "Chứng Nhận", en: "Certificate", zh: "证书" })}</span>
                       </button>
                     </div>
 
@@ -651,7 +638,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                         ) : (
                           <Copy className="w-3 h-3" />
                         )}
-                        <span>{isEn ? 'Share Link' : 'Link Chia Sẻ'}</span>
+                        <span>{tx({ vi: "Link Chia Sẻ", en: "Share Link", zh: "分享链接" })}</span>
                       </button>
                     </div>
                   </div>
@@ -668,7 +655,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
           <div className="flex items-center gap-2">
             <Code2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <h3 className="text-base font-serif font-bold text-forest-950 dark:text-white">
-              {isEn ? 'Verified Smart Contract Architecture (100% Testnet)' : 'Minh Bạch Hợp Đồng Thông Minh Testnet'}
+              {tx({ vi: "Minh Bạch Hợp Đồng Thông Minh Testnet", en: "Verified Smart Contract Architecture (100% Testnet)", zh: "已验证的智能合约架构（100% Testnet）" })}
             </h3>
           </div>
           <a
@@ -677,7 +664,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
             rel="noopener noreferrer"
             className="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
           >
-            <span>{isEn ? 'Inspect / Deploy via Remix IDE' : 'Mở Remix IDE Kiểm Chứng'}</span>
+            <span>{tx({ vi: "Mở Remix IDE Kiểm Chứng", en: "Inspect / Deploy via Remix IDE", zh: "通过 Remix IDE 检查 / 部署" })}</span>
             <ExternalLink className="w-3.5 h-3.5" />
           </a>
         </div>
@@ -710,9 +697,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
               </div>
             </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-400">
-              {isEn
-                ? 'Functions: mintPassport(), recordGrowthMilestone(), transferFrom(), burn(), ownerOf().'
-                : 'Hàm chính: mintPassport(), recordGrowthMilestone(), transferFrom(), burn(), ownerOf().'}
+              {tx({ vi: "Hàm chính: mintPassport(), recordGrowthMilestone(), transferFrom(), burn(), ownerOf().", en: "Functions: mintPassport(), recordGrowthMilestone(), transferFrom(), burn(), ownerOf().", zh: "函数：mintPassport(), recordGrowthMilestone(), transferFrom(), burn(), ownerOf()。" })}
             </p>
           </div>
 
@@ -743,9 +728,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
               </div>
             </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-400">
-              {isEn
-                ? 'Functions: stakeSeeds(), unstakeSeeds(), claimBioFertilizer(), offsetCarbonWithForest(), castVote().'
-                : 'Hàm chính: stakeSeeds(), unstakeSeeds(), claimBioFertilizer(), offsetCarbonWithForest(), castVote().'}
+              {tx({ vi: "Hàm chính: stakeSeeds(), unstakeSeeds(), claimBioFertilizer(), offsetCarbonWithForest(), castVote().", en: "Functions: stakeSeeds(), unstakeSeeds(), claimBioFertilizer(), offsetCarbonWithForest(), castVote().", zh: "函数：stakeSeeds(), unstakeSeeds(), claimBioFertilizer(), offsetCarbonWithForest(), castVote()。" })}
             </p>
           </div>
         </div>
@@ -773,7 +756,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                   onClick={() => setSelectedPassport(null)}
                   className="text-slate-400 hover:text-forest-900 dark:hover:text-white text-xs font-bold cursor-pointer"
                 >
-                  ✕ {isEn ? 'Close' : 'Đóng'}
+                  ✕ {tx({ vi: "Đóng", en: "Close", zh: "关闭" })}
                 </button>
               </div>
 
@@ -798,7 +781,7 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
 
               <div className="bg-cream-50 dark:bg-charcoal-800 p-3.5 rounded-2xl text-xs space-y-1 font-mono text-slate-600 dark:text-slate-300">
                 <div>
-                  {isEn ? 'Owner:' : 'Chủ nhân:'}{' '}
+                  {tx({ vi: "Chủ nhân:", en: "Owner:", zh: "所有者：" })}{' '}
                   <span className="text-emerald-600 dark:text-emerald-400">
                     {selectedPassport.creator_username
                       ? `@${selectedPassport.creator_username}`
@@ -806,11 +789,11 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                   </span>
                 </div>
                 <div>
-                  {isEn ? 'Ledger:' : 'Sổ cái:'}{' '}
+                  {tx({ vi: "Sổ cái:", en: "Ledger:", zh: "账本：" })}{' '}
                   <span className="text-amber-600 dark:text-amber-400">{selectedPassport.network}</span>
                 </div>
                 <div>
-                  {isEn ? 'Stage:' : 'Tiến trình:'}{' '}
+                  {tx({ vi: "Tiến trình:", en: "Stage:", zh: "进度：" })}{' '}
                   <span className="text-teal-600 dark:text-teal-400">
                     {selectedPassport.evolution_stage}/3 ({selStageLabel})
                   </span>
@@ -825,14 +808,14 @@ export const Web3VerifyExplorerTab: React.FC<Web3VerifyExplorerTabProps> = ({
                   className="flex-1 py-2.5 rounded-xl bg-forest-900 dark:bg-emerald-600 hover:bg-forest-950 text-white text-xs font-bold transition flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <Printer className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Print Certificate' : 'In Chứng Nhận Số'}</span>
+                  <span>{tx({ vi: "In Chứng Nhận Số", en: "Print Certificate", zh: "打印证书" })}</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => setSelectedPassport(null)}
                   className="py-2.5 px-4 rounded-xl bg-forest-100 dark:bg-charcoal-700 text-forest-900 dark:text-gray-200 text-xs font-bold transition cursor-pointer"
                 >
-                  {isEn ? 'Close' : 'Đóng'}
+                  {tx({ vi: "Đóng", en: "Close", zh: "关闭" })}
                 </button>
               </div>
             </div>

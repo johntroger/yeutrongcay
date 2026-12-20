@@ -2,12 +2,13 @@ import React, { useMemo, useState } from 'react';
 import { BarChart3, Table2 } from 'lucide-react';
 import type { LocalizedArticleChartSpec } from '../../types/agritechNews.ts';
 import { useLanguage } from '../../context/LanguageContext.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 const PALETTE = ['#15803D', '#0F766E', '#D97706', '#0284C7', '#7C3AED', '#C86D51'];
 
-function formatChartNumber(val: number | null | undefined, lang: string): string {
+function formatChartNumber(val: number | null | undefined, _lang: string): string {
   if (val === null || val === undefined || !Number.isFinite(val)) return '—';
-  const locale = lang === 'vi' ? 'vi-VN' : 'en-US';
+  const locale = tx({ vi: "vi-VN", en: "en-US", zh: "zh-CN" });
   const abs = Math.abs(val);
   const maxFrac = abs >= 100 ? 1 : 2;
   return new Intl.NumberFormat(locale, { maximumFractionDigits: maxFrac }).format(val);
@@ -30,7 +31,7 @@ function niceDomain(values: Array<number | null>, includeZero: boolean): [number
 }
 
 export const AgritechNewsChart: React.FC<{ chart: LocalizedArticleChartSpec }> = ({ chart }) => {
-  const { language: lang, isEn } = useLanguage();
+  const { language: lang } = useLanguage();
   const [viewMode, setViewMode] = useState<'chart' | 'table'>('chart');
   const [hoverIdx, setHoverIdx] = useState<number | null>(null);
 
@@ -455,7 +456,7 @@ export const AgritechNewsChart: React.FC<{ chart: LocalizedArticleChartSpec }> =
             }`}
           >
             <BarChart3 className="w-3.5 h-3.5" />
-            {isEn ? 'Chart' : 'Biểu đồ'}
+            {tx({ vi: "Biểu đồ", en: "Chart", zh: "图表" })}
           </button>
           <button
             type="button"
@@ -467,7 +468,7 @@ export const AgritechNewsChart: React.FC<{ chart: LocalizedArticleChartSpec }> =
             }`}
           >
             <Table2 className="w-3.5 h-3.5" />
-            {isEn ? 'Data Table' : 'Bảng số liệu'}
+            {tx({ vi: "Bảng số liệu", en: "Data Table", zh: "数据表" })}
           </button>
         </div>
       </div>
@@ -528,10 +529,10 @@ export const AgritechNewsChart: React.FC<{ chart: LocalizedArticleChartSpec }> =
 
       <figcaption className="pt-2 border-t border-forest-100 dark:border-forest-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-forest-600 dark:text-slate-400">
         <span>
-          {isEn ? 'Source:' : 'Nguồn:'} {chart.source}
+          {tx({ vi: "Nguồn:", en: "Source:", zh: "来源：" })} {chart.source}
         </span>
         <span className="font-mono tabular-nums">
-          {isEn ? 'As of:' : 'Chốt số liệu:'} {chart.as_of}
+          {tx({ vi: "Chốt số liệu:", en: "As of:", zh: "截至：" })} {chart.as_of}
         </span>
       </figcaption>
     </figure>

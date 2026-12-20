@@ -24,6 +24,7 @@ import { CONTRACT_ADDRESSES } from '../../contracts/PlantPassportABI.ts';
 import { requestMintVoucherAction, confirmNftMintAction } from '../../services/apiService.ts';
 import { plantPassportRegistryService } from '../../services/plantPassportRegistryService.ts';
 import { playGardenSound } from '../../services/gardenGameService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface PlantOnChainMintModalProps {
   plant: GardenPlant | null;
@@ -122,7 +123,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
       setWalletState(s);
     } catch (err: unknown) {
       const e = err as Error;
-      setMintError(e.message || (isEn ? 'Failed to connect Web3 wallet.' : 'Không thể kết nối ví Web3.'));
+      setMintError(e.message || (tx({ vi: "Không thể kết nối ví Web3.", en: "Failed to connect Web3 wallet.", zh: "无法连接 Web3 钱包。" })));
     } finally {
       setIsConnecting(false);
     }
@@ -136,7 +137,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
       await web3WalletService.switchToSepolia();
     } catch (err: unknown) {
       const e = err as Error;
-      setMintError(e.message || (isEn ? 'Failed to switch network.' : 'Không thể chuyển sang mạng Sepolia.'));
+      setMintError(e.message || (tx({ vi: "Không thể chuyển sang mạng Sepolia.", en: "Failed to switch network.", zh: "切换网络失败。" })));
     } finally {
       setIsSwitchingChain(false);
     }
@@ -145,15 +146,13 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
   // Thực hiện quy trình đúc NFT On-Chain Thật 100%
   const handleExecuteMint = async () => {
     if (!walletState.isConnected || !walletState.address) {
-      setMintError(isEn ? 'Please connect your Web3 wallet first.' : 'Vui lòng kết nối ví Web3 trước.');
+      setMintError(tx({ vi: "Vui lòng kết nối ví Web3 trước.", en: "Please connect your Web3 wallet first.", zh: "请先连接您的 Web3 钱包。" }));
       return;
     }
 
     if (!isSepolia) {
       setMintError(
-        isEn
-          ? 'Must be on Ethereum Sepolia Testnet to mint free NFT.'
-          : 'Bắt buộc phải kết nối mạng Ethereum Sepolia Testnet để đúc NFT miễn phí.'
+        tx({ vi: "Bắt buộc phải kết nối mạng Ethereum Sepolia Testnet để đúc NFT miễn phí.", en: "Must be on Ethereum Sepolia Testnet to mint free NFT.", zh: "必须在以太坊 Sepolia 测试网才能铸造免费 NFT。" })
       );
       return;
     }
@@ -164,9 +163,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
 
       // Bước 1: Yêu cầu Backend kiểm tra điều kiện sinh học & phát hành voucher
       setMintStep(
-        isEn
-          ? 'Step 1/3: Validating ecological growth criteria & issuing cryptographic voucher...'
-          : 'Bước 1/3: Kiểm tra tiêu chuẩn sinh học & cấp chứng chỉ voucher mật mã...'
+        tx({ vi: "Bước 1/3: Kiểm tra tiêu chuẩn sinh học & cấp chứng chỉ voucher mật mã...", en: "Step 1/3: Validating ecological growth criteria & issuing cryptographic voucher...", zh: "步骤 1/3：验证生态生长标准并签发密码凭证..." })
       );
 
       const userId = currentUserId || 'guest_user';
@@ -183,9 +180,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
 
       // Bước 2: Gửi giao dịch On-Chain thật qua MetaMask
       setMintStep(
-        isEn
-          ? 'Step 2/3: Prompting MetaMask to sign & broadcast transaction on Sepolia...'
-          : 'Bước 2/3: Mở ví MetaMask để bạn phê duyệt giao dịch đúc on-chain trên Sepolia...'
+        tx({ vi: "Bước 2/3: Mở ví MetaMask để bạn phê duyệt giao dịch đúc on-chain trên Sepolia...", en: "Step 2/3: Prompting MetaMask to sign & broadcast transaction on Sepolia...", zh: "步骤 2/3：提示 MetaMask 签名并在 Sepolia 广播交易..." })
       );
 
       const txHash = await web3WalletService.mintPassportOnChain({
@@ -200,9 +195,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
 
       // Bước 3: Đợi block được khai thác và trích xuất Token ID
       setMintStep(
-        isEn
-          ? 'Step 3/3: Waiting for Sepolia miners to seal block & extract Token ID...'
-          : 'Bước 3/3: Đang chờ mạng Sepolia đóng block và trích xuất Token ID...'
+        tx({ vi: "Bước 3/3: Đang chờ mạng Sepolia đóng block và trích xuất Token ID...", en: "Step 3/3: Waiting for Sepolia miners to seal block & extract Token ID...", zh: "步骤 3/3：等待 Sepolia 矿工打包区块并提取 Token ID..." })
       );
 
       // Thử lấy receipt qua polling
@@ -275,7 +268,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
       onMintSuccess(updatedPlant, txHash, detectedTokenId);
     } catch (err: unknown) {
       const e = err as Error;
-      setMintError(e.message || (isEn ? 'On-chain minting failed.' : 'Quá trình đúc NFT on-chain thất bại.'));
+      setMintError(e.message || (tx({ vi: "Quá trình đúc NFT on-chain thất bại.", en: "On-chain minting failed.", zh: "链上铸造失败。" })));
     } finally {
       setIsMinting(false);
       setMintStep('');
@@ -312,7 +305,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                 Web3 Real Testnet 100%
               </span>
               <h3 className="text-lg font-black leading-tight">
-                {isEn ? 'Mint On-Chain Botanical Passport' : 'Đúc Hộ Chiếu Thực Vật Số On-Chain'}
+                {tx({ vi: "Đúc Hộ Chiếu Thực Vật Số On-Chain", en: "Mint On-Chain Botanical Passport", zh: "铸造链上植物护照" })}
               </h3>
             </div>
           </div>
@@ -329,7 +322,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
 
               <div>
                 <h4 className="text-xl font-black text-stone-900 dark:text-white">
-                  {isEn ? '🎉 Minted Successfully On-Chain!' : '🎉 Đúc NFT Thành Công Trên Blockchain!'}
+                  {tx({ vi: "🎉 Đúc NFT Thành Công Trên Blockchain!", en: "🎉 Minted Successfully On-Chain!", zh: "🎉 链上铸造成功！" })}
                 </h4>
                 <p className="text-xs text-stone-600 dark:text-stone-300 mt-1 max-w-sm mx-auto">
                   {isEn
@@ -342,7 +335,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
               <div className="p-4 rounded-2xl bg-stone-50 dark:bg-charcoal-800 border border-stone-200 dark:border-forest-800 text-left space-y-2.5 text-xs font-mono">
                 <div className="flex justify-between items-center pb-2 border-b border-stone-200 dark:border-forest-700">
                   <span className="text-stone-500 font-sans font-medium">
-                    {isEn ? 'Passport Token ID' : 'Mã Token ID'}:
+                    {tx({ vi: "Mã Token ID", en: "Passport Token ID", zh: "护照 Token ID" })}:
                   </span>
                   <span className="font-bold text-emerald-600 dark:text-emerald-400 text-sm">
                     #{mintResult.tokenId}
@@ -351,7 +344,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
 
                 <div className="flex justify-between items-center pb-2 border-b border-stone-200 dark:border-forest-700">
                   <span className="text-stone-500 font-sans font-medium">
-                    {isEn ? 'Smart Contract' : 'Hợp đồng'}:
+                    {tx({ vi: "Hợp đồng", en: "Smart Contract", zh: "智能合约" })}:
                   </span>
                   <span className="text-[11px] text-stone-700 dark:text-stone-300 truncate max-w-[180px]">
                     {mintResult.contractAddress}
@@ -361,14 +354,14 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                 <div>
                   <div className="flex justify-between items-center mb-1 font-sans">
                     <span className="text-stone-500 font-medium">
-                      {isEn ? 'Transaction Hash' : 'Mã băm giao dịch (TxHash)'}:
+                      {tx({ vi: "Mã băm giao dịch (TxHash)", en: "Transaction Hash", zh: "交易哈希 (TxHash)" })}:
                     </span>
                     <button
                       onClick={handleCopyTx}
                       className="text-[11px] text-emerald-600 hover:text-emerald-700 flex items-center gap-1 font-sans"
                     >
                       {copiedTx ? <Check className="w-3 h-3 text-emerald-600" /> : <Copy className="w-3 h-3" />}
-                      <span>{copiedTx ? (isEn ? 'Copied' : 'Đã sao chép') : (isEn ? 'Copy' : 'Sao chép')}</span>
+                      <span>{copiedTx ? (tx({ vi: "Đã sao chép", en: "Copied", zh: "已复制" })) : (tx({ vi: "Sao chép", en: "Copy", zh: "复制" }))}</span>
                     </button>
                   </div>
                   <div className="p-2 rounded-xl bg-stone-100 dark:bg-charcoal-900 text-[10px] break-all text-stone-600 dark:text-stone-300">
@@ -386,13 +379,13 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                   className="flex-1 py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-md transition"
                 >
                   <ExternalLink className="w-4 h-4" />
-                  <span>{isEn ? 'View on Sepolia Etherscan' : 'Tra cứu trên Sepolia Etherscan'}</span>
+                  <span>{tx({ vi: "Tra cứu trên Sepolia Etherscan", en: "View on Sepolia Etherscan", zh: "在 Sepolia Etherscan 上查看" })}</span>
                 </a>
                 <button
                   onClick={onClose}
                   className="py-3 px-6 rounded-2xl bg-stone-200 dark:bg-charcoal-800 hover:bg-stone-300 dark:hover:bg-charcoal-700 text-stone-800 dark:text-stone-200 font-bold text-xs transition"
                 >
-                  {isEn ? 'Back to Garden' : 'Đóng & Về Vườn'}
+                  {tx({ vi: "Đóng & Về Vườn", en: "Back to Garden", zh: "返回花园" })}
                 </button>
               </div>
             </div>
@@ -420,7 +413,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                   <p className="text-xs text-stone-500 italic truncate">{plant.species_name || 'Loài bản địa'}</p>
                   <div className="flex items-center gap-2 mt-1.5 text-[11px]">
                     <span className="px-2 py-0.5 rounded-full bg-emerald-600 text-white font-bold text-[10px]">
-                      {isEn ? 'Stage 5: Mature' : 'Giai đoạn 5: Trưởng Thành'}
+                      {tx({ vi: "Giai đoạn 5: Trưởng Thành", en: "Stage 5: Mature", zh: "阶段 5：成熟" })}
                     </span>
                     <span className="text-emerald-700 dark:text-emerald-300 font-semibold">
                       {plant.growth_exp ?? 0} EXP
@@ -434,7 +427,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-bold text-stone-700 dark:text-stone-300 flex items-center gap-1.5">
                     <Wallet className="w-4 h-4 text-emerald-600" />
-                    <span>{isEn ? 'Web3 Wallet Status' : 'Trạng thái ví Web3'}</span>
+                    <span>{tx({ vi: "Trạng thái ví Web3", en: "Web3 Wallet Status", zh: "Web3 钱包状态" })}</span>
                   </span>
 
                   {walletState.isConnected ? (
@@ -444,7 +437,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                     </span>
                   ) : (
                     <span className="px-2 py-0.5 rounded-full bg-stone-200 dark:bg-charcoal-700 text-stone-600 dark:text-stone-400 text-[10px] font-bold">
-                      {isEn ? 'Not Connected' : 'Chưa kết nối'}
+                      {tx({ vi: "Chưa kết nối", en: "Not Connected", zh: "未连接" })}
                     </span>
                   )}
                 </div>
@@ -456,19 +449,19 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                     className="w-full py-2.5 px-4 rounded-xl bg-forest-900 hover:bg-forest-800 text-white font-bold text-xs flex items-center justify-center gap-2 transition active:scale-95 disabled:opacity-50"
                   >
                     {isConnecting ? <Loader2 className="w-4 h-4 animate-spin" /> : <Wallet className="w-4 h-4" />}
-                    <span>{isEn ? 'Connect MetaMask / Rabby Wallet' : 'Kết Nối Ví MetaMask / Rabby'}</span>
+                    <span>{tx({ vi: "Kết Nối Ví MetaMask / Rabby", en: "Connect MetaMask / Rabby Wallet", zh: "连接 MetaMask / Rabby 钱包" })}</span>
                   </button>
                 ) : (
                   <div className="space-y-2 text-xs">
                     <div className="flex justify-between items-center text-stone-600 dark:text-stone-300">
-                      <span>{isEn ? 'Account' : 'Địa chỉ ví'}:</span>
+                      <span>{tx({ vi: "Địa chỉ ví", en: "Account", zh: "账户" })}:</span>
                       <span className="font-mono font-semibold">
                         {walletState.address.slice(0, 6)}...{walletState.address.slice(-4)}
                       </span>
                     </div>
 
                     <div className="flex justify-between items-center text-stone-600 dark:text-stone-300">
-                      <span>{isEn ? 'Network' : 'Mạng'}:</span>
+                      <span>{tx({ vi: "Mạng", en: "Network", zh: "网络" })}:</span>
                       <span className={`font-semibold ${isSepolia ? 'text-emerald-600' : 'text-amber-500'}`}>
                         {isSepolia ? 'Ethereum Sepolia Testnet (0xaa36a7)' : walletState.networkName || 'Unknown Network'}
                       </span>
@@ -476,7 +469,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
 
                     {isSepolia && (
                       <div className="flex justify-between items-center text-stone-600 dark:text-stone-300 pt-1 border-t border-stone-200 dark:border-forest-700">
-                        <span>{isEn ? 'Sepolia Gas Balance' : 'Số dư Gas Testnet'}:</span>
+                        <span>{tx({ vi: "Số dư Gas Testnet", en: "Sepolia Gas Balance", zh: "Sepolia Gas 余额" })}:</span>
                         <div className="flex items-center gap-2">
                           <span className="font-mono font-bold text-emerald-600">
                             {walletState.balanceEth} SepoliaETH
@@ -486,9 +479,9 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-[10px] text-blue-600 hover:underline flex items-center gap-0.5"
-                            title={isEn ? 'Get free SepoliaETH from Google Cloud Faucet' : 'Nhận SepoliaETH miễn phí từ Google Cloud Faucet'}
+                            title={tx({ vi: "Nhận SepoliaETH miễn phí từ Google Cloud Faucet", en: "Get free SepoliaETH from Google Cloud Faucet", zh: "从 Google Cloud Faucet 获取免费 SepoliaETH" })}
                           >
-                            <span>{isEn ? 'Faucet' : 'Vòi Faucet'}</span>
+                            <span>{tx({ vi: "Vòi Faucet", en: "Faucet", zh: "水龙头 Faucet" })}</span>
                             <ExternalLink className="w-2.5 h-2.5" />
                           </a>
                         </div>
@@ -503,7 +496,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                           className="w-full py-2 px-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition"
                         >
                           {isSwitchingChain ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <ArrowRight className="w-3.5 h-3.5" />}
-                          <span>{isEn ? 'Switch to Ethereum Sepolia' : 'Chuyển Sang Mạng Ethereum Sepolia'}</span>
+                          <span>{tx({ vi: "Chuyển Sang Mạng Ethereum Sepolia", en: "Switch to Ethereum Sepolia", zh: "切换至以太坊 Sepolia" })}</span>
                         </button>
                       </div>
                     )}
@@ -516,7 +509,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                 <div className="p-4 rounded-2xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 text-xs text-blue-900 dark:text-blue-200 flex items-start gap-3 animate-pulse">
                   <Loader2 className="w-5 h-5 text-blue-600 shrink-0 animate-spin mt-0.5" />
                   <div>
-                    <span className="font-bold block mb-0.5">{isEn ? 'Minting in progress...' : 'Đang tiến hành đúc NFT on-chain...'}</span>
+                    <span className="font-bold block mb-0.5">{tx({ vi: "Đang tiến hành đúc NFT on-chain...", en: "Minting in progress...", zh: "铸造进行中..." })}</span>
                     <span className="text-[11px] opacity-90">{mintStep}</span>
                   </div>
                 </div>
@@ -534,9 +527,7 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
               <div className="p-3.5 rounded-2xl bg-emerald-50/50 dark:bg-emerald-950/20 border border-emerald-100 dark:border-emerald-900/40 text-[11px] text-emerald-900 dark:text-emerald-200 flex items-start gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                 <span>
-                  {isEn
-                    ? '100% Real on-chain smart contract on Ethereum Sepolia Testnet. Completely free of real money. Token ID and Tx Hash can be audited publicly on Sepolia Etherscan.'
-                    : 'Smart contract thật 100% trên mạng thử nghiệm Ethereum Sepolia Testnet. Không tốn bất kỳ đồng tiền thật nào. Mã Token ID và Tx Hash được kiểm tra công khai trên Sepolia Etherscan.'}
+                  {tx({ vi: "Smart contract thật 100% trên mạng thử nghiệm Ethereum Sepolia Testnet. Không tốn bất kỳ đồng tiền thật nào. Mã Token ID và Tx Hash được kiểm tra công khai trên Sepolia Etherscan.", en: "100% Real on-chain smart contract on Ethereum Sepolia Testnet. Completely free of real money. Token ID and Tx Hash can be audited publicly on Sepolia Etherscan.", zh: "以太坊 Sepolia 测试网上的 100% 真实链上智能合约。完全零真实资金成本。Token ID 与 Tx Hash 可在 Sepolia Etherscan 上公开审计。" })}
                 </span>
               </div>
 
@@ -550,12 +541,12 @@ export const PlantOnChainMintModal: React.FC<PlantOnChainMintModalProps> = ({
                   {isMinting ? (
                     <>
                       <Loader2 className="w-4 h-4 animate-spin" />
-                      <span>{isEn ? 'Processing On-Chain...' : 'Đang Xử Lý Trên Blockchain...'}</span>
+                      <span>{tx({ vi: "Đang Xử Lý Trên Blockchain...", en: "Processing On-Chain...", zh: "正在链上处理..." })}</span>
                     </>
                   ) : (
                     <>
                       <Flame className="w-4 h-4 text-yellow-300" />
-                      <span>{isEn ? 'Mint Sepolia NFT Passport Now' : 'Xác Nhận Đúc Hộ Chiếu NFT On-Chain'}</span>
+                      <span>{tx({ vi: "Xác Nhận Đúc Hộ Chiếu NFT On-Chain", en: "Mint Sepolia NFT Passport Now", zh: "立即铸造 Sepolia NFT 护照" })}</span>
                     </>
                   )}
                 </button>

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Hash, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface TagCloudBarProps {
   selectedTag?: string;
@@ -32,7 +33,7 @@ export const TagCloudBar: React.FC<TagCloudBarProps> = ({
   onSelectTag,
   availableTags
 }) => {
-  const { isEn } = useLanguage();
+  useLanguage();
 
   // Danh sách tags hiển thị
   const displayTags = React.useMemo(() => {
@@ -48,10 +49,10 @@ export const TagCloudBar: React.FC<TagCloudBarProps> = ({
         <div className="flex items-center gap-2">
           <Hash className="w-4 h-4 text-herbal-600 dark:text-herbal-400" />
           <span className="text-xs font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100">
-            {isEn ? 'Filter by Botanical Tags' : 'Lọc Nhanh Theo Thẻ Từ Khóa (Tags)'}
+            {tx({ vi: "Lọc Nhanh Theo Thẻ Từ Khóa (Tags)", en: "Filter by Botanical Tags", zh: "按植物标签筛选" })}
           </span>
           <span className="text-[11px] text-forest-600 dark:text-forest-400 hidden sm:inline">
-            {isEn ? '• 1-Click Discovery' : '• Chạm để lọc bài viết'}
+            {tx({ vi: "• Chạm để lọc bài viết", en: "• 1-Click Discovery", zh: "• 一键探索" })}
           </span>
         </div>
 
@@ -61,7 +62,7 @@ export const TagCloudBar: React.FC<TagCloudBarProps> = ({
             className="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 hover:bg-rose-100 dark:bg-rose-950/40 dark:text-rose-300 transition"
           >
             <X className="w-3 h-3" />
-            <span>{isEn ? 'Clear tag' : 'Bỏ chọn thẻ'}</span>
+            <span>{tx({ vi: "Bỏ chọn thẻ", en: "Clear tag", zh: "清除标签" })}</span>
           </button>
         )}
       </div>

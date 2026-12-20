@@ -42,3 +42,19 @@ export function withLocalePrefix(pathname: string, lang: Language): string {
   if (lang === 'en') return withEnPrefix(pathname);
   return stripLocalePrefix(pathname);
 }
+
+/**
+ * Standalone trilingual inline helper for both React components and plain TS modules.
+ * Strict Language Purity Matrix:
+ * - zh: Simplified Chinese (fallback to English, NEVER Vietnamese)
+ * - en: English ONLY
+ * - vi: Vietnamese (fallback to English if missing)
+ */
+export function tx<T>(variants: { vi: T; en: T; zh?: T }): T {
+  const active =
+    typeof window !== 'undefined' ? detectPathnameLanguage(window.location.pathname) : DEFAULT_LANGUAGE;
+  if (active === 'zh') return variants.zh ?? variants.en;
+  if (active === 'en') return variants.en;
+  return variants.vi;
+}
+

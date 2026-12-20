@@ -58,7 +58,7 @@ export interface ClinicDiagnosticInput {
   wateringHabit?: WateringHabit;
   sunlightLevel?: SunlightLevel;
   growingSpace?: GrowingSpace;
-  lang: 'vi' | 'en';
+  lang: 'vi' | 'en' | 'zh';
 }
 
 export interface ClinicFollowUpMessage {

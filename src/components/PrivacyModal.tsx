@@ -1,6 +1,7 @@
 import React from 'react';
 import { X, ShieldCheck, AlertTriangle, BookOpen, Lock } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface PrivacyModalProps {
   isOpen: boolean;
@@ -8,7 +9,7 @@ interface PrivacyModalProps {
 }
 
 export const PrivacyModal: React.FC<PrivacyModalProps> = ({ isOpen, onClose }) => {
-  const { t, isEn } = useLanguage();
+  const { t } = useLanguage();
 
   if (!isOpen) return null;
 
@@ -65,19 +66,13 @@ export const PrivacyModal: React.FC<PrivacyModalProps> = ({ isOpen, onClose }) =
           </p>
           <ul className="list-disc pl-5 space-y-1 text-xs text-forest-900">
             <li>
-              {isEn
-                ? 'Zero exact GPS coordinates stored: Swap locations are generalized to District/City level.'
-                : 'Không lưu tọa độ GPS chính xác của nhà riêng. Vị trí trên bản đồ trao đổi chỉ hiển thị cấp Quận/Huyện.'}
+              {tx({ vi: "Không lưu tọa độ GPS chính xác của nhà riêng. Vị trí trên bản đồ trao đổi chỉ hiển thị cấp Quận/Huyện.", en: "Zero exact GPS coordinates stored: Swap locations are generalized to District/City level.", zh: "不存储精确 GPS 坐标：交换位置已模糊至区/市级别。" })}
             </li>
             <li>
-              {isEn
-                ? 'Automated EXIF GPS stripping: All diseased leaf uploads are stripped of metadata before public display.'
-                : 'Tẩy sạch dữ liệu EXIF/GPS của ảnh chụp: Mọi bức ảnh lá bệnh tải lên đều được lọc sạch vị trí chụp.'}
+              {tx({ vi: "Tẩy sạch dữ liệu EXIF/GPS của ảnh chụp: Mọi bức ảnh lá bệnh tải lên đều được lọc sạch vị trí chụp.", en: "Automated EXIF GPS stripping: All diseased leaf uploads are stripped of metadata before public display.", zh: "自动清除 EXIF GPS：所有上传的病叶照片在公开展示前均会清除元数据。" })}
             </li>
             <li>
-              {isEn
-                ? 'Zero personal data sale or third-party tracking.'
-                : 'Không chia sẻ hay bán thông tin cá nhân cho bất kỳ bên thứ ba nào.'}
+              {tx({ vi: "Không chia sẻ hay bán thông tin cá nhân cho bất kỳ bên thứ ba nào.", en: "Zero personal data sale or third-party tracking.", zh: "绝不出售个人数据或进行第三方追踪。" })}
             </li>
           </ul>
         </div>
@@ -99,7 +94,7 @@ export const PrivacyModal: React.FC<PrivacyModalProps> = ({ isOpen, onClose }) =
             onClick={onClose}
             className="px-6 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-bold transition shadow-xs"
           >
-            {isEn ? 'I Understand & Agree' : 'Tôi Đã Hiểu & Đồng Ý'}
+            {tx({ vi: "Tôi Đã Hiểu & Đồng Ý", en: "I Understand & Agree", zh: "我已了解并同意" })}
           </button>
         </div>
 

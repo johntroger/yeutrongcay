@@ -35,6 +35,7 @@ import {
   isAgritechNewsQuizClaimed,
 } from '../services/agritechNewsService.ts';
 import { AgritechNewsChart } from '../components/agritechNews/AgritechNewsChart.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 function renderHtmlWithCharts(html: string, charts: LocalizedArticleChartSpec[]): React.ReactNode {
   if (!html) return null;
@@ -81,10 +82,10 @@ function renderHtmlWithCharts(html: string, charts: LocalizedArticleChartSpec[])
 
 export const AgritechNewsDetailPage: React.FC = () => {
   const { slug = '' } = useParams<{ slug: string }>();
-  const { language: lang, isEn } = useLanguage();
+  const { language: lang, isEn, zhContentRev } = useLanguage();
 
-  const post = useMemo(() => getAgritechNewsBySlug(slug, lang), [slug, lang]);
-  const allPosts = useMemo(() => getAgritechNewsList(lang), [lang]);
+  const post = useMemo(() => getAgritechNewsBySlug(slug, lang), [slug, lang, zhContentRev]);
+  const allPosts = useMemo(() => getAgritechNewsList(lang), [lang, zhContentRev]);
 
   const [bodyData, setBodyData] = useState<AgritechNewsBodyLocale | null>(null);
   const [loadingBody, setLoadingBody] = useState(true);
@@ -194,13 +195,13 @@ export const AgritechNewsDetailPage: React.FC = () => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/',
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'High-Tech Agriculture News' : 'Tin Nông nghiệp CNC',
+            name: tx({ vi: "Tin Nông nghiệp CNC", en: "High-Tech Agriculture News", zh: "高科技农业新闻" }),
             item: 'https://yeutrongcay.com/tin-nong-nghiep-cnc',
           },
           {
@@ -255,19 +256,17 @@ export const AgritechNewsDetailPage: React.FC = () => {
       <div className="max-w-3xl mx-auto px-4 py-16 text-center space-y-4">
         <Newspaper className="w-10 h-10 text-herbal-600 dark:text-herbal-400 mx-auto" />
         <h1 className="text-2xl font-serif font-bold text-forest-950 dark:text-cream-100">
-          {isEn ? 'Briefing Not Found' : 'Không tìm thấy bản tin'}
+          {tx({ vi: "Không tìm thấy bản tin", en: "Briefing Not Found", zh: "未找到简报" })}
         </h1>
         <p className="text-sm text-forest-700 dark:text-slate-400">
-          {isEn
-            ? 'The high-tech agriculture briefing you requested may have been moved or is not published yet.'
-            : 'Bản tin Nông nghiệp Công nghệ cao bạn tìm kiếm có thể chưa được xuất bản hoặc đã thay đổi đường dẫn.'}
+          {tx({ vi: "Bản tin Nông nghiệp Công nghệ cao bạn tìm kiếm có thể chưa được xuất bản hoặc đã thay đổi đường dẫn.", en: "The high-tech agriculture briefing you requested may have been moved or is not published yet.", zh: "您请求的高科技农业简报可能已被移动或尚未发布。" })}
         </p>
         <Link
           to="/tin-nong-nghiep-cnc"
           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 dark:bg-herbal-600 dark:hover:bg-herbal-500 text-white text-xs font-bold transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          {isEn ? 'Back to High-Tech Agriculture News' : 'Quay lại Tin Nông nghiệp CNC'}
+          {tx({ vi: "Quay lại Tin Nông nghiệp CNC", en: "Back to High-Tech Agriculture News", zh: "返回高科技农业新闻" })}
         </Link>
       </div>
     );
@@ -287,9 +286,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
         setRewardMsg(res.message);
       } else {
         setRewardMsg(
-          isEn
-            ? 'Correct! You already claimed Karma points for this briefing.'
-            : 'Chính xác! Bạn đã nhận điểm Karma cho bản tin này trước đó.',
+          tx({ vi: "Chính xác! Bạn đã nhận điểm Karma cho bản tin này trước đó.", en: "Correct! You already claimed Karma points for this briefing.", zh: "回答正确！您已领取该简报的 Karma 积分。" }),
         );
       }
     } else {
@@ -321,11 +318,11 @@ export const AgritechNewsDetailPage: React.FC = () => {
             className="flex flex-wrap items-center gap-1.5 text-xs text-forest-600 dark:text-slate-400"
           >
             <Link to="/" className="hover:text-herbal-700 dark:hover:text-herbal-400">
-              {isEn ? 'Home' : 'Trang chủ'}
+              {tx({ vi: "Trang chủ", en: "Home", zh: "首页" })}
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
             <Link to="/tin-nong-nghiep-cnc" className="hover:text-herbal-700 dark:hover:text-herbal-400">
-              {isEn ? 'High-Tech Agriculture News' : 'Tin Nông nghiệp CNC'}
+              {tx({ vi: "Tin Nông nghiệp CNC", en: "High-Tech Agriculture News", zh: "高科技农业新闻" })}
             </Link>
             <ChevronRight className="w-3.5 h-3.5" />
             <Link to={cadMeta.path} className="text-herbal-700 dark:text-herbal-400 font-semibold hover:underline">
@@ -341,7 +338,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-forest-100 dark:border-forest-800 pb-4 text-[13px] text-forest-700 dark:text-slate-400">
               <strong className="text-forest-950 dark:text-cream-100">{post.author_name}</strong>
               <time dateTime={post.published_at}>
-                {new Date(post.published_at).toLocaleDateString(isEn ? 'en-GB' : 'vi-VN', {
+                {new Date(post.published_at).toLocaleDateString(tx({ vi: "vi-VN", en: "en-GB", zh: "zh-CN" }), {
                   day: '2-digit',
                   month: '2-digit',
                   year: 'numeric',
@@ -350,7 +347,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
               </time>
               <span className="inline-flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" />
-                {post.reading_minutes} {isEn ? 'min read' : 'phút đọc'}
+                {post.reading_minutes} {tx({ vi: "phút đọc", en: "min read", zh: "分钟阅读" })}
               </span>
               <span className={`px-2 py-0.5 rounded-full border text-[10px] font-bold ${cadMeta.badgeClass}`}>
                 {getCadenceLabel(post.cadence, lang, true)} • {post.period_key}
@@ -386,7 +383,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
             </div>
           ) : (
             <p className="text-sm text-forest-600 dark:text-slate-400">
-              {isEn ? 'Unable to load briefing content.' : 'Không thể tải nội dung chi tiết bản tin.'}
+              {tx({ vi: "Không thể tải nội dung chi tiết bản tin.", en: "Unable to load briefing content.", zh: "无法加载简报内容。" })}
             </p>
           )}
 
@@ -413,7 +410,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
                   <ArrowLeft className="w-4 h-4 text-herbal-600 dark:text-herbal-400 shrink-0" />
                   <div className="min-w-0">
                     <div className="text-[10px] font-bold uppercase text-forest-600 dark:text-slate-400">
-                      {isEn ? 'Previous Period' : 'Kỳ trước'}
+                      {tx({ vi: "Kỳ trước", en: "Previous Period", zh: "上一期" })}
                     </div>
                     <div className="font-bold text-forest-950 dark:text-cream-100 truncate">
                       {periodSiblings.prev.title}
@@ -430,7 +427,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
                 >
                   <div className="min-w-0">
                     <div className="text-[10px] font-bold uppercase text-forest-600 dark:text-slate-400">
-                      {isEn ? 'Next Period' : 'Kỳ tiếp theo'}
+                      {tx({ vi: "Kỳ tiếp theo", en: "Next Period", zh: "下一期" })}
                     </div>
                     <div className="font-bold text-forest-950 dark:text-cream-100 truncate">
                       {periodSiblings.next.title}
@@ -448,9 +445,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-forest-900 dark:text-herbal-400">
                   <Award className="w-4 h-4 text-amber-500" />
-                  {isEn
-                    ? 'Briefing Quick Quiz (+10 Karma Points)'
-                    : 'Câu hỏi kiểm tra nhanh (+10 Điểm Karma)'}
+                  {tx({ vi: "Câu hỏi kiểm tra nhanh (+10 Điểm Karma)", en: "Briefing Quick Quiz (+10 Karma Points)", zh: "简报快测 (+10 Karma 积分)" })}
                 </div>
                 {quizCooldownSec > 0 && (
                   <span className="text-xs font-semibold text-rose-600 dark:text-rose-400 tabular-nums">
@@ -505,13 +500,11 @@ export const AgritechNewsDetailPage: React.FC = () => {
                     {quizSelected === bodyData.quiz.correctIndex ? (
                       <>
                         <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                        <span>{rewardMsg || (isEn ? 'Correct!' : 'Chính xác!')}</span>
+                        <span>{rewardMsg || (tx({ vi: "Chính xác!", en: "Correct!", zh: "回答正确！" }))}</span>
                       </>
                     ) : (
                       <span>
-                        {isEn
-                          ? 'Not quite right. Review the briefing and try again in 10 seconds.'
-                          : 'Chưa chính xác. Bạn hãy xem lại số liệu và thử lại sau 10 giây.'}
+                        {tx({ vi: "Chưa chính xác. Bạn hãy xem lại số liệu và thử lại sau 10 giây.", en: "Not quite right. Review the briefing and try again in 10 seconds.", zh: "回答不太准确。请复习简报内容并在 10 秒后重试。" })}
                       </span>
                     )}
                   </div>
@@ -526,7 +519,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
             <section className="space-y-3 pt-4 border-t border-forest-100 dark:border-forest-800">
               <h2 className="text-base font-serif font-bold text-forest-950 dark:text-cream-100 flex items-center gap-2">
                 <HelpCircle className="w-4 h-4 text-herbal-600 dark:text-herbal-400" />
-                {isEn ? 'Frequently Asked Questions' : 'Câu hỏi thường gặp (FAQ)'}
+                {tx({ vi: "Câu hỏi thường gặp (FAQ)", en: "Frequently Asked Questions", zh: "常见问题" })}
               </h2>
               <div className="space-y-2.5">
                 {bodyData.faq.map((item) => (
@@ -548,7 +541,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
           {bodyData?.citations && bodyData.citations.length > 0 && (
             <section className="space-y-2.5 pt-4 border-t border-forest-100 dark:border-forest-800">
               <h2 className="text-sm font-extrabold uppercase tracking-wider text-forest-800 dark:text-slate-200">
-                {isEn ? 'Sources & References' : 'Nguồn dữ liệu & Tham chiếu'}
+                {tx({ vi: "Nguồn dữ liệu & Tham chiếu", en: "Sources & References", zh: "数据来源与参考" })}
               </h2>
               <ol className="space-y-1.5 text-xs text-forest-700 dark:text-slate-300 list-decimal pl-5">
                 {bodyData.citations.map((cit) => (
@@ -576,7 +569,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
           <section className="rounded-xl border border-forest-100 dark:border-forest-800 bg-forest-50/70 dark:bg-charcoal-800/80 p-4 space-y-2">
             <div className="flex items-center justify-between gap-2">
               <span className="text-[11px] font-bold uppercase tracking-wider text-forest-700 dark:text-slate-300">
-                {isEn ? 'Cite this briefing (APA 7th)' : 'Trích dẫn bản tin (APA 7)'}
+                {tx({ vi: "Trích dẫn bản tin (APA 7)", en: "Cite this briefing (APA 7th)", zh: "引用此简报 (APA 7th)" })}
               </span>
               <button
                 type="button"
@@ -584,7 +577,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
                 className="inline-flex items-center gap-1 text-[11px] font-bold text-herbal-700 dark:text-herbal-400 hover:underline cursor-pointer"
               >
                 <Copy className="w-3 h-3" />
-                {copiedApa ? (isEn ? 'Copied!' : 'Đã sao chép!') : isEn ? 'Copy' : 'Sao chép'}
+                {copiedApa ? (tx({ vi: "Đã sao chép!", en: "Copied!", zh: "已复制！" })) : tx({ vi: "Sao chép", en: "Copy", zh: "复制" })}
               </button>
             </div>
             <p className="text-xs font-mono text-forest-800 dark:text-slate-200 break-words">{apaCitation}</p>
@@ -596,7 +589,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
           <section className="rounded-2xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-900 p-5 sm:p-6">
             <h2 className="flex items-center gap-2 text-lg font-serif font-bold text-forest-950 dark:text-cream-100">
               <BarChart3 className="w-5 h-5 text-herbal-600 dark:text-herbal-400" />
-              {isEn ? 'At a glance' : 'Điểm tin nhanh'}
+              {tx({ vi: "Điểm tin nhanh", en: "At a glance", zh: "速览" })}
             </h2>
             <p className="mt-3 text-[15px] text-forest-800 dark:text-slate-200 leading-[1.7]">
               {post.tldr || post.excerpt}
@@ -625,7 +618,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
 
           <div className="rounded-2xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-900 p-5 space-y-3 shadow-xs">
             <h2 className="text-xs font-extrabold uppercase tracking-wider text-forest-600 dark:text-slate-400">
-              {isEn ? 'Browse editions' : 'Xem bản tin theo kỳ'}
+              {tx({ vi: "Xem bản tin theo kỳ", en: "Browse editions", zh: "浏览各期" })}
             </h2>
             <div className="grid grid-cols-2 gap-2">
               {(['daily', 'weekly', 'monthly', 'yearly'] as NewsCadence[]).map((cad) => (
@@ -647,7 +640,7 @@ export const AgritechNewsDetailPage: React.FC = () => {
           {related.length > 0 && (
             <div className="rounded-2xl border border-forest-100 dark:border-forest-800 bg-white dark:bg-charcoal-900 p-5 space-y-3 shadow-xs">
               <h2 className="text-xs font-extrabold uppercase tracking-wider text-forest-600 dark:text-slate-400">
-                {isEn ? 'Other Briefings' : 'Bản tin Nông nghiệp CNC khác'}
+                {tx({ vi: "Bản tin Nông nghiệp CNC khác", en: "Other Briefings", zh: "其他 Agritech 资讯" })}
               </h2>
               <div className="space-y-3">
                 {related.map((item) => (
@@ -674,25 +667,23 @@ export const AgritechNewsDetailPage: React.FC = () => {
 
           <div className="rounded-2xl bg-gradient-to-br from-forest-950 to-teal-900 text-white p-5 space-y-3">
             <div className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
-              {isEn ? 'Explore Ecosystem' : 'Kết nối hệ sinh thái'}
+              {tx({ vi: "Kết nối hệ sinh thái", en: "Explore Ecosystem", zh: "探索生态系统" })}
             </div>
             <h3 className="text-base font-serif font-bold leading-snug">
-              {isEn
-                ? 'Connect with 200+ Agritech companies & Green Economy tools'
-                : 'Kết nối 200+ công ty Agritech & công cụ Kinh tế xanh'}
+              {tx({ vi: "Kết nối 200+ công ty Agritech & công cụ Kinh tế xanh", en: "Connect with 200+ Agritech companies & Green Economy tools", zh: "连接 200+ 家 Agritech 企业与绿色经济工具" })}
             </h3>
             <div className="flex flex-wrap gap-2 pt-1">
               <Link
                 to="/san-agritech"
                 className="px-3 py-2 rounded-xl bg-white text-forest-950 text-xs font-bold hover:bg-emerald-50 transition-colors"
               >
-                {isEn ? 'Agritech Directory' : 'Sàn Agritech'}
+                {tx({ vi: "Sàn Agritech", en: "Agritech Directory", zh: "Agritech 目录" })}
               </Link>
               <Link
                 to="/kiem-tien-tu-vuon"
                 className="px-3 py-2 rounded-xl bg-white/15 border border-white/25 text-white text-xs font-bold hover:bg-white/25 transition-colors"
               >
-                {isEn ? 'Green Economy' : 'Kinh Tế Xanh'}
+                {tx({ vi: "Kinh Tế Xanh", en: "Green Economy", zh: "绿色经济" })}
               </Link>
             </div>
           </div>

@@ -147,3 +147,62 @@ test('Inline tx({ vi, en, zh }) calls obey the Language Purity Matrix', () => {
   }
   assert.deepEqual(violations, []);
 });
+
+test('Lazy Simplified Chinese content overlays under public/i18n/zh/ are complete, contain CJK, and have ZERO Vietnamese diacritics', () => {
+  const zhDir = path.join(ROOT, 'public', 'i18n', 'zh');
+  const expectedFiles = [
+    'calendar.zh.json',
+    'clinic.zh.json',
+    'plants.zh.json',
+    'agritech.zh.json',
+    'monetization.zh.json',
+    'bds.zh.json',
+  ];
+
+  const collectStrings = (node) =>
+    typeof node === 'string'
+      ? [node]
+      : Array.isArray(node)
+        ? node.flatMap(collectStrings)
+        : node && typeof node === 'object'
+          ? Object.values(node).flatMap(collectStrings)
+          : [];
+
+  const parsed = {};
+  for (const file of expectedFiles) {
+    const fp = path.join(zhDir, file);
+    assert.ok(fs.existsSync(fp), `Missing Chinese overlay file: public/i18n/zh/${file}`);
+    const data = JSON.parse(fs.readFileSync(fp, 'utf8'));
+    parsed[file] = data;
+
+    const allStrings = collectStrings(data);
+    const joined = allStrings.join('\n');
+    assert.ok(CJK_RE.test(joined), `${file} must contain Simplified Chinese CJK characters`);
+
+    const vnMatches = [];
+    for (const s of allStrings) {
+      const m = s.match(VN_DIACRITIC_RE);
+      if (m) vnMatches.push(s.slice(0, 80));
+      if (vnMatches.length >= 5) break;
+    }
+    assert.equal(
+      vnMatches.length,
+      0,
+      `${file} contains Vietnamese diacritics in: ${vnMatches.join(' | ')}`,
+    );
+  }
+
+  assert.equal(Object.keys(parsed['calendar.zh.json'].months || {}).length, 12);
+  assert.ok(Object.keys(parsed['calendar.zh.json'].collections || {}).length >= 11);
+  assert.ok(Object.keys(parsed['calendar.zh.json'].monetizationCategories || {}).length >= 6);
+  assert.ok(Object.keys(parsed['calendar.zh.json'].estatePillars || {}).length >= 7);
+
+  assert.ok(Object.keys(parsed['clinic.zh.json'].diseases || {}).length >= 32);
+  assert.ok(Object.keys(parsed['clinic.zh.json'].recipes || {}).length >= 6);
+
+  assert.ok(Object.keys(parsed['plants.zh.json'] || {}).length >= 463);
+  assert.ok(Object.keys(parsed['agritech.zh.json'].categories || {}).length >= 9);
+  assert.ok(Object.keys(parsed['agritech.zh.json'].companies || {}).length >= 500);
+  assert.ok(Object.keys(parsed['monetization.zh.json'] || {}).length >= 154);
+  assert.ok(Object.keys(parsed['bds.zh.json'] || {}).length >= 116);
+});

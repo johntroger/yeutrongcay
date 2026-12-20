@@ -15,6 +15,8 @@ import type { ClinicQuestion } from '../../types/index.ts';
 import { localizeClinicQuestion } from '../../i18n/clinicSwapTranslations.ts';
 import { normalizeVietnamese } from '../../utils/searchUtils.ts';
 import type { ClinicRegion } from './types.ts';
+import { tx } from '../../utils/localeUtils.ts';
+import { useLanguage } from '../../context/LanguageContext.tsx';
 
 interface CommunityClinicTabProps {
   questions: ClinicQuestion[];
@@ -37,6 +39,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
   onBackToStudio,
   isEn,
 }) => {
+  const { language, zhContentRev } = useLanguage();
   const [searchQuery, setSearchQuery] = useState('');
   const [regionFilter, setRegionFilter] = useState<'all' | ClinicRegion>('all');
   const [statusFilter, setStatusFilter] = useState<'all' | 'verified' | 'needs_help'>('all');
@@ -47,8 +50,8 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
   const [lightboxImage, setLightboxImage] = useState<string | null>(null);
 
   const localizedList = useMemo(
-    () => questions.map((q) => localizeClinicQuestion(q, isEn ? 'en' : 'vi')),
-    [questions, isEn]
+    () => questions.map((q) => localizeClinicQuestion(q, language)),
+    [questions, language, zhContentRev]
   );
 
   const filteredQuestions = useMemo(() => {
@@ -110,7 +113,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
             onClick={onBackToStudio}
             className="text-xs text-herbal-700 dark:text-emerald-400 hover:underline font-semibold text-left"
           >
-            ← {isEn ? 'Back to AI Clinic Studio' : 'Quay lại Phòng Khám AI'}
+            ← {tx({ vi: "Quay lại Phòng Khám AI", en: "Back to AI Clinic Studio", zh: "返回 AI 诊所工作室" })}
           </button>
         </div>
 
@@ -122,9 +125,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={
-                isEn
-                  ? 'Search plant name, symptom, keyword...'
-                  : 'Tìm tên cây, triệu chứng, từ khóa...'
+                tx({ vi: "Tìm tên cây, triệu chứng, từ khóa...", en: "Search plant name, symptom, keyword...", zh: "搜索植物名称、症状、关键词..." })
               }
               className="w-full pl-9 pr-3 py-2 rounded-xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-herbal-500"
             />
@@ -136,10 +137,10 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
               onChange={(e) => setRegionFilter(e.target.value as 'all' | ClinicRegion)}
               className="w-full px-3 py-2 rounded-xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100"
             >
-              <option value="all">{isEn ? 'All Regions' : 'Tất cả 3 miền'}</option>
-              <option value="north">{isEn ? 'Northern Vietnam' : 'Miền Bắc'}</option>
-              <option value="central">{isEn ? 'Central Vietnam' : 'Miền Trung'}</option>
-              <option value="south">{isEn ? 'Southern Vietnam' : 'Miền Nam'}</option>
+              <option value="all">{tx({ vi: "Tất cả 3 miền", en: "All Regions", zh: "所有地区" })}</option>
+              <option value="north">{tx({ vi: "Miền Bắc", en: "Northern Vietnam", zh: "越南北部" })}</option>
+              <option value="central">{tx({ vi: "Miền Trung", en: "Central Vietnam", zh: "越南中部" })}</option>
+              <option value="south">{tx({ vi: "Miền Nam", en: "Southern Vietnam", zh: "越南南部" })}</option>
             </select>
           </div>
 
@@ -151,9 +152,9 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
               }
               className="w-full px-3 py-2 rounded-xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100"
             >
-              <option value="all">{isEn ? 'All Status' : 'Mọi trạng thái'}</option>
-              <option value="verified">{isEn ? 'Verified Cure' : 'Đã có cách chữa'}</option>
-              <option value="needs_help">{isEn ? 'Needs Advice' : 'Chưa xác nhận'}</option>
+              <option value="all">{tx({ vi: "Mọi trạng thái", en: "All Status", zh: "所有状态" })}</option>
+              <option value="verified">{tx({ vi: "Đã có cách chữa", en: "Verified Cure", zh: "已验证疗法" })}</option>
+              <option value="needs_help">{tx({ vi: "Chưa xác nhận", en: "Needs Advice", zh: "需要建议" })}</option>
             </select>
           </div>
 
@@ -165,9 +166,9 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
               }
               className="w-full px-3 py-2 rounded-xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100"
             >
-              <option value="newest">{isEn ? 'Newest' : 'Mới nhất'}</option>
-              <option value="verified_first">{isEn ? 'Verified first' : 'Ưu tiên đã chữa'}</option>
-              <option value="most_answers">{isEn ? 'Most replies' : 'Nhiều góp ý nhất'}</option>
+              <option value="newest">{tx({ vi: "Mới nhất", en: "Newest", zh: "最新" })}</option>
+              <option value="verified_first">{tx({ vi: "Ưu tiên đã chữa", en: "Verified first", zh: "优先已验证" })}</option>
+              <option value="most_answers">{tx({ vi: "Nhiều góp ý nhất", en: "Most replies", zh: "最多回复" })}</option>
             </select>
           </div>
         </div>
@@ -177,7 +178,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
       {filteredQuestions.length === 0 ? (
         <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-8 border border-forest-100 dark:border-slate-800 text-center space-y-2">
           <p className="text-sm font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'No matching community cases found.' : 'Không tìm thấy ca bệnh nào khớp bộ lọc.'}
+            {tx({ vi: "Không tìm thấy ca bệnh nào khớp bộ lọc.", en: "No matching community cases found.", zh: "未找到符合条件的社区病例。" })}
           </p>
           <button
             type="button"
@@ -188,7 +189,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
             }}
             className="text-xs font-semibold text-herbal-700 dark:text-emerald-400 hover:underline"
           >
-            {isEn ? 'Reset filters' : 'Xóa bộ lọc'}
+            {tx({ vi: "Xóa bộ lọc", en: "Reset filters", zh: "重置筛选" })}
           </button>
         </div>
       ) : (
@@ -210,21 +211,15 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                   </span>
                   <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-forest-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300 border border-forest-100 dark:border-slate-700">
                     {q.region === 'north'
-                      ? isEn
-                        ? 'North'
-                        : 'Miền Bắc'
+                      ? tx({ vi: "Miền Bắc", en: "North", zh: "越南北部" })
                       : q.region === 'central'
-                      ? isEn
-                        ? 'Central'
-                        : 'Miền Trung'
-                      : isEn
-                      ? 'South'
-                      : 'Miền Nam'}
+                      ? tx({ vi: "Miền Trung", en: "Central", zh: "越南中部" })
+                      : tx({ vi: "Miền Nam", en: "South", zh: "越南南部" })}
                   </span>
                   {q.answers.some((a) => a.is_verified) && (
                     <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 flex items-center gap-1">
                       <ShieldCheck className="w-3 h-3" />
-                      {isEn ? 'Verified Solution' : 'Đã có giải pháp hiệu quả'}
+                      {tx({ vi: "Đã có giải pháp hiệu quả", en: "Verified Solution", zh: "已验证的解决方案" })}
                     </span>
                   )}
                 </div>
@@ -236,7 +231,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
               <button
                 type="button"
                 onClick={() => onReportQuestion(q)}
-                title={isEn ? 'Report inappropriate content' : 'Báo cáo nội dung vi phạm'}
+                title={tx({ vi: "Báo cáo nội dung vi phạm", en: "Report inappropriate content", zh: "举报违规内容" })}
                 className="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition"
               >
                 <Flag className="w-3.5 h-3.5" />
@@ -289,9 +284,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                 <div className="flex items-center gap-1.5 font-bold text-emerald-900 dark:text-emerald-300 mb-1">
                   <Zap className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                   <span>
-                    {isEn
-                      ? 'Preliminary AI Diagnostic Recommendation:'
-                      : 'Gợi ý chẩn đoán sơ bộ từ Bác Sĩ AI:'}
+                    {tx({ vi: "Gợi ý chẩn đoán sơ bộ từ Bác Sĩ AI:", en: "Preliminary AI Diagnostic Recommendation:", zh: "AI 初步诊断建议：" })}
                   </span>
                 </div>
                 <p className="leading-relaxed text-emerald-900/90 dark:text-emerald-200/90 whitespace-pre-line">
@@ -313,7 +306,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                   onClick={() => setActiveReplyId(activeReplyId === q.id ? null : q.id)}
                   className="text-herbal-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
                 >
-                  <span>{isEn ? 'I know how to cure this' : 'Tôi biết cách chữa'}</span>
+                  <span>{tx({ vi: "Tôi biết cách chữa", en: "I know how to cure this", zh: "我知道如何治疗" })}</span>
                 </button>
               </div>
 
@@ -341,7 +334,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                         {ans.is_verified && (
                           <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-600 text-white flex items-center gap-1">
                             <ShieldCheck className="w-3 h-3" />{' '}
-                            {isEn ? 'Verified' : 'Đã kiểm chứng'}
+                            {tx({ vi: "Đã kiểm chứng", en: "Verified", zh: "已验证" })}
                           </span>
                         )}
                       </div>
@@ -387,12 +380,8 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                         <Award className="w-3.5 h-3.5" />
                         <span>
                           {ans.is_verified
-                            ? isEn
-                              ? 'Verified Remedy'
-                              : 'Giải pháp đã xác nhận'
-                            : isEn
-                            ? 'Verify Remedy'
-                            : 'Xác nhận hiệu quả'}
+                            ? tx({ vi: "Giải pháp đã xác nhận", en: "Verified Remedy", zh: "已验证的秘方" })
+                            : tx({ vi: "Xác nhận hiệu quả", en: "Verify Remedy", zh: "验证秘方" })}
                         </span>
                       </button>
                     </div>
@@ -407,9 +396,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                     value={replyText}
                     onChange={(e) => setReplyText(e.target.value)}
                     placeholder={
-                      isEn
-                        ? 'Share your practical organic recipe or remedy...'
-                        : 'Chia sẻ kinh nghiệm chữa trị thực tế của bạn...'
+                      tx({ vi: "Chia sẻ kinh nghiệm chữa trị thực tế của bạn...", en: "Share your practical organic recipe or remedy...", zh: "分享您的实用有机配方或疗法..." })
                     }
                     className="flex-1 px-3.5 py-2 bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-forest-950 dark:text-cream-100 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-herbal-500"
                   />
@@ -420,7 +407,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                     className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white font-semibold text-xs flex items-center justify-center gap-1.5 hover:opacity-95 transition disabled:opacity-40"
                   >
                     <Send className="w-3.5 h-3.5" />
-                    <span>{isEn ? 'Post Advice' : 'Gửi Lời Khuyên'}</span>
+                    <span>{tx({ vi: "Gửi Lời Khuyên", en: "Post Advice", zh: "发布建议" })}</span>
                   </button>
                 </div>
               )}
@@ -438,7 +425,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
           <button
             type="button"
             onClick={() => setLightboxImage(null)}
-            aria-label={isEn ? 'Close preview' : 'Đóng ảnh'}
+            aria-label={tx({ vi: "Đóng ảnh", en: "Close preview", zh: "关闭预览" })}
             className="absolute top-4 right-4 p-2 rounded-full bg-white/15 hover:bg-white/25 text-white transition"
           >
             <CloseIcon className="w-5 h-5" />

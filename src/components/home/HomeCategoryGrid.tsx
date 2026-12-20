@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Coins, Building2, CalendarDays } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import type { EcosystemCategoryConfig } from '../../config/ecosystemRegistry.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface HomeCategoryGridProps {
   categories: EcosystemCategoryConfig[];
@@ -44,7 +45,7 @@ export const HomeCategoryGrid: React.FC<HomeCategoryGridProps> = ({ categories, 
       <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h2 id="home-categories-title" className="font-serif text-2xl font-bold text-forest-950 dark:text-cream-50 sm:text-3xl">
-            {isEn ? 'Explore by topic' : 'Khám phá theo chuyên mục'}
+            {tx({ vi: "Khám phá theo chuyên mục", en: "Explore by topic", zh: "按主题探索" })}
           </h2>
           <p className="mt-1 text-sm text-forest-700 dark:text-forest-300">
             {isEn
@@ -66,7 +67,7 @@ export const HomeCategoryGrid: React.FC<HomeCategoryGridProps> = ({ categories, 
                 <span className="flex items-center justify-between">
                   <span className="text-xl sm:text-2xl" aria-hidden="true">{cat.icon}</span>
                   <span className="rounded-full bg-forest-50 px-2 py-0.5 text-xs font-semibold text-forest-700 dark:bg-charcoal-800 dark:text-forest-300">
-                    {count} {isEn ? 'profiles' : 'bài'}
+                    {count} {tx({ vi: "bài", en: "profiles", zh: "篇文章" })}
                   </span>
                 </span>
                 <span className="mt-2 sm:mt-3 font-serif text-sm sm:text-base font-bold leading-snug text-forest-950 group-hover:text-forest-700 dark:text-cream-50 dark:group-hover:text-herbal-500">

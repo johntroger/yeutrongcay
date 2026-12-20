@@ -32,17 +32,14 @@ import { useLanguage } from '../context/LanguageContext';
 import { loginWithGoogle } from '../services/firebaseClient.ts';
 import { verifyImageAlignment, generateWikiSearchQuery, generateGoogleImageSearchUrl } from '../utils/imageAlignment.ts';
 import { createPlantArticle } from '../services/apiService.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 export const AdminPage: React.FC = () => {
   const { isEn } = useLanguage();
 
   useSEO({
-    title: isEn
-      ? 'Admin & Moderation Portal | Yêu Trồng Cây'
-      : 'Cổng Quản Trị & Kiểm Duyệt Nội Dung | Yêu Trồng Cây',
-    description: isEn
-      ? 'Botanical system administration portal. Moderate community reports, diagnose cases, and plant swap offers.'
-      : 'Bảng điều khiển quản trị viên hệ thống Yêu Trồng Cây. Kiểm duyệt báo cáo vi phạm, quản lý ca bệnh và tin trao đổi cây.'
+    title: tx({ vi: "Cổng Quản Trị & Kiểm Duyệt Nội Dung | Yêu Trồng Cây", en: "Admin & Moderation Portal | Yeu Trong Cay", zh: "管理员与审核门户 | YeuTrongCay" }),
+    description: tx({ vi: "Bảng điều khiển quản trị viên hệ thống Yêu Trồng Cây. Kiểm duyệt báo cáo vi phạm, quản lý ca bệnh và tin trao đổi cây.", en: "Botanical system administration portal. Moderate community reports, diagnose cases, and plant swap offers.", zh: "植物系统管理门户。审核社区报告、诊断病例和植物交换报价。" })
   });
 
   const [isAuthenticated, setIsAuthenticated] = useState<boolean>(adminService.isAuthenticated());
@@ -169,7 +166,7 @@ export const AdminPage: React.FC = () => {
     if (result.success) {
       setIsAuthenticated(true);
     } else {
-      setLoginError(result.message || (isEn ? 'Login failed' : 'Đăng nhập không thành công'));
+      setLoginError(result.message || (tx({ vi: "Đăng nhập không thành công", en: "Login failed", zh: "登录失败" })));
     }
   };
 
@@ -182,10 +179,10 @@ export const AdminPage: React.FC = () => {
       if (result.success) {
         setIsAuthenticated(true);
       } else {
-        setLoginError(result.message || (isEn ? 'Unauthorized admin account' : 'Tài khoản chưa được phân quyền quản trị'));
+        setLoginError(result.message || (tx({ vi: "Tài khoản chưa được phân quyền quản trị", en: "Unauthorized admin account", zh: "未授权的管理员账户" })));
       }
     } catch (err: any) {
-      setLoginError(err?.message || (isEn ? 'Google authentication failed' : 'Đăng nhập Google thất bại'));
+      setLoginError(err?.message || (tx({ vi: "Đăng nhập Google thất bại", en: "Google authentication failed", zh: "Google 身份验证失败" })));
     } finally {
       setIsLoggingIn(false);
     }
@@ -232,7 +229,7 @@ export const AdminPage: React.FC = () => {
       const result = await adminService.triggerAutoPostTest();
       setPostTriggerResult(result);
       if (result.success) {
-        setActionSuccess(isEn ? 'Successfully triggered post to Fanpage!' : 'Đã kích hoạt đăng bài thành công lên Fanpage!');
+        setActionSuccess(tx({ vi: "Đã kích hoạt đăng bài thành công lên Fanpage!", en: "Successfully triggered post to Fanpage!", zh: "成功触发发布到主页！" }));
         setTimeout(() => setActionSuccess(null), 4000);
       }
       loadData();
@@ -258,10 +255,10 @@ export const AdminPage: React.FC = () => {
               <Lock className="w-7 h-7" />
             </div>
             <h1 className="text-2xl font-serif font-bold text-cream-50">
-              {isEn ? 'System Admin Portal' : 'Cổng Quản Trị Viên'}
+              {tx({ vi: "Cổng Quản Trị Viên", en: "System Admin Portal", zh: "系统管理员门户" })}
             </h1>
             <p className="text-xs text-forest-200/80 mt-1">
-              {isEn ? 'Moderation & Botanical Operations Control' : 'Hệ thống Kiểm duyệt & Vận hành Yêu Trồng Cây'}
+              {tx({ vi: "Hệ thống Kiểm duyệt & Vận hành Yêu Trồng Cây", en: "Moderation & Botanical Operations Control", zh: "审核与 YeuTrongCay 植物运营控制" })}
             </p>
           </div>
 
@@ -285,13 +282,13 @@ export const AdminPage: React.FC = () => {
               <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
               <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
             </svg>
-            <span>{isEn ? 'Sign in with Google Admin' : 'Đăng nhập nhanh với Google Admin'}</span>
+            <span>{tx({ vi: "Đăng nhập nhanh với Google Admin", en: "Sign in with Google Admin", zh: "使用 Google 管理员快速登录" })}</span>
           </button>
 
           <div className="relative my-4 flex items-center justify-center">
             <div className="border-t border-forest-800 w-full"></div>
             <span className="bg-charcoal-900 px-3 text-[11px] text-forest-300 font-medium shrink-0">
-              {isEn ? 'or use master credentials' : 'hoặc dùng tài khoản quản trị'}
+              {tx({ vi: "hoặc dùng tài khoản quản trị", en: "or use master credentials", zh: "或使用主管理员凭据" })}
             </span>
             <div className="border-t border-forest-800 w-full"></div>
           </div>
@@ -299,7 +296,7 @@ export const AdminPage: React.FC = () => {
           <form onSubmit={handleLogin} className="space-y-4">
             <div>
               <label className="block text-xs font-semibold text-cream-200 mb-1.5">
-                {isEn ? 'Admin Username' : 'Tài khoản Quản trị'}
+                {tx({ vi: "Tài khoản Quản trị", en: "Admin Username", zh: "管理员用户名" })}
               </label>
               <input
                 type="text"
@@ -316,7 +313,7 @@ export const AdminPage: React.FC = () => {
 
             <div>
               <label className="block text-xs font-semibold text-cream-200 mb-1.5">
-                {isEn ? 'Admin Secret / Password' : 'Mật khẩu Quản trị'}
+                {tx({ vi: "Mật khẩu Quản trị", en: "Admin Secret / Password", zh: "管理员密码" })}
               </label>
               <input
                 type="password"
@@ -338,12 +335,12 @@ export const AdminPage: React.FC = () => {
               {isLoggingIn ? (
                 <>
                   <RefreshCw className="w-4 h-4 animate-spin" />
-                  <span>{isEn ? 'Verifying...' : 'Đang xác thực...'}</span>
+                  <span>{tx({ vi: "Đang xác thực...", en: "Verifying...", zh: "验证中..." })}</span>
                 </>
               ) : (
                 <>
                   <ShieldCheck className="w-4 h-4" />
-                  <span>{isEn ? 'Log In to Console' : 'Đăng Nhập Quản Trị'}</span>
+                  <span>{tx({ vi: "Đăng Nhập Quản Trị", en: "Log In to Console", zh: "登录控制台" })}</span>
                 </>
               )}
             </button>
@@ -355,7 +352,7 @@ export const AdminPage: React.FC = () => {
               className="inline-flex items-center gap-1 text-xs text-forest-300 hover:text-emerald-400 transition"
             >
               <Home className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Back to Homepage' : 'Quay về Trang chủ'}</span>
+              <span>{tx({ vi: "Quay về Trang chủ", en: "Back to Homepage", zh: "返回首页" })}</span>
             </Link>
           </div>
         </div>

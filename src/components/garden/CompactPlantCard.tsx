@@ -3,6 +3,7 @@ import { Droplets, Sparkles, Sprout, Pencil } from 'lucide-react';
 import { GardenPlant } from '../../types/index.ts';
 import { getPlantGrowthProfile } from '../../services/gardenGameService.ts';
 import { BrandHeart } from '../brand/BrandHeart.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface CompactPlantCardProps {
   plant: GardenPlant;
@@ -70,7 +71,7 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
           {isMature ? (
             <span className="flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-500 text-charcoal-950 text-[10px] font-black uppercase tracking-wider animate-pulse shadow-xs">
               <Sparkles className="w-2.5 h-2.5" />
-              <span>{isEn ? 'Harvest' : 'Thu hoạch'}</span>
+              <span>{tx({ vi: "Thu hoạch", en: "Harvest", zh: "收获" })}</span>
             </span>
           ) : (
             <span className="flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-emerald-950/80 backdrop-blur-md text-emerald-300 text-[10px] font-bold border border-emerald-500/30">
@@ -82,7 +83,7 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
 
         {/* Số ngày đã trồng */}
         <div className="absolute bottom-1.5 left-2 flex items-center gap-1.5 text-[10px] font-medium text-white/90">
-          <span>{daysPlanted} {isEn ? 'days' : 'ngày'}</span>
+          <span>{daysPlanted} {tx({ vi: "ngày", en: "days", zh: "天" })}</span>
           {zoneLabel && (
             <span className="px-1.5 py-0.5 rounded bg-black/50 backdrop-blur-xs text-[9px] font-semibold text-emerald-200 max-w-[92px] truncate">
               {zoneLabel}
@@ -99,7 +100,7 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
               onEditPlant(plant);
             }}
             className="absolute bottom-1.5 right-2 p-1 rounded-lg bg-black/60 hover:bg-emerald-600 text-white opacity-0 group-hover:opacity-100 transition cursor-pointer"
-            title={isEn ? 'Edit plant' : 'Chỉnh sửa cây'}
+            title={tx({ vi: "Chỉnh sửa cây", en: "Edit plant", zh: "编辑植物" })}
           >
             <Pencil className="w-3 h-3" />
           </button>
@@ -109,7 +110,7 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
         {(isThirsty || isOverdueWater) && (
           <div className={`absolute ${onEditPlant ? 'bottom-8' : 'bottom-1.5'} right-2 px-1.5 py-0.5 rounded-md bg-rose-600/90 text-white text-[9px] font-bold animate-pulse flex items-center gap-0.5`}>
             <Droplets className="w-2.5 h-2.5" />
-            <span>{isThirsty ? (isEn ? 'Thirsty' : 'Khát nước') : (isEn ? 'Water Due' : 'Đến hạn tưới')}</span>
+            <span>{isThirsty ? (tx({ vi: "Khát nước", en: "Thirsty", zh: "缺水" })) : (tx({ vi: "Đến hạn tưới", en: "Water Due", zh: "到期浇水" }))}</span>
           </div>
         )}
       </div>
@@ -177,7 +178,7 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
               className="w-full py-1 rounded-lg bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-charcoal-950 text-[11px] font-black uppercase tracking-wider flex items-center justify-center gap-1.5 transition shadow-xs active:scale-95 cursor-pointer"
             >
               <Sparkles className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Harvest (+Seeds & Hearts)' : 'Thu hoạch (+Hạt 🌱 & Tim ❤️)'}</span>
+              <span>{tx({ vi: "Thu hoạch (+Hạt 🌱 & Tim ❤️)", en: "Harvest (+Seeds & Hearts)", zh: "收获 (+种子 & 园艺爱心值)" })}</span>
             </button>
           ) : (
             <>
@@ -191,10 +192,10 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
                     ? 'bg-blue-600 hover:bg-blue-700 text-white animate-pulse'
                     : 'bg-blue-50 dark:bg-blue-950/40 hover:bg-blue-100 text-blue-700 dark:text-blue-300'
                 }`}
-                title={isEn ? 'Quick water plant' : 'Tưới nước nhanh cho cây'}
+                title={tx({ vi: "Tưới nước nhanh cho cây", en: "Quick water plant", zh: "快速浇水" })}
               >
                 <Droplets className="w-2.5 h-2.5" />
-                <span>{isThirsty ? (isEn ? 'Water Now' : 'Tưới ngay') : (isEn ? 'Water' : 'Tưới')}</span>
+                <span>{isThirsty ? (tx({ vi: "Tưới ngay", en: "Water Now", zh: "立即浇水" })) : (tx({ vi: "Tưới", en: "Water", zh: "浇水" }))}</span>
               </button>
 
               <button
@@ -203,9 +204,9 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
                   onOpenDetail(plant);
                 }}
                 className="py-1 px-2 rounded-lg bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-700 dark:text-forest-300 text-[10px] font-bold transition cursor-pointer"
-                title={isEn ? 'View plant profile' : 'Xem hồ sơ chi tiết'}
+                title={tx({ vi: "Xem hồ sơ chi tiết", en: "View plant profile", zh: "查看植物档案" })}
               >
-                <span>{isEn ? 'Details' : 'Chi tiết'}</span>
+                <span>{tx({ vi: "Chi tiết", en: "Details", zh: "详情" })}</span>
               </button>
             </>
           )}

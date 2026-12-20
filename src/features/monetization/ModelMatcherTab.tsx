@@ -23,6 +23,7 @@ import {
   getSavedGrowerProfile,
   saveGrowerProfile
 } from '../../services/greenEconomyStoreService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface ModelMatcherTabProps {
   isEn: boolean;
@@ -73,15 +74,11 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold border border-emerald-200 dark:border-emerald-800 mb-2">
             <Compass className="w-3.5 h-3.5" />
             <span>
-              {isEn
-                ? 'Deterministic Balcony & Resource Matcher'
-                : 'Bộ Gợi Ý Theo Điều Kiện Thực Tế Ban Công'}
+              {tx({ vi: "Bộ Gợi Ý Theo Điều Kiện Thực Tế Ban Công", en: "Deterministic Balcony & Resource Matcher", zh: "阳台及资源精准匹配器" })}
             </span>
           </div>
           <h2 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn
-              ? 'Find the Most Practical Track for Your Space & Time'
-              : 'Chọn Mô Hình Phù Hợp Với Nắng, Diện Tích & Quỹ Giờ Của Bạn'}
+            {tx({ vi: "Chọn Mô Hình Phù Hợp Với Nắng, Diện Tích & Quỹ Giờ Của Bạn", en: "Find the Most Practical Track for Your Space & Time", zh: "为您的空间与时间找到最实用的方案" })}
           </h2>
         </div>
 
@@ -90,7 +87,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
           <div className="space-y-2">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
               <Target className="w-3.5 h-3.5 text-herbal-600" />
-              <span>{isEn ? 'Primary Objective' : 'Mục tiêu ưu tiên'}</span>
+              <span>{tx({ vi: "Mục tiêu ưu tiên", en: "Primary Objective", zh: "首要目标" })}</span>
             </label>
             <select
               value={profile.primaryGoal}
@@ -98,19 +95,19 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
               className="w-full rounded-2xl border border-forest-100 dark:border-slate-700 bg-cream-50 dark:bg-charcoal-800 px-3.5 py-2.5 text-xs font-semibold text-forest-950 dark:text-cream-100"
             >
               <option value="save_cost">
-                {isEn ? 'Cut household grocery & herb costs' : 'Tiết kiệm rau gia vị sạch cho gia đình'}
+                {tx({ vi: "Tiết kiệm rau gia vị sạch cho gia đình", en: "Cut household grocery & herb costs", zh: "削减家庭蔬菜与香草开支" })}
               </option>
               <option value="side_income">
-                {isEn ? 'Test small-batch local side income' : 'Thử nghiệm bán lô nhỏ tăng thu nhập'}
+                {tx({ vi: "Thử nghiệm bán lô nhỏ tăng thu nhập", en: "Test small-batch local side income", zh: "测试小批量本地副业收入" })}
               </option>
               <option value="zero_waste">
-                {isEn ? 'Recycle kitchen waste into compost' : 'Tái chế rác bếp thành phân hữu cơ'}
+                {tx({ vi: "Tái chế rác bếp thành phân hữu cơ", en: "Recycle kitchen waste into compost", zh: "将厨房垃圾转化为堆肥" })}
               </option>
               <option value="service_skill">
-                {isEn ? 'Build balcony setup consulting skills' : 'Làm dịch vụ thiết kế & setup ban công'}
+                {tx({ vi: "Làm dịch vụ thiết kế & setup ban công", en: "Build balcony setup consulting skills", zh: "建立阳台造景咨询技能" })}
               </option>
               <option value="automation">
-                {isEn ? 'Automate watering & monitor sensors' : 'Tự động hóa tưới & cảm biến IoT'}
+                {tx({ vi: "Tự động hóa tưới & cảm biến IoT", en: "Automate watering & monitor sensors", zh: "自动化浇水与传感器监控" })}
               </option>
             </select>
           </div>
@@ -119,7 +116,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
           <div className="space-y-2">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
               <Sun className="w-3.5 h-3.5 text-amber-500" />
-              <span>{isEn ? 'Direct Sunlight / Day' : 'Lượng nắng trực tiếp mỗi ngày'}</span>
+              <span>{tx({ vi: "Lượng nắng trực tiếp mỗi ngày", en: "Direct Sunlight / Day", zh: "每日直接日照量" })}</span>
             </label>
             <div className="grid grid-cols-3 gap-1.5">
               {(
@@ -149,7 +146,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
           <div className="space-y-2">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
               <Home className="w-3.5 h-3.5 text-blue-500" />
-              <span>{isEn ? 'Space Type' : 'Loại không gian trồng'}</span>
+              <span>{tx({ vi: "Loại không gian trồng", en: "Space Type", zh: "空间类型" })}</span>
             </label>
             <select
               value={profile.housingType}
@@ -157,13 +154,13 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
               className="w-full rounded-2xl border border-forest-100 dark:border-slate-700 bg-cream-50 dark:bg-charcoal-800 px-3.5 py-2.5 text-xs font-semibold text-forest-950 dark:text-cream-100"
             >
               <option value="apartment_balcony">
-                {isEn ? 'Apartment balcony' : 'Ban công căn hộ chung cư'}
+                {tx({ vi: "Ban công căn hộ chung cư", en: "Apartment balcony", zh: "公寓阳台" })}
               </option>
               <option value="townhouse_rooftop">
-                {isEn ? 'Townhouse terrace / rooftop' : 'Sân thượng / ban công nhà phố'}
+                {tx({ vi: "Sân thượng / ban công nhà phố", en: "Townhouse terrace / rooftop", zh: "联排别墅露台/屋顶" })}
               </option>
               <option value="garden_yard">
-                {isEn ? 'Ground yard / garden corner' : 'Sân vườn mặt đất'}
+                {tx({ vi: "Sân vườn mặt đất", en: "Ground yard / garden corner", zh: "地面庭院/花园角落" })}
               </option>
             </select>
           </div>
@@ -171,7 +168,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
           {/* Area */}
           <div className="space-y-2">
             <div className="flex justify-between text-xs font-bold text-forest-900 dark:text-cream-100">
-              <span>{isEn ? 'Usable Space (m²)' : 'Diện tích sử dụng (m²)'}</span>
+              <span>{tx({ vi: "Diện tích sử dụng (m²)", en: "Usable Space (m²)", zh: "可用空间 (平方米)" })}</span>
               <span className="text-herbal-700 dark:text-emerald-400">{profile.areaSqm} m²</span>
             </div>
             <input
@@ -190,10 +187,10 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
             <div className="flex justify-between text-xs font-bold text-forest-900 dark:text-cream-100">
               <span className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5 text-herbal-600" />
-                {isEn ? 'Weekly Care Hours' : 'Thời gian chăm sóc/tuần'}
+                {tx({ vi: "Thời gian chăm sóc/tuần", en: "Weekly Care Hours", zh: "每周照料时间" })}
               </span>
               <span className="text-herbal-700 dark:text-emerald-400">
-                {profile.hoursPerWeek} {isEn ? 'hrs' : 'giờ'}
+                {profile.hoursPerWeek} {tx({ vi: "giờ", en: "hrs", zh: "小时" })}
               </span>
             </div>
             <input
@@ -212,7 +209,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
             <div className="flex justify-between text-xs font-bold text-forest-900 dark:text-cream-100">
               <span className="flex items-center gap-1">
                 <DollarSign className="w-3.5 h-3.5 text-amber-600" />
-                {isEn ? 'Starter Pilot Budget' : 'Ngân sách thử nghiệm'}
+                {tx({ vi: "Ngân sách thử nghiệm", en: "Starter Pilot Budget", zh: "初始试点预算" })}
               </span>
               <span className="text-amber-700 dark:text-amber-400">
                 {isEn
@@ -239,7 +236,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
           <div className="space-y-3 max-w-2xl">
             <div className="flex items-center gap-2">
               <span className="px-3 py-1 rounded-full bg-emerald-500 text-forest-950 text-xs font-extrabold uppercase">
-                {isEn ? 'Best Match for Your Setup' : 'Phù Hợp Nhất Hiện Tại'} · {topMatch.score}/100
+                {tx({ vi: "Phù Hợp Nhất Hiện Tại", en: "Best Match for Your Setup", zh: "最适合您的方案" })} · {topMatch.score}/100
               </span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-serif font-bold">
@@ -249,7 +246,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
               {isEn ? topMatch.model.taglineEn : topMatch.model.taglineVi}
             </p>
             <div className="p-3 rounded-2xl bg-white/10 border border-white/15 text-xs text-emerald-100">
-              <strong>{isEn ? 'Suggested First Step: ' : 'Bước khởi động gợi ý: '}</strong>
+              <strong>{tx({ vi: "Bước khởi động gợi ý: ", en: "Suggested First Step: ", zh: "建议第一步：" })}</strong>
               <span>{isEn ? topMatch.suggestedFirstStepEn : topMatch.suggestedFirstStepVi}</span>
             </div>
           </div>
@@ -280,7 +277,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
                 to={`/${topMatch.model.categorySlug}`}
                 className="px-5 py-2.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition"
               >
-                <span>{isEn ? 'Open Category Guides' : 'Đọc Cẩm Nang Chuyên Mục'}</span>
+                <span>{tx({ vi: "Đọc Cẩm Nang Chuyên Mục", en: "Open Category Guides", zh: "打开分类指南" })}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             )}
@@ -352,7 +349,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
                 className="px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 dark:bg-emerald-600 text-white text-xs font-bold flex items-center gap-1.5 transition"
               >
                 <Calculator className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Load into Simulator' : 'Nạp Vào Mô Phỏng'}</span>
+                <span>{tx({ vi: "Nạp Vào Mô Phỏng", en: "Load into Simulator", zh: "加载到模拟器" })}</span>
               </button>
 
               {rec.model.categorySlug && (
@@ -360,7 +357,7 @@ export const ModelMatcherTab: React.FC<ModelMatcherTabProps> = ({
                   to={`/${rec.model.categorySlug}`}
                   className="text-xs font-bold text-herbal-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
                 >
-                  <span>{isEn ? 'Explore Silo' : 'Xem chuyên mục'}</span>
+                  <span>{tx({ vi: "Xem chuyên mục", en: "Explore Silo", zh: "探索专区" })}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               )}

@@ -44,6 +44,8 @@ import {
   matchGardenPlantToSeedPlant,
   evaluatePlantSeasonality
 } from '../utils/gardenSeasonalIntegration.ts';
+import { tx } from '../utils/localeUtils.ts';
+import { overlayZhMonthData } from '../services/zhContentService.ts';
 
 interface SeasonalCalendarSectionProps {
   initialMonth?: number;
@@ -67,7 +69,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
   standalone = false,
   showRecommendedPlants = true
 }) => {
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
 
   // Tự động nhận diện tháng hiện tại theo thời gian thực (1-12)
@@ -157,7 +159,10 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
     );
   };
 
-  const monthData = SEASONAL_CALENDAR_DATA[selectedMonth] || SEASONAL_CALENDAR_DATA[currentRealMonth];
+  const monthData = useMemo(
+    () => overlayZhMonthData(SEASONAL_CALENDAR_DATA[selectedMonth] || SEASONAL_CALENDAR_DATA[currentRealMonth], language),
+    [selectedMonth, currentRealMonth, language, zhContentRev]
+  );
   const regionGuide = monthData.regions[selectedRegion];
   const solarTerms = TWENTY_FOUR_SOLAR_TERMS[selectedMonth];
 
@@ -261,12 +266,12 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
 
       // Bật Toast thông báo thành công
       setToastNotice({
-        title: isEn ? 'Added to Your Garden!' : 'Đã thêm vào Vườn của bạn! 🌱',
+        title: tx({ vi: "Đã thêm vào Vườn của bạn! 🌱", en: "Added to Your Garden!", zh: "已添加到您的花园！🌱" }),
         desc: isEn
           ? `"${plant.common_name}" has been added to your care schedule.`
           : `"${plant.common_name}" đã được đưa vào sổ tay chăm sóc ban công.`,
         actionUrl: '/vuon-cua-toi',
-        actionLabel: isEn ? 'View Garden' : 'Xem vườn ngay'
+        actionLabel: tx({ vi: "Xem vườn ngay", en: "View Garden", zh: "查看花园" })
       });
     } catch (err) {
       console.error('Failed to add plant to garden:', err);
@@ -279,7 +284,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
     if (navigator.clipboard) {
       navigator.clipboard.writeText(url).then(() => {
         setToastNotice({
-          title: isEn ? 'Link Copied!' : 'Đã sao chép liên kết!',
+          title: tx({ vi: "Đã sao chép liên kết!", en: "Link Copied!", zh: "链接已复制！" }),
           desc: isEn
             ? `Link to Month ${selectedMonth} (${selectedRegion.toUpperCase()}) copied to clipboard.`
             : `Đã sao chép link Lịch Nông Vụ Tháng ${selectedMonth} (Miền ${selectedRegion === 'north' ? 'Bắc' : selectedRegion === 'central' ? 'Trung' : 'Nam'}).`
@@ -333,7 +338,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
     downloadIcsFile(filename, icsContent);
 
     setToastNotice({
-      title: isEn ? 'iCalendar (.ics) Downloaded!' : 'Đã tải lịch .iCal!',
+      title: tx({ vi: "Đã tải lịch .iCal!", en: "iCalendar (.ics) Downloaded!", zh: "已下载 iCalendar (.ics)！" }),
       desc: isEn
         ? `File "${filename}" downloaded. Open to import into Apple Calendar or Outlook.`
         : `File "${filename}" đã được tải về. Hãy mở để thêm vào Apple Calendar hoặc Outlook.`
@@ -346,7 +351,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
       return (
         <span className="inline-flex items-center gap-1 text-[11px] font-medium text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 px-2 py-0.5 rounded-md border border-amber-200/60 dark:border-amber-800/60">
           <Sun className="w-3 h-3 text-amber-500" />
-          <span>{isEn ? 'Full Sun' : 'Nắng trực tiếp'}</span>
+          <span>{tx({ vi: "Nắng trực tiếp", en: "Full Sun", zh: "全日照" })}</span>
         </span>
       );
     }
@@ -354,14 +359,14 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
       return (
         <span className="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/40 px-2 py-0.5 rounded-md border border-emerald-200/60 dark:border-emerald-800/60">
           <CloudSun className="w-3 h-3 text-emerald-500" />
-          <span>{isEn ? 'Partial Shade' : 'Nắng bán phần'}</span>
+          <span>{tx({ vi: "Nắng bán phần", en: "Partial Shade", zh: "半阴" })}</span>
         </span>
       );
     }
     return (
       <span className="inline-flex items-center gap-1 text-[11px] font-medium text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-950/40 px-2 py-0.5 rounded-md border border-sky-200/60 dark:border-sky-800/60">
         <Leaf className="w-3 h-3 text-sky-500" />
-        <span>{isEn ? 'Indoor / Shade' : 'Bóng râm'}</span>
+        <span>{tx({ vi: "Bóng râm", en: "Indoor / Shade", zh: "室内/阴凉" })}</span>
       </span>
     );
   };
@@ -374,17 +379,15 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 text-xs font-semibold shadow-2xs">
             <Calendar className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-            <span>{isEn ? 'Urban Farming Seasonal Calendar (3 Regions)' : 'Lịch Nông Vụ Đô Thị 3 Miền'}</span>
+            <span>{tx({ vi: "Lịch Nông Vụ Đô Thị 3 Miền", en: "Urban Farming Seasonal Calendar (3 Regions)", zh: "都市农业季节性日历（越南北部/越南中部/越南南部）" })}</span>
           </div>
 
           <h2 className="text-2xl sm:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50 tracking-tight">
-            {isEn ? 'What to Plant & Care for This Month?' : 'Tháng Này Trồng Gì & Chăm Sóc Ra Sao?'}
+            {tx({ vi: "Tháng Này Trồng Gì & Chăm Sóc Ra Sao?", en: "What to Plant & Care for This Month?", zh: "本月种植与养护指南？" })}
           </h2>
 
           <p className="text-xs sm:text-sm text-charcoal-600 dark:text-charcoal-300 leading-relaxed font-sans max-w-2xl mx-auto">
-            {isEn
-              ? 'Real-time urban farming schedule for Vietnam\'s 3 climate zones. Prevent pests, adjust watering for balconies, and seed the best local herbs & fruits.'
-              : 'Thời khóa biểu làm vườn phố chuẩn tiết khí 3 miền Bắc - Trung - Nam. Phòng sương muối, nắng gắt, căn lịch tưới ban công và gieo đúng vụ các loài thảo dược & cây ăn trái.'}
+            {tx({ vi: "Thời khóa biểu làm vườn phố chuẩn tiết khí 3 miền Bắc - Trung - Nam. Phòng sương muối, nắng gắt, căn lịch tưới ban công và gieo đúng vụ các loài thảo dược & cây ăn trái.", en: "Real-time urban farming schedule for Vietnam's 3 climate zones. Prevent pests, adjust watering for balconies, and seed the best local herbs & fruits.", zh: "越南3个气候区的实时都市农业时间表。预防病虫害，调整阳台浇水，并播种最好的本地草药和水果。" })}
           </p>
         </div>
 
@@ -392,13 +395,13 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
         <div className="space-y-2">
           <div className="flex items-center justify-between text-xs font-semibold text-charcoal-500 dark:text-charcoal-400 px-1">
             <div className="flex items-center gap-2">
-              <span>{isEn ? 'Select Month of Year:' : 'Chọn tháng trong năm:'}</span>
+              <span>{tx({ vi: "Chọn tháng trong năm:", en: "Select Month of Year:", zh: "选择月份：" })}</span>
               {selectedMonth !== currentRealMonth && (
                 <button
                   onClick={() => handleSelectMonth(currentRealMonth)}
                   className="text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1 text-[11px] font-bold"
                 >
-                  <span>{isEn ? '(Back to current month)' : '(Về tháng hiện tại)'}</span>
+                  <span>{tx({ vi: "(Về tháng hiện tại)", en: "(Back to current month)", zh: "（返回当前月份）" })}</span>
                 </button>
               )}
             </div>
@@ -406,10 +409,10 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
               <button
                 onClick={handleShareLink}
                 className="text-charcoal-600 dark:text-charcoal-300 hover:text-emerald-700 dark:hover:text-emerald-400 flex items-center gap-1 text-[11px] font-medium transition"
-                title={isEn ? 'Share link to this month' : 'Sao chép liên kết tháng này'}
+                title={tx({ vi: "Sao chép liên kết tháng này", en: "Share link to this month", zh: "分享本月链接" })}
               >
                 <Share2 className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Share' : 'Chia sẻ'}</span>
+                <span>{tx({ vi: "Chia sẻ", en: "Share", zh: "分享" })}</span>
               </button>
               <span className="text-emerald-700 dark:text-emerald-400 flex items-center gap-1 text-[11px]">
                 <Sparkles className="w-3 h-3" />
@@ -437,7 +440,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                     <span className={`text-[9px] font-semibold px-1 rounded-full ${
                       isSelected ? 'bg-emerald-400 text-forest-950' : 'text-emerald-600 dark:text-emerald-400'
                     }`}>
-                      {isEn ? 'Now' : 'Hiện tại'}
+                      {tx({ vi: "Hiện tại", en: "Now", zh: "当前" })}
                     </span>
                   )}
                 </button>
@@ -478,7 +481,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                 <div className="flex items-center gap-2">
                   <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-600 text-white flex items-center gap-1 shadow-2xs">
                     <Sprout className="w-3 h-3" />
-                    <span>{isEn ? 'Your Garden Seasonal Schedule' : 'Lịch Vụ Riêng Cho Vườn Của Bạn'}</span>
+                    <span>{tx({ vi: "Lịch Vụ Riêng Cho Vườn Của Bạn", en: "Your Garden Seasonal Schedule", zh: "您的花园季节性日程" })}</span>
                   </span>
                   <span className="text-xs font-bold text-emerald-800 dark:text-emerald-300">
                     • {isEn ? `${userGardenPlants.length} plants in your garden` : `Đang quản lý ${userGardenPlants.length} chậu cây`}
@@ -490,9 +493,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                     : `Các Chậu Cây Trong Vườn Của Bạn Cần Chăm Sóc Gì Trong Tháng ${selectedMonth}?`}
                 </h3>
                 <p className="text-xs text-charcoal-600 dark:text-charcoal-300">
-                  {isEn
-                    ? 'Tailored micro-climate advice and seasonal suitability for each plant in your digital urban garden.'
-                    : 'Hệ thống tự động đối chiếu từng chậu cây bạn đang trồng với tiết khí và lời khuyên mùa vụ tháng này.'}
+                  {tx({ vi: "Hệ thống tự động đối chiếu từng chậu cây bạn đang trồng với tiết khí và lời khuyên mùa vụ tháng này.", en: "Tailored micro-climate advice and seasonal suitability for each plant in your digital urban garden.", zh: "针对您的数字都市花园中每种植物的量身定制微气候建议和季节适应性。" })}
                 </p>
               </div>
 
@@ -501,7 +502,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                 className="px-4 py-2 rounded-xl bg-forest-900 hover:bg-forest-950 text-white text-xs font-bold transition flex items-center justify-center gap-1.5 shrink-0 shadow-xs self-start sm:self-auto"
               >
                 <Sprout className="w-3.5 h-3.5 text-emerald-400" />
-                <span>{isEn ? 'Open My Garden' : 'Mở Vườn Của Tôi'}</span>
+                <span>{tx({ vi: "Mở Vườn Của Tôi", en: "Open My Garden", zh: "打开我的花园" })}</span>
                 <ChevronRight className="w-3.5 h-3.5 text-emerald-400" />
               </Link>
             </div>
@@ -540,7 +541,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
 
                       {evalInfo && (
                         <p className="text-[11px] text-charcoal-700 dark:text-charcoal-300 leading-snug">
-                          💡 <span className="font-semibold">{isEn ? 'Care tip: ' : 'Mẹo tháng này: '}</span>
+                          💡 <span className="font-semibold">{tx({ vi: "Mẹo tháng này: ", en: "Care tip: ", zh: "养护小贴士：" })}</span>
                           {isEn ? evalInfo.regionalAdviceEn : evalInfo.regionalAdviceVi}
                         </p>
                       )}
@@ -557,7 +558,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                         to="/vuon-cua-toi"
                         className="text-emerald-700 dark:text-emerald-400 font-bold hover:underline flex items-center gap-1 text-[11px]"
                       >
-                        <span>{isEn ? 'Log diary / Care' : 'Ghi nhật ký & Chăm sóc'}</span>
+                        <span>{tx({ vi: "Ghi nhật ký & Chăm sóc", en: "Log diary / Care", zh: "记录日记/养护" })}</span>
                         <ChevronRight className="w-3 h-3" />
                       </Link>
                     </div>
@@ -572,13 +573,11 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
               <div className="flex items-center gap-2">
                 <Sprout className="w-4 h-4 text-emerald-600" />
                 <h4 className="font-bold text-xs sm:text-sm text-forest-950 dark:text-cream-50">
-                  {isEn ? 'Connect with My Garden (Urban Care Planner)' : 'Kết Nối Với Khu Vườn Của Tôi (Sổ Tay Cây Trồng)'}
+                  {tx({ vi: "Kết Nối Với Khu Vườn Của Tôi (Sổ Tay Cây Trồng)", en: "Connect with My Garden (Urban Care Planner)", zh: "连接我的花园（都市养护规划师）" })}
                 </h4>
               </div>
               <p className="text-xs text-charcoal-600 dark:text-charcoal-300 max-w-2xl leading-relaxed">
-                {isEn
-                  ? 'You have not added any plants to My Garden yet. Tap "+ Garden" on any recommended species below to automatically receive custom watering, fertilizing, and seasonal alerts!'
-                  : 'Bạn chưa có chậu cây nào trong Vườn Số. Hãy bấm nút "+ Thêm" ở danh sách cây khuyên trồng bên dưới để hệ thống tự động lập lịch tưới, bón phân và cảnh báo mùa vụ dành riêng cho ban công của bạn!'}
+                {tx({ vi: "Bạn chưa có chậu cây nào trong Vườn Số. Hãy bấm nút \"+ Thêm\" ở danh sách cây khuyên trồng bên dưới để hệ thống tự động lập lịch tưới, bón phân và cảnh báo mùa vụ dành riêng cho ban công của bạn!", en: "You have not added any plants to My Garden yet. Tap \"+ Garden\" on any recommended species below to automatically receive custom watering, fertilizing, and seasonal alerts!", zh: "您尚未在我的花园中添加任何植物。点击下方推荐物种上的“+ 花园”，即可自动接收定制的浇水、施肥和季节性提醒！" })}
               </p>
             </div>
 
@@ -587,7 +586,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
               className="px-4 py-2 rounded-xl bg-forest-900 hover:bg-forest-950 text-white text-xs font-bold transition flex items-center justify-center gap-1.5 shrink-0 shadow-xs self-start sm:self-auto"
             >
               <Sprout className="w-3.5 h-3.5 text-emerald-400" />
-              <span>{isEn ? 'Open My Garden' : 'Mở Vườn Của Tôi'}</span>
+              <span>{tx({ vi: "Mở Vườn Của Tôi", en: "Open My Garden", zh: "打开我的花园" })}</span>
               <ChevronRight className="w-3.5 h-3.5 text-emerald-400" />
             </Link>
           </div>
@@ -625,18 +624,18 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
               <div className="flex items-center justify-between flex-wrap gap-2">
                 <h4 className="text-xs font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                  <span>{isEn ? 'Urban Gardening Tasks This Month:' : 'Việc Cần Làm Trong Tháng Này Cho Vườn Phố:'}</span>
+                  <span>{tx({ vi: "Việc Cần Làm Trong Tháng Này Cho Vườn Phố:", en: "Urban Gardening Tasks This Month:", zh: "本月都市园艺任务：" })}</span>
                 </h4>
 
                 <div className="flex items-center gap-2">
                   <span className="text-xs font-bold text-emerald-700 dark:text-emerald-400">
-                    {taskProgress.completed}/{taskProgress.total} {isEn ? 'completed' : 'việc'} ({taskProgress.percent}%)
+                    {taskProgress.completed}/{taskProgress.total} {tx({ vi: "việc", en: "completed", zh: "已完成" })} ({taskProgress.percent}%)
                   </span>
                   {taskProgress.completed > 0 && (
                     <button
                       onClick={handleResetChecklist}
                       className="p-1 text-charcoal-400 hover:text-charcoal-600 dark:hover:text-charcoal-200 transition rounded-md"
-                      title={isEn ? 'Reset checklist' : 'Đặt lại checklist'}
+                      title={tx({ vi: "Đặt lại checklist", en: "Reset checklist", zh: "重置清单" })}
                     >
                       <RotateCcw className="w-3.5 h-3.5" />
                     </button>
@@ -657,9 +656,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                 <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-xs text-emerald-900 dark:text-emerald-200 flex items-center gap-2 font-medium">
                   <Sparkles className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span>
-                    {isEn
-                      ? 'Awesome! You have completed all urban farming tasks for this month! 🎉'
-                      : 'Tuyệt vời! Bạn đã hoàn thành toàn bộ các đầu việc làm vườn của tháng này! 🎉'}
+                    {tx({ vi: "Tuyệt vời! Bạn đã hoàn thành toàn bộ các đầu việc làm vườn của tháng này! 🎉", en: "Awesome! You have completed all urban farming tasks for this month! 🎉", zh: "太棒了！您已完成本月的所有都市农业任务！🎉" })}
                   </span>
                 </div>
               )}
@@ -698,14 +695,14 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
               <div className="pt-3 border-t border-forest-50 dark:border-forest-800/80 flex flex-wrap items-center justify-between gap-2.5">
                 <span className="text-[11px] font-semibold text-charcoal-500 dark:text-charcoal-400 flex items-center gap-1.5">
                   <CalendarPlus className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>{isEn ? 'Sync to Personal Calendar:' : 'Đồng bộ lịch cá nhân:'}</span>
+                  <span>{tx({ vi: "Đồng bộ lịch cá nhân:", en: "Sync to Personal Calendar:", zh: "同步至个人日历：" })}</span>
                 </span>
 
                 <div className="flex items-center gap-2">
                   <button
                     onClick={handleSyncGoogleCalendar}
                     className="px-3 py-1.5 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-700 dark:hover:bg-charcoal-600 text-forest-900 dark:text-cream-100 text-xs font-semibold transition flex items-center gap-1.5 border border-forest-100 dark:border-forest-700"
-                    title={isEn ? 'Add to Google Calendar' : 'Thêm vào Google Calendar'}
+                    title={tx({ vi: "Thêm vào Google Calendar", en: "Add to Google Calendar", zh: "添加到 Google 日历" })}
                   >
                     <Calendar className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                     <span>Google Calendar</span>
@@ -714,7 +711,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                   <button
                     onClick={handleDownloadIcs}
                     className="px-3 py-1.5 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-700 dark:hover:bg-charcoal-600 text-forest-900 dark:text-cream-100 text-xs font-semibold transition flex items-center gap-1.5 border border-forest-100 dark:border-forest-700"
-                    title={isEn ? 'Download iCal file for Apple Calendar or Outlook' : 'Tải file .iCal cho iPhone, Mac, Outlook'}
+                    title={tx({ vi: "Tải file .iCal cho iPhone, Mac, Outlook", en: "Download iCal file for Apple Calendar or Outlook", zh: "下载用于 Apple 日历或 Outlook 的 iCal 文件" })}
                   >
                     <Download className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                     <span>Tải file .iCal</span>
@@ -733,7 +730,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
             <div className="bg-red-50/70 dark:bg-red-950/30 rounded-3xl p-5 sm:p-6 border border-red-200/80 dark:border-red-900/60 space-y-2.5">
               <div className="flex items-center gap-2 text-red-800 dark:text-red-300 text-xs font-bold uppercase tracking-wider">
                 <AlertTriangle className="w-4 h-4 text-red-600 dark:text-red-400" />
-                <span>{isEn ? 'Pest & Disease Alert This Month' : 'Cảnh Báo Sâu Bệnh Mùa Này'}</span>
+                <span>{tx({ vi: "Cảnh Báo Sâu Bệnh Mùa Này", en: "Pest & Disease Alert This Month", zh: "本月病虫害警报" })}</span>
               </div>
               <p className="text-xs sm:text-sm text-red-950 dark:text-red-100 leading-relaxed font-medium">
                 {regionGuide.pest_alert}
@@ -744,7 +741,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
             <div className="bg-emerald-50/70 dark:bg-emerald-950/30 rounded-3xl p-5 sm:p-6 border border-emerald-200/80 dark:border-emerald-900/60 space-y-2.5">
               <div className="flex items-center gap-2 text-emerald-800 dark:text-emerald-300 text-xs font-bold uppercase tracking-wider">
                 <Lightbulb className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                <span>{isEn ? 'Master Gardener Secret' : 'Mẹo Nhà Vườn Đô Thị'}</span>
+                <span>{tx({ vi: "Mẹo Nhà Vườn Đô Thị", en: "Master Gardener Secret", zh: "园艺大师秘诀" })}</span>
               </div>
               <p className="text-xs sm:text-sm text-emerald-950 dark:text-emerald-100 leading-relaxed italic">
                 "{regionGuide.pro_tip}"
@@ -756,10 +753,10 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
               <div className="space-y-1">
                 <span className="text-xs font-bold text-emerald-400 flex items-center gap-1">
                   <Leaf className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Need diagnosis?' : 'Cây có biểu hiện lạ?'}</span>
+                  <span>{tx({ vi: "Cây có biểu hiện lạ?", en: "Need diagnosis?", zh: "需要诊断？" })}</span>
                 </span>
                 <p className="text-xs text-forest-200">
-                  {isEn ? 'Run instant 3s AI vision check on sick leaves' : 'Chụp ảnh lá sâu bệnh để AI chẩn đoán ngay trong 3 giây'}
+                  {tx({ vi: "Chụp ảnh lá sâu bệnh để AI chẩn đoán ngay trong 3 giây", en: "Run instant 3s AI vision check on sick leaves", zh: "对病叶运行即时 3 秒 AI 视觉检查" })}
                 </p>
               </div>
               <Link
@@ -768,7 +765,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                 rel="noopener noreferrer"
                 className="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shrink-0 transition flex items-center gap-1 shadow-2xs"
               >
-                <span>{isEn ? 'AI Clinic' : 'Khám Ngay'}</span>
+                <span>{tx({ vi: "Khám Ngay", en: "AI Clinic", zh: "AI 诊所" })}</span>
                 <ChevronRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -790,7 +787,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                     {isEn ? `Solar Terms & Moon Cycle in Month ${selectedMonth}` : `Tiết Khí & Quy Luật Mặt Trăng Nông Vụ Tháng ${selectedMonth}`}
                   </h3>
                   <p className="text-xs text-charcoal-500 dark:text-charcoal-400">
-                    {isEn ? 'Celestial rhythm guides optimal sowing and vegetative balance' : 'Căn thời điểm gieo mầm, tỉa cành và đón lộc chuẩn theo nhịp điệu đất trời'}
+                    {tx({ vi: "Căn thời điểm gieo mầm, tỉa cành và đón lộc chuẩn theo nhịp điệu đất trời", en: "Celestial rhythm guides optimal sowing and vegetative balance", zh: "顺应天时节奏引导最佳播种与营养生长平衡" })}
                   </p>
                 </div>
               </div>
@@ -813,7 +810,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                   {isEn ? solarTerms.term1.meaning_en : solarTerms.term1.meaning_vi}
                 </p>
                 <div className="pt-2 border-t border-forest-100/60 dark:border-forest-800/60 text-[11px] text-forest-800 dark:text-forest-300 font-medium leading-snug">
-                  🌱 <span className="font-bold">{isEn ? 'Balcony Advice: ' : 'Mẹo làm vườn: '}</span>
+                  🌱 <span className="font-bold">{tx({ vi: "Mẹo làm vườn: ", en: "Balcony Advice: ", zh: "阳台建议：" })}</span>
                   {isEn ? solarTerms.term1.garden_advice_en : solarTerms.term1.garden_advice_vi}
                 </div>
               </div>
@@ -833,7 +830,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                   {isEn ? solarTerms.term2.meaning_en : solarTerms.term2.meaning_vi}
                 </p>
                 <div className="pt-2 border-t border-forest-100/60 dark:border-forest-800/60 text-[11px] text-forest-800 dark:text-forest-300 font-medium leading-snug">
-                  🌱 <span className="font-bold">{isEn ? 'Balcony Advice: ' : 'Mẹo làm vườn: '}</span>
+                  🌱 <span className="font-bold">{tx({ vi: "Mẹo làm vườn: ", en: "Balcony Advice: ", zh: "阳台建议：" })}</span>
                   {isEn ? solarTerms.term2.garden_advice_en : solarTerms.term2.garden_advice_vi}
                 </div>
               </div>
@@ -842,18 +839,18 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
               <div className="p-4 rounded-2xl bg-indigo-50/50 dark:bg-indigo-950/30 border border-indigo-100/80 dark:border-indigo-900/60 space-y-2">
                 <div className="flex items-center justify-between gap-1">
                   <span className="text-[11px] font-mono font-bold text-indigo-700 dark:text-indigo-400 uppercase">
-                    {isEn ? 'Biodynamic Moon Cycle' : 'Chu Kỳ Mặt Trăng & Nông Vụ'}
+                    {tx({ vi: "Chu Kỳ Mặt Trăng & Nông Vụ", en: "Biodynamic Moon Cycle", zh: "生物动力月相周期" })}
                   </span>
                   <Moon className="w-3.5 h-3.5 text-indigo-500" />
                 </div>
                 <h4 className="font-serif font-bold text-sm text-forest-950 dark:text-cream-50">
-                  {isEn ? 'Sowing & Root Energy Flow' : 'Tuần Trăng & Dòng Chảy Nhựa Cây'}
+                  {tx({ vi: "Tuần Trăng & Dòng Chảy Nhựa Cây", en: "Sowing & Root Energy Flow", zh: "播种与根系能量流" })}
                 </h4>
                 <p className="text-xs text-charcoal-600 dark:text-charcoal-300 leading-relaxed">
                   {isEn ? solarTerms.moon_phase_advice_en : solarTerms.moon_phase_advice_vi}
                 </p>
                 <div className="pt-2 border-t border-indigo-100/60 dark:border-indigo-800/60 text-[11px] text-indigo-800 dark:text-indigo-300 font-medium leading-snug">
-                  ✨ {isEn ? 'Tip: Plant leafy greens during waxing moon, feed roots during waning moon.' : 'Quy tắc vàng: Trăng lớn gieo ngọn và rau ăn lá; trăng tàn bón rễ và trồng cây lấy củ.'}
+                  ✨ {tx({ vi: "Quy tắc vàng: Trăng lớn gieo ngọn và rau ăn lá; trăng tàn bón rễ và trồng cây lấy củ.", en: "Tip: Plant leafy greens during waxing moon, feed roots during waning moon.", zh: "提示：在上弦月期间种植绿叶蔬菜，在下弦月期间为根系施肥。" })}
                 </div>
               </div>
 
@@ -884,9 +881,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                   </span>
                 </h3>
                 <p className="text-xs text-charcoal-500 dark:text-charcoal-400 mt-0.5">
-                  {isEn
-                    ? 'Species with optimal germination and climate compatibility this season'
-                    : 'Loài cây có tỉ lệ nảy mầm và sinh trưởng tối ưu nhất theo tiết khí mùa vụ này'}
+                  {tx({ vi: "Loài cây có tỉ lệ nảy mầm và sinh trưởng tối ưu nhất theo tiết khí mùa vụ này", en: "Species with optimal germination and climate compatibility this season", zh: "本季具有最佳发芽率和气候适应性的物种" })}
                 </p>
               </div>
 
@@ -896,7 +891,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                 rel="noopener noreferrer"
                 className="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1 shrink-0 self-start sm:self-auto"
               >
-                <span>{isEn ? 'View all species' : 'Xem toàn bộ loài cây'}</span>
+                <span>{tx({ vi: "Xem toàn bộ loài cây", en: "View all species", zh: "查看所有物种" })}</span>
                 <ChevronRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -936,9 +931,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
             {/* Plant Grid */}
             {displayedPlants.length === 0 ? (
               <div className="p-8 text-center bg-white dark:bg-charcoal-800 rounded-3xl border border-forest-100 dark:border-forest-800 text-charcoal-500 dark:text-charcoal-400 text-xs">
-                {isEn
-                  ? 'No plants match this category in this month. Try selecting "All".'
-                  : 'Không có loài cây nào thuộc nhóm này trong tháng đã chọn. Hãy thử chọn mục "Tất cả".'}
+                {tx({ vi: "Không có loài cây nào thuộc nhóm này trong tháng đã chọn. Hãy thử chọn mục \"Tất cả\".", en: "No plants match this category in this month. Try selecting \"All\".", zh: "本月该分类下没有匹配的植物。请尝试选择“全部”。" })}
               </div>
             ) : (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -964,13 +957,13 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                           {/* Category Tag */}
                           <div className="absolute top-2.5 left-2.5 flex items-center gap-1 flex-wrap">
                             <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-forest-900/80 text-white backdrop-blur-md">
-                              {plant.category === 'herb' && (isEn ? 'Native Herb' : 'Thảo Dược')}
-                              {plant.category === 'fruit' && (isEn ? 'Balcony Fruit' : 'Cây Ăn Quả')}
-                              {plant.category === 'ornamental' && (isEn ? 'Ornamental' : 'Cây Cảnh & Hoa')}
+                              {plant.category === 'herb' && (tx({ vi: "Thảo Dược", en: "Native Herb", zh: "本土药用草药" }))}
+                              {plant.category === 'fruit' && (tx({ vi: "Cây Ăn Quả", en: "Balcony Fruit", zh: "阳台果树" }))}
+                              {plant.category === 'ornamental' && (tx({ vi: "Cây Cảnh & Hoa", en: "Ornamental", zh: "观赏植物与盆景" }))}
                             </span>
                             {isBeginner && (
                               <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-700/90 text-white backdrop-blur-md">
-                                {isEn ? 'Easy' : 'Dễ trồng'}
+                                {tx({ vi: "Dễ trồng", en: "Easy", zh: "易种植" })}
                               </span>
                             )}
                           </div>
@@ -1015,7 +1008,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                             rel="noopener noreferrer"
                             className="py-2 px-2 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-700 dark:hover:bg-charcoal-600 text-forest-900 dark:text-cream-100 text-xs font-bold transition flex items-center justify-center gap-1"
                           >
-                            <span>{isEn ? 'Guide' : 'Cách Trồng'}</span>
+                            <span>{tx({ vi: "Cách Trồng", en: "Guide", zh: "种植指南" })}</span>
                             <ExternalLink className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
                           </Link>
 
@@ -1025,7 +1018,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                               className="py-2 px-2 rounded-xl bg-emerald-100/70 hover:bg-emerald-200 dark:bg-emerald-950/60 dark:hover:bg-emerald-900/80 text-emerald-800 dark:text-emerald-300 text-xs font-bold transition flex items-center justify-center gap-1 border border-emerald-300/60 dark:border-emerald-700"
                             >
                               <Check className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
-                              <span>{isEn ? 'In Garden' : 'Đã Có'}</span>
+                              <span>{tx({ vi: "Đã Có", en: "In Garden", zh: "已拥有" })}</span>
                             </Link>
                           ) : (
                             <button
@@ -1033,7 +1026,7 @@ export const SeasonalCalendarSection: React.FC<SeasonalCalendarSectionProps> = (
                               className="py-2 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition flex items-center justify-center gap-1 shadow-2xs"
                             >
                               <Plus className="w-3.5 h-3.5" />
-                              <span>{isEn ? '+ Garden' : '+ Thêm'}</span>
+                              <span>{tx({ vi: "+ Thêm", en: "+ Garden", zh: "+ 添加" })}</span>
                             </button>
                           )}
 

@@ -11,6 +11,7 @@ import { MobileBottomNav } from './components/MobileBottomNav.tsx';
 import { useLanguage } from './context/LanguageContext';
 import { savePlantToMyGarden } from './services/apiService.ts';
 import { ECOSYSTEM_DETAIL_PATHS } from './config/ecosystemRegistry.ts';
+import { tx } from './utils/localeUtils.ts';
 
 // Code-splitting các trang thứ cấp để giảm bundle khởi tạo và tăng tốc độ tải
 const CategoryPage = lazy(() => import('./pages/CategoryPage.tsx').then((m) => ({ default: m.CategoryPage })));
@@ -39,7 +40,7 @@ const AgritechNewsPage = lazy(() => import('./pages/AgritechNewsPage.tsx').then(
 const AgritechNewsDetailPage = lazy(() => import('./pages/AgritechNewsDetailPage.tsx').then((m) => ({ default: m.AgritechNewsDetailPage })));
 
 // Loading fallback chuẩn botanical cho Suspense
-function PageLoadingFallback({ isEn }: { isEn: boolean }) {
+function PageLoadingFallback({ isEn: _isEn }: { isEn: boolean }) {
   return (
     <div className="min-h-[50vh] flex flex-col items-center justify-center p-8 text-center">
       <div className="relative mb-4">
@@ -49,10 +50,10 @@ function PageLoadingFallback({ isEn }: { isEn: boolean }) {
         <div className="absolute inset-0 rounded-full border-2 border-emerald-500 border-t-transparent animate-spin" />
       </div>
       <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">
-        {isEn ? 'Loading botanical interface...' : 'Đang tải dữ liệu thực vật học...'}
+        {tx({ vi: "Đang tải dữ liệu thực vật học...", en: "Loading botanical interface...", zh: "正在加载植物学界面..." })}
       </p>
       <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-        {isEn ? 'Preparing your digital garden' : 'Chuẩn bị không gian vườn số'}
+        {tx({ vi: "Chuẩn bị không gian vườn số", en: "Preparing your digital garden", zh: "正在准备您的数字花园" })}
       </p>
     </div>
   );

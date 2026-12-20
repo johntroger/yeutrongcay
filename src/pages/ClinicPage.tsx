@@ -7,6 +7,7 @@ import { CLINIC_TAB_PATHS, type ClinicTabId } from '../features/clinic/ClinicHea
 import { useSEO } from '../utils/useSEO.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { PLANT_DISEASES } from '../data/plantDiseases.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface ClinicPageProps {
   currentUser?: UserProfile | null;
@@ -156,13 +157,13 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/',
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'Urban Plant Doctor Clinic' : 'Bác Sĩ Cây Trồng',
+            name: tx({ vi: "Bác Sĩ Cây Trồng", en: "Urban Plant Doctor Clinic", zh: "都市植物医生诊所" }),
             item: 'https://yeutrongcay.com/bac-si-cay-trong',
           },
           {
@@ -217,7 +218,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
             className="hover:text-forest-950 dark:hover:text-white flex items-center gap-1 transition"
           >
             <Stethoscope className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-            <span>{isEn ? 'Urban Plant Doctor' : 'Bác Sĩ Cây Trồng'}</span>
+            <span>{tx({ vi: "Bác Sĩ Cây Trồng", en: "Urban Plant Doctor", zh: "植物医生" })}</span>
           </Link>
           <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
           <span className="font-bold text-forest-950 dark:text-cream-50">
@@ -236,9 +237,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
             <div className="flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-herbal-600 dark:text-emerald-400" />
               <h2 className="font-serif font-bold text-lg sm:text-xl text-forest-950 dark:text-cream-50">
-                {isEn
-                  ? 'Frequently Asked Questions — Urban Plant Clinic'
-                  : 'Câu Hỏi Thường Gặp Về Bác Sĩ Cây Trồng'}
+                {tx({ vi: "Câu Hỏi Thường Gặp Về Bác Sĩ Cây Trồng", en: "Frequently Asked Questions — Urban Plant Clinic", zh: "常见问题 — 植物医生诊所" })}
               </h2>
             </div>
 

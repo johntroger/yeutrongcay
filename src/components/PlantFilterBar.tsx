@@ -16,6 +16,7 @@ import {
   SlidersHorizontal,
   Check
 } from 'lucide-react';
+import { tx } from '../utils/localeUtils.ts';
 
 export interface FilterState {
   category: PlantCategory | 'all';
@@ -130,12 +131,12 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
           </div>
           <div>
             <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50 leading-tight">
-              {isEn ? 'Filter Options' : 'Bộ Lọc Bách Khoa'}
+              {tx({ vi: "Bộ Lọc Bách Khoa", en: "Filter Options", zh: "筛选选项" })}
             </h3>
             <p className="text-[11px] text-forest-700 dark:text-forest-400 mt-0.5">
-              {isEn ? 'Showing ' : 'Tìm thấy: '}
+              {tx({ vi: "Tìm thấy: ", en: "Showing ", zh: "显示 " })}
               <span className="font-bold text-herbal-700 dark:text-herbal-400">{filteredCount}</span>
-              {' / '}{totalCount} {isEn ? 'entries' : 'ấn phẩm'}
+              {' / '}{totalCount} {tx({ vi: "ấn phẩm", en: "entries", zh: "条目" })}
             </p>
           </div>
         </div>
@@ -144,10 +145,10 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
           <button
             onClick={onReset}
             className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-rose-50 text-rose-700 hover:bg-rose-100 dark:bg-rose-950/50 dark:text-rose-300 transition shrink-0"
-            title={isEn ? 'Reset all filters' : 'Xóa tất cả điều kiện lọc'}
+            title={tx({ vi: "Xóa tất cả điều kiện lọc", en: "Reset all filters", zh: "重置所有筛选" })}
           >
             <RotateCcw className="w-3 h-3" />
-            <span>{isEn ? 'Reset' : 'Đặt lại'}</span>
+            <span>{tx({ vi: "Đặt lại", en: "Reset", zh: "重置" })}</span>
           </button>
         )}
       </div>
@@ -162,7 +163,7 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
             >
               <span className="flex items-center gap-2">
                 <span>📁</span>
-                <span>{isEn ? 'Category' : 'Ngành Hàng Sinh Thái'}</span>
+                <span>{tx({ vi: "Ngành Hàng Sinh Thái", en: "Category", zh: "生态品类" })}</span>
               </span>
               <ChevronDown
                 className={`w-4 h-4 text-forest-400 transition-transform duration-200 ${
@@ -174,7 +175,7 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
             <Collapse open={openSections.categories}>
               <div className="space-y-1.5">
                 {[
-                  { id: 'all', label: isEn ? 'All Categories' : 'Tất Cả Ngành Hàng', icon: '🌿', count: plants.length },
+                  { id: 'all', label: tx({ vi: "Tất Cả Ngành Hàng", en: "All Categories", zh: "所有品类" }), icon: '🌿', count: plants.length },
                   ...getAllEcosystemCategories(plants as any).map((cat) => ({
                     id: cat.id,
                     label: isEn ? cat.labelEn : cat.labelVi,
@@ -222,7 +223,7 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
           >
             <span className="flex items-center gap-2">
               <span>🩺</span>
-              <span>{isEn ? 'Specialized Topics & Uses' : 'Công Dụng & Tiểu Nhóm'}</span>
+              <span>{tx({ vi: "Công Dụng & Tiểu Nhóm", en: "Specialized Topics & Uses", zh: "专项用途与分类" })}</span>
             </span>
             <ChevronDown
               className={`w-4 h-4 text-forest-400 transition-transform duration-200 ${
@@ -241,7 +242,7 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
                     : 'text-forest-700 dark:text-forest-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
                 }`}
               >
-                <span>{isEn ? 'All Sub-topics' : 'Tất cả tiểu nhóm'}</span>
+                <span>{tx({ vi: "Tất cả tiểu nhóm", en: "All Sub-topics", zh: "所有子分类" })}</span>
                 {!filters.subcategory && <Check className="w-3.5 h-3.5 text-herbal-600" />}
               </button>
 
@@ -278,7 +279,7 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
           >
             <span className="flex items-center gap-2">
               <span>🌦️</span>
-              <span>{isEn ? 'Growing Conditions' : 'Điều Kiện Trồng & Chăm'}</span>
+              <span>{tx({ vi: "Điều Kiện Trồng & Chăm", en: "Growing Conditions", zh: "生长与养护条件" })}</span>
             </span>
             <ChevronDown
               className={`w-4 h-4 text-forest-400 transition-transform duration-200 ${
@@ -293,14 +294,14 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
               <div>
                 <label className="text-[11px] font-semibold text-forest-700 dark:text-forest-400 flex items-center gap-1.5 mb-1.5">
                   <Sun className="w-3.5 h-3.5 text-amber-500" />
-                  <span>{isEn ? 'Sunlight Requirement' : 'Nhu Cầu Ánh Sáng'}</span>
+                  <span>{tx({ vi: "Nhu Cầu Ánh Sáng", en: "Sunlight Requirement", zh: "光照需求" })}</span>
                 </label>
                 <div className="grid grid-cols-2 gap-1.5">
                   {[
-                    { id: 'all', label: isEn ? 'All Lights' : 'Tất cả' },
-                    { id: 'full_sun', label: isEn ? 'Full Sun' : 'Nắng gắt (>6h)' },
-                    { id: 'partial_shade', label: isEn ? 'Part Shade' : 'Bán râm' },
-                    { id: 'indoor', label: isEn ? 'Indoor' : 'Trong nhà' }
+                    { id: 'all', label: tx({ vi: "Tất cả", en: "All Lights", zh: "所有光照" }) },
+                    { id: 'full_sun', label: tx({ vi: "Nắng gắt (>6h)", en: "Full Sun", zh: "全光照 (>6小时)" }) },
+                    { id: 'partial_shade', label: tx({ vi: "Bán râm", en: "Part Shade", zh: "半阴" }) },
+                    { id: 'indoor', label: tx({ vi: "Trong nhà", en: "Indoor", zh: "室内" }) }
                   ].map((item) => {
                     const isSelected = filters.sunlight === item.id;
                     return (
@@ -325,14 +326,14 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
               <div>
                 <label className="text-[11px] font-semibold text-forest-700 dark:text-forest-400 flex items-center gap-1.5 mb-1.5">
                   <Droplets className="w-3.5 h-3.5 text-blue-500" />
-                  <span>{isEn ? 'Watering Schedule' : 'Lịch Tưới Nước'}</span>
+                  <span>{tx({ vi: "Lịch Tưới Nước", en: "Watering Schedule", zh: "浇水频率" })}</span>
                 </label>
                 <div className="grid grid-cols-2 gap-1.5">
                   {[
-                    { id: 'all', label: isEn ? 'All Schedules' : 'Tất cả' },
-                    { id: 'daily', label: isEn ? 'Daily' : 'Hàng ngày' },
-                    { id: 'moderate', label: isEn ? '2-3 Days' : '2-3 ngày/lần' },
-                    { id: 'drought_tolerant', label: isEn ? 'Drought' : 'Chịu hạn' }
+                    { id: 'all', label: tx({ vi: "Tất cả", en: "All Schedules", zh: "所有频率" }) },
+                    { id: 'daily', label: tx({ vi: "Hàng ngày", en: "Daily", zh: "每日" }) },
+                    { id: 'moderate', label: tx({ vi: "2-3 ngày/lần", en: "2-3 Days", zh: "2-3天/次" }) },
+                    { id: 'drought_tolerant', label: tx({ vi: "Chịu hạn", en: "Drought", zh: "耐旱" }) }
                   ].map((item) => {
                     const isSelected = filters.watering === item.id;
                     return (
@@ -357,14 +358,14 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
               <div>
                 <label className="text-[11px] font-semibold text-forest-700 dark:text-forest-400 flex items-center gap-1.5 mb-1.5">
                   <Award className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>{isEn ? 'Difficulty Level' : 'Độ Khó Trồng'}</span>
+                  <span>{tx({ vi: "Độ Khó Trồng", en: "Difficulty Level", zh: "种植难度" })}</span>
                 </label>
                 <div className="grid grid-cols-2 gap-1.5">
                   {[
-                    { id: 'all', label: isEn ? 'All Levels' : 'Tất cả' },
-                    { id: 'easy', label: isEn ? 'Easy (F0)' : 'Dễ trồng (F0)' },
-                    { id: 'medium', label: isEn ? 'Medium' : 'Trung bình' },
-                    { id: 'hard', label: isEn ? 'Advanced' : 'Nâng cao' }
+                    { id: 'all', label: tx({ vi: "Tất cả", en: "All Levels", zh: "所有难度" }) },
+                    { id: 'easy', label: tx({ vi: "Dễ trồng (F0)", en: "Easy (F0)", zh: "简单 (F0)" }) },
+                    { id: 'medium', label: tx({ vi: "Trung bình", en: "Medium", zh: "中等" }) },
+                    { id: 'hard', label: tx({ vi: "Nâng cao", en: "Advanced", zh: "进阶" }) }
                   ].map((item) => {
                     const isSelected = filters.difficulty === item.id;
                     return (
@@ -396,7 +397,7 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
           >
             <span className="flex items-center gap-2">
               <Tag className="w-3.5 h-3.5 text-herbal-600" />
-              <span>{isEn ? 'Popular Tags' : 'Từ Khóa Phổ Biến'}</span>
+              <span>{tx({ vi: "Từ Khóa Phổ Biến", en: "Popular Tags", zh: "热门标签" })}</span>
             </span>
             <ChevronDown
               className={`w-4 h-4 text-forest-400 transition-transform duration-200 ${
@@ -454,7 +455,7 @@ export const ActiveFilterPills: React.FC<ActiveFilterPillsProps> = ({
     const catCfg = getCategoryConfig(filters.category);
     const catName = isEn ? catCfg.labelEn : catCfg.labelVi;
     activePills.push({
-      label: `${isEn ? 'Category: ' : 'Danh mục: '}${catName}`,
+      label: `${tx({ vi: "Danh mục: ", en: "Category: ", zh: "分类: " })}${catName}`,
       onRemove: () => onFilterChange({ ...filters, category: 'all', subcategory: undefined })
     });
   }
@@ -463,7 +464,7 @@ export const ActiveFilterPills: React.FC<ActiveFilterPillsProps> = ({
     const sub = SUBCATEGORIES.find((s) => s.id === filters.subcategory);
     if (sub) {
       activePills.push({
-        label: `${isEn ? 'Sub: ' : 'Tiểu nhóm: '}${isEn ? sub.name_en : sub.name}`,
+        label: `${tx({ vi: "Tiểu nhóm: ", en: "Sub: ", zh: "子分类: " })}${isEn ? sub.name_en : sub.name}`,
         onRemove: () => onFilterChange({ ...filters, subcategory: undefined })
       });
     }
@@ -471,36 +472,36 @@ export const ActiveFilterPills: React.FC<ActiveFilterPillsProps> = ({
 
   if (filters.sunlight !== 'all') {
     const mapSunlight: Record<string, string> = {
-      full_sun: isEn ? 'Full Sun' : 'Nắng toàn phần',
-      partial_shade: isEn ? 'Part Shade' : 'Bán râm',
-      indoor: isEn ? 'Indoor' : 'Trong nhà'
+      full_sun: tx({ vi: "Nắng toàn phần", en: "Full Sun", zh: "全日照" }),
+      partial_shade: tx({ vi: "Bán râm", en: "Part Shade", zh: "半阴" }),
+      indoor: tx({ vi: "Trong nhà", en: "Indoor", zh: "室内" })
     };
     activePills.push({
-      label: `${isEn ? 'Sunlight: ' : 'Nắng: '}${mapSunlight[filters.sunlight]}`,
+      label: `${tx({ vi: "Nắng: ", en: "Sunlight: ", zh: "光照: " })}${mapSunlight[filters.sunlight]}`,
       onRemove: () => onFilterChange({ ...filters, sunlight: 'all' })
     });
   }
 
   if (filters.watering !== 'all') {
     const mapWater: Record<string, string> = {
-      daily: isEn ? 'Daily water' : 'Tưới hàng ngày',
-      moderate: isEn ? '2-3 days' : 'Tưới vừa phải',
-      drought_tolerant: isEn ? 'Drought tolerant' : 'Chịu hạn'
+      daily: tx({ vi: "Tưới hàng ngày", en: "Daily water", zh: "每日浇水" }),
+      moderate: tx({ vi: "Tưới vừa phải", en: "2-3 days", zh: "适度浇水" }),
+      drought_tolerant: tx({ vi: "Chịu hạn", en: "Drought tolerant", zh: "耐旱" })
     };
     activePills.push({
-      label: `${isEn ? 'Water: ' : 'Tưới: '}${mapWater[filters.watering]}`,
+      label: `${tx({ vi: "Tưới: ", en: "Water: ", zh: "水分: " })}${mapWater[filters.watering]}`,
       onRemove: () => onFilterChange({ ...filters, watering: 'all' })
     });
   }
 
   if (filters.difficulty !== 'all') {
     const mapDiff: Record<string, string> = {
-      easy: isEn ? 'Easy (F0)' : 'Dễ trồng (F0)',
-      medium: isEn ? 'Moderate' : 'Trung bình',
-      hard: isEn ? 'Advanced' : 'Nâng cao'
+      easy: tx({ vi: "Dễ trồng (F0)", en: "Easy (F0)", zh: "简单 (F0)" }),
+      medium: tx({ vi: "Trung bình", en: "Moderate", zh: "中等" }),
+      hard: tx({ vi: "Nâng cao", en: "Advanced", zh: "进阶" })
     };
     activePills.push({
-      label: `${isEn ? 'Difficulty: ' : 'Độ khó: '}${mapDiff[filters.difficulty]}`,
+      label: `${tx({ vi: "Độ khó: ", en: "Difficulty: ", zh: "难度: " })}${mapDiff[filters.difficulty]}`,
       onRemove: () => onFilterChange({ ...filters, difficulty: 'all' })
     });
   }
@@ -514,7 +515,7 @@ export const ActiveFilterPills: React.FC<ActiveFilterPillsProps> = ({
 
   if (filters.collection) {
     activePills.push({
-      label: `${isEn ? 'Collection: ' : 'Bộ: '}${filters.collection}`,
+      label: `${tx({ vi: "Bộ: ", en: "Collection: ", zh: "合集: " })}${filters.collection}`,
       onRemove: () => onFilterChange({ ...filters, collection: undefined })
     });
   }
@@ -524,7 +525,7 @@ export const ActiveFilterPills: React.FC<ActiveFilterPillsProps> = ({
   return (
     <div className="flex flex-wrap items-center gap-2 p-3 bg-forest-50/60 dark:bg-charcoal-800/60 rounded-2xl border border-forest-100 dark:border-forest-800">
       <span className="text-xs font-semibold text-forest-700 dark:text-forest-300">
-        {isEn ? 'Active filters:' : 'Đang lọc:'}
+        {tx({ vi: "Đang lọc:", en: "Active filters:", zh: "当前筛选:" })}
       </span>
 
       {activePills.map((pill, idx) => (
@@ -536,7 +537,7 @@ export const ActiveFilterPills: React.FC<ActiveFilterPillsProps> = ({
           <button
             onClick={pill.onRemove}
             className="hover:text-rose-600 transition p-0.5"
-            title={isEn ? 'Remove filter' : 'Xóa điều kiện này'}
+            title={tx({ vi: "Xóa điều kiện này", en: "Remove filter", zh: "移除此条件" })}
           >
             <X className="w-3 h-3" />
           </button>
@@ -547,7 +548,7 @@ export const ActiveFilterPills: React.FC<ActiveFilterPillsProps> = ({
         onClick={onReset}
         className="text-xs text-rose-600 hover:text-rose-700 dark:text-rose-400 font-semibold ml-auto transition hover:underline"
       >
-        {isEn ? 'Clear all' : 'Xóa tất cả'}
+        {tx({ vi: "Xóa tất cả", en: "Clear all", zh: "清除全部" })}
       </button>
     </div>
   );
@@ -586,7 +587,7 @@ export const MobileFilterDrawer: React.FC<MobileFilterDrawerProps> = ({
           <div className="flex items-center gap-2">
             <Filter className="w-5 h-5 text-herbal-600" />
             <h3 className="font-serif font-bold text-base text-forest-900 dark:text-cream-100">
-              {isEn ? 'Filter Plants' : 'Bộ Lọc Cây Trồng'}
+              {tx({ vi: "Bộ Lọc Cây Trồng", en: "Filter Plants", zh: "植物筛选器" })}
             </h3>
           </div>
           <button

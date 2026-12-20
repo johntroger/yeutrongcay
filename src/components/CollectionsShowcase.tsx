@@ -2,6 +2,8 @@ import React from 'react';
 import { Layers, Check, Info } from 'lucide-react';
 import { PLANT_COLLECTIONS } from '../data/collections.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
+import { overlayZhCollection } from '../services/zhContentService.ts';
 
 interface CollectionsShowcaseProps {
   selectedCollectionSlug?: string;
@@ -12,11 +14,15 @@ export const CollectionsShowcase: React.FC<CollectionsShowcaseProps> = ({
   selectedCollectionSlug,
   onSelectCollection
 }) => {
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
 
+  const localizedCollections = React.useMemo(
+    () => PLANT_COLLECTIONS.map((c) => overlayZhCollection(c, language)),
+    [language, zhContentRev]
+  );
   const selectedCol = React.useMemo(() => {
-    return PLANT_COLLECTIONS.find((c) => c.slug === selectedCollectionSlug);
-  }, [selectedCollectionSlug]);
+    return localizedCollections.find((c) => c.slug === selectedCollectionSlug);
+  }, [localizedCollections, selectedCollectionSlug]);
 
   return (
     <div className="w-full my-6">
@@ -28,13 +34,11 @@ export const CollectionsShowcase: React.FC<CollectionsShowcaseProps> = ({
               <Layers className="w-4 h-4" />
             </span>
             <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Curated Plant Solution Collections' : 'Bộ Sưu Tập Cây Trồng Theo Giải Pháp Thực Tế'}
+              {tx({ vi: "Bộ Sưu Tập Cây Trồng Theo Giải Pháp Thực Tế", en: "Curated Plant Solution Collections", zh: "精选植物解决方案合集" })}
             </h3>
           </div>
           <p className="text-xs text-forest-700/80 dark:text-forest-300 mt-0.5">
-            {isEn
-              ? 'Hand-picked combinations for specific urban needs: child wellness, heat proofing, air purification, and small-space harvest.'
-              : 'Tuyển tập cây trồng phối hợp giải quyết trọn gói từng nhu cầu: tủ thuốc gia đình, ban công nắng hướng Tây, lọc độc khí và quả ngọt đô thị.'}
+            {tx({ vi: "Tuyển tập cây trồng phối hợp giải quyết trọn gói từng nhu cầu: tủ thuốc gia đình, ban công nắng hướng Tây, lọc độc khí và quả ngọt đô thị.", en: "Hand-picked combinations for specific urban needs: child wellness, heat proofing, air purification, and small-space harvest.", zh: "针对特定城市需求的精选组合：儿童健康、隔热防晒、空气净化和小空间丰收。" })}
           </p>
         </div>
 
@@ -43,14 +47,14 @@ export const CollectionsShowcase: React.FC<CollectionsShowcaseProps> = ({
             onClick={() => onSelectCollection(undefined)}
             className="self-start sm:self-auto text-xs font-semibold text-herbal-700 dark:text-herbal-400 hover:underline flex items-center gap-1"
           >
-            <span>{isEn ? 'Show All Plants' : 'Xem lại tất cả cây'}</span>
+            <span>{tx({ vi: "Xem lại tất cả cây", en: "Show All Plants", zh: "显示所有植物" })}</span>
           </button>
         )}
       </div>
 
       {/* Grid Collections Slider */}
       <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5">
-        {PLANT_COLLECTIONS.map((col) => {
+        {localizedCollections.map((col) => {
           const isSelected = selectedCollectionSlug === col.slug;
           return (
             <button
@@ -72,7 +76,7 @@ export const CollectionsShowcase: React.FC<CollectionsShowcaseProps> = ({
                         : 'bg-forest-100 dark:bg-charcoal-800 text-forest-800 dark:text-forest-200'
                     }`}
                   >
-                    {col.plantIds.length} {isEn ? 'plants' : 'loài'}
+                    {col.plantIds.length} {tx({ vi: "loài", en: "plants", zh: "种" })}
                   </span>
                 </div>
                 <h4
@@ -110,7 +114,7 @@ export const CollectionsShowcase: React.FC<CollectionsShowcaseProps> = ({
                   {isEn ? selectedCol.title_en : selectedCol.title}
                 </h4>
                 <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-600 text-white">
-                  {selectedCol.plantIds.length} {isEn ? 'Curated Plants' : 'Bài viết trong bộ'}
+                  {selectedCol.plantIds.length} {tx({ vi: "Bài viết trong bộ", en: "Curated Plants", zh: "精选植物" })}
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-forest-800 dark:text-forest-200 leading-relaxed max-w-3xl">
@@ -120,7 +124,7 @@ export const CollectionsShowcase: React.FC<CollectionsShowcaseProps> = ({
                 <div className="flex items-start gap-1.5 pt-1 text-xs text-emerald-900 dark:text-emerald-300 font-medium">
                   <Info className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <span>
-                    <strong>{isEn ? 'Companion Planting Secret: ' : 'Mẹo Phối Chậu Trồng Xen: '}</strong>
+                    <strong>{tx({ vi: "Mẹo Phối Chậu Trồng Xen: ", en: "Companion Planting Secret: ", zh: "伴生种植秘诀： " })}</strong>
                     {isEn ? selectedCol.companion_planting_tip_en : selectedCol.companion_planting_tip}
                   </span>
                 </div>
@@ -131,7 +135,7 @@ export const CollectionsShowcase: React.FC<CollectionsShowcaseProps> = ({
               onClick={() => onSelectCollection(undefined)}
               className="px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-charcoal-800 text-forest-800 dark:text-forest-200 border border-emerald-200 dark:border-emerald-800 hover:bg-emerald-50 transition shrink-0 self-start md:self-auto"
             >
-              {isEn ? 'Close Collection Filter' : 'Bỏ lọc bộ sưu tập'}
+              {tx({ vi: "Bỏ lọc bộ sưu tập", en: "Close Collection Filter", zh: "关闭合集筛选" })}
             </button>
           </div>
         </div>

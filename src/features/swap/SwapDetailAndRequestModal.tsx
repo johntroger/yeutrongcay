@@ -23,6 +23,7 @@ import type { SwapRequest } from './types.ts';
 import { DEFAULT_SWAP_IMAGE, normalizeSwapImage } from '../../engines/swap/swapEngine.ts';
 import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
 import { BrandHeart } from '../../components/brand/BrandHeart.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface SwapDetailAndRequestModalProps {
   offer: SwapOffer | null;
@@ -110,9 +111,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
     e.preventDefault();
     if (!requesterName.trim() || !requesterContact.trim() || !message.trim()) {
       setSubmitError(
-        isEn
-          ? 'Please enter your name, contact info, and a short message.'
-          : 'Vui lòng nhập tên, thông tin liên hệ và lời nhắn trao đổi.'
+        tx({ vi: "Vui lòng nhập tên, thông tin liên hệ và lời nhắn trao đổi.", en: "Please enter your name, contact info, and a short message.", zh: "请输入您的姓名、联系方式简短留言。" })
       );
       return;
     }
@@ -133,7 +132,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
         setSubmittedRequest(created);
       }
     } catch (err: any) {
-      setSubmitError(err?.message || (isEn ? 'Failed to send request.' : 'Gửi yêu cầu thất bại.'));
+      setSubmitError(err?.message || (tx({ vi: "Gửi yêu cầu thất bại.", en: "Failed to send request.", zh: "发送请求失败。" })));
     } finally {
       setIsSubmitting(false);
     }
@@ -180,10 +179,10 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
               }`}
             >
               {offer.offer_type === 'giveaway'
-                ? isEn ? '🎁 Free Giveaway (0đ)' : '🎁 Tặng Miễn Phí (0đ)'
+                ? tx({ vi: "🎁 Tặng Miễn Phí (0đ)", en: "🎁 Free Giveaway ($0)", zh: "🎁 免费赠送 (¥0)" })
                 : offer.offer_type === 'exchange'
-                ? isEn ? '🔄 Direct Swap' : '🔄 Giao Lưu Đổi Cây'
-                : isEn ? '🔍 Seeking Variety' : '🔍 Cần Tìm Giống'}
+                ? tx({ vi: "🔄 Giao Lưu Đổi Cây", en: "🔄 Direct Swap", zh: "🔄 直接交换" })
+                : tx({ vi: "🔍 Cần Tìm Giống", en: "🔍 Seeking Variety", zh: "🔍 寻找品种" })}
             </span>
             <span className="px-3 py-1 rounded-full text-xs font-semibold bg-black/65 text-white backdrop-blur-xs">
               {offer.item_type}
@@ -194,7 +193,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
             <button
               type="button"
               onClick={() => onToggleSave(offer.id)}
-              title={isEn ? 'Save listing' : 'Lưu tin'}
+              title={tx({ vi: "Lưu tin", en: "Save listing", zh: "收藏列表" })}
               className={`p-2 rounded-full backdrop-blur-xs transition ${
                 isSaved ? 'bg-amber-500 text-white' : 'bg-black/50 hover:bg-amber-500 text-white'
               }`}
@@ -204,7 +203,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
             <button
               type="button"
               onClick={() => onShareOffer(offer)}
-              title={isEn ? 'Share deep link' : 'Chia sẻ link tin'}
+              title={tx({ vi: "Chia sẻ link tin", en: "Share deep link", zh: "分享深度链接" })}
               className="p-2 rounded-full bg-black/50 hover:bg-emerald-600 text-white backdrop-blur-xs transition"
             >
               <Share2 className="w-4 h-4" />
@@ -212,7 +211,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
             <button
               type="button"
               onClick={() => onReportOffer(offer)}
-              title={isEn ? 'Report listing' : 'Báo cáo'}
+              title={tx({ vi: "Báo cáo", en: "Report listing", zh: "举报信息" })}
               className="p-2 rounded-full bg-black/50 hover:bg-rose-600 text-white backdrop-blur-xs transition"
             >
               <Flag className="w-4 h-4" />
@@ -237,7 +236,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
               </div>
               <span className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-400">
                 <Lock className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
-                {isEn ? 'H8 District-level privacy' : 'Vị trí làm mờ chuẩn H8'}
+                {tx({ vi: "Vị trí làm mờ chuẩn H8", en: "H8 District-level privacy", zh: "H8 级区域隐私模糊" })}
               </span>
             </div>
 
@@ -256,11 +255,11 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
             <div className="p-3.5 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-1.5">
               <div className="flex items-center justify-between text-xs font-semibold">
                 <span className="text-forest-800 dark:text-slate-300">
-                  {isEn ? 'Slot Availability' : 'Tình trạng suất chia sẻ'}
+                  {tx({ vi: "Tình trạng suất chia sẻ", en: "Slot Availability", zh: "份额可用状态" })}
                 </span>
                 <span className={isFulfilled ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-700 dark:text-emerald-400'}>
                   {isFulfilled
-                    ? isEn ? 'Fulfilled (0 left)' : 'Đã hết suất (0)'
+                    ? tx({ vi: "Đã hết suất (0)", en: "Fulfilled (0 left)", zh: "已无剩余份额 (0)" })
                     : isEn ? `${qtyAvail} / ${qtyTotal} left` : `Còn ${qtyAvail} / ${qtyTotal} suất`}
                 </span>
               </div>
@@ -275,16 +274,16 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
             <div className="p-3.5 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 flex items-center justify-between">
               <div>
                 <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-                  {isEn ? 'Delivery Option' : 'Hình thức giao nhận'}
+                  {tx({ vi: "Hình thức giao nhận", en: "Delivery Option", zh: "配送方式" })}
                 </p>
                 <p className="text-xs font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5 mt-0.5">
                   <Truck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                   <span>
                     {offer.delivery_method === 'both'
-                      ? isEn ? 'Local Meetup & Postal Ship' : 'Gặp trực tiếp & Ship bưu điện'
+                      ? tx({ vi: "Gặp trực tiếp & Ship bưu điện", en: "Local Meetup & Postal Ship", zh: "同城自提与邮寄" })
                       : offer.delivery_method === 'postal_ship'
-                      ? isEn ? 'Postal Shipping' : 'Gửi bưu điện toàn quốc'
-                      : isEn ? 'Local Meetup Only' : 'Gặp trực tiếp khu vực'}
+                      ? tx({ vi: "Gửi bưu điện toàn quốc", en: "Postal Shipping", zh: "全国邮政寄送" })
+                      : tx({ vi: "Gặp trực tiếp khu vực", en: "Local Meetup Only", zh: "仅限同城自提" })}
                   </span>
                 </p>
               </div>
@@ -309,8 +308,8 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 <div>
                   <span className="font-bold">
                     {offer.offer_type === 'seek'
-                      ? isEn ? 'Can share in return: ' : 'Sẵn sàng tặng lại / cảm ơn: '
-                      : isEn ? 'Wanted in exchange: ' : 'Chủ vườn mong muốn đổi lấy: '}
+                      ? tx({ vi: "Sẵn sàng tặng lại / cảm ơn: ", en: "Can share in return: ", zh: "可回赠感谢物：" })
+                      : tx({ vi: "Chủ vườn mong muốn đổi lấy: ", en: "Wanted in exchange: ", zh: "期望交换植物：" })}
                   </span>
                   <span>{offer.wanted_in_return}</span>
                 </div>
@@ -323,7 +322,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-xs font-semibold text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-950/70 transition"
               >
                 <BookOpen className="w-4 h-4" />
-                <span>{isEn ? 'Open Botanical Care Guide in Encyclopedia →' : 'Mở Cẩm Nang Trồng & Chăm Sóc Chuẩn Khoa Học →'}</span>
+                <span>{tx({ vi: "Mở Cẩm Nang Trồng & Chăm Sóc Chuẩn Khoa Học →", en: "Open Botanical Care Guide in Encyclopedia →", zh: "在百科中打开植物养护指南 →" })}</span>
               </Link>
             )}
           </div>
@@ -343,7 +342,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 <p className="text-xs font-bold text-forest-950 dark:text-cream-50">{offer.user_name}</p>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400">
                   {offer.created_at} • {offer.interest_count ?? 0}{' '}
-                  {isEn ? 'requests' : 'lượt quan tâm'}
+                  {tx({ vi: "lượt quan tâm", en: "requests", zh: "关注次数" })}
                 </p>
               </div>
             </div>
@@ -353,7 +352,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
           {isOwner ? (
             <div className="p-4 rounded-2xl bg-forest-50 dark:bg-charcoal-800 border border-forest-200 dark:border-slate-700 space-y-3">
               <p className="text-xs font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'You own this listing' : 'Đây là tin đăng của bạn'}
+                {tx({ vi: "Đây là tin đăng của bạn", en: "You own this listing", zh: "这是您的发布" })}
               </p>
               <div className="flex flex-wrap gap-2">
                 <button
@@ -365,7 +364,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                   className="px-4 py-2 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-slate-700 text-xs font-semibold text-forest-900 dark:text-cream-100 flex items-center gap-1.5"
                 >
                   <Edit3 className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Edit Listing' : 'Chỉnh sửa tin'}</span>
+                  <span>{tx({ vi: "Chỉnh sửa tin", en: "Edit Listing", zh: "编辑信息" })}</span>
                 </button>
                 <button
                   type="button"
@@ -375,8 +374,8 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                   <Check className="w-3.5 h-3.5" />
                   <span>
                     {isFulfilled
-                      ? isEn ? 'Reopen Listing' : 'Mở lại tin'
-                      : isEn ? 'Mark as Fulfilled' : 'Đánh dấu đã hết suất'}
+                      ? tx({ vi: "Mở lại tin", en: "Reopen Listing", zh: "重新上架" })
+                      : tx({ vi: "Đánh dấu đã hết suất", en: "Mark as Fulfilled", zh: "标记为已满额" })}
                   </span>
                 </button>
                 <button
@@ -387,7 +386,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                   }}
                   className="px-4 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 text-xs font-semibold"
                 >
-                  {isEn ? 'Manage Requests →' : 'Quản lý yêu cầu nhận giống →'}
+                  {tx({ vi: "Quản lý yêu cầu nhận giống →", en: "Manage Requests →", zh: "管理领取请求 →" })}
                 </button>
               </div>
             </div>
@@ -397,12 +396,10 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-sm font-bold text-emerald-950 dark:text-emerald-100">
-                    {isEn
-                      ? 'Request Sent! Owner Contact Details Unlocked'
-                      : 'Đã Gửi Yêu Cầu! Thông Tin Hẹn Giao Nhận Đã Mở Khóa'}
+                    {tx({ vi: "Đã Gửi Yêu Cầu! Thông Tin Hẹn Giao Nhận Đã Mở Khóa", en: "Request Sent! Owner Contact Details Unlocked", zh: "请求已发送！交接联系方式已解锁" })}
                   </h4>
                   <p className="text-xs text-emerald-800 dark:text-emerald-300 mt-0.5">
-                    {isEn ? 'Current status:' : 'Trạng thái hiện tại:'}{' '}
+                    {tx({ vi: "Trạng thái hiện tại:", en: "Current status:", zh: "当前状态：" })}{' '}
                     <strong className="uppercase">{activeReq.status}</strong> •{' '}
                     {isEn ? `Requested ${activeReq.quantity_requested} slot(s)` : `Đăng ký ${activeReq.quantity_requested} suất`}
                   </p>
@@ -413,7 +410,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 <div className="p-3 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-200 dark:border-emerald-800 flex items-center justify-between gap-2">
                   <div className="text-xs text-forest-950 dark:text-cream-50">
                     <span className="font-bold text-emerald-700 dark:text-emerald-400 block text-[11px]">
-                      {isEn ? 'Pickup / Zalo Note:' : 'Ghi chú liên hệ chủ vườn:'}
+                      {tx({ vi: "Ghi chú liên hệ chủ vườn:", en: "Pickup / Zalo Note:", zh: "自提与备注：" })}
                     </span>
                     <span>{offer.contact_note}</span>
                   </div>
@@ -423,7 +420,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                     className="px-2.5 py-1.5 rounded-lg bg-emerald-100 dark:bg-emerald-900 text-emerald-900 dark:text-emerald-100 text-[11px] font-semibold flex items-center gap-1 shrink-0"
                   >
                     {copiedContact ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                    <span>{copiedContact ? (isEn ? 'Copied' : 'Đã chép') : (isEn ? 'Copy' : 'Chép')}</span>
+                    <span>{copiedContact ? (tx({ vi: "Đã chép", en: "Copied", zh: "已复制" })) : (tx({ vi: "Chép", en: "Copy", zh: "复制" }))}</span>
                   </button>
                 </div>
               )}
@@ -438,7 +435,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                   className="px-3.5 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold flex items-center gap-1.5"
                 >
                   <ShieldCheck className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Start 7-Day Quarantine Tracker' : 'Theo dõi Cách Ly 7 Ngày cho cây này'}</span>
+                  <span>{tx({ vi: "Theo dõi Cách Ly 7 Ngày cho cây này", en: "Start 7-Day Quarantine Tracker", zh: "启动 7 天隔离观察期" })}</span>
                 </button>
                 <button
                   type="button"
@@ -448,7 +445,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                   }}
                   className="px-3.5 py-2 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-300 dark:border-emerald-700 text-emerald-800 dark:text-emerald-300 text-xs font-semibold"
                 >
-                  {isEn ? 'Track in My Swaps →' : 'Theo dõi tại Tin Của Tôi →'}
+                  {tx({ vi: "Theo dõi tại Tin Của Tôi →", en: "Track in My Swaps →", zh: "在我的交换中查看 →" })}
                 </button>
               </div>
             </div>
@@ -456,12 +453,10 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
             <div className="p-4 rounded-2xl bg-slate-100 dark:bg-charcoal-800 border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <p className="text-xs font-bold text-slate-800 dark:text-slate-200">
-                  {isEn ? 'This listing has been fulfilled.' : 'Tin này đã tặng / trao đổi hết suất.'}
+                  {tx({ vi: "Tin này đã tặng / trao đổi hết suất.", en: "This listing has been fulfilled.", zh: "此信息已全数送出/交换完毕。" })}
                 </p>
                 <p className="text-[11px] text-slate-600 dark:text-slate-400">
-                  {isEn
-                    ? 'Check Smart Matcher to find other gardens sharing similar varieties.'
-                    : 'Hãy xem mục Khớp Cặp Đổi Cây để tìm các nhà vườn khác có giống tương tự.'}
+                  {tx({ vi: "Hãy xem mục Khớp Cặp Đổi Cây để tìm các nhà vườn khác có giống tương tự.", en: "Check Smart Matcher to find other gardens sharing similar varieties.", zh: "查看智能匹配以寻找分享相似品种的其他花园。" })}
                 </p>
               </div>
               <button
@@ -473,7 +468,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold flex items-center gap-1.5 shrink-0"
               >
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Open Smart Matcher' : 'Tìm cặp thay thế'}</span>
+                <span>{tx({ vi: "Tìm cặp thay thế", en: "Open Smart Matcher", zh: "打开智能匹配" })}</span>
               </button>
             </div>
           ) : (
@@ -485,35 +480,35 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 <BrandHeart className="w-4 h-4" />
                 <h4 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50">
                   {offer.offer_type === 'seek'
-                    ? isEn ? 'Offer Your Plant / Contact Seeker' : 'Ngỏ Ý Chia Sẻ Giống Cho Người Tìm'
-                    : isEn ? 'Send Swap / Seedling Request' : 'Gửi Yêu Cầu Nhận Giống / Đề Xuất Đổi Cây'}
+                    ? tx({ vi: "Ngỏ Ý Chia Sẻ Giống Cho Người Tìm", en: "Offer Your Plant / Contact Seeker", zh: "提供您的植物 / 联系求租者" })
+                    : tx({ vi: "Gửi Yêu Cầu Nhận Giống / Đề Xuất Đổi Cây", en: "Send Swap / Seedling Request", zh: "发送交换 / 幼苗请求" })}
                 </h4>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-[11px] font-bold text-forest-900 dark:text-slate-200 mb-1">
-                    {isEn ? 'Your Name *' : 'Tên của bạn *'}
+                    {tx({ vi: "Tên của bạn *", en: "Your Name *", zh: "您的姓名 *" })}
                   </label>
                   <input
                     type="text"
                     required
                     value={requesterName}
                     onChange={(e) => setRequesterName(e.target.value)}
-                    placeholder={isEn ? 'e.g., Minh (District 3)' : 'Ví dụ: Minh (Vườn Quận 3)'}
+                    placeholder={tx({ vi: "Ví dụ: Minh (Vườn Quận 3)", en: "e.g., Minh (District 3)", zh: "例如：明 (3郡)" })}
                     className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-slate-700 bg-white dark:bg-charcoal-900 text-xs text-forest-950 dark:text-cream-50"
                   />
                 </div>
                 <div>
                   <label className="block text-[11px] font-bold text-forest-900 dark:text-slate-200 mb-1">
-                    {isEn ? 'Your Zalo / Phone / Email *' : 'Zalo / SĐT / Email liên hệ *'}
+                    {tx({ vi: "Zalo / SĐT / Email liên hệ *", en: "Your Zalo / Phone / Email *", zh: "Zalo / 电话 / 邮箱 *" })}
                   </label>
                   <input
                     type="text"
                     required
                     value={requesterContact}
                     onChange={(e) => setRequesterContact(e.target.value)}
-                    placeholder={isEn ? 'Zalo 090x... or email' : 'Zalo 090x... hoặc email'}
+                    placeholder={tx({ vi: "Zalo 090x... hoặc email", en: "Zalo 090x... or email", zh: "Zalo 090x... 或邮箱" })}
                     className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-slate-700 bg-white dark:bg-charcoal-900 text-xs text-forest-950 dark:text-cream-50"
                   />
                 </div>
@@ -522,7 +517,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="block text-[11px] font-bold text-forest-900 dark:text-slate-200 mb-1">
-                    {isEn ? 'Quantity Requested' : 'Số suất muốn nhận'}
+                    {tx({ vi: "Số suất muốn nhận", en: "Quantity Requested", zh: "请求份额数量" })}
                   </label>
                   <select
                     value={quantityRequested}
@@ -532,7 +527,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                     {Array.from({ length: Math.min(5, Math.max(1, qtyAvail)) }, (_, i) => i + 1).map(
                       (n) => (
                         <option key={n} value={n}>
-                          {n} {isEn ? 'slot(s)' : 'suất'}
+                          {n} {tx({ vi: "suất", en: "slot(s)", zh: "个名额" })}
                         </option>
                       )
                     )}
@@ -541,7 +536,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
 
                 <div>
                   <label className="block text-[11px] font-bold text-forest-900 dark:text-slate-200 mb-1">
-                    {isEn ? 'Preferred Handoff' : 'Hình thức nhận'}
+                    {tx({ vi: "Hình thức nhận", en: "Preferred Handoff", zh: "首选交接方式" })}
                   </label>
                   <select
                     value={deliveryChoice}
@@ -549,10 +544,10 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                     className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-slate-700 bg-white dark:bg-charcoal-900 text-xs text-forest-950 dark:text-cream-50"
                   >
                     {(offer.delivery_method !== 'postal_ship') && (
-                      <option value="meetup">{isEn ? 'Local Meetup' : 'Gặp trực tiếp'}</option>
+                      <option value="meetup">{tx({ vi: "Gặp trực tiếp", en: "Local Meetup", zh: "同城自提" })}</option>
                     )}
                     {(offer.delivery_method === 'postal_ship' || offer.delivery_method === 'both') && (
-                      <option value="postal_ship">{isEn ? 'Postal Shipping' : 'Gửi bưu điện'}</option>
+                      <option value="postal_ship">{tx({ vi: "Gửi bưu điện", en: "Postal Shipping", zh: "邮政寄送" })}</option>
                     )}
                   </select>
                 </div>
@@ -561,16 +556,14 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
               {offer.offer_type === 'exchange' && (
                 <div>
                   <label className="block text-[11px] font-bold text-forest-900 dark:text-slate-200 mb-1">
-                    {isEn ? 'Plant / Cutting You Offer in Return' : 'Giống cây bạn đề xuất đổi lại'}
+                    {tx({ vi: "Giống cây bạn đề xuất đổi lại", en: "Plant / Cutting You Offer in Return", zh: "您回赠的植物 / 插条" })}
                   </label>
                   <input
                     type="text"
                     value={offeredInReturn}
                     onChange={(e) => setOfferedInReturn(e.target.value)}
                     placeholder={
-                      isEn
-                        ? 'e.g., 1 rooted pot of Dwarf Ambarella'
-                        : 'Ví dụ: 1 bầu Cóc Thái lùn hoặc cành Bạc Hà Âu khỏe'
+                      tx({ vi: "Ví dụ: 1 bầu Cóc Thái lùn hoặc cành Bạc Hà Âu khỏe", en: "e.g., 1 rooted pot of Dwarf Ambarella", zh: "例如：1 盆矮生人面果或健康薄荷枝条" })
                     }
                     className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-slate-700 bg-white dark:bg-charcoal-900 text-xs text-forest-950 dark:text-cream-50"
                   />
@@ -579,7 +572,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
 
               <div>
                 <label className="block text-[11px] font-bold text-forest-900 dark:text-slate-200 mb-1">
-                  {isEn ? 'Message & Preferred Schedule *' : 'Lời nhắn & thời gian hẹn phù hợp *'}
+                  {tx({ vi: "Lời nhắn & thời gian hẹn phù hợp *", en: "Message & Preferred Schedule *", zh: "留言与合适时间 *" })}
                 </label>
                 <textarea
                   rows={2}
@@ -587,9 +580,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder={
-                    isEn
-                      ? 'Hi! I would love to pick up a cutting this weekend and follow the 7-day quarantine...'
-                      : 'Chào bạn, mình muốn xin/đổi 1 suất vào cuối tuần và sẽ cách ly đủ 7 ngày theo chuẩn vườn...'
+                    tx({ vi: "Chào bạn, mình muốn xin/đổi 1 suất vào cuối tuần và sẽ cách ly đủ 7 ngày theo chuẩn vườn...", en: "Hi! I would love to pick up a cutting this weekend and follow the 7-day quarantine...", zh: "您好！我想在这个周末领取一份并遵循 7 天隔离期..." })
                   }
                   className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-slate-700 bg-white dark:bg-charcoal-900 text-xs text-forest-950 dark:text-cream-50"
                 />
@@ -607,8 +598,8 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 <Send className="w-3.5 h-3.5" />
                 <span>
                   {isSubmitting
-                    ? isEn ? 'Sending Request...' : 'Đang gửi yêu cầu...'
-                    : isEn ? 'Send Request & Unlock Contact' : 'Gửi Yêu Cầu & Mở Khóa Liên Hệ'}
+                    ? tx({ vi: "Đang gửi yêu cầu...", en: "Sending Request...", zh: "正在发送请求..." })
+                    : tx({ vi: "Gửi Yêu Cầu & Mở Khóa Liên Hệ", en: "Send Request & Unlock Contact", zh: "发送请求并解锁联系方式" })}
                 </span>
               </button>
             </form>

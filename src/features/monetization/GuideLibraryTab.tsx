@@ -4,6 +4,7 @@ import { Search, BookOpen, ArrowRight, Clock, X } from 'lucide-react';
 import { MONETIZATION_CATEGORIES } from '../../data/monetization/categories.ts';
 import { filterHubArticles } from '../../engines/monetization/greenEconomyHubEngine.ts';
 import type { HubMetadataSnapshot } from './types.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface GuideLibraryTabProps {
   metadata: HubMetadataSnapshot | null;
@@ -71,9 +72,7 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
                 setCurrentPage(1);
               }}
               placeholder={
-                isEn
-                  ? 'Search across 144+ guides (accent-insensitive, e.g. din lang, bokashi, rosemary)...'
-                  : 'Tìm nhanh trong 144+ bài hướng dẫn (hỗ trợ không dấu: trun que, bokashi, dinh lang)...'
+                tx({ vi: "Tìm nhanh trong 144+ bài hướng dẫn (hỗ trợ không dấu: trun que, bokashi, dinh lang)...", en: "Search across 144+ guides (accent-insensitive, e.g. din lang, bokashi, rosemary)...", zh: "在 144+ 篇指南中搜索（不区分拼音/大小写，例如 din lang, bokashi, rosemary）..." })
               }
               className="w-full rounded-2xl border border-forest-100 dark:border-slate-700 bg-cream-50 dark:bg-charcoal-800 pl-10 pr-9 py-2.5 text-xs sm:text-sm text-forest-950 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-herbal-500/40"
             />
@@ -84,7 +83,7 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
                   setSearchQuery('');
                   setCurrentPage(1);
                 }}
-                aria-label={isEn ? 'Clear search' : 'Xóa tìm kiếm'}
+                aria-label={tx({ vi: "Xóa tìm kiếm", en: "Clear search", zh: "清空搜索" })}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
               >
                 <X className="w-4 h-4" />
@@ -98,12 +97,12 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
               onChange={(e) => setSortBy(e.target.value as 'newest' | 'oldest' | 'title_asc')}
               className="rounded-2xl border border-forest-100 dark:border-slate-700 bg-cream-50 dark:bg-charcoal-800 px-3 py-2.5 text-xs font-semibold text-forest-900 dark:text-cream-100"
             >
-              <option value="newest">{isEn ? 'Newest Updated' : 'Mới cập nhật'}</option>
-              <option value="title_asc">{isEn ? 'Title (A–Z)' : 'Tiêu đề (A–Z)'}</option>
-              <option value="oldest">{isEn ? 'Oldest First' : 'Cũ đến mới'}</option>
+              <option value="newest">{tx({ vi: "Mới cập nhật", en: "Newest Updated", zh: "最新更新" })}</option>
+              <option value="title_asc">{tx({ vi: "Tiêu đề (A–Z)", en: "Title (A–Z)", zh: "标题 (A–Z)" })}</option>
+              <option value="oldest">{tx({ vi: "Cũ đến mới", en: "Oldest First", zh: "最早优先" })}</option>
             </select>
             <span className="text-xs font-bold text-slate-500 dark:text-slate-400 px-2 whitespace-nowrap">
-              {filteredArticles.length} {isEn ? 'guides' : 'bài'}
+              {filteredArticles.length} {tx({ vi: "bài", en: "guides", zh: "篇指南" })}
             </span>
           </div>
         </div>
@@ -122,7 +121,7 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
                 : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300 border-forest-100 dark:border-slate-700 hover:bg-forest-50'
             }`}
           >
-            {isEn ? 'All Silos' : 'Tất cả'} ({metadata?.totalArticles ?? 0})
+            {tx({ vi: "Tất cả", en: "All Silos", zh: "所有分类" })} ({metadata?.totalArticles ?? 0})
           </button>
 
           {MONETIZATION_CATEGORIES.map((cat) => {
@@ -152,13 +151,13 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
       {/* Articles Grid */}
       {!metadata ? (
         <div className="bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-12 text-center text-xs font-semibold text-slate-500">
-          {isEn ? 'Loading guide metadata...' : 'Đang nạp thư viện 144+ bài hướng dẫn...'}
+          {tx({ vi: "Đang nạp thư viện 144+ bài hướng dẫn...", en: "Loading guide metadata...", zh: "正在加载指南元数据..." })}
         </div>
       ) : visibleArticles.length === 0 ? (
         <div className="bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-12 text-center space-y-3">
           <BookOpen className="w-8 h-8 text-slate-400 mx-auto" />
           <p className="text-sm font-bold text-forest-950 dark:text-cream-100">
-            {isEn ? 'No matching guides found' : 'Không tìm thấy bài viết khớp từ khóa'}
+            {tx({ vi: "Không tìm thấy bài viết khớp từ khóa", en: "No matching guides found", zh: "未找到匹配的指南" })}
           </p>
           <button
             type="button"
@@ -169,7 +168,7 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
             }}
             className="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold"
           >
-            {isEn ? 'Reset Filters' : 'Đặt lại bộ lọc'}
+            {tx({ vi: "Đặt lại bộ lọc", en: "Reset Filters", zh: "重置筛选" })}
           </button>
         </div>
       ) : (
@@ -217,7 +216,7 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
                     to={art.path}
                     className="font-bold text-herbal-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
                   >
-                    <span>{isEn ? 'Read Guide' : 'Xem hướng dẫn'}</span>
+                    <span>{tx({ vi: "Xem hướng dẫn", en: "Read Guide", zh: "阅读指南" })}</span>
                     <ArrowRight className="w-3 h-3" />
                   </Link>
                 </div>
@@ -236,11 +235,11 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
             onClick={() => changePage(safePage - 1)}
             className="px-3.5 py-2 rounded-xl border border-forest-100 dark:border-slate-700 bg-white dark:bg-charcoal-900 text-xs font-bold disabled:opacity-40"
           >
-            {isEn ? 'Previous' : 'Trang trước'}
+            {tx({ vi: "Trang trước", en: "Previous", zh: "上一页" })}
           </button>
 
           <span className="text-xs font-semibold text-slate-600 dark:text-slate-300 px-3">
-            {isEn ? 'Page' : 'Trang'} {safePage} / {totalPages}
+            {tx({ vi: "Trang", en: "Page", zh: "页" })} {safePage} / {totalPages}
           </span>
 
           <button
@@ -249,7 +248,7 @@ export const GuideLibraryTab: React.FC<GuideLibraryTabProps> = ({
             onClick={() => changePage(safePage + 1)}
             className="px-3.5 py-2 rounded-xl border border-forest-100 dark:border-slate-700 bg-white dark:bg-charcoal-900 text-xs font-bold disabled:opacity-40"
           >
-            {isEn ? 'Next' : 'Trang sau'}
+            {tx({ vi: "Trang sau", en: "Next", zh: "下一页" })}
           </button>
         </div>
       )}

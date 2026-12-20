@@ -11,6 +11,7 @@ import {
   WasteInputGrams,
   BioWasteResult
 } from '../../engines/monetization/BioWasteCnBalancerEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const BioWasteCnBalancerWidget: React.FC = () => {
   const { isEn } = useLanguage();
@@ -47,15 +48,13 @@ export const BioWasteCnBalancerWidget: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-herbal-50 dark:bg-herbal-950/60 text-herbal-700 dark:text-herbal-300 text-xs font-semibold mb-2 border border-herbal-200 dark:border-herbal-800">
             <Recycle className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Bio-Waste C:N Balancer' : 'Bộ Cân Bằng Sinh Học Rác Thải C:N'}</span>
+            <span>{tx({ vi: "Bộ Cân Bằng Sinh Học Rác Thải C:N", en: "Bio-Waste C:N Balancer", zh: "C:N 生物废弃物平衡器" })}</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Zero-Odor Vermicompost & Carbon:Nitrogen Engine' : 'Cân Bằng Rác Thải Nhà Bếp & Tháp Trùn Quế Không Mùi'}
+            {tx({ vi: "Cân Bằng Rác Thải Nhà Bếp & Tháp Trùn Quế Không Mùi", en: "Zero-Odor Vermicompost & Carbon:Nitrogen Engine", zh: "无味厨余与碳氮比引擎" })}
           </h3>
           <p className="text-xs sm:text-sm text-charcoal-700 dark:text-forest-200 mt-1">
-            {isEn
-              ? 'Input your daily kitchen scraps to balance Carbon:Nitrogen ratio and prevent foul odors in apartment.'
-              : 'Nhập lượng rác nhà bếp hàng ngày để cân bằng tỷ lệ C:N, triệt tiêu 100% mùi hôi và dự báo sản lượng phân trùn quế.'}
+            {tx({ vi: "Nhập lượng rác nhà bếp hàng ngày để cân bằng tỷ lệ C:N, triệt tiêu 100% mùi hôi và dự báo sản lượng phân trùn quế.", en: "Input your daily kitchen scraps to balance Carbon:Nitrogen ratio and prevent foul odors in apartment.", zh: "输入每日厨余垃圾量以平衡碳氮比 (C:N)，100% 消除异味并预测蚯蚓粪产量。" })}
           </p>
         </div>
       </div>
@@ -65,7 +64,7 @@ export const BioWasteCnBalancerWidget: React.FC = () => {
         <div className="lg:col-span-7 space-y-4">
           <h4 className="text-xs font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100 flex items-center gap-2">
             <Leaf className="w-4 h-4 text-herbal-600" />
-            <span>{isEn ? 'Daily Kitchen Scrap Inputs (Grams)' : 'Lượng Rác Thải Hàng Ngày Của Gia Đình (Gam)'}</span>
+            <span>{tx({ vi: "Lượng Rác Thải Hàng Ngày Của Gia Đình (Gam)", en: "Daily Kitchen Scrap Inputs (Grams)", zh: "每日家庭厨余输入 (克)" })}</span>
           </h4>
 
           {/* Rác xanh (Giàu Đạm) */}

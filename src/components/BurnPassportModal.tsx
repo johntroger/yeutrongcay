@@ -4,6 +4,7 @@ import { RegisteredPlantPassport, plantPassportRegistryService } from '../servic
 import { web3WalletService } from '../services/web3WalletService.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { awardKarmaPoints } from '../services/karmaService.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface BurnPassportModalProps {
   isOpen: boolean;
@@ -50,7 +51,7 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
 
     const numericTokenId = parseInt(passport.token_id.replace('#', '').trim(), 10);
     if (isNaN(numericTokenId)) {
-      setErrorMessage(isEn ? 'Invalid Token ID' : 'Mã Token ID không hợp lệ');
+      setErrorMessage(tx({ vi: "Mã Token ID không hợp lệ", en: "Invalid Token ID", zh: "无效的 Token ID" }));
       return;
     }
 
@@ -127,7 +128,7 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
         }
       }
 
-      setErrorMessage(msg || (isEn ? 'Burn transaction failed or was rejected' : 'Giao dịch đốt NFT bị từ chối hoặc thất bại'));
+      setErrorMessage(msg || (tx({ vi: "Giao dịch đốt NFT bị từ chối hoặc thất bại", en: "Burn transaction failed or was rejected", zh: "销毁交易失败或被拒绝" })));
       setIsBurning(false);
     }
   };
@@ -144,10 +145,10 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
             </div>
             <div>
               <h3 className="text-base font-bold text-forest-950 dark:text-white font-serif">
-                {isEn ? 'Burn & Reincarnate Botanical NFT' : 'Hóa Vàng & Tái Sinh Hộ Chiếu NFT'}
+                {tx({ vi: "Hóa Vàng & Tái Sinh Hộ Chiếu NFT", en: "Burn & Reincarnate Botanical NFT", zh: "销毁并转世植物 NFT" })}
               </h3>
               <p className="text-[11px] text-rose-600 dark:text-rose-400 font-medium">
-                {isEn ? 'Strict Security: Only Owner Has Burn Right' : 'Bảo mật: Chỉ người sở hữu mới được quyền đốt'}
+                {tx({ vi: "Bảo mật: Chỉ người sở hữu mới được quyền đốt", en: "Strict Security: Only Owner Has Burn Right", zh: "严格安全：仅所有者拥有销毁权" })}
               </p>
             </div>
           </div>
@@ -190,7 +191,7 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
           <div className="p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/60 border border-rose-300 dark:border-rose-800 text-rose-900 dark:text-rose-200 space-y-2">
             <div className="flex items-center gap-2 font-bold text-xs">
               <ShieldAlert className="w-4 h-4 text-rose-600 shrink-0" />
-              <span>{isEn ? 'Access Denied: Not the NFT Owner' : 'Từ Chối Quyền Truy Cập: Không Phải Chủ Sở Hữu'}</span>
+              <span>{tx({ vi: "Từ Chối Quyền Truy Cập: Không Phải Chủ Sở Hữu", en: "Access Denied: Not the NFT Owner", zh: "拒绝访问：非 NFT 所有者" })}</span>
             </div>
             <p className="text-xs leading-relaxed">
               {isEn
@@ -202,7 +203,7 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
           <div className="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 text-amber-950 dark:text-amber-200 space-y-2 text-xs">
             <div className="flex items-center gap-2 font-bold text-amber-900 dark:text-amber-300">
               <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-              <span>{isEn ? 'Reincarnation Mechanism' : 'Cơ Chế Tái Sinh & Giải Phóng Khóa Độc Bản'}</span>
+              <span>{tx({ vi: "Cơ Chế Tái Sinh & Giải Phóng Khóa Độc Bản", en: "Reincarnation Mechanism", zh: "转世机制" })}</span>
             </div>
             <ul className="list-disc pl-4 space-y-1 text-[11px] text-amber-900/90 dark:text-amber-200/90 leading-relaxed">
               <li>
@@ -222,8 +223,8 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
         {isOwner && (
           <div className="space-y-1.5">
             <label className="text-xs font-bold text-forest-900 dark:text-white flex items-center justify-between">
-              <span>{isEn ? 'Reason for Burning:' : 'Lý do Hóa Vàng / Đổi ảnh:'}</span>
-              <span className="text-[10px] text-forest-500">{isEn ? 'Saved in Burn Ledger' : 'Lưu vào sổ cái lịch sử'}</span>
+              <span>{tx({ vi: "Lý do Hóa Vàng / Đổi ảnh:", en: "Reason for Burning:", zh: "销毁原因：" })}</span>
+              <span className="text-[10px] text-forest-500">{tx({ vi: "Lưu vào sổ cái lịch sử", en: "Saved in Burn Ledger", zh: "已保存至销毁账本" })}</span>
             </label>
             <textarea
               rows={2}
@@ -247,7 +248,7 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
           <div className="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/80 border border-emerald-400 text-emerald-900 dark:text-emerald-200 text-xs flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Check className="w-4 h-4 text-emerald-600 shrink-0" />
-              <span>{isEn ? 'NFT successfully burned on-chain! Redirecting...' : 'Hóa vàng on-chain thành công! Đang chuyển sang màn hình đúc lại...'}</span>
+              <span>{tx({ vi: "Hóa vàng on-chain thành công! Đang chuyển sang màn hình đúc lại...", en: "NFT successfully burned on-chain! Redirecting...", zh: "NFT 已在链上成功销毁！正在重定向..." })}</span>
             </div>
             <a
               href={web3WalletService.getExplorerTxUrl(successTxHash, chainId || null)}
@@ -268,7 +269,7 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
             disabled={isBurning}
             className="px-4 py-2 rounded-xl text-xs font-bold text-forest-700 dark:text-forest-300 hover:bg-forest-100 dark:hover:bg-forest-900 transition"
           >
-            {isEn ? 'Cancel' : 'Hủy Bỏ'}
+            {tx({ vi: "Hủy Bỏ", en: "Cancel", zh: "取消" })}
           </button>
 
           <button
@@ -283,8 +284,8 @@ export const BurnPassportModal: React.FC<BurnPassportModalProps> = ({
             )}
             <span>
               {isBurning
-                ? (isEn ? 'Executing On-chain Burn...' : 'Đang Đốt On-chain...')
-                : (isEn ? 'Confirm On-chain Burn (0đ Gas)' : 'Xác Nhận Đốt On-Chain (0đ Gas)')}
+                ? (tx({ vi: "Đang Đốt On-chain...", en: "Executing On-chain Burn...", zh: "正在执行链上销毁..." }))
+                : (tx({ vi: "Xác Nhận Đốt On-Chain (0đ Gas)", en: "Confirm On-chain Burn ($0 Gas)", zh: "确认链上销毁 (¥0 Gas)" }))}
             </span>
           </button>
         </div>

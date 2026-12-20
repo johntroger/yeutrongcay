@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useSEO } from '../utils/useSEO.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface TimelineItem {
   periodVi: string;
@@ -227,12 +228,8 @@ export const FounderPage: React.FC = () => {
   const { isEn } = useLanguage();
 
   useSEO({
-    title: isEn
-      ? 'Tran Thanh Tung, MBA — Founder & Admin | Yeu Trong Cay'
-      : 'ThS. Trần Thanh Tùng — Nhà Sáng Lập & Quản Trị | Yêu Trồng Cây',
-    description: isEn
-      ? 'Profile of Tran Thanh Tung, MBA — Founder & Admin of Yeu Trong Cay (yeutrongcay.com), Deputy Head of Digital Economics Department at Nguyen Tat Thanh University, and Founder of VNEconomics.'
-      : 'Hồ sơ ThS. Trần Thanh Tùng — Nhà sáng lập & Quản trị viên Yêu Trồng Cây (yeutrongcay.com), Phó Trưởng Bộ môn Kinh tế số (ĐH Nguyễn Tất Thành) và Nhà sáng lập VNEconomics.',
+    title: tx({ vi: "ThS. Trần Thanh Tùng — Nhà Sáng Lập & Quản Trị | Yêu Trồng Cây", en: "Tran Thanh Tung, MBA — Founder & Admin | Yeu Trong Cay", zh: "Tran Thanh Tung, MBA — 创始人兼管理员 | YeuTrongCay" }),
+    description: tx({ vi: "Hồ sơ ThS. Trần Thanh Tùng — Nhà sáng lập & Quản trị viên Yêu Trồng Cây (yeutrongcay.com), Phó Trưởng Bộ môn Kinh tế số (ĐH Nguyễn Tất Thành) và Nhà sáng lập VNEconomics.", en: "Profile of Tran Thanh Tung, MBA — Founder & Admin of Yeu Trong Cay (yeutrongcay.com), Deputy Head of Digital Economics Department at Nguyen Tat Thanh University, and Founder of VNEconomics.", zh: "Tran Thanh Tung, MBA 的个人资料 — YeuTrongCay (yeutrongcay.com) 创始人兼管理员、阮惠大学数字经济系副主任及 VNEconomics 创始人。" }),
     canonicalUrl: 'https://yeutrongcay.com/founder',
     ogImage: 'https://yeutrongcay.com/images/founder/tran-thanh-tung.jpg',
     keywords: RESEARCH_KEYWORDS,
@@ -283,11 +280,11 @@ export const FounderPage: React.FC = () => {
         <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-forest-700 dark:text-forest-300">
           <Link to="/" className="hover:text-forest-950 dark:hover:text-white flex items-center gap-1 transition">
             <Home className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Home' : 'Trang chủ'}</span>
+            <span>{tx({ vi: "Trang chủ", en: "Home", zh: "首页" })}</span>
           </Link>
           <ChevronRight className="w-3 h-3 text-forest-400" />
           <span className="font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Founder & Admin' : 'Nhà sáng lập & Admin'}
+            {tx({ vi: "Nhà sáng lập & Admin", en: "Founder & Admin", zh: "创始人兼管理员" })}
           </span>
         </nav>
       </div>
@@ -303,7 +300,7 @@ export const FounderPage: React.FC = () => {
               <div className="w-36 h-36 sm:w-44 sm:h-44 rounded-3xl overflow-hidden border-2 border-emerald-400/50 shadow-2xl bg-forest-900">
                 <img
                   src="/images/founder/tran-thanh-tung.jpg"
-                  alt={isEn ? 'Tran Thanh Tung, MBA — Founder & Admin of Yeu Trong Cay' : 'ThS. Trần Thanh Tùng — Nhà sáng lập & Quản trị viên Yêu Trồng Cây'}
+                  alt={tx({ vi: "ThS. Trần Thanh Tùng — Nhà sáng lập & Quản trị viên Yêu Trồng Cây", en: "Tran Thanh Tung, MBA — Founder & Admin of Yeu Trong Cay", zh: "Tran Thanh Tung, MBA — YeuTrongCay 创始人兼管理员" })}
                   className="w-full h-full object-cover object-top"
                 />
               </div>
@@ -313,17 +310,15 @@ export const FounderPage: React.FC = () => {
             <div className="flex-1 text-center md:text-left space-y-3">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
                 <Sprout className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Founder & Administrator — Yêu Trồng Cây' : 'Nhà Sáng Lập & Quản Trị Viên — Yêu Trồng Cây'}</span>
+                <span>{tx({ vi: "Nhà Sáng Lập & Quản Trị Viên — Yêu Trồng Cây", en: "Founder & Administrator — Yeu Trong Cay", zh: "创始人兼管理员 — YeuTrongCay" })}</span>
               </div>
 
               <div>
                 <h1 className="text-2xl sm:text-4xl font-serif font-bold tracking-tight text-white">
-                  {isEn ? 'Tran Thanh Tung, MBA' : 'ThS. Trần Thanh Tùng'}
+                  {tx({ vi: "ThS. Trần Thanh Tùng", en: "Tran Thanh Tung, MBA", zh: "陈清松，工商管理硕士" })}
                 </h1>
                 <p className="text-xs sm:text-sm text-emerald-200/90 mt-1 font-medium">
-                  {isEn
-                    ? 'Deputy Head of Digital Economics Department & Full-time Lecturer at Nguyen Tat Thanh University (NTTU)'
-                    : 'Phó Trưởng Bộ môn Kinh tế số · Giảng viên cơ hữu Khoa Quản trị Kinh doanh, ĐH Nguyễn Tất Thành (NTTU)'}
+                  {tx({ vi: "Phó Trưởng Bộ môn Kinh tế số · Giảng viên cơ hữu Khoa Quản trị Kinh doanh, ĐH Nguyễn Tất Thành (NTTU)", en: "Deputy Head of Digital Economics Department & Full-time Lecturer at Nguyen Tat Thanh University (NTTU)", zh: "阮达培大学数字经济系副主任兼全职讲师" })}
                 </p>
               </div>
 
@@ -359,7 +354,7 @@ export const FounderPage: React.FC = () => {
           <div className="flex items-center gap-2.5 border-b border-forest-100 dark:border-forest-800 pb-3">
             <Sparkles className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Academic & Industry Biography' : 'Tiểu Sử Học Thuật & Kinh Nghiệm'}
+              {tx({ vi: "Tiểu Sử Học Thuật & Kinh Nghiệm", en: "Academic & Industry Biography", zh: "学术与行业传记" })}
             </h2>
           </div>
 
@@ -399,7 +394,7 @@ export const FounderPage: React.FC = () => {
             <div className="flex items-center gap-2.5 border-b border-forest-100 dark:border-forest-800 pb-3">
               <Building2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
               <h2 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Academic & Founder Roles' : 'Công Tác Học Thuật & Sáng Lập'}
+                {tx({ vi: "Công Tác Học Thuật & Sáng Lập", en: "Academic & Founder Roles", zh: "学术与创始人职务" })}
               </h2>
             </div>
 
@@ -430,7 +425,7 @@ export const FounderPage: React.FC = () => {
             <div className="flex items-center gap-2.5 border-b border-forest-100 dark:border-forest-800 pb-3">
               <Briefcase className="w-5 h-5 text-amber-600 dark:text-amber-400" />
               <h2 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Industry Experience' : 'Kinh Nghiệm Doanh Nghiệp'}
+                {tx({ vi: "Kinh Nghiệm Doanh Nghiệp", en: "Industry Experience", zh: "行业经验" })}
               </h2>
             </div>
 
@@ -464,7 +459,7 @@ export const FounderPage: React.FC = () => {
             <div className="flex items-center gap-2.5 border-b border-forest-100 dark:border-forest-800 pb-3">
               <GraduationCap className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
               <h2 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Education' : 'Quá Trình Đào Tạo'}
+                {tx({ vi: "Quá Trình Đào Tạo", en: "Education", zh: "教育背景" })}
               </h2>
             </div>
 
@@ -493,7 +488,7 @@ export const FounderPage: React.FC = () => {
             <div className="flex items-center gap-2.5 border-b border-forest-100 dark:border-forest-800 pb-3">
               <Award className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
               <h2 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Teaching & Research Interests' : 'Lĩnh Vực Giảng Dạy & Nghiên Cứu'}
+                {tx({ vi: "Lĩnh Vực Giảng Dạy & Nghiên Cứu", en: "Teaching & Research Interests", zh: "教学与研究方向" })}
               </h2>
             </div>
 
@@ -515,7 +510,7 @@ export const FounderPage: React.FC = () => {
           <div className="flex items-center gap-2.5 border-b border-forest-100 dark:border-forest-800 pb-3">
             <BookOpen className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Selected Works & Publications (ORCID)' : 'Công Trình & Ấn Phẩm Tiêu Biểu (ORCID)'}
+              {tx({ vi: "Công Trình & Ấn Phẩm Tiêu Biểu (ORCID)", en: "Selected Works & Publications (ORCID)", zh: "精选著作与出版物 (ORCID)" })}
             </h2>
           </div>
 
@@ -555,7 +550,7 @@ export const FounderPage: React.FC = () => {
                     rel="noopener noreferrer"
                     className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-900 dark:text-cream-100 hover:border-emerald-500 transition self-start sm:self-center"
                   >
-                    <span>{isEn ? 'View' : 'Xem nguồn'}</span>
+                    <span>{tx({ vi: "Xem nguồn", en: "View", zh: "查看来源" })}</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 )}
@@ -569,7 +564,7 @@ export const FounderPage: React.FC = () => {
           <div className="flex items-center gap-2.5 border-b border-forest-100 dark:border-forest-800 pb-3">
             <Globe className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Verified Academic & Official Links' : 'Liên Kết Học Thuật & Kênh Chính Thức'}
+              {tx({ vi: "Liên Kết Học Thuật & Kênh Chính Thức", en: "Verified Academic & Official Links", zh: "学术认证与官方链接" })}
             </h2>
           </div>
 
@@ -596,14 +591,14 @@ export const FounderPage: React.FC = () => {
               to="/about"
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs font-semibold transition"
             >
-              <span>{isEn ? 'About Yêu Trồng Cây Project' : 'Giới thiệu dự án Yêu Trồng Cây'}</span>
+              <span>{tx({ vi: "Giới thiệu dự án Yêu Trồng Cây", en: "About Yeu Trong Cay Project", zh: "关于 YeuTrongCay 项目" })}</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </Link>
             <Link
               to="/lien-he"
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-cream-200 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-forest-900 dark:text-cream-100 text-xs font-semibold transition border border-forest-200 dark:border-forest-700"
             >
-              <span>{isEn ? 'Contact & Collaboration' : 'Liên hệ & Hợp tác'}</span>
+              <span>{tx({ vi: "Liên hệ & Hợp tác", en: "Contact & Collaboration", zh: "联系与合作" })}</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </Link>
           </div>

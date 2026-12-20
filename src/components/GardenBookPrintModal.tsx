@@ -11,6 +11,7 @@ import {
 import { UserGarden, GardenPlant, PlantDiaryEntry, PlantGrowthStatus } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { RegionKey } from '../data/seasonalCalendar.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface GardenBookPrintModalProps {
   isOpen: boolean;
@@ -64,7 +65,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
     south: { vi: 'Miền Nam (Nhiệt đới 2 mùa mưa nắng)', en: 'Southern Region (Tropical wet & dry)' },
   };
 
-  const todayStr = new Date().toLocaleDateString(isEn ? 'en-US' : 'vi-VN', {
+  const todayStr = new Date().toLocaleDateString(tx({ vi: "vi-VN", en: "en-US", zh: "zh-CN" }), {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -122,12 +123,10 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
           </div>
           <div>
             <h3 className="font-serif font-bold text-sm sm:text-base text-forest-950 dark:text-cream-50">
-              {isEn ? 'Printable Garden Book & Dossier Preview' : 'Xem Trước Sổ Tay Vườn & Hồ Sơ Sinh Trưởng'}
+              {tx({ vi: "Xem Trước Sổ Tay Vườn & Hồ Sơ Sinh Trưởng", en: "Printable Garden Book & Dossier Preview", zh: "可打印花园手册与档案预览" })}
             </h3>
             <p className="text-[11px] text-gray-500 dark:text-gray-400">
-              {isEn
-                ? 'Publication-quality layout formatted for A4 printing or PDF export.'
-                : 'Định dạng chuẩn trang A4 in ấn chuyên nghiệp hoặc lưu trữ PDF sắc nét.'}
+              {tx({ vi: "Định dạng chuẩn trang A4 in ấn chuyên nghiệp hoặc lưu trữ PDF sắc nét.", en: "Publication-quality layout formatted for A4 printing or PDF export.", zh: "适合 A4 打印或 PDF 导出的出版级排版。" })}
             </p>
           </div>
         </div>
@@ -154,7 +153,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
             className="px-4 py-2 rounded-xl bg-forest-900 hover:bg-forest-950 text-white font-bold text-xs flex items-center gap-2 shadow-sm transition"
           >
             <Printer className="w-4 h-4 text-herbal-400" />
-            <span>{isEn ? 'Print / Save as PDF' : 'In / Tải Về PDF'}</span>
+            <span>{tx({ vi: "In / Tải Về PDF", en: "Print / Save as PDF", zh: "打印 / 保存为 PDF" })}</span>
           </button>
 
           {/* Close */}
@@ -183,15 +182,13 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forest-900 text-white text-[10px] uppercase font-bold tracking-widest">
               <span>yeutrongcay.com</span>
               <span>•</span>
-              <span>{isEn ? 'URBAN BOTANICAL GUILD' : 'HỆ SINH THÁI NÔNG NGHIỆP ĐÔ THỊ'}</span>
+              <span>{tx({ vi: "HỆ SINH THÁI NÔNG NGHIỆP ĐÔ THỊ", en: "URBAN BOTANICAL GUILD", zh: "城市植物学工会" })}</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-serif font-black tracking-tight text-forest-950 uppercase pt-2">
-              {isEn ? 'Urban Botanical Garden Book' : 'Sổ Tay Vườn Đô Thị & Hồ Sơ Cây'}
+              {tx({ vi: "Sổ Tay Vườn Đô Thị & Hồ Sơ Cây", en: "Urban Botanical Garden Book", zh: "城市植物花园手册" })}
             </h1>
             <p className="text-xs text-forest-800 font-sans italic tracking-wide">
-              {isEn
-                ? 'Official growth dossier, plant passports, and seasonal care ledger'
-                : 'Hồ sơ pháp lý sinh trưởng, lý lịch chậu cây và nhật ký nông vụ đô thị'}
+              {tx({ vi: "Hồ sơ pháp lý sinh trưởng, lý lịch chậu cây và nhật ký nông vụ đô thị", en: "Official growth dossier, plant passports, and seasonal care ledger", zh: "官方生长档案、植物护照与季节性养护台账" })}
             </p>
           </div>
 
@@ -199,28 +196,28 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
           <div className="py-8 space-y-6">
             <div className="text-center space-y-1">
               <span className="text-[11px] uppercase font-bold text-gray-500 tracking-wider">
-                {isEn ? 'Registered Garden Title' : 'Tên Khu Vườn Đăng Ký'}
+                {tx({ vi: "Tên Khu Vườn Đăng Ký", en: "Registered Garden Title", zh: "已登记花园名称" })}
               </span>
               <h2 className="text-2xl sm:text-3xl font-serif font-bold text-forest-900">
-                {garden?.garden_name || (isEn ? 'Balcony Sanctuary' : 'Vườn Ban Công Xanh')}
+                {garden?.garden_name || (tx({ vi: "Vườn Ban Công Xanh", en: "Balcony Sanctuary", zh: "阳台绿洲" }))}
               </h2>
               <p className="text-xs text-gray-600">
-                {garden?.description || (isEn ? 'Sustainable micro-climate urban sanctuary' : 'Không gian nông nghiệp đô thị vi khí hậu tự nhiên')}
+                {garden?.description || (tx({ vi: "Không gian nông nghiệp đô thị vi khí hậu tự nhiên", en: "Sustainable micro-climate urban sanctuary", zh: "可持续微气候城市绿洲" }))}
               </p>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-cream-50 border border-forest-100 text-center">
               <div>
                 <span className="text-[10px] uppercase font-bold text-gray-500 block">
-                  {isEn ? 'Head Gardener' : 'Chủ Vườn'}
+                  {tx({ vi: "Chủ Vườn", en: "Head Gardener", zh: "首席园丁" })}
                 </span>
                 <span className="text-xs font-bold text-forest-900 block mt-0.5">
-                  {garden?.user_name || (isEn ? 'Urban Botanist' : 'Người Làm Vườn')}
+                  {garden?.user_name || (tx({ vi: "Người Làm Vườn", en: "Urban Botanist", zh: "城市植物学家" }))}
                 </span>
               </div>
               <div>
                 <span className="text-[10px] uppercase font-bold text-gray-500 block">
-                  {isEn ? 'Location' : 'Khu Vực'}
+                  {tx({ vi: "Khu Vực", en: "Location", zh: "位置" })}
                 </span>
                 <span className="text-xs font-bold text-forest-900 block mt-0.5">
                   {garden?.city || 'Hồ Chí Minh'}
@@ -228,15 +225,15 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
               </div>
               <div>
                 <span className="text-[10px] uppercase font-bold text-gray-500 block">
-                  {isEn ? 'Total Plants' : 'Số Lượng Chậu'}
+                  {tx({ vi: "Số Lượng Chậu", en: "Total Plants", zh: "植物总数" })}
                 </span>
                 <span className="text-xs font-bold text-emerald-800 block mt-0.5">
-                  {plants.length} {isEn ? 'plants' : 'chậu'}
+                  {plants.length} {tx({ vi: "chậu", en: "plants", zh: "盆" })}
                 </span>
               </div>
               <div>
                 <span className="text-[10px] uppercase font-bold text-gray-500 block">
-                  {isEn ? 'Issued Date' : 'Ngày Xuất Bản'}
+                  {tx({ vi: "Ngày Xuất Bản", en: "Issued Date", zh: "签发日期" })}
                 </span>
                 <span className="text-xs font-bold text-forest-900 block mt-0.5">
                   {todayStr}
@@ -253,7 +250,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
               </div>
               <div>
                 <span className="font-bold text-forest-950 block">
-                  {isEn ? 'Regional Climate Sector:' : 'Phân Khu Khí Hậu Nông Vụ:'}
+                  {tx({ vi: "Phân Khu Khí Hậu Nông Vụ:", en: "Regional Climate Sector:", zh: "农事气候分区：" })}
                 </span>
                 <span className="text-forest-700 text-[11px]">
                   {regionNames[region][isEn ? 'en' : 'vi']}
@@ -276,10 +273,10 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
           <div className="flex items-center justify-between border-b border-gray-300 pb-2">
             <h3 className="font-serif font-bold text-lg text-forest-950 flex items-center gap-2">
               <Layers className="w-4 h-4 text-herbal-700" />
-              <span>{isEn ? 'Balcony Plant Inventory & Care Index' : 'Danh Mục Thống Kê & Chu Kỳ Chăm Sóc Cây Trong Vườn'}</span>
+              <span>{tx({ vi: "Danh Mục Thống Kê & Chu Kỳ Chăm Sóc Cây Trong Vườn", en: "Balcony Plant Inventory & Care Index", zh: "阳台植物库存与护理指数" })}</span>
             </h3>
             <span className="text-xs text-gray-500">
-              {filteredPlants.length} {isEn ? 'registered containers' : 'chậu cây đã đăng ký'}
+              {filteredPlants.length} {tx({ vi: "chậu cây đã đăng ký", en: "registered containers", zh: "已登记花盆" })}
             </span>
           </div>
 
@@ -287,12 +284,12 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
             <thead>
               <tr className="bg-forest-900 text-white font-bold">
                 <th className="p-2.5 rounded-l-lg">#</th>
-                <th className="p-2.5">{isEn ? 'Plant Name & Species' : 'Tên Cây & Giống'}</th>
-                <th className="p-2.5">{isEn ? 'Pot Type' : 'Chậu Trồng'}</th>
-                <th className="p-2.5">{isEn ? 'Planted Date' : 'Ngày Trồng'}</th>
-                <th className="p-2.5">{isEn ? 'Growth Stage' : 'Trạng Thái'}</th>
-                <th className="p-2.5">{isEn ? 'Water / Feed' : 'Chu Kỳ Tưới/Bón'}</th>
-                <th className="p-2.5 rounded-r-lg text-right">{isEn ? 'Photo Logs' : 'Mốc Ảnh'}</th>
+                <th className="p-2.5">{tx({ vi: "Tên Cây & Giống", en: "Plant Name & Species", zh: "植物名称与品种" })}</th>
+                <th className="p-2.5">{tx({ vi: "Chậu Trồng", en: "Pot Type", zh: "花盆类型" })}</th>
+                <th className="p-2.5">{tx({ vi: "Ngày Trồng", en: "Planted Date", zh: "种植日期" })}</th>
+                <th className="p-2.5">{tx({ vi: "Trạng Thái", en: "Growth Stage", zh: "生长阶段" })}</th>
+                <th className="p-2.5">{tx({ vi: "Chu Kỳ Tưới/Bón", en: "Water / Feed", zh: "浇水 / 施肥" })}</th>
+                <th className="p-2.5 rounded-r-lg text-right">{tx({ vi: "Mốc Ảnh", en: "Photo Logs", zh: "照片日志" })}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-200">
@@ -316,7 +313,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
                       <span>{plant.watering_interval_days || 1}d / {plant.fertilizing_interval_days || 14}d</span>
                     </td>
                     <td className="p-2.5 text-right font-bold text-herbal-700">
-                      {logsCount} {isEn ? 'logs' : 'ảnh'}
+                      {logsCount} {tx({ vi: "ảnh", en: "logs", zh: "条日志" })}
                     </td>
                   </tr>
                 );
@@ -332,10 +329,10 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
           <div className="flex items-center justify-between border-b border-gray-300 pb-2">
             <h3 className="font-serif font-bold text-lg text-forest-950 flex items-center gap-2">
               <Leaf className="w-4 h-4 text-herbal-700" />
-              <span>{isEn ? 'Individual Plant Dossiers & Growth Milestones' : 'Hồ Sơ Chi Tiết & Dòng Thời Gian Lớn Lên'}</span>
+              <span>{tx({ vi: "Hồ Sơ Chi Tiết & Dòng Thời Gian Lớn Lên", en: "Individual Plant Dossiers & Growth Milestones", zh: "独立植物档案与生长里程碑" })}</span>
             </h3>
             <span className="text-xs text-gray-500">
-              {isEn ? 'Before/After Photographic Records' : 'Lưu Vết Ảnh Before/After'}
+              {tx({ vi: "Lưu Vết Ảnh Before/After", en: "Before/After Photographic Records", zh: "前后对比照片记录" })}
             </span>
           </div>
 
@@ -367,13 +364,13 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
                       </span>
                     </div>
                     <p className="text-xs text-gray-500 italic mt-0.5 ml-8">
-                      {plant.species_name || (isEn ? 'Urban Potted Plant' : 'Cây chậu ban công')} • {plant.pot_type}
+                      {plant.species_name || (tx({ vi: "Cây chậu ban công", en: "Urban Potted Plant", zh: "城市盆栽植物" }))} • {plant.pot_type}
                     </p>
                   </div>
 
                   <div className="text-right text-[11px] text-gray-500">
-                    <span className="font-semibold block">{isEn ? 'Planted On:' : 'Ngày trồng:'} {plant.planted_date}</span>
-                    <span className="text-emerald-700 font-bold block">{plantLogs.length} {isEn ? 'photo milestones' : 'mốc nhật ký ảnh'}</span>
+                    <span className="font-semibold block">{tx({ vi: "Ngày trồng:", en: "Planted On:", zh: "种植于：" })} {plant.planted_date}</span>
+                    <span className="text-emerald-700 font-bold block">{plantLogs.length} {tx({ vi: "mốc nhật ký ảnh", en: "photo milestones", zh: "照片里程碑" })}</span>
                   </div>
                 </div>
 
@@ -381,26 +378,26 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs bg-cream-50/70 p-4 rounded-2xl">
                   <div>
                     <span className="font-bold text-gray-500 block uppercase text-[10px]">
-                      {isEn ? 'Watering Schedule' : 'Chu Kỳ Tưới'}
+                      {tx({ vi: "Chu Kỳ Tưới", en: "Watering Schedule", zh: "浇水计划" })}
                     </span>
                     <span className="font-semibold text-forest-900">
-                      {plant.watering_interval_days || 1} {isEn ? 'day(s)/time' : 'ngày/lần'}
+                      {plant.watering_interval_days || 1} {tx({ vi: "ngày/lần", en: "day(s)/time", zh: "天/次" })}
                     </span>
                   </div>
                   <div>
                     <span className="font-bold text-gray-500 block uppercase text-[10px]">
-                      {isEn ? 'Fertilization' : 'Dinh Dưỡng Phân Bón'}
+                      {tx({ vi: "Dinh Dưỡng Phân Bón", en: "Fertilization", zh: "营养施肥" })}
                     </span>
                     <span className="font-semibold text-forest-900">
-                      {plant.fertilizing_interval_days || 14} {isEn ? 'days/cycle' : 'ngày/kỳ bón'}
+                      {plant.fertilizing_interval_days || 14} {tx({ vi: "ngày/kỳ bón", en: "days/cycle", zh: "天/周期" })}
                     </span>
                   </div>
                   <div>
                     <span className="font-bold text-gray-500 block uppercase text-[10px]">
-                      {isEn ? 'Gardener Notes' : 'Ghi Chú Cá Nhân'}
+                      {tx({ vi: "Ghi Chú Cá Nhân", en: "Gardener Notes", zh: "园丁备注" })}
                     </span>
                     <span className="text-gray-700 italic">
-                      {plant.notes || (isEn ? 'Naturally tended in balcony sunlight.' : 'Chăm sóc tự nhiên trên ban công.')}
+                      {plant.notes || (tx({ vi: "Chăm sóc tự nhiên trên ban công.", en: "Naturally tended in balcony sunlight.", zh: "在阳台阳光下自然养护。" }))}
                     </span>
                   </div>
                 </div>
@@ -409,7 +406,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
                 <div className="space-y-2">
                   <span className="text-xs font-bold text-forest-950 flex items-center gap-1.5">
                     <SplitSquareVertical className="w-3.5 h-3.5 text-herbal-700" />
-                    <span>{isEn ? 'Growth Journey: Day 1 vs Latest Milestone' : 'Hành Trình Lớn Lên: Ngày Đầu Trồng vs Mốc Mới Nhất'}</span>
+                    <span>{tx({ vi: "Hành Trình Lớn Lên: Ngày Đầu Trồng vs Mốc Mới Nhất", en: "Growth Journey: Day 1 vs Latest Milestone", zh: "生长历程：第一天对比最新里程碑" })}</span>
                   </span>
 
                   <div className="grid grid-cols-2 gap-4">
@@ -423,7 +420,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
                         />
                       </div>
                       <div className="flex items-center justify-between text-[11px]">
-                        <span className="font-bold text-gray-700">{isEn ? 'Day 1 Planting' : 'Ngày Đầu Trồng'}</span>
+                        <span className="font-bold text-gray-700">{tx({ vi: "Ngày Đầu Trồng", en: "Day 1 Planting", zh: "种植第一天" })}</span>
                         <span className="font-mono text-gray-500">{initialDate}</span>
                       </div>
                     </div>
@@ -439,7 +436,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
                       </div>
                       <div className="flex items-center justify-between text-[11px]">
                         <span className="font-bold text-herbal-900">
-                          {latestEntry ? latestEntry.stage : (isEn ? 'Current Status' : 'Hiện tại')}
+                          {latestEntry ? latestEntry.stage : (tx({ vi: "Hiện tại", en: "Current Status", zh: "当前状态" }))}
                         </span>
                         <span className="font-mono text-gray-500">{latestDate}</span>
                       </div>
@@ -460,12 +457,10 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
             <div className="space-y-1">
               <h5 className="font-bold text-xs text-forest-950 uppercase tracking-wide flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>{isEn ? 'Botanical Integrity & Eco-Standard Verified' : 'Cam Kết Chuẩn Sinh Thái & Dược Liệu Sạch'}</span>
+                <span>{tx({ vi: "Cam Kết Chuẩn Sinh Thái & Dược Liệu Sạch", en: "Botanical Integrity & Eco-Standard Verified", zh: "植物完整性与生态标准验证" })}</span>
               </h5>
               <p className="text-[11px] text-gray-600">
-                {isEn
-                  ? 'Cultivated without chemical pesticides using 100% organic neem oil, biochar, and vermicompost in accordance with Yeu Trong Cay urban standards.'
-                  : 'Canh tác hoàn toàn không hóa chất, sử dụng 100% dầu neem lạnh, trấu hun và phân trùn quế theo quy chuẩn vườn phố bền vững.'}
+                {tx({ vi: "Canh tác hoàn toàn không hóa chất, sử dụng 100% dầu neem lạnh, trấu hun và phân trùn quế theo quy chuẩn vườn phố bền vững.", en: "Cultivated without chemical pesticides using 100% organic neem oil, biochar, and vermicompost in accordance with Yeu Trong Cay urban standards.", zh: "遵循 YeuTrongCay 城市标准，采用100%有机印楝油、生物炭和蚯蚓粪种植，全程无化学农药。" })}
               </p>
             </div>
 
@@ -477,9 +472,7 @@ export const GardenBookPrintModal: React.FC<GardenBookPrintModalProps> = ({
           </div>
 
           <div className="text-center text-[10px] text-gray-400">
-            {isEn
-              ? 'Published from Yeu Trong Cay (yeutrongcay.com) - The Sustainable Urban Gardening & AI Plant Health Platform.'
-              : 'Tài liệu xuất bản từ hệ thống Yêu Trồng Cây (yeutrongcay.com) - Nền tảng Nông nghiệp Đô thị & Bác Sĩ Cây Trồng AI.'}
+            {tx({ vi: "Tài liệu xuất bản từ hệ thống Yêu Trồng Cây (yeutrongcay.com) - Nền tảng Nông nghiệp Đô thị & Bác Sĩ Cây Trồng AI.", en: "Published from Yeu Trong Cay (yeutrongcay.com) - The Sustainable Urban Gardening & AI Plant Health Platform.", zh: "本文档由 YeuTrongCay (yeutrongcay.com) - 可持续城市园艺与AI植物健康平台发布。" })}
           </div>
         </div>
 

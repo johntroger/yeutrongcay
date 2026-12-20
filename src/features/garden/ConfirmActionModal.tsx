@@ -1,6 +1,7 @@
 import React from 'react';
 import { AlertTriangle, X } from 'lucide-react';
 import type { ConfirmDialogState } from './types.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface ConfirmActionModalProps {
   dialog: ConfirmDialogState | null;
@@ -11,7 +12,7 @@ interface ConfirmActionModalProps {
 export const ConfirmActionModal: React.FC<ConfirmActionModalProps> = ({
   dialog,
   onClose,
-  isEn
+  isEn: _isEn
 }) => {
   if (!dialog) return null;
 
@@ -60,7 +61,7 @@ export const ConfirmActionModal: React.FC<ConfirmActionModalProps> = ({
             onClick={onClose}
             className="px-4 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-800 dark:text-forest-200 hover:bg-forest-50 dark:hover:bg-charcoal-800 cursor-pointer"
           >
-            {isEn ? 'Cancel' : 'Hủy bỏ'}
+            {tx({ vi: "Hủy bỏ", en: "Cancel", zh: "取消" })}
           </button>
           <button
             type="button"

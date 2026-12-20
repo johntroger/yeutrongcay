@@ -13,6 +13,8 @@ import {
 } from 'lucide-react';
 import { AgritechCompany, AgritechCompanyType } from '../../types/agritech.ts';
 import { useLanguage } from '../../context/LanguageContext.tsx';
+import { tx } from '../../utils/localeUtils.ts';
+import { overlayZhAgritechCompany } from '../../services/zhContentService.ts';
 
 interface AgritechCardProps {
   company: AgritechCompany;
@@ -108,8 +110,9 @@ export const AgritechLogo: React.FC<{
   );
 };
 
-export const AgritechCard: React.FC<AgritechCardProps> = ({ company }) => {
-  const { isEn } = useLanguage();
+export const AgritechCard: React.FC<AgritechCardProps> = ({ company: rawCompany }) => {
+  const { isEn, language, zhContentRev: _zhRev } = useLanguage();
+  const company = overlayZhAgritechCompany(rawCompany, language);
   const detailPath = `/san-agritech/${company.slug}`;
   const categoryLabel = isEn ? company.categoryEn : company.category;
   const excerptText = isEn ? company.excerptEn : company.excerpt;
@@ -177,7 +180,7 @@ export const AgritechCard: React.FC<AgritechCardProps> = ({ company }) => {
         {company.featured && (
           <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-herbal-600 text-white">
             <Sparkles className="w-2.5 h-2.5" />
-            {isEn ? 'Featured' : 'Nổi bật'}
+            {tx({ vi: "Nổi bật", en: "Featured", zh: "精选" })}
           </span>
         )}
         <span
@@ -189,7 +192,7 @@ export const AgritechCard: React.FC<AgritechCardProps> = ({ company }) => {
         {company.transferReady && (
           <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-forest-50 text-forest-800 border border-forest-200 dark:bg-forest-900/50 dark:text-herbal-300 dark:border-forest-700">
             <Handshake className="w-2.5 h-2.5" />
-            {isEn ? 'Partner-ready' : 'Chuyển giao'}
+            {tx({ vi: "Chuyển giao", en: "Partner-ready", zh: "可转让" })}
           </span>
         )}
       </div>
@@ -216,7 +219,7 @@ export const AgritechCard: React.FC<AgritechCardProps> = ({ company }) => {
           rel="noopener noreferrer"
           onClick={(e) => e.stopPropagation()}
           className="relative z-10 inline-flex items-center gap-1 px-2 py-1 rounded-md bg-herbal-50 hover:bg-herbal-600 text-herbal-700 hover:text-white border border-herbal-200 hover:border-herbal-600 dark:bg-emerald-950/60 dark:hover:bg-herbal-600 dark:text-herbal-300 dark:hover:text-white dark:border-emerald-800 font-bold transition-colors shrink-0"
-          title={`${isEn ? 'Visit official website' : 'Truy cập website chính thức'}: ${host}`}
+          title={`${tx({ vi: "Truy cập website chính thức", en: "Visit official website", zh: "访问官方网站" })}: ${host}`}
         >
           <span>Website</span>
           <ExternalLink className="w-3 h-3" />

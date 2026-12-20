@@ -3,6 +3,7 @@ import { PlantCategory } from '../types/index.ts';
 import { Sparkles, Shield, Leaf, Coins } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { getCategoryConfig } from '../config/ecosystemRegistry.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface HeroProps {
   activeMode: PlantCategory;
@@ -19,8 +20,8 @@ export const Hero: React.FC<HeroProps> = ({ activeMode }) => {
   const modeBadge = isLegacyMode ? t(`hero.${activeMode}.badge`) : (isEn ? catConfig.labelEn : catConfig.labelVi);
   const modeTitle = isLegacyMode ? t(`hero.${activeMode}.title`) : (isEn ? catConfig.headingEn : catConfig.headingVi);
   const modeDescription = isLegacyMode ? t(`hero.${activeMode}.description`) : (isEn ? catConfig.descriptionEn : catConfig.descriptionVi);
-  const stat1 = isLegacyMode ? t(`hero.${activeMode}.stat1`) : (isEn ? 'Eco-Verified Catalog' : 'Tuyển tập chuẩn sinh thái');
-  const stat2 = isLegacyMode ? t(`hero.${activeMode}.stat2`) : (isEn ? 'Standardized Knowledge' : 'Tri thức bách khoa chuẩn hóa');
+  const stat1 = isLegacyMode ? t(`hero.${activeMode}.stat1`) : (tx({ vi: "Tuyển tập chuẩn sinh thái", en: "Eco-Verified Catalog", zh: "生态验证目录" }));
+  const stat2 = isLegacyMode ? t(`hero.${activeMode}.stat2`) : (tx({ vi: "Tri thức bách khoa chuẩn hóa", en: "Standardized Knowledge", zh: "标准化知识" }));
 
   return (
     <section className="relative overflow-hidden pt-8 pb-12 bg-gradient-to-b from-forest-50/50 via-cream-100 to-cream-100 dark:from-charcoal-900/60 dark:via-charcoal-950 dark:to-charcoal-950 border-b border-forest-100/50 dark:border-forest-900/50 transition-colors duration-200">

@@ -6,6 +6,7 @@ import type {
   SwapMatchResult,
   SwapPlantCategory,
 } from '../../features/swap/types.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 function normalizeVietnamese(str: string): string {
   if (!str) return '';
@@ -240,9 +241,9 @@ export function extractProvinceLabel(
       return isEn ? entry.labelEn : entry.labelVi;
     }
   }
-  if (region === 'north') return isEn ? 'Northern Vietnam' : 'Miền Bắc';
-  if (region === 'central') return isEn ? 'Central Vietnam' : 'Miền Trung';
-  return isEn ? 'Southern Vietnam' : 'Miền Nam';
+  if (region === 'north') return tx({ vi: "Miền Bắc", en: "Northern Vietnam", zh: "越南北部" });
+  if (region === 'central') return tx({ vi: "Miền Trung", en: "Central Vietnam", zh: "越南中部" });
+  return tx({ vi: "Miền Nam", en: "Southern Vietnam", zh: "越南南部" });
 }
 
 export function normalizeItemFormat(

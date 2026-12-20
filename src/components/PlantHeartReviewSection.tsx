@@ -15,6 +15,7 @@ import {
   MessageCircle,
 } from 'lucide-react';
 import { BrandHeart } from './brand/BrandHeart.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface PlantHeartReviewSectionProps {
   plantSlug: string;
@@ -102,9 +103,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
 
     if (attachedPhotos.length + files.length > 2) {
       setErrorMessage(
-        isEn
-          ? 'Maximum 2 photos per review to keep storage optimized.'
-          : 'Để tối ưu dung lượng, bạn chỉ có thể đính kèm tối đa 2 bức ảnh.'
+        tx({ vi: "Để tối ưu dung lượng, bạn chỉ có thể đính kèm tối đa 2 bức ảnh.", en: "Maximum 2 photos per review to keep storage optimized.", zh: "为优化存储，每条评价最多可附带2张照片。" })
       );
       return;
     }
@@ -137,11 +136,11 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
     setSuccessMessage(null);
 
     if (!authorName.trim()) {
-      setErrorMessage(isEn ? 'Please enter your name.' : 'Vui lòng nhập tên của bạn.');
+      setErrorMessage(tx({ vi: "Vui lòng nhập tên của bạn.", en: "Please enter your name.", zh: "请输入您的姓名。" }));
       return;
     }
     if (!comment.trim()) {
-      setErrorMessage(isEn ? 'Please share your thoughts.' : 'Vui lòng viết đôi dòng cảm nhận.');
+      setErrorMessage(tx({ vi: "Vui lòng viết đôi dòng cảm nhận.", en: "Please share your thoughts.", zh: "请分享您的想法。" }));
       return;
     }
 
@@ -160,9 +159,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
       if (res.success && res.review) {
         setReviews((prev) => [res.review!, ...prev]);
         setSuccessMessage(
-          isEn
-            ? 'Thank you! Your heart review and photo have been published.'
-            : 'Cảm ơn bạn! Đánh giá trái tim và hình ảnh của bạn đã được xuất bản thành công.'
+          tx({ vi: "Cảm ơn bạn! Đánh giá trái tim và hình ảnh của bạn đã được xuất bản thành công.", en: "Thank you! Your heart review and photo have been published.", zh: "谢谢！您的爱心评价与照片已成功发布。" })
         );
         // Reset form
         setComment('');
@@ -203,10 +200,10 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 text-xs font-bold mb-2 border border-rose-200/60 dark:border-rose-900/60">
             <BrandHeart className="w-4 h-4" />
-            <span>{isEn ? 'Community Love & Reviews' : 'Trái Tim Đỏ Từ Cộng Đồng'}</span>
+            <span>{tx({ vi: "Trái Tim Đỏ Từ Cộng Đồng", en: "Community Love & Reviews", zh: "社区爱心与评价" })}</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-serif font-bold text-forest-900 dark:text-cream-50">
-            {isEn ? 'Reviews & Real-life Experience' : 'Đánh Giá & Trải Nghiệm Thực Tế'}
+            {tx({ vi: "Đánh Giá & Trải Nghiệm Thực Tế", en: "Reviews & Real-life Experience", zh: "评价与真实体验" })}
           </h2>
           <p className="text-sm text-forest-700/80 dark:text-forest-300 mt-1">
             {isEn
@@ -222,19 +219,19 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
               <BrandHeart className="w-4 h-4" />
               <span>{summary.average_hearts.toFixed(1)}</span>
             </div>
-            <p className="text-[11px] text-gray-500 font-medium">{isEn ? 'Average Rating' : 'Điểm Yêu Thích'}</p>
+            <p className="text-[11px] text-gray-500 font-medium">{tx({ vi: "Điểm Yêu Thích", en: "Average Rating", zh: "平均喜爱度" })}</p>
           </div>
           <div className="text-xs space-y-1 text-forest-800 dark:text-forest-200 font-medium">
             <div className="flex items-center gap-1.5">
               <MessageCircle className="w-3.5 h-3.5 text-forest-600" />
               <span>
-                <strong>{summary.total_reviews}</strong> {isEn ? 'reviews' : 'lượt đánh giá'}
+                <strong>{summary.total_reviews}</strong> {tx({ vi: "lượt đánh giá", en: "reviews", zh: "条评价" })}
               </span>
             </div>
             <div className="flex items-center gap-1.5">
               <Camera className="w-3.5 h-3.5 text-emerald-600" />
               <span>
-                <strong>{summary.photo_count}</strong> {isEn ? 'photos' : 'hình ảnh thực tế'}
+                <strong>{summary.photo_count}</strong> {tx({ vi: "hình ảnh thực tế", en: "photos", zh: "张实拍图" })}
               </span>
             </div>
           </div>
@@ -246,14 +243,14 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
         <div className="lg:col-span-5 bg-gradient-to-b from-white to-forest-50/30 dark:from-charcoal-900 dark:to-charcoal-800/40 p-6 sm:p-7 rounded-3xl border border-forest-100 dark:border-forest-800 shadow-md">
           <h3 className="text-lg font-serif font-bold text-forest-900 dark:text-cream-50 flex items-center gap-2 mb-4">
             <Sparkles className="w-4 h-4 text-rose-500" />
-            <span>{isEn ? 'Leave a Heart Review' : 'Gửi Trái Tim Của Bạn'}</span>
+            <span>{tx({ vi: "Gửi Trái Tim Của Bạn", en: "Leave a Heart Review", zh: "留下爱心评价" })}</span>
           </h3>
 
           <form onSubmit={handleSubmit} className="space-y-4">
             {/* Heart Rating Selector (1 to 5) */}
             <div className="p-3.5 rounded-2xl bg-white dark:bg-charcoal-950 border border-forest-100 dark:border-forest-800 text-center">
               <label className="block text-xs font-semibold text-forest-800 dark:text-forest-200 mb-2">
-                {isEn ? 'Your Heart Rating (1-5 Hearts):' : 'Mức độ yêu thích (1 đến 5 Trái Tim):'}
+                {tx({ vi: "Mức độ yêu thích (1 đến 5 Trái Tim):", en: "Your Heart Rating (1-5 Hearts):", zh: "您的爱心评分 (1-5颗心):" })}
               </label>
 
               <div className="flex items-center justify-center gap-2 sm:gap-3 py-1">
@@ -287,7 +284,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
             {/* Context Tag selector */}
             <div>
               <label className="block text-xs font-semibold text-forest-800 dark:text-forest-200 mb-1.5">
-                {isEn ? 'Context Tag (Optional):' : 'Thẻ ngữ cảnh thực tế (Chọn nhanh 1 chạm):'}
+                {tx({ vi: "Thẻ ngữ cảnh thực tế (Chọn nhanh 1 chạm):", en: "Context Tag (Optional):", zh: "情境标签 (可选):" })}
               </label>
               <div className="flex flex-wrap gap-1.5">
                 {CONTEXT_TAGS.map((tag) => {
@@ -314,20 +311,20 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
                 <label className="block text-xs font-semibold text-forest-800 dark:text-forest-200 mb-1">
-                  {isEn ? 'Your Name *' : 'Tên của bạn *'}
+                  {tx({ vi: "Tên của bạn *", en: "Your Name *", zh: "您的姓名 *" })}
                 </label>
                 <input
                   type="text"
                   required
                   value={authorName}
                   onChange={(e) => setAuthorName(e.target.value)}
-                  placeholder={isEn ? 'e.g. Anh Tuấn' : 'VD: Anh Tuấn'}
+                  placeholder={tx({ vi: "VD: Anh Tuấn", en: "e.g. Alex Tran", zh: "例: A Tuan" })}
                   className="w-full text-xs px-3 py-2 rounded-xl bg-white dark:bg-charcoal-950 border border-forest-200 dark:border-forest-800 text-forest-900 dark:text-cream-50 focus:outline-none focus:border-rose-500"
                 />
               </div>
               <div>
                 <label className="block text-xs font-semibold text-forest-800 dark:text-forest-200 mb-1">
-                  {isEn ? 'Handle / Social (Optional)' : 'Tên hiển thị / Mạng XH'}
+                  {tx({ vi: "Tên hiển thị / Mạng XH", en: "Handle / Social (Optional)", zh: "昵称 / 社交媒体 (可选)" })}
                 </label>
                 <input
                   type="text"
@@ -342,7 +339,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
             {/* Comment Area */}
             <div>
               <label className="block text-xs font-semibold text-forest-800 dark:text-forest-200 mb-1">
-                {isEn ? 'Your Review & Experience *' : 'Đôi dòng cảm nhận & Kinh nghiệm *'}
+                {tx({ vi: "Đôi dòng cảm nhận & Kinh nghiệm *", en: "Your Review & Experience *", zh: "您的评价与心得 *" })}
               </label>
               <textarea
                 required
@@ -350,9 +347,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
                 value={comment}
                 onChange={(e) => setComment(e.target.value)}
                 placeholder={
-                  isEn
-                    ? 'How did this plant/recipe/method grow for you? Tips for others...'
-                    : 'Cây phát triển thế nào? Mẹo chăm sóc, công thức chế biến hoặc kinh nghiệm thực địa...'
+                  tx({ vi: "Cây phát triển thế nào? Mẹo chăm sóc, công thức chế biến hoặc kinh nghiệm thực địa...", en: "How did this plant/recipe/method grow for you? Tips for others...", zh: "这株植物/配方/方法长得怎么样？分享给其他人的小建议..." })
                 }
                 className="w-full text-xs px-3 py-2.5 rounded-xl bg-white dark:bg-charcoal-950 border border-forest-200 dark:border-forest-800 text-forest-900 dark:text-cream-50 focus:outline-none focus:border-rose-500 leading-relaxed resize-none"
               />
@@ -363,10 +358,10 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
               <div className="flex items-center justify-between mb-1.5">
                 <label className="text-xs font-semibold text-forest-800 dark:text-forest-200 flex items-center gap-1">
                   <Camera className="w-3.5 h-3.5 text-rose-500" />
-                  <span>{isEn ? 'Attach Photos (Max 2)' : 'Đính kèm hình ảnh (Tối đa 2 ảnh)'}</span>
+                  <span>{tx({ vi: "Đính kèm hình ảnh (Tối đa 2 ảnh)", en: "Attach Photos (Max 2)", zh: "添加照片 (最多2张)" })}</span>
                 </label>
                 <span className="text-[10px] text-gray-500">
-                  {isEn ? 'Only Images (No Video)' : 'Chỉ ảnh tĩnh • Tự nén WebP'}
+                  {tx({ vi: "Chỉ ảnh tĩnh • Tự nén WebP", en: "Only Images (No Video)", zh: "仅限图片 • 自动压缩 WebP" })}
                 </span>
               </div>
 
@@ -398,7 +393,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
                   >
                     <Camera className="w-5 h-5" />
                     <span className="text-[10px] font-semibold">
-                      {isCompressing ? 'Đang nén...' : isEn ? '+ Add Photo' : '+ Thêm ảnh'}
+                      {isCompressing ? 'Đang nén...' : tx({ vi: "+ Thêm ảnh", en: "+ Add Photo", zh: "+ 添加照片" })}
                     </span>
                   </button>
                 )}
@@ -437,12 +432,12 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
               {isSubmitting ? (
                 <>
                   <div className="w-3.5 h-3.5 border-2 border-white border-t-transparent rounded-full animate-spin" />
-                  <span>{isEn ? 'Publishing...' : 'Đang xuất bản...'}</span>
+                  <span>{tx({ vi: "Đang xuất bản...", en: "Publishing...", zh: "发布中..." })}</span>
                 </>
               ) : (
                 <>
                   <Send className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Publish Heart Review' : 'Gửi Đánh Giá Trái Tim'}</span>
+                  <span>{tx({ vi: "Gửi Đánh Giá Trái Tim", en: "Publish Heart Review", zh: "发送爱心评价" })}</span>
                 </>
               )}
             </button>
@@ -453,17 +448,17 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
         <div className="lg:col-span-7 space-y-4">
           <div className="flex items-center justify-between pb-2 border-b border-forest-100 dark:border-forest-800">
             <h3 className="text-base font-serif font-bold text-forest-900 dark:text-cream-50">
-              {isEn ? 'All Community Reviews' : 'Bình Luận Từ Người Dùng'} ({reviews.length})
+              {tx({ vi: "Bình Luận Từ Người Dùng", en: "All Community Reviews", zh: "全部社区评论" })} ({reviews.length})
             </h3>
             <span className="text-xs text-gray-500">
-              {isEn ? 'Sorted by newest' : 'Mới nhất trước'}
+              {tx({ vi: "Mới nhất trước", en: "Sorted by newest", zh: "按最新排序" })}
             </span>
           </div>
 
           {isLoading ? (
             <div className="p-12 text-center text-forest-600 dark:text-forest-400 text-xs">
               <div className="w-6 h-6 border-2 border-rose-500 border-t-transparent rounded-full animate-spin mx-auto mb-2" />
-              <span>{isEn ? 'Loading heart reviews...' : 'Đang tải danh sách đánh giá...'}</span>
+              <span>{tx({ vi: "Đang tải danh sách đánh giá...", en: "Loading heart reviews...", zh: "正在加载评价..." })}</span>
             </div>
           ) : reviews.length === 0 ? (
             <div className="p-10 rounded-3xl bg-forest-50/50 dark:bg-charcoal-900/50 border border-forest-100 dark:border-forest-800 text-center">
@@ -471,12 +466,10 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
                 <BrandHeart className="w-6 h-6" />
               </div>
               <h4 className="text-sm font-bold text-forest-900 dark:text-cream-50 mb-1">
-                {isEn ? 'No reviews yet' : 'Chưa có đánh giá nào'}
+                {tx({ vi: "Chưa có đánh giá nào", en: "No reviews yet", zh: "暂无评价" })}
               </h4>
               <p className="text-xs text-gray-500 max-w-sm mx-auto">
-                {isEn
-                  ? 'Be the first to share your experience and love for this article!'
-                  : 'Hãy là người đầu tiên trao gửi trái tim và kinh nghiệm cho bài viết này nhé!'}
+                {tx({ vi: "Hãy là người đầu tiên trao gửi trái tim và kinh nghiệm cho bài viết này nhé!", en: "Be the first to share your experience and love for this article!", zh: "快来为这篇文章送出第一份爱心与经验分享吧！" })}
               </p>
             </div>
           ) : (

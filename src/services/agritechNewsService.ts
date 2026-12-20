@@ -9,6 +9,8 @@ import type {
   LocalizedAgritechNewsItem,
   NewsCadence,
 } from '../types/agritechNews.ts';
+import { tx } from '../utils/localeUtils.ts';
+import { ensureZhDataset, getZhAgritechNews, getZhAgritechNewsBody } from './zhContentService.ts';
 
 export const CADENCE_META: Record<
   NewsCadence,
@@ -119,7 +121,9 @@ function localizeRecord(
   rec: AgritechNewsCatalogRecord,
   lang: 'vi' | 'en' | 'zh',
 ): LocalizedAgritechNewsItem {
-  const loc = lang !== 'vi' ? rec.en || rec.vi : rec.vi;
+  const baseLoc = lang !== 'vi' ? rec.en || rec.vi : rec.vi;
+  const zhOv = lang === 'zh' ? getZhAgritechNews(rec.slug) : undefined;
+  const loc = zhOv ? { ...baseLoc, ...zhOv } : baseLoc;
   return {
     slug: rec.slug,
     published_at: rec.published_at,
@@ -170,6 +174,12 @@ export async function fetchAgritechNewsBody(
       if (!res.ok) return null;
       payload = (await res.json()) as AgritechNewsBodyPayload;
       bodyCache.set(slug, payload);
+    }
+    if (lang === 'zh') {
+      await ensureZhDataset('agritech');
+      const zhBody = getZhAgritechNewsBody(slug);
+      if (zhBody) return zhBody;
+      return payload.en || payload.vi;
     }
     return lang === 'en' ? payload.en || payload.vi : payload.vi;
   } catch {
@@ -239,9 +249,7 @@ export function claimAgritechNewsQuizReward(
   if (claimed.includes(slug)) {
     return {
       ok: false,
-      message: isEn
-        ? 'You have already claimed Karma points for this briefing.'
-        : 'Bạn đã nhận điểm Karma cho bản tin này trước đó.',
+      message: tx({ vi: "Bạn đã nhận điểm Karma cho bản tin này trước đó.", en: "You have already claimed Karma points for this briefing.", zh: "您已经领取过本简报的 Karma 积分了。" }),
     };
   }
 
@@ -262,8 +270,6 @@ export function claimAgritechNewsQuizReward(
 
   return {
     ok: true,
-    message: isEn
-      ? '+10 Karma Points credited to your gardener reputation!'
-      : '+10 Điểm Karma đã được cộng vào hồ sơ nhà vườn của bạn!',
+    message: tx({ vi: "+10 Điểm Karma đã được cộng vào hồ sơ nhà vườn của bạn!", en: "+10 Karma Points credited to your gardener reputation!", zh: "+10 Karma 积分已计入您的园丁声誉档案！" }),
   };
 }

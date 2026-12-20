@@ -10,6 +10,7 @@ import {
   saveFirebaseConfig,
   FirebaseCustomConfig
 } from '../services/firebaseClient.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -18,7 +19,7 @@ interface AuthModalProps {
 }
 
 export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSuccess }) => {
-  const { t, isEn } = useLanguage();
+  const { t } = useLanguage();
   const [authMode, setAuthMode] = useState<'signin' | 'signup'>('signin');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -82,7 +83,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
             name: email.split('@')[0],
             email: email,
             avatar_url: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80',
-            badge: isEn ? 'New Gardener' : 'Thành Viên Mới',
+            badge: tx({ vi: "Thành Viên Mới", en: "New Gardener", zh: "新园丁" }),
             karma_points: 50,
             joined_date: new Date().toLocaleDateString('vi-VN'),
           });
@@ -145,7 +146,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
   const handleDemoLogin = () => {
     onLoginSuccess({
       id: 'usr-demo-tester',
-      name: isEn ? 'Tran Tung (Tester)' : 'Trần Tùng (Chủ Vườn Số)',
+      name: tx({ vi: "Trần Tùng (Chủ Vườn Số)", en: "Tran Tung (Tester)", zh: "陈松 (测试员)" }),
       email: 'trantung.gardener@gmail.com',
       avatar_url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
       badge: 'Nhà Vườn Tiên Phong',
@@ -235,10 +236,10 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
             </div>
 
             <h3 className="text-lg sm:text-xl font-serif font-bold text-forest-900 dark:text-white mb-1">
-              {authMode === 'signin' ? t('modals.authTitle') : (isEn ? 'Create Gardener Account' : 'Tạo Tài Khoản Nhà Vườn')}
+              {authMode === 'signin' ? t('modals.authTitle') : (tx({ vi: "Tạo Tài Khoản Nhà Vườn", en: "Create Gardener Account", zh: "创建园丁账号" }))}
             </h3>
             <p className="text-xs text-gray-500 dark:text-gray-400 mb-5">
-              {authMode === 'signin' ? t('modals.authDesc') : (isEn ? 'Join our community of urban rooftop & balcony gardeners' : 'Tham gia hội người yêu trồng cây ban công & sân thượng')}
+              {authMode === 'signin' ? t('modals.authDesc') : (tx({ vi: "Tham gia hội người yêu trồng cây ban công & sân thượng", en: "Join our community of urban rooftop & balcony gardeners", zh: "加入我们的城市屋顶与阳台园丁社区" }))}
             </p>
 
             {/* Trạng thái Firebase */}
@@ -284,12 +285,12 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
                   />
                 </svg>
               )}
-              <span>{isEn ? 'Continue with Google' : 'Tiếp tục với Google'}</span>
+              <span>{tx({ vi: "Tiếp tục với Google", en: "Continue with Google", zh: "使用 Google 继续" })}</span>
             </button>
 
             <div className="flex items-center my-3">
               <div className="flex-1 border-t border-forest-100 dark:border-forest-800"></div>
-              <span className="px-3 text-[10px] text-gray-400 uppercase font-semibold">{isEn ? 'or with email' : 'hoặc bằng email'}</span>
+              <span className="px-3 text-[10px] text-gray-400 uppercase font-semibold">{tx({ vi: "hoặc bằng email", en: "or with email", zh: "或使用邮箱" })}</span>
               <div className="flex-1 border-t border-forest-100 dark:border-forest-800"></div>
             </div>
 
@@ -304,7 +305,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
                   spellCheck={false}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder={isEn ? 'Your email address...' : 'Nhập địa chỉ email...'}
+                  placeholder={tx({ vi: "Nhập địa chỉ email...", en: "Your email address...", zh: "输入您的邮箱地址..." })}
                   className="w-full pl-9 pr-3 py-2 bg-cream-50 dark:bg-charcoal-950 border border-forest-100 dark:border-forest-800 rounded-xl text-xs text-charcoal-900 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   required
                 />
@@ -319,7 +320,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
                     autoComplete={authMode === 'signup' ? 'new-password' : 'current-password'}
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    placeholder={isEn ? 'Password (min 6 chars)...' : 'Mật khẩu (tối thiểu 6 ký tự)...'}
+                    placeholder={tx({ vi: "Mật khẩu (tối thiểu 6 ký tự)...", en: "Password (min 6 chars)...", zh: "密码（至少 6 个字符）..." })}
                     className="w-full pl-9 pr-3 py-2 bg-cream-50 dark:bg-charcoal-950 border border-forest-100 dark:border-forest-800 rounded-xl text-xs text-charcoal-900 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-emerald-500"
                     required
                   />
@@ -334,8 +335,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
                 <Sparkles className="w-3.5 h-3.5 text-emerald-400 dark:text-white" />
                 <span>
                   {authMode === 'signin'
-                    ? (isEn ? 'Sign In with Email' : 'Đăng Nhập Bằng Email')
-                    : (isEn ? 'Sign Up with Email' : 'Đăng Ký Tài Khoản Mới')}
+                    ? (tx({ vi: "Đăng Nhập Bằng Email", en: "Sign In with Email", zh: "使用邮箱登录" }))
+                    : (tx({ vi: "Đăng Ký Tài Khoản Mới", en: "Sign Up with Email", zh: "使用邮箱注册" }))}
                 </span>
               </button>
             </form>

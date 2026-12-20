@@ -32,20 +32,22 @@ import {
   MultiUseLegalCheckerWidget,
   MultiUseRoiCalculatorWidget,
 } from '../components/multiUseEstate/index.ts';
+import { tx } from '../utils/localeUtils.ts';
+import { overlayZhEstatePillar, overlayZhBdsArticle } from '../services/zhContentService.ts';
 
 export const MultiUseEstateArticlePage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
   const [readingProgress, setReadingProgress] = useState(0);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  const article = useMemo(() => (slug ? getEstateArticleBySlug(slug) : undefined), [slug]);
+  const article = useMemo(() => { const raw = slug ? getEstateArticleBySlug(slug) : undefined; return raw ? overlayZhBdsArticle(raw, language) : undefined; }, [slug, language, zhContentRev]);
   const pillar = useMemo(
-    () => (article ? getEstatePillarById(article.pillarId) : undefined),
+    () => { const raw = article ? getEstatePillarById(article.pillarId) : undefined; return raw ? overlayZhEstatePillar(raw, language) : undefined; },
     [article]
   );
   const relatedArticles = useMemo(
-    () => (slug ? getRelatedEstateArticles(slug, 3) : []),
+    () => (slug ? getRelatedEstateArticles(slug, 3).map((a) => overlayZhBdsArticle(a, language)) : []),
     [slug]
   );
 
@@ -76,13 +78,13 @@ export const MultiUseEstateArticlePage: React.FC = () => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/',
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'Multi-Use Estate' : 'Bất Động Sản Đa Dụng',
+            name: tx({ vi: "Bất Động Sản Đa Dụng", en: "Multi-Use Estate", zh: "多用途生态地产" }),
             item: 'https://yeutrongcay.com/bds-da-dung',
           },
           {
@@ -190,12 +192,12 @@ export const MultiUseEstateArticlePage: React.FC = () => {
         <div className="max-w-5xl mx-auto flex flex-wrap items-center gap-1.5 text-xs text-forest-600 dark:text-forest-400">
           <Link to="/" className="hover:text-emerald-600 dark:hover:text-emerald-400 flex items-center gap-1">
             <Home className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Home' : 'Trang chủ'}</span>
+            <span>{tx({ vi: "Trang chủ", en: "Home", zh: "首页" })}</span>
           </Link>
           <ChevronRight className="w-3 h-3 opacity-60 shrink-0" />
           <Link to="/bds-da-dung" className="hover:text-teal-600 dark:hover:text-teal-400 flex items-center gap-1">
             <Landmark className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Multi-Use Estate' : 'BĐS Đa Dụng'}</span>
+            <span>{tx({ vi: "BĐS Đa Dụng", en: "Multi-Use Estate", zh: "多用途生态地产" })}</span>
           </Link>
           <ChevronRight className="w-3 h-3 opacity-60 shrink-0" />
           <span className="font-semibold text-forest-950 dark:text-cream-100 truncate max-w-xs sm:max-w-md">
@@ -215,7 +217,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
             )}
             <span className="text-xs text-forest-600 dark:text-forest-400 flex items-center gap-1 font-mono">
               <Clock className="w-3.5 h-3.5" />
-              {article.readTimeMinutes} {isEn ? 'min read' : 'phút đọc'}
+              {article.readTimeMinutes} {tx({ vi: "phút đọc", en: "min read", zh: "分钟阅读" })}
             </span>
             <span className="text-xs text-forest-600 dark:text-forest-400 flex items-center gap-1 font-mono">
               <Calendar className="w-3.5 h-3.5" />
@@ -246,7 +248,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
                 className="px-3 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-800 dark:text-cream-100 flex items-center gap-1.5 hover:bg-forest-50 dark:hover:bg-charcoal-800 transition"
               >
                 {copiedLink ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Share2 className="w-3.5 h-3.5" />}
-                <span>{copiedLink ? (isEn ? 'Copied' : 'Đã chép link') : isEn ? 'Share' : 'Chia sẻ'}</span>
+                <span>{copiedLink ? (tx({ vi: "Đã chép link", en: "Copied", zh: "已复制链接" })) : tx({ vi: "Chia sẻ", en: "Share", zh: "分享" })}</span>
               </button>
               <button
                 type="button"
@@ -254,7 +256,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
                 className="px-3 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-800 dark:text-cream-100 flex items-center gap-1.5 hover:bg-forest-50 dark:hover:bg-charcoal-800 transition print:hidden"
               >
                 <Printer className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Print' : 'In bài'}</span>
+                <span>{tx({ vi: "In bài", en: "Print", zh: "打印" })}</span>
               </button>
             </div>
           </div>
@@ -279,7 +281,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
         <section className="rounded-3xl p-5 sm:p-6 bg-teal-50/80 dark:bg-teal-950/30 border border-teal-200 dark:border-teal-800/70 space-y-2">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-800 dark:text-teal-300">
             <Sparkles className="w-4 h-4" />
-            <span>{isEn ? 'Executive Summary' : 'Tóm Tắt Điều Hành (Executive Summary)'}</span>
+            <span>{tx({ vi: "Tóm Tắt Điều Hành (Executive Summary)", en: "Executive Summary", zh: "执行摘要" })}</span>
           </div>
           <p className="text-sm text-forest-900 dark:text-cream-100 leading-relaxed">
             {isEn ? article.executiveSummaryEn : article.executiveSummaryVi}
@@ -315,7 +317,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
             <div className="px-5 py-4 border-b border-forest-100 dark:border-forest-800 flex items-center gap-2">
               <Layers className="w-4 h-4 text-teal-600 dark:text-teal-400" />
               <h2 className="text-base font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Comparative Matrix' : 'Bảng Đối Chiếu Chuyên Môn'}
+                {tx({ vi: "Bảng Đối Chiếu Chuyên Môn", en: "Comparative Matrix", zh: "对照矩阵" })}
               </h2>
             </div>
             <div className="overflow-x-auto">
@@ -357,7 +359,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
         {/* Deep Analysis */}
         <section className="bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-forest-800 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'In-Depth Research Analysis' : 'Phân Tích Chuyên Sâu'}
+            {tx({ vi: "Phân Tích Chuyên Sâu", en: "In-Depth Research Analysis", zh: "深度研究分析" })}
           </h2>
           <div className="space-y-4 text-sm sm:text-base text-forest-800 dark:text-cream-200 leading-relaxed">
             {analysisParagraphs.map((para, idx) => (
@@ -369,7 +371,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
         {/* Action Steps */}
         <section className="space-y-4">
           <h2 className="text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Implementation Roadmap' : 'Lộ Trình Triển Khai Chuẩn'}
+            {tx({ vi: "Lộ Trình Triển Khai Chuẩn", en: "Implementation Roadmap", zh: "实施路线图" })}
           </h2>
           <div className="space-y-3">
             {steps.map((st) => (
@@ -422,7 +424,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
           <section className="bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-forest-800 p-6 sm:p-8 space-y-4">
             <h2 className="text-xl font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-teal-600 dark:text-teal-400" />
-              <span>{isEn ? 'Frequently Asked Questions' : 'Câu Hỏi Thường Gặp'}</span>
+              <span>{tx({ vi: "Câu Hỏi Thường Gặp", en: "Frequently Asked Questions", zh: "常见问题" })}</span>
             </h2>
             <div className="divide-y divide-forest-100 dark:divide-forest-800">
               {faqs.map((faq, idx) => (
@@ -443,7 +445,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
         {article.relatedEcosystemLinks.length > 0 && (
           <section className="rounded-3xl p-5 sm:p-6 bg-forest-900 text-white space-y-3">
             <h3 className="text-sm font-bold uppercase tracking-wider text-teal-300">
-              {isEn ? 'Connect with Yeu Trong Cay Ecosystem' : 'Liên Kết Hệ Sinh Thái Yêu Trồng Cây'}
+              {tx({ vi: "Liên Kết Hệ Sinh Thái Yêu Trồng Cây", en: "Connect with Yeu Trong Cay Ecosystem", zh: "连接 YeuTrongCay 生态系统" })}
             </h3>
             <div className="flex flex-wrap gap-3">
               {article.relatedEcosystemLinks.map((lnk) => (
@@ -474,7 +476,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
           <section className="space-y-4 pt-4 border-t border-forest-200 dark:border-forest-800">
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'More Multi-Use Estate Studies' : 'Nghiên Cứu Liên Quan Khác'}
+                {tx({ vi: "Nghiên Cứu Liên Quan Khác", en: "More Multi-Use Estate Studies", zh: "更多多用途生态地产研究" })}
               </h2>
               <button
                 type="button"
@@ -482,7 +484,7 @@ export const MultiUseEstateArticlePage: React.FC = () => {
                 className="text-xs font-semibold text-teal-700 dark:text-teal-400 flex items-center gap-1 hover:underline"
               >
                 <ArrowUp className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Back to top' : 'Lên đầu trang'}</span>
+                <span>{tx({ vi: "Lên đầu trang", en: "Back to top", zh: "返回顶部" })}</span>
               </button>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

@@ -3,6 +3,7 @@ import { Camera, X, Upload, Loader2, Check } from 'lucide-react';
 import type { GardenPlant, PlantDiaryEntry } from '../../types/index.ts';
 import { applyWatermarkAndStripExif } from '../../utils/watermark.ts';
 import { uploadPlantImage } from '../../services/apiService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface AddDiaryModalProps {
   isOpen: boolean;
@@ -67,19 +68,19 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
     setIsUploading(true);
     try {
       const cleanFile = await applyWatermarkAndStripExif(file, {
-        authorName: gardenName || (isEn ? 'Urban Garden' : 'Vườn Phố'),
+        authorName: gardenName || (tx({ vi: "Vườn Phố", en: "Urban Garden", zh: "都市花园" })),
         brandText: 'yeutrongcay.com'
       });
       const res = await uploadPlantImage(cleanFile);
       if (res.success && res.url) {
         setImageUrl(res.url);
       } else if (onNotify) {
-        onNotify(isEn ? 'Photo upload failed, please try again.' : 'Tải ảnh thất bại, vui lòng thử lại.');
+        onNotify(tx({ vi: "Tải ảnh thất bại, vui lòng thử lại.", en: "Photo upload failed, please try again.", zh: "照片上传失败，请重试。" }));
       }
     } catch (err) {
       console.warn('Upload diary photo error:', err);
       if (onNotify) {
-        onNotify(isEn ? 'Unable to process image.' : 'Không thể xử lý ảnh này.');
+        onNotify(tx({ vi: "Không thể xử lý ảnh này.", en: "Unable to process image.", zh: "无法处理图像。" }));
       }
     } finally {
       setIsUploading(false);
@@ -91,9 +92,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
     if (!plantId || !note.trim() || !imageUrl) {
       if (onNotify) {
         onNotify(
-          isEn
-            ? 'Please select a plant, upload a progress photo, and write a note.'
-            : 'Vui lòng chọn cây, tải ảnh tiến triển và nhập ghi chú.'
+          tx({ vi: "Vui lòng chọn cây, tải ảnh tiến triển và nhập ghi chú.", en: "Please select a plant, upload a progress photo, and write a note.", zh: "请选择植物、上传生长照片并填写备注。" })
         );
       }
       return;
@@ -134,7 +133,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
         <div className="flex items-center justify-between pb-3 border-b border-forest-100 dark:border-forest-800">
           <h3 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
             <Camera className="w-5 h-5 text-herbal-600" />
-            <span>{isEn ? 'Log Plant Photo Diary' : 'Ghi Nhật Ký Ảnh Theo Dõi Cây'}</span>
+            <span>{tx({ vi: "Ghi Nhật Ký Ảnh Theo Dõi Cây", en: "Log Plant Photo Diary", zh: "记录植物光影日记" })}</span>
           </h3>
           <button
             type="button"
@@ -148,7 +147,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
         <form onSubmit={handleSubmit} className="space-y-4 text-xs">
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-              {isEn ? 'Select Plant to Track *' : 'Chọn cây theo dõi *'}
+              {tx({ vi: "Chọn cây theo dõi *", en: "Select Plant to Track *", zh: "选择要追踪的植物 *" })}
             </label>
             <select
               value={plantId}
@@ -166,7 +165,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
           <div className="grid grid-cols-2 gap-3">
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Log Date' : 'Ngày ghi nhật ký'}
+                {tx({ vi: "Ngày ghi nhật ký", en: "Log Date", zh: "记录日期" })}
               </label>
               <input
                 type="date"
@@ -177,7 +176,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
             </div>
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Stage' : 'Giai đoạn'}
+                {tx({ vi: "Giai đoạn", en: "Stage", zh: "生长阶段" })}
               </label>
               <select
                 value={stage}
@@ -196,7 +195,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
           {/* Photo upload + preview */}
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-              {isEn ? 'Progress Photo *' : 'Ảnh chụp tiến triển *'}
+              {tx({ vi: "Ảnh chụp tiến triển *", en: "Progress Photo *", zh: "生长进展照片 *" })}
             </label>
             <div className="flex flex-wrap items-center gap-3">
               <input
@@ -217,11 +216,11 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
                 ) : (
                   <Upload className="w-3.5 h-3.5 text-herbal-600" />
                 )}
-                <span>{isEn ? 'Upload Photo (Auto EXIF Strip)' : 'Tải ảnh lá / quả (Tự tẩy EXIF)'}</span>
+                <span>{tx({ vi: "Tải ảnh lá / quả (Tự tẩy EXIF)", en: "Upload Photo (Auto EXIF Strip)", zh: "上传照片 (自动清除 EXIF)" })}</span>
               </button>
               {imageUrl && (
                 <span className="text-[11px] text-emerald-600 font-medium flex items-center gap-1">
-                  <Check className="w-3 h-3" /> {isEn ? 'Photo uploaded' : 'Đã tải ảnh lên'}
+                  <Check className="w-3 h-3" /> {tx({ vi: "Đã tải ảnh lên", en: "Photo uploaded", zh: "照片已上传" })}
                 </span>
               )}
             </div>
@@ -236,7 +235,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
           <div className="grid grid-cols-2 gap-3">
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Height (cm, optional)' : 'Chiều cao (cm, tùy chọn)'}
+                {tx({ vi: "Chiều cao (cm, tùy chọn)", en: "Height (cm, optional)", zh: "高度 (厘米，可选)" })}
               </label>
               <input
                 type="number"
@@ -250,7 +249,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
             </div>
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Fruits / Buds (optional)' : 'Số quả / nụ (tùy chọn)'}
+                {tx({ vi: "Số quả / nụ (tùy chọn)", en: "Fruits / Buds (optional)", zh: "果实 / 花苞数 (可选)" })}
               </label>
               <input
                 type="number"
@@ -266,15 +265,13 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
 
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-              {isEn ? 'Notes on condition & nutrients *' : 'Ghi chú tình trạng & phân bón *'}
+              {tx({ vi: "Ghi chú tình trạng & phân bón *", en: "Notes on condition & nutrients *", zh: "状态与养分备注 *" })}
             </label>
             <textarea
               rows={3}
               required
               placeholder={
-                isEn
-                  ? 'e.g. Rapid new shoot emergence after rain, watered with 1:20 diluted compost tea...'
-                  : 'VD: Cây bật đọt non rất nhanh sau đợt mưa, đã tưới thêm dịch chuối pha loãng 1:20...'
+                tx({ vi: "VD: Cây bật đọt non rất nhanh sau đợt mưa, đã tưới thêm dịch chuối pha loãng 1:20...", en: "e.g. Rapid new shoot emergence after rain, watered with 1:20 diluted compost tea...", zh: "例如：雨后新梢抽生极快，已浇施 1:20 稀释腐熟肥液..." })
               }
               value={note}
               onChange={(e) => setNote(e.target.value)}
@@ -288,14 +285,14 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
               onClick={onClose}
               className="px-4 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-800 dark:text-forest-300 cursor-pointer"
             >
-              {isEn ? 'Cancel' : 'Hủy'}
+              {tx({ vi: "Hủy", en: "Cancel", zh: "取消" })}
             </button>
             <button
               type="submit"
               disabled={isSaving || !imageUrl || !note.trim()}
               className="px-6 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-950 disabled:opacity-50 text-white text-xs font-bold shadow-md cursor-pointer"
             >
-              {isSaving ? (isEn ? 'Saving...' : 'Đang lưu...') : isEn ? 'Save Diary Entry' : 'Lưu Nhật Ký'}
+              {isSaving ? (tx({ vi: "Đang lưu...", en: "Saving...", zh: "正在保存..." })) : tx({ vi: "Lưu Nhật Ký", en: "Save Diary Entry", zh: "保存日记" })}
             </button>
           </div>
         </form>

@@ -9,6 +9,7 @@ import {
   Sparkles
 } from 'lucide-react';
 import { playGardenSound } from '../../services/gardenGameService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface DailyQuestsState {
   dewClaimed: boolean;
@@ -25,7 +26,7 @@ export interface DailyGardenQuestsHudProps {
 }
 
 export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
-  isEn,
+  isEn: _isEn,
   questsState,
   onClaimDailyDew,
   onClaimBonusReward
@@ -55,17 +56,15 @@ export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <h3 className="font-serif font-black text-sm sm:text-base text-forest-950 dark:text-cream-50 flex items-center gap-1.5">
-                <span>{isEn ? '🌅 Morning Garden Quests' : '🌅 Nhiệm Vụ Sớm Mai'}</span>
+                <span>{tx({ vi: "🌅 Nhiệm Vụ Sớm Mai", en: "🌅 Morning Garden Quests", zh: "🌅 清晨花园任务" })}</span>
                 <Sparkles className="w-3.5 h-3.5 text-amber-500" />
               </h3>
               <span className="px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-[10px] font-bold">
-                {completedCount}/3 {isEn ? 'Completed' : 'Hoàn thành'}
+                {completedCount}/3 {tx({ vi: "Hoàn thành", en: "Completed", zh: "已完成" })}
               </span>
             </div>
             <p className="text-[11px] text-forest-700 dark:text-forest-300 mt-0.5">
-              {isEn
-                ? 'Complete 3 daily actions to nurture your balcony garden and claim a bonus Organic Fertilizer Pouch.'
-                : 'Thực hiện 3 thói quen sớm mai để tích lũy Tim và nhận thêm 1 Túi Phân Trùn Quế vi sinh.'}
+              {tx({ vi: "Thực hiện 3 thói quen sớm mai để tích lũy Tim và nhận thêm 1 Túi Phân Trùn Quế vi sinh.", en: "Complete 3 daily actions to nurture your balcony garden and claim a bonus Organic Fertilizer Pouch.", zh: "完成 3 项日常操作以呵护阳台花园并领取奖励有机肥包。" })}
             </p>
           </div>
         </div>
@@ -77,14 +76,14 @@ export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
             className="self-start sm:self-center py-2 px-3.5 rounded-2xl bg-gradient-to-r from-amber-500 to-emerald-600 hover:from-amber-600 hover:to-emerald-700 text-white text-xs font-black flex items-center gap-1.5 shadow-md animate-pulse transition active:scale-95"
           >
             <Package className="w-4 h-4 text-amber-200" />
-            <span>{isEn ? 'Claim 1x Fertilizer Pouch 👝' : 'Nhận 1 Túi Phân Vi Sinh 👝'}</span>
+            <span>{tx({ vi: "Nhận 1 Túi Phân Vi Sinh 👝", en: "Claim 1x Fertilizer Pouch 👝", zh: "领取 1x 有机肥包 👝" })}</span>
           </button>
         )}
 
         {questsState.bonusClaimed && (
           <span className="self-start sm:self-center py-1 px-3 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold flex items-center gap-1">
             <CheckCircle2 className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Bonus Claimed Today' : 'Đã nhận quà hôm nay'}</span>
+            <span>{tx({ vi: "Đã nhận quà hôm nay", en: "Bonus Claimed Today", zh: "今日奖励已领取" })}</span>
           </span>
         )}
       </div>
@@ -106,10 +105,10 @@ export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
             </div>
             <div className="truncate">
               <div className="text-xs font-bold truncate">
-                {isEn ? 'Claim Daily Dew' : 'Điểm danh nhận sương'}
+                {tx({ vi: "Điểm danh nhận sương", en: "Claim Daily Dew", zh: "领取晨露签到" })}
               </div>
               <div className="text-[10px] text-stone-500 dark:text-stone-400">
-                +15 {isEn ? 'Hearts' : 'Tim 💖'}
+                +15 {tx({ vi: "Tim 💖", en: "Hearts", zh: "园艺爱心值 💖" })}
               </div>
             </div>
           </div>
@@ -134,10 +133,10 @@ export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
             </div>
             <div className="truncate">
               <div className="text-xs font-bold truncate">
-                {isEn ? 'Water 1 Plant' : 'Tưới 1 chậu cây'}
+                {tx({ vi: "Tưới 1 chậu cây", en: "Water 1 Plant", zh: "浇水 1 棵植物" })}
               </div>
               <div className="text-[10px] text-stone-500 dark:text-stone-400">
-                {questsState.waterCount}/1 {isEn ? 'done' : 'hoàn tất'} (+20 {isEn ? 'Hearts' : 'Tim 💖'})
+                {questsState.waterCount}/1 {tx({ vi: "hoàn tất", en: "done", zh: "完成" })} (+20 {tx({ vi: "Tim 💖", en: "Hearts", zh: "园艺爱心值 💖" })})
               </div>
             </div>
           </div>
@@ -162,10 +161,10 @@ export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
             </div>
             <div className="truncate">
               <div className="text-xs font-bold truncate">
-                {isEn ? 'Sunlight or Fertilizer' : 'Tắm nắng hoặc Bón phân'}
+                {tx({ vi: "Tắm nắng hoặc Bón phân", en: "Sunlight or Fertilizer", zh: "光照或施肥" })}
               </div>
               <div className="text-[10px] text-stone-500 dark:text-stone-400">
-                {questsState.sunOrFertCount}/1 {isEn ? 'done' : 'hoàn tất'} (+20 {isEn ? 'Hearts' : 'Tim 💖'})
+                {questsState.sunOrFertCount}/1 {tx({ vi: "hoàn tất", en: "done", zh: "完成" })} (+20 {tx({ vi: "Tim 💖", en: "Hearts", zh: "园艺爱心值 💖" })})
               </div>
             </div>
           </div>

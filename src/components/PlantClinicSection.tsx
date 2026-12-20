@@ -71,6 +71,7 @@ import { ShareModal } from './ShareModal.tsx';
 import { checkCommunityModeration } from '../utils/moderation.ts';
 import { applyWatermarkAndStripExif } from '../utils/watermark.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface PlantClinicSectionProps {
   currentUser?: UserProfile | null;
@@ -226,7 +227,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
     setUploadError(null);
     const availableSlots = 3 - photosRef.current.length;
     if (availableSlots <= 0) {
-      setUploadError(isEn ? 'Maximum 3 photos per scan.' : 'Tối đa 3 ảnh cho mỗi lần khám.');
+      setUploadError(tx({ vi: "Tối đa 3 ảnh cho mỗi lần khám.", en: "Maximum 3 photos per scan.", zh: "每次扫描最多 3 张照片。" }));
       return;
     }
 
@@ -243,7 +244,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
 
       try {
         const watermarkedFile = await applyWatermarkAndStripExif(rawFile, {
-          authorName: currentUser?.name || (isEn ? 'Urban Gardener' : 'Chủ Vườn Phố'),
+          authorName: currentUser?.name || (tx({ vi: "Chủ Vườn Phố", en: "Urban Gardener", zh: "都市园丁" })),
           brandText: 'yeutrongcay.com',
         });
 
@@ -283,7 +284,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
       } catch (err: unknown) {
         const msg = err instanceof Error ? err.message : '';
         setUploadError(
-          msg || (isEn ? 'Unable to process image file.' : 'Không thể xử lý tệp hình ảnh này.')
+          msg || (tx({ vi: "Không thể xử lý tệp hình ảnh này.", en: "Unable to process image file.", zh: "无法处理图像文件。" }))
         );
       }
     }
@@ -334,7 +335,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         sunlightLevel,
         growingSpace,
         files: photosRef.current.map((p) => p.file),
-        lang: isEn ? 'en' : 'vi',
+        lang: tx({ vi: "vi", en: "en", zh: "zh" }),
       });
 
       if (res.success && res.diagnosis) {
@@ -356,7 +357,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         wateringHabit,
         sunlightLevel,
         growingSpace,
-        lang: isEn ? 'en' : 'vi',
+        lang: tx({ vi: "vi", en: "en", zh: "zh" }),
       });
       setVisionDiagnosis(fallback);
       setDiagnosedByProvider('builtin_engine');
@@ -389,7 +390,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
     const newRecord: ClinicHistoryRecord = {
       id: `rec-${Date.now()}`,
       createdAt: new Date().toISOString(),
-      plantName: plantHint || (isEn ? 'Balcony Plant' : 'Cây ban công'),
+      plantName: plantHint || (tx({ vi: "Cây ban công", en: "Balcony Plant", zh: "阳台植物" })),
       matchedPlantSlug: firstMatch?.slug,
       matchedPlantCategory: firstMatch?.category,
       region,
@@ -420,7 +421,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         garden_plant_id: gardenPlantId,
         user_id: currentUser?.id || 'usr-local-me',
         entry_date: today,
-        stage: isEn ? 'Plant Clinic Checkup' : 'Khám Bác Sĩ Cây',
+        stage: tx({ vi: "Khám Bác Sĩ Cây", en: "Plant Clinic Checkup", zh: "植物医生检查" }),
         note: noteText,
         image_url: serverImg,
       });
@@ -438,9 +439,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
       }
 
       setDiarySavedMessage(
-        isEn
-          ? 'Saved treatment plan to your Garden Diary!'
-          : 'Đã ghi phác đồ vào Nhật Ký Vườn Số!'
+        tx({ vi: "Đã ghi phác đồ vào Nhật Ký Vườn Số!", en: "Saved treatment plan to your Garden Diary!", zh: "已将治疗方案保存至数字花园日记！" })
       );
     } finally {
       setIsSavingToDiary(false);
@@ -463,12 +462,12 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
     if (!visionDiagnosis) return;
     const text = formatPrescriptionMarkdown(
       {
-        plantName: plantHint || (isEn ? 'Balcony Plant' : 'Cây ban công'),
+        plantName: plantHint || (tx({ vi: "Cây ban công", en: "Balcony Plant", zh: "阳台植物" })),
         region,
         diagnosis: visionDiagnosis,
-        createdAt: new Date().toLocaleDateString(isEn ? 'en-US' : 'vi-VN'),
+        createdAt: new Date().toLocaleDateString(tx({ vi: "vi-VN", en: "en-US", zh: "zh-CN" })),
       },
-      isEn ? 'en' : 'vi'
+      tx({ vi: "vi", en: "en", zh: "zh" })
     );
     navigator.clipboard.writeText(text);
     setCopiedPrescription(true);
@@ -494,7 +493,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         history: updatedThread,
         plantName: plantHint,
         region,
-        lang: isEn ? 'en' : 'vi',
+        lang: tx({ vi: "vi", en: "en", zh: "zh" }),
       });
       const botMsg: ClinicFollowUpMessage = {
         id: `a-${Date.now()}`,
@@ -530,17 +529,13 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
     const modCheck = checkCommunityModeration(combinedInput);
     if (modCheck.isBlocked) {
       setModerationAlert({
-        title: isEn
-          ? 'Conservation & Biosecurity Alert'
-          : 'Cảnh Báo Sách Đỏ & An Toàn Sinh Học (H6, H15)',
+        title: tx({ vi: "Cảnh Báo Sách Đỏ & An Toàn Sinh Học (H6, H15)", en: "Conservation & Biosecurity Alert", zh: "保护与生物安全预警 (H6, H15)" }),
         reason:
           modCheck.reason ||
-          (isEn
-            ? 'Content flagged under biosecurity restrictions.'
-            : 'Nội dung nằm trong danh mục cấm/xâm hại nguy hiểm.'),
+          (tx({ vi: "Nội dung nằm trong danh mục cấm/xâm hại nguy hiểm.", en: "Content flagged under biosecurity restrictions.", zh: "内容违反生物安全限制。" })),
         suggestion:
           modCheck.suggestion ||
-          (isEn ? 'Please review your input.' : 'Vui lòng kiểm tra lại thông tin.'),
+          (tx({ vi: "Vui lòng kiểm tra lại thông tin.", en: "Please review your input.", zh: "请检查你的输入。" })),
       });
       return;
     }
@@ -560,20 +555,20 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
 
     const symptomsText =
       selectedSymptomLabels.join(', ') ||
-      (isEn ? 'General health decline' : 'Dấu hiệu suy yếu chung');
+      (tx({ vi: "Dấu hiệu suy yếu chung", en: "General health decline", zh: "整体健康状况下降" }));
     const questionImages = photos.map((p) => p.serverUrl || '').filter(Boolean);
     const instantDiagnosisText = visionDiagnosis
-      ? `${visionDiagnosis.disease_name} (${visionDiagnosis.confidence}%): ${visionDiagnosis.primary_cause}. ${isEn ? 'Protocol' : 'Phác đồ'}: ${visionDiagnosis.organic_prescription.join('; ')}`
+      ? `${visionDiagnosis.disease_name} (${visionDiagnosis.confidence}%): ${visionDiagnosis.primary_cause}. ${tx({ vi: "Phác đồ", en: "Protocol", zh: "方案" })}: ${visionDiagnosis.organic_prescription.join('; ')}`
       : undefined;
 
     try {
       const savedQ = await submitClinicQuestion({
-        plant_name_hint: plantHint || (isEn ? 'Unknown species' : 'Chưa rõ loài'),
+        plant_name_hint: plantHint || (tx({ vi: "Chưa rõ loài", en: "Unknown species", zh: "未知物种" })),
         description,
         region,
         symptoms: selectedSymptomLabels,
         user_id: currentUser?.id,
-        user_name: currentUser?.name || (isEn ? 'You (Gardener)' : 'Bạn (Chủ Vườn)'),
+        user_name: currentUser?.name || (tx({ vi: "Bạn (Chủ Vườn)", en: "You (Gardener)", zh: "你 (园丁)" })),
         images: questionImages,
         ai_instant_diagnosis: instantDiagnosisText,
       });
@@ -587,12 +582,12 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         const fallbackQ: ClinicQuestion = {
           id: `case-${Date.now()}`,
           user_id: currentUser?.id || 'usr-current',
-          user_name: currentUser?.name || (isEn ? 'You (Gardener)' : 'Bạn (Chủ Vườn)'),
+          user_name: currentUser?.name || (tx({ vi: "Bạn (Chủ Vườn)", en: "You (Gardener)", zh: "你 (园丁)" })),
           title: isEn
             ? `Plant (${plantHint || 'Potted plant'}) condition: ${symptomsText}`
             : `Cây ${plantHint || 'cảnh'} gặp tình trạng: ${symptomsText}`,
           description,
-          plant_name_hint: plantHint || (isEn ? 'Unknown species' : 'Chưa rõ loài'),
+          plant_name_hint: plantHint || (tx({ vi: "Chưa rõ loài", en: "Unknown species", zh: "未知物种" })),
           region,
           symptoms: selectedSymptomLabels,
           images: questionImages,
@@ -603,7 +598,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
               : `Phân tích AI tức thì (${regionText}): Cây có dấu hiệu ${symptomsText}. Kiểm tra độ thoát nước đáy chậu và áp dụng phác đồ hữu cơ chuẩn H15.`),
           answers: [],
           status: 'visible',
-          created_at: isEn ? 'Just now' : 'Vừa xong',
+          created_at: tx({ vi: "Vừa xong", en: "Just now", zh: "刚刚" }),
         };
         setQuestions((prev) => [fallbackQ, ...prev]);
       }
@@ -669,9 +664,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
     const modCheck = checkCommunityModeration(content);
     if (modCheck.isBlocked) {
       setModerationAlert({
-        title: isEn
-          ? 'Conservation & Biosecurity Alert'
-          : 'Cảnh Báo Kiểm Duyệt Nội Dung (H6, H15)',
+        title: tx({ vi: "Cảnh Báo Kiểm Duyệt Nội Dung (H6, H15)", en: "Conservation & Biosecurity Alert", zh: "内容审核预警 (H6, H15)" }),
         reason: modCheck.reason || '',
         suggestion: modCheck.suggestion || '',
       });
@@ -683,9 +676,9 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
       content,
       user_id: currentUser?.id,
       author_name:
-        currentUser?.name || (isEn ? 'You (Community Member)' : 'Bạn (Thành Viên)'),
+        currentUser?.name || (tx({ vi: "Bạn (Thành Viên)", en: "You (Community Member)", zh: "你 (社区成员)" })),
       author_badge:
-        currentUser?.badge || (isEn ? 'Community Sharing' : 'Cộng Đồng Chia Sẻ'),
+        currentUser?.badge || (tx({ vi: "Cộng Đồng Chia Sẻ", en: "Community Sharing", zh: "社区分享" })),
     });
 
     if (res.success && res.data) {
@@ -695,15 +688,15 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         author_name:
           res.data.author_name ||
           currentUser?.name ||
-          (isEn ? 'You (Community Member)' : 'Bạn (Thành Viên)'),
+          (tx({ vi: "Bạn (Thành Viên)", en: "You (Community Member)", zh: "你 (社区成员)" })),
         author_badge:
           res.data.author_badge ||
           currentUser?.badge ||
-          (isEn ? 'Community Sharing' : 'Cộng Đồng Chia Sẻ'),
+          (tx({ vi: "Cộng Đồng Chia Sẻ", en: "Community Sharing", zh: "社区分享" })),
         content: res.data.content,
         upvotes: Number(res.data.upvotes || 0),
         is_verified: false,
-        created_at: isEn ? 'Just now' : 'Vừa xong',
+        created_at: tx({ vi: "Vừa xong", en: "Just now", zh: "刚刚" }),
       };
 
       setQuestions((prev) =>
@@ -900,19 +893,17 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
                   {moderationAlert.title}
                 </h3>
                 <p className="text-xs text-rose-700 dark:text-rose-400">
-                  {isEn
-                    ? 'Community biosecurity compliance check'
-                    : 'Hệ thống bảo vệ đa dạng sinh học & an toàn sinh học'}
+                  {tx({ vi: "Hệ thống bảo vệ đa dạng sinh học & an toàn sinh học", en: "Community biosecurity compliance check", zh: "社区生物安全合规检查" })}
                 </p>
               </div>
             </div>
 
             <div className="p-3.5 rounded-2xl bg-rose-50 dark:bg-rose-950/30 text-xs text-rose-900 dark:text-rose-200 space-y-1.5 border border-rose-100 dark:border-rose-800">
               <p>
-                <strong>{isEn ? 'Reason:' : 'Nguyên nhân:'}</strong> {moderationAlert.reason}
+                <strong>{tx({ vi: "Nguyên nhân:", en: "Reason:", zh: "原因:" })}</strong> {moderationAlert.reason}
               </p>
               <p>
-                <strong>{isEn ? 'Guidance:' : 'Hướng xử lý:'}</strong>{' '}
+                <strong>{tx({ vi: "Hướng xử lý:", en: "Guidance:", zh: "指导:" })}</strong>{' '}
                 {moderationAlert.suggestion}
               </p>
             </div>
@@ -922,7 +913,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
               onClick={() => setModerationAlert(null)}
               className="w-full py-2.5 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white font-semibold text-xs hover:opacity-95 transition"
             >
-              {isEn ? 'I Understand and Will Revise' : 'Tôi Đã Hiểu & Sẽ Điều Chỉnh'}
+              {tx({ vi: "Tôi Đã Hiểu & Sẽ Điều Chỉnh", en: "I Understand and Will Revise", zh: "我已了解并将修改" })}
             </button>
           </div>
         </div>
@@ -945,7 +936,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
           }
           url="https://yeutrongcay.com/bac-si-cay-trong"
           imageUrl={photos[0]?.serverUrl || undefined}
-          badge={isEn ? 'AI Plant Clinic' : 'Bác Sĩ Cây Trồng'}
+          badge={tx({ vi: "Bác Sĩ Cây Trồng", en: "AI Plant Clinic", zh: "AI 植物医生" })}
         />
       )}
 

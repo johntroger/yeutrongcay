@@ -14,6 +14,7 @@ import {
   calculateSmallBatchUnitCost,
   LinkedEngineId
 } from '../../engines/monetization/greenEconomyHubEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 const LazySubstrateMixerWidget = lazy(() =>
   import('../../components/monetization/SubstrateMixerWidget.tsx').then((m) => ({
@@ -47,7 +48,7 @@ interface ToolsLabTabProps {
   isEn: boolean;
 }
 
-const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) => {
+const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn: _isEn }) => {
   const [materialCost, setMaterialCost] = useState(140000);
   const [packagingCost, setPackagingCost] = useState(48000);
   const [utilityCost, setUtilityCost] = useState(25000);
@@ -87,27 +88,21 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300 text-xs font-bold border border-rose-200 dark:border-rose-800">
           <Calculator className="w-3.5 h-3.5" />
           <span>
-            {isEn
-              ? 'Small-Batch Unit Cost & Break-Even Calculator'
-              : 'Bộ Tính Giá Thành Đơn Vị & Điểm Hòa Vốn Mẻ Nhỏ'}
+            {tx({ vi: "Bộ Tính Giá Thành Đơn Vị & Điểm Hòa Vốn Mẻ Nhỏ", en: "Small-Batch Unit Cost & Break-Even Calculator", zh: "小批量单位成本与盈亏平衡计算器" })}
           </span>
         </div>
         <h3 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-          {isEn
-            ? 'Check Full Batch Costs Including Spoilage & Owner Labor'
-            : 'Kiểm Tra Giá Vốn Mẻ Rau Mầm / Nấm / Thủ Công Có Tính Hao Hụt & Công'}
+          {tx({ vi: "Kiểm Tra Giá Vốn Mẻ Rau Mầm / Nấm / Thủ Công Có Tính Hao Hụt & Công", en: "Check Full Batch Costs Including Spoilage & Owner Labor", zh: "检查包含损耗和人工成本的全批次成本" })}
         </h3>
         <p className="text-xs text-slate-600 dark:text-slate-300">
-          {isEn
-            ? 'Replaces fixed-yield assumptions: enter your own seed, substrate, packaging, spoilage, and labor hours before pricing a pilot batch.'
-            : 'Thay cho mọi giả định năng suất cứng: tự nhập chi phí hạt/phôi, bao bì, số hộp hỏng và giờ công của bạn để định giá an toàn cho mẻ thử.'}
+          {tx({ vi: "Thay cho mọi giả định năng suất cứng: tự nhập chi phí hạt/phôi, bao bì, số hộp hỏng và giờ công của bạn để định giá an toàn cho mẻ thử.", en: "Replaces fixed-yield assumptions: enter your own seed, substrate, packaging, spoilage, and labor hours before pricing a pilot batch.", zh: "替代固定产量假设：在为试点批次定价前，输入您自己的种子、基质、包装、损耗和人工工时。" })}
         </p>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Seeds / Blocks / Ingredients (₫)' : 'Hạt giống / Phôi / Nguyên liệu (₫)'}
+            {tx({ vi: "Hạt giống / Phôi / Nguyên liệu (₫)", en: "Seeds / Blocks / Ingredients (₫)", zh: "种子 / 菌包 / 原料 (¥)" })}
           </span>
           <input
             type="number"
@@ -121,7 +116,7 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
 
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Packaging & Labels (₫)' : 'Hộp / Túi / Tem nhãn (₫)'}
+            {tx({ vi: "Hộp / Túi / Tem nhãn (₫)", en: "Packaging & Labels (₫)", zh: "包装与标签 (¥)" })}
           </span>
           <input
             type="number"
@@ -135,7 +130,7 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
 
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Water / Electricity / Local Dropoff (₫)' : 'Điện, nước & giao nhận (₫)'}
+            {tx({ vi: "Điện, nước & giao nhận (₫)", en: "Water / Electricity / Local Dropoff (₫)", zh: "水 / 电 / 本地投递 (¥)" })}
           </span>
           <input
             type="number"
@@ -149,7 +144,7 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
 
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Target Price / Sellable Unit (₫)' : 'Giá bán thử dự kiến / đơn vị (₫)'}
+            {tx({ vi: "Giá bán thử dự kiến / đơn vị (₫)", en: "Target Price / Sellable Unit (₫)", zh: "目标价格 / 可售单位 (¥)" })}
           </span>
           <input
             type="number"
@@ -163,7 +158,7 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
 
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Total Units Produced' : 'Tổng số hộp/túi làm ra'}
+            {tx({ vi: "Tổng số hộp/túi làm ra", en: "Total Units Produced", zh: "总生产单位" })}
           </span>
           <input
             type="number"
@@ -177,7 +172,7 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
 
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Unsellable / Spoilage Units' : 'Số hộp hỏng / loại bỏ (hao hụt)'}
+            {tx({ vi: "Số hộp hỏng / loại bỏ (hao hụt)", en: "Unsellable / Spoilage Units", zh: "不可售 / 损耗单位" })}
           </span>
           <input
             type="number"
@@ -191,7 +186,7 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
 
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Total Labor Hours in Batch' : 'Tổng số giờ công làm mẻ này'}
+            {tx({ vi: "Tổng số giờ công làm mẻ này", en: "Total Labor Hours in Batch", zh: "批次总人工工时" })}
           </span>
           <input
             type="number"
@@ -205,7 +200,7 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
 
         <label className="space-y-1 text-xs">
           <span className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Valued Hourly Wage (₫/hr)' : 'Đơn giá công tự tính (₫/giờ)'}
+            {tx({ vi: "Đơn giá công tự tính (₫/giờ)", en: "Valued Hourly Wage (₫/hr)", zh: "评估时薪 (¥/小时)" })}
           </span>
           <input
             type="number"
@@ -221,31 +216,31 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
         <div className="p-4 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700">
           <p className="text-[11px] text-slate-500 dark:text-slate-400">
-            {isEn ? 'Unit Cost (Excl. Labor)' : 'Giá vốn / đơn vị (chưa công)'}
+            {tx({ vi: "Giá vốn / đơn vị (chưa công)", en: "Unit Cost (Excl. Labor)", zh: "单位成本 (不含人工)" })}
           </p>
           <p className="text-lg font-extrabold text-forest-950 dark:text-cream-50 mt-0.5">
             {result.unitCostExclLaborVnd.toLocaleString('vi-VN')} ₫
           </p>
           <p className="text-[11px] text-slate-500 mt-0.5">
-            {result.sellableUnits} {isEn ? 'sellable units' : 'đơn vị đạt chuẩn'}
+            {result.sellableUnits} {tx({ vi: "đơn vị đạt chuẩn", en: "sellable units", zh: "合规可售单位" })}
           </p>
         </div>
 
         <div className="p-4 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800">
           <p className="text-[11px] text-amber-900 dark:text-amber-300 font-semibold">
-            {isEn ? 'True Unit Cost (Incl. Labor)' : 'Giá thành đủ (đã gồm công)'}
+            {tx({ vi: "Giá thành đủ (đã gồm công)", en: "True Unit Cost (Incl. Labor)", zh: "真实单位成本 (含人工)" })}
           </p>
           <p className="text-lg font-extrabold text-amber-900 dark:text-amber-200 mt-0.5">
             {result.unitCostInclLaborVnd.toLocaleString('vi-VN')} ₫
           </p>
           <p className="text-[11px] text-amber-800/80 dark:text-amber-400 mt-0.5">
-            {isEn ? 'Labor:' : 'Tiền công:'} {result.laborCostVnd.toLocaleString('vi-VN')} ₫
+            {tx({ vi: "Tiền công:", en: "Labor:", zh: "人工成本：" })} {result.laborCostVnd.toLocaleString('vi-VN')} ₫
           </p>
         </div>
 
         <div className="p-4 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800">
           <p className="text-[11px] text-emerald-900 dark:text-emerald-300 font-semibold">
-            {isEn ? 'Batch Net (Incl. Labor)' : 'Lãi/lỗ mẻ (sau trừ đủ công)'}
+            {tx({ vi: "Lãi/lỗ mẻ (sau trừ đủ công)", en: "Batch Net (Incl. Labor)", zh: "批次净利 (含人工)" })}
           </p>
           <p
             className={`text-lg font-extrabold mt-0.5 ${
@@ -257,26 +252,22 @@ const BatchUnitCostCalculatorWidget: React.FC<{ isEn: boolean }> = ({ isEn }) =>
             {result.batchNetInclLaborVnd.toLocaleString('vi-VN')} ₫
           </p>
           <p className="text-[11px] text-emerald-800/80 dark:text-emerald-400 mt-0.5">
-            {isEn ? 'Margin:' : 'Biên sau công:'}{' '}
+            {tx({ vi: "Biên sau công:", en: "Margin:", zh: "利润率：" })}{' '}
             {result.grossMarginPct !== null ? `${result.grossMarginPct}%` : '—'}
           </p>
         </div>
 
         <div className="p-4 rounded-2xl bg-terracotta-50/70 dark:bg-terracotta-950/30 border border-terracotta-200 dark:border-terracotta-800">
           <p className="text-[11px] text-terracotta-900 dark:text-terracotta-300 font-semibold">
-            {isEn ? 'Break-Even Units / Batch' : 'Số đơn vị cần bán để hòa vốn'}
+            {tx({ vi: "Số đơn vị cần bán để hòa vốn", en: "Break-Even Units / Batch", zh: "盈亏平衡单位 / 批次" })}
           </p>
           <p className="text-lg font-extrabold text-terracotta-900 dark:text-terracotta-200 mt-0.5">
             {result.breakEvenUnits !== null ? `${result.breakEvenUnits} / ${result.sellableUnits}` : '—'}
           </p>
           <p className="text-[11px] text-terracotta-800/80 dark:text-terracotta-400 mt-0.5">
             {result.breakEvenUnits !== null && result.breakEvenUnits > result.sellableUnits
-              ? isEn
-                ? 'Needs higher price or lower waste'
-                : 'Cần chỉnh giá hoặc giảm hao hụt'
-              : isEn
-              ? 'Covered within this batch'
-              : 'Đủ hòa vốn trong mẻ thử'}
+              ? tx({ vi: "Cần chỉnh giá hoặc giảm hao hụt", en: "Needs higher price or lower waste", zh: "需要更高价格或减少损耗" })
+              : tx({ vi: "Đủ hòa vốn trong mẻ thử", en: "Covered within this batch", zh: "在此批次内实现盈亏平衡" })}
           </p>
         </div>
       </div>
@@ -353,13 +344,11 @@ export const ToolsLabTab: React.FC<ToolsLabTabProps> = ({
           <div className="flex items-center gap-2">
             <Wrench className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
             <h2 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn
-                ? '6 Interactive Computational Garden Engines'
-                : 'Phòng Thử Nghiệm 6 Công Cụ Tính Toán Trực Quan'}
+              {tx({ vi: "Phòng Thử Nghiệm 6 Công Cụ Tính Toán Trực Quan", en: "6 Interactive Computational Garden Engines", zh: "6个交互式园艺计算引擎" })}
             </h2>
           </div>
           <span className="text-[11px] text-slate-500 dark:text-slate-400">
-            {isEn ? 'Loaded on demand' : 'Nạp theo công cụ bạn chọn'}
+            {tx({ vi: "Nạp theo công cụ bạn chọn", en: "Loaded on demand", zh: "按需加载" })}
           </span>
         </div>
 
@@ -397,7 +386,7 @@ export const ToolsLabTab: React.FC<ToolsLabTabProps> = ({
         <Suspense
           fallback={
             <div className="py-12 text-center text-xs font-semibold text-slate-500">
-              {isEn ? 'Loading interactive engine...' : 'Đang nạp công cụ tính toán...'}
+              {tx({ vi: "Đang nạp công cụ tính toán...", en: "Loading interactive engine...", zh: "正在加载交互式引擎..." })}
             </div>
           }
         >

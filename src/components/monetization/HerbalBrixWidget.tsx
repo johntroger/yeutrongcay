@@ -11,6 +11,7 @@ import {
   calculateHerbalSyrupRecipe,
   HerbalBrixResult
 } from '../../engines/monetization/HerbalBrixEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const HerbalBrixWidget: React.FC = () => {
   const { isEn } = useLanguage();
@@ -34,15 +35,13 @@ export const HerbalBrixWidget: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-semibold mb-2 border border-amber-200 dark:border-amber-800">
             <Scale className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Dynamic Herbal Brix Engine' : 'Bộ Đo Tỷ Lệ Vàng & Khúc Xạ Brix'}</span>
+            <span>{tx({ vi: "Bộ Đo Tỷ Lệ Vàng & Khúc Xạ Brix", en: "Dynamic Herbal Brix Engine", zh: "动态草本糖度 (Brix) 引擎" })}</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Herbal Cough Syrup Scaler & Brix Lab' : 'Bộ Tính Công Thức Siro Húng Chanh & Khúc Xạ Kế Brix'}
+            {tx({ vi: "Bộ Tính Công Thức Siro Húng Chanh & Khúc Xạ Kế Brix", en: "Herbal Cough Syrup Scaler & Brix Lab", zh: "草本止咳糖浆配方与 Brix 实验室" })}
           </h3>
           <p className="text-xs sm:text-sm text-charcoal-700 dark:text-forest-200 mt-1">
-            {isEn
-              ? 'Input your garden-harvested herb weight. Ingredients and sterile preservation Brix scale automatically.'
-              : 'Nhập số gam lá húng chanh vừa hái ở ban công để hệ thống tự động cân đối nguyên liệu theo tỷ lệ vàng dược học.'}
+            {tx({ vi: "Nhập số gam lá húng chanh vừa hái ở ban công để hệ thống tự động cân đối nguyên liệu theo tỷ lệ vàng dược học.", en: "Input your garden-harvested herb weight. Ingredients and sterile preservation Brix scale automatically.", zh: "输入刚采摘的阳台草本克数，系统将按药学黄金比例自动平衡原料。" })}
           </p>
         </div>
 
@@ -51,7 +50,7 @@ export const HerbalBrixWidget: React.FC = () => {
           className="self-start sm:self-auto inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-forest-900 hover:bg-forest-800 text-white transition shadow-sm"
         >
           <Printer className="w-3.5 h-3.5" />
-          <span>{isEn ? 'Print SOP Recipe Card' : 'In Thẻ Ép Plastic'}</span>
+          <span>{tx({ vi: "In Thẻ Ép Plastic", en: "Print SOP Recipe Card", zh: "打印 SOP 配方卡" })}</span>
         </button>
       </div>
 
@@ -60,7 +59,7 @@ export const HerbalBrixWidget: React.FC = () => {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
           <label className="text-xs sm:text-sm font-bold text-forest-900 dark:text-cream-100 flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full bg-herbal-600"></span>
-            <span>{isEn ? 'Fresh Herb Leaves Harvested Today:' : 'Khối Lượng Lá Húng Chanh Vừa Hái:'}</span>
+            <span>{tx({ vi: "Khối Lượng Lá Húng Chanh Vừa Hái:", en: "Fresh Herb Leaves Harvested Today:", zh: "今日采摘草本鲜叶量：" })}</span>
           </label>
           <div className="flex items-center gap-2">
             <input
@@ -110,7 +109,7 @@ export const HerbalBrixWidget: React.FC = () => {
         <div className="lg:col-span-7 space-y-4">
           <h4 className="font-serif font-bold text-base text-forest-950 dark:text-cream-50 flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-amber-600" />
-            <span>{isEn ? 'Scaled Ingredient Proportions' : 'Bảng Định Lượng Nguyên Liệu Tỷ Lệ Vàng'}</span>
+            <span>{tx({ vi: "Bảng Định Lượng Nguyên Liệu Tỷ Lệ Vàng", en: "Scaled Ingredient Proportions", zh: "黄金比例配方表" })}</span>
           </h4>
 
           <div className="divide-y divide-forest-50 dark:divide-forest-800 border border-forest-100 dark:border-forest-800 rounded-2xl overflow-hidden bg-cream-50/40 dark:bg-charcoal-800/40">
@@ -163,7 +162,7 @@ export const HerbalBrixWidget: React.FC = () => {
             <div className="flex items-center justify-between mb-2">
               <span className="text-xs font-bold uppercase tracking-wider text-amber-900 dark:text-amber-200 flex items-center gap-1.5">
                 <Thermometer className="w-4 h-4 text-amber-700" />
-                <span>{isEn ? 'Predicted Refractive Brix' : 'Độ Ngọt Khúc Xạ Kế Dự Phóng'}</span>
+                <span>{tx({ vi: "Độ Ngọt Khúc Xạ Kế Dự Phóng", en: "Predicted Refractive Brix", zh: "折光糖度预测值" })}</span>
               </span>
               <span className="text-base font-bold font-mono text-amber-950 dark:text-amber-100 bg-white dark:bg-charcoal-800 px-2.5 py-0.5 rounded-lg border border-amber-300 dark:border-amber-700">
                 {recipe.predictedBrix}° Bx
@@ -194,7 +193,7 @@ export const HerbalBrixWidget: React.FC = () => {
           <div className="p-4 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800 space-y-3">
             <h5 className="font-bold text-xs uppercase tracking-wider text-forest-900 dark:text-cream-50 flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-herbal-600" />
-              <span>{isEn ? 'Critical Temperature Checkpoints' : 'Hai Mốc Nhiệt Độ Sống Còn'}</span>
+              <span>{tx({ vi: "Hai Mốc Nhiệt Độ Sống Còn", en: "Critical Temperature Checkpoints", zh: "生死温控临界点" })}</span>
             </h5>
 
             <div className="flex items-start gap-3 p-2.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-50 dark:border-forest-800">

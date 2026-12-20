@@ -13,6 +13,7 @@ import {
   answerFollowUpOffline,
   runRuleBasedDiagnosis,
 } from '../engines/clinic/diagnosticEngine.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 export type AIProvider = 'gemini' | 'openai' | 'offline';
 
@@ -288,7 +289,7 @@ function stripJsonCodeFence(raw: string): string {
 function sanitizeDiagnosisFromAI(
   rawText: string,
   fallbackBaseline: ExtendedDiagnosisResult,
-  isEn: boolean
+  _isEn: boolean
 ): ExtendedDiagnosisResult {
   const cleaned = stripJsonCodeFence(rawText);
   const parsed = JSON.parse(cleaned) as Partial<ExtendedDiagnosisResult>;
@@ -359,9 +360,7 @@ function sanitizeDiagnosisFromAI(
     prevention: parsed.prevention ? String(parsed.prevention) : fallbackBaseline.prevention,
     disclaimer:
       parsed.disclaimer ||
-      (isEn
-        ? 'AI Vision preliminary botanical assessment (100% H15 organic). Confirm with community master gardeners.'
-        : 'Phân tích từ AI Thị Giác sinh học (100% hữu cơ chuẩn H15). Khuyến nghị đối chiếu thêm với nhà vườn kinh nghiệm.'),
+      (tx({ vi: "Phân tích từ AI Thị Giác sinh học (100% hữu cơ chuẩn H15). Khuyến nghị đối chiếu thêm với nhà vườn kinh nghiệm.", en: "AI Vision preliminary botanical assessment (100% H15 organic). Confirm with community master gardeners.", zh: "AI视觉植物初步评估（100% H15有机标准）。请与社区资深园丁核实。" })),
   };
 }
 
@@ -375,9 +374,8 @@ function buildVisionPrompt(params: {
   sunlightLevel?: SunlightLevel;
   growingSpace?: GrowingSpace;
   imageCount: number;
-  lang: 'vi' | 'en';
+  lang: 'vi' | 'en' | 'zh';
 }): string {
-  const isEn = params.lang === 'en';
   return `You are a senior tropical & urban plant pathologist for the 'Yêu Trồng Cây' community in Vietnam.
 Analyze the provided plant details${params.imageCount > 0 ? ` and ${params.imageCount} leaf/plant photo(s)` : ''}.
 CRITICAL COMPLIANCE (H15): Recommend ONLY 100% organic, biological, or mechanical remedies (Neem oil, garlic-chili-ginger extract, baking soda, Trichoderma, potassium soap, clarified lime water, pruning, repotting). NEVER recommend banned or synthetic toxic chemical pesticides (paraquat, 2,4-D, chlorpyrifos, glyphosate, etc.).
@@ -426,7 +424,7 @@ Respond strictly in valid JSON (no markdown fences) matching this exact schema:
   "prevention": "Long-term organic prevention advice",
   "disclaimer": "Preliminary botanical AI analysis"
 }
-Output language for all human-readable fields: ${isEn ? 'English' : 'Vietnamese'}.`;
+Output language for all human-readable fields: ${tx({ vi: "Vietnamese", en: "English", zh: "English" })}.`;
 }
 
 export async function diagnoseWithUserAI(params: {
@@ -441,7 +439,7 @@ export async function diagnoseWithUserAI(params: {
   files?: File[];
   file?: File;
   region?: ClinicRegion;
-  lang?: 'vi' | 'en';
+  lang?: 'vi' | 'en' | 'zh';
 }): Promise<{
   success: boolean;
   diagnosis?: ExtendedDiagnosisResult;
@@ -450,8 +448,8 @@ export async function diagnoseWithUserAI(params: {
   error?: string;
 }> {
   const config = getUserAIConfig();
-  const lang = params.lang === 'en' ? 'en' : 'vi';
-  const isEn = lang === 'en';
+  const lang = params.lang ?? 'vi';
+  const isEn = lang !== 'vi';
   const region = params.region || 'south';
 
   // Always compute the built-in 32-disease baseline so we have recipe links & instant fallback
@@ -628,10 +626,9 @@ export async function askFollowUpPlantDoctor(params: {
   history: ClinicFollowUpMessage[];
   plantName?: string;
   region: ClinicRegion;
-  lang: 'vi' | 'en';
+  lang: 'vi' | 'en' | 'zh';
 }): Promise<{ answer: string; usedProvider: ClinicDiagnosisProvider }> {
   const config = getUserAIConfig();
-  const isEn = params.lang === 'en';
   const contextBlock = `Active diagnosis for "${params.plantName || 'Potted Plant'}" (Region: ${params.region}):
 - Diagnosis: ${params.diagnosis.disease_name} (${params.diagnosis.confidence}% confidence)
 - Primary cause: ${params.diagnosis.primary_cause}
@@ -639,7 +636,7 @@ export async function askFollowUpPlantDoctor(params: {
 - Safety note: ${params.diagnosis.safety_note || 'Organic H15 only'}
 - Previous Q&A: ${params.history.slice(-4).map((m) => `${m.role}: ${m.content}`).join('\n')}
 
-Rules: Keep reply concise (3-5 sentences), practical for urban container gardeners in Vietnam, strictly 100% H15 organic (never recommend toxic synthetic pesticides), and respond in ${isEn ? 'English' : 'Vietnamese'}.
+Rules: Keep reply concise (3-5 sentences), practical for urban container gardeners in Vietnam, strictly 100% H15 organic (never recommend toxic synthetic pesticides), and respond in ${tx({ vi: "Vietnamese", en: "English", zh: "English" })}.
 Gardener question: ${params.question}`;
 
   if (config.provider === 'gemini' && config.apiKey) {

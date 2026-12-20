@@ -43,6 +43,7 @@ import { plantReviewService } from '../services/plantReviewService.ts';
 import { PlantHeartReviewSection } from '../components/PlantHeartReviewSection.tsx';
 import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 import { BrandHeart } from '../components/brand/BrandHeart.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface PlantDetailPageProps {
   onOpenMyGarden?: () => void;
@@ -195,7 +196,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
 
   const nativeRange =
     plant?.botanical_details?.native_range ||
-    (isEn ? 'Native to Vietnam & Monsoon Tropical Southeast Asia' : 'Bản địa Việt Nam & Đông Nam Á nhiệt đới gió mùa');
+    (tx({ vi: "Bản địa Việt Nam & Đông Nam Á nhiệt đới gió mùa", en: "Native to Vietnam & Monsoon Tropical Southeast Asia", zh: "源自越南与季风热带东南亚" }));
 
   const ecologicalFeatures = plant?.botanical_details?.ecological_features;
   const hasExplicitCompounds = Boolean(plant?.botanical_details?.active_compounds?.length);
@@ -351,12 +352,12 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
       dateModified: '2026-11-04T12:00:00+07:00',
       author: {
         '@type': 'Organization',
-        name: isEn ? 'Yeu Trong Cay Editorial Board' : 'Ban Quản Trị Yêu Trồng Cây',
+        name: tx({ vi: "Ban Quản Trị Yêu Trồng Cây", en: "Yeu Trong Cay Editorial Board", zh: "YeuTrongCay 编辑委员会" }),
         url: 'https://yeutrongcay.com',
       },
       publisher: {
         '@type': 'Organization',
-        name: isEn ? 'Yeu Trong Cay' : 'Yêu Trồng Cây',
+        name: tx({ vi: "Yêu Trồng Cây", en: "Yeu Trong Cay", zh: "YeuTrongCay" }),
         url: 'https://yeutrongcay.com',
         sameAs: [
           'https://www.facebook.com/yeutrongcay',
@@ -381,7 +382,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
         {
           '@type': 'ListItem',
           position: 1,
-          name: isEn ? 'Home' : 'Trang Chủ',
+          name: tx({ vi: "Trang Chủ", en: "Home", zh: "首页" }),
           item: 'https://yeutrongcay.com/',
         },
         {
@@ -457,12 +458,10 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
           <Sparkles className="w-8 h-8" />
         </div>
         <h2 className="text-2xl font-serif font-bold text-forest-950 mb-2">
-          {isEn ? 'Botanical article not found' : 'Không tìm thấy bài viết về cây này'}
+          {tx({ vi: "Không tìm thấy bài viết về cây này", en: "Botanical article not found", zh: "未找到植物文章" })}
         </h2>
         <p className="text-sm text-forest-800 mb-6">
-          {isEn
-            ? 'The URL might have changed or this plant is not yet cataloged.'
-            : 'Có thể đường dẫn đã thay đổi hoặc cây chưa được cập nhật vào từ điển.'}
+          {tx({ vi: "Có thể đường dẫn đã thay đổi hoặc cây chưa được cập nhật vào từ điển.", en: "The URL might have changed or this plant is not yet cataloged.", zh: "网址可能已更改或该植物尚未收录。" })}
         </p>
         <Link
           to="/"
@@ -583,8 +582,8 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             }`}
             title={
               isSaved
-                ? (isEn ? 'Already in your garden - Click to open My Garden' : 'Đã có trong vườn - Bấm để mở Vườn của tôi')
-                : (isEn ? 'Add to My Garden' : 'Thêm vào Vườn của tôi')
+                ? (tx({ vi: "Đã có trong vườn - Bấm để mở Vườn của tôi", en: "Already in your garden - Click to open My Garden", zh: "已在您的花园中 - 点击打开我的花园" }))
+                : (tx({ vi: "Thêm vào Vườn của tôi", en: "Add to My Garden", zh: "加入我的花园" }))
             }
           >
             {isSaved ? (
@@ -655,14 +654,14 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   <BrandHeart className="w-3.5 h-3.5" />
                   <span>{heartSummary.average_hearts.toFixed(1)} / 5</span>
                   <span className="opacity-80 font-normal">
-                    ({heartSummary.total_reviews} {isEn ? 'reviews' : 'đánh giá'})
+                    ({heartSummary.total_reviews} {tx({ vi: "đánh giá", en: "reviews", zh: "条评价" })})
                   </span>
                 </a>
                 <a
                   href="#reviews-section"
                   className="text-xs text-white/90 hover:text-white underline underline-offset-2 transition"
                 >
-                  {isEn ? 'Share your review & photo →' : 'Viết cảm nhận & gửi ảnh thực tế →'}
+                  {tx({ vi: "Viết cảm nhận & gửi ảnh thực tế →", en: "Share your review & photo →", zh: "分享您的评价与照片 →" })}
                 </a>
               </div>
               {plant.aliases && plant.aliases.length > 0 && (
@@ -678,8 +677,8 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
           <div className="px-6 sm:px-8 py-2.5 bg-white border-t border-forest-100 flex flex-wrap items-center justify-between gap-2 text-xs text-forest-700">
             <span className="font-medium">
               {plant.image_credit
-                ? `${isEn ? 'Photo credit' : 'Tác giả / Nguồn ảnh'}: ${plant.image_credit}`
-                : isEn ? 'Cover image license' : 'Giấy phép ảnh bìa'}
+                ? `${tx({ vi: "Tác giả / Nguồn ảnh", en: "Photo credit", zh: "图片来源" })}: ${plant.image_credit}`
+                : tx({ vi: "Giấy phép ảnh bìa", en: "Cover image license", zh: "封面图片许可" })}
             </span>
             {plant.image_license && (
               <span className="px-2.5 py-0.5 rounded-full bg-forest-50 border border-forest-200 text-[11px] font-semibold text-forest-800">
@@ -695,7 +694,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             <>
               <div>
                 <span className="text-forest-700 block text-xs mb-1 flex items-center gap-1 font-medium">
-                  <span className="text-teal-600">🌲</span> {isEn ? 'Total Area' : 'Tổng Diện Tích'}
+                  <span className="text-teal-600">🌲</span> {tx({ vi: "Tổng Diện Tích", en: "Total Area", zh: "总面积" })}
                 </span>
                 <span className="font-bold text-forest-950">
                   {(plant.forest_spec.total_area_m2 / 10000).toLocaleString('vi-VN')} ha
@@ -703,7 +702,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               </div>
               <div>
                 <span className="text-forest-700 block text-xs mb-1 flex items-center gap-1 font-medium">
-                  <MapPin className="w-4 h-4 text-rose-500" /> {isEn ? 'Allowed Radius' : 'Bán Kính GPS'}
+                  <MapPin className="w-4 h-4 text-rose-500" /> {tx({ vi: "Bán Kính GPS", en: "Allowed Radius", zh: "GPS 允许半径" })}
                 </span>
                 <span className="font-bold text-forest-950">
                   ±{plant.forest_spec.radius_km} km
@@ -711,7 +710,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               </div>
               <div>
                 <span className="text-forest-700 block text-xs mb-1 flex items-center gap-1 font-medium">
-                  <ShieldCheck className="w-4 h-4 text-emerald-600" /> {isEn ? 'Lot Unit' : 'Quy Chuẩn 1 NFT'}
+                  <ShieldCheck className="w-4 h-4 text-emerald-600" /> {tx({ vi: "Quy Chuẩn 1 NFT", en: "Lot Unit", zh: "单块土地单元" })}
                 </span>
                 <span className="font-bold text-forest-950">
                   10.000 m² (1 ha)
@@ -719,7 +718,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               </div>
               <div>
                 <span className="text-forest-700 block text-xs mb-1 flex items-center gap-1 font-medium">
-                  <Sparkles className="w-4 h-4 text-amber-500" /> {isEn ? 'Conserved Lots' : 'Lô Đã Đúc'}
+                  <Sparkles className="w-4 h-4 text-amber-500" /> {tx({ vi: "Lô Đã Đúc", en: "Conserved Lots", zh: "已铸造地块" })}
                 </span>
                 <span className="font-bold text-forest-950">
                   {forestStats?.mintedCount || 0} / {plant.forest_spec.max_nft_supply} Lô
@@ -860,7 +859,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 {t('plantDetail.directAnswerTitle')}
               </h2>
               <span className="text-[10px] bg-emerald-200/70 text-emerald-900 font-bold px-2 py-0.5 rounded-full">
-                {isEn ? '30-second read' : 'Đọc trong 30s'}
+                {tx({ vi: "Đọc trong 30s", en: "30-second read", zh: "30秒阅读" })}
               </span>
             </div>
             <p className="text-sm text-forest-950 leading-relaxed font-sans font-medium">
@@ -881,7 +880,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-forest-50 pb-3">
               <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 flex items-center gap-2">
                 <Sprout className="w-5 h-5 text-herbal-600" />
-                <span>{isEn ? '1. Botanical Profile & Characteristics' : '1. Đặc Điểm Sinh Học & Giá Trị Bản Địa'}</span>
+                <span>{tx({ vi: "1. Đặc Điểm Sinh Học & Giá Trị Bản Địa", en: "1. Botanical Profile & Characteristics", zh: "1. 植物特征与本土价值" })}</span>
               </h2>
               {plantSubcategory && (
                 <span className="self-start sm:self-auto text-xs font-semibold text-herbal-700 bg-herbal-50 px-3 py-1 rounded-full border border-herbal-200/60 flex items-center gap-1.5">
@@ -922,7 +921,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                     <Layers className="w-4 h-4" />
                   </span>
                   <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950">
-                    {isEn ? 'Solution Collections & Companion Set' : 'Bộ Sưu Tập Cây Trồng & Gợi Ý Trồng Xen'}
+                    {tx({ vi: "Bộ Sưu Tập Cây Trồng & Gợi Ý Trồng Xen", en: "Solution Collections & Companion Set", zh: "植物种植方案与混作组合" })}
                   </h3>
                 </div>
               </div>
@@ -950,7 +949,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                           rel="noopener noreferrer"
                           className="text-xs font-semibold text-emerald-700 hover:text-emerald-800 hover:underline flex items-center gap-1"
                         >
-                          <span>{isEn ? 'View all in collection' : 'Xem toàn bộ cây trong bộ'}</span>
+                          <span>{tx({ vi: "Xem toàn bộ cây trong bộ", en: "View all in collection", zh: "查看组合内全部植物" })}</span>
                           <ChevronRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>
@@ -959,7 +958,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                         <div className="flex items-start gap-1.5 text-xs text-forest-800 bg-emerald-50/60 p-2.5 rounded-xl border border-emerald-100/50">
                           <Info className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                           <span>
-                            <strong>{isEn ? 'Companion Tip: ' : 'Mẹo Phối Chậu: '}</strong>
+                            <strong>{tx({ vi: "Mẹo Phối Chậu: ", en: "Companion Tip: ", zh: "混作小贴士：" })}</strong>
                             {isEn ? col.companion_planting_tip_en : col.companion_planting_tip}
                           </span>
                         </div>
@@ -968,7 +967,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                       {companionPlants.length > 0 && (
                         <div className="pt-1">
                           <span className="text-[11px] font-semibold text-forest-700 block mb-1.5">
-                            {isEn ? 'Companion Plants In This Set:' : 'Cây Thường Trồng Cùng Trong Bộ Này:'}
+                            {tx({ vi: "Cây Thường Trồng Cùng Trong Bộ Này:", en: "Companion Plants In This Set:", zh: "此组合中的伴生植物：" })}
                           </span>
                           <div className="flex flex-wrap gap-2">
                             {companionPlants.slice(0, 4).map((cp) => (
@@ -1002,10 +1001,10 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <Layers className="w-5 h-5 text-herbal-600" />
                 <span>
                   {plant.endemic_spec && !plant.endemic_spec.legal_cultivation_allowed
-                    ? (isEn ? '2. Morphology, Wild Ecology & Conservation Protocol' : '2. Nhận Diện Hình Thái, Sinh Thái Rừng & Bảo Tồn')
+                    ? (tx({ vi: "2. Nhận Diện Hình Thái, Sinh Thái Rừng & Bảo Tồn", en: "2. Morphology, Wild Ecology & Conservation Protocol", zh: "2. 形态、森林生态与保护方案" }))
                     : plant.preservation_spec
-                    ? (isEn ? '2. Step-by-Step Post-Harvest Preservation Protocol' : '2. Quy Trình Sơ Chế & Bảo Quản Chuẩn 3 Bước')
-                    : (isEn ? '2. Step-by-Step Balcony Propagation Guide' : '2. Hướng Dẫn Trồng & Nhân Giống Chậu Ban Công Chuẩn 3 Bước')}
+                    ? (tx({ vi: "2. Quy Trình Sơ Chế & Bảo Quản Chuẩn 3 Bước", en: "2. Step-by-Step Post-Harvest Preservation Protocol", zh: "2. 3步标准化采后保鲜流程" }))
+                    : (tx({ vi: "2. Hướng Dẫn Trồng & Nhân Giống Chậu Ban Công Chuẩn 3 Bước", en: "2. Step-by-Step Balcony Propagation Guide", zh: "2. 3步阳台种植与繁殖指南" }))}
                 </span>
               </h2>
             </div>
@@ -1038,10 +1037,10 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               <div className="border-b border-herbal-100 pb-3 flex items-center justify-between">
                 <h2 className="text-lg sm:text-xl font-serif font-bold text-herbal-950 flex items-center gap-2">
                   <ShieldCheck className="w-5 h-5 text-herbal-600" />
-                  <span>{isEn ? '3. Medicinal Properties, Folk Remedies & Safety' : '3. Dược Tính, Bài Thuốc Dân Gian & Lưu Ý An Toàn'}</span>
+                  <span>{tx({ vi: "3. Dược Tính, Bài Thuốc Dân Gian & Lưu Ý An Toàn", en: "3. Medicinal Properties, Folk Remedies & Safety", zh: "3. 药用特性、民间偏方与安全注意事项" })}</span>
                 </h2>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-herbal-100 text-herbal-800">
-                  {isEn ? 'Food as Medicine' : 'Dược thực đồng nguyên'}
+                  {tx({ vi: "Dược thực đồng nguyên", en: "Food as Medicine", zh: "药食同源" })}
                 </span>
               </div>
 
@@ -1051,7 +1050,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   <div className="flex items-center gap-2 text-amber-900 dark:text-amber-200">
                     <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0" />
                     <span className="font-bold text-sm sm:text-base uppercase tracking-wide">
-                      {isEn ? 'Safety Notice & Contraindications' : 'Khuyến Cáo An Toàn & Chống Chỉ Định Dược Liệu'}
+                      {tx({ vi: "Khuyến Cáo An Toàn & Chống Chỉ Định Dược Liệu", en: "Safety Notice & Contraindications", zh: "安全警示与禁忌症" })}
                     </span>
                   </div>
 
@@ -1067,7 +1066,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                     <div className="p-3 rounded-xl bg-amber-100/70 dark:bg-amber-900/30 border border-amber-300 dark:border-amber-700 text-xs sm:text-sm space-y-1.5">
                       <div className="font-bold text-amber-950 dark:text-amber-100 flex items-center gap-1.5">
                         <span className="w-2 h-2 rounded-full bg-amber-600 inline-block"></span>
-                        <span>{isEn ? 'Contraindications (Avoid use):' : 'Chống chỉ định (Đối tượng cần thận trọng):'}</span>
+                        <span>{tx({ vi: "Chống chỉ định (Đối tượng cần thận trọng):", en: "Contraindications (Avoid use):", zh: "禁忌人群（需慎用）：" })}</span>
                       </div>
                       <ul className="list-disc pl-5 space-y-1 text-slate-800 dark:text-amber-100 leading-relaxed">
                         {plant.medical_info.contraindications.map((ci, idx) => (
@@ -1082,7 +1081,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                     <div className="p-3 rounded-xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-300 dark:border-rose-800 text-xs sm:text-sm space-y-1.5">
                       <div className="font-bold text-rose-950 dark:text-rose-200 flex items-center gap-1.5">
                         <span className="w-2 h-2 rounded-full bg-rose-600 inline-block"></span>
-                        <span>{isEn ? 'Drug & Substance Interactions:' : 'Tương tác thuốc & Dược chất cần lưu ý:'}</span>
+                        <span>{tx({ vi: "Tương tác thuốc & Dược chất cần lưu ý:", en: "Drug & Substance Interactions:", zh: "药物与成分相互作用：" })}</span>
                       </div>
                       <ul className="list-disc pl-5 space-y-1 text-slate-800 dark:text-rose-100 leading-relaxed">
                         {plant.medical_info.drug_interactions.map((di, idx) => (
@@ -1146,7 +1145,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
 
               {/* Báo cáo thông tin dược lý */}
               <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-forest-600 border-t border-forest-50">
-                <span>{isEn ? 'Notice inaccurate botanical or medicinal details?' : 'Phát hiện thông tin dược tính hoặc liều dùng chưa chính xác?'}</span>
+                <span>{tx({ vi: "Phát hiện thông tin dược tính hoặc liều dùng chưa chính xác?", en: "Notice inaccurate botanical or medicinal details?", zh: "发现植物学或药理细节不准确？" })}</span>
                 <button
                   type="button"
                   onClick={() => setIsReportModalOpen(true)}
@@ -1166,9 +1165,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
                   <Layers className="w-5 h-5 text-emerald-600" />
                   <span>
-                    {isEn
-                      ? 'ICRAF Multipurpose Functions (Production × Service)'
-                      : 'Ma Trận Đa Chức Năng ICRAF (Sản Xuất × Dịch Vụ Sinh Thái)'}
+                    {tx({ vi: "Ma Trận Đa Chức Năng ICRAF (Sản Xuất × Dịch Vụ Sinh Thái)", en: "ICRAF Multipurpose Functions (Production × Service)", zh: "ICRAF 多功能矩阵（生产 × 生态服务）" })}
                   </span>
                 </h2>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300">
@@ -1178,37 +1175,37 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
                 <div className="p-3 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Nitrogen Fixing' : 'Cố định đạm'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Cố định đạm", en: "Nitrogen Fixing", zh: "固氮" })}</p>
                   <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5">
                     {plant.mpts_spec.nitrogen_fixing
-                      ? (isEn ? 'Yes (Symbiotic N₂)' : 'Có (Cộng sinh nốt sần)')
-                      : (isEn ? 'No (Nutrient Pump)' : 'Không (Bơm dinh dưỡng)')}
+                      ? (tx({ vi: "Có (Cộng sinh nốt sần)", en: "Yes (Symbiotic N₂)", zh: "是（共生根瘤）" }))
+                      : (tx({ vi: "Không (Bơm dinh dưỡng)", en: "No (Nutrient Pump)", zh: "否（营养泵）" }))}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Coppicing' : 'Tái sinh chồi'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Tái sinh chồi", en: "Coppicing", zh: "萌芽更新" })}</p>
                   <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5 capitalize">
                     {plant.mpts_spec.coppicing_ability === 'high'
-                      ? (isEn ? 'High (Cut & Mulch)' : 'Mạnh (Chịu cắt tỉa)')
+                      ? (tx({ vi: "Mạnh (Chịu cắt tỉa)", en: "High (Cut & Mulch)", zh: "强（耐修剪覆盖）" }))
                       : plant.mpts_spec.coppicing_ability === 'moderate'
-                      ? (isEn ? 'Moderate' : 'Trung bình')
-                      : (isEn ? 'Low (Avoid heavy cut)' : 'Thấp (Hạn chế cắt nặng)')}
+                      ? (tx({ vi: "Trung bình", en: "Moderate", zh: "中等" }))
+                      : (tx({ vi: "Thấp (Hạn chế cắt nặng)", en: "Low (Avoid heavy cut)", zh: "低（避免重度修剪）" }))}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-teal-50/70 dark:bg-teal-950/30 border border-teal-100 dark:border-teal-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Canopy Stratum' : 'Tầng tán vườn rừng'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Tầng tán vườn rừng", en: "Canopy Stratum", zh: "林冠层结构" })}</p>
                   <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5 capitalize">
                     {plant.mpts_spec.canopy_stratum === 'emergent'
-                      ? (isEn ? 'Emergent Canopy' : 'Tầng vượt tán')
+                      ? (tx({ vi: "Tầng vượt tán", en: "Emergent Canopy", zh: "超林冠层" }))
                       : plant.mpts_spec.canopy_stratum === 'canopy'
-                      ? (isEn ? 'Main Canopy' : 'Tầng tán chính')
+                      ? (tx({ vi: "Tầng tán chính", en: "Main Canopy", zh: "主林冠层" }))
                       : plant.mpts_spec.canopy_stratum === 'understory'
-                      ? (isEn ? 'Understory' : 'Tầng trung / dưới tán')
-                      : (isEn ? 'Woody Shrub' : 'Tầng cây bụi hóa gỗ')}
+                      ? (tx({ vi: "Tầng trung / dưới tán", en: "Understory", zh: "中层与林下" }))
+                      : (tx({ vi: "Tầng cây bụi hóa gỗ", en: "Woody Shrub", zh: "木质灌木层" }))}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-lime-50/70 dark:bg-lime-950/30 border border-lime-100 dark:border-lime-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Land-Use Fit' : 'Hệ sử dụng đất'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Hệ sử dụng đất", en: "Land-Use Fit", zh: "土地利用适配" })}</p>
                   <p className="font-bold text-forest-950 dark:text-cream-50 mt-0.5 truncate" title={(isEn ? (plant.mpts_spec.land_use_systems_en || plant.mpts_spec.land_use_systems) : plant.mpts_spec.land_use_systems).join(', ')}>
                     {(isEn ? (plant.mpts_spec.land_use_systems_en || plant.mpts_spec.land_use_systems) : plant.mpts_spec.land_use_systems)[0]}
                   </p>
@@ -1219,7 +1216,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <div className="p-4 rounded-2xl bg-cream-50/80 dark:bg-charcoal-800/60 border border-forest-100 dark:border-forest-800 space-y-2">
                   <h3 className="text-sm font-bold text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
                     <span>🧺</span>
-                    <span>{isEn ? 'Production Functions (Products)' : 'Chức Năng Sản Xuất (Sản phẩm)'}</span>
+                    <span>{tx({ vi: "Chức Năng Sản Xuất (Sản phẩm)", en: "Production Functions (Products)", zh: "生产功能（产出）" })}</span>
                   </h3>
                   <ul className="space-y-1.5 text-xs sm:text-sm text-forest-800 dark:text-forest-200">
                     {(isEn ? (plant.mpts_spec.production_functions_en || plant.mpts_spec.production_functions) : plant.mpts_spec.production_functions).map((item, idx) => (
@@ -1234,7 +1231,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <div className="p-4 rounded-2xl bg-cream-50/80 dark:bg-charcoal-800/60 border border-forest-100 dark:border-forest-800 space-y-2">
                   <h3 className="text-sm font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1.5">
                     <span>🌍</span>
-                    <span>{isEn ? 'Service Functions (Ecology)' : 'Chức Năng Dịch Vụ (Môi trường)'}</span>
+                    <span>{tx({ vi: "Chức Năng Dịch Vụ (Môi trường)", en: "Service Functions (Ecology)", zh: "生态服务功能" })}</span>
                   </h3>
                   <ul className="space-y-1.5 text-xs sm:text-sm text-forest-800 dark:text-forest-200">
                     {(isEn ? (plant.mpts_spec.service_functions_en || plant.mpts_spec.service_functions) : plant.mpts_spec.service_functions).map((item, idx) => (
@@ -1256,9 +1253,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <h2 className="text-lg sm:text-xl font-serif font-bold text-rose-950 dark:text-cream-50 flex items-center gap-2">
                   <ShieldCheck className="w-5 h-5 text-rose-600" />
                   <span>
-                    {isEn
-                      ? 'Vietnamese Endemic Conservation & Legal Profile'
-                      : 'Hồ Sơ Bảo Tồn & Pháp Lý Thực Vật Đặc Hữu Việt Nam'}
+                    {tx({ vi: "Hồ Sơ Bảo Tồn & Pháp Lý Thực Vật Đặc Hữu Việt Nam", en: "Vietnamese Endemic Conservation & Legal Profile", zh: "越南特有植物保护与法律档案" })}
                   </span>
                 </h2>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300">
@@ -1268,18 +1263,18 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
                 <div className="p-3 rounded-2xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-100 dark:border-rose-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'IUCN Red List' : 'Sách Đỏ IUCN'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Sách Đỏ IUCN", en: "IUCN Red List", zh: "IUCN 红色名录" })}</p>
                   <p className="font-bold text-rose-800 dark:text-rose-300 mt-0.5">
                     {plant.endemic_spec.iucn_status === 'NE'
-                      ? (isEn ? 'Not Evaluated (NE)' : 'Chưa đánh giá (NE)')
+                      ? (tx({ vi: "Chưa đánh giá (NE)", en: "Not Evaluated (NE)", zh: "未评估 (NE)" }))
                       : plant.endemic_spec.iucn_status}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Decree 84/2021' : 'Nghị định 84/2021'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Nghị định 84/2021", en: "Decree 84/2021", zh: "第84/2021号法令" })}</p>
                   <p className="font-bold text-amber-900 dark:text-amber-300 mt-0.5">
                     {plant.endemic_spec.vietnam_decree_84 === 'Not_Listed'
-                      ? (isEn ? 'Wild Protected' : 'Bảo vệ sinh cảnh')
+                      ? (tx({ vi: "Bảo vệ sinh cảnh", en: "Wild Protected", zh: "生境野生保护" }))
                       : (isEn ? `Group ${plant.endemic_spec.vietnam_decree_84}` : `Nhóm ${plant.endemic_spec.vietnam_decree_84}`)}
                   </p>
                 </div>
@@ -1287,12 +1282,12 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   <p className="text-forest-600 dark:text-forest-400 font-medium">CITES</p>
                   <p className="font-bold text-purple-900 dark:text-purple-300 mt-0.5">
                     {plant.endemic_spec.cites_appendix === 'None'
-                      ? (isEn ? 'Not Listed' : 'Không thuộc phụ lục')
+                      ? (tx({ vi: "Không thuộc phụ lục", en: "Not Listed", zh: "未列入附录" }))
                       : (isEn ? `Appendix ${plant.endemic_spec.cites_appendix}` : `Phụ lục ${plant.endemic_spec.cites_appendix}`)}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Elevation Band' : 'Độ cao phân bố'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Độ cao phân bố", en: "Elevation Band", zh: "海拔高度带" })}</p>
                   <p className="font-bold text-emerald-900 dark:text-emerald-300 mt-0.5">{plant.endemic_spec.elevation_range_m}</p>
                 </div>
               </div>
@@ -1301,7 +1296,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <p className="font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5">
                   <MapPin className="w-4 h-4 text-rose-600 shrink-0" />
                   <span>
-                    {isEn ? 'Protected Distribution (Province / National Park Level Only):' : 'Vùng phân bố đặc hữu (Ẩn tọa độ GPS chống săn trộm):'}
+                    {tx({ vi: "Vùng phân bố đặc hữu (Ẩn tọa độ GPS chống săn trộm):", en: "Protected Distribution (Province / National Park Level Only):", zh: "受保护分布区（仅限省/国家公园级）：" })}
                   </span>
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -1318,8 +1313,8 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <div>
                   <p className="font-bold text-amber-900 dark:text-amber-200 mb-1">
                     {plant.endemic_spec.legal_cultivation_allowed
-                      ? (isEn ? 'Legal Ex-Situ Propagation Notice' : 'Lưu ý Gây Trồng Hợp Pháp & Bảo Tồn Nguồn Gen')
-                      : (isEn ? 'Strict Anti-Poaching & Conservation Notice' : 'Cảnh Báo Nghiêm Cấm Khai Thác & Buôn Bán Mẫu Vật Tự Nhiên')}
+                      ? (tx({ vi: "Lưu ý Gây Trồng Hợp Pháp & Bảo Tồn Nguồn Gen", en: "Legal Ex-Situ Propagation Notice", zh: "合法易地繁育与种质资源保护提示" }))
+                      : (tx({ vi: "Cảnh Báo Nghiêm Cấm Khai Thác & Buôn Bán Mẫu Vật Tự Nhiên", en: "Strict Anti-Poaching & Conservation Notice", zh: "严禁采挖与买卖野生标本警示" }))}
                   </p>
                   <p>{isEn ? (plant.endemic_spec.conservation_note_en || plant.endemic_spec.conservation_note) : plant.endemic_spec.conservation_note}</p>
                 </div>
@@ -1334,9 +1329,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <h2 className="text-lg sm:text-xl font-serif font-bold text-sky-950 dark:text-cream-50 flex items-center gap-2">
                   <Thermometer className="w-5 h-5 text-sky-600" />
                   <span>
-                    {isEn
-                      ? 'Post-Harvest Storage Specifications (UC Davis / FAO)'
-                      : 'Bảng Thông Số Bảo Quản Chuẩn Sau Thu Hoạch (UC Davis / FAO)'}
+                    {tx({ vi: "Bảng Thông Số Bảo Quản Chuẩn Sau Thu Hoạch (UC Davis / FAO)", en: "Post-Harvest Storage Specifications (UC Davis / FAO)", zh: "采后保鲜技术参数 (UC Davis / FAO)" })}
                   </span>
                 </h2>
                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-950 text-sky-800 dark:text-sky-300">
@@ -1346,27 +1339,27 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
                 <div className="p-3 rounded-2xl bg-sky-50/80 dark:bg-sky-950/30 border border-sky-100 dark:border-sky-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Optimal Temp' : 'Nhiệt độ lý tưởng'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Nhiệt độ lý tưởng", en: "Optimal Temp", zh: "理想温度" })}</p>
                   <p className="font-bold text-sky-900 dark:text-sky-300 mt-0.5">{plant.preservation_spec.optimal_temp_c}</p>
                 </div>
                 <div className="p-3 rounded-2xl bg-cyan-50/80 dark:bg-cyan-950/30 border border-cyan-100 dark:border-cyan-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Relative Humidity' : 'Độ ẩm tương đối (RH)'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Độ ẩm tương đối (RH)", en: "Relative Humidity", zh: "相对湿度" })}</p>
                   <p className="font-bold text-cyan-900 dark:text-cyan-300 mt-0.5">{plant.preservation_spec.optimal_rh_percent}</p>
                 </div>
                 <div className="p-3 rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Shelf Life' : 'Thời hạn giữ tươi/trữ'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Thời hạn giữ tươi/trữ", en: "Shelf Life", zh: "货架期/保鲜期" })}</p>
                   <p className="font-bold text-emerald-900 dark:text-emerald-300 mt-0.5">
                     {isEn ? (plant.preservation_spec.shelf_life_range_en || plant.preservation_spec.shelf_life_range) : plant.preservation_spec.shelf_life_range}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-100 dark:border-amber-900/50">
-                  <p className="text-forest-600 dark:text-forest-400 font-medium">{isEn ? 'Ethylene Profile' : 'Nhóm khí Ethylene'}</p>
+                  <p className="text-forest-600 dark:text-forest-400 font-medium">{tx({ vi: "Nhóm khí Ethylene", en: "Ethylene Profile", zh: "乙烯释放特性" })}</p>
                   <p className="font-bold text-amber-900 dark:text-amber-300 mt-0.5">
                     {plant.preservation_spec.ethylene_profile === 'high_producer'
-                      ? (isEn ? 'High Producer (Isolate)' : 'Phát mạnh (Cần tách riêng)')
+                      ? (tx({ vi: "Phát mạnh (Cần tách riêng)", en: "High Producer (Isolate)", zh: "高释放（需隔离）" }))
                       : plant.preservation_spec.ethylene_profile === 'sensitive'
-                      ? (isEn ? 'Sensitive (Keep Away)' : 'Nhạy cảm (Tránh quả chín)')
-                      : (isEn ? 'Neutral / Low' : 'Trung tính / Ít nhạy cảm')}
+                      ? (tx({ vi: "Nhạy cảm (Tránh quả chín)", en: "Sensitive (Keep Away)", zh: "敏感（远离熟果）" }))
+                      : (tx({ vi: "Trung tính / Ít nhạy cảm", en: "Neutral / Low", zh: "中性/低敏感" }))}
                   </p>
                 </div>
               </div>
@@ -1375,7 +1368,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <div className="p-3.5 rounded-2xl bg-sky-50/60 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-800/50 text-xs sm:text-sm text-sky-950 dark:text-sky-200 flex items-center gap-2">
                   <span>❄️</span>
                   <span>
-                    <strong>{isEn ? 'Chilling Injury Threshold:' : 'Ngưỡng tổn thương lạnh:'}</strong>{' '}
+                    <strong>{tx({ vi: "Ngưỡng tổn thương lạnh:", en: "Chilling Injury Threshold:", zh: "冷害临界点：" })}</strong>{' '}
                     {plant.preservation_spec.chilling_injury_temp_c}
                   </span>
                 </div>
@@ -1385,7 +1378,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                 <div>
                   <p className="font-bold text-amber-900 dark:text-amber-200 mb-1">
-                    {isEn ? 'Food Safety & Spoilage Prevention' : 'Lưu Ý An Toàn Thực Phẩm & Phòng Tránh Hư Hỏng'}
+                    {tx({ vi: "Lưu Ý An Toàn Thực Phẩm & Phòng Tránh Hư Hỏng", en: "Food Safety & Spoilage Prevention", zh: "食品安全与防腐烂提示" })}
                   </p>
                   <p>{isEn ? (plant.preservation_spec.food_safety_warning_en || plant.preservation_spec.food_safety_warning) : plant.preservation_spec.food_safety_warning}</p>
                 </div>
@@ -1398,7 +1391,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             <section className="bg-white rounded-3xl p-6 sm:p-8 border border-forest-100 shadow-sm space-y-4">
               <h2 className="text-lg sm:text-xl font-serif font-bold text-forest-950 border-b border-forest-50 pb-3 flex items-center gap-2">
                 <Calendar className="w-5 h-5 text-forest-700" />
-                <span>{isEn ? '4. Regional Propagation & Seasonality Calendar' : '4. Lịch Nông Vụ Nhân Giống & Mùa Vụ Ba Miền'}</span>
+                <span>{tx({ vi: "4. Lịch Nông Vụ Nhân Giống & Mùa Vụ Ba Miền", en: "4. Regional Propagation & Seasonality Calendar", zh: "4. 区域繁育与季节农事历" })}</span>
               </h2>
 
               <div className="space-y-3 text-xs sm:text-sm">
@@ -1481,10 +1474,10 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <div>
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-800/80 text-teal-200 text-xs font-bold mb-2 border border-teal-400/40">
                     <MapPin className="w-3.5 h-3.5" />
-                    <span>{isEn ? 'GPS Geo-Conservation Quota' : 'Quỹ Bảo Tồn Địa Không Gian Rừng'}</span>
+                    <span>{tx({ vi: "Quỹ Bảo Tồn Địa Không Gian Rừng", en: "GPS Geo-Conservation Quota", zh: "GPS地理保护额度" })}</span>
                   </div>
                   <h3 className="text-xl sm:text-2xl font-serif font-bold text-white">
-                    {isEn ? 'Forest Conservation Lot Quota (10,000 m² / NFT)' : 'Bảng Quỹ Lô Rừng Tự Nhiên (10.000 m² / NFT)'}
+                    {tx({ vi: "Bảng Quỹ Lô Rừng Tự Nhiên (10.000 m² / NFT)", en: "Forest Conservation Lot Quota (10,000 m² / NFT)", zh: "森林保护地区块额度 (10,000 平方米 / NFT)" })}
                   </h3>
                 </div>
                 <div className="text-left sm:text-right shrink-0">
@@ -1492,7 +1485,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                     {forestStats?.mintedCount || 0} / {plant.forest_spec.max_nft_supply}
                   </span>
                   <p className="text-[11px] text-teal-300 font-medium">
-                    {isEn ? 'Lots Conserved' : 'Lô đã đúc quyền bảo tồn'}
+                    {tx({ vi: "Lô đã đúc quyền bảo tồn", en: "Lots Conserved", zh: "已铸造保护区块" })}
                   </p>
                 </div>
               </div>
@@ -1506,7 +1499,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 return (
                   <div className="space-y-2">
                     <div className="flex items-center justify-between text-xs text-teal-200 font-medium">
-                      <span>{isEn ? 'Conservation Progress:' : 'Tiến trình bảo tồn tổng diện tích:'}</span>
+                      <span>{tx({ vi: "Tiến trình bảo tồn tổng diện tích:", en: "Conservation Progress:", zh: "总保护面积进度：" })}</span>
                       <span className="font-mono font-bold text-emerald-300">
                         {((forestStats?.mintedCount || 0) * 10000).toLocaleString('vi-VN')} m² / {plant.forest_spec.total_area_m2.toLocaleString('vi-VN')} m² ({percentMinted.toFixed(2)}%)
                       </span>
@@ -1524,7 +1517,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               {/* Geo Spec Cards */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
                 <div className="p-4 rounded-2xl bg-teal-950/60 border border-teal-800/80">
-                  <span className="text-teal-400 block mb-1 font-semibold">{isEn ? 'Total Reserve Area' : 'Tổng Diện Tích Vùng'}</span>
+                  <span className="text-teal-400 block mb-1 font-semibold">{tx({ vi: "Tổng Diện Tích Vùng", en: "Total Reserve Area", zh: "保护区总面积" })}</span>
                   <span className="text-base font-bold text-white font-mono">
                     {(plant.forest_spec.total_area_m2 / 10000).toLocaleString('vi-VN')} ha
                   </span>
@@ -1533,7 +1526,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-teal-950/60 border border-teal-800/80">
-                  <span className="text-teal-400 block mb-1 font-semibold">{isEn ? 'Center Coordinates' : 'Tọa Độ Tâm Khu Bảo Tồn'}</span>
+                  <span className="text-teal-400 block mb-1 font-semibold">{tx({ vi: "Tọa Độ Tâm Khu Bảo Tồn", en: "Center Coordinates", zh: "保护中心坐标" })}</span>
                   <span className="text-base font-bold text-white font-mono">
                     {plant.forest_spec.center_lat.toFixed(4)}, {plant.forest_spec.center_lng.toFixed(4)}
                   </span>
@@ -1542,7 +1535,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   </p>
                 </div>
                 <div className="p-4 rounded-2xl bg-teal-950/60 border border-teal-800/80">
-                  <span className="text-teal-400 block mb-1 font-semibold">{isEn ? 'Unit Allocation' : 'Đơn Vị Mỗi Lô Đúc'}</span>
+                  <span className="text-teal-400 block mb-1 font-semibold">{tx({ vi: "Đơn Vị Mỗi Lô Đúc", en: "Unit Allocation", zh: "每铸造单元面积" })}</span>
                   <span className="text-base font-bold text-white font-mono">
                     10.000 m² (1 ha)
                   </span>
@@ -1555,16 +1548,14 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               {/* Action CTA */}
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
                 <p className="text-xs text-teal-200/90 leading-relaxed max-w-xl">
-                  {isEn
-                    ? 'To prevent armchair hoarding, each 10,000 m² lot can only be minted when your device proves you are within the official forest sanctuary boundaries.'
-                    : 'Để ngăn chặn tình trạng đầu cơ từ xa, mỗi Lô 10.000 m² chỉ được phép đúc khi thiết bị của bạn chứng minh đang có mặt trong phạm vi tọa độ thực tế của khu bảo tồn.'}
+                  {tx({ vi: "Để ngăn chặn tình trạng đầu cơ từ xa, mỗi Lô 10.000 m² chỉ được phép đúc khi thiết bị của bạn chứng minh đang có mặt trong phạm vi tọa độ thực tế của khu bảo tồn.", en: "To prevent armchair hoarding, each 10,000 m² lot can only be minted when your device proves you are within the official forest sanctuary boundaries.", zh: "为防止远程投机，每个10,000平方米区块仅在您的设备验证处于森林保护区实际边界内时方可铸造。" })}
                 </p>
                 <Link
                   to={`/web3-sandbox?mint=${encodeURIComponent(plant.slug)}`}
                   className="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-emerald-400 hover:bg-emerald-300 text-forest-950 font-bold text-xs flex items-center justify-center gap-2 shadow-lg transition shrink-0"
                 >
                   <MapPin className="w-4 h-4 text-forest-950" />
-                  <span>{isEn ? 'GPS Check-in & Mint Lot' : '📍 Xác Thực GPS & Đúc Lô Rừng'}</span>
+                  <span>{tx({ vi: "📍 Xác Thực GPS & Đúc Lô Rừng", en: "GPS Check-in & Mint Lot", zh: "📍 GPS 签到并铸造区块" })}</span>
                 </Link>
               </div>
             </section>
@@ -1582,7 +1573,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 <div className="flex items-center gap-2">
                   <MapPin className="w-5 h-5 text-teal-400 shrink-0" />
                   <h3 className="text-sm font-serif font-bold text-white uppercase tracking-wider">
-                    {isEn ? 'Forest Conservation NFT' : 'NFT Lô Rừng Tự Nhiên'}
+                    {tx({ vi: "NFT Lô Rừng Tự Nhiên", en: "Forest Conservation NFT", zh: "森林保护 NFT" })}
                   </h3>
                 </div>
                 <span className="px-2.5 py-0.5 rounded-full bg-teal-400 text-teal-950 text-[10px] font-black font-mono">
@@ -1620,7 +1611,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                 className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-teal-400 to-emerald-400 hover:from-teal-300 hover:to-emerald-300 text-forest-950 font-bold text-xs flex items-center justify-center gap-2 shadow-md transition"
               >
                 <MapPin className="w-4 h-4" />
-                <span>{isEn ? 'GPS Check-in & Mint Lot' : '📍 Xác Thực GPS & Đúc Lô Rừng'}</span>
+                <span>{tx({ vi: "📍 Xác Thực GPS & Đúc Lô Rừng", en: "GPS Check-in & Mint Lot", zh: "📍 GPS 签到并铸造区块" })}</span>
               </Link>
             </div>
           ) : mintedPassport && ownerMeta ? (
@@ -1649,15 +1640,15 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   </Link>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-forest-300">{isEn ? 'Owner Wallet:' : 'Ví Web3:'}</span>
+                  <span className="text-forest-300">{tx({ vi: "Ví Web3:", en: "Owner Wallet:", zh: "所有者钱包：" })}</span>
                   <span className="font-mono text-emerald-300">{ownerMeta.shortWallet}</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-forest-300">{isEn ? 'Blockchain:' : 'Sổ cái:'}</span>
+                  <span className="text-forest-300">{tx({ vi: "Sổ cái:", en: "Blockchain:", zh: "区块链：" })}</span>
                   <span className="font-semibold text-white">{mintedPassport.network}</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-forest-300">{isEn ? 'Minted At:' : 'Ngày đúc:'}</span>
+                  <span className="text-forest-300">{tx({ vi: "Ngày đúc:", en: "Minted At:", zh: "铸造时间：" })}</span>
                   <span className="text-forest-200">{mintedPassport.minted_at}</span>
                 </div>
               </div>
@@ -1690,7 +1681,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   </h3>
                 </div>
                 <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[10px] font-bold">
-                  {isEn ? 'Available' : 'Chưa có chủ'}
+                  {tx({ vi: "Chưa có chủ", en: "Available", zh: "尚无主" })}
                 </span>
               </div>
 
@@ -1717,7 +1708,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
           <div className="bg-white rounded-3xl p-6 border border-forest-100 shadow-sm space-y-4">
             <h3 className="text-sm font-serif font-bold text-forest-950 uppercase tracking-wider border-b border-forest-50 pb-2.5 flex items-center gap-2">
               <Layers className="w-4 h-4 text-herbal-600" />
-              <span>{isEn ? 'Botanical Entity Registry (GEO)' : 'Hồ Sơ Thực Thể Thực Vật (GEO)'}</span>
+              <span>{tx({ vi: "Hồ Sơ Thực Thể Thực Vật (GEO)", en: "Botanical Entity Registry (GEO)", zh: "植物实体登记 (GEO)" })}</span>
             </h3>
 
             <div className="space-y-3 text-xs">
@@ -1732,7 +1723,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               {ecologicalFeatures && ecologicalFeatures.length > 0 && (
                 <div>
                   <span className="text-gray-500 block text-[11px]">
-                    {isEn ? 'Ecological & Morphological Features' : 'Đặc điểm sinh thái & hình thái'}:
+                    {tx({ vi: "Đặc điểm sinh thái & hình thái", en: "Ecological & Morphological Features", zh: "生态与形态特征" })}:
                   </span>
                   <div className="flex flex-wrap gap-1 mt-1">
                     {ecologicalFeatures.map((feat, i) => (
@@ -1874,13 +1865,13 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               to="/vuon-cua-toi"
               className="px-3 py-1 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg font-bold transition ml-1 shrink-0"
             >
-              {isEn ? 'Open Garden' : 'Mở Vườn'}
+              {tx({ vi: "Mở Vườn", en: "Open Garden", zh: "开放花园" })}
             </Link>
           )}
           <button
             onClick={() => setSaveToast(null)}
             className="p-1 text-forest-400 hover:text-white transition ml-1 cursor-pointer"
-            title={isEn ? 'Close' : 'Đóng'}
+            title={tx({ vi: "Đóng", en: "Close", zh: "关闭" })}
           >
             <X className="w-3.5 h-3.5" />
           </button>

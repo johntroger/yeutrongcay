@@ -1,4 +1,5 @@
 import { Plant } from '../types/index.ts';
+import { getZhPlant } from '../services/zhContentService.ts';
 
 export interface LocalizedPlantData {
   common_name: string;
@@ -14307,6 +14308,55 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
  * - Khi lang === 'vi': Giữ nguyên dữ liệu tiếng Việt gốc.
  */
 export function localizePlant(plant: Plant, lang: 'vi' | 'en' | 'zh'): Plant {
+  if (lang === 'vi') return plant;
+  const base = localizePlantEnBase(plant);
+  if (lang === 'en') return base;
+  const zh = getZhPlant(plant.id);
+  if (!zh) return base;
+  return {
+    ...base,
+    common_name: zh.common_name || base.common_name,
+    aliases: zh.aliases?.length ? zh.aliases : base.aliases,
+    description: zh.description || base.description,
+    quick_answer: zh.quick_answer || base.quick_answer,
+    growth_time: zh.growth_time || base.growth_time,
+    seasonality: zh.seasonality && base.seasonality ? {
+      ...base.seasonality,
+      north: zh.seasonality.north || base.seasonality.north,
+      central: zh.seasonality.central || base.seasonality.central,
+      south: zh.seasonality.south || base.seasonality.south,
+      warning: zh.seasonality.warning || base.seasonality.warning,
+    } : base.seasonality,
+    medical_info: zh.medical_info && base.medical_info ? {
+      ...base.medical_info,
+      uses: zh.medical_info.uses?.length ? zh.medical_info.uses : base.medical_info.uses,
+      folk_remedies: zh.medical_info.folk_remedies?.length ? zh.medical_info.folk_remedies : base.medical_info.folk_remedies,
+      preparation: zh.medical_info.preparation?.length ? zh.medical_info.preparation : base.medical_info.preparation,
+      toxicity_warning: zh.medical_info.toxicity_warning || base.medical_info.toxicity_warning,
+      disclaimer: zh.medical_info.disclaimer || base.medical_info.disclaimer,
+      confusion_risk: zh.medical_info.confusion_risk && base.medical_info.confusion_risk ? {
+        confused_with: zh.medical_info.confusion_risk.confused_with || base.medical_info.confusion_risk.confused_with,
+        distinguishing_features: zh.medical_info.confusion_risk.distinguishing_features || base.medical_info.confusion_risk.distinguishing_features,
+      } : base.medical_info.confusion_risk,
+    } : base.medical_info,
+    botanical_details: zh.botanical_details && base.botanical_details ? {
+      ...base.botanical_details,
+      family: zh.botanical_details.family || base.botanical_details.family,
+      native_range: zh.botanical_details.native_range || base.botanical_details.native_range,
+      active_compounds: zh.botanical_details.active_compounds?.length ? zh.botanical_details.active_compounds : base.botanical_details.active_compounds,
+      ecological_features: zh.botanical_details.ecological_features?.length ? zh.botanical_details.ecological_features : base.botanical_details.ecological_features,
+      soil_ph: zh.botanical_details.soil_ph || base.botanical_details.soil_ph,
+      ideal_temp: zh.botanical_details.ideal_temp || base.botanical_details.ideal_temp,
+      pot_size: zh.botanical_details.pot_size || base.botanical_details.pot_size,
+    } : base.botanical_details,
+    how_to_grow_steps: zh.how_to_grow_steps?.length ? zh.how_to_grow_steps : base.how_to_grow_steps,
+    faqs: zh.faqs?.length ? zh.faqs : base.faqs,
+    monetization_tips: zh.monetization_tips?.length ? zh.monetization_tips : base.monetization_tips,
+    tags: zh.tags?.length ? zh.tags : base.tags,
+  };
+}
+
+function localizePlantEnBase(plant: Plant, lang: 'vi' | 'en' | 'zh' = 'en'): Plant {
   if (lang === 'vi') return plant;
 
   // 1. Kiểm tra nếu cây có dữ liệu dịch tự động ngầm từ Database MySQL

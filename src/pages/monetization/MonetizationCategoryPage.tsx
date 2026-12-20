@@ -34,6 +34,8 @@ import {
   Cpu,
   Search
 } from 'lucide-react';
+import { tx } from '../../utils/localeUtils.ts';
+import { overlayZhMonetizationCategory, overlayZhMonetizationArticle } from '../../services/zhContentService.ts';
 
 interface MonetizationCategoryPageProps {
   categorySlug?: string;
@@ -82,7 +84,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
 }) => {
   const { categorySlug: paramSlug } = useParams<{ categorySlug: string }>();
   const activeSlug = propSlug || paramSlug;
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
   const topicButtonsRef = useRef<HTMLDivElement>(null);
   const guideHeadingRef = useRef<HTMLHeadingElement>(null);
@@ -92,16 +94,16 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
   const normalizeSearch = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
 
   const category: CategoryDefinition | undefined = useMemo(() => {
-    return activeSlug ? getCategoryBySlug(activeSlug) : undefined;
-  }, [activeSlug]);
+    const raw = activeSlug ? getCategoryBySlug(activeSlug) : undefined; return raw ? overlayZhMonetizationCategory(raw, language) : undefined;
+  }, [activeSlug, language, zhContentRev]);
 
   const allArticles: ArticleFullContent[] = useMemo(() => {
-    return activeSlug ? getArticlesByCategory(activeSlug) : [];
-  }, [activeSlug]);
+    return (activeSlug ? getArticlesByCategory(activeSlug) : []).map((a) => overlayZhMonetizationArticle(a, language));
+  }, [activeSlug, language, zhContentRev]);
 
   const pillarArticle: ArticleFullContent | undefined = useMemo(() => {
-    return activeSlug ? getPillarArticle(activeSlug) : undefined;
-  }, [activeSlug]);
+    const raw = activeSlug ? getPillarArticle(activeSlug) : undefined; return raw ? overlayZhMonetizationArticle(raw, language) : undefined;
+  }, [activeSlug, language, zhContentRev]);
 
   const subArticles: ArticleFullContent[] = useMemo(() => {
     return allArticles.filter((art) => !art.isPillar);
@@ -184,13 +186,13 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
               {
                 '@type': 'ListItem',
                 position: 1,
-                name: isEn ? 'Home' : 'Trang chủ',
+                name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
                 item: 'https://yeutrongcay.com/'
               },
               {
                 '@type': 'ListItem',
                 position: 2,
-                name: isEn ? 'Green Economy' : 'Kinh tế vườn',
+                name: tx({ vi: "Kinh tế vườn", en: "Green Economy", zh: "绿色经济" }),
                 item: 'https://yeutrongcay.com/kiem-tien-tu-vuon'
               },
               {
@@ -229,14 +231,14 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
             className="flex items-center hover:text-emerald-600 dark:hover:text-emerald-400 transition"
           >
             <Home className="w-3.5 h-3.5 mr-1" />
-            <span>{isEn ? 'Home' : 'Trang chủ'}</span>
+            <span>{tx({ vi: "Trang chủ", en: "Home", zh: "首页" })}</span>
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
           <Link
             to="/kiem-tien-tu-vuon"
             className="hover:text-emerald-600 dark:hover:text-emerald-400 transition whitespace-nowrap"
           >
-            {isEn ? 'Green Economy' : 'Kinh tế vườn'}
+            {tx({ vi: "Kinh tế vườn", en: "Green Economy", zh: "绿色经济" })}
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
           <span className="font-semibold text-emerald-700 dark:text-emerald-400 truncate">
@@ -276,21 +278,21 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                 <BookOpen className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>
                   <strong className="text-slate-900 dark:text-white">{allArticles.length}</strong>{' '}
-                  {isEn ? 'Field Guides' : 'Bài viết cẩm nang'}
+                  {tx({ vi: "Bài viết cẩm nang", en: "Field Guides", zh: "实地指南" })}
                 </span>
               </div>
               <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
                 <Sparkles className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>
-                  <strong className="text-slate-900 dark:text-white">{category.subcategories ? (isEn ? 'Source-based' : 'Có nguồn tham khảo') : '100%'}</strong>{' '}
-                  {category.subcategories ? (isEn ? 'Practical guides' : 'Hướng dẫn thực hành') : (isEn ? 'Validated SOPs' : 'Quy trình kiểm nghiệm thực địa')}
+                  <strong className="text-slate-900 dark:text-white">{category.subcategories ? (tx({ vi: "Có nguồn tham khảo", en: "Source-based", zh: "基于来源" })) : '100%'}</strong>{' '}
+                  {category.subcategories ? (tx({ vi: "Hướng dẫn thực hành", en: "Practical guides", zh: "实用指南" })) : (tx({ vi: "Quy trình kiểm nghiệm thực địa", en: "Validated SOPs", zh: "验证过的 SOP" }))}
                 </span>
               </div>
               {category.interactiveEngineId && <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
                 <Cpu className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>
-                  <strong className="text-slate-900 dark:text-white">{isEn ? 'Live Engine' : 'Bộ tính toán'}</strong>{' '}
-                  {isEn ? 'Interactive Calculator' : 'Thuật toán tương tác trực quan'}
+                  <strong className="text-slate-900 dark:text-white">{tx({ vi: "Bộ tính toán", en: "Live Engine", zh: "实时引擎" })}</strong>{' '}
+                  {tx({ vi: "Thuật toán tương tác trực quan", en: "Interactive Calculator", zh: "交互式计算器" })}
                 </span>
               </div>}
             </div>
@@ -304,10 +306,10 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
               <Sparkles className="w-4 h-4" />
-              <span>{isEn ? 'Interactive Simulation Engine' : 'Công Cụ Thuật Toán Mô Phỏng Tương Tác'}</span>
+              <span>{tx({ vi: "Công Cụ Thuật Toán Mô Phỏng Tương Tác", en: "Interactive Simulation Engine", zh: "交互式模拟仿真引擎" })}</span>
             </div>
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {isEn ? 'Real-Time Quantitative Tool' : 'Tính Toán & Kiểm Nghiệm Thông Số Trước Khi Làm'}
+              {tx({ vi: "Tính Toán & Kiểm Nghiệm Thông Số Trước Khi Làm", en: "Real-Time Quantitative Tool", zh: "实时定量工具" })}
             </h2>
           </div>
         </div>
@@ -323,7 +325,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-2">
             <BookOpen className="w-4 h-4" />
-            <span>{isEn ? 'Pillar Masterclass' : 'Cẩm Nang Cốt Lõi Masterclass'}</span>
+            <span>{tx({ vi: "Cẩm Nang Cốt Lõi Masterclass", en: "Pillar Masterclass", zh: "核心大师课" })}</span>
           </div>
 
           <div className="bg-gradient-to-br from-emerald-900 via-emerald-950 to-slate-900 rounded-2xl text-white overflow-hidden shadow-lg border border-emerald-800/40 grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 sm:p-8">
@@ -331,11 +333,11 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
               <div>
                 <div className="flex items-center gap-3 mb-3">
                   <span className="px-2.5 py-1 rounded bg-amber-400 text-slate-950 text-xs font-extrabold tracking-wide uppercase">
-                    {isEn ? 'Core Masterclass' : 'Bài viết trụ cột'}
+                    {tx({ vi: "Bài viết trụ cột", en: "Core Masterclass", zh: "核心大师课文章" })}
                   </span>
                   <div className="flex items-center text-xs text-emerald-200">
                     <Clock className="w-3.5 h-3.5 mr-1" />
-                    <span>{pillarArticle.readTimeMinutes} {isEn ? 'min read' : 'phút đọc'}</span>
+                    <span>{pillarArticle.readTimeMinutes} {tx({ vi: "phút đọc", en: "min read", zh: "分钟阅读" })}</span>
                   </div>
                 </div>
 
@@ -351,7 +353,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                 <div className="bg-emerald-950/70 border-l-4 border-amber-400 p-3 sm:p-4 rounded-r-lg mb-6">
                   <div className="text-xs uppercase font-bold tracking-wider text-amber-300 mb-1 flex items-center gap-1">
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>{isEn ? 'Direct Answer / AEO Snapshot' : 'Tóm Tắt Trực Diện (AEO)'}</span>
+                    <span>{tx({ vi: "Tóm Tắt Trực Diện (AEO)", en: "Direct Answer / AEO Snapshot", zh: "直接解答 / AEO 快照" })}</span>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
                     {isEn ? pillarArticle.directAnswerSnippetEn : pillarArticle.directAnswerSnippetVi}
@@ -361,7 +363,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
 
               <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-emerald-800/60">
                 <div className="text-xs text-emerald-300">
-                  <span>{isEn ? 'Author: ' : 'Tác giả: '}</span>
+                  <span>{tx({ vi: "Tác giả: ", en: "Author: ", zh: "作者：" })}</span>
                   <strong className="text-white">{pillarArticle.authorName}</strong> —{' '}
                   <span>{isEn ? pillarArticle.authorRoleEn : pillarArticle.authorRoleVi}</span>
                 </div>
@@ -370,7 +372,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                   to={`/${category.slug}/${pillarArticle.slug}`}
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition-all shadow-md hover:shadow-emerald-500/20"
                 >
-                  <span>{isEn ? 'Read Masterclass' : 'Đọc Cẩm Nang Chi Tiết'}</span>
+                  <span>{tx({ vi: "Đọc Cẩm Nang Chi Tiết", en: "Read Masterclass", zh: "阅读大师课" })}</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -404,25 +406,25 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
         <div className="mb-6 flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
           <div>
             {!isSmartAgri && <div className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
-              {isEn ? 'Specialized Guides' : 'Bộ Bài Viết Con Chuyên Sâu'}
+              {tx({ vi: "Bộ Bài Viết Con Chuyên Sâu", en: "Specialized Guides", zh: "专业指南" })}
             </div>}
             <h2 ref={guideHeadingRef} tabIndex={-1} className="scroll-mt-32 text-xl sm:text-2xl font-bold text-slate-900 dark:text-white focus:outline-none">
-              {isSmartAgri ? (isEn ? 'Smart agriculture practical guides' : 'Kho bài thực hành Nông nghiệp thông minh') : (isEn ? 'Hands-on SOPs & Practical Execution' : 'Cẩm Nang Thực Hành & Quy Trình SOP Chi Tiết')}
+              {isSmartAgri ? (tx({ vi: "Kho bài thực hành Nông nghiệp thông minh", en: "Smart agriculture practical guides", zh: "智慧农业实用指南库" })) : (tx({ vi: "Cẩm Nang Thực Hành & Quy Trình SOP Chi Tiết", en: "Hands-on SOPs & Practical Execution", zh: "实操 SOP 与执行指南" }))}
             </h2>
-            {isSmartAgri && <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{isEn ? 'Explore watering, sensors, microclimate, hydroponics and garden records.' : 'Chọn chủ đề về tưới, cảm biến, vi khí hậu, thủy canh và nhật ký vườn.'}</p>}
+            {isSmartAgri && <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{tx({ vi: "Chọn chủ đề về tưới, cảm biến, vi khí hậu, thủy canh và nhật ký vườn.", en: "Explore watering, sensors, microclimate, hydroponics and garden records.", zh: "探索灌溉、传感器、小气候、水培和花园记录。" })}</p>}
           </div>
           {isSmartAgri && <label className="relative block w-full lg:max-w-sm">
-            <span className="sr-only">{isEn ? 'Search practical guides' : 'Tìm bài thực hành'}</span>
+            <span className="sr-only">{tx({ vi: "Tìm bài thực hành", en: "Search practical guides", zh: "搜索实用指南" })}</span>
             <Search aria-hidden="true" className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-emerald-700 dark:text-emerald-400" />
             <input type="search" value={searchQuery} onChange={event => setSearchQuery(event.target.value)}
-              aria-controls="guide-results" placeholder={isEn ? 'Search watering, pH, sensors…' : 'Tìm bài: tưới, pH, cảm biến…'}
+              aria-controls="guide-results" placeholder={tx({ vi: "Tìm bài: tưới, pH, cảm biến…", en: "Search watering, pH, sensors…", zh: "搜索灌溉、pH、传感器..." })}
               className="min-h-11 w-full rounded-xl border border-slate-300 bg-white py-2.5 pl-10 pr-3 text-sm text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-700/20 dark:border-slate-600 dark:bg-slate-900 dark:text-white" />
           </label>}
         </div>
 
         {category.subcategories && (
           <div className="mb-7">
-            <div ref={topicButtonsRef} role="group" aria-label={isEn ? 'Guide topics' : 'Chuyên mục nhỏ'} className={isSmartAgri || category.slug === 'vuon-uom-nhan-giong' ? 'flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible' : 'flex flex-wrap gap-2'}>
+            <div ref={topicButtonsRef} role="group" aria-label={tx({ vi: "Chuyên mục nhỏ", en: "Guide topics", zh: "指南主题" })} className={isSmartAgri || category.slug === 'vuon-uom-nhan-giong' ? 'flex gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible' : 'flex flex-wrap gap-2'}>
               {[{ slug: '', titleVi: 'Tất cả', titleEn: 'All guides' }, ...category.subcategories].map(group => (
                 <button key={group.slug} type="button" aria-pressed={group.slug === (selectedGroup?.slug || '')}
                   aria-controls="guide-results"
@@ -434,17 +436,17 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
               ))}
             </div>
             <p role="status" className="mt-4 text-sm text-slate-600 dark:text-slate-300">
-              {selectedGroup ? (isEn ? selectedGroup.descriptionEn : selectedGroup.descriptionVi) : (isSmartAgri ? (isEn ? 'Choose a topic or search by the task you want to do.' : 'Chọn nhóm bài hoặc tìm theo việc bạn muốn làm.') : (isEn ? 'Start with the overview above, then choose a topic for your next growing batch.' : 'Bắt đầu từ cẩm nang tổng quan phía trên, rồi chọn nhóm bài cho mẻ trồng tiếp theo.'))}
+              {selectedGroup ? (isEn ? selectedGroup.descriptionEn : selectedGroup.descriptionVi) : (isSmartAgri ? (tx({ vi: "Chọn nhóm bài hoặc tìm theo việc bạn muốn làm.", en: "Choose a topic or search by the task you want to do.", zh: "选择主题或按任务搜索。" })) : (tx({ vi: "Bắt đầu từ cẩm nang tổng quan phía trên, rồi chọn nhóm bài cho mẻ trồng tiếp theo.", en: "Start with the overview above, then choose a topic for your next growing batch.", zh: "从上方总览开始，然后为下一批种植选择主题。" })))}
               {' '}{hasPagination && visibleArticles.length > 0
                 ? (isEn ? `Showing ${pageStart + 1}–${pageStart + pageArticles.length} of ${visibleArticles.length} guides.` : `Hiển thị ${pageStart + 1}–${pageStart + pageArticles.length} / ${visibleArticles.length} bài.`)
-                : `${visibleArticles.length} ${isEn ? 'guides shown.' : 'bài đang hiển thị.'}`}
+                : `${visibleArticles.length} ${tx({ vi: "bài đang hiển thị.", en: "guides shown.", zh: "个显示中的指南。" })}`}
             </p>
           </div>
         )}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6" id="guide-results">
           {isSmartAgri && visibleArticles.length === 0 && <div className="col-span-full rounded-xl border border-slate-200 p-6 text-slate-600 dark:border-slate-700 dark:text-slate-300">
-            <p>{isEn ? 'No guides match this topic and search. Try a shorter term or choose All guides.' : 'Chưa có bài khớp nhóm và từ khóa này. Thử từ khóa ngắn hơn hoặc chọn Tất cả.'}</p>
-            <button type="button" onClick={() => { const next = new URLSearchParams(searchParams); next.delete('q'); next.delete('topic'); next.delete('page'); setSearchParams(next, { preventScrollReset: true }); }} className="mt-3 rounded px-2 py-2 font-semibold text-emerald-800 underline focus-visible:outline focus-visible:outline-2 dark:text-emerald-300">{isEn ? 'Clear filters' : 'Xóa bộ lọc'}</button>
+            <p>{tx({ vi: "Chưa có bài khớp nhóm và từ khóa này. Thử từ khóa ngắn hơn hoặc chọn Tất cả.", en: "No guides match this topic and search. Try a shorter term or choose All guides.", zh: "没有找到匹配的指南。请尝试更短的关键词或选择全部指南。" })}</p>
+            <button type="button" onClick={() => { const next = new URLSearchParams(searchParams); next.delete('q'); next.delete('topic'); next.delete('page'); setSearchParams(next, { preventScrollReset: true }); }} className="mt-3 rounded px-2 py-2 font-semibold text-emerald-800 underline focus-visible:outline focus-visible:outline-2 dark:text-emerald-300">{tx({ vi: "Xóa bộ lọc", en: "Clear filters", zh: "清除筛选" })}</button>
           </div>}
           {pageArticles.map((article) => (
             <article
@@ -462,7 +464,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                   />
                   <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full text-xs font-semibold bg-black/60 backdrop-blur-md text-white flex items-center gap-1">
                     <Clock className="w-3 h-3" />
-                    <span>{article.readTimeMinutes} {isEn ? 'min' : 'phút'}</span>
+                    <span>{article.readTimeMinutes} {tx({ vi: "phút", en: "min", zh: "分钟" })}</span>
                   </div>
                 </div>
 
@@ -501,7 +503,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                   to={`/${category.slug}/${article.slug}`}
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:text-emerald-800 dark:hover:text-emerald-300 transition"
                 >
-                  <span>{isEn ? 'Read SOP' : 'Xem quy trình'}</span>
+                  <span>{tx({ vi: "Xem quy trình", en: "Read SOP", zh: "阅读 SOP" })}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -509,9 +511,9 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
           ))}
         </div>
         {hasPagination && pageCount > 1 && (
-          <nav aria-label={isEn ? 'Guide pagination' : 'Phân trang bài viết'} className="mt-8 flex flex-wrap items-center justify-center gap-2">
+          <nav aria-label={tx({ vi: "Phân trang bài viết", en: "Guide pagination", zh: "指南分页" })} className="mt-8 flex flex-wrap items-center justify-center gap-2">
             <button type="button" disabled={currentPage === 1} onClick={() => selectPage(currentPage - 1)}
-              className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-slate-700 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:text-slate-200">{isEn ? 'Previous' : 'Trước'}</button>
+              className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-slate-700 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:text-slate-200">{tx({ vi: "Trước", en: "Previous", zh: "上一页" })}</button>
             {pageNumbers.map((page, index) => (
               <React.Fragment key={page}>
                 {index > 0 && page - pageNumbers[index - 1] > 1 && <span aria-hidden="true" className="px-1 text-slate-500">…</span>}
@@ -521,7 +523,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
               </React.Fragment>
             ))}
             <button type="button" disabled={currentPage === pageCount} onClick={() => selectPage(currentPage + 1)}
-              className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-slate-700 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:text-slate-200">{isEn ? 'Next' : 'Sau'}</button>
+              className="min-h-11 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-slate-700 disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-600 dark:border-slate-600 dark:text-slate-200">{tx({ vi: "Sau", en: "Next", zh: "下一个" })}</button>
           </nav>
         )}
       </section>
@@ -531,12 +533,10 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-6 text-center">
             <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-1">
-              {isEn ? 'Explore Other Green Economy Silos' : 'Khám Phá Các Chuyên Mục Kinh Tế Xanh Khác'}
+              {tx({ vi: "Khám Phá Các Chuyên Mục Kinh Tế Xanh Khác", en: "Explore Other Green Economy Silos", zh: "探索其他绿色经济栏目" })}
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-              {isEn
-                ? 'Comprehensive guides on zero-waste urban agriculture, artisanal herbs & smart automation'
-                : 'Mô hình khép kín từ nhân giống, bào chế thảo mộc đến tuần hoàn rác và tự động hóa'}
+              {tx({ vi: "Mô hình khép kín từ nhân giống, bào chế thảo mộc đến tuần hoàn rác và tự động hóa", en: "Comprehensive guides on zero-waste urban agriculture, artisanal herbs & smart automation", zh: "零废弃城市农业、手工草本及智能自动化综合指南" })}
             </p>
           </div>
 
@@ -556,7 +556,7 @@ export const MonetizationCategoryPage: React.FC<MonetizationCategoryPageProps> =
                   </h4>
                 </div>
                 <div className="mt-3 flex items-center text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">
-                  <span>{isEn ? 'Explore' : 'Khám phá'}</span>
+                  <span>{tx({ vi: "Khám phá", en: "Explore", zh: "探索" })}</span>
                   <ChevronRight className="w-3 h-3 ml-0.5" />
                 </div>
               </Link>

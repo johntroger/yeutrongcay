@@ -23,6 +23,7 @@ import { evaluateLazyPlantDecay } from './gardenGameService.ts';
 import { SEED_PLANTS } from '../data/plants.ts';
 import { INITIAL_CLINIC_QUESTIONS } from '../data/clinicCases.ts';
 import { SEED_SWAP_OFFERS } from '../data/swapOffers.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 const API_BASE = '/api';
 
@@ -208,9 +209,7 @@ export async function requestAIVisionDiagnosis(params: {
   return {
     success: true,
     diagnosis: {
-      disease_name: isEn
-        ? 'Overwatering & Pythium/Phytophthora Root Rot'
-        : 'Bệnh Úng Nước & Thối Rễ Nấm Pythium / Phytophthora',
+      disease_name: tx({ vi: "Bệnh Úng Nước & Thối Rễ Nấm Pythium / Phytophthora", en: "Overwatering & Pythium/Phytophthora Root Rot", zh: "浇水过多与腐霉菌/疫霉菌根腐病" }),
       confidence: 95,
       severity: 'high',
       symptoms_identified: isEn
@@ -224,9 +223,7 @@ export async function requestAIVisionDiagnosis(params: {
             'Rễ tơ bị thối nâu đen do ứ đọng nước',
             'Lá chuyển vàng từ gốc lên và rụng sớm'
           ],
-      primary_cause: isEn
-        ? 'Compacted potting soil lacking drainage perlite, or excessive watering frequency.'
-        : 'Đất trồng bị nén chặt, thiếu thoáng khí hoặc tưới quá nhiều lần trong ngày.',
+      primary_cause: tx({ vi: "Đất trồng bị nén chặt, thiếu thoáng khí hoặc tưới quá nhiều lần trong ngày.", en: "Compacted potting soil lacking drainage perlite, or excessive watering frequency.", zh: "盆土板结缺乏珍珠岩透气，或浇水频率过高。" }),
       organic_prescription: isEn
         ? [
             'Stop watering immediately. Elevate planter bottom 2-3cm off the balcony floor.',
@@ -238,12 +235,8 @@ export async function requestAIVisionDiagnosis(params: {
             'Xới nhẹ đất mặt và tưới chế phẩm nấm đối kháng Trichoderma (10g/5L nước)',
             'Tạm ngưng tưới đẫm nước trong 3-4 ngày'
           ],
-      prevention: isEn
-        ? 'Mix 30% perlite or burnt rice husks into potting mix for permanent root aeration.'
-        : 'Luôn trộn thêm đá perlite hoặc trấu hun để tạo độ tơi xốp cho đất.',
-      disclaimer: isEn
-        ? 'AI Botanical Vision preliminary analysis. Always confirm with community gardeners.'
-        : 'Gợi ý từ mô hình AI thị giác sinh học. Khuyến nghị tham khảo thêm ý kiến chuyên gia.'
+      prevention: tx({ vi: "Luôn trộn thêm đá perlite hoặc trấu hun để tạo độ tơi xốp cho đất.", en: "Mix 30% perlite or burnt rice husks into potting mix for permanent root aeration.", zh: "在盆土中混合30%珍珠岩或稻壳灰，以确保持久透气。" }),
+      disclaimer: tx({ vi: "Gợi ý từ mô hình AI thị giác sinh học. Khuyến nghị tham khảo thêm ý kiến chuyên gia.", en: "AI Botanical Vision preliminary analysis. Always confirm with community gardeners.", zh: "AI植物视觉初步分析。请务必与社区园丁确认。" })
     }
   };
 }

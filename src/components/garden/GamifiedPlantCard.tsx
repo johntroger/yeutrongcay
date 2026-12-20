@@ -22,6 +22,7 @@ import {
   GARDEN_ECO_ITEMS,
   playGardenSound
 } from '../../services/gardenGameService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface GamifiedPlantCardProps {
   plant: GardenPlant;
@@ -92,16 +93,14 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
       if (onOpenShop) {
         onOpenShop();
       }
-      const msg = isEn
-        ? 'Out of stock for this item! Opening the Eco-Supply Shop to exchange.'
-        : 'Túi đồ đã hết vật phẩm này! Đang mở Cửa Hàng Sinh Thái để bạn đổi thêm.';
+      const msg = tx({ vi: "Túi đồ đã hết vật phẩm này! Đang mở Cửa Hàng Sinh Thái để bạn đổi thêm.", en: "Out of stock for this item! Opening the Eco-Supply Shop to exchange.", zh: "此物品库存不足！正在打开生态供应店进行兑换。" });
       if (onNotify) onNotify(msg);
       return;
     }
 
     const check = canApplyCareAction(plant, action);
     if (!check.canApply) {
-      const msg = (isEn ? check.reason_en : check.reason_vi) || (isEn ? 'Action unsafe.' : 'Thao tác chưa phù hợp.');
+      const msg = (isEn ? check.reason_en : check.reason_vi) || (tx({ vi: "Thao tác chưa phù hợp.", en: "Action unsafe.", zh: "操作无效。" }));
       if (onNotify) onNotify(msg);
       return;
     }
@@ -180,7 +179,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 target="_blank"
                 rel="noreferrer"
                 className="px-2.5 py-1 rounded-xl text-[10px] font-black shadow-md bg-amber-500 text-stone-950 flex items-center gap-1 hover:bg-amber-400 transition-transform transform hover:scale-105"
-                title={isEn ? 'Verified On-Chain NFT Passport on Ethereum Sepolia' : 'Hộ chiếu cây đã xác thực trên blockchain Sepolia'}
+                title={tx({ vi: "Hộ chiếu cây đã xác thực trên blockchain Sepolia", en: "Verified On-Chain NFT Passport on Ethereum Sepolia", zh: "已在 Ethereum Sepolia 上验证链上 NFT 植物护照" })}
               >
                 <Award className="w-3.5 h-3.5 text-stone-950" />
                 <span>NFT Verified #{plant.passport_token_id}</span>
@@ -195,7 +194,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
               <button
                 type="button"
                 onClick={() => onEditPlant(plant)}
-                title={isEn ? 'Edit plant' : 'Chỉnh sửa cây'}
+                title={tx({ vi: "Chỉnh sửa cây", en: "Edit plant", zh: "编辑植物" })}
                 className="p-1.5 rounded-full bg-stone-950/70 hover:bg-emerald-600 text-white transition backdrop-blur-md cursor-pointer"
               >
                 <Pencil className="w-3.5 h-3.5" />
@@ -204,7 +203,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
             <button
               type="button"
               onClick={() => onDeletePlant(plant.id, plant.custom_name)}
-              title={isEn ? 'Remove plant' : 'Xóa chậu cây'}
+              title={tx({ vi: "Xóa chậu cây", en: "Remove plant", zh: "移除植物" })}
               className="p-1.5 rounded-full bg-stone-950/70 hover:bg-red-600 text-white transition backdrop-blur-md cursor-pointer"
             >
               <Trash2 className="w-3.5 h-3.5" />
@@ -246,7 +245,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
           <div className="bg-stone-100 dark:bg-charcoal-800 p-2.5 rounded-2xl border border-forest-100 dark:border-forest-800 space-y-1.5">
             <div className="flex items-center justify-between text-xs font-bold">
               <span className="text-forest-900 dark:text-cream-100 flex items-center gap-1">
-                <span>{isEn ? 'Growth EXP:' : 'Điểm Sinh Trưởng:'}</span>
+                <span>{tx({ vi: "Điểm Sinh Trưởng:", en: "Growth EXP:", zh: "生长经验值：" })}</span>
                 <span className="text-emerald-600 dark:text-emerald-400 font-black">{currentExp} / {targetExp} EXP</span>
               </span>
               <span className="text-forest-700 dark:text-forest-300 text-[11px]">
@@ -266,11 +265,11 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
               <span>
                 {daysRemaining > 0 
                   ? (isEn ? `Est. harvest in ~${daysRemaining} days` : `Dự kiến thu hoạch sau ~${daysRemaining} ngày`) 
-                  : (isEn ? '🌟 Ready for harvest!' : '🌟 Đã đến thời điểm thu hoạch!')}
+                  : (tx({ vi: "🌟 Đã đến thời điểm thu hoạch!", en: "🌟 Ready for harvest!", zh: "🌟 可以收获了！" }))}
               </span>
               {inOptimalZone && (
                 <span className="text-emerald-600 dark:text-emerald-400 font-bold">
-                  +125% {isEn ? 'Speed (Optimal)' : 'Tốc độ (Tối ưu)'}
+                  +125% {tx({ vi: "Tốc độ (Tối ưu)", en: "Speed (Optimal)", zh: "速度 (最优)" })}
                 </span>
               )}
             </div>
@@ -295,7 +294,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
               <div className="flex items-center justify-between mb-1">
                 <span className="text-blue-800 dark:text-blue-300 font-medium flex items-center gap-1 text-[11px]">
                   <Droplets className="w-3.5 h-3.5 text-blue-500" />
-                  <span>{isEn ? 'Moisture' : 'Độ ẩm'}</span>
+                  <span>{tx({ vi: "Độ ẩm", en: "Moisture", zh: "湿度" })}</span>
                 </span>
                 <span className="font-bold text-blue-900 dark:text-blue-200 text-[11px]">{moisture}%</span>
               </div>
@@ -309,7 +308,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
               <div className="flex items-center justify-between mb-1">
                 <span className="text-amber-800 dark:text-amber-300 font-medium flex items-center gap-1 text-[11px]">
                   <Package className="w-3.5 h-3.5 text-amber-500" />
-                  <span>{isEn ? 'Nutrients' : 'Dinh dưỡng'}</span>
+                  <span>{tx({ vi: "Dinh dưỡng", en: "Nutrients", zh: "养分" })}</span>
                 </span>
                 <span className="font-bold text-amber-900 dark:text-amber-200 text-[11px]">{nutrients}%</span>
               </div>
@@ -323,7 +322,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
               <div className="flex items-center justify-between mb-1">
                 <span className="text-yellow-800 dark:text-yellow-300 font-medium flex items-center gap-1 text-[11px]">
                   <Sun className="w-3.5 h-3.5 text-yellow-500" />
-                  <span>{isEn ? 'Sunlight' : 'Ánh sáng'}</span>
+                  <span>{tx({ vi: "Ánh sáng", en: "Sunlight", zh: "光照" })}</span>
                 </span>
                 <span className="font-bold text-yellow-900 dark:text-yellow-200 text-[11px]">{sunlight}%</span>
               </div>
@@ -337,7 +336,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
               <div className="flex items-center justify-between mb-1">
                 <span className="text-stone-700 dark:text-stone-300 font-medium flex items-center gap-1 text-[11px]">
                   <Layers className="w-3.5 h-3.5 text-stone-500" />
-                  <span>{isEn ? 'Soil Quality' : 'Đất chậu'}</span>
+                  <span>{tx({ vi: "Đất chậu", en: "Soil Quality", zh: "土壤质量" })}</span>
                 </span>
                 <span className="font-bold text-stone-900 dark:text-stone-200 text-[11px]">{soil}%</span>
               </div>
@@ -358,7 +357,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
             className="w-full py-2.5 px-3 rounded-2xl bg-gradient-to-r from-amber-500 via-amber-600 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-stone-950 font-black text-xs md:text-sm shadow-md transition-all flex items-center justify-center gap-2 transform hover:scale-[1.02] active:scale-98 animate-pulse"
           >
             <Award className="w-4 h-4 text-stone-950" />
-            <span>{isEn ? 'Mint Living NFT Passport (Ethereum Sepolia)' : 'Đúc Hộ Chiếu NFT On-Chain Thật (Sepolia)'}</span>
+            <span>{tx({ vi: "Đúc Hộ Chiếu NFT On-Chain Thật (Sepolia)", en: "Mint Living NFT Passport (Ethereum Sepolia)", zh: "铸造实时 NFT 植物护照 (Ethereum Sepolia)" })}</span>
           </button>
         )}
 
@@ -369,7 +368,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
             className="w-full py-2 px-3 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-500 hover:to-teal-600 text-white font-bold text-xs shadow-md transition flex items-center justify-center gap-1.5"
           >
             <span>🧺</span>
-            <span>{isEn ? 'Harvest Crop (+Seeds & Hearts)' : 'Thu Hoạch Vụ Mùa (+Hạt 🌱 & Tim ❤️)'}</span>
+            <span>{tx({ vi: "Thu Hoạch Vụ Mùa (+Hạt 🌱 & Tim ❤️)", en: "Harvest Crop (+Seeds & Hearts)", zh: "收获作物 (+种子 & 园艺爱心值)" })}</span>
           </button>
         )}
 
@@ -385,13 +384,13 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-blue-600 hover:bg-blue-500 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={waterCheck.canApply ? (isEn ? 'Water plant (-1)' : 'Tưới nước cho cây (-1)') : (isEn ? waterCheck.reason_en : waterCheck.reason_vi)}
+            title={waterCheck.canApply ? (tx({ vi: "Tưới nước cho cây (-1)", en: "Water plant (-1)", zh: "给植物浇水 (-1)" })) : (isEn ? waterCheck.reason_en : waterCheck.reason_vi)}
           >
             <div className="flex items-center gap-0.5">
               <Droplets className="w-3.5 h-3.5" />
               {!waterCheck.canApply && <Lock className="w-2.5 h-2.5 text-amber-500" />}
             </div>
-            <span className="text-[10px]">{isEn ? 'Water' : 'Tưới'}</span>
+            <span className="text-[10px]">{tx({ vi: "Tưới", en: "Water", zh: "浇水" })}</span>
             <span className="text-[9px] opacity-80">({inventory.water || 0})</span>
           </button>
 
@@ -405,13 +404,13 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-amber-600 hover:bg-amber-500 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={fertCheck.canApply ? (isEn ? 'Feed compost (-1)' : 'Bón phân trùn quế (-1)') : (isEn ? fertCheck.reason_en : fertCheck.reason_vi)}
+            title={fertCheck.canApply ? (tx({ vi: "Bón phân trùn quế (-1)", en: "Feed compost (-1)", zh: "施堆肥 (-1)" })) : (isEn ? fertCheck.reason_en : fertCheck.reason_vi)}
           >
             <div className="flex items-center gap-0.5">
               <Package className="w-3.5 h-3.5" />
               {!fertCheck.canApply && <Lock className="w-2.5 h-2.5 text-amber-500" />}
             </div>
-            <span className="text-[10px]">{isEn ? 'Feed' : 'Bón'}</span>
+            <span className="text-[10px]">{tx({ vi: "Bón", en: "Feed", zh: "施肥" })}</span>
             <span className="text-[9px] opacity-80">({inventory.fertilizer || 0})</span>
           </button>
 
@@ -425,10 +424,10 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-yellow-600 hover:bg-yellow-500 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={isEn ? 'Sunlight booster (-1)' : 'Tắm nắng ban mai (-1)'}
+            title={tx({ vi: "Tắm nắng ban mai (-1)", en: "Sunlight booster (-1)", zh: "光照增强 (-1)" })}
           >
             <Sun className="w-3.5 h-3.5" />
-            <span className="text-[10px]">{isEn ? 'Sun' : 'Nắng'}</span>
+            <span className="text-[10px]">{tx({ vi: "Nắng", en: "Sun", zh: "光照" })}</span>
             <span className="text-[9px] opacity-80">({inventory.sunlight || 0})</span>
           </button>
 
@@ -442,10 +441,10 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-stone-700 hover:bg-stone-600 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={isEn ? 'Enrich potting soil (-1)' : 'Thêm đất vi sinh (-1)'}
+            title={tx({ vi: "Thêm đất vi sinh (-1)", en: "Enrich potting soil (-1)", zh: "改良盆土 (-1)" })}
           >
             <Layers className="w-3.5 h-3.5" />
-            <span className="text-[10px]">{isEn ? 'Soil' : 'Đất'}</span>
+            <span className="text-[10px]">{tx({ vi: "Đất", en: "Soil", zh: "土壤" })}</span>
             <span className="text-[9px] opacity-80">({inventory.soil || 0})</span>
           </button>
 
@@ -459,10 +458,10 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-emerald-700 hover:bg-emerald-600 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={isEn ? 'Herbal pest spray (-1)' : 'Xịt thảo mộc trừ sâu bệnh (-1)'}
+            title={tx({ vi: "Xịt thảo mộc trừ sâu bệnh (-1)", en: "Herbal pest spray (-1)", zh: "草本防虫喷雾 (-1)" })}
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span className="text-[10px]">{isEn ? 'Spray' : 'Xịt'}</span>
+            <span className="text-[10px]">{tx({ vi: "Xịt", en: "Spray", zh: "喷洒" })}</span>
             <span className="text-[9px] opacity-80">({inventory.spray || 0})</span>
           </button>
         </div>
@@ -480,7 +479,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
           <button
             onClick={() => onComparePlant(plant)}
             className="p-1.5 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-700 dark:text-forest-300 transition"
-            title={isEn ? 'Before/After Comparison' : 'So sánh Before/After'}
+            title={tx({ vi: "So sánh Before/After", en: "Before/After Comparison", zh: "前后对比" })}
           >
             <SplitSquareVertical className="w-3.5 h-3.5" />
           </button>
@@ -488,7 +487,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
           <button
             onClick={() => onOpenPrintBook(plant.id)}
             className="p-1.5 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-700 dark:text-forest-300 transition"
-            title={isEn ? 'Print Passport & Growth Record' : 'In hồ sơ & sổ tay cây'}
+            title={tx({ vi: "In hồ sơ & sổ tay cây", en: "Print Passport & Growth Record", zh: "打印护照与生长记录" })}
           >
             <BookOpen className="w-3.5 h-3.5" />
           </button>

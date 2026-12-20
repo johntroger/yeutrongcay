@@ -13,6 +13,7 @@ import {
   FastCropKey,
   BatchPlannerResult
 } from '../../engines/monetization/FastCycleBatchEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const FastCycleBatchWidget: React.FC = () => {
   const { isEn } = useLanguage();
@@ -34,15 +35,13 @@ export const FastCycleBatchWidget: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-herbal-50 dark:bg-herbal-950/60 text-herbal-700 dark:text-herbal-300 text-xs font-semibold mb-2 border border-herbal-200 dark:border-herbal-800">
             <Calendar className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Fast-Cycle Batch Planner' : 'Bộ Lập Lịch Canh Tác Cuốn Chiếu 7 Ngày'}</span>
+            <span>{tx({ vi: "Bộ Lập Lịch Canh Tác Cuốn Chiếu 7 Ngày", en: "Fast-Cycle Batch Planner", zh: "7天微菜快速排期工具" })}</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Microgreens & Fungi Rolling Harvest Matrix' : 'Ma Trận Xoay Vòng Khay Mầm & Nấm Thu Hoạch Hàng Ngày'}
+            {tx({ vi: "Ma Trận Xoay Vòng Khay Mầm & Nấm Thu Hoạch Hàng Ngày", en: "Microgreens & Fungi Rolling Harvest Matrix", zh: "微菜与食用菌循环采收矩阵" })}
           </h3>
           <p className="text-xs sm:text-sm text-charcoal-700 dark:text-forest-200 mt-1">
-            {isEn
-              ? 'Calculate daily rolling harvest schedules and turnaround economics for urban micro-farming.'
-              : 'Tính toán lịch gieo cuốn chiếu để ngày nào cũng có 1 khay rau mầm hoặc nấm tươi thu hoạch liên tục.'}
+            {tx({ vi: "Tính toán lịch gieo cuốn chiếu để ngày nào cũng có 1 khay rau mầm hoặc nấm tươi thu hoạch liên tục.", en: "Calculate daily rolling harvest schedules and turnaround economics for urban micro-farming.", zh: "计算滚动种植计划，确保每天都有新鲜微菜或食用菌可收。" })}
           </p>
         </div>
       </div>
@@ -85,7 +84,7 @@ export const FastCycleBatchWidget: React.FC = () => {
           <div className="flex justify-between items-center mb-1.5">
             <label className="text-xs sm:text-sm font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
               <Package className="w-4 h-4 text-herbal-600" />
-              <span>{isEn ? 'Total Active Planter Trays / Fungi Bags:' : 'Tổng Số Khay Gieo / Bịch Phôi Hoạt Động:'}</span>
+              <span>{tx({ vi: "Tổng Số Khay Gieo / Bịch Phôi Hoạt Động:", en: "Total Active Planter Trays / Fungi Bags:", zh: "活跃种植盘/菌包总数：" })}</span>
             </label>
             <span className="text-xs font-bold font-mono text-herbal-700 dark:text-herbal-300 bg-herbal-50 dark:bg-herbal-950/60 px-2.5 py-0.5 rounded-md border border-herbal-200 dark:border-herbal-800">
               {trayCount} khay

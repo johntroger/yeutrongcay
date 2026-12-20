@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { Calculator, TrendingUp, AlertCircle } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const MultiUseRoiCalculatorWidget: React.FC = () => {
   const { isEn } = useLanguage();
@@ -39,24 +40,22 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
           </div>
           <div>
             <h3 className="text-base sm:text-lg font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Multi-Use Estate Cashflow & Payback Simulator' : 'Mô Phỏng Dòng Tiền & Hoàn Vốn Hạ Tầng BĐS Đa Dụng'}
+              {tx({ vi: "Mô Phỏng Dòng Tiền & Hoàn Vốn Hạ Tầng BĐS Đa Dụng", en: "Multi-Use Estate Cashflow & Payback Simulator", zh: "多用途生态地产现金流与投资回报模拟器" })}
             </h3>
             <p className="text-xs text-forest-600 dark:text-forest-400">
-              {isEn
-                ? 'Stress-test lodging + herbal/F&B cashflow before deploying infrastructure CAPEX'
-                : 'Kiểm tra độ bền dòng tiền lưu trú + dược liệu/F&B trước khi rót vốn cải tạo đất'}
+              {tx({ vi: "Kiểm tra độ bền dòng tiền lưu trú + dược liệu/F&B trước khi rót vốn cải tạo đất", en: "Stress-test lodging + herbal/F&B cashflow before deploying infrastructure CAPEX", zh: "在投入基础设施资本支出前进行住宿+草本/餐饮现金流压测" })}
             </p>
           </div>
         </div>
         <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
-          {isEn ? 'Interactive ROI' : 'Tính toán thực tế'}
+          {tx({ vi: "Tính toán thực tế", en: "Interactive ROI", zh: "互动式 ROI" })}
         </span>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
         <div>
           <label className="block font-bold text-forest-800 dark:text-cream-200 mb-1">
-            {isEn ? 'Infra & Garden CAPEX (Million VND)' : 'Vốn hạ tầng & vườn (Triệu VNĐ)'}
+            {tx({ vi: "Vốn hạ tầng & vườn (Triệu VNĐ)", en: "Infra & Garden CAPEX (Million VND)", zh: "基建与花园资本支出 (百万越南盾)" })}
           </label>
           <input
             type="number"
@@ -70,7 +69,7 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
 
         <div>
           <label className="block font-bold text-forest-800 dark:text-cream-200 mb-1">
-            {isEn ? 'Modular Cabins / Units' : 'Số căn lưu trú tháo lắp'}
+            {tx({ vi: "Số căn lưu trú tháo lắp", en: "Modular Cabins / Units", zh: "模块化木屋/单元" })}
           </label>
           <input
             type="number"
@@ -84,7 +83,7 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
 
         <div>
           <label className="block font-bold text-forest-800 dark:text-cream-200 mb-1">
-            {isEn ? 'Avg. Nightly Rate (Million VND)' : 'Giá phòng trung bình (Triệu / đêm)'}
+            {tx({ vi: "Giá phòng trung bình (Triệu / đêm)", en: "Avg. Nightly Rate (Million VND)", zh: "平均夜间房价 (百万越南盾)" })}
           </label>
           <input
             type="number"
@@ -113,7 +112,7 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
 
         <div>
           <label className="block font-bold text-forest-800 dark:text-cream-200 mb-1">
-            {isEn ? 'Herbal / F&B / Workshop (Mil/mo)' : 'Thu dược liệu & F&B (Triệu / tháng)'}
+            {tx({ vi: "Thu dược liệu & F&B (Triệu / tháng)", en: "Herbal / F&B / Workshop (Mil/mo)", zh: "草本/餐饮/工坊收入 (百万/月)" })}
           </label>
           <input
             type="number"
@@ -127,7 +126,7 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
 
         <div>
           <label className="block font-bold text-forest-800 dark:text-cream-200 mb-1">
-            {isEn ? 'Monthly OPEX (Staff & Garden)' : 'Chi phí vận hành OPEX (Triệu / tháng)'}
+            {tx({ vi: "Chi phí vận hành OPEX (Triệu / tháng)", en: "Monthly OPEX (Staff & Garden)", zh: "每月运营支出 (员工与花园)" })}
           </label>
           <input
             type="number"
@@ -144,7 +143,7 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
         <div className="p-3.5 rounded-2xl bg-forest-50 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-700">
           <p className="text-[11px] text-forest-600 dark:text-forest-400">
-            {isEn ? 'Total Monthly Revenue' : 'Tổng doanh thu / tháng'}
+            {tx({ vi: "Tổng doanh thu / tháng", en: "Total Monthly Revenue", zh: "每月总收入" })}
           </p>
           <p className="text-lg font-extrabold font-mono text-forest-950 dark:text-cream-50 mt-0.5">
             {metrics.totalMonthlyRevenue.toLocaleString()} tr
@@ -162,7 +161,7 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
           }`}
         >
           <p className="text-[11px] text-forest-700 dark:text-forest-300">
-            {isEn ? 'Net Cashflow / Month' : 'Dòng tiền ròng / tháng'}
+            {tx({ vi: "Dòng tiền ròng / tháng", en: "Net Cashflow / Month", zh: "每月净现金流" })}
           </p>
           <p
             className={`text-lg font-extrabold font-mono mt-0.5 ${
@@ -175,36 +174,34 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
             {metrics.netMonthlyProfit.toLocaleString()} tr
           </p>
           <p className="text-[10px] text-forest-500 dark:text-forest-400">
-            {isEn ? 'Before income tax' : 'Chưa trừ thuế TNDN'}
+            {tx({ vi: "Chưa trừ thuế TNDN", en: "Before income tax", zh: "税前" })}
           </p>
         </div>
 
         <div className="p-3.5 rounded-2xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-800/60">
           <p className="text-[11px] text-amber-800 dark:text-amber-300">
-            {isEn ? 'Infra Payback Period' : 'Thời gian hoàn vốn hạ tầng'}
+            {tx({ vi: "Thời gian hoàn vốn hạ tầng", en: "Infra Payback Period", zh: "基础设施回收期" })}
           </p>
           <p className="text-lg font-extrabold font-mono text-amber-900 dark:text-amber-200 mt-0.5">
-            {metrics.paybackYears ? `${metrics.paybackYears} ${isEn ? 'yrs' : 'năm'}` : '—'}
+            {metrics.paybackYears ? `${metrics.paybackYears} ${tx({ vi: "năm", en: "yrs", zh: "年" })}` : '—'}
           </p>
           <p className="text-[10px] text-amber-700 dark:text-amber-400">
             {metrics.paybackMonths
-              ? `${metrics.paybackMonths} ${isEn ? 'months' : 'tháng'}`
-              : isEn
-              ? 'Negative cashflow'
-              : 'Chưa dương dòng tiền'}
+              ? `${metrics.paybackMonths} ${tx({ vi: "tháng", en: "months", zh: "个月" })}`
+              : tx({ vi: "Chưa dương dòng tiền", en: "Negative cashflow", zh: "现金流未转正" })}
           </p>
         </div>
 
         <div className="p-3.5 rounded-2xl bg-teal-50/70 dark:bg-teal-950/20 border border-teal-200 dark:border-teal-800/60">
           <p className="text-[11px] text-teal-800 dark:text-teal-300 flex items-center gap-1">
             <TrendingUp className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Annual Infra Yield' : 'Tỷ suất sinh lời hạ tầng/năm'}</span>
+            <span>{tx({ vi: "Tỷ suất sinh lời hạ tầng/năm", en: "Annual Infra Yield", zh: "年化基础设施收益率" })}</span>
           </p>
           <p className="text-lg font-extrabold font-mono text-teal-900 dark:text-teal-200 mt-0.5">
             {metrics.annualYieldPct}%
           </p>
           <p className="text-[10px] text-teal-700 dark:text-teal-400">
-            {isEn ? 'Excluding land appreciation' : 'Chưa tính tăng giá đất'}
+            {tx({ vi: "Chưa tính tăng giá đất", en: "Excluding land appreciation", zh: "不含土地增值" })}
           </p>
         </div>
       </div>
@@ -213,9 +210,7 @@ export const MultiUseRoiCalculatorWidget: React.FC = () => {
         <div className="flex items-start gap-2 p-3 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800 text-xs text-rose-800 dark:text-rose-200">
           <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
           <span>
-            {isEn
-              ? 'Warning: Monthly OPEX exceeds revenue at this occupancy. Increase herbal/F&B revenue or phase out cabin CAPEX.'
-              : 'Cảnh báo: Chi phí vận hành đang lớn hơn doanh thu ở mức công suất này. Hãy tăng tỷ trọng thu từ dược liệu/workshop hoặc giảm số căn giai đoạn 1.'}
+            {tx({ vi: "Cảnh báo: Chi phí vận hành đang lớn hơn doanh thu ở mức công suất này. Hãy tăng tỷ trọng thu từ dược liệu/workshop hoặc giảm số căn giai đoạn 1.", en: "Warning: Monthly OPEX exceeds revenue at this occupancy. Increase herbal/F&B revenue or phase out cabin CAPEX.", zh: "警告：当前入住率下，运营支出超过收入。请增加草药或餐饮收入，或分期减少木屋资本支出。" })}
           </span>
         </div>
       )}

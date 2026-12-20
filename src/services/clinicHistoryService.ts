@@ -91,9 +91,9 @@ export function updateRecordStatus(
 
 export function formatPrescriptionMarkdown(
   record: Pick<ClinicHistoryRecord, 'plantName' | 'region' | 'diagnosis' | 'createdAt'>,
-  lang: 'vi' | 'en'
+  lang: 'vi' | 'en' | 'zh'
 ): string {
-  const isEn = lang === 'en';
+  const isEn = lang !== 'vi';
   const { diagnosis } = record;
   const rx = diagnosis.organic_prescription
     .map((step, idx) => `${idx + 1}. ${step}`)

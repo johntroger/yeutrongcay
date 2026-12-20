@@ -32,6 +32,7 @@ import {
   getValidForestGpsCheckinPass,
   getPlantDetailPath
 } from '../../config/ecosystemRegistry.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 // 4 giống cây quý bản địa mẫu để cấp hộ chiếu thực vật số
 const SAMPLE_MINT_PLANTS = [
@@ -238,7 +239,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
     const file = e.target.files?.[0];
     if (!file) return;
     if (file.size > 5 * 1024 * 1024) {
-      setWalletError(isEn ? 'Image size must be under 5MB' : 'Dung lượng ảnh tối đa 5MB');
+      setWalletError(tx({ vi: "Dung lượng ảnh tối đa 5MB", en: "Image size must be under 5MB", zh: "图片大小必须小于 5MB" }));
       return;
     }
     const reader = new FileReader();
@@ -276,7 +277,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
       if (fresh) setWallet(fresh);
     } catch (err: unknown) {
       const e = err as { message?: string };
-      setWalletError(e.message || (isEn ? 'Failed to switch ledger network' : 'Lỗi khi chuyển đổi sổ cái trên ví'));
+      setWalletError(e.message || (tx({ vi: "Lỗi khi chuyển đổi sổ cái trên ví", en: "Failed to switch ledger network", zh: "切换账本网络失败" })));
     }
   };
 
@@ -333,15 +334,13 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
   // Thực hiện Đúc Hộ Chiếu
   const handleMintWithRealWallet = async () => {
     if (!wallet || !wallet.isConnected) {
-      setWalletError(isEn ? 'Please connect your real Web3 wallet first!' : 'Vui lòng kết nối ví Web3 thật trước khi ký số!');
+      setWalletError(tx({ vi: "Vui lòng kết nối ví Web3 thật trước khi ký số!", en: "Please connect your real Web3 wallet first!", zh: "请先连接您的真实 Web3 钱包！" }));
       return;
     }
 
     if (wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
       setWalletError(
-        isEn
-          ? 'Transaction blocked for your safety! You are currently connected to Mainnet (Real Money). Please switch to a Testnet to practice safely.'
-          : 'Giao dịch bị chặn để bảo vệ tài sản! Bạn đang kết nối mạng Mainnet (Tiền thật). Vui lòng đổi sang mạng Testnet (Ethereum Sepolia hoặc Base Sepolia) để học tập an toàn 0đ.'
+        tx({ vi: "Giao dịch bị chặn để bảo vệ tài sản! Bạn đang kết nối mạng Mainnet (Tiền thật). Vui lòng đổi sang mạng Testnet (Ethereum Sepolia hoặc Base Sepolia) để học tập an toàn 0đ.", en: "Transaction blocked for your safety! You are currently connected to Mainnet (Real Money). Please switch to a Testnet to practice safely.", zh: "为保障安全，交易已被阻止！您当前连接到主网（真实资产）。请切换到测试网进行安全练习。" })
       );
       return;
     }
@@ -367,7 +366,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
 
     // Kiểm tra định vị GPS nếu là lớp Rừng sinh thái (10.000 m2 / NFT)
     if (isForestClass && gpsCheckinStatus !== 'verified') {
-      setWalletError(isEn ? 'Please complete the device GPS check-in to confirm you are in this forest zone!' : 'Vui lòng xác thực GPS (hoặc Thẻ thông hành 24h) để chứng minh bạn đang có mặt tại khu rừng này trước khi đúc NFT!');
+      setWalletError(tx({ vi: "Vui lòng xác thực GPS (hoặc Thẻ thông hành 24h) để chứng minh bạn đang có mặt tại khu rừng này trước khi đúc NFT!", en: "Please complete the device GPS check-in to confirm you are in this forest zone!", zh: "请完成设备 GPS 签到，以确认您身处此森林区域！" }));
       setIsMinting(false);
       return;
     }
@@ -391,7 +390,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
     });
 
     if (!exclusivity.isAllowed) {
-      setWalletError(exclusivity.reason || (isEn ? 'This specimen already has a unique Master NFT Passport in yeutrongcay.com!' : 'Tài sản này đã được cấp Hộ Chiếu Độc Bản trước đó trong thế giới Yêu Trồng Cây!'));
+      setWalletError(exclusivity.reason || (tx({ vi: "Tài sản này đã được cấp Hộ Chiếu Độc Bản trước đó trong thế giới Yêu Trồng Cây!", en: "This specimen already has a unique Master NFT Passport in yeutrongcay.com!", zh: "该标本已在 yeutrongcay.com 中拥有唯一的 Master NFT 护照！" })));
       setIsMinting(false);
       return;
     }
@@ -522,7 +521,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
         );
         setRewardNotice({
           points: 50,
-          title: isEn ? 'Real On-chain NFT Minted! (+50 Hearts)' : 'Đúc Thành Công NFT On-chain Thật! (+50 Trái Tim)',
+          title: tx({ vi: "Đúc Thành Công NFT On-chain Thật! (+50 Trái Tim)", en: "Real On-chain NFT Minted! (+50 Hearts)", zh: "真实链上 NFT 已铸造！(+50 园艺爱心值)" }),
           desc: isEn
             ? `Your plant passport NFT is live on blockchain! Tx: ${realTxHash.slice(0, 10)}...`
             : `Hộ Chiếu Cây Trồng Số của bạn đã ghi nhận on-chain thành công! Tx: ${realTxHash.slice(0, 10)}...`
@@ -537,7 +536,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
         });
       } catch (err: unknown) {
         const e = err as { message?: string };
-        setWalletError(e.message || (isEn ? 'On-chain NFT transaction rejected or failed' : 'Giao dịch đúc NFT trên blockchain bị từ chối hoặc thất bại'));
+        setWalletError(e.message || (tx({ vi: "Giao dịch đúc NFT trên blockchain bị từ chối hoặc thất bại", en: "On-chain NFT transaction rejected or failed", zh: "链上 NFT 交易被拒绝或失败" })));
       } finally {
         setIsMinting(false);
       }
@@ -595,7 +594,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
       );
       setRewardNotice({
         points: 25,
-        title: isEn ? 'Passport Minting Reward (+25 Hearts)' : 'Thưởng Đúc Hộ Chiếu Cây Testnet (+25 Trái Tim)',
+        title: tx({ vi: "Thưởng Đúc Hộ Chiếu Cây Testnet (+25 Trái Tim)", en: "Passport Minting Reward (+25 Hearts)", zh: "护照铸造奖励 (+25 园艺爱心值)" }),
         desc: isEn
           ? `You successfully signed with your real wallet to create a digital genetic plant passport on ${activeNetwork}!`
           : `Bạn đã dùng ví thật ký số mật mã học thành công cấp Hộ Chiếu Cây trên sổ cái ${activeNetwork}!`
@@ -610,7 +609,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
       });
     } catch (err: unknown) {
       const e = err as { message?: string };
-      setWalletError(e.message || (isEn ? 'Wallet signature rejected or failed.' : 'Ký số trên ví thất bại hoặc đã hủy.'));
+      setWalletError(e.message || (tx({ vi: "Ký số trên ví thất bại hoặc đã hủy.", en: "Wallet signature rejected or failed.", zh: "钱包签名被拒绝或失败。" })));
     } finally {
       setIsMinting(false);
     }
@@ -630,7 +629,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
         <div className="flex items-center gap-2">
           <label className="text-xs text-forest-600 dark:text-forest-300 font-semibold flex items-center gap-1.5">
             <Coins className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-            <span>{isEn ? 'Target Ledger:' : 'Sổ Cái (Ledger):'}</span>
+            <span>{tx({ vi: "Sổ Cái (Ledger):", en: "Target Ledger:", zh: "目标账本：" })}</span>
           </label>
           <select
             value={targetLedger}
@@ -653,7 +652,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             <Flame className="w-5 h-5 text-rose-600 dark:text-rose-400 shrink-0 animate-bounce" />
             <div>
               <span className="font-bold block text-rose-800 dark:text-rose-300">
-                {isEn ? 'Botanical Reincarnation Window Active' : 'Thời Hạn Tái Sinh Độc Quyền (24h)'}
+                {tx({ vi: "Thời Hạn Tái Sinh Độc Quyền (24h)", en: "Botanical Reincarnation Window Active", zh: "植物轮回窗口期已激活" })}
               </span>
               <span>{reincarnationNotice}</span>
             </div>
@@ -689,7 +688,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             to={getPlantDetailPath(SEED_PLANTS.find((p) => p.slug === selectedArticleSlug)?.category || 'herb', selectedArticleSlug)}
             className="px-3.5 py-2 rounded-xl bg-forest-800 hover:bg-forest-700 text-emerald-300 hover:text-white text-xs font-bold border border-forest-700 shrink-0 transition text-center"
           >
-            {isEn ? '← Back to Article' : '← Xem Bài Viết Cây Này'}
+            {tx({ vi: "← Xem Bài Viết Cây Này", en: "← Back to Article", zh: "← 返回文章" })}
           </Link>
         </div>
       )}
@@ -710,7 +709,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             {plantSource === 'custom' && (
               <div className="absolute top-2 right-2 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-950/90 text-amber-300 border border-amber-600/70 shadow-sm flex items-center gap-1">
                 <Camera className="w-3 h-3 text-amber-400" />
-                <span>{isEn ? 'Custom Photo' : 'Ảnh Tự Tải'}</span>
+                <span>{tx({ vi: "Ảnh Tự Tải", en: "Custom Photo", zh: "自定义照片" })}</span>
               </div>
             )}
           </div>
@@ -721,8 +720,8 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
               <Upload className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
               <span>
                 {plantSource === 'custom' && customImage
-                  ? (isEn ? 'Change Tree Photo' : 'Đổi Ảnh Cây Khác Từ Máy')
-                  : (isEn ? 'Upload Your Own Plant Photo' : '📸 Tải Ảnh Cây Thật Của Bạn Lên')}
+                  ? (tx({ vi: "Đổi Ảnh Cây Khác Từ Máy", en: "Change Tree Photo", zh: "从本地更换树木照片" }))
+                  : (tx({ vi: "📸 Tải Ảnh Cây Thật Của Bạn Lên", en: "Upload Your Own Plant Photo", zh: "上传您自己的植物照片" }))}
               </span>
               <input
                 type="file"
@@ -743,7 +742,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                 className="w-full py-1 text-[11px] text-forest-500 hover:text-red-600 dark:text-gray-400 dark:hover:text-red-300 flex items-center justify-center gap-1 transition cursor-pointer"
               >
                 <Trash2 className="w-3 h-3" />
-                <span>{isEn ? 'Back to sample species' : 'Quay lại dùng giống mẫu'}</span>
+                <span>{tx({ vi: "Quay lại dùng giống mẫu", en: "Back to sample species", zh: "返回示例品种" })}</span>
               </button>
             )}
           </div>
@@ -758,14 +757,14 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             </h4>
             <p className="font-mono italic text-xs text-emerald-700 dark:text-emerald-400 mt-0.5">
               {plantSource === 'custom'
-                ? (customScientific || (isEn ? 'Personal Botanical Specimen' : 'Mẫu thực vật cá nhân'))
+                ? (customScientific || (tx({ vi: "Mẫu thực vật cá nhân", en: "Personal Botanical Specimen", zh: "个人植物标本" })))
                 : SAMPLE_MINT_PLANTS[selectedPlantIndex].scientific}
             </p>
           </div>
 
           <div className="p-2.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-800 text-[10px] font-mono text-forest-600 dark:text-gray-400 space-y-1 shadow-xs">
             <span className="text-forest-900 dark:text-gray-300 font-semibold block">
-              {isEn ? 'Cryptographic Proof (SHA-256):' : 'Bằng chứng mật mã học (SHA-256):'}
+              {tx({ vi: "Bằng chứng mật mã học (SHA-256):", en: "Cryptographic Proof (SHA-256):", zh: "密码学证明 (SHA-256)：" })}
             </span>
             <span className="text-emerald-700 dark:text-emerald-300 truncate block">
               {plantSource === 'custom' && customImageSha
@@ -796,9 +795,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                 <div className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-[11px] text-emerald-800 dark:text-emerald-300 flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span>
-                    {isEn
-                      ? 'Available to Mint — Unique in Registry!'
-                      : 'Sẵn sàng đúc — Đủ điều kiện Độc Bản!'}
+                    {tx({ vi: "Sẵn sàng đúc — Đủ điều kiện Độc Bản!", en: "Available to Mint — Unique in Registry!", zh: "可铸造 — 注册表中唯一！" })}
                   </span>
                 </div>
               );
@@ -807,7 +804,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             return (
               <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-800 text-[11px] text-amber-900 dark:text-amber-200 space-y-1.5">
                 <p className="font-bold">
-                  {isEn ? 'Exclusivity Lock Active:' : 'Đã Có Chủ Sở Hữu Độc Bản:'}
+                  {tx({ vi: "Đã Có Chủ Sở Hữu Độc Bản:", en: "Exclusivity Lock Active:", zh: "独占锁定已激活：" })}
                 </p>
                 <p className="leading-snug opacity-90">{previewCheck.reason}</p>
                 {previewCheck.existingPassport && onInspectExistingPassport && (
@@ -831,7 +828,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
           {/* Lựa chọn 5 Lớp Tài Sản NFT */}
           <div className="space-y-1.5">
             <label className="text-xs font-semibold text-forest-700 dark:text-forest-300 flex items-center justify-between">
-              <span>{isEn ? 'NFT Asset Class (5 Classes):' : 'Lớp tài sản NFT (5 phân loại):'}</span>
+              <span>{tx({ vi: "Lớp tài sản NFT (5 phân loại):", en: "NFT Asset Class (5 Classes):", zh: "NFT 资产类别（5个分类）：" })}</span>
               <span className="text-[10px] text-amber-600 dark:text-amber-400 font-mono font-bold">
                 {getNftClassConfig(selectedAssetClass).name}
               </span>
@@ -960,7 +957,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                   : 'text-forest-600 dark:text-forest-300 hover:text-forest-950 dark:hover:text-white'
               }`}
             >
-              🌿 {isEn ? 'Choose Sample Plant' : 'Chọn Cây Mẫu Bản Địa'}
+              🌿 {tx({ vi: "Chọn Cây Mẫu Bản Địa", en: "Choose Sample Plant", zh: "选择示例植物" })}
             </button>
             <button
               type="button"
@@ -971,7 +968,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                   : 'text-forest-600 dark:text-forest-300 hover:text-forest-950 dark:hover:text-white'
               }`}
             >
-              📸 {isEn ? 'Custom Plant & Photo' : 'Tự Up Ảnh & Tên Cây'}
+              📸 {tx({ vi: "Tự Up Ảnh & Tên Cây", en: "Custom Plant & Photo", zh: "自定义植物与照片" })}
             </button>
           </div>
 
@@ -1004,14 +1001,14 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                   onChange={(e) => setCustomPlantName(e.target.value)}
                   placeholder={
                     selectedAssetClass === 'geo_forest_10000m2'
-                      ? (isEn ? 'e.g. Cuc Phuong National Park Plot #108' : 'VD: Vườn Quốc Gia Cúc Phương Lô #108, Rừng Cần Giờ...')
+                      ? (tx({ vi: "VD: Vườn Quốc Gia Cúc Phương Lô #108, Rừng Cần Giờ...", en: "e.g. Cuc Phuong National Park Plot #108", zh: "例如：国家公园 108号地块" }))
                       : selectedAssetClass === 'culinary_recipe'
-                      ? (isEn ? 'e.g. Steamed Ginger & Húng Chanh Syrup' : 'VD: Siro Húng Chanh Gừng Đường Phèn, Trà Hoa Cúc Mật Ong...')
+                      ? (tx({ vi: "VD: Siro Húng Chanh Gừng Đường Phèn, Trà Hoa Cúc Mật Ong...", en: "e.g. Steamed Ginger & Cuban Oregano Syrup", zh: "例如：鲜姜与毛叶地丁糖浆" }))
                       : selectedAssetClass === 'space_method'
-                      ? (isEn ? 'e.g. Lightweight Balcony Vertical Trellis' : 'VD: Giàn Leo Sân Thượng Siêu Nhẹ, Vườn Ban Công Hướng Tây...')
+                      ? (tx({ vi: "VD: Giàn Leo Sân Thượng Siêu Nhẹ, Vườn Ban Công Hướng Tây...", en: "e.g. Lightweight Balcony Vertical Trellis", zh: "例如：轻量化阳台垂直花架" }))
                       : selectedAssetClass === 'eco_invention'
-                      ? (isEn ? 'e.g. Self-watering Capillary Planter' : 'VD: Chậu Tự Tưới Bấc Thấm Tái Chế, Thùng Ủ Rác Hữu Cơ...')
-                      : (isEn ? 'e.g. My 5-Petal Golden Apricot, Balcony Guava...' : 'VD: Cây Mai Vàng Cổ Thụ, Chậu Ôi Lùn Ban Công...')
+                      ? (tx({ vi: "VD: Chậu Tự Tưới Bấc Thấm Tái Chế, Thùng Ủ Rác Hữu Cơ...", en: "e.g. Self-watering Capillary Planter", zh: "例如：毛细自吸水花盆" }))
+                      : (tx({ vi: "VD: Cây Mai Vàng Cổ Thụ, Chậu Ôi Lùn Ban Công...", en: "e.g. My 5-Petal Golden Apricot, Balcony Guava...", zh: "例如：我的五瓣黄梅、阳台芭乐..." }))
                   }
                   className="w-full px-3.5 py-2.5 bg-forest-50 dark:bg-forest-950 border border-forest-200 dark:border-forest-800 rounded-xl text-xs text-forest-950 dark:text-white focus:outline-none focus:ring-1 focus:ring-emerald-500 placeholder-forest-400 dark:placeholder-forest-600"
                 />
@@ -1026,14 +1023,14 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                   onChange={(e) => setCustomScientific(e.target.value)}
                   placeholder={
                     selectedAssetClass === 'geo_forest_10000m2'
-                      ? (isEn ? 'e.g. Lat: 20.3167, Lng: 105.6083' : 'VD: Phân khu bảo vệ nghiêm ngặt / 20.3167°N, 105.6083°E')
+                      ? (tx({ vi: "VD: Phân khu bảo vệ nghiêm ngặt / 20.3167°N, 105.6083°E", en: "e.g. Lat: 20.3167, Lng: 105.6083", zh: "例如：北纬 20.3167度，东经 105.6083度" }))
                       : selectedAssetClass === 'culinary_recipe'
-                      ? (isEn ? 'e.g. Traditional Folk Formula' : 'VD: Bài thuốc gia truyền / Dược thiện bổ phế')
+                      ? (tx({ vi: "VD: Bài thuốc gia truyền / Dược thiện bổ phế", en: "e.g. Traditional Folk Formula", zh: "例如：传统民间配方" }))
                       : selectedAssetClass === 'space_method'
-                      ? (isEn ? 'e.g. Modular Architecture System' : 'VD: Hệ module thoát nước ban công / Khung chịu lực')
+                      ? (tx({ vi: "VD: Hệ module thoát nước ban công / Khung chịu lực", en: "e.g. Modular Architecture System", zh: "例如：模块化排水系统 / 承重架" }))
                       : selectedAssetClass === 'eco_invention'
-                      ? (isEn ? 'e.g. Circular Upcycling Solution' : 'VD: Bấc thấm sợi thủy tinh / Tái chế bình HDPE')
-                      : (isEn ? 'e.g. Ochna integerrima / Ba Vi Garden' : 'VD: Ochna integerrima / Vườn nhà Ba Vì')
+                      ? (tx({ vi: "VD: Bấc thấm sợi thủy tinh / Tái chế bình HDPE", en: "e.g. Circular Upcycling Solution", zh: "例如：玻璃纤维毛细芯 / HDPE 瓶回收" }))
+                      : (tx({ vi: "VD: Ochna integerrima / Vườn nhà Ba Vì", en: "e.g. Ochna integerrima / Ba Vi Garden", zh: "例如：黄梅花 / 巴亭花园" }))
                   }
                   className="w-full px-3.5 py-2.5 bg-forest-50 dark:bg-forest-950 border border-forest-200 dark:border-forest-800 rounded-xl text-xs text-forest-950 dark:text-white focus:outline-none focus:ring-1 focus:ring-emerald-500 placeholder-forest-400 dark:placeholder-forest-600"
                 />
@@ -1043,7 +1040,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
 
           <div>
             <label className="text-xs font-semibold text-forest-700 dark:text-forest-300 block mb-1.5">
-              {isEn ? 'Evolution Stage:' : '2. Giai đoạn sinh trưởng / tiến trình:'}
+              {tx({ vi: "2. Giai đoạn sinh trưởng / tiến trình:", en: "Evolution Stage:", zh: "生长阶段：" })}
             </label>
             <select
               value={evolutionStage}
@@ -1151,7 +1148,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
             <ShieldCheck className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
             <div>
               <span className="font-bold block">{isEn ? `Strict Unique Verification (${currentNftConfig.nameEn}):` : `Bảo Vệ Độc Bản Tuyệt Đối (${currentNftConfig.nameVi}):`}</span>
-              <span>{isEn ? `Each asset has only ONE unique digital certificate. Already minted assets are exclusively protected for your wallet.` : `Mỗi tài sản và ảnh gốc chỉ có DUY NHẤT một chứng nhận số trên yeutrongcay.com. Đã đúc sẽ được bảo hộ độc quyền cho bạn trong Hồ Sơ Cá Nhân; người khác sẽ bị chặn không thể đúc lại!`}</span>
+              <span>{tx({ vi: "Mỗi tài sản và ảnh gốc chỉ có DUY NHẤT một chứng nhận số trên yeutrongcay.com. Đã đúc sẽ được bảo hộ độc quyền cho bạn trong Hồ Sơ Cá Nhân; người khác sẽ bị chặn không thể đúc lại!", en: "Each asset has only ONE unique digital certificate. Already minted assets are exclusively protected for your wallet.", zh: "每个资产仅拥有一个唯一的数字证书。已铸造的资产受保护并专属绑定于您的钱包。" })}</span>
             </div>
           </div>
 
@@ -1309,7 +1306,7 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                         className="text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1 font-semibold"
                       >
                         <span>
-                          {isEn ? 'View NFT Metadata on Explorer' : 'Xem hình ảnh & Metadata NFT'}
+                          {tx({ vi: "Xem hình ảnh & Metadata NFT", en: "View NFT Metadata on Explorer", zh: "在浏览器查看 NFT 元数据" })}
                         </span>
                         <ExternalLink className="w-3 h-3" />
                       </a>
@@ -1321,16 +1318,14 @@ export const Web3MintStudioTab: React.FC<Web3MintStudioTabProps> = ({
                 {wallet?.isConnected && wallet.address.toLowerCase() === mintedPassport.owner_address.toLowerCase() && (
                   <div className="pt-3 mt-3 border-t border-forest-100 dark:border-forest-800 flex items-center justify-between flex-wrap gap-2">
                     <div className="text-[11px] text-forest-500">
-                      {isEn
-                        ? 'Don\'t like the current photo? As the verified owner, you can burn this NFT to release the exclusivity lock and re-mint with a better photo.'
-                        : 'Không ưng ý ảnh hiện tại? Là chủ sở hữu độc quyền, bạn có quyền đốt bỏ NFT này để giải phóng khóa độc bản và đúc lại ảnh mới.'}
+                      {tx({ vi: "Không ưng ý ảnh hiện tại? Là chủ sở hữu độc quyền, bạn có quyền đốt bỏ NFT này để giải phóng khóa độc bản và đúc lại ảnh mới.", en: "Don't like the current photo? As the verified owner, you can burn this NFT to release the exclusivity lock and re-mint with a better photo.", zh: "对当前照片不满意？作为验证所有者，您可以销毁此 NFT 以解除独占锁定，并使用更好的照片重新铸造。" })}
                     </div>
                     <button
                       onClick={() => handleOpenBurnModal(mintedPassport)}
                       className="px-3.5 py-1.5 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 hover:bg-rose-100 dark:hover:bg-rose-900/80 border border-rose-300 dark:border-rose-800 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm"
                     >
                       <Flame className="w-3.5 h-3.5 text-rose-600" />
-                      <span>{isEn ? 'Burn & Re-mint with New Photo' : '🔥 Đốt Bỏ & Tái Sinh Ảnh Mới'}</span>
+                      <span>{tx({ vi: "🔥 Đốt Bỏ & Tái Sinh Ảnh Mới", en: "Burn & Re-mint with New Photo", zh: "销毁并使用新照片重新铸造" })}</span>
                     </button>
                   </div>
                 )}

@@ -24,6 +24,7 @@ import type {
 } from '../../engines/garden/gardenStudioEngine.ts';
 import { GARDEN_ZONES } from '../../engines/garden/gardenStudioEngine.ts';
 import type { GardenTabId } from './types.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface GardenAnalyticsTabProps {
   analytics: GardenAnalyticsResult;
@@ -81,11 +82,11 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <div className="flex items-center justify-between">
             <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <Activity className="w-4 h-4 text-emerald-600" />
-              <span>{isEn ? 'Garden Health Index' : 'Chỉ Số Sức Khỏe Vườn'}</span>
+              <span>{tx({ vi: "Chỉ Số Sức Khỏe Vườn", en: "Garden Health Index", zh: "花园健康指数" })}</span>
             </h3>
             <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
               {analytics.peakSeasonCount}/{analytics.totalPlants}{' '}
-              {isEn ? 'peak season' : 'vụ vàng'}
+              {tx({ vi: "vụ vàng", en: "peak season", zh: "黄金季" })}
             </span>
           </div>
 
@@ -123,7 +124,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
             <div className="flex-1 space-y-2 text-xs">
               <div>
                 <div className="flex justify-between mb-0.5">
-                  <span className="text-slate-600 dark:text-slate-300">{isEn ? 'Moisture' : 'Độ ẩm TB'}</span>
+                  <span className="text-slate-600 dark:text-slate-300">{tx({ vi: "Độ ẩm TB", en: "Moisture", zh: "土壤湿度" })}</span>
                   <span className="font-bold text-blue-600 dark:text-blue-400">{analytics.avgMoisture}%</span>
                 </div>
                 <div className="h-1.5 rounded-full bg-blue-100 dark:bg-blue-950 overflow-hidden">
@@ -133,7 +134,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
 
               <div>
                 <div className="flex justify-between mb-0.5">
-                  <span className="text-slate-600 dark:text-slate-300">{isEn ? 'Nutrients' : 'Dinh dưỡng TB'}</span>
+                  <span className="text-slate-600 dark:text-slate-300">{tx({ vi: "Dinh dưỡng TB", en: "Nutrients", zh: "养分水平" })}</span>
                   <span className="font-bold text-amber-600 dark:text-amber-400">{analytics.avgNutrient}%</span>
                 </div>
                 <div className="h-1.5 rounded-full bg-amber-100 dark:bg-amber-950 overflow-hidden">
@@ -143,7 +144,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
 
               <div>
                 <div className="flex justify-between mb-0.5">
-                  <span className="text-slate-600 dark:text-slate-300">{isEn ? 'Sunlight' : 'Ánh sáng TB'}</span>
+                  <span className="text-slate-600 dark:text-slate-300">{tx({ vi: "Ánh sáng TB", en: "Sunlight", zh: "光照时长" })}</span>
                   <span className="font-bold text-yellow-600 dark:text-yellow-400">{analytics.avgSunlight}%</span>
                 </div>
                 <div className="h-1.5 rounded-full bg-yellow-100 dark:bg-yellow-950 overflow-hidden">
@@ -153,7 +154,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
 
               <div>
                 <div className="flex justify-between mb-0.5">
-                  <span className="text-slate-600 dark:text-slate-300">{isEn ? 'Soil Health' : 'Độ tơi xốp đất'}</span>
+                  <span className="text-slate-600 dark:text-slate-300">{tx({ vi: "Độ tơi xốp đất", en: "Soil Health", zh: "土壤蓬松度" })}</span>
                   <span className="font-bold text-stone-700 dark:text-stone-300">{analytics.avgSoil}%</span>
                 </div>
                 <div className="h-1.5 rounded-full bg-stone-200 dark:bg-stone-800 overflow-hidden">
@@ -169,11 +170,11 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <Sparkles className="w-4 h-4 text-amber-500" />
-              <span>{isEn ? 'Priority Action Insights' : 'Khuyến Nghị Chăm Sóc Ưu Tiên'}</span>
+              <span>{tx({ vi: "Khuyến Nghị Chăm Sóc Ưu Tiên", en: "Priority Action Insights", zh: "优先养护洞察" })}</span>
             </h3>
             <span className="text-xs text-slate-500 dark:text-slate-400">
-              {analytics.totalHarvests} {isEn ? 'harvests' : 'lần thu hoạch'} · {analytics.mintedNftCount}{' '}
-              {isEn ? 'NFTs' : 'NFT'}
+              {analytics.totalHarvests} {tx({ vi: "lần thu hoạch", en: "harvests", zh: "次收获" })} · {analytics.mintedNftCount}{' '}
+              {tx({ vi: "NFT", en: "NFTs", zh: "NFT 资产" })}
             </span>
           </div>
 
@@ -181,9 +182,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
             <div className="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 flex items-center gap-3">
               <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
               <p className="text-xs sm:text-sm text-emerald-900 dark:text-emerald-200 font-medium">
-                {isEn
-                  ? 'All pots are in optimal condition! Keep logging milestone photos to build your garden history.'
-                  : 'Toàn bộ chậu cây đang trong trạng thái tối ưu! Hãy tiếp tục ghi mốc nhật ký ảnh định kỳ.'}
+                {tx({ vi: "Toàn bộ chậu cây đang trong trạng thái tối ưu! Hãy tiếp tục ghi mốc nhật ký ảnh định kỳ.", en: "All pots are in optimal condition! Keep logging milestone photos to build your garden history.", zh: "所有盆栽均处于最佳状态！请继续记录里程碑照片以构建您的花园历史。" })}
               </p>
             </div>
           ) : (
@@ -226,7 +225,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
                       onClick={() => onNavigateTab(rec.targetTab)}
                       className="text-[11px] font-bold text-forest-900 dark:text-emerald-300 hover:underline flex items-center gap-1 cursor-pointer self-start"
                     >
-                      <span>{isEn ? 'Open section' : 'Mở mục xử lý'}</span>
+                      <span>{tx({ vi: "Mở mục xử lý", en: "Open section", zh: "打开专区" })}</span>
                       <ArrowRight className="w-3 h-3" />
                     </button>
                   </div>
@@ -243,12 +242,10 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <div>
             <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <CalendarClock className="w-5 h-5 text-blue-600" />
-              <span>{isEn ? '7-Day Rolling Care Forecast' : 'Dự Báo Lịch Tưới & Bón Phân 7 Ngày Tới'}</span>
+              <span>{tx({ vi: "Dự Báo Lịch Tưới & Bón Phân 7 Ngày Tới", en: "7-Day Rolling Care Forecast", zh: "7天轮转养护预测" })}</span>
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
-              {isEn
-                ? 'Calculated from each pot watering/fertilizing cycle. Overdue pots appear on Today.'
-                : 'Tính tự động theo chu kỳ từng chậu. Các chậu quá hạn được gom vào cột Hôm nay.'}
+              {tx({ vi: "Tính tự động theo chu kỳ từng chậu. Các chậu quá hạn được gom vào cột Hôm nay.", en: "Calculated from each pot watering/fertilizing cycle. Overdue pots appear on Today.", zh: "根据每个花盆的浇水/施肥周期自动计算。逾期花盆将显示在今日。" })}
             </p>
           </div>
 
@@ -258,7 +255,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
             className="px-4 py-2 rounded-2xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-xs shrink-0 cursor-pointer transition"
           >
             <Download className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Export 7-Day Calendar (.ics)' : 'Xuất Lịch Nhắc 7 Ngày (.ics)'}</span>
+            <span>{tx({ vi: "Xuất Lịch Nhắc 7 Ngày (.ics)", en: "Export 7-Day Calendar (.ics)", zh: "导出7天日程 (.ics)" })}</span>
           </button>
         </div>
 
@@ -276,7 +273,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
               >
                 <div className="flex items-center justify-between text-[11px]">
                   <span className="font-bold text-forest-950 dark:text-cream-50">
-                    {isToday ? (isEn ? 'Today' : 'Hôm nay') : day.dateIso.slice(5)}
+                    {isToday ? (tx({ vi: "Hôm nay", en: "Today", zh: "今天" })) : day.dateIso.slice(5)}
                   </span>
                   <span className="px-1.5 py-0.5 rounded-md bg-white dark:bg-charcoal-900 text-[10px] font-bold text-forest-700 dark:text-slate-300 border border-forest-100 dark:border-slate-700">
                     {day.totalTasks}
@@ -285,7 +282,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
 
                 {day.totalTasks === 0 ? (
                   <p className="text-[11px] text-slate-400 dark:text-slate-500 italic py-2">
-                    {isEn ? 'Rest day' : 'Ngày rảnh'}
+                    {tx({ vi: "Ngày rảnh", en: "Rest day", zh: "休息日" })}
                   </p>
                 ) : (
                   <div className="space-y-1.5 text-[11px]">
@@ -301,7 +298,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
                     ))}
                     {day.waterPlants.length > 3 && (
                       <span className="text-[10px] text-blue-600 dark:text-blue-400 font-semibold block">
-                        +{day.waterPlants.length - 3} {isEn ? 'more water' : 'chậu tưới'}
+                        +{day.waterPlants.length - 3} {tx({ vi: "chậu tưới", en: "more water", zh: "需浇水盆数" })}
                       </span>
                     )}
 
@@ -317,7 +314,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
                     ))}
                     {day.fertilizePlants.length > 2 && (
                       <span className="text-[10px] text-amber-600 dark:text-amber-400 font-semibold block">
-                        +{day.fertilizePlants.length - 2} {isEn ? 'more feed' : 'chậu bón'}
+                        +{day.fertilizePlants.length - 2} {tx({ vi: "chậu bón", en: "more feed", zh: "需施肥盆数" })}
                       </span>
                     )}
                   </div>
@@ -333,7 +330,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
         {/* Species & Micro-Zone Breakdown */}
         <div className="rounded-3xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-800 p-5 sm:p-6 shadow-xs space-y-5">
           <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Species & Balcony Zone Mix' : 'Cơ Cấu Loài Cây & Tiểu Khí Hậu'}
+            {tx({ vi: "Cơ Cấu Loài Cây & Tiểu Khí Hậu", en: "Species & Balcony Zone Mix", zh: "物种与阳台微气候组合" })}
           </h3>
 
           {analytics.speciesBreakdown.length > 0 ? (
@@ -358,13 +355,13 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
               })}
             </div>
           ) : (
-            <p className="text-xs text-slate-500">{isEn ? 'No plants yet.' : 'Chưa có dữ liệu cây.'}</p>
+            <p className="text-xs text-slate-500">{tx({ vi: "Chưa có dữ liệu cây.", en: "No plants yet.", zh: "暂无植物数据。" })}</p>
           )}
 
           {analytics.zoneBreakdown.length > 0 && (
             <div className="pt-3 border-t border-forest-100 dark:border-slate-800">
               <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
-                {isEn ? 'Micro-Zones' : 'Phân bố vị trí'}
+                {tx({ vi: "Phân bố vị trí", en: "Micro-Zones", zh: "微区分布" })}
               </p>
               <div className="flex flex-wrap gap-2">
                 {analytics.zoneBreakdown.map((zb) => {
@@ -385,7 +382,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           {harvestLogs.length > 0 && (
             <div className="pt-3 border-t border-forest-100 dark:border-slate-800 space-y-2">
               <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                {isEn ? 'Recent Harvest Ledger' : 'Nhật Ký Thu Hoạch Gần Đây'}
+                {tx({ vi: "Nhật Ký Thu Hoạch Gần Đây", en: "Recent Harvest Ledger", zh: "近期收获记录" })}
               </p>
               <div className="space-y-1.5 max-h-36 overflow-y-auto">
                 {harvestLogs.slice(0, 5).map((log) => (
@@ -411,13 +408,13 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <Stethoscope className="w-4 h-4 text-rose-600" />
-              <span>{isEn ? 'Plant Clinic Recovery Log' : 'Sổ Theo Dõi Phục Hồi (Bác Sĩ Cây)'}</span>
+              <span>{tx({ vi: "Sổ Theo Dõi Phục Hồi (Bác Sĩ Cây)", en: "Plant Clinic Recovery Log", zh: "植物医生恢复日志" })}</span>
             </h3>
             <Link
               to="/bac-si-cay-trong"
               className="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
             >
-              <span>{isEn ? 'Open Clinic' : 'Mở Phòng Khám'}</span>
+              <span>{tx({ vi: "Mở Phòng Khám", en: "Open Clinic", zh: "打开诊所" })}</span>
               <ArrowRight className="w-3 h-3" />
             </Link>
           </div>
@@ -425,16 +422,14 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           {activeClinicRecords.length === 0 ? (
             <div className="p-4 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2">
               <p className="text-xs text-forest-800 dark:text-slate-200 leading-relaxed">
-                {isEn
-                  ? 'No active disease treatment logs found on this device. Spot yellow leaves, aphids, or root rot? Diagnose in 3 seconds with H15 organic protocols.'
-                  : 'Chưa có ca bệnh cây nào đang điều trị trên thiết bị này. Nếu phát hiện vàng lá, rệp sáp hoặc thối rễ, hãy chẩn đoán miễn phí chuẩn hữu cơ H15.'}
+                {tx({ vi: "Chưa có ca bệnh cây nào đang điều trị trên thiết bị này. Nếu phát hiện vàng lá, rệp sáp hoặc thối rễ, hãy chẩn đoán miễn phí chuẩn hữu cơ H15.", en: "No active disease treatment logs found on this device. Spot yellow leaves, aphids, or root rot? Diagnose in 3 seconds with H15 organic protocols.", zh: "此设备上暂无进行中的植物病害治疗日志。发现黄叶、蚜虫或根腐病？使用H15有机方案3秒诊断。" })}
               </p>
               <Link
                 to="/bac-si-cay-trong"
                 className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-forest-900 hover:bg-forest-950 text-white text-xs font-bold"
               >
                 <Stethoscope className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Run Free Diagnosis' : 'Chẩn Đoán Bệnh Cây Ngay'}</span>
+                <span>{tx({ vi: "Chẩn Đoán Bệnh Cây Ngay", en: "Run Free Diagnosis", zh: "运行免费诊断" })}</span>
               </Link>
             </div>
           ) : (
@@ -449,7 +444,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
                   >
                     <div className="min-w-0">
                       <p className="text-xs font-bold text-forest-950 dark:text-cream-50 truncate">
-                        {rec.plantName || (isEn ? 'Balcony Plant' : 'Cây ban công')} — {rec.diagnosis.disease_name}
+                        {rec.plantName || (tx({ vi: "Cây ban công", en: "Balcony Plant", zh: "阳台植物" }))} — {rec.diagnosis.disease_name}
                       </p>
                       <p className="text-[11px] text-slate-600 dark:text-slate-400">
                         {isEn ? `Recovery milestones: ${doneSteps}/${totalSteps}` : `Tiến độ phục hồi: ${doneSteps}/${totalSteps} mốc`}
@@ -459,7 +454,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
                       to="/bac-si-cay-trong?tab=history"
                       className="px-2.5 py-1 rounded-xl bg-white dark:bg-charcoal-800 border border-rose-200 dark:border-rose-800 text-[11px] font-bold text-rose-700 dark:text-rose-300 shrink-0 hover:bg-rose-50"
                     >
-                      {isEn ? 'Track' : 'Theo dõi'}
+                      {tx({ vi: "Theo dõi", en: "Track", zh: "追踪" })}
                     </Link>
                   </div>
                 );
@@ -470,12 +465,10 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           {/* JSON Backup & Restore Panel */}
           <div className="pt-4 border-t border-forest-100 dark:border-slate-800 space-y-2.5">
             <h4 className="text-xs font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100">
-              {isEn ? 'Garden Data Backup & Portability (JSON)' : 'Sao Lưu & Khôi Phục Dữ Liệu Vườn (JSON)'}
+              {tx({ vi: "Sao Lưu & Khôi Phục Dữ Liệu Vườn (JSON)", en: "Garden Data Backup & Portability (JSON)", zh: "花园数据备份与迁移 (JSON)" })}
             </h4>
             <p className="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">
-              {isEn
-                ? 'Export your entire garden profile, plants, photo diary metadata, micro-zones, and harvest ledger to a portable JSON file.'
-                : 'Xuất toàn bộ hồ sơ vườn, danh sách cây, nhật ký ảnh, phân khu và lịch sử thu hoạch ra file JSON để lưu trữ hoặc chuyển thiết bị.'}
+              {tx({ vi: "Xuất toàn bộ hồ sơ vườn, danh sách cây, nhật ký ảnh, phân khu và lịch sử thu hoạch ra file JSON để lưu trữ hoặc chuyển thiết bị.", en: "Export your entire garden profile, plants, photo diary metadata, micro-zones, and harvest ledger to a portable JSON file.", zh: "将您的整个花园档案、植物、照片日志元数据、微区和收获记录导出为便携式JSON文件。" })}
             </p>
             <div className="flex flex-wrap items-center gap-2">
               <button
@@ -484,7 +477,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
                 className="px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer transition"
               >
                 <Download className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Export Backup (.json)' : 'Xuất Sao Lưu (.json)'}</span>
+                <span>{tx({ vi: "Xuất Sao Lưu (.json)", en: "Export Backup (.json)", zh: "导出备份 (.json)" })}</span>
               </button>
 
               <input
@@ -506,7 +499,7 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
                 className="px-3.5 py-2 rounded-xl bg-cream-50 dark:bg-charcoal-800 hover:bg-forest-50 border border-forest-200 dark:border-slate-700 text-forest-900 dark:text-cream-100 text-xs font-bold flex items-center gap-1.5 cursor-pointer transition"
               >
                 <Upload className="w-3.5 h-3.5 text-emerald-600" />
-                <span>{isEn ? 'Restore from JSON' : 'Khôi Phục Từ JSON'}</span>
+                <span>{tx({ vi: "Khôi Phục Từ JSON", en: "Restore from JSON", zh: "从JSON恢复" })}</span>
               </button>
             </div>
           </div>
@@ -522,10 +515,10 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <Stethoscope className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
           <div>
             <p className="text-xs font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Plant Doctor AI' : 'Bác Sĩ Cây Trồng'}
+              {tx({ vi: "Bác Sĩ Cây Trồng", en: "Plant Doctor AI", zh: "植物医生 AI" })}
             </p>
             <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-              {isEn ? '32+ disorders & H15 organic mixer' : 'Chẩn đoán 32+ bệnh & pha chế H15'}
+              {tx({ vi: "Chẩn đoán 32+ bệnh & pha chế H15", en: "32+ disorders & H15 organic mixer", zh: "32+种病害与H15有机配方" })}
             </p>
           </div>
         </Link>
@@ -537,10 +530,10 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <Repeat className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
           <div>
             <p className="text-xs font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Community Plant Swap' : 'Trạm Trao Đổi Cây'}
+              {tx({ vi: "Trạm Trao Đổi Cây", en: "Community Plant Swap", zh: "社区植物交换站" })}
             </p>
             <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-              {isEn ? 'Share cuttings & seeds (H8 privacy)' : 'Đổi cành giâm & hạt giống 3 miền'}
+              {tx({ vi: "Đổi cành giâm & hạt giống 3 miền", en: "Share cuttings & seeds (H8 privacy)", zh: "分享枝条与种子 (H8隐私)" })}
             </p>
           </div>
         </Link>
@@ -552,10 +545,10 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <Calendar className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
           <div>
             <p className="text-xs font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? '3-Region Calendar' : 'Lịch Nông Vụ 3 Miền'}
+              {tx({ vi: "Lịch Nông Vụ 3 Miền", en: "3-Region Calendar", zh: "农事历" })}
             </p>
             <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-              {isEn ? '24 solar terms & harvest planner' : '24 tiết khí & máy tính ngày thu hoạch'}
+              {tx({ vi: "24 tiết khí & máy tính ngày thu hoạch", en: "24 solar terms & harvest planner", zh: "24节气与收获规划师" })}
             </p>
           </div>
         </Link>
@@ -567,10 +560,10 @@ export const GardenAnalyticsTab: React.FC<GardenAnalyticsTabProps> = ({
           <Coins className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
           <div>
             <p className="text-xs font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Green Economy Studio' : 'Kinh Tế Xanh Từ Vườn'}
+              {tx({ vi: "Kinh Tế Xanh Từ Vườn", en: "Green Economy Studio", zh: "绿色经济工作室" })}
             </p>
             <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-              {isEn ? 'Pilot cost simulator & 144+ guides' : 'Mô phỏng chi phí & 144+ cẩm nang'}
+              {tx({ vi: "Mô phỏng chi phí & 144+ cẩm nang", en: "Pilot cost simulator & 144+ guides", zh: "试点成本模拟器与144+指南" })}
             </p>
           </div>
         </Link>

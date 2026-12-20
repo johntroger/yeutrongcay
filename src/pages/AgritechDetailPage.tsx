@@ -20,12 +20,17 @@ import { agritechCompanies, getAgritechCompanyBySlug } from '../data/agritech/in
 import { AgritechCard, AgritechLogo } from '../components/agritech/AgritechCard.tsx';
 import { useSEO } from '../utils/useSEO.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
+import { overlayZhAgritechCompany } from '../services/zhContentService.ts';
 
 export const AgritechDetailPage: React.FC = () => {
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
   const { slug } = useParams<{ slug: string }>();
 
-  const company = useMemo(() => (slug ? getAgritechCompanyBySlug(slug) : undefined), [slug]);
+  const company = useMemo(() => {
+    const raw = slug ? getAgritechCompanyBySlug(slug) : undefined;
+    return raw ? overlayZhAgritechCompany(raw, language) : undefined;
+  }, [slug, language, zhContentRev]);
 
   const relatedCompanies = useMemo(() => {
     if (!company) return [];
@@ -69,11 +74,11 @@ export const AgritechDetailPage: React.FC = () => {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: isEn ? 'Home' : 'Trang chủ', item: 'https://yeutrongcay.com/' },
+        { '@type': 'ListItem', position: 1, name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }), item: 'https://yeutrongcay.com/' },
         {
           '@type': 'ListItem',
           position: 2,
-          name: isEn ? 'Agritech Directory' : 'Sàn Agritech',
+          name: tx({ vi: "Sàn Agritech", en: "Agritech Directory", zh: "Agritech 目录" }),
           item: 'https://yeutrongcay.com/san-agritech',
         },
         {
@@ -94,16 +99,12 @@ export const AgritechDetailPage: React.FC = () => {
       ? isEn
         ? `${company.name} — ${company.categoryEn} in Vietnam | Yêu Trồng Cây`
         : `${company.name} — Giải Pháp, Công Nghệ & Link Website | Sàn Agritech Yêu Trồng Cây`
-      : isEn
-        ? 'Company Not Found | Agritech Directory'
-        : 'Không tìm thấy công ty | Sàn Agritech Yêu Trồng Cây',
+      : tx({ vi: "Không tìm thấy công ty | Sàn Agritech Yêu Trồng Cây", en: "Company Not Found | Agritech Directory", zh: "未找到公司 | Agritech 目录" }),
     description: company
       ? isEn
         ? `${company.name}: ${company.excerptEn} Explore solutions, strengths, partnership opportunities, and official website.`
         : `${company.name}: ${company.excerpt} Xem giải pháp công nghệ cốt lõi, thế mạnh thị trường, khả năng chuyển giao cho nhà vườn và link website chính thức.`
-      : isEn
-        ? 'Explore Vietnam’s leading Agritech and high-tech agriculture companies.'
-        : 'Khám phá các công ty Agritech và nông nghiệp công nghệ cao hàng đầu tại Việt Nam.',
+      : tx({ vi: "Khám phá các công ty Agritech và nông nghiệp công nghệ cao hàng đầu tại Việt Nam.", en: "Explore Vietnam’s leading Agritech and high-tech agriculture companies.", zh: "探索越南领先的 Agritech 和高科技农业公司。" }),
     canonicalUrl,
     ogImage: 'https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg',
     jsonLdSchemas: jsonLd,
@@ -115,19 +116,17 @@ export const AgritechDetailPage: React.FC = () => {
         <div className="bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-800 rounded-2xl p-8 max-w-md w-full text-center space-y-4 shadow-sm">
           <Building2 className="w-12 h-12 text-slate-300 dark:text-slate-600 mx-auto" />
           <h1 className="text-xl font-black text-forest-950 dark:text-cream-50">
-            {isEn ? 'Company Not Found' : 'Không tìm thấy công ty này'}
+            {tx({ vi: "Không tìm thấy công ty này", en: "Company Not Found", zh: "未找到公司" })}
           </h1>
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            {isEn
-              ? 'This Agritech profile may have been moved or removed. Browse all verified companies in our directory.'
-              : 'Hồ sơ doanh nghiệp bạn tìm có thể chưa tồn tại hoặc đã thay đổi đường dẫn. Hãy quay lại Sàn Agritech để tra cứu.'}
+            {tx({ vi: "Hồ sơ doanh nghiệp bạn tìm có thể chưa tồn tại hoặc đã thay đổi đường dẫn. Hãy quay lại Sàn Agritech để tra cứu.", en: "This Agritech profile may have been moved or removed. Browse all verified companies in our directory.", zh: "此 Agritech 档案可能已被移动或删除。请在我们的目录中浏览所有已验证的公司。" })}
           </p>
           <Link
             to="/san-agritech"
             className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-herbal-600 hover:bg-herbal-700 text-white text-xs font-bold transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>{isEn ? 'Back to Agritech Directory' : 'Quay lại Sàn Agritech'}</span>
+            <span>{tx({ vi: "Quay lại Sàn Agritech", en: "Back to Agritech Directory", zh: "返回 Agritech 目录" })}</span>
           </Link>
         </div>
       </div>
@@ -162,14 +161,14 @@ export const AgritechDetailPage: React.FC = () => {
             aria-label="Breadcrumb"
           >
             <Link to="/" className="hover:text-herbal-700 dark:hover:text-herbal-400 transition-colors">
-              {isEn ? 'Home' : 'Trang chủ'}
+              {tx({ vi: "Trang chủ", en: "Home", zh: "首页" })}
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
             <Link
               to="/san-agritech"
               className="hover:text-herbal-700 dark:hover:text-herbal-400 transition-colors"
             >
-              {isEn ? 'Agritech Directory' : 'Sàn Agritech'}
+              {tx({ vi: "Sàn Agritech", en: "Agritech Directory", zh: "Agritech 目录" })}
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
             <Link
@@ -204,13 +203,13 @@ export const AgritechDetailPage: React.FC = () => {
                   {company.featured && (
                     <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-herbal-600 text-white text-[11px] font-bold">
                       <Sparkles className="w-3 h-3" />
-                      {isEn ? 'Featured' : 'Nổi bật'}
+                      {tx({ vi: "Nổi bật", en: "Featured", zh: "精选" })}
                     </span>
                   )}
                   {company.transferReady && (
                     <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-teal-50 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-800 text-[11px] font-bold">
                       <Handshake className="w-3 h-3" />
-                      {isEn ? 'Transfer / Partner Ready' : 'Hỗ trợ chuyển giao'}
+                      {tx({ vi: "Hỗ trợ chuyển giao", en: "Transfer / Partner Ready", zh: "支持技术转让" })}
                     </span>
                   )}
                 </div>
@@ -232,7 +231,7 @@ export const AgritechDetailPage: React.FC = () => {
                 className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-herbal-600 hover:bg-herbal-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition-colors"
               >
                 <Globe2 className="w-4 h-4" />
-                <span>{isEn ? 'Visit Official Website' : 'Truy cập Website Chính thức'}</span>
+                <span>{tx({ vi: "Truy cập Website Chính thức", en: "Visit Official Website", zh: "访问官方网站" })}</span>
                 <ExternalLink className="w-4 h-4" />
               </a>
               <span className="text-[11px] text-slate-500 dark:text-slate-400 text-center flex items-center justify-center gap-1">
@@ -260,7 +259,7 @@ export const AgritechDetailPage: React.FC = () => {
             <section className="bg-white dark:bg-charcoal-900 border border-forest-200/80 dark:border-forest-800 rounded-2xl p-5 sm:p-6 shadow-sm space-y-3.5">
               <h2 className="text-base sm:text-lg font-extrabold text-forest-950 dark:text-cream-50 flex items-center gap-2">
                 <Cpu className="w-5 h-5 text-herbal-600 dark:text-herbal-400" />
-                <span>{isEn ? 'Core Solutions & Technologies' : 'Giải pháp & Công nghệ Cốt lõi'}</span>
+                <span>{tx({ vi: "Giải pháp & Công nghệ Cốt lõi", en: "Core Solutions & Technologies", zh: "核心解决方案与技术" })}</span>
               </h2>
               <div className="flex flex-wrap gap-2">
                 {solutions.map((sol) => (
@@ -278,7 +277,7 @@ export const AgritechDetailPage: React.FC = () => {
               <h2 className="text-base sm:text-lg font-extrabold text-forest-950 dark:text-cream-50 flex items-center gap-2">
                 <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                 <span>
-                  {isEn ? 'Key Strengths & Market Presence' : 'Thế mạnh Nổi bật & Dấu ấn Thị trường'}
+                  {tx({ vi: "Thế mạnh Nổi bật & Dấu ấn Thị trường", en: "Key Strengths & Market Presence", zh: "核心优势与市场足迹" })}
                 </span>
               </h2>
               <ul className="space-y-2.5">
@@ -295,9 +294,7 @@ export const AgritechDetailPage: React.FC = () => {
               <h2 className="text-base sm:text-lg font-extrabold text-forest-950 dark:text-cream-50 flex items-center gap-2">
                 <Handshake className="w-5 h-5 text-teal-600 dark:text-teal-400" />
                 <span>
-                  {isEn
-                    ? 'For Growers & Partners: Application & Collaboration'
-                    : 'Góc Nhà Vườn & Đối Tác: Ứng dụng & Cơ hội Hợp tác'}
+                  {tx({ vi: "Góc Nhà Vườn & Đối Tác: Ứng dụng & Cơ hội Hợp tác", en: "For Growers & Partners: Application & Collaboration", zh: "种植者与伙伴：应用与合作机会" })}
                 </span>
               </h2>
               <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -310,14 +307,14 @@ export const AgritechDetailPage: React.FC = () => {
           <aside className="space-y-5 lg:sticky lg:top-32">
             <div className="bg-white dark:bg-charcoal-900 border border-forest-200/80 dark:border-forest-800 rounded-2xl p-5 shadow-sm space-y-4">
               <h3 className="text-xs font-extrabold uppercase tracking-wider text-forest-950 dark:text-cream-50 pb-2.5 border-b border-forest-100 dark:border-forest-800">
-                {isEn ? 'Company Profile Summary' : 'Thông Tin Nhanh Doanh Nghiệp'}
+                {tx({ vi: "Thông Tin Nhanh Doanh Nghiệp", en: "Company Profile Summary", zh: "公司概况摘要" })}
               </h3>
 
               <dl className="space-y-3 text-xs">
                 <div className="flex items-start justify-between gap-3">
                   <dt className="text-slate-500 dark:text-slate-400 flex items-center gap-1.5 shrink-0">
                     <MapPin className="w-3.5 h-3.5 text-terracotta-500" />
-                    <span>{isEn ? 'Headquarters' : 'Trụ sở chính'}</span>
+                    <span>{tx({ vi: "Trụ sở chính", en: "Headquarters", zh: "总部" })}</span>
                   </dt>
                   <dd className="font-bold text-forest-950 dark:text-cream-50 text-right">{hq}</dd>
                 </div>
@@ -325,7 +322,7 @@ export const AgritechDetailPage: React.FC = () => {
                 <div className="flex items-start justify-between gap-3">
                   <dt className="text-slate-500 dark:text-slate-400 flex items-center gap-1.5 shrink-0">
                     <Globe2 className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />
-                    <span>{isEn ? 'Regions' : 'Khu vực'}</span>
+                    <span>{tx({ vi: "Khu vực", en: "Regions", zh: "地区" })}</span>
                   </dt>
                   <dd className="font-bold text-forest-950 dark:text-cream-50 text-right">
                     {company.regions.join(', ')}
@@ -335,7 +332,7 @@ export const AgritechDetailPage: React.FC = () => {
                 <div className="flex items-start justify-between gap-3">
                   <dt className="text-slate-500 dark:text-slate-400 flex items-center gap-1.5 shrink-0">
                     <Users className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
-                    <span>{isEn ? 'Company Size' : 'Quy mô'}</span>
+                    <span>{tx({ vi: "Quy mô", en: "Company Size", zh: "公司规模" })}</span>
                   </dt>
                   <dd className="font-bold text-forest-950 dark:text-cream-50 text-right">
                     {company.companySize}
@@ -345,7 +342,7 @@ export const AgritechDetailPage: React.FC = () => {
                 <div className="flex items-start justify-between gap-3">
                   <dt className="text-slate-500 dark:text-slate-400 flex items-center gap-1.5 shrink-0">
                     <Building2 className="w-3.5 h-3.5 text-herbal-600 dark:text-herbal-400" />
-                    <span>{isEn ? 'Type' : 'Loại hình'}</span>
+                    <span>{tx({ vi: "Loại hình", en: "Type", zh: "类型" })}</span>
                   </dt>
                   <dd className="font-bold text-forest-950 dark:text-cream-50 text-right">
                     {company.companyType}
@@ -355,7 +352,7 @@ export const AgritechDetailPage: React.FC = () => {
                 {company.parentGroup && (
                   <div className="flex items-start justify-between gap-3">
                     <dt className="text-slate-500 dark:text-slate-400 shrink-0">
-                      {isEn ? 'Parent Group' : 'Tập đoàn mẹ'}
+                      {tx({ vi: "Tập đoàn mẹ", en: "Parent Group", zh: "母公司" })}
                     </dt>
                     <dd className="font-bold text-forest-950 dark:text-cream-50 text-right">
                       {company.parentGroup}
@@ -367,7 +364,7 @@ export const AgritechDetailPage: React.FC = () => {
                   <div className="flex items-start justify-between gap-3">
                     <dt className="text-slate-500 dark:text-slate-400 flex items-center gap-1.5 shrink-0">
                       <Calendar className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
-                      <span>{isEn ? 'Founded' : 'Thành lập'}</span>
+                      <span>{tx({ vi: "Thành lập", en: "Founded", zh: "成立时间" })}</span>
                     </dt>
                     <dd className="font-bold text-forest-950 dark:text-cream-50 text-right">
                       {company.foundedYear}
@@ -379,7 +376,7 @@ export const AgritechDetailPage: React.FC = () => {
               {company.targetSectors.length > 0 && (
                 <div className="pt-3 border-t border-forest-100 dark:border-forest-800 space-y-2">
                   <h4 className="text-[11px] font-extrabold uppercase tracking-wider text-forest-800 dark:text-cream-100">
-                    {isEn ? 'Target Crops & Sectors' : 'Cây trồng & Ngành hàng phục vụ'}
+                    {tx({ vi: "Cây trồng & Ngành hàng phục vụ", en: "Target Crops & Sectors", zh: "目标作物与服务领域" })}
                   </h4>
                   <div className="flex flex-wrap gap-1.5">
                     {company.targetSectors.map((sector) => (
@@ -421,7 +418,7 @@ export const AgritechDetailPage: React.FC = () => {
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-forest-900 hover:bg-herbal-600 dark:bg-herbal-600 dark:hover:bg-herbal-500 text-white text-xs font-bold transition-colors"
                 >
-                  <span>{isEn ? 'Open Official Website' : 'Mở Website Chính thức'}</span>
+                  <span>{tx({ vi: "Mở Website Chính thức", en: "Open Official Website", zh: "打开官方网站" })}</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -454,7 +451,7 @@ export const AgritechDetailPage: React.FC = () => {
                 to={`/san-agritech?cat=${company.categorySlug}`}
                 className="text-xs font-bold text-herbal-700 dark:text-herbal-400 hover:underline flex items-center gap-1"
               >
-                <span>{isEn ? 'View all' : 'Xem tất cả'}</span>
+                <span>{tx({ vi: "Xem tất cả", en: "View all", zh: "查看全部" })}</span>
                 <ChevronRight className="w-3.5 h-3.5" />
               </Link>
             </div>

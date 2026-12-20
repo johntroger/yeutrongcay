@@ -17,11 +17,12 @@ import {
   getCadenceLabel,
 } from '../../services/agritechNewsService.ts';
 import type { NewsCadence } from '../../types/agritechNews.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 /** Khối Tin tức Nông nghiệp Công nghệ cao trên trang chủ. */
 export const HomeAgritechNews: React.FC = () => {
-  const { language: lang, isEn } = useLanguage();
-  const latestNews = useMemo(() => getAgritechNewsList(lang).slice(0, 4), [lang]);
+  const { language: lang, zhContentRev } = useLanguage();
+  const latestNews = useMemo(() => getAgritechNewsList(lang).slice(0, 4), [lang, zhContentRev]);
 
   return (
     <section
@@ -33,21 +34,17 @@ export const HomeAgritechNews: React.FC = () => {
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-[10px] font-black uppercase tracking-wider text-white bg-forest-900 dark:bg-herbal-600 px-2.5 py-0.5 rounded-full inline-flex items-center gap-1">
               <Newspaper className="w-3 h-3 text-herbal-400 dark:text-white" />
-              {isEn ? 'AGRITECH NEWS' : 'TIN NÔNG NGHIỆP CNC'}
+              {tx({ vi: "TIN NÔNG NGHIỆP CNC", en: "AGRITECH NEWS", zh: "AGRITECH 资讯" })}
             </span>
             <h2
               id="home-agritech-news-title"
               className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-100 tracking-tight"
             >
-              {isEn
-                ? 'High-Tech Agriculture Briefings — Daily, Weekly, Monthly & Annual'
-                : 'Bản Tin Nông Nghiệp Công Nghệ Cao — Ngày, Tuần, Tháng, Năm'}
+              {tx({ vi: "Bản Tin Nông Nghiệp Công Nghệ Cao — Ngày, Tuần, Tháng, Năm", en: "High-Tech Agriculture Briefings — Daily, Weekly, Monthly & Annual", zh: "高科技农业简报 — 日报、周报、月报与年报" })}
             </h2>
           </div>
           <p className="text-xs text-forest-700 dark:text-slate-400 mt-1">
-            {isEn
-              ? 'Standardized data synthesis with interactive SVG charts across IoT, hydroponic greenhouses, AI/drones, biotech, and cold chain.'
-              : 'Tổng hợp dữ liệu chuẩn hóa kèm biểu đồ tương tác về IoT, nhà màng thủy canh, AI/drone, công nghệ sinh học và chuỗi lạnh.'}
+            {tx({ vi: "Tổng hợp dữ liệu chuẩn hóa kèm biểu đồ tương tác về IoT, nhà màng thủy canh, AI/drone, công nghệ sinh học và chuỗi lạnh.", en: "Standardized data synthesis with interactive SVG charts across IoT, hydroponic greenhouses, AI/drones, biotech, and cold chain.", zh: "整合物联网、水培温室、AI/无人机、生物技术和冷链的标准化数据合成与互动SVG图表。" })}
           </p>
         </div>
 
@@ -65,7 +62,7 @@ export const HomeAgritechNews: React.FC = () => {
             to="/tin-nong-nghiep-cnc"
             className="inline-flex items-center gap-1 text-xs font-bold text-white bg-forest-900 hover:bg-forest-800 dark:bg-herbal-600 dark:hover:bg-herbal-500 px-3 py-1.5 rounded-lg transition-colors"
           >
-            <span>{isEn ? 'View Hub' : 'Xem tất cả'}</span>
+            <span>{tx({ vi: "Xem tất cả", en: "View Hub", zh: "查看目录" })}</span>
             <ChevronRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -97,12 +94,12 @@ export const HomeAgritechNews: React.FC = () => {
                         {lead.published_at.slice(0, 10)}
                       </span>
                       <span className="inline-flex items-center gap-1 text-[11px] text-forest-600 dark:text-slate-400">
-                        <Clock className="w-3 h-3" /> {lead.reading_minutes} {isEn ? 'min' : 'phút'}
+                        <Clock className="w-3 h-3" /> {lead.reading_minutes} {tx({ vi: "phút", en: "min", zh: "分钟" })}
                       </span>
                       {lead.chart_count > 0 && (
                         <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-herbal-700 dark:text-herbal-300 bg-herbal-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-full">
                           <BarChart3 className="w-3 h-3" />
-                          {lead.chart_count} {isEn ? 'charts' : 'biểu đồ'}
+                          {lead.chart_count} {tx({ vi: "biểu đồ", en: "charts", zh: "图表" })}
                         </span>
                       )}
                     </div>
@@ -187,14 +184,10 @@ export const HomeAgritechNews: React.FC = () => {
             </div>
             <div className="space-y-1">
               <h3 className="text-sm font-bold text-forest-950 dark:text-cream-100">
-                {isEn
-                  ? 'High-Tech Agriculture News hub is live and ready for scheduled editions'
-                  : 'Chuyên mục Tin Nông nghiệp Công nghệ cao đã sẵn sàng xuất bản định kỳ'}
+                {tx({ vi: "Chuyên mục Tin Nông nghiệp Công nghệ cao đã sẵn sàng xuất bản định kỳ", en: "High-Tech Agriculture News hub is live and ready for scheduled editions", zh: "高科技农业资讯目录已上线，随时发布定期版本" })}
               </h3>
               <p className="text-xs text-forest-700 dark:text-slate-400">
-                {isEn
-                  ? 'Daily, Weekly, Monthly, and Annual bilingual briefings with interactive charts, FAQs, and Karma quizzes will appear here.'
-                  : 'Các bản tin song ngữ Việt–Anh theo ngày, tuần, tháng, năm kèm biểu đồ tương tác, FAQ và câu hỏi tích điểm Karma sẽ hiển thị tại đây.'}
+                {tx({ vi: "Các bản tin song ngữ Việt–Anh theo ngày, tuần, tháng, năm kèm biểu đồ tương tác, FAQ và câu hỏi tích điểm Karma sẽ hiển thị tại đây.", en: "Daily, Weekly, Monthly, and Annual bilingual briefings with interactive charts, FAQs, and Karma quizzes will appear here.", zh: "包含互动图表、常见问题和 Karma 积分问答的每日、每周、每月和每年双语简报将在此显示。" })}
               </p>
             </div>
           </div>
@@ -204,14 +197,14 @@ export const HomeAgritechNews: React.FC = () => {
               className="px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 dark:bg-herbal-600 dark:hover:bg-herbal-500 text-white text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
             >
               <Newspaper className="w-3.5 h-3.5" />
-              {isEn ? 'Open News Hub' : 'Mở chuyên mục'}
+              {tx({ vi: "Mở chuyên mục", en: "Open News Hub", zh: "打开资讯目录" })}
             </Link>
             <Link
               to="/san-agritech"
               className="px-3.5 py-2 rounded-xl border border-forest-200 dark:border-forest-700 bg-white dark:bg-charcoal-900 hover:border-herbal-600 text-forest-900 dark:text-cream-100 text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
             >
               <Cpu className="w-3.5 h-3.5 text-herbal-600 dark:text-herbal-400" />
-              {isEn ? 'Agritech Directory' : 'Sàn Agritech'}
+              {tx({ vi: "Sàn Agritech", en: "Agritech Directory", zh: "Agritech 目录" })}
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>

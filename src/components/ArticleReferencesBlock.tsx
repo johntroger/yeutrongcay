@@ -1,6 +1,7 @@
 import React from 'react';
 import { BookOpen, ExternalLink } from 'lucide-react';
 import type { ArticleReference } from '../data/monetization/types.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface ArticleReferencesBlockProps {
   references?: ArticleReference[];
@@ -10,7 +11,7 @@ interface ArticleReferencesBlockProps {
 
 export const ArticleReferencesBlock: React.FC<ArticleReferencesBlockProps> = ({
   references,
-  isEn,
+  isEn: _isEn,
   className = '',
 }) => {
   if (!references || references.length === 0) {
@@ -24,7 +25,7 @@ export const ArticleReferencesBlock: React.FC<ArticleReferencesBlockProps> = ({
     >
       <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
         <BookOpen className="w-4 h-4" />
-        <span>{isEn ? 'References & Legal / Scientific Sources' : 'Nguồn Tham Khảo & Căn Cứ Kiểm Chứng'}</span>
+        <span>{tx({ vi: "Nguồn Tham Khảo & Căn Cứ Kiểm Chứng", en: "References & Legal / Scientific Sources", zh: "参考资料与法律/科学来源" })}</span>
       </div>
 
       <ol className="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 list-decimal pl-5">
@@ -46,7 +47,7 @@ export const ArticleReferencesBlock: React.FC<ArticleReferencesBlockProps> = ({
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-400 hover:underline font-medium"
                 >
-                  <span>{isEn ? 'Source' : 'Xem nguồn'}</span>
+                  <span>{tx({ vi: "Xem nguồn", en: "Source", zh: "查看来源" })}</span>
                   <ExternalLink className="w-3 h-3" />
                 </a>
               </>

@@ -5,6 +5,7 @@ import type { UserProfile } from '../types/index.ts';
 import { PlantSwapSection } from '../components/PlantSwapSection.tsx';
 import { useSEO } from '../utils/useSEO.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface SwapPageProps {
   currentUser?: UserProfile | null;
@@ -61,9 +62,7 @@ export const SwapPage: React.FC<SwapPageProps> = ({ currentUser }) => {
       {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
-        name: isEn
-          ? 'Community Plant & Seed Swap Station (H8 Biosecure)'
-          : 'Trạm Trao Đổi Cây & Hạt Giống Cộng Đồng (Chuẩn H8)',
+        name: tx({ vi: "Trạm Trao Đổi Cây & Hạt Giống Cộng Đồng (Chuẩn H8)", en: "Community Plant & Seed Swap Station (H8 Biosecure)", zh: "社区植物与种子交换站 (H8生物安全标准)" }),
         url: 'https://yeutrongcay.com/trao-doi-cay',
         applicationCategory: 'LifestyleApplication',
         operatingSystem: 'All',
@@ -72,9 +71,7 @@ export const SwapPage: React.FC<SwapPageProps> = ({ currentUser }) => {
           price: '0',
           priceCurrency: 'VND',
         },
-        description: isEn
-          ? 'Non-commercial plant and heirloom seed exchange marketplace across 63 Vietnamese provinces with H8 district privacy, smart swap matching, and 7-day biosecurity quarantine tools.'
-          : 'Sàn kết nối trao đổi và tặng miễn phí cành giâm, cây con và hạt giống sạch 63 tỉnh/thành chuẩn bảo mật H8, có khớp cặp thông minh và sổ theo dõi cách ly 7 ngày.',
+        description: tx({ vi: "Sàn kết nối trao đổi và tặng miễn phí cành giâm, cây con và hạt giống sạch 63 tỉnh/thành chuẩn bảo mật H8, có khớp cặp thông minh và sổ theo dõi cách ly 7 ngày.", en: "Non-commercial plant and heirloom seed exchange marketplace across 63 Vietnamese provinces with H8 district privacy, smart swap matching, and 7-day biosecurity quarantine tools.", zh: "连接63个省市的非商业植物、枝条和传家宝种子免费交换平台，采用H8区域隐私保护、智能匹配及7天生物安全隔离工具。" }),
       },
       {
         '@context': 'https://schema.org',
@@ -83,13 +80,13 @@ export const SwapPage: React.FC<SwapPageProps> = ({ currentUser }) => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/',
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'Plant & Seed Swap Station' : 'Trạm Trao Đổi Cây & Hạt Giống',
+            name: tx({ vi: "Trạm Trao Đổi Cây & Hạt Giống", en: "Plant & Seed Swap Station", zh: "植物与种子交换站" }),
             item: 'https://yeutrongcay.com/trao-doi-cay',
           },
         ],
@@ -111,12 +108,8 @@ export const SwapPage: React.FC<SwapPageProps> = ({ currentUser }) => {
   );
 
   useSEO({
-    title: isEn
-      ? 'Community Plant & Seed Swap Station (63 Provinces, H8 Biosecure) | Yeu Trong Cay'
-      : 'Trạm Trao Đổi Cây & Hạt Giống 3 Miền (An Toàn Sinh Học H8) | Yêu Trồng Cây',
-    description: isEn
-      ? 'Exchange rooted cuttings, potted seedlings, and clean heirloom seeds across 63 provinces with H8 district privacy, smart pair matcher, and 7-day quarantine planner.'
-      : 'Sàn trao đổi và tặng giống cây, cành giâm, hạt giống sạch 63 tỉnh thành: bản đồ làm mờ vị trí H8, bộ máy khớp cặp đổi cây thông minh, đặt suất & cẩm nang cách ly 7 ngày.',
+    title: tx({ vi: "Trạm Trao Đổi Cây & Hạt Giống 3 Miền (An Toàn Sinh Học H8) | Yêu Trồng Cây", en: "Community Plant & Seed Swap Station (63 Provinces, H8 Biosecure) | Yeu Trong Cay", zh: "社区植物与种子交换站 (全国63省市，H8生物安全) | YeuTrongCay" }),
+    description: tx({ vi: "Sàn trao đổi và tặng giống cây, cành giâm, hạt giống sạch 63 tỉnh thành: bản đồ làm mờ vị trí H8, bộ máy khớp cặp đổi cây thông minh, đặt suất & cẩm nang cách ly 7 ngày.", en: "Exchange rooted cuttings, potted seedlings, and clean heirloom seeds across 63 provinces with H8 district privacy, smart pair matcher, and 7-day quarantine planner.", zh: "在63个省市交换带根插条、盆栽苗和洁净传家宝种子：H8区域隐私模糊、智能配对引擎及7天隔离期规划器。" }),
     canonicalUrl: 'https://yeutrongcay.com/trao-doi-cay',
     jsonLdSchemas,
   });
@@ -148,9 +141,7 @@ export const SwapPage: React.FC<SwapPageProps> = ({ currentUser }) => {
             <div className="flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
               <h2 className="font-serif font-bold text-lg sm:text-xl text-forest-950 dark:text-cream-50">
-                {isEn
-                  ? 'Frequently Asked Questions — Plant & Seed Swap Station'
-                  : 'Câu Hỏi Thường Gặp Về Trạm Trao Đổi Cây & Hạt Giống'}
+                {tx({ vi: "Câu Hỏi Thường Gặp Về Trạm Trao Đổi Cây & Hạt Giống", en: "Frequently Asked Questions — Plant & Seed Swap Station", zh: "常见问题 — 植物与种子交换站" })}
               </h2>
             </div>
 

@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Stethoscope, Leaf, Sprout, Coins, Apple } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface HomeHeroProps {
   plantCount: number;
@@ -49,9 +50,9 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
   const roundedCount = Math.max(10, Math.floor(plantCount / 10) * 10);
 
   const stats = [
-    { value: plantCount.toLocaleString(isEn ? 'en-US' : 'vi-VN'), label: isEn ? 'plant profiles' : 'hồ sơ cây trồng' },
-    { value: String(categoryCount), label: isEn ? 'knowledge categories' : 'chuyên mục bách khoa' },
-    { value: 'VI · EN', label: isEn ? 'bilingual content' : 'nội dung song ngữ' },
+    { value: plantCount.toLocaleString(tx({ vi: "vi-VN", en: "en-US", zh: "zh-CN" })), label: tx({ vi: "hồ sơ cây trồng", en: "plant profiles", zh: "植物档案" }) },
+    { value: String(categoryCount), label: tx({ vi: "chuyên mục bách khoa", en: "knowledge categories", zh: "知识分类" }) },
+    { value: 'VI · EN', label: tx({ vi: "nội dung song ngữ", en: "bilingual content", zh: "双语内容" }) },
   ];
 
   return (
@@ -67,14 +68,14 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
         <div className="flex flex-col justify-center">
           <p className="inline-flex w-fit items-center gap-2 rounded-full border border-forest-200 dark:border-forest-700 bg-white/80 dark:bg-charcoal-800 px-3 py-1 text-xs font-semibold text-forest-800 dark:text-cream-100">
             <Sprout className="h-3.5 w-3.5 text-herbal-600" aria-hidden="true" />
-            {isEn ? 'Yeu Trong Cay · Vietnamese plant encyclopedia' : 'Yêu Trồng Cây · Bách khoa cây trồng Việt Nam'}
+            {tx({ vi: "Yêu Trồng Cây · Bách khoa cây trồng Việt Nam", en: "Yeu Trong Cay · Vietnamese plant encyclopedia", zh: "YeuTrongCay · 越南植物百科全书" })}
           </p>
 
           <h1
             id="home-hero-title"
             className="mt-4 font-serif text-[1.75rem] font-bold leading-tight tracking-tight text-forest-950 dark:text-cream-50 sm:text-4xl lg:text-5xl"
           >
-            {isEn ? 'Native plants & urban gardening, explained for Vietnamese homes' : 'Cẩm nang cây bản địa và làm vườn đô thị cho người Việt'}
+            {tx({ vi: "Cẩm nang cây bản địa và làm vườn đô thị cho người Việt", en: "Native plants & urban gardening, explained for Vietnamese homes", zh: "本土植物与城市园艺，为越南家庭量身解读" })}
           </h1>
 
           <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-forest-800 dark:text-forest-100 sm:text-lg">
@@ -90,14 +91,14 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
               className="inline-flex items-center gap-2 rounded-2xl bg-forest-900 px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-forest-950 focus:outline-none focus-visible:ring-4 focus-visible:ring-herbal-500/40 dark:bg-herbal-700 dark:hover:bg-herbal-600"
             >
               <BookOpen className="h-4 w-4" aria-hidden="true" />
-              {isEn ? 'Browse the plant encyclopedia' : 'Khám phá bách khoa cây'}
+              {tx({ vi: "Khám phá bách khoa cây", en: "Browse the plant encyclopedia", zh: "浏览植物百科" })}
             </button>
             <Link
               to="/bac-si-cay-trong"
               className="inline-flex items-center gap-2 rounded-2xl border border-forest-200 bg-white px-5 py-3 text-sm font-semibold text-forest-900 transition hover:border-forest-400 focus:outline-none focus-visible:ring-4 focus-visible:ring-herbal-500/40 dark:border-forest-700 dark:bg-charcoal-900 dark:text-cream-100"
             >
               <Stethoscope className="h-4 w-4 text-rose-600" aria-hidden="true" />
-              {isEn ? 'Ask the Plant Doctor' : 'Hỏi Bác Sĩ Cây'}
+              {tx({ vi: "Hỏi Bác Sĩ Cây", en: "Ask the Plant Doctor", zh: "咨询植物医生" })}
             </Link>
           </div>
 
@@ -113,11 +114,11 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
         </div>
 
         <nav
-          aria-label={isEn ? 'Where to start' : 'Bắt đầu từ đâu'}
+          aria-label={tx({ vi: "Bắt đầu từ đâu", en: "Where to start", zh: "从哪里开始" })}
           className="rounded-3xl border border-forest-100 bg-white/90 p-2.5 sm:p-5 shadow-sm backdrop-blur dark:border-forest-800 dark:bg-charcoal-900/90 sm:p-5"
         >
           <p className="px-2 pt-2 sm:pt-0 pb-2 sm:pb-3 text-sm font-semibold text-forest-900 dark:text-cream-100">
-            {isEn ? 'Where would you like to start?' : 'Bạn muốn bắt đầu từ đâu?'}
+            {tx({ vi: "Bạn muốn bắt đầu từ đâu?", en: "Where would you like to start?", zh: "您想从哪里开始？" })}
           </p>
           <ul className="space-y-1 sm:space-y-2">
             {START_PATHS.map((item) => {

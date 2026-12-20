@@ -1,4 +1,5 @@
 import { ClinicQuestion, SwapOffer } from '../types/index.ts';
+import { getZhClinicCase, getZhSwapOffer } from '../services/zhContentService.ts';
 
 export const CLINIC_ENGLISH_MAP: Record<string, Partial<ClinicQuestion>> = {
   'case-01': {
@@ -164,32 +165,75 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
 export function localizeClinicQuestion(q: ClinicQuestion, lang: 'vi' | 'en' | 'zh'): ClinicQuestion {
   if (lang === 'vi') return q;
   const enData = CLINIC_ENGLISH_MAP[q.id];
-  if (!enData) return q;
+  const base: ClinicQuestion = enData
+    ? {
+        ...q,
+        title: enData.title || q.title,
+        description: enData.description || q.description,
+        plant_name_hint: enData.plant_name_hint || q.plant_name_hint,
+        symptoms: enData.symptoms || q.symptoms,
+        ai_instant_diagnosis: enData.ai_instant_diagnosis || q.ai_instant_diagnosis,
+        answers: enData.answers || q.answers,
+        created_at: enData.created_at || q.created_at,
+      }
+    : q;
+  if (lang === 'en') return base;
+  const zh = getZhClinicCase(q.id);
+  if (!zh) return base;
   return {
-    ...q,
-    title: enData.title || q.title,
-    description: enData.description || q.description,
-    plant_name_hint: enData.plant_name_hint || q.plant_name_hint,
-    symptoms: enData.symptoms || q.symptoms,
-    ai_instant_diagnosis: enData.ai_instant_diagnosis || q.ai_instant_diagnosis,
-    answers: enData.answers || q.answers,
-    created_at: enData.created_at || q.created_at,
+    ...base,
+    title: zh.title || base.title,
+    description: zh.description || base.description,
+    plant_name_hint: zh.plant_name_hint || base.plant_name_hint,
+    symptoms: zh.symptoms?.length ? zh.symptoms : base.symptoms,
+    ai_instant_diagnosis: zh.ai_instant_diagnosis || base.ai_instant_diagnosis,
+    created_at: zh.created_at || base.created_at,
+    answers:
+      zh.answers?.length && base.answers
+        ? base.answers.map((ans) => {
+            const aov = zh.answers!.find((x) => x.id === ans.id);
+            return aov
+              ? {
+                  ...ans,
+                  author_name: aov.author_name || ans.author_name,
+                  author_badge: aov.author_badge || ans.author_badge,
+                  content: aov.content || ans.content,
+                  created_at: aov.created_at || ans.created_at,
+                }
+              : ans;
+          })
+        : base.answers,
   };
 }
 
 export function localizeSwapOffer(offer: SwapOffer, lang: 'vi' | 'en' | 'zh'): SwapOffer {
   if (lang === 'vi') return offer;
   const enData = SWAP_ENGLISH_MAP[offer.id];
-  if (!enData) return offer;
+  const base: SwapOffer = enData
+    ? {
+        ...offer,
+        location_name: enData.location_name || offer.location_name,
+        province_name: enData.province_name || offer.province_name,
+        plant_name: enData.plant_name || offer.plant_name,
+        item_type: enData.item_type || offer.item_type,
+        wanted_in_return: enData.wanted_in_return || offer.wanted_in_return,
+        description: enData.description || offer.description,
+        contact_note: enData.contact_note || offer.contact_note,
+        created_at: enData.created_at || offer.created_at,
+      }
+    : offer;
+  if (lang === 'en') return base;
+  const zh = getZhSwapOffer(offer.id);
+  if (!zh) return base;
   return {
-    ...offer,
-    location_name: enData.location_name || offer.location_name,
-    province_name: enData.province_name || offer.province_name,
-    plant_name: enData.plant_name || offer.plant_name,
-    item_type: enData.item_type || offer.item_type,
-    wanted_in_return: enData.wanted_in_return || offer.wanted_in_return,
-    description: enData.description || offer.description,
-    contact_note: enData.contact_note || offer.contact_note,
-    created_at: enData.created_at || offer.created_at,
+    ...base,
+    location_name: zh.location_name || base.location_name,
+    province_name: zh.province_name || base.province_name,
+    plant_name: zh.plant_name || base.plant_name,
+    item_type: zh.item_type || base.item_type,
+    wanted_in_return: zh.wanted_in_return || base.wanted_in_return,
+    description: zh.description || base.description,
+    contact_note: zh.contact_note || base.contact_note,
+    created_at: zh.created_at || base.created_at,
   };
 }

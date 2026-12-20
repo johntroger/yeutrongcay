@@ -5,6 +5,7 @@ import { SEED_PLANTS } from '../data/plants.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { localizePlant } from '../i18n/plantTranslations.ts';
 import { getCategoryConfig } from '../config/ecosystemRegistry.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 interface MyGardenModalProps {
   isOpen: boolean;
@@ -36,10 +37,10 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
               scientific_name: gp.species_name || seed?.scientific_name || '',
               category: seed?.category || 'herb',
               planted_date: gp.planted_date,
-              location: gp.pot_type || (isEn ? 'Balcony' : 'Ban công'),
+              location: gp.pot_type || (tx({ vi: "Ban công", en: "Balcony", zh: "阳台" })),
               image_url: gp.cover_image_url,
               watering_interval_days: gp.watering_interval_days || 2,
-              last_watered_date: gp.last_watered_at || (isEn ? 'Today' : 'Hôm nay'),
+              last_watered_date: gp.last_watered_at || (tx({ vi: "Hôm nay", en: "Today", zh: "今天" })),
               notes: gp.notes,
             };
           });
@@ -51,27 +52,27 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
       {
         id: 'gp-01',
         plant_id: 'herb-01',
-        plant_name: isEn ? 'Indian Borage (Throat Relief)' : 'Húng Chanh Trị Ho',
+        plant_name: tx({ vi: "Húng Chanh Trị Ho", en: "Indian Borage (Throat Relief)", zh: "印度琉璃苣（缓解喉痛）" }),
         scientific_name: 'Plectranthus amboinicus',
         category: 'herb',
         planted_date: '2026-09-15',
-        location: isEn ? 'East-facing balcony' : 'Ban công hướng Đông',
+        location: tx({ vi: "Ban công hướng Đông", en: "East-facing balcony", zh: "朝东阳台" }),
         image_url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Leaf_-pani_koorkka.JPG/330px-Leaf_-pani_koorkka.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
         watering_interval_days: 2,
-        last_watered_date: isEn ? 'Today' : 'Hôm nay',
+        last_watered_date: tx({ vi: "Hôm nay", en: "Today", zh: "今天" }),
         passport_token_id: '#7842',
       },
       {
         id: 'gp-02',
         plant_id: 'fruit-01',
-        plant_name: isEn ? 'Taiwan Guava in 50L Pot' : 'Ổi Lê Đài Loan Chậu 50L',
+        plant_name: tx({ vi: "Ổi Lê Đài Loan Chậu 50L", en: "Taiwan Guava in 50L Pot", zh: "50L盆栽台湾番石榴" }),
         scientific_name: 'Psidium guajava',
         category: 'fruit',
         planted_date: '2026-06-10',
-        location: isEn ? '4th floor rooftop' : 'Sân thượng tầng 4',
+        location: tx({ vi: "Sân thượng tầng 4", en: "4th floor rooftop", zh: "4楼屋顶" }),
         image_url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Psidium_guajava_fruit.jpg/330px-Psidium_guajava_fruit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
         watering_interval_days: 1,
-        last_watered_date: isEn ? 'Yesterday' : 'Hôm qua',
+        last_watered_date: tx({ vi: "Hôm qua", en: "Yesterday", zh: "昨天" }),
       },
     ];
   };
@@ -86,13 +87,13 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
 
   const [isAdding, setIsAdding] = useState(false);
   const [selectedSeedId, setSelectedSeedId] = useState(SEED_PLANTS[0].id);
-  const [customLocation, setCustomLocation] = useState(isEn ? 'Balcony' : 'Ban công');
+  const [customLocation, setCustomLocation] = useState(tx({ vi: "Ban công", en: "Balcony", zh: "阳台" }));
 
   if (!isOpen) return null;
 
   const handleWaterPlant = (id: string) => {
     setGardenPlants((prev) =>
-      prev.map((p) => (p.id === id ? { ...p, last_watered_date: isEn ? 'Just watered' : 'Vừa tưới xong' } : p)),
+      prev.map((p) => (p.id === id ? { ...p, last_watered_date: tx({ vi: "Vừa tưới xong", en: "Just watered", zh: "刚刚浇水" }) } : p)),
     );
   };
 
@@ -111,7 +112,7 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
       location: customLocation,
       image_url: seed.image_url,
       watering_interval_days: seed.watering === 'daily' ? 1 : 2,
-      last_watered_date: isEn ? 'Today' : 'Hôm nay',
+      last_watered_date: tx({ vi: "Hôm nay", en: "Today", zh: "今天" }),
     };
 
     const gardenPlantItem: GardenPlant = {
@@ -178,7 +179,7 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
               </span>
             </div>
             <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-              {isEn ? 'Digital Garden:' : 'Khu Vườn Số:'} <strong className="text-forest-900 dark:text-cream-100">{gardenPlants.length} {isEn ? 'plants' : 'gốc cây'}</strong> • {isEn ? 'Hearts:' : 'Trái Tim:'} <strong className="text-rose-500 font-bold">{user.karma_points} ❤️</strong>
+              {tx({ vi: "Khu Vườn Số:", en: "Digital Garden:", zh: "数字花园：" })} <strong className="text-forest-900 dark:text-cream-100">{gardenPlants.length} {tx({ vi: "gốc cây", en: "plants", zh: "棵树" })}</strong> • {tx({ vi: "Trái Tim:", en: "Hearts:", zh: "爱心值：" })} <strong className="text-rose-500 font-bold">{user.karma_points} ❤️</strong>
             </p>
           </div>
         </div>
@@ -187,7 +188,7 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
         <div className="flex items-center justify-between mb-4">
           <h4 className="font-serif font-bold text-forest-900 dark:text-cream-50 text-lg flex items-center gap-2">
             <Sprout className="w-5 h-5 text-herbal-600 dark:text-herbal-400" />
-            <span>{isEn ? 'My Green Garden Inventory' : 'Gia Tài Xanh Của Tôi'}</span>
+            <span>{tx({ vi: "Gia Tài Xanh Của Tôi", en: "My Green Garden Inventory", zh: "我的绿色花园资产" })}</span>
           </h4>
 
           <button
@@ -195,7 +196,7 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
             className="px-3.5 py-2 rounded-xl text-xs font-semibold bg-forest-900 hover:bg-forest-800 text-white flex items-center gap-1.5 shadow-sm transition"
           >
             <Plus className="w-4 h-4 text-herbal-400" />
-            <span>{isEn ? 'Add New Plant' : 'Thêm Cây Mới'}</span>
+            <span>{tx({ vi: "Thêm Cây Mới", en: "Add New Plant", zh: "添加新植物" })}</span>
           </button>
         </div>
 
@@ -203,12 +204,12 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
         {isAdding && (
           <form onSubmit={handleAddNewPlant} className="mb-6 p-4 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-700 space-y-3 animate-fade-in text-xs">
             <span className="font-bold text-forest-900 dark:text-cream-50 block text-xs uppercase tracking-wider">
-              {isEn ? 'Choose plant species to add to your Garden:' : 'Chọn cây giống muốn thêm vào Vườn:'}
+              {tx({ vi: "Chọn cây giống muốn thêm vào Vườn:", en: "Choose plant species to add to your Garden:", zh: "选择要添加到花园的植物品种：" })}
             </span>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label className="block text-gray-600 dark:text-gray-300 mb-1">{isEn ? 'Catalog Species:' : 'Loài cây trong danh mục:'}</label>
+                <label className="block text-gray-600 dark:text-gray-300 mb-1">{tx({ vi: "Loài cây trong danh mục:", en: "Catalog Species:", zh: "目录品种：" })}</label>
                 <select
                   value={selectedSeedId}
                   onChange={(e) => setSelectedSeedId(e.target.value)}
@@ -227,12 +228,12 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
               </div>
 
               <div>
-                <label className="block text-gray-600 dark:text-gray-300 mb-1">{isEn ? 'Pot placement:' : 'Vị trí đặt chậu:'}</label>
+                <label className="block text-gray-600 dark:text-gray-300 mb-1">{tx({ vi: "Vị trí đặt chậu:", en: "Pot placement:", zh: "花盆位置：" })}</label>
                 <input
                   type="text"
                   value={customLocation}
                   onChange={(e) => setCustomLocation(e.target.value)}
-                  placeholder={isEn ? 'e.g., Balcony, Rooftop...' : 'Ví dụ: Ban công chung cư, Sân thượng...'}
+                  placeholder={tx({ vi: "Ví dụ: Ban công chung cư, Sân thượng...", en: "e.g., Balcony, Rooftop...", zh: "例如：阳台、屋顶..." })}
                   className="w-full p-2 bg-white dark:bg-charcoal-900 border border-forest-200 dark:border-forest-700 rounded-xl text-xs text-forest-950 dark:text-cream-100 focus:ring-2 focus:ring-herbal-500"
                   required
                 />
@@ -251,7 +252,7 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
                 type="submit"
                 className="px-4 py-1.5 rounded-xl bg-forest-900 text-white font-medium hover:bg-forest-800"
               >
-                {isEn ? 'Save to Garden' : 'Lưu Vào Vườn'}
+                {tx({ vi: "Lưu Vào Vườn", en: "Save to Garden", zh: "保存到花园" })}
               </button>
             </div>
           </form>
@@ -303,7 +304,7 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
                   }`}
                 >
                   <Droplets className="w-3.5 h-3.5 text-blue-500" />
-                  <span>{plant.last_watered_date === 'Vừa tưới xong' || plant.last_watered_date === 'Just watered' ? (isEn ? 'Watered' : 'Đã tưới nước') : (isEn ? 'Water Plant' : 'Tưới Nước')}</span>
+                  <span>{plant.last_watered_date === 'Vừa tưới xong' || plant.last_watered_date === 'Just watered' ? (tx({ vi: "Đã tưới nước", en: "Watered", zh: "已浇水" })) : (tx({ vi: "Tưới Nước", en: "Water Plant", zh: "浇水" }))}</span>
                 </button>
 
                 {!plant.passport_token_id && onOpenWeb3ForPlant && (
@@ -315,7 +316,7 @@ export const MyGardenModal: React.FC<MyGardenModalProps> = ({
                     className="px-3 py-1.5 rounded-xl text-xs font-medium bg-terracotta-50 dark:bg-terracotta-950/60 hover:bg-terracotta-100 text-terracotta-700 dark:text-terracotta-300 border border-terracotta-200 dark:border-terracotta-800 flex items-center gap-1"
                   >
                     <Sparkles className="w-3.5 h-3.5 text-terracotta-600" />
-                    <span>{isEn ? 'Mint NFT' : 'Đúc NFT'}</span>
+                    <span>{tx({ vi: "Đúc NFT", en: "Mint NFT", zh: "铸造 NFT" })}</span>
                   </button>
                 )}
               </div>

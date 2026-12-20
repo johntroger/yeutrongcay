@@ -18,6 +18,7 @@ import {
   type Web3MissionId
 } from '../../engines/web3/web3SandboxEngine.ts';
 import type { Web3StudioTabId } from '../../features/web3/types.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface Web3LearnTabProps {
   isEn: boolean;
@@ -66,12 +67,10 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
             🔑
           </div>
           <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-white">
-            {isEn ? 'What is a Web3 Wallet?' : 'Ví Web3 là gì?'}
+            {tx({ vi: "Ví Web3 là gì?", en: "What is a Web3 Wallet?", zh: "什么是 Web3 钱包？" })}
           </h3>
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            {isEn
-              ? 'Think of it as your digital keychain. Unlike banks, no central company owns it. You control your 12 secret seed words.'
-              : 'Hãy tưởng tượng ví Web3 như chùm chìa khóa riêng của bạn. Không ngân hàng hay công ty nào có thể khóa tài sản nếu bạn giữ kín 12 từ khóa gốc.'}
+            {tx({ vi: "Hãy tưởng tượng ví Web3 như chùm chìa khóa riêng của bạn. Không ngân hàng hay công ty nào có thể khóa tài sản nếu bạn giữ kín 12 từ khóa gốc.", en: "Think of it as your digital keychain. Unlike banks, no central company owns it. You control your 12 secret seed words.", zh: "可以把它想象成你的数字钥匙串。与银行不同，没有任何中心化公司拥有它。你完全掌控自己的 12 个秘密助记词。" })}
           </p>
         </div>
 
@@ -80,12 +79,10 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
             🧪
           </div>
           <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-white">
-            {isEn ? 'What is a Testnet?' : 'Mạng Testnet là gì?'}
+            {tx({ vi: "Mạng Testnet là gì?", en: "What is a Testnet?", zh: "什么是 Testnet？" })}
           </h3>
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            {isEn
-              ? 'A real blockchain network built for learning and testing. Transactions are real, but coins have 0 real monetary value. Zero risk!'
-              : 'Là mạng thử nghiệm chạy song song với mạng thật. Mọi thao tác ký số, chuyển token đều thật nhưng giá trị tiền tệ là 0đ — thoải mái thực hành an toàn!'}
+            {tx({ vi: "Là mạng thử nghiệm chạy song song với mạng thật. Mọi thao tác ký số, chuyển token đều thật nhưng giá trị tiền tệ là 0đ — thoải mái thực hành an toàn!", en: "A real blockchain network built for learning and testing. Transactions are real, but coins have 0 real monetary value. Zero risk!", zh: "一个专为学习和测试而建的真实区块链网络。交易是真实的，但代币没有真实货币价值。零风险！" })}
           </p>
         </div>
 
@@ -94,12 +91,10 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
             🚰
           </div>
           <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-white">
-            {isEn ? 'What is a Faucet?' : 'Faucet (Vòi nước) là gì?'}
+            {tx({ vi: "Faucet (Vòi nước) là gì?", en: "What is a Faucet?", zh: "什么是 Faucet？" })}
           </h3>
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            {isEn
-              ? 'Websites that freely distribute small amounts of testnet ETH so anyone can experiment with smart contracts for free.'
-              : 'Các trang cấp token thử nghiệm miễn phí mỗi ngày (Google Cloud, Coinbase, Alchemy...). Chỉ cần dán địa chỉ công khai 0x... để nhận gas 0đ.'}
+            {tx({ vi: "Các trang cấp token thử nghiệm miễn phí mỗi ngày (Google Cloud, Coinbase, Alchemy...). Chỉ cần dán địa chỉ công khai 0x... để nhận gas 0đ.", en: "Websites that freely distribute small amounts of testnet ETH so anyone can experiment with smart contracts for free.", zh: "免费分发少量测试网 ETH 的网站，供任何人免费体验智能合约。" })}
           </p>
         </div>
 
@@ -108,12 +103,10 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
             🌱
           </div>
           <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-white">
-            {isEn ? 'Plant Passport NFT?' : 'Hộ chiếu cây NFT giúp gì?'}
+            {tx({ vi: "Hộ chiếu cây NFT giúp gì?", en: "Plant Passport NFT?", zh: "什么是植物护照 NFT？" })}
           </h3>
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            {isEn
-              ? 'A tamper-proof birth certificate for your plant. Proves genetic lineage, planting age, and organic care without paperwork.'
-              : 'Là thẻ căn cước công dân số cho chậu cây hoặc lô rừng 10.000 m². Chứng minh nguồn gen, ngày gieo trồng và dấu vân tay ảnh SHA-256.'}
+            {tx({ vi: "Là thẻ căn cước công dân số cho chậu cây hoặc lô rừng 10.000 m². Chứng minh nguồn gen, ngày gieo trồng và dấu vân tay ảnh SHA-256.", en: "A tamper-proof birth certificate for your plant. Proves genetic lineage, planting age, and organic care without paperwork.", zh: "植物防篡改的数字出生证明。无需纸质文件即可证明基因血统、种植年龄和有机护理。" })}
           </p>
         </div>
       </div>
@@ -124,11 +117,11 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
           <div className="flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <h3 className="text-base font-serif font-bold text-forest-950 dark:text-white">
-              {isEn ? '6-Step Safe Web3 Practice Roadmap' : 'Lộ Trình 6 Bước Thực Hành Web3 An Toàn'}
+              {tx({ vi: "Lộ Trình 6 Bước Thực Hành Web3 An Toàn", en: "6-Step Safe Web3 Practice Roadmap", zh: "6步安全 Web3 实践路线图" })}
             </h3>
           </div>
           <span className="text-xs font-mono font-bold text-emerald-700 dark:text-emerald-400">
-            {completedMissions.length}/{WEB3_MISSIONS.length} {isEn ? 'Completed' : 'Hoàn thành'}
+            {completedMissions.length}/{WEB3_MISSIONS.length} {tx({ vi: "Hoàn thành", en: "Completed", zh: "已完成" })}
           </span>
         </div>
 
@@ -153,7 +146,7 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
                   {done ? (
                     <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-100 dark:bg-emerald-900 px-2 py-0.5 rounded-full">
                       <CheckCircle2 className="w-3 h-3" />
-                      <span>{isEn ? 'Done' : 'Xong'}</span>
+                      <span>{tx({ vi: "Xong", en: "Done", zh: "完成" })}</span>
                     </span>
                   ) : (
                     <span className="text-[10px] font-bold text-rose-600 dark:text-rose-400">
@@ -170,7 +163,7 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
                   </p>
                 </div>
                 <span className="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1 pt-1">
-                  <span>{isEn ? 'Open Lab' : 'Mở khu thực hành'}</span>
+                  <span>{tx({ vi: "Mở khu thực hành", en: "Open Lab", zh: "打开实验室" })}</span>
                   <ArrowRight className="w-3 h-3" />
                 </span>
               </button>
@@ -186,14 +179,10 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
             <ShieldCheck className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <div>
               <h3 className="text-base font-serif font-bold text-forest-950 dark:text-white">
-                {isEn
-                  ? 'Web3 Safety & Anti-Phishing Quiz (No Wallet Needed)'
-                  : 'Bài Kiểm Tra An Toàn & Chống Lừa Đảo Web3 (Không Cần Ví)'}
+                {tx({ vi: "Bài Kiểm Tra An Toàn & Chống Lừa Đảo Web3 (Không Cần Ví)", en: "Web3 Safety & Anti-Phishing Quiz (No Wallet Needed)", zh: "Web3 安全与防钓鱼测验（无需钱包）" })}
               </h3>
               <p className="text-xs text-slate-600 dark:text-slate-300">
-                {isEn
-                  ? 'Score 4/5 or higher to unlock the Security Badge and earn +15 Garden Hearts.'
-                  : 'Đạt từ 4/5 câu đúng để mở khóa Huy hiệu Bảo Mật và nhận +15 Trái Tim Yêu Vườn.'}
+                {tx({ vi: "Đạt từ 4/5 câu đúng để mở khóa Huy hiệu Bảo Mật và nhận +15 Trái Tim Yêu Vườn.", en: "Score 4/5 or higher to unlock the Security Badge and earn +15 Garden Hearts.", zh: "答对 4/5 题以上即可解锁安全徽章并获得 +15 园艺爱心值。" })}
               </p>
             </div>
           </div>
@@ -277,7 +266,7 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
                         : 'bg-amber-100/60 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200'
                     }`}
                   >
-                    <strong>{isCorrect ? (isEn ? 'Correct: ' : 'Chính xác: ') : isEn ? 'Explanation: ' : 'Giải thích: '}</strong>
+                    <strong>{isCorrect ? (tx({ vi: "Chính xác: ", en: "Correct: ", zh: "正确：" })) : tx({ vi: "Giải thích: ", en: "Explanation: ", zh: "解释：" })}</strong>
                     {isEn ? q.explanationEn : q.explanationVi}
                   </p>
                 )}
@@ -309,7 +298,7 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
             disabled={quizEval.answered < quizEval.total}
             className="px-5 py-2.5 rounded-2xl bg-forest-900 dark:bg-emerald-600 hover:bg-forest-800 dark:hover:bg-emerald-500 disabled:opacity-40 text-white text-xs font-bold shadow-sm transition cursor-pointer"
           >
-            {isEn ? 'Grade My Safety Quiz' : 'Chấm Điểm An Toàn Web3'}
+            {tx({ vi: "Chấm Điểm An Toàn Web3", en: "Grade My Safety Quiz", zh: "提交安全测验评分" })}
           </button>
         </div>
       </div>
@@ -321,12 +310,10 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
             <BookOpen className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <div>
               <h3 className="text-base font-serif font-bold text-forest-950 dark:text-white">
-                {isEn ? 'Botanical Web3 Glossary (12 Essential Terms)' : 'Từ Điển Web3 Dễ Hiểu Cho Người Trồng Cây (12 Thuật Ngữ)'}
+                {tx({ vi: "Từ Điển Web3 Dễ Hiểu Cho Người Trồng Cây (12 Thuật Ngữ)", en: "Botanical Web3 Glossary (12 Essential Terms)", zh: "植物学 Web3 词汇表（12个核心术语）" })}
               </h3>
               <p className="text-xs text-slate-600 dark:text-slate-300">
-                {isEn
-                  ? 'Every term includes a real-world gardening analogy.'
-                  : 'Mỗi khái niệm đi kèm ví dụ thực tế ngoài vườn cây (hỗ trợ tìm không dấu).'}
+                {tx({ vi: "Mỗi khái niệm đi kèm ví dụ thực tế ngoài vườn cây (hỗ trợ tìm không dấu).", en: "Every term includes a real-world gardening analogy.", zh: "每个术语都包含现实中的园艺类比。" })}
               </p>
             </div>
           </div>
@@ -337,7 +324,7 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
               type="text"
               value={glossaryQuery}
               onChange={(e) => setGlossaryQuery(e.target.value)}
-              placeholder={isEn ? 'Search SHA-256, ERC-721, gas...' : 'Tìm kiếm SHA-256, ví, gas, escrow...'}
+              placeholder={tx({ vi: "Tìm kiếm SHA-256, ví, gas, escrow...", en: "Search SHA-256, ERC-721, gas...", zh: "搜索 SHA-256、ERC-721、gas..." })}
               className="w-full pl-9 pr-3 py-2 rounded-xl bg-cream-50 dark:bg-charcoal-950 border border-forest-200 dark:border-slate-700 text-xs text-forest-950 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
             />
           </div>
@@ -386,7 +373,7 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
                 {isEn ? item.definitionEn : item.definitionVi}
               </p>
               <p className="text-[11px] text-emerald-800 dark:text-emerald-300 bg-emerald-50/80 dark:bg-emerald-950/40 p-2.5 rounded-xl border border-emerald-200/70 dark:border-emerald-900/60">
-                🌿 <strong>{isEn ? 'Garden analogy:' : 'Ví dụ nhà vườn:'}</strong>{' '}
+                🌿 <strong>{tx({ vi: "Ví dụ nhà vườn:", en: "Garden analogy:", zh: "园艺类比：" })}</strong>{' '}
                 {isEn ? item.botanicalAnalogyEn : item.botanicalAnalogyVi}
               </p>
             </div>
@@ -410,15 +397,11 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
               GitBook Academy
             </span>
             <h4 className="text-sm font-bold text-forest-950 dark:text-white font-serif">
-              {isEn
-                ? 'Yeu Trong Cay Web3 Academy - Comprehensive GitBook Guide'
-                : 'Giáo Trình GitBook Toàn Tập: Web3 & Hộ Chiếu Thực Vật Số'}
+              {tx({ vi: "Giáo Trình GitBook Toàn Tập: Web3 & Hộ Chiếu Thực Vật Số", en: "Yeu Trong Cay Web3 Academy - Comprehensive GitBook Guide", zh: "YeuTrongCay Web3 学院 - 综合 GitBook 指南" })}
             </h4>
           </div>
           <p className="text-xs text-forest-700 dark:text-forest-300 leading-relaxed max-w-3xl">
-            {isEn
-              ? 'Explore our full curriculum covering blockchain fundamentals, 12-seed phrase safety, Base Sepolia testnet faucets, Dynamic NFTs, and escrow contracts.'
-              : 'Đọc tài liệu chuyên sâu 8 chương: bản chất chuỗi khối, bảo mật 12 từ khóa, cách hứng nước Faucet, cấu trúc hàm băm SHA-256 và thuật ngữ A-Z cho người làm vườn.'}
+            {tx({ vi: "Đọc tài liệu chuyên sâu 8 chương: bản chất chuỗi khối, bảo mật 12 từ khóa, cách hứng nước Faucet, cấu trúc hàm băm SHA-256 và thuật ngữ A-Z cho người làm vườn.", en: "Explore our full curriculum covering blockchain fundamentals, 12-seed phrase safety, Base Sepolia testnet faucets, Dynamic NFTs, and escrow contracts.", zh: "探索我们的完整课程，涵盖区块链基础、12个助记词安全、Base Sepolia 测试网 Faucet、动态 NFT 和托管合约。" })}
           </p>
         </div>
         <a
@@ -427,7 +410,7 @@ export const Web3LearnTab: React.FC<Web3LearnTabProps> = ({
           rel="noopener noreferrer"
           className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-sm shrink-0 transition"
         >
-          <span>{isEn ? 'Open Full GitBook' : 'Mở Giáo Trình GitBook'}</span>
+          <span>{tx({ vi: "Mở Giáo Trình GitBook", en: "Open Full GitBook", zh: "打开完整 GitBook" })}</span>
           <ExternalLink className="w-3.5 h-3.5" />
         </a>
       </div>

@@ -11,6 +11,7 @@ import {
   SubstrateRatios,
   SubstrateAnalysisResult
 } from '../../engines/monetization/SubstrateMixerEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const SubstrateMixerWidget: React.FC = () => {
   const { isEn } = useLanguage();
@@ -61,15 +62,13 @@ export const SubstrateMixerWidget: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-herbal-50 dark:bg-herbal-950/60 text-herbal-700 dark:text-herbal-300 text-xs font-semibold mb-2 border border-herbal-200 dark:border-herbal-800">
             <Sliders className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Interactive Substrate Lab 4D' : 'Phòng Thí Nghiệm Giá Thể 4D'}</span>
+            <span>{tx({ vi: "Phòng Thí Nghiệm Giá Thể 4D", en: "Interactive Substrate Lab 4D", zh: "4D 交互式基质实验室" })}</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'Cutting Substrate & Biochemical Balancer' : 'Bộ Phối Trộn Giá Thể Giâm Cành & Kiểm Chuẩn Hóa Lý'}
+            {tx({ vi: "Bộ Phối Trộn Giá Thể Giâm Cành & Kiểm Chuẩn Hóa Lý", en: "Cutting Substrate & Biochemical Balancer", zh: "扦插基质与理化平衡器" })}
           </h3>
           <p className="text-xs sm:text-sm text-charcoal-700 dark:text-forest-200 mt-1">
-            {isEn
-              ? 'Tweak percentages to simulate pH, EC, aeration porosity, and rooting safety in real time.'
-              : 'Kéo thả thanh trượt để kiểm tra độ chua pH, độ dẫn điện EC và nguy cơ thối rễ non tức thì.'}
+            {tx({ vi: "Kéo thả thanh trượt để kiểm tra độ chua pH, độ dẫn điện EC và nguy cơ thối rễ non tức thì.", en: "Tweak percentages to simulate pH, EC, aeration porosity, and rooting safety in real time.", zh: "实时微调百分比以模拟 pH、EC、通气孔隙率及生根安全性。" })}
           </p>
         </div>
 
@@ -78,7 +77,7 @@ export const SubstrateMixerWidget: React.FC = () => {
           className="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-cream-100 dark:bg-charcoal-800 text-forest-900 dark:text-cream-100 hover:bg-forest-100 dark:hover:bg-charcoal-700 transition border border-forest-100 dark:border-forest-800"
         >
           <RotateCcw className="w-3.5 h-3.5" />
-          <span>{isEn ? 'Reset to Golden Mix' : 'Về Tỷ Lệ Vàng'}</span>
+          <span>{tx({ vi: "Về Tỷ Lệ Vàng", en: "Reset to Golden Mix", zh: "恢复黄金比例" })}</span>
         </button>
       </div>
 
@@ -90,14 +89,14 @@ export const SubstrateMixerWidget: React.FC = () => {
             <div className="flex justify-between items-center mb-1.5">
               <label className="text-xs sm:text-sm font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-amber-700"></span>
-                <span>{isEn ? 'Washed Coco Coir' : 'Mụn Xơ Dừa Xả Chát Tannin'}</span>
+                <span>{tx({ vi: "Mụn Xơ Dừa Xả Chát Tannin", en: "Washed Coco Coir", zh: "水洗脱单宁椰糠" })}</span>
               </label>
               <span className="text-xs font-bold text-amber-800 dark:text-amber-300 font-mono bg-amber-50 dark:bg-amber-950/60 px-2 py-0.5 rounded-md border border-amber-200 dark:border-amber-800">
                 {ratios.cocoCoir}%
               </span>
             </div>
             <p className="text-[11px] text-charcoal-600 dark:text-forest-300 mb-2">
-              {isEn ? 'Maintains capillary moisture without packing tight.' : 'Giữ ẩm mao dẫn tự nhiên, cần xả sạch chất chát tannin.'}
+              {tx({ vi: "Giữ ẩm mao dẫn tự nhiên, cần xả sạch chất chát tannin.", en: "Maintains capillary moisture without packing tight.", zh: "保持毛细保湿且不板结。" })}
             </p>
             <input
               type="range"
@@ -114,14 +113,14 @@ export const SubstrateMixerWidget: React.FC = () => {
             <div className="flex justify-between items-center mb-1.5">
               <label className="text-xs sm:text-sm font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-charcoal-700"></span>
-                <span>{isEn ? 'Burnt Rice Husk (Biochar)' : 'Trấu Hun Nguyên Cánh (Biochar)'}</span>
+                <span>{tx({ vi: "Trấu Hun Nguyên Cánh (Biochar)", en: "Burnt Rice Husk (Biochar)", zh: "原粒熏炭 (生物炭)" })}</span>
               </label>
               <span className="text-xs font-bold text-charcoal-800 dark:text-cream-200 font-mono bg-cream-200 dark:bg-charcoal-700 px-2 py-0.5 rounded-md border border-forest-200 dark:border-forest-700">
                 {ratios.burntHusk}%
               </span>
             </div>
             <p className="text-[11px] text-charcoal-600 dark:text-forest-300 mb-2">
-              {isEn ? 'Sterilized biochar for high porosity, potassium and silicon.' : 'Khử khuẩn nhiệt, cung cấp oxit silic và tạo khe thoáng khí.'}
+              {tx({ vi: "Khử khuẩn nhiệt, cung cấp oxit silic và tạo khe thoáng khí.", en: "Sterilized biochar for high porosity, potassium and silicon.", zh: "高温灭菌生物炭，高孔隙率，富含钾与硅。" })}
             </p>
             <input
               type="range"
@@ -138,14 +137,14 @@ export const SubstrateMixerWidget: React.FC = () => {
             <div className="flex justify-between items-center mb-1.5">
               <label className="text-xs sm:text-sm font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
-                <span>{isEn ? 'Horticultural Perlite' : 'Đá Khoáng Trắng Perlite'}</span>
+                <span>{tx({ vi: "Đá Khoáng Trắng Perlite", en: "Horticultural Perlite", zh: "园艺珍珠岩" })}</span>
               </label>
               <span className="text-xs font-bold text-blue-700 dark:text-blue-300 font-mono bg-blue-50 dark:bg-blue-950/60 px-2 py-0.5 rounded-md border border-blue-200 dark:border-blue-800">
                 {ratios.perlite}%
               </span>
             </div>
             <p className="text-[11px] text-charcoal-600 dark:text-forest-300 mb-2">
-              {isEn ? 'Volcanic glass rock, keeps substrate from compacting.' : 'Thủy tinh núi lửa xốp nhẹ, ngăn ngừa nén chặt rễ non.'}
+              {tx({ vi: "Thủy tinh núi lửa xốp nhẹ, ngăn ngừa nén chặt rễ non.", en: "Volcanic glass rock, keeps substrate from compacting.", zh: "火山玻璃轻质岩，防止基质压实。" })}
             </p>
             <input
               type="range"
@@ -162,7 +161,7 @@ export const SubstrateMixerWidget: React.FC = () => {
             <div className="flex justify-between items-center mb-1.5">
               <label className="text-xs sm:text-sm font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-herbal-600"></span>
-                <span>{isEn ? 'Organic Worm Castings' : 'Phân Trùn Quế Vi Sinh (Ủ Hoai)'}</span>
+                <span>{tx({ vi: "Phân Trùn Quế Vi Sinh (Ủ Hoai)", en: "Organic Worm Castings", zh: "有机微生物蚯蚓粪" })}</span>
               </label>
               <span className={`text-xs font-bold font-mono px-2 py-0.5 rounded-md border ${
                 ratios.wormCastings > 10
@@ -173,7 +172,7 @@ export const SubstrateMixerWidget: React.FC = () => {
               </span>
             </div>
             <p className="text-[11px] text-charcoal-600 dark:text-forest-300 mb-2">
-              {isEn ? 'Only 5% recommended for cuttings to avoid nitrogen rot.' : 'Chỉ nên dùng 5-8% ở giai đoạn giâm cành để không làm sót rễ non.'}
+              {tx({ vi: "Chỉ nên dùng 5-8% ở giai đoạn giâm cành để không làm sót rễ non.", en: "Only 5% recommended for cuttings to avoid nitrogen rot.", zh: "扦插阶段建议仅用 5% 以免烧根。" })}
             </p>
             <input
               type="range"
@@ -219,16 +218,16 @@ export const SubstrateMixerWidget: React.FC = () => {
 
                 {/* Nhãn 4 trục */}
                 <text x="100" y="12" textAnchor="middle" className="text-[9px] fill-forest-800 dark:fill-forest-200 font-bold">
-                  {isEn ? 'Aeration' : 'Độ Thoáng Khí'}
+                  {tx({ vi: "Độ Thoáng Khí", en: "Aeration", zh: "透气性" })}
                 </text>
                 <text x="188" y="103" textAnchor="start" className="text-[9px] fill-forest-800 dark:fill-forest-200 font-bold">
-                  {isEn ? 'Moisture' : 'Giữ Ẩm'}
+                  {tx({ vi: "Giữ Ẩm", en: "Moisture", zh: "保湿性" })}
                 </text>
                 <text x="100" y="196" textAnchor="middle" className="text-[9px] fill-forest-800 dark:fill-forest-200 font-bold">
-                  {isEn ? 'Nutrient' : 'Dinh Dưỡng'}
+                  {tx({ vi: "Dinh Dưỡng", en: "Nutrient", zh: "营养" })}
                 </text>
                 <text x="12" y="103" textAnchor="end" className="text-[9px] fill-forest-800 dark:fill-forest-200 font-bold">
-                  {isEn ? 'Safety' : 'An Toàn Rễ'}
+                  {tx({ vi: "An Toàn Rễ", en: "Safety", zh: "根系安全" })}
                 </text>
               </svg>
             </div>
@@ -254,7 +253,7 @@ export const SubstrateMixerWidget: React.FC = () => {
           <div className="grid grid-cols-2 gap-3">
             <div className="p-3 rounded-xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800">
               <span className="text-[11px] font-semibold text-charcoal-600 dark:text-forest-300">
-                {isEn ? 'Electrical Conductivity' : 'Độ Dẫn Điện (EC)'}
+                {tx({ vi: "Độ Dẫn Điện (EC)", en: "Electrical Conductivity", zh: "电导率 (EC)" })}
               </span>
               <p className="text-base font-bold text-forest-950 dark:text-cream-50 font-mono mt-0.5">
                 {analysis.ec} <span className="text-xs font-normal text-charcoal-500">mS/cm</span>
@@ -266,7 +265,7 @@ export const SubstrateMixerWidget: React.FC = () => {
 
             <div className="p-3 rounded-xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800">
               <span className="text-[11px] font-semibold text-charcoal-600 dark:text-forest-300">
-                {isEn ? 'Substrate pH' : 'Độ Chua (pH)'}
+                {tx({ vi: "Độ Chua (pH)", en: "Substrate pH", zh: "基质酸碱度 (pH)" })}
               </span>
               <p className="text-base font-bold text-forest-950 dark:text-cream-50 font-mono mt-0.5">
                 {analysis.ph}
@@ -278,7 +277,7 @@ export const SubstrateMixerWidget: React.FC = () => {
 
             <div className="p-3 rounded-xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800">
               <span className="text-[11px] font-semibold text-charcoal-600 dark:text-forest-300">
-                {isEn ? 'Air Porosity' : 'Độ Thoáng Khí'}
+                {tx({ vi: "Độ Thoáng Khí", en: "Air Porosity", zh: "空气孔隙率" })}
               </span>
               <p className="text-base font-bold text-forest-950 dark:text-cream-50 font-mono mt-0.5">
                 {analysis.airPorosityPercent}%
@@ -290,7 +289,7 @@ export const SubstrateMixerWidget: React.FC = () => {
 
             <div className="p-3 rounded-xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800">
               <span className="text-[11px] font-semibold text-charcoal-600 dark:text-forest-300">
-                {isEn ? 'Water Retention' : 'Khả Năng Giữ Ẩm'}
+                {tx({ vi: "Khả Năng Giữ Ẩm", en: "Water Retention", zh: "保水能力" })}
               </span>
               <p className="text-base font-bold text-forest-950 dark:text-cream-50 font-mono mt-0.5">
                 {analysis.waterRetentionPercent}%

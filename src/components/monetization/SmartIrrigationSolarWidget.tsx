@@ -10,6 +10,7 @@ import {
   calculateSmartIrrigationSolar,
   SmartIrrigationResult
 } from '../../engines/monetization/SmartIrrigationSolarEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const SmartIrrigationSolarWidget: React.FC = () => {
   const { isEn } = useLanguage();
@@ -33,15 +34,13 @@ export const SmartIrrigationSolarWidget: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-semibold mb-2 border border-blue-200 dark:border-blue-800">
             <Cpu className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Smart Irrigation & Solar Sizer' : 'Định Cỡ Tưới Nhỏ Giọt & Năng Lượng Mặt Trời'}</span>
+            <span>{tx({ vi: "Định Cỡ Tưới Nhỏ Giọt & Năng Lượng Mặt Trời", en: "Smart Irrigation & Solar Sizer", zh: "智能灌溉与太阳能配置" })}</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? 'IoT Solar Micro-Grid & Automated Drip Calculator' : 'Hệ Thống Tưới Thông Minh IoT & Điện Mặt Trời Độc Lập'}
+            {tx({ vi: "Hệ Thống Tưới Thông Minh IoT & Điện Mặt Trời Độc Lập", en: "IoT Solar Micro-Grid & Automated Drip Calculator", zh: "物联网太阳能微电网与自动滴灌计算器" })}
           </h3>
           <p className="text-xs sm:text-sm text-charcoal-700 dark:text-forest-200 mt-1">
-            {isEn
-              ? 'Calculate daily water hydraulics, ESP32 deep-sleep energy load, and solar panel/battery sizing.'
-              : 'Tính toán chính xác kích thước tấm pin Solar, bình ắc quy dự phòng 3 ngày mưa và cấu hình chân cắm ESP32.'}
+            {tx({ vi: "Tính toán chính xác kích thước tấm pin Solar, bình ắc quy dự phòng 3 ngày mưa và cấu hình chân cắm ESP32.", en: "Calculate daily water hydraulics, ESP32 deep-sleep energy load, and solar panel/battery sizing.", zh: "精确计算太阳能电池板、3天阴雨备用电池及ESP32功耗负载。" })}
           </p>
         </div>
       </div>
@@ -52,7 +51,7 @@ export const SmartIrrigationSolarWidget: React.FC = () => {
         <div>
           <div className="flex justify-between items-center mb-1.5">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100">
-              {isEn ? 'Total Pot Count' : 'Số Lượng Chậu Cây'}
+              {tx({ vi: "Số Lượng Chậu Cây", en: "Total Pot Count", zh: "花盆总数" })}
             </label>
             <span className="text-xs font-mono font-bold text-herbal-700 dark:text-herbal-300 bg-herbal-50 dark:bg-herbal-950/60 px-2 py-0.5 rounded-md border border-herbal-200 dark:border-herbal-800">
               {totalPots} chậu
@@ -73,7 +72,7 @@ export const SmartIrrigationSolarWidget: React.FC = () => {
         <div>
           <div className="flex justify-between items-center mb-1.5">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100">
-              {isEn ? 'Tubing Run Length' : 'Chiều Dài Ban Công (Đường Ống)'}
+              {tx({ vi: "Chiều Dài Ban Công (Đường Ống)", en: "Tubing Run Length", zh: "阳台管道长度" })}
             </label>
             <span className="text-xs font-mono font-bold text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/60 px-2 py-0.5 rounded-md border border-blue-200 dark:border-blue-800">
               {balconyLength} mét
@@ -93,7 +92,7 @@ export const SmartIrrigationSolarWidget: React.FC = () => {
         {/* Nhu cầu nước cây trồng */}
         <div>
           <label className="text-xs font-bold text-forest-900 dark:text-cream-100 mb-1.5 block">
-            {isEn ? 'Plant Water Demand' : 'Loại Cây Trồng'}
+            {tx({ vi: "Loại Cây Trồng", en: "Plant Water Demand", zh: "植物需水量" })}
           </label>
           <select
             value={waterDemand}

@@ -35,19 +35,21 @@ import { useLanguage } from '../context/LanguageContext.tsx';
 import { useSEO } from '../utils/useSEO.ts';
 import { ShareModal } from '../components/ShareModal.tsx';
 import type { DiseaseCategory } from '../features/clinic/types.ts';
+import { tx } from '../utils/localeUtils.ts';
+import { overlayZhDisease, overlayZhRecipe } from '../services/zhContentService.ts';
 
 export const DiseaseDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
-  const { t, isEn } = useLanguage();
+  const { t, isEn, language, zhContentRev } = useLanguage();
 
   const disease = useMemo(
-    () => PLANT_DISEASES.find((d) => d.slug === slug || d.id === slug),
-    [slug]
+    () => { const raw = PLANT_DISEASES.find((d) => d.slug === slug || d.id === slug); return raw ? overlayZhDisease(raw, language) : undefined; },
+    [slug, language, zhContentRev]
   );
 
   const linkedRecipes = useMemo(() => {
     if (!disease) return [];
-    return ORGANIC_RECIPES.filter((r) => disease.recommendedRecipeIds.includes(r.id));
+    return ORGANIC_RECIPES.filter((r) => disease.recommendedRecipeIds.includes(r.id)).map((r) => overlayZhRecipe(r, language));
   }, [disease]);
 
   const [selectedRecipeId, setSelectedRecipeId] = useState<string>('');
@@ -82,21 +84,21 @@ export const DiseaseDetailPage: React.FC = () => {
     if (!disease) return [];
     return PLANT_DISEASES.filter(
       (d) => d.id !== disease.id && d.category === disease.category
-    ).slice(0, 3);
+    ).slice(0, 3).map((d) => overlayZhDisease(d, language));
   }, [disease]);
 
   const getCategoryLabel = (cat: DiseaseCategory) => {
     switch (cat) {
       case 'pest':
-        return isEn ? 'Pests & Insects' : 'Sâu & Chích hút';
+        return tx({ vi: "Sâu & Chích hút", en: "Pests & Insects", zh: "害虫与刺吸" });
       case 'fungal':
-        return isEn ? 'Fungal Disease' : 'Nấm bệnh';
+        return tx({ vi: "Nấm bệnh", en: "Fungal Disease", zh: "真菌病害" });
       case 'bacterial_viral':
-        return isEn ? 'Bacterial & Viral' : 'Vi khuẩn & Virus';
+        return tx({ vi: "Vi khuẩn & Virus", en: "Bacterial & Viral", zh: "细菌与病毒" });
       case 'nutrient':
-        return isEn ? 'Nutrient Deficiency' : 'Thiếu dinh dưỡng';
+        return tx({ vi: "Thiếu dinh dưỡng", en: "Nutrient Deficiency", zh: "营养缺乏" });
       case 'environmental':
-        return isEn ? 'Environmental & Physiological' : 'Môi trường & Sinh lý';
+        return tx({ vi: "Môi trường & Sinh lý", en: "Environmental & Physiological", zh: "环境与生理" });
     }
   };
 
@@ -152,13 +154,13 @@ export const DiseaseDetailPage: React.FC = () => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/',
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'Urban Plant Doctor' : 'Bác Sĩ Cây Trồng',
+            name: tx({ vi: "Bác Sĩ Cây Trồng", en: "Urban Plant Doctor", zh: "植物医生" }),
             item: 'https://yeutrongcay.com/bac-si-cay-trong',
           },
           {
@@ -240,13 +242,13 @@ export const DiseaseDetailPage: React.FC = () => {
   const handleCopyProtocol = () => {
     const text = [
       `${name} (${disease.scientificName})`,
-      `${isEn ? 'Cause' : 'Nguyên nhân'}: ${cause}`,
+      `${tx({ vi: "Nguyên nhân", en: "Cause", zh: "病因" })}: ${cause}`,
       '',
-      `${isEn ? 'H15 Organic Protocol' : 'Phác đồ hữu cơ H15'}:`,
+      `${tx({ vi: "Phác đồ hữu cơ H15", en: "H15 Organic Protocol", zh: "H15 有机方案" })}:`,
       ...protocol.map((s, i) => `${i + 1}. ${s}`),
       '',
-      `${isEn ? 'Prevention' : 'Phòng ngừa'}: ${prevention}`,
-      `${isEn ? 'Source' : 'Nguồn'}: ${canonicalUrl}`,
+      `${tx({ vi: "Phòng ngừa", en: "Prevention", zh: "预防" })}: ${prevention}`,
+      `${tx({ vi: "Nguồn", en: "Source", zh: "来源" })}: ${canonicalUrl}`,
     ].join('\n');
     navigator.clipboard.writeText(text);
     setCopiedRx(true);
@@ -271,14 +273,14 @@ export const DiseaseDetailPage: React.FC = () => {
             className="hover:text-forest-950 dark:hover:text-white flex items-center gap-1"
           >
             <Stethoscope className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-            <span>{isEn ? 'Plant Doctor Clinic' : 'Bác Sĩ Cây Trồng'}</span>
+            <span>{tx({ vi: "Bác Sĩ Cây Trồng", en: "Plant Doctor Clinic", zh: "植物医生诊所" })}</span>
           </Link>
           <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
           <Link
             to="/bac-si-cay-trong/kho-benh-pha-che"
             className="hover:text-forest-950 dark:hover:text-white"
           >
-            {isEn ? 'Disease Atlas' : 'Kho Bệnh'}
+            {tx({ vi: "Kho Bệnh", en: "Disease Atlas", zh: "病害图谱" })}
           </Link>
           <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
           <span className="font-bold text-forest-950 dark:text-cream-50 truncate">{name}</span>
@@ -310,28 +312,22 @@ export const DiseaseDetailPage: React.FC = () => {
                   }`}
                 >
                   {disease.severity === 'high'
-                    ? isEn
-                      ? 'High Risk'
-                      : 'Nguy cơ cao'
+                    ? tx({ vi: "Nguy cơ cao", en: "High Risk", zh: "高风险" })
                     : disease.severity === 'medium'
-                    ? isEn
-                      ? 'Moderate Risk'
-                      : 'Mức trung bình'
-                    : isEn
-                    ? 'Mild Risk'
-                    : 'Mức độ nhẹ'}
+                    ? tx({ vi: "Mức trung bình", en: "Moderate Risk", zh: "中度风险" })
+                    : tx({ vi: "Mức độ nhẹ", en: "Mild Risk", zh: "低度风险" })}
                 </span>
                 {disease.contagious && (
                   <span className="px-3 py-1 rounded-full text-xs font-bold bg-rose-700/90 text-white flex items-center gap-1">
                     <Flame className="w-3.5 h-3.5" />
-                    <span>{isEn ? 'Contagious — Quarantine' : 'Lây lan — Cần cách ly'}</span>
+                    <span>{tx({ vi: "Lây lan — Cần cách ly", en: "Contagious — Quarantine", zh: "传染性 — 需隔离" })}</span>
                   </span>
                 )}
               </div>
 
               <span className="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-600/90 text-white flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                <span>{isEn ? '100% H15 Organic' : 'Chuẩn Hữu Cơ H15'}</span>
+                <span>{tx({ vi: "Chuẩn Hữu Cơ H15", en: "100% H15 Organic", zh: "H15 有机标准" })}</span>
               </span>
             </div>
 
@@ -349,7 +345,7 @@ export const DiseaseDetailPage: React.FC = () => {
           {/* Plant-Standard Photo Credit & License Bar */}
           <div className="px-5 sm:px-8 py-2.5 bg-cream-50 dark:bg-charcoal-800 border-b border-forest-100 dark:border-slate-700 flex flex-wrap items-center justify-between gap-2 text-xs text-forest-700 dark:text-slate-300">
             <span className="font-medium">
-              {isEn ? 'Photo credit' : 'Tác giả / Nguồn ảnh'}:{' '}
+              {tx({ vi: "Tác giả / Nguồn ảnh", en: "Photo credit", zh: "图片来源" })}:{' '}
               <strong className="text-forest-950 dark:text-cream-100">{disease.imageCredit}</strong>
             </span>
             <span
@@ -370,7 +366,7 @@ export const DiseaseDetailPage: React.FC = () => {
               className="text-xs font-semibold text-forest-800 dark:text-emerald-400 hover:underline flex items-center gap-1"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Back to Disease Atlas' : 'Quay lại Kho Bệnh'}</span>
+              <span>{tx({ vi: "Quay lại Kho Bệnh", en: "Back to Disease Atlas", zh: "返回病害图谱" })}</span>
             </Link>
 
             <div className="flex flex-wrap items-center gap-2">
@@ -382,12 +378,12 @@ export const DiseaseDetailPage: React.FC = () => {
                 {copiedRx ? (
                   <>
                     <CheckCheck className="w-3.5 h-3.5 text-emerald-600" />
-                    <span className="text-emerald-600">{isEn ? 'Copied' : 'Đã sao chép'}</span>
+                    <span className="text-emerald-600">{tx({ vi: "Đã sao chép", en: "Copied", zh: "已复制" })}</span>
                   </>
                 ) : (
                   <>
                     <Copy className="w-3.5 h-3.5" />
-                    <span>{isEn ? 'Copy Protocol' : 'Chép phác đồ'}</span>
+                    <span>{tx({ vi: "Chép phác đồ", en: "Copy Protocol", zh: "复制方案" })}</span>
                   </>
                 )}
               </button>
@@ -397,7 +393,7 @@ export const DiseaseDetailPage: React.FC = () => {
                 className="px-3 py-1.5 rounded-xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs font-semibold text-forest-900 dark:text-cream-100 flex items-center gap-1.5 hover:bg-forest-50 transition"
               >
                 <Printer className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Print' : 'In phiếu'}</span>
+                <span>{tx({ vi: "In phiếu", en: "Print", zh: "打印" })}</span>
               </button>
               <button
                 type="button"
@@ -405,7 +401,7 @@ export const DiseaseDetailPage: React.FC = () => {
                 className="px-3 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-xs font-semibold text-amber-800 dark:text-amber-300 flex items-center gap-1.5"
               >
                 <Share2 className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Share' : 'Chia sẻ'}</span>
+                <span>{tx({ vi: "Chia sẻ", en: "Share", zh: "分享" })}</span>
               </button>
             </div>
           </div>
@@ -417,11 +413,11 @@ export const DiseaseDetailPage: React.FC = () => {
               {/* Root Cause & Visual Signs */}
               <section className="space-y-3">
                 <h2 className="font-serif font-bold text-xl text-forest-950 dark:text-cream-50">
-                  {isEn ? '1. Visual Signs & Root Cause' : '1. Dấu Hiệu Nhận Biết & Nguyên Nhân Gốc Rễ'}
+                  {tx({ vi: "1. Dấu Hiệu Nhận Biết & Nguyên Nhân Gốc Rễ", en: "1. Visual Signs & Root Cause", zh: "1. 视觉特征与根本病因" })}
                 </h2>
                 <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed bg-cream-100 dark:bg-charcoal-800 p-4 rounded-2xl border border-forest-100 dark:border-slate-700">
                   <strong className="text-forest-950 dark:text-cream-50">
-                    {isEn ? 'Primary Cause: ' : 'Nguyên nhân chính: '}
+                    {tx({ vi: "Nguyên nhân chính: ", en: "Primary Cause: ", zh: "主要病因：" })}
                   </strong>
                   {cause}
                 </p>
@@ -444,9 +440,7 @@ export const DiseaseDetailPage: React.FC = () => {
                 <h2 className="font-serif font-bold text-xl text-forest-950 dark:text-emerald-300 flex items-center gap-2">
                   <ShieldAlert className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                   <span>
-                    {isEn
-                      ? '2. H15 Organic Treatment Protocol (Chemical-Free)'
-                      : '2. Phác Đồ Điều Trị Hữu Cơ Chuẩn H15'}
+                    {tx({ vi: "2. Phác Đồ Điều Trị Hữu Cơ Chuẩn H15", en: "2. H15 Organic Treatment Protocol (Chemical-Free)", zh: "2. H15 有机治疗方案（零化学品）" })}
                   </span>
                 </h2>
                 <ol className="list-decimal list-inside space-y-2.5 text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
@@ -468,13 +462,11 @@ export const DiseaseDetailPage: React.FC = () => {
                     <h2 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50 flex items-center gap-2">
                       <Beaker className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
                       <span>
-                        {isEn
-                          ? '3. H15 Organic Remedy Dosage Mixer'
-                          : '3. Máy Tính Pha Chế Phẩm Đặc Trị H15'}
+                        {tx({ vi: "3. Máy Tính Pha Chế Phẩm Đặc Trị H15", en: "3. H15 Organic Remedy Dosage Mixer", zh: "3. H15 有机药剂配比计算器" })}
                       </span>
                     </h2>
                     <span className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
-                      {isEn ? 'Safe for urban edibles' : 'An toàn cho rau quả ban công'}
+                      {tx({ vi: "An toàn cho rau quả ban công", en: "Safe for urban edibles", zh: "阳台食用作物安全" })}
                     </span>
                   </div>
 
@@ -503,7 +495,7 @@ export const DiseaseDetailPage: React.FC = () => {
                               {isEn ? rec.nameEn : rec.nameVi}
                             </p>
                             <p className="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5">
-                              PHI: {rec.phiDays} {isEn ? 'day(s)' : 'ngày'}
+                              PHI: {rec.phiDays} {tx({ vi: "ngày", en: "day(s)", zh: "天" })}
                             </p>
                           </div>
                         </button>
@@ -516,7 +508,7 @@ export const DiseaseDetailPage: React.FC = () => {
                     <div className="flex items-center justify-between gap-2 flex-wrap">
                       <span className="text-xs font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5">
                         <Droplets className="w-4 h-4 text-sky-600 dark:text-sky-400" />
-                        {isEn ? 'Sprayer Volume (L):' : 'Dung tích bình xịt (Lít):'}
+                        {tx({ vi: "Dung tích bình xịt (Lít):", en: "Sprayer Volume (L):", zh: "喷雾器容量 (L)：" })}
                       </span>
                       <div className="flex items-center gap-1.5">
                         {[0.5, 1, 2, 5, 10].map((v) => (
@@ -571,7 +563,7 @@ export const DiseaseDetailPage: React.FC = () => {
               <section className="space-y-3">
                 <h2 className="font-serif font-bold text-xl text-forest-950 dark:text-cream-50 flex items-center gap-2">
                   <CalendarClock className="w-5 h-5 text-herbal-600 dark:text-emerald-400" />
-                  <span>{isEn ? '14-Day Recovery Plan' : 'Lộ Trình Theo Dõi Hồi Phục 14 Ngày'}</span>
+                  <span>{tx({ vi: "Lộ Trình Theo Dõi Hồi Phục 14 Ngày", en: "14-Day Recovery Plan", zh: "14天恢复追踪计划" })}</span>
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {disease.recoveryTimeline.map((m, idx) => (
@@ -596,12 +588,12 @@ export const DiseaseDetailPage: React.FC = () => {
               {/* Quick Clinical Specs */}
               <div className="p-4 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-3 text-xs">
                 <h3 className="font-serif font-bold text-sm text-forest-950 dark:text-cream-50">
-                  {isEn ? 'Clinical Profile' : 'Thông Số Bệnh Lý'}
+                  {tx({ vi: "Thông Số Bệnh Lý", en: "Clinical Profile", zh: "临床档案" })}
                 </h3>
 
                 <div>
                   <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 block mb-1">
-                    {isEn ? 'Affected Parts:' : 'Vị trí thường gặp:'}
+                    {tx({ vi: "Vị trí thường gặp:", en: "Affected Parts:", zh: "高发部位：" })}
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {disease.affectedParts.map((part) => {
@@ -620,7 +612,7 @@ export const DiseaseDetailPage: React.FC = () => {
 
                 <div>
                   <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 block mb-1">
-                    {isEn ? 'Common Host Plants:' : 'Cây chủ hay gặp:'}
+                    {tx({ vi: "Cây chủ hay gặp:", en: "Common Host Plants:", zh: "常见寄主植物：" })}
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {disease.commonHosts.map((h) => (
@@ -639,14 +631,14 @@ export const DiseaseDetailPage: React.FC = () => {
               <div className="p-4 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 space-y-2.5 text-xs">
                 <p className="font-bold text-amber-950 dark:text-amber-200 flex items-center gap-1.5">
                   <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
-                  <span>{isEn ? 'Safety & Harvest Note' : 'Lưu Ý An Toàn & Cách Ly'}</span>
+                  <span>{tx({ vi: "Lưu Ý An Toàn & Cách Ly", en: "Safety & Harvest Note", zh: "安全与采收须知" })}</span>
                 </p>
                 <p className="text-amber-900/90 dark:text-amber-200/90 leading-relaxed">
                   {safetyNote}
                 </p>
                 <div className="pt-2 border-t border-amber-200/70 dark:border-amber-800/60">
                   <p className="font-bold text-forest-950 dark:text-cream-50 mb-1">
-                    {isEn ? 'Long-term Prevention:' : 'Phòng ngừa tái phát:'}
+                    {tx({ vi: "Phòng ngừa tái phát:", en: "Long-term Prevention:", zh: "长期预防：" })}
                   </p>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{prevention}</p>
                 </div>
@@ -657,7 +649,7 @@ export const DiseaseDetailPage: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2 text-xs">
                   <p className="font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5">
                     <HelpCircle className="w-4 h-4 text-herbal-600 dark:text-emerald-400 shrink-0" />
-                    <span>{isEn ? 'Confirm at Your Pot:' : 'Tự Kiểm Chứng Tại Chậu:'}</span>
+                    <span>{tx({ vi: "Tự Kiểm Chứng Tại Chậu:", en: "Confirm at Your Pot:", zh: "在您的盆栽中验证：" })}</span>
                   </p>
                   <ul className="list-disc list-inside space-y-1 text-slate-700 dark:text-slate-300">
                     {clarifying.map((q, i) => (
@@ -670,19 +662,17 @@ export const DiseaseDetailPage: React.FC = () => {
               {/* CTA to AI Clinic Studio */}
               <div className="p-4 rounded-2xl bg-gradient-to-br from-forest-900 to-herbal-700 text-white space-y-2.5">
                 <p className="font-serif font-bold text-base">
-                  {isEn ? 'Not sure if your plant has this?' : 'Chưa chắc cây bị đúng bệnh này?'}
+                  {tx({ vi: "Chưa chắc cây bị đúng bệnh này?", en: "Not sure if your plant has this?", zh: "不确定您的植物是否得了这种病？" })}
                 </p>
                 <p className="text-xs text-emerald-100 leading-relaxed">
-                  {isEn
-                    ? 'Upload up to 3 leaf photos or pick symptoms in our AI Clinic Studio for differential diagnosis.'
-                    : 'Tải tối đa 3 ảnh lá hoặc chọn triệu chứng tại Phòng Khám AI để chẩn đoán phân biệt Top 3 miễn phí.'}
+                  {tx({ vi: "Tải tối đa 3 ảnh lá hoặc chọn triệu chứng tại Phòng Khám AI để chẩn đoán phân biệt Top 3 miễn phí.", en: "Upload up to 3 leaf photos or pick symptoms in our AI Clinic Studio for differential diagnosis.", zh: "上传最多 3 张叶片照片或在 AI 诊所工作室选择症状进行免费鉴别诊断。" })}
                 </p>
                 <Link
                   to="/bac-si-cay-trong/phong-kham-ai"
                   className="w-full py-2.5 px-3 rounded-xl bg-white text-forest-950 font-bold text-xs flex items-center justify-center gap-1.5 hover:bg-emerald-50 transition"
                 >
                   <Sparkles className="w-4 h-4 text-herbal-600" />
-                  <span>{isEn ? 'Open AI Plant Clinic' : 'Khám Cây Tại Phòng Khám AI'}</span>
+                  <span>{tx({ vi: "Khám Cây Tại Phòng Khám AI", en: "Open AI Plant Clinic", zh: "打开 AI 植物诊所" })}</span>
                 </Link>
               </div>
             </aside>
@@ -695,9 +685,7 @@ export const DiseaseDetailPage: React.FC = () => {
             <h2 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <Sprout className="w-5 h-5 text-herbal-600 dark:text-emerald-400" />
               <span>
-                {isEn
-                  ? 'Related Host Plants in Encyclopedia'
-                  : 'Cẩm Nang Chăm Sóc Cây Chủ Liên Quan'}
+                {tx({ vi: "Cẩm Nang Chăm Sóc Cây Chủ Liên Quan", en: "Related Host Plants in Encyclopedia", zh: "百科中的相关寄主植物" })}
               </span>
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -730,7 +718,7 @@ export const DiseaseDetailPage: React.FC = () => {
         {relatedDiseases.length > 0 && (
           <section className="space-y-3">
             <h2 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
-              {isEn ? 'Related Disorders in Same Group' : 'Các Bệnh Lý Tương Tự Cùng Nhóm'}
+              {tx({ vi: "Các Bệnh Lý Tương Tự Cùng Nhóm", en: "Related Disorders in Same Group", zh: "同组相关病害" })}
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {relatedDiseases.map((rel) => (
@@ -755,7 +743,7 @@ export const DiseaseDetailPage: React.FC = () => {
                       </p>
                     </div>
                     <span className="text-xs font-semibold text-herbal-700 dark:text-emerald-400 flex items-center gap-1">
-                      <span>{isEn ? 'View Guide' : 'Xem chi tiết'}</span>
+                      <span>{tx({ vi: "Xem chi tiết", en: "View Guide", zh: "查看指南" })}</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </div>
@@ -774,7 +762,7 @@ export const DiseaseDetailPage: React.FC = () => {
           text={cause}
           url={canonicalUrl}
           imageUrl={disease.imageUrl}
-          badge={isEn ? 'Urban Plant Doctor' : 'Bác Sĩ Cây Trồng'}
+          badge={tx({ vi: "Bác Sĩ Cây Trồng", en: "Urban Plant Doctor", zh: "植物医生" })}
         />
       )}
     </div>

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface MetaEntry {
   title: string;
@@ -107,19 +108,17 @@ export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) 
       <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h2 id="home-latest-title" className="font-serif text-2xl font-bold text-forest-950 dark:text-cream-50 sm:text-3xl">
-            {isEn ? 'Latest in-depth guides' : 'Bài viết chuyên sâu mới cập nhật'}
+            {tx({ vi: "Bài viết chuyên sâu mới cập nhật", en: "Latest in-depth guides", zh: "最新深度指南" })}
           </h2>
           <p className="mt-1 text-sm text-forest-700 dark:text-forest-300">
-            {isEn
-              ? 'Practical, source-backed guides on green economy and multi-use estates (in Vietnamese).'
-              : 'Hướng dẫn thực hành có dẫn nguồn về kinh tế xanh và bất động sản đa dụng.'}
+            {tx({ vi: "Hướng dẫn thực hành có dẫn nguồn về kinh tế xanh và bất động sản đa dụng.", en: "Practical, source-backed guides on green economy and multi-use estates (in Vietnamese).", zh: "关于绿色经济和多用途生态地产的实用、有据可查的指南（越南语）。" })}
           </p>
         </div>
         <Link
           to="/kiem-tien-tu-vuon"
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest-800 hover:text-forest-950 dark:text-herbal-500"
         >
-          {isEn ? 'All guides' : 'Xem tất cả bài viết'}
+          {tx({ vi: "Xem tất cả bài viết", en: "All guides", zh: "所有指南" })}
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>
@@ -158,7 +157,7 @@ export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) 
                   <span className="mt-auto flex items-center gap-1.5 pt-4 text-xs text-forest-600 dark:text-forest-400">
                     <Clock className="h-3.5 w-3.5" aria-hidden="true" />
                     <time dateTime={article.lastmod}>
-                      {isEn ? 'Updated ' : 'Cập nhật '}
+                      {tx({ vi: "Cập nhật ", en: "Updated ", zh: "更新于 " })}
                       {formatDate(article.lastmod, isEn)}
                     </time>
                   </span>

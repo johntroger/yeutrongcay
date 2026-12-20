@@ -15,6 +15,7 @@ import {
   type RegisteredPlantPassport
 } from '../../services/plantPassportRegistryService.ts';
 import { getNftClassConfig, inferNftClassFromPassport } from '../../config/ecosystemRegistry.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface Web3OwnedPassportsSectionProps {
   isEn: boolean;
@@ -65,9 +66,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
     if (!wallet?.isConnected) return;
     if (wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
       onWalletError?.(
-        isEn
-          ? 'Please switch to a supported Testnet before updating on-chain!'
-          : 'Vui lòng chuyển sang mạng Testnet được hỗ trợ trước khi nâng cấp!'
+        tx({ vi: "Vui lòng chuyển sang mạng Testnet được hỗ trợ trước khi nâng cấp!", en: "Please switch to a supported Testnet before updating on-chain!", zh: "在链上更新之前，请切换到受支持的 Testnet！" })
       );
       return;
     }
@@ -134,7 +133,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
       });
     } catch (err: unknown) {
       const e = err as { message?: string };
-      onWalletError?.(e.message || (isEn ? 'Failed to upgrade growth stage' : 'Lỗi nâng cấp giai đoạn sinh trưởng'));
+      onWalletError?.(e.message || (tx({ vi: "Lỗi nâng cấp giai đoạn sinh trưởng", en: "Failed to upgrade growth stage", zh: "升级生长阶段失败" })));
     } finally {
       setIsProcessing(false);
     }
@@ -144,9 +143,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
     if (!wallet?.isConnected) return;
     if (wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
       onWalletError?.(
-        isEn
-          ? 'Please switch to a supported Testnet before transferring!'
-          : 'Vui lòng chuyển sang mạng Testnet trước khi chuyển nhượng!'
+        tx({ vi: "Vui lòng chuyển sang mạng Testnet trước khi chuyển nhượng!", en: "Please switch to a supported Testnet before transferring!", zh: "转账前请切换到受支持的 Testnet！" })
       );
       return;
     }
@@ -154,16 +151,14 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
     const cleanTo = recipientWallet.trim();
     if (!/^0x[a-fA-F0-9]{40}$/.test(cleanTo)) {
       onWalletError?.(
-        isEn
-          ? 'Invalid recipient EVM address (must start with 0x and be 42 characters).'
-          : 'Địa chỉ ví người nhận không hợp lệ (phải bắt đầu bằng 0x và đủ 42 ký tự).'
+        tx({ vi: "Địa chỉ ví người nhận không hợp lệ (phải bắt đầu bằng 0x và đủ 42 ký tự).", en: "Invalid recipient EVM address (must start with 0x and be 42 characters).", zh: "无效的接收方 EVM 地址（必须以 0x 开头且长达 42 个字符）。" })
       );
       return;
     }
 
     if (cleanTo.toLowerCase() === wallet.address.toLowerCase()) {
       onWalletError?.(
-        isEn ? 'Cannot transfer to your own wallet address.' : 'Không thể chuyển nhượng cho chính địa chỉ ví của bạn.'
+        tx({ vi: "Không thể chuyển nhượng cho chính địa chỉ ví của bạn.", en: "Cannot transfer to your own wallet address.", zh: "无法转账到您自己的钱包地址。" })
       );
       return;
     }
@@ -215,7 +210,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
       });
     } catch (err: unknown) {
       const e = err as { message?: string };
-      onWalletError?.(e.message || (isEn ? 'Transfer transaction rejected or failed' : 'Giao dịch chuyển nhượng thất bại'));
+      onWalletError?.(e.message || (tx({ vi: "Giao dịch chuyển nhượng thất bại", en: "Transfer transaction rejected or failed", zh: "转账交易被拒绝或失败" })));
     } finally {
       setIsProcessing(false);
     }
@@ -233,9 +228,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                 : `Hộ Chiếu Cây Bạn Đang Sở Hữu (${ownedPassports.length})`}
             </h4>
             <p className="text-[11px] text-slate-500 dark:text-slate-400">
-              {isEn
-                ? 'Dynamic NFT lifecycle: evolve growth milestones, transfer ownership, or burn to reincarnate'
-                : 'Quản lý vòng đời Dynamic NFT: nâng cấp giai đoạn sinh trưởng, chuyển nhượng hoặc hóa vàng tái sinh'}
+              {tx({ vi: "Quản lý vòng đời Dynamic NFT: nâng cấp giai đoạn sinh trưởng, chuyển nhượng hoặc hóa vàng tái sinh", en: "Dynamic NFT lifecycle: evolve growth milestones, transfer ownership, or burn to reincarnate", zh: "Dynamic NFT 生命周期：演进生长里程碑、转账所有权或销毁以重新铸造" })}
             </p>
           </div>
         </div>
@@ -307,7 +300,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                   className="px-2.5 py-1.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100 border border-emerald-200 dark:border-emerald-800 text-[11px] font-bold flex items-center gap-1 cursor-pointer transition"
                 >
                   <TrendingUp className="w-3 h-3" />
-                  <span>{isEn ? 'Evolve Stage' : 'Nâng Cấp'}</span>
+                  <span>{tx({ vi: "Nâng Cấp", en: "Evolve Stage", zh: "升级阶段" })}</span>
                 </button>
 
                 <button
@@ -320,7 +313,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                   className="px-2.5 py-1.5 rounded-xl bg-sky-50 dark:bg-sky-950/60 text-sky-800 dark:text-sky-300 hover:bg-sky-100 border border-sky-200 dark:border-sky-800 text-[11px] font-bold flex items-center gap-1 cursor-pointer transition"
                 >
                   <Send className="w-3 h-3" />
-                  <span>{isEn ? 'Transfer' : 'Chuyển Nhượng'}</span>
+                  <span>{tx({ vi: "Chuyển Nhượng", en: "Transfer", zh: "转账" })}</span>
                 </button>
 
                 <button
@@ -329,7 +322,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                   className="px-2.5 py-1.5 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 hover:bg-rose-100 border border-rose-200 dark:border-rose-800 text-[11px] font-bold flex items-center gap-1 cursor-pointer transition"
                 >
                   <Flame className="w-3 h-3 text-rose-600" />
-                  <span>{isEn ? 'Burn' : 'Đốt Tái Sinh'}</span>
+                  <span>{tx({ vi: "Đốt Tái Sinh", en: "Burn", zh: "销毁" })}</span>
                 </button>
 
                 <button
@@ -338,7 +331,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                   className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 text-slate-700 dark:text-slate-300 border border-forest-200 dark:border-slate-700 text-[11px] font-semibold flex items-center gap-1 cursor-pointer"
                 >
                   {copiedId === p.token_id ? <Check className="w-3 h-3 text-emerald-500" /> : <Copy className="w-3 h-3" />}
-                  <span>{isEn ? 'Share' : 'Link'}</span>
+                  <span>{tx({ vi: "Link", en: "Share", zh: "链接" })}</span>
                 </button>
 
                 {p.transaction_hash && p.transaction_hash.startsWith('0x') && p.transaction_hash.length === 66 && (
@@ -358,7 +351,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
               {isUpgradeOpen && (
                 <div className="p-3 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-200 dark:border-emerald-800 space-y-2 text-xs">
                   <label className="font-bold text-forest-950 dark:text-white block">
-                    {isEn ? 'Record Growth Milestone (Dynamic NFT):' : 'Cập Nhật Cột Mốc Sinh Trưởng (Dynamic NFT):'}
+                    {tx({ vi: "Cập Nhật Cột Mốc Sinh Trưởng (Dynamic NFT):", en: "Record Growth Milestone (Dynamic NFT):", zh: "记录生长里程碑 (Dynamic NFT)：" })}
                   </label>
                   <select
                     value={targetStage}
@@ -375,7 +368,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                       onClick={() => setExpandedPanel(null)}
                       className="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-semibold cursor-pointer"
                     >
-                      {isEn ? 'Cancel' : 'Hủy'}
+                      {tx({ vi: "Hủy", en: "Cancel", zh: "取消" })}
                     </button>
                     <button
                       type="button"
@@ -384,7 +377,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                       className="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer"
                     >
                       {isProcessing && <RefreshCw className="w-3 h-3 animate-spin" />}
-                      <span>{isEn ? 'Confirm Milestone' : 'Xác Nhận Nâng Cấp'}</span>
+                      <span>{tx({ vi: "Xác Nhận Nâng Cấp", en: "Confirm Milestone", zh: "确认里程碑" })}</span>
                     </button>
                   </div>
                 </div>
@@ -396,23 +389,21 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                   <div className="flex items-start gap-2 text-[11px] text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 p-2 rounded-lg">
                     <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5" />
                     <span>
-                      {isEn
-                        ? 'Transferring permanently moves ownership and burn rights to the recipient wallet.'
-                        : 'Sau khi chuyển nhượng, ví mới sẽ giữ toàn quyền sở hữu và quyền đốt NFT; bạn sẽ không còn quyền quản lý token này.'}
+                      {tx({ vi: "Sau khi chuyển nhượng, ví mới sẽ giữ toàn quyền sở hữu và quyền đốt NFT; bạn sẽ không còn quyền quản lý token này.", en: "Transferring permanently moves ownership and burn rights to the recipient wallet.", zh: "转账将永久把所有权和销毁权限转移给接收方钱包。" })}
                     </span>
                   </div>
                   <input
                     type="text"
                     value={recipientWallet}
                     onChange={(e) => setRecipientWallet(e.target.value)}
-                    placeholder={isEn ? 'Recipient 0x... wallet address' : 'Địa chỉ ví người nhận (0x...)'}
+                    placeholder={tx({ vi: "Địa chỉ ví người nhận (0x...)", en: "Recipient 0x... wallet address", zh: "接收方 0x... 钱包地址" })}
                     className="w-full px-3 py-2 rounded-xl bg-cream-50 dark:bg-charcoal-950 border border-forest-200 dark:border-slate-700 font-mono text-xs"
                   />
                   <input
                     type="text"
                     value={recipientUsername}
                     onChange={(e) => setRecipientUsername(e.target.value)}
-                    placeholder={isEn ? 'Optional recipient @handle' : 'Username @người_nhận (tùy chọn)'}
+                    placeholder={tx({ vi: "Username @người_nhận (tùy chọn)", en: "Optional recipient @handle", zh: "可选的接收方 @handle" })}
                     className="w-full px-3 py-2 rounded-xl bg-cream-50 dark:bg-charcoal-950 border border-forest-200 dark:border-slate-700 text-xs"
                   />
                   <div className="flex items-center justify-end gap-2">
@@ -421,7 +412,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                       onClick={() => setExpandedPanel(null)}
                       className="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 text-xs font-semibold cursor-pointer"
                     >
-                      {isEn ? 'Cancel' : 'Hủy'}
+                      {tx({ vi: "Hủy", en: "Cancel", zh: "取消" })}
                     </button>
                     <button
                       type="button"
@@ -430,7 +421,7 @@ export const Web3OwnedPassportsSection: React.FC<Web3OwnedPassportsSectionProps>
                       className="px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer"
                     >
                       {isProcessing && <RefreshCw className="w-3 h-3 animate-spin" />}
-                      <span>{isEn ? 'Confirm Transfer' : 'Xác Nhận Chuyển Nhượng'}</span>
+                      <span>{tx({ vi: "Xác Nhận Chuyển Nhượng", en: "Confirm Transfer", zh: "确认转账" })}</span>
                     </button>
                   </div>
                 </div>

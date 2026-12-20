@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { web3WalletService } from '../../services/web3WalletService.ts';
 import type { Web3TxRecord } from '../../services/web3SandboxStoreService.ts';
+import { tx as txLang } from '../../utils/localeUtils.ts';
 
 interface Web3ActivityDrawerProps {
   isOpen: boolean;
@@ -43,7 +44,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
       className="fixed inset-0 z-50 bg-black/70 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in"
       role="dialog"
       aria-modal="true"
-      aria-label={isEn ? 'Web3 Activity Ledger' : 'Nhật Ký Hoạt Động Web3'}
+      aria-label={txLang({ vi: "Nhật Ký Hoạt Động Web3", en: "Web3 Activity Ledger", zh: "Web3 活动账本" })}
     >
       <div className="bg-white dark:bg-charcoal-900 rounded-3xl max-w-2xl w-full border border-forest-200 dark:border-slate-700 shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
         {/* Header */}
@@ -54,7 +55,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
             </div>
             <div>
               <h3 className="text-base font-serif font-bold text-forest-950 dark:text-white">
-                {isEn ? 'Web3 Studio Activity Ledger' : 'Nhật Ký Giao Dịch & Thực Hành Web3'}
+                {txLang({ vi: "Nhật Ký Giao Dịch & Thực Hành Web3", en: "Web3 Studio Activity Ledger", zh: "Web3 工作室活动账本" })}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 {isEn
@@ -68,7 +69,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
             type="button"
             onClick={onClose}
             className="p-2 rounded-xl text-slate-400 hover:text-forest-900 dark:hover:text-white hover:bg-forest-50 dark:hover:bg-slate-800 transition cursor-pointer"
-            aria-label={isEn ? 'Close' : 'Đóng'}
+            aria-label={txLang({ vi: "Đóng", en: "Close", zh: "关闭" })}
           >
             <X className="w-5 h-5" />
           </button>
@@ -77,9 +78,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
         {/* Actions Bar */}
         <div className="px-5 py-3 bg-cream-50 dark:bg-charcoal-950/60 border-b border-forest-100 dark:border-slate-800 flex items-center justify-between flex-wrap gap-2">
           <span className="text-[11px] text-slate-500 dark:text-slate-400">
-            {isEn
-              ? 'Stored locally in your browser (ytc_web3_studio_state_v1).'
-              : 'Lưu cục bộ trên trình duyệt của bạn (0đ Testnet / Sandbox).'}
+            {txLang({ vi: "Lưu cục bộ trên trình duyệt của bạn (0đ Testnet / Sandbox).", en: "Stored locally in your browser (ytc_web3_studio_state_v1).", zh: "保存在本地浏览器中 (ytc_web3_studio_state_v1)。" })}
           </span>
           <div className="flex items-center gap-2">
             <button
@@ -89,7 +88,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
               className="px-3 py-1.5 rounded-xl bg-white dark:bg-charcoal-800 border border-forest-200 dark:border-slate-700 hover:border-emerald-400 text-xs font-bold text-forest-800 dark:text-cream-100 flex items-center gap-1.5 disabled:opacity-40 cursor-pointer transition"
             >
               <Download className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Export JSON' : 'Xuất JSON'}</span>
+              <span>{txLang({ vi: "Xuất JSON", en: "Export JSON", zh: "导出 JSON" })}</span>
             </button>
             <button
               type="button"
@@ -98,7 +97,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
               className="px-3 py-1.5 rounded-xl bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-900 text-xs font-bold text-rose-700 dark:text-rose-300 flex items-center gap-1.5 disabled:opacity-40 cursor-pointer transition"
             >
               <Trash2 className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Clear' : 'Xóa'}</span>
+              <span>{txLang({ vi: "Xóa", en: "Clear", zh: "清除" })}</span>
             </button>
           </div>
         </div>
@@ -109,12 +108,10 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
             <div className="text-center py-10 space-y-2">
               <History className="w-10 h-10 text-slate-300 dark:text-slate-600 mx-auto" />
               <p className="text-sm font-bold text-forest-900 dark:text-white">
-                {isEn ? 'No activity recorded yet' : 'Chưa có giao dịch nào được ghi nhận'}
+                {txLang({ vi: "Chưa có giao dịch nào được ghi nhận", en: "No activity recorded yet", zh: "暂无记录活动" })}
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400 max-w-sm mx-auto">
-                {isEn
-                  ? 'Mint or sign a Plant Passport, test Escrow, or try Agri-DeFi Staking/DAO to see every proof logged here.'
-                  : 'Hãy thử đúc hoặc ký số Hộ Chiếu Cây, chạy mô phỏng Escrow hoặc gửi Staking/DAO để xem toàn bộ dấu vết tại đây.'}
+                {txLang({ vi: "Hãy thử đúc hoặc ký số Hộ Chiếu Cây, chạy mô phỏng Escrow hoặc gửi Staking/DAO để xem toàn bộ dấu vết tại đây.", en: "Mint or sign a Plant Passport, test Escrow, or try Agri-DeFi Staking/DAO to see every proof logged here.", zh: "铸造或签署植物护照，测试托管，或尝试 Agri-Devi 质押/DAO 以查看所有在此记录的凭证。" })}
               </p>
             </div>
           ) : (
@@ -162,7 +159,7 @@ export const Web3ActivityDrawer: React.FC<Web3ActivityDrawerProps> = ({
                         type="button"
                         onClick={() => handleCopyHash(tx.id, tx.hash)}
                         className="text-slate-400 hover:text-emerald-600 cursor-pointer"
-                        title={isEn ? 'Copy hash' : 'Sao chép mã'}
+                        title={txLang({ vi: "Sao chép mã", en: "Copy hash", zh: "复制哈希" })}
                       >
                         {copiedId === tx.id ? (
                           <Check className="w-3 h-3 text-emerald-500" />

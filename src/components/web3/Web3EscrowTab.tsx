@@ -20,6 +20,7 @@ import {
   resolveEscrowDispute,
   type EscrowSimulationState
 } from '../../engines/web3/web3SandboxEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface Web3EscrowTabProps {
   isEn: boolean;
@@ -97,15 +98,11 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
             <span className="text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400 flex items-center gap-2">
               <FileCheck2 className="w-4 h-4" />
               <span>
-                {isEn
-                  ? 'Smart Contract P2P Plant Swap Escrow & 7-Day Biosecurity Lab'
-                  : 'Mô Phỏng Smart Contract Escrow Đổi Cây & Cách Ly An Toàn Sinh Học 7 Ngày'}
+                {tx({ vi: "Mô Phỏng Smart Contract Escrow Đổi Cây & Cách Ly An Toàn Sinh Học 7 Ngày", en: "Smart Contract P2P Plant Swap Escrow & 7-Day Biosecurity Lab", zh: "智能合约 P2P 植物交换托管与 7 天生物安全实验室" })}
               </span>
             </span>
             <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-              {isEn
-                ? 'Test both clean delivery completion and pest dispute resolution backed by SHA-256 photo evidence.'
-                : 'Thực hành cả 2 kịch bản: giao nhận sạch bệnh hoàn cọc tự động (+15 Trái Tim ❤️) và khiếu nại rệp sáp/thối rễ kèm bằng chứng ảnh SHA-256.'}
+              {tx({ vi: "Thực hành cả 2 kịch bản: giao nhận sạch bệnh hoàn cọc tự động (+15 Trái Tim ❤️) và khiếu nại rệp sáp/thối rễ kèm bằng chứng ảnh SHA-256.", en: "Test both clean delivery completion and pest dispute resolution backed by SHA-256 photo evidence.", zh: "测试清洁交付完成及由 SHA-256 照片证据支持的病虫害争议解决。" })}
             </p>
           </div>
 
@@ -114,7 +111,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
               to="/trao-doi-cay"
               className="px-3.5 py-2 rounded-xl bg-cream-50 dark:bg-charcoal-800 border border-forest-200 dark:border-slate-700 hover:border-emerald-400 text-xs font-bold text-forest-800 dark:text-cream-100 flex items-center gap-1.5 transition"
             >
-              <span>{isEn ? 'Live Swap Hub' : 'Đến Trạm Đổi Cây'}</span>
+              <span>{tx({ vi: "Đến Trạm Đổi Cây", en: "Live Swap Hub", zh: "实时植物交换站" })}</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </Link>
             <button
@@ -126,7 +123,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
               className="px-3.5 py-2 rounded-xl bg-forest-100 dark:bg-charcoal-800 hover:bg-forest-200 text-forest-900 dark:text-white text-xs font-bold flex items-center gap-1.5 transition cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Reset' : 'Làm Lại'}</span>
+              <span>{tx({ vi: "Làm Lại", en: "Reset", zh: "重置" })}</span>
             </button>
           </div>
         </div>
@@ -135,7 +132,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
           <div className="lg:col-span-7 space-y-2">
             <label className="text-xs font-bold text-forest-900 dark:text-white block">
-              {isEn ? '1. Choose Botanical Swap Scenario:' : '1. Chọn Kịch Bản Giao Lưu Cây Giống:'}
+              {tx({ vi: "1. Chọn Kịch Bản Giao Lưu Cây Giống:", en: "1. Choose Botanical Swap Scenario:", zh: "1. 选择植物交换场景：" })}
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
               {ESCROW_SCENARIOS.map((sc) => {
@@ -167,7 +164,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
           <div className="lg:col-span-5 grid grid-cols-2 gap-3 p-4 rounded-2xl bg-cream-50/70 dark:bg-charcoal-950/50 border border-forest-100 dark:border-slate-800">
             <div>
               <label className="text-[11px] font-bold text-slate-600 dark:text-slate-400 block mb-1">
-                {isEn ? 'Test Deposit / Side' : 'Tiền Cọc Mỗi Bên'}
+                {tx({ vi: "Tiền Cọc Mỗi Bên", en: "Test Deposit / Side", zh: "双方测试押金" })}
               </label>
               <input
                 type="number"
@@ -190,7 +187,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
 
             <div>
               <label className="text-[11px] font-bold text-slate-600 dark:text-slate-400 block mb-1">
-                {isEn ? 'Quarantine Days' : 'Ngày Cách Ly'}
+                {tx({ vi: "Ngày Cách Ly", en: "Quarantine Days", zh: "隔离天数" })}
               </label>
               <input
                 type="number"
@@ -212,7 +209,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
             </div>
 
             <div className="col-span-2 flex items-center justify-between text-xs pt-1 border-t border-forest-100 dark:border-slate-800">
-              <span className="text-slate-500">{isEn ? 'Contract State:' : 'Trạng thái hợp đồng:'}</span>
+              <span className="text-slate-500">{tx({ vi: "Trạng thái hợp đồng:", en: "Contract State:", zh: "合约状态：" })}</span>
               <span className="font-mono font-bold text-teal-700 dark:text-teal-300">
                 {escrow.status}
               </span>
@@ -236,7 +233,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
                 <span className="w-5 h-5 rounded-full bg-teal-600 text-white inline-flex items-center justify-center text-[11px] font-black">
                   1
                 </span>
-                {isEn ? 'Lock Deposit' : 'Khóa Cọc Ký Quỹ'}
+                {tx({ vi: "Khóa Cọc Ký Quỹ", en: "Lock Deposit", zh: "锁定押金" })}
               </span>
               {stepNum > 1 && <Check className="w-4 h-4 text-emerald-600" />}
             </div>
@@ -266,9 +263,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
               {stepNum > 2 && <Check className="w-4 h-4 text-emerald-600" />}
             </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed">
-              {isEn
-                ? 'Inspect leaves, roots & pests. Either approve clean condition or open a SHA-256 pest dispute.'
-                : 'Kiểm tra rệp sáp, nấm rễ theo checklist. Chọn Nghiệm thu sạch bệnh hoặc Mở khiếu nại kèm ảnh SHA-256.'}
+              {tx({ vi: "Kiểm tra rệp sáp, nấm rễ theo checklist. Chọn Nghiệm thu sạch bệnh hoặc Mở khiếu nại kèm ảnh SHA-256.", en: "Inspect leaves, roots & pests. Either approve clean condition or open a SHA-256 pest dispute.", zh: "检查叶片、根系和病虫害。确认无病害状态或提交 SHA-256 病虫害争议。" })}
             </p>
           </div>
 
@@ -284,7 +279,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
                 <span className="w-5 h-5 rounded-full bg-emerald-600 text-white inline-flex items-center justify-center text-[11px] font-black">
                   3
                 </span>
-                {isEn ? 'Settlement & Rewards' : 'Giải Ngân & Thưởng ❤️'}
+                {tx({ vi: "Giải Ngân & Thưởng ❤️", en: "Settlement & Rewards", zh: "结算与奖励" })}
               </span>
               {stepNum === 3 && <Check className="w-4 h-4 text-emerald-600" />}
             </div>
@@ -293,9 +288,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
                 ? isEn
                   ? `Buyer: ${escrow.buyerRefundedTokens} • Seller: ${escrow.sellerReleasedTokens} Tokens.`
                   : `Người nhận: ${escrow.buyerRefundedTokens} • Người gửi: ${escrow.sellerReleasedTokens} Token.`
-                : isEn
-                ? 'Clean inspection returns deposits and grants +15 Garden Hearts.'
-                : 'Hoàn trả đủ tiền cọc cho hai bên và thưởng +15 Trái Tim Yêu Vườn ❤️.'}
+                : tx({ vi: "Hoàn trả đủ tiền cọc cho hai bên và thưởng +15 Trái Tim Yêu Vườn ❤️.", en: "Clean inspection returns deposits and grants +15 Garden Hearts.", zh: "无菌检查通过后退还押金并奖励 +15 园艺爱心值。" })}
             </p>
           </div>
         </div>
@@ -305,7 +298,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
           <div className="lg:col-span-6 p-4 rounded-2xl bg-cream-50/70 dark:bg-charcoal-950/60 border border-forest-100 dark:border-slate-800 space-y-2.5">
             <span className="text-xs font-bold text-forest-950 dark:text-white flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>{isEn ? '7-Day Quarantine Inspection Checklist' : 'Bảng Kiểm An Toàn Sinh Học Khi Nhận Cây'}</span>
+              <span>{tx({ vi: "Bảng Kiểm An Toàn Sinh Học Khi Nhận Cây", en: "7-Day Quarantine Inspection Checklist", zh: "7 天隔离检查清单" })}</span>
             </span>
 
             <div className="space-y-2">
@@ -339,16 +332,12 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
                   >
                     <span>
                       {escrow.status === 'IDLE'
-                        ? isEn
-                          ? 'Step 1: Lock Test Deposits'
-                          : 'Bước 1: Ký Khóa Tiền Cọc'
+                        ? tx({ vi: "Bước 1: Ký Khóa Tiền Cọc", en: "Step 1: Lock Test Deposits", zh: "步骤 1：锁定测试押金" })
                         : escrow.status === 'DEPOSIT_LOCKED'
                         ? isEn
                           ? `Step 2: Dispatch & Start ${escrow.quarantineDays}d Timer`
                           : `Bước 2: Giao Cây & Đếm ${escrow.quarantineDays} Ngày`
-                        : isEn
-                        ? 'Step 3: Confirm Healthy & Release (+15 ❤️)'
-                        : 'Bước 3: Xác Nhận Sạch Bệnh & Hoàn Cọc (+15 ❤️)'}
+                        : tx({ vi: "Bước 3: Xác Nhận Sạch Bệnh & Hoàn Cọc (+15 ❤️)", en: "Step 3: Confirm Healthy & Release (+15 ❤️)", zh: "步骤 3：确认健康并释放押金 (+15 ❤️)" })}
                     </span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </button>
@@ -361,7 +350,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
                   className="py-2.5 px-4 rounded-2xl bg-rose-50 dark:bg-rose-950/60 hover:bg-rose-100 text-rose-700 dark:text-rose-300 border border-rose-300 dark:border-rose-800 text-xs font-bold flex items-center gap-1.5 cursor-pointer transition"
                 >
                   <AlertTriangle className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Report Pest Dispute' : 'Báo Lỗi / Tranh Chấp'}</span>
+                  <span>{tx({ vi: "Báo Lỗi / Tranh Chấp", en: "Report Pest Dispute", zh: "报告病虫害争议" })}</span>
                 </button>
               )}
             </div>
@@ -369,7 +358,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
             {isDisputeOpen && (
               <div className="p-3.5 rounded-2xl bg-rose-50/70 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 space-y-2 text-xs">
                 <label className="font-bold text-rose-900 dark:text-rose-200 block">
-                  {isEn ? 'Pest / Rot Evidence Description:' : 'Mô tả dấu hiệu sâu bệnh / hư hại:'}
+                  {tx({ vi: "Mô tả dấu hiệu sâu bệnh / hư hại:", en: "Pest / Rot Evidence Description:", zh: "病虫害/腐烂痕迹描述：" })}
                 </label>
                 <input
                   type="text"
@@ -382,7 +371,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
                   onClick={handleTriggerDispute}
                   className="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs cursor-pointer"
                 >
-                  {isEn ? 'Freeze Escrow & Attach SHA-256 Proof' : 'Đóng Băng Cọc & Nộp Bằng Chứng SHA-256'}
+                  {tx({ vi: "Đóng Băng Cọc & Nộp Bằng Chứng SHA-256", en: "Freeze Escrow & Attach SHA-256 Proof", zh: "冻结托管并附上 SHA-256 证明" })}
                 </button>
               </div>
             )}
@@ -391,7 +380,7 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
               <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 space-y-2.5 text-xs">
                 <div className="flex items-center gap-2 font-bold text-amber-900 dark:text-amber-200">
                   <Scale className="w-4 h-4 text-amber-600" />
-                  <span>{isEn ? 'Arbiter Resolution Options' : 'Phương Án Trọng Tài Giải Quyết Tranh Chấp'}</span>
+                  <span>{tx({ vi: "Phương Án Trọng Tài Giải Quyết Tranh Chấp", en: "Arbiter Resolution Options", zh: "仲裁员解决选项" })}</span>
                 </div>
                 <p className="text-[11px] text-amber-800 dark:text-amber-300">
                   {escrow.disputeReason}
@@ -402,14 +391,14 @@ export const Web3EscrowTab: React.FC<Web3EscrowTabProps> = ({
                     onClick={() => handleResolveDispute('refund_buyer')}
                     className="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs cursor-pointer"
                   >
-                    {isEn ? '100% Refund to Receiver' : 'Hoàn 100% Cọc Cho Người Nhận'}
+                    {tx({ vi: "Hoàn 100% Cọc Cho Người Nhận", en: "100% Refund to Receiver", zh: "100% 退款给接收方" })}
                   </button>
                   <button
                     type="button"
                     onClick={() => handleResolveDispute('split_50_50')}
                     className="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs cursor-pointer"
                   >
-                    {isEn ? 'Mutual 50/50 Recovery Split' : 'Thỏa Thuận Chia Đôi 50/50'}
+                    {tx({ vi: "Thỏa Thuận Chia Đôi 50/50", en: "Mutual 50/50 Recovery Split", zh: "双方 50/50 恢复均摊" })}
                   </button>
                 </div>
               </div>

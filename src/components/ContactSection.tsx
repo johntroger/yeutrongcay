@@ -13,9 +13,10 @@ import {
   ExternalLink
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 export const ContactSection: React.FC = () => {
-  const { t, isEn } = useLanguage();
+  const { t } = useLanguage();
   const [fullname, setFullname] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
@@ -31,7 +32,7 @@ export const ContactSection: React.FC = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!fullname.trim() || (!phone.trim() && !email.trim()) || !message.trim()) {
-      setErrorMessage(isEn ? 'Please fill in your name, contact method, and message details.' : 'Vui lòng điền họ tên, phương thức liên hệ và nội dung lời nhắn.');
+      setErrorMessage(tx({ vi: "Vui lòng điền họ tên, phương thức liên hệ và nội dung lời nhắn.", en: "Please fill in your name, contact method, and message details.", zh: "请填写您的姓名、联系方式和留言详情。" }));
       return;
     }
 
@@ -122,7 +123,7 @@ export const ContactSection: React.FC = () => {
             {/* Box 1: Thông tin kênh liên hệ */}
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-forest-100 shadow-sm space-y-6">
               <h3 className="text-lg font-serif font-bold text-forest-950 border-b border-forest-50 pb-3">
-                {isEn ? 'Official Communication Channels' : 'Kênh Tiếp Nhận Chính Thức'}
+                {tx({ vi: "Kênh Tiếp Nhận Chính Thức", en: "Official Communication Channels", zh: "官方通信渠道" })}
               </h3>
 
               <div className="space-y-4 text-xs sm:text-sm">
@@ -133,7 +134,7 @@ export const ContactSection: React.FC = () => {
                     <Mail className="w-4 h-4 text-emerald-600" />
                   </div>
                   <div>
-                    <span className="block text-gray-500 text-xs">{isEn ? 'Official Email' : 'Thư điện tử chính thức'}</span>
+                    <span className="block text-gray-500 text-xs">{tx({ vi: "Thư điện tử chính thức", en: "Official Email", zh: "官方电子邮箱" })}</span>
                     <a
                       href="mailto:yeutrongcay@gmail.com"
                       className="font-bold text-forest-900 hover:text-emerald-700 transition"
@@ -149,7 +150,7 @@ export const ContactSection: React.FC = () => {
                     <Facebook className="w-4 h-4 text-blue-600" />
                   </div>
                   <div>
-                    <span className="block text-gray-500 text-xs">{isEn ? 'Facebook Community' : 'Kênh Facebook Yêu Trồng Cây'}</span>
+                    <span className="block text-gray-500 text-xs">{tx({ vi: "Kênh Facebook Yêu Trồng Cây", en: "Facebook Community", zh: "YeuTrongCay 社区" })}</span>
                     <a
                       href="https://www.facebook.com/yeutrongcay"
                       target="_blank"
@@ -168,7 +169,7 @@ export const ContactSection: React.FC = () => {
                     <Youtube className="w-4 h-4 text-red-600" />
                   </div>
                   <div>
-                    <span className="block text-gray-500 text-xs">{isEn ? 'YouTube Channel' : 'Kênh Video YouTube'}</span>
+                    <span className="block text-gray-500 text-xs">{tx({ vi: "Kênh Video YouTube", en: "YouTube Channel", zh: "YouTube 视频频道" })}</span>
                     <a
                       href="https://www.youtube.com/@yeutrongcay"
                       target="_blank"
@@ -189,7 +190,7 @@ export const ContactSection: React.FC = () => {
                     </svg>
                   </div>
                   <div>
-                    <span className="block text-gray-500 text-xs">{isEn ? 'TikTok Channel' : 'Kênh TikTok Yêu Trồng Cây'}</span>
+                    <span className="block text-gray-500 text-xs">{tx({ vi: "Kênh TikTok Yêu Trồng Cây", en: "TikTok Channel", zh: "YeuTrongCay TikTok 频道" })}</span>
                     <a
                       href="https://www.tiktok.com/@yeutrongcay_com"
                       target="_blank"
@@ -208,9 +209,9 @@ export const ContactSection: React.FC = () => {
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="block text-gray-500 text-xs">{isEn ? 'Network Hubs' : 'Mạng lưới trạm bảo tồn'}</span>
+                    <span className="block text-gray-500 text-xs">{tx({ vi: "Mạng lưới trạm bảo tồn", en: "Network Hubs", zh: "保护网络节点" })}</span>
                     <span className="font-semibold text-forest-900 leading-snug block">
-                      {isEn ? 'Hanoi · Da Nang · Ho Chi Minh City · Can Tho' : 'Hà Nội · Đà Nẵng · TP. Hồ Chí Minh · Cần Thơ'}
+                      {tx({ vi: "Hà Nội · Đà Nẵng · TP. Hồ Chí Minh · Cần Thơ", en: "Hanoi · Da Nang · Ho Chi Minh City · Can Tho", zh: "河内 · 岘港 · 胡志明市 · 芹苴" })}
                     </span>
                   </div>
                 </div>
@@ -221,7 +222,7 @@ export const ContactSection: React.FC = () => {
               <div className="pt-4 border-t border-forest-50 flex items-start gap-2.5 text-xs text-forest-800">
                 <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                 <p className="leading-relaxed">
-                  <strong>{isEn ? 'Privacy Assurance:' : 'Cam kết bảo mật:'}</strong> {isEn ? 'Your details are solely used for botanical networking, never sold or spammed.' : 'Mọi thông tin của bạn chỉ dùng để hỗ trợ kết nối cây trồng, không bán dữ liệu và tuyệt đối không gửi thư rác.'}
+                  <strong>{tx({ vi: "Cam kết bảo mật:", en: "Privacy Assurance:", zh: "隐私承诺：" })}</strong> {tx({ vi: "Mọi thông tin của bạn chỉ dùng để hỗ trợ kết nối cây trồng, không bán dữ liệu và tuyệt đối không gửi thư rác.", en: "Your details are solely used for botanical networking, never sold or spammed.", zh: "您的信息仅用于植物连接，绝不售卖数据，亦绝不发送垃圾邮件。" })}
                 </p>
               </div>
 
@@ -232,15 +233,13 @@ export const ContactSection: React.FC = () => {
               <div className="relative z-10 space-y-2">
                 <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-800/80 text-emerald-200 text-[11px] font-semibold">
                   <Sparkles className="w-3 h-3 text-emerald-300" />
-                  <span>{isEn ? 'Mission 2026 - 2030' : 'Sứ Mệnh 2026 - 2030'}</span>
+                  <span>{tx({ vi: "Sứ Mệnh 2026 - 2030", en: "Mission 2026 - 2030", zh: "2026 - 2030 使命" })}</span>
                 </div>
                 <h4 className="text-base font-serif font-bold text-white">
-                  {isEn ? 'Greening 10,000 Balconies & Preserving Indigenous Flora Genetics' : 'Cùng Phủ Xanh 10.000 Ban Công & Lưu Giữ Nguồn Gen Dược Liệu'}
+                  {tx({ vi: "Cùng Phủ Xanh 10.000 Ban Công & Lưu Giữ Nguồn Gen Dược Liệu", en: "Greening 10,000 Balconies & Preserving Indigenous Flora Genetics", zh: "共绿化 10,000 个阳台并保存药用植物基因库" })}
                 </h4>
                 <p className="text-xs text-emerald-200/90 leading-relaxed pt-1">
-                  {isEn
-                    ? 'If you are an herbalist, agronomist, or cultivator of rare native cultivars, connect with us to build a standardized botanical knowledge repository.'
-                    : 'Nếu bạn là lương y, kỹ sư nông nghiệp hoặc người có khu vườn giống quý, hãy liên hệ để cùng xây dựng kho tri thức thực vật chuẩn hóa của người Việt.'}
+                  {tx({ vi: "Nếu bạn là lương y, kỹ sư nông nghiệp hoặc người có khu vườn giống quý, hãy liên hệ để cùng xây dựng kho tri thức thực vật chuẩn hóa của người Việt.", en: "If you are an herbalist, agronomist, or cultivator of rare native cultivars, connect with us to build a standardized botanical knowledge repository.", zh: "如果您是草药师、农艺师或珍稀品种拥有者，请联系我们共同构建标准化的越南植物知识库。" })}
                 </p>
               </div>
             </div>
@@ -258,15 +257,13 @@ export const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="text-xl sm:text-2xl font-serif font-bold text-forest-950">
-                      {isEn ? 'Message Sent Successfully!' : 'Gửi Thông Tin Thành Công!'}
+                      {tx({ vi: "Gửi Thông Tin Thành Công!", en: "Message Sent Successfully!", zh: "信息发送成功！" })}
                     </h3>
                     <p className="text-xs sm:text-sm text-forest-800 mt-2 max-w-md mx-auto leading-relaxed">
-                      {isEn
-                        ? 'Thank you for caring for our green environment! The editorial board has received your message and will respond within 24 hours.'
-                        : 'Cảm ơn tấm lòng của bạn với mầm xanh! Ban Quản Trị đã nhận được thông tin và sẽ phản hồi trong vòng 24 giờ.'}
+                      {tx({ vi: "Cảm ơn tấm lòng của bạn với mầm xanh! Ban Quản Trị đã nhận được thông tin và sẽ phản hồi trong vòng 24 giờ.", en: "Thank you for caring for our green environment! The editorial board has received your message and will respond within 24 hours.", zh: "感谢您对绿植的关爱！管理委员会已收到您的信息，将在 24 小时内回复。" })}
                     </p>
                     <div className="mt-4 inline-block bg-forest-50 px-3.5 py-1.5 rounded-xl border border-forest-100 text-xs font-mono text-forest-700">
-                      {isEn ? 'Ticket ID:' : 'Mã tiếp nhận:'} <strong>{ticketId}</strong>
+                      {tx({ vi: "Mã tiếp nhận:", en: "Ticket ID:", zh: "接收码：" })} <strong>{ticketId}</strong>
                     </div>
                   </div>
                   <div className="pt-4">
@@ -274,7 +271,7 @@ export const ContactSection: React.FC = () => {
                       onClick={resetForm}
                       className="px-6 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition shadow-xs"
                     >
-                      {isEn ? 'Send Another Message' : 'Gửi Lời Nhắn Khác'}
+                      {tx({ vi: "Gửi Lời Nhắn Khác", en: "Send Another Message", zh: "发送其他留言" })}
                     </button>
                   </div>
                 </div>
@@ -306,7 +303,7 @@ export const ContactSection: React.FC = () => {
                         required
                         value={fullname}
                         onChange={(e) => setFullname(e.target.value)}
-                        placeholder={isEn ? 'e.g., Jane Doe' : 'Ví dụ: Nguyễn Văn An'}
+                        placeholder={tx({ vi: "Ví dụ: Nguyễn Văn An", en: "e.g., Jane Doe", zh: "例如：张三" })}
                         className="w-full px-3.5 py-2.5 rounded-xl border border-forest-200 text-xs sm:text-sm text-forest-950 focus:outline-hidden focus:ring-2 focus:ring-herbal-500"
                       />
                     </div>
@@ -314,13 +311,13 @@ export const ContactSection: React.FC = () => {
                     {/* Số điện thoại */}
                     <div>
                       <label className="block text-xs font-bold text-forest-900 mb-1">
-                        {isEn ? 'Phone / Messaging' : 'Số điện thoại / Zalo'} <span className="text-gray-400 font-normal">({isEn ? 'optional' : 'tùy chọn'})</span>
+                        {tx({ vi: "Số điện thoại / Zalo", en: "Phone / Messaging", zh: "电话 / Zalo" })} <span className="text-gray-400 font-normal">({tx({ vi: "tùy chọn", en: "optional", zh: "可选" })})</span>
                       </label>
                       <input
                         type="tel"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        placeholder={isEn ? 'e.g., +84 988 888 202' : 'Ví dụ: 0912 345 678'}
+                        placeholder={tx({ vi: "Ví dụ: 0912 345 678", en: "e.g., +84 988 888 202", zh: "例如：+84 988 888 202" })}
                         className="w-full px-3.5 py-2.5 rounded-xl border border-forest-200 text-xs sm:text-sm text-forest-950 focus:outline-hidden focus:ring-2 focus:ring-herbal-500"
                       />
                     </div>
@@ -336,7 +333,7 @@ export const ContactSection: React.FC = () => {
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder={isEn ? 'gardener@example.com' : 'nhavuon@gmail.com'}
+                      placeholder={tx({ vi: "nhavuon@gmail.com", en: "gardener@example.com", zh: "gardener@example.com" })}
                       className="w-full px-3.5 py-2.5 rounded-xl border border-forest-200 text-xs sm:text-sm text-forest-950 focus:outline-hidden focus:ring-2 focus:ring-herbal-500"
                     />
                   </div>
@@ -376,7 +373,7 @@ export const ContactSection: React.FC = () => {
                       rows={5}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder={isEn ? 'Share details of your folk remedy, nursery location, or question...' : 'Chia sẻ chi tiết bài thuốc thảo dược gia truyền, kinh nghiệm thực tế hoặc nội dung bạn cần kết nối...'}
+                      placeholder={tx({ vi: "Chia sẻ chi tiết bài thuốc thảo dược gia truyền, kinh nghiệm thực tế hoặc nội dung bạn cần kết nối...", en: "Share details of your folk remedy, nursery location, or question...", zh: "分享您的草药秘方、苗圃地址或需要咨询的内容..." })}
                       className="w-full px-3.5 py-2.5 rounded-xl border border-forest-200 text-xs sm:text-sm text-forest-950 focus:outline-hidden focus:ring-2 focus:ring-herbal-500 leading-relaxed"
                     />
                   </div>

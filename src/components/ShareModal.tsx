@@ -8,6 +8,7 @@ import {
   Leaf
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { tx } from '../utils/localeUtils.ts';
 
 export interface ShareModalProps {
   isOpen: boolean;
@@ -28,14 +29,14 @@ export const ShareModal: React.FC<ShareModalProps> = ({
   imageUrl,
   badge
 }) => {
-  const { isEn } = useLanguage();
+  useLanguage();
   const [copied, setCopied] = useState(false);
 
   if (!isOpen) return null;
 
   const shareUrl = url || (typeof window !== 'undefined' ? window.location.href : 'https://yeutrongcay.com');
-  const shareTitle = title || (isEn ? 'Yeu Trong Cay - Urban Botanical Ecosystem' : 'Yêu Trồng Cây - Hệ Sinh Thái Cây Trồng Đô Thị');
-  const shareText = text || (isEn ? 'Discover urban botanical guides, AI plant clinic, and micro-farming models on Yêu Trồng Cây!' : 'Khám phá bách khoa thực vật học, bác sĩ cây trồng và nông nghiệp đô thị tại Yêu Trồng Cây!');
+  const shareTitle = title || (tx({ vi: "Yêu Trồng Cây - Hệ Sinh Thái Cây Trồng Đô Thị", en: "Yeu Trong Cay - Urban Botanical Ecosystem", zh: "YeuTrongCay - 城市植物生态系统" }));
+  const shareText = text || (tx({ vi: "Khám phá bách khoa thực vật học, bác sĩ cây trồng và nông nghiệp đô thị tại Yêu Trồng Cây!", en: "Discover urban botanical guides, AI plant clinic, and micro-farming models on Yeu Trong Cay!", zh: "在 YeuTrongCay 探索城市植物百科、AI 植物医生和微型农业模式！" }));
 
   // Thử gọi Web Share API gốc của trình duyệt (Điện thoại iOS/Android)
   const canNativeShare = typeof navigator !== 'undefined' && !!navigator.share;
@@ -92,7 +93,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
         <button
           onClick={onClose}
           className="absolute top-5 right-5 p-2 rounded-xl text-forest-700 dark:text-forest-300 hover:bg-forest-50 dark:hover:bg-forest-900/50 transition"
-          aria-label={isEn ? 'Close' : 'Đóng'}
+          aria-label={tx({ vi: "Đóng", en: "Close", zh: "关闭" })}
         >
           <X className="w-5 h-5" />
         </button>
@@ -104,10 +105,10 @@ export const ShareModal: React.FC<ShareModalProps> = ({
           </div>
           <div>
             <h3 className="text-lg font-bold text-forest-950 dark:text-cream-50 font-serif leading-tight">
-              {isEn ? 'Share to Gardeners' : 'Chia Sẻ Với Cộng Đồng Yêu Cây'}
+              {tx({ vi: "Chia Sẻ Với Cộng Đồng Yêu Cây", en: "Share to Gardeners", zh: "分享给园艺爱好者" })}
             </h3>
             <p className="text-xs text-forest-700 dark:text-forest-300/80 mt-0.5">
-              {isEn ? 'Spread green living inspiration across social channels' : 'Lan tỏa cảm hứng sống xanh đến bạn bè và hội nhóm'}
+              {tx({ vi: "Lan tỏa cảm hứng sống xanh đến bạn bè và hội nhóm", en: "Spread green living inspiration across social channels", zh: "向社群传播绿色生活灵感" })}
             </p>
           </div>
         </div>
@@ -151,14 +152,14 @@ export const ShareModal: React.FC<ShareModalProps> = ({
             className="w-full py-3 mb-5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-2xl shadow-md transition flex items-center justify-center gap-2"
           >
             <Share2 className="w-4 h-4" />
-            <span>{isEn ? 'Open Phone Share Menu (AirDrop, Apps...)' : 'Mở Menu Chia Sẻ Trên Điện Thoại'}</span>
+            <span>{tx({ vi: "Mở Menu Chia Sẻ Trên Điện Thoại", en: "Open Phone Share Menu (AirDrop, Apps...)", zh: "打开手机分享菜单 (AirDrop, Apps...)" })}</span>
           </button>
         )}
 
         {/* Mạng Xã Hội 1-Chạm (Facebook, Zalo, Twitter, Telegram) */}
         <div className="mb-5">
           <label className="block text-xs font-bold text-forest-900 dark:text-cream-200 mb-2.5">
-            {isEn ? 'Share via Social Networks:' : 'Chia sẻ trực tiếp qua:'}
+            {tx({ vi: "Chia sẻ trực tiếp qua:", en: "Share via Social Networks:", zh: "通过社交网络分享：" })}
           </label>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
             {/* Facebook */}
@@ -218,7 +219,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
         {/* Ô sao chép liên kết (Copy Link Box) */}
         <div>
           <label className="block text-xs font-bold text-forest-900 dark:text-cream-200 mb-1.5">
-            {isEn ? 'Or copy direct page link:' : 'Hoặc sao chép đường dẫn trực tiếp:'}
+            {tx({ vi: "Hoặc sao chép đường dẫn trực tiếp:", en: "Or copy direct page link:", zh: "或直接复制页面链接：" })}
           </label>
           <div className="flex items-center gap-2">
             <input
@@ -234,12 +235,12 @@ export const ShareModal: React.FC<ShareModalProps> = ({
               {copied ? (
                 <>
                   <Check className="w-4 h-4 text-white" />
-                  <span>{isEn ? 'Copied!' : 'Đã Chép!'}</span>
+                  <span>{tx({ vi: "Đã Chép!", en: "Copied!", zh: "已复制！" })}</span>
                 </>
               ) : (
                 <>
                   <Copy className="w-4 h-4" />
-                  <span>{isEn ? 'Copy' : 'Sao Chép'}</span>
+                  <span>{tx({ vi: "Sao Chép", en: "Copy", zh: "复制" })}</span>
                 </>
               )}
             </button>
@@ -250,7 +251,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({
         <div className="mt-5 pt-4 border-t border-forest-100 dark:border-forest-800/80 flex items-center justify-between text-[11px] text-forest-600 dark:text-forest-400">
           <span className="flex items-center gap-1">
             <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-            {isEn ? 'Boost green balcony awareness' : 'Cùng phủ xanh ban công đô thị'}
+            {tx({ vi: "Cùng phủ xanh ban công đô thị", en: "Boost green balcony awareness", zh: "提升城市阳台绿化意识" })}
           </span>
           <span className="font-semibold text-emerald-700 dark:text-emerald-400">
             #YeuTrongCay #UrbanFarming

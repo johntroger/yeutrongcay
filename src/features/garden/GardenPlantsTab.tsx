@@ -31,6 +31,7 @@ import {
   type GardenPlantStatusFilter
 } from '../../engines/garden/gardenStudioEngine.ts';
 import { CompactPlantCard, GamifiedPlantCard } from '../../components/garden/index.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface GardenPlantsTabProps {
   plants: GardenPlant[];
@@ -131,12 +132,10 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
           <Sprout className="w-8 h-8 sm:w-10 sm:h-10 text-emerald-600 dark:text-emerald-400" />
         </div>
         <h3 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-100 mb-2">
-          {isEn ? 'Your urban garden has no plants yet' : 'Vườn ban công của bạn chưa có chậu cây nào'}
+          {tx({ vi: "Vườn ban công của bạn chưa có chậu cây nào", en: "Your urban garden has no plants yet", zh: "您的都市花园还没有植物" })}
         </h3>
         <p className="text-sm text-forest-700 dark:text-cream-200 max-w-md mx-auto mb-6 leading-relaxed">
-          {isEn
-            ? 'Add your first pot from our botanical catalog to unlock 7-day care forecasts, seasonal alerts, and EXIF-clean Before/After timelines.'
-            : 'Thêm chậu cây đầu tiên từ danh mục chuẩn hóa để kích hoạt dự báo tưới 7 ngày, cảnh báo mùa vụ 3 miền và nhật ký ảnh Before/After.'}
+          {tx({ vi: "Thêm chậu cây đầu tiên từ danh mục chuẩn hóa để kích hoạt dự báo tưới 7 ngày, cảnh báo mùa vụ 3 miền và nhật ký ảnh Before/After.", en: "Add your first pot from our botanical catalog to unlock 7-day care forecasts, seasonal alerts, and EXIF-clean Before/After timelines.", zh: "从植物图鉴添加第一盆植物，解锁 7 天护理预测、季节警报以及清理 EXIF 的前后对比时间线。" })}
         </p>
         <div className="flex flex-wrap items-center justify-center gap-3">
           <button
@@ -145,14 +144,14 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
             className="px-5 py-2.5 rounded-2xl bg-forest-900 text-white font-bold text-sm hover:bg-forest-800 transition flex items-center gap-2 shadow-xs cursor-pointer"
           >
             <Plus className="w-4 h-4" />
-            <span>{isEn ? 'Add First Plant' : 'Thêm Chậu Cây Đầu Tiên'}</span>
+            <span>{tx({ vi: "Thêm Chậu Cây Đầu Tiên", en: "Add First Plant", zh: "添加第一棵植物" })}</span>
           </button>
           <Link
             to="/"
             className="px-5 py-2.5 rounded-2xl bg-white dark:bg-charcoal-800 border border-forest-200 dark:border-forest-700 text-forest-900 dark:text-cream-100 font-bold text-sm hover:bg-forest-50 dark:hover:bg-charcoal-700 transition flex items-center gap-2"
           >
             <Search className="w-4 h-4 text-emerald-600" />
-            <span>{isEn ? 'Explore Plant Encyclopedia' : 'Khám Phá Từ Điển Cây'}</span>
+            <span>{tx({ vi: "Khám Phá Từ Điển Cây", en: "Explore Plant Encyclopedia", zh: "探索植物百科" })}</span>
           </Link>
           {galleryCount > 0 && (
             <button
@@ -199,7 +198,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
           className="px-3.5 py-2 rounded-xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs font-bold transition flex items-center justify-center gap-1.5 shrink-0"
         >
           <Calendar className="w-3.5 h-3.5" />
-          <span>{isEn ? 'Seasonal Calendar' : 'Lịch Nông Vụ'}</span>
+          <span>{tx({ vi: "Lịch Nông Vụ", en: "Seasonal Calendar", zh: "农事历" })}</span>
           <ChevronRight className="w-3.5 h-3.5" />
         </Link>
       </div>
@@ -214,12 +213,8 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
           />
           <span>
             {hasBatchActions
-              ? isEn
-                ? 'Quick Batch Actions for Your Garden:'
-                : 'Chăm Sóc Nhanh Toàn Vườn (1-Click):'
-              : isEn
-              ? 'All pots are hydrated & fed. Optional sunlight boost:'
-              : 'Các chậu đang đủ ẩm & dinh dưỡng. Có thể tắm nắng bổ sung:'}
+              ? tx({ vi: "Chăm Sóc Nhanh Toàn Vườn (1-Click):", en: "Quick Batch Actions for Your Garden:", zh: "花园快捷批量操作：" })
+              : tx({ vi: "Các chậu đang đủ ẩm & dinh dưỡng. Có thể tắm nắng bổ sung:", en: "All pots are hydrated & fed. Optional sunlight boost:", zh: "所有植物水分与养分充足。可选阳光补充：" })}
           </span>
         </div>
 
@@ -254,7 +249,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
             className="px-3 py-1.5 rounded-xl bg-yellow-600 hover:bg-yellow-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-2xs transition cursor-pointer active:scale-95"
           >
             <Sun className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Sunlight Boost' : 'Tắm Nắng'}</span>
+            <span>{tx({ vi: "Tắm Nắng", en: "Sunlight Boost", zh: "日光浴" })}</span>
           </button>
 
           {matureCount > 0 && (
@@ -281,9 +276,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder={
-                isEn
-                  ? 'Search plants by name, species, pot type...'
-                  : 'Tìm cây theo tên, loài, loại chậu (hỗ trợ không dấu)...'
+                tx({ vi: "Tìm cây theo tên, loài, loại chậu (hỗ trợ không dấu)...", en: "Search plants by name, species, pot type...", zh: "按名称、品种、花盆类型搜索植物..." })
               }
               className="w-full pl-9 pr-3 py-2 rounded-xl border border-forest-200 dark:border-slate-700 bg-cream-50/50 dark:bg-charcoal-800 text-xs text-forest-950 dark:text-cream-100"
             />
@@ -294,10 +287,10 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
             <select
               value={zoneFilter}
               onChange={(e) => onZoneFilterChange(e.target.value as 'all' | GardenZoneId)}
-              aria-label={isEn ? 'Filter by micro-zone' : 'Lọc theo tiểu khí hậu'}
+              aria-label={tx({ vi: "Lọc theo tiểu khí hậu", en: "Filter by micro-zone", zh: "按微气候筛选" })}
               className="px-3 py-2 rounded-xl border border-forest-200 dark:border-slate-700 bg-white dark:bg-charcoal-800 text-xs font-semibold text-forest-900 dark:text-cream-100"
             >
-              <option value="all">{isEn ? 'All Micro-Zones' : 'Tất cả vị trí'}</option>
+              <option value="all">{tx({ vi: "Tất cả vị trí", en: "All Micro-Zones", zh: "所有微气候" })}</option>
               {(Object.values(GARDEN_ZONES) as Array<(typeof GARDEN_ZONES)[GardenZoneId]>).map((z) => (
                 <option key={z.id} value={z.id}>
                   {isEn ? z.shortEn : z.shortVi}
@@ -310,14 +303,14 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
               <select
                 value={sortBy}
                 onChange={(e) => onSortByChange(e.target.value as GardenPlantSortOption)}
-                aria-label={isEn ? 'Sort plants' : 'Sắp xếp cây'}
+                aria-label={tx({ vi: "Sắp xếp cây", en: "Sort plants", zh: "植物排序" })}
                 className="bg-transparent text-xs font-semibold text-forest-900 dark:text-cream-100 focus:outline-none"
               >
-                <option value="urgency">{isEn ? 'Care Urgency' : 'Ưu tiên cần chăm'}</option>
-                <option value="newest">{isEn ? 'Newest Planted' : 'Mới trồng nhất'}</option>
-                <option value="health_asc">{isEn ? 'Lowest Health First' : 'Sức khỏe thấp trước'}</option>
-                <option value="exp_desc">{isEn ? 'Highest EXP' : 'EXP cao nhất'}</option>
-                <option value="name_asc">{isEn ? 'Name A–Z' : 'Tên A–Z'}</option>
+                <option value="urgency">{tx({ vi: "Ưu tiên cần chăm", en: "Care Urgency", zh: "护理紧迫度" })}</option>
+                <option value="newest">{tx({ vi: "Mới trồng nhất", en: "Newest Planted", zh: "最新种植" })}</option>
+                <option value="health_asc">{tx({ vi: "Sức khỏe thấp trước", en: "Lowest Health First", zh: "健康度由低到高" })}</option>
+                <option value="exp_desc">{tx({ vi: "EXP cao nhất", en: "Highest EXP", zh: "经验值最高" })}</option>
+                <option value="name_asc">{tx({ vi: "Tên A–Z", en: "Name A–Z", zh: "名称 A-Z" })}</option>
               </select>
             </div>
 
@@ -332,7 +325,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
                 }`}
               >
                 <Grid2X2 className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Compact' : 'Nhỏ gọn'}</span>
+                <span>{tx({ vi: "Nhỏ gọn", en: "Compact", zh: "紧凑" })}</span>
               </button>
               <button
                 type="button"
@@ -344,7 +337,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
                 }`}
               >
                 <LayoutGrid className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Detailed' : 'Chi tiết'}</span>
+                <span>{tx({ vi: "Chi tiết", en: "Detailed", zh: "详细" })}</span>
               </button>
             </div>
           </div>
@@ -359,7 +352,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
               { key: 'thirsty', label: isEn ? `Thirsty (${thirstyCount})` : `Cần tưới (${thirstyCount})` },
               { key: 'hungry', label: isEn ? `Needs Feed (${hungryCount})` : `Cần bón (${hungryCount})` },
               { key: 'mature', label: isEn ? `Ready (${matureCount})` : `Chờ hái (${matureCount})` },
-              { key: 'nft', label: isEn ? 'NFT Minted' : 'Đã đúc NFT' }
+              { key: 'nft', label: tx({ vi: "Đã đúc NFT", en: "NFT Minted", zh: "已铸造 NFT" }) }
             ] as Array<{ key: GardenPlantStatusFilter; label: string }>
           ).map((pill) => (
             <button
@@ -383,7 +376,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
         <div className="py-12 text-center bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 space-y-3">
           <Sprout className="w-10 h-10 text-emerald-500 mx-auto opacity-60" />
           <p className="text-sm font-semibold text-forest-900 dark:text-cream-100">
-            {isEn ? 'No plants matching current filters.' : 'Không có chậu cây nào khớp bộ lọc hiện tại.'}
+            {tx({ vi: "Không có chậu cây nào khớp bộ lọc hiện tại.", en: "No plants matching current filters.", zh: "没有找到符合当前筛选的植物。" })}
           </p>
           <button
             type="button"
@@ -394,7 +387,7 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
             }}
             className="text-xs text-emerald-600 dark:text-emerald-400 font-bold hover:underline cursor-pointer"
           >
-            {isEn ? 'Reset all filters' : 'Đặt lại bộ lọc'}
+            {tx({ vi: "Đặt lại bộ lọc", en: "Reset all filters", zh: "重置所有筛选" })}
           </button>
         </div>
       ) : viewMode === 'compact' ? (

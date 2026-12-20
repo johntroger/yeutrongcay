@@ -39,6 +39,8 @@ import {
   BookOpen,
   ArrowRight
 } from 'lucide-react';
+import { tx } from '../../utils/localeUtils.ts';
+import { overlayZhMonetizationCategory, overlayZhMonetizationArticle } from '../../services/zhContentService.ts';
 
 const renderInteractiveWidget = (engineId?: string) => {
   switch (engineId) {
@@ -61,7 +63,7 @@ const renderInteractiveWidget = (engineId?: string) => {
 
 export const MonetizationArticlePage: React.FC = () => {
   const { categorySlug, slug } = useParams<{ categorySlug: string; slug: string }>();
-  const { isEn } = useLanguage();
+  const { isEn, language, zhContentRev } = useLanguage();
 
   const [readingProgress, setReadingProgress] = useState(0);
   const [isOutdoorMode, setIsOutdoorMode] = useState(false);
@@ -69,16 +71,16 @@ export const MonetizationArticlePage: React.FC = () => {
   const [activeToc, setActiveToc] = useState<string>('direct-answer');
 
   const article: ArticleFullContent | undefined = useMemo(() => {
-    return categorySlug && slug ? getFullArticle(categorySlug, slug) : undefined;
-  }, [categorySlug, slug]);
+    const raw = categorySlug && slug ? getFullArticle(categorySlug, slug) : undefined; return raw ? overlayZhMonetizationArticle(raw, language) : undefined;
+  }, [categorySlug, slug, language, zhContentRev]);
 
   const category: CategoryDefinition | undefined = useMemo(() => {
-    return categorySlug ? getCategoryBySlug(categorySlug) : undefined;
-  }, [categorySlug]);
+    const raw = categorySlug ? getCategoryBySlug(categorySlug) : undefined; return raw ? overlayZhMonetizationCategory(raw, language) : undefined;
+  }, [categorySlug, language, zhContentRev]);
 
   const relatedArticles = useMemo(() => {
     return categorySlug && slug ? getRelatedArticlesMeta(categorySlug, slug, 3) : [];
-  }, [categorySlug, slug]);
+  }, [categorySlug, slug, language, zhContentRev]);
 
   // Track Reading Progress Bar
   useEffect(() => {
@@ -151,7 +153,7 @@ export const MonetizationArticlePage: React.FC = () => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/'
           },
           {
@@ -307,7 +309,7 @@ export const MonetizationArticlePage: React.FC = () => {
               className="flex items-center hover:text-emerald-600 dark:hover:text-emerald-400 transition"
             >
               <Home className="w-3.5 h-3.5 mr-1" />
-              <span>{isEn ? 'Home' : 'Trang chủ'}</span>
+              <span>{tx({ vi: "Trang chủ", en: "Home", zh: "首页" })}</span>
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
             <Link
@@ -332,20 +334,20 @@ export const MonetizationArticlePage: React.FC = () => {
                   ? 'bg-amber-400 text-black border-amber-500 font-bold shadow-sm'
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-200'
               }`}
-              title={isEn ? 'Toggle Outdoor Sunlight Mode' : 'Chế độ ngoài vườn (Tương phản cao)'}
+              title={tx({ vi: "Chế độ ngoài vườn (Tương phản cao)", en: "Toggle Outdoor Sunlight Mode", zh: "切换户外阳光模式" })}
             >
               <Sun className="w-3.5 h-3.5" />
-              <span>{isOutdoorMode ? (isEn ? 'Outdoor Mode: ON' : 'Đang bật ngoài trời') : (isEn ? 'Outdoor Mode' : 'Chế độ ngoài vườn')}</span>
+              <span>{isOutdoorMode ? (tx({ vi: "Đang bật ngoài trời", en: "Outdoor Mode: ON", zh: "户外模式：开启" })) : (tx({ vi: "Chế độ ngoài vườn", en: "Outdoor Mode", zh: "户外模式" }))}</span>
             </button>
 
             {/* Print A5 SOP Card */}
             <button
               onClick={handlePrint}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition"
-              title={isEn ? 'Print A5 SOP Card' : 'In thẻ quy trình khổ A5'}
+              title={tx({ vi: "In thẻ quy trình khổ A5", en: "Print A5 SOP Card", zh: "打印 A5 SOP 卡片" })}
             >
               <Printer className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Print A5 SOP' : 'In thẻ SOP A5'}</span>
+              <span>{tx({ vi: "In thẻ SOP A5", en: "Print A5 SOP", zh: "打印 A5 SOP" })}</span>
             </button>
 
             {/* Share / Copy */}
@@ -354,7 +356,7 @@ export const MonetizationArticlePage: React.FC = () => {
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition"
             >
               {copiedLink ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Share2 className="w-3.5 h-3.5" />}
-              <span>{copiedLink ? (isEn ? 'Copied!' : 'Đã chép link!') : (isEn ? 'Share' : 'Chia sẻ')}</span>
+              <span>{copiedLink ? (tx({ vi: "Đã chép link!", en: "Copied!", zh: "已复制！" })) : (tx({ vi: "Chia sẻ", en: "Share", zh: "分享" }))}</span>
             </button>
           </div>
         </div>
@@ -373,7 +375,7 @@ export const MonetizationArticlePage: React.FC = () => {
 
             {article.isPillar && (
               <span className="px-2.5 py-1 rounded text-xs font-bold bg-amber-400 text-slate-950 uppercase tracking-wider">
-                {isEn ? 'Pillar Masterclass' : 'Cẩm Nang Cốt Lõi'}
+                {tx({ vi: "Cẩm Nang Cốt Lõi", en: "Pillar Masterclass", zh: "核心大师课" })}
               </span>
             )}
           </div>
@@ -405,11 +407,11 @@ export const MonetizationArticlePage: React.FC = () => {
             <div className="flex items-center space-x-4 text-xs">
               <div className="flex items-center gap-1">
                 <Calendar className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Updated' : 'Cập nhật'}: {article.lastUpdated}</span>
+                <span>{tx({ vi: "Cập nhật", en: "Updated", zh: "已更新" })}: {article.lastUpdated}</span>
               </div>
               <div className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" />
-                <span>{article.readTimeMinutes} {isEn ? 'min read' : 'phút đọc'}</span>
+                <span>{article.readTimeMinutes} {tx({ vi: "phút đọc", en: "min read", zh: "分钟阅读" })}</span>
               </div>
             </div>
           </div>
@@ -424,7 +426,7 @@ export const MonetizationArticlePage: React.FC = () => {
             <div className="sticky top-12 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
                 <BookOpen className="w-4 h-4" />
-                <span>{isEn ? 'Table of Contents' : 'Mục Lục Bài Viết'}</span>
+                <span>{tx({ vi: "Mục Lục Bài Viết", en: "Table of Contents", zh: "文章目录" })}</span>
               </div>
 
               <nav className="space-y-1.5 text-xs">
@@ -436,7 +438,7 @@ export const MonetizationArticlePage: React.FC = () => {
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
-                  1. {isEn ? 'Direct Answer (AEO)' : 'Tóm tắt trực diện AEO'}
+                  1. {tx({ vi: "Tóm tắt trực diện AEO", en: "Direct Answer (AEO)", zh: "直接解答 (AEO)" })}
                 </a>
 
                 {article.interactiveEngineId && (
@@ -448,7 +450,7 @@ export const MonetizationArticlePage: React.FC = () => {
                         : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
-                    2. {isEn ? 'Interactive Calculator' : 'Bộ công cụ tương tác'}
+                    2. {tx({ vi: "Bộ công cụ tương tác", en: "Interactive Calculator", zh: "互动计算器" })}
                   </a>
                 )}
 
@@ -460,7 +462,7 @@ export const MonetizationArticlePage: React.FC = () => {
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
-                  3. {isEn ? 'Scientific Data & Metrics' : 'Dữ liệu & Thông số khoa học'}
+                  3. {tx({ vi: "Dữ liệu & Thông số khoa học", en: "Scientific Data & Metrics", zh: "科学数据与指标" })}
                 </a>
 
                 <a
@@ -471,7 +473,7 @@ export const MonetizationArticlePage: React.FC = () => {
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
-                  4. {isEn ? 'Standard SOP Steps' : 'Quy trình thực địa SOP'}
+                  4. {tx({ vi: "Quy trình thực địa SOP", en: "Standard SOP Steps", zh: "标准 SOP 步骤" })}
                 </a>
 
                 <a
@@ -482,7 +484,7 @@ export const MonetizationArticlePage: React.FC = () => {
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
-                  5. {isEn ? 'Detailed Analysis' : 'Phân tích & Kinh nghiệm'}
+                  5. {tx({ vi: "Phân tích & Kinh nghiệm", en: "Detailed Analysis", zh: "详细分析" })}
                 </a>
 
                 {article.equipmentBOM && article.equipmentBOM.length > 0 && (
@@ -494,7 +496,7 @@ export const MonetizationArticlePage: React.FC = () => {
                         : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
-                    6. {isEn ? 'Bill of Materials' : 'Bảng kê vật tư & Thiết bị'}
+                    6. {tx({ vi: "Bảng kê vật tư & Thiết bị", en: "Bill of Materials", zh: "材料清单" })}
                   </a>
                 )}
 
@@ -507,7 +509,7 @@ export const MonetizationArticlePage: React.FC = () => {
                         : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
-                    7. {isEn ? 'Urban Safety Notice' : 'Lưu ý an toàn'}
+                    7. {tx({ vi: "Lưu ý an toàn", en: "Urban Safety Notice", zh: "城市安全须知" })}
                   </a>
                 )}
 
@@ -519,7 +521,7 @@ export const MonetizationArticlePage: React.FC = () => {
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
-                  8. {isEn ? 'FAQs & Science' : 'Hỏi đáp thường gặp'}
+                  8. {tx({ vi: "Hỏi đáp thường gặp", en: "FAQs & Science", zh: "常见问题与科学" })}
                 </a>
               </nav>
 
@@ -529,7 +531,7 @@ export const MonetizationArticlePage: React.FC = () => {
                   className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300/60 dark:border-emerald-700/60 font-bold text-xs hover:bg-emerald-100 transition shadow-sm"
                 >
                   <Printer className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Print A5 Garden Card' : 'In Thẻ Vườn Khổ A5'}</span>
+                  <span>{tx({ vi: "In Thẻ Vườn Khổ A5", en: "Print A5 Garden Card", zh: "打印 A5 花园卡片" })}</span>
                 </button>
               </div>
             </div>
@@ -559,7 +561,7 @@ export const MonetizationArticlePage: React.FC = () => {
             >
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 mb-2">
                 <Sparkles className="w-4 h-4" />
-                <span>{isEn ? 'Direct Answer / AEO Snapshot' : 'Câu Trả Lời Trực Diện (AEO Snapshot)'}</span>
+                <span>{tx({ vi: "Câu Trả Lời Trực Diện (AEO Snapshot)", en: "Direct Answer / AEO Snapshot", zh: "直接解答 / AEO 快照" })}</span>
               </div>
               <p className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed">
                 {isEn ? article.directAnswerSnippetEn : article.directAnswerSnippetVi}
@@ -571,7 +573,7 @@ export const MonetizationArticlePage: React.FC = () => {
               <section id="interactive-engine" className="scroll-mt-16 lg:scroll-mt-32 no-print">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2">
                   <Sparkles className="w-4 h-4" />
-                  <span>{isEn ? 'Interactive Simulation Engine' : 'Bộ Công Cụ Tính Toán Tương Tác'}</span>
+                  <span>{tx({ vi: "Bộ Công Cụ Tính Toán Tương Tác", en: "Interactive Simulation Engine", zh: "交互式模拟引擎" })}</span>
                 </div>
                 <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2 sm:p-6 shadow-sm overflow-hidden">
                   {renderInteractiveWidget(article.interactiveEngineId)}
@@ -583,7 +585,7 @@ export const MonetizationArticlePage: React.FC = () => {
             <section id="scientific-data" className="scroll-mt-16 lg:scroll-mt-32 space-y-6">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-1">
                 <Wrench className="w-4 h-4" />
-                <span>{isEn ? 'Empirical Benchmarks & Botanical Taxonomy' : 'Thông Số Khoa Học & Danh Pháp Thực Vật'}</span>
+                <span>{tx({ vi: "Thông Số Khoa Học & Danh Pháp Thực Vật", en: "Empirical Benchmarks & Botanical Taxonomy", zh: "实证基准与植物分类学" })}</span>
               </div>
 
               {/* Taxonomy Bar */}
@@ -591,7 +593,7 @@ export const MonetizationArticlePage: React.FC = () => {
                 <div className="bg-blue-50/70 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/80 rounded-xl p-4 flex flex-wrap items-center gap-4 text-xs sm:text-sm">
                   {article.scientificData.botanicalName && (
                     <div>
-                      <span className="text-slate-500 dark:text-slate-400">{isEn ? 'Botanical Name: ' : 'Danh pháp khoa học: '}</span>
+                      <span className="text-slate-500 dark:text-slate-400">{tx({ vi: "Danh pháp khoa học: ", en: "Botanical Name: ", zh: "植物学名：" })}</span>
                       <strong className="italic text-blue-900 dark:text-blue-200">
                         {article.scientificData.botanicalName}
                       </strong>
@@ -599,7 +601,7 @@ export const MonetizationArticlePage: React.FC = () => {
                   )}
                   {article.scientificData.family && (
                     <div>
-                      <span className="text-slate-500 dark:text-slate-400">{isEn ? 'Family: ' : 'Họ thực vật: '}</span>
+                      <span className="text-slate-500 dark:text-slate-400">{tx({ vi: "Họ thực vật: ", en: "Family: ", zh: "科：" })}</span>
                       <strong className="text-blue-900 dark:text-blue-200">
                         {article.scientificData.family}
                       </strong>
@@ -681,10 +683,10 @@ export const MonetizationArticlePage: React.FC = () => {
                 <div>
                   <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
                     <CheckCircle2 className="w-4 h-4" />
-                    <span>{isEn ? 'Standard Operating Procedure (SOP)' : 'Quy Trình Chuẩn Thực Địa (SOP)'}</span>
+                    <span>{tx({ vi: "Quy Trình Chuẩn Thực Địa (SOP)", en: "Standard Operating Procedure (SOP)", zh: "标准作业程序 (SOP)" })}</span>
                   </div>
                   <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-                    {isEn ? 'Step-by-Step Field Execution' : 'Các Bước Triển Khai Thực Tế'}
+                    {tx({ vi: "Các Bước Triển Khai Thực Tế", en: "Step-by-Step Field Execution", zh: "分步实地执行" })}
                   </h2>
                 </div>
 
@@ -693,7 +695,7 @@ export const MonetizationArticlePage: React.FC = () => {
                   className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-emerald-400 text-emerald-700 dark:text-emerald-300 font-bold text-xs hover:bg-emerald-50 dark:hover:bg-emerald-950/40 no-print"
                 >
                   <Printer className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Print SOP Card' : 'In Thẻ SOP'}</span>
+                  <span>{tx({ vi: "In Thẻ SOP", en: "Print SOP Card", zh: "打印 SOP 卡片" })}</span>
                 </button>
               </div>
 
@@ -729,7 +731,7 @@ export const MonetizationArticlePage: React.FC = () => {
                       <div className="bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800/60 rounded-xl p-3 text-xs text-emerald-900 dark:text-emerald-200 flex items-start gap-2 mb-2">
                         <Sparkles className="w-3.5 h-3.5 text-emerald-600 mt-0.5 flex-shrink-0" />
                         <div>
-                          <strong>{isEn ? 'Pro-Tip: ' : 'Mẹo hay: '}</strong>
+                          <strong>{tx({ vi: "Mẹo hay: ", en: "Pro-Tip: ", zh: "专业提示：" })}</strong>
                           <span>{st.proTip}</span>
                         </div>
                       </div>
@@ -740,7 +742,7 @@ export const MonetizationArticlePage: React.FC = () => {
                       <div className="bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-800/60 rounded-xl p-3 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2">
                         <AlertTriangle className="w-3.5 h-3.5 text-amber-600 mt-0.5 flex-shrink-0" />
                         <div>
-                          <strong>{isEn ? 'Caution: ' : 'Lưu ý cảnh báo: '}</strong>
+                          <strong>{tx({ vi: "Lưu ý cảnh báo: ", en: "Caution: ", zh: "注意：" })}</strong>
                           <span>{st.caution}</span>
                         </div>
                       </div>
@@ -757,7 +759,7 @@ export const MonetizationArticlePage: React.FC = () => {
             >
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2">
                 <BookOpen className="w-4 h-4" />
-                <span>{isEn ? 'In-Depth Analysis & Insights' : 'Phân Tích Chuyên Sâu & Kinh Nghiệm'}</span>
+                <span>{tx({ vi: "Phân Tích Chuyên Sâu & Kinh Nghiệm", en: "In-Depth Analysis & Insights", zh: "深度分析与见解" })}</span>
               </div>
 
               <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 space-y-4">
@@ -777,16 +779,16 @@ export const MonetizationArticlePage: React.FC = () => {
               <section id="equipment-bom" className="scroll-mt-16 lg:scroll-mt-32 space-y-4">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400 mb-1">
                   <Wrench className="w-4 h-4" />
-                  <span>{isEn ? 'Bill of Materials & Estimated Costs' : 'Bảng Kê Vật Tư & Thiết Bị Thực Tế'}</span>
+                  <span>{tx({ vi: "Bảng Kê Vật Tư & Thiết Bị Thực Tế", en: "Bill of Materials & Estimated Costs", zh: "物料清单与预估成本" })}</span>
                 </div>
 
                 <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
                   <table className="w-full text-left text-xs sm:text-sm">
                     <thead className="bg-purple-50/60 dark:bg-purple-950/40 text-purple-900 dark:text-purple-200 font-bold border-b border-purple-100 dark:border-purple-900/60">
                       <tr>
-                        <th className="p-3.5">{isEn ? 'Item Description' : 'Tên vật tư / thiết bị'}</th>
-                        <th className="p-3.5">{isEn ? 'Est. Cost (VND)' : 'Đơn giá ước tính'}</th>
-                        <th className="p-3.5">{isEn ? 'Where to Buy' : 'Nơi mua / Gợi ý nguồn hàng'}</th>
+                        <th className="p-3.5">{tx({ vi: "Tên vật tư / thiết bị", en: "Item Description", zh: "物品描述" })}</th>
+                        <th className="p-3.5">{tx({ vi: "Đơn giá ước tính", en: "Est. Cost (VND)", zh: "预估成本 (VND)" })}</th>
+                        <th className="p-3.5">{tx({ vi: "Nơi mua / Gợi ý nguồn hàng", en: "Where to Buy", zh: "购买地点" })}</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
@@ -818,7 +820,7 @@ export const MonetizationArticlePage: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="text-sm sm:text-base font-bold text-amber-950 dark:text-amber-200 mb-1">
-                      {isEn ? 'Urban Safety & Ecological Caution' : 'Lưu Ý An Toàn Đô Thị & Thú Cưng / Trẻ Nhỏ'}
+                      {tx({ vi: "Lưu Ý An Toàn Đô Thị & Thú Cưng / Trẻ Nhỏ", en: "Urban Safety & Ecological Caution", zh: "城市安全与生态提醒" })}
                     </h3>
                     <p className="text-xs sm:text-sm text-amber-900 dark:text-amber-300 leading-relaxed">
                       {isEn ? article.urbanSafetyNoticeEn : article.urbanSafetyNoticeVi}
@@ -832,7 +834,7 @@ export const MonetizationArticlePage: React.FC = () => {
             <section id="faq-schema" className="scroll-mt-16 lg:scroll-mt-32 space-y-4">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-1">
                 <HelpCircle className="w-4 h-4" />
-                <span>{isEn ? 'Frequently Asked Questions' : 'Câu Hỏi Thường Gặp & Giải Đáp Khoa Học'}</span>
+                <span>{tx({ vi: "Câu Hỏi Thường Gặp & Giải Đáp Khoa Học", en: "Frequently Asked Questions", zh: "常见问题解答" })}</span>
               </div>
 
               <div className="space-y-3">
@@ -861,13 +863,13 @@ export const MonetizationArticlePage: React.FC = () => {
               <section id="related-guides" className="scroll-mt-16 lg:scroll-mt-32 pt-8 border-t border-slate-200 dark:border-slate-800 no-print">
                 <div className="flex items-center justify-between mb-4">
                   <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                    {isEn ? 'Related Guides in this Category' : 'Cẩm Nang Cùng Chuyên Mục'}
+                    {tx({ vi: "Cẩm Nang Cùng Chuyên Mục", en: "Related Guides in this Category", zh: "本分类相关指南" })}
                   </h3>
                   <Link
                     to={`/${category.slug}`}
                     className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1"
                   >
-                    <span>{isEn ? 'View all' : 'Xem tất cả'}</span>
+                    <span>{tx({ vi: "Xem tất cả", en: "View all", zh: "查看全部" })}</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
@@ -893,8 +895,8 @@ export const MonetizationArticlePage: React.FC = () => {
                         </h4>
                       </div>
                       <div className="mt-3 flex items-center justify-between text-[11px] text-slate-400">
-                        <span>{rel.readTimeMinutes} {isEn ? 'min' : 'phút'}</span>
-                        <span className="text-emerald-600 font-semibold">{isEn ? 'Read SOP' : 'Xem tiếp'} →</span>
+                        <span>{rel.readTimeMinutes} {tx({ vi: "phút", en: "min", zh: "分钟" })}</span>
+                        <span className="text-emerald-600 font-semibold">{tx({ vi: "Xem tiếp", en: "Read SOP", zh: "阅读 SOP" })} →</span>
                       </div>
                     </Link>
                   ))}
@@ -914,7 +916,7 @@ export const MonetizationArticlePage: React.FC = () => {
           }`}
         >
           <Sun className="w-5 h-5 mb-0.5" />
-          <span>{isEn ? 'Outdoor' : 'Ngoài vườn'}</span>
+          <span>{tx({ vi: "Ngoài vườn", en: "Outdoor", zh: "户外" })}</span>
         </button>
 
         <button
@@ -922,7 +924,7 @@ export const MonetizationArticlePage: React.FC = () => {
           className="flex flex-col items-center text-[10px] text-slate-600 dark:text-slate-400 hover:text-emerald-600"
         >
           <Printer className="w-5 h-5 mb-0.5" />
-          <span>{isEn ? 'Print SOP' : 'In thẻ A5'}</span>
+          <span>{tx({ vi: "In thẻ A5", en: "Print SOP", zh: "打印 SOP" })}</span>
         </button>
 
         <button
@@ -930,7 +932,7 @@ export const MonetizationArticlePage: React.FC = () => {
           className="flex flex-col items-center text-[10px] text-slate-600 dark:text-slate-400 hover:text-emerald-600"
         >
           {copiedLink ? <Check className="w-5 h-5 mb-0.5 text-emerald-500" /> : <Share2 className="w-5 h-5 mb-0.5" />}
-          <span>{copiedLink ? (isEn ? 'Copied' : 'Đã chép') : (isEn ? 'Share' : 'Chia sẻ')}</span>
+          <span>{copiedLink ? (tx({ vi: "Đã chép", en: "Copied", zh: "已复制" })) : (tx({ vi: "Chia sẻ", en: "Share", zh: "分享" }))}</span>
         </button>
 
         <button
@@ -938,7 +940,7 @@ export const MonetizationArticlePage: React.FC = () => {
           className="flex flex-col items-center text-[10px] text-slate-600 dark:text-slate-400 hover:text-emerald-600"
         >
           <ArrowUp className="w-5 h-5 mb-0.5" />
-          <span>{isEn ? 'Top' : 'Lên đầu'}</span>
+          <span>{tx({ vi: "Lên đầu", en: "Top", zh: "顶部" })}</span>
         </button>
       </div>
     </div>

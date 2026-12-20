@@ -1,6 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { Scale, CheckCircle2, AlertTriangle, FileText } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 type PrimaryLandType = 'agri_perennial' | 'agri_forest' | 'residential' | 'water_surface';
 type SecondaryPurpose = 'ecotourism' | 'herbal_retreat' | 'agrivoltaics' | 'workshop_fb';
@@ -346,17 +347,15 @@ export const MultiUseLegalCheckerWidget: React.FC = () => {
           </div>
           <div>
             <h3 className="text-base sm:text-lg font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Multi-Purpose Land Legal Checker (Art. 218)' : 'Tra Cứu Điều Kiện Đất Đa Mục Đích (Điều 218)'}
+              {tx({ vi: "Tra Cứu Điều Kiện Đất Đa Mục Đích (Điều 218)", en: "Multi-Purpose Land Legal Checker (Art. 218)", zh: "多用途土地合规查询 (第 218 条)" })}
             </h3>
             <p className="text-xs text-forest-600 dark:text-forest-400">
-              {isEn
-                ? 'Cross-check primary land classification against Decree 102/2024/ND-CP'
-                : 'Đối chiếu nhanh loại đất trên Sổ đỏ với Luật Đất đai 2024 & NĐ 102/2024/NĐ-CP'}
+              {tx({ vi: "Đối chiếu nhanh loại đất trên Sổ đỏ với Luật Đất đai 2024 & NĐ 102/2024/NĐ-CP", en: "Cross-check primary land classification against Decree 102/2024/ND-CP", zh: "对照土地证分类与相关土地法规条例" })}
             </p>
           </div>
         </div>
         <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-teal-50 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
-          {isEn ? 'Legal Reference Tool' : 'Công cụ tra cứu nhanh'}
+          {tx({ vi: "Công cụ tra cứu nhanh", en: "Legal Reference Tool", zh: "法律参考工具" })}
         </span>
       </div>
 
@@ -364,7 +363,7 @@ export const MultiUseLegalCheckerWidget: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
           <label className="block text-xs font-bold text-forest-800 dark:text-cream-200 mb-1.5">
-            {isEn ? '1. Primary Land Classification' : '1. Loại đất chính trên Sổ đỏ'}
+            {tx({ vi: "1. Loại đất chính trên Sổ đỏ", en: "1. Primary Land Classification", zh: "1. 土地证主要分类" })}
           </label>
           <select
             value={landType}
@@ -381,7 +380,7 @@ export const MultiUseLegalCheckerWidget: React.FC = () => {
 
         <div>
           <label className="block text-xs font-bold text-forest-800 dark:text-cream-200 mb-1.5">
-            {isEn ? '2. Target Combined Function' : '2. Mục đích kết hợp dự kiến'}
+            {tx({ vi: "2. Mục đích kết hợp dự kiến", en: "2. Target Combined Function", zh: "2. 拟定复合功能" })}
           </label>
           <select
             value={purpose}
@@ -415,12 +414,8 @@ export const MultiUseLegalCheckerWidget: React.FC = () => {
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-sm font-bold text-forest-950 dark:text-cream-50">
                 {result.allowed
-                  ? isEn
-                    ? 'Permitted under Multi-Purpose Mechanism'
-                    : 'Được phép kết hợp đa mục đích theo luật định'
-                  : isEn
-                  ? 'Restricted — Requires Alternative Layout'
-                  : 'Hạn chế — Cần điều chỉnh phương án'}
+                  ? tx({ vi: "Được phép kết hợp đa mục đích theo luật định", en: "Permitted under Multi-Purpose Mechanism", zh: "符合多用途机制许可" })
+                  : tx({ vi: "Hạn chế — Cần điều chỉnh phương án", en: "Restricted — Requires Alternative Layout", zh: "受限 — 需调整方案" })}
               </span>
               <span className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-white/80 dark:bg-charcoal-800 text-forest-700 dark:text-emerald-300 border border-forest-200/70 dark:border-forest-700">
                 {isEn ? result.basisEn : result.basisVi}
@@ -430,7 +425,7 @@ export const MultiUseLegalCheckerWidget: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
               <div className="p-3 rounded-xl bg-white/80 dark:bg-charcoal-900/70 border border-forest-100 dark:border-forest-800">
                 <p className="font-bold text-forest-800 dark:text-emerald-300 mb-1">
-                  {isEn ? 'Area & Zoning Threshold' : 'Giới hạn tỷ lệ & Phân khu'}
+                  {tx({ vi: "Giới hạn tỷ lệ & Phân khu", en: "Area & Zoning Threshold", zh: "面积与分区阈值" })}
                 </p>
                 <p className="text-forest-700 dark:text-cream-200 leading-relaxed">
                   {isEn ? result.maxRatioEn : result.maxRatioVi}
@@ -438,7 +433,7 @@ export const MultiUseLegalCheckerWidget: React.FC = () => {
               </div>
               <div className="p-3 rounded-xl bg-white/80 dark:bg-charcoal-900/70 border border-forest-100 dark:border-forest-800">
                 <p className="font-bold text-forest-800 dark:text-emerald-300 mb-1">
-                  {isEn ? 'Structural & Environmental Rule' : 'Quy chuẩn kết cấu & Môi trường'}
+                  {tx({ vi: "Quy chuẩn kết cấu & Môi trường", en: "Structural & Environmental Rule", zh: "结构与环保规则" })}
                 </p>
                 <p className="text-forest-700 dark:text-cream-200 leading-relaxed">
                   {isEn ? result.structureRuleEn : result.structureRuleVi}
@@ -449,7 +444,7 @@ export const MultiUseLegalCheckerWidget: React.FC = () => {
             <div className="pt-1">
               <p className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5 mb-1.5">
                 <FileText className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />
-                <span>{isEn ? 'Required Action Checklist:' : 'Checklist hồ sơ & kiểm tra bắt buộc:'}</span>
+                <span>{tx({ vi: "Checklist hồ sơ & kiểm tra bắt buộc:", en: "Required Action Checklist:", zh: "必选操作清单：" })}</span>
               </p>
               <ul className="space-y-1 text-xs text-forest-800 dark:text-cream-200">
                 {(isEn ? result.checklistEn : result.checklistVi).map((item, idx) => (

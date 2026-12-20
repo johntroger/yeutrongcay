@@ -42,6 +42,7 @@ import {
 } from '../config/ecosystemRegistry.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useSEO } from '../utils/useSEO.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 type SpecimenLens = 'monograph' | 'urban_ai' | 'passport';
 
@@ -407,13 +408,9 @@ export const AboutPage: React.FC = () => {
     CATEGORY_SHOWCASE.find((c) => c.id === selectedCat) || CATEGORY_SHOWCASE[0];
   const activeNftConfig = getNftClassConfig(activeCategoryConfig.defaultNftClass);
 
-  const seoTitle = isEn
-    ? 'About Yeu Trong Cay | Native Botanical Archive, AI Plant Clinic & Digital Ecology'
-    : 'Giới Thiệu Yêu Trồng Cây | Kho Tri Thức Cây Bản Địa, Bác Sĩ Cây 3s & Nông Nghiệp Số';
+  const seoTitle = tx({ vi: "Giới Thiệu Yêu Trồng Cây | Kho Tri Thức Cây Bản Địa, Bác Sĩ Cây 3s & Nông Nghiệp Số", en: "About Yeu Trong Cay | Native Botanical Archive, AI Plant Clinic & Digital Ecology", zh: "关于 YeuTrongCay | 本土植物档案、植物医生 AI 与数字生态" });
 
-  const seoDesc = isEn
-    ? 'Learn about Yeu Trong Cay (yeutrongcay.com): Vietnam’s open botanical platform uniting 310+ native plant & ecological dossiers, 3-second AI leaf diagnostics, 3-region farming calendars, neighborhood seed swaps, and zero-risk Web3 plant passports.'
-    : 'Khám phá sứ mệnh, kiến trúc 7 chuyên mục sinh thái, bộ công cụ Bác Sĩ Cây AI 3s, Lịch Nông Vụ 3 Miền, Kinh Tế Vườn và Hộ Chiếu Cây Số minh bạch của Yêu Trồng Cây (yeutrongcay.com).';
+  const seoDesc = tx({ vi: "Khám phá sứ mệnh, kiến trúc 7 chuyên mục sinh thái, bộ công cụ Bác Sĩ Cây AI 3s, Lịch Nông Vụ 3 Miền, Kinh Tế Vườn và Hộ Chiếu Cây Số minh bạch của Yêu Trồng Cây (yeutrongcay.com).", en: "Learn about Yeu Trong Cay (yeutrongcay.com): Vietnam’s open botanical platform uniting 310+ native plant & ecological dossiers, 3-second AI leaf diagnostics, 3-region farming calendars, neighborhood seed swaps, and zero-risk Web3 plant passports.", zh: "了解 YeuTrongCay (yeutrongcay.com)：越南开放式植物平台，整合了 310+ 种本土植物与生态档案、3 秒 AI 叶片诊断、三区域农事历、社区种子交换以及零风险的 Web3 植物护照。" });
 
   const jsonLdSchemas = useMemo(
     () => [
@@ -424,13 +421,13 @@ export const AboutPage: React.FC = () => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/'
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'About Yeu Trong Cay' : 'Giới thiệu Yêu Trồng Cây',
+            name: tx({ vi: "Giới thiệu Yêu Trồng Cây", en: "About Yeu Trong Cay", zh: "关于 YeuTrongCay" }),
             item: 'https://yeutrongcay.com/about'
           }
         ]
@@ -441,7 +438,7 @@ export const AboutPage: React.FC = () => {
         name: seoTitle,
         description: seoDesc,
         url: 'https://yeutrongcay.com/about',
-        inLanguage: isEn ? 'en' : 'vi-VN',
+        inLanguage: tx({ vi: "vi-VN", en: "en", zh: "zh-CN" }),
         mainEntity: {
           '@type': 'Organization',
           name: 'Yêu Trồng Cây',
@@ -511,7 +508,7 @@ export const AboutPage: React.FC = () => {
             </Link>
             <ChevronRight className="w-3 h-3 text-forest-400 shrink-0" />
             <span className="font-semibold text-forest-950 dark:text-emerald-300">
-              {isEn ? 'About Yeu Trong Cay' : 'Giới thiệu Yêu Trồng Cây'}
+              {tx({ vi: "Giới thiệu Yêu Trồng Cây", en: "About Yeu Trong Cay", zh: "关于 YeuTrongCay" })}
             </span>
           </nav>
 
@@ -522,22 +519,16 @@ export const AboutPage: React.FC = () => {
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-50 dark:bg-forest-900/70 border border-forest-200/80 dark:border-forest-700 text-forest-800 dark:text-emerald-300 text-xs font-semibold">
                 <Sprout className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
                 <span>
-                  {isEn
-                    ? 'yeutrongcay.com · Open Botanical & Urban Agro-Ecology Platform'
-                    : 'yeutrongcay.com · Hệ Sinh Thái Thực Vật Bản Địa & Nông Nghiệp Số'}
+                  {tx({ vi: "yeutrongcay.com · Hệ Sinh Thái Thực Vật Bản Địa & Nông Nghiệp Số", en: "yeutrongcay.com · Open Botanical & Urban Agro-Ecology Platform", zh: "yeutrongcay.com · 开放式植物与都市农业生态平台" })}
                 </span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[2.95rem] font-serif font-bold text-forest-950 dark:text-cream-50 leading-[1.16] tracking-tight max-w-3xl">
-                {isEn
-                  ? 'Where Vietnamese herbal heritage meets urban balconies and transparent computation.'
-                  : 'Nơi tri thức cây thuốc Việt gặp gỡ ban công phố thị và sổ cái số minh bạch.'}
+                {tx({ vi: "Nơi tri thức cây thuốc Việt gặp gỡ ban công phố thị và sổ cái số minh bạch.", en: "Where Vietnamese herbal heritage meets urban balconies and transparent computation.", zh: "在这里，越南草本传统与城市阳台及透明计算相遇。" })}
               </h1>
 
               <p className="text-base sm:text-lg text-forest-800 dark:text-forest-200/90 leading-relaxed max-w-2xl">
-                {isEn
-                  ? 'Yeu Trong Cay was built so anyone living in a concrete city apartment can identify native medicinal herbs safely, grow clean fruit in pots, diagnose leaf diseases in seconds, share cuttings with neighbors, and preserve Vietnam’s living genetic heritage.'
-                  : 'Yêu Trồng Cây ra đời để bất kỳ gia đình nào giữa phố thị bê tông cũng có thể tra cứu đúng một nhành thuốc nam, tự tay hái trái sạch trong chậu nhỏ, bắt bệnh lá sau 3 giây, đổi hạt giống cùng láng giềng và góp phần gìn giữ nguồn gen bản địa Việt Nam.'}
+                {tx({ vi: "Yêu Trồng Cây ra đời để bất kỳ gia đình nào giữa phố thị bê tông cũng có thể tra cứu đúng một nhành thuốc nam, tự tay hái trái sạch trong chậu nhỏ, bắt bệnh lá sau 3 giây, đổi hạt giống cùng láng giềng và góp phần gìn giữ nguồn gen bản địa Việt Nam.", en: "Yeu Trong Cay was built so anyone living in a concrete city apartment can identify native medicinal herbs safely, grow clean fruit in pots, diagnose leaf diseases in seconds, share cuttings with neighbors, and preserve Vietnam’s living genetic heritage.", zh: "YeuTrongCay 的诞生是为了让生活在钢筋水泥城市公寓中的任何人，都能安全地识别本土药用草药、在花盆中种植干净的水果、在几秒钟内诊断叶片病害、与邻居分享枝条，并保护越南活态的基因遗产。" })}
               </p>
 
               {/* Primary Actions */}
@@ -548,7 +539,7 @@ export const AboutPage: React.FC = () => {
                 >
                   <BookOpen className="w-4 h-4 text-herbal-300 dark:text-white" />
                   <span>
-                    {isEn ? 'Explore Botanical Archive' : 'Khám phá kho tri thức cây trồng'}
+                    {tx({ vi: "Khám phá kho tri thức cây trồng", en: "Explore Botanical Archive", zh: "探索植物档案" })}
                   </span>
                 </Link>
 
@@ -558,7 +549,7 @@ export const AboutPage: React.FC = () => {
                 >
                   <Stethoscope className="w-4 h-4 text-rose-600 dark:text-rose-400" />
                   <span>
-                    {isEn ? 'Try 3s AI Plant Doctor' : 'Thử Bác Sĩ Cây AI 3 giây'}
+                    {tx({ vi: "Thử Bác Sĩ Cây AI 3 giây", en: "Try 3s AI Plant Doctor", zh: "体验 3 秒植物医生 AI" })}
                   </span>
                 </Link>
               </div>
@@ -566,7 +557,7 @@ export const AboutPage: React.FC = () => {
               {/* Section Anchor Jump Pills */}
               <div className="pt-3 flex flex-wrap items-center gap-2 text-xs text-forest-700 dark:text-forest-300">
                 <span className="font-semibold text-forest-500 dark:text-forest-400 mr-1">
-                  {isEn ? 'On this page:' : 'Mục lục nhanh:'}
+                  {tx({ vi: "Mục lục nhanh:", en: "On this page:", zh: "本页目录：" })}
                 </span>
                 {[
                   { href: '#origin-story', labelVi: 'Câu chuyện khởi nguồn', labelEn: 'Origin Story' },
@@ -595,12 +586,10 @@ export const AboutPage: React.FC = () => {
                 <div className="px-5 py-4 bg-forest-950 text-white flex items-center justify-between gap-3">
                   <div className="min-w-0">
                     <p className="text-[11px] text-emerald-300 font-medium">
-                      {isEn
-                        ? 'Interactive Demo · How 1 Plant Lives Across 3 Layers'
-                        : 'Mô phỏng trực quan · Cách 1 loài cây hiển thị qua 3 tầng giá trị'}
+                      {tx({ vi: "Mô phỏng trực quan · Cách 1 loài cây hiển thị qua 3 tầng giá trị", en: "Interactive Demo · How 1 Plant Lives Across 3 Layers", zh: "互动演示 · 1 种植物如何跨越 3 个层级生存" })}
                     </p>
                     <h2 className="text-base sm:text-lg font-serif font-bold truncate mt-0.5">
-                      {isEn ? 'Indian Borage (Húng Chanh)' : 'Húng Chanh · Tần Dày Lá'}
+                      {tx({ vi: "Húng Chanh · Tần Dày Lá", en: "Indian Borage (Cuban Oregano)", zh: "印度琉璃繁缕（过路黄/兜唇）" })}
                     </h2>
                   </div>
                   <span className="font-mono text-[11px] px-2.5 py-1 rounded-lg bg-forest-900 text-emerald-200 border border-forest-700 shrink-0 italic">
@@ -611,7 +600,7 @@ export const AboutPage: React.FC = () => {
                 {/* Lens Switcher Tabs */}
                 <div
                   role="tablist"
-                  aria-label={isEn ? 'Botanical layers' : 'Ba lớp dữ liệu thực vật'}
+                  aria-label={tx({ vi: "Ba lớp dữ liệu thực vật", en: "Botanical layers", zh: "植物学层级" })}
                   className="grid grid-cols-3 gap-1 p-1.5 bg-cream-200/80 dark:bg-charcoal-950 border-b border-forest-100 dark:border-forest-800 text-xs"
                 >
                   <button
@@ -625,7 +614,7 @@ export const AboutPage: React.FC = () => {
                         : 'text-forest-700 dark:text-forest-400 hover:text-forest-950 dark:hover:text-cream-100'
                     }`}
                   >
-                    {isEn ? '1. Folk Wisdom' : '1. Dược tính'}
+                    {tx({ vi: "1. Dược tính", en: "1. Folk Wisdom", zh: "1. 民间智慧" })}
                   </button>
                   <button
                     type="button"
@@ -638,7 +627,7 @@ export const AboutPage: React.FC = () => {
                         : 'text-forest-700 dark:text-forest-400 hover:text-forest-950 dark:hover:text-cream-100'
                     }`}
                   >
-                    {isEn ? '2. Balcony & AI' : '2. Trồng phố & AI'}
+                    {tx({ vi: "2. Trồng phố & AI", en: "2. Balcony & AI", zh: "2. 阳台与 AI" })}
                   </button>
                   <button
                     type="button"
@@ -651,7 +640,7 @@ export const AboutPage: React.FC = () => {
                         : 'text-forest-700 dark:text-forest-400 hover:text-forest-950 dark:hover:text-cream-100'
                     }`}
                   >
-                    {isEn ? '3. NFT Passport' : '3. Hộ chiếu số'}
+                    {tx({ vi: "3. Hộ chiếu số", en: "3. NFT Passport", zh: "3. NFT 护照" })}
                   </button>
                 </div>
 
@@ -661,33 +650,27 @@ export const AboutPage: React.FC = () => {
                     <div className="space-y-3.5">
                       <div className="flex items-center justify-between text-xs">
                         <span className="font-semibold text-herbal-700 dark:text-emerald-400">
-                          {isEn ? 'Family: Lamiaceae (Mint)' : 'Họ thực vật: Lamiaceae (Hoa môi)'}
+                          {tx({ vi: "Họ thực vật: Lamiaceae (Hoa môi)", en: "Family: Lamiaceae (Mint)", zh: "科：唇形科 (Lamiaceae)" })}
                         </span>
                         <span className="px-2 py-0.5 rounded-md bg-herbal-50 dark:bg-emerald-950/60 text-herbal-700 dark:text-emerald-300 border border-herbal-200/60 dark:border-emerald-800/60 font-medium">
-                          {isEn ? 'Safe Folk Monograph' : 'Hồ sơ Nam dược chuẩn hóa'}
+                          {tx({ vi: "Hồ sơ Nam dược chuẩn hóa", en: "Safe Folk Monograph", zh: "安全民间草药专论" })}
                         </span>
                       </div>
 
                       <div className="p-3.5 rounded-2xl bg-cream-100 dark:bg-charcoal-800/80 border border-forest-100 dark:border-forest-800 text-xs space-y-2">
                         <p className="font-bold text-forest-950 dark:text-cream-50">
-                          {isEn
-                            ? 'Active Essential Oils: Carvacrol & Thymol'
-                            : 'Hoạt chất chủ đạo: Tinh dầu Carvacrol & Thymol'}
+                          {tx({ vi: "Hoạt chất chủ đạo: Tinh dầu Carvacrol & Thymol", en: "Active Essential Oils: Carvacrol & Thymol", zh: "活性精油：香车前草酚与百里香酚" })}
                         </p>
                         <p className="text-forest-800 dark:text-forest-200 leading-relaxed">
-                          {isEn
-                            ? 'Steamed double-boiler recipe: 5 fresh leaves + 2 green kumquats + 20g rock sugar for soothing seasonal throat irritation.'
-                            : 'Bài thuốc dân gian: 5 lá tươi + 2 quả quất xanh + 20g đường phèn chưng cách thủy 20 phút giúp dịu họng, tiêu đờm.'}
+                          {tx({ vi: "Bài thuốc dân gian: 5 lá tươi + 2 quả quất xanh + 20g đường phèn chưng cách thủy 20 phút giúp dịu họng, tiêu đờm.", en: "Steamed double-boiler recipe: 5 fresh leaves + 2 green kumquats + 20g rock sugar for soothing seasonal throat irritation.", zh: "双层隔水蒸食配方：5 片鲜叶 + 2 个青金桔 + 20 克冰糖，用于缓解季节性咽喉不适。" })}
                         </p>
                       </div>
 
                       <div className="p-3 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-800/50 text-xs text-amber-950 dark:text-amber-200">
                         <span className="font-bold">
-                          {isEn ? 'Safety & Look-alike Check: ' : 'Cảnh báo an toàn & nhầm lẫn: '}
+                          {tx({ vi: "Cảnh báo an toàn & nhầm lẫn: ", en: "Safety & Look-alike Check: ", zh: "安全与相似外观检查：" })}
                         </span>
-                        {isEn
-                          ? 'Velvety thick succulent leaves with lemon-oregano aroma; infants under 6 months use rock sugar instead of honey.'
-                          : 'Lá dày mọng nước phủ lông nhung thơm mùi chanh sả; trẻ dưới 6 tháng dùng đường phèn tự nhiên, không dùng mật ong.'}
+                        {tx({ vi: "Lá dày mọng nước phủ lông nhung thơm mùi chanh sả; trẻ dưới 6 tháng dùng đường phèn tự nhiên, không dùng mật ong.", en: "Velvety thick succulent leaves with lemon-oregano aroma; infants under 6 months use rock sugar instead of honey.", zh: "叶片肥厚多汁，带有柠檬与牛至的香气；6个月以下的婴儿请用冰糖代替蜂蜜。" })}
                       </div>
                     </div>
                   )}
@@ -697,19 +680,19 @@ export const AboutPage: React.FC = () => {
                       <div className="grid grid-cols-3 gap-2 text-center text-xs">
                         <div className="p-2.5 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800">
                           <span className="block text-[11px] text-forest-600 dark:text-forest-400">
-                            {isEn ? 'Sunlight' : 'Ánh sáng'}
+                            {tx({ vi: "Ánh sáng", en: "Sunlight", zh: "光照" })}
                           </span>
                           <strong className="text-forest-950 dark:text-cream-50">4–6h / ngày</strong>
                         </div>
                         <div className="p-2.5 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800">
                           <span className="block text-[11px] text-forest-600 dark:text-forest-400">
-                            {isEn ? 'Soil pH' : 'Độ pH đất'}
+                            {tx({ vi: "Độ pH đất", en: "Soil pH", zh: "土壤 pH" })}
                           </span>
                           <strong className="text-forest-950 dark:text-cream-50 font-mono">6.0 – 7.0</strong>
                         </div>
                         <div className="p-2.5 rounded-2xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-800">
                           <span className="block text-[11px] text-forest-600 dark:text-forest-400">
-                            {isEn ? 'First Harvest' : 'Thu tỉa lá'}
+                            {tx({ vi: "Thu tỉa lá", en: "First Harvest", zh: "首次采收" })}
                           </span>
                           <strong className="text-forest-950 dark:text-cream-50">20–25 ngày</strong>
                         </div>
@@ -719,15 +702,11 @@ export const AboutPage: React.FC = () => {
                         <p className="font-bold text-rose-950 dark:text-rose-200 flex items-center gap-1.5">
                           <Stethoscope className="w-3.5 h-3.5 text-rose-600 dark:text-rose-400" />
                           <span>
-                            {isEn
-                              ? 'AI Clinic Common Balcony Alert: Root Rot'
-                              : 'Bác Sĩ Cây AI cảnh báo bệnh thường gặp: Thối nhũn gốc'}
+                            {tx({ vi: "Bác Sĩ Cây AI cảnh báo bệnh thường gặp: Thối nhũn gốc", en: "AI Clinic Common Balcony Alert: Root Rot", zh: "植物医生 AI 常见阳台警报：根腐病" })}
                           </span>
                         </p>
                         <p className="text-rose-900/90 dark:text-rose-200/80 leading-relaxed">
-                          {isEn
-                            ? 'Succulent stems rot quickly if overwatered in rainy months. Mix 30% perlite/rice husk ash and elevate pots for rapid drainage.'
-                            : 'Thân mọng nước dễ úng khi mưa dầm. Phác đồ hữu cơ: trộn 30% trấu hun/đá perlite thoát nước và kê cao đáy chậu.'}
+                          {tx({ vi: "Thân mọng nước dễ úng khi mưa dầm. Phác đồ hữu cơ: trộn 30% trấu hun/đá perlite thoát nước và kê cao đáy chậu.", en: "Succulent stems rot quickly if overwatered in rainy months. Mix 30% perlite/rice husk ash and elevate pots for rapid drainage.", zh: "雨季浇水过多时，多肉茎部会迅速腐烂。混合 30% 珍珠岩或稻壳灰，并抬高花盆以利于快速排水。" })}
                         </p>
                       </div>
                     </div>
@@ -738,7 +717,7 @@ export const AboutPage: React.FC = () => {
                       <div className="p-3.5 rounded-2xl bg-forest-950 text-cream-100 border border-forest-800 space-y-2.5 text-xs">
                         <div className="flex items-center justify-between">
                           <span className="text-emerald-300 font-semibold">
-                            {isEn ? 'Botanical Dynamic NFT (1-of-1)' : 'Hộ Chiếu Thực Vật Độc Bản (1-of-1)'}
+                            {tx({ vi: "Hộ Chiếu Thực Vật Độc Bản (1-of-1)", en: "Botanical Dynamic NFT (1-of-1)", zh: "植物动态 NFT (独一无二)" })}
                           </span>
                           <span className="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-mono text-[10px]">
                             Base / Polygon Testnet
@@ -749,21 +728,19 @@ export const AboutPage: React.FC = () => {
                         </div>
                         <div className="grid grid-cols-3 gap-1.5 pt-1 text-[10px] text-center">
                           <span className="py-1 px-1.5 rounded bg-forest-900 text-forest-300">
-                            {isEn ? '1. Seedling' : '1. Mầm non'}
+                            {tx({ vi: "1. Mầm non", en: "1. Seedling", zh: "1. 幼苗" })}
                           </span>
                           <span className="py-1 px-1.5 rounded bg-forest-900 text-forest-300">
-                            {isEn ? '2. Vegetative' : '2. Thân lá'}
+                            {tx({ vi: "2. Thân lá", en: "2. Vegetative", zh: "2. 生长期" })}
                           </span>
                           <span className="py-1 px-1.5 rounded bg-emerald-600 text-white font-bold">
-                            {isEn ? '3. Mature' : '3. Thu hoạch'}
+                            {tx({ vi: "3. Thu hoạch", en: "3. Mature", zh: "3. 成熟期" })}
                           </span>
                         </div>
                       </div>
 
                       <p className="text-xs text-forest-700 dark:text-forest-300 leading-relaxed">
-                        {isEn
-                          ? 'Cryptographically anchors native cultivar origin and organic care milestones on public Testnets with zero real-money fees.'
-                          : 'Lưu dấu vân tay mật mã nguồn gốc giống cây và nhật ký canh tác hữu cơ trên sổ cái Testnet — 100% miễn phí học tập.'}
+                        {tx({ vi: "Lưu dấu vân tay mật mã nguồn gốc giống cây và nhật ký canh tác hữu cơ trên sổ cái Testnet — 100% miễn phí học tập.", en: "Cryptographically anchors native cultivar origin and organic care milestones on public Testnets with zero real-money fees.", zh: "在公开的 Testnet 上以零真实货币费用，加密锚定本土栽培品种起源和有机护理里程碑。" })}
                       </p>
                     </div>
                   )}
@@ -771,13 +748,13 @@ export const AboutPage: React.FC = () => {
                   {/* Footer link to actual Húng Chanh specimen */}
                   <div className="pt-3 border-t border-forest-100 dark:border-forest-800 flex items-center justify-between text-xs">
                     <span className="text-forest-600 dark:text-forest-400">
-                      {isEn ? 'Real profile ID: herb-01' : 'Mã hồ sơ thực tế: herb-01'}
+                      {tx({ vi: "Mã hồ sơ thực tế: herb-01", en: "Real profile ID: herb-01", zh: "真实档案 ID：herb-01" })}
                     </span>
                     <Link
                       to="/thao-duoc/hung-chanh"
                       className="font-bold text-herbal-700 dark:text-emerald-400 hover:underline inline-flex items-center gap-1"
                     >
-                      <span>{isEn ? 'Open live Húng Chanh profile' : 'Mở hồ sơ Húng Chanh thật'}</span>
+                      <span>{tx({ vi: "Mở hồ sơ Húng Chanh thật", en: "Open live Indian Borage profile", zh: "打开真实的隆头草档案" })}</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -793,9 +770,7 @@ export const AboutPage: React.FC = () => {
                 {totalKnowledgeItems}+
               </p>
               <p className="text-xs text-forest-700 dark:text-forest-300 mt-0.5">
-                {isEn
-                  ? 'Curated plant, recipe & blueprint dossiers'
-                  : 'Hồ sơ cây trồng, bản vẽ & bí phương bản địa'}
+                {tx({ vi: "Hồ sơ cây trồng, bản vẽ & bí phương bản địa", en: "Curated plant, recipe & blueprint dossiers", zh: "精选植物、食谱与蓝图档案" })}
               </p>
             </div>
             <div>
@@ -803,9 +778,7 @@ export const AboutPage: React.FC = () => {
                 7
               </p>
               <p className="text-xs text-forest-700 dark:text-forest-300 mt-0.5">
-                {isEn
-                  ? 'Dedicated ecological & urban farming domains'
-                  : 'Chuyên ngành sinh thái & nông nghiệp phố'}
+                {tx({ vi: "Chuyên ngành sinh thái & nông nghiệp phố", en: "Dedicated ecological & urban farming domains", zh: "专属生态与都市农业领域" })}
               </p>
             </div>
             <div>
@@ -813,9 +786,7 @@ export const AboutPage: React.FC = () => {
                 24 · 6
               </p>
               <p className="text-xs text-forest-700 dark:text-forest-300 mt-0.5">
-                {isEn
-                  ? 'Masterclass SOP guides & 6 live calculators'
-                  : 'Cẩm nang kinh tế vườn & 6 máy tính kỹ thuật'}
+                {tx({ vi: "Cẩm nang kinh tế vườn & 6 máy tính kỹ thuật", en: "Masterclass SOP guides & 6 live calculators", zh: "大师级 SOP 指南与 6 个实时计算器" })}
               </p>
             </div>
             <div>
@@ -823,19 +794,15 @@ export const AboutPage: React.FC = () => {
                 5
               </p>
               <p className="text-xs text-forest-700 dark:text-forest-300 mt-0.5">
-                {isEn
-                  ? 'Dynamic NFT asset classes on 5 free Testnets'
-                  : 'Lớp tài sản số Dynamic NFT trên 5 mạng Testnet'}
+                {tx({ vi: "Lớp tài sản số Dynamic NFT trên 5 mạng Testnet", en: "Dynamic NFT asset classes on 5 free Testnets", zh: "5 个免费 Testnet 上的动态 NFT 资产类别" })}
               </p>
             </div>
             <div className="col-span-2 sm:col-span-1">
               <p className="text-2xl sm:text-3xl font-serif font-bold text-forest-950 dark:text-white">
-                3 {isEn ? 'Regions' : 'Miền'}
+                3 {tx({ vi: "Miền", en: "Regions", zh: "地区" })}
               </p>
               <p className="text-xs text-forest-700 dark:text-forest-300 mt-0.5">
-                {isEn
-                  ? 'North · Central · South climate adaptation'
-                  : 'Phân hóa lịch gieo trồng Bắc · Trung · Nam'}
+                {tx({ vi: "Phân hóa lịch gieo trồng Bắc · Trung · Nam", en: "North · Central · South climate adaptation", zh: "越南北部 · 中部 · 南部气候适应" })}
               </p>
             </div>
           </div>
@@ -852,9 +819,7 @@ export const AboutPage: React.FC = () => {
                 <img
                   src="/digital_agriculture_sprout_hero.jpg"
                   alt={
-                    isEn
-                      ? 'Verdant Clarity — Luminous living sprout in crystalline geometry'
-                      : 'Triết lý Ánh Sáng Sinh Thái — Mầm sống thực vật giao thoa lăng kính số minh bạch'
+                    tx({ vi: "Triết lý Ánh Sáng Sinh Thái — Mầm sống thực vật giao thoa lăng kính số minh bạch", en: "Verdant Clarity — Luminous living sprout in crystalline geometry", zh: "苍翠明净 — 晶体几何学中的发光活体幼苗" })
                   }
                   loading="lazy"
                   className="w-full h-full object-cover"
@@ -863,14 +828,10 @@ export const AboutPage: React.FC = () => {
               <figcaption className="pt-3 px-1 flex items-start justify-between gap-4 text-xs text-forest-700 dark:text-forest-300">
                 <div>
                   <strong className="text-forest-950 dark:text-cream-100 block">
-                    {isEn
-                      ? 'Design Ethos: Verdant Clarity (Ánh Sáng Sinh Thái)'
-                      : 'Triết lý thiết kế: Ánh Sáng Sinh Thái (Verdant Clarity)'}
+                    {tx({ vi: "Triết lý thiết kế: Ánh Sáng Sinh Thái (Verdant Clarity)", en: "Design Ethos: Verdant Clarity", zh: "设计理念：苍翠明净 (Verdant Clarity)" })}
                   </strong>
                   <span>
-                    {isEn
-                      ? 'Chlorophyll vitality bathed in open morning light and verifiable digital trust.'
-                      : 'Đặt mầm sống diệp lục và thuật toán minh bạch dưới ánh sáng ban mai thoáng đạt, dễ tiếp cận cho mọi thế hệ.'}
+                    {tx({ vi: "Đặt mầm sống diệp lục và thuật toán minh bạch dưới ánh sáng ban mai thoáng đạt, dễ tiếp cận cho mọi thế hệ.", en: "Chlorophyll vitality bathed in open morning light and verifiable digital trust.", zh: "沐浴在清晨开放光线和可验证数字信任中的叶绿素活力。" })}
                   </span>
                 </div>
               </figcaption>
@@ -879,15 +840,11 @@ export const AboutPage: React.FC = () => {
             {/* Editorial Story & 3 Real Problems Solved (7 cols) */}
             <div className="lg:col-span-7 space-y-6">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50 leading-tight">
-                {isEn
-                  ? 'Bridging three quiet gaps in modern Vietnamese city life'
-                  : 'Hàn gắn ba khoảng trống thầm lặng của đời sống đô thị Việt Nam'}
+                {tx({ vi: "Hàn gắn ba khoảng trống thầm lặng của đời sống đô thị Việt Nam", en: "Bridging three quiet gaps in modern Vietnamese city life", zh: "弥合现代越南城市生活中的三个寂静鸿沟" })}
               </h2>
 
               <p className="text-sm sm:text-base text-forest-800 dark:text-forest-200 leading-relaxed max-w-3xl">
-                {isEn
-                  ? 'Across Hanoi, Da Nang, Ho Chi Minh City, and Can Tho, millions of families live on high-rise balconies yet carry deep affection for native herbs and homegrown fruit. However, urban growers repeatedly encounter three barriers that Yeu Trong Cay was purpose-built to solve:'
-                  : 'Từ Hà Nội, Đà Nẵng đến TP. Hồ Chí Minh và Cần Thơ, hàng triệu gia đình chuyển lên những căn hộ chung cư cao tầng nhưng vẫn giữ trọn niềm thương với khóm tía tô, chậu ổi sân thượng hay bát nước sâm mát gan. Thế nhưng người trồng phố thường vấp phải ba rào cản lớn mà Yêu Trồng Cây quyết tâm tháo gỡ:'}
+                {tx({ vi: "Từ Hà Nội, Đà Nẵng đến TP. Hồ Chí Minh và Cần Thơ, hàng triệu gia đình chuyển lên những căn hộ chung cư cao tầng nhưng vẫn giữ trọn niềm thương với khóm tía tô, chậu ổi sân thượng hay bát nước sâm mát gan. Thế nhưng người trồng phố thường vấp phải ba rào cản lớn mà Yêu Trồng Cây quyết tâm tháo gỡ:", en: "Across Hanoi, Da Nang, Ho Chi Minh City, and Can Tho, millions of families live on high-rise balconies yet carry deep affection for native herbs and homegrown fruit. However, urban growers repeatedly encounter three barriers that Yeu Trong Cay was purpose-built to solve:", zh: "在河内、岘港、胡志明市和芹苴，数百万家庭住在高层公寓阳台上，但对本土草药和自种水果怀有深深的情感。然而，城市种植者屡次遇到 YeuTrongCay 专为解决的三个障碍：" })}
               </p>
 
               <div className="space-y-4 pt-1">
@@ -897,14 +854,10 @@ export const AboutPage: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-bold text-sm sm:text-base text-forest-950 dark:text-cream-50">
-                      {isEn
-                        ? 'Fragmented folk herbal knowledge vs. scientific safety'
-                        : 'Tri thức cây thuốc truyền miệng thiếu đối chiếu an toàn khoa học'}
+                      {tx({ vi: "Tri thức cây thuốc truyền miệng thiếu đối chiếu an toàn khoa học", en: "Fragmented folk herbal knowledge vs. scientific safety", zh: "零散的民间草药知识与科学安全性" })}
                     </h3>
                     <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 mt-1 leading-relaxed">
-                      {isEn
-                        ? 'Social media remedies often omit botanical Latin names, toxic look-alikes, or pregnancy contraindications. We standardize every profile with clear taxonomy, active biochemistry, and explicit safety boundaries.'
-                        : 'Nhiều mẹo dân gian trên mạng thiếu tên khoa học, dễ gây nhầm lẫn cây hoang có độc hoặc bỏ sót cảnh báo cho trẻ nhỏ, phụ nữ mang thai. Chúng tôi chuẩn hóa từng hồ sơ với định danh thực vật học và ranh giới an toàn minh bạch.'}
+                      {tx({ vi: "Nhiều mẹo dân gian trên mạng thiếu tên khoa học, dễ gây nhầm lẫn cây hoang có độc hoặc bỏ sót cảnh báo cho trẻ nhỏ, phụ nữ mang thai. Chúng tôi chuẩn hóa từng hồ sơ với định danh thực vật học và ranh giới an toàn minh bạch.", en: "Social media remedies often omit botanical Latin names, toxic look-alikes, or pregnancy contraindications. We standardize every profile with clear taxonomy, active biochemistry, and explicit safety boundaries.", zh: "社交媒体上的偏方往往省略了植物拉丁名、有毒的相似植物或孕妇禁忌症。我们通过清晰的分类学、活性生物化学和明确的安全界限来标准化每个档案。" })}
                     </p>
                   </div>
                 </div>
@@ -915,14 +868,10 @@ export const AboutPage: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-bold text-sm sm:text-base text-forest-950 dark:text-cream-50">
-                      {isEn
-                        ? 'Harsh balcony microclimates and regional weather shifts'
-                        : 'Khắc nghiệt vi khí hậu ban công & khác biệt thời tiết 3 miền'}
+                      {tx({ vi: "Khắc nghiệt vi khí hậu ban công & khác biệt thời tiết 3 miền", en: "Harsh balcony microclimates and regional weather shifts", zh: "严苛的阳台微气候与区域天气变化" })}
                     </h3>
                     <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 mt-1 leading-relaxed">
-                      {isEn
-                        ? 'Advice written for rural soil fails on a 38°C west-facing concrete balcony or during Northern drizzle (nồm ẩm). Our guides, calculators, and 12-month calendar adapt specifically to container depth, sun hours, and North–Central–South seasons.'
-                        : 'Kỹ thuật trồng đất vườn rộng không thể áp nguyên xi lên ban công hướng Tây 38°C hay mùa nồm ẩm miền Bắc. Toàn bộ lịch nông vụ, bản vẽ không gian và máy tính giá thể tại đây đều thiết kế riêng cho trồng chậu đô thị 3 miền.'}
+                      {tx({ vi: "Kỹ thuật trồng đất vườn rộng không thể áp nguyên xi lên ban công hướng Tây 38°C hay mùa nồm ẩm miền Bắc. Toàn bộ lịch nông vụ, bản vẽ không gian và máy tính giá thể tại đây đều thiết kế riêng cho trồng chậu đô thị 3 miền.", en: "Advice written for rural soil fails on a 38°C west-facing concrete balcony or during Northern drizzle (humid drizzle). Our guides, calculators, and 12-month calendar adapt specifically to container depth, sun hours, and North–Central–South seasons.", zh: "为农村土壤编写的建议不适用于 38°C 朝西的混凝土阳台或北方的回南天。我们的指南、计算器和 12 个月日历专门适应容器深度、日照时间以及北部、中部和南部季节。" })}
                     </p>
                   </div>
                 </div>
@@ -933,14 +882,10 @@ export const AboutPage: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="font-bold text-sm sm:text-base text-forest-950 dark:text-cream-50">
-                      {isEn
-                        ? 'Human-centered AI & Blockchain without financial speculation'
-                        : 'Ứng dụng AI và Blockchain thực chất, không đầu cơ tài chính'}
+                      {tx({ vi: "Ứng dụng AI và Blockchain thực chất, không đầu cơ tài chính", en: "Human-centered AI & Blockchain without financial speculation", zh: "以人为本的 AI 与区块链，无金融投机" })}
                     </h3>
                     <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 mt-1 leading-relaxed">
-                      {isEn
-                        ? 'Technology should serve living ecosystems: 3-second leaf vision diagnostics for timely organic care, and zero-cost Testnet cryptographic passports to honor cultivar provenance, eco-inventions, and 10,000m² forest conservation.'
-                        : 'Công nghệ phải phục vụ sự sống: AI giúp bắt bệnh lá tức thì để cứu cây bằng thảo mộc hữu cơ; Blockchain hoạt động trên Testnet 0 đồng để định danh nguồn gen, ghi nhận tác quyền sáng chế tái chế và giám hộ rừng tự nhiên.'}
+                      {tx({ vi: "Công nghệ phải phục vụ sự sống: AI giúp bắt bệnh lá tức thì để cứu cây bằng thảo mộc hữu cơ; Blockchain hoạt động trên Testnet 0 đồng để định danh nguồn gen, ghi nhận tác quyền sáng chế tái chế và giám hộ rừng tự nhiên.", en: "Technology should serve living ecosystems: 3-second leaf vision diagnostics for timely organic care, and zero-cost Testnet cryptographic passports to honor cultivar provenance, eco-inventions, and 10,000m² forest conservation.", zh: "科技应服务于生活生态：3 秒叶片视觉诊断以实现及时的有机护理，以及零成本的 Testnet 加密护照，以纪念品种来源、生态发明和 10,000 平方米森林保护。" })}
                     </p>
                   </div>
                 </div>
@@ -958,14 +903,10 @@ export const AboutPage: React.FC = () => {
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-10">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn
-                ? 'One ecosystem, seven interconnected botanical & living domains'
-                : 'Một hệ sinh thái, bảy chuyên mục tri thức gắn kết tuần hoàn'}
+              {tx({ vi: "Một hệ sinh thái, bảy chuyên mục tri thức gắn kết tuần hoàn", en: "One ecosystem, seven interconnected botanical & living domains", zh: "一个生态系统，七个互联的植物与生活领域" })}
             </h2>
             <p className="text-sm sm:text-base text-forest-700 dark:text-forest-300 mt-2.5 leading-relaxed">
-              {isEn
-                ? 'Select any domain below to inspect what it covers, sample dossiers in the archive, and how its knowledge is certified on-chain.'
-                : 'Chọn từng chuyên mục bên dưới để xem phạm vi biên soạn, các hồ sơ tiêu biểu đang có trên hệ thống và lớp chứng nhận số tương ứng.'}
+              {tx({ vi: "Chọn từng chuyên mục bên dưới để xem phạm vi biên soạn, các hồ sơ tiêu biểu đang có trên hệ thống và lớp chứng nhận số tương ứng.", en: "Select any domain below to inspect what it covers, sample dossiers in the archive, and how its knowledge is certified on-chain.", zh: "选择以下任何领域以检查其涵盖的内容、档案中的示例档案以及其知识如何在链上得到认证。" })}
             </p>
           </div>
 
@@ -1043,7 +984,7 @@ export const AboutPage: React.FC = () => {
                   className="px-4 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs font-bold inline-flex items-center gap-1.5 transition shrink-0"
                 >
                   <span>
-                    {isEn ? 'Open Category' : 'Vào chuyên mục'}
+                    {tx({ vi: "Vào chuyên mục", en: "Open Category", zh: "打开分类" })}
                   </span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </Link>
@@ -1056,7 +997,7 @@ export const AboutPage: React.FC = () => {
               {/* Key Highlights */}
               <div className="space-y-2.5">
                 <h4 className="text-xs font-bold text-forest-900 dark:text-cream-100">
-                  {isEn ? 'What you will find inside:' : 'Nội dung trọng tâm trong chuyên mục:'}
+                  {tx({ vi: "Nội dung trọng tâm trong chuyên mục:", en: "What you will find inside:", zh: "您将在内部找到的内容：" })}
                 </h4>
                 <ul className="space-y-2">
                   {(isEn ? activeCategoryMeta.highlightsEn : activeCategoryMeta.highlightsVi).map(
@@ -1077,7 +1018,7 @@ export const AboutPage: React.FC = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                 <div className="p-4 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 space-y-2.5">
                   <span className="text-xs font-bold text-forest-900 dark:text-cream-100 block">
-                    {isEn ? 'Representative Dossiers:' : 'Hồ sơ tiêu biểu đọc ngay:'}
+                    {tx({ vi: "Hồ sơ tiêu biểu đọc ngay:", en: "Representative Dossiers:", zh: "代表性档案：" })}
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {activeCategoryMeta.samples.map((sample) => (
@@ -1097,14 +1038,14 @@ export const AboutPage: React.FC = () => {
                   <span className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                     <span>{activeNftConfig.icon}</span>
                     <span>
-                      {isEn ? 'Linked Digital Certificate:' : 'Lớp chứng nhận tài sản số:'}
+                      {tx({ vi: "Lớp chứng nhận tài sản số:", en: "Linked Digital Certificate:", zh: "链接的数字证书：" })}
                     </span>
                   </span>
                   <p className="text-xs font-semibold text-herbal-700 dark:text-emerald-400">
                     {isEn ? activeNftConfig.nameEn : activeNftConfig.nameVi}
                   </p>
                   <p className="text-[11px] text-forest-600 dark:text-forest-400">
-                    {isEn ? 'Role: ' : 'Vai trò ghi danh: '}
+                    {tx({ vi: "Vai trò ghi danh: ", en: "Role: ", zh: "角色：" })}
                     <strong className="text-forest-900 dark:text-cream-100">
                       {isEn ? activeNftConfig.ownerRoleLabelEn : activeNftConfig.ownerRoleLabelVi}
                     </strong>
@@ -1121,14 +1062,10 @@ export const AboutPage: React.FC = () => {
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn
-                ? 'Six specialized stations built for daily balcony practice'
-                : 'Sáu trạm công cụ thực chiến đồng hành mỗi ngày ngoài ban công'}
+              {tx({ vi: "Sáu trạm công cụ thực chiến đồng hành mỗi ngày ngoài ban công", en: "Six specialized stations built for daily balcony practice", zh: "为日常阳台实践构建的六个专业工作站" })}
             </h2>
             <p className="text-sm sm:text-base text-forest-700 dark:text-forest-300 mt-2.5 leading-relaxed">
-              {isEn
-                ? 'Beyond a static encyclopedia, Yeu Trong Cay equips urban growers with diagnostic, scheduling, economic, and community tools.'
-                : 'Không dừng ở một bách khoa thư tĩnh, Yêu Trồng Cây cung cấp trọn bộ công cụ chẩn đoán, lập lịch, tính toán kỹ thuật và kết nối cộng đồng.'}
+              {tx({ vi: "Không dừng ở một bách khoa thư tĩnh, Yêu Trồng Cây cung cấp trọn bộ công cụ chẩn đoán, lập lịch, tính toán kỹ thuật và kết nối cộng đồng.", en: "Beyond a static encyclopedia, Yeu Trong Cay equips urban growers with diagnostic, scheduling, economic, and community tools.", zh: "YeuTrongCay 不仅是一部静态百科全书，还为城市种植者配备了诊断、调度、经济和社区工具。" })}
             </p>
           </div>
 
@@ -1147,23 +1084,19 @@ export const AboutPage: React.FC = () => {
 
                 <div>
                   <h3 className="text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-                    {isEn
-                      ? 'AI Plant Doctor Clinic (3-Second Leaf Diagnostics)'
-                      : 'Hội Quán Bác Sĩ Cây Trồng (Chẩn Đoán Lá AI 3 Giây)'}
+                    {tx({ vi: "Hội Quán Bác Sĩ Cây Trồng (Chẩn Đoán Lá AI 3 Giây)", en: "AI Plant Doctor Clinic (3-Second Leaf Diagnostics)", zh: "植物医生 AI 诊所 (3秒叶片诊断)" })}
                   </h3>
                   <p className="text-sm text-forest-700 dark:text-forest-300 mt-2 leading-relaxed">
-                    {isEn
-                      ? 'Snap a photo of yellowing, curled, or spotted leaves to identify fungal blights, mealybugs, spider mites, or NPK deficiencies. Includes a curated case library and privacy-first BYOK support (Gemini, OpenAI, Claude).'
-                      : 'Chụp ảnh lá vàng, xoăn ngọn hay đốm rỉ sắt để nhận diện rệp sáp, nhện đỏ, nấm thán thư hoặc thiếu hụt vi lượng. Kèm thư viện ca bệnh điển hình và phác đồ sinh học hữu cơ an toàn tuyệt đối cho gia đình có trẻ nhỏ.'}
+                    {tx({ vi: "Chụp ảnh lá vàng, xoăn ngọn hay đốm rỉ sắt để nhận diện rệp sáp, nhện đỏ, nấm thán thư hoặc thiếu hụt vi lượng. Kèm thư viện ca bệnh điển hình và phác đồ sinh học hữu cơ an toàn tuyệt đối cho gia đình có trẻ nhỏ.", en: "Snap a photo of yellowing, curled, or spotted leaves to identify fungal blights, mealybugs, spider mites, or NPK deficiencies. Includes a curated case library and privacy-first BYOK support (Gemini, OpenAI, Claude).", zh: "拍摄发黄、卷曲或有斑点的叶片的照片，以识别真菌枯萎病、粉蚧、红蜘蛛或 NPK 缺乏症。包括精选病例库和注重隐私的 BYOK 支持 (Gemini、OpenAI、Claude)。" })}
                   </p>
                 </div>
 
                 <div className="flex flex-wrap gap-2 text-xs">
                   <span className="px-2.5 py-1 rounded-lg bg-cream-100 dark:bg-charcoal-800 text-forest-800 dark:text-forest-200 border border-forest-100 dark:border-forest-700">
-                    {isEn ? '100% Organic Treatment Recipes' : 'Phác đồ hữu cơ tại gia'}
+                    {tx({ vi: "Phác đồ hữu cơ tại gia", en: "100% Organic Treatment Recipes", zh: "100% 有机治疗配方" })}
                   </span>
                   <span className="px-2.5 py-1 rounded-lg bg-cream-100 dark:bg-charcoal-800 text-forest-800 dark:text-forest-200 border border-forest-100 dark:border-forest-700">
-                    {isEn ? 'Local Browser BYOK Key Privacy' : 'Bảo mật khóa AI cục bộ (BYOK)'}
+                    {tx({ vi: "Bảo mật khóa AI cục bộ (BYOK)", en: "Local Browser BYOK Key Privacy", zh: "本地浏览器 BYOK 密钥隐私" })}
                   </span>
                 </div>
               </div>
@@ -1172,7 +1105,7 @@ export const AboutPage: React.FC = () => {
                 to="/bac-si-cay-trong"
                 className="inline-flex items-center gap-1.5 text-sm font-bold text-rose-700 dark:text-rose-400 hover:underline"
               >
-                <span>{isEn ? 'Open Plant Clinic' : 'Khám bệnh lá ngay'}</span>
+                <span>{tx({ vi: "Khám bệnh lá ngay", en: "Open Plant Clinic", zh: "开放植物诊所" })}</span>
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>
@@ -1191,23 +1124,19 @@ export const AboutPage: React.FC = () => {
 
                 <div>
                   <h3 className="text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-                    {isEn
-                      ? 'Urban Green Economy Hub & 6 Agro-Engineering Calculators'
-                      : 'Cổng Kinh Tế Vườn & 6 Máy Tính Kỹ Thuật Nông Sinh Thái'}
+                    {tx({ vi: "Cổng Kinh Tế Vườn & 6 Máy Tính Kỹ Thuật Nông Sinh Thái", en: "Urban Green Economy Hub & 6 Agro-Engineering Calculators", zh: "绿色经济目录与 6 个农业工程计算器" })}
                   </h3>
                   <p className="text-sm text-forest-700 dark:text-forest-300 mt-2 leading-relaxed">
-                    {isEn
-                      ? '6 specialized silos and 24 empirical field guides covering micro-nurseries, herbal Brix processing, balcony engineering, vermiculture, 7-day microgreens, and solar drip IoT — complete with Outdoor Sunlight Reading Mode and A5 printable field cards.'
-                      : '6 chuyên mục độc lập và 24 cẩm nang thực nghiệm: từ vườn ươm nhân giống, chế biến sâu dược liệu, setup ban công, trùn quế tuần hoàn, rau mầm 7 ngày đến tưới tự động điện mặt trời — tích hợp 6 công cụ tính toán trực tiếp và in thẻ thực địa A5.'}
+                    {tx({ vi: "6 chuyên mục độc lập và 24 cẩm nang thực nghiệm: từ vườn ươm nhân giống, chế biến sâu dược liệu, setup ban công, trùn quế tuần hoàn, rau mầm 7 ngày đến tưới tự động điện mặt trời — tích hợp 6 công cụ tính toán trực tiếp và in thẻ thực địa A5.", en: "6 specialized silos and 24 empirical field guides covering micro-nurseries, herbal Brix processing, balcony engineering, vermiculture, 7-day microgreens, and solar drip IoT — complete with Outdoor Sunlight Reading Mode and A5 printable field cards.", zh: "6 个专业领域和 24 个实地指南，涵盖微型苗圃、草药 Brix 加工、阳台工程、蚯蚓养殖、7天微型绿叶菜和太阳能滴灌物联网 — 配备户外阳光阅读模式和 A5 可打印实地卡片。" })}
                   </p>
                 </div>
 
                 <div className="flex flex-wrap gap-2 text-xs">
                   <span className="px-2.5 py-1 rounded-lg bg-cream-100 dark:bg-charcoal-800 text-forest-800 dark:text-forest-200 border border-forest-100 dark:border-forest-700">
-                    {isEn ? 'Substrate · C/N · Brix · Solar Engines' : 'Tính giá thể · C/N · Độ Brix · Solar'}
+                    {tx({ vi: "Tính giá thể · C/N · Độ Brix · Solar", en: "Substrate · C/N · Brix · Solar Engines", zh: "基质 · C/N · Brix · 太阳能引擎" })}
                   </span>
                   <span className="px-2.5 py-1 rounded-lg bg-cream-100 dark:bg-charcoal-800 text-forest-800 dark:text-forest-200 border border-forest-100 dark:border-forest-700">
-                    {isEn ? 'High-Contrast Sunlight Mode' : 'Chế độ đọc ngoài nắng gắt'}
+                    {tx({ vi: "Chế độ đọc ngoài nắng gắt", en: "High-Contrast Sunlight Mode", zh: "高对比度阳光模式" })}
                   </span>
                 </div>
               </div>
@@ -1216,7 +1145,7 @@ export const AboutPage: React.FC = () => {
                 to="/kiem-tien-tu-vuon"
                 className="inline-flex items-center gap-1.5 text-sm font-bold text-amber-700 dark:text-amber-400 hover:underline"
               >
-                <span>{isEn ? 'Explore 6 Economic Silos' : 'Khám phá cổng Kinh Tế Xanh'}</span>
+                <span>{tx({ vi: "Khám phá cổng Kinh Tế Xanh", en: "Explore 6 Economic Silos", zh: "探索 6 个经济领域" })}</span>
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>
@@ -1228,19 +1157,17 @@ export const AboutPage: React.FC = () => {
                   <Leaf className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50">
-                  {isEn ? 'My Digital Garden' : 'Vườn Số Của Tôi'}
+                  {tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" })}
                 </h3>
                 <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 leading-relaxed">
-                  {isEn
-                    ? 'Track balcony pots, watering reminders, Before/After growth photos, and earn ecological Karma badges.'
-                    : 'Quản lý từng chậu cây ban công, nhắc lịch tưới, lưu nhật ký ảnh Trước/Sau và tích lũy điểm Karma xanh.'}
+                  {tx({ vi: "Quản lý từng chậu cây ban công, nhắc lịch tưới, lưu nhật ký ảnh Trước/Sau và tích lũy điểm Karma xanh.", en: "Track balcony pots, watering reminders, Before/After growth photos, and earn ecological Karma badges.", zh: "追踪阳台花盆、浇水提醒、生长前后对比照片，并赚取生态 Karma 积分。" })}
                 </p>
               </div>
               <Link
                 to="/vuon-cua-toi"
                 className="inline-flex items-center gap-1 text-xs font-bold text-herbal-700 dark:text-emerald-400 hover:underline"
               >
-                <span>{isEn ? 'Manage Garden' : 'Mở Vườn Của Tôi'}</span>
+                <span>{tx({ vi: "Mở Vườn Của Tôi", en: "Manage Garden", zh: "管理我的花园" })}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -1252,19 +1179,17 @@ export const AboutPage: React.FC = () => {
                   <Calendar className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50">
-                  {isEn ? '3-Region Calendar' : 'Lịch Nông Vụ 3 Miền'}
+                  {tx({ vi: "Lịch Nông Vụ 3 Miền", en: "3-Region Calendar", zh: "农事历" })}
                 </h3>
                 <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 leading-relaxed">
-                  {isEn
-                    ? '12-month sowing, pruning, and seasonal pest timetable tailored for Northern, Central, and Southern Vietnam.'
-                    : 'Thời khóa biểu gieo hạt, tỉa cành và phòng sâu bệnh 12 tháng chuẩn hóa riêng cho Bắc – Trung – Nam.'}
+                  {tx({ vi: "Thời khóa biểu gieo hạt, tỉa cành và phòng sâu bệnh 12 tháng chuẩn hóa riêng cho Bắc – Trung – Nam.", en: "12-month sowing, pruning, and seasonal pest timetable tailored for Northern, Central, and Southern Vietnam.", zh: "为越南北部、中部和南部量身定制的12个月播种、修剪和季节性病虫害农事历。" })}
                 </p>
               </div>
               <Link
                 to="/lich-nong-vu"
                 className="inline-flex items-center gap-1 text-xs font-bold text-teal-700 dark:text-teal-400 hover:underline"
               >
-                <span>{isEn ? 'View Timetable' : 'Xem lịch gieo trồng'}</span>
+                <span>{tx({ vi: "Xem lịch gieo trồng", en: "View Timetable", zh: "查看农事历" })}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -1276,19 +1201,17 @@ export const AboutPage: React.FC = () => {
                   <MapPin className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50">
-                  {isEn ? 'Seed & Cutting Swap' : 'Trạm Đổi Cây & Hạt'}
+                  {tx({ vi: "Trạm Đổi Cây & Hạt", en: "Seed & Cutting Swap", zh: "植物交换站" })}
                 </h3>
                 <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 leading-relaxed">
-                  {isEn
-                    ? 'Interactive Leaflet map connecting neighbors to gift heirloom seeds and cuttings with district-level privacy.'
-                    : 'Bản đồ tương tác kết nối hàng xóm tặng hạt giống, đổi cành giâm với cơ chế ẩn tọa độ nhà riêng an toàn.'}
+                  {tx({ vi: "Bản đồ tương tác kết nối hàng xóm tặng hạt giống, đổi cành giâm với cơ chế ẩn tọa độ nhà riêng an toàn.", en: "Interactive Leaflet map connecting neighbors to gift heirloom seeds and cuttings with district-level privacy.", zh: "连接邻里赠送传家宝种子和插条的交互式叶片地图，并具有区级隐私保护。" })}
                 </p>
               </div>
               <Link
                 to="/trao-doi-cay"
                 className="inline-flex items-center gap-1 text-xs font-bold text-herbal-700 dark:text-emerald-400 hover:underline"
               >
-                <span>{isEn ? 'Open Swap Map' : 'Vào bản đồ đổi cây'}</span>
+                <span>{tx({ vi: "Vào bản đồ đổi cây", en: "Open Swap Map", zh: "打开植物交换地图" })}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -1300,19 +1223,17 @@ export const AboutPage: React.FC = () => {
                   <ShieldCheck className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-serif font-bold text-forest-950 dark:text-cream-50">
-                  {isEn ? 'Web3 Plant Passport' : 'Xưởng Hộ Chiếu Số'}
+                  {tx({ vi: "Xưởng Hộ Chiếu Số", en: "Web3 Plant Passport", zh: "Web3 植物护照" })}
                 </h3>
                 <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 leading-relaxed">
-                  {isEn
-                    ? 'Mint Dynamic NFT passports, verify SHA-256 photo hashes, and learn AgriDeFi / Escrow free on Testnet.'
-                    : 'Đúc hộ chiếu Dynamic NFT, đóng dấu băm ảnh SHA-256 và thực hành AgriDeFi miễn phí trên Testnet.'}
+                  {tx({ vi: "Đúc hộ chiếu Dynamic NFT, đóng dấu băm ảnh SHA-256 và thực hành AgriDeFi miễn phí trên Testnet.", en: "Mint Dynamic NFT passports, verify SHA-256 photo hashes, and learn AgriDeFi / Escrow free on Testnet.", zh: "在 Testnet 上免费铸造动态 NFT 护照、验证 SHA-256 照片哈希，并学习 AgriDeFi 与托管。" })}
                 </p>
               </div>
               <Link
                 to="/web3-sandbox"
                 className="inline-flex items-center gap-1 text-xs font-bold text-orange-700 dark:text-orange-400 hover:underline"
               >
-                <span>{isEn ? 'Enter Sandbox' : 'Trải nghiệm Sandbox'}</span>
+                <span>{tx({ vi: "Trải nghiệm Sandbox", en: "Enter Sandbox", zh: "进入沙盒" })}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -1328,14 +1249,10 @@ export const AboutPage: React.FC = () => {
         <div className="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="max-w-3xl">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn
-                ? 'Cryptographic provenance & inclusive web engineering'
-                : 'Kiến trúc 5 lớp tài sản số & nền tảng kỹ thuật vị nhân sinh'}
+              {tx({ vi: "Kiến trúc 5 lớp tài sản số & nền tảng kỹ thuật vị nhân sinh", en: "Cryptographic provenance & inclusive web engineering", zh: "密码学溯源与包容性网络工程" })}
             </h2>
             <p className="text-sm sm:text-base text-forest-700 dark:text-forest-300 mt-2.5 leading-relaxed">
-              {isEn
-                ? 'Every piece of ecological wisdom — from an heirloom herb to a 10,000m² forest conservation lot — maps to a structured 3-stage Dynamic NFT standard, underpinned by offline-resilient web engineering.'
-                : 'Mỗi giá trị sinh thái trên Yêu Trồng Cây — từ giống thảo dược bản địa đến lô rừng bảo tồn 10.000m² — đều được chuẩn hóa qua mô hình Dynamic NFT 3 giai đoạn tiến hóa, vận hành trên kiến trúc web nhẹ, bền bỉ ngay cả khi mất mạng.'}
+              {tx({ vi: "Mỗi giá trị sinh thái trên Yêu Trồng Cây — từ giống thảo dược bản địa đến lô rừng bảo tồn 10.000m² — đều được chuẩn hóa qua mô hình Dynamic NFT 3 giai đoạn tiến hóa, vận hành trên kiến trúc web nhẹ, bền bỉ ngay cả khi mất mạng.", en: "Every piece of ecological wisdom — from an heirloom herb to a 10,000m² forest conservation lot — maps to a structured 3-stage Dynamic NFT standard, underpinned by offline-resilient web engineering.", zh: "YeuTrongCay 上的每一份生态智慧——从本土草药到 10,000 平方米的森林保护地——都映射到结构化的 3 阶段动态 NFT 标准，并由离线 resilient 网络工程支撑。" })}
             </p>
           </div>
 
@@ -1345,16 +1262,16 @@ export const AboutPage: React.FC = () => {
               <thead>
                 <tr className="border-b border-forest-200/80 dark:border-forest-800 bg-forest-50/80 dark:bg-charcoal-900 text-forest-900 dark:text-cream-100">
                   <th className="py-3.5 px-4 sm:px-6 font-bold">
-                    {isEn ? 'Digital Asset Class' : 'Lớp Tài Sản Sinh Thái Số'}
+                    {tx({ vi: "Lớp Tài Sản Sinh Thái Số", en: "Digital Asset Class", zh: "数字资产类别" })}
                   </th>
                   <th className="py-3.5 px-4 font-bold">
-                    {isEn ? 'Recognized Role' : 'Vai Trò Ghi Danh'}
+                    {tx({ vi: "Vai Trò Ghi Danh", en: "Recognized Role", zh: "公认角色" })}
                   </th>
                   <th className="py-3.5 px-4 font-bold hidden md:table-cell">
-                    {isEn ? '3-Stage Dynamic Evolution' : '3 Cấp Tiến Hóa Dynamic NFT'}
+                    {tx({ vi: "3 Cấp Tiến Hóa Dynamic NFT", en: "3-Stage Dynamic Evolution", zh: "3 阶段动态演进" })}
                   </th>
                   <th className="py-3.5 px-4 sm:px-6 font-bold">
-                    {isEn ? 'Issuance Mechanism' : 'Cơ Chế Cấp Phát'}
+                    {tx({ vi: "Cơ Chế Cấp Phát", en: "Issuance Mechanism", zh: "发行机制" })}
                   </th>
                 </tr>
               </thead>
@@ -1392,12 +1309,8 @@ export const AboutPage: React.FC = () => {
                       <td className="py-4 px-4 sm:px-6">
                         <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-white dark:bg-charcoal-800 text-forest-800 dark:text-emerald-300 border border-forest-200/80 dark:border-forest-700">
                           {nft.supplyMode === 'per_lot_10000m2'
-                            ? isEn
-                              ? 'On-site GPS · Per 10,000m² Lot'
-                              : 'Xác thực GPS thực địa · Lô 10.000m²'
-                            : isEn
-                            ? 'Exclusive 1-of-1 Provenance'
-                            : 'Độc bản 1-of-1 theo hồ sơ'}
+                            ? tx({ vi: "Xác thực GPS thực địa · Lô 10.000m²", en: "On-site GPS · Per 10,000m² Lot", zh: "现场 GPS · 每 10,000 平方米地块" })
+                            : tx({ vi: "Độc bản 1-of-1 theo hồ sơ", en: "Exclusive 1-of-1 Provenance", zh: "专属 1 对 1 溯源" })}
                         </span>
                       </td>
                     </tr>
@@ -1412,48 +1325,40 @@ export const AboutPage: React.FC = () => {
             <div className="p-5 rounded-2xl bg-cream-100 dark:bg-charcoal-950 border border-forest-100 dark:border-forest-800 space-y-2">
               <div className="flex items-center gap-2 text-forest-900 dark:text-emerald-300 font-bold text-sm">
                 <WifiOff className="w-4 h-4 text-herbal-600 dark:text-emerald-400 shrink-0" />
-                <h3>{isEn ? 'Offline-First & 24h GPS Pass' : 'Hoạt động bền bỉ khi mất sóng'}</h3>
+                <h3>{tx({ vi: "Hoạt động bền bỉ khi mất sóng", en: "Offline-First & 24h GPS Pass", zh: "离线优先与 24 小时 GPS 通行证" })}</h3>
               </div>
               <p className="text-xs text-forest-700 dark:text-forest-300 leading-relaxed">
-                {isEn
-                  ? 'Service Worker caching keeps plant guides accessible on rooftops or rural farms, plus 24-hour local GPS check-in storage for deep forest expeditions.'
-                  : 'Bộ nhớ đệm Service Worker cho phép xem lại cây đã lưu ở vùng lõm sóng, kết hợp vé check-in GPS lưu đệm 24h khi đi rừng quốc gia.'}
+                {tx({ vi: "Bộ nhớ đệm Service Worker cho phép xem lại cây đã lưu ở vùng lõm sóng, kết hợp vé check-in GPS lưu đệm 24h khi đi rừng quốc gia.", en: "Service Worker caching keeps plant guides accessible on rooftops or rural farms, plus 24-hour local GPS check-in storage for deep forest expeditions.", zh: "Service Worker 缓存使植物指南在屋顶或乡村农场也能访问，外加深林探险的 24 小时本地 GPS 签到存储。" })}
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-cream-100 dark:bg-charcoal-950 border border-forest-100 dark:border-forest-800 space-y-2">
               <div className="flex items-center gap-2 text-forest-900 dark:text-emerald-300 font-bold text-sm">
                 <Mic className="w-4 h-4 text-herbal-600 dark:text-emerald-400 shrink-0" />
-                <h3>{isEn ? 'Voice Search for Elders' : 'Tìm bằng giọng nói thân thiện'}</h3>
+                <h3>{tx({ vi: "Tìm bằng giọng nói thân thiện", en: "Voice Search for Elders", zh: "长者语音搜索" })}</h3>
               </div>
               <p className="text-xs text-forest-700 dark:text-forest-300 leading-relaxed">
-                {isEn
-                  ? 'Native Web Speech API lets seniors and soil-gloved gardeners speak plant names or symptoms directly without typing.'
-                  : 'Tích hợp nhận diện giọng nói Tiếng Việt giúp cô chú lớn tuổi hoặc người đang lấm tay làm vườn tra cứu cây mà không cần gõ phím.'}
+                {tx({ vi: "Tích hợp nhận diện giọng nói Tiếng Việt giúp cô chú lớn tuổi hoặc người đang lấm tay làm vườn tra cứu cây mà không cần gõ phím.", en: "Native Web Speech API lets seniors and soil-gloved gardeners speak plant names or symptoms directly without typing.", zh: "原生 Web 语音 API 让长者和沾满泥土的园丁无需打字即可直接说出植物名称或症状。" })}
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-cream-100 dark:bg-charcoal-950 border border-forest-100 dark:border-forest-800 space-y-2">
               <div className="flex items-center gap-2 text-forest-900 dark:text-emerald-300 font-bold text-sm">
                 <Globe className="w-4 h-4 text-herbal-600 dark:text-emerald-400 shrink-0" />
-                <h3>{isEn ? 'Instant Bilingual VI / EN' : 'Song ngữ Việt – Anh tức thì'}</h3>
+                <h3>{tx({ vi: "Song ngữ Việt – Anh tức thì", en: "Instant Bilingual VI / EN", zh: "即时中越/英越双语" })}</h3>
               </div>
               <p className="text-xs text-forest-700 dark:text-forest-300 leading-relaxed">
-                {isEn
-                  ? 'Seamless Vietnamese and English switching introduces indigenous Vietnamese ethnobotany to international researchers and diaspora families.'
-                  : 'Chuyển đổi mượt mà Tiếng Việt – Tiếng Anh cùng tên khoa học quốc tế, đưa tri thức thảo mộc bản địa Việt Nam đến bạn bè toàn cầu.'}
+                {tx({ vi: "Chuyển đổi mượt mà Tiếng Việt – Tiếng Anh cùng tên khoa học quốc tế, đưa tri thức thảo mộc bản địa Việt Nam đến bạn bè toàn cầu.", en: "Seamless Vietnamese and English switching introduces indigenous Vietnamese ethnobotany to international researchers and diaspora families.", zh: "无缝的越南语和英语切换将越南本土植物学引入国际研究人员和海外侨民家庭。" })}
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-cream-100 dark:bg-charcoal-950 border border-forest-100 dark:border-forest-800 space-y-2">
               <div className="flex items-center gap-2 text-forest-900 dark:text-emerald-300 font-bold text-sm">
                 <Lock className="w-4 h-4 text-herbal-600 dark:text-emerald-400 shrink-0" />
-                <h3>{isEn ? 'Mainnet Guard & Privacy' : 'Chặn nhầm Mainnet & Bảo mật'}</h3>
+                <h3>{tx({ vi: "Chặn nhầm Mainnet & Bảo mật", en: "Mainnet Guard & Privacy", zh: "Mainnet 保护与隐私" })}</h3>
               </div>
               <p className="text-xs text-forest-700 dark:text-forest-300 leading-relaxed">
-                {isEn
-                  ? 'EIP-1193 wallet guardrails block real-money Mainnet signing; swap maps only use voluntary district labels, never hidden GPS tracking.'
-                  : 'Tự động cảnh báo và khóa giao dịch nếu ví đang ở Mainnet tiền thật; vị trí đổi cây chỉ lưu cấp Quận/Huyện tự nguyện.'}
+                {tx({ vi: "Tự động cảnh báo và khóa giao dịch nếu ví đang ở Mainnet tiền thật; vị trí đổi cây chỉ lưu cấp Quận/Huyện tự nguyện.", en: "EIP-1193 wallet guardrails block real-money Mainnet signing; swap maps only use voluntary district labels, never hidden GPS tracking.", zh: "EIP-1193 钱包护栏阻止真实资金的 Mainnet 签名；交换地图仅使用自愿的区级标签，绝不使用隐藏的 GPS 追踪。" })}
               </p>
             </div>
           </div>
@@ -1470,15 +1375,11 @@ export const AboutPage: React.FC = () => {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forest-900 border border-forest-700 text-emerald-300 text-xs font-semibold mb-3">
               <Scale className="w-3.5 h-3.5" />
               <span>
-                {isEn
-                  ? 'Non-Negotiable Ecological & Medical Principles'
-                  : 'Ba nguyên tắc đạo đức & pháp lý bất di bất dịch'}
+                {tx({ vi: "Ba nguyên tắc đạo đức & pháp lý bất di bất dịch", en: "Non-Negotiable Ecological & Medical Principles", zh: "不可妥协的生态与医疗原则" })}
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-white">
-              {isEn
-                ? 'Growing with responsibility toward human health and wild forests'
-                : 'Làm vườn bằng sự tử tế với sức khỏe con người và rừng tự nhiên'}
+              {tx({ vi: "Làm vườn bằng sự tử tế với sức khỏe con người và rừng tự nhiên", en: "Growing with responsibility toward human health and wild forests", zh: "怀着对人类健康和野生森林的责任感进行园艺" })}
             </h2>
           </div>
 
@@ -1488,14 +1389,10 @@ export const AboutPage: React.FC = () => {
                 <HeartHandshake className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-serif font-bold text-white">
-                {isEn
-                  ? '1. Medical Humility & Herbal Safety'
-                  : '1. Minh bạch y khoa & An toàn dược liệu'}
+                {tx({ vi: "1. Minh bạch y khoa & An toàn dược liệu", en: "1. Medical Humility & Herbal Safety", zh: "1. 医学谦逊与草药安全" })}
               </h3>
               <p className="text-xs sm:text-sm text-forest-200/90 leading-relaxed">
-                {isEn
-                  ? 'Traditional remedies preserve cultural wisdom but never replace clinical diagnosis or physician prescriptions. Pregnant women, infants, and chronic patients are always advised to consult licensed doctors first.'
-                  : 'Bài thuốc dân gian là di sản văn hóa quý báu nhưng tuyệt đối không thay thế chẩn đoán hay đơn thuốc chuyên khoa. Mọi hồ sơ đều nêu rõ liều tham khảo, cảnh báo kiêng kỵ và khuyến nghị hỏi ý kiến thầy thuốc.'}
+                {tx({ vi: "Bài thuốc dân gian là di sản văn hóa quý báu nhưng tuyệt đối không thay thế chẩn đoán hay đơn thuốc chuyên khoa. Mọi hồ sơ đều nêu rõ liều tham khảo, cảnh báo kiêng kỵ và khuyến nghị hỏi ý kiến thầy thuốc.", en: "Traditional remedies preserve cultural wisdom but never replace clinical diagnosis or physician prescriptions. Pregnant women, infants, and chronic patients are always advised to consult licensed doctors first.", zh: "传统疗法保留了文化智慧，但永远不能替代临床诊断或医生处方。始终建议孕妇、婴儿和慢性病患者首先咨询持证医生。" })}
               </p>
             </div>
 
@@ -1504,14 +1401,10 @@ export const AboutPage: React.FC = () => {
                 <Compass className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-serif font-bold text-white">
-                {isEn
-                  ? '2. Zero Tolerance for Wild Forest Poaching'
-                  : '2. Nói không với săn bắt cây rừng Sách Đỏ'}
+                {tx({ vi: "2. Nói không với săn bắt cây rừng Sách Đỏ", en: "2. Zero Tolerance for Wild Forest Poaching", zh: "2. 对偷猎野生森林零容忍" })}
               </h3>
               <p className="text-xs sm:text-sm text-forest-200/90 leading-relaxed">
-                {isEn
-                  ? 'We strictly prohibit trading, uprooting, or listing endangered wild flora protected under the Vietnam Red Data Book, CITES Appendices, and Decree 84/2021/NĐ-CP. Conservation means keeping wild species thriving in their native habitats.'
-                  : 'Nghiêm cấm mọi hành vi khai thác tận diệt, mua bán các loài thực vật hoang dã nguy cấp thuộc Sách Đỏ Việt Nam, Phụ lục CITES và Nghị định 84/2021/NĐ-CP. Yêu cây là bảo vệ cây sống giữa rừng già.'}
+                {tx({ vi: "Nghiêm cấm mọi hành vi khai thác tận diệt, mua bán các loài thực vật hoang dã nguy cấp thuộc Sách Đỏ Việt Nam, Phụ lục CITES và Nghị định 84/2021/NĐ-CP. Yêu cây là bảo vệ cây sống giữa rừng già.", en: "We strictly prohibit trading, uprooting, or listing endangered wild flora protected under the Vietnam Red Data Book, CITES Appendices, and Decree 84/2021/ND-CP. Conservation means keeping wild species thriving in their native habitats.", zh: "We strictly prohibit trading, uprooting, or listing endangered wild flora protected under the Vietnam Red Data Book, CITES Appendices, and Decree 84/2021/ND-CP. Conservation means keeping wild species thriving in their native habitats." })}
               </p>
             </div>
 
@@ -1520,14 +1413,10 @@ export const AboutPage: React.FC = () => {
                 <Layers className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-serif font-bold text-white">
-                {isEn
-                  ? '3. 7-Day Biosecurity Quarantine in Swaps'
-                  : '3. Quy chuẩn cách ly 7 ngày khi đổi giống'}
+                {tx({ vi: "3. Quy chuẩn cách ly 7 ngày khi đổi giống", en: "3. 7-Day Biosecurity Quarantine in Swaps", zh: "3. 交换中 7 天生物安全检疫" })}
               </h3>
               <p className="text-xs sm:text-sm text-forest-200/90 leading-relaxed">
-                {isEn
-                  ? 'Every shared cutting or potted seedling exchanged at community stations is recommended to undergo a 7-day isolation check before joining your main balcony collection to prevent cross-garden pest transmission.'
-                  : 'Mọi cành chiết hay bầu cây giao lưu qua Trạm Đổi Cây đều được khuyến cáo cách ly theo dõi 7 ngày trước khi đặt chung vào giàn chính, ngăn chặn rệp sáp và nấm bệnh lây chéo giữa các khu vườn.'}
+                {tx({ vi: "Mọi cành chiết hay bầu cây giao lưu qua Trạm Đổi Cây đều được khuyến cáo cách ly theo dõi 7 ngày trước khi đặt chung vào giàn chính, ngăn chặn rệp sáp và nấm bệnh lây chéo giữa các khu vườn.", en: "Every shared cutting or potted seedling exchanged at community stations is recommended to undergo a 7-day isolation check before joining your main balcony collection to prevent cross-garden pest transmission.", zh: "建议在社区站点交换的每个共享插条或盆栽幼苗在加入您的主要阳台收藏之前接受 7 天的隔离检查，以防止跨花园病虫害传播。" })}
               </p>
             </div>
           </div>
@@ -1545,20 +1434,14 @@ export const AboutPage: React.FC = () => {
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-50 dark:bg-forest-900/70 border border-forest-200/80 dark:border-forest-700 text-forest-800 dark:text-emerald-300 text-xs font-semibold mb-3">
                 <Network className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
                 <span>
-                  {isEn
-                    ? 'VNEconomics Digital & Knowledge Network'
-                    : 'Mạng Lưới Tri Thức & Công Nghệ Số VNEconomics'}
+                  {tx({ vi: "Mạng Lưới Tri Thức & Công Nghệ Số VNEconomics", en: "VNEconomics Digital & Knowledge Network", zh: "VNEconomics 数字与知识网络" })}
                 </span>
               </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn
-                  ? 'Sister platforms across the VNEconomics ecosystem'
-                  : 'Các nền tảng trong hệ sinh thái VNEconomics'}
+                {tx({ vi: "Các nền tảng trong hệ sinh thái VNEconomics", en: "Sister platforms across the VNEconomics ecosystem", zh: "VNEconomics 生态系统中的姐妹平台" })}
               </h2>
               <p className="text-sm sm:text-base text-forest-700 dark:text-forest-300 mt-2.5 leading-relaxed">
-                {isEn
-                  ? 'Alongside Yeu Trong Cay in computational urban agriculture, the VNEconomics ecosystem connects digital-economy research, student marketing labs, academic dictionaries, AI language practice, and digital storefronts.'
-                  : 'Song hành cùng Yêu Trồng Cây trong lĩnh vực nông nghiệp số và thực vật bản địa, hệ sinh thái VNEconomics kết nối các cổng nghiên cứu kinh tế số, thư viện thực chiến marketing, từ điển học thuật, luyện thi AI và cửa hàng tri thức số.'}
+                {tx({ vi: "Song hành cùng Yêu Trồng Cây trong lĩnh vực nông nghiệp số và thực vật bản địa, hệ sinh thái VNEconomics kết nối các cổng nghiên cứu kinh tế số, thư viện thực chiến marketing, từ điển học thuật, luyện thi AI và cửa hàng tri thức số.", en: "Alongside Yeu Trong Cay in computational urban agriculture, the VNEconomics ecosystem connects digital-economy research, student marketing labs, academic dictionaries, AI language practice, and digital storefronts.", zh: "除了计算城市农业领域的 YeuTrongCay，VNEconomics 生态系统还连接了数字经济研究、学生营销实验室、学术词典、AI 语言实践和数字店面。" })}
               </p>
             </div>
 
@@ -1568,7 +1451,7 @@ export const AboutPage: React.FC = () => {
               rel="noopener noreferrer"
               className="px-4 py-2.5 rounded-2xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-2 transition shrink-0 self-start lg:self-auto"
             >
-              <span>{isEn ? 'Visit VNEconomics.com' : 'Truy cập VNEconomics.com'}</span>
+              <span>{tx({ vi: "Truy cập VNEconomics.com", en: "Visit VNEconomics.com", zh: "访问 VNEconomics.com" })}</span>
               <ArrowUpRight className="w-4 h-4" />
             </a>
           </div>
@@ -1611,7 +1494,7 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   <div className="pt-3 border-t border-forest-100 dark:border-forest-800/80 flex items-center justify-between text-xs font-bold text-herbal-700 dark:text-emerald-400">
-                    <span>{isEn ? 'Open website' : 'Mở trang web'}</span>
+                    <span>{tx({ vi: "Mở trang web", en: "Open website", zh: "打开网站" })}</span>
                     <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </div>
                 </a>
@@ -1629,12 +1512,10 @@ export const AboutPage: React.FC = () => {
             <div className="lg:col-span-7 space-y-6">
               <div>
                 <h2 className="text-2xl sm:text-3xl font-serif font-bold text-forest-950 dark:text-cream-50">
-                  {isEn ? 'Frequently asked questions' : 'Câu hỏi thường gặp về Yêu Trồng Cây'}
+                  {tx({ vi: "Câu hỏi thường gặp về Yêu Trồng Cây", en: "Frequently asked questions", zh: "常见问题" })}
                 </h2>
                 <p className="text-sm text-forest-700 dark:text-forest-300 mt-1.5">
-                  {isEn
-                    ? 'Clear answers on how our content, AI tools, and community stations operate.'
-                    : 'Giải đáp minh bạch về cách vận hành kho nội dung, AI chẩn đoán và cộng đồng.'}
+                  {tx({ vi: "Giải đáp minh bạch về cách vận hành kho nội dung, AI chẩn đoán và cộng đồng.", en: "Clear answers on how our content, AI tools, and community stations operate.", zh: "关于我们的内容、AI 工具和社区站点如何运作的清晰解答。" })}
                 </p>
               </div>
 
@@ -1680,20 +1561,16 @@ export const AboutPage: React.FC = () => {
                 />
                 <div>
                   <h3 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-                    {isEn ? 'Grow With Our Community' : 'Đồng Hành Cùng Yêu Trồng Cây'}
+                    {tx({ vi: "Đồng Hành Cùng Yêu Trồng Cây", en: "Grow With Our Community", zh: "与我们的社区一起成长" })}
                   </h3>
                   <p className="text-xs text-forest-600 dark:text-forest-400">
-                    {isEn
-                      ? 'Hanoi · Da Nang · Ho Chi Minh City · Can Tho'
-                      : 'Mạng lưới kết nối: Hà Nội · Đà Nẵng · TP.HCM · Cần Thơ'}
+                    {tx({ vi: "Mạng lưới kết nối: Hà Nội · Đà Nẵng · TP.HCM · Cần Thơ", en: "Hanoi · Da Nang · Ho Chi Minh City · Can Tho", zh: "河内 · 岘港 · 胡志明市 · 芹苴" })}
                   </p>
                 </div>
               </div>
 
               <p className="text-xs sm:text-sm text-forest-800 dark:text-forest-200 leading-relaxed">
-                {isEn
-                  ? 'Whether you are planting your very first pot of mint on a 2m² apartment balcony, researching indigenous Vietnamese medicinal flora, or running a sustainable urban nursery — you have a place here.'
-                  : 'Dù bạn chỉ mới giâm cành húng chanh đầu tiên ngoài ban công 2m², là người nghiên cứu dược thảo dân tộc hay một nhà vườn ươm giống tử tế — Yêu Trồng Cây luôn mở rộng cửa đón bạn cùng vun đắp.'}
+                {tx({ vi: "Dù bạn chỉ mới giâm cành húng chanh đầu tiên ngoài ban công 2m², là người nghiên cứu dược thảo dân tộc hay một nhà vườn ươm giống tử tế — Yêu Trồng Cây luôn mở rộng cửa đón bạn cùng vun đắp.", en: "Whether you are planting your very first pot of mint on a 2m² apartment balcony, researching indigenous Vietnamese medicinal flora, or running a sustainable urban nursery — you have a place here.", zh: "无论您是在 2 平方米的公寓阳台上种植您的第一盆薄荷，研究本土越南药用植物，还是经营可持续的城市苗圃——这里都有您的容身之所。" })}
               </p>
 
               {/* Direct Official Contact Channels */}
@@ -1759,7 +1636,7 @@ export const AboutPage: React.FC = () => {
                   className="w-full py-3 px-4 rounded-2xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition"
                 >
                   <Sparkles className="w-4 h-4 text-herbal-300 dark:text-white" />
-                  <span>{isEn ? 'Contribute / Contact Us' : 'Đóng góp & Liên hệ'}</span>
+                  <span>{tx({ vi: "Đóng góp & Liên hệ", en: "Contribute / Contact Us", zh: "贡献 / 联系我们" })}</span>
                 </Link>
 
                 <Link
@@ -1767,7 +1644,7 @@ export const AboutPage: React.FC = () => {
                   className="w-full py-3 px-4 rounded-2xl bg-cream-200 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-forest-950 dark:text-cream-100 border border-forest-200 dark:border-forest-700 text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 transition"
                 >
                   <MapPin className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
-                  <span>{isEn ? 'Join Seed Swap' : 'Tham gia Đổi cây'}</span>
+                  <span>{tx({ vi: "Tham gia Đổi cây", en: "Join Seed Swap", zh: "加入种子交换" })}</span>
                 </Link>
               </div>
             </div>

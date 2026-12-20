@@ -21,6 +21,7 @@ import { GardenPlant, GardenCareItemType } from '../../types/index.ts';
 import { RegionKey } from '../../data/seasonalCalendar.ts';
 import { SEED_PLANTS } from '../../data/plants.ts';
 import { detectRequiredItemForTask, GARDEN_ECO_ITEMS } from '../../services/gardenGameService.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface RegionalGuide {
   climate_tag: string;
@@ -114,10 +115,10 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
             <div className="flex items-center gap-2">
               <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-herbal-100 dark:bg-herbal-950/80 text-herbal-900 dark:text-herbal-300 border border-herbal-200 dark:border-herbal-800 flex items-center gap-1">
                 <Sparkles className="w-3.5 h-3.5 text-herbal-600" />
-                <span>{isEn ? 'Smart Urban Care Engine' : 'Trợ Lý Nông Vụ Đô Thị Thông Minh'}</span>
+                <span>{tx({ vi: "Trợ Lý Nông Vụ Đô Thị Thông Minh", en: "Smart Urban Care Engine", zh: "智能城市农业引擎" })}</span>
               </span>
               <span className="text-xs text-gray-500 dark:text-gray-400">
-                • {isEn ? 'Personalized for your micro-climate' : 'Tối ưu cho vi khí hậu từng ban công'}
+                • {tx({ vi: "Tối ưu cho vi khí hậu từng ban công", en: "Personalized for your micro-climate", zh: "为你量身定制的微气候方案" })}
               </span>
             </div>
             <h3 className="text-xl font-serif font-bold text-forest-950 dark:text-cream-50 mt-1">
@@ -133,7 +134,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
             <div className="flex items-center gap-1.5 p-1.5 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-forest-700">
               <span className="text-[11px] font-bold text-forest-700 dark:text-forest-400 px-2 flex items-center gap-1">
                 <Compass className="w-3.5 h-3.5 text-herbal-600" />
-                <span>{isEn ? 'Region:' : 'Khu Vực:'}</span>
+                <span>{tx({ vi: "Khu Vực:", en: "Region:", zh: "区域：" })}</span>
               </span>
               {(
                 [
@@ -159,10 +160,10 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
             <Link
               to={`/lich-nong-vu?month=${selectedMonth}&region=${selectedRegion}`}
               className="px-3.5 py-2 rounded-2xl bg-forest-900 hover:bg-forest-950 text-white text-xs font-bold transition flex items-center gap-1.5 shadow-xs"
-              title={isEn ? 'Open Full Seasonal Calendar' : 'Mở Trang Lịch Nông Vụ Toàn Diện'}
+              title={tx({ vi: "Mở Trang Lịch Nông Vụ Toàn Diện", en: "Open Full Seasonal Calendar", zh: "打开完整农事历" })}
             >
               <Calendar className="w-3.5 h-3.5 text-emerald-400" />
-              <span>{isEn ? 'Full Calendar' : 'Lịch Nông Vụ Chi Tiết'}</span>
+              <span>{tx({ vi: "Lịch Nông Vụ Chi Tiết", en: "Full Calendar", zh: "农事历" })}</span>
               <ChevronRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -173,7 +174,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
           <div className="flex items-center justify-between text-xs text-forest-700 dark:text-forest-400 mb-2">
             <span className="font-semibold flex items-center gap-1">
               <Calendar className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Select Month to Plan Ahead:' : 'Xem Lịch Nông Vụ Theo Tháng:'}</span>
+              <span>{tx({ vi: "Xem Lịch Nông Vụ Theo Tháng:", en: "Select Month to Plan Ahead:", zh: "选择月份提前规划：" })}</span>
             </span>
             {selectedMonth !== currentRealMonth && (
               <button
@@ -217,7 +218,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
             <div>
               <div className="flex items-center gap-2 text-xs font-bold text-forest-900 dark:text-cream-100 mb-1">
                 <Sun className="w-4 h-4 text-amber-500 shrink-0" />
-                <span>{isEn ? 'Seasonal Climate' : 'Đặc Điểm Thời Tiết'}</span>
+                <span>{tx({ vi: "Đặc Điểm Thời Tiết", en: "Seasonal Climate", zh: "季节气候" })}</span>
               </div>
               <span className="inline-block px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 dark:bg-amber-950/60 text-amber-900 dark:text-amber-300 mb-2">
                 {currentRegionalGuide.climate_tag}
@@ -233,15 +234,13 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
             <div>
               <div className="flex items-center gap-2 text-xs font-bold text-rose-950 dark:text-rose-200 mb-1">
                 <AlertTriangle className="w-4 h-4 text-rose-500 shrink-0" />
-                <span>{isEn ? 'Pest & Disease Alert' : 'Cảnh Báo Sâu Bệnh'}</span>
+                <span>{tx({ vi: "Cảnh Báo Sâu Bệnh", en: "Pest & Disease Alert", zh: "病虫害警报" })}</span>
               </div>
               <p className="text-xs font-semibold text-rose-900 dark:text-rose-300 mt-1">
                 ⚠️ {currentRegionalGuide.pest_alert}
               </p>
               <p className="text-[11px] text-rose-800/80 dark:text-rose-400 mt-2 leading-relaxed">
-                {isEn
-                  ? 'Inspect underside of young leaves. Apply cold-pressed neem oil or organic garlic extract in late afternoon.'
-                  : 'Kiểm tra kỹ mặt dưới lá non. Ưu tiên phun xịt dầu neem lạnh hoặc tinh dầu tỏi ớt vào chiều mát để phòng bệnh.'}
+                {tx({ vi: "Kiểm tra kỹ mặt dưới lá non. Ưu tiên phun xịt dầu neem lạnh hoặc tinh dầu tỏi ớt vào chiều mát để phòng bệnh.", en: "Inspect underside of young leaves. Apply cold-pressed neem oil or organic garlic extract in late afternoon.", zh: "检查嫩叶背面。下午晚些时候喷洒冷榨印楝油或大蒜提取物。" })}
               </p>
             </div>
           </div>
@@ -251,7 +250,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
             <div>
               <div className="flex items-center gap-2 text-xs font-bold text-emerald-950 dark:text-emerald-200 mb-1">
                 <Lightbulb className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>{isEn ? 'Expert Urban Tip' : 'Mẹo Vàng Từ Chuyên Gia'}</span>
+                <span>{tx({ vi: "Mẹo Vàng Từ Chuyên Gia", en: "Expert Urban Tip", zh: "专家城市园艺贴士" })}</span>
               </div>
               <p className="text-xs text-emerald-900 dark:text-emerald-300 leading-relaxed mt-1">
                 💡 {currentRegionalGuide.pro_tip}
@@ -280,7 +279,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                 </div>
                 <div className="flex items-center gap-2">
                   <span className="text-xs font-bold text-rose-600 dark:text-rose-400">
-                    +{claimedCountInThisMonth * 5} {isEn ? 'Hearts Claimed ❤️' : 'Trái Tim Đã Nhận ❤️'}
+                    +{claimedCountInThisMonth * 5} {tx({ vi: "Trái Tim Đã Nhận ❤️", en: "Hearts Claimed ❤️", zh: "已领取园艺爱心值 ❤️" })}
                   </span>
                   {onOpenShop && (
                     <button
@@ -288,7 +287,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                       className="text-xs font-bold px-2.5 py-1 rounded-xl bg-forest-100 dark:bg-forest-800/80 hover:bg-forest-200 dark:hover:bg-forest-700 text-forest-800 dark:text-forest-200 border border-forest-200 dark:border-forest-700 transition flex items-center gap-1 cursor-pointer"
                     >
                       <span>🛒</span>
-                      <span>{isEn ? 'Eco Shop' : 'Cửa Hàng'}</span>
+                      <span>{tx({ vi: "Cửa Hàng", en: "Eco Shop", zh: "生态商店" })}</span>
                     </button>
                   )}
                 </div>
@@ -370,13 +369,13 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                         <span className="text-[10px] text-gray-400 mt-1 block">
                           {isClaimed
                             ? (isDone
-                                ? (isEn ? 'Completed (5 Hearts Claimed ❤️)' : 'Đã thực hiện (Đã nhận 5 Tim ❤️)')
-                                : (isEn ? 'Mark done (Reward already claimed)' : 'Đánh dấu lại (Đã nhận 5 Tim trước đó)'))
+                                ? (tx({ vi: "Đã thực hiện (Đã nhận 5 Tim ❤️)", en: "Completed (5 Hearts Claimed ❤️)", zh: "已完成 (已领取 5 个园艺爱心值 ❤️)" }))
+                                : (tx({ vi: "Đánh dấu lại (Đã nhận 5 Tim trước đó)", en: "Mark done (Reward already claimed)", zh: "标记完成 (已领取奖励)" })))
                             : (isDone
-                                ? (isEn ? 'Completed (+5 Hearts ❤️)' : 'Đã hoàn thành (+5 Trái Tim ❤️)')
+                                ? (tx({ vi: "Đã hoàn thành (+5 Trái Tim ❤️)", en: "Completed (+5 Hearts ❤️)", zh: "已完成 (+5 园艺爱心值 ❤️)" }))
                                 : isOutOfStock
-                                ? (isEn ? '⚠️ Click to open shop & exchange supplies' : '⚠️ Bấm để mở Cửa Hàng Sinh Thái đổi vật phẩm')
-                                : (isEn ? 'Click to mark done (+5 Hearts ❤️)' : 'Bấm để đánh dấu (+5 Trái Tim ❤️)'))}
+                                ? (tx({ vi: "⚠️ Bấm để mở Cửa Hàng Sinh Thái đổi vật phẩm", en: "⚠️ Click to open shop & exchange supplies", zh: "⚠️ 点击打开商店兑换物资" }))
+                                : (tx({ vi: "Bấm để đánh dấu (+5 Trái Tim ❤️)", en: "Click to mark done (+5 Hearts ❤️)", zh: "点击标记完成 (+5 园艺爱心值 ❤️)" })))}
                         </span>
                       </div>
                     </button>
@@ -402,9 +401,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                 </span>
               </h4>
               <p className="text-xs text-forest-700 dark:text-forest-300 mt-0.5">
-                {isEn
-                  ? 'High germination rate, strong vigor, and best suited for current urban balcony climate.'
-                  : 'Tỉ lệ bén rễ cao, sinh trưởng mạnh và ít sâu bệnh nhất trong điều kiện thời tiết này.'}
+                {tx({ vi: "Tỉ lệ bén rễ cao, sinh trưởng mạnh và ít sâu bệnh nhất trong điều kiện thời tiết này.", en: "High germination rate, strong vigor, and best suited for current urban balcony climate.", zh: "发芽率高，长势强健，最适合当前城市阳台气候。" })}
               </p>
             </div>
           </div>
@@ -441,7 +438,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                     className="mt-3 w-full py-1.5 rounded-xl bg-forest-900 hover:bg-forest-950 text-white text-[11px] font-bold flex items-center justify-center gap-1 transition cursor-pointer"
                   >
                     <Plus className="w-3 h-3" />
-                    <span>{isEn ? 'Add to Garden' : 'Thêm Vào Vườn'}</span>
+                    <span>{tx({ vi: "Thêm Vào Vườn", en: "Add to Garden", zh: "加入花园" })}</span>
                   </button>
                 </div>
               );
@@ -456,12 +453,10 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
           <div>
             <h4 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <Droplets className="w-5 h-5 text-blue-600" />
-              <span>{isEn ? 'Individual Plant Care Schedule' : 'Lịch Chăm Sóc Chi Tiết Từng Chậu Cây'}</span>
+              <span>{tx({ vi: "Lịch Chăm Sóc Chi Tiết Từng Chậu Cây", en: "Individual Plant Care Schedule", zh: "单株植物护理日程" })}</span>
             </h4>
             <p className="text-xs text-forest-700 dark:text-forest-300 mt-0.5">
-              {isEn
-                ? 'Track moisture, nutrition cycles and log milestone photos for each plant.'
-                : 'Theo dõi độ ẩm, dinh dưỡng định kỳ và ghi nhật ký ảnh cho từng chậu cây trong vườn.'}
+              {tx({ vi: "Theo dõi độ ẩm, dinh dưỡng định kỳ và ghi nhật ký ảnh cho từng chậu cây trong vườn.", en: "Track moisture, nutrition cycles and log milestone photos for each plant.", zh: "追踪每株植物的湿度、营养周期并记录里程碑照片。" })}
             </p>
           </div>
 
@@ -566,7 +561,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                           {plant.custom_name}
                         </h5>
                         <p className="text-[11px] text-gray-500 dark:text-gray-400 italic truncate">
-                          {plant.species_name || (isEn ? 'Urban Pot Plant' : 'Cây chậu ban công')}
+                          {plant.species_name || (tx({ vi: "Cây chậu ban công", en: "Urban Pot Plant", zh: "城市盆栽" }))}
                         </p>
                         <span className="inline-block mt-1 px-2 py-0.5 rounded-md text-[10px] font-bold bg-cream-100 dark:bg-charcoal-700 text-forest-800 dark:text-forest-200">
                           {plant.pot_type}
@@ -582,11 +577,11 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                           <Droplets className="w-4 h-4 text-blue-500" />
                           <div>
                             <span className="text-[10px] uppercase font-bold text-blue-900 dark:text-blue-300 block">
-                              {isEn ? 'Watering Cycle' : 'Tưới Nước'}
+                              {tx({ vi: "Tưới Nước", en: "Watering Cycle", zh: "浇水周期" })}
                             </span>
                             <span className="text-xs font-semibold text-forest-900 dark:text-cream-100">
                               {daysWater === 999
-                                ? (isEn ? 'Never watered' : 'Chưa tưới lần nào')
+                                ? (tx({ vi: "Chưa tưới lần nào", en: "Never watered", zh: "从未浇水" }))
                                 : (isEn ? `${daysWater}d ago (Cycle: ${waterInterval}d)` : `Cách đây ${daysWater} ngày (chu kỳ ${waterInterval} ngày)`)}
                             </span>
                           </div>
@@ -605,10 +600,10 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                           <Check className="w-3 h-3" />
                           <span>
                             {(inventory.water || 0) <= 0
-                              ? (isEn ? 'Buy Water 💧' : 'Hết Nước 💧')
+                              ? (tx({ vi: "Hết Nước 💧", en: "Buy Water 💧", zh: "购买水分 💧" }))
                               : isWaterDue
-                              ? (isEn ? 'Water Now 💧' : 'Tưới Ngay 💧')
-                              : (isEn ? 'Watered' : 'Đã tưới')}
+                              ? (tx({ vi: "Tưới Ngay 💧", en: "Water Now 💧", zh: "立即浇水 💧" }))
+                              : (tx({ vi: "Đã tưới", en: "Watered", zh: "已浇水" }))}
                           </span>
                         </button>
                       </div>
@@ -619,11 +614,11 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                           <Sprout className="w-4 h-4 text-amber-500" />
                           <div>
                             <span className="text-[10px] uppercase font-bold text-amber-900 dark:text-amber-300 block">
-                              {isEn ? 'Nutrition Cycle' : 'Dinh Dưỡng Phân Bón'}
+                              {tx({ vi: "Dinh Dưỡng Phân Bón", en: "Nutrition Cycle", zh: "营养周期" })}
                             </span>
                             <span className="text-xs font-semibold text-forest-900 dark:text-cream-100">
                               {daysFert === 999
-                                ? (isEn ? 'Due for fertilizer' : 'Cần bón định kỳ')
+                                ? (tx({ vi: "Cần bón định kỳ", en: "Due for fertilizer", zh: "到期施肥" }))
                                 : (isEn ? `${daysFert}d ago (Cycle: ${fertInterval}d)` : `Cách đây ${daysFert} ngày (chu kỳ ${fertInterval} ngày)`)}
                             </span>
                           </div>
@@ -642,10 +637,10 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                           <Check className="w-3 h-3" />
                           <span>
                             {(inventory.fertilizer || 0) <= 0
-                              ? (isEn ? 'Buy Feed 👝' : 'Hết Phân 👝')
+                              ? (tx({ vi: "Hết Phân 👝", en: "Buy Feed 👝", zh: "购买肥料 👝" }))
                               : isFertDue
-                              ? (isEn ? 'Feed Now 🌿' : 'Bón Ngay 🌿')
-                              : (isEn ? 'Fed' : 'Đã bón')}
+                              ? (tx({ vi: "Bón Ngay 🌿", en: "Feed Now 🌿", zh: "立即施肥 🌿" }))
+                              : (tx({ vi: "Đã bón", en: "Fed", zh: "已施肥" }))}
                           </span>
                         </button>
                       </div>
@@ -659,7 +654,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                       className="text-herbal-700 dark:text-herbal-400 hover:text-herbal-900 font-bold flex items-center gap-1 transition cursor-pointer"
                     >
                       <Camera className="w-3.5 h-3.5" />
-                      <span>{isEn ? 'Photo Milestone' : 'Chụp Mốc Ảnh'}</span>
+                      <span>{tx({ vi: "Chụp Mốc Ảnh", en: "Photo Milestone", zh: "照片里程碑" })}</span>
                     </button>
 
                     <button
@@ -667,7 +662,7 @@ export const GardenTasksTab: React.FC<GardenTasksTabProps> = ({
                       className="text-forest-600 dark:text-forest-400 hover:text-forest-950 font-semibold flex items-center gap-1 transition cursor-pointer"
                     >
                       <SplitSquareVertical className="w-3.5 h-3.5" />
-                      <span>{isEn ? 'Compare' : 'So Sánh'}</span>
+                      <span>{tx({ vi: "So Sánh", en: "Compare", zh: "对比" })}</span>
                     </button>
                   </div>
                 </div>

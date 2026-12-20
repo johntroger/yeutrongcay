@@ -37,6 +37,7 @@ import {
   X
 } from 'lucide-react';
 import { BrandHeart } from '../components/brand/BrandHeart.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 export type SortOption = 'default' | 'hearts' | 'easy' | 'name_asc' | 'drought' | 'newest';
 
@@ -421,7 +422,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       matched.sort((a, b) => {
         const nameA = isEn ? (a.common_name_en || a.common_name) : a.common_name;
         const nameB = isEn ? (b.common_name_en || b.common_name) : b.common_name;
-        return nameA.localeCompare(nameB, isEn ? 'en' : 'vi');
+        return nameA.localeCompare(nameB, tx({ vi: "vi", en: "en", zh: "zh" }));
       });
       return matched;
     }
@@ -504,43 +505,43 @@ export const HomePage: React.FC<HomePageProps> = ({
   const categoryInfoMap: Record<PlantCategory, { path: string; name: string }> = {
     herb: {
       path: '/thao-duoc',
-      name: isEn ? 'Green Pharmacy (Native Medicinal Herbs)' : 'Tủ Thuốc Xanh (Thảo Dược Bản Địa)',
+      name: tx({ vi: "Tủ Thuốc Xanh (Thảo Dược Bản Địa)", en: "Green Pharmacy (Native Medicinal Herbs)", zh: "绿色药房 (本土药用草药)" }),
     },
     fruit: {
       path: '/cay-an-trai',
-      name: isEn ? 'Balcony Fruits (Urban Orchards)' : 'Trái Ngọt Phố (Cây Ăn Quả Đô Thị)',
+      name: tx({ vi: "Trái Ngọt Phố (Cây Ăn Quả Đô Thị)", en: "Balcony Fruits (Urban Orchards)", zh: "阳台果树 (都市果园)" }),
     },
     ornamental: {
       path: '/cay-canh',
-      name: isEn ? 'Bonsai & Calming Living Spaces' : 'Cây Cảnh & Không Gian Thư Thái',
+      name: tx({ vi: "Cây Cảnh & Không Gian Thư Thái", en: "Bonsai & Calming Living Spaces", zh: "观赏植物与盆景 & 舒缓生活空间" }),
     },
     space: {
       path: '/khong-gian-xanh',
-      name: isEn ? 'Urban Growing Spaces' : 'Không Gian Trồng Phố',
+      name: tx({ vi: "Không Gian Trồng Phố", en: "Urban Growing Spaces", zh: "都市种植空间" }),
     },
     recycle: {
       path: '/sang-che-tai-che',
-      name: isEn ? 'Upcycled Garden DIY' : 'Tái Chế Làm Vườn',
+      name: tx({ vi: "Tái Chế Làm Vườn", en: "Upcycled Garden DIY", zh: "废旧改造园艺DIY" }),
     },
     culinary: {
       path: '/am-thuc-duoc-thien',
-      name: isEn ? 'Herbal Kitchen & Drinks' : 'Ẩm Thực & Đồ Uống Xanh',
+      name: tx({ vi: "Ẩm Thực & Đồ Uống Xanh", en: "Herbal Kitchen & Drinks", zh: "草本厨房与饮品" }),
     },
     forest: {
       path: '/vuon-quoc-gia',
-      name: isEn ? 'Natural Forests & Eco-Zones' : 'Rừng & Khu Sinh Thái',
+      name: tx({ vi: "Rừng & Khu Sinh Thái", en: "Natural Forests & Eco-Zones", zh: "自然森林与生态区" }),
     },
     multipurpose: {
       path: '/cay-da-dung',
-      name: isEn ? 'Multipurpose Trees & Shrubs (MPTS)' : 'Cây Đa Dụng & Nông Lâm Sinh Thái (MPTS)',
+      name: tx({ vi: "Cây Đa Dụng & Nông Lâm Sinh Thái (MPTS)", en: "Multipurpose Trees & Shrubs (MPTS)", zh: "多用途树木 (MPTS)" }),
     },
     endemic: {
       path: '/dac-huu-viet-nam',
-      name: isEn ? 'Endemic Flora of Vietnam (100% Native)' : 'Thực Vật Đặc Hữu Việt Nam (Chỉ có tại Việt Nam)',
+      name: tx({ vi: "Thực Vật Đặc Hữu Việt Nam (Chỉ có tại Việt Nam)", en: "Endemic Flora of Vietnam (100% Native)", zh: "越南特有植物 (100% 本土)" }),
     },
     preservation: {
       path: '/bao-quan-rau-cu-qua',
-      name: isEn ? 'Post-Harvest Produce Preservation & Storage' : 'Bảo Quản Rau - Củ - Quả Sau Thu Hoạch',
+      name: tx({ vi: "Bảo Quản Rau - Củ - Quả Sau Thu Hoạch", en: "Post-Harvest Produce Preservation & Storage", zh: "蔬果采后保鲜与存储" }),
     },
   };
 
@@ -552,7 +553,7 @@ export const HomePage: React.FC<HomePageProps> = ({
     if (filters.category === 'all') {
       return {
         id: 'all',
-        label: isEn ? 'All Categories' : 'Tất Cả Chuyên Mục',
+        label: tx({ vi: "Tất Cả Chuyên Mục", en: "All Categories", zh: "所有分类" }),
         icon: '🌿',
         count: allPlants.length,
       };
@@ -593,7 +594,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: isEn ? 'Plant encyclopedia categories' : 'Chuyên mục bách khoa cây trồng',
+        name: tx({ vi: "Chuyên mục bách khoa cây trồng", en: "Plant encyclopedia categories", zh: "植物百科分类" }),
         itemListElement: ecosystemCategories.map((cat, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
@@ -606,9 +607,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   );
 
   useSEO({
-    title: isEn
-      ? 'Yeu Trong Cay: Vietnamese Native Plants & Urban Gardening Guide'
-      : 'Yêu Trồng Cây: Cẩm Nang Cây Bản Địa & Làm Vườn Đô Thị',
+    title: tx({ vi: "Yêu Trồng Cây: Cẩm Nang Cây Bản Địa & Làm Vườn Đô Thị", en: "Yeu Trong Cay: Vietnamese Native Plants & Urban Gardening Guide", zh: "YeuTrongCay：越南本土植物与城市园艺指南" }),
     description: isEn
       ? `Look up ${roundedPlantCount}+ Vietnamese medicinal herbs, fruit trees, ornamentals and endemic plants, with balcony growing guides, a plant doctor and green-economy guides.`
       : `Tra cứu ${roundedPlantCount}+ loài cây thuốc nam, cây ăn trái, cây cảnh, thực vật đặc hữu Việt Nam; hướng dẫn trồng ban công, bác sĩ cây và kinh tế vườn có dẫn nguồn.`,
@@ -641,10 +640,10 @@ export const HomePage: React.FC<HomePageProps> = ({
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               <h2 className="text-xs sm:text-[13px] font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100 flex items-center gap-1.5 font-serif">
                 <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                <span>{isEn ? 'Garden Tools' : 'Công Cụ Làm Vườn'}</span>
+                <span>{tx({ vi: "Công Cụ Làm Vườn", en: "Garden Tools", zh: "园艺工具" })}</span>
               </h2>
               <span className="hidden sm:inline text-xs text-forest-600 dark:text-forest-400 font-normal">
-                • {isEn ? '7 free garden tools' : '7 công cụ miễn phí cho người làm vườn'}
+                • {tx({ vi: "7 công cụ miễn phí cho người làm vườn", en: "7 free garden tools", zh: "7款免费园艺工具" })}
               </span>
             </div>
           </div>
@@ -699,9 +698,9 @@ export const HomePage: React.FC<HomePageProps> = ({
             className="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-forest-900 text-white dark:bg-herbal-700 text-xs font-semibold shadow-xs hover:bg-forest-950 transition"
           >
             <Filter className="w-4 h-4" />
-            <span>{isEn ? 'Open Filter Sidebar' : 'Mở Bộ Lọc Cây Trồng'}</span>
+            <span>{tx({ vi: "Mở Bộ Lọc Cây Trồng", en: "Open Filter Sidebar", zh: "打开筛选侧边栏" })}</span>
             <span className="ml-1 px-2 py-0.5 rounded-full bg-white/20 text-[11px]">
-              {filteredPlants.length} {isEn ? 'plants' : 'cây'}
+              {filteredPlants.length} {tx({ vi: "cây", en: "plants", zh: "株植物" })}
             </span>
           </button>
         </div>
@@ -805,7 +804,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                         ? 'bg-forest-900 text-white dark:bg-emerald-700 border-forest-900 dark:border-emerald-600'
                         : 'bg-white dark:bg-charcoal-900 text-forest-800 dark:text-cream-100 border-forest-100 dark:border-forest-800 hover:bg-forest-50 dark:hover:bg-charcoal-800'
                     }`}
-                    title={isEn ? 'Filter by category' : 'Chọn chuyên mục tra cứu'}
+                    title={tx({ vi: "Chọn chuyên mục tra cứu", en: "Filter by category", zh: "按分类筛选" })}
                   >
                     <Filter className="w-3.5 h-3.5 text-herbal-400 shrink-0" />
                     <span className="hidden md:inline text-forest-300 dark:text-forest-200 font-normal">
@@ -822,8 +821,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                   {isCategoryDropdownOpen && (
                     <div className="absolute left-0 sm:left-auto sm:right-0 top-full mt-2 w-72 max-w-[calc(100vw-2rem)] max-h-96 overflow-y-auto bg-white dark:bg-charcoal-900 rounded-2xl shadow-xl border border-forest-100 dark:border-forest-800 py-2 z-50 animate-in fade-in zoom-in-95 duration-150">
                       <div className="px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-forest-500 dark:text-forest-400 border-b border-forest-100 dark:border-forest-800 flex items-center justify-between">
-                        <span>{isEn ? 'Categories' : 'Chuyên Mục Hệ Sinh Thái'}</span>
-                        <span className="text-[10px] lowercase font-normal">{allPlants.length} {isEn ? 'plants' : 'loài cây'}</span>
+                        <span>{tx({ vi: "Chuyên Mục Hệ Sinh Thái", en: "Categories", zh: "生态系统分类" })}</span>
+                        <span className="text-[10px] lowercase font-normal">{allPlants.length} {tx({ vi: "loài cây", en: "plants", zh: "种植物" })}</span>
                       </div>
                       {horizontalFilterCategories.map((cat) => {
                         const isSelected = filters.category === cat.id;
@@ -871,11 +870,11 @@ export const HomePage: React.FC<HomePageProps> = ({
                         ? 'bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300 border-rose-300 dark:border-rose-800 font-bold'
                         : 'bg-white dark:bg-charcoal-900 text-forest-800 dark:text-cream-100 border-forest-100 dark:border-forest-800 hover:bg-forest-50'
                     }`}
-                    title={isEn ? 'Sort plants' : 'Sắp xếp danh sách cây'}
+                    title={tx({ vi: "Sắp xếp danh sách cây", en: "Sort plants", zh: "植物排序" })}
                   >
                     <ArrowUpDown className="w-3.5 h-3.5 text-rose-500 shrink-0" />
                     <span className="hidden md:inline text-forest-400 dark:text-forest-300 font-normal">
-                      {isEn ? 'Sort:' : 'Sắp xếp:'}
+                      {tx({ vi: "Sắp xếp:", en: "Sort:", zh: "排序：" })}
                     </span>
                     <span className="truncate max-w-[130px] sm:max-w-none">{currentSortOption.icon} {isEn ? currentSortOption.labelEn : currentSortOption.labelVi}</span>
                     <ChevronDown className={`w-3.5 h-3.5 shrink-0 transition-transform duration-200 ${isSortDropdownOpen ? 'rotate-180' : ''}`} />
@@ -884,7 +883,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   {isSortDropdownOpen && (
                     <div className="absolute left-0 sm:left-auto sm:right-0 top-full mt-2 w-64 max-w-[calc(100vw-2rem)] bg-white dark:bg-charcoal-900 rounded-2xl shadow-xl border border-forest-100 dark:border-forest-800 py-2 z-50 animate-in fade-in zoom-in-95 duration-150">
                       <div className="px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-forest-500 dark:text-forest-400 border-b border-forest-100 dark:border-forest-800">
-                        {isEn ? 'Sort Publications By' : 'Tiêu Chí Sắp Xếp'}
+                        {tx({ vi: "Tiêu Chí Sắp Xếp", en: "Sort Publications By", zh: "文章排序方式" })}
                       </div>
                       {SORT_OPTIONS.map((opt) => {
                         const isSelected = sortBy === opt.id;
@@ -924,7 +923,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                         ? 'bg-white dark:bg-charcoal-900 text-forest-950 dark:text-cream-50 shadow-2xs font-bold'
                         : 'text-forest-600 dark:text-forest-400 hover:text-forest-900'
                     }`}
-                    title={isEn ? 'Grid view' : 'Xem dạng lưới thẻ'}
+                    title={tx({ vi: "Xem dạng lưới thẻ", en: "Grid view", zh: "网格视图" })}
                   >
                     <LayoutGrid className="w-3.5 h-3.5" />
                   </button>
@@ -936,7 +935,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                         ? 'bg-white dark:bg-charcoal-900 text-forest-950 dark:text-cream-50 shadow-2xs font-bold'
                         : 'text-forest-600 dark:text-forest-400 hover:text-forest-900'
                     }`}
-                    title={isEn ? 'List view' : 'Xem dạng danh sách tra cứu'}
+                    title={tx({ vi: "Xem dạng danh sách tra cứu", en: "List view", zh: "列表视图" })}
                   >
                     <List className="w-3.5 h-3.5" />
                   </button>
@@ -948,7 +947,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none text-xs -mt-2">
               <span className="text-[11px] font-semibold text-forest-600 dark:text-forest-400 uppercase tracking-wider shrink-0 flex items-center gap-1">
                 <Sparkles className="w-3 h-3 text-amber-500" />
-                <span>{isEn ? 'Quick filters:' : 'Lọc nhanh:'}</span>
+                <span>{tx({ vi: "Lọc nhanh:", en: "Quick filters:", zh: "快速筛选：" })}</span>
               </span>
 
               {/* Chip 1: Dễ trồng nhất (1/5) */}
@@ -965,7 +964,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 }`}
               >
                 <span>🌱</span>
-                <span>{isEn ? 'Easy (1/5)' : 'Dễ trồng (1/5)'}</span>
+                <span>{tx({ vi: "Dễ trồng (1/5)", en: "Easy (1/5)", zh: "容易 (1/5)" })}</span>
                 {filters.difficulty === 'easy' && <X className="w-3 h-3" />}
               </button>
 
@@ -983,7 +982,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 }`}
               >
                 <span>🌤️</span>
-                <span>{isEn ? 'Shade / Indoor' : 'Ưa râm / Bán râm'}</span>
+                <span>{tx({ vi: "Ưa râm / Bán râm", en: "Shade / Indoor", zh: "耐阴 / 室内" })}</span>
                 {filters.sunlight === 'partial_shade' && <X className="w-3 h-3" />}
               </button>
 
@@ -1001,7 +1000,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 }`}
               >
                 <span>💧</span>
-                <span>{isEn ? 'Low Water' : 'Chịu hạn tốt'}</span>
+                <span>{tx({ vi: "Chịu hạn tốt", en: "Low Water", zh: "耐旱" })}</span>
                 {filters.watering === 'drought_tolerant' && <X className="w-3 h-3" />}
               </button>
 
@@ -1019,7 +1018,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 }`}
               >
                 <span>🛡️</span>
-                <span>{isEn ? 'NFT Passport' : 'Có Hộ Chiếu NFT'}</span>
+                <span>{tx({ vi: "Có Hộ Chiếu NFT", en: "NFT Passport", zh: "NFT 护照" })}</span>
                 {filters.tag === 'Hộ Chiếu NFT' && <X className="w-3 h-3" />}
               </button>
 
@@ -1031,7 +1030,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   className="shrink-0 px-2.5 py-1 rounded-lg text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition flex items-center gap-1 cursor-pointer ml-auto"
                 >
                   <RotateCcw className="w-3 h-3" />
-                  <span>{isEn ? 'Reset all' : 'Đặt lại'}</span>
+                  <span>{tx({ vi: "Đặt lại", en: "Reset all", zh: "重置全部" })}</span>
                 </button>
               )}
             </div>
@@ -1076,7 +1075,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                       <div className="flex items-center gap-2">
                         <span className="inline-block w-2 h-2 rounded-full bg-herbal-500 animate-pulse"></span>
                         <p className="text-xs uppercase tracking-wider font-bold text-herbal-800 dark:text-herbal-400">
-                          {isEn ? 'In-Depth Botanical Guide' : 'Bách Khoa Chuyên Sâu'}
+                          {tx({ vi: "Bách Khoa Chuyên Sâu", en: "In-Depth Botanical Guide", zh: "深度植物学指南" })}
                         </p>
                       </div>
                       <p className="text-xs sm:text-sm font-semibold text-forest-900 dark:text-cream-100 mt-0.5">
@@ -1105,7 +1104,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                           rel="noopener noreferrer"
                           className="flex-1 sm:flex-initial px-5 py-2.5 rounded-2xl bg-forest-900 hover:bg-forest-950 text-white text-xs font-semibold shadow-md hover:shadow-lg transition flex items-center justify-center gap-1.5"
                         >
-                          <span>{isEn ? 'Open Full Category (New Tab)' : 'Mở Toàn Bộ Chuyên Mục (Tab Mới)'}</span>
+                          <span>{tx({ vi: "Mở Toàn Bộ Chuyên Mục (Tab Mới)", en: "Open Full Category (New Tab)", zh: "打开完整分类 (新标签页)" })}</span>
                           <ArrowUpRight className="w-4 h-4 text-herbal-400" />
                         </Link>
                       )}
@@ -1117,19 +1116,17 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div className="text-center py-16 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-forest-800 p-8 max-w-md mx-auto shadow-sm">
                 <Sparkles className="w-10 h-10 text-herbal-600 dark:text-herbal-400 mx-auto mb-3" />
                 <h3 className="text-base font-bold text-forest-900 dark:text-cream-50 mb-1">
-                  {isEn ? 'No matching plants found' : 'Không tìm thấy cây phù hợp bộ lọc'}
+                  {tx({ vi: "Không tìm thấy cây phù hợp bộ lọc", en: "No matching plants found", zh: "未找到匹配的植物" })}
                 </h3>
                 <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">
-                  {isEn
-                    ? 'Try removing some filter conditions or resetting the tags.'
-                    : 'Thử bỏ bớt một số điều kiện lọc hoặc đặt lại bộ lọc để xem toàn bộ danh mục.'}
+                  {tx({ vi: "Thử bỏ bớt một số điều kiện lọc hoặc đặt lại bộ lọc để xem toàn bộ danh mục.", en: "Try removing some filter conditions or resetting the tags.", zh: "请尝试减少筛选条件或重置标签。" })}
                 </p>
                 <button
                   onClick={handleResetFilters}
                   className="px-4 py-2 bg-forest-900 dark:bg-herbal-700 text-white rounded-xl text-xs font-medium hover:bg-forest-950 transition flex items-center gap-1.5 mx-auto"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Reset all filters' : 'Đặt lại toàn bộ bộ lọc'}</span>
+                  <span>{tx({ vi: "Đặt lại toàn bộ bộ lọc", en: "Reset all filters", zh: "重置所有筛选" })}</span>
                 </button>
               </div>
             )}

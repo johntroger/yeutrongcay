@@ -7,6 +7,10 @@ import {
   withLocalePrefix,
   type Language,
 } from '../utils/localeUtils.ts';
+import {
+  ZH_CONTENT_LOADED_EVENT,
+  ensureAllCoreZhDatasets,
+} from '../services/zhContentService.ts';
 
 export type { Language };
 
@@ -19,6 +23,7 @@ interface LanguageContextType {
   isEn: boolean;
   isVi: boolean;
   isZh: boolean;
+  zhContentRev: number;
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
@@ -61,15 +66,27 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     }
   };
 
+  const [zhContentRev, setZhContentRev] = useState(0);
+
   const toggleLanguage = () => {
     const next: Language = language === 'vi' ? 'en' : language === 'en' ? 'zh' : 'vi';
     setLanguage(next);
   };
 
-  // Đồng bộ thuộc tính lang của thẻ <html>
+  // Đồng bộ thuộc tính lang của thẻ <html> và tải lazy dữ liệu tiếng Trung khi cần
   useEffect(() => {
     document.documentElement.lang = language === 'zh' ? 'zh-CN' : language;
+    if (language === 'zh') {
+      ensureAllCoreZhDatasets();
+    }
   }, [language]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const handleLoaded = () => setZhContentRev((r) => r + 1);
+    window.addEventListener(ZH_CONTENT_LOADED_EVENT, handleLoaded);
+    return () => window.removeEventListener(ZH_CONTENT_LOADED_EVENT, handleLoaded);
+  }, []);
 
   // Hàm dịch theo đường dẫn key tuân thủ Language Purity Matrix:
   // - en: chỉ tiếng Anh (KHÔNG fallback về vi/zh)
@@ -115,8 +132,9 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       isEn: language !== 'vi',
       isVi: language === 'vi',
       isZh: language === 'zh',
+      zhContentRev,
     }),
-    [language],
+    [language, zhContentRev],
   );
 
   return (

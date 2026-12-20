@@ -1,4 +1,5 @@
 import React from 'react';
+import { tx } from '../utils/localeUtils.ts';
 
 interface ArticleCoverFigureProps {
   src: string;
@@ -17,7 +18,7 @@ export const ArticleCoverFigure: React.FC<ArticleCoverFigureProps> = ({
   caption,
   credit,
   license,
-  isEn,
+  isEn: _isEn,
   className = '',
   imgClassName = 'w-full h-full object-cover',
 }) => {
@@ -36,9 +37,9 @@ export const ArticleCoverFigure: React.FC<ArticleCoverFigureProps> = ({
           {caption ? <span className="italic">{caption}</span> : <span />}
           {(credit || license) && (
             <span className="text-[11px] text-slate-500 dark:text-slate-400">
-              {credit ? `${isEn ? 'Photo' : 'Nguồn ảnh'}: ${credit}` : ''}
+              {credit ? `${tx({ vi: "Nguồn ảnh", en: "Photo", zh: "照片来源" })}: ${credit}` : ''}
               {credit && license ? ' · ' : ''}
-              {license ? `${isEn ? 'License' : 'Bản quyền'}: ${license}` : ''}
+              {license ? `${tx({ vi: "Bản quyền", en: "License", zh: "许可协议" })}: ${license}` : ''}
             </span>
           )}
         </figcaption>

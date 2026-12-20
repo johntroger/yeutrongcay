@@ -15,6 +15,7 @@ import {
   TESTNET_NETWORK_CATALOG,
   evaluateGasReadiness
 } from '../../engines/web3/web3SandboxEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const REAL_FAUCETS = [
   {
@@ -110,23 +111,21 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
           <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
             <Droplets className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
             <span>
-              {isEn
-                ? 'Step 1: Copy Your Public Address & Check Testnet Gas'
-                : 'Bước 1: Sao Chép Địa Chỉ Công Khai & Kiểm Tra Gas Testnet'}
+              {tx({ vi: "Bước 1: Sao Chép Địa Chỉ Công Khai & Kiểm Tra Gas Testnet", en: "Step 1: Copy Your Public Address & Check Testnet Gas", zh: "步骤 1：复制您的公开地址并检查 Testnet Gas" })}
             </span>
           </span>
 
           {wallet?.isConnected && (
             <div className="flex items-center gap-2">
               <span className="text-xs font-mono text-amber-800 dark:text-amber-300 bg-cream-50 dark:bg-charcoal-950 px-3 py-1 rounded-full border border-forest-200 dark:border-slate-700">
-                {isEn ? 'Current balance:' : 'Số dư:'} {wallet.balanceEth} {wallet.currencySymbol}
+                {tx({ vi: "Số dư:", en: "Current balance:", zh: "当前余额：" })} {wallet.balanceEth} {wallet.currencySymbol}
               </span>
               {onRefreshBalance && (
                 <button
                   type="button"
                   onClick={onRefreshBalance}
                   className="p-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 hover:rotate-180 transition duration-300 cursor-pointer"
-                  title={isEn ? 'Refresh balance' : 'Làm mới số dư'}
+                  title={tx({ vi: "Làm mới số dư", en: "Refresh balance", zh: "刷新余额" })}
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
                 </button>
@@ -136,9 +135,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
         </div>
 
         <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-          {isEn
-            ? 'Copy your 0x... public wallet address below (never share your 12-word Seed Phrase), then open any official Testnet Faucet to claim free practice gas.'
-            : 'Sao chép địa chỉ công khai 0x... của bạn bên dưới (tuyệt đối không nhập 12 từ khóa khôi phục), rồi dán vào các vòi Faucet chính thức để nhận gas 0đ (+10 Trái Tim ❤️ lần đầu sao chép).'}
+          {tx({ vi: "Sao chép địa chỉ công khai 0x... của bạn bên dưới (tuyệt đối không nhập 12 từ khóa khôi phục), rồi dán vào các vòi Faucet chính thức để nhận gas 0đ (+10 Trái Tim ❤️ lần đầu sao chép).", en: "Copy your 0x... public wallet address below (never share your 12-word Seed Phrase), then open any official Testnet Faucet to claim free practice gas.", zh: "在下方复制您的 0x... 公共钱包地址（切勿泄露 12 个助记词），然后打开任意官方 Testnet 水龙头领取免费练习 Gas（首次复制可得 +10 园艺爱心值 ❤️）。" })}
         </p>
 
         <div className="flex items-center gap-2 max-w-2xl flex-wrap sm:flex-nowrap">
@@ -147,9 +144,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
             readOnly
             value={
               wallet?.address ||
-              (isEn
-                ? 'Please connect your Web3 wallet in the header first'
-                : 'Vui lòng bấm Kết Nối Ví Web3 ở góc trên trước')
+              (tx({ vi: "Vui lòng bấm Kết Nối Ví Web3 ở góc trên trước", en: "Please connect your Web3 wallet in the header first", zh: "请先在页眉连接您的 Web3 钱包" }))
             }
             className="w-full px-4 py-2.5 rounded-xl bg-cream-50 dark:bg-charcoal-950 border border-forest-200 dark:border-slate-700 font-mono text-xs text-emerald-700 dark:text-emerald-300 select-all focus:outline-none"
           />
@@ -162,12 +157,12 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
             {copied ? (
               <>
                 <Check className="w-4 h-4 text-white" />
-                <span>{isEn ? 'Copied!' : 'Đã Chép!'}</span>
+                <span>{tx({ vi: "Đã Chép!", en: "Copied!", zh: "已复制！" })}</span>
               </>
             ) : (
               <>
                 <Copy className="w-4 h-4" />
-                <span>{isEn ? 'Copy Address' : 'Sao Chép'}</span>
+                <span>{tx({ vi: "Sao Chép", en: "Copy Address", zh: "复制地址" })}</span>
               </>
             )}
           </button>
@@ -195,9 +190,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
           <h3 className="text-xs font-bold uppercase tracking-wider text-forest-800 dark:text-forest-300 flex items-center gap-1.5">
             <ExternalLink className="w-3.5 h-3.5" />
             <span>
-              {isEn
-                ? 'Step 2: 5 Supported Testnets & Official Faucets'
-                : 'Bước 2: Chọn Mạng Testnet & Vòi Cấp Coin Miễn Phí (5 Chuỗi EVM)'}
+              {tx({ vi: "Bước 2: Chọn Mạng Testnet & Vòi Cấp Coin Miễn Phí (5 Chuỗi EVM)", en: "Step 2: 5 Supported Testnets & Official Faucets", zh: "步骤 2：5 个支持的 Testnet 与官方水龙头" })}
             </span>
           </h3>
 
@@ -211,7 +204,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
                   : 'bg-white dark:bg-charcoal-900 text-forest-700 dark:text-slate-300 border-forest-100 dark:border-slate-800'
               }`}
             >
-              {isEn ? 'All 5 Networks' : 'Tất cả 5 mạng'}
+              {tx({ vi: "Tất cả 5 mạng", en: "All 5 Networks", zh: "全部 5 个网络" })}
             </button>
             {TESTNET_NETWORK_CATALOG.map((net) => (
               <button
@@ -252,7 +245,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
                       </span>
                       {isCurrentChain && (
                         <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300">
-                          ✓ {isEn ? 'Active in Wallet' : 'Đang chọn trên ví'}
+                          ✓ {tx({ vi: "Đang chọn trên ví", en: "Active in Wallet", zh: "钱包中活跃" })}
                         </span>
                       )}
                     </div>
@@ -271,9 +264,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
                       <ArrowRightLeft className="w-3.5 h-3.5" />
                       <span>
                         {isCurrentChain
-                          ? isEn
-                            ? 'Connected'
-                            : 'Đang Kết Nối'
+                          ? tx({ vi: "Đang Kết Nối", en: "Connected", zh: "已连接" })
                           : isEn
                           ? `Switch to ${net.shortName}`
                           : `Chuyển sang ${net.shortName}`}
@@ -305,12 +296,8 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
                       <div className="flex items-center justify-between pt-2 border-t border-forest-100 dark:border-slate-800">
                         <span className="text-[10px] text-slate-500">
                           {faucet.requiresLogin
-                            ? isEn
-                              ? 'Account sign-in'
-                              : 'Cần đăng nhập miễn phí'
-                            : isEn
-                            ? 'No login needed'
-                            : 'Không cần đăng nhập'}
+                            ? tx({ vi: "Cần đăng nhập miễn phí", en: "Account sign-in", zh: "账户登录" })
+                            : tx({ vi: "Không cần đăng nhập", en: "No login needed", zh: "无需登录" })}
                         </span>
                         <a
                           href={faucet.url}
@@ -318,7 +305,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
                           rel="noopener noreferrer"
                           className="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-1 transition"
                         >
-                          <span>{isEn ? 'Open Faucet' : 'Mở Vòi'}</span>
+                          <span>{tx({ vi: "Mở Vòi", en: "Open Faucet", zh: "打开水龙头" })}</span>
                           <ExternalLink className="w-3 h-3" />
                         </a>
                       </div>
@@ -336,7 +323,7 @@ export const Web3FaucetTab: React.FC<Web3FaucetTabProps> = ({
         <div className="flex items-center gap-2">
           <HelpCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
           <h4 className="text-sm font-serif font-bold text-forest-950 dark:text-white">
-            {isEn ? 'Faucet Troubleshooting Tips' : 'Mẹo Xử Lý Khi Lấy Coin Testnet Bị Lỗi'}
+            {tx({ vi: "Mẹo Xử Lý Khi Lấy Coin Testnet Bị Lỗi", en: "Faucet Troubleshooting Tips", zh: "水龙头故障排除提示" })}
           </h4>
         </div>
         <div className="space-y-2">

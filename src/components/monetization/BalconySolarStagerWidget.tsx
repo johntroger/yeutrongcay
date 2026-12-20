@@ -12,6 +12,7 @@ import {
   BalconyOrientation,
   BalconyStagerResult
 } from '../../engines/monetization/BalconySolarStagerEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const BalconySolarStagerWidget: React.FC = () => {
   const { isEn } = useLanguage();
@@ -45,15 +46,13 @@ export const BalconySolarStagerWidget: React.FC = () => {
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-semibold mb-2 border border-blue-200 dark:border-blue-800">
             <Compass className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Visual Balcony Solar Stager' : 'Bộ Mô Phỏng Không Gian & Ánh Sáng Ban Công'}</span>
+            <span>{tx({ vi: "Bộ Mô Phỏng Không Gian & Ánh Sáng Ban Công", en: "Visual Balcony Solar Stager", zh: "阳台空间与光照模拟器" })}</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-            {isEn ? '3-Tier Canopy Allocation & DLI Simulator' : 'Mô Phỏng 3 Tầng Tán & Tích Phân Ánh Sáng DLI'}
+            {tx({ vi: "Mô Phỏng 3 Tầng Tán & Tích Phân Ánh Sáng DLI", en: "3-Tier Canopy Allocation & DLI Simulator", zh: "3层冠层配置与 DLI 积分模拟" })}
           </h3>
           <p className="text-xs sm:text-sm text-charcoal-700 dark:text-forest-200 mt-1">
-            {isEn
-              ? 'Select orientation, dimensions, and floor level to allocate species and calculate load safety.'
-              : 'Chọn hướng ban công, diện tích và tầng lầu để phân bổ đúng loại cây theo tầng nắng và kiểm tra tải trọng an toàn.'}
+            {tx({ vi: "Chọn hướng ban công, diện tích và tầng lầu để phân bổ đúng loại cây theo tầng nắng và kiểm tra tải trọng an toàn.", en: "Select orientation, dimensions, and floor level to allocate species and calculate load safety.", zh: "选择阳台朝向、面积和楼层，按光照层级分配植物并检查承重安全。" })}
           </p>
         </div>
       </div>
@@ -63,7 +62,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
         {/* Hướng ban công */}
         <div className="col-span-2 sm:col-span-1">
           <label className="text-xs font-bold text-forest-900 dark:text-cream-100 mb-1.5 block">
-            {isEn ? 'Orientation' : 'Hướng Ban Công'}
+            {tx({ vi: "Hướng Ban Công", en: "Orientation", zh: "阳台朝向" })}
           </label>
           <select
             value={orientation}
@@ -81,7 +80,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
         <div>
           <div className="flex justify-between items-center mb-1.5">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100">
-              {isEn ? 'Length' : 'Chiều Dài'}
+              {tx({ vi: "Chiều Dài", en: "Length", zh: "长度" })}
             </label>
             <span className="text-xs font-mono font-bold text-herbal-700 dark:text-herbal-300">
               {lengthMeters}m
@@ -102,7 +101,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
         <div>
           <div className="flex justify-between items-center mb-1.5">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100">
-              {isEn ? 'Width' : 'Chiều Rộng'}
+              {tx({ vi: "Chiều Rộng", en: "Width", zh: "宽度" })}
             </label>
             <span className="text-xs font-mono font-bold text-herbal-700 dark:text-herbal-300">
               {widthMeters}m
@@ -123,7 +122,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
         <div>
           <div className="flex justify-between items-center mb-1.5">
             <label className="text-xs font-bold text-forest-900 dark:text-cream-100">
-              {isEn ? 'Floor Level' : 'Tầng Lầu'}
+              {tx({ vi: "Tầng Lầu", en: "Floor Level", zh: "楼层" })}
             </label>
             <span className="text-xs font-mono font-bold text-blue-700 dark:text-blue-300">
               Tầng {floorLevel}
@@ -148,7 +147,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
           <div className="flex items-center justify-between">
             <h4 className="font-serif font-bold text-base text-forest-950 dark:text-cream-50 flex items-center gap-2">
               <Layers className="w-4 h-4 text-herbal-600" />
-              <span>{isEn ? '3-Tier Ecological Staging' : 'Sơ Đồ Phân Bổ 3 Tầng Sinh Thái'}</span>
+              <span>{tx({ vi: "Sơ Đồ Phân Bổ 3 Tầng Sinh Thái", en: "3-Tier Ecological Staging", zh: "3层生态配置图" })}</span>
             </h4>
             <span className="text-xs font-bold font-mono text-charcoal-600 dark:text-forest-300 bg-cream-100 dark:bg-charcoal-800 px-2.5 py-1 rounded-lg">
               Sức chứa: {simulation.totalPotCapacity} chậu (~{simulation.usableAreaM2}m²)
@@ -202,7 +201,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
             <div className="flex items-center justify-between mb-1">
               <span className="text-xs font-bold text-amber-900 dark:text-amber-200 flex items-center gap-1.5 uppercase">
                 <Sun className="w-4 h-4 text-amber-600" />
-                <span>{isEn ? 'Daily Light Integral (DLI)' : 'Tích Phân Ánh Sáng (DLI)'}</span>
+                <span>{tx({ vi: "Tích Phân Ánh Sáng (DLI)", en: "Daily Light Integral (DLI)", zh: "每日光照积分 (DLI)" })}</span>
               </span>
               <span className="text-base font-bold font-mono text-amber-950 dark:text-amber-100">
                 {simulation.estimatedDliDaily} mol/m²/ngày
@@ -218,7 +217,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
             <div className="flex items-center justify-between mb-1">
               <span className="text-xs font-bold text-forest-900 dark:text-cream-100 flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-herbal-600" />
-                <span>{isEn ? 'Structural Load Safety' : 'Tải Trọng Sàn Ban Công'}</span>
+                <span>{tx({ vi: "Tải Trọng Sàn Ban Công", en: "Structural Load Safety", zh: "阳台楼板承重安全" })}</span>
               </span>
               <span className={`text-xs font-bold font-mono px-2 py-0.5 rounded-md ${
                 simulation.isLoadSafe
@@ -238,7 +237,7 @@ export const BalconySolarStagerWidget: React.FC = () => {
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-herbal-300 uppercase flex items-center gap-1.5">
                 <Coins className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Turnkey Kit Budget' : 'Dự Toán Setup Trọn Gói'}</span>
+                <span>{tx({ vi: "Dự Toán Setup Trọn Gói", en: "Turnkey Kit Budget", zh: "一站式套件预算" })}</span>
               </span>
               <span className="text-base font-bold font-mono text-cream-50">
                 {simulation.setupCostEstimate.totalVnd.toLocaleString('vi-VN')} đ

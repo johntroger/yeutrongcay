@@ -52,6 +52,7 @@ import { BiosecurityAndPackingTab } from '../features/swap/BiosecurityAndPacking
 import { CreateEditOfferModal } from '../features/swap/CreateEditOfferModal.tsx';
 import { SwapDetailAndRequestModal } from '../features/swap/SwapDetailAndRequestModal.tsx';
 import { ReportModal } from './ReportModal.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface PlantSwapSectionProps {
   currentUser?: UserProfile | null;
@@ -71,7 +72,7 @@ const DEFAULT_FILTERS: SwapFilterState = {
 };
 
 export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser }) => {
-  const { language, isEn } = useLanguage();
+  const { language, isEn, zhContentRev } = useLanguage();
   const { awardKarma } = useKarma();
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -169,7 +170,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
 
   const localizedOffers = useMemo(
     () => offers.map((o) => localizeSwapOffer(o, language)),
-    [offers, language]
+    [offers, language, zhContentRev]
   );
 
   const selectedOffer = useMemo(
@@ -232,8 +233,8 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
     const savedNow = next.includes(offerId);
     showToast(
       savedNow
-        ? isEn ? 'Saved listing to My Swaps.' : 'Đã lưu tin vào mục Tin Của Tôi.'
-        : isEn ? 'Removed from saved listings.' : 'Đã bỏ lưu tin.'
+        ? tx({ vi: "Đã lưu tin vào mục Tin Của Tôi.", en: "Saved listing to My Swaps.", zh: "已保存至我的交换列表。" })
+        : tx({ vi: "Đã bỏ lưu tin.", en: "Removed from saved listings.", zh: "已取消保存。" })
     );
   };
 
@@ -242,7 +243,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
     try {
       await navigator.clipboard.writeText(shareUrl);
       showToast(
-        isEn ? 'Copied share link to clipboard!' : 'Đã sao chép đường dẫn chia sẻ tin!'
+        tx({ vi: "Đã sao chép đường dẫn chia sẻ tin!", en: "Copied share link to clipboard!", zh: "分享链接已复制到剪贴板！" })
       );
     } catch {
       showToast(shareUrl);
@@ -281,17 +282,13 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
     const modCheck = checkCommunityModeration(combinedInput);
     if (modCheck.isBlocked) {
       setModerationAlert({
-        title: isEn
-          ? 'Biosecurity & Red Book Warning'
-          : 'Cảnh Báo Sách Đỏ & Loài Cấm (H6, H15)',
+        title: tx({ vi: "Cảnh Báo Sách Đỏ & Loài Cấm (H6, H15)", en: "Biosecurity & Red Book Warning", zh: "生物安全与红皮书警告 (H6, H15)" }),
         reason:
           modCheck.reason ||
-          (isEn
-            ? 'Species restricted under conservation regulations.'
-            : 'Loài thực vật thuộc danh mục bảo tồn cấm trao đổi hoặc xâm hại.'),
+          (tx({ vi: "Loài thực vật thuộc danh mục bảo tồn cấm trao đổi hoặc xâm hại.", en: "Species restricted under conservation regulations.", zh: "受保护物种，禁止交易或侵害。" })),
         suggestion:
           modCheck.suggestion ||
-          (isEn ? 'Please review community guidelines.' : 'Vui lòng kiểm tra lại thông tin.'),
+          (tx({ vi: "Vui lòng kiểm tra lại thông tin.", en: "Please review community guidelines.", zh: "请检查社区准则。" })),
       });
       return;
     }
@@ -321,7 +318,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
         fulfillment_status: nextAvail > 0 ? 'open' : 'fulfilled',
         image_url: normalizeSwapImage(payload.image_url),
         status: 'visible',
-        created_at: existing?.created_at || (isEn ? 'Updated just now' : 'Vừa cập nhật'),
+        created_at: existing?.created_at || (tx({ vi: "Vừa cập nhật", en: "Updated just now", zh: "刚刚更新" })),
       };
 
       const nextOffers = offers.map((o) => (o.id === payload.id ? updatedItem : o));
@@ -329,7 +326,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
       persistLocalOfferChange(nextOffers);
       setIsCreateModalOpen(false);
       setEditingOffer(null);
-      showToast(isEn ? 'Listing updated!' : 'Đã cập nhật tin đăng!');
+      showToast(tx({ vi: "Đã cập nhật tin đăng!", en: "Listing updated!", zh: "信息已更新！" }));
       return;
     }
 
@@ -375,7 +372,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
         status: 'visible',
         fulfillment_status: 'open',
         interest_count: 0,
-        created_at: isEn ? 'Just now' : 'Vừa xong',
+        created_at: tx({ vi: "Vừa xong", en: "Just now", zh: "刚刚" }),
         contact_note: payload.contact_note,
       };
     }
@@ -395,9 +392,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
       `Shared "${createdOffer.plant_name}" on Plant Swap Station`
     );
     showToast(
-      isEn
-        ? 'Offer published! (+15 Karma awarded)'
-        : 'Đã đăng tin chia sẻ giống thành công! (+15 điểm Karma)'
+      tx({ vi: "Đã đăng tin chia sẻ giống thành công! (+15 điểm Karma)", en: "Offer published! (+15 Karma awarded)", zh: "发布成功！(+15 Karma 积分)" })
     );
   };
 
@@ -425,8 +420,8 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
     persistLocalOfferChange(nextOffers);
     showToast(
       nextFulfilled
-        ? isEn ? 'Marked listing as fulfilled.' : 'Đã đánh dấu tin đã hết suất.'
-        : isEn ? 'Reopened listing!' : 'Đã mở lại tin nhận giống!'
+        ? tx({ vi: "Đã đánh dấu tin đã hết suất.", en: "Marked listing as fulfilled.", zh: "已标记为已完成。" })
+        : tx({ vi: "Đã mở lại tin nhận giống!", en: "Reopened listing!", zh: "已重新开放信息！" })
     );
   };
 
@@ -435,7 +430,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
     const nextOffers = offers.filter((o) => o.id !== offer.id);
     setOffers(nextOffers);
     persistLocalOfferChange(nextOffers);
-    showToast(isEn ? 'Listing removed.' : 'Đã gỡ tin đăng.');
+    showToast(tx({ vi: "Đã gỡ tin đăng.", en: "Listing removed.", zh: "信息已移除。" }));
   };
 
   const handleSubmitRequest = async (payload: {
@@ -482,7 +477,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
       delivery_choice: payload.delivery_choice,
       message: payload.message,
       status: 'pending',
-      created_at: isEn ? 'Just now' : 'Vừa xong',
+      created_at: tx({ vi: "Vừa xong", en: "Just now", zh: "刚刚" }),
     };
 
     const nextReqs = [createdReq, ...requests];
@@ -498,9 +493,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
     );
 
     showToast(
-      isEn
-        ? 'Request sent! Contact details unlocked.'
-        : 'Đã gửi yêu cầu nhận giống! Thông tin liên hệ đã mở.'
+      tx({ vi: "Đã gửi yêu cầu nhận giống! Thông tin liên hệ đã mở.", en: "Request sent! Contact details unlocked.", zh: "请求已发送！联系方式已解锁。" })
     );
     return createdReq;
   };
@@ -546,10 +539,10 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
         `Completed swap for "${req.offer_plant_name}"`
       );
       showToast(
-        isEn ? 'Swap completed! (+10 Karma awarded)' : 'Hoàn tất trao đổi! (+10 điểm Karma)'
+        tx({ vi: "Hoàn tất trao đổi! (+10 điểm Karma)", en: "Swap completed! (+10 Karma awarded)", zh: "交换完成！(+10 Karma 积分)" })
       );
     } else {
-      showToast(isEn ? 'Request status updated.' : 'Đã cập nhật trạng thái yêu cầu.');
+      showToast(tx({ vi: "Đã cập nhật trạng thái yêu cầu.", en: "Request status updated.", zh: "请求状态已更新。" }));
     }
   };
 
@@ -567,9 +560,7 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
     saveQuarantineTracker(next);
     handleTabChange('biosecurity');
     showToast(
-      isEn
-        ? 'Added to 7-Day Quarantine Tracker!'
-        : 'Đã thêm vào Sổ Theo Dõi Cách Ly 7 Ngày!'
+      tx({ vi: "Đã thêm vào Sổ Theo Dõi Cách Ly 7 Ngày!", en: "Added to 7-Day Quarantine Tracker!", zh: "已加入 7 天隔离观察追踪器！" })
     );
   };
 
@@ -803,22 +794,22 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
                   {moderationAlert.title}
                 </h4>
                 <p className="text-xs text-rose-700 dark:text-rose-300">
-                  {isEn ? 'Auto Biosecurity Filter' : 'Hệ thống lọc an toàn sinh học'}
+                  {tx({ vi: "Hệ thống lọc an toàn sinh học", en: "Auto Biosecurity Filter", zh: "自动生物安全过滤" })}
                 </p>
               </div>
             </div>
             <p className="text-xs text-gray-700 dark:text-slate-300 leading-relaxed bg-rose-50/70 dark:bg-rose-950/30 p-3 rounded-xl border border-rose-100 dark:border-rose-900">
-              <strong>{isEn ? 'Reason:' : 'Lý do:'}</strong> {moderationAlert.reason}
+              <strong>{tx({ vi: "Lý do:", en: "Reason:", zh: "原因:" })}</strong> {moderationAlert.reason}
             </p>
             <p className="text-xs text-forest-800 dark:text-emerald-300 leading-relaxed bg-forest-50 dark:bg-emerald-950/30 p-3 rounded-xl border border-forest-100 dark:border-emerald-900">
-              <strong>{isEn ? 'Guidance:' : 'Hướng dẫn:'}</strong> {moderationAlert.suggestion}
+              <strong>{tx({ vi: "Hướng dẫn:", en: "Guidance:", zh: "指导:" })}</strong> {moderationAlert.suggestion}
             </p>
             <button
               type="button"
               onClick={() => setModerationAlert(null)}
               className="w-full py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold transition"
             >
-              {isEn ? 'Understood, I will update' : 'Đã hiểu, tôi sẽ điều chỉnh'}
+              {tx({ vi: "Đã hiểu, tôi sẽ điều chỉnh", en: "Understood, I will update", zh: "明白了，我会调整" })}
             </button>
           </div>
         </div>

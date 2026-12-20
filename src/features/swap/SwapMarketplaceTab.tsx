@@ -43,6 +43,7 @@ import {
 import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
 import { InteractiveSwapMap } from '../../components/InteractiveSwapMap.tsx';
 import { BrandHeart } from '../../components/brand/BrandHeart.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface SwapMarketplaceTabProps {
   offers: SwapOffer[];
@@ -162,12 +163,12 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
 
   const renderDeliveryBadge = (method?: SwapDeliveryMethod) => {
     if (method === 'both') {
-      return isEn ? 'Meetup & Post' : 'Gặp & Ship tỉnh';
+      return tx({ vi: "Gặp & Ship tỉnh", en: "Meetup & Post", zh: "当面面交 & 邮寄" });
     }
     if (method === 'postal_ship') {
-      return isEn ? 'Postal Ship' : 'Gửi bưu điện';
+      return tx({ vi: "Gửi bưu điện", en: "Postal Ship", zh: "邮政快递" });
     }
-    return isEn ? 'Local Meetup' : 'Gặp trực tiếp';
+    return tx({ vi: "Gặp trực tiếp", en: "Local Meetup", zh: "同城自提" });
   };
 
   const renderSidebarContent = () => (
@@ -175,7 +176,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
       <div className="flex items-center justify-between pb-3 border-b border-forest-100 dark:border-slate-800">
         <div className="flex items-center gap-2 font-serif font-bold text-sm text-forest-950 dark:text-cream-50">
           <Filter className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-          <span>{isEn ? 'Marketplace Filters' : 'Bộ Lọc Chuyên Sâu'}</span>
+          <span>{tx({ vi: "Bộ Lọc Chuyên Sâu", en: "Marketplace Filters", zh: "市场筛选" })}</span>
           {activeFilterCount > 0 && (
             <span className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold">
               {activeFilterCount}
@@ -189,7 +190,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
             className="text-xs font-semibold text-terracotta-600 dark:text-terracotta-400 hover:underline flex items-center gap-1"
           >
             <RotateCcw className="w-3 h-3" />
-            <span>{isEn ? 'Reset' : 'Đặt lại'}</span>
+            <span>{tx({ vi: "Đặt lại", en: "Reset", zh: "重置" })}</span>
           </button>
         )}
       </div>
@@ -201,16 +202,16 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
           onClick={() => toggleSection('region')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100 py-1"
         >
-          <span>{isEn ? 'Region' : 'Vùng miền'}</span>
+          <span>{tx({ vi: "Vùng miền", en: "Region", zh: "地区" })}</span>
           {openSections.region ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
         </button>
         {openSections.region && (
           <div className="mt-2 grid grid-cols-2 gap-1.5">
             {[
-              { id: 'all', label: isEn ? 'All' : 'Toàn quốc' },
-              { id: 'north', label: isEn ? 'North' : 'Miền Bắc' },
-              { id: 'central', label: isEn ? 'Central' : 'Miền Trung' },
-              { id: 'south', label: isEn ? 'South' : 'Miền Nam' },
+              { id: 'all', label: tx({ vi: "Toàn quốc", en: "All", zh: "全国" }) },
+              { id: 'north', label: tx({ vi: "Miền Bắc", en: "North", zh: "越南北部" }) },
+              { id: 'central', label: tx({ vi: "Miền Trung", en: "Central", zh: "越南中部" }) },
+              { id: 'south', label: tx({ vi: "Miền Nam", en: "South", zh: "越南南部" }) },
             ].map((r) => (
               <button
                 key={r.id}
@@ -243,7 +244,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
             onClick={() => toggleSection('province')}
             className="w-full flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100 py-1"
           >
-            <span>{isEn ? 'Province / City (H8)' : 'Tỉnh / Thành phố (H8)'}</span>
+            <span>{tx({ vi: "Tỉnh / Thành phố (H8)", en: "Province / City (H8)", zh: "省份/城市 (H8)" })}</span>
             {openSections.province ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
           </button>
           {openSections.province && (
@@ -257,7 +258,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                     : 'text-slate-600 dark:text-slate-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
                 }`}
               >
-                <span>{isEn ? 'All Provinces' : 'Tất cả tỉnh/thành'}</span>
+                <span>{tx({ vi: "Tất cả tỉnh/thành", en: "All Provinces", zh: "所有省份" })}</span>
                 <span className="text-[10px] opacity-75">{offers.length}</span>
               </button>
               {provinceOptions.map((p) => (
@@ -287,7 +288,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
           onClick={() => toggleSection('offerType')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100 py-1"
         >
-          <span>{isEn ? 'Listing Type' : 'Hình thức chia sẻ'}</span>
+          <span>{tx({ vi: "Hình thức chia sẻ", en: "Listing Type", zh: "分享形式" })}</span>
           {openSections.offerType ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
         </button>
         {openSections.offerType && (
@@ -318,7 +319,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
           onClick={() => toggleSection('category')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100 py-1"
         >
-          <span>{isEn ? 'Plant Group' : 'Nhóm cây trồng'}</span>
+          <span>{tx({ vi: "Nhóm cây trồng", en: "Plant Group", zh: "植物分组" })}</span>
           {openSections.category ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
         </button>
         {openSections.category && (
@@ -349,7 +350,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
           onClick={() => toggleSection('format')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100 py-1"
         >
-          <span>{isEn ? 'Propagation Format' : 'Quy cách vật phẩm'}</span>
+          <span>{tx({ vi: "Quy cách vật phẩm", en: "Propagation Format", zh: "繁殖规格" })}</span>
           {openSections.format ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
         </button>
         {openSections.format && (
@@ -380,7 +381,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
           onClick={() => toggleSection('delivery')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100 py-1"
         >
-          <span>{isEn ? 'Handoff / Shipping' : 'Hình thức giao nhận'}</span>
+          <span>{tx({ vi: "Hình thức giao nhận", en: "Handoff / Shipping", zh: "交付/物流方式" })}</span>
           {openSections.delivery ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
         </button>
         {openSections.delivery && (
@@ -413,7 +414,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
             onChange={(e) => onChangeFilters({ ...filters, onlyAvailable: e.target.checked })}
             className="rounded-sm text-emerald-600 focus:ring-emerald-500 border-gray-300 dark:border-slate-600"
           />
-          <span>{isEn ? 'Only available slots' : 'Chỉ hiện tin còn suất'}</span>
+          <span>{tx({ vi: "Chỉ hiện tin còn suất", en: "Only available slots", zh: "仅显示剩余名额" })}</span>
         </label>
         <label className="flex items-center gap-2 text-xs text-forest-900 dark:text-cream-100 cursor-pointer">
           <input
@@ -422,7 +423,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
             onChange={(e) => onChangeFilters({ ...filters, onlyQuarantine: e.target.checked })}
             className="rounded-sm text-emerald-600 focus:ring-emerald-500 border-gray-300 dark:border-slate-600"
           />
-          <span>{isEn ? '7-day quarantine pledged' : 'Có cam kết cách ly 7 ngày'}</span>
+          <span>{tx({ vi: "Có cam kết cách ly 7 ngày", en: "7-day quarantine pledged", zh: "承诺 7 天隔离" })}</span>
         </label>
       </div>
     </div>
@@ -445,7 +446,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
           <div className="relative w-80 max-w-[85vw] bg-white dark:bg-charcoal-900 h-full overflow-y-auto p-5 shadow-2xl z-10">
             <div className="flex items-center justify-between mb-3">
               <span className="font-serif font-bold text-base text-forest-950 dark:text-cream-50">
-                {isEn ? 'Filters' : 'Bộ Lọc'}
+                {tx({ vi: "Bộ Lọc", en: "Filters", zh: "筛选器" })}
               </span>
               <button
                 type="button"
@@ -477,9 +478,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
               <input
                 type="text"
                 placeholder={
-                  isEn
-                    ? 'Search plant, scientific name, district, or wanted swap...'
-                    : 'Tìm tên cây, tên khoa học, quận/tỉnh hoặc giống muốn đổi...'
+                  tx({ vi: "Tìm tên cây, tên khoa học, quận/tỉnh hoặc giống muốn đổi...", en: "Search plant, scientific name, district, or wanted swap...", zh: "搜索植物名称、学名、区县或想要交换的品种..." })
                 }
                 value={filters.searchQuery}
                 onChange={(e) => onChangeFilters({ ...filters, searchQuery: e.target.value })}
@@ -494,7 +493,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                 className="lg:hidden px-3 py-2.5 rounded-xl bg-forest-50 dark:bg-charcoal-800 border border-forest-200 dark:border-slate-700 text-xs font-semibold text-forest-900 dark:text-cream-100 flex items-center gap-1.5"
               >
                 <SlidersHorizontal className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Filters' : 'Bộ lọc'}</span>
+                <span>{tx({ vi: "Bộ lọc", en: "Filters", zh: "筛选" })}</span>
                 {activeFilterCount > 0 && (
                   <span className="px-1.5 py-0.2 rounded-full bg-emerald-600 text-white text-[10px]">
                     {activeFilterCount}
@@ -507,12 +506,12 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                 onChange={(e) =>
                   onChangeFilters({ ...filters, sortBy: e.target.value as SwapSortOption })
                 }
-                aria-label={isEn ? 'Sort listings' : 'Sắp xếp tin'}
+                aria-label={tx({ vi: "Sắp xếp tin", en: "Sort listings", zh: "排序列表" })}
                 className="px-3 py-2.5 rounded-xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs font-semibold text-forest-900 dark:text-cream-100"
               >
-                <option value="newest">{isEn ? 'Sort: Newest' : 'Sắp xếp: Mới nhất'}</option>
-                <option value="most_available">{isEn ? 'Sort: Most Slots' : 'Sắp xếp: Nhiều suất nhất'}</option>
-                <option value="most_interested">{isEn ? 'Sort: Most Requested' : 'Sắp xếp: Quan tâm nhiều'}</option>
+                <option value="newest">{tx({ vi: "Sắp xếp: Mới nhất", en: "Sort: Newest", zh: "排序：最新" })}</option>
+                <option value="most_available">{tx({ vi: "Sắp xếp: Nhiều suất nhất", en: "Sort: Most Slots", zh: "排序：名额最多" })}</option>
+                <option value="most_interested">{tx({ vi: "Sắp xếp: Quan tâm nhiều", en: "Sort: Most Requested", zh: "排序：热度最高" })}</option>
               </select>
 
               <button
@@ -525,14 +524,14 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                 }`}
               >
                 <MapIcon className="w-3.5 h-3.5" />
-                <span>{showMap ? (isEn ? 'Hide Map' : 'Ẩn Bản Đồ') : (isEn ? 'Show Map' : 'Hiện Bản Đồ')}</span>
+                <span>{showMap ? (tx({ vi: "Ẩn Bản Đồ", en: "Hide Map", zh: "隐藏地图" })) : (tx({ vi: "Hiện Bản Đồ", en: "Show Map", zh: "显示地图" }))}</span>
               </button>
 
               <div className="inline-flex rounded-xl border border-forest-200 dark:border-slate-700 overflow-hidden bg-cream-50 dark:bg-charcoal-800">
                 <button
                   type="button"
                   onClick={() => setViewMode('grid')}
-                  title={isEn ? 'Grid view' : 'Xem dạng lưới'}
+                  title={tx({ vi: "Xem dạng lưới", en: "Grid view", zh: "网格视图" })}
                   className={`p-2.5 transition ${
                     viewMode === 'grid'
                       ? 'bg-forest-900 dark:bg-emerald-600 text-white'
@@ -544,7 +543,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                 <button
                   type="button"
                   onClick={() => setViewMode('list')}
-                  title={isEn ? 'List view' : 'Xem dạng danh sách'}
+                  title={tx({ vi: "Xem dạng danh sách", en: "List view", zh: "列表视图" })}
                   className={`p-2.5 transition ${
                     viewMode === 'list'
                       ? 'bg-forest-900 dark:bg-emerald-600 text-white'
@@ -695,10 +694,10 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                         }`}
                       >
                         {offer.offer_type === 'giveaway'
-                          ? isEn ? '🎁 Free Giveaway' : '🎁 Tặng Miễn Phí'
+                          ? tx({ vi: "🎁 Tặng Miễn Phí", en: "🎁 Free Giveaway", zh: "🎁 免费赠送" })
                           : offer.offer_type === 'exchange'
-                          ? isEn ? '🔄 Direct Swap' : '🔄 Trao Đổi'
-                          : isEn ? '🔍 Seeking' : '🔍 Cần Tìm'}
+                          ? tx({ vi: "🔄 Trao Đổi", en: "🔄 Direct Swap", zh: "🔄 直接交换" })
+                          : tx({ vi: "🔍 Cần Tìm", en: "🔍 Seeking", zh: "🔍 正在寻找" })}
                       </span>
                       <span
                         className={`px-2.5 py-1 rounded-full text-[11px] font-semibold backdrop-blur-xs ${
@@ -708,7 +707,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                         }`}
                       >
                         {isFulfilled
-                          ? isEn ? 'Fulfilled' : 'Đã hết suất'
+                          ? tx({ vi: "Đã hết suất", en: "Fulfilled", zh: "已兑完" })
                           : isEn ? `${qtyAvail}/${qtyTotal} left` : `Còn ${qtyAvail}/${qtyTotal} suất`}
                       </span>
                     </div>
@@ -721,7 +720,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                       <button
                         type="button"
                         onClick={() => onToggleSave(offer.id)}
-                        title={isEn ? 'Save listing' : 'Lưu tin'}
+                        title={tx({ vi: "Lưu tin", en: "Save listing", zh: "收藏列表" })}
                         className={`p-1.5 rounded-full backdrop-blur-xs transition ${
                           isSaved
                             ? 'bg-amber-500 text-white'
@@ -733,7 +732,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                       <button
                         type="button"
                         onClick={() => onShareOffer(offer)}
-                        title={isEn ? 'Copy share link' : 'Sao chép link tin'}
+                        title={tx({ vi: "Sao chép link tin", en: "Copy share link", zh: "复制分享链接" })}
                         className="p-1.5 rounded-full bg-black/45 hover:bg-emerald-600 text-white backdrop-blur-xs transition"
                       >
                         <Share2 className="w-3.5 h-3.5" />
@@ -741,7 +740,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                       <button
                         type="button"
                         onClick={() => onReportOffer(offer)}
-                        title={isEn ? 'Report listing' : 'Báo cáo vi phạm'}
+                        title={tx({ vi: "Báo cáo vi phạm", en: "Report listing", zh: "举报违规" })}
                         className="p-1.5 rounded-full bg-black/45 hover:bg-rose-600 text-white backdrop-blur-xs transition"
                       >
                         <Flag className="w-3.5 h-3.5" />
@@ -751,7 +750,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                     {offer.quarantine_pledge && (
                       <div className="absolute bottom-3 right-3 bg-white/95 dark:bg-charcoal-900/95 backdrop-blur-xs text-forest-900 dark:text-emerald-300 text-[10px] font-bold px-2.5 py-0.5 rounded-md flex items-center gap-1 shadow-xs border border-emerald-100 dark:border-emerald-800">
                         <ShieldCheck className="w-3 h-3 text-emerald-600 dark:text-emerald-400" />
-                        <span>{isEn ? '7-Day Quarantine' : 'Cách ly 7 ngày'}</span>
+                        <span>{tx({ vi: "Cách ly 7 ngày", en: "7-Day Quarantine", zh: "7 天隔离期" })}</span>
                       </div>
                     )}
                   </div>
@@ -796,7 +795,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                         <div className="mt-2.5 text-[11px] px-2.5 py-1.5 rounded-xl bg-blue-50/80 dark:bg-blue-950/30 text-blue-900 dark:text-blue-200 border border-blue-100 dark:border-blue-900 flex items-start gap-1.5">
                           <Package className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
                           <span className="line-clamp-2">
-                            <strong>{isEn ? 'Wanted:' : 'Muốn đổi:'}</strong> {offer.wanted_in_return}
+                            <strong>{tx({ vi: "Muốn đổi:", en: "Wanted:", zh: "想要：" })}</strong> {offer.wanted_in_return}
                           </span>
                         </div>
                       )}
@@ -808,7 +807,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                             className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 hover:underline"
                           >
                             <BookOpen className="w-3 h-3" />
-                            <span>{isEn ? 'Read Species Care Guide →' : 'Xem Cẩm nang trồng loài này →'}</span>
+                            <span>{tx({ vi: "Xem Cẩm nang trồng loài này →", en: "Read Species Care Guide →", zh: "阅读物种养护指南 →" })}</span>
                           </Link>
                         </div>
                       )}
@@ -847,7 +846,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                             className="py-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-slate-700 text-forest-900 dark:text-cream-100 text-xs font-semibold flex items-center justify-center gap-1.5 border border-forest-200 dark:border-slate-700 transition"
                           >
                             <Edit3 className="w-3.5 h-3.5" />
-                            <span>{isEn ? 'Edit' : 'Sửa tin'}</span>
+                            <span>{tx({ vi: "Sửa tin", en: "Edit", zh: "编辑" })}</span>
                           </button>
                           <button
                             type="button"
@@ -861,8 +860,8 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                             <Check className="w-3.5 h-3.5" />
                             <span>
                               {isFulfilled
-                                ? isEn ? 'Reopen' : 'Mở lại'
-                                : isEn ? 'Mark Fulfilled' : 'Đánh dấu hết'}
+                                ? tx({ vi: "Mở lại", en: "Reopen", zh: "重新开放" })
+                                : tx({ vi: "Đánh dấu hết", en: "Mark Fulfilled", zh: "标记为已完成" })}
                             </span>
                           </button>
                         </div>
@@ -879,10 +878,10 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                           <BrandHeart className="w-3.5 h-3.5" />
                           <span>
                             {isFulfilled
-                              ? isEn ? 'View Details (Fulfilled)' : 'Xem Chi Tiết (Đã hết suất)'
+                              ? tx({ vi: "Xem Chi Tiết (Đã hết suất)", en: "View Details (Fulfilled)", zh: "查看详情 (已换完)" })
                               : offer.offer_type === 'seek'
-                              ? isEn ? 'Offer This Plant / Contact' : 'Tôi Có Giống Này / Liên Hệ'
-                              : isEn ? 'Request Seedlings / Swap' : 'Nhận Giống / Đề Xuất Đổi'}
+                              ? tx({ vi: "Tôi Có Giống Này / Liên Hệ", en: "Offer This Plant / Contact", zh: "我有此植物/联系" })
+                              : tx({ vi: "Nhận Giống / Đề Xuất Đổi", en: "Request Seedlings / Swap", zh: "申请幼苗/交换" })}
                           </span>
                         </button>
                       )}
@@ -896,12 +895,10 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
           <div className="text-center py-16 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-8 max-w-md mx-auto">
             <Sparkles className="w-10 h-10 text-forest-400 mx-auto mb-3" />
             <h4 className="text-base font-bold text-forest-900 dark:text-cream-50 mb-1">
-              {isEn ? 'No swap listings match these filters' : 'Không tìm thấy tin nào khớp bộ lọc'}
+              {tx({ vi: "Không tìm thấy tin nào khớp bộ lọc", en: "No swap listings match these filters", zh: "没有找到符合这些筛选条件的列表" })}
             </h4>
             <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">
-              {isEn
-                ? 'Try resetting some filters or post a new Seeking / Giveaway listing!'
-                : 'Hãy thử bỏ bớt bộ lọc hoặc đăng tin Cần Tìm / Tặng giống ngay!'}
+              {tx({ vi: "Hãy thử bỏ bớt bộ lọc hoặc đăng tin Cần Tìm / Tặng giống ngay!", en: "Try resetting some filters or post a new Seeking / Giveaway listing!", zh: "请尝试重置部分筛选条件，或发布一条新的寻找/赠送列表！" })}
             </p>
             <div className="flex items-center justify-center gap-2">
               <button
@@ -909,14 +906,14 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                 onClick={onResetFilters}
                 className="px-4 py-2 bg-forest-50 dark:bg-charcoal-800 text-forest-900 dark:text-cream-100 rounded-xl text-xs font-semibold border border-forest-200 dark:border-slate-700"
               >
-                {isEn ? 'Reset Filters' : 'Đặt lại bộ lọc'}
+                {tx({ vi: "Đặt lại bộ lọc", en: "Reset Filters", zh: "重置筛选" })}
               </button>
               <button
                 type="button"
                 onClick={onOpenCreate}
                 className="px-4 py-2 bg-forest-900 dark:bg-emerald-600 text-white rounded-xl text-xs font-semibold"
               >
-                {isEn ? '+ Post Offer' : '+ Đăng Tin Ngay'}
+                {tx({ vi: "+ Đăng Tin Ngay", en: "+ Post Offer", zh: "+ 发布Offer" })}
               </button>
             </div>
           </div>

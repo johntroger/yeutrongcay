@@ -31,6 +31,7 @@ import { useSEO } from '../utils/useSEO';
 import { getNftClassConfig, inferNftClassFromPassport } from '../config/ecosystemRegistry';
 import { web3WalletService } from '../services/web3WalletService';
 import { BurnPassportModal } from '../components/BurnPassportModal';
+import { tx } from '../utils/localeUtils.ts';
 
 const RESERVED_ROUTES = [
   'thao-duoc',
@@ -178,7 +179,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
     const file = e.target.files?.[0];
     if (!file) return;
     if (file.size > 2 * 1024 * 1024) {
-      setEditError(isEn ? 'Avatar image must be under 2MB' : 'Ảnh đại diện tối đa 2MB');
+      setEditError(tx({ vi: "Ảnh đại diện tối đa 2MB", en: "Avatar image must be under 2MB", zh: "头像大小须小于 2MB" }));
       return;
     }
     const reader = new FileReader();
@@ -196,9 +197,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
 
     if (!hasConfirmedOneTimeRule) {
       setEditError(
-        isEn
-          ? 'Please check the confirmation box acknowledging that you can only edit your profile ONCE.'
-          : 'Vui lòng tích vào ô xác nhận bạn đã hiểu quy tắc chỉ được sửa hồ sơ duy nhất 1 lần!'
+        tx({ vi: "Vui lòng tích vào ô xác nhận bạn đã hiểu quy tắc chỉ được sửa hồ sơ duy nhất 1 lần!", en: "Please check the confirmation box acknowledging that you can only edit your profile ONCE.", zh: "请勾选确认框，表明您已知晓个人资料仅可修改一次。" })
       );
       return;
     }
@@ -224,9 +223,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
     setProfileConfig(res.profile);
     setIsEditModalOpen(false);
     setEditSuccessNotice(
-      isEn
-        ? 'Your profile has been permanently updated and locked (1/1 one-time edit used).'
-        : 'Đã cập nhật hồ sơ cá nhân thành công! Lượt chỉnh sửa duy nhất (1/1) của bạn đã được sử dụng và khóa bảo mật.'
+      tx({ vi: "Đã cập nhật hồ sơ cá nhân thành công! Lượt chỉnh sửa duy nhất (1/1) của bạn đã được sử dụng và khóa bảo mật.", en: "Your profile has been permanently updated and locked (1/1 one-time edit used).", zh: "您的个人资料已成功更新并锁定（已使用 1/1 次修改机会）。" })
     );
 
     if (res.profile.custom_handle !== cleanHandle) {
@@ -823,10 +820,10 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                   </div>
                   <div>
                     <h3 className="font-serif font-bold text-sm sm:text-base text-forest-950 dark:text-white leading-tight">
-                      {isEn ? 'Edit Personal Profile (One-Time Only)' : 'Chỉnh Sửa Hồ Sơ Cá Nhân (1 Lần Duy Nhất)'}
+                      {tx({ vi: "Chỉnh Sửa Hồ Sơ Cá Nhân (1 Lần Duy Nhất)", en: "Edit Personal Profile (One-Time Only)", zh: "编辑个人资料（仅限一次）" })}
                     </h3>
                     <p className="text-[11px] text-forest-600 dark:text-forest-400">
-                      {isEn ? 'Email is hidden for your privacy' : 'Địa chỉ email đã được ẩn hoàn toàn để bảo mật'}
+                      {tx({ vi: "Địa chỉ email đã được ẩn hoàn toàn để bảo mật", en: "Email is hidden for your privacy", zh: "电子邮箱已隐藏以保护隐私" })}
                     </p>
                   </div>
                 </div>
@@ -846,14 +843,10 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                   <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
                   <div className="space-y-0.5">
                     <div className="font-bold text-xs text-amber-900 dark:text-amber-300">
-                      {isEn
-                        ? 'WARNING: YOU CAN ONLY EDIT THIS PROFILE ONCE (1/1)'
-                        : 'CẢNH BÁO: BẠN CHỈ ĐƯỢC SỬA HỒ SƠ DUY NHẤT 1 LẦN (1/1)'}
+                      {tx({ vi: "CẢNH BÁO: BẠN CHỈ ĐƯỢC SỬA HỒ SƠ DUY NHẤT 1 LẦN (1/1)", en: "WARNING: YOU CAN ONLY EDIT THIS PROFILE ONCE (1/1)", zh: "警告：您仅可修改此资料一次 (1/1)" })}
                     </div>
                     <p className="text-[11px] leading-snug text-amber-900/90 dark:text-amber-200/90">
-                      {isEn
-                        ? 'Each gardener can customize their profile ONLY ONCE. After you save, your profile details will be permanently locked. Please check carefully!'
-                        : 'Mỗi tài khoản chỉ được phép chỉnh sửa thông tin hồ sơ ĐÚNG 1 LẦN DUY NHẤT. Sau khi bấm Lưu, quyền chỉnh sửa sẽ khóa vĩnh viễn. Vui lòng kiểm tra kỹ trước khi tự quyết định!'}
+                      {tx({ vi: "Mỗi tài khoản chỉ được phép chỉnh sửa thông tin hồ sơ ĐÚNG 1 LẦN DUY NHẤT. Sau khi bấm Lưu, quyền chỉnh sửa sẽ khóa vĩnh viễn. Vui lòng kiểm tra kỹ trước khi tự quyết định!", en: "Each gardener can customize their profile ONLY ONCE. After you save, your profile details will be permanently locked. Please check carefully!", zh: "每位园丁仅可自定义个人资料一次。保存后，资料详情将被永久锁定，请仔细检查！" })}
                     </p>
                   </div>
                 </div>
@@ -868,7 +861,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                      {isEn ? '1. Gardener Display Name *' : '1. Tên hiển thị Nhà Vườn *'}
+                      {tx({ vi: "1. Tên hiển thị Nhà Vườn *", en: "1. Gardener Display Name *", zh: "1. 园丁显示名称 *" })}
                     </label>
                     <input
                       type="text"
@@ -882,7 +875,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
 
                   <div>
                     <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                      {isEn ? '2. Profile Handle (@username) *' : '2. Mã định danh URL (@username) *'}
+                      {tx({ vi: "2. Mã định danh URL (@username) *", en: "2. Profile Handle (@username) *", zh: "2. 个人主页链接 (@username) *" })}
                     </label>
                     <div className="relative">
                       <span className="absolute left-3 top-1/2 -translate-y-1/2 text-emerald-600 font-mono font-bold">@</span>
@@ -902,7 +895,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                 <div className="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
                   <div className="sm:col-span-4">
                     <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                      {isEn ? '3. Location / City' : '3. Khu vực / Thành phố'}
+                      {tx({ vi: "3. Khu vực / Thành phố", en: "3. Location / City", zh: "3. 地区 / 城市" })}
                     </label>
                     <input
                       type="text"
@@ -915,7 +908,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
 
                   <div className="sm:col-span-4">
                     <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                      {isEn ? '4. Gardener Title' : '4. Danh hiệu Nhà Vườn'}
+                      {tx({ vi: "4. Danh hiệu Nhà Vườn", en: "4. Gardener Title", zh: "4. 园丁称号" })}
                     </label>
                     <input
                       type="text"
@@ -928,7 +921,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
 
                   <div className="sm:col-span-4">
                     <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                      {isEn ? '5. Avatar (Optional)' : '5. Ảnh đại diện'}
+                      {tx({ vi: "5. Ảnh đại diện", en: "5. Avatar (Optional)", zh: "5. 头像（可选）" })}
                     </label>
                     <div className="flex items-center gap-2">
                       {editAvatarUrl ? (
@@ -944,7 +937,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                       )}
                       <label className="flex-1 px-2.5 py-2 rounded-xl bg-forest-100 dark:bg-charcoal-800 hover:bg-forest-200 text-forest-900 dark:text-cream-100 font-semibold cursor-pointer flex items-center justify-center gap-1 border border-forest-200 dark:border-forest-700 transition truncate">
                         <Upload className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                        <span className="truncate">{isEn ? 'Upload' : 'Tải ảnh'}</span>
+                        <span className="truncate">{tx({ vi: "Tải ảnh", en: "Upload", zh: "上传图片" })}</span>
                         <input type="file" accept="image/*" onChange={handleAvatarFileUpload} className="hidden" />
                       </label>
                       {editAvatarUrl && (
@@ -963,7 +956,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                 {/* Hàng 3: Lời giới thiệu (2 dòng gọn) */}
                 <div>
                   <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                    {isEn ? '6. Garden Bio & Introduction' : '6. Lời giới thiệu khu vườn cá nhân'}
+                    {tx({ vi: "6. Lời giới thiệu khu vườn cá nhân", en: "6. Garden Bio & Introduction", zh: "6. 花园简介与介绍" })}
                   </label>
                   <textarea
                     rows={2}
@@ -983,9 +976,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                     className="mt-0.5 w-4 h-4 accent-emerald-600 rounded cursor-pointer shrink-0"
                   />
                   <span className="text-[11px] sm:text-xs text-forest-900 dark:text-cream-100 leading-snug font-medium">
-                    {isEn
-                      ? 'I have verified all information above and understand that I can only edit my personal profile ONCE (1/1).'
-                      : 'Tôi đã kiểm tra kỹ thông tin trên và đồng ý tự quyết định sử dụng lượt chỉnh sửa hồ sơ DUY NHẤT (1/1). Tôi hiểu sau khi lưu sẽ không thể sửa lại lần thứ hai.'}
+                    {tx({ vi: "Tôi đã kiểm tra kỹ thông tin trên và đồng ý tự quyết định sử dụng lượt chỉnh sửa hồ sơ DUY NHẤT (1/1). Tôi hiểu sau khi lưu sẽ không thể sửa lại lần thứ hai.", en: "I have verified all information above and understand that I can only edit my personal profile ONCE (1/1).", zh: "我已核实上述所有信息，并了解个人资料仅可修改一次 (1/1)。保存后将无法再次修改。" })}
                   </span>
                 </label>
               </div>
@@ -997,7 +988,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                   onClick={() => setIsEditModalOpen(false)}
                   className="px-4 py-2 rounded-xl bg-gray-100 dark:bg-charcoal-800 hover:bg-gray-200 text-gray-700 dark:text-gray-200 font-bold transition cursor-pointer"
                 >
-                  {isEn ? 'Cancel (Keep 1/1 Edit)' : 'Hủy (Giữ lại lượt sửa)'}
+                  {tx({ vi: "Hủy (Giữ lại lượt sửa)", en: "Cancel (Keep 1/1 Edit)", zh: "取消（保留修改机会）" })}
                 </button>
                 <button
                   type="submit"
@@ -1006,7 +997,7 @@ export const PublicProfilePage: React.FC<PublicProfilePageProps> = ({ currentUse
                 >
                   <Check className="w-4 h-4" />
                   <span>
-                    {isEn ? 'Confirm & Lock Profile (1/1)' : 'Xác Nhận Lưu & Khóa Lượt Sửa (1/1)'}
+                    {tx({ vi: "Xác Nhận Lưu & Khóa Lượt Sửa (1/1)", en: "Confirm & Lock Profile (1/1)", zh: "确认并锁定资料 (1/1)" })}
                   </span>
                 </button>
               </div>

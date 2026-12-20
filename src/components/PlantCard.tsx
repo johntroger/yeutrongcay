@@ -9,6 +9,7 @@ import { plantPassportRegistryService, RegisteredPlantPassport } from '../servic
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 import { BrandHeart } from './brand/BrandHeart.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface PlantCardProps {
   plant: Plant;
@@ -133,11 +134,11 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
             </div>
           ) : (
             <div
-              title={isEn ? 'Be the first to rate with hearts!' : 'Hãy là người đầu tiên thả tim!'}
+              title={tx({ vi: "Hãy là người đầu tiên thả tim!", en: "Be the first to rate with hearts!", zh: "抢先点亮爱心！" })}
               className="px-2 py-1 rounded-full text-[11px] font-semibold bg-white/90 dark:bg-charcoal-800/90 backdrop-blur-md text-rose-500/80 dark:text-rose-400 shadow-sm flex items-center gap-1"
             >
               <span>🤍</span>
-              <span className="text-[10px] text-gray-500 font-medium">{isEn ? 'New' : 'Mới'}</span>
+              <span className="text-[10px] text-gray-500 font-medium">{tx({ vi: "Mới", en: "New", zh: "新" })}</span>
             </div>
           )}
 
@@ -243,7 +244,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
               <div className="flex items-center justify-between text-[11px] font-semibold text-teal-900 dark:text-teal-200">
                 <span className="flex items-center gap-1">
                   <span>🌲</span>
-                  <span>{isEn ? 'Conservation Lots (1 ha/lot):' : 'Quỹ Lô Rừng (1 ha/lô):'}</span>
+                  <span>{tx({ vi: "Quỹ Lô Rừng (1 ha/lô):", en: "Conservation Lots (1 ha/lot):", zh: "保护区地块 (1公顷/块):" })}</span>
                 </span>
                 <span className="font-mono font-bold text-teal-700 dark:text-teal-300">
                   {forestStats.mintedCount} / {plant.forest_spec.max_nft_supply}
@@ -272,7 +273,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
           {isForest && forestStats && plant.forest_spec ? (
             forestStats.isSoldOut ? (
               <div className="w-full px-3 py-2 rounded-xl bg-gray-100 dark:bg-charcoal-800 text-gray-500 dark:text-gray-400 text-center text-xs font-semibold border border-gray-200 dark:border-gray-700">
-                {isEn ? 'Fully Conserved (100% Minted)' : 'Đã đúc đủ 100% diện tích bảo tồn'}
+                {tx({ vi: "Đã đúc đủ 100% diện tích bảo tồn", en: "Fully Conserved (100% Minted)", zh: "已完成保护 (100% Minted)" })}
               </div>
             ) : (
               <button
@@ -282,7 +283,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
                   e.stopPropagation();
                   navigate(`/web3-sandbox?mint=${encodeURIComponent(rawPlant.slug)}&class=geo_forest_10000m2`);
                 }}
-                title={isEn ? 'Mint a 10,000m² Forest Lot NFT' : 'Đúc 1 Lô Rừng 10.000m² (Yêu cầu có mặt tại tọa độ rừng)'}
+                title={tx({ vi: "Đúc 1 Lô Rừng 10.000m² (Yêu cầu có mặt tại tọa độ rừng)", en: "Mint a 10,000m² Forest Lot NFT", zh: "Mint 10,000平方米森林地块 NFT" })}
                 className="w-full px-3 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-left flex items-center justify-between gap-2 transition cursor-pointer shadow-sm group/forest"
               >
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-bold truncate">
@@ -292,7 +293,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
                   </span>
                 </span>
                 <span className="text-[10px] font-semibold text-teal-200 group-hover/forest:text-white shrink-0">
-                  {isEn ? 'GPS Check-in →' : 'Tại Rừng →'}
+                  {tx({ vi: "Tại Rừng →", en: "GPS Check-in →", zh: "GPS 签到 →" })}
                 </span>
               </button>
             )
@@ -344,7 +345,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
                 </span>
               </span>
               <span className="text-[10px] font-semibold opacity-80 group-hover/mint:opacity-100 shrink-0">
-                {isEn ? 'Claim First →' : 'Sở hữu trước →'}
+                {tx({ vi: "Sở hữu trước →", en: "Claim First →", zh: "优先认领 →" })}
               </span>
             </button>
           )}

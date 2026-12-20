@@ -15,6 +15,7 @@ import {
 import type { SwapOffer } from '../../types/index.ts';
 import type { SwapRequest, SwapRequestStatus } from './types.ts';
 import { normalizeSwapImage } from '../../engines/swap/swapEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface MySwapsTabProps {
   offers: SwapOffer[];
@@ -119,7 +120,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                 : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300'
             }`}
           >
-            <span>{isEn ? 'My Posted Offers' : 'Tin Tôi Đã Đăng'}</span>
+            <span>{tx({ vi: "Tin Tôi Đã Đăng", en: "My Posted Offers", zh: "我发布的植物" })}</span>
             <span className="px-1.5 py-0.2 rounded-full bg-black/15 text-[10px]">
               {myOffers.length}
             </span>
@@ -133,7 +134,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                 : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300'
             }`}
           >
-            <span>{isEn ? 'Swap Requests' : 'Yêu Cầu Trao Đổi'}</span>
+            <span>{tx({ vi: "Yêu Cầu Trao Đổi", en: "Swap Requests", zh: "交换请求" })}</span>
             <span className="px-1.5 py-0.2 rounded-full bg-black/15 text-[10px]">
               {incomingRequests.length + outgoingRequests.length}
             </span>
@@ -148,7 +149,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
             }`}
           >
             <Bookmark className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Saved Listings' : 'Tin Đã Lưu'}</span>
+            <span>{tx({ vi: "Tin Đã Lưu", en: "Saved Listings", zh: "已收藏的列表" })}</span>
             <span className="px-1.5 py-0.2 rounded-full bg-black/15 text-[10px]">
               {savedOffers.length}
             </span>
@@ -161,7 +162,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
           className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5"
         >
           <Plus className="w-3.5 h-3.5" />
-          <span>{isEn ? 'New Listing' : 'Đăng tin mới'}</span>
+          <span>{tx({ vi: "Đăng tin mới", en: "New Listing", zh: "发布新信息" })}</span>
         </button>
       </div>
 
@@ -205,7 +206,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                             }`}
                           >
                             {isFulfilled
-                              ? isEn ? 'Fulfilled' : 'Đã hết suất'
+                              ? tx({ vi: "Đã hết suất", en: "Fulfilled", zh: "已兑完" })
                               : isEn ? `${qtyAvail}/${qtyTotal} slots` : `Còn ${qtyAvail}/${qtyTotal} suất`}
                           </span>
                           <span className="text-[11px] text-slate-500 dark:text-slate-400">
@@ -231,7 +232,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                           className="px-2.5 py-1.5 rounded-lg bg-forest-50 dark:bg-charcoal-800 border border-forest-200 dark:border-slate-700 text-[11px] font-semibold text-forest-900 dark:text-cream-100 flex items-center gap-1"
                         >
                           <Edit3 className="w-3 h-3" />
-                          <span>{isEn ? 'Edit' : 'Sửa'}</span>
+                          <span>{tx({ vi: "Sửa", en: "Edit", zh: "编辑" })}</span>
                         </button>
                         <button
                           type="button"
@@ -239,7 +240,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                           className="px-2.5 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-[11px] font-semibold text-emerald-800 dark:text-emerald-300 flex items-center gap-1"
                         >
                           <Check className="w-3 h-3" />
-                          <span>{isFulfilled ? (isEn ? 'Reopen' : 'Mở lại') : (isEn ? 'Mark Fulfilled' : 'Hết suất')}</span>
+                          <span>{isFulfilled ? (tx({ vi: "Mở lại", en: "Reopen", zh: "重新开放" })) : (tx({ vi: "Hết suất", en: "Mark Fulfilled", zh: "标为已满" }))}</span>
                         </button>
                         <button
                           type="button"
@@ -247,7 +248,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                           className="px-2.5 py-1.5 rounded-lg bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 text-[11px] font-semibold text-rose-700 dark:text-rose-300 flex items-center gap-1"
                         >
                           <Trash2 className="w-3 h-3" />
-                          <span>{isEn ? 'Remove' : 'Gỡ tin'}</span>
+                          <span>{tx({ vi: "Gỡ tin", en: "Remove", zh: "删除信息" })}</span>
                         </button>
                       </div>
                     </div>
@@ -258,19 +259,17 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
           ) : (
             <div className="text-center py-12 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-6">
               <p className="text-sm font-bold text-forest-950 dark:text-cream-50 mb-1">
-                {isEn ? 'You have not posted any swap offers yet' : 'Bạn chưa đăng tin tặng/đổi giống nào'}
+                {tx({ vi: "Bạn chưa đăng tin tặng/đổi giống nào", en: "You have not posted any swap offers yet", zh: "您尚未发布任何植物赠送或交换信息" })}
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">
-                {isEn
-                  ? 'Share surplus cuttings or heirloom seeds to earn +15 Karma points!'
-                  : 'Chia sẻ cành giâm hoặc hạt giống dư để nhận ngay +15 điểm Karma cộng đồng!'}
+                {tx({ vi: "Chia sẻ cành giâm hoặc hạt giống dư để nhận ngay +15 điểm Karma cộng đồng!", en: "Share surplus cuttings or heirloom seeds to earn +15 Karma points!", zh: "分享多余的枝条或传家宝种子即可赚取 +15 Karma 积分！" })}
               </p>
               <button
                 type="button"
                 onClick={onOpenCreate}
                 className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold"
               >
-                {isEn ? '+ Post Your First Listing' : '+ Đăng Tin Đầu Tiên'}
+                {tx({ vi: "+ Đăng Tin Đầu Tiên", en: "+ Post Your First Listing", zh: "+ 发布您的第一条信息" })}
               </button>
             </div>
           )}
@@ -285,7 +284,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
             <div className="flex items-center gap-2 pb-2 border-b border-forest-50 dark:border-slate-800">
               <Inbox className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
               <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Incoming Requests for Your Plants' : 'Yêu Cầu Nhận Giống Gửi Tới Bạn'} ({incomingRequests.length})
+                {tx({ vi: "Yêu Cầu Nhận Giống Gửi Tới Bạn", en: "Incoming Requests for Your Plants", zh: "针对您植物的收到的请求" })} ({incomingRequests.length})
               </h3>
             </div>
 
@@ -303,19 +302,19 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                       {renderStatusBadge(req.status)}
                     </div>
                     <p className="text-xs text-slate-700 dark:text-slate-300">
-                      <strong>{req.requester_name}</strong> • {req.quantity_requested} {isEn ? 'slot(s)' : 'suất'} •{' '}
+                      <strong>{req.requester_name}</strong> • {req.quantity_requested} {tx({ vi: "suất", en: "slot(s)", zh: "个名额" })} •{' '}
                       {req.delivery_choice === 'postal_ship'
-                        ? isEn ? 'Postal' : 'Ship bưu điện'
-                        : isEn ? 'Meetup' : 'Gặp trực tiếp'}
+                        ? tx({ vi: "Ship bưu điện", en: "Postal", zh: "邮寄" })
+                        : tx({ vi: "Gặp trực tiếp", en: "Meetup", zh: "当面自提" })}
                     </p>
                     {req.offered_in_return && (
                       <p className="text-[11px] text-blue-700 dark:text-blue-300">
-                        {isEn ? 'Offers in return:' : 'Đề xuất đổi lại:'} {req.offered_in_return}
+                        {tx({ vi: "Đề xuất đổi lại:", en: "Offers in return:", zh: "回赠交换：" })} {req.offered_in_return}
                       </p>
                     )}
                     <p className="text-xs italic text-slate-600 dark:text-slate-400">"{req.message}"</p>
                     <div className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 flex items-center justify-between bg-white dark:bg-charcoal-900 px-2.5 py-1.5 rounded-lg border border-emerald-100 dark:border-slate-700">
-                      <span>{isEn ? 'Contact:' : 'Liên hệ:'} {req.requester_contact}</span>
+                      <span>{tx({ vi: "Liên hệ:", en: "Contact:", zh: "联系方式：" })} {req.requester_contact}</span>
                       <button
                         type="button"
                         onClick={() => handleCopy(req.id, req.requester_contact)}
@@ -333,7 +332,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                           className="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-semibold flex items-center gap-1"
                         >
                           <Check className="w-3 h-3" />
-                          <span>{isEn ? 'Accept & Reserve' : 'Chấp nhận & Giữ suất'}</span>
+                          <span>{tx({ vi: "Chấp nhận & Giữ suất", en: "Accept & Reserve", zh: "接受并保留名额" })}</span>
                         </button>
                         <button
                           type="button"
@@ -341,7 +340,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                           className="px-3 py-1.5 rounded-lg bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 text-[11px] font-semibold flex items-center gap-1"
                         >
                           <XCircle className="w-3 h-3" />
-                          <span>{isEn ? 'Decline' : 'Từ chối'}</span>
+                          <span>{tx({ vi: "Từ chối", en: "Decline", zh: "拒绝" })}</span>
                         </button>
                       </div>
                     )}
@@ -353,7 +352,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                         className="px-3 py-1.5 rounded-lg bg-forest-900 dark:bg-emerald-600 text-white text-[11px] font-semibold flex items-center gap-1"
                       >
                         <CheckCircle2 className="w-3.5 h-3.5" />
-                        <span>{isEn ? 'Mark Completed (+10 Karma)' : 'Xác nhận Đã Giao Xong (+10 Karma)'}</span>
+                        <span>{tx({ vi: "Xác nhận Đã Giao Xong (+10 Karma)", en: "Mark Completed (+10 Karma)", zh: "标为已完成 (+10 Karma)" })}</span>
                       </button>
                     )}
                   </div>
@@ -361,7 +360,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
               </div>
             ) : (
               <p className="text-xs text-slate-500 dark:text-slate-400 py-6 text-center">
-                {isEn ? 'No incoming requests yet.' : 'Chưa có ai gửi yêu cầu nhận giống cho tin của bạn.'}
+                {tx({ vi: "Chưa có ai gửi yêu cầu nhận giống cho tin của bạn.", en: "No incoming requests yet.", zh: "暂无收到任何索取请求。" })}
               </p>
             )}
           </div>
@@ -371,7 +370,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
             <div className="flex items-center gap-2 pb-2 border-b border-forest-50 dark:border-slate-800">
               <Send className="w-4 h-4 text-blue-600 dark:text-blue-400" />
               <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Requests You Sent' : 'Yêu Cầu Bạn Đã Gửi'} ({outgoingRequests.length})
+                {tx({ vi: "Yêu Cầu Bạn Đã Gửi", en: "Requests You Sent", zh: "您发出的请求" })} ({outgoingRequests.length})
               </h3>
             </div>
 
@@ -389,8 +388,8 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                       {renderStatusBadge(req.status)}
                     </div>
                     <p className="text-[11px] text-slate-600 dark:text-slate-400">
-                      {isEn ? 'Host:' : 'Chủ vườn:'} <strong>{req.offer_owner_name}</strong> •{' '}
-                      {req.quantity_requested} {isEn ? 'slot(s)' : 'suất'}
+                      {tx({ vi: "Chủ vườn:", en: "Host:", zh: "主理人：" })} <strong>{req.offer_owner_name}</strong> •{' '}
+                      {req.quantity_requested} {tx({ vi: "suất", en: "slot(s)", zh: "个名额" })}
                     </p>
                     {req.offer_contact_note && (
                       <div className="text-[11px] text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/50 px-2.5 py-1.5 rounded-lg border border-emerald-200 dark:border-emerald-800 flex items-center justify-between gap-2">
@@ -410,7 +409,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                         onClick={() => onUpdateRequestStatus(req, 'cancelled')}
                         className="px-3 py-1 rounded-lg bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-[11px] font-semibold text-slate-700 dark:text-slate-300"
                       >
-                        {isEn ? 'Cancel Request' : 'Hủy yêu cầu'}
+                        {tx({ vi: "Hủy yêu cầu", en: "Cancel Request", zh: "取消请求" })}
                       </button>
                     )}
                   </div>
@@ -418,7 +417,7 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
               </div>
             ) : (
               <p className="text-xs text-slate-500 dark:text-slate-400 py-6 text-center">
-                {isEn ? 'You have not sent any swap requests yet.' : 'Bạn chưa gửi yêu cầu nhận giống nào.'}
+                {tx({ vi: "Bạn chưa gửi yêu cầu nhận giống nào.", en: "You have not sent any swap requests yet.", zh: "您尚未发送任何植物索取请求。" })}
               </p>
             )}
           </div>
@@ -469,14 +468,14 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
                           onClick={() => onOpenOfferDetail(offer)}
                           className="flex-1 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold"
                         >
-                          {isEn ? 'View Details' : 'Xem chi tiết'}
+                          {tx({ vi: "Xem chi tiết", en: "View Details", zh: "查看详情" })}
                         </button>
                         <button
                           type="button"
                           onClick={() => onToggleSave(offer.id)}
                           className="px-3 py-2 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-xs font-semibold"
                         >
-                          {isEn ? 'Unsave' : 'Bỏ lưu'}
+                          {tx({ vi: "Bỏ lưu", en: "Unsave", zh: "取消收藏" })}
                         </button>
                       </div>
                     </div>
@@ -488,12 +487,10 @@ export const MySwapsTab: React.FC<MySwapsTabProps> = ({
             <div className="text-center py-12 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-6">
               <Bookmark className="w-9 h-9 text-amber-500 mx-auto mb-2" />
               <p className="text-sm font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'No saved listings yet' : 'Chưa có tin nào được lưu'}
+                {tx({ vi: "Chưa có tin nào được lưu", en: "No saved listings yet", zh: "暂无收藏的列表" })}
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                {isEn
-                  ? 'Tap the bookmark icon on any plant card to keep it here for quick access.'
-                  : 'Bấm biểu tượng đánh dấu trên từng thẻ cây để lưu lại theo dõi.'}
+                {tx({ vi: "Bấm biểu tượng đánh dấu trên từng thẻ cây để lưu lại theo dõi.", en: "Tap the bookmark icon on any plant card to keep it here for quick access.", zh: "点击任意植物卡片上的书签图标可在此处快速访问。" })}
               </p>
             </div>
           )}

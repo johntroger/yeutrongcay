@@ -8,6 +8,7 @@ import {
   withLocalePrefix,
   withZhPrefix,
 } from './localeUtils.ts';
+import { tx } from './localeUtils.ts';
 
 const SITE_ORIGIN = 'https://yeutrongcay.com';
 let lastTrackedPathname = '';
@@ -103,9 +104,9 @@ export function useSEO({
     upsertHreflang('x-default', `${SITE_ORIGIN}${baseRoute}`);
 
     const resolvedOgImage = resolveAbsoluteImageUrl(ogImage);
-    const ogLocale = activeLang === 'zh' ? 'zh_CN' : activeLang === 'en' ? 'en_US' : 'vi_VN';
+    const ogLocale = activeLang === 'zh' ? 'zh_CN' : tx({ vi: "vi_VN", en: "en_US", zh: "en_US" });
     const siteName =
-      activeLang === 'zh' ? 'YeuTrongCay' : activeLang === 'en' ? 'Yeu Trong Cay' : 'Yêu Trồng Cây';
+      activeLang === 'zh' ? 'YeuTrongCay' : tx({ vi: "Yêu Trồng Cây", en: "Yeu Trong Cay", zh: "YeuTrongCay" });
 
     // 4. OpenGraph Tags
     setMetaTag('property', 'og:title', title);

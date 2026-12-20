@@ -12,6 +12,7 @@ import type {
   SunlightLevel,
   WateringHabit,
 } from '../../features/clinic/types.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 function normalizeVietnamese(str: string): string {
   if (!str) return '';
@@ -287,7 +288,7 @@ function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInpu
 }
 
 export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDiagnosisResult {
-  const isEn = input.lang === 'en';
+  const isEn = input.lang !== 'vi';
   const scored = PLANT_DISEASES.map((entry) => scoreDiseaseEntry(entry, input)).sort(
     (a, b) => b.score - a.score
   );
@@ -319,9 +320,7 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
   });
 
   const baseCause = isEn ? primaryEntry.causeEn : primaryEntry.causeVi;
-  const lowConfidencePrefix = isEn
-    ? 'Preliminary low-signal estimate (add a leaf photo, affected plant part, or detailed symptom description for sharper accuracy). '
-    : 'Chẩn đoán sơ bộ do thông tin đầu vào còn ít (hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá để tăng độ chính xác). ';
+  const lowConfidencePrefix = tx({ vi: "Chẩn đoán sơ bộ do thông tin đầu vào còn ít (hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá để tăng độ chính xác). ", en: "Preliminary low-signal estimate (add a leaf photo, affected plant part, or detailed symptom description for sharper accuracy). ", zh: "初步低信号估计（添加叶子照片、受影响的植物部位或详细的症状描述以获得更高准确度）。" });
 
   return {
     disease_id: primaryEntry.id,
@@ -348,9 +347,7 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
       : primaryEntry.clarifyingQuestionsVi,
     safety_note: isEn ? primaryEntry.safetyNoteEn : primaryEntry.safetyNoteVi,
     prevention: isEn ? primaryEntry.preventionEn : primaryEntry.preventionVi,
-    disclaimer: isEn
-      ? 'Built-in 32-Disorder Agronomic Engine (100% H15 Organic). For complex or ambiguous leaf photos, connect a free Gemini API key or post to the Community Clinic.'
-      : 'Chẩn đoán từ Động cơ Nông học 32 bệnh tích hợp sẵn (100% hữu cơ chuẩn H15). Với ca phức tạp, bạn có thể gắn Gemini API Key miễn phí để AI soi trực tiếp tế bào ảnh lá hoặc hỏi thêm Hội Quán.',
+    disclaimer: tx({ vi: "Chẩn đoán từ Động cơ Nông học 32 bệnh tích hợp sẵn (100% hữu cơ chuẩn H15). Với ca phức tạp, bạn có thể gắn Gemini API Key miễn phí để AI soi trực tiếp tế bào ảnh lá hoặc hỏi thêm Hội Quán.", en: "Built-in 32-Disorder Agronomic Engine (100% H15 Organic). For complex or ambiguous leaf photos, connect a free Gemini API key or post to the Community Clinic.", zh: "内置 32 种病害农艺引擎（100% H15 有机）。对于复杂或模糊的叶片照片，请连接免费的 Gemini API 密钥或发布到社区诊所。" }),
   };
 }
 
@@ -387,9 +384,9 @@ export function calculateOrganicDosage(
 export function answerFollowUpOffline(
   question: string,
   diagnosis: ExtendedDiagnosisResult,
-  lang: 'vi' | 'en'
+  lang: 'vi' | 'en' | 'zh'
 ): string {
-  const isEn = lang === 'en';
+  const isEn = lang !== 'vi';
   const qNorm = normalizeVietnamese(question);
   const diseaseEntry = PLANT_DISEASES.find((d) => d.id === diagnosis.disease_id);
   const linkedRecipes = ORGANIC_RECIPES.filter((r) =>

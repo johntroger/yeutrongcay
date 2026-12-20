@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { SplitSquareVertical, Sliders, X, CheckCircle2 } from 'lucide-react';
 import type { GardenPlant, PlantDiaryEntry } from '../../types/index.ts';
 import { calculateDaysBetween } from '../../engines/garden/gardenStudioEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface BeforeAfterCompareModalProps {
   plant: GardenPlant | null;
@@ -30,7 +31,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
         id: 'initial',
         date: plant.planted_date,
         label: isEn ? `Day 1 (${plant.planted_date})` : `Ngày đầu (${plant.planted_date})`,
-        stage: isEn ? 'Initial seedling / container setup' : 'Ngày đầu ươm giống / lên chậu',
+        stage: tx({ vi: "Ngày đầu ươm giống / lên chậu", en: "Initial seedling / container setup", zh: "初始育苗 / 上盆日期" }),
         imageUrl: plant.cover_image_url
       },
       ...logs.map((entry) => ({
@@ -81,9 +82,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
                 {isEn ? `Growth Journey: ${plant.custom_name}` : `Hành Trình Lớn Lên: ${plant.custom_name}`}
               </h3>
               <p className="text-xs text-forest-700 dark:text-forest-300">
-                {isEn
-                  ? 'Compare planting day with any logged growth milestone'
-                  : 'So sánh ảnh ngày đầu trồng với bất kỳ mốc nhật ký sinh trưởng nào'}
+                {tx({ vi: "So sánh ảnh ngày đầu trồng với bất kỳ mốc nhật ký sinh trưởng nào", en: "Compare planting day with any logged growth milestone", zh: "对比种植首日与任意生长里程碑" })}
               </p>
             </div>
           </div>
@@ -97,8 +96,8 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
               <Sliders className="w-3.5 h-3.5 text-herbal-600" />
               <span>
                 {comparisonMode === 'sideBySide'
-                  ? isEn ? 'Split Slider' : 'Thanh trượt'
-                  : isEn ? 'Side by Side' : 'Song song'}
+                  ? tx({ vi: "Thanh trượt", en: "Split Slider", zh: "分割滑块" })
+                  : tx({ vi: "Song song", en: "Side by Side", zh: "并排对比" })}
               </span>
             </button>
 
@@ -117,7 +116,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2 flex-wrap">
               <span className="px-3 py-1 rounded-full bg-herbal-100 dark:bg-herbal-900/60 text-herbal-900 dark:text-herbal-200 font-bold text-xs">
-                +{totalDays} {isEn ? 'days of growth' : 'ngày chăm sóc'}
+                +{totalDays} {tx({ vi: "ngày chăm sóc", en: "days of growth", zh: "生长天数" })}
               </span>
               <span className="text-xs text-forest-700 dark:text-forest-300">
                 {beforeSnap.date} → {afterSnap.date}
@@ -126,7 +125,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
 
             <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-400 flex items-center gap-1">
               <CheckCircle2 className="w-4 h-4" />
-              {isEn ? 'Verified EXIF-clean progress' : 'Chuỗi ảnh sạch EXIF chuẩn H7'}
+              {tx({ vi: "Chuỗi ảnh sạch EXIF chuẩn H7", en: "Verified EXIF-clean progress", zh: "已验证的 H7 标准净 EXIF 序列" })}
             </span>
           </div>
 
@@ -134,7 +133,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs">
               <div>
                 <label className="block font-bold text-forest-800 dark:text-cream-200 mb-1">
-                  {isEn ? 'Before Snapshot:' : 'Mốc ảnh Trước:'}
+                  {tx({ vi: "Mốc ảnh Trước:", en: "Before Snapshot:", zh: "对比前快照：" })}
                 </label>
                 <select
                   value={beforeIdx}
@@ -150,7 +149,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
               </div>
               <div>
                 <label className="block font-bold text-forest-800 dark:text-cream-200 mb-1">
-                  {isEn ? 'After Snapshot:' : 'Mốc ảnh Sau:'}
+                  {tx({ vi: "Mốc ảnh Sau:", en: "After Snapshot:", zh: "对比后快照：" })}
                 </label>
                 <select
                   value={afterIdx}
@@ -175,7 +174,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
               <div className="flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100">
                 <span className="flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-amber-500" />
-                  <span>{isEn ? 'Before' : 'Trước'}</span>
+                  <span>{tx({ vi: "Trước", en: "Before", zh: "前" })}</span>
                 </span>
                 <span className="text-gray-500 font-normal">{beforeSnap.date}</span>
               </div>
@@ -189,7 +188,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
               <div className="flex items-center justify-between text-xs font-bold text-forest-900 dark:text-cream-100">
                 <span className="flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                  <span>{isEn ? 'After' : 'Sau'}</span>
+                  <span>{tx({ vi: "Sau", en: "After", zh: "后" })}</span>
                 </span>
                 <span className="text-emerald-600 dark:text-emerald-400 font-bold">{afterSnap.date}</span>
               </div>
@@ -239,7 +238,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
 
             <div className="flex items-center gap-4 px-2">
               <span className="text-xs font-bold text-gray-500">
-                {isEn ? '0% (After)' : '0% (Sau)'}
+                {tx({ vi: "0% (Sau)", en: "0% (After)", zh: "0% (后)" })}
               </span>
               <input
                 type="range"
@@ -250,7 +249,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
                 className="w-full h-2 bg-forest-200 rounded-lg appearance-none cursor-pointer accent-herbal-600"
               />
               <span className="text-xs font-bold text-gray-500">
-                {isEn ? '100% (Before)' : '100% (Trước)'}
+                {tx({ vi: "100% (Trước)", en: "100% (Before)", zh: "100% (前)" })}
               </span>
             </div>
           </div>
@@ -262,7 +261,7 @@ export const BeforeAfterCompareModal: React.FC<BeforeAfterCompareModalProps> = (
             onClick={onClose}
             className="px-6 py-2 rounded-xl bg-forest-900 hover:bg-forest-950 text-white text-xs font-semibold cursor-pointer"
           >
-            {isEn ? 'Close Comparison' : 'Đóng So Sánh'}
+            {tx({ vi: "Đóng So Sánh", en: "Close Comparison", zh: "关闭对比" })}
           </button>
         </div>
       </div>

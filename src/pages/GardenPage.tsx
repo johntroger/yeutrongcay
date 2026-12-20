@@ -115,6 +115,7 @@ import {
 } from '../features/garden/index.ts';
 import { useSEO } from '../utils/useSEO.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 const GardenBookPrintModal = lazy(() =>
   import('../components/GardenBookPrintModal.tsx').then((m) => ({ default: m.GardenBookPrintModal }))
@@ -352,9 +353,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
-        name: isEn
-          ? 'My Digital Garden Studio & Urban Plant Diary'
-          : 'Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị',
+        name: tx({ vi: "Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị", en: "My Digital Garden Studio & Urban Plant Diary", zh: "我的数字花园工作室与都市植物日记" }),
         url: 'https://yeutrongcay.com/vuon-cua-toi',
         applicationCategory: 'LifestyleApplication',
         operatingSystem: 'All',
@@ -363,9 +362,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           price: '0',
           priceCurrency: 'VND'
         },
-        description: isEn
-          ? 'Manage balcony and rooftop plants with a 0-100 Garden Health Index, 7-day rolling care forecast (.ics), 3-region seasonal tasks, EXIF-clean Before/After diary, and Plant Clinic integration.'
-          : 'Quản lý khu vườn ban công sân thượng với Chỉ số Sức khỏe Vườn, dự báo lịch chăm sóc 7 ngày (.ics), nông vụ 3 miền, nhật ký ảnh Before/After tẩy EXIF và liên kết Bác Sĩ Cây Trồng.'
+        description: tx({ vi: "Quản lý khu vườn ban công sân thượng với Chỉ số Sức khỏe Vườn, dự báo lịch chăm sóc 7 ngày (.ics), nông vụ 3 miền, nhật ký ảnh Before/After tẩy EXIF và liên kết Bác Sĩ Cây Trồng.", en: "Manage balcony and rooftop plants with a 0-100 Garden Health Index, 7-day rolling care forecast (.ics), 3-region seasonal tasks, EXIF-clean Before/After diary, and Plant Clinic integration.", zh: "使用 0-100 健康指数管理阳台和屋顶植物，提供 7 天轮换护理预报 (.ics)、3 个气候区的季节性农事、EXIF 清洁的前后对比日记以及植物医生集成。" })
       },
       {
         '@context': 'https://schema.org',
@@ -374,13 +371,13 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           {
             '@type': 'ListItem',
             position: 1,
-            name: isEn ? 'Home' : 'Trang chủ',
+            name: tx({ vi: "Trang chủ", en: "Home", zh: "首页" }),
             item: 'https://yeutrongcay.com/'
           },
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'My Digital Garden' : 'Vườn Số Của Tôi',
+            name: tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" }),
             item: 'https://yeutrongcay.com/vuon-cua-toi'
           }
         ]
@@ -402,12 +399,8 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   );
 
   useSEO({
-    title: isEn
-      ? 'My Digital Garden Studio & Urban Plant Diary | Yeu Trong Cay'
-      : 'Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị | Yêu Trồng Cây',
-    description: isEn
-      ? 'Track urban balcony pots with a Garden Health Index, 7-day .ics care forecast, 3-region seasonal tasks, EXIF-clean Before/After photo timelines, and JSON backups.'
-      : 'Quản lý vườn ban công & sân thượng: chỉ số sức khỏe vườn, dự báo chăm sóc 7 ngày (.ics), nông vụ 3 miền, nhật ký Before/After tẩy EXIF H7 và sao lưu JSON.',
+    title: tx({ vi: "Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị | Yêu Trồng Cây", en: "My Digital Garden Studio & Urban Plant Diary | Yeu Trong Cay", zh: "我的数字花园工作室与都市植物日记 | YeuTrongCay" }),
+    description: tx({ vi: "Quản lý vườn ban công & sân thượng: chỉ số sức khỏe vườn, dự báo chăm sóc 7 ngày (.ics), nông vụ 3 miền, nhật ký Before/After tẩy EXIF H7 và sao lưu JSON.", en: "Track urban balcony pots with a Garden Health Index, 7-day .ics care forecast, 3-region seasonal tasks, EXIF-clean Before/After photo timelines, and JSON backups.", zh: "追踪都市阳台盆栽：花园健康指数、7 天 .ics 护理预报、3 个气候区的季节性农事、EXIF 清洁的前后对比照片时间线以及 JSON 备份。" }),
     canonicalUrl: 'https://yeutrongcay.com/vuon-cua-toi',
     ogImage: 'https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg',
     ogType: 'website',
@@ -610,7 +603,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     const updatedGarden: UserGarden = {
       id: garden?.id || 'gdn-default-01',
       user_id: garden?.user_id || currentUserId,
-      user_name: garden?.user_name || currentUser?.name || (isEn ? 'Urban Gardener' : 'Chủ Vườn Phố'),
+      user_name: garden?.user_name || currentUser?.name || (tx({ vi: "Chủ Vườn Phố", en: "Urban Gardener", zh: "都市园丁" })),
       garden_name: patch.garden_name,
       garden_type: patch.garden_type,
       city: patch.city,
@@ -624,7 +617,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     localStorage.setItem('ytc_user_region', patch.region);
 
     await updateGardenProfile(updatedGarden);
-    triggerNotice(isEn ? 'Updated garden profile & climate region!' : 'Đã cập nhật hồ sơ khu vườn và vùng khí hậu!');
+    triggerNotice(tx({ vi: "Đã cập nhật hồ sơ khu vườn và vùng khí hậu!", en: "Updated garden profile & climate region!", zh: "已更新花园档案与气候区！" }));
   };
 
   // Handlers: Add or Edit Plant
@@ -664,18 +657,18 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       localStorage.setItem('ytc_garden_plants', JSON.stringify(updated));
       setZonesMap(setPlantZone(res.data.id, zoneId));
       if (!diaryPlantId) setDiaryPlantId(res.data.id);
-      triggerNotice(isEn ? 'Added new plant to your digital garden!' : 'Đã thêm chậu cây mới vào vườn số!');
+      triggerNotice(tx({ vi: "Đã thêm chậu cây mới vào vườn số!", en: "Added new plant to your digital garden!", zh: "已向数字花园添加新植物！" }));
     }
   };
 
   // Handlers: Delete Plant & Diary (via ConfirmActionModal)
   const requestDeletePlant = (plantId: string, plantName: string) => {
     setConfirmDialog({
-      title: isEn ? 'Remove Plant from Garden' : 'Xóa Chậu Cây Khỏi Vườn',
+      title: tx({ vi: "Xóa Chậu Cây Khỏi Vườn", en: "Remove Plant from Garden", zh: "从花园移除植物" }),
       message: isEn
         ? `Are you sure you want to remove "${plantName}" and its associated diary entries?`
         : `Bạn có chắc muốn xóa chậu cây "${plantName}" cùng toàn bộ nhật ký liên quan khỏi vườn?`,
-      confirmLabel: isEn ? 'Remove Plant' : 'Xóa Chậu Cây',
+      confirmLabel: tx({ vi: "Xóa Chậu Cây", en: "Remove Plant", zh: "移除植物" }),
       tone: 'danger',
       onConfirm: async () => {
         await deleteGardenPlant(plantId);
@@ -692,18 +685,16 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
   const requestDeleteDiary = (diaryId: string) => {
     setConfirmDialog({
-      title: isEn ? 'Delete Photo Milestone' : 'Xóa Mốc Nhật Ký Ảnh',
-      message: isEn
-        ? 'Are you sure you want to delete this diary entry?'
-        : 'Bạn có chắc muốn xóa mốc nhật ký ảnh này?',
-      confirmLabel: isEn ? 'Delete Entry' : 'Xóa Nhật Ký',
+      title: tx({ vi: "Xóa Mốc Nhật Ký Ảnh", en: "Delete Photo Milestone", zh: "删除照片里程碑" }),
+      message: tx({ vi: "Bạn có chắc muốn xóa mốc nhật ký ảnh này?", en: "Are you sure you want to delete this diary entry?", zh: "确定要删除这条日记记录吗？" }),
+      confirmLabel: tx({ vi: "Xóa Nhật Ký", en: "Delete Entry", zh: "删除记录" }),
       tone: 'danger',
       onConfirm: async () => {
         await deletePlantDiary(diaryId);
         const updatedDiaries = diaries.filter((d) => d.id !== diaryId);
         setDiaries(updatedDiaries);
         localStorage.setItem('ytc_garden_diaries', JSON.stringify(updatedDiaries));
-        triggerNotice(isEn ? 'Deleted photo diary entry.' : 'Đã xóa mốc nhật ký.');
+        triggerNotice(tx({ vi: "Đã xóa mốc nhật ký.", en: "Deleted photo diary entry.", zh: "已删除照片日记记录。" }));
       }
     });
   };
@@ -719,7 +710,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       const updated = [mergedEntry, ...diaries];
       setDiaries(updated);
       localStorage.setItem('ytc_garden_diaries', JSON.stringify(updated));
-      triggerNotice(isEn ? 'Logged new photo growth milestone!' : 'Đã lưu mốc nhật ký sinh trưởng!');
+      triggerNotice(tx({ vi: "Đã lưu mốc nhật ký sinh trưởng!", en: "Logged new photo growth milestone!", zh: "已记录新的照片生长里程碑！" }));
     }
   };
 
@@ -729,9 +720,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     if (currentStock <= 0) {
       setIsShopOpen(true);
       triggerNotice(
-        isEn
-          ? 'Out of supply! Opened Eco Shop to exchange.'
-          : 'Đã hết vật phẩm! Đã mở Cửa hàng Sinh thái để bạn đổi thêm.'
+        tx({ vi: "Đã hết vật phẩm! Đã mở Cửa hàng Sinh thái để bạn đổi thêm.", en: "Out of supply! Opened Eco Shop to exchange.", zh: "物资耗尽！已打开生态商店进行兑换。" })
       );
       return;
     }
@@ -776,9 +765,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     if (stock <= 0) {
       setIsShopOpen(true);
       triggerNotice(
-        isEn
-          ? 'No supplies left! Opening the Eco-Supply Shop.'
-          : 'Túi đồ đã hết vật phẩm! Đang mở Cửa hàng Sinh thái.'
+        tx({ vi: "Túi đồ đã hết vật phẩm! Đang mở Cửa hàng Sinh thái.", en: "No supplies left! Opening the Eco-Supply Shop.", zh: "物资已空！正在打开生态物资商店。" })
       );
       return;
     }
@@ -792,9 +779,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
     if (needyPlants.length === 0) {
       triggerNotice(
-        isEn
-          ? 'All plants in the garden are already in great shape!'
-          : 'Toàn bộ cây trong vườn đều đang đủ điều kiện!'
+        tx({ vi: "Toàn bộ cây trong vườn đều đang đủ điều kiện!", en: "All plants in the garden are already in great shape!", zh: "花园中的所有植物状态都非常好！" })
       );
       return;
     }
@@ -812,9 +797,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
     if (caredCount === 0) {
       triggerNotice(
-        isEn
-          ? 'Skipped batch action to prevent overwatering or root burn.'
-          : 'Đã bỏ qua thao tác hàng loạt để bảo vệ rễ khỏi úng hoặc xót phân.'
+        tx({ vi: "Đã bỏ qua thao tác hàng loạt để bảo vệ rễ khỏi úng hoặc xót phân.", en: "Skipped batch action to prevent overwatering or root burn.", zh: "已跳过批量操作，以防止过度浇水或根系灼伤。" })
       );
       return;
     }
@@ -853,9 +836,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     const stage = plant.growth_stage ?? 1;
     if (stage < 5) {
       triggerNotice(
-        isEn
-          ? 'Plant has not reached maturity yet (Stage 5)!'
-          : 'Cây chưa đạt độ chín muồi (Giai đoạn 5) để thu hoạch!'
+        tx({ vi: "Cây chưa đạt độ chín muồi (Giai đoạn 5) để thu hoạch!", en: "Plant has not reached maturity yet (Stage 5)!", zh: "植物尚未成熟（阶段 5）！" })
       );
       return;
     }
@@ -915,7 +896,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     const maturePlants = plants.filter((p) => (p.growth_stage ?? 1) >= 5);
     if (maturePlants.length === 0) {
       triggerNotice(
-        isEn ? 'No mature plants ready for harvest!' : 'Chưa có cây nào đạt độ chín muồi (Cấp 5) để thu hoạch!'
+        tx({ vi: "Chưa có cây nào đạt độ chín muồi (Cấp 5) để thu hoạch!", en: "No mature plants ready for harvest!", zh: "没有达到成熟可收割状态的植物！" })
       );
       return;
     }
@@ -1024,9 +1005,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
     if (dailyQuests.dewClaimed || lastClaimedA === todayKey || lastClaimedB === todayKey) {
       triggerNotice(
-        isEn
-          ? 'You have already claimed your morning dew today! Please come back tomorrow.'
-          : 'Hôm nay bạn đã nhận giọt sương mai rồi! Hãy quay lại vào sáng mai nhé.'
+        tx({ vi: "Hôm nay bạn đã nhận giọt sương mai rồi! Hãy quay lại vào sáng mai nhé.", en: "You have already claimed your morning dew today! Please come back tomorrow.", zh: "您今天已经领取过晨露了！请明天再来。" })
       );
       return;
     }
@@ -1043,12 +1022,12 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     }
 
     claimDailyDewAction(currentUserId).catch(() => {});
-    triggerNotice(isEn ? 'Claimed morning dew: +15 Hearts! 💧' : 'Đã nhận giọt sương mai: +15 Tim! 💧');
+    triggerNotice(tx({ vi: "Đã nhận giọt sương mai: +15 Tim! 💧", en: "Claimed morning dew: +15 Hearts! 💧", zh: "已领取晨露：+15 园艺爱心值！ 💧" }));
   };
 
   const handleClaimBonusReward = () => {
     if (dailyQuests.bonusClaimed) {
-      triggerNotice(isEn ? 'Daily bonus reward already claimed today!' : 'Bạn đã nhận quà thưởng ngày hôm nay rồi!');
+      triggerNotice(tx({ vi: "Bạn đã nhận quà thưởng ngày hôm nay rồi!", en: "Daily bonus reward already claimed today!", zh: "今天的每日奖励已经领取过了！" }));
       return;
     }
 
@@ -1059,9 +1038,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       return next;
     });
     triggerNotice(
-      isEn
-        ? '🎁 Daily Bonus Claimed! +1 Organic Fertilizer Pouch (👝) added to your backpack!'
-        : '🎁 Đã nhận quà nhiệm vụ ngày: +1 Túi Phân Trùn Quế vi sinh (👝) vào túi đồ!'
+      tx({ vi: "🎁 Đã nhận quà nhiệm vụ ngày: +1 Túi Phân Trùn Quế vi sinh (👝) vào túi đồ!", en: "🎁 Daily Bonus Claimed! +1 Organic Fertilizer Pouch (👝) added to your backpack!", zh: "🎁 每日奖励已领取！+1 有机肥料袋 (👝) 已加入您的背包！" })
     );
   };
 
@@ -1157,9 +1134,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   const handleToggleCareReminder = async () => {
     if (!isNotificationSupported()) {
       triggerNotice(
-        isEn
-          ? 'Your browser does not support Web Notifications.'
-          : 'Trình duyệt của bạn hiện chưa hỗ trợ tính năng thông báo Notification API.'
+        tx({ vi: "Trình duyệt của bạn hiện chưa hỗ trợ tính năng thông báo Notification API.", en: "Your browser does not support Web Notifications.", zh: "您的浏览器不支持 Web 通知。" })
       );
       return;
     }
@@ -1167,27 +1142,23 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     if (reminderActive) {
       setCareReminderEnabled(false);
       setReminderActive(false);
-      triggerNotice(isEn ? 'Turned off daily plant care reminders.' : 'Đã tắt chuông nhắc lịch chăm cây hàng ngày.');
+      triggerNotice(tx({ vi: "Đã tắt chuông nhắc lịch chăm cây hàng ngày.", en: "Turned off daily plant care reminders.", zh: "已关闭每日植物护理提醒。" }));
     } else {
       const granted = await requestNotificationPermission();
       if (granted) {
         setCareReminderEnabled(true);
         setReminderActive(true);
         sendBotanicalNotification(
-          isEn ? '🌱 Yêu Trồng Cây: Care Reminders Active!' : '🌱 Yêu Trồng Cây: Đã Kích Hoạt Nhắc Lịch Tưới Cây!',
+          tx({ vi: "🌱 Yêu Trồng Cây: Đã Kích Hoạt Nhắc Lịch Tưới Cây!", en: "🌱 Yeu Trong Cay: Care Reminders Active!", zh: "🌱 YeuTrongCay：护理提醒已激活！" }),
           {
-            body: isEn
-              ? 'You will receive gentle morning reminders when your plants need hydration or fertilizing.'
-              : 'Bạn sẽ nhận được thông báo nhắc nhở mỗi sáng khi các chậu cây đến hạn tưới nước hoặc bón phân.',
+            body: tx({ vi: "Bạn sẽ nhận được thông báo nhắc nhở mỗi sáng khi các chậu cây đến hạn tưới nước hoặc bón phân.", en: "You will receive gentle morning reminders when your plants need hydration or fertilizing.", zh: "当您的植物需要浇水或施肥时，您将在每天早晨收到温馨提醒。" }),
             onClickUrl: '/vuon-cua-toi'
           }
         );
-        triggerNotice(isEn ? 'Activated daily plant care reminders! 🔔' : 'Đã kích hoạt chuông nhắc lịch chăm sóc cây! 🔔');
+        triggerNotice(tx({ vi: "Đã kích hoạt chuông nhắc lịch chăm sóc cây! 🔔", en: "Activated daily plant care reminders! 🔔", zh: "已激活每日植物护理提醒！ 🔔" }));
       } else {
         triggerNotice(
-          isEn
-            ? 'Notification permission was denied. Please allow notifications in browser site settings.'
-            : 'Quyền thông báo đang bị chặn. Vui lòng cho phép thông báo cho yeutrongcay.com trong cài đặt trình duyệt.'
+          tx({ vi: "Quyền thông báo đang bị chặn. Vui lòng cho phép thông báo cho yeutrongcay.com trong cài đặt trình duyệt.", en: "Notification permission was denied. Please allow notifications in browser site settings.", zh: "通知权限被拒绝。请在浏览器网站设置中允许通知。" })
         );
       }
     }
@@ -1196,7 +1167,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   // Export .ics 7-Day Care Calendar
   const handleDownloadIcs = () => {
     const ics = buildGardenCareIcs(
-      garden?.garden_name || (isEn ? 'My Digital Garden' : 'Vườn Số Của Tôi'),
+      garden?.garden_name || (tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" })),
       forecastDays,
       isEn
     );
@@ -1210,9 +1181,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
     triggerNotice(
-      isEn
-        ? 'Downloaded 7-day care schedule (.ics) for your calendar app!'
-        : 'Đã tải xuống lịch chăm sóc 7 ngày (.ics)!'
+      tx({ vi: "Đã tải xuống lịch chăm sóc 7 ngày (.ics)!", en: "Downloaded 7-day care schedule (.ics) for your calendar app!", zh: "已为您的日历应用下载 7 天护理日程 (.ics)！" })
     );
   };
 
@@ -1236,7 +1205,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
     triggerNotice(
-      isEn ? 'Exported full garden backup (.json)!' : 'Đã xuất file sao lưu toàn bộ khu vườn (.json)!'
+      tx({ vi: "Đã xuất file sao lưu toàn bộ khu vườn (.json)!", en: "Exported full garden backup (.json)!", zh: "已导出完整花园备份 (.json)！" })
     );
   };
 
@@ -1253,11 +1222,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
       const { payload } = parsed;
       setConfirmDialog({
-        title: isEn ? 'Restore Garden from Backup' : 'Khôi Phục Dữ Liệu Vườn Từ JSON',
+        title: tx({ vi: "Khôi Phục Dữ Liệu Vườn Từ JSON", en: "Restore Garden from Backup", zh: "从备份恢复花园" }),
         message: isEn
           ? `Restore "${payload.garden.garden_name}" with ${payload.plants.length} plants and ${payload.diaries.length} diary entries? Current local garden data will be replaced.`
           : `Khôi phục vườn "${payload.garden.garden_name}" gồm ${payload.plants.length} chậu cây và ${payload.diaries.length} mốc nhật ký? Dữ liệu vườn cục bộ hiện tại sẽ được thay thế.`,
-        confirmLabel: isEn ? 'Restore Backup' : 'Khôi Phục Ngay',
+        confirmLabel: tx({ vi: "Khôi Phục Ngay", en: "Restore Backup", zh: "恢复备份" }),
         tone: 'primary',
         onConfirm: () => {
           setGarden(payload.garden);
@@ -1278,7 +1247,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         }
       });
     } catch {
-      triggerNotice(isEn ? 'Unable to read backup file.' : 'Không thể đọc tệp sao lưu.');
+      triggerNotice(tx({ vi: "Không thể đọc tệp sao lưu.", en: "Unable to read backup file.", zh: "无法读取备份文件。" }));
     }
   };
 
@@ -1332,12 +1301,12 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
             className="hover:text-forest-950 dark:hover:text-cream-100 flex items-center gap-1 transition"
           >
             <Home className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Home' : 'Trang Chủ'}</span>
+            <span>{tx({ vi: "Trang Chủ", en: "Home", zh: "首页" })}</span>
           </Link>
           <ChevronRight className="w-3 h-3 text-forest-400 shrink-0" />
           <span className="font-bold text-forest-950 dark:text-cream-100 flex items-center gap-1">
             <Leaf className="w-3.5 h-3.5 text-herbal-600 dark:text-herbal-400" />
-            <span>{isEn ? 'My Digital Garden' : 'Vườn Số Của Tôi'}</span>
+            <span>{tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" })}</span>
           </span>
         </nav>
       </div>
@@ -1373,7 +1342,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           onOpenAddDiary={() => {
             if (plants.length === 0) {
               triggerNotice(
-                isEn ? 'Add a plant first before logging a photo diary.' : 'Hãy thêm ít nhất 1 chậu cây trước khi ghi nhật ký ảnh.'
+                tx({ vi: "Hãy thêm ít nhất 1 chậu cây trước khi ghi nhật ký ảnh.", en: "Add a plant first before logging a photo diary.", zh: "记录照片日记前请先添加一株植物。" })
               );
               setIsPlantFormOpen(true);
               return;
@@ -1393,7 +1362,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           onCopyProfileUrl={() => {
             if (publicProfileUrl) {
               navigator.clipboard.writeText(publicProfileUrl);
-              triggerNotice(isEn ? 'Copied public profile link!' : 'Đã sao chép link hồ sơ công khai!');
+              triggerNotice(tx({ vi: "Đã sao chép link hồ sơ công khai!", en: "Copied public profile link!", zh: "已复制公开主页链接！" }));
             }
           }}
         />
@@ -1574,7 +1543,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
               id="garden-faq-heading"
               className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50"
             >
-              {isEn ? 'Digital Garden Studio FAQ' : 'Câu Hỏi Thường Gặp Về Vườn Số'}
+              {tx({ vi: "Câu Hỏi Thường Gặp Về Vườn Số", en: "Digital Garden Studio FAQ", zh: "数字花园工作室常见问题" })}
             </h2>
           </div>
 
@@ -1626,7 +1595,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
             : 'balcony_sunny'
         }
         initialSeedId={quickSeedId}
-        gardenName={garden?.garden_name || (isEn ? 'Urban Garden' : 'Vườn Phố')}
+        gardenName={garden?.garden_name || (tx({ vi: "Vườn Phố", en: "Urban Garden", zh: "都市花园" }))}
         language={language}
         isEn={isEn}
         onSubmitPlant={handleSubmitPlant}
@@ -1647,7 +1616,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         onClose={() => setIsAddDiaryOpen(false)}
         plants={plants}
         initialPlantId={diaryPlantId || plants[0]?.id}
-        gardenName={garden?.garden_name || (isEn ? 'Urban Garden' : 'Vườn Phố')}
+        gardenName={garden?.garden_name || (tx({ vi: "Vườn Phố", en: "Urban Garden", zh: "都市花园" }))}
         userId={currentUserId}
         isEn={isEn}
         onSaveDiary={handleSaveDiary}

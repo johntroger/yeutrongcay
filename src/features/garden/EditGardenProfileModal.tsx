@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { X, MapPin, Compass, Sprout } from 'lucide-react';
 import type { GardenType, UserGarden } from '../../types/index.ts';
 import type { RegionKey } from '../../data/seasonalCalendar.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface EditGardenProfileModalProps {
   isOpen: boolean;
@@ -35,9 +36,9 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
 
   useEffect(() => {
     if (isOpen) {
-      setGardenName(garden?.garden_name || (isEn ? 'My Balcony Garden' : 'Vườn Ban Công Ban Mai'));
+      setGardenName(garden?.garden_name || (tx({ vi: "Vườn Ban Công Ban Mai", en: "My Balcony Garden", zh: "我的晨光阳台花园" })));
       setGardenType(garden?.garden_type || 'balcony');
-      setCity(garden?.city || (isEn ? 'Ho Chi Minh City' : 'TP. Hồ Chí Minh'));
+      setCity(garden?.city || (tx({ vi: "TP. Hồ Chí Minh", en: "Ho Chi Minh City", zh: "胡志明市" })));
       setDescription(garden?.description || '');
       setSelectedRegion(region);
     }
@@ -53,7 +54,7 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
       await onSave({
         garden_name: gardenName.trim(),
         garden_type: gardenType,
-        city: city.trim() || (isEn ? 'Ho Chi Minh City' : 'TP. Hồ Chí Minh'),
+        city: city.trim() || (tx({ vi: "TP. Hồ Chí Minh", en: "Ho Chi Minh City", zh: "胡志明市" })),
         description: description.trim(),
         region: selectedRegion
       });
@@ -75,7 +76,7 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
         <div className="flex items-center justify-between pb-3 border-b border-forest-100 dark:border-forest-800">
           <h3 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50 flex items-center gap-2">
             <Sprout className="w-5 h-5 text-emerald-600" />
-            <span>{isEn ? 'Edit Urban Garden Profile' : 'Cập Nhật Hồ Sơ Khu Vườn'}</span>
+            <span>{tx({ vi: "Cập Nhật Hồ Sơ Khu Vườn", en: "Edit Urban Garden Profile", zh: "编辑都市花园档案" })}</span>
           </h3>
           <button
             type="button"
@@ -89,14 +90,14 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
         <form onSubmit={handleSubmit} className="space-y-4 text-xs">
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-              {isEn ? 'Garden Name *' : 'Tên khu vườn *'}
+              {tx({ vi: "Tên khu vườn *", en: "Garden Name *", zh: "花园名称 *" })}
             </label>
             <input
               type="text"
               required
               value={gardenName}
               onChange={(e) => setGardenName(e.target.value)}
-              placeholder={isEn ? 'e.g. Morning Balcony Oasis' : 'VD: Vườn Ban Công Ban Mai'}
+              placeholder={tx({ vi: "VD: Vườn Ban Công Ban Mai", en: "e.g. Morning Balcony Oasis", zh: "例如：晨光阳台绿洲" })}
               className="w-full px-3.5 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
             />
           </div>
@@ -104,17 +105,17 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-                {isEn ? 'Space Type' : 'Loại không gian trồng'}
+                {tx({ vi: "Loại không gian trồng", en: "Space Type", zh: "空间类型" })}
               </label>
               <select
                 value={gardenType}
                 onChange={(e) => setGardenType(e.target.value as GardenType)}
                 className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               >
-                <option value="balcony">{isEn ? 'Apartment Balcony' : 'Ban công chung cư'}</option>
-                <option value="rooftop">{isEn ? 'Rooftop Terrace' : 'Sân thượng'}</option>
-                <option value="backyard">{isEn ? 'Backyard / Courtyard' : 'Sân vườn / Hiên nhà'}</option>
-                <option value="indoor_window">{isEn ? 'Indoor Windowsill' : 'Bệ cửa sổ / Trong nhà'}</option>
+                <option value="balcony">{tx({ vi: "Ban công chung cư", en: "Apartment Balcony", zh: "公寓阳台" })}</option>
+                <option value="rooftop">{tx({ vi: "Sân thượng", en: "Rooftop Terrace", zh: "屋顶露台" })}</option>
+                <option value="backyard">{tx({ vi: "Sân vườn / Hiên nhà", en: "Backyard / Courtyard", zh: "后院 / 庭院" })}</option>
+                <option value="indoor_window">{tx({ vi: "Bệ cửa sổ / Trong nhà", en: "Indoor Windowsill", zh: "室内窗台" })}</option>
               </select>
             </div>
 
@@ -122,14 +123,14 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
               <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
                 <span className="inline-flex items-center gap-1">
                   <MapPin className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>{isEn ? 'City / Province' : 'Tỉnh / Thành phố'}</span>
+                  <span>{tx({ vi: "Tỉnh / Thành phố", en: "City / Province", zh: "省 / 城市" })}</span>
                 </span>
               </label>
               <input
                 type="text"
                 value={city}
                 onChange={(e) => setCity(e.target.value)}
-                placeholder={isEn ? 'Ho Chi Minh City' : 'TP. Hồ Chí Minh'}
+                placeholder={tx({ vi: "TP. Hồ Chí Minh", en: "Ho Chi Minh City", zh: "胡志明市" })}
                 className="w-full px-3.5 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               />
             </div>
@@ -139,7 +140,7 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1.5">
               <span className="inline-flex items-center gap-1">
                 <Compass className="w-3.5 h-3.5 text-herbal-600" />
-                <span>{isEn ? 'Climate Region (for Seasonal Alerts)' : 'Vùng khí hậu (cho Lịch Nông Vụ)'}</span>
+                <span>{tx({ vi: "Vùng khí hậu (cho Lịch Nông Vụ)", en: "Climate Region (for Seasonal Alerts)", zh: "气候区 (用于农事历提醒)" })}</span>
               </span>
             </label>
             <div className="grid grid-cols-3 gap-2">
@@ -168,16 +169,14 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
 
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
-              {isEn ? 'Garden Story & Sun Exposure' : 'Mô tả hướng nắng & định hướng vườn'}
+              {tx({ vi: "Mô tả hướng nắng & định hướng vườn", en: "Garden Story & Sun Exposure", zh: "花园故事与光照条件" })}
             </label>
             <textarea
               rows={3}
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder={
-                isEn
-                  ? 'e.g. East-facing 12th floor balcony getting 4 hours of gentle morning sun...'
-                  : 'VD: Góc vườn ban công hướng Đông Nam đón nắng sớm 4 tiếng/ngày, ưu tiên thảo dược và cây ăn quả lùn...'
+                tx({ vi: "VD: Góc vườn ban công hướng Đông Nam đón nắng sớm 4 tiếng/ngày, ưu tiên thảo dược và cây ăn quả lùn...", en: "e.g. East-facing 12th floor balcony getting 4 hours of gentle morning sun...", zh: "例如：12楼朝东阳台，每天可享受 4 小时柔和晨光..." })
               }
               className="w-full px-3.5 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
             />
@@ -189,14 +188,14 @@ export const EditGardenProfileModal: React.FC<EditGardenProfileModalProps> = ({
               onClick={onClose}
               className="px-4 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-800 dark:text-forest-300 cursor-pointer"
             >
-              {isEn ? 'Cancel' : 'Hủy'}
+              {tx({ vi: "Hủy", en: "Cancel", zh: "取消" })}
             </button>
             <button
               type="submit"
               disabled={isSaving || !gardenName.trim()}
               className="px-6 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 disabled:opacity-50 text-white text-xs font-bold shadow-md cursor-pointer"
             >
-              {isSaving ? (isEn ? 'Saving...' : 'Đang lưu...') : isEn ? 'Save Garden Profile' : 'Lưu Hồ Sơ Vườn'}
+              {isSaving ? (tx({ vi: "Đang lưu...", en: "Saving...", zh: "正在保存..." })) : tx({ vi: "Lưu Hồ Sơ Vườn", en: "Save Garden Profile", zh: "保存花园档案" })}
             </button>
           </div>
         </form>

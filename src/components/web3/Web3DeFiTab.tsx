@@ -22,6 +22,7 @@ import {
   simulateSeedStakingProjection,
   estimateForestCarbonOffset
 } from '../../engines/web3/web3SandboxEngine.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface Web3DeFiTabProps {
   isEn: boolean;
@@ -143,26 +144,20 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           <span className="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-bold uppercase tracking-wider flex items-center gap-1.5">
             <Coins className="w-3.5 h-3.5" />
             <span>
-              {isEn
-                ? 'Agri-DeFi & Regenerative Finance (ReFi) Sandbox'
-                : 'Vườn Ươm Agri-DeFi & Tài Chính Tái Tạo (ReFi) · 100% Testnet'}
+              {tx({ vi: "Vườn Ươm Agri-DeFi & Tài Chính Tái Tạo (ReFi) · 100% Testnet", en: "Agri-DeFi & Regenerative Finance (ReFi) Sandbox", zh: "Agri-DeFi 与再生金融 (ReFi) 沙盒 · 100% Testnet" })}
             </span>
           </span>
           <span className="text-[11px] font-mono text-amber-300 bg-amber-950/60 px-3 py-0.5 rounded-full border border-amber-600/60">
-            {isEn ? 'Educational Simulation · 0đ Real Money' : 'Mô Phỏng Giáo Dục · 0đ Tiền Thật'}
+            {tx({ vi: "Mô Phỏng Giáo Dục · 0đ Tiền Thật", en: "Educational Simulation · $0 Real Money", zh: "教育模拟 · ¥0 真金白银" })}
           </span>
         </div>
 
         <h2 className="text-lg sm:text-xl font-bold font-serif text-white">
-          {isEn
-            ? 'Seed Staking Vault, Forest Carbon ReFi & Gardener DAO Governance'
-            : 'Kho Gửi Hạt Giống Sinh Lời, Tín Chỉ Carbon Rừng & Biểu Quyết DAO'}
+          {tx({ vi: "Kho Gửi Hạt Giống Sinh Lời, Tín Chỉ Carbon Rừng & Biểu Quyết DAO", en: "Seed Staking Vault, Forest Carbon ReFi & Gardener DAO Governance", zh: "种子质押金库、森林碳汇 ReFi 与园艺师 DAO 治理" })}
         </h2>
 
         <p className="text-xs sm:text-sm text-forest-200/90 leading-relaxed max-w-4xl">
-          {isEn
-            ? 'Choose Real Testnet On-Chain mode (with MetaMask/Rabby) or Wallet-Free Practice Sandbox mode to understand APY compounding, forest carbon retirement, and transparent DAO voting.'
-            : 'Bạn có thể chọn chế độ On-Chain Testnet (ký thật trên MetaMask/Rabby) hoặc chế độ Thực Hành Sandbox (0đ, không cần ví) để hiểu rõ cơ chế lãi suất APY, bù trừ Carbon rừng và bỏ phiếu DAO.'}
+          {tx({ vi: "Bạn có thể chọn chế độ On-Chain Testnet (ký thật trên MetaMask/Rabby) hoặc chế độ Thực Hành Sandbox (0đ, không cần ví) để hiểu rõ cơ chế lãi suất APY, bù trừ Carbon rừng và bỏ phiếu DAO.", en: "Choose Real Testnet On-Chain mode (with MetaMask/Rabby) or Wallet-Free Practice Sandbox mode to understand APY compounding, forest carbon retirement, and transparent DAO voting.", zh: "选择真实 On-Chain Testnet 模式（使用 MetaMask/Rabby）或免钱包练习沙盒模式，了解 APY 复利、森林碳汇抵消和透明的 DAO 投票。" })}
         </p>
       </div>
 
@@ -179,7 +174,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
             }`}
           >
             <Wallet className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Real Testnet On-Chain' : 'Giao Dịch On-Chain Testnet'}</span>
+            <span>{tx({ vi: "Giao Dịch On-Chain Testnet", en: "Real Testnet On-Chain", zh: "真实 On-Chain Testnet" })}</span>
           </button>
           <button
             type="button"
@@ -191,7 +186,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
             }`}
           >
             <Beaker className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Practice Sandbox (No Wallet)' : 'Thực Hành Không Cần Ví'}</span>
+            <span>{tx({ vi: "Thực Hành Không Cần Ví", en: "Practice Sandbox (No Wallet)", zh: "练习沙盒（免钱包）" })}</span>
           </button>
         </div>
 
@@ -209,14 +204,12 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
               className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-2 shadow-xs transition cursor-pointer self-start lg:self-auto"
             >
               <Wallet className="w-4 h-4" />
-              <span>{isEn ? 'Connect Wallet for On-Chain' : 'Kết Nối Ví Để Gửi On-Chain'}</span>
+              <span>{tx({ vi: "Kết Nối Ví Để Gửi On-Chain", en: "Connect Wallet for On-Chain", zh: "连接钱包进行 On-Chain" })}</span>
             </button>
           )
         ) : (
           <span className="text-xs font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-950/50 px-3 py-1.5 rounded-xl border border-sky-200 dark:border-sky-800">
-            {isEn
-              ? 'Sandbox Mode Active — Instant simulation with zero gas & no wallet needed'
-              : 'Đang bật Thực Hành Sandbox — Chạy tức thì, 0đ gas, không cần cài ví'}
+            {tx({ vi: "Đang bật Thực Hành Sandbox — Chạy tức thì, 0đ gas, không cần cài ví", en: "Sandbox Mode Active — Instant simulation with zero gas & no wallet needed", zh: "沙盒模式已激活 — 零 gas 费、无需钱包，即时模拟" })}
           </span>
         )}
       </div>
@@ -245,7 +238,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
               rel="noopener noreferrer"
               className="px-3.5 py-2 rounded-xl bg-white dark:bg-charcoal-900 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 font-bold text-xs flex items-center gap-1.5 shrink-0"
             >
-              <span>{isEn ? 'Block Explorer' : 'Xem Block Explorer'}</span>
+              <span>{tx({ vi: "Xem Block Explorer", en: "Block Explorer", zh: "查看区块浏览器" })}</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
           )}
@@ -270,13 +263,11 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 flex items-center gap-2">
             <TrendingUp className="w-4 h-4" />
             <span>
-              {isEn
-                ? '1. Green Seed Staking Vault (Simulated 12.5% APY)'
-                : '1. Kho Gửi Hạt Giống Sinh Lời (Mô Phỏng APY 12.5%)'}
+              {tx({ vi: "1. Kho Gửi Hạt Giống Sinh Lời (Mô Phỏng APY 12.5%)", en: "1. Green Seed Staking Vault (Simulated 12.5% APY)", zh: "1. 绿色种子质押金库（模拟 12.5% APY）" })}
             </span>
           </span>
           <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
-            {isSandbox ? (isEn ? 'Sandbox Practice' : 'Thực Hành Sandbox') : isEn ? 'On-Chain Testnet' : 'On-chain Testnet'}
+            {isSandbox ? (tx({ vi: "Thực Hành Sandbox", en: "Sandbox Practice", zh: "沙盒练习" })) : tx({ vi: "On-chain Testnet", en: "On-Chain Testnet", zh: "On-chain Testnet" })}
           </span>
         </div>
 
@@ -284,12 +275,12 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div className="p-4 rounded-2xl bg-cream-50/70 dark:bg-charcoal-950/60 border border-forest-100 dark:border-slate-800">
             <span className="text-[11px] text-slate-500 dark:text-slate-400 block">
-              {isEn ? 'Total Staked Seeds' : 'Hạt Giống Đang Gửi'}
+              {tx({ vi: "Hạt Giống Đang Gửi", en: "Total Staked Seeds", zh: "总质押种子" })}
             </span>
             <div className="text-xl font-bold font-mono text-emerald-700 dark:text-emerald-300 mt-1">
               {stakedBalance}{' '}
               <span className="text-xs font-sans font-normal text-slate-500">
-                {isEn ? 'test seeds' : 'hạt testnet'}
+                {tx({ vi: "hạt testnet", en: "test seeds", zh: "测试种子" })}
               </span>
             </div>
           </div>
@@ -297,7 +288,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           <div className="p-4 rounded-2xl bg-cream-50/70 dark:bg-charcoal-950/60 border border-forest-100 dark:border-slate-800">
             <div className="flex items-center justify-between">
               <span className="text-[11px] text-slate-500 dark:text-slate-400">
-                {isEn ? 'Live Yield Ticker' : 'Lãi Đang Sinh Lời'}
+                {tx({ vi: "Lãi Đang Sinh Lời", en: "Live Yield Ticker", zh: "实时收益播报" })}
               </span>
               {stakedBalance > 0 && (
                 <span className="text-[10px] font-mono font-bold text-emerald-700 dark:text-emerald-300">
@@ -314,7 +305,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
 
           <div className="p-4 rounded-2xl bg-cream-50/70 dark:bg-charcoal-950/60 border border-forest-100 dark:border-slate-800">
             <span className="text-[11px] text-slate-500 dark:text-slate-400 block">
-              {isEn ? 'Backpack Seeds' : 'Hạt Giống Trong Balo Vườn'}
+              {tx({ vi: "Hạt Giống Trong Balo Vườn", en: "Backpack Seeds", zh: "花园背包种子" })}
             </span>
             <div className="text-xl font-bold font-mono text-forest-950 dark:text-white mt-1 flex items-center justify-between">
               <span>{availableSeeds} 🌱</span>
@@ -322,7 +313,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
                 to="/vuon-cua-toi"
                 className="text-[11px] font-sans font-bold text-emerald-700 dark:text-emerald-400 hover:underline"
               >
-                {isEn ? 'My Garden →' : 'Vườn Của Tôi →'}
+                {tx({ vi: "Vườn Của Tôi →", en: "My Garden →", zh: "我的花园 →" })}
               </Link>
             </div>
           </div>
@@ -333,16 +324,14 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           {availableSeeds <= 0 && !isSandbox && (
             <div className="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-800 text-xs text-amber-900 dark:text-amber-200 flex items-center justify-between gap-2 flex-wrap">
               <span>
-                {isEn
-                  ? '0 seeds in your backpack. Harvest plants in My Garden or switch to Sandbox Practice mode.'
-                  : 'Balo hiện có 0 hạt giống. Hãy thu hoạch cây ở Vườn Của Tôi hoặc chuyển sang chế độ Thực Hành Không Cần Ví.'}
+                {tx({ vi: "Balo hiện có 0 hạt giống. Hãy thu hoạch cây ở Vườn Của Tôi hoặc chuyển sang chế độ Thực Hành Không Cần Ví.", en: "0 seeds in your backpack. Harvest plants in My Garden or switch to Sandbox Practice mode.", zh: "背包中共有 0 颗种子。请在“我的花园”中收获植物，或切换至沙盒练习模式。" })}
               </span>
               <button
                 type="button"
                 onClick={() => setExecutionMode('sandbox')}
                 className="px-3 py-1 rounded-lg bg-sky-600 text-white font-bold text-[11px] cursor-pointer"
               >
-                {isEn ? 'Use Sandbox Mode' : 'Dùng Thử Sandbox'}
+                {tx({ vi: "Dùng Thử Sandbox", en: "Use Sandbox Mode", zh: "使用沙盒模式" })}
               </button>
             </div>
           )}
@@ -373,9 +362,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
                   ? isEn
                     ? `Simulate Stake ${stakeAmount} Seeds (+20 ❤️)`
                     : `Thử Gửi ${stakeAmount} Hạt (+20 ❤️)`
-                  : isEn
-                  ? 'Stake On-Chain (+20 ❤️)'
-                  : 'Gửi Staking On-Chain (+20 ❤️)'}
+                  : tx({ vi: "Gửi Staking On-Chain (+20 ❤️)", en: "Stake On-Chain (+20 ❤️)", zh: "On-Chain 质押 (+20 ❤️)" })}
               </span>
             </button>
 
@@ -416,9 +403,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div>
               <h4 className="text-xs font-bold text-forest-950 dark:text-white">
-                {isEn
-                  ? '12-Month Educational Yield Curve (Simple vs Auto-Compound @ 12.5% APY)'
-                  : 'Biểu Đồ Mô Phỏng Lãi Đơn vs Lãi Kép 12 Tháng (Giả Định APY 12.5%)'}
+                {tx({ vi: "Biểu Đồ Mô Phỏng Lãi Đơn vs Lãi Kép 12 Tháng (Giả Định APY 12.5%)", en: "12-Month Educational Yield Curve (Simple vs Auto-Compound @ 12.5% APY)", zh: "12 个月教育收益曲线（单利与 12.5% APY 自动复利对比）" })}
               </h4>
               <p className="text-[11px] text-slate-500 dark:text-slate-400">
                 {isEn
@@ -427,7 +412,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
               </p>
             </div>
             <div className="flex items-center gap-2 text-xs">
-              <label className="text-[11px] text-slate-500">{isEn ? 'Test Principal:' : 'Vốn thử:'}</label>
+              <label className="text-[11px] text-slate-500">{tx({ vi: "Vốn thử:", en: "Test Principal:", zh: "测试本金：" })}</label>
               <input
                 type="range"
                 min={50}
@@ -448,7 +433,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
               viewBox={`0 0 ${chartSvg.w} ${chartSvg.h}`}
               className="w-full h-40 max-w-full"
               role="img"
-              aria-label={isEn ? '12-Month Staking Projection Chart' : 'Biểu đồ dự phóng Staking 12 tháng'}
+              aria-label={tx({ vi: "Biểu đồ dự phóng Staking 12 tháng", en: "12-Month Staking Projection Chart", zh: "12 个月质押预测图表" })}
             >
               <path
                 d={chartSvg.simplePath}
@@ -463,19 +448,19 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
 
           <div className="grid grid-cols-3 gap-2 text-xs">
             <div className="p-2.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-800">
-              <span className="text-[10px] text-slate-500 block">{isEn ? 'Simple (12m)' : 'Lãi đơn (12t)'}</span>
+              <span className="text-[10px] text-slate-500 block">{tx({ vi: "Lãi đơn (12t)", en: "Simple (12m)", zh: "单利 (12个月)" })}</span>
               <span className="font-mono font-bold text-slate-700 dark:text-slate-200">
                 {projection.simpleTotalSeeds} 🌱
               </span>
             </div>
             <div className="p-2.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-800">
-              <span className="text-[10px] text-slate-500 block">{isEn ? 'Compound (12m)' : 'Lãi kép (12t)'}</span>
+              <span className="text-[10px] text-slate-500 block">{tx({ vi: "Lãi kép (12t)", en: "Compound (12m)", zh: "复利 (12个月)" })}</span>
               <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400">
                 {projection.compoundTotalSeeds} 🌱
               </span>
             </div>
             <div className="p-2.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-800">
-              <span className="text-[10px] text-slate-500 block">{isEn ? 'Bonus Bio-Fert' : 'Phân vi sinh'}</span>
+              <span className="text-[10px] text-slate-500 block">{tx({ vi: "Phân vi sinh", en: "Bonus Bio-Fert", zh: "生物肥奖励" })}</span>
               <span className="font-mono font-bold text-amber-600 dark:text-amber-400">
                 +{projection.totalFertilizerBags} 👝
               </span>
@@ -490,13 +475,11 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           <span className="text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400 flex items-center gap-2">
             <Landmark className="w-4 h-4" />
             <span>
-              {isEn
-                ? '2. Forest Biodiversity ReFi & CO₂ Estimator'
-                : '2. Tài Chính Tái Tạo (ReFi) & Ước Tính Bù Trừ Carbon Rừng'}
+              {tx({ vi: "2. Tài Chính Tái Tạo (ReFi) & Ước Tính Bù Trừ Carbon Rừng", en: "2. Forest Biodiversity ReFi & CO₂ Estimator", zh: "2. 森林生物多样性 ReFi 与 CO₂ 估算器" })}
             </span>
           </span>
           <span className="text-[11px] font-mono text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 px-3 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800">
-            {isEn ? 'Retired:' : 'Đã bù trừ:'} {carbonOffsetCount} Tấn CO₂ (Testnet)
+            {tx({ vi: "Đã bù trừ:", en: "Retired:", zh: "已抵消：" })} {carbonOffsetCount} Tấn CO₂ (Testnet)
           </span>
         </div>
 
@@ -515,7 +498,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
                 }`}
               >
                 <span className="text-[10px] font-mono font-bold text-teal-700 dark:text-teal-400 block">
-                  {lot.co2TonsPerHaYear}T CO₂ / ha / {isEn ? 'yr' : 'năm'}
+                  {lot.co2TonsPerHaYear}T CO₂ / ha / {tx({ vi: "năm", en: "yr", zh: "年" })}
                 </span>
                 <h4 className="text-xs font-bold text-forest-950 dark:text-white line-clamp-2">
                   {isEn ? lot.nameEn : lot.nameVi}
@@ -532,7 +515,7 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           <div className="space-y-1 flex-1">
             <div className="flex items-center gap-3 flex-wrap">
               <label className="text-xs font-bold text-forest-950 dark:text-white">
-                {isEn ? 'Protected Area (ha):' : 'Diện tích bảo trợ (hecta):'}
+                {tx({ vi: "Diện tích bảo trợ (hecta):", en: "Protected Area (ha):", zh: "保护区面积 (公顷)：" })}
               </label>
               <input
                 type="range"
@@ -548,9 +531,9 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
             </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-300">
               {isEn ? carbonEstimate.lot.highlightEn : carbonEstimate.lot.highlightVi}{' '}
-              ({isEn ? 'Approx. equivalent to' : 'Tương đương'} ~
+              ({tx({ vi: "Tương đương", en: "Approx. equivalent to", zh: "大致相当于" })} ~
               {carbonEstimate.equivalentMotorbikeKm.toLocaleString('vi-VN')} km{' '}
-              {isEn ? 'motorbike travel' : 'quãng đường xe máy'}).
+              {tx({ vi: "quãng đường xe máy", en: "motorbike travel", zh: "摩托车出行" })}).
             </p>
             <p className="text-[10px] text-slate-500 italic">
               {isEn ? carbonEstimate.disclaimerEn : carbonEstimate.disclaimerVi}
@@ -583,13 +566,11 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
           <span className="text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400 flex items-center gap-2">
             <Vote className="w-4 h-4" />
             <span>
-              {isEn
-                ? '3. Gardener DAO Governance (3 Community Proposals)'
-                : '3. Quản Trị Cộng Đồng DAO Nông Nghiệp (3 Đề Xuất Thực Hành)'}
+              {tx({ vi: "3. Quản Trị Cộng Đồng DAO Nông Nghiệp (3 Đề Xuất Thực Hành)", en: "3. Gardener DAO Governance (3 Community Proposals)", zh: "3. 园丁 DAO 治理（3个社区提案）" })}
             </span>
           </span>
           <span className="text-[11px] font-mono text-purple-700 dark:text-purple-300 bg-purple-50 dark:bg-purple-950/60 px-3 py-0.5 rounded-full border border-purple-200 dark:border-purple-800">
-            {isEn ? '1 Wallet = 1 Vote' : '1 Ví = 1 Phiếu Biểu Quyết'}
+            {tx({ vi: "1 Ví = 1 Phiếu Biểu Quyết", en: "1 Wallet = 1 Vote", zh: "1 钱包 = 1 票" })}
           </span>
         </div>
 
@@ -619,12 +600,8 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
                     </span>
                     <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-white dark:bg-charcoal-900 text-slate-600 dark:text-slate-300 border border-purple-100 dark:border-slate-700">
                       {prop.isOnChainDefault && !isSandbox
-                        ? isEn
-                          ? 'On-Chain Contract'
-                          : 'Smart Contract On-Chain'
-                        : isEn
-                        ? 'Sandbox Proposal'
-                        : 'Đề Xuất Sandbox'}
+                        ? tx({ vi: "Smart Contract On-Chain", en: "On-Chain Contract", zh: "链上智能合约" })
+                        : tx({ vi: "Đề Xuất Sandbox", en: "Sandbox Proposal", zh: "沙盒提案" })}
                     </span>
                   </div>
                   <span className="text-[11px] font-mono text-emerald-700 dark:text-emerald-300 font-bold">
@@ -645,13 +622,13 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between text-[11px] font-mono font-bold">
                     <span className="text-emerald-700 dark:text-emerald-400">
-                      {isEn ? 'YES:' : 'Tán thành:'} {yesTotal} ({yesPct}%)
+                      {tx({ vi: "Tán thành:", en: "YES:", zh: "赞成：" })} {yesTotal} ({yesPct}%)
                     </span>
                     <span className="text-slate-500">
                       {isEn ? `Quorum: ${sum}/${prop.quorumVotes} (${quorumPct}%)` : `Túc số: ${sum}/${prop.quorumVotes} (${quorumPct}%)`}
                     </span>
                     <span className="text-rose-600 dark:text-rose-400">
-                      {isEn ? 'NO:' : 'Phản đối:'} {noTotal}
+                      {tx({ vi: "Phản đối:", en: "NO:", zh: "反对：" })} {noTotal}
                     </span>
                   </div>
                   <div className="w-full h-2 rounded-full bg-forest-100 dark:bg-charcoal-950 overflow-hidden flex">
@@ -674,12 +651,8 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
                     <Check className="w-3.5 h-3.5" />
                     <span>
                       {userVote === 'yes'
-                        ? isEn
-                          ? 'Voted YES'
-                          : 'Đã Chọn Tán Thành'
-                        : isEn
-                        ? 'Vote YES'
-                        : 'Bỏ Phiếu ĐỒNG Ý'}
+                        ? tx({ vi: "Đã Chọn Tán Thành", en: "Voted YES", zh: "已投赞成" })
+                        : tx({ vi: "Bỏ Phiếu ĐỒNG Ý", en: "Vote YES", zh: "投票赞成" })}
                     </span>
                   </button>
 
@@ -696,12 +669,8 @@ export const Web3DeFiTab: React.FC<Web3DeFiTabProps> = ({
                     <X className="w-3.5 h-3.5" />
                     <span>
                       {userVote === 'no'
-                        ? isEn
-                          ? 'Voted NO'
-                          : 'Đã Chọn Phản Đối'
-                        : isEn
-                        ? 'Vote NO'
-                        : 'Bỏ Phiếu BÁC BỎ'}
+                        ? tx({ vi: "Đã Chọn Phản Đối", en: "Voted NO", zh: "已投反对" })
+                        : tx({ vi: "Bỏ Phiếu BÁC BỎ", en: "Vote NO", zh: "投票反对" })}
                     </span>
                   </button>
                 </div>

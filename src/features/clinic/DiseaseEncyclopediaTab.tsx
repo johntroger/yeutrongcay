@@ -33,6 +33,9 @@ import {
 } from '../../engines/clinic/diagnosticEngine.ts';
 import { normalizeVietnamese } from '../../utils/searchUtils.ts';
 import type { AffectedPart, DiseaseCategory, PlantDiseaseEntry } from './types.ts';
+import { tx } from '../../utils/localeUtils.ts';
+import { useLanguage } from '../../context/LanguageContext.tsx';
+import { overlayZhDisease, overlayZhRecipe } from '../../services/zhContentService.ts';
 
 interface DiseaseEncyclopediaTabProps {
   selectedRecipeId: string;
@@ -99,10 +102,24 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
     }
   }, [calculatorOpenTrigger]);
 
-  const dosageResult = useMemo(
-    () => calculateOrganicDosage(selectedRecipeId, volumeLiters),
-    [selectedRecipeId, volumeLiters]
+
+  const { language, zhContentRev } = useLanguage();
+  const localizedDiseases = useMemo(
+    () => PLANT_DISEASES.map((d) => overlayZhDisease(d, language)),
+    [language, zhContentRev]
   );
+  const localizedRecipes = useMemo(
+    () => ORGANIC_RECIPES.map((r) => overlayZhRecipe(r, language)),
+    [language, zhContentRev]
+  );
+  const dosageResult = useMemo(() => {
+    const res = calculateOrganicDosage(selectedRecipeId, volumeLiters);
+    if (!res) return null;
+    const ov = overlayZhRecipe(res.recipe, language);
+    return { ...res, recipe: ov, ingredients: res.ingredients.map((ing, i) => ({ ...ing, nameEn: ov.ingredients[i]?.nameEn || ing.nameEn, unitEn: ov.ingredients[i]?.unitEn || ing.unitEn })) };
+  }, [selectedRecipeId, volumeLiters, language, zhContentRev]);
+
+
 
   // Extract top common hosts dynamically for sidebar facet
   const popularHosts = useMemo(() => {
@@ -181,7 +198,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
     const qNorm = normalizeVietnamese(searchQuery);
     const hostNorm = hostFilter !== 'all' ? normalizeVietnamese(hostFilter) : '';
 
-    const matched = PLANT_DISEASES.filter((d) => {
+    const matched = localizedDiseases.filter((d) => {
       if (categoryFilter !== 'all' && d.category !== categoryFilter) return false;
       if (severityFilter !== 'all' && d.severity !== severityFilter) return false;
       if (contagiousFilter === 'contagious' && !d.contagious) return false;
@@ -226,7 +243,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
     }
     if (sortBy === 'name_asc') {
       return [...matched].sort((a, b) =>
-        (isEn ? a.nameEn : a.nameVi).localeCompare(isEn ? b.nameEn : b.nameVi, isEn ? 'en' : 'vi')
+        (isEn ? a.nameEn : a.nameVi).localeCompare(isEn ? b.nameEn : b.nameVi, tx({ vi: "vi", en: "en", zh: "zh" }))
       );
     }
     return matched;
@@ -240,14 +257,15 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
     searchQuery,
     sortBy,
     isEn,
+    localizedDiseases,
   ]);
 
   const getCategoryMeta = (cat: DiseaseCategory) => {
     switch (cat) {
       case 'pest':
         return {
-          label: isEn ? 'Pests & Insects' : 'Sâu & Chích hút',
-          short: isEn ? 'Pest' : 'Sâu hại',
+          label: tx({ vi: "Sâu & Chích hút", en: "Pests & Insects", zh: "害虫与刺吸" }),
+          short: tx({ vi: "Sâu hại", en: "Pest", zh: "虫害" }),
           icon: <Bug className="w-4 h-4" />,
           headerBg:
             'from-amber-50 via-orange-50/60 to-cream-50 dark:from-amber-950/50 dark:via-charcoal-900 dark:to-charcoal-900',
@@ -256,8 +274,8 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         };
       case 'fungal':
         return {
-          label: isEn ? 'Fungal Diseases' : 'Nấm bệnh',
-          short: isEn ? 'Fungal' : 'Nấm bệnh',
+          label: tx({ vi: "Nấm bệnh", en: "Fungal Diseases", zh: "真菌病害" }),
+          short: tx({ vi: "Nấm bệnh", en: "Fungal", zh: "真菌" }),
           icon: <Sparkles className="w-4 h-4" />,
           headerBg:
             'from-emerald-50 via-teal-50/60 to-cream-50 dark:from-emerald-950/50 dark:via-charcoal-900 dark:to-charcoal-900',
@@ -266,8 +284,8 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         };
       case 'bacterial_viral':
         return {
-          label: isEn ? 'Bacteria & Virus' : 'Vi khuẩn & Virus',
-          short: isEn ? 'Bacteria/Virus' : 'Vi khuẩn/Virus',
+          label: tx({ vi: "Vi khuẩn & Virus", en: "Bacteria & Virus", zh: "细菌与病毒" }),
+          short: tx({ vi: "Vi khuẩn/Virus", en: "Bacteria/Virus", zh: "细菌/病毒" }),
           icon: <ShieldAlert className="w-4 h-4" />,
           headerBg:
             'from-rose-50 via-pink-50/50 to-cream-50 dark:from-rose-950/50 dark:via-charcoal-900 dark:to-charcoal-900',
@@ -276,8 +294,8 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         };
       case 'nutrient':
         return {
-          label: isEn ? 'Nutrient Deficiency' : 'Thiếu dinh dưỡng',
-          short: isEn ? 'Nutrient' : 'Dinh dưỡng',
+          label: tx({ vi: "Thiếu dinh dưỡng", en: "Nutrient Deficiency", zh: "营养缺乏" }),
+          short: tx({ vi: "Dinh dưỡng", en: "Nutrient", zh: "营养" }),
           icon: <Leaf className="w-4 h-4" />,
           headerBg:
             'from-sky-50 via-cyan-50/50 to-cream-50 dark:from-sky-950/50 dark:via-charcoal-900 dark:to-charcoal-900',
@@ -286,8 +304,8 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         };
       case 'environmental':
         return {
-          label: isEn ? 'Environmental Stress' : 'Môi trường & Sinh lý',
-          short: isEn ? 'Environment' : 'Môi trường',
+          label: tx({ vi: "Môi trường & Sinh lý", en: "Environmental Stress", zh: "环境与生理" }),
+          short: tx({ vi: "Môi trường", en: "Environment", zh: "环境" }),
           icon: <Sun className="w-4 h-4" />,
           headerBg:
             'from-terracotta-50 via-amber-50/40 to-cream-50 dark:from-slate-800 dark:via-charcoal-900 dark:to-charcoal-900',
@@ -316,7 +334,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         <div className="flex items-center gap-2">
           <Filter className="w-4 h-4 text-herbal-600 dark:text-emerald-400" />
           <h3 className="font-serif font-bold text-sm text-forest-950 dark:text-cream-50">
-            {isEn ? 'Atlas Filters' : 'Bộ Lọc Kho Bệnh'}
+            {tx({ vi: "Bộ Lọc Kho Bệnh", en: "Atlas Filters", zh: "图谱筛选" })}
           </h3>
           {activeFilterCount > 0 && (
             <span className="px-1.5 py-0.5 rounded-full bg-herbal-600 text-white text-[10px] font-bold">
@@ -331,7 +349,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
             className="text-[11px] font-semibold text-rose-600 dark:text-rose-400 hover:underline flex items-center gap-1"
           >
             <RotateCcw className="w-3 h-3" />
-            <span>{isEn ? 'Reset' : 'Đặt lại'}</span>
+            <span>{tx({ vi: "Đặt lại", en: "Reset", zh: "重置" })}</span>
           </button>
         )}
       </div>
@@ -343,7 +361,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
           onClick={() => toggleSection('category')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-950 dark:text-cream-100 mb-2"
         >
-          <span>{isEn ? 'Disorder Group' : 'Nhóm Bệnh Lý'}</span>
+          <span>{tx({ vi: "Nhóm Bệnh Lý", en: "Disorder Group", zh: "病症分类" })}</span>
           {openSections.category ? (
             <ChevronUp className="w-3.5 h-3.5 text-slate-400" />
           ) : (
@@ -361,7 +379,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   : 'text-slate-700 dark:text-slate-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
               }`}
             >
-              <span>{isEn ? 'All Disorders' : 'Tất cả bệnh lý'}</span>
+              <span>{tx({ vi: "Tất cả bệnh lý", en: "All Disorders", zh: "所有病症" })}</span>
               <span className="text-[10px] font-mono opacity-80">{PLANT_DISEASES.length}</span>
             </button>
             {(['pest', 'fungal', 'bacterial_viral', 'nutrient', 'environmental'] as DiseaseCategory[]).map(
@@ -401,7 +419,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
           onClick={() => toggleSection('severity')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-950 dark:text-cream-100 mb-2"
         >
-          <span>{isEn ? 'Risk Severity' : 'Mức Độ Nguy Hại'}</span>
+          <span>{tx({ vi: "Mức Độ Nguy Hại", en: "Risk Severity", zh: "危害程度" })}</span>
           {openSections.severity ? (
             <ChevronUp className="w-3.5 h-3.5 text-slate-400" />
           ) : (
@@ -411,10 +429,10 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         {openSections.severity && (
           <div className="space-y-1">
             {[
-              { id: 'all' as const, label: isEn ? 'All levels' : 'Tất cả mức độ', count: PLANT_DISEASES.length, dot: 'bg-slate-400' },
-              { id: 'high' as const, label: isEn ? 'High Risk (Urgent)' : 'Nguy cơ cao (Cấp tốc)', count: severityCounts.high, dot: 'bg-rose-500' },
-              { id: 'medium' as const, label: isEn ? 'Moderate Risk' : 'Mức độ trung bình', count: severityCounts.medium, dot: 'bg-amber-500' },
-              { id: 'low' as const, label: isEn ? 'Mild / Manageable' : 'Mức độ nhẹ', count: severityCounts.low, dot: 'bg-sky-500' },
+              { id: 'all' as const, label: tx({ vi: "Tất cả mức độ", en: "All levels", zh: "所有级别" }), count: PLANT_DISEASES.length, dot: 'bg-slate-400' },
+              { id: 'high' as const, label: tx({ vi: "Nguy cơ cao (Cấp tốc)", en: "High Risk (Urgent)", zh: "高风险（紧急）" }), count: severityCounts.high, dot: 'bg-rose-500' },
+              { id: 'medium' as const, label: tx({ vi: "Mức độ trung bình", en: "Moderate Risk", zh: "中度风险" }), count: severityCounts.medium, dot: 'bg-amber-500' },
+              { id: 'low' as const, label: tx({ vi: "Mức độ nhẹ", en: "Mild / Manageable", zh: "轻度/可控" }), count: severityCounts.low, dot: 'bg-sky-500' },
             ].map((item) => {
               const active = severityFilter === item.id;
               return (
@@ -449,7 +467,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
           onClick={() => toggleSection('contagious')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-950 dark:text-cream-100 mb-2"
         >
-          <span>{isEn ? 'Spread & Quarantine' : 'Khả Năng Lây Lan'}</span>
+          <span>{tx({ vi: "Khả Năng Lây Lan", en: "Spread & Quarantine", zh: "传染性" })}</span>
           {openSections.contagious ? (
             <ChevronUp className="w-3.5 h-3.5 text-slate-400" />
           ) : (
@@ -459,15 +477,15 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         {openSections.contagious && (
           <div className="grid grid-cols-1 gap-1">
             {[
-              { id: 'all' as const, label: isEn ? 'All' : 'Tất cả', count: PLANT_DISEASES.length },
+              { id: 'all' as const, label: tx({ vi: "Tất cả", en: "All", zh: "全部" }), count: PLANT_DISEASES.length },
               {
                 id: 'contagious' as const,
-                label: isEn ? 'Contagious (Isolate)' : 'Có lây lan (Cần cách ly)',
+                label: tx({ vi: "Có lây lan (Cần cách ly)", en: "Contagious (Isolate)", zh: "具传染性（需隔离）" }),
                 count: contagiousCounts.contagious,
               },
               {
                 id: 'non_contagious' as const,
-                label: isEn ? 'Non-contagious' : 'Không lây (Sinh lý/Dinh dưỡng)',
+                label: tx({ vi: "Không lây (Sinh lý/Dinh dưỡng)", en: "Non-contagious", zh: "不具传染性" }),
                 count: contagiousCounts.non_contagious,
               },
             ].map((opt) => (
@@ -498,7 +516,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
           onClick={() => toggleSection('parts')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-950 dark:text-cream-100 mb-2"
         >
-          <span>{isEn ? 'Affected Plant Part' : 'Vị Trí Trên Cây'}</span>
+          <span>{tx({ vi: "Vị Trí Trên Cây", en: "Affected Plant Part", zh: "受害部位" })}</span>
           {openSections.parts ? (
             <ChevronUp className="w-3.5 h-3.5 text-slate-400" />
           ) : (
@@ -550,7 +568,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
           onClick={() => toggleSection('recipe')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-950 dark:text-cream-100 mb-2"
         >
-          <span>{isEn ? 'H15 Organic Remedy' : 'Chế Phẩm Hữu Cơ H15'}</span>
+          <span>{tx({ vi: "Chế Phẩm Hữu Cơ H15", en: "H15 Organic Remedy", zh: "H15 有机制剂" })}</span>
           {openSections.recipe ? (
             <ChevronUp className="w-3.5 h-3.5 text-slate-400" />
           ) : (
@@ -568,9 +586,9 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   : 'text-slate-700 dark:text-slate-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
               }`}
             >
-              {isEn ? 'All remedies' : 'Tất cả chế phẩm'}
+              {tx({ vi: "Tất cả chế phẩm", en: "All remedies", zh: "所有制剂" })}
             </button>
-            {ORGANIC_RECIPES.map((rec) => {
+            {localizedRecipes.map((rec) => {
               const active = recipeFilter === rec.id;
               const count = PLANT_DISEASES.filter((d) =>
                 d.recommendedRecipeIds.includes(rec.id)
@@ -604,7 +622,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
           onClick={() => toggleSection('hosts')}
           className="w-full flex items-center justify-between text-xs font-bold text-forest-950 dark:text-cream-100 mb-2"
         >
-          <span>{isEn ? 'Common Host Plants' : 'Cây Trồng Thường Gặp'}</span>
+          <span>{tx({ vi: "Cây Trồng Thường Gặp", en: "Common Host Plants", zh: "常见寄主植物" })}</span>
           {openSections.hosts ? (
             <ChevronUp className="w-3.5 h-3.5 text-slate-400" />
           ) : (
@@ -655,24 +673,20 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
             <div>
               <div className="flex items-center gap-2 flex-wrap">
                 <h2 className="font-serif font-bold text-base sm:text-lg text-forest-950 dark:text-cream-50">
-                  {isEn
-                    ? 'H15 Organic Remedy Dosage Calculator (6 Formulas)'
-                    : 'Máy Tính Pha Chế Phẩm Hữu Cơ H15 (6 Công Thức Chuẩn)'}
+                  {tx({ vi: "Máy Tính Pha Chế Phẩm Hữu Cơ H15 (6 Công Thức Chuẩn)", en: "H15 Organic Remedy Dosage Calculator (6 Formulas)", zh: "H15 有机制剂配比计算器（6种标准配方）" })}
                 </h2>
                 <span className="px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300 text-[10px] font-bold">
-                  {isEn ? '0.5L – 50L' : 'Chia liều 0.5L – 50L'}
+                  {tx({ vi: "Chia liều 0.5L – 50L", en: "0.5L – 50L", zh: "0.5L – 50L" })}
                 </span>
               </div>
               <p className="text-xs text-slate-600 dark:text-slate-300">
-                {isEn
-                  ? 'Neem Oil, Garlic-Chili-Ginger, Baking Soda, Trichoderma, Potassium Soap, Clarified Lime Water.'
-                  : 'Dầu Neem, Tỏi-Ớt-Gừng, Baking Soda, Trichoderma, Xà phòng Kali, Nước vôi trong — tự động tính ml/gam & ngày cách ly.'}
+                {tx({ vi: "Dầu Neem, Tỏi-Ớt-Gừng, Baking Soda, Trichoderma, Xà phòng Kali, Nước vôi trong — tự động tính ml/gam & ngày cách ly.", en: "Neem Oil, Garlic-Chili-Ginger, Baking Soda, Trichoderma, Potassium Soap, Clarified Lime Water.", zh: "印楝油、蒜辣椒生姜液、小苏打、木霉菌、钾皂、澄清石灰水——自动计算毫克/克及安全间隔期。" })}
               </p>
             </div>
           </div>
 
           <span className="px-3 py-1.5 rounded-xl bg-white dark:bg-charcoal-800 border border-emerald-200 dark:border-slate-700 text-xs font-semibold text-emerald-800 dark:text-emerald-300 flex items-center gap-1 shrink-0">
-            <span>{showCalculator ? (isEn ? 'Hide' : 'Thu gọn') : isEn ? 'Open Mixer' : 'Mở máy tính'}</span>
+            <span>{showCalculator ? (tx({ vi: "Thu gọn", en: "Hide", zh: "收起" })) : tx({ vi: "Mở máy tính", en: "Open Mixer", zh: "打开计算器" })}</span>
             {showCalculator ? (
               <ChevronUp className="w-4 h-4" />
             ) : (
@@ -684,7 +698,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
         {showCalculator && (
           <div className="p-4 sm:p-6 pt-3 border-t border-emerald-100 dark:border-slate-800 space-y-4">
             <div className="flex flex-wrap gap-1.5">
-              {ORGANIC_RECIPES.map((rec) => {
+              {localizedRecipes.map((rec) => {
                 const active = rec.id === selectedRecipeId;
                 return (
                   <button
@@ -726,7 +740,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                       <label className="text-xs font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5">
                         <Droplets className="w-4 h-4 text-sky-600 dark:text-sky-400" />
                         <span>
-                          {isEn ? 'Sprayer Volume (Liters):' : 'Dung tích bình pha (Lít):'}
+                          {tx({ vi: "Dung tích bình pha (Lít):", en: "Sprayer Volume (Liters):", zh: "喷雾器容量（升）：" })}
                         </span>
                       </label>
                       <div className="flex items-center gap-1.5">
@@ -776,7 +790,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   <div className="p-3 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 text-[11px] text-amber-900 dark:text-amber-200 flex items-start gap-2">
                     <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
                     <span>
-                      <strong>{isEn ? 'Safety Caution: ' : 'Lưu ý an toàn: '}</strong>
+                      <strong>{tx({ vi: "Lưu ý an toàn: ", en: "Safety Caution: ", zh: "安全提示：" })}</strong>
                       {isEn ? dosageResult.recipe.warningsEn : dosageResult.recipe.warningsVi}
                     </span>
                   </div>
@@ -788,7 +802,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   </p>
                   <div>
                     <p className="font-bold text-forest-950 dark:text-cream-50 mb-1">
-                      {isEn ? 'Preparation Steps:' : 'Cách pha chế chuẩn:'}
+                      {tx({ vi: "Cách pha chế chuẩn:", en: "Preparation Steps:", zh: "配制步骤：" })}
                     </p>
                     <ol className="list-decimal list-inside space-y-1 text-slate-700 dark:text-slate-300">
                       {(isEn
@@ -802,7 +816,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2 border-t border-emerald-200/70 dark:border-slate-700 text-[11px]">
                     <div className="p-2 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-100 dark:border-slate-700">
                       <span className="font-bold text-emerald-700 dark:text-emerald-400 block">
-                        {isEn ? 'Spray Time' : 'Giờ phun'}
+                        {tx({ vi: "Giờ phun", en: "Spray Time", zh: "喷施时间" })}
                       </span>
                       <span className="text-slate-700 dark:text-slate-300">
                         {isEn
@@ -812,7 +826,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                     </div>
                     <div className="p-2 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-100 dark:border-slate-700">
                       <span className="font-bold text-emerald-700 dark:text-emerald-400 block">
-                        {isEn ? 'Frequency' : 'Tần suất'}
+                        {tx({ vi: "Tần suất", en: "Frequency", zh: "使用频率" })}
                       </span>
                       <span className="text-slate-700 dark:text-slate-300">
                         {isEn ? dosageResult.recipe.frequencyEn : dosageResult.recipe.frequencyVi}
@@ -821,13 +835,11 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                     <div className="p-2 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-100 dark:border-slate-700">
                       <span className="font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1">
                         <Clock className="w-3 h-3" />
-                        {isEn ? 'Harvest Wait (PHI)' : 'Cách ly thu hoạch'}
+                        {tx({ vi: "Cách ly thu hoạch", en: "Harvest Wait (PHI)", zh: "采收安全间隔 (PHI)" })}
                       </span>
                       <span className="text-slate-700 dark:text-slate-300 font-semibold">
                         {dosageResult.recipe.phiDays === 0
-                          ? isEn
-                            ? '0 days (after rinse)'
-                            : '0 ngày (rửa sạch)'
+                          ? tx({ vi: "0 ngày (rửa sạch)", en: "0 days (after rinse)", zh: "0天 (洗净后)" })
                           : isEn
                           ? `${dosageResult.recipe.phiDays} day(s)`
                           : `${dosageResult.recipe.phiDays} ngày`}
@@ -860,7 +872,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 className="lg:hidden px-3.5 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold flex items-center justify-center gap-1.5 shrink-0"
               >
                 <SlidersHorizontal className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Filters' : 'Bộ lọc'}</span>
+                <span>{tx({ vi: "Bộ lọc", en: "Filters", zh: "筛选" })}</span>
                 {activeFilterCount > 0 && (
                   <span className="px-1.5 py-0.2 rounded-full bg-white/25 text-[10px] font-bold">
                     {activeFilterCount}
@@ -876,9 +888,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder={
-                    isEn
-                      ? 'Search disease, scientific name, host (rose, tomato), or symptom...'
-                      : 'Tìm tên bệnh, cây chủ (hoa hồng, cà chua, ổi), triệu chứng...'
+                    tx({ vi: "Tìm tên bệnh, cây chủ (hoa hồng, cà chua, ổi), triệu chứng...", en: "Search disease, scientific name, host (rose, tomato), or symptom...", zh: "搜索病害、学名、寄主 (月季、番茄) 或症状..." })
                   }
                   className="w-full pl-10 pr-8 py-2 rounded-xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100 focus:outline-none focus:ring-2 focus:ring-herbal-500"
                 />
@@ -886,7 +896,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   <button
                     type="button"
                     onClick={() => setSearchQuery('')}
-                    aria-label={isEn ? 'Clear search' : 'Xóa tìm kiếm'}
+                    aria-label={tx({ vi: "Xóa tìm kiếm", en: "Clear search", zh: "清空搜索" })}
                     className="absolute right-2.5 top-2.5 text-slate-400 hover:text-slate-700"
                   >
                     <CloseIcon className="w-3.5 h-3.5" />
@@ -901,21 +911,21 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   onChange={(e) => setSortBy(e.target.value as SortOption)}
                   className="px-3 py-2 rounded-xl bg-cream-100 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 text-xs text-forest-950 dark:text-cream-100 font-medium focus:outline-none focus:ring-2 focus:ring-herbal-500"
                 >
-                  <option value="default">{isEn ? 'Sort: Featured' : 'Sắp xếp: Mặc định'}</option>
+                  <option value="default">{tx({ vi: "Sắp xếp: Mặc định", en: "Sort: Featured", zh: "排序：精选" })}</option>
                   <option value="severity_desc">
-                    {isEn ? 'Risk: High → Low' : 'Nguy cơ: Cao → Nhẹ'}
+                    {tx({ vi: "Nguy cơ: Cao → Nhẹ", en: "Risk: High → Low", zh: "风险：高 → 低" })}
                   </option>
                   <option value="contagious_first">
-                    {isEn ? 'Contagious First' : 'Ưu tiên bệnh lây lan'}
+                    {tx({ vi: "Ưu tiên bệnh lây lan", en: "Contagious First", zh: "优先传染性" })}
                   </option>
-                  <option value="name_asc">{isEn ? 'Name: A → Z' : 'Tên bệnh: A → Z'}</option>
+                  <option value="name_asc">{tx({ vi: "Tên bệnh: A → Z", en: "Name: A → Z", zh: "名称：A → Z" })}</option>
                 </select>
 
                 <div className="bg-cream-200 dark:bg-charcoal-800 p-1 rounded-xl border border-forest-100 dark:border-slate-700 flex items-center gap-0.5">
                   <button
                     type="button"
                     onClick={() => setViewMode('grid')}
-                    aria-label={isEn ? 'Grid view' : 'Dạng lưới'}
+                    aria-label={tx({ vi: "Dạng lưới", en: "Grid view", zh: "网格视图" })}
                     className={`p-1.5 rounded-lg transition ${
                       viewMode === 'grid'
                         ? 'bg-white dark:bg-charcoal-900 text-forest-900 dark:text-emerald-400 shadow-sm'
@@ -927,7 +937,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   <button
                     type="button"
                     onClick={() => setViewMode('list')}
-                    aria-label={isEn ? 'List view' : 'Dạng danh sách'}
+                    aria-label={tx({ vi: "Dạng danh sách", en: "List view", zh: "列表视图" })}
                     className={`p-1.5 rounded-lg transition ${
                       viewMode === 'list'
                         ? 'bg-white dark:bg-charcoal-900 text-forest-900 dark:text-emerald-400 shadow-sm'
@@ -945,11 +955,11 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
               <p className="text-slate-600 dark:text-slate-300 flex items-center gap-1.5">
                 <BookOpen className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
                 <span>
-                  {isEn ? 'Showing ' : 'Hiển thị '}
+                  {tx({ vi: "Hiển thị ", en: "Showing ", zh: "显示 " })}
                   <strong className="text-forest-950 dark:text-cream-50">
                     {filteredDiseases.length} / {PLANT_DISEASES.length}
                   </strong>
-                  {isEn ? ' urban plant disorders' : ' hồ sơ sâu bệnh & sinh lý'}
+                  {tx({ vi: " hồ sơ sâu bệnh & sinh lý", en: " urban plant disorders", zh: " 个城市植物病害" })}
                 </span>
               </p>
 
@@ -973,16 +983,10 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                     >
                       <span>
                         {severityFilter === 'high'
-                          ? isEn
-                            ? 'High Risk'
-                            : 'Nguy cơ cao'
+                          ? tx({ vi: "Nguy cơ cao", en: "High Risk", zh: "高风险" })
                           : severityFilter === 'medium'
-                          ? isEn
-                            ? 'Moderate'
-                            : 'Trung bình'
-                          : isEn
-                          ? 'Mild'
-                          : 'Nhẹ'}
+                          ? tx({ vi: "Trung bình", en: "Moderate", zh: "中等" })
+                          : tx({ vi: "Nhẹ", en: "Mild", zh: "轻微" })}
                       </span>
                       <CloseIcon className="w-3 h-3" />
                     </button>
@@ -995,12 +999,8 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                     >
                       <span>
                         {contagiousFilter === 'contagious'
-                          ? isEn
-                            ? 'Contagious'
-                            : 'Lây lan'
-                          : isEn
-                          ? 'Non-contagious'
-                          : 'Không lây'}
+                          ? tx({ vi: "Lây lan", en: "Contagious", zh: "具传染性" })
+                          : tx({ vi: "Không lây", en: "Non-contagious", zh: "非传染性" })}
                       </span>
                       <CloseIcon className="w-3 h-3" />
                     </button>
@@ -1012,7 +1012,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                       className="px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-300 text-[11px] font-semibold flex items-center gap-1"
                     >
                       <span>
-                        {ORGANIC_RECIPES.find((r) => r.id === recipeFilter)?.[
+                        {localizedRecipes.find((r) => r.id === recipeFilter)?.[
                           isEn ? 'nameEn' : 'nameVi'
                         ] || recipeFilter}
                       </span>
@@ -1055,9 +1055,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 <Search className="w-6 h-6" />
               </div>
               <p className="font-serif font-bold text-base text-forest-950 dark:text-cream-50">
-                {isEn
-                  ? 'No plant disorders match your selected filters.'
-                  : 'Không có hồ sơ bệnh nào khớp với bộ lọc hiện tại.'}
+                {tx({ vi: "Không có hồ sơ bệnh nào khớp với bộ lọc hiện tại.", en: "No plant disorders match your selected filters.", zh: "没有找到符合筛选条件的植物病害。" })}
               </p>
               <button
                 type="button"
@@ -1065,7 +1063,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold inline-flex items-center gap-1.5"
               >
                 <RotateCcw className="w-3.5 h-3.5" />
-                <span>{isEn ? 'Reset All Filters' : 'Đặt Lại Toàn Bộ Bộ Lọc'}</span>
+                <span>{tx({ vi: "Đặt Lại Toàn Bộ Bộ Lọc", en: "Reset All Filters", zh: "重置所有筛选" })}</span>
               </button>
             </div>
           ) : viewMode === 'grid' ? (
@@ -1073,7 +1071,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
               {filteredDiseases.map((disease) => {
                 const meta = getCategoryMeta(disease.category);
-                const firstRecipe = ORGANIC_RECIPES.find(
+                const firstRecipe = localizedRecipes.find(
                   (r) => r.id === disease.recommendedRecipeIds[0]
                 );
                 const isAiImage = disease.imageLicense.toLowerCase().includes('ai-generated');
@@ -1107,11 +1105,11 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                           <div className="flex items-center gap-1">
                             {disease.contagious && (
                               <span
-                                title={isEn ? 'Contagious — quarantine pot' : 'Có lây lan — cần cách ly'}
+                                title={tx({ vi: "Có lây lan — cần cách ly", en: "Contagious — quarantine pot", zh: "具传染性 — 需隔离盆栽" })}
                                 className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-600 text-white flex items-center gap-0.5 shadow-sm"
                               >
                                 <Flame className="w-2.5 h-2.5" />
-                                <span>{isEn ? 'Isolate' : 'Cách ly'}</span>
+                                <span>{tx({ vi: "Cách ly", en: "Isolate", zh: "隔离" })}</span>
                               </span>
                             )}
                             <span
@@ -1124,16 +1122,10 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                               }`}
                             >
                               {disease.severity === 'high'
-                                ? isEn
-                                  ? 'High'
-                                  : 'Cao'
+                                ? tx({ vi: "Cao", en: "High", zh: "高" })
                                 : disease.severity === 'medium'
-                                ? isEn
-                                  ? 'Medium'
-                                  : 'TB'
-                                : isEn
-                                ? 'Mild'
-                                : 'Nhẹ'}
+                                ? tx({ vi: "TB", en: "Medium", zh: "中" })
+                                : tx({ vi: "Nhẹ", en: "Mild", zh: "轻微" })}
                             </span>
                           </div>
                         </div>
@@ -1141,15 +1133,11 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                         <div className="absolute bottom-2.5 left-3 right-3 flex items-center justify-between gap-2">
                           <span className="px-2 py-0.5 rounded-md bg-charcoal-950/70 text-[10px] text-white/90 font-medium backdrop-blur-sm">
                             {isAiImage
-                              ? isEn
-                                ? 'AI Illustration'
-                                : 'Minh họa AI'
-                              : isEn
-                              ? 'Real Photo'
-                              : 'Ảnh thực tế'}
+                              ? tx({ vi: "Minh họa AI", en: "AI Illustration", zh: "AI 插图" })
+                              : tx({ vi: "Ảnh thực tế", en: "Real Photo", zh: "实拍照片" })}
                           </span>
                           <span className="text-[10px] text-emerald-200 font-semibold">
-                            {disease.organicProtocolVi.length} {isEn ? 'H15 steps' : 'bước H15'}
+                            {disease.organicProtocolVi.length} {tx({ vi: "bước H15", en: "H15 steps", zh: "H15 步骤" })}
                           </span>
                         </div>
                       </Link>
@@ -1203,7 +1191,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                             </span>
                           </span>
                           <span className="text-[10px] font-bold shrink-0 ml-1">
-                            {isEn ? 'Mix' : 'Pha'} →
+                            {tx({ vi: "Pha", en: "Mix", zh: "混合" })} →
                           </span>
                         </button>
                       )}
@@ -1213,13 +1201,13 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                           to={`/bac-si-cay-trong/${disease.slug}`}
                           className="flex-1 py-2 px-3 rounded-xl bg-forest-900 dark:bg-emerald-600 hover:opacity-95 text-white text-xs font-semibold flex items-center justify-center gap-1 transition"
                         >
-                          <span>{isEn ? 'View Guide' : 'Xem chi tiết'}</span>
+                          <span>{tx({ vi: "Xem chi tiết", en: "View Guide", zh: "查看指南" })}</span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                         <button
                           type="button"
                           onClick={() => onUseDiseaseInStudio(disease)}
-                          title={isEn ? 'Test in Clinic Studio' : 'Đưa vào Phòng Khám'}
+                          title={tx({ vi: "Đưa vào Phòng Khám", en: "Test in Clinic Studio", zh: "在诊所工作坊中测试" })}
                           className="py-2 px-2.5 rounded-xl bg-cream-100 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-slate-700 text-forest-900 dark:text-cream-100 border border-forest-100 dark:border-slate-700 text-xs font-semibold transition"
                         >
                           <Sparkles className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
@@ -1235,7 +1223,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
             <div className="space-y-3">
               {filteredDiseases.map((disease) => {
                 const meta = getCategoryMeta(disease.category);
-                const firstRecipe = ORGANIC_RECIPES.find(
+                const firstRecipe = localizedRecipes.find(
                   (r) => r.id === disease.recommendedRecipeIds[0]
                 );
                 return (
@@ -1273,20 +1261,14 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                             }`}
                           >
                             {disease.severity === 'high'
-                              ? isEn
-                                ? 'High Risk'
-                                : 'Nguy cơ cao'
+                              ? tx({ vi: "Nguy cơ cao", en: "High Risk", zh: "高风险" })
                               : disease.severity === 'medium'
-                              ? isEn
-                                ? 'Moderate'
-                                : 'Trung bình'
-                              : isEn
-                              ? 'Mild'
-                              : 'Mức nhẹ'}
+                              ? tx({ vi: "Trung bình", en: "Moderate", zh: "中等" })
+                              : tx({ vi: "Mức nhẹ", en: "Mild", zh: "轻度" })}
                           </span>
                           {disease.contagious && (
                             <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-600 text-white">
-                              {isEn ? 'Quarantine' : 'Cần cách ly'}
+                              {tx({ vi: "Cần cách ly", en: "Quarantine", zh: "隔离" })}
                             </span>
                           )}
                         </div>
@@ -1314,14 +1296,14 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                           className="px-3 py-1.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 text-[11px] font-semibold flex items-center gap-1"
                         >
                           <Beaker className="w-3.5 h-3.5" />
-                          <span>{isEn ? 'Calculate Mix' : 'Tính liều pha'}</span>
+                          <span>{tx({ vi: "Tính liều pha", en: "Calculate Mix", zh: "计算配比" })}</span>
                         </button>
                       )}
                       <Link
                         to={`/bac-si-cay-trong/${disease.slug}`}
                         className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold flex items-center gap-1"
                       >
-                        <span>{isEn ? 'View Guide' : 'Xem chi tiết'}</span>
+                        <span>{tx({ vi: "Xem chi tiết", en: "View Guide", zh: "查看指南" })}</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                     </div>
@@ -1347,7 +1329,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
               <button
                 type="button"
                 onClick={() => setIsMobileFilterOpen(false)}
-                aria-label={isEn ? 'Close filters' : 'Đóng bộ lọc'}
+                aria-label={tx({ vi: "Đóng bộ lọc", en: "Close filters", zh: "关闭筛选" })}
                 className="p-1.5 rounded-full text-slate-500 hover:bg-forest-50 dark:hover:bg-charcoal-800"
               >
                 <CloseIcon className="w-5 h-5" />
@@ -1380,7 +1362,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
             <button
               type="button"
               onClick={() => setActiveDisease(null)}
-              aria-label={isEn ? 'Close' : 'Đóng'}
+              aria-label={tx({ vi: "Đóng", en: "Close", zh: "关闭" })}
               className="absolute top-4 right-4 p-1.5 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800"
             >
               <CloseIcon className="w-5 h-5" />
@@ -1393,7 +1375,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 </span>
                 {activeDisease.contagious && (
                   <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300">
-                    {isEn ? 'Contagious — Isolate' : 'Lây lan — Cần cách ly'}
+                    {tx({ vi: "Lây lan — Cần cách ly", en: "Contagious — Isolate", zh: "传染性 — 需隔离" })}
                   </span>
                 )}
               </div>
@@ -1401,7 +1383,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 {isEn ? activeDisease.nameEn : activeDisease.nameVi}
               </h3>
               <p className="text-xs italic text-slate-500 dark:text-slate-400">
-                {activeDisease.scientificName} • {isEn ? 'Common hosts: ' : 'Hay gặp trên: '}
+                {activeDisease.scientificName} • {tx({ vi: "Hay gặp trên: ", en: "Common hosts: ", zh: "常见寄主：" })}
                 {activeDisease.commonHosts.join(', ')}
               </p>
             </div>
@@ -1409,7 +1391,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
             <div className="space-y-3 text-xs">
               <div>
                 <p className="font-bold text-forest-950 dark:text-cream-50 mb-1">
-                  {isEn ? 'Visual Signs:' : 'Dấu hiệu nhận biết:'}
+                  {tx({ vi: "Dấu hiệu nhận biết:", en: "Visual Signs:", zh: "外观特征：" })}
                 </p>
                 <ul className="list-disc list-inside space-y-1 text-slate-700 dark:text-slate-300">
                   {(isEn ? activeDisease.visualSignsEn : activeDisease.visualSignsVi).map(
@@ -1423,7 +1405,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
               <div className="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 space-y-1.5">
                 <p className="font-bold text-emerald-900 dark:text-emerald-300 flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                  <span>{isEn ? 'H15 Organic Protocol:' : 'Phác Đồ Điều Trị Hữu Cơ H15:'}</span>
+                  <span>{tx({ vi: "Phác Đồ Điều Trị Hữu Cơ H15:", en: "H15 Organic Protocol:", zh: "H15 有机疗程：" })}</span>
                 </p>
                 <ol className="list-decimal list-inside space-y-1 text-slate-800 dark:text-slate-200">
                   {(isEn ? activeDisease.organicProtocolEn : activeDisease.organicProtocolVi).map(
@@ -1451,7 +1433,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
               </div>
 
               <p className="text-slate-700 dark:text-slate-300">
-                <strong>{isEn ? 'Safety Note: ' : 'Lưu ý an toàn: '}</strong>
+                <strong>{tx({ vi: "Lưu ý an toàn: ", en: "Safety Note: ", zh: "安全注意：" })}</strong>
                 {isEn ? activeDisease.safetyNoteEn : activeDisease.safetyNoteVi}
               </p>
             </div>
@@ -1467,7 +1449,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                   className="px-3.5 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 text-xs font-semibold flex items-center gap-1.5"
                 >
                   <Beaker className="w-3.5 h-3.5" />
-                  <span>{isEn ? 'Open Dosage Calculator' : 'Mở Máy Tính Pha Chế'}</span>
+                  <span>{tx({ vi: "Mở Máy Tính Pha Chế", en: "Open Dosage Calculator", zh: "打开配比计算器" })}</span>
                 </button>
               ) : (
                 <div />
@@ -1481,7 +1463,7 @@ export const DiseaseEncyclopediaTab: React.FC<DiseaseEncyclopediaTabProps> = ({
                 }}
                 className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold flex items-center gap-1.5"
               >
-                <span>{isEn ? 'Load Into Clinic Studio' : 'Đưa Vào Phòng Khám'}</span>
+                <span>{tx({ vi: "Đưa Vào Phòng Khám", en: "Load Into Clinic Studio", zh: "加载至诊所工作坊" })}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>

@@ -25,6 +25,7 @@ import {
   UserAIConfig,
 } from '../services/userAIService.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 interface AIKeyModalProps {
   isOpen: boolean;
@@ -83,7 +84,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
       const msg = err instanceof Error ? err.message : '';
       setTestResult({
         success: false,
-        message: msg || (isEn ? 'Network error testing API' : 'Lỗi kết nối khi kiểm tra API'),
+        message: msg || (tx({ vi: "Lỗi kết nối khi kiểm tra API", en: "Network error testing API", zh: "测试 API 时连接错误" })),
       });
     } finally {
       setIsTesting(false);
@@ -121,7 +122,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
         <button
           type="button"
           onClick={onClose}
-          aria-label={isEn ? 'Close modal' : 'Đóng cửa sổ'}
+          aria-label={tx({ vi: "Đóng cửa sổ", en: "Close modal", zh: "关闭窗口" })}
           className="absolute top-5 right-5 p-1.5 rounded-full text-slate-400 hover:text-slate-700 dark:hover:text-cream-100 hover:bg-forest-50 dark:hover:bg-charcoal-800 transition"
         >
           <CloseIcon className="w-5 h-5" />
@@ -134,12 +135,10 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
           </div>
           <div>
             <h3 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
-              {isEn ? 'Plant Doctor Engine & AI Key (BYOK)' : 'Chế Độ Chẩn Đoán & API Key Cá Nhân'}
+              {tx({ vi: "Chế Độ Chẩn Đoán & API Key Cá Nhân", en: "Plant Doctor Engine & AI Key (BYOK)", zh: "植物医生引擎与个人 API Key (BYOK)" })}
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
-              {isEn
-                ? 'Run free anytime with our built-in 32-disease engine, or connect your own key for multi-photo Vision AI.'
-                : 'Dùng miễn phí ngay với Động cơ 32 bệnh tích hợp, hoặc gắn API Key cá nhân để phân tích ảnh lá chuyên sâu.'}
+              {tx({ vi: "Dùng miễn phí ngay với Động cơ 32 bệnh tích hợp, hoặc gắn API Key cá nhân để phân tích ảnh lá chuyên sâu.", en: "Run free anytime with our built-in 32-disease engine, or connect your own key for multi-photo Vision AI.", zh: "使用内置的 32 种病害引擎免费运行，或连接您自己的 Key 以启用多图 Vision AI。" })}
             </p>
           </div>
         </div>
@@ -148,19 +147,17 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
         <div className="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/60 text-xs text-emerald-950 dark:text-emerald-200 space-y-1">
           <p className="font-bold flex items-center gap-1.5 text-emerald-900 dark:text-emerald-300">
             <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-            <span>{isEn ? '100% Client-Side & Private' : 'Bảo Mật Tuyệt Đối • Không Qua Trung Gian'}</span>
+            <span>{tx({ vi: "Bảo Mật Tuyệt Đối • Không Qua Trung Gian", en: "100% Client-Side & Private", zh: "100% 客户端运行与隐私保护" })}</span>
           </p>
           <p className="text-[11px] leading-relaxed text-emerald-900/90 dark:text-emerald-200/90">
-            {isEn
-              ? 'Your API key stays strictly in your browser localStorage and calls Google/OpenAI directly. If an API call fails, the clinic seamlessly switches to the Built-in 32-Disease Engine.'
-              : 'API Key chỉ lưu trong trình duyệt của bạn và gọi thẳng đến Google/OpenAI. Nếu API bận hoặc hết hạn mức, hệ thống tự động chuyển sang Động cơ 32 bệnh mà không làm gián đoạn việc khám cây.'}
+            {tx({ vi: "API Key chỉ lưu trong trình duyệt của bạn và gọi thẳng đến Google/OpenAI. Nếu API bận hoặc hết hạn mức, hệ thống tự động chuyển sang Động cơ 32 bệnh mà không làm gián đoạn việc khám cây.", en: "Your API key stays strictly in your browser localStorage and calls Google/OpenAI directly. If an API call fails, the clinic seamlessly switches to the Built-in 32-Disease Engine.", zh: "您的 API Key 仅保存在浏览器 localStorage 中并直接调用 Google/OpenAI。如果 API 调用失败，诊所将无缝切换至内置的 32 种病害引擎。" })}
           </p>
         </div>
 
         {/* Provider Selection */}
         <div className="space-y-2 text-xs">
           <label className="font-bold text-forest-900 dark:text-cream-100 block">
-            {isEn ? 'Choose Diagnostic Mode:' : 'Chọn chế độ chẩn đoán:'}
+            {tx({ vi: "Chọn chế độ chẩn đoán:", en: "Choose Diagnostic Mode:", zh: "选择诊断模式：" })}
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
             <button
@@ -174,10 +171,10 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
             >
               <div className="flex items-center gap-1.5 text-xs font-semibold">
                 <BookOpen className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                <span>{isEn ? 'Built-in Free' : 'Miễn Phí Sẵn'}</span>
+                <span>{tx({ vi: "Miễn Phí Sẵn", en: "Built-in Free", zh: "内置免费版" })}</span>
               </div>
               <span className="text-[10px] text-emerald-700 dark:text-emerald-400 mt-1 font-medium">
-                {isEn ? '32 disorders • No key' : '32 bệnh • Không cần key'}
+                {tx({ vi: "32 bệnh • Không cần key", en: "32 disorders • No key", zh: "32 种病害 • 无需 Key" })}
               </span>
             </button>
 
@@ -195,7 +192,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 <span>Google Gemini</span>
               </div>
               <span className="text-[10px] text-emerald-700 dark:text-emerald-400 mt-1 font-medium">
-                {isEn ? 'Vision AI • Free tier' : 'Soi ảnh 3 góc • Miễn phí'}
+                {tx({ vi: "Soi ảnh 3 góc • Miễn phí", en: "Vision AI • Free tier", zh: "Vision AI • 免费额度" })}
               </span>
             </button>
 
@@ -213,7 +210,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 <span>OpenAI Vision</span>
               </div>
               <span className="text-[10px] text-slate-500 dark:text-slate-400 mt-1">
-                {isEn ? 'BYO Key (sk-...)' : 'Dùng key cá nhân'}
+                {tx({ vi: "Dùng key cá nhân", en: "BYO Key (sk-...)", zh: "自带 Key (sk-...)" })}
               </span>
             </button>
           </div>
@@ -226,12 +223,10 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
               <div className="p-3 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 text-xs text-amber-900 dark:text-amber-200 flex items-center justify-between gap-2">
                 <div>
                   <p className="font-bold text-[11px] text-amber-950 dark:text-amber-200">
-                    {isEn ? 'Need a free Gemini API Key?' : 'Chưa có API Key Gemini?'}
+                    {tx({ vi: "Chưa có API Key Gemini?", en: "Need a free Gemini API Key?", zh: "需要免费的 Gemini API Key 吗？" })}
                   </p>
                   <p className="text-[10px] text-amber-800/90 dark:text-amber-300/90">
-                    {isEn
-                      ? 'Takes 10 seconds with any Google account. No credit card required.'
-                      : 'Tạo miễn phí trong 10 giây bằng tài khoản Google tại AI Studio.'}
+                    {tx({ vi: "Tạo miễn phí trong 10 giây bằng tài khoản Google tại AI Studio.", en: "Takes 10 seconds with any Google account. No credit card required.", zh: "使用任意 Google 账号只需 10 秒即可完成，无需信用卡。" })}
                   </p>
                 </div>
                 <a
@@ -240,7 +235,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                   rel="noopener noreferrer"
                   className="px-2.5 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-[10px] flex items-center gap-1 shrink-0 transition shadow-sm"
                 >
-                  <span>{isEn ? 'Get Key' : 'Lấy Key'}</span>
+                  <span>{tx({ vi: "Lấy Key", en: "Get Key", zh: "获取 Key" })}</span>
                   <ExternalLink className="w-3 h-3" />
                 </a>
               </div>
@@ -248,7 +243,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
 
             <div className="space-y-1.5 text-xs">
               <label className="font-bold text-forest-900 dark:text-cream-100 block">
-                {isEn ? 'Model:' : 'Chọn phiên bản Model:'}
+                {tx({ vi: "Chọn phiên bản Model:", en: "Model:", zh: "模型：" })}
               </label>
               <select
                 value={model}
@@ -268,10 +263,10 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
 
             <div className="space-y-1.5 text-xs">
               <label className="font-bold text-forest-900 dark:text-cream-100 flex items-center justify-between">
-                <span>{isEn ? 'Enter your API Key:' : 'Nhập API Key của bạn:'}</span>
+                <span>{tx({ vi: "Nhập API Key của bạn:", en: "Enter your API Key:", zh: "输入您的 API Key：" })}</span>
                 {hasSavedKey && (
                   <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold flex items-center gap-1">
-                    <CheckCircle2 className="w-3 h-3" /> {isEn ? 'Key saved in browser' : 'Đã lưu trong máy'}
+                    <CheckCircle2 className="w-3 h-3" /> {tx({ vi: "Đã lưu trong máy", en: "Key saved in browser", zh: "Key 已保存在浏览器中" })}
                   </span>
                 )}
               </label>
@@ -330,10 +325,10 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 {isTesting ? (
                   <>
                     <Loader2 className="w-3.5 h-3.5 animate-spin text-emerald-600" />
-                    <span>{isEn ? 'Testing...' : 'Đang test...'}</span>
+                    <span>{tx({ vi: "Đang test...", en: "Testing...", zh: "测试中..." })}</span>
                   </>
                 ) : (
-                  <span>{isEn ? 'Test Key' : 'Kiểm tra key'}</span>
+                  <span>{tx({ vi: "Kiểm tra key", en: "Test Key", zh: "测试 Key" })}</span>
                 )}
               </button>
             )}
@@ -343,7 +338,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 type="button"
                 onClick={handleClear}
                 className="p-2 rounded-xl text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition"
-                title={isEn ? 'Remove Key from browser' : 'Xóa Key khỏi trình duyệt'}
+                title={tx({ vi: "Xóa Key khỏi trình duyệt", en: "Remove Key from browser", zh: "从浏览器中移除 Key" })}
               >
                 <Trash2 className="w-4 h-4" />
               </button>
@@ -356,7 +351,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
               onClick={onClose}
               className="px-3.5 py-2 rounded-xl bg-white dark:bg-charcoal-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs font-medium hover:bg-forest-50 dark:hover:bg-slate-800 transition"
             >
-              {isEn ? 'Cancel' : 'Hủy'}
+              {tx({ vi: "Hủy", en: "Cancel", zh: "取消" })}
             </button>
             <button
               type="button"
@@ -365,12 +360,8 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
               className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 hover:bg-forest-800 dark:hover:bg-emerald-500 text-white text-xs font-semibold shadow-sm transition disabled:opacity-50"
             >
               {provider === 'offline'
-                ? isEn
-                  ? 'Use Built-in Engine'
-                  : 'Dùng Chế Độ Miễn Phí'
-                : isEn
-                ? 'Save & Use Key'
-                : 'Lưu & Sử Dụng'}
+                ? tx({ vi: "Dùng Chế Độ Miễn Phí", en: "Use Built-in Engine", zh: "使用内置引擎" })
+                : tx({ vi: "Lưu & Sử Dụng", en: "Save & Use Key", zh: "保存并使用 Key" })}
             </button>
           </div>
         </div>

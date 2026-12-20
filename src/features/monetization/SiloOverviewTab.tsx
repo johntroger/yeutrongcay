@@ -29,6 +29,7 @@ import {
   togglePilotChecklistItem
 } from '../../services/greenEconomyStoreService.ts';
 import type { HubMetadataSnapshot } from './types.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 interface SiloOverviewTabProps {
   metadata: HubMetadataSnapshot | null;
@@ -100,18 +101,14 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-herbal-700 dark:text-emerald-400">
-              {isEn ? '6 Independent Top-Level Silos' : '6 Chuyên Mục Độc Lập Cấp 1'}
+              {tx({ vi: "6 Chuyên Mục Độc Lập Cấp 1", en: "6 Independent Top-Level Silos", zh: "6 个顶级独立专区" })}
             </span>
             <h2 className="text-xl sm:text-2xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn
-                ? 'Choose Your Urban Agriculture & Circular Economy Track'
-                : 'Chọn Lĩnh Vực Thực Hành & Khám Phá 30 Chủ Đề Con'}
+              {tx({ vi: "Chọn Lĩnh Vực Thực Hành & Khám Phá 30 Chủ Đề Con", en: "Choose Your Urban Agriculture & Circular Economy Track", zh: "选择您的城市农业与循环经济赛道" })}
             </h2>
           </div>
           <span className="text-xs text-slate-500 dark:text-slate-400">
-            {isEn
-              ? 'Each link opens a dedicated category hub with interactive tools'
-              : 'Mỗi chuyên mục có URL riêng, công cụ tương tác và kho bài thực hành'}
+            {tx({ vi: "Mỗi chuyên mục có URL riêng, công cụ tương tác và kho bài thực hành", en: "Each link opens a dedicated category hub with interactive tools", zh: "每个链接都通往带有互动工具的专属分类目录" })}
           </span>
         </div>
 
@@ -143,7 +140,7 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
                     </div>
                     <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white">
                       <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-600/90">
-                        {count} {isEn ? 'guides' : 'cẩm nang'}
+                        {count} {tx({ vi: "cẩm nang", en: "guides", zh: "指南" })}
                       </span>
                       <span className="text-[11px] font-mono text-white/85 truncate max-w-[160px]">
                         /{cat.slug}
@@ -194,7 +191,7 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
                       className="text-[11px] font-bold text-forest-800 dark:text-slate-200 hover:text-herbal-700 dark:hover:text-emerald-400 flex items-center gap-1"
                     >
                       <Calculator className="w-3.5 h-3.5" />
-                      <span>{isEn ? 'Simulate' : 'Mô phỏng'}</span>
+                      <span>{tx({ vi: "Mô phỏng", en: "Simulate", zh: "模拟" })}</span>
                     </button>
                     <span className="text-slate-300 dark:text-slate-600">·</span>
                     <button
@@ -203,7 +200,7 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
                       className="text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:text-herbal-700 dark:hover:text-emerald-400 flex items-center gap-1"
                     >
                       <BookOpen className="w-3.5 h-3.5" />
-                      <span>{count} {isEn ? 'articles' : 'bài'}</span>
+                      <span>{count} {tx({ vi: "bài", en: "articles", zh: "文章" })}</span>
                     </button>
                   </div>
 
@@ -211,7 +208,7 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
                     to={`/${cat.slug}`}
                     className="inline-flex items-center gap-1 text-xs font-bold text-herbal-700 dark:text-emerald-400 hover:underline"
                   >
-                    <span>{isEn ? 'Enter Silo' : 'Vào chuyên mục'}</span>
+                    <span>{tx({ vi: "Vào chuyên mục", en: "Enter Silo", zh: "进入专区" })}</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
@@ -226,12 +223,10 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-herbal-700 dark:text-emerald-400">
-              {isEn ? 'Objective Comparison' : 'Đối Chiếu Điều Kiện Đầu Vào'}
+              {tx({ vi: "Đối Chiếu Điều Kiện Đầu Vào", en: "Objective Comparison", zh: "客观对比" })}
             </span>
             <h3 className="text-lg sm:text-xl font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn
-                ? '6 Models Compared: Space, Light, Starter Budget & Safety Focus'
-                : 'Bảng So Sánh 6 Chuyên Mục Theo Diện Tích, Ánh Sáng & Điểm Lưu Ý'}
+              {tx({ vi: "Bảng So Sánh 6 Chuyên Mục Theo Diện Tích, Ánh Sáng & Điểm Lưu Ý", en: "6 Models Compared: Space, Light, Starter Budget & Safety Focus", zh: "6 种模式对比：空间、光照、初始预算与安全重点" })}
             </h3>
           </div>
         </div>
@@ -240,13 +235,13 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
           <table className="w-full text-left text-xs">
             <thead className="bg-cream-50 dark:bg-charcoal-800 text-forest-900 dark:text-slate-200 font-bold">
               <tr>
-                <th className="p-3.5">{isEn ? 'Track' : 'Chuyên mục'}</th>
-                <th className="p-3.5">{isEn ? 'Min Area' : 'Diện tích'}</th>
-                <th className="p-3.5">{isEn ? 'Sunlight' : 'Nắng'}</th>
-                <th className="p-3.5">{isEn ? 'Starter Range (Ref)' : 'Vốn thử (Tham khảo)'}</th>
-                <th className="p-3.5">{isEn ? 'Weekly Time' : 'Giờ/tuần'}</th>
-                <th className="p-3.5">{isEn ? 'Key Safety / Compliance' : 'Lưu ý an toàn cốt lõi'}</th>
-                <th className="p-3.5 text-right">{isEn ? 'Actions' : 'Thao tác'}</th>
+                <th className="p-3.5">{tx({ vi: "Chuyên mục", en: "Track", zh: "赛道" })}</th>
+                <th className="p-3.5">{tx({ vi: "Diện tích", en: "Min Area", zh: "最小面积" })}</th>
+                <th className="p-3.5">{tx({ vi: "Nắng", en: "Sunlight", zh: "日照" })}</th>
+                <th className="p-3.5">{tx({ vi: "Vốn thử (Tham khảo)", en: "Starter Range (Ref)", zh: "初始范围 (参考)" })}</th>
+                <th className="p-3.5">{tx({ vi: "Giờ/tuần", en: "Weekly Time", zh: "每周时间" })}</th>
+                <th className="p-3.5">{tx({ vi: "Lưu ý an toàn cốt lõi", en: "Key Safety / Compliance", zh: "关键安全/合规" })}</th>
+                <th className="p-3.5 text-right">{tx({ vi: "Thao tác", en: "Actions", zh: "操作" })}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-forest-50 dark:divide-slate-800">
@@ -261,16 +256,10 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
                   <td className="p-3.5 whitespace-nowrap">
                     <span className="px-2 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 font-semibold text-[11px]">
                       {row.sunlightRequirement === 'high'
-                        ? isEn
-                          ? 'High'
-                          : 'Nắng nhiều'
+                        ? tx({ vi: "Nắng nhiều", en: "High", zh: "高" })
                         : row.sunlightRequirement === 'medium'
-                        ? isEn
-                          ? 'Moderate'
-                          : 'Trung bình'
-                        : isEn
-                        ? 'Low / Shade'
-                        : 'Ít nắng / Râm'}
+                        ? tx({ vi: "Trung bình", en: "Moderate", zh: "中等" })
+                        : tx({ vi: "Ít nắng / Râm", en: "Low / Shade", zh: "低/阴凉" })}
                     </span>
                   </td>
                   <td className="p-3.5 text-slate-700 dark:text-slate-300">
@@ -288,14 +277,14 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
                       onClick={() => onSimulateModel(row.modelId)}
                       className="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-bold hover:bg-emerald-100"
                     >
-                      {isEn ? 'Simulate' : 'Mô phỏng'}
+                      {tx({ vi: "Mô phỏng", en: "Simulate", zh: "模拟" })}
                     </button>
                     <button
                       type="button"
                       onClick={() => onOpenToolForModel(row.modelId)}
                       className="px-2.5 py-1 rounded-lg bg-cream-100 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300 font-semibold hover:bg-forest-100"
                     >
-                      {isEn ? 'Tool' : 'Công cụ'}
+                      {tx({ vi: "Công cụ", en: "Tool", zh: "工具" })}
                     </button>
                   </td>
                 </tr>
@@ -311,14 +300,14 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-herbal-700 dark:text-emerald-400">
-                {isEn ? 'Interactive Pilot Checklist' : 'Bảng Kiểm Mẻ Thử Nghiệm Đầu Tiên'}
+                {tx({ vi: "Bảng Kiểm Mẻ Thử Nghiệm Đầu Tiên", en: "Interactive Pilot Checklist", zh: "互动试点检查清单" })}
               </span>
               <h3 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-                {isEn ? 'Track Your First Small-Scale Test' : 'Đánh Dấu Chuẩn Bị Cho Lô Thử Đầu Tiên'}
+                {tx({ vi: "Đánh Dấu Chuẩn Bị Cho Lô Thử Đầu Tiên", en: "Track Your First Small-Scale Test", zh: "追踪您的首个小型测试" })}
               </h3>
             </div>
             <span className="px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-xs font-bold">
-              {completedInActive}/{activePilotSteps.length} {isEn ? 'done' : 'hoàn tất'}
+              {completedInActive}/{activePilotSteps.length} {tx({ vi: "hoàn tất", en: "done", zh: "完成" })}
             </span>
           </div>
 
@@ -376,10 +365,10 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
         <section className="lg:col-span-5 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-5 sm:p-7 shadow-sm space-y-4">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-terracotta-600 dark:text-terracotta-400">
-              {isEn ? 'Connected Ecosystem' : 'Liên Kết Hệ Sinh Thái Yêu Trồng Cây'}
+              {tx({ vi: "Liên Kết Hệ Sinh Thái Yêu Trồng Cây", en: "Connected Ecosystem", zh: "YeuTrongCay 互联生态系统" })}
             </span>
             <h3 className="text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
-              {isEn ? 'Supporting Tools Across the Platform' : 'Các Công Cụ Hỗ Trợ Liên Thông'}
+              {tx({ vi: "Các Công Cụ Hỗ Trợ Liên Thông", en: "Supporting Tools Across the Platform", zh: "平台通用辅助工具" })}
             </h3>
           </div>
 
@@ -391,12 +380,10 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
               <Landmark className="w-5 h-5 text-terracotta-600 shrink-0 mt-0.5" />
               <div className="flex-1">
                 <p className="text-xs font-bold text-forest-950 dark:text-cream-50 group-hover:text-herbal-700">
-                  {isEn ? 'Multi-Use Ecological Estates (/bds-da-dung)' : 'Bất Động Sản Đa Dụng & Sinh Thái (/bds-da-dung)'}
+                  {tx({ vi: "Bất Động Sản Đa Dụng & Sinh Thái (/bds-da-dung)", en: "Multi-Use Ecological Estates (/bds-da-dung)", zh: "多用途生态地产 (/bds-da-dung)" })}
                 </p>
                 <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-                  {isEn
-                    ? 'If scaling beyond balconies to garden land under Land Law 2024.'
-                    : 'Khi mở rộng từ ban công sang đất vườn kết hợp theo Luật Đất Đai 2024.'}
+                  {tx({ vi: "Khi mở rộng từ ban công sang đất vườn kết hợp theo Luật Đất Đai 2024.", en: "If scaling beyond balconies to garden land under Land Law 2024.", zh: "当根据2024年土地法从阳台扩展到花园土地时。" })}
                 </p>
               </div>
               <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-0.5 transition-transform" />
@@ -409,12 +396,10 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
               <Repeat className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
               <div className="flex-1">
                 <p className="text-xs font-bold text-forest-950 dark:text-cream-50 group-hover:text-herbal-700">
-                  {isEn ? 'Plant & Seed Swap Station (/trao-doi-cay)' : 'Trạm Trao Đổi Cây & Hạt Giống (/trao-doi-cay)'}
+                  {tx({ vi: "Trạm Trao Đổi Cây & Hạt Giống (/trao-doi-cay)", en: "Plant & Seed Swap Station (/trao-doi-cay)", zh: "植物交换站 (/trao-doi-cay)" })}
                 </p>
                 <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-                  {isEn
-                    ? 'Exchange cuttings, test local seed demand & log 7-day biosecurity quarantine.'
-                    : 'Trao đổi cành giống sạch 63 tỉnh, kèm sổ theo dõi cách ly 7 ngày an toàn.'}
+                  {tx({ vi: "Trao đổi cành giống sạch 63 tỉnh, kèm sổ theo dõi cách ly 7 ngày an toàn.", en: "Exchange cuttings, test local seed demand & log 7-day biosecurity quarantine.", zh: "交换枝条，测试本地种子需求并记录7天生物安全检疫。" })}
                 </p>
               </div>
               <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-0.5 transition-transform" />
@@ -427,12 +412,10 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
               <Stethoscope className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
               <div className="flex-1">
                 <p className="text-xs font-bold text-forest-950 dark:text-cream-50 group-hover:text-herbal-700">
-                  {isEn ? 'Plant Doctor AI Clinic (/bac-si-cay-trong)' : 'Bác Sĩ Cây Trồng AI (/bac-si-cay-trong)'}
+                  {tx({ vi: "Bác Sĩ Cây Trồng AI (/bac-si-cay-trong)", en: "Plant Doctor AI Clinic (/bac-si-cay-trong)", zh: "植物医生 AI 诊所 (/bac-si-cay-trong)" })}
                 </p>
                 <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-                  {isEn
-                    ? 'Check fungal collar rot, pests & H15 organic dosages before losses spread.'
-                    : 'Chẩn đoán sớm thối cổ rễ, rệp sáp & pha chế phẩm sinh học H15.'}
+                  {tx({ vi: "Chẩn đoán sớm thối cổ rễ, rệp sáp & pha chế phẩm sinh học H15.", en: "Check fungal collar rot, pests & H15 organic dosages before losses spread.", zh: "在损失扩大前检查茎基腐病、害虫和 H15 有机配方。" })}
                 </p>
               </div>
               <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-0.5 transition-transform" />
@@ -445,12 +428,10 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
               <Leaf className="w-5 h-5 text-herbal-600 shrink-0 mt-0.5" />
               <div className="flex-1">
                 <p className="text-xs font-bold text-forest-950 dark:text-cream-50 group-hover:text-herbal-700">
-                  {isEn ? 'My Digital Garden Log (/khu-vuon-cua-toi)' : 'Sổ Tay Vườn Số (/khu-vuon-cua-toi)'}
+                  {tx({ vi: "Sổ Tay Vườn Số (/khu-vuon-cua-toi)", en: "My Digital Garden Log (/khu-vuon-cua-toi)", zh: "我的数字花园日志 (/khu-vuon-cua-toi)" })}
                 </p>
                 <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-                  {isEn
-                    ? 'Track watering cycles, mother plants & seasonal care tasks.'
-                    : 'Ghi chép nhật ký tưới, cây mẹ và lịch chăm sóc theo mùa.'}
+                  {tx({ vi: "Ghi chép nhật ký tưới, cây mẹ và lịch chăm sóc theo mùa.", en: "Track watering cycles, mother plants & seasonal care tasks.", zh: "追踪浇水周期、母株和季节性护理任务。" })}
                 </p>
               </div>
               <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-0.5 transition-transform" />

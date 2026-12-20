@@ -1,11 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { WifiOff, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { tx } from '../utils/localeUtils.ts';
 
 export const OfflineBanner: React.FC = () => {
   const [isOnline, setIsOnline] = useState<boolean>(navigator.onLine);
   const [showReconnected, setShowReconnected] = useState<boolean>(false);
-  const { isEn } = useLanguage();
+  useLanguage();
 
   useEffect(() => {
     const handleOnline = () => {
@@ -54,23 +55,19 @@ export const OfflineBanner: React.FC = () => {
           {!isOnline ? (
             <>
               <h4 className="font-bold text-sm text-white mb-0.5">
-                {isEn ? 'Weak Signal on Balcony (Offline Mode)' : 'Đang ở góc ban công sóng yếu (Ngoại tuyến)'}
+                {tx({ vi: "Đang ở góc ban công sóng yếu (Ngoại tuyến)", en: "Weak Signal on Balcony (Offline Mode)", zh: "阳台信号微弱 (离线模式)" })}
               </h4>
               <p className="text-amber-100/90 leading-relaxed">
-                {isEn
-                  ? 'Do not worry! Any consultation drafts or garden diaries you just logged have been saved locally. The app will sync automatically once connection is restored.'
-                  : 'Đừng lo! Mọi nội dung hỏi đáp và nhật ký bạn vừa nhập đã được lưu tạm an toàn trong bộ nhớ máy. Khi có mạng lại, hệ thống sẽ tự động đồng bộ.'}
+                {tx({ vi: "Đừng lo! Mọi nội dung hỏi đáp và nhật ký bạn vừa nhập đã được lưu tạm an toàn trong bộ nhớ máy. Khi có mạng lại, hệ thống sẽ tự động đồng bộ.", en: "Do not worry! Any consultation drafts or garden diaries you just logged have been saved locally. The app will sync automatically once connection is restored.", zh: "别担心！你刚刚记录的咨询草稿或花园日记已安全保存在本地。网络恢复后，应用将自动同步。" })}
               </p>
             </>
           ) : (
             <>
               <h4 className="font-bold text-sm text-white mb-0.5">
-                {isEn ? 'Internet Connection Restored' : 'Đã kết nối lại Internet'}
+                {tx({ vi: "Đã kết nối lại Internet", en: "Internet Connection Restored", zh: "网络连接已恢复" })}
               </h4>
               <p className="text-emerald-100/90">
-                {isEn
-                  ? 'Your network is back online. Your garden logs are up-to-date and ready!'
-                  : 'Kết nối mạng đã ổn định. Dữ liệu làm vườn của bạn đang sẵn sàng!'}
+                {tx({ vi: "Kết nối mạng đã ổn định. Dữ liệu làm vườn của bạn đang sẵn sàng!", en: "Your network is back online. Your garden logs are up-to-date and ready!", zh: "你的网络已重新上线。花园日志已是最新并随时可用！" })}
               </p>
             </>
           )}

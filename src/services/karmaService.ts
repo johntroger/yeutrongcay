@@ -1,3 +1,4 @@
+import { tx } from '../utils/localeUtils.ts';
 /**
  * Dịch Vụ Quản Lý & Tích Điểm Karma Uy Tín Nhà Vườn (Web3 Testnet Learn-to-Earn)
  * Tích hợp thưởng điểm khi người dùng thực hiện giao dịch thử nghiệm 0đ trên Testnet.
@@ -26,10 +27,10 @@ export interface KarmaState {
   events: KarmaEvent[];
 }
 
-export function calculateKarmaBadge(points: number, isEn = false): KarmaBadge {
+export function calculateKarmaBadge(points: number, _isEn = false): KarmaBadge {
   if (points >= 300) {
     return {
-      title: isEn ? 'Master Forest Heart' : 'Trái Tim Đại Ngàn',
+      title: tx({ vi: "Trái Tim Đại Ngàn", en: "Master Forest Heart", zh: "森林之心大师" }),
       tier: 4,
       icon: '❤️',
       color: 'rose'
@@ -37,7 +38,7 @@ export function calculateKarmaBadge(points: number, isEn = false): KarmaBadge {
   }
   if (points >= 150) {
     return {
-      title: isEn ? 'Green Heart Guardian' : 'Trái Tim Xanh Bản Địa',
+      title: tx({ vi: "Trái Tim Xanh Bản Địa", en: "Green Heart Guardian", zh: "本土绿心守护者" }),
       tier: 3,
       icon: '💚',
       color: 'emerald'
@@ -45,14 +46,14 @@ export function calculateKarmaBadge(points: number, isEn = false): KarmaBadge {
   }
   if (points >= 50) {
     return {
-      title: isEn ? 'Caring Garden Heart' : 'Trái Tim Yêu Vườn',
+      title: tx({ vi: "Trái Tim Yêu Vườn", en: "Caring Garden Heart", zh: "园艺爱心值" }),
       tier: 2,
       icon: '🌿',
       color: 'teal'
     };
   }
   return {
-    title: isEn ? 'Seed of Love' : 'Mầm Non Yêu Cây',
+    title: tx({ vi: "Mầm Non Yêu Cây", en: "Seed of Love", zh: "爱心幼苗" }),
     tier: 1,
     icon: '🌱',
     color: 'gray'

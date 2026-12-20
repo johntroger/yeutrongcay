@@ -1,6 +1,7 @@
 import React from 'react';
 import { Calendar, Trash2, Check, Camera, SplitSquareVertical, Ruler, Sprout } from 'lucide-react';
 import { GardenPlant, PlantDiaryEntry } from '../../types/index.ts';
+import { tx } from '../../utils/localeUtils.ts';
 
 export interface GardenTimelineTabProps {
   isEn: boolean;
@@ -72,7 +73,7 @@ export const GardenTimelineTab: React.FC<GardenTimelineTabProps> = ({
             className="px-4 py-2 rounded-2xl bg-forest-900 hover:bg-forest-950 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-xs font-bold flex items-center justify-center gap-1.5 shrink-0 transition cursor-pointer shadow-xs"
           >
             <Camera className="w-3.5 h-3.5" />
-            <span>{isEn ? 'Log Photo Milestone' : 'Ghi Mốc Nhật Ký Ảnh'}</span>
+            <span>{tx({ vi: "Ghi Mốc Nhật Ký Ảnh", en: "Log Photo Milestone", zh: "记录照片里程碑" })}</span>
           </button>
         )}
       </div>
@@ -85,17 +86,11 @@ export const GardenTimelineTab: React.FC<GardenTimelineTabProps> = ({
           </div>
           <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50">
             {selectedPlantId
-              ? isEn
-                ? 'No photo milestones for this plant yet'
-                : 'Chậu cây này chưa có mốc nhật ký ảnh nào'
-              : isEn
-              ? 'Your garden photo timeline is empty'
-              : 'Dòng thời gian nhật ký ảnh đang trống'}
+              ? tx({ vi: "Chậu cây này chưa có mốc nhật ký ảnh nào", en: "No photo milestones for this plant yet", zh: "该植物暂无照片里程碑" })
+              : tx({ vi: "Dòng thời gian nhật ký ảnh đang trống", en: "Your garden photo timeline is empty", zh: "您的花园照片时间轴为空" })}
           </h3>
           <p className="text-xs sm:text-sm text-forest-700 dark:text-forest-300 max-w-md mx-auto">
-            {isEn
-              ? 'Log EXIF-clean progress photos (Standard H7) to unlock Before/After comparisons and Living NFT Passports.'
-              : 'Chụp và lưu các mốc sinh trưởng sạch EXIF (chuẩn H7) để so sánh Before/After và mở khóa Hộ chiếu cây.'}
+            {tx({ vi: "Chụp và lưu các mốc sinh trưởng sạch EXIF (chuẩn H7) để so sánh Before/After và mở khóa Hộ chiếu cây.", en: "Log EXIF-clean progress photos (Standard H7) to unlock Before/After comparisons and Living NFT Passports.", zh: "记录清除 EXIF 的生长照片（标准 H7）以解锁前后对比和活体植物护照。" })}
           </p>
           {onOpenAddDiary && plants.length > 0 && (
             <button
@@ -104,7 +99,7 @@ export const GardenTimelineTab: React.FC<GardenTimelineTabProps> = ({
               className="mt-2 inline-flex items-center gap-1.5 px-5 py-2.5 rounded-2xl bg-forest-900 hover:bg-forest-950 text-white text-xs font-bold cursor-pointer transition"
             >
               <Camera className="w-4 h-4" />
-              <span>{isEn ? 'Log First Photo Entry' : 'Ghi Mốc Ảnh Đầu Tiên'}</span>
+              <span>{tx({ vi: "Ghi Mốc Ảnh Đầu Tiên", en: "Log First Photo Entry", zh: "记录第一张照片" })}</span>
             </button>
           )}
         </div>
@@ -129,7 +124,7 @@ export const GardenTimelineTab: React.FC<GardenTimelineTabProps> = ({
                   <button
                     type="button"
                     onClick={() => handleDeleteDiary(entry.id)}
-                    title={isEn ? 'Delete entry' : 'Xóa mốc nhật ký'}
+                    title={tx({ vi: "Xóa mốc nhật ký", en: "Delete entry", zh: "删除条目" })}
                     className="absolute top-2 right-2 p-1.5 rounded-full bg-forest-950/80 hover:bg-red-600 text-white transition opacity-90 md:opacity-0 md:group-hover:opacity-100 cursor-pointer"
                   >
                     <Trash2 className="w-3.5 h-3.5" />
@@ -164,7 +159,7 @@ export const GardenTimelineTab: React.FC<GardenTimelineTabProps> = ({
                         className="px-2.5 py-1 rounded-xl bg-cream-50 dark:bg-charcoal-800 hover:bg-forest-50 border border-forest-100 dark:border-forest-700 text-[11px] font-bold text-forest-800 dark:text-cream-100 flex items-center gap-1 cursor-pointer transition"
                       >
                         <SplitSquareVertical className="w-3 h-3 text-blue-600" />
-                        <span>{isEn ? 'Before/After' : 'So sánh'}</span>
+                        <span>{tx({ vi: "So sánh", en: "Before/After", zh: "前后对比" })}</span>
                       </button>
                     )}
                   </div>
@@ -193,7 +188,7 @@ export const GardenTimelineTab: React.FC<GardenTimelineTabProps> = ({
 
                   <div className="pt-1 text-[11px] text-gray-400 dark:text-gray-500 flex items-center gap-1">
                     <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-                    <span>{isEn ? 'Verified clean EXIF data (Standard H7)' : 'Đã lưu vết ảnh sạch EXIF (Móc nối H7)'}</span>
+                    <span>{tx({ vi: "Đã lưu vết ảnh sạch EXIF (Móc nối H7)", en: "Verified clean EXIF data (Standard H7)", zh: "已验证纯净 EXIF 数据（标准 H7）" })}</span>
                   </div>
                 </div>
               </div>

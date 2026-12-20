@@ -32,6 +32,7 @@ import {
 import type { Web3TestnetPassport } from '../types/index.ts';
 import type { Web3MissionId } from '../engines/web3/web3SandboxEngine.ts';
 import { BrandHeart } from './brand/BrandHeart.tsx';
+import { tx } from '../utils/localeUtils.ts';
 
 const VALID_STUDIO_TABS: Web3StudioTabId[] = ['learn', 'faucet', 'mint', 'verify', 'escrow', 'defi'];
 
@@ -303,10 +304,8 @@ export const Web3SandboxSection: React.FC = () => {
         setHasClaimedFaucetReward(true);
         setRewardNotice({
           points: 10,
-          title: isEn ? 'Testnet Explorer Reward (+10 Hearts ❤️)' : 'Thưởng Khám Phá Faucet Testnet (+10 Trái Tim ❤️)',
-          desc: isEn
-            ? 'You copied your public address to claim free Testnet gas from faucets!'
-            : 'Bạn đã sao chép địa chỉ ví công khai để nhận coin Testnet 0đ từ vòi Faucet!'
+          title: tx({ vi: "Thưởng Khám Phá Faucet Testnet (+10 Trái Tim ❤️)", en: "Testnet Explorer Reward (+10 Hearts ❤️)", zh: "Testnet 探索奖励 (+10 园艺爱心值 ❤️)" }),
+          desc: tx({ vi: "Bạn đã sao chép địa chỉ ví công khai để nhận coin Testnet 0đ từ vòi Faucet!", en: "You copied your public address to claim free Testnet gas from faucets!", zh: "您已复制公钥地址以从水龙头领取免费的 Testnet 燃气费！" })
         });
       }
     }
@@ -355,9 +354,7 @@ export const Web3SandboxSection: React.FC = () => {
 
     if (currentSeeds <= 0) {
       setWalletError(
-        isEn
-          ? 'You have 0 seeds in your garden backpack! Harvest plants in "My Garden" or switch to Sandbox Practice.'
-          : 'Bạn chưa có hạt giống nào trong Túi đồ! Hãy thu hoạch ở "Vườn Của Tôi" hoặc chuyển sang Thực Hành Không Cần Ví.'
+        tx({ vi: "Bạn chưa có hạt giống nào trong Túi đồ! Hãy thu hoạch ở \"Vườn Của Tôi\" hoặc chuyển sang Thực Hành Không Cần Ví.", en: "You have 0 seeds in your garden backpack! Harvest plants in \"My Garden\" or switch to Sandbox Practice.", zh: "您的花园背包中没有种子！请在“我的花园”中收获植物或切换到沙盒练习。" })
       );
       return;
     }
@@ -373,18 +370,14 @@ export const Web3SandboxSection: React.FC = () => {
 
     if (!wallet || !wallet.isConnected) {
       setWalletError(
-        isEn
-          ? 'Please connect your Web3 wallet for On-Chain Staking or switch to Practice Sandbox mode.'
-          : 'Vui lòng kết nối ví Web3 để gửi Staking on-chain hoặc chọn Thực Hành Không Cần Ví!'
+        tx({ vi: "Vui lòng kết nối ví Web3 để gửi Staking on-chain hoặc chọn Thực Hành Không Cần Ví!", en: "Please connect your Web3 wallet for On-Chain Staking or switch to Practice Sandbox mode.", zh: "请连接您的 Web3 钱包进行链上质押或切换到练习沙盒模式。" })
       );
       return;
     }
 
     if (wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
       setWalletError(
-        isEn
-          ? 'Please switch your wallet to a supported Testnet!'
-          : 'Vì an toàn tài sản, vui lòng chuyển ví sang mạng Testnet được hỗ trợ!'
+        tx({ vi: "Vì an toàn tài sản, vui lòng chuyển ví sang mạng Testnet được hỗ trợ!", en: "Please switch your wallet to a supported Testnet!", zh: "请将您的钱包切换到受支持的 Testnet！" })
       );
       return;
     }
@@ -452,7 +445,7 @@ export const Web3SandboxSection: React.FC = () => {
       );
     } catch (err: unknown) {
       const e = err as { message?: string };
-      setWalletError(e.message || (isEn ? 'On-chain Staking failed' : 'Giao dịch Staking on-chain bị từ chối hoặc thất bại'));
+      setWalletError(e.message || (tx({ vi: "Giao dịch Staking on-chain bị từ chối hoặc thất bại", en: "On-chain Staking failed", zh: "链上质押失败" })));
     } finally {
       setIsStakingRunning(false);
     }
@@ -488,7 +481,7 @@ export const Web3SandboxSection: React.FC = () => {
     }
 
     if (!wallet || !wallet.isConnected || wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
-      setWalletError(isEn ? 'Please connect a wallet on a supported Testnet!' : 'Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!');
+      setWalletError(tx({ vi: "Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!", en: "Please connect a wallet on a supported Testnet!", zh: "请在受支持的 Testnet 上连接钱包！" }));
       return;
     }
 
@@ -541,7 +534,7 @@ export const Web3SandboxSection: React.FC = () => {
       );
     } catch (err: unknown) {
       const e = err as { message?: string };
-      setWalletError(e.message || (isEn ? 'Unstake failed' : 'Giao dịch rút hạt giống bị từ chối'));
+      setWalletError(e.message || (tx({ vi: "Giao dịch rút hạt giống bị từ chối", en: "Unstake failed", zh: "取消质押失败" })));
     } finally {
       setIsStakingRunning(false);
     }
@@ -584,7 +577,7 @@ export const Web3SandboxSection: React.FC = () => {
     }
 
     if (!wallet || !wallet.isConnected || wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
-      setWalletError(isEn ? 'Please connect a wallet on a supported Testnet!' : 'Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!');
+      setWalletError(tx({ vi: "Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!", en: "Please connect a wallet on a supported Testnet!", zh: "请在受支持的 Testnet 上连接钱包！" }));
       return;
     }
 
@@ -642,7 +635,7 @@ export const Web3SandboxSection: React.FC = () => {
       );
     } catch (err: unknown) {
       const e = err as { message?: string };
-      setWalletError(e.message || (isEn ? 'Harvest failed' : 'Giao dịch rút lãi on-chain bị từ chối'));
+      setWalletError(e.message || (tx({ vi: "Giao dịch rút lãi on-chain bị từ chối", en: "Harvest failed", zh: "收获失败" })));
     } finally {
       setIsStakingRunning(false);
     }
@@ -679,7 +672,7 @@ export const Web3SandboxSection: React.FC = () => {
     }
 
     if (!wallet || !wallet.isConnected || wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
-      setWalletError(isEn ? 'Please connect a wallet on a supported Testnet!' : 'Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!');
+      setWalletError(tx({ vi: "Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!", en: "Please connect a wallet on a supported Testnet!", zh: "请在受支持的 Testnet 上连接钱包！" }));
       return;
     }
 
@@ -724,7 +717,7 @@ export const Web3SandboxSection: React.FC = () => {
       );
     } catch (err: unknown) {
       const e = err as { message?: string };
-      setWalletError(e.message || (isEn ? 'Carbon offset failed' : 'Giao dịch bù trừ carbon on-chain bị từ chối'));
+      setWalletError(e.message || (tx({ vi: "Giao dịch bù trừ carbon on-chain bị từ chối", en: "Carbon offset failed", zh: "碳抵消失败" })));
     } finally {
       setIsCarbonRetiring(false);
     }
@@ -763,7 +756,7 @@ export const Web3SandboxSection: React.FC = () => {
     }
 
     if (!wallet || !wallet.isConnected || wallet.isMainnetDanger || !wallet.isCorrectNetwork) {
-      setWalletError(isEn ? 'Please connect a wallet on a supported Testnet!' : 'Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!');
+      setWalletError(tx({ vi: "Vui lòng kết nối ví ở mạng Testnet được hỗ trợ!", en: "Please connect a wallet on a supported Testnet!", zh: "请在受支持的 Testnet 上连接钱包！" }));
       return;
     }
 
@@ -809,7 +802,7 @@ export const Web3SandboxSection: React.FC = () => {
       );
     } catch (err: unknown) {
       const e = err as { message?: string };
-      setWalletError(e.message || (isEn ? 'DAO vote failed' : 'Giao dịch bỏ phiếu DAO bị từ chối'));
+      setWalletError(e.message || (tx({ vi: "Giao dịch bỏ phiếu DAO bị từ chối", en: "DAO vote failed", zh: "DAO 投票失败" })));
     } finally {
       setIsDaoVoting(false);
     }
@@ -901,10 +894,8 @@ export const Web3SandboxSection: React.FC = () => {
               );
               setRewardNotice({
                 points: 15,
-                title: isEn ? 'Web3 Security Badge Earned! (+15 Hearts ❤️)' : 'Đạt Huy Hiệu An Toàn Web3! (+15 Trái Tim ❤️)',
-                desc: isEn
-                  ? 'You mastered Seed Phrase & Mainnet protection fundamentals.'
-                  : 'Bạn đã nắm vững quy tắc bảo mật 12 từ khóa và chống lừa đảo Web3.'
+                title: tx({ vi: "Đạt Huy Hiệu An Toàn Web3! (+15 Trái Tim ❤️)", en: "Web3 Security Badge Earned! (+15 Hearts ❤️)", zh: "获得 Web3 安全徽章！(+15 园艺爱心值 ❤️)" }),
+                desc: tx({ vi: "Bạn đã nắm vững quy tắc bảo mật 12 từ khóa và chống lừa đảo Web3.", en: "You mastered Seed Phrase & Mainnet protection fundamentals.", zh: "您已掌握种子短语和 Mainnet 保护的基础知识。" })
               });
             }}
             onNavigateTab={handleTabChange}
@@ -1007,7 +998,7 @@ export const Web3SandboxSection: React.FC = () => {
               );
               setRewardNotice({
                 points: 15,
-                title: isEn ? 'Escrow Inspection Reward (+15 Hearts ❤️)' : 'Thưởng Nghiệm Thu Escrow (+15 Trái Tim ❤️)',
+                title: tx({ vi: "Thưởng Nghiệm Thu Escrow (+15 Trái Tim ❤️)", en: "Escrow Inspection Reward (+15 Hearts ❤️)", zh: "托管检查奖励 (+15 园艺爱心值 ❤️)" }),
                 desc: isEn ? summaryEn : summaryVi
               });
             }}
