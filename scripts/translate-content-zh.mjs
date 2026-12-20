@@ -624,6 +624,8 @@ function buildPlantSource(plant, enMap) {
             folk_remedies: en.medical_info.folk_remedies,
             preparation: en.medical_info.preparation,
             toxicity_warning: en.medical_info.toxicity_warning,
+            contraindications: en.medical_info.contraindications,
+            drug_interactions: en.medical_info.drug_interactions,
             disclaimer: en.medical_info.disclaimer,
             confusion_risk: en.medical_info.confusion_risk
               ? cleanObj({

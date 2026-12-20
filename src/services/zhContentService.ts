@@ -36,6 +36,8 @@ export interface ZhPlantOverlay {
     folk_remedies?: string[];
     preparation?: string[];
     toxicity_warning?: string;
+    contraindications?: string[];
+    drug_interactions?: string[];
     disclaimer?: string;
     confusion_risk?: {
       confused_with?: string;

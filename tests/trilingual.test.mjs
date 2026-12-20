@@ -253,3 +253,64 @@ test('PLANT_ENGLISH_MAP contains ZERO Vietnamese diacritics', () => {
   }
   assert.equal(bad.length, 0, `PLANT_ENGLISH_MAP still has Vietnamese diacritics:\n${bad.slice(0, 10).join('\n')}`);
 });
+
+test('medical_info contraindications and drug_interactions are translated in EN and ZH with zero Vietnamese diacritics', async () => {
+  const { createRequire } = await import('node:module');
+  const req = createRequire(import.meta.url);
+  const esbuild = req('esbuild');
+
+  const loadTs = (relPath) => {
+    const absPath = path.join(ROOT, relPath);
+    const res = esbuild.buildSync({
+      entryPoints: [absPath],
+      bundle: true,
+      platform: 'node',
+      format: 'cjs',
+      write: false,
+      logLevel: 'silent',
+    });
+    const m = { exports: {} };
+    new Function('require', 'module', 'exports', '__filename', '__dirname', res.outputFiles[0].text)(
+      req, m, m.exports, absPath, path.dirname(absPath),
+    );
+    return m.exports;
+  };
+
+  const { SEED_PLANTS } = loadTs('src/data/plants.ts');
+  const { localizePlant } = loadTs('src/i18n/plantTranslations.ts');
+  const zhPlants = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'i18n', 'zh', 'plants.zh.json'), 'utf8'));
+
+  const enLeaks = [];
+  const zhMissingOrLeak = [];
+
+  for (const p of SEED_PLANTS) {
+    const c = p.medical_info?.contraindications || [];
+    const d = p.medical_info?.drug_interactions || [];
+    if (!c.length && !d.length) continue;
+
+    const en = localizePlant(p, 'en');
+    for (const s of [...(en.medical_info?.contraindications || []), ...(en.medical_info?.drug_interactions || [])]) {
+      VN_DIACRITIC_RE.lastIndex = 0;
+      if (VN_DIACRITIC_RE.test(s)) enLeaks.push(`${p.id}: ${s.slice(0, 80)}`);
+    }
+
+    const zhMed = zhPlants[p.id]?.medical_info;
+    if (c.length) {
+      if (!zhMed?.contraindications?.length) zhMissingOrLeak.push(`${p.id}: missing zh contraindications`);
+      for (const s of zhMed?.contraindications || []) {
+        VN_DIACRITIC_RE.lastIndex = 0;
+        if (VN_DIACRITIC_RE.test(s)) zhMissingOrLeak.push(`${p.id}: zh contraindication VN leak: ${s.slice(0, 60)}`);
+      }
+    }
+    if (d.length) {
+      if (!zhMed?.drug_interactions?.length) zhMissingOrLeak.push(`${p.id}: missing zh drug_interactions`);
+      for (const s of zhMed?.drug_interactions || []) {
+        VN_DIACRITIC_RE.lastIndex = 0;
+        if (VN_DIACRITIC_RE.test(s)) zhMissingOrLeak.push(`${p.id}: zh drug_interaction VN leak: ${s.slice(0, 60)}`);
+      }
+    }
+  }
+
+  assert.equal(enLeaks.length, 0, `EN medical safety leaks:\n${enLeaks.join('\n')}`);
+  assert.equal(zhMissingOrLeak.length, 0, `ZH medical safety issues:\n${zhMissingOrLeak.join('\n')}`);
+});

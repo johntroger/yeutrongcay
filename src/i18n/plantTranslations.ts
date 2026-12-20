@@ -19,6 +19,8 @@ export interface LocalizedPlantData {
     folk_remedies?: string[];
     preparation?: string[];
     toxicity_warning?: string;
+    contraindications?: string[];
+    drug_interactions?: string[];
     disclaimer: string;
     confusion_risk?: {
       confused_with: string;
@@ -69,6 +71,13 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       ],
       preparation: ['Prepare bottled herbal cough syrup with rock sugar', 'Brew fresh leaves as morning herbal tea'],
       toxicity_warning: 'Safe and non-toxic. For infants under 6 months old, use natural rock sugar instead of honey.',
+      contraindications: [
+        'Individuals with a history of sensitivity or allergy to essential oils from the mint family (Lamiaceae).',
+        'Infants under 6 months old should not ingest concentrated pure essential oil without medical supervision.'
+      ],
+      drug_interactions: [
+        'High natural carvacrol/thymol content may slightly enhance the effects of antifungal or blood-thinning medications when used in large medicinal doses over prolonged periods.'
+      ],
       disclaimer: 'This information is for cultural and traditional reference only and is not a substitute for medical advice.',
       confusion_risk: {
         confused_with: 'Thai sweet basil or wild pond-side nettles',
@@ -1456,6 +1465,13 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       ],
       preparation: ['Steep in rice wine as a blood-building tonic', 'Sun-dry and grind into fine daily medicinal powder'],
       toxicity_warning: 'Non-toxic and gentle. Individuals experiencing high fever or excessive internal heat should use in moderate doses.',
+      contraindications: [
+        'Pregnant women in the first trimester should avoid concentrated extracts or high-proof alcohol tinctures without medical guidance.',
+        'Individuals with excess heat constitution or high blood pressure during acute flare-ups should consult a physician or qualified practitioner.'
+      ],
+      drug_interactions: [
+        'Use caution when combining with anticoagulant medications (such as warfarin or aspirin) due to the blood-circulation-promoting activity of quinoid compounds.'
+      ],
       disclaimer: 'Referenced from Pharmacopoeia of Vietnam V. Traditional folklore does not substitute professional medical diagnosis.'
     },
     botanical_details: {
@@ -14333,6 +14349,8 @@ export function localizePlant(plant: Plant, lang: 'vi' | 'en' | 'zh'): Plant {
       folk_remedies: zh.medical_info.folk_remedies?.length ? zh.medical_info.folk_remedies : base.medical_info.folk_remedies,
       preparation: zh.medical_info.preparation?.length ? zh.medical_info.preparation : base.medical_info.preparation,
       toxicity_warning: zh.medical_info.toxicity_warning || base.medical_info.toxicity_warning,
+      contraindications: zh.medical_info.contraindications?.length ? zh.medical_info.contraindications : base.medical_info.contraindications,
+      drug_interactions: zh.medical_info.drug_interactions?.length ? zh.medical_info.drug_interactions : base.medical_info.drug_interactions,
       disclaimer: zh.medical_info.disclaimer || base.medical_info.disclaimer,
       confusion_risk: zh.medical_info.confusion_risk && base.medical_info.confusion_risk ? {
         confused_with: zh.medical_info.confusion_risk.confused_with || base.medical_info.confusion_risk.confused_with,
@@ -14355,6 +14373,51 @@ export function localizePlant(plant: Plant, lang: 'vi' | 'en' | 'zh'): Plant {
     tags: zh.tags?.length ? zh.tags : base.tags,
   };
 }
+
+const MEDICAL_SAFETY_EN_MAP: Record<string, { contraindications?: string[]; drug_interactions?: string[] }> = {
+  'herb-68': {
+    contraindications: ['Pregnant women', 'Individuals with active bleeding, menorrhagia, or bleeding gastric ulcers']
+  },
+  'herb-74': {
+    contraindications: ['Pregnant women', 'Individuals with low blood pressure or cold-deficient constitution']
+  },
+  'herb-79': {
+    contraindications: ['Pregnant women', 'Individuals with chronic kidney failure']
+  },
+  'herb-81': {
+    contraindications: ['Pregnant women', 'Individuals with spleen-stomach deficiency-cold and diarrhea']
+  },
+  'herb-83': {
+    contraindications: ['Patients with chronic kidney failure or hyperkalemia', 'Pregnant women', 'Individuals with low blood pressure']
+  },
+  'herb-84': {
+    contraindications: ['Pregnant women', 'Individuals experiencing diarrhea or cold abdomen']
+  },
+  'herb-85': {
+    contraindications: ['Pregnant women', 'Individuals with blood deficiency or yin deficiency with excess fire']
+  },
+  'herb-86': {
+    contraindications: ['Do not consume the seeds', 'Individuals taking strong sedative medications']
+  },
+  'herb-87': {
+    contraindications: ['Pregnant women and young children', 'Individuals operating machinery', 'Patients with liver failure']
+  },
+  'herb-88': {
+    contraindications: ['Do not drink raw juice', 'Use caution in the first trimester if at risk of miscarriage']
+  },
+  'herb-89': {
+    contraindications: ['Patients with oxalate kidney stones', 'Pregnant women', 'Individuals with spleen-stomach deficiency-cold']
+  },
+  'herb-90': {
+    contraindications: ['Pregnant women', 'Do not combine arbitrarily with licorice']
+  },
+  'herb-95': {
+    contraindications: ['Individuals with yin deficiency and internal heat']
+  },
+  'herb-96': {
+    contraindications: ['Patients with liver or kidney failure', 'Pregnant women', 'Do not use raw without proper roasting/processing']
+  }
+};
 
 function localizePlantEnBase(plant: Plant, lang: 'vi' | 'en' | 'zh' = 'en'): Plant {
   if (lang === 'vi') return plant;
@@ -14382,11 +14445,13 @@ function localizePlantEnBase(plant: Plant, lang: 'vi' | 'en' | 'zh' = 'en'): Pla
   // 2. Kiểm tra từ điển cây hạt giống có sẵn
   const enData = PLANT_ENGLISH_MAP[plant.id];
   if (!enData) {
+    const safetyEn = MEDICAL_SAFETY_EN_MAP[plant.id];
     // Nếu không có bản dịch cụ thể, dùng tên tiếng Anh trong DB hoặc tên khoa học quốc tế
     return {
       ...plant,
       common_name: plant.common_name_en || plant.scientific_name,
       description: plant.description_en || plant.description,
+      medical_info: safetyEn && plant.medical_info ? { ...plant.medical_info, ...safetyEn } : plant.medical_info,
     };
   }
 
