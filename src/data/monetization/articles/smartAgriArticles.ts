@@ -1,8 +1,10 @@
 import { ArticleFullContent } from '../types';
 import { SMART_AGRI_BATCH_ARTICLES } from './smartAgriBatchArticles';
 import { SMART_AGRI_OPERATIONS_ARTICLES } from './smartAgriOperationsArticles';
+import { SMART_AGRI_MONITORING_ARTICLES } from './smartAgriMonitoringArticles';
 
 export const SMART_AGRI_ARTICLES: ArticleFullContent[] = [
+  ...SMART_AGRI_MONITORING_ARTICLES,
   ...SMART_AGRI_OPERATIONS_ARTICLES,
   ...SMART_AGRI_BATCH_ARTICLES,
   ...[
