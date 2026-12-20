@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Plant } from '../types/index.ts';
 import { getCategoryConfig, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
+import { localizePlant } from '../i18n/plantTranslations.ts';
+import { useLanguage } from '../context/LanguageContext.tsx';
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { ArrowUpRight, Droplets, Sun, Sprout } from 'lucide-react';
 import { BrandHeart } from './brand/BrandHeart.tsx';
@@ -13,12 +15,14 @@ interface PlantListItemProps {
   isEn: boolean;
 }
 
-export const PlantListItem: React.FC<PlantListItemProps> = ({ plant, onTagClick, isEn }) => {
+export const PlantListItem: React.FC<PlantListItemProps> = ({ plant: rawPlant, onTagClick, isEn }) => {
+  const { language } = useLanguage();
+  const plant = localizePlant(rawPlant, language);
   const categoryConfig = getCategoryConfig(plant.category);
   const heartSummary = plantReviewService.getCachedSummary(plant.slug);
   const categoryLabel = isEn ? categoryConfig.labelEn : categoryConfig.labelVi;
-  const commonName = isEn ? (plant.common_name_en || plant.common_name) : plant.common_name;
-  const description = isEn ? (plant.description_en || plant.description) : plant.description;
+  const commonName = plant.common_name;
+  const description = plant.description;
 
   const difficultyLevel = plant.propagation_difficulty || 1;
   const difficultyLabel = isEn

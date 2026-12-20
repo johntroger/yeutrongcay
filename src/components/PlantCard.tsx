@@ -315,7 +315,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
               <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-amber-800 dark:text-amber-300 truncate">
                 <ShieldCheck className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
                 <span className="truncate">
-                  {isEn ? `NFT #${mintedPassport.token_id} Minted` : `Đã tạo NFT #${mintedPassport.token_id}`}
+                  {tx({ vi: `Đã tạo NFT #${mintedPassport.token_id}`, en: `NFT #${mintedPassport.token_id} Minted`, zh: `已铸造 NFT #${mintedPassport.token_id}` })}
                 </span>
               </span>
               <span className="inline-flex items-center gap-1 text-[11px] font-mono font-bold text-emerald-700 dark:text-emerald-300 shrink-0 underline decoration-emerald-500/50">

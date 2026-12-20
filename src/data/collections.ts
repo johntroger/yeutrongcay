@@ -1,4 +1,6 @@
 import { PlantCollection, PlantCategory } from '../types/index.ts';
+import { isZhPathname } from '../utils/localeUtils.ts';
+import { getZhCollection, getZhSubcategory } from '../services/zhContentService.ts';
 
 export const PLANT_COLLECTIONS: PlantCollection[] = [
   {
@@ -895,7 +897,23 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
  * Lấy danh sách Bộ sưu tập chứa cây này
  */
 export function getCollectionsForPlant(plantId: string): PlantCollection[] {
-  return PLANT_COLLECTIONS.filter((c) => c.plantIds.includes(plantId));
+  const list = PLANT_COLLECTIONS.filter((c) => c.plantIds.includes(plantId));
+  if (typeof window !== 'undefined' && isZhPathname()) {
+    return list.map((c) => {
+      const ov = getZhCollection(c.slug);
+      if (!ov) return c;
+      return {
+        ...c,
+        title_en: ov.title || c.title_en,
+        subtitle_en: ov.subtitle || c.subtitle_en,
+        description_en: ov.description || c.description_en,
+        badge_en: ov.badge || c.badge_en,
+        benefits_en: ov.benefits?.length ? ov.benefits : c.benefits_en,
+        companion_planting_tip_en: ov.companion_planting_tip || c.companion_planting_tip_en,
+      };
+    });
+  }
+  return list;
 }
 
 /**
@@ -917,6 +935,17 @@ export function getPlantsForCollection<T extends { id: string }>(
  */
 export function getPlantSubcategory(plantId: string): SubCategory | undefined {
   const subId = PLANT_SUBCATEGORY_MAP[plantId];
-  return SUBCATEGORIES.find((s) => s.id === subId);
+  const sub = SUBCATEGORIES.find((s) => s.id === subId);
+  if (sub && typeof window !== 'undefined' && isZhPathname()) {
+    const ov = getZhSubcategory(sub.id);
+    if (ov) {
+      return {
+        ...sub,
+        name_en: ov.name || sub.name_en,
+        description_en: ov.description || sub.description_en,
+      };
+    }
+  }
+  return sub;
 }
 

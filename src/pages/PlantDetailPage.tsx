@@ -623,7 +623,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
             <div>
               <div className="flex flex-wrap items-center gap-2 mb-2">
                 <div className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-white/20 text-white backdrop-blur-md">
-                  {isEn ? `${categoryName} of Vietnam` : `${categoryName} Bản Địa Việt Nam`}
+                  {tx({ vi: `${categoryName} Bản Địa Việt Nam`, en: `${categoryName} of Vietnam`, zh: `越南${categoryName}` })}
                 </div>
                 {mintedPassport && ownerMeta && (
                   <Link
@@ -826,7 +826,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
               <div>
                 <div className="flex items-center gap-2 flex-wrap">
                   <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/30 border border-emerald-400/40 text-emerald-200 text-[10px] font-bold uppercase tracking-wider">
-                    {isEn ? `Unclaimed ${nftConfig.shortName} NFT` : `Chưa Có Chủ Sở Hữu • ${nftConfig.nameVi}`}
+                    {tx({ vi: `Chưa Có Chủ Sở Hữu • ${nftConfig.nameVi}`, en: `Unclaimed ${nftConfig.shortName} NFT`, zh: `待认领 ${nftConfig.shortName} NFT` })}
                   </span>
                 </div>
                 <p className="text-xs sm:text-sm text-forest-100 mt-1">
@@ -1275,7 +1275,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   <p className="font-bold text-amber-900 dark:text-amber-300 mt-0.5">
                     {plant.endemic_spec.vietnam_decree_84 === 'Not_Listed'
                       ? (tx({ vi: "Bảo vệ sinh cảnh", en: "Wild Protected", zh: "生境野生保护" }))
-                      : (isEn ? `Group ${plant.endemic_spec.vietnam_decree_84}` : `Nhóm ${plant.endemic_spec.vietnam_decree_84}`)}
+                      : tx({ vi: `Nhóm ${plant.endemic_spec.vietnam_decree_84}`, en: `Group ${plant.endemic_spec.vietnam_decree_84}`, zh: `第 ${plant.endemic_spec.vietnam_decree_84} 组` })}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-purple-50/80 dark:bg-purple-950/30 border border-purple-100 dark:border-purple-900/50">
@@ -1283,7 +1283,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   <p className="font-bold text-purple-900 dark:text-purple-300 mt-0.5">
                     {plant.endemic_spec.cites_appendix === 'None'
                       ? (tx({ vi: "Không thuộc phụ lục", en: "Not Listed", zh: "未列入附录" }))
-                      : (isEn ? `Appendix ${plant.endemic_spec.cites_appendix}` : `Phụ lục ${plant.endemic_spec.cites_appendix}`)}
+                      : tx({ vi: `Phụ lục ${plant.endemic_spec.cites_appendix}`, en: `Appendix ${plant.endemic_spec.cites_appendix}`, zh: `附录 ${plant.endemic_spec.cites_appendix}` })}
                   </p>
                 </div>
                 <div className="p-3 rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-100 dark:border-emerald-900/50">
@@ -1792,7 +1792,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
           {/* Related Plants */}
           <div className="bg-white rounded-3xl p-6 border border-forest-100 shadow-sm space-y-4">
             <h3 className="text-sm font-bold text-forest-950 uppercase tracking-wider">
-              {isEn ? `Related in ${categoryName}` : `Cùng Chuyên Mục ${categoryName}`}
+              {tx({ vi: `Cùng Chuyên Mục ${categoryName}`, en: `Related in ${categoryName}`, zh: `同分类推荐：${categoryName}` })}
             </h3>
             <div className="space-y-3">
               {relatedPlants.map((rel) => (

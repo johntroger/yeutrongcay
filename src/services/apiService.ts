@@ -205,7 +205,7 @@ export async function requestAIVisionDiagnosis(params: {
     console.warn('AI Vision diagnose failed, using offline fallback:', err);
   }
 
-  const isEn = params.lang === 'en';
+  const isEn = params.lang !== 'vi';
   return {
     success: true,
     diagnosis: {

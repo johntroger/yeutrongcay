@@ -4,6 +4,8 @@
  */
 
 import { Plant, PlantCategory, NftAssetClass } from '../types/index.ts';
+import { isZhPathname } from '../utils/localeUtils.ts';
+import { getZhEcosystemCategory, getZhNftClass } from '../services/zhContentService.ts';
 
 export interface EcosystemCategoryConfig {
   id: PlantCategory;
@@ -493,7 +495,21 @@ export const NFT_ASSET_CLASSES_LIST: NftAssetClassConfig[] = Object.values(NFT_A
 
 export function getCategoryConfig(category: string | PlantCategory): EcosystemCategoryConfig {
   if (category && (category in ECOSYSTEM_CATEGORIES)) {
-    return ECOSYSTEM_CATEGORIES[category as PlantCategory];
+    const base = ECOSYSTEM_CATEGORIES[category as PlantCategory];
+    if (typeof window !== 'undefined' && isZhPathname()) {
+      const ov = getZhEcosystemCategory(base.id);
+      const fallbackZh = CATEGORY_ZH_LABELS[base.id];
+      return {
+        ...base,
+        labelEn: ov?.label || fallbackZh?.label || base.labelEn,
+        shortLabelEn: ov?.shortLabel || ov?.label || fallbackZh?.label || base.shortLabelEn,
+        headingEn: ov?.heading || ov?.label || fallbackZh?.label || base.headingEn,
+        descriptionEn: ov?.description || fallbackZh?.summary || base.descriptionEn,
+        summaryEn: ov?.summary || fallbackZh?.summary || base.summaryEn,
+        unitEn: ov?.unit || base.unitEn,
+      };
+    }
+    return base;
   }
   // Dynamic fallback cho bất kỳ category mới nào được thêm vào hệ thống
   const safeCat = String(category || 'other');
@@ -533,7 +549,7 @@ export function getCategoryConfig(category: string | PlantCategory): EcosystemCa
  * - Quét thêm từ dữ liệu thực vật/ấn phẩm nếu có chuyên mục mới phát sinh
  */
 export function getAllEcosystemCategories(plants?: Plant[]): EcosystemCategoryConfig[] {
-  const registered = Object.values(ECOSYSTEM_CATEGORIES);
+  const registered = Object.keys(ECOSYSTEM_CATEGORIES).map((id) => getCategoryConfig(id as PlantCategory));
 
   if (plants && plants.length > 0) {
     const knownIds = new Set(registered.map((c) => c.id as string));
@@ -560,7 +576,31 @@ export function registerEcosystemCategory(config: EcosystemCategoryConfig): void
 }
 
 export function getNftClassConfig(nftClass: NftAssetClass): NftAssetClassConfig {
-  return NFT_ASSET_CLASSES[nftClass] || NFT_ASSET_CLASSES.botanical;
+  const base = NFT_ASSET_CLASSES[nftClass] || NFT_ASSET_CLASSES.botanical;
+  if (typeof window !== 'undefined' && isZhPathname()) {
+    const ov = getZhNftClass(base.id);
+    if (ov) {
+      return {
+        ...base,
+        nameEn: ov.name || base.nameEn,
+        shortName: ov.shortName || base.shortName,
+        certificateTitle: ov.certificateTitle || base.certificateTitle,
+        mintButtonEn: ov.mintButton || base.mintButtonEn,
+        mintButtonCompactEn: ov.mintButtonCompact || base.mintButtonCompactEn,
+        mintButtonBannerEn: ov.mintButtonBanner || base.mintButtonBannerEn,
+        mintButtonActionEn: ov.mintButtonAction || base.mintButtonActionEn,
+        unclaimedDescEn: ov.unclaimedDesc || base.unclaimedDescEn,
+        claimedDescEn: ov.claimedDesc || base.claimedDescEn,
+        ownerRoleLabelEn: ov.ownerRoleLabel || base.ownerRoleLabelEn,
+        studioTitleEn: ov.studioTitle || base.studioTitleEn,
+        studioNameLabelEn: ov.studioNameLabel || base.studioNameLabelEn,
+        studioDetailLabelEn: ov.studioDetailLabel || base.studioDetailLabelEn,
+        studioSuccessTitleEn: ov.studioSuccessTitle || base.studioSuccessTitleEn,
+        stagesEn: ov.stages?.length === 3 ? ov.stages : base.stagesEn,
+      };
+    }
+  }
+  return base;
 }
 
 export function resolvePlantNftClass(plant: Plant): NftAssetClass {

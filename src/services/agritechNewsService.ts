@@ -20,8 +20,10 @@ export const CADENCE_META: Record<
     accentColor: string;
     vi: string;
     en: string;
+    zh: string;
     shortVi: string;
     shortEn: string;
+    shortZh: string;
   }
 > = {
   daily: {
@@ -31,8 +33,10 @@ export const CADENCE_META: Record<
     accentColor: '#0284C7',
     vi: 'Theo Ngày',
     en: 'Daily Briefs',
+    zh: '每日简报',
     shortVi: 'NGÀY',
     shortEn: 'DAILY',
+    shortZh: '日报',
   },
   weekly: {
     path: '/tin-nong-nghiep-cnc/theo-tuan',
@@ -41,8 +45,10 @@ export const CADENCE_META: Record<
     accentColor: '#15803D',
     vi: 'Theo Tuần',
     en: 'Weekly Digests',
+    zh: '每周综述',
     shortVi: 'TUẦN',
     shortEn: 'WEEKLY',
+    shortZh: '周报',
   },
   monthly: {
     path: '/tin-nong-nghiep-cnc/theo-thang',
@@ -51,8 +57,10 @@ export const CADENCE_META: Record<
     accentColor: '#7C3AED',
     vi: 'Theo Tháng',
     en: 'Monthly Reports',
+    zh: '月度报告',
     shortVi: 'THÁNG',
     shortEn: 'MONTHLY',
+    shortZh: '月报',
   },
   yearly: {
     path: '/tin-nong-nghiep-cnc/theo-nam',
@@ -61,49 +69,58 @@ export const CADENCE_META: Record<
     accentColor: '#D97706',
     vi: 'Theo Năm',
     en: 'Annual Yearbooks',
+    zh: '年度年鉴',
     shortVi: 'NĂM',
     shortEn: 'ANNUAL',
+    shortZh: '年报',
   },
 };
 
 export const AGRITECH_FOCUS_TAGS: Record<
   AgritechNewsFocusTag,
-  { color: string; vi: string; en: string }
+  { color: string; vi: string; en: string; zh: string }
 > = {
   'iot-cam-bien-tu-dong': {
     color: '#0F766E',
     vi: 'IoT, Cảm biến & Tự động hóa',
     en: 'IoT, Sensors & Automation',
+    zh: '物联网、传感器与自动化',
   },
   'nha-mang-thuy-canh': {
     color: '#15803D',
     vi: 'Nhà màng, Thủy canh & Farm thẳng đứng',
     en: 'Greenhouses, Hydroponics & Vertical Farms',
+    zh: '温室、水培与垂直农场',
   },
   'ai-drone-robot': {
     color: '#0284C7',
     vi: 'AI, Drone & Robot nông nghiệp',
     en: 'Agricultural AI, Drones & Robotics',
+    zh: '农业 AI、无人机与机器人',
   },
   'cong-nghe-sinh-hoc-giong': {
     color: '#7C3AED',
     vi: 'Công nghệ sinh học & Giống mới',
     en: 'Biotech, Bio-inputs & Seed Genetics',
+    zh: '生物技术、生物投入品与育种',
   },
   'truy-xuat-chuoi-lanh': {
     color: '#D97706',
     vi: 'Truy xuất nguồn gốc & Chuỗi lạnh',
     en: 'Traceability & Cold Chain',
+    zh: '溯源与冷链物流',
   },
   'thuy-san-chan-nuoi-cnc': {
     color: '#0369A1',
     vi: 'Thủy sản & Chăn nuôi CNC',
     en: 'AquaTech & Smart Livestock',
+    zh: '智慧水产与畜牧科技',
   },
   'chinh-sach-dau-tu-tin-chi-carbon': {
     color: '#047857',
     vi: 'Chính sách, Đầu tư & Nông nghiệp xanh',
     en: 'Policy, Funding & Carbon Farming',
+    zh: '政策、投融资与碳汇农业',
   },
 };
 
@@ -219,8 +236,8 @@ export function getCadenceLabel(
   short = false,
 ): string {
   const m = CADENCE_META[cadence];
-  if (short) return lang !== 'vi' ? m.shortEn : m.shortVi;
-  return lang !== 'vi' ? m.en : m.vi;
+  if (short) return lang === 'zh' ? m.shortZh : lang === 'en' ? m.shortEn : m.shortVi;
+  return lang === 'zh' ? m.zh : lang === 'en' ? m.en : m.vi;
 }
 
 const QUIZ_CLAIMED_KEY = 'ytc_agritech_news_quiz_claimed';

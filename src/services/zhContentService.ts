@@ -155,6 +155,44 @@ export interface ZhCalendarDataset {
       description?: string;
     }
   >;
+  ecosystemCategories?: Record<
+    string,
+    {
+      label?: string;
+      shortLabel?: string;
+      heading?: string;
+      description?: string;
+      summary?: string;
+      unit?: string;
+    }
+  >;
+  nftAssetClasses?: Record<
+    string,
+    {
+      name?: string;
+      shortName?: string;
+      certificateTitle?: string;
+      mintButton?: string;
+      mintButtonCompact?: string;
+      mintButtonBanner?: string;
+      mintButtonAction?: string;
+      unclaimedDesc?: string;
+      claimedDesc?: string;
+      ownerRoleLabel?: string;
+      studioTitle?: string;
+      studioNameLabel?: string;
+      studioDetailLabel?: string;
+      studioSuccessTitle?: string;
+      stages?: [string, string, string];
+    }
+  >;
+  subcategories?: Record<
+    string,
+    {
+      name?: string;
+      description?: string;
+    }
+  >;
 }
 
 export interface ZhClinicDataset {
@@ -322,6 +360,21 @@ export function getZhEstatePillar(id?: string): {
 } | undefined {
   if (!id) return undefined;
   return getZhCalendarDataset()?.estatePillars?.[id];
+}
+
+export function getZhEcosystemCategory(id?: string) {
+  if (!id) return undefined;
+  return getZhCalendarDataset()?.ecosystemCategories?.[id];
+}
+
+export function getZhNftClass(id?: string) {
+  if (!id) return undefined;
+  return getZhCalendarDataset()?.nftAssetClasses?.[id];
+}
+
+export function getZhSubcategory(id?: string) {
+  if (!id) return undefined;
+  return getZhCalendarDataset()?.subcategories?.[id];
 }
 
 export function getZhDisease(key?: string): ZhDiseaseOverlay | undefined {

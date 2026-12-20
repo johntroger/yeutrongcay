@@ -159,7 +159,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   searchQuery,
   onClearSearch,
 }) => {
-  const { t, isEn } = useLanguage();
+  const { t, isEn, zhContentRev } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
   const [allPlants, setAllPlants] = useState<Plant[]>(SEED_PLANTS);
   const [visibleCount, setVisibleCount] = useState(9);
@@ -307,13 +307,13 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   const ecosystemCategories = useMemo(() => {
     return getAllEcosystemCategories(allPlants);
-  }, [allPlants, extraCategoryRevision]);
+  }, [allPlants, extraCategoryRevision, zhContentRev]);
 
   const horizontalFilterCategories = useMemo(() => {
     return [
       {
         id: 'all',
-        label: isEn ? `All Categories (${ecosystemCategories.length})` : `Tất Cả ${ecosystemCategories.length} Ngành Hàng`,
+        label: tx({ vi: `Tất Cả ${ecosystemCategories.length} Ngành Hàng`, en: `All Categories (${ecosystemCategories.length})`, zh: `全部分类 (${ecosystemCategories.length})` }),
         icon: '🌿',
         count: allPlants.length,
       },
@@ -771,7 +771,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div>
                 <h2 className="text-xl sm:text-2xl lg:text-3xl font-serif font-bold text-forest-900 dark:text-cream-50 tracking-tight">
                   {filters.category === 'all'
-                    ? isEn ? `Plant Encyclopedia (${allPlants.length} profiles)` : `Bách Khoa Cây Trồng (${allPlants.length} hồ sơ)`
+                    ? tx({ vi: `Bách Khoa Cây Trồng (${allPlants.length} hồ sơ)`, en: `Plant Encyclopedia (${allPlants.length} profiles)`, zh: `植物百科全书 (${allPlants.length} 份档案)` })
                     : (() => {
                         const c = getCategoryConfig(filters.category as PlantCategory);
                         const count = allPlants.filter(p => p.category === filters.category).length;

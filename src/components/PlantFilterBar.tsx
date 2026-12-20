@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { PlantCategory } from '../types/index.ts';
 import { SUBCATEGORIES } from '../data/collections.ts';
+import { getZhSubcategory } from '../services/zhContentService.ts';
 import { allPlants as seedPlants } from '../data/plants.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { getAllEcosystemCategories, getCategoryConfig } from '../config/ecosystemRegistry.ts';
@@ -81,7 +82,7 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
   availableTags = [],
   plants = seedPlants
 }) => {
-  const { isEn } = useLanguage();
+  const { isEn, language } = useLanguage();
 
   // Collapsible sections
   const [openSections, setOpenSections] = useState({
@@ -257,11 +258,11 @@ export const PlantFilterBar: React.FC<PlantFilterBarProps> = ({
                         ? 'bg-herbal-100 dark:bg-herbal-950/80 text-herbal-900 dark:text-herbal-300 font-semibold'
                         : 'text-forest-700 dark:text-forest-300 hover:bg-forest-50 dark:hover:bg-charcoal-800'
                     }`}
-                    title={isEn ? sub.description_en : sub.description}
+                    title={(() => { const ov = language === 'zh' ? getZhSubcategory(sub.id) : undefined; return isEn ? (ov?.description || sub.description_en) : sub.description; })()}
                   >
                     <span className="flex items-center gap-2 truncate">
                       <span className="shrink-0">{sub.icon}</span>
-                      <span className="truncate">{isEn ? sub.name_en : sub.name}</span>
+                      <span className="truncate">{(() => { const ov = language === 'zh' ? getZhSubcategory(sub.id) : undefined; return isEn ? (ov?.name || sub.name_en) : sub.name; })()}</span>
                     </span>
                     {isSelected && <Check className="w-3.5 h-3.5 text-herbal-600 shrink-0" />}
                   </button>
@@ -568,7 +569,7 @@ export const MobileFilterDrawer: React.FC<MobileFilterDrawerProps> = ({
   children,
   filteredCount
 }) => {
-  const { isEn } = useLanguage();
+  useLanguage();
 
   if (!isOpen) return null;
 
@@ -609,7 +610,7 @@ export const MobileFilterDrawer: React.FC<MobileFilterDrawerProps> = ({
             onClick={onClose}
             className="w-full py-3 rounded-xl bg-herbal-600 hover:bg-herbal-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2"
           >
-            <span>{isEn ? `Show ${filteredCount} Plants` : `Xem ${filteredCount} Cây Phù Hợp`}</span>
+            <span>{tx({ vi: `Xem ${filteredCount} Cây Phù Hợp`, en: `Show ${filteredCount} Plants`, zh: `查看 ${filteredCount} 种匹配植物` })}</span>
           </button>
         </div>
       </div>

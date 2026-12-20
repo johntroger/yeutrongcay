@@ -275,32 +275,40 @@ export const Navbar: React.FC<NavbarProps> = ({
       to: '/bac-si-cay-trong/phong-kham-ai',
       labelVi: 'Phòng Khám AI',
       labelEn: 'AI Clinic Studio',
+      labelZh: 'AI 智能诊所',
       descVi: 'Chẩn đoán ảnh & triệu chứng tức thì',
       descEn: 'Instant photo & symptom diagnosis',
+      descZh: '拍照与症状即时诊断',
       icon: Sparkles,
     },
     {
       to: '/bac-si-cay-trong/kho-benh-pha-che',
       labelVi: 'Kho Bệnh & Pha Chế',
       labelEn: 'Atlas & H15 Mixer',
+      labelZh: '病害图谱与配比',
       descVi: '32 hồ sơ bệnh & máy tính pha hữu cơ',
       descEn: '32 diseases & organic dosage mixer',
+      descZh: '32种病害档案与有机制剂计算器',
       icon: BookOpen,
     },
     {
       to: '/bac-si-cay-trong/so-kham-benh',
       labelVi: 'Sổ Khám Bệnh',
       labelEn: 'Health Log',
+      labelZh: '植物健康日志',
       descVi: 'Theo dõi hồi phục 14 ngày & in phiếu',
       descEn: '14-day recovery tracker & print card',
+      descZh: '14天康复追踪与处方打印',
       icon: ClipboardList,
     },
     {
       to: '/bac-si-cay-trong/hoi-quan-nha-vuon',
       labelVi: 'Hội Quán Nhà Vườn',
       labelEn: 'Community Club',
+      labelZh: '园艺互助社区',
       descVi: 'Hỏi đáp ca bệnh thực tế 3 miền',
       descEn: 'Real-world cases & verified remedies',
+      descZh: '真实病例问答与有机良方交流',
       icon: MessageSquare,
     },
   ];
@@ -464,7 +472,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   }}
                   className="w-full mt-1 py-1.5 px-2.5 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 flex items-center justify-between transition"
                 >
-                  <span>{isEn ? `View all results for "${searchQuery}"` : `Xem toàn bộ kết quả cho "${searchQuery}"`}</span>
+                  <span>{tx({ vi: `Xem toàn bộ kết quả cho "${searchQuery}"`, en: `View all results for "${searchQuery}"`, zh: `查看 "${searchQuery}" 的全部结果` })}</span>
                   <span className="text-xs font-mono">↵</span>
                 </button>
               </div>
@@ -666,7 +674,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   }}
                   className="w-full mt-1 py-2 px-3 rounded-xl bg-forest-50 hover:bg-forest-100 dark:bg-charcoal-800 dark:hover:bg-charcoal-700 text-xs font-semibold text-emerald-700 dark:text-emerald-300 flex items-center justify-between transition"
                 >
-                  <span>{isEn ? `Search all plants for "${searchQuery}"` : `Xem toàn bộ kết quả cho "${searchQuery}"`}</span>
+                  <span>{tx({ vi: `Xem toàn bộ kết quả cho "${searchQuery}"`, en: `Search all plants for "${searchQuery}"`, zh: `搜索全部匹配 "${searchQuery}" 的植物` })}</span>
                   <span className="text-sm font-mono">↵ Enter</span>
                 </button>
               </div>
@@ -1037,7 +1045,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 text-[11px] font-semibold text-forest-900 dark:text-cream-100 hover:border-herbal-500 flex items-center gap-1.5 truncate"
                       >
                         <IconComp className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400 shrink-0" />
-                        <span className="truncate">{isEn ? item.labelEn : item.labelVi}</span>
+                        <span className="truncate">{isZh ? item.labelZh : isEn ? item.labelEn : item.labelVi}</span>
                       </Link>
                     );
                   })}
@@ -1403,10 +1411,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                         <IconComp className="w-4 h-4 text-herbal-600 dark:text-herbal-400 mt-0.5 shrink-0" />
                         <div>
                           <div className="text-xs font-bold">
-                            {isEn ? item.labelEn : item.labelVi}
+                            {isZh ? item.labelZh : isEn ? item.labelEn : item.labelVi}
                           </div>
                           <div className="text-[11px] text-forest-600 dark:text-slate-400">
-                            {isEn ? item.descEn : item.descVi}
+                            {isZh ? item.descZh : isEn ? item.descEn : item.descVi}
                           </div>
                         </div>
                       </Link>

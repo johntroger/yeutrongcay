@@ -111,6 +111,8 @@ test('GFW-safe bootstrap, BrowserRouter basename, hreflang, CJK CSS, and SSR are
   assert.ok(indexCss.includes('html[lang="zh-CN"] body'), 'index.css must include CJK typography rules');
   assert.ok(ogPhp.includes('hreflang="zh-Hans"') && ogPhp.includes('$lang === \'zh\''), 'og_render.php must support zh and hreflang');
   assert.ok(htaccess.includes('(?:(en|zh)/)?'), '.htaccess must support optional /en/ and /zh/ prefixes for crawlers');
+  const sitemapPhp = fs.readFileSync(path.join(ROOT, 'api', 'sitemap.php'), 'utf8');
+  assert.ok(sitemapPhp.includes('zh-Hans') && sitemapPhp.includes('xmlns:xhtml'), 'sitemap.php must emit trilingual xhtml:link hreflang');
   assert.ok(policyMd.includes('Language Purity Matrix'), 'trilingual-content-policy.md must define Language Purity Matrix');
 });
 
@@ -196,13 +198,40 @@ test('Lazy Simplified Chinese content overlays under public/i18n/zh/ are complet
   assert.ok(Object.keys(parsed['calendar.zh.json'].collections || {}).length >= 11);
   assert.ok(Object.keys(parsed['calendar.zh.json'].monetizationCategories || {}).length >= 6);
   assert.ok(Object.keys(parsed['calendar.zh.json'].estatePillars || {}).length >= 7);
+  assert.ok(Object.keys(parsed['calendar.zh.json'].ecosystemCategories || {}).length >= 10);
+  assert.ok(Object.keys(parsed['calendar.zh.json'].nftAssetClasses || {}).length >= 5);
+  assert.ok(Object.keys(parsed['calendar.zh.json'].subcategories || {}).length >= 38);
 
   assert.ok(Object.keys(parsed['clinic.zh.json'].diseases || {}).length >= 32);
   assert.ok(Object.keys(parsed['clinic.zh.json'].recipes || {}).length >= 6);
 
+  // Dynamic parity checks against live metadata so future content MUST include ZH overlays
+  const bdsMeta = JSON.parse(fs.readFileSync(path.join(ROOT, 'api', 'bds_metadata.json'), 'utf8'));
+  const monMeta = JSON.parse(fs.readFileSync(path.join(ROOT, 'api', 'monetization_metadata.json'), 'utf8'));
+  const agMeta = JSON.parse(fs.readFileSync(path.join(ROOT, 'api', 'agritech_metadata.json'), 'utf8'));
+  const newsCatalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'agritechNewsCatalog.json'), 'utf8'));
+
+  const expectedBdsCount = Object.keys(bdsMeta).filter((k) => k !== 'bds-da-dung').length;
+  const expectedMonCount = Object.keys(monMeta.articles || {}).length;
+  const expectedAgCount = Object.keys(agMeta).filter((k) => k !== 'san-agritech').length;
+  const expectedNewsCount = (newsCatalog.items || []).length;
+
   assert.ok(Object.keys(parsed['plants.zh.json'] || {}).length >= 463);
   assert.ok(Object.keys(parsed['agritech.zh.json'].categories || {}).length >= 9);
-  assert.ok(Object.keys(parsed['agritech.zh.json'].companies || {}).length >= 500);
-  assert.ok(Object.keys(parsed['monetization.zh.json'] || {}).length >= 154);
-  assert.ok(Object.keys(parsed['bds.zh.json'] || {}).length >= 116);
+  assert.ok(
+    Object.keys(parsed['agritech.zh.json'].companies || {}).length >= expectedAgCount,
+    `agritech.zh.json companies must cover all ${expectedAgCount} companies`,
+  );
+  assert.ok(
+    Object.keys(parsed['agritech.zh.json'].news || {}).length >= expectedNewsCount,
+    `agritech.zh.json news must cover all ${expectedNewsCount} news items`,
+  );
+  assert.ok(
+    Object.keys(parsed['monetization.zh.json'] || {}).length >= expectedMonCount,
+    `monetization.zh.json must cover all ${expectedMonCount} articles`,
+  );
+  assert.ok(
+    Object.keys(parsed['bds.zh.json'] || {}).length >= expectedBdsCount,
+    `bds.zh.json must cover all ${expectedBdsCount} BDS articles`,
+  );
 });

@@ -225,7 +225,7 @@ const EXTERNAL_PROFILES = [
 ];
 
 export const FounderPage: React.FC = () => {
-  const { isEn } = useLanguage();
+  const { isEn, language } = useLanguage();
 
   useSEO({
     title: tx({ vi: "ThS. Trần Thanh Tùng — Nhà Sáng Lập & Quản Trị | Yêu Trồng Cây", en: "Tran Thanh Tung, MBA — Founder & Admin | Yeu Trong Cay", zh: "Tran Thanh Tung, MBA — 创始人兼管理员 | YeuTrongCay" }),
@@ -359,7 +359,19 @@ export const FounderPage: React.FC = () => {
           </div>
 
           <div className="space-y-3 text-sm text-forest-800 dark:text-forest-200 leading-relaxed">
-            {isEn ? (
+            {language === 'zh' ? (
+              <>
+                <p>
+                  <strong>Tran Thanh Tung, MBA</strong>，现任越南胡志明市<strong>阮必成大学 (Nguyen Tat Thanh University, NTTU)</strong> 工商管理学院数字经济系副主任及全职讲师。他拥有<strong>胡志明市经济大学 (UEH)</strong> 工商管理硕士 (MBA) 及工商管理学士学位。
+                </p>
+                <p>
+                  在投身高校教学与学术研究之前，他在跨国企业与科技公司积累了十余年的数字营销、营销战略与客户数据分析 (CRM/Analytics) 管理经验，曾任职于 <strong>KPMG Vietnam</strong>、<strong>Chailease International Leasing</strong>、<strong>VeXeRe</strong> 与 <strong>Prime Group</strong>。
+                </p>
+                <p>
+                  在 NTTU，他负责数字经济专业课程体系设计，并积极参与高等教育质量保障与专业认证工作（依据越南教育培训部第 04、17 号通告及 UPM 标准）。他同时是面向数字经济与新兴技术的开放教育平台 <strong>VNEconomics</strong> (vneconomics.com) 的创始人，以及 <strong>YeuTrongCay</strong> (yeutrongcay.com) 的创始人兼管理员，致力于将数字技术与结构化知识体系应用于都市农业与本土植物保护。
+                </p>
+              </>
+            ) : isEn ? (
               <>
                 <p>
                   <strong>Tran Thanh Tung, MBA</strong>, is the Deputy Head of the Digital Economics Department and a full-time Lecturer in the Faculty of Business Administration at <strong>Nguyen Tat Thanh University (NTTU)</strong>, Ho Chi Minh City, Vietnam. He holds a Master of Business Administration (MBA) and a Bachelor of Business Administration from the <strong>University of Economics Ho Chi Minh City (UEH)</strong>.

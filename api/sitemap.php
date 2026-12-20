@@ -221,29 +221,38 @@ if (empty($plants)) {
     }
 }
 
-// 3. Xuất file XML chuẩn sitemaps.org
+// 3. Xuất file XML chuẩn sitemaps.org kèm xhtml:link hreflang cho 3 ngôn ngữ VI / EN / ZH
 echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' . "\n";
+
+function emitSitemapUrl($baseUrl, $loc, $lastmod, $changefreq, $priority) {
+    $path = substr($loc, strlen($baseUrl));
+    if ($path === '' || $path === false) {
+        $path = '/';
+    }
+    $enLoc = ($path === '/') ? ($baseUrl . '/en/') : ($baseUrl . '/en' . $path);
+    $zhLoc = ($path === '/') ? ($baseUrl . '/zh/') : ($baseUrl . '/zh' . $path);
+    echo "  <url>\n";
+    echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
+    echo "    <xhtml:link rel=\"alternate\" hreflang=\"vi\" href=\"" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "\" />\n";
+    echo "    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"" . htmlspecialchars($enLoc, ENT_XML1, 'UTF-8') . "\" />\n";
+    echo "    <xhtml:link rel=\"alternate\" hreflang=\"zh-Hans\" href=\"" . htmlspecialchars($zhLoc, ENT_XML1, 'UTF-8') . "\" />\n";
+    echo "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "\" />\n";
+    echo "    <lastmod>" . $lastmod . "</lastmod>\n";
+    echo "    <changefreq>" . $changefreq . "</changefreq>\n";
+    echo "    <priority>" . $priority . "</priority>\n";
+    echo "  </url>\n";
+}
 
 // Xuất các trang tĩnh
 foreach ($staticPages as $page) {
-    echo "  <url>\n";
-    echo "    <loc>" . htmlspecialchars($page['loc'], ENT_XML1, 'UTF-8') . "</loc>\n";
-    echo "    <lastmod>" . $page['lastmod'] . "</lastmod>\n";
-    echo "    <changefreq>" . $page['changefreq'] . "</changefreq>\n";
-    echo "    <priority>" . $page['priority'] . "</priority>\n";
-    echo "  </url>\n";
+    emitSitemapUrl($baseUrl, $page['loc'], $page['lastmod'], $page['changefreq'], $page['priority']);
 }
 
 // Xuất các trang chi tiết theo đúng chuyên mục (/{categoryPath}/{slug})
 foreach ($plants as $plant) {
     $loc = getPlantCanonicalUrl($baseUrl, $plant['category'] ?? 'herb', $plant['slug']);
-    echo "  <url>\n";
-    echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-    echo "    <lastmod>" . $plant['lastmod'] . "</lastmod>\n";
-    echo "    <changefreq>weekly</changefreq>\n";
-    echo "    <priority>0.8</priority>\n";
-    echo "  </url>\n";
+    emitSitemapUrl($baseUrl, $loc, $plant['lastmod'], 'weekly', '0.8');
 }
 
 // Xuất các bài viết chuyên sâu Bất Động Sản Đa Dụng
@@ -257,12 +266,7 @@ if (file_exists($bdsMetaFile)) {
             $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
                 ? $meta['lastmod']
                 : $today;
-            echo "  <url>\n";
-            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-            echo "    <lastmod>" . $lastmod . "</lastmod>\n";
-            echo "    <changefreq>weekly</changefreq>\n";
-            echo "    <priority>0.8</priority>\n";
-            echo "  </url>\n";
+            emitSitemapUrl($baseUrl, $loc, $lastmod, 'weekly', '0.8');
         }
     }
 }
@@ -276,12 +280,7 @@ if (file_exists($monetizationMetaFile)) {
             foreach ($monetizationData['categories'] as $catSlug => $meta) {
                 if ($catSlug === 'kiem-tien-tu-vuon') continue;
                 $loc = $baseUrl . '/' . ltrim($catSlug, '/');
-                echo "  <url>\n";
-                echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-                echo "    <lastmod>" . $today . "</lastmod>\n";
-                echo "    <changefreq>weekly</changefreq>\n";
-                echo "    <priority>0.9</priority>\n";
-                echo "  </url>\n";
+                emitSitemapUrl($baseUrl, $loc, $today, 'weekly', '0.9');
             }
         }
         if (!empty($monetizationData['articles']) && is_array($monetizationData['articles'])) {
@@ -290,12 +289,7 @@ if (file_exists($monetizationMetaFile)) {
                 $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
                     ? $meta['lastmod']
                     : $today;
-                echo "  <url>\n";
-                echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-                echo "    <lastmod>" . $lastmod . "</lastmod>\n";
-                echo "    <changefreq>weekly</changefreq>\n";
-                echo "    <priority>0.8</priority>\n";
-                echo "  </url>\n";
+                emitSitemapUrl($baseUrl, $loc, $lastmod, 'weekly', '0.8');
             }
         }
     }
@@ -312,12 +306,7 @@ if (file_exists($agritechMetaFile)) {
             $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
                 ? $meta['lastmod']
                 : $today;
-            echo "  <url>\n";
-            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-            echo "    <lastmod>" . $lastmod . "</lastmod>\n";
-            echo "    <changefreq>monthly</changefreq>\n";
-            echo "    <priority>0.7</priority>\n";
-            echo "  </url>\n";
+            emitSitemapUrl($baseUrl, $loc, $lastmod, 'monthly', '0.7');
         }
     }
 }
@@ -340,12 +329,7 @@ if (file_exists($agritechNewsMetaFile)) {
             $lastmod = (!empty($meta['lastmod']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', $meta['lastmod']))
                 ? $meta['lastmod']
                 : $today;
-            echo "  <url>\n";
-            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-            echo "    <lastmod>" . $lastmod . "</lastmod>\n";
-            echo "    <changefreq>weekly</changefreq>\n";
-            echo "    <priority>0.8</priority>\n";
-            echo "  </url>\n";
+            emitSitemapUrl($baseUrl, $loc, $lastmod, 'weekly', '0.8');
         }
     }
 }
@@ -357,12 +341,7 @@ if (file_exists($clinicMetaFile)) {
     if (is_array($clinicData)) {
         foreach ($clinicData as $routeKey => $meta) {
             $loc = $baseUrl . '/' . ltrim($routeKey, '/');
-            echo "  <url>\n";
-            echo "    <loc>" . htmlspecialchars($loc, ENT_XML1, 'UTF-8') . "</loc>\n";
-            echo "    <lastmod>" . $today . "</lastmod>\n";
-            echo "    <changefreq>monthly</changefreq>\n";
-            echo "    <priority>0.8</priority>\n";
-            echo "  </url>\n";
+            emitSitemapUrl($baseUrl, $loc, $today, 'monthly', '0.8');
         }
     }
 }

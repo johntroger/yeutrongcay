@@ -291,12 +291,16 @@ async function buildCalendar() {
   existing.collections ||= {};
   existing.monetizationCategories ||= {};
   existing.estatePillars ||= {};
+  existing.ecosystemCategories ||= {};
+  existing.nftAssetClasses ||= {};
+  existing.subcategories ||= {};
 
-  const [calMod, colMod, mcMod, epMod] = await Promise.all([
+  const [calMod, colMod, mcMod, epMod, ecoMod] = await Promise.all([
     loadTsModule('src/data/seasonalCalendar.ts'),
     loadTsModule('src/data/collections.ts'),
     loadTsModule('src/data/monetization/categories.ts'),
     loadTsModule('src/data/multiUseEstate/pillars.ts'),
+    loadTsModule('src/config/ecosystemRegistry.ts'),
   ]);
 
   const monthEntries = Object.entries(calMod.SEASONAL_CALENDAR_DATA).filter(([m]) => !existing.months[m] || hasViDiacriticsDeep(existing.months[m]));
@@ -398,7 +402,77 @@ async function buildCalendar() {
     console.log(`[calendar] estatePillars (${epPending.length}) done`);
   }
 
-  console.log(`[calendar] COMPLETE: months=${Object.keys(existing.months).length}, collections=${Object.keys(existing.collections).length}, monCats=${Object.keys(existing.monetizationCategories).length}, estatePillars=${Object.keys(existing.estatePillars).length}`);
+  const ecoEntries = Object.values(ecoMod.ECOSYSTEM_CATEGORIES).filter(
+    (c) => !existing.ecosystemCategories[c.id] || hasViDiacriticsDeep(existing.ecosystemCategories[c.id]),
+  );
+  if (ecoEntries.length) {
+    const payload = {};
+    for (const c of ecoEntries) {
+      payload[c.id] = cleanObj({
+        label: c.labelEn || c.labelVi,
+        shortLabel: c.shortLabelEn || c.shortLabelVi,
+        heading: c.headingEn || c.headingVi,
+        description: c.descriptionEn || c.descriptionVi,
+        summary: c.summaryEn || c.summaryVi,
+        unit: c.unitEn || c.unitVi,
+      });
+    }
+    const res = await translateJsonPayload(payload, 'calendar-ecosystem-categories');
+    Object.assign(existing.ecosystemCategories, res);
+    writeJsonAtomic(outPath, existing);
+    console.log(`[calendar] ecosystemCategories (${ecoEntries.length}) done`);
+  }
+
+  const nftEntries = Object.values(ecoMod.NFT_ASSET_CLASSES).filter(
+    (n) => !existing.nftAssetClasses[n.id] || hasViDiacriticsDeep(existing.nftAssetClasses[n.id]),
+  );
+  if (nftEntries.length) {
+    const payload = {};
+    for (const n of nftEntries) {
+      payload[n.id] = cleanObj({
+        name: n.nameEn || n.nameVi,
+        shortName: n.shortName,
+        certificateTitle: n.certificateTitle,
+        mintButton: n.mintButtonEn || n.mintButtonVi,
+        mintButtonCompact: n.mintButtonCompactEn || n.mintButtonCompactVi,
+        mintButtonBanner: n.mintButtonBannerEn || n.mintButtonBannerVi,
+        mintButtonAction: n.mintButtonActionEn || n.mintButtonActionVi,
+        unclaimedDesc: n.unclaimedDescEn || n.unclaimedDescVi,
+        claimedDesc: n.claimedDescEn || n.claimedDescVi,
+        ownerRoleLabel: n.ownerRoleLabelEn || n.ownerRoleLabelVi,
+        studioTitle: n.studioTitleEn || n.studioTitleVi,
+        studioNameLabel: n.studioNameLabelEn || n.studioNameLabelVi,
+        studioDetailLabel: n.studioDetailLabelEn || n.studioDetailLabelVi,
+        studioSuccessTitle: n.studioSuccessTitleEn || n.studioSuccessTitleVi,
+        stages: n.stagesEn || n.stagesVi,
+      });
+    }
+    const res = await translateJsonPayload(payload, 'calendar-nft-classes');
+    Object.assign(existing.nftAssetClasses, res);
+    writeJsonAtomic(outPath, existing);
+    console.log(`[calendar] nftAssetClasses (${nftEntries.length}) done`);
+  }
+
+  const subPending = (colMod.SUBCATEGORIES || []).filter(
+    (s) => !existing.subcategories[s.id] || hasViDiacriticsDeep(existing.subcategories[s.id]),
+  );
+  if (subPending.length) {
+    for (const [bi, batch] of chunkArray(subPending, 15).entries()) {
+      const payload = {};
+      for (const s of batch) {
+        payload[s.id] = cleanObj({
+          name: s.name_en || s.name,
+          description: s.description_en || s.description,
+        });
+      }
+      const res = await translateJsonPayload(payload, `calendar-subcategories-${bi + 1}`);
+      Object.assign(existing.subcategories, res);
+      writeJsonAtomic(outPath, existing);
+      console.log(`[calendar] subcategories batch ${bi + 1} done`);
+    }
+  }
+
+  console.log(`[calendar] COMPLETE: months=${Object.keys(existing.months).length}, collections=${Object.keys(existing.collections).length}, monCats=${Object.keys(existing.monetizationCategories).length}, estatePillars=${Object.keys(existing.estatePillars).length}, ecoCats=${Object.keys(existing.ecosystemCategories).length}, nftClasses=${Object.keys(existing.nftAssetClasses).length}, subcats=${Object.keys(existing.subcategories).length}`);
 }
 
 // ---------- DATASET 2: clinic.zh.json ----------

@@ -23,7 +23,7 @@ Mỗi số ngày, tuần, tháng và năm đều có **Việt Nam** và **Quốc
 1. Đối chiếu tên chủ thể, địa bàn, ngày sự kiện, ngày công bố và URL trực tiếp của tài liệu gốc (không dẫn trang chủ thay cho bài/báo cáo cụ thể). Dẫn nguồn trong đoạn văn và trong `citations` của cả hai ngôn ngữ.
 2. Đối chiếu từng con số ở tiêu đề, sapo, tóm tắt (`tldr`), KPI (`kpi_strip`), biểu đồ (`charts`) và thân bài với nguồn gốc. Kiểm tra đơn vị, mẫu số, kỳ so sánh, phạm vi và ngày chốt (`as_of`). Phân biệt phần trăm với điểm phần trăm, doanh thu với lợi nhuận, dự báo với thực tế.
 3. Đọc lại bản tiếng Anh như một bản tin độc lập. Hai bản phải khớp sự kiện, con số, nguồn, mức độ chắc chắn và vị trí đáp án `quiz.correctIndex`. Không để sót ký tự tiếng Việt có dấu trong bất kỳ trường `.en` hoặc `body.en.html` nào.
-4. Chạy chuỗi kiểm định: `npm run check:agritech-news`, sau đó `npm run publish:agritech-news` (`--apply` toàn danh mục), `npm run generate:metadata`, `npm run validate:content`, `npm run typecheck`, `npm test`, `npm run build`.
+4. Chạy chuỗi kiểm định & đồng bộ 3 ngôn ngữ (VI / EN / ZH): `npm run check:agritech-news`, sau đó `npm run publish:agritech-news` (`--apply` toàn danh mục), `node scripts/translate-content-zh.mjs --only=agritech` (cập nhật bản Tiếng Trung Giản thể vào `public/i18n/zh/agritech.zh.json`), `npm run generate:metadata`, `npm run validate:content`, `npm run typecheck`, `npm test`, `npm run build`. Commit cả `public/i18n/zh/agritech.zh.json` cùng bản tin.
 
 ### Lịch sản xuất gợi ý cho bản tin ngày
 
