@@ -9,7 +9,6 @@ import {
   Edit3,
   Filter,
   Flag,
-  Heart,
   Info,
   LayoutGrid,
   List,
@@ -23,7 +22,7 @@ import {
   SlidersHorizontal,
   Sparkles,
   Truck,
-  X as CloseIcon,
+  X as CloseIcon
 } from 'lucide-react';
 import type { SwapOffer, SwapOfferType } from '../../types/index.ts';
 import type {
@@ -43,6 +42,7 @@ import {
 } from '../../engines/swap/swapEngine.ts';
 import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
 import { InteractiveSwapMap } from '../../components/InteractiveSwapMap.tsx';
+import { BrandHeart } from '../../components/brand/BrandHeart.tsx';
 
 interface SwapMarketplaceTabProps {
   offers: SwapOffer[];
@@ -876,7 +876,7 @@ export const SwapMarketplaceTab: React.FC<SwapMarketplaceTabProps> = ({
                               : 'bg-forest-900 hover:bg-forest-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white'
                           }`}
                         >
-                          <Heart className="w-3.5 h-3.5 text-rose-400 dark:text-rose-200" />
+                          <BrandHeart className="w-3.5 h-3.5" />
                           <span>
                             {isFulfilled
                               ? isEn ? 'View Details (Fulfilled)' : 'Xem Chi Tiết (Đã hết suất)'

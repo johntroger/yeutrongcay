@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import {
   X,
   ShoppingBag,
-  Heart,
   Droplets,
   Package,
   Layers,
@@ -17,6 +16,7 @@ import {
 } from 'lucide-react';
 import { GardenCareItemType } from '../../types/index.ts';
 import { GARDEN_ECO_ITEMS, playGardenSound } from '../../services/gardenGameService.ts';
+import { BrandHeart } from '../brand/BrandHeart.tsx';
 
 export interface GardenSupplyShopModalProps {
   isOpen: boolean;
@@ -232,7 +232,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
           <div className="flex items-center gap-4">
             {/* Số dư Tim */}
             <div className="flex items-center gap-1.5 bg-rose-500/20 border border-rose-500/30 px-3 py-1 rounded-xl">
-              <Heart className="w-3.5 h-3.5 text-rose-400 fill-rose-400" />
+              <BrandHeart className="w-3.5 h-3.5" />
               <span className="font-extrabold text-rose-200">{totalHearts.toLocaleString()}</span>
               <span className="text-[11px] text-rose-300/70">{isEn ? 'Hearts' : 'Tim'}</span>
             </div>
@@ -293,7 +293,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                             {isEn ? item.name_en : item.name_vi}
                           </h4>
                           <div className="flex items-center gap-1 bg-amber-500/20 border border-amber-500/30 px-2 py-0.5 rounded-md shrink-0">
-                            <Heart className="w-3 h-3 text-amber-400 fill-amber-400" />
+                            <BrandHeart className="w-3 h-3" />
                             <span className="font-extrabold text-xs text-amber-200">{item.heart_price}</span>
                           </div>
                         </div>
@@ -379,7 +379,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                     }`}
                   >
                     <div className="w-11 h-11 rounded-xl bg-rose-500/20 border border-rose-500/30 flex items-center justify-center shrink-0">
-                      <Heart className="w-6 h-6 text-rose-400 fill-rose-400" />
+                      <BrandHeart className="w-6 h-6" />
                     </div>
                     <div>
                       <div className="font-extrabold text-sm text-white flex items-center gap-1.5">
@@ -479,7 +479,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                     <span className="font-bold flex items-center gap-1">
                       {sellRewardType === 'hearts' ? (
                         <span className="text-rose-400 flex items-center gap-1">
-                          <Heart className="w-3.5 h-3.5 fill-rose-400" /> +{previewReward} Tim
+                          <BrandHeart className="w-3.5 h-3.5" /> +{previewReward} Tim
                         </span>
                       ) : (
                         <span className="text-amber-400 flex items-center gap-1">

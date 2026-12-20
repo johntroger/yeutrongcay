@@ -1,7 +1,8 @@
 import React from 'react';
-import { Droplets, Sparkles, Heart, Sprout, Pencil } from 'lucide-react';
+import { Droplets, Sparkles, Sprout, Pencil } from 'lucide-react';
 import { GardenPlant } from '../../types/index.ts';
 import { getPlantGrowthProfile } from '../../services/gardenGameService.ts';
+import { BrandHeart } from '../brand/BrandHeart.tsx';
 
 export interface CompactPlantCardProps {
   plant: GardenPlant;
@@ -73,7 +74,7 @@ export const CompactPlantCard: React.FC<CompactPlantCardProps> = ({
             </span>
           ) : (
             <span className="flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-emerald-950/80 backdrop-blur-md text-emerald-300 text-[10px] font-bold border border-emerald-500/30">
-              <Heart className="w-2.5 h-2.5 text-rose-400 fill-rose-400" />
+              <BrandHeart className="w-2.5 h-2.5" />
               <span>{health}%</span>
             </span>
           )}

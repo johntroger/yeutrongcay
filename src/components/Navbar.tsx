@@ -42,28 +42,11 @@ import { getUsernameFromEmail } from '../services/plantPassportRegistryService.t
 import { searchPlantsList } from '../utils/searchUtils.ts';
 import { getCategoryConfig, getPlantDetailPath, ECOSYSTEM_CATEGORIES } from '../config/ecosystemRegistry.ts';
 import { MONETIZATION_CATEGORIES } from '../data/monetization/categories.ts';
+import { BrandHeart } from './brand/BrandHeart.tsx';
 import { CADENCE_META, getCadenceLabel } from '../services/agritechNewsService.ts';
 import type { NewsCadence } from '../types/agritechNews.ts';
 
 // Thứ tự danh mục trong menu "Thư viện cây" (hàng 2 header desktop)
-// Trái tim hai màu đỏ - xanh trong logo yeutrongcay, dựng từ hình âm dương:
-// hình vuông xoay 45° + hai thùy bán kính r; đường chia là hai cung bán kính r
-// (tâm tại trung điểm hai cạnh đối nhau), nên hai nửa giống hệt nhau khi lật ngược 180°.
-const BrandHeart: React.FC<{ className?: string }> = ({ className }) => (
-  <svg viewBox="0 0 32 29" className={className} aria-hidden="true">
-    <defs>
-      <clipPath id="ytc-heart-clip">
-        <path d="M16 26.97L4.69 15.66A8 8 0 0 1 16 4.35A8 8 0 0 1 27.31 15.66Z" />
-      </clipPath>
-    </defs>
-    <g clipPath="url(#ytc-heart-clip)">
-      <rect x="0" y="0" width="32" height="29" fill="#6cbf3f" />
-      <path d="M16 4.35A8 8 0 0 0 16 15.66A8 8 0 0 1 16 26.97L0 29V0H16Z" fill="#e53935" />
-      <path d="M16 4.35A8 8 0 0 0 16 15.66A8 8 0 0 1 16 26.97" fill="none" stroke="#ffffff" strokeWidth="0.8" />
-    </g>
-  </svg>
-);
-
 // Icon cho 6 chuyên mục Kinh Tế Xanh (khớp trường icon trong categories.ts)
 const GREEN_ECONOMY_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   Sprout,

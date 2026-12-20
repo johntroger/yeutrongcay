@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import {
-  Heart,
   ShoppingBag,
   Droplets,
   Package,
@@ -12,6 +11,7 @@ import {
   Sprout
 } from 'lucide-react';
 import { GardenCareItemType } from '../../types/index.ts';
+import { BrandHeart } from '../brand/BrandHeart.tsx';
 
 export interface GardenInventoryBarProps {
   isEn: boolean;
@@ -56,7 +56,7 @@ export const GardenInventoryBar: React.FC<GardenInventoryBarProps> = ({
         <div className="flex flex-wrap items-center gap-3">
           {/* Badge Số dư Tim */}
           <div className="flex items-center gap-2 bg-rose-500/20 border border-rose-500/40 px-3.5 py-1.5 rounded-xl shadow-inner">
-            <Heart className="w-5 h-5 text-rose-400 fill-rose-400 animate-pulse" />
+            <BrandHeart className="w-5 h-5 motion-safe:animate-pulse" />
             <span className="font-extrabold text-lg text-rose-100 tracking-wide">
               {totalHearts.toLocaleString()}
             </span>

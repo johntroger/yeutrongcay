@@ -34,7 +34,6 @@ import {
   ExternalLink,
   UserCheck,
   MapPin,
-  Heart,
   X
 } from 'lucide-react';
 import { ReportModal } from '../components/ReportModal.tsx';
@@ -43,6 +42,7 @@ import { plantPassportRegistryService, RegisteredPlantPassport } from '../servic
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { PlantHeartReviewSection } from '../components/PlantHeartReviewSection.tsx';
 import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
+import { BrandHeart } from '../components/brand/BrandHeart.tsx';
 
 interface PlantDetailPageProps {
   onOpenMyGarden?: () => void;
@@ -652,7 +652,7 @@ export const PlantDetailPage: React.FC<PlantDetailPageProps> = ({
                   href="#reviews-section"
                   className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-500/85 hover:bg-rose-500 text-white text-xs font-bold backdrop-blur-md transition shadow-xs cursor-pointer"
                 >
-                  <Heart className="w-3.5 h-3.5 fill-white text-white" />
+                  <BrandHeart className="w-3.5 h-3.5" />
                   <span>{heartSummary.average_hearts.toFixed(1)} / 5</span>
                   <span className="opacity-80 font-normal">
                     ({heartSummary.total_reviews} {isEn ? 'reviews' : 'đánh giá'})

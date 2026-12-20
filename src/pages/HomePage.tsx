@@ -36,12 +36,13 @@ import {
   List,
   X
 } from 'lucide-react';
+import { BrandHeart } from '../components/brand/BrandHeart.tsx';
 
 export type SortOption = 'default' | 'hearts' | 'easy' | 'name_asc' | 'drought' | 'newest';
 
-const SORT_OPTIONS: { id: SortOption; labelVi: string; labelEn: string; icon: string }[] = [
+const SORT_OPTIONS: { id: SortOption; labelVi: string; labelEn: string; icon: React.ReactNode }[] = [
   { id: 'default', labelVi: 'Mặc định (Tuyển chọn)', labelEn: 'Curated (Default)', icon: '⚡' },
-  { id: 'hearts', labelVi: 'Được yêu thích nhất', labelEn: 'Most Loved (Hearts)', icon: '❤️' },
+  { id: 'hearts', labelVi: 'Được yêu thích nhất', labelEn: 'Most Loved (Hearts)', icon: <BrandHeart className="inline-block w-3.5 h-3.5 align-[-2px]" /> },
   { id: 'easy', labelVi: 'Dễ trồng nhất (1/5 sao)', labelEn: 'Easiest to Grow (1/5)', icon: '🌱' },
   { id: 'name_asc', labelVi: 'Tên thực vật A → Z', labelEn: 'Name (A → Z)', icon: '🔤' },
   { id: 'drought', labelVi: 'Ít tốn công tưới (Chịu hạn)', labelEn: 'Drought Tolerant', icon: '💧' },
