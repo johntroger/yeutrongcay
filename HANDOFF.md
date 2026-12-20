@@ -21,6 +21,7 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-20 · Claude · Báo trước sửa header mobile/tablet (< lg, người dùng yêu cầu theo ảnh mẫu) trong `src/components/Navbar.tsx`: dải xanh trên cùng có Ko-fi (đủ chữ), VI/EN dạng gạt và ô tìm kiếm mobile (gợi ý tìm kiếm hiện toàn chiều rộng); hàng trắng chỉ còn logo, Giới Thiệu, sáng/tối, avatar, nút menu vuông. Desktop: icon hàng menu chỉ hiện từ 2xl vì sau khi thêm Sàn/Tin Agritech hàng menu tràn 10px ở 1280px.
 - [x] 2026-12-20 · Codex · Tiếp nhận quy chuẩn Tin Nông nghiệp Công nghệ cao và sản xuất bản tin ngày 20/12/2026; gói nguồn tại `content/agritech-news-incoming/tin-nong-nghiep-cnc-ngay-2026-12-20/`, nội dung xuất bản qua pipeline Agritech News.
 
 - [x] 2026-12-19 · Antigravity · Nâng cấp **Sàn Agritech** (`/san-agritech`) từ 200 lên **500 công ty Agritech & Nông nghiệp Công nghệ cao thật** trải đều 9 lĩnh vực: bổ sung 12 batch mới (`batch13CoffeeTeaCacaoProducers.ts` → `batch24LivestockFeedBiogasDairyTech.ts`, ID 201–500, 300 doanh nghiệp song ngữ VI–EN với `officialUrl` HTTPS), đăng ký vào `src/data/agritech/index.ts`, nâng cấp phân trang dạng cửa sổ có dấu `…` trên `src/pages/AgritechCatalogPage.tsx` (21 trang hiển thị gọn trên mobile/desktop), cập nhật badge `500` trên mobile menu `src/components/Navbar.tsx`, sinh lại `api/agritech_metadata.json` (501 mục), và cập nhật unit tests `tests/agritech-directory.test.mjs`.
