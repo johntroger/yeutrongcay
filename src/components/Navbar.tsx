@@ -46,19 +46,20 @@ import { CADENCE_META, getCadenceLabel } from '../services/agritechNewsService.t
 import type { NewsCadence } from '../types/agritechNews.ts';
 
 // Thứ tự danh mục trong menu "Thư viện cây" (hàng 2 header desktop)
-// Trái tim hai màu đỏ - xanh trong logo yeutrongcay, đường giữa là đường cong âm dương (vector cho sắc nét)
+// Trái tim hai màu đỏ - xanh trong logo yeutrongcay, dựng từ hình âm dương:
+// hình vuông xoay 45° + hai thùy bán kính r; đường chia là hai cung bán kính r
+// (tâm tại trung điểm hai cạnh đối nhau), nên hai nửa giống hệt nhau khi lật ngược 180°.
 const BrandHeart: React.FC<{ className?: string }> = ({ className }) => (
-  <svg viewBox="0 0 32 30" className={className} aria-hidden="true">
+  <svg viewBox="0 0 32 29" className={className} aria-hidden="true">
     <defs>
       <clipPath id="ytc-heart-clip">
-        <path d="M16 29C13.6 27 2 19.2 2 10.2 2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 19.2 18.4 27 16 29Z" />
+        <path d="M16 26.97L4.69 15.66A8 8 0 0 1 16 4.35A8 8 0 0 1 27.31 15.66Z" />
       </clipPath>
     </defs>
     <g clipPath="url(#ytc-heart-clip)">
-      <rect x="0" y="0" width="32" height="30" fill="#6cbf3f" />
-      {/* Đường chia âm dương: nửa trên lồi sang trái, nửa dưới lồi sang phải, bán kính theo dáng trái tim */}
-      <path d="M0 0H16V5.5A7 7 0 0 0 16 19.5A4 4 0 0 1 16 27.5V30H0Z" fill="#e53935" />
-      <path d="M16 5.5A7 7 0 0 0 16 19.5A4 4 0 0 1 16 27.5V30" fill="none" stroke="#ffffff" strokeWidth="0.9" />
+      <rect x="0" y="0" width="32" height="29" fill="#6cbf3f" />
+      <path d="M16 4.35A8 8 0 0 0 16 15.66A8 8 0 0 1 16 26.97L0 29V0H16Z" fill="#e53935" />
+      <path d="M16 4.35A8 8 0 0 0 16 15.66A8 8 0 0 1 16 26.97" fill="none" stroke="#ffffff" strokeWidth="0.8" />
     </g>
   </svg>
 );
