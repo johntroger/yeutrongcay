@@ -56016,6 +56016,1339 @@ export const SEED_PLANTS: Plant[] = [
       "Asparagaceae"
     ],
     "image_sha256": "94ae32a5d16fee14dbc4b7718c5499272e10b6c612158bd11d214db6c95626b6"
+  },
+  {
+    "id": "endemic-98",
+    "slug": "kho-sam-cho-la-croton-tonkinensis",
+    "common_name": "Khổ Sâm Cho Lá (Khổ Sâm Bắc Bộ)",
+    "common_name_en": "Tonkin Croton Medicinal Shrub (Croton tonkinensis)",
+    "scientific_name": "Croton tonkinensis",
+    "aliases": [
+      "Khổ sâm lá nhót",
+      "Cù đèn Bắc Bộ",
+      "Khổ sâm nam"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/kho-sam-cho-la-croton-tonkinensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Cây bụi thuốc Nam đa niên (cao 1–2 m); thu hái lá quanh năm sau 6–8 tháng trồng",
+    "container_suitable": true,
+    "description": "Một trong những cây thuốc Nam kinh điển bậc nhất của y học cổ truyền Việt Nam và là loài **100% đặc hữu Việt Nam** theo cơ sở dữ liệu Kew POWO (F. Gagnepain công bố năm 1922). Cây có đặc điểm nhận diện không thể nhầm lẫn: mặt trên lá xanh sẫm, mặt dưới phủ vảy ánh bạc lấp lánh như lá nhót. Hàng chục công trình dược học quốc tế đã phân lập nhóm hoạt chất *ent*-kaurane diterpenoids quý giá từ lá cây.",
+    "description_en": "One of the most iconic traditional medicinal shrubs of Vietnamese herbal medicine and strictly endemic to Vietnam according to Kew POWO (described by F. Gagnepain in 1922). Unmistakable for its glossy dark-green leaves coated beneath with silvery metallic scales, it has yielded numerous bioactive ent-kaurane diterpenoids in international phytochemical studies.",
+    "quick_answer": "Khổ Sâm Cho Lá (Croton tonkinensis) là cây thuốc Nam 100% đặc hữu Việt Nam (phân bố miền Bắc, độ cao 10–600 m), nổi bật với mặt dưới lá ánh bạc. Cây rất dễ trồng chậu nắng 4–6 giờ/ngày, đất tơi pH 5.8–6.8, dùng dân gian hỗ trợ tiêu hóa, dạ dày và ngoài da (cần tham khảo thầy thuốc).",
+    "botanical_details": {
+      "family": "Euphorbiaceae (Họ Thầu Dầu)",
+      "native_range": "Đặc hữu Việt Nam — phân bố tự nhiên và trồng phổ biến trong vườn thuốc Nam miền Bắc (Hà Nội, Bắc Giang, Phú Thọ, Hòa Bình, Ninh Bình)",
+      "soil_ph": "Đất thịt nhẹ pha cát giàu hữu cơ, thoát nước tốt, pH 5.8–6.8",
+      "ecological_features": [
+        "Mô tả khoa học năm 1922 bởi F. Gagnepain; POWO Kew xác nhận phân bố bản địa duy nhất tại Việt Nam",
+        "Mặt dưới phiến lá và cành non phủ lớp vảy hình khiên ánh trắng bạc đặc trưng giúp giảm thoát hơi nước",
+        "Nghiên cứu hóa thực vật hiện đại phân lập nhiều hợp chất ent-kaurane diterpenoids (như crotonkinensins) có hoạt tính kháng viêm, kháng khuẩn",
+        "Là số ít loài đặc hữu Việt Nam đã được thuần hóa trồng rộng rãi trong vườn thuốc gia đình, dễ nhân giống bằng giâm cành"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm dân gian Nam dược dùng sắc uống hỗ trợ giảm đau dạ dày, viêm đại tràng, đầy bụng, tiêu chảy",
+        "Dùng nước nấu lá tắm rửa ngoài da giúp làm dịu mẩn ngứa, rôm sảy và mụn nhọt nhẹ",
+        "Các nghiên cứu in-vitro ghi nhận tiềm năng kháng viêm, chống oxy hóa và ức chế vi khuẩn đường ruột"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Lá tươi hoặc lá phơi khô (không nhầm với rễ Khổ sâm bắc Sophora flavescens)",
+        "Hoạt chất đặc trưng: Nhóm ent-kaurane diterpenoids (crotonkinensins), flavonoid, tanin và tinh dầu nhẹ"
+      ],
+      "disclaimer": "Thông tin mang tính tham khảo thực vật – dược liệu học, không thay thế phác đồ điều trị y khoa. Lá có vị rất đắng và tính mát; phụ nữ mang thai, người tỳ vị hư hàn hoặc đang dùng thuốc điều trị cần hỏi ý kiến bác sĩ/lương y trước khi sử dụng."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhân giống đơn giản bằng giâm cành bánh tẻ",
+        "instruction": "Cắt cành bánh tẻ dài 15–20 cm vào mùa xuân hoặc mùa thu, tỉa bớt lá gốc và cắm vào bầu cát trộn mụn dừa ẩm; cành ra rễ sau 20–30 ngày."
+      },
+      {
+        "step": 2,
+        "title": "Trồng nơi nắng sáng đến nắng hoàn toàn 4–6 giờ/ngày",
+        "instruction": "Trồng chậu đường kính từ 30 cm hoặc ngoài vườn đất tơi thoát nước; nắng đầy đủ giúp lá dày, lớp vảy bạc rõ và hàm lượng hoạt chất cao hơn."
+      },
+      {
+        "step": 3,
+        "title": "Tỉa ngọn tạo tán và thu hái lá định kỳ",
+        "instruction": "Bấm ngọn khi cây cao 40–50 cm để phân nhánh sum suê; tưới 2–3 lần/tuần và bón phân hữu cơ hoai định kỳ 1–2 tháng/lần."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Khổ Sâm Cho Lá (Croton tonkinensis) có phải là Khổ Sâm Bắc (Sophora flavescens) không?",
+        "answer": "Hoàn toàn khác nhau: Khổ Sâm Cho Lá là loài đặc hữu Việt Nam thuộc họ Thầu Dầu dùng lá, còn Khổ Sâm Bắc (Sophora flavescens) thuộc họ Đậu dùng rễ. Tuyệt đối không dùng thay thế tùy tiện."
+      },
+      {
+        "question": "Trồng Khổ Sâm Cho Lá trên ban công chung cư có sống tốt không?",
+        "answer": "Rất tốt nếu ban công có nắng trực tiếp ít nhất 4 giờ/ngày và chậu thoát nước nhanh; cây khỏe, ít sâu bệnh và dễ cắt tỉa gọn."
+      }
+    ],
+    "seasonality": {
+      "north": "Vùng phân bố gốc; giâm cành và trồng mới tốt nhất vào mùa xuân (tháng 2–4) và mùa thu (tháng 8–10).",
+      "central": "Sinh trưởng khỏe quanh năm trong vườn nắng thoáng, che chắn gió bão.",
+      "south": "Thích nghi rất tốt với khí hậu nắng ấm quanh năm, nhớ tưới đều vào mùa khô.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "warning": "Không tự ý dùng liều cao kéo dài khi chưa có tư vấn chuyên môn; phân biệt rõ với Khổ sâm rễ."
+    },
+    "related_plant_ids": [
+      "endemic-16",
+      "endemic-100",
+      "endemic-103"
+    ],
+    "reference_sources": [
+      {
+        "title": "Croton tonkinensis Gagnep. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Ent-kaurane diterpenoids from Croton tonkinensis and their bioactivities",
+        "organization": "PubMed / NIH National Library of Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/"
+      },
+      {
+        "title": "Từ điển Cây thuốc Việt Nam — Khổ sâm cho lá",
+        "author": "Võ Văn Chi",
+        "organization": "NXB Y Học / Viện Dược liệu"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Hà Nội",
+        "Hòa Bình",
+        "Phú Thọ",
+        "Bắc Giang",
+        "Ninh Bình"
+      ],
+      "distribution_provinces_en": [
+        "Hanoi",
+        "Hoa Binh",
+        "Phu Tho",
+        "Bac Giang",
+        "Ninh Binh"
+      ],
+      "elevation_range_m": "10–600 m (vườn thuốc Nam và đồi thấp miền Bắc)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cây thuốc Nam 100% đặc hữu Việt Nam đã được thuần hóa trồng rộng rãi; khuyến khích nhân giống bảo tồn nguồn gen trong vườn thuốc gia đình.",
+      "conservation_note_en": "Strictly Vietnam-endemic traditional medicinal shrub widely cultivated in home herbal gardens; ideal for ex-situ conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Khổ sâm cho lá",
+      "Dược liệu",
+      "Euphorbiaceae"
+    ],
+    "image_sha256": "e99a24c0f7e6a27a553aa4f591deb82660866ac0eccca91e0996e4d629cab870"
+  },
+  {
+    "id": "endemic-99",
+    "slug": "sam-langbiang-panax-vietnamensis-langbianensis",
+    "common_name": "Sâm Langbiang",
+    "common_name_en": "Langbiang Vietnamese Ginseng (Panax vietnamensis var. langbianensis)",
+    "scientific_name": "Panax vietnamensis var. langbianensis",
+    "aliases": [
+      "Sâm Lâm Viên",
+      "Sâm Ngọc Linh thứ Langbiang",
+      "Langbiang ginseng"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/sam-langbiang-panax-vietnamensis-langbianensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 5,
+    "growth_time": "Dược liệu rừng mây sinh trưởng cực chậm (5–7 năm mới phát triển củ rễ trưởng thành)",
+    "container_suitable": false,
+    "description": "Thứ sâm đặc hữu 100% cao nguyên Langbiang – Lâm Viên (tỉnh Lâm Đồng), được nhóm nhà khoa học Việt Nam (Nông Văn Duy, Trần Văn Tiến & Triệu Lê Nguyệt) phát hiện và công bố khoa học năm 2016. Là họ hàng trực tiếp bên cạnh Quốc bảo Sâm Ngọc Linh (*Panax vietnamensis* var. *vietnamensis*), Sâm Langbiang sở hữu hàm lượng saponin nhóm ocotillol đặc hữu (đặc biệt là Majonoside-R2) vô cùng quý giá cho y học và bảo tồn nguồn gen.",
+    "description_en": "A strictly Vietnam-endemic ginseng variety discovered on the Langbiang Plateau (Lam Dong Province) and formally published by Vietnamese scientists N.V. Duy, V.T. Tran & L.N. Trieu in 2016. Closely allied to National Treasure Ngoc Linh Ginseng (Panax vietnamensis var. vietnamensis), it contains prized ocotillol-type saponins including Majonoside-R2.",
+    "quick_answer": "Sâm Langbiang (Panax vietnamensis var. langbianensis) là thứ sâm quý 100% đặc hữu cao nguyên Langbiang (Lâm Đồng, độ cao 1.600–2.100 m), công bố năm 2016. Loài thuộc nhóm bảo tồn nghiêm ngặt dưới tán rừng mây che 75–85%, đất mùn chua pH 4.5–5.5 và nhiệt độ mát 14–22°C.",
+    "botanical_details": {
+      "family": "Araliaceae (Họ Nhân Sâm)",
+      "native_range": "Đặc hữu Việt Nam — chỉ phân bố trong rừng thường xanh mây mù vùng cao nguyên Langbiang – Bidoup, tỉnh Lâm Đồng",
+      "soil_ph": "Đất mùn rừng nguyên sinh tơi xốp giàu lá mục, thoát nước tốt, pH 4.5–5.5",
+      "ecological_features": [
+        "Công bố khoa học năm 2016 bởi Nông Văn Duy, Trần Văn Tiến & Triệu Lê Nguyệt (Viện Nghiên cứu Khoa học Tây Nguyên)",
+        "Phân biệt với Sâm Ngọc Linh ở một số đặc điểm hình thái hoa tự, hạt và cấu trúc đốt thân rễ",
+        "Chứa phổ saponin đặc trưng giàu nhóm ocotillol (MR2) quý giá tương đồng nhóm Sâm Việt Nam",
+        "Quần thể tự nhiên cực kỳ nhỏ bé và dễ tổn thương trước nạn săn tìm trái phép"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nghiên cứu dược học ghi nhận hoạt tính thích nghi (adaptogenic), chống mệt mỏi và hỗ trợ tăng cường miễn dịch",
+        "Chống oxy hóa, hỗ trợ bảo vệ tế bào gan và cải thiện phục hồi thể lực trong nghiên cứu tiền lâm sàng"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ và rễ củ (chỉ nghiên cứu/sử dụng từ nguồn trồng bảo tồn hợp pháp, tuyệt đối không khai thác tự nhiên)",
+        "Hoạt chất đặc trưng: Saponin triterpen khung dammaran và đặc biệt là nhóm ocotillol (Majonoside-R2), axit amin và vi khoáng"
+      ],
+      "disclaimer": "Là nguồn gen cực quý cần bảo tồn nghiêm ngặt. Thông tin dược học chỉ mang tính tham khảo khoa học; không dùng thay thế thuốc chữa bệnh, người cao huyết áp chưa kiểm soát, mất ngủ nặng hoặc phụ nữ mang thai cần tham khảo bác sĩ."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chỉ trồng bảo tồn dưới tán rừng nguyên sinh trên 1.500 m",
+        "instruction": "Sâm Langbiang đòi hỏi tiểu khí hậu rừng mây lạnh ẩm (14–22°C, ẩm độ >80%); không thể sống ổn định ở đồng bằng nắng nóng."
+      },
+      {
+        "step": 2,
+        "title": "Chuẩn bị luống mùn lá tự nhiên không hóa chất",
+        "instruction": "Gieo hạt từ nguồn giống hợp pháp trên lớp mùn rừng tự nhiên dày 20–30 cm, độ che bóng tán rừng 75–85% và độ dốc thoát nước tốt."
+      },
+      {
+        "step": 3,
+        "title": "Tôn trọng chu kỳ ngủ đông rụng thân tự nhiên",
+        "instruction": "Cuối mùa mưa thân khí sinh tàn tự nhiên để thân rễ ngủ đông; tuyệt đối không đào xới làm gãy mầm ngủ."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Sâm Langbiang khác gì Sâm Ngọc Linh và Sâm Lai Châu?",
+        "answer": "Cả ba đều là các thứ (variety) của loài Panax vietnamensis: var. vietnamensis (Ngọc Linh) và var. langbianensis (Langbiang) đặc hữu 100% Việt Nam, còn var. fuscidiscus (Lai Châu) phân bố ở cả Lai Châu và Vân Nam (Trung Quốc)."
+      },
+      {
+        "question": "Có thể mua củ Sâm Langbiang trồng trong chậu ở thành phố không?",
+        "answer": "Không nên, vì loài cực nhạy cảm với nhiệt độ trên 26°C và nấm đất; đồng thời cần tuyệt đối tránh tiếp tay cho hành vi khai thác sâm rừng trái phép."
+      }
+    ],
+    "seasonality": {
+      "north": "Không phù hợp đồng bằng; chỉ thử nghiệm nghiên cứu tại trạm núi cao trên 1.600 m.",
+      "central": "Vùng phân bố bản địa tại cao nguyên Langbiang – Lâm Đồng; nảy chồi mùa xuân, chín quả đỏ tháng 7–9.",
+      "south": "Không phù hợp khí hậu nóng ẩm đồng bằng Nam Bộ.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Nguồn gen đặc hữu cực hiếm (nhóm IA/bảo tồn nghiêm ngặt): nghiêm cấm khai thác tự nhiên tại Lâm Đồng."
+    },
+    "related_plant_ids": [
+      "endemic-16",
+      "endemic-75",
+      "endemic-80"
+    ],
+    "reference_sources": [
+      {
+        "title": "Panax vietnamensis var. langbianensis N.V.Duy, V.T.Tran & L.N.Trieu — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "A new variety of Panax vietnamensis (Araliaceae) from Lam Dong Province, Vietnam (Phytotaxa, 2016)",
+        "author": "N. V. Duy, V. T. Tran & L. N. Trieu",
+        "organization": "Viện Hàn lâm KH&CN Việt Nam (VAST)",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "IA",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Lâm Đồng"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong"
+      ],
+      "elevation_range_m": "1.600–2.100 m (rừng mây nguyên sinh cao nguyên Langbiang)",
+      "legal_cultivation_allowed": false,
+      "conservation_note": "Nguồn gen sâm đặc hữu cực quý của cao nguyên Langbiang (nhóm bảo tồn nghiêm ngặt tương đương Sâm Việt Nam); cấm tuyệt đối khai thác tự nhiên.",
+      "conservation_note_en": "Critically rare Langbiang Plateau ginseng variety strictly protected in situ; wild harvesting is prohibited."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Sâm Langbiang",
+      "Nhân sâm VN",
+      "Araliaceae"
+    ],
+    "image_sha256": "4bd5d1d078bf17bc49f16e7811be8392684dc2677bf1e64e86fb9ce8ab902105"
+  },
+  {
+    "id": "endemic-100",
+    "slug": "bo-beo-den-goniothalamus-vietnamensis",
+    "common_name": "Bổ Béo Đen (Giác Đế Việt Nam)",
+    "common_name_en": "Vietnamese Goniothalamus (Goniothalamus vietnamensis)",
+    "scientific_name": "Goniothalamus vietnamensis",
+    "aliases": [
+      "Giác đế Việt Nam",
+      "Bổ béo lá nhỏ",
+      "Vietnam goniothalamus"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/bo-beo-den-goniothalamus-vietnamensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây bụi gỗ tầng dưới đa niên (cao 1,5–3 m); ra hoa vàng lục và quả chùm vào mùa Xuân – Hè",
+    "container_suitable": true,
+    "description": "Loài dược liệu Nam dược nổi tiếng **100% đặc hữu Việt Nam**, được GS. Nguyễn Tiến Bân công bố khoa học năm 2000. Cây mọc dưới tán rừng ẩm tại miền Bắc và Đông Nam Bộ (như Tam Đảo, Hòa Bình, Ninh Bình, Bù Gia Mập), từ lâu được đồng bào dân tộc sử dụng trong các bài thuốc dân gian bồi bổ cơ thể, kích thích ăn ngon và phục hồi sức khỏe phụ nữ sau sinh.",
+    "description_en": "A strictly Vietnam-endemic medicinal understory shrub formally described by Prof. Nguyen Tien Ban in 2000. Found in shaded evergreen forests such as Tam Dao, Hoa Binh, and Bu Gia Map, it is prized in Vietnamese folk medicine as a restorative tonic and digestive aid.",
+    "quick_answer": "Bổ Béo Đen (Goniothalamus vietnamensis) là cây thuốc Nam 100% đặc hữu Việt Nam (độ cao 100–900 m), công bố năm 2000. Cây ưa bóng râm tán rừng 50–70%, đất mùn chua nhẹ pH 5.2–6.2; cần nhân giống vườn ươm để bảo vệ nguồn gen khỏi nạn khai thác rễ tự phát.",
+    "botanical_details": {
+      "family": "Annonaceae (Họ Na)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm tại Vĩnh Phúc (Tam Đảo), Hòa Bình, Ninh Bình, Thanh Hóa và Bình Phước",
+      "soil_ph": "Đất mùn rừng tơi xốp giàu hữu cơ, thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2000 bởi GS. Nguyễn Tiến Bân trong bộ Thực vật chí Việt Nam",
+        "Cây bụi gỗ nhỏ vỏ thân sẫm màu, hoa 3 cánh dày màu vàng lục đặc trưng của họ Na",
+        "Rễ và thân có mùi thơm nhẹ đặc trưng, chịu áp lực khai thác lớn từ thương lái dược liệu tự phát",
+        "Các viện nghiên cứu Việt Nam đang đẩy mạnh nhân giống bằng hạt và giâm cành để bảo tồn chuyển vị"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm dân gian vùng núi phía Bắc dùng sắc uống kích thích tiêu hóa, giúp ăn ngủ tốt và bồi bổ thể trạng suy nhược",
+        "Thường xuất hiện trong bài thuốc dân gian hỗ trợ phục hồi sức khỏe cho phụ nữ sau sinh"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Rễ và thân rễ thu hoạch từ cây trồng bảo tồn hợp pháp (tránh đào bới cây hoang dã)",
+        "Hoạt chất đặc trưng: Alkaloid nhóm aristolactam, styryl-lactones, flavonoid và tinh dầu thơm nhẹ"
+      ],
+      "disclaimer": "Thông tin chỉ mang tính tham khảo ethnobotany. Nhóm Annonaceae có thể chứa các hoạt chất sinh học mạnh (styryl-lactones/acetogenins); không tự ý dùng liều cao, kéo dài hoặc cho phụ nữ đang mang thai khi chưa có hướng dẫn chuyên môn."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Ưu tiên giống gieo hạt hoặc giâm cành từ vườn bảo tồn",
+        "instruction": "Hạt chín thu từ cây mẹ bảo tồn cần gieo tươi sớm trong bầu đất mùn ẩm; tuyệt đối không mua rễ đào hoang dã."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dưới tán cây lớn hoặc lưới che nắng 60%",
+        "instruction": "Đặt nơi thoáng mát, đất thịt nhẹ trộn mùn lá và phân hữu cơ hoai mục, tránh nắng gắt trưa làm cháy lá."
+      },
+      {
+        "step": 3,
+        "title": "Tưới giữ ẩm đều và tỉa cành tạo tán thoáng",
+        "instruction": "Tưới 2–3 lần/tuần vào mùa khô, bón hữu cơ định kỳ đầu và cuối mùa mưa để cây phát triển bộ rễ khỏe."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao Bổ Béo Đen đang ngày càng khan hiếm ngoài tự nhiên?",
+        "answer": "Do người dân thường thu hái cả phần rễ để làm thuốc khiến cây không thể tái sinh, trong khi vùng phân bố tự nhiên hẹp và tốc độ lớn chậm."
+      },
+      {
+        "question": "Bổ Béo Đen có trồng kết hợp dưới tán vườn rừng được không?",
+        "answer": "Rất thích hợp làm cây dược liệu tầng dưới trong mô hình nông lâm kết hợp (dưới tán keo, quế hoặc cây ăn quả lâu năm)."
+      }
+    ],
+    "seasonality": {
+      "north": "Vùng phân bố chính tại Tam Đảo, Hòa Bình, Ninh Bình; ra hoa đẹp tháng 3–6.",
+      "central": "Trồng tốt dưới tán vườn râm mát giàu ẩm độ.",
+      "south": "Ghi nhận phân bố đến Đông Nam Bộ (Bù Gia Mập); thích nghi tốt dưới tán cây lớn.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Nghiêm cấm đào rễ hoang dã trong VQG Tam Đảo và các khu bảo tồn."
+    },
+    "related_plant_ids": [
+      "endemic-101",
+      "endemic-98",
+      "endemic-89"
+    ],
+    "reference_sources": [
+      {
+        "title": "Goniothalamus vietnamensis Bân — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Thực vật chí Việt Nam — Họ Na (Annonaceae)",
+        "author": "Nguyễn Tiến Bân",
+        "organization": "NXB Khoa học và Kỹ thuật / VAST",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Vĩnh Phúc",
+        "Hòa Bình",
+        "Ninh Bình",
+        "Bình Phước"
+      ],
+      "distribution_provinces_en": [
+        "Vinh Phuc",
+        "Hoa Binh",
+        "Ninh Binh",
+        "Binh Phuoc"
+      ],
+      "elevation_range_m": "100–900 m (tầng dưới rừng thường xanh ẩm)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cây thuốc Nam đặc hữu Việt Nam chịu áp lực khai thác rễ; ưu tiên phát triển trồng dưới tán rừng hợp pháp.",
+      "conservation_note_en": "Vietnam-endemic medicinal shrub pressured by wild root harvesting; promote legal under-canopy cultivation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Bổ béo đen",
+      "Dược liệu",
+      "Annonaceae"
+    ],
+    "image_sha256": "f446f949494e4f7f40ee0dc9d180dd618ed4d04995454398dea6b0653b912ecd"
+  },
+  {
+    "id": "endemic-101",
+    "slug": "mau-cau-trang-goniothalamus-macrocalyx",
+    "common_name": "Màu Cau Trắng (Giác Đế Đài Lớn)",
+    "common_name_en": "Large-Calyx Goniothalamus (Goniothalamus macrocalyx)",
+    "scientific_name": "Goniothalamus macrocalyx",
+    "aliases": [
+      "Giác đế đài lớn",
+      "Màu cau rừng",
+      "Large-calyx goniothalamus"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/mau-cau-trang-goniothalamus-macrocalyx.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây gỗ nhỏ thường xanh (cao 2–5 m); hoa rủ đài lớn độc đáo vào mùa Xuân – Hè",
+    "container_suitable": true,
+    "description": "Loài cây dược liệu họ Na **100% đặc hữu Việt Nam**, được GS. Nguyễn Tiến Bân công bố khoa học năm 1974. Nổi bật với lá đài xanh phát triển rất lớn ôm lấy bông hoa rủ màu vàng kem đặc trưng. Các nghiên cứu dược học hiện đại tại Việt Nam ghi nhận dịch chiết lá Màu Cau Trắng giàu styryl-lactones và flavonoid với hoạt tính chống oxy hóa mạnh và khả năng ức chế enzyme α-glucosidase đáng chú ý.",
+    "description_en": "A strictly Vietnam-endemic Annonaceae medicinal treelet formally described by Prof. Nguyen Tien Ban in 1974. Distinguished by its unusually broad leafy sepals cradling pendant creamy-yellow flowers, its leaves have shown potent antioxidant and α-glucosidase inhibitory activities in phytochemical studies.",
+    "quick_answer": "Màu Cau Trắng (Goniothalamus macrocalyx) là cây dược liệu 100% đặc hữu Việt Nam (độ cao 200–1.000 m), công bố năm 1974. Cây ưa bóng râm 50–70%, đất mùn rừng pH 5.2–6.2; được nghiên cứu giàu styryl-lactones, chống oxy hóa và hỗ trợ hạ sốt dân gian.",
+    "botanical_details": {
+      "family": "Annonaceae (Họ Na)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm vùng núi miền Bắc và Bắc Trung Bộ Việt Nam",
+      "soil_ph": "Đất thịt giàu mùn lá rừng, chua nhẹ và thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Mô tả khoa học năm 1974 bởi GS. Nguyễn Tiến Bân; tên loài \"macrocalyx\" chỉ bộ lá đài lớn hiếm thấy",
+        "Hoa mọc rủ màu vàng kem có 3 cánh ngoài dày và lá đài xanh rộng ôm lấy gốc hoa",
+        "Nghiên cứu hóa học thực vật ghi nhận hoạt tính chống oxy hóa và ức chế α-glucosidase mạnh từ dịch chiết lá",
+        "Tái sinh tự nhiên chậm dưới tán rừng ẩm, cần bảo vệ sinh cảnh gốc khỏi phát quang tầng dưới"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm dân gian dùng hỗ trợ hạ sốt, giảm đau bụng và kháng viêm nhẹ",
+        "Nghiên cứu phòng thí nghiệm (in-vitro) ghi nhận khả năng chống oxy hóa và ức chế enzyme α-glucosidase liên quan chuyển hóa đường"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Lá và vỏ thân (chủ yếu trong nghiên cứu dược học và kinh nghiệm dân gian địa phương)",
+        "Hoạt chất đặc trưng: Styryl-lactones, flavonoid, alkaloid và acetogenins thực vật"
+      ],
+      "disclaimer": "Các kết quả ức chế α-glucosidase mới dừng ở mức nghiên cứu tiền lâm sàng/in-vitro, chưa phải thuốc điều trị tiểu đường. Tuyệt đối không tự ý sắc uống thay thuốc kê đơn."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhân giống bảo tồn từ hạt tươi sạch",
+        "instruction": "Thu hạt chín từ cây bảo tồn hợp pháp, rửa sạch lớp thịt quả và gieo ngay vào cát trộn mùn giữ ẩm."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dưới tán rừng hoặc giàn che 60% nắng",
+        "instruction": "Cây tầng dưới rất nhạy với nắng trưa trực tiếp; dùng đất giàu hữu cơ tơi xốp thoát nước tốt."
+      },
+      {
+        "step": 3,
+        "title": "Giữ ẩm gốc đều và hạn chế chặt rễ cọc",
+        "instruction": "Phủ mùn lá khô quanh gốc, tưới 2–3 lần/tuần mùa khô và bón hữu cơ hoai định kỳ 2 lần/năm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Màu Cau Trắng khác gì Bổ Béo Đen?",
+        "answer": "Cả hai cùng chi Goniothalamus và đều đặc hữu Việt Nam, nhưng G. macrocalyx dễ nhận biết nhờ bộ lá đài xanh cực lớn ôm lấy hoa, trong khi G. vietnamensis là cây bụi nhỏ lá đài gọn hơn."
+      },
+      {
+        "question": "Có thể dùng lá Màu Cau Trắng thay thuốc điều trị tiểu đường không?",
+        "answer": "Tuyệt đối không: hoạt tính ức chế α-glucosidase mới ghi nhận trong phòng thí nghiệm, chưa có thử nghiệm lâm sàng chuẩn hóa trên người."
+      }
+    ],
+    "seasonality": {
+      "north": "Phân bố tự nhiên tại rừng ẩm miền Bắc; ra hoa đẹp vào tháng 3–6.",
+      "central": "Sinh trưởng tốt tại các khu rừng ẩm Bắc Trung Bộ dưới tán cây lớn.",
+      "south": "Có thể trồng bảo tồn chuyển vị tại vườn thực vật râm mát ẩm.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Không khai thác lá/vỏ thân hoang dã trong rừng phòng hộ và vườn quốc gia."
+    },
+    "related_plant_ids": [
+      "endemic-100",
+      "endemic-98",
+      "endemic-102"
+    ],
+    "reference_sources": [
+      {
+        "title": "Goniothalamus macrocalyx Bân — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Antioxidant and α-glucosidase inhibitory activities of Goniothalamus macrocalyx",
+        "organization": "VAST Vietnam / Phytochemical Studies",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Hòa Bình",
+        "Ninh Bình",
+        "Thanh Hóa",
+        "Nghệ An"
+      ],
+      "distribution_provinces_en": [
+        "Hoa Binh",
+        "Ninh Binh",
+        "Thanh Hoa",
+        "Nghe An"
+      ],
+      "elevation_range_m": "200–1.000 m (tầng dưới rừng thường xanh ẩm)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Dược liệu đặc hữu Việt Nam giàu tiềm năng hóa thực vật; cần bảo tồn nguyên vị tầng dưới rừng thường xanh.",
+      "conservation_note_en": "Vietnam-endemic medicinal treelet with notable phytochemical potential; prioritize in-situ understory conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Màu cau trắng",
+      "Dược liệu",
+      "Annonaceae"
+    ],
+    "image_sha256": "388519853a6990bcfb5d2fb62b52caaf7b8f9ce137c5b019c579d49a20f3237a"
+  },
+  {
+    "id": "endemic-102",
+    "slug": "vu-huong-cinnamomum-balansae",
+    "common_name": "Vù Hương (Gù Hương Bắc Bộ)",
+    "common_name_en": "Balansa’s Camphor Tree (Cinnamomum balansae)",
+    "scientific_name": "Cinnamomum balansae",
+    "aliases": [
+      "Gù hương",
+      "Xá xị Bắc Bộ",
+      "Balansa cinnamon tree"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/vu-huong-cinnamomum-balansae.webp",
+    "image_credit": "Hungda (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Cây gỗ lớn thường xanh lâu năm (cao 20–30 m); tích lũy tinh dầu thơm quý trong gỗ và rễ",
+    "container_suitable": false,
+    "description": "Loài cây gỗ tinh dầu dược liệu danh tiếng bậc nhất Việt Nam (mô tả khoa học bởi H. Lecomte năm 1913 từ mẫu chuẩn của B. Balansa tại miền Bắc Việt Nam). Tinh dầu chiết xuất từ gỗ và rễ Vù Hương có mùi thơm xá xị đặc trưng, từ lâu dùng trong Nam dược xoa bóp giảm đau phong thấp và trừ hàn. Do bị khai thác gỗ và tinh dầu quá mức, loài hiện xếp hạng **Nguy cấp (IUCN EN)** và thuộc **Nhóm IIA** Nghị định 84/2021/NĐ-CP.",
+    "description_en": "A celebrated aromatic timber and medicinal forest tree originally described by H. Lecomte in 1913 from B. Balansa’s northern Vietnam collections. Valued in traditional Vietnamese remedies for its sassafras-scented essential oil used topically for rheumatism, it is currently listed as Endangered (IUCN EN) and protected under Vietnam Decree 84 Group IIA.",
+    "quick_answer": "Vù Hương (Cinnamomum balansae) là cây gỗ tinh dầu dược liệu quý bản địa Việt Nam (độ cao 100–900 m), xếp hạng Nguy cấp (IUCN EN) và Nhóm IIA Nghị định 84/2021. Cây ưa đất rừng sâu pH 5.0–6.2, che bóng 50% khi còn nhỏ; nghiêm cấm chặt hạ khai thác tự nhiên.",
+    "botanical_details": {
+      "family": "Lauraceae (Họ Long Não)",
+      "native_range": "Đặc hữu hẹp Việt Nam (POWO Kew: Native to Vietnam — rừng thường xanh miền Bắc và Bắc Trung Bộ như Phú Thọ, Vĩnh Phúc, Ninh Bình, Thanh Hóa, Nghệ An)",
+      "soil_ph": "Đất feralit tầng sâu giàu mùn, thoát nước tốt, pH 5.0–6.2",
+      "ecological_features": [
+        "Mô tả khoa học năm 1913 bởi H. Lecomte, vinh danh nhà thực vật học Benedict Balansa",
+        "Xếp hạng Nguy cấp (EN) trên Sách Đỏ IUCN và Nhóm IIA Nghị định 84/2021/NĐ-CP",
+        "Cây gỗ lớn cao 20–30 m, vỏ và gỗ chứa tinh dầu thơm xá xị giàu safrole và cineole",
+        "Tái sinh tự nhiên dưới tán rừng rất thấp do hạt dễ mất sức nảy mầm và bị chặt phá trước tuổi kết hạt"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm Nam dược dùng tinh dầu pha loãng xoa bóp ngoài da giúp làm ấm, hỗ trợ giảm đau nhức xương khớp và phong thấp",
+        "Xông hương hoặc pha dầu xoa giúp giảm cảm lạnh, nghẹt mũi và xua đuổi côn trùng"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Tinh dầu cất từ cành lá tỉa hoặc gỗ trồng hợp pháp (tuyệt đối không chặt hạ cây rừng tự nhiên)",
+        "Hoạt chất đặc trưng: Tinh dầu giàu safrole, 1,8-cineole, camphor và linalool"
+      ],
+      "disclaimer": "CHỈ DÙNG NGOÀI DA ĐÃ PHA LOÃNG: tinh dầu Vù Hương chứa tỷ lệ safrole đáng kể — không được uống trực tiếp vì safrole có nguy cơ gây độc gan nếu dùng đường uống kéo dài. Nghiêm cấm khai thác cây rừng tự nhiên (Nhóm IIA)."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Gieo hạt tươi ngay sau khi thu hoạch từ cây mẹ hợp pháp",
+        "instruction": "Quả chín tháng 9–11 cần xát bỏ vỏ thịt và gieo ngay trong bầu đất ẩm vì hạt họ Long Não mất sức nảy mầm rất nhanh."
+      },
+      {
+        "step": 2,
+        "title": "Che bóng 50% giai đoạn vườn ươm 1–2 năm đầu",
+        "instruction": "Cây con ưa bóng râm vừa phải; khi cao trên 1 m mới trồng ra đất rộng đón nắng hoàn toàn trong dự án rừng bản địa."
+      },
+      {
+        "step": 3,
+        "title": "Trồng đất tầng sâu thoát nước tốt cho rừng sinh thái",
+        "instruction": "Không phù hợp trồng chậu lâu dài; nên trồng làm cây khung vườn rừng hoặc phục hồi rừng gỗ lớn bản địa."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tại sao tinh dầu Vù Hương chỉ nên dùng xoa bóp ngoài da mà không uống?",
+        "answer": "Do tinh dầu Vù Hương chứa hàm lượng safrole cao; các cơ quan y tế khuyến cáo không tiêu thụ safrole qua đường uống vì nguy cơ ảnh hưởng gan."
+      },
+      {
+        "question": "Vù Hương có được phép tự ý khai thác trong rừng không?",
+        "answer": "Không: loài thuộc Nhóm IIA Nghị định 84/2021/NĐ-CP và IUCN EN, bị hạn chế và kiểm soát nghiêm ngặt mọi hành vi khai thác, vận chuyển, buôn bán."
+      }
+    ],
+    "seasonality": {
+      "north": "Vùng phân bố chính tại miền Bắc (Vĩnh Phúc, Phú Thọ, Ninh Bình); ra hoa tháng 3–5, chín quả tháng 9–11.",
+      "central": "Phân bố tự nhiên tại Thanh Hóa, Nghệ An, Hà Tĩnh; trồng rừng tốt đầu mùa mưa.",
+      "south": "Có thể trồng bảo tồn chuyển vị tại đất đỏ bazan tầng sâu Đông Nam Bộ.",
+      "best_months": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "warning": "Loài Nguy cấp (IUCN EN) & Nhóm IIA Nghị định 84/2021: nghiêm cấm khai thác tự nhiên; tinh dầu không dùng đường uống."
+    },
+    "related_plant_ids": [
+      "endemic-27",
+      "endemic-76",
+      "endemic-100"
+    ],
+    "reference_sources": [
+      {
+        "title": "Cinnamomum balansae Lecomte — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Cinnamomum balansae — The IUCN Red List of Threatened Species (Endangered, EN)",
+        "organization": "IUCN Red List / VNUF Vietnam",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "title": "Nghị định 84/2021/NĐ-CP — Danh mục thực vật rừng nguy cấp, quý, hiếm (Nhóm IIA)",
+        "organization": "Chính phủ Việt Nam"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "EN",
+      "vietnam_decree_84": "IIA",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Vĩnh Phúc",
+        "Phú Thọ",
+        "Ninh Bình",
+        "Thanh Hóa",
+        "Nghệ An"
+      ],
+      "distribution_provinces_en": [
+        "Vinh Phuc",
+        "Phu Tho",
+        "Ninh Binh",
+        "Thanh Hoa",
+        "Nghe An"
+      ],
+      "elevation_range_m": "100–900 m (rừng thường xanh lá rộng ẩm)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cây gỗ dược liệu Nguy cấp (IUCN EN, Nhóm IIA NĐ 84/2021); ưu tiên nhân giống trồng phục hồi rừng bản địa và cấm chặt phá cây hoang dã.",
+      "conservation_note_en": "Endangered (IUCN EN, Decree 84 Group IIA) aromatic forest tree; prioritize native reforestation and strictly forbid wild logging."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Vù hương",
+      "IUCN EN",
+      "Nhóm IIA",
+      "Lauraceae"
+    ],
+    "image_sha256": "b2917a58ecab8220edaed70beae9c9b1dfad415221a9e95726a97c78170d620b"
+  },
+  {
+    "id": "endemic-103",
+    "slug": "gung-den-bach-ma-distichochlamys-citrea",
+    "common_name": "Gừng Đen Bạch Mã (Riềng Chanh)",
+    "common_name_en": "Bach Ma Endemic Black Ginger (Distichochlamys citrea)",
+    "scientific_name": "Distichochlamys citrea",
+    "aliases": [
+      "Gừng đen miền Trung",
+      "Riềng chanh Bạch Mã",
+      "Citron distichochlamys"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/gung-den-bach-ma-distichochlamys-citrea.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo đa niên dưới tán rừng ẩm; ra cụm hoa vàng chanh rực rỡ vào mùa Hè – Thu",
+    "container_suitable": true,
+    "description": "Loài chuẩn (type species) của **chi *Distichochlamys*** — một **CHI thực vật 100% đặc hữu của Việt Nam** không tồn tại ở bất kỳ quốc gia nào khác trên Trái Đất! Được M.F. Newman phát hiện tại Vườn Quốc gia Bạch Mã (Thừa Thiên Huế) và công bố năm 1995. Người dân bản địa miền Trung gọi là Gừng Đen, sử dụng thân rễ giàu tinh dầu thơm mùi sả chanh trong bài thuốc dân gian trị đau bụng, cảm lạnh và kháng viêm.",
+    "description_en": "The type species of Distichochlamys — a ginger genus 100% endemic to Vietnam found naturally nowhere else on Earth! Discovered in Bach Ma National Park (Thua Thien Hue) and published by M.F. Newman in 1995, its dark aromatic rhizomes are traditionally used in central Vietnam folk remedies for digestive upset, colds, and inflammation.",
+    "quick_answer": "Gừng Đen Bạch Mã (Distichochlamys citrea) là loài chuẩn của chi Gừng 100% đặc hữu Việt Nam (VQG Bạch Mã, độ cao 200–1.000 m), công bố năm 1995. Cây ưa bóng râm 60–75%, đất mùn ẩm pH 5.2–6.2, nở hoa vàng chanh tháng 6–10 và có giá trị dược liệu tinh dầu quý.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng mưa thường xanh VQG Bạch Mã (Thừa Thiên Huế) và vùng lân cận miền Trung",
+      "soil_ph": "Đất mùn lá rừng ẩm tơi xốp, giàu hữu cơ, thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Loài chuẩn lập nên chi Distichochlamys — một trong số rất ít chi thực vật bậc cao 100% đặc hữu Việt Nam (M.F. Newman, 1995)",
+        "Cụm hoa có lá bắc xếp hai dãy đều đặn (distichous) rất đặc trưng, nở bông màu vàng chanh tươi sáng",
+        "Thân rễ màu sẫm giàu tinh dầu chứa 1,8-cineole, citral và geraniol với hương thơm chanh sả dễ chịu",
+        "Chịu râm ẩm xuất sắc, dễ nhân giống bảo tồn bằng tách thân rễ từ bộ sưu tập vườn thực vật hợp pháp"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm dân gian miền Trung dùng hỗ trợ làm ấm bụng, giảm đầy hơi, đau bụng lạnh và cảm mạo",
+        "Nghiên cứu dược học ghi nhận hoạt tính kháng khuẩn, kháng nấm và chống oxy hóa rõ rệt của tinh dầu thân rễ"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ (từ nguồn trồng bảo tồn nghiên cứu, không đào bới trong VQG Bạch Mã)",
+        "Hoạt chất đặc trưng: Tinh dầu giàu 1,8-cineole, citral, geraniol, nhóm phenolic và flavonoid"
+      ],
+      "disclaimer": "Thông tin chỉ nhằm mục đích tham khảo khoa học – ethnobotany. Không tự ý khai thác củ rừng; người bị viêm loét dạ dày cấp hoặc phụ nữ mang thai cần tham khảo ý kiến bác sĩ trước khi dùng dược liệu nhóm Gừng có tinh dầu mạnh."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhân giống bảo tồn bằng tách thân rễ có mầm khỏe",
+        "instruction": "Chọn cụm thân rễ từ vườn bảo tồn hợp pháp, tách đoạn 2–3 đốt có mắt ngủ và trồng cạn cách mặt đất 2–3 cm."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dưới tán râm ẩm 65% bằng hỗn hợp mùn lá",
+        "instruction": "Dùng đất thịt nhẹ trộn mùn lá mục, vỏ thông nhỏ và đá perlite; tránh nắng trực tiếp buổi trưa làm cháy lá."
+      },
+      {
+        "step": 3,
+        "title": "Tưới giữ ẩm đều quanh năm và bón hữu cơ nhẹ",
+        "instruction": "Tưới 3–4 lần/tuần vào mùa nóng, phủ lớp lá mục giữ ẩm mát để bụi gừng đẻ nhánh khỏe và trổ hoa vàng chanh."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Gừng Đen Bạch Mã (Distichochlamys citrea) có phải là Ngải Đen (Kaempferia parviflora) của Thái Lan không?",
+        "answer": "Hoàn toàn khác: Ngải Đen (Kaempferia parviflora) phân bố rộng ở Thái Lan/Đông Dương, còn Gừng Đen Bạch Mã thuộc chi Distichochlamys 100% chỉ có duy nhất tại Việt Nam."
+      },
+      {
+        "question": "Chi Distichochlamys đặc hữu Việt Nam có tất cả bao nhiêu loài?",
+        "answer": "Hiện khoa học ghi nhận 4 loài đều 100% đặc hữu Việt Nam: D. citrea (Bạch Mã), D. orlowii (Gia Lai), D. benenica (Bến En) và D. rubrostriata (Tam Đảo)."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng tốt trong vườn râm ẩm mùa xuân – thu, giữ ấm rễ mùa đông.",
+      "central": "Vùng phân bố bản địa tại VQG Bạch Mã (Thừa Thiên Huế); nở hoa đẹp tháng 6–10.",
+      "south": "Phát triển xanh mướt quanh năm dưới tán cây vườn nhiệt đới.",
+      "best_months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Nghiêm cấm đào thân rễ hoang dã trong VQG Bạch Mã và các khu bảo tồn miền Trung."
+    },
+    "related_plant_ids": [
+      "endemic-104",
+      "endemic-105",
+      "endemic-106"
+    ],
+    "reference_sources": [
+      {
+        "title": "Distichochlamys citrea M.F.Newman — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Distichochlamys, a new genus from Vietnam (Edinburgh Journal of Botany, 1995)",
+        "author": "M. F. Newman",
+        "organization": "Royal Botanic Garden Edinburgh / Hue University",
+        "url": "https://www.rbge.org.uk/"
+      },
+      {
+        "title": "Chemical composition and antimicrobial activity of Distichochlamys citrea essential oil",
+        "organization": "PubMed / NIH National Library of Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thừa Thiên Huế",
+        "Quảng Nam",
+        "Đà Nẵng"
+      ],
+      "distribution_provinces_en": [
+        "Thua Thien Hue",
+        "Quang Nam",
+        "Da Nang"
+      ],
+      "elevation_range_m": "200–1.000 m (rừng mưa thường xanh Bạch Mã – Trường Sơn Trung)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Loài chuẩn của chi đặc hữu 100% Việt Nam Distichochlamys; ưu tiên bảo tồn nguyên vị và phát triển vùng trồng dược liệu hợp pháp.",
+      "conservation_note_en": "Type species of the 100% Vietnam-endemic genus Distichochlamys; prioritize in-situ protection and legal nursery propagation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Gừng đen",
+      "Distichochlamys",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "eb951c36576088ad64be34d1f32c0cd65547338c0b99860fc5ace219741fbddb"
+  },
+  {
+    "id": "endemic-104",
+    "slug": "gung-den-tay-nguyen-distichochlamys-orlowii",
+    "common_name": "Gừng Đen Tây Nguyên (Gừng Đen Orlow)",
+    "common_name_en": "Orlow’s Endemic Ginger (Distichochlamys orlowii)",
+    "scientific_name": "Distichochlamys orlowii",
+    "aliases": [
+      "Gừng đen Gia Lai",
+      "Gừng đen Orlow",
+      "Central Highlands distichochlamys"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/gung-den-tay-nguyen-distichochlamys-orlowii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo đa niên dưới tán rừng Tây Nguyên; nở hoa vàng tươi lá bắc xanh đỏ vào mùa Mưa",
+    "container_suitable": true,
+    "description": "Loài thứ hai thuộc **chi *Distichochlamys* 100% đặc hữu Việt Nam**, được K. Larsen & M.F. Newman mô tả khoa học năm 2001 từ vùng rừng nguyên sinh Gia Lai (Tây Nguyên). Thân rễ thơm và phần khí sinh được đồng bào Tây Nguyên dùng làm thuốc dân gian hỗ trợ tiêu hóa và giảm viêm; nhiều nghiên cứu hóa thực vật hiện đại xác nhận hàm lượng phenolic, flavonoid cao và hoạt tính kháng khuẩn, chống oxy hóa rất ấn tượng.",
+    "description_en": "A strictly Vietnam-endemic member of the endemic genus Distichochlamys, described by K. Larsen & M.F. Newman in 2001 from Gia Lai in the Central Highlands. Traditionally used by local communities for digestive discomfort and inflammation, its extracts exhibit high phenolic/flavonoid content and strong antioxidant and antimicrobial activities.",
+    "quick_answer": "Gừng Đen Tây Nguyên (Distichochlamys orlowii) là cây thuốc Nam thuộc chi 100% đặc hữu Việt Nam (Gia Lai, độ cao 500–1.000 m), công bố năm 2001. Cây ưa bóng râm 60–70%, đất đỏ bazan giàu mùn pH 5.2–6.2, nở hoa vàng vào tháng 6–10.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm khu vực Kon Ka Kinh – Kon Chư Răng, tỉnh Gia Lai (Tây Nguyên)",
+      "soil_ph": "Đất đỏ bazan tơi xốp giàu mùn lá mục, thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2001 bởi K. Larsen & M.F. Newman trong chi đặc hữu 100% Việt Nam Distichochlamys",
+        "Cụm hoa sát mặt đất có lá bắc xếp hai dãy ánh đỏ xanh, bung hoa màu vàng tươi rực rỡ vào mùa mưa",
+        "Dịch chiết thân rễ và lá giàu hợp chất phenolic, flavonoid với hoạt tính kháng oxy hóa và kháng khuẩn in-vitro cao",
+        "Ưa khí hậu mát ẩm tầng dưới rừng thường xanh Tây Nguyên, ít sâu bệnh khi trồng bảo tồn"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Dân gian Tây Nguyên sử dụng hỗ trợ làm dịu rối loạn tiêu hóa, đầy bụng và các tình trạng viêm nhiễm nhẹ",
+        "Nghiên cứu dược học ghi nhận tiềm năng chống oxy hóa và ức chế vi khuẩn gây bệnh trong thử nghiệm phòng thí nghiệm"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ và phần khí sinh (từ nguồn trồng bảo tồn nghiên cứu)",
+        "Hoạt chất đặc trưng: Tinh dầu terpenoid, phenolic tổng số, flavonoid và diarylheptanoids"
+      ],
+      "disclaimer": "Thông tin mang tính tham khảo khoa học – dược liệu học; không thay thế điều trị y tế chuyên khoa và nghiêm cấm đào củ hoang dã trong rừng bảo tồn Tây Nguyên."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tách thân rễ từ cây trồng bảo tồn vào đầu mùa mưa",
+        "instruction": "Chọn đoạn thân rễ khỏe có 2–3 mắt mầm từ vườn giống hợp pháp, trồng trong chậu sâu hoặc luống mùn ẩm."
+      },
+      {
+        "step": 2,
+        "title": "Duy trì tán che 60% và nền đất bazan giàu hữu cơ",
+        "instruction": "Phối trộn đất thịt nhẹ, phân hữu cơ hoai mục, vỏ thông nhỏ và đá perlite để giữ ẩm mà không úng."
+      },
+      {
+        "step": 3,
+        "title": "Tưới đều mùa sinh trưởng và giảm nhẹ cuối mùa khô",
+        "instruction": "Tưới 3 lần/tuần mùa nóng, phủ lá khô giữ ẩm cho rễ; hạn chế phân đạm hóa học quá liều."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Gừng Đen Tây Nguyên khác gì Gừng Đen Bạch Mã?",
+        "answer": "D. orlowii phân bố ở cao nguyên Gia Lai với lá bắc cụm hoa có sắc đỏ xanh đặc trưng và thành phần tinh dầu khác biệt so với D. citrea ở Bạch Mã (Huế)."
+      },
+      {
+        "question": "Có thể trồng Gừng Đen Tây Nguyên làm cây cảnh dược liệu trong vườn nhà không?",
+        "answer": "Rất đẹp nếu có góc vườn râm mát giàu ẩm; chỉ sử dụng giống nhân bản hợp pháp từ vườn thực vật hoặc nhà vườn bảo tồn."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển tốt mùa xuân – thu trong vườn râm ẩm, tránh gió lạnh gắt mùa đông.",
+      "central": "Vùng phân bố bản địa tại Gia Lai (Tây Nguyên); hoa nở đẹp tháng 6–10.",
+      "south": "Sinh trưởng khỏe quanh năm dưới tán cây vườn nhiệt đới.",
+      "best_months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Nghiêm cấm thu hái thân rễ hoang dã tại VQG Kon Ka Kinh và Khu BTTN Kon Chư Răng."
+    },
+    "related_plant_ids": [
+      "endemic-103",
+      "endemic-105",
+      "endemic-107"
+    ],
+    "reference_sources": [
+      {
+        "title": "Distichochlamys orlowii K.Larsen & M.F.Newman — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Phytochemical profile, antioxidant and antimicrobial activities of Distichochlamys orlowii",
+        "organization": "PubMed / NIH National Library of Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Gia Lai",
+        "Kon Tum"
+      ],
+      "distribution_provinces_en": [
+        "Gia Lai",
+        "Kon Tum"
+      ],
+      "elevation_range_m": "500–1.000 m (rừng thường xanh ẩm Tây Nguyên)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Thành viên quý của chi đặc hữu 100% Việt Nam Distichochlamys; bảo vệ rừng nguyên sinh Gia Lai và phát triển nhân giống ngoại vị.",
+      "conservation_note_en": "Member of the 100% Vietnam-endemic genus Distichochlamys; protect Gia Lai rainforests and expand legal ex-situ propagation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Gừng đen",
+      "Distichochlamys",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "55627687f06c7add14f237cc6a56bcc67804da33aac9f8dbae6a001b11684db5"
+  },
+  {
+    "id": "endemic-105",
+    "slug": "gung-den-ben-en-distichochlamys-benenica",
+    "common_name": "Gừng Đen Bến En",
+    "common_name_en": "Ben En Endemic Ginger (Distichochlamys benenica)",
+    "scientific_name": "Distichochlamys benenica",
+    "aliases": [
+      "Gừng rừng Bến En",
+      "Gừng đen Thanh Hóa",
+      "Ben En distichochlamys"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/gung-den-ben-en-distichochlamys-benenica.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo đa niên tầng dưới rừng; ra cụm hoa vàng kem sát đất vào mùa Hè – Thu",
+    "container_suitable": true,
+    "description": "Loài thứ ba trong **chi *Distichochlamys* 100% đặc hữu Việt Nam**, được Nguyễn Quốc Bình & Jana Leong-Škorničková phát hiện và công bố khoa học năm 2012 từ Vườn Quốc gia Bến En (tỉnh Thanh Hóa). Thân rễ giàu tinh dầu thơm dịu đặc trưng họ Gừng được ghi nhận sử dụng trong bài thuốc dân gian địa phương vùng Bắc Trung Bộ để làm ấm cơ thể và hỗ trợ tiêu hóa.",
+    "description_en": "A strictly Vietnam-endemic species of the unique genus Distichochlamys, discovered in Ben En National Park (Thanh Hoa Province) and described by Q.B. Nguyen & J. Leong-Škorničková in 2012. Its aromatic rhizomes are valued in local folk remedies for warming digestion and relieving chills.",
+    "quick_answer": "Gừng Đen Bến En (Distichochlamys benenica) là cây thuốc Nam thuộc chi 100% đặc hữu Việt Nam (VQG Bến En, Thanh Hóa, độ cao 100–400 m), công bố năm 2012. Cây ưa bóng râm 60–70%, đất mùn rừng ẩm pH 5.2–6.2, nở hoa vàng kem vào tháng 5–9.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — chỉ ghi nhận trong rừng thường xanh đất thấp Vườn Quốc gia Bến En, tỉnh Thanh Hóa",
+      "soil_ph": "Đất phù sa ven khe suối và đất mùn rừng tơi ẩm, pH 5.2–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2012 bởi TS. Nguyễn Quốc Bình (Bảo tàng Thiên nhiên VN) và J. Leong-Škorničková",
+        "Thuộc chi Distichochlamys 100% đặc hữu Việt Nam, nổi bật với cụm hoa sát gốc lá bắc xanh nhạt xếp hai dãy",
+        "Thân rễ giàu tinh dầu thơm dễ chịu, thích nghi tốt độ cao thấp 100–400 m nên dễ thuần dưỡng bảo tồn hơn nhóm núi cao",
+        "Phân bố tự nhiên rất hẹp, gắn liền với sinh cảnh rừng thường xanh ẩm quanh hồ sông Mực – VQG Bến En"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm dân gian địa phương dùng hỗ trợ tiêu hóa, giảm đầy trướng và làm ấm cơ thể khi nhiễm lạnh",
+        "Tiềm năng nghiên cứu kháng viêm và kháng khuẩn tương đồng các loài cùng chi Distichochlamys"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ thơm (chỉ nghiên cứu/sử dụng từ nguồn trồng bảo tồn hợp pháp)",
+        "Hoạt chất đặc trưng: Tinh dầu monoterpene/sesquiterpene, flavonoid và hợp chất phenolic tự nhiên"
+      ],
+      "disclaimer": "Thông tin chỉ nhằm mục đích tham khảo thực vật – dược liệu học; không tự ý khai thác cây trong VQG Bến En và không dùng thay thế thuốc điều trị y khoa."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tách thân rễ từ bộ sưu tập vườn bảo tồn hợp pháp",
+        "instruction": "Trồng đoạn thân rễ có mầm khỏe vào chậu sâu hoặc luống râm giàu mùn lá, tưới đẫm giữ ẩm ban đầu."
+      },
+      {
+        "step": 2,
+        "title": "Bố trí dưới tán che 60–70% tránh nắng gắt",
+        "instruction": "Đặt ở vườn râm mát, đất thịt nhẹ trộn mùn lá mục và đá perlite đảm bảo thoát nước tốt."
+      },
+      {
+        "step": 3,
+        "title": "Giữ ẩm đều mùa hè và giảm nhẹ tưới mùa đông",
+        "instruction": "Tưới 3 lần/tuần vào mùa nóng, bón hữu cơ hoai mục 2–3 tháng/lần để bụi gừng khỏe mạnh."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Gừng Đen Bến En có dễ trồng hơn các loài gừng núi cao không?",
+        "answer": "Có, vì phân bố tự nhiên ở độ cao thấp 100–400 m tại Thanh Hóa nên cây chịu nóng ấm tốt hơn nhiều so với các loài rừng mây trên 1.200 m."
+      },
+      {
+        "question": "Tại sao cần bảo vệ nghiêm ngặt quần thể Gừng Đen Bến En ngoài tự nhiên?",
+        "answer": "Vì vùng phân bố hoang dã cực kỳ hẹp tại VQG Bến En; mọi hành vi đào củ tự phát đều có thể xóa sổ quần thể gốc."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển rất tốt ở vườn râm ẩm đồng bằng và trung du Bắc Bộ; nở hoa tháng 5–9.",
+      "central": "Vùng phân bố bản địa tại VQG Bến En (Thanh Hóa); sinh trưởng mạnh mùa mưa.",
+      "south": "Thích nghi tốt dưới tán vườn nhiệt đới có bóng râm 60%.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Nghiêm cấm đào bới thân rễ hoang dã trong VQG Bến En (Thanh Hóa)."
+    },
+    "related_plant_ids": [
+      "endemic-103",
+      "endemic-104",
+      "endemic-106"
+    ],
+    "reference_sources": [
+      {
+        "title": "Distichochlamys benenica Q.B.Nguyen & Škorničk. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Distichochlamys benenica (Zingiberaceae), a new species from Vietnam (Gardens’ Bulletin Singapore, 2012)",
+        "author": "Q. B. Nguyen & J. Leong-Škorničková",
+        "organization": "Singapore Botanic Gardens / VAST",
+        "url": "https://www.nparks.gov.sg/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thanh Hóa"
+      ],
+      "distribution_provinces_en": [
+        "Thanh Hoa"
+      ],
+      "elevation_range_m": "100–400 m (rừng thường xanh đất thấp VQG Bến En)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Đặc hữu hẹp VQG Bến En (Thanh Hóa), thuộc chi đặc hữu 100% Việt Nam Distichochlamys; bảo tồn nguyên vị nghiêm ngặt.",
+      "conservation_note_en": "Narrowly endemic to Ben En National Park (Thanh Hoa) within Vietnam’s endemic genus Distichochlamys."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Gừng đen",
+      "Bến En",
+      "Distichochlamys",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "5d4ded94b33bb364d60fcc90495786a3bab49c85c02039b102fe9c38cedd455a"
+  },
+  {
+    "id": "endemic-106",
+    "slug": "gung-den-soc-do-distichochlamys-rubrostriata",
+    "common_name": "Gừng Đen Sọc Đỏ (Gừng Đen Tam Đảo)",
+    "common_name_en": "Red-Striped Endemic Ginger (Distichochlamys rubrostriata)",
+    "scientific_name": "Distichochlamys rubrostriata",
+    "aliases": [
+      "Gừng đen Tam Đảo",
+      "Gừng sọc đỏ",
+      "Red-striped distichochlamys"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/gung-den-soc-do-distichochlamys-rubrostriata.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo đa niên rừng ẩm miền Bắc; cụm hoa lá bắc sọc đỏ tía nở hoa vàng vào mùa Hè – Thu",
+    "container_suitable": true,
+    "description": "Loài thứ tư hoàn thiện trọn bộ **4 loài của chi *Distichochlamys* 100% đặc hữu Việt Nam**, được W.J. Kress & T. Rehse công bố khoa học năm 2003 từ vùng núi phía Bắc (VQG Tam Đảo, Vĩnh Phúc). Dễ nhận biết nhờ lá bắc cụm hoa có những đường sọc đỏ tía nổi bật ôm lấy bông hoa vàng tươi; tinh dầu thân rễ được nghiên cứu giàu hoạt chất sinh học kháng viêm và chống oxy hóa.",
+    "description_en": "Completing all four species of the 100% Vietnam-endemic genus Distichochlamys, this montane ginger was described by W.J. Kress & T. Rehse in 2003 from northern Vietnam (Tam Dao). Easily recognized by its green-and-burgundy striped bracts framing bright yellow flowers, its aromatic rhizomes are studied for anti-inflammatory and antioxidant essential oils.",
+    "quick_answer": "Gừng Đen Sọc Đỏ (Distichochlamys rubrostriata) là loài thuốc Nam thuộc chi 100% đặc hữu Việt Nam (Tam Đảo – Vĩnh Phúc, độ cao 400–1.000 m), công bố năm 2003. Cây ưa bóng râm 60–75%, đất mùn rừng ẩm pH 5.2–6.2, nở hoa tháng 6–9.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm vùng núi phía Bắc (VQG Tam Đảo, Vĩnh Phúc và lân cận)",
+      "soil_ph": "Đất mùn lá rừng tơi xốp giàu hữu cơ, thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2003 bởi W.J. Kress (Viện Smithsonian) & T. Rehse",
+        "Lá bắc cụm hoa xếp hai dãy có các sọc đỏ tía độc đáo (rubrostriata), hoa màu vàng tươi bắt mắt",
+        "Tinh dầu thân rễ giàu các hợp chất terpenoid có hoạt tính kháng khuẩn và chống oxy hóa tiềm năng",
+        "Cùng D. citrea, D. orlowii và D. benenica tạo nên bộ tứ trọn vẹn của chi đặc hữu Distichochlamys"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nghiên cứu hóa thực vật ghi nhận hoạt tính chống oxy hóa, kháng khuẩn và kháng viêm tiềm năng từ tinh dầu thân rễ",
+        "Dân gian vùng núi phía Bắc ghi nhận dùng ngoài da hoặc pha nước ấm hỗ trợ thư giãn, giảm cảm lạnh"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ giàu tinh dầu (phục vụ nghiên cứu dược học và bảo tồn nguồn gen)",
+        "Hoạt chất đặc trưng: Tinh dầu thơm (1,8-cineole, camphor, borneol), polyphenol và flavonoid"
+      ],
+      "disclaimer": "Thông tin chỉ mang tính tham khảo khoa học; không thu hái tự nhiên trong VQG Tam Đảo và không dùng thay thế thuốc chữa bệnh."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Trồng tách thân rễ từ nguồn giống bảo tồn hợp pháp",
+        "instruction": "Dùng đoạn thân rễ khỏe có mắt ngủ từ vườn thực vật, đặt trong bầu đất mùn ẩm thoáng rễ."
+      },
+      {
+        "step": 2,
+        "title": "Đặt ở nơi râm mát ẩm 60–75% bóng râm",
+        "instruction": "Cây ưa tiểu khí hậu mát ẩm sương mù giống Tam Đảo; tránh nắng gắt chiều và gió khô nóng."
+      },
+      {
+        "step": 3,
+        "title": "Giữ ẩm gốc đều mùa hè và che chắn rét khô mùa đông",
+        "instruction": "Tưới 3 lần/tuần mùa nóng, phủ lớp lá mục quanh gốc để thân rễ phát triển khỏe."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Làm sao phân biệt Gừng Đen Sọc Đỏ với 3 loài Distichochlamys còn lại?",
+        "answer": "Điểm nhận dạng rõ nhất là các sọc đỏ tía chạy dọc trên lá bắc xếp hai dãy ở cụm hoa sát gốc (tên khoa học rubrostriata nghĩa là sọc đỏ)."
+      },
+      {
+        "question": "Gừng Đen Sọc Đỏ có trồng được trong chậu ở ban công râm không?",
+        "answer": "Có thể trồng chậu sâu ở ban công hướng Bắc hoặc Đông râm mát có độ ẩm tốt, dùng giá thể mùn lá thoát nước nhanh."
+      }
+    ],
+    "seasonality": {
+      "north": "Vùng phân bố bản địa tại VQG Tam Đảo (Vĩnh Phúc); nở hoa đẹp tháng 6–9.",
+      "central": "Phù hợp vườn râm mát ẩm hoặc khu vực đồi núi.",
+      "south": "Trồng tốt dưới tán cây lớn có độ ẩm ổn định.",
+      "best_months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Nghiêm cấm thu hái thân rễ hoang dã trong VQG Tam Đảo."
+    },
+    "related_plant_ids": [
+      "endemic-103",
+      "endemic-104",
+      "endemic-105"
+    ],
+    "reference_sources": [
+      {
+        "title": "Distichochlamys rubrostriata W.J.Kress & Rehse — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Distichochlamys rubrostriata (Zingiberaceae), a new species from northern Vietnam (Brittonia, 2003)",
+        "author": "T. Rehse & W. J. Kress",
+        "organization": "Smithsonian Institution / NYBG",
+        "url": "https://powo.science.kew.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Vĩnh Phúc",
+        "Tuyên Quang"
+      ],
+      "distribution_provinces_en": [
+        "Vinh Phuc",
+        "Tuyen Quang"
+      ],
+      "elevation_range_m": "400–1.000 m (rừng thường xanh ẩm núi phía Bắc)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Thành viên phía Bắc của chi đặc hữu 100% Việt Nam Distichochlamys; bảo tồn nguyên vị trong VQG Tam Đảo.",
+      "conservation_note_en": "Northern representative of the 100% Vietnam-endemic genus Distichochlamys; protect in situ in Tam Dao National Park."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Gừng đen",
+      "Tam Đảo",
+      "Distichochlamys",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "ba597e92c19879776154e07dc128b45269223b6258c671383b665a43bb28ec69"
+  },
+  {
+    "id": "endemic-107",
+    "slug": "sa-nhan-rung-viet-nam-conamomum-vietnamense",
+    "common_name": "Sa Nhân Rừng Việt Nam",
+    "common_name_en": "Vietnamese Forest Cardamom (Conamomum vietnamense)",
+    "scientific_name": "Conamomum vietnamense",
+    "aliases": [
+      "Thảo quả rừng Việt Nam",
+      "Sa nhân Tây Nguyên",
+      "Vietnam conamomum"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/sa-nhan-rung-viet-nam-conamomum-vietnamense.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Thân thảo lớn họ Gừng đa niên (cao 1,5–2,5 m); ra hoa sát gốc mùa Xuân – Hè, kết quả chùm mùa Thu",
+    "container_suitable": false,
+    "description": "Loài dược liệu họ Gừng nhóm Sa Nhân – Thảo Quả **100% đặc hữu Việt Nam**, được TS. Lý Ngọc Sâm & Hoàng Thanh Sơn phát hiện và công bố khoa học năm 2018 từ vùng rừng núi Tây Nguyên. Loài đã được các nhà dược học Việt Nam nghiên cứu chuẩn hóa đặc điểm giải phẫu – vi học dược liệu nhằm nhận diện chính xác nguồn gen bản địa quý giá và phát triển mô hình trồng dược liệu dưới tán rừng bền vững.",
+    "description_en": "A strictly Vietnam-endemic forest cardamom of the Zingiberaceae family, discovered in the Central Highlands and described by N.S. Ly & T.S. Hoang in 2018. Standardized in recent Vietnamese pharmacognostic studies, it represents a valuable native genetic resource for sustainable under-canopy medicinal agroforestry.",
+    "quick_answer": "Sa Nhân Rừng Việt Nam (Conamomum vietnamense) là loài dược liệu họ Gừng 100% đặc hữu Tây Nguyên (độ cao 600–1.300 m), công bố năm 2018. Cây ưa tán rừng che 50–70%, đất mùn ẩm tơi pH 5.0–6.0, ra hoa tháng 4–6 và kết chùm quả thơm tinh dầu vào tháng 8–10.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm ven suối vùng Tây Nguyên (Lâm Đồng, Đắk Lắk, Khánh Hòa)",
+      "soil_ph": "Đất đỏ bazan hoặc đất mùn rừng ven suối giàu hữu cơ, pH 5.0–6.0",
+      "ecological_features": [
+        "Công bố khoa học năm 2018 bởi TS. Lý Ngọc Sâm và Hoàng Thanh Sơn, mang quốc hiệu Việt Nam",
+        "Đã được nghiên cứu chuẩn hóa đặc điểm vi phẫu và nhận diện dược liệu học trên tạp chí quốc tế Biodiversitas",
+        "Thân giả cao 1,5–2,5 m tạo tầng thảm giữ ẩm và chống xói mòn tuyệt vời dưới tán rừng đầu nguồn",
+        "Chùm quả nang có gai mềm màu nâu đỏ mọc sát đất, chứa hạt giàu tinh dầu thơm cay đặc trưng nhóm Sa Nhân"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nhóm dược liệu Sa Nhân – Thảo Quả trong Đông y và Nam dược truyền thống dùng hỗ trợ hành khí, kích thích tiêu hóa, giảm đầy bụng lạnh bụng",
+        "Là nguồn gen bản địa quý phục vụ nghiên cứu tiêu chuẩn hóa dược liệu và phát triển nông lâm kết hợp dưới tán rừng"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Hạt chín và thân rễ (chỉ thu hoạch từ mô hình trồng bảo tồn dưới tán rừng hợp pháp)",
+        "Hoạt chất đặc trưng: Tinh dầu thơm nhóm borneol, camphor, 1,8-cineole và hợp chất phenolic"
+      ],
+      "disclaimer": "Thông tin mang tính tham khảo khoa học – dược liệu học; không khai thác quả/thân rễ hoang dã trong rừng bảo tồn và không tự ý dùng thay thế thuốc điều trị."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Phát triển theo mô hình trồng dưới tán rừng 50–70% bóng râm",
+        "instruction": "Không phù hợp chậu nhỏ ban công; nên trồng trong vườn rừng, đồi cây ăn quả hoặc dự án nông lâm kết hợp có độ ẩm cao."
+      },
+      {
+        "step": 2,
+        "title": "Nhân giống bằng tách nhánh thân rễ đầu mùa mưa",
+        "instruction": "Chọn bụi khỏe có 2–3 thân giả từ vườn giống hợp pháp, trồng cách nhau 1,2–1,5 m trên đất giàu mùn lá."
+      },
+      {
+        "step": 3,
+        "title": "Giữ sạch gốc vào mùa hoa để côn trùng dễ thụ phấn",
+        "instruction": "Phát quang cỏ dại nhẹ quanh gốc vào tháng 4–6 vì cụm hoa mọc sát mặt đất; giữ lớp mùn lá mỏng giữ ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Sa Nhân Rừng Việt Nam khác gì Sa Nhân Tím (Wurfbainia longiligularis)?",
+        "answer": "C. vietnamense thuộc chi Conamomum và là loài 100% đặc hữu Việt Nam mới công bố năm 2018, khác biệt rõ về cấu trúc hoa, quả và đặc điểm vi phẫu dược liệu so với Sa Nhân Tím phân bố rộng ở Việt Nam – Trung Quốc."
+      },
+      {
+        "question": "Loài này có tiềm năng trồng kinh tế dưới tán rừng không?",
+        "answer": "Rất có triển vọng trong các mô hình nông lâm kết hợp giữ rừng Tây Nguyên nếu sử dụng nguồn giống nhân bản hợp pháp và có quy chuẩn thu hái bền vững."
+      }
+    ],
+    "seasonality": {
+      "north": "Có thể trồng thử nghiệm dưới tán rừng ẩm vùng trung du – miền núi, tránh sương muối.",
+      "central": "Vùng phân bố bản địa tại Tây Nguyên; nở hoa tháng 4–6, chín quả tháng 8–10.",
+      "south": "Phù hợp vườn rừng ẩm Đông Nam Bộ có tán cây lớn che nắng.",
+      "best_months": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "warning": "Không khai thác quả hoặc đào khóm hoang dã trong rừng đặc dụng Tây Nguyên."
+    },
+    "related_plant_ids": [
+      "endemic-103",
+      "endemic-104",
+      "endemic-79"
+    ],
+    "reference_sources": [
+      {
+        "title": "Conamomum vietnamense N.S.Lý & T.S.Hoang — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Botanical, anatomical and pharmacognostic characterization of Conamomum vietnamense (Biodiversitas)",
+        "organization": "Biodiversitas / VAST Vietnam",
+        "url": "https://smujo.id/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Lâm Đồng",
+        "Đắk Lắk",
+        "Khánh Hòa"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong",
+        "Dak Lak",
+        "Khanh Hoa"
+      ],
+      "elevation_range_m": "600–1.300 m (rừng thường xanh ẩm ven suối Tây Nguyên)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Dược liệu họ Gừng đặc hữu Tây Nguyên; tiềm năng bảo tồn kết hợp trồng dưới tán rừng bền vững.",
+      "conservation_note_en": "Central Highlands endemic forest cardamom; strong candidate for sustainable under-canopy medicinal agroforestry."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Sa nhân",
+      "Dược liệu",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "7cd0b2ad9de83d237451621497f9f02c5e53b42f721835f1ab10f8aba4b6a66d"
   }
 ];
 

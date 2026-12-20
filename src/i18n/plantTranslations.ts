@@ -27274,6 +27274,468 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       "Pebbles",
       "Japanese bamboo"
     ]
+  },
+  // === ENDEMIC BATCH 10: ENDEMIC MEDICINAL PLANTS (endemic-98..107) ===
+  "endemic-98": {
+    common_name: "Tonkin Croton Medicinal Shrub (Croton tonkinensis)",
+    aliases: ["Vietnamese bitter leaf croton", "Silver-backed medicinal croton"],
+    growth_time: "Perennial medicinal shrub (1–2 m); harvest leaves year-round after 6–8 months",
+    description: "One of the most iconic traditional medicinal shrubs of Vietnamese herbal medicine and strictly endemic to Vietnam according to Kew POWO (described by F. Gagnepain in 1922). Unmistakable for its glossy dark-green leaves coated beneath with silvery metallic scales, it has yielded numerous bioactive ent-kaurane diterpenoids in international phytochemical studies.",
+    quick_answer: "Croton tonkinensis is a strictly Vietnam-endemic traditional medicinal shrub (northern Vietnam, 10–600 m) recognized by its silvery leaf undersides. Easy to grow in sunny pots (4–6 h sun, pH 5.8–6.8) and traditionally used for digestive and skin support.",
+    botanical_details: {
+      family: "Euphorbiaceae (Spurge Family)",
+      native_range: "Endemic to Vietnam — native and widely grown in northern Vietnamese herbal gardens (Hanoi, Hoa Binh, Phu Tho, Bac Giang, Ninh Binh)",
+      soil_ph: "Well-drained organic sandy loam, pH 5.8–6.8",
+      ecological_features: [
+        "Described by F. Gagnepain in 1922; confirmed by Kew POWO as native exclusively to Vietnam",
+        "Lower leaf surfaces and young twigs covered in shimmering silvery peltate scales",
+        "Rich in ent-kaurane diterpenoids (crotonkinensins) studied for anti-inflammatory and antimicrobial properties",
+        "Readily conserved in home herbal gardens via simple stem-cutting propagation"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Traditional Vietnamese herbal remedies use leaf decoctions to soothe stomach discomfort, colitis, and diarrhea",
+        "Leaf baths are traditionally applied externally to calm mild skin rashes and blemishes",
+        "In-vitro studies report notable anti-inflammatory, antioxidant, and antibacterial bioactivity"
+      ],
+      preparation: [
+        "Parts studied / used: Fresh or dried leaves (not to be confused with Sophora flavescens root)",
+        "Key compounds: Ent-kaurane diterpenoids (crotonkinensins), flavonoids, tannins, and mild essential oils"
+      ],
+      disclaimer: "For botanical and ethnomedicinal reference only; not a substitute for professional medical care. Very bitter and cooling—pregnant women or those on prescription medication should consult a clinician."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Propagate easily from semi-hardwood cuttings", instruction: "Root 15–20 cm stem cuttings in damp sand-coir mix during spring or autumn; roots form in 20–30 days." },
+      { step: 2, title: "Provide 4–6 hours of direct sunlight", instruction: "Grow in well-drained 30 cm+ pots or garden beds; ample sun enhances leaf silvering and bioactive content." },
+      { step: 3, title: "Pinch tips for bushy foliage and harvest regularly", instruction: "Pinch at 40–50 cm height, water 2–3 times weekly, and feed organic compost every 1–2 months." }
+    ],
+    faqs: [
+      { question: "Is Croton tonkinensis the same as Sophora flavescens?", answer: "No; Croton tonkinensis is a Vietnam-endemic Euphorbiaceae shrub using leaves, whereas Sophora flavescens is a legume using roots." },
+      { question: "Does Croton tonkinensis grow well on sunny balconies?", answer: "Yes, it thrives in bright ventilated balcony pots with at least 4 hours of daily sun and crisp drainage." }
+    ],
+    seasonality: {
+      north: "Native core region; best propagated in spring (Feb–Apr) and autumn (Aug–Oct).",
+      central: "Grows vigorously year-round in sunny well-drained gardens.",
+      south: "Thrives in warm year-round sunshine with regular dry-season watering.",
+      best_months: [2, 3, 4, 8, 9, 10],
+      warning: "Do not consume high doses long-term without medical guidance; distinguish clearly from Sophora roots."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Croton tonkinensis", "Herbal", "Euphorbiaceae"]
+  },
+  "endemic-99": {
+    common_name: "Langbiang Vietnamese Ginseng (Panax vietnamensis var. langbianensis)",
+    aliases: ["Langbiang ginseng", "Lam Vien highland ginseng"],
+    growth_time: "Ultra-slow cloud-forest medicinal perennial (5–7 years to mature rhizome)",
+    description: "A strictly Vietnam-endemic ginseng variety discovered on the Langbiang Plateau (Lam Dong Province) and formally published by Vietnamese scientists N.V. Duy, V.T. Tran & L.N. Trieu in 2016. Closely allied to National Treasure Ngoc Linh Ginseng (Panax vietnamensis var. vietnamensis), it contains prized ocotillol-type saponins including Majonoside-R2.",
+    quick_answer: "Panax vietnamensis var. langbianensis is a strictly endemic highland ginseng of the Langbiang Plateau (Lam Dong, 1,600–2,100 m), published in 2016. Strictly protected under 75–85% cloud-forest canopy in cool 14–22°C acidic humus (pH 4.5–5.5).",
+    botanical_details: {
+      family: "Araliaceae (Ginseng Family)",
+      native_range: "Endemic to Vietnam — misty primary cloud forests of the Langbiang–Bidoup Plateau, Lam Dong Province",
+      soil_ph: "Deep airy acidic primary-forest leaf mold, pH 4.5–5.5",
+      ecological_features: [
+        "Published in 2016 by N.V. Duy, V.T. Tran & L.N. Trieu (Tay Nguyen Institute for Scientific Research)",
+        "Distinguished from var. vietnamensis by subtle inflorescence, seed, and rhizome-node traits",
+        "Rich in Vietnam-signature ocotillol saponins (Majonoside-R2) prized in pharmacology",
+        "Extremely small wild population vulnerable to illegal poaching"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Pharmacological studies highlight adaptogenic, anti-fatigue, and immune-supporting bioactivities",
+        "Preclinical research notes antioxidant and hepatoprotective properties"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizome and roots (strictly from legal conservation cultivation; never wild-harvested)",
+        "Key compounds: Dammarane and ocotillol-type triterpene saponins (Majonoside-R2), amino acids, and trace minerals"
+      ],
+      disclaimer: "Strictly protected endemic genetic resource. Pharmacological details are for scientific reference only; not a substitute for medical treatment."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Restrict conservation growing to >1,500 m cloud forests", instruction: "Requires cool 14–22°C highland humidity (>80%); cannot survive hot lowland cities." },
+      { step: 2, title: "Use chemical-free primary forest humus beds", instruction: "Sow legal conservation seed under 75–85% natural canopy shade on sloped leaf-mold beds." },
+      { step: 3, title: "Respect natural winter shoot dormancy", instruction: "Allow aerial stems to die back naturally at rainy-season end without disturbing resting rhizomes." }
+    ],
+    faqs: [
+      { question: "How does Langbiang Ginseng differ from Ngoc Linh and Lai Chau Ginseng?", answer: "Both var. vietnamensis (Ngoc Linh) and var. langbianensis (Langbiang) are 100% endemic to Vietnam, whereas var. fuscidiscus occurs in both Lai Chau and Yunnan (China)." },
+      { question: "Can Langbiang Ginseng grow in lowland home pots?", answer: "No; temperatures above 26°C and lowland pathogens rapidly kill it, and wild collection is strictly illegal." }
+    ],
+    seasonality: {
+      north: "Unsuitable for lowlands; research trials only above 1,600 m.",
+      central: "Native to Langbiang Plateau (Lam Dong); sprouts in spring, red berries ripen July–September.",
+      south: "Unsuitable for warm southern lowlands.",
+      best_months: [4, 5, 6, 7, 8, 9],
+      warning: "Strictly protected endemic genetic treasure: wild harvesting is prohibited."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Langbiang Ginseng", "Panax", "Araliaceae"]
+  },
+  "endemic-100": {
+    common_name: "Vietnamese Goniothalamus (Goniothalamus vietnamensis)",
+    aliases: ["Vietnam goniothalamus", "Black tonic shrub"],
+    growth_time: "Perennial understory woody shrub (1.5–3 m); yellowish-green flowers in spring–summer",
+    description: "A strictly Vietnam-endemic medicinal understory shrub formally described by Prof. Nguyen Tien Ban in 2000. Found in shaded evergreen forests such as Tam Dao, Hoa Binh, and Bu Gia Map, it is prized in Vietnamese folk medicine as a restorative tonic and digestive aid.",
+    quick_answer: "Goniothalamus vietnamensis is a strictly Vietnam-endemic medicinal shrub (100–900 m), described in 2000. Prefers 50–70% canopy shade and acidic humus soil (pH 5.2–6.2); legal nursery propagation is essential to halt wild root digging.",
+    botanical_details: {
+      family: "Annonaceae (Custard-Apple Family)",
+      native_range: "Endemic to Vietnam — humid evergreen forests of Vinh Phuc (Tam Dao), Hoa Binh, Ninh Binh, Thanh Hoa, and Binh Phuoc",
+      soil_ph: "Loose organic forest humus with crisp drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Described in 2000 by Prof. Nguyen Tien Ban in Flora of Vietnam",
+        "Dark-barked understory shrub bearing waxy three-petaled pale yellowish-green Annonaceae flowers",
+        "Wild populations face harvesting pressure for roots, prompting national seed/cutting propagation studies",
+        "Well-suited as an under-canopy medicinal crop in sustainable agroforestry"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Northern folk medicine traditionally uses decoctions to stimulate appetite, aid digestion, and restore stamina",
+        "Traditionally included in local postpartum recovery herbal preparations"
+      ],
+      preparation: [
+        "Parts studied / used: Roots and stems strictly from legal nursery cultivation (never wild-harvested)",
+        "Key compounds: Aristolactam alkaloids, styryl-lactones, flavonoids, and mild aromatic oils"
+      ],
+      disclaimer: "For ethnobotanical reference only. Annonaceae species contain potent secondary metabolites; avoid unsupervised high doses or use during pregnancy."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Source legal seed- or cutting-grown nursery plants", instruction: "Sow fresh legal conservation seeds promptly in damp humus; never buy wild-dug roots." },
+      { step: 2, title: "Plant under 60% shade in humus-rich loam", instruction: "Protect from scorching midday sun using nurse trees or shade cloth." },
+      { step: 3, title: "Water evenly and top-dress organically", instruction: "Irrigate 2–3 times weekly in dry spells and apply aged compost at monsoon transitions." }
+    ],
+    faqs: [
+      { question: "Why is Goniothalamus vietnamensis becoming rare in the wild?", answer: "Destructive whole-root harvesting prevents natural regeneration in its narrow evergreen-forest habitats." },
+      { question: "Can it be intercropped in food forests?", answer: "Yes, it excels as a shade-tolerant medicinal understory shrub beneath timber or fruit trees." }
+    ],
+    seasonality: {
+      north: "Native to Tam Dao, Hoa Binh, and Ninh Binh; blooms March–June.",
+      central: "Adapts well under humid shaded garden canopies.",
+      south: "Occurs south to Bu Gia Map; thrives beneath mature shade trees.",
+      best_months: [3, 4, 5, 6],
+      warning: "Do not dig wild roots inside Tam Dao National Park or protected reserves."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Goniothalamus", "Herbal", "Annonaceae"]
+  },
+  "endemic-101": {
+    common_name: "Large-Calyx Goniothalamus (Goniothalamus macrocalyx)",
+    aliases: ["Large-calyx goniothalamus", "Vietnamese white calyx treelet"],
+    growth_time: "Evergreen understory treelet (2–5 m); pendant large-sepaled cream blossoms in spring–summer",
+    description: "A strictly Vietnam-endemic Annonaceae medicinal treelet formally described by Prof. Nguyen Tien Ban in 1974. Distinguished by its unusually broad leafy sepals cradling pendant creamy-yellow flowers, its leaves have shown potent antioxidant and α-glucosidase inhibitory activities in phytochemical studies.",
+    quick_answer: "Goniothalamus macrocalyx is a strictly Vietnam-endemic medicinal treelet (200–1,000 m), described in 1974. Thrives under 50–70% canopy shade in acidic humus soil (pH 5.2–6.2) and is studied for antioxidant styryl-lactones.",
+    botanical_details: {
+      family: "Annonaceae (Custard-Apple Family)",
+      native_range: "Endemic to Vietnam — humid mountain evergreen forests of northern and north-central Vietnam",
+      soil_ph: "Acidic humus-rich forest loam with steady drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Described in 1974 by Prof. Nguyen Tien Ban; epithet macrocalyx highlights its unusually broad leafy sepals",
+        "Pendant creamy-yellow three-petaled flowers cradled by large green calyx lobes",
+        "Leaf extracts exhibit strong in-vitro antioxidant and α-glucosidase inhibitory activity",
+        "Slow natural understory regeneration requires intact canopy shade"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Traditionally noted in local folk remedies for fever relief, stomach upset, and mild inflammation",
+        "Laboratory (in-vitro) studies demonstrate strong antioxidant and α-glucosidase enzyme inhibition"
+      ],
+      preparation: [
+        "Parts studied / used: Leaves and bark (primarily studied in phytochemistry and local ethnobotany)",
+        "Key compounds: Styryl-lactones, flavonoids, alkaloids, and botanical acetogenins"
+      ],
+      disclaimer: "Enzyme-inhibition findings are strictly preclinical/in-vitro and not clinical diabetes treatments. Never replace prescribed medication with herbal decoctions."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Germinate fresh seeds from legal conservation stock", instruction: "Rinse pulp from legally collected seeds and sow immediately in damp sand-humus." },
+      { step: 2, title: "Grow under 60% canopy shade", instruction: "Shield foliage from harsh midday sun in loose organic forest soil." },
+      { step: 3, title: "Mulch lightly and water evenly", instruction: "Water 2–3 times weekly in dry weather and feed aged compost twice yearly." }
+    ],
+    faqs: [
+      { question: "How does Goniothalamus macrocalyx differ from Goniothalamus vietnamensis?", answer: "G. macrocalyx is easily recognized by its dramatically enlarged leafy green sepals cupping the pendant flowers." },
+      { question: "Can its leaves replace diabetes medication?", answer: "Absolutely not; α-glucosidase inhibition has only been observed in laboratory assays without human clinical validation." }
+    ],
+    seasonality: {
+      north: "Native to northern humid forests; blooms March–June.",
+      central: "Grows well under shaded North-Central forest canopies.",
+      south: "Suitable for shaded humid botanical collections.",
+      best_months: [3, 4, 5, 6],
+      warning: "Do not harvest wild leaves or bark from protected forests."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Goniothalamus", "Phytochemistry", "Annonaceae"]
+  },
+  "endemic-102": {
+    common_name: "Balansa’s Camphor Tree (Cinnamomum balansae)",
+    aliases: ["Vietnamese sassafras camphor", "Balansa cinnamon tree"],
+    growth_time: "Large evergreen aromatic forest tree (20–30 m); accumulates fragrant wood essential oil over decades",
+    description: "A celebrated aromatic timber and medicinal forest tree originally described by H. Lecomte in 1913 from B. Balansa’s northern Vietnam collections. Valued in traditional Vietnamese remedies for its sassafras-scented essential oil used topically for rheumatism, it is currently listed as Endangered (IUCN EN) and protected under Vietnam Decree 84 Group IIA.",
+    quick_answer: "Cinnamomum balansae is an Endangered (IUCN EN, Decree 84 Group IIA) aromatic medicinal forest tree native to Vietnam (100–900 m). Prefers deep acidic soil (pH 5.0–6.2) with 50% seedling shade; wild logging is strictly prohibited.",
+    botanical_details: {
+      family: "Lauraceae (Laurel Family)",
+      native_range: "Native to Vietnam (Kew POWO) — humid evergreen forests of Vinh Phuc, Phu Tho, Ninh Binh, Thanh Hoa, and Nghe An",
+      soil_ph: "Deep fertile acidic ferrallitic forest loam with good drainage, pH 5.0–6.2",
+      ecological_features: [
+        "Published in 1913 by H. Lecomte honoring botanist Benedict Balansa",
+        "Assessed as Endangered (EN) on the IUCN Red List and protected under Decree 84 Group IIA",
+        "Tall evergreen tree 20–30 m rich in sassafras-scented essential oil (safrole, 1,8-cineole)",
+        "Poor natural regeneration under heavy canopy due to short-lived recalcitrant seeds and past over-logging"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Traditional Vietnamese medicine applies diluted oil topically to warm joints and ease rheumatic aches",
+        "Aromatic steam inhalation traditionally used for mild colds and natural insect deterrence"
+      ],
+      preparation: [
+        "Parts studied / used: Essential oil distilled strictly from legal pruned branches or plantation stock (never wild-logged trees)",
+        "Key compounds: Essential oil rich in safrole, 1,8-cineole, camphor, and linalool"
+      ],
+      disclaimer: "EXTERNAL DILUTED USE ONLY: contains significant safrole—do not ingest orally due to potential hepatotoxicity. Wild harvesting is strictly regulated under Decree 84 Group IIA."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Sow fresh seeds immediately after autumn harvest", instruction: "Remove pulp from September–November berries and sow promptly before seeds lose viability." },
+      { step: 2, title: "Provide 50% nursery shade for 1–2 years", instruction: "Transition saplings to full sun in open reforestation plots once over 1 m tall." },
+      { step: 3, title: "Plant in deep well-drained forest or park ground", instruction: "Unsuitable for long-term container growing; ideal for native timber restoration." }
+    ],
+    faqs: [
+      { question: "Why should Cinnamomum balansae oil only be used topically?", answer: "Its essential oil is rich in safrole, which health authorities warn against ingesting orally due to liver-safety risks." },
+      { question: "Is wild harvesting allowed?", answer: "No; it is IUCN Endangered (EN) and Decree 84 Group IIA protected, restricting wild exploitation." }
+    ],
+    seasonality: {
+      north: "Core native range (Vinh Phuc, Phu Tho, Ninh Binh); blooms March–May, fruits September–November.",
+      central: "Native to Thanh Hoa, Nghe An, and Ha Tinh; plant saplings at rainy-season onset.",
+      south: "Can be grown ex situ in deep basalt ecological parks.",
+      best_months: [3, 4, 5, 9, 10],
+      warning: "IUCN EN & Decree 84 Group IIA: never log wild trees; do not ingest essential oil."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Cinnamomum", "IUCN EN", "Decree 84 IIA", "Lauraceae"]
+  },
+  "endemic-103": {
+    common_name: "Bach Ma Endemic Black Ginger (Distichochlamys citrea)",
+    aliases: ["Citron distichochlamys", "Bach Ma black ginger"],
+    growth_time: "Perennial rainforest understory ginger; luminous lemon-yellow blossoms in summer–autumn",
+    description: "The type species of Distichochlamys — a ginger genus 100% endemic to Vietnam found naturally nowhere else on Earth! Discovered in Bach Ma National Park (Thua Thien Hue) and published by M.F. Newman in 1995, its dark aromatic rhizomes are traditionally used in central Vietnam folk remedies for digestive upset, colds, and inflammation.",
+    quick_answer: "Distichochlamys citrea is the type species of Vietnam’s 100% endemic ginger genus (Bach Ma, 200–1,000 m), published in 1995. Prefers 60–75% shade, moist forest humus (pH 5.2–6.2), blooming lemon-yellow in June–October.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — wet evergreen rainforests of Bach Ma National Park (Thua Thien Hue) and adjacent central ridges",
+      soil_ph: "Moist organic forest leaf mold with crisp drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Type species of Distichochlamys — one of the very few vascular plant genera 100% endemic to Vietnam (M.F. Newman, 1995)",
+        "Distinctive two-ranked (distichous) green bracts bearing bright lemon-yellow flowers",
+        "Dark aromatic rhizomes yield essential oil rich in 1,8-cineole, citral, and geraniol",
+        "Propagates cleanly ex situ via rhizome division from legal botanical collections"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Central Vietnamese folk medicine traditionally uses rhizomes for warming digestion, bloating, and mild colds",
+        "Laboratory studies confirm notable antibacterial, antifungal, and antioxidant essential-oil activity"
+      ],
+      preparation: [
+        "Parts studied / used: Aromatic rhizomes (strictly from legal conservation cultivation; never dug in Bach Ma)",
+        "Key compounds: Essential oil rich in 1,8-cineole, citral, geraniol, phenolics, and flavonoids"
+      ],
+      disclaimer: "For botanical and ethnomedicinal reference only; never harvest wild rhizomes inside Bach Ma National Park and consult a clinician if pregnant or managing acute gastritis."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Divide legal nursery rhizomes with healthy buds", instruction: "Plant 2–3 node rhizome sections shallowly (2–3 cm deep) in airy humus." },
+      { step: 2, title: "Grow under 65% shade in forest leaf-mold mix", instruction: "Combine light loam, leaf mold, fine bark, and perlite away from midday sun." },
+      { step: 3, title: "Keep evenly moist and mulch with dry leaves", instruction: "Water 3–4 times weekly during warm weather for vigorous clumping and summer blooms." }
+    ],
+    faqs: [
+      { question: "Is Distichochlamys citrea the same as Thai Black Ginger (Kaempferia parviflora)?", answer: "No; Kaempferia parviflora is widespread across mainland Southeast Asia, whereas Distichochlamys is a genus 100% unique to Vietnam." },
+      { question: "How many species belong to the endemic genus Distichochlamys?", answer: "Four species, all 100% endemic to Vietnam: D. citrea, D. orlowii, D. benenica, and D. rubrostriata." }
+    ],
+    seasonality: {
+      north: "Thrives spring–autumn in humid shade; shelter rhizomes from winter cold.",
+      central: "Native to Bach Ma National Park (Thua Thien Hue); blooms June–October.",
+      south: "Flourishes year-round beneath shaded tropical garden canopies.",
+      best_months: [6, 7, 8, 9, 10],
+      warning: "Never dig wild rhizomes inside Bach Ma National Park."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Distichochlamys", "Black Ginger", "Zingiberaceae"]
+  },
+  "endemic-104": {
+    common_name: "Orlow’s Endemic Ginger (Distichochlamys orlowii)",
+    aliases: ["Gia Lai black ginger", "Central Highlands distichochlamys"],
+    growth_time: "Perennial forest ginger; bright yellow blooms emerging from reddish-green bracts in rainy season",
+    description: "A strictly Vietnam-endemic member of the endemic genus Distichochlamys, described by K. Larsen & M.F. Newman in 2001 from Gia Lai in the Central Highlands. Traditionally used by local communities for digestive discomfort and inflammation, its extracts exhibit high phenolic/flavonoid content and strong antioxidant and antimicrobial activities.",
+    quick_answer: "Distichochlamys orlowii is a medicinal ginger of Vietnam’s endemic genus Distichochlamys (Gia Lai, 500–1,000 m), published in 2001. Prefers 60–70% shade and moist basalt humus (pH 5.2–6.2), blooming June–October.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — humid evergreen forests of Kon Ka Kinh and Kon Chu Rang, Gia Lai Province",
+      soil_ph: "Humus-rich basalt forest loam with good drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Published in 2001 by K. Larsen & M.F. Newman in Vietnam’s 100% endemic genus Distichochlamys",
+        "Ground-level two-ranked reddish-green bracts opening bright golden-yellow flowers in rainy months",
+        "Extracts rich in phenolics and flavonoids showing high in-vitro antioxidant and antibacterial activity",
+        "Resilient low-maintenance foliage perennial in humid shaded collections"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Traditionally used in Central Highlands folk remedies for digestive upset and mild inflammatory complaints",
+        "Laboratory studies report potent free-radical scavenging and antimicrobial effects"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes and aerial shoots (from legal research or nursery collections)",
+        "Key compounds: Terpenoid essential oils, total phenolics, flavonoids, and diarylheptanoids"
+      ],
+      disclaimer: "For scientific and ethnobotanical reference only; not a clinical substitute and wild collection inside protected Gia Lai reserves is prohibited."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Divide legal conservation clumps at rainy-season onset", instruction: "Plant 2–3 bud rhizome divisions in deep pots or shaded humus beds." },
+      { step: 2, title: "Provide 60% shade and rich basalt-humus media", instruction: "Blend light loam, aged compost, fine pine bark, and perlite." },
+      { step: 3, title: "Water evenly through active growth", instruction: "Irrigate 3 times weekly in warm months and mulch roots with fallen leaves." }
+    ],
+    faqs: [
+      { question: "How does Distichochlamys orlowii differ from Distichochlamys citrea?", answer: "D. orlowii is endemic to Gia Lai highlands with reddish-green bracts and a distinct essential-oil profile compared to Bach Ma’s D. citrea." },
+      { question: "Can it grow in shaded home gardens?", answer: "Yes, legally propagated divisions make lush medicinal-botanical accents in humid shade." }
+    ],
+    seasonality: {
+      north: "Thrives spring–autumn in humid shade; protect from cold winter winds.",
+      central: "Native to Gia Lai (Central Highlands); blooms peak June–October.",
+      south: "Grows smoothly year-round under shaded tropical canopies.",
+      best_months: [6, 7, 8, 9, 10],
+      warning: "Never harvest wild rhizomes inside Kon Ka Kinh or Kon Chu Rang reserves."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Distichochlamys", "Gia Lai", "Zingiberaceae"]
+  },
+  "endemic-105": {
+    common_name: "Ben En Endemic Ginger (Distichochlamys benenica)",
+    aliases: ["Ben En black ginger", "Thanh Hoa distichochlamys"],
+    growth_time: "Perennial lowland forest ginger; basal creamy-yellow blooms in summer–autumn",
+    description: "A strictly Vietnam-endemic species of the unique genus Distichochlamys, discovered in Ben En National Park (Thanh Hoa Province) and described by Q.B. Nguyen & J. Leong-Skornickova in 2012. Its aromatic rhizomes are valued in local folk remedies for warming digestion and relieving chills.",
+    quick_answer: "Distichochlamys benenica is a medicinal ginger of Vietnam’s endemic genus Distichochlamys (Ben En National Park, Thanh Hoa, 100–400 m), published in 2012. Prefers 60–70% shade and moist forest humus (pH 5.2–6.2), blooming May–September.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — lowland evergreen forests of Ben En National Park, Thanh Hoa Province",
+      soil_ph: "Moist alluvial streamside and forest humus loam, pH 5.2–6.2",
+      ecological_features: [
+        "Described in 2012 by Dr. Nguyen Quoc Binh and J. Leong-Skornickova",
+        "Belongs to Vietnam’s 100% endemic genus Distichochlamys with compact pale-green distichous bracts",
+        "Lowland origin (100–400 m) makes it more heat-adaptable in conservation gardens than highland relatives",
+        "Extremely localized wild distribution centered around Ben En National Park"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Local North-Central folk remedies use aromatic rhizomes to warm digestion and relieve mild chills",
+        "Shares anti-inflammatory and antimicrobial research potential with its congeneric Distichochlamys species"
+      ],
+      preparation: [
+        "Parts studied / used: Aromatic rhizomes (strictly from legal conservation propagation)",
+        "Key compounds: Monoterpene and sesquiterpene essential oils, flavonoids, and natural phenolics"
+      ],
+      disclaimer: "For scientific and ethnobotanical reference only; never dig wild plants inside Ben En National Park."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Propagate by dividing legal botanical-garden rhizomes", instruction: "Set healthy rhizome sections in deep shaded humus pots and water thoroughly." },
+      { step: 2, title: "Maintain 60–70% canopy shade", instruction: "Use light loam, leaf mold, and perlite for airy moisture retention." },
+      { step: 3, title: "Water regularly in summer and ease in cool winters", instruction: "Water 3 times weekly during warm months and apply organic compost every 2–3 months." }
+    ],
+    faqs: [
+      { question: "Is Distichochlamys benenica easier to grow in warm lowlands?", answer: "Yes, its 100–400 m native elevation gives it better warmth tolerance than high-mountain gingers." },
+      { question: "Why must wild stands in Ben En be strictly protected?", answer: "Its entire known natural range is tightly confined to Ben En National Park, making wild digging a severe extinction risk." }
+    ],
+    seasonality: {
+      north: "Thrives in shaded northern lowland and midland gardens; blooms May–September.",
+      central: "Native to Ben En National Park (Thanh Hoa); vigorous growth in rainy months.",
+      south: "Adapts smoothly beneath 60%-shaded tropical canopies.",
+      best_months: [5, 6, 7, 8, 9],
+      warning: "Strictly prohibit digging wild rhizomes inside Ben En National Park."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Distichochlamys", "Ben En", "Zingiberaceae"]
+  },
+  "endemic-106": {
+    common_name: "Red-Striped Endemic Ginger (Distichochlamys rubrostriata)",
+    aliases: ["Tam Dao black ginger", "Red-striped distichochlamys"],
+    growth_time: "Perennial montane forest ginger; burgundy-striped bracts and yellow flowers in summer–autumn",
+    description: "Completing all four species of the 100% Vietnam-endemic genus Distichochlamys, this montane ginger was described by W.J. Kress & T. Rehse in 2003 from northern Vietnam (Tam Dao). Easily recognized by its green-and-burgundy striped bracts framing bright yellow flowers, its aromatic rhizomes are studied for anti-inflammatory and antioxidant essential oils.",
+    quick_answer: "Distichochlamys rubrostriata is a medicinal ginger of Vietnam’s endemic genus Distichochlamys (Tam Dao, Vinh Phuc, 400–1,000 m), published in 2003. Prefers 60–75% shade and moist forest humus (pH 5.2–6.2), blooming June–September.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — humid montane evergreen forests of northern Vietnam (Tam Dao National Park, Vinh Phuc)",
+      soil_ph: "Loose organic forest leaf mold with crisp drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Published in 2003 by W.J. Kress (Smithsonian) and T. Rehse",
+        "Distinctive burgundy-red longitudinal stripes along its two-ranked floral bracts",
+        "Rhizome essential oils rich in terpenoids studied for antioxidant and antimicrobial bioactivities",
+        "Completes the four-species endemic Vietnamese genus Distichochlamys"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Phytochemical studies report antioxidant, antimicrobial, and anti-inflammatory potential in rhizome oils",
+        "Local northern folk knowledge notes aromatic warming bath uses for mild chills"
+      ],
+      preparation: [
+        "Parts studied / used: Aromatic rhizomes (for phytochemical research and legal conservation collections)",
+        "Key compounds: Essential oils (1,8-cineole, camphor, borneol), polyphenols, and flavonoids"
+      ],
+      disclaimer: "For scientific reference only; never collect wild rhizomes inside Tam Dao National Park and do not use as a substitute for medical treatment."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Grow from legal nursery rhizome divisions", instruction: "Plant budded rhizomes in airy humus mix inside deep shaded containers." },
+      { step: 2, title: "Provide cool humid 60–75% shade", instruction: "Replicate Tam Dao’s misty understory away from harsh afternoon sun and dry wind." },
+      { step: 3, title: "Keep moist in summer and sheltered in winter", instruction: "Water 3 times weekly in warm months and mulch with leaf litter." }
+    ],
+    faqs: [
+      { question: "How can Distichochlamys rubrostriata be recognized?", answer: "Its epithet rubrostriata refers to the distinct burgundy-red stripes running along the two-ranked basal floral bracts." },
+      { question: "Can it be grown on a shaded balcony?", answer: "Yes, deep pots with well-drained leaf mold on cool humid north- or east-facing balconies suit it well." }
+    ],
+    seasonality: {
+      north: "Native to Tam Dao National Park (Vinh Phuc); blooms peak June–September.",
+      central: "Suitable for cool shaded humid foothill gardens.",
+      south: "Grows steadily beneath dense humid shade canopies.",
+      best_months: [6, 7, 8, 9],
+      warning: "Never dig wild rhizomes inside Tam Dao National Park."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Distichochlamys", "Tam Dao", "Zingiberaceae"]
+  },
+  "endemic-107": {
+    common_name: "Vietnamese Forest Cardamom (Conamomum vietnamense)",
+    aliases: ["Vietnam conamomum", "Central Highlands forest cardamom"],
+    growth_time: "Tall perennial forest ginger (1.5–2.5 m); basal flowers in spring–summer, aromatic fruit clusters in autumn",
+    description: "A strictly Vietnam-endemic forest cardamom of the Zingiberaceae family, discovered in the Central Highlands and described by N.S. Ly & T.S. Hoang in 2018. Standardized in recent Vietnamese pharmacognostic studies, it represents a valuable native genetic resource for sustainable under-canopy medicinal agroforestry.",
+    quick_answer: "Conamomum vietnamense is a strictly Vietnam-endemic forest cardamom (Central Highlands, 600–1,300 m), published in 2018. Thrives under 50–70% forest canopy in moist acidic humus (pH 5.0–6.0), flowering April–June and fruiting August–October.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — shaded streamside evergreen forests of the Central Highlands (Lam Dong, Dak Lak, Khanh Hoa)",
+      soil_ph: "Moist organic basalt or streamside forest loam, pH 5.0–6.0",
+      ecological_features: [
+        "Described in 2018 by Dr. Ly Ngoc Sam & Hoang Thanh Son bearing Vietnam’s name",
+        "Microscopic and pharmacognostic identity standards published in Biodiversitas",
+        "Tall 1.5–2.5 m leafy clumps protect headwater soils beneath evergreen canopies",
+        "Basal clusters of softly spiny reddish-brown capsules yield aromatic cardamom-like seeds"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Cardamom-group medicinal plants are traditionally used in Vietnamese herbal medicine to warm digestion and relieve bloating",
+        "Valuable native genetic resource for pharmacognostic standardization and forest-friendly agroforestry"
+      ],
+      preparation: [
+        "Parts studied / used: Ripe aromatic seeds and rhizomes (strictly from sustainable legal under-canopy plantations)",
+        "Key compounds: Aromatic essential oils (borneol, camphor, 1,8-cineole) and natural phenolics"
+      ],
+      disclaimer: "For scientific and botanical reference only; do not harvest wild capsules in protected Central Highlands forests."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Cultivate under 50–70% forest or orchard canopy", instruction: "Too large for small balcony pots; ideal for food forests and shaded agroforestry slopes." },
+      { step: 2, title: "Plant legal rhizome divisions at rainy-season onset", instruction: "Space 2–3 stem divisions 1.2–1.5 m apart in deep humus-rich soil." },
+      { step: 3, title: "Keep clump bases clear during spring flowering", instruction: "Clear heavy weeds around ground-level flowers in April–June to aid natural pollination." }
+    ],
+    faqs: [
+      { question: "How does Conamomum vietnamense differ from purple cardamom (Wurfbainia longiligularis)?", answer: "It belongs to genus Conamomum, is 100% endemic to Vietnam, and has distinct floral, fruit, and microscopic pharmacognostic features." },
+      { question: "Does it suit sustainable forest agroforestry?", answer: "Yes, legal under-canopy cultivation aligns well with watershed conservation in the Central Highlands." }
+    ],
+    seasonality: {
+      north: "Can be trialed under humid frost-free midland forest canopies.",
+      central: "Native to the Central Highlands; flowers April–June, fruits ripen August–October.",
+      south: "Thrives in shaded humid agroforestry gardens of southeastern Vietnam.",
+      best_months: [4, 5, 6, 8, 9, 10],
+      warning: "Never harvest wild seeds or dig clumps inside protected Central Highlands forests."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Cardamom", "Conamomum", "Zingiberaceae"]
   }
 };
 
