@@ -314,3 +314,32 @@ test('medical_info contraindications and drug_interactions are translated in EN 
   assert.equal(enLeaks.length, 0, `EN medical safety leaks:\n${enLeaks.join('\n')}`);
   assert.equal(zhMissingOrLeak.length, 0, `ZH medical safety issues:\n${zhMissingOrLeak.join('\n')}`);
 });
+
+test('PLANT_ENGLISH_MAP covers 100% of SEED_PLANTS', async () => {
+  const { createRequire } = await import('node:module');
+  const req = createRequire(import.meta.url);
+  const esbuild = req('esbuild');
+
+  const loadTs = (relPath) => {
+    const absPath = path.join(ROOT, relPath);
+    const res = esbuild.buildSync({
+      entryPoints: [absPath],
+      bundle: true,
+      platform: 'node',
+      format: 'cjs',
+      write: false,
+      logLevel: 'silent',
+    });
+    const m = { exports: {} };
+    new Function('require', 'module', 'exports', '__filename', '__dirname', res.outputFiles[0].text)(
+      req, m, m.exports, absPath, path.dirname(absPath),
+    );
+    return m.exports;
+  };
+
+  const { SEED_PLANTS } = loadTs('src/data/plants.ts');
+  const { PLANT_ENGLISH_MAP } = loadTs('src/i18n/plantTranslations.ts');
+
+  const missing = SEED_PLANTS.filter((p) => !PLANT_ENGLISH_MAP[p.id]).map((p) => p.id);
+  assert.equal(missing.length, 0, `Plants missing from PLANT_ENGLISH_MAP (${missing.length}): ${missing.slice(0, 20).join(', ')}`);
+});

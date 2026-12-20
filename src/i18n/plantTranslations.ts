@@ -14315,6 +14315,12965 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       warning: "Never dig wild rhizomes from Quang Nam–Da Nang protected forests."
     },
     tags: ["Vietnam Endemic", "Aspidistra", "Quang Nam", "Deep Shade", "Asparagaceae"]
+  },
+
+  'fruit-34': {
+    "common_name": "Variegated Lemon",
+    "aliases": [
+      "Chanh Cam Thach Tu Quy",
+      "Variegated Lemon",
+      "Chanh La Soc Cam Thach"
+    ],
+    "description": "Variegated Lemon is a natural mutant lemon variety notable for its luxurious creamy-white margined leaves and extremely unique green-and-white striped young fruits. When ripe, the rind turns bright yellow, and the juice vesicles are juicy and intensely fragrant with essential oils, serving both as an upscale balcony ornamental and a supplier of fruit for refreshing drinks year-round.",
+    "quick_answer": "Variegated Lemon (Citrus limon 'Variegata') is very suitable for planting in pots starting from 40 cm, prefers 5-6 hours of bright sunlight per day, loose and nutrient-rich soil (pH 5.5 - 6.5), requires moderate moisture maintenance, and supplemental fertilization with iron and zinc trace elements to keep the leaves brightly variegated.",
+    "growth_time": "Bears fruit in 1-2 years with layered/grafted trees",
+    "seasonality": {
+      "north": "Plant in spring when temperatures warm up, shield against winter cold winds.",
+      "central": "Plant at the beginning of the rainy season, ensure drainage during the storm season.",
+      "south": "Plant year-round, most favorably at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid letting pots waterlog during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Rutaceae",
+      "native_range": "Selection mutation from Eureka Lemon (South Asia introduced to North America)",
+      "active_compounds": [
+        "Citric acid (natural organic acid for cooling and supporting digestion)",
+        "Limonene (aromatic essential oil in fruit peel, natural antibacterial)",
+        "Vitamin C (53mg/100g of juice, antioxidant)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20C - 34C",
+      "pot_size": "Diameter 40cm - 50cm, depth 35cm - 40cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Blend loose and airy humus potting mix",
+        "instruction": "Use ceramic or plastic pots with large bottom drainage holes. Blend clean alluvial soil with 30% tannin-treated coconut coir, 20% burnt rice husk, and 20% decomposed earthworm compost."
+      },
+      {
+        "step": 2,
+        "title": "Welcome diffused light or harmonious morning sun",
+        "instruction": "Variegated leaves have white margins with less chlorophyll, making them sensitive to harsh summer midday sun. Place the tree where it receives 5-6 hours of morning sun or under a 20% shade net to prevent leaf margin scorching."
+      },
+      {
+        "step": 3,
+        "title": "Water regularly and spray micro-mineral tonic",
+        "instruction": "Water when the top 2cm of soil feels dry. Periodically spray Calcium-Boron-Zinc trace elements monthly to help flower stems stay sturdy and maintain a vibrant contrasting white-striped leaf color."
+      },
+      {
+        "step": 4,
+        "title": "Harvest ripe fruit and prune fine twigs",
+        "instruction": "When the fruit rind turns from striped green to bright, juicy yellow, it is time to harvest. After each harvest, prune away shaded fine twigs so the tree can focus on producing a new flush of young shoots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can variegated lemon fruits be used to squeeze juice like regular lemons?",
+        "answer": "Completely normal use. Variegated lemon juice has a mildly tart and soothing flavor, and a thin rind fragrant with natural essential oils, making it ideal for making refreshing drinks or as a dish seasoning."
+      },
+      {
+        "question": "Why do some branches of the variegated lemon tree grow entirely green leaves?",
+        "answer": "That is a reversion phenomenon. You need to use pruning shears to cleanly cut these all-green branches right from the base to ensure the tree maintains 100% of its characteristic variegated foliage."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial ornamental seedlings for urban balconies",
+      "Provide mature trees accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Potted Fruit Tree",
+      "Variegated Leaves",
+      "Balcony"
+    ]
+  },
+
+  'fruit-35': {
+    "common_name": "Green Skin Pomelo (Layered Dwarf)",
+    "aliases": [
+      "Bui Da Xanh Ben Tre Chiet",
+      "Bui Da Xanh San Thuong",
+      "Bui Trong Thung Pho"
+    ],
+    "description": "Green Skin Pomelo is a famous specialty pomelo variety from the Southern region featuring bright pink, juicy vesicles, a sweet and non-bitter taste, and very few seeds. Thanks to air-layering asexual propagation techniques, the tree retains its prolific fruiting characteristics and can be successfully domesticated to grow vigorously in large pots or halved drums on urban rooftop terraces.",
+    "quick_answer": "Air-layered Green Skin Pomelo (Citrus maxima) grown in pots requires a minimum volume of 80L - 100L, receives 6-8 hours of direct sunlight daily, light clay-loam soil rich in organic humus (pH 5.5 - 6.8), balanced organic NPK fertilization, and stable soil moisture during the fruit-bearing stage.",
+    "growth_time": "Layered trees bear fruit after about 2-3 years",
+    "seasonality": {
+      "north": "Plant in spring when temperatures warm up, shield against winter cold winds.",
+      "central": "Plant at the beginning of the rainy season, ensure drainage during the storm season.",
+      "south": "Plant year-round, most favorably at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid letting pots waterlog during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Rutaceae",
+      "native_range": "Southeast Asian native, specialty variety from Mo Cay (Ben Tre, Vietnam)",
+      "active_compounds": [
+        "Vitamin C (61mg/100g pink pomelo vesicles, immune support)",
+        "Hesperidin & Naringin (natural bioflavonoids in pomelo segments and pith)",
+        "Limonene pomelo essential oil (in green fruit rind oil glands)"
+      ],
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "23C - 35C",
+      "pot_size": "Diameter >= 65cm, depth >= 50cm (volume 80L - 120L)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Choose large size pots and line the bottom",
+        "instruction": "Use 100L round plastic containers or lightweight cement pots with a 65cm diameter. Drill 6-8 drainage holes around the bottom rim, and line with 5cm of cinder or light gravel to protect the root system from waterlogging."
+      },
+      {
+        "step": 2,
+        "title": "Blend loose soil rich in organics",
+        "instruction": "Mix 50% fertile alluvial clay soil + 25% decomposed livestock manure (buffalo/cow or earthworm compost) + 15% burnt rice husk and coconut coir + 10% Trichoderma antagonistic fungi to prevent root-knot nematodes."
+      },
+      {
+        "step": 3,
+        "title": "Apply water-stress technique to induce flowers seasonally",
+        "instruction": "When the branch foliage has matured and hardened, stop watering for 7-10 days until the leaves droop slightly, then water heavily again combined with high phosphorus fertilization (Superphosphate or bone meal) to awaken flower buds to bloom evenly."
+      },
+      {
+        "step": 4,
+        "title": "Thin fruits and apply organic potassium booster",
+        "instruction": "Potted pomelo trees in their first year should only keep 3 to 5 of the finest fruits. Boost fertilization with fermented banana-egg-milk solution and earthworm compost every month to make the pomelo segments deeply pink, juicy, and crisp-sweet."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do rooftop potted Green Skin Pomelos suffer from dry, hard segment tips?",
+        "answer": "Fruits only become dry and hard if there is severe water shortage during the fruit enlargement stage or if chemical nitrogen is overused. Keeping the soil consistently moist, spongy, and fertilizing with potassium-rich organic matter will help pomelo segments stay juicy and sweetly refreshing."
+      },
+      {
+        "question": "How long after layering does the pomelo tree yield a harvest?",
+        "answer": "Layered trees grow faster than grafted trees, usually starting to bear fruit from the 2nd year onwards. Unwanted flowers in the first year should be plucked off to let the tree nourish its root system and canopy robustly."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial ornamental seedlings for urban balconies",
+      "Provide mature trees accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Potted Fruit Tree",
+      "Pomelo",
+      "Rooftop"
+    ]
+  },
+
+  'fruit-37': {
+    "common_name": "Dwarf Grafted Sugar Apple",
+    "aliases": [
+      "Na Dai Ghep Lun",
+      "Mang Cau Ta Chau",
+      "Na Chi Lang San Thuong"
+    ],
+    "description": "Sugar Apple is a familiar tropical fruit tree featuring plump fruit eyes, ivory-white sweet-chewy flesh, and a fragrant aroma when ripe. The dwarf grafted tree branches low, making it easy to control height under 1.5m, making it an ideal fruit tree variety for families with sunny balconies or rooftops.",
+    "quick_answer": "Dwarf grafted Sugar Apple (Annona squamosa) thrives in 50-60cm pots, requires at least 6 hours of daily sunlight, loose soil with fast drainage (pH 6.0 - 7.5), and hand-pollination in early morning to ensure round, symmetrical fruits.",
+    "growth_time": "Grafted trees bear fruit after 2-3 years",
+    "seasonality": {
+      "north": "Plant in spring when temperatures warm up, shield against winter cold winds.",
+      "central": "Plant at the beginning of the rainy season, ensure drainage during the storm season.",
+      "south": "Plant year-round, most favorably at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid letting pots waterlog during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Annonaceae",
+      "native_range": "Tropical Americas, widely domesticated throughout Vietnam (famous in Chi Lang, Tay Ninh)",
+      "active_compounds": [
+        "Vitamin C (naturally boosts immunity)",
+        "Potassium & Magnesium (supports cardiovascular and muscle regulation)",
+        "Natural pectin dietary fiber in fruit flesh"
+      ],
+      "soil_ph": "6.0 - 7.2",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Diameter 50cm - 60cm, depth 40cm - 45cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare pots and blend draining soil",
+        "instruction": "Choose pots with good drainage. Blend 45% sandy loam soil + 30% burnt rice husk and coconut coir + 20% decomposed organic compost + 5% agricultural lime to stabilize soil pH and prevent root fungi."
+      },
+      {
+        "step": 2,
+        "title": "Prune branches and strip leaves to force off-season blooms",
+        "instruction": "In early spring (or after fruit harvest), prune fine twigs leaving only 25-30cm long branches, strip old leaves completely to stimulate the tree to flush flower buds uniformly from leaf axils."
+      },
+      {
+        "step": 3,
+        "title": "Manual pollination technique using a soft brush",
+        "instruction": "Collect pollen from flowers opening wide in the afternoon (male phase), store in a sealed jar; the next morning (6-8 AM) use a soft paint brush to dab pollen grains onto newly opened stigmas to ensure round fruit with large eyes."
+      },
+      {
+        "step": 4,
+        "title": "Fruit bagging and applying potassium for sweetness",
+        "instruction": "Bag fruits when the sugar apple eyes open clearly to prevent mealybugs from gathering in the crevices. Supplement with earthworm compost and organic potassium every 2 weeks to help the flesh become firm, chewy, and deeply sweet."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do potted sugar apples often turn out misshapen with flat seeds?",
+        "answer": "Misshapen fruits with uneven eyes are caused by irregular natural pollination. Due to the staggered opening of stamens and pistils in sugar apple flowers, manual pollination with a soft brush in the early morning helps 100% of fruit eyes pollinate evenly and roundly."
+      },
+      {
+        "question": "How to prevent and treat white mealybugs clinging to sugar apple fruit eyes?",
+        "answer": "When fruits are small, spray with strong water pressure to wash away bugs or spray organic neem oil solution / diluted dish soap. Bagging with specialized fabric bags immediately afterwards is the safest and most effective solution."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial ornamental seedlings for urban balconies",
+      "Provide mature trees accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Potted Fruit Tree",
+      "Sugar Apple",
+      "Sun-Loving"
+    ]
+  },
+
+  'herb-61': {
+    "common_name": "Nopal Cactus (Medicinal Prickly Pear)",
+    "aliases": [
+      "Prickly Pear Cactus",
+      "Edible Rabbit Ear Cactus",
+      "Spiny Paddle Fruit Cactus"
+    ],
+    "description": "A top-tier nutritional super-herb endorsed by the FAO for its exceptional ability to lower blood glucose, combat vascular inflammation, and cleanse the colon. The young, succulent, crisp pads are wonderful for beef stir-fries and salads, while the red berries are rich in the antioxidant Betalain.",
+    "quick_answer": "The Nopal cactus (Opuntia ficus-indica) is a nutritional herb that helps lower blood sugar levels, reduces bad blood cholesterol, protects the liver and pancreas, and provides prebiotic fiber. It belongs to the Cactaceae family, thrives in direct sunlight for 6-8 hours daily, prefers loose sandy-gravelly soil with pH 6.5-8.0, requires watering once a week, and allows harvesting young pads after 2-3 months.",
+    "growth_time": "60-90 days from planting a pad cutting to the first young pad harvest",
+    "seasonality": {
+      "north": "Plant from March to September to catch intense summer sunlight; during cold winters, water very sparingly to prevent root rot.",
+      "central": "Thrives rapidly year-round in the sun-drenched sandy soils of Ninh Thuan and Binh Thuan.",
+      "south": "Grows vigorously 12 months a year, yielding continuous young pads and red fruits on rooftop gardens.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Diabetes patients taking high doses of blood sugar-lowering medications should monitor their glucose levels when consuming regularly."
+    },
+    "medical_info": {
+      "uses": [
+        "Lowers and stabilizes postprandial blood sugar levels in type 2 diabetes patients",
+        "Reduces bad cholesterol (LDL) and triglyceride levels, protecting cardiovascular blood vessel walls",
+        "Supports liver detoxification, reduces hangover symptoms, and cleanses the intestines"
+      ],
+      "folk_remedies": [
+        "Blood-sugar-lowering stir-fry: Peel the spines off young nopal pads, cut into batons, blanch for 1 minute, then stir-fry with beef or shiitake mushrooms 2-3 times a week to stabilize blood sugar smoothly.",
+        "Liver-cleansing smoothie: 100g of spineless young pads blended with 1 green apple and half a cucumber, consumed in the morning."
+      ],
+      "preparation": [
+        "Peel tiny glochids carefully to use pads in salads, stir-fries, and sour soups",
+        "Juice or blend into smoothies to cleanse blood lipids",
+        "Eat fully ripened dark red fruits sweet like dragon fruit"
+      ],
+      "toxicity_warning": "Carefully shave off all tiny hair-like spines (glochids) on the pads before processing to avoid oral mucous membrane irritation and itching.",
+      "disclaimer": "Superfood recognized by the FAO and international medical institutions."
+    },
+    "botanical_details": {
+      "family": "Cactaceae (Cactus family)",
+      "native_range": "Native to Mexico, domesticated and widely propagated in arid coastal sandy regions of central Vietnam (Ninh Thuan, Binh Thuan)",
+      "active_compounds": [
+        "Soluble Pectin & Mucin (viscous fiber that delays glucose absorption in the small intestine, stabilizing postprandial blood sugar)",
+        "Betalain (Betanin & Indicaxanthin - anti-inflammatory vascular pigments protecting pancreatic and liver cells)",
+        "Quercetin & Kaempferol glycosides (lowers bad LDL blood lipids, fights atherosclerosis)"
+      ],
+      "soil_ph": "6.5 - 8.0",
+      "ideal_temp": "22C - 38C",
+      "pot_size": "Earthenware or terracotta pot with a diameter of 35cm - 40cm, with excellent drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Air-dry cutting wounds before planting",
+        "instruction": "When cutting semi-hardwood cactus pads, place them in a cool, shaded, well-ventilated spot for 3-5 days so the cut heals and forms a hard scar layer resistant to infection. Prepare a pot with large drainage holes, mixing 50% coarse gravel/expanded clay and 50% loose loamy soil."
+      },
+      {
+        "step": 2,
+        "title": "Plant the pad in sandy gravel and expose to direct harsh sun",
+        "instruction": "Plant 1/3 of the base of the cutting into the soil, pressing lightly around the base. Place the pot on a rooftop receiving full blazing sun for 6-8 hours daily. No watering is needed during the first week; after 10 days, fine roots will sprout and firmly grip the soil."
+      },
+      {
+        "step": 3,
+        "title": "Water moderately and harvest sweet, crisp young pads",
+        "instruction": "Water only when the soil in the pot has completely dried out (in summer, water every 5-7 days). After 2 months, lush, delicate green young pads will sprout from the spine eyes. Use a knife to harvest palm-sized young pads, peel the spines, and cook nutritious dishes."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the Nopal cactus the wild spiny cactus found along fences?",
+        "answer": "No. Fencing cacti are typically Euphorbia species (spurge family) containing extremely toxic white milky sap that can cause blindness. Nopal cactus belongs to the Cactaceae family, has flat paddle-shaped pads, completely lacks toxic white latex, and is a safe edible vegetable globally."
+      },
+      {
+        "question": "What is the fastest way to peel a Nopal cactus pad without getting pricked?",
+        "answer": "Use kitchen tongs to hold the pad on a cutting board, take a sharp knife and scrape horizontally to remove the tiny spine clusters on both surfaces, then lightly trim the edges around the perimeter. Rinse under running water to ensure it is completely spineless and ready for cooking."
+      }
+    ],
+    "monetization_tips": [
+      "Sell fresh nopal cactus pads as diet food for diabetic patients at 80,000 VND - 120,000 VND/kg.",
+      "Supply large F1 mother pad cuttings to households for rooftop cooling gardens at 50,000 VND/cutting."
+    ],
+    "tags": [
+      "Blood sugar lowering",
+      "FAO superfood",
+      "Rooftop drought tolerant",
+      "Crisp and sweet"
+    ]
+  },
+
+  'herb-62': {
+    "common_name": "White Mulberry (Tang Tham & Tang Diep)",
+    "aliases": [
+      "White Mulberry",
+      "Tang Tham Fruit",
+      "Silkworm Mulberry Tree",
+      "Mulberry"
+    ],
+    "description": "A magnificent tree of traditional Eastern medicine where all parts—leaves (Tang diep), fruits (Tang tham), root bark (Tang bach bi), and branches (Tang chi)—are precious medicinal ingredients. The tree grows rapidly in pots, laden with sweet, dark, juicy black fruits that nourish the blood, brighten the eyes, and lower blood sugar naturally.",
+    "quick_answer": "White mulberry (Morus alba) is a fruit-bearing tree and herbal remedy that nourishes liver and kidneys, enriches blood, brightens eyes, lowers blood sugar, and treats coughs, belonging to the Moraceae family. It prefers direct sunlight for 6-8 hours daily, loose sandy loam soil with pH 6.0-7.5, daily watering, and yields leaf harvests after 30 days and sweet fruits after 5-6 months of planting.",
+    "growth_time": "5 - 6 months from stem cutting to the heavy harvest season of sweet black fruits",
+    "seasonality": {
+      "north": "After the beginning of spring in February, the tree sprouts new leaves and blooms; fruits ripen to dark red in early summer (March-May).",
+      "central": "Plant year-round; the tree grows lush and bears abundant fruit during warm sunny seasons.",
+      "south": "Prune and strip leaves to force sweet fruit production 2-3 crops per year on balconies and rooftops.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "warning": "Mulberry fruit has a cooling laxative effect; individuals suffering from cold abdominal pain and diarrhea should not consume in large amounts."
+    },
+    "medical_info": {
+      "uses": [
+        "Mulberry leaves (Tang diep) decoction lowers blood sugar, clears liver heat, brightens eyes, and relieves wind-heat common colds",
+        "Ripe mulberry fruit (Tang tham) steeped in syrup nourishes liver and kidneys, enriches blood, treats insomnia and premature graying hair",
+        "Mulberry root bark (Tang bach bi) treats bronchial asthma, edema, and difficult urination"
+      ],
+      "folk_remedies": [
+        "Blood-enriching black hair mulberry syrup: 1kg of ripe black mulberries washed and drained, layered in a glass jar alternating with 800g rock sugar, steeped for 10-15 days; aromatic syrup diluted with iced water for a cooling, kidney-nourishing summer drink.",
+        "Blood-sugar-lowering mulberry leaf tea: 20g of fresh semi-hardwood mulberry leaves steeped with 400ml of boiling water to drink after meals."
+      ],
+      "preparation": [
+        "Steep ripe fruits in alcohol or sugar syrup",
+        "Pick fresh leaves, pan-roast until golden, and brew into cooling tea",
+        "Scrape root bark, wash, dry, and decoct for asthma"
+      ],
+      "toxicity_warning": "Mulberries are very mild and non-toxic; they are an exceptional dual-purpose food and medicine of the highest safety standard.",
+      "disclaimer": "Premier medicinal herb listed in the Vietnamese Pharmacopoeia and Shennong Bencao Jing."
+    },
+    "botanical_details": {
+      "family": "Moraceae (Mulberry family)",
+      "native_range": "Native to East and Southeast Asia, intimately linked for millennia with sericulture and traditional Vietnamese medicine",
+      "active_compounds": [
+        "1-Deoxynojirimycin (DNJ in mulberry leaves, inhibits alpha-glucosidase enzyme for superior blood sugar control)",
+        "Resveratrol & Moracin (stilbenoids with anticoagulant, capillary-dilating, blood-pressure-lowering, and cardioprotective effects)",
+        "Cyanidin-3-glucoside (anthocyanins in ripe black mulberries, enriches blood, brightens vision, stimulates dark hair growth)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "20C - 35C",
+      "pot_size": "Diameter of 40cm - 50cm, depth of 40cm to allow wide canopy spread and heavy fruiting"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Take finger-thick mulberry cuttings and plant in rich soil",
+        "instruction": "Select plump, semi-hardwood mulberry branches the size of an index finger, 20-25cm long with multiple bud eyes. Cut the base at a 45-degree angle, plant into loamy soil mixed with 30% decomposed manure and 20% rice husk ash; within 7-10 days, lush green leaf buds will sprout."
+      },
+      {
+        "step": 2,
+        "title": "Place the pot in harsh sun and water daily",
+        "instruction": "Mulberries are sun-loving plants with high photosynthetic capacity; place the pot on a rooftop or balcony receiving full sunlight for 6-8 hours daily. Water thoroughly every early morning. When the tree reaches 80cm, pinch the growing tip to encourage branching and a wide canopy."
+      },
+      {
+        "step": 3,
+        "title": "Leaf-stripping technique to force simultaneous heavy fruiting",
+        "instruction": "To make the mulberry tree fruit brilliantly, withhold water for 3-4 days until the soil dries slightly, then manually strip off all leaves and prune the branch tips. Afterward, apply vermicompost and water thoroughly; just 10 days later, every leaf axil will burst forth with shoots carrying bright green fruit clusters."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can container-grown mulberry trees on balconies produce as many sweet fruits as garden soil trees?",
+        "answer": "If the pot has a diameter of 40cm or more and is placed in a spot with at least 6 hours of daily sunlight, combined with leaf-stripping flower-induction techniques, container mulberries will yield exceptionally abundant, sweet fruit clusters with glossy black skin, rivaling garden soil trees."
+      },
+      {
+        "question": "Can young mulberry leaves be used to cook soup like clean vegetables?",
+        "answer": "Very delicious and nutritious. Wash young mulberry leaf tips, chop finely, and cook soup with river shrimp, minced meat, or clams for a refreshing, sweet soup that helps cool summer heat, calm the nerves for better sleep, and clear the liver and vision."
+      }
+    ],
+    "monetization_tips": [
+      "Process organic rock sugar mulberry syrup bottled in glass and sell for 90,000 VND - 140,000 VND/500ml bottle.",
+      "Sell mini bonsai mulberry potted plants laden with ripe dark red and black fruits for 250,000 VND - 500,000 VND/pot."
+    ],
+    "tags": [
+      "Nourishes liver and kidneys",
+      "Lowers blood sugar",
+      "Sweet dark berries",
+      "Extremely easy to propagate by cuttings"
+    ]
+  },
+
+  'fruit-32': {
+    "common_name": "Dwarf Grafted Tu Quy Mango",
+    "aliases": [
+      "Grafted Tu Quy Mango",
+      "Rooftop Tu Quy Mango",
+      "Dwarf Potted Mango"
+    ],
+    "description": "Grafted Tu Quy mango is the top choice for urban balconies and rooftop gardens with good sunlight. The tree develops a rounded, dwarf canopy from 1.2m to 1.8m through periodic pruning, yielding multiple heavy crop cycles per year when provided with adequate water and balanced organic nutrition.",
+    "quick_answer": "Dwarf grafted Tu Quy mango (Mangifera indica) grows extremely well in pots with a volume of 60L or more, requires a minimum of 6-8 hours of direct sunlight daily, loose organic-rich well-draining potting mix (pH 5.5 - 7.0), and regular tip pruning after each harvest to maintain a low, high-yielding canopy.",
+    "growth_time": "Grafted trees bear fruit after about 2-3 years",
+    "seasonality": {
+      "north": "Plant in spring when temperatures warm up, and provide windbreak protection against cold winter winds.",
+      "central": "Plant at the beginning of the rainy season, ensuring proper drainage during stormy periods.",
+      "south": "Plant year-round, most favorably at the onset of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in pots during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Anacardiaceae (Cashew family)",
+      "native_range": "Tropical South & Southeast Asia",
+      "active_compounds": [
+        "Mangiferin (natural polyphenol in fruit pulp and peel, a powerful antioxidant)",
+        "Vitamin C (Ascorbic acid 36mg/100g fruit pulp, boosting immunity)",
+        "Beta-carotene (Vitamin A precursor supporting vision and mucous membranes)"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "24C - 35C",
+      "pot_size": "Diameter >= 60cm, depth >= 50cm (60L - 100L pot)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare large pots with drainage and loose potting mix",
+        "instruction": "Choose lightweight cement pots, composite pots, or plastic drums with a diameter of 60cm or more with multiple drainage holes. Mix 40% alluvial loamy soil, 30% coconut coir and rice husk ash, 20% decomposed vermicompost, and 10% perlite/pumice to prevent root compaction."
+      },
+      {
+        "step": 2,
+        "title": "Plant the grafted tree and secure against wind",
+        "instruction": "Place the root ball of the grafted mango tree in the center of the pot so the top of the root ball matches the soil surface, pack the base tightly, and stake with bamboo or steel poles to tie the main trunk and prevent strong winds from shaking and snapping upper feeder roots."
+      },
+      {
+        "step": 3,
+        "title": "Prune tips to branch out and lightly withhold water to induce flowering",
+        "instruction": "When the tree reaches 80cm - 1m, pinch the growing tip to stimulate 3-4 primary branches to form a rounded framework. When semi-hardwood branches have dark green mature leaves, withhold water slightly for 5-7 days until leaves droop slightly, then water thoroughly combined with high-phosphorus fertilizer to trigger flower spikes."
+      },
+      {
+        "step": 4,
+        "title": "Nourish fruits with organic potassium and thin clusters",
+        "instruction": "When mangoes reach fingertip size, prune deformed fruits and keep only 2-3 of the best fruits per cluster. Supplement with vermicompost and fermented banana liquid (rich in organic potassium) every 2 weeks to help fruits grow quickly, taste sweet and crisp, and have firm flesh."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long after planting in a rooftop pot does a Tu Quy mango bear its first crop?",
+        "answer": "With healthy grafted saplings 60-80cm tall, trees typically flower and set their first fruit crop 18 - 24 months after container planting if they receive 6-8 hours of sunlight daily."
+      },
+      {
+        "question": "Why do container mango trees bloom heavily but drop all their young fruit?",
+        "answer": "The main causes are irregular watering (alternating between too dry and waterlogged), boron and calcium deficiencies making flower stems brittle, or thrips attacking tender flower stems."
+      },
+      {
+        "question": "Is it necessary to bag mango fruits on a rooftop?",
+        "answer": "Highly recommended to bag fruits with specialized bags when they reach chicken-egg size to prevent fruit flies, protect against harsh midday sun, and minimize pests without using chemical pesticides."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and sell commercial ornamental potted seedlings for urban balconies",
+      "Supply mature trees complete with organic care guides"
+    ],
+    "tags": [
+      "Container fruit tree",
+      "Rooftop",
+      "Sun-loving"
+    ]
+  },
+
+  'fruit-33': {
+    "common_name": "Super Sweet Thai Tamarind in Pots",
+    "aliases": [
+      "Container Thai Tamarind",
+      "Sweet Bonsai Tamarind",
+      "Urban Super Fruit Tamarind"
+    ],
+    "description": "Super sweet Thai tamarind is a highly adaptable tropical woody tree with small, delicate, evergreen compound leaves resembling ancient bonsai. When ripe, the pods feature crisp brown shells, thick chewy pulp, and a deeply rich, sweet flavor blended with a mild, refreshing tang, packed with natural minerals and energy.",
+    "quick_answer": "Container-grown Thai tamarind (Tamarindus indica) loves full sun, tolerates drought thanks to a strong root system, prefers loose, well-draining soil (pH 5.5 - 7.5), requires minimal watering labor, and is suitable for pruning and training into ornamental styles while harvesting sweet fresh fruits directly.",
+    "growth_time": "Grafted trees bear fruit after 3-4 years",
+    "seasonality": {
+      "north": "Plant in spring when temperatures warm up, and provide windbreak protection against cold winter winds.",
+      "central": "Plant at the beginning of the rainy season, ensuring proper drainage during stormy periods.",
+      "south": "Plant year-round, most favorably at the onset of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in pots during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume family / Caesalpinioideae subfamily)",
+      "native_range": "Tropical Africa, long domesticated in South & Southeast Asia",
+      "active_compounds": [
+        "Natural tartaric acid (creates a refreshing tang, stimulating digestive juices)",
+        "Potassium (628mg/100g tamarind pulp, supporting blood pressure and electrolyte balance)",
+        "Polyphenols & Flavonoids (natural antioxidants in seed coats and fruit pulp)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "22C - 38C",
+      "pot_size": "Diameter 50cm - 60cm, depth 45cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare loose, fast-draining potting soil",
+        "instruction": "Tamarind dreads waterlogged young roots most. Mix potting soil consisting of 50% sandy loam, 25% rice husk charcoal and coconut coir, and 25% decomposed manure/vermicompost, and lay a light layer of gravel at the bottom of the pot so water drains quickly after rain."
+      },
+      {
+        "step": 2,
+        "title": "Arrange in a direct sun spot and water moderately",
+        "instruction": "Place the tamarind pot in a location with direct sunlight from morning to afternoon. Water only when the topsoil layer has completely dried out (about every 2-3 days depending on hot weather)."
+      },
+      {
+        "step": 3,
+        "title": "Prune and train airy bonsai branch canopies",
+        "instruction": "Prune inward-growing and twiggy branches in spring to keep the canopy airy, allowing sunlight to penetrate evenly across leaf layers to stimulate flower bud sprouting."
+      },
+      {
+        "step": 4,
+        "title": "Apply organic fertilizer and harvest ripe fruits",
+        "instruction": "Periodically apply a round of vermicompost around the base every 2 months. Tamarind pods, about 7-8 months after fruit set, turn from green to brown with a crisp shell; when tapped lightly and sounding hollow, they are ready for harvest and enjoyment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is it difficult to get container-grown Thai tamarind to fruit?",
+        "answer": "If using grafted or air-layered saplings, the tree will flower and fruit regularly after 2 - 3 years. Avoid growing from seed because seed-grown tamarinds take 7-10 years to start fruiting."
+      },
+      {
+        "question": "Do potted tamarind leaves turn yellow during the rainy season?",
+        "answer": "Root rot can occur if pot drainage is poor. Elevate the pot on tall feet and strictly avoid leaving standing water in collection saucers beneath the pot during prolonged rainy seasons."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and sell commercial ornamental potted seedlings for urban balconies",
+      "Supply mature trees complete with organic care guides"
+    ],
+    "tags": [
+      "Drought-tolerant tree",
+      "Fruiting bonsai",
+      "Sun-loving"
+    ]
+  },
+
+  'herb-49': {
+    "common_name": "Native Lemon Basil (Kinh Gioi)",
+    "aliases": [
+      "Khuong Gioi",
+      "Bach To",
+      "Kinh Gioi Ria"
+    ],
+    "description": "An indigenous aromatic herb and prized medicinal plant traditionally used to treat wind-cold colds, relieve itching, and clear skin rashes in Vietnamese home gardens. The whole plant contains warm Elsholtziaketone essential oil that helps promote blood circulation, reduce fever, disinfect the throat, and boost natural immunity.",
+    "quick_answer": "Native lemon basil (Elsholtzia ciliata) is a Lamiaceae herb known for relieving cold symptoms, detoxifying, easing skin rashes, and antiseptic respiratory support. It prefers 5-7 hours of direct sunlight daily, loose humic soil with pH 6.0-7.0, daily watering, and continuous leaf harvesting 30-35 days after planting from seed.",
+    "growth_time": "30-35 days from seed sowing to the first leaf harvest",
+    "seasonality": {
+      "north": "Sow from February to August for spring-summer sun; autumn-winter growth is slower but yields richer aroma.",
+      "central": "Plant from September to April to catch the cool rainy season and moderate sun.",
+      "south": "Thrives and yields tender shoots year-round under the southern sun.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "warning": "Pregnant women or individuals with fever due to yin deficiency and internal heat with spontaneous sweating should avoid high dosages."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves wind-cold colds, mild chills, headaches, nasal congestion, and lack of sweating",
+        "Detoxifies and clears rashes, reducing allergic hives and weather-induced skin itching",
+        "Black-charred lemon basil (kinh gioi than) supports stopping nosebleeds and blood in stool"
+      ],
+      "folk_remedies": [
+        "Cold relief: 20g fresh lemon basil, 15g fresh perilla, 3 slices fresh ginger, decocted with 400ml water down to 200ml, drink warm then cover with a blanket to induce sweating.",
+        "Hives and itching: Wash a handful of fresh lemon basil, crush slightly and gently rub over itchy skin areas or boil for a bath."
+      ],
+      "preparation": [
+        "Use fresh as an herb garnish for bun cha and fish porridge",
+        "Boil as a steam bath for colds along with perilla, lemongrass, and pomelo leaves",
+        "Shade dry and char to create charcoal for stopping bleeding"
+      ],
+      "toxicity_warning": "Lemon basil leaves are benign and non-toxic; however, individuals with excessive internal heat or profuse spontaneous sweating should not overuse this herb.",
+      "disclaimer": "Traditional folk medicine remedies according to the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Lamiaceae (Mint family)",
+      "native_range": "Native to East Asia and Southeast Asia, widely grown across all three regions of Vietnam",
+      "active_compounds": [
+        "Elsholtziaketone & Dehydroelsholtziaketone (warm pungent essential oil for wind-cold relief and rash reduction)",
+        "Luteolin & Apigenin (flavonoids that inhibit respiratory viruses and fight allergic rashes)",
+        "Rosmarinic acid (strong antioxidant polyphenol protecting bronchial mucosa)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20C - 32C",
+      "pot_size": "Diameter 25cm - 30cm, depth 20cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow seeds thinly on porous organic media",
+        "instruction": "Mix growing media of 40% loamy soil, 30% decomposed earthworm castings, and 30% charred rice husk and coconut coir. Scatter lemon basil seeds thinly over the pot surface, cover with a 0.5cm layer of rice husk ash, mist daily to retain moisture; seeds germinate in 4-6 days."
+      },
+      {
+        "step": 2,
+        "title": "Thin seedlings and place in direct sunlight",
+        "instruction": "When seedlings grow 5cm tall with 3-4 true leaves, thin them out to keep a 10-12cm spacing per plant in the pot. Place the pot on a balcony or rooftop receiving 5-7 hours of direct sunlight daily to concentrate essential oils."
+      },
+      {
+        "step": 3,
+        "title": "Prune shoots for harvest and apply liquid microbial fertilizer",
+        "instruction": "After 30 days, use sharp scissors to cut stems 8-10cm above the base to harvest leaves. After each harvest, supplement with diluted banana-soybean-egg fertilizer diluted 1:20 to encourage lush branching."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How to distinguish lemon basil from perilla when young?",
+        "answer": "Lemon basil has bright glossy green leaf blades on both sides, shallow serrated edges, and a characteristic sweet pungent aroma; whereas perilla has dark purple-red leaves on the lower or both sides, deeper serrations, and a stronger pungent aroma."
+      },
+      {
+        "question": "Why do balcony-potted lemon basil leaves often curl and turn yellow?",
+        "answer": "Curled yellow leaves are mainly caused by two reasons: aphids sucking sap under the leaves or root waterlogging due to poor pot drainage. Spray with garlic-chili soap enzyme to repel aphids, check bottom drainage holes, and maintain moderate moisture."
+      }
+    ],
+    "monetization_tips": [
+      "Supply organic VietGAP certified lemon basil to northern snail noodle and traditional food restaurant chains.",
+      "Sell potted urban balcony lemon basil and high germination rate F1 seeds."
+    ],
+    "tags": [
+      "Wind-cold relief",
+      "Rash relief",
+      "Native herb",
+      "Easy pot grower"
+    ]
+  },
+
+  'herb-50': {
+    "common_name": "Purple Holy Basil (Tulsi)",
+    "aliases": [
+      "E Rung",
+      "Huong Nhu Do",
+      "Tulsi",
+      "Holy Basil"
+    ],
+    "description": "A famous Eastern master herb for stimulating hair growth, steam-based cold relief, and sinus clearing. The dark purple stems and leaves emit a rich essential oil fragrance with unusually high Eugenol content, helping relax the nervous system and clear dandruff and itchy scalp.",
+    "quick_answer": "Purple holy basil (Ocimum tenuiflorum) is a Lamiaceae herb used for hair growth stimulation, cold-relief steam, antibacterial throat care, and natural sedation. It loves intense sunlight for 6-8 hours/day, well-draining porous soil at pH 5.8-7.2, daily watering, and yields foliage harvests 40-45 days after sowing.",
+    "growth_time": "40-45 days from seed sowing or stem cutting to harvest",
+    "seasonality": {
+      "north": "Sow from March to September during bright warm sunny seasons; in winter frost, protect plants from severe cold.",
+      "central": "Plant from October to April to welcome mild weather, producing fragrant purple blooms.",
+      "south": "Thrives vigorously and sprouts dark purple shoots year-round under tropical warmth.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Individuals with excessive sweating due to superficial deficiency or high fever with dehydration should not drink hot holy basil tea."
+    },
+    "medical_info": {
+      "uses": [
+        "Boil for hair-washing to nourish hair, clear dandruff and fungal itch, and stimulate thick dark hair growth",
+        "Steam inhalation for wind-cold colds, nasal congestion, and sweating to reduce winter fever",
+        "Holy basil leaf tea helps stabilize blood pressure, lower cortisol to reduce stress, and induce deep sleep"
+      ],
+      "folk_remedies": [
+        "Hair-thickening wash: 50g purple holy basil, 3 roasted soap pods, 30g fresh pomelo peel, boil for 10 minutes, let warm and wash hair twice a week.",
+        "Cold and congestion steam: 30g holy basil, 20g pomelo leaves, 20g lemongrass leaves boiled with a covered lid, then tented with a blanket to steam for 15 minutes."
+      ],
+      "preparation": [
+        "Pick flower bud branches, dry them, and brew as tea",
+        "Boil for therapeutic hair-washing water",
+        "Extract aromatic essential oils for room steaming"
+      ],
+      "toxicity_warning": "The herb is very safe for external use and moderate oral intake (10-15g dried/day). Avoid long-term use for people with very low blood pressure.",
+      "disclaimer": "Traditional medicinal herb recorded in the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Lamiaceae (Mint family)",
+      "native_range": "Native to tropical South Asia and Southeast Asia, naturally distributed throughout Vietnam",
+      "active_compounds": [
+        "Eugenol (70-80% in essential oil, highly potent throat antibacterial, numbs and relieves pain)",
+        "Methyl eugenol & Caryophyllene (clears nasal sinuses, dilutes bronchial tubes, dispels colds)",
+        "Ursolic acid (anti-inflammatory for scalp capillaries, stimulates hair follicle stem cell development)"
+      ],
+      "soil_ph": "5.8 - 7.2",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Diameter 30cm - 35cm, depth 25cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nursery seed sprouting in moist tray media",
+        "instruction": "Holy basil seeds are very small; mix them evenly with fine sand then sprinkle over a coconut coir and worm casting seedling tray. Mist lightly to retain moisture, place in a shady spot with diffused light; seeds sprout into cute purple shoots after 5-7 days."
+      },
+      {
+        "step": 2,
+        "title": "Transplant to large pots under direct sunlight",
+        "instruction": "When seedlings reach 8-10cm tall, plant them into 30cm diameter pots with multiple bottom drainage holes. Supplement with soil mixed with composted cow manure or earthworm castings. Place pots where they receive at least 6 hours of sun daily for peak essential oil concentration."
+      },
+      {
+        "step": 3,
+        "title": "Prune tips for branching and harvest flower branches",
+        "instruction": "When plants reach 25cm tall, pinch the main growing tip to encourage side branches to form a dense bush. Harvest shoot tips bearing purple flower buds before full bloom to preserve fragrance and precious Eugenol content."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does purple holy basil differ from white holy basil?",
+        "answer": "Purple holy basil features dark purple stems and leaf veins, pinkish-purple flowers, higher Eugenol essential oil content, and a warmer, more pungent aroma than white holy basil. In traditional medicine, purple holy basil is rated higher for nutritional and hair-care properties."
+      },
+      {
+        "question": "Can purple holy basil be grown hydroponically indoors?",
+        "answer": "Long-term indoor hydroponic growing is not recommended. Purple holy basil loves sunlight and undergoes active photosynthesis to synthesize essential oils. Without sufficient sun, stems will elongate, leaves become pale, fragrance fades, and roots easily rot."
+      }
+    ],
+    "monetization_tips": [
+      "Extract pure purple holy basil essential oil and sell room steaming bottles at 180,000 VND - 250,000 VND per 10ml.",
+      "Commercialize dried soap pod and holy basil herbal shampoo tea bags for convenient use."
+    ],
+    "tags": [
+      "Hair growth scalp care",
+      "Cold-relief steam",
+      "Tulsi sacred herb",
+      "Easy rooftop grower"
+    ]
+  },
+
+  'herb-51': {
+    "common_name": "Rice Paddy Herb (Limnophila aromatica)",
+    "aliases": [
+      "Rau Ngo Ba La",
+      "Ngo Om Canh Chua",
+      "Thach Xuong Bo Dam"
+    ],
+    "description": "A famous southern Vietnamese sweet-and-sour soup herb and medicinal remedy for dissolving kidney stones and urinary tract stones, diuretic, and reducing bladder inflammation. This succulent herbaceous plant possesses a characteristic tangy, aromatic, and cooling essential oil scent, extremely easy to grow in muddy pots or shallow flooded trays.",
+    "quick_answer": "Rice paddy herb (Limnophila aromatica) is a Plantaginaceae herb for kidney stone dissolution, diuresis, soothing bladder smooth muscle spasms, and seasoning southern sour soups. It prefers full sun to partial shade (4-6 hours/day), moist alluvial mud at pH 5.5-6.8, 2-3cm water depth, and harvests 20-25 days after planting.",
+    "growth_time": "20-25 days from stem cuttings to full pot coverage harvest",
+    "seasonality": {
+      "north": "Grow from April to September during hot, rainy, warm weather; in winter plants die back so roots must be protected.",
+      "central": "Grow year-round in wetland areas, especially thriving in the summer-autumn seasons.",
+      "south": "Thrives rapidly year-round in flooded balcony water pots in the Mekong Delta.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Pregnant women should not drink concentrated rice paddy herb juice due to its uterine smooth muscle relaxant effect."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports dissolving small kidney stones, increasing urine output to smoothly flush stones out",
+        "Relieves bladder inflammation, reduces painful urination, dysuria, and cloudy urine",
+        "Stimulates digestive juices, combats bloating, and is an indispensable garnish for snakehead fish sour soup"
+      ],
+      "folk_remedies": [
+        "Folk kidney stone remedy: Use 50-70g fresh rice paddy herb washed in diluted saltwater, crush and squeeze for juice, mix with 1 teaspoon of honey or a pinch of salt, drink in the morning for 7-10 consecutive days.",
+        "Treating painful urination: 40g rice paddy herb, 20g corn silk, 20g plantain flower, decoct with water to drink as tea throughout the day."
+      ],
+      "preparation": [
+        "Eat raw with sour soup and hot pots",
+        "Crush and squeeze fresh juice to treat stones",
+        "Decoct water for diuretic and anti-inflammatory use"
+      ],
+      "toxicity_warning": "Rice paddy herb grows in damp places and can easily harbor liver fluke larvae, so soak and wash thoroughly in diluted saltwater before crushing for fresh juice.",
+      "disclaimer": "Folk experience combined with Vietnamese traditional medicine."
+    },
+    "botanical_details": {
+      "family": "Plantaginaceae (Plantain family)",
+      "native_range": "Native to wetland habitats in Southeast Asia, widely distributed across Mekong Delta irrigation canals",
+      "active_compounds": [
+        "Limonene & Diterpenoids (relaxes ureteral smooth muscle, expels urinary calcium oxalate stones)",
+        "Flavonoid Nevadensin & Salvigenin (fights bladder inflammation, inhibits E. coli bacteria in the urethra)",
+        "Perillic aldehyde aromatic essential oil (creates characteristic flavor, prevents gastrointestinal spasms)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "24C - 35C",
+      "pot_size": "Non-drainage lined pot or 15cm - 20cm deep plastic tray"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare non-drainage pots and nutrient-rich mud",
+        "instruction": "Use a plastic pot without bottom drainage holes or seal the bottom tightly. Add 10cm of alluvial soil mixed with 20% smooth earthworm castings to create a soft muddy layer, and pour water 2cm above the soil surface."
+      },
+      {
+        "step": 2,
+        "title": "Plant fresh rice paddy herb cuttings into wet mud",
+        "instruction": "Select 10-15cm semi-hardwood rice paddy herb stems with white root nodes. Plant each stem diagonally 3-4cm deep into the mud, spacing plants 5cm apart. Place the pot in indirect light or morning sun for 4-5 hours."
+      },
+      {
+        "step": 3,
+        "title": "Maintain shallow water levels and harvest rotationally",
+        "instruction": "Keep topping up water to maintain a 2-3cm water layer covering the mud. After 20 days, stems and leaves sprout and carpet the pot surface. Cut shoots 4cm above the base to harvest, add a little liquid worm casting fertilizer, and new branches will sprout continuously."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does drinking fresh crushed rice paddy herb completely cure large kidney stones?",
+        "answer": "Rice paddy herb effectively relaxes ureteral smooth muscle and acts as a diuretic for sludge stones or small calcium stones under 5-6mm. For large staghorn stones or kidney pelvis hydronephrosis, patients must seek specialist medical intervention."
+      },
+      {
+        "question": "Can rice paddy herb be planted in the same pot as basil or perilla?",
+        "answer": "Co-planting is not recommended. Rice paddy herb is a semi-aquatic plant requiring flooded mud year-round; whereas perilla and sweet basil are land plants preferring good drainage, and if flooded, their roots will rot and die within days."
+      }
+    ],
+    "monetization_tips": [
+      "Sell clean organic hydroponic rice paddy herb trays for apartment households to harvest for sour soup.",
+      "Supply fresh rice paddy herb stems in vacuum-sealed bags to clean food supermarkets."
+    ],
+    "tags": [
+      "Kidney stone dissolving",
+      "Bladder diuretic",
+      "Sour soup herb",
+      "Easy flooded grower"
+    ]
+  },
+
+  'herb-52': {
+    "common_name": "Culantro (Sawtooth Coriander)",
+    "aliases": [
+      "Mui Tau",
+      "Rau Rang Cua",
+      "Ngo Tay",
+      "Culantro"
+    ],
+    "description": "An aromatic, pungent herb essential for bowls of Hanoi beef pho, alongside being a remedy for flatulence, bloating, fever reduction, and digestion. The long leaves feature stiff sawtooth borders and strongly prefer cool shade under large trees or shady balconies.",
+    "quick_answer": "Culantro or sawtooth coriander (Eryngium foetidum) is an Apiaceae herb for treating bloating, stimulating digestion, lowering fever, and seasoning traditional pho. It prefers partial shade with 3-5 hours of morning sun, moist humus soil at pH 6.0-7.2, daily watering, and leaf harvesting starting 45-50 days after planting.",
+    "growth_time": "45-50 days from seed sowing or side shoot separation to leaf harvest",
+    "seasonality": {
+      "north": "Grow year-round, most lush in the cool, moist spring and summer; in winter, plants grow slowly but develop thicker leaves.",
+      "central": "Develops ideally from September to April under fruit tree shade.",
+      "south": "Produces dark green leaves harvested continuously for 12 months on shaded balcony gardens.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "warning": "People with severe allergic skin conditions or bleeding stomach ulcers should avoid eating too much raw."
+    },
+    "medical_info": {
+      "uses": [
+        "Treats flatulence, bloating, indigestion, acid reflux, and heavy stomach discomfort",
+        "Decocted for drinking to reduce mild fever and clear throat phlegm during colds",
+        "Eliminates fishy and gamey odors in beef, carp, and snails, and enhances traditional pho flavor"
+      ],
+      "folk_remedies": [
+        "Treating indigestion and bloating: 50g culantro chopped, 3 charred slices of fresh ginger, boil with 400ml water down to 200ml, drink warm 15 minutes after meals, and bloating eases within an hour.",
+        "Fever reduction and phlegm clearing: 30g fresh culantro, 15g perilla leaves, decoct to drink warm alongside hot scallion porridge."
+      ],
+      "preparation": [
+        "Chop finely as a garnish for beef pho, vermicelli with crab (bun rieu), and sour bamboo shoot soup",
+        "Steep in hot water as a digestive tea after feasts",
+        "Crush and apply to painful skin boils and acne"
+      ],
+      "toxicity_warning": "Culantro is benign; pregnant women can use it as a normal culinary herb without adverse effects.",
+      "disclaimer": "Standard folk experience according to the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Apiaceae (Carrot family)",
+      "native_range": "Native to tropical America, introduced and deeply domesticated into Vietnamese culinary and medicinal culture",
+      "active_compounds": [
+        "Eryngial (E-2-dodecenal - creates a pungent, warm aroma, stimulates bile and digestive enzymes)",
+        "Stigmasterol & Beta-Sitosterol (supports lowering blood sugar and reducing blood cholesterol buildup)",
+        "Triterpenoid saponins (fights colon spasms, expels trapped gas causing bloating and burping)"
+      ],
+      "soil_ph": "6.0 - 7.2",
+      "ideal_temp": "18C - 32C",
+      "pot_size": "Diameter 25cm - 30cm, depth 18cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Soak and pre-treat hard-coated seeds",
+        "instruction": "Coriander seeds have an oily seed coat; soak in warm water (2 parts boiling to 3 parts cold) for 8 hours. Drain, wash off the slimy layer, and sow in loose humic soil pots, covering with a thin 0.5cm layer of decomposed chaff; seeds sprout green shoots after 10-14 days."
+      },
+      {
+        "step": 2,
+        "title": "Position pots in shade to avoid harsh midday summer sun",
+        "instruction": "Culantro prefers partial shade; under harsh sun, leaves turn yellow, dull, and stiff. Place pots under other trees or on east-facing balconies receiving only 3-4 hours of gentle morning sun to keep leaves lush and succulent."
+      },
+      {
+        "step": 3,
+        "title": "Prune flower stalks and harvest outer leaf petioles",
+        "instruction": "When plants begin pushing up pointed flower stalks from the center, use scissors to snip them off so the plant channels energy into large leaves. When harvesting, use a sharp knife to separate older leaf petioles from the outermost ring, leaving the young central shoot for sustainable multi-year growth."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do potted culantro plants shoot pointed flower stalks and cause leaves to shrink?",
+        "answer": "When culantro matures or encounters prolonged hot weather, it transitions to a reproductive phase of flowering and seeding. To keep leaves large, thick, and succulent, proactively pinch off pointed flower stems as soon as they emerge."
+      },
+      {
+        "question": "Can culantro be grown by cutting root stems bought from the market?",
+        "answer": "This method is very successful. When buying culantro from the market with 2-3cm intact root stems, simply trim older leaves, plant the roots into moist worm-cast-rich soil; new roots will grip the soil and sprout fresh green shoots in just 7 days."
+      }
+    ],
+    "monetization_tips": [
+      "Grow organic shaded culantro packed in boxes to supply traditional beef pho restaurant chains directly.",
+      "Sell potted culantro plant saplings pre-sprouted in mini plastic pots for urban residents."
+    ],
+    "tags": [
+      "Treats bloating and reflux",
+      "Beef pho herb",
+      "Shade-loving",
+      "Extremely easy care"
+    ]
+  },
+
+  'fruit-42': {
+    "common_name": "Dwarf Fragrant Coconut",
+    "aliases": [
+      "Dua Dua Xiem",
+      "Dua Thom Huong Dua",
+      "Dua Lun Ben Tre"
+    ],
+    "description": "Fragrant Coconut (Xiem Thom Coconut) is a unique and precious coconut variety from the southwestern region of Vietnam, characterized by a natural, fragrant pandan-like aroma present in its roots, leaves, water, and coconut meat. The tree belongs to the dwarf coconut group, with a low trunk starting to bear heavy bunches of fruit at just over 1 meter in height, making it suitable for cultivation in large containers or 120L plastic drums on sturdy rooftop gardens.",
+    "quick_answer": "The dwarf fragrant coconut (Cocos nucifera) requires very large containers (>= 100L - 150L), 7-8 hours of direct sunlight daily, sandy loam rich in organic humus (pH 5.5 - 7.5), daily watering, and periodic application of coarse salt to make the coconut water rich and sweet.",
+    "growth_time": "Bears fruit after 3-4 years with the dwarf variety",
+    "seasonality": {
+      "north": "Plant in spring as temperatures warm up, and provide shelter against cold winter winds.",
+      "central": "Plant at the beginning of the rainy season, ensuring good drainage during storm seasons.",
+      "south": "Plant year-round, most favorably at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in containers during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Arecaceae (Palm Family)",
+      "native_range": "Natural aromatic mutation from native Southeast Asian Xiem coconuts (famous in Ben Tre and Thailand)",
+      "active_compounds": [
+        "2-acetyl-1-pyrroline compound (creates the strong natural pandan leaf aroma)",
+        "Natural electrolytes Potassium, Sodium, and Magnesium in fresh coconut water",
+        "Natural lauric acid in coconut meat (medium-chain fatty acid with antibacterial properties)"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "25C - 36C (prefers tropical heat and humidity)",
+      "pot_size": "Container >= 100L - 150L (diameter >= 70cm, depth >= 60cm)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare large cut drums and moisture-retaining potting mix",
+        "instruction": "Use a 120L - 150L plastic drum, drilling drainage holes 5cm above the bottom to create a moisture-retention chamber. Mix 45% sandy loam soil + 35% decomposed coconut coir and rice hulls + 20% composted earthworm castings."
+      },
+      {
+        "step": 2,
+        "title": "Plant the dwarf coconut seedling and secure the base roots",
+        "instruction": "Place the sprouted coconut seedling, standing 40-50cm tall, in the center of the container, cover 2/3 of the coconut fruit with soil, and stake the main trunk upright to prevent wind damage on rooftops."
+      },
+      {
+        "step": 3,
+        "title": "Water thoroughly daily and apply table salt periodically",
+        "instruction": "Coconut trees love moisture. Water thoroughly once a day. Every 3 months, spread a small handful of coarse salt (about 20-30g) away from the base to supplement trace minerals, which helps sweeten the coconut water."
+      },
+      {
+        "step": 4,
+        "title": "Prune old dry leaf sheaths and apply organic fertilizer",
+        "instruction": "Cut off the bottom leaf sheaths once they are completely dry so the plant can focus its energy on nourishing the fruit bunch. Apply organic fertilizer periodically every 2 months around the base of the plant."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take for fragrant coconut grown in containers on rooftops to bear fruit?",
+        "answer": "The dwarf fragrant coconut variety grows quickly. When planted from a standard seedling in a large container with adequate water and sunlight, it will begin to bear its first flower and fruit bunch after 3 - 4 years."
+      },
+      {
+        "question": "How to correctly identify genuine Fragrant Coconut?",
+        "answer": "Simply break off a piece of young root or gently pinch a young leaf and smell it; genuine fragrant coconut will emit an extremely distinct sticky pandan leaf scent even when the plant is still small."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial ornamental seedlings for urban balconies",
+      "Supply mature plants accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Tropical plants",
+      "Coconut",
+      "Rooftop"
+    ]
+  },
+
+  'fruit-43': {
+    "common_name": "Booth Avocado for Container Gardening",
+    "aliases": [
+      "Booth 7 Potted Avocado",
+      "Dwarf Grafted Drum Avocado",
+      "Balcony Butter Fruit"
+    ],
+    "description": "Booth 7 avocado is one of the highest-yielding and most popular grafted avocado varieties today, thanks to its thick, glossy green skin that makes it easy to transport, its golden, smooth, buttery, and rich flesh, and its late harvest period at the end of the year. The grafted avocado tree develops a sturdy, compact round canopy, and can be successfully cultivated in well-drained drums on rooftops.",
+    "quick_answer": "The dwarf grafted Booth avocado (Persea americana) requires a container of at least 100L with excellent drainage, 6-8 hours of direct sunlight daily, loose sandy loam soil (pH 6.0 - 6.8); the most critical rule is to avoid water accumulation at the bottom of the pot, which causes root rot.",
+    "growth_time": "Grafted tree bears fruit after 3-4 years",
+    "seasonality": {
+      "north": "Plant in spring as temperatures warm up, and provide shelter against cold winter winds.",
+      "central": "Plant at the beginning of the rainy season, ensuring good drainage during storm seasons.",
+      "south": "Plant year-round, most favorably at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in containers during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Lauraceae (Laurel Family)",
+      "native_range": "Central America and Mexico, with the selected Booth variety adapting exceptionally well in the Central Highlands",
+      "active_compounds": [
+        "Oleic acid (healthy monounsaturated Omega-9 fatty acid for cardiovascular health)",
+        "Lutein and Zeaxanthin (carotenoid compounds protecting vision)",
+        "Natural potassium (30% higher than bananas), abundant Vitamin E and Vitamin K"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "18C - 32C",
+      "pot_size": "Container >= 100L (diameter >= 60cm, depth >= 50cm)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Drill multiple drainage holes and line the bottom with thick gravel",
+        "instruction": "Avocado roots are extremely sensitive to waterlogging. Use a 100L plastic drum and drill 8-10 drainage holes both at the bottom and near the base perimeter; line with 7-10cm of lightweight gravel or crushed stone for immediate drainage."
+      },
+      {
+        "step": 2,
+        "title": "Blend a lightweight, airy, organic-rich potting mix",
+        "instruction": "Mix 40% loose loam soil + 30% pumice/perlite or cinder + 20% composted earthworm castings + 10% rice hull ash inoculated with Trichoderma to ensure continuous soil aeration."
+      },
+      {
+        "step": 3,
+        "title": "Check soil moisture before each watering",
+        "instruction": "Only water when a wooden stick inserted 5cm deep comes out dry. Never water heavily and keep the soil constantly soggy for days."
+      },
+      {
+        "step": 4,
+        "title": "Tip-prune to maintain a rounded canopy and supplement potassium",
+        "instruction": "Prune the main tip when the tree reaches 1.2m tall to stimulate the growth of 4 main spreading branches. When the tree flowers and fruits, supplement with organic microbial fertilizer and wood ash/potassium for firm and rich fruit."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do potted avocado trees often experience wilting and black leaves from the tips?",
+        "answer": "This is a classic symptom of root rot caused by Phytophthora fungi when the soil becomes compact and waterlogged. Stop watering immediately, clear the bottom drainage holes, and apply Trichoderma antagonistic fungi."
+      },
+      {
+        "question": "How long does a container-grown avocado take to bear fruit?",
+        "answer": "With a standard grafted avocado tree standing 60-80cm tall, planted in a 100L container with sufficient sunlight, it will begin to flower and bear fruit from the 3rd year onwards."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial ornamental seedlings for urban balconies",
+      "Supply mature plants accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Container fruit trees",
+      "Avocado",
+      "Well-drained"
+    ]
+  },
+
+  'orn-27': {
+    "common_name": "Variegated Madagascar Almond",
+    "aliases": [
+      "Variegated Terminalia Mantaly",
+      "Variegated Small-Leaf Almond",
+      "Variegated Madagascar Almond"
+    ],
+    "description": "The Variegated Madagascar Almond is one of the most luxurious and graceful architectural foliage plants today. The tree makes a strong impression with its neatly layered horizontal horizontal tiers of symmetrical branches, and tiny leaves edged in creamy white variegation that brighten up balconies, gardens, and urban entry lobbies.",
+    "quick_answer": "The Variegated Madagascar Almond (Terminalia mantaly 'Variegata') prefers 5-7 hours of direct sunlight daily, planted in large containers from 45cm, nutrient-rich loose soil (pH 5.5 - 7.0), moderate watering, and light pruning to maintain its architectural layered horizontal beauty.",
+    "growth_time": "Fast growth during warm seasons",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during deep cold spells below 10C.",
+      "central": "Requires good drainage during storm seasons.",
+      "south": "Grows favorably year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Combretaceae (Combretum Family)",
+      "native_range": "Native to Madagascar Island (East Africa), variegated mutant widely propagated in East Asia",
+      "active_compounds": [
+        "Natural plant tannins in trunk bark and leaves",
+        "Natural flavonoids to resist solar radiation",
+        "Ability to filter dust and maintain urban microclimate humidity"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "20C - 35C",
+      "pot_size": "Diameter 45cm - 55cm, depth 40cm - 45cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Choose an elegant container and fertile potting soil",
+        "instruction": "Choose a terrazzo or white ceramic pot with a diameter of 45-55cm to highlight the tree's tiered shape. Mix 50% loam soil + 25% rice hull ash and coconut coir + 25% composted earthworm castings."
+      },
+      {
+        "step": 2,
+        "title": "Place in a location receiving abundant morning light",
+        "instruction": "The plant loves full sun. Place the container in an area with direct sunlight from morning until noon so the leaves maintain a sharp, contrasting bright white variegation."
+      },
+      {
+        "step": 3,
+        "title": "Water moderately to avoid bottom water accumulation",
+        "instruction": "Water when the surface soil begins to dry out (about every 1-2 days depending on temperature). Avoid continuous over-saturation which rots tender roots."
+      },
+      {
+        "step": 4,
+        "title": "Prune to maintain symmetrical tiered canopy structure",
+        "instruction": "Remove stray branches growing diagonally that ruin the shape to preserve the elegant horizontal tiers intact. Top-dress with earthworm castings every 2 months around the base."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the Variegated Almond drop leaves as much as the common tropical almond?",
+        "answer": "No. Unlike the common large-leaf almond which sheds all its leaves in winter, the variegated small-leaf almond is evergreen year-round, dropping very few scattered leaves, and its tiny leaves make balcony cleanup very easy."
+      },
+      {
+        "question": "Can a plant grown indoors with low light retain its variegated color?",
+        "answer": "If placed indoors with insufficient light, new leaves will tend to turn pale green and gradually drop. The plant strictly requires direct sunlight or very strong natural light on a balcony or near a large glass window."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial ornamental seedlings for urban balconies",
+      "Supply mature plants accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Ornamental plants",
+      "Tiered form",
+      "Sun-loving"
+    ]
+  },
+
+  'orn-28': {
+    "common_name": "Corn Plant",
+    "aliases": [
+      "Trunk Dracaena Fragrans",
+      "Office Fortune Plant",
+      "Corn Plant"
+    ],
+    "description": "Dracaena fragrans (Fortune Plant) is a classic symbol of wealth, prosperity, and peaceful vital energy in Asian culture. The plant features a sturdy woody trunk and clusters of long, glossy green leaves with creamy yellow stripes down the center, notably blooming clusters of white flowers with a sweet fragrance when well cared for and mature.",
+    "quick_answer": "Dracaena fragrans (Corn Plant) exhibits exceptional indoor shade tolerance, prefers loose, well-draining soil (pH 6.0 - 6.5), requires watering only 1-2 times a week when the soil dries out, and has been recognized by the NASA Clean Air Study for its ability to absorb indoor volatile organic pollutants.",
+    "growth_time": "Slow-growing, enduring indoors",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during deep cold spells below 10C.",
+      "central": "Requires good drainage during storm seasons.",
+      "south": "Grows favorably year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Asparagaceae (Asparagus Family)",
+      "native_range": "Native to tropical Africa",
+      "active_compounds": [
+        "Natural plant steroidal saponins",
+        "Ability to adsorb formaldehyde, benzene, and trichloroethylene in laboratory chambers (NASA)"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "18C - 32C",
+      "pot_size": "Diameter 30cm - 45cm, depth 35cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Plant in a well-draining container",
+        "instruction": "Choose a pot with large bottom drainage holes. Blend loam soil with 30% decomposed coconut coir and rice hulls and 20% composted earthworm castings to create a breathable potting mix that protects the plant base."
+      },
+      {
+        "step": 2,
+        "title": "Arrange for indirect indoor lighting",
+        "instruction": "Place the plant in an area with gentle natural light such as near a window, skylight, or a brightly lit living room. Avoid harsh direct midday sun which scorches the leaves."
+      },
+      {
+        "step": 3,
+        "title": "Water sparingly but deeply",
+        "instruction": "Only water when the top 3-4cm of soil is dry (about every 5-7 days in air-conditioned rooms). Water slowly so it penetrates evenly and discard any excess water accumulated in the saucer."
+      },
+      {
+        "step": 4,
+        "title": "Wipe leaf surfaces and prune old foliage",
+        "instruction": "Periodically use a damp cloth to clean dust from the leaves to support good photosynthesis and maintain glossy green foliage. Use pruning shears to trim away old, dried leaf sheaths at the base of the trunk."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Dracaena fragrans toxic to pets (dogs and cats)?",
+        "answer": "According to the ASPCA Animal Poison Control database, the plant contains saponins which can cause vomiting, excessive drooling, or mild diarrhea if dogs or cats chew and ingest many leaves. Place the plant out of reach of pets."
+      },
+      {
+        "question": "How to make Dracaena fragrans bloom with fragrant flowers?",
+        "answer": "To make the plant bloom, it needs to be placed in an area with good natural light (such as a balcony or skylight), fertilized with organic phosphorus and potassium during autumn, and given slightly reduced watering at the start of winter to stimulate flower buds."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial ornamental seedlings for urban balconies",
+      "Supply mature plants accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Indoor plants",
+      "Shade-tolerant",
+      "Office"
+    ]
+  },
+
+  'orn-29': {
+    "common_name": "Monkey Mask",
+    "aliases": [
+      "Tra Ba Lo",
+      "Tra Ba La Thung",
+      "Monkey Mask Plant",
+      "Monstera Adansonii Chau"
+    ],
+    "description": "Monstera adansonii (Monkey Mask) is a globally popular tropical aroid foliage plant known for its charming heart-shaped leaves featuring unique natural perforations. Featuring a climbing or cascading growth habit, it grows vigorously and brings a true rainforest vibe to office desks, bookshelves, and cafes.",
+    "quick_answer": "Monstera adansonii prefers deep shade to bright indirect light, porous and well-aerated humus-rich soil (pH 5.5 - 7.0), high air humidity, and light watering every 2-3 days. Allowing it to climb a moss pole helps leaves grow twice as large and enhances the perforations.",
+    "growth_time": "Fast climbing when adequately moist",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during severe winter cold below 10°C.",
+      "central": "Ensure good drainage during the rainy and storm season.",
+      "south": "Thrives smoothly year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Araceae",
+      "native_range": "Tropical rainforests of Central and South America",
+      "active_compounds": [
+        "Insoluble calcium oxalate crystals (natural defense in aroid plants against herbivores)",
+        "Natural moisture release capabilities to purify indoor spaces"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "18cm - 28cm diameter (hanging or standing pots with moss pole)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare specialized soil mix for aroid foliage plants",
+        "instruction": "Aroid roots need plenty of air. Mix 40% pine bark nuggets/coconut husk chunks + 30% perlite/pumice + 20% vermicompost + 10% rice hull ash to create an ultra-porous and non-compacting potting mix."
+      },
+      {
+        "step": 2,
+        "title": "Arrange in a cool, indirect light location",
+        "instruction": "Place the plant in 70-80% diffused light, such as near a curtained window or skylight. Never expose it directly to harsh midday summer sun, as it will scorch the young leaves."
+      },
+      {
+        "step": 3,
+        "title": "Install a moss pole to retain moisture for aerial roots",
+        "instruction": "Insert a sphagnum moss or coconut fiber pole in the center of the pot and tie the vines to it. Mist the moss pole daily so the aerial roots can grip tightly and absorb moisture to nourish large, thick leaves."
+      },
+      {
+        "step": 4,
+        "title": "Control watering and apply organic foliar fertilizer",
+        "instruction": "Water when the top 1/3 of the soil becomes slightly dry. Every 2 weeks, spray with organic foliar fertilizer or diluted seaweed extract to keep the leaves glossy and continuously push out new shoots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do newly emerged leaves of Monstera adansonii lack holes?",
+        "answer": "When the plant is too young or placed in a location with insufficient light, new leaves will be small, round, and unperforated. Move the plant to a brighter indirect light spot and provide a moss pole to climb, and new leaves will develop large, beautiful fenestrations."
+      },
+      {
+        "question": "Is Monstera adansonii safe for young children and pets?",
+        "answer": "Like most aroid plants, the leaves and stems contain calcium oxalate crystals that cause stinging and burning in the mouth if chewed. Hang the pot high or place it on a bookshelf out of reach of small children and pets."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and grow commercial potted plants for urban balconies",
+      "Supply mature plants accompanied by organic care guides"
+    ],
+    "tags": [
+      "Indoor Plant",
+      "Hanging Pot",
+      "Climber"
+    ]
+  },
+
+  'orn-30': {
+    "common_name": "Sweet Osmanthus",
+    "aliases": [
+      "moc huong ta",
+      "hoa que hoa",
+      "sweet osmanthus"
+    ],
+    "description": "Sweet Osmanthus (Osmanthus fragrans) is one of the most noble and traditional ornamental flower plants, famously praised alongside tea in traditional sayings. It produces tiny ivory-white or pale yellow flowers in dense tiny clusters that release a sweet, noble fragrance filling the entire garden. Long-lived and evergreen, it blooms in intermittent waves from autumn through spring.",
+    "quick_answer": "Sweet Osmanthus (Osmanthus fragrans) prefers gentle morning sun to light partial shade, potted in containers 40cm and up, in loose, humus-rich, slightly acidic soil (pH 5.5 - 6.5) with good drainage. It enjoys a cool climate and releases its most intoxicating and charming fragrance during chilly days.",
+    "growth_time": "Blooms with fragrant flowers in autumn",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during severe winter cold below 10°C.",
+      "central": "Ensure good drainage during the rainy and storm season.",
+      "south": "Thrives smoothly year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Oleaceae",
+      "native_range": "Himalayas, Southern China, and the northern mountainous region of Vietnam",
+      "active_compounds": [
+        "Ionone, linalool, and geraniol essential oils (pure fragrance that helps relax the mind)",
+        "Natural polyphenols and flavonoids for antioxidant benefits",
+        "Natural oleanolic acid found in leaves and flowers"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15°C - 30°C (prefers cool climates)",
+      "pot_size": "40cm - 50cm diameter, 40cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare slightly acidic, nutrient-rich soil",
+        "instruction": "Sweet Osmanthus dislikes alkaline and waterlogged soil. Mix 50% fertile sandy loam + 30% decomposed coconut husk and rice hulls + 20% well-rotted vermicompost, and line the bottom of the pot with light gravel for drainage."
+      },
+      {
+        "step": 2,
+        "title": "Place in a spot receiving cool early morning sun",
+        "instruction": "The plant loves morning sunlight but fears harsh midday summer sun. Place the pot facing east or under the canopy of a large tree or shaded balcony so the leaf tips do not burn."
+      },
+      {
+        "step": 3,
+        "title": "Water moderately to maintain surface moisture",
+        "instruction": "Water when the surface soil feels dry. Use rainwater or settled tap water with chlorine evaporated, as sweet osmanthus is quite sensitive to saline-alkaline conditions."
+      },
+      {
+        "step": 4,
+        "title": "Prune branches after the flowering season and apply organic top-dressing",
+        "instruction": "After each flowering wave fades, lightly trim the branch tips to stimulate new growth flushes. Supplement with vermicompost or fermented soybean organic fertilizer to help the plant store nutrients for the next bloom."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How to distinguish native Sweet Osmanthus (Moc Huong Ta) from imported varieties (Moc Huong Tau)?",
+        "answer": "Native Sweet Osmanthus features thick leaves with regular, small serrated margins, prominent leaf veins, and a deeply rich, long-lasting fragrance. Imported varieties have larger, thinner leaves with fewer serrations and a faint, fleeting scent."
+      },
+      {
+        "question": "Can sweet osmanthus flowers be used to scent tea?",
+        "answer": "Clean, organically home-grown native osmanthus flowers can be used to scent green tea or prepare delicious sweet osmanthus soups, which help relax the mind and soothe the throat."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and grow commercial potted plants for urban balconies",
+      "Supply mature plants accompanied by organic care guides"
+    ],
+    "tags": [
+      "Fragrant Flower",
+      "Ornamental Plant",
+      "Cool Climate"
+    ]
+  },
+
+  'orn-31': {
+    "common_name": "Japanese Camellia",
+    "aliases": [
+      "tra my cung dinh",
+      "tra my bat dien",
+      "japanese camellia"
+    ],
+    "description": "Japanese Camellia is the premier winter-spring ornamental flower, embodying the classic saying 'Kings play orchids, mandarins play camellias'. It bears large, magnificent flowers with multi-layered petals perfectly arranged in symmetry like velvet and silk, paired with thick, dark green glossy leaves. Blooming brilliantly right around Lunar New Year, it symbolizes wealth, elegance, and eternal endurance.",
+    "quick_answer": "Japanese Camellia (Camellia japonica) is an ornamental plant that prefers cool shade and acidic soil (pH 5.0 - 5.8). It requires pots of 40cm and up with good drainage, high air humidity, and strictly avoids direct harsh sunlight, demanding cool temperatures (15°C - 26°C) for long-lasting, beautiful blooms.",
+    "growth_time": "Blooms during the cold season",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during severe winter cold below 10°C.",
+      "central": "Ensure good drainage during the rainy and storm season.",
+      "south": "Thrives smoothly year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Theaceae",
+      "native_range": "East Asia (Japan, South Korea, Southern China, high mountainous regions of Vietnam)",
+      "active_compounds": [
+        "Natural catechin polyphenols and theanine in leaves and buds",
+        "Natural camellioside with antioxidant properties",
+        "Camellia seed oil rich in oleic acid for high moisturizing benefits"
+      ],
+      "soil_ph": "5.0 - 5.8 (characteristic slightly acidic soil)",
+      "ideal_temp": "15°C - 26°C (prefers cool climates)",
+      "pot_size": "40cm - 50cm diameter, 35cm - 40cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare specialized acidic humus-rich soil",
+        "instruction": "Camellias strictly require slightly acidic soil. Mix 45% acidic hill soil or lime-free alluvial soil + 30% crushed cinder/perlite + 20% vermicompost + 5% composted tea grounds to maintain a pH of 5.0 - 5.5."
+      },
+      {
+        "step": 2,
+        "title": "Place in a cool, well-ventilated, shaded spot away from harsh sun",
+        "instruction": "The plant is extremely fearful of direct midday sun. Place the pot on an east-facing balcony with a curtain or under a large tree canopy where there is 60-70% cool diffused light."
+      },
+      {
+        "step": 3,
+        "title": "Use soft water and maintain ambient humidity",
+        "instruction": "Water when the surface soil becomes dry. Do not use hard water containing high lime content; use rainwater or filtered water for irrigation and mist around the canopy during dry periods."
+      },
+      {
+        "step": 4,
+        "title": "Thin out flower buds to concentrate energy for large Tet blooms",
+        "instruction": "When the plant sets dense buds in autumn, prune off small buds, leaving only 1-2 plump buds per branch tip so that the flowers reach maximum size and retain their petals for over 2 weeks."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do camellia buds frequently drop en masse before opening?",
+        "answer": "Bud drop in camellias is usually caused by 3 reasons: waterlogged soil choking the roots, lack of soil acidity (alkalinization due to irrigation water), or sudden relocation of the pot while the plant is setting flower buds."
+      },
+      {
+        "question": "Can camellias grow and bloom beautifully in the hot southern climate?",
+        "answer": "Camellias prefer cool highland climates (Da Lat, Northern Vietnam). In the hot south, place the plant in a cool room with a skylight, provide heavy shade, and spray mist to lower temperatures for the plant to bloom fully."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and grow commercial potted plants for urban balconies",
+      "Supply mature plants accompanied by organic care guides"
+    ],
+    "tags": [
+      "Flower Plant",
+      "Cool-Loving",
+      "Acidic Soil"
+    ]
+  },
+
+  'orn-32': {
+    "common_name": "Gold Dust Dracaena",
+    "aliases": [
+      "truc nhat vang",
+      "phat du dom sao",
+      "gold dust dracaena"
+    ],
+    "description": "Gold Dust Dracaena (Dracaena surculosa) is an elegant clump-forming ornamental plant featuring slender stems like miniature bamboo canes and oval dark green leaves speckled with hundreds of bright creamy-yellow star spots. It exudes a fresh, vibrant vitality, tolerates indoor shade exceptionally well, and is rarely troubled by pests or diseases.",
+    "quick_answer": "Gold Dust Dracaena (Dracaena surculosa) tolerates shade and lives indoors very durably. Pot size ranges from 25-35cm, using loose, well-draining soil (pH 6.0 - 6.8). Water moderately 1-2 times per week; suitable for living room desks, skylights, or apartment balconies.",
+    "growth_time": "Slow and durable growth",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during severe winter cold below 10°C.",
+      "central": "Ensure good drainage during the rainy and storm season.",
+      "south": "Thrives smoothly year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Asparagaceae",
+      "native_range": "Tropical rainforests of West Africa",
+      "active_compounds": [
+        "Natural plant saponins found in the Dracaena family",
+        "Ability to filter fine dust and regulate indoor air humidity"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "25cm - 35cm diameter, 25cm - 30cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Plant in a draining pot with loose potting mix",
+        "instruction": "Mix 45% loam soil + 30% coconut husk and rice hull ash + 25% well-rotted vermicompost, ensuring the pot has good drainage holes so the tuberous roots do not become waterlogged."
+      },
+      {
+        "step": 2,
+        "title": "Arrange in indirect light or shade",
+        "instruction": "Place the plant in a location with soft diffused light such as a living room, hallway, or skylight. Avoid harsh midday summer sun, which causes the leaves to fade and leaf margins to scorch."
+      },
+      {
+        "step": 3,
+        "title": "Water when the soil surface is dry",
+        "instruction": "Water consistently when the soil surface feels dry to the touch. The plant tolerates mild drought very well; simply water every 2-3 days depending on the placement environment."
+      },
+      {
+        "step": 4,
+        "title": "Prune old stems and stimulate new shoots",
+        "instruction": "Use shears to trim old, yellowed stems close to the base to keep the clump airy and stimulate new bamboo shoots to sprout from the base for a lush, attractive appearance."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do the leaf tips of Gold Dust Dracaena turn dry and brown at the edges?",
+        "answer": "This is usually caused by watering with tap water high in chlorine or fluoride, or placing the plant too close to a direct draft from an air conditioner. Letting tap water sit overnight to let chlorine evaporate will thoroughly resolve this issue."
+      },
+      {
+        "question": "How is Gold Dust Dracaena propagated?",
+        "answer": "The plant is easily propagated by dividing clumps during repotting, or by cutting semi-hardwood stem sections and rooting them in moist sand or a cup of water; white roots will emerge after about 3 weeks."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and grow commercial potted plants for urban balconies",
+      "Supply mature plants accompanied by organic care guides"
+    ],
+    "tags": [
+      "Indoor Plant",
+      "Shade-Tolerant",
+      "Spotted Leaves"
+    ]
+  },
+
+  'herb-57': {
+    "common_name": "Ramie",
+    "aliases": [
+      "Cay Banh Gai",
+      "Tru Ma",
+      "Cay Gai Tuyet",
+      "Boehmeria nivea"
+    ],
+    "description": "A traditional medicinal plant used to make the fragrant, chewy black 'banh gai' cake. It is famous in traditional medicine for its pregnancy-stabilizing, hemostatic, and anti-inflammatory properties. The tuberous roots (Tru ma can) contain high levels of Chlorogenic acid, which protects the fetus and helps detoxify the body.",
+    "growth_time": "40-45 days for leaf harvesting and 1 year for root harvesting",
+    "tags": [
+      "Pregnancy support",
+      "Banh gai making",
+      "Hemostatic",
+      "Easy to grow in pots"
+    ],
+    "quick_answer": "Ramie (Boehmeria nivea) is a medicinal herb used for pregnancy support, stopping bleeding, making traditional cakes, and detoxification. It belongs to the Urticaceae family. It prefers 5-7 hours of direct sunlight daily, loose, moist, organic-rich soil with pH 5.5-6.8, and daily watering. Leaves can be harvested after 40 days and roots after 1 year.",
+    "seasonality": {
+      "north": "Grows most vigorously from March to October during the rainy season; leaves shed in winter and sprout strongly in spring.",
+      "central": "Plant from September to April of the following year in fertile alluvial soil along rivers.",
+      "south": "Produces lush green leaves year-round; continuous pruning for cake making.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "warning": "The root has a cold nature; individuals with weak spleen/stomach or loose stools should not consume concentrated root tea for long periods."
+    },
+    "medical_info": {
+      "uses": [
+        "Pregnancy support, preventing miscarriage, and soothing uterine contractions in pregnant women",
+        "Stopping functional bleeding, hematuria, hemorrhoidal bleeding, and prolonged menstrual bleeding",
+        "Leaves are ground to make the specialty black 'banh gai' cake"
+      ],
+      "folk_remedies": [
+        "Pregnancy support for threatened miscarriage: 30g fresh root (Tru ma can), washed and sliced, boiled in 500ml water for 20 minutes. Drink warm twice daily for 3-5 days.",
+        "Pregnancy nourishing porridge: 20g dried root decoction used to cook sticky rice porridge with black beans."
+      ],
+      "preparation": [
+        "Fresh leaves dried and ground into powder for cakes",
+        "Fresh roots sliced and dried for decoctions",
+        "Fresh leaves crushed and applied to wounds to stop bleeding"
+      ],
+      "toxicity_warning": "Ramie leaves and roots are completely benign and non-toxic; it is one of the few herbs considered safe for pregnant women.",
+      "disclaimer": "A classic pregnancy-supporting herb recorded in the Vietnamese Pharmacopoeia and Nam Duoc Than Hieu."
+    },
+    "botanical_details": {
+      "family": "Urticaceae",
+      "native_range": "Native to East and Southeast Asia, commonly grown in Northern Vietnamese villages",
+      "active_compounds": [
+        "Chlorogenic acid & Caffeic acid (strong antioxidants, protect fetal cells, reduce uterine contractions)",
+        "Rhoifolin (flavonoid that strengthens capillary walls, supports vaginal bleeding control)",
+        "Flavone glycosides (anti-inflammatory, liver detoxification, and natural diuretic)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "20C - 34C",
+      "pot_size": "35cm - 40cm diameter, 30cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Root division or stem cutting",
+        "instruction": "Propagate easily using root segments or semi-hardwood cuttings. Plant in soil mixed with 30% manure and 30% coconut coir/rice husk ash; keep moist; sprouts appear in 7-10 days."
+      },
+      {
+        "step": 2,
+        "title": "Sunlight and watering",
+        "instruction": "Place in a balcony or yard with 5-7 hours of sun. Water thoroughly once a day. The underside of the leaves has a characteristic silvery-white fuzz."
+      },
+      {
+        "step": 3,
+        "title": "Harvesting",
+        "instruction": "After 40 days, harvest leaves for powder. Fertilize the base with worm castings to encourage new growth; harvest roots after 1 year."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can homemade ramie powder make black cakes?",
+        "answer": "Yes. The secret is to boil the dried leaves with wood ash or lime water before grinding with glutinous rice flour to achieve a glossy black color."
+      },
+      {
+        "question": "How long can fresh roots be stored in the fridge?",
+        "answer": "Cleaned and wrapped in newspaper, they last 2-3 weeks in the fridge. For long-term storage, slice 2mm thin and dry completely."
+      }
+    ],
+    "monetization_tips": [
+      "Produce pure cold-dried ramie powder for traditional cake shops (250,000 VND/kg).",
+      "Supply VietGAP-standard fresh roots to pregnant women (150,000 - 200,000 VND/kg)."
+    ]
+  },
+
+  'herb-58': {
+    "common_name": "Northwest Forest Tea Vine",
+    "aliases": [
+      "Ampelopsis cantoniensis",
+      "Thau Ra",
+      "Khau Tra",
+      "Royal Tea",
+      "Snow Tea Vine"
+    ],
+    "description": "The premier herb for treating stomach ulcers, eradicating Helicobacter pylori (HP) bacteria, and healing ulcers, used by ethnic groups in the Northwest highlands. A vine in the grape family with leaves covered in a natural white powdery 'snow' containing high levels of Ampelopsin, which helps with sedation and digestive cleansing.",
+    "growth_time": "90-120 days to cover a trellis and first harvest",
+    "tags": [
+      "HP bacteria eradication",
+      "Stomach ulcer treatment",
+      "Snow tea",
+      "Green trellis"
+    ],
+    "quick_answer": "Tea vine (Ampelopsis cantoniensis) is an herb for treating stomach and duodenal ulcers, inhibiting HP bacteria, soothing acid reflux, and promoting sedation. It belongs to the Vitaceae family. It prefers partial shade to light sun (4-6 hours/day), well-draining forest soil (pH 5.5-6.5), watering every 2 days, and harvesting after 3-4 months.",
+    "seasonality": {
+      "north": "Grows best from March to October; sheds leaves in winter.",
+      "central": "Grown in cool high mountain areas from September to April.",
+      "south": "Suitable for Da Lat, Lam Dong, or urban rooftops with shade netting.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "warning": "People with very low blood pressure should drink it after a meal, not on an empty stomach."
+    },
+    "medical_info": {
+      "uses": [
+        "Inhibits and kills Helicobacter pylori (HP) bacteria",
+        "Neutralizes stomach acid, reduces heartburn, burning sensations, and acid reflux",
+        "Mild sedative effect, helping patients with stomach pain sleep better"
+      ],
+      "folk_remedies": [
+        "Stomach tea: Use 30-40g of dried tea vine with white powder, steep in 1 liter of boiling water in a thermos for 15 minutes. Drink throughout the day for 15-30 days.",
+        "Combination: 30g tea vine with 15g purple holly leaf (la khoi tia) for enhanced HP eradication."
+      ],
+      "preparation": [
+        "Naturally fermented to create white powder, then dried",
+        "Steeped in boiling water for daily consumption",
+        "Liquid extract for stomach treatment"
+      ],
+      "toxicity_warning": "Very safe, no side effects, does not irritate the intestinal lining like green tea.",
+      "disclaimer": "State-level research project by the Institute of Medicinal Materials and the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Vitaceae",
+      "native_range": "Native to the high mountains of Northern Vietnam (Cao Bang, Lao Cai, Ha Giang, Lang Son)",
+      "active_compounds": [
+        "Dihydromyricetin / Ampelopsin (35-50% of extract, kills HP bacteria)",
+        "Myricetin (inhibits excess acid secretion, heals ulcers)",
+        "Condensed Tannins (anti-inflammatory, cleanses intestines, sedative)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16C - 28C",
+      "pot_size": "40cm diameter, 35cm depth with trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare cuttings and soil",
+        "instruction": "Propagate using semi-hardwood cuttings with root nodes. Use a 40cm pot with gravel at the bottom. Mix 40% alluvial soil, 30% worm castings, and 30% leaf mold/coconut coir."
+      },
+      {
+        "step": 2,
+        "title": "Planting and trellising",
+        "instruction": "Plant and provide a 2m bamboo stake or net for climbing. Place in a spot with 4-5 hours of morning sun, avoiding harsh midday heat."
+      },
+      {
+        "step": 3,
+        "title": "Harvesting and fermentation",
+        "instruction": "When the vine reaches 1.5m, harvest 25-30cm tips. Lightly crush and ferment in a damp cloth bag for 1-2 nights to develop the white powder, then sun-dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the white powder on the dried leaves mold?",
+        "answer": "No, it is the valuable 'tea snow'. When fermented correctly, flavonoids (ampelopsin) crystallize on the surface. More powder indicates higher medicinal quality."
+      },
+      {
+        "question": "Does it cause insomnia like green tea?",
+        "answer": "No. Unlike green tea, it contains no caffeine and actually has a mild sedative effect."
+      }
+    ],
+    "monetization_tips": [
+      "Sell Northwest snow tea vine in foil bags (180,000 - 260,000 VND/kg).",
+      "Sell rooted cuttings for urban medicinal gardens (40,000 VND/pot)."
+    ]
+  },
+
+  'herb-59': {
+    "common_name": "Gardenia",
+    "aliases": [
+      "Chi Tu",
+      "Moc Dan",
+      "Bach Thien Huong",
+      "Gardenia jasminoides"
+    ],
+    "description": "A feng shui ornamental plant with fragrant white flowers and a classic medicinal fruit (Chi Tu) used for clearing heat, detoxifying the liver, and reducing fever. The ripe fruit contains Crocin, a natural pigment used to color sticky rice and cakes, and helps inhibit inflammatory responses.",
+    "growth_time": "6 months for flowers and 1 year for first fruit harvest",
+    "tags": [
+      "Fragrant feng shui flower",
+      "Natural yellow food coloring",
+      "Clear heat",
+      "Liver protection"
+    ],
+    "quick_answer": "Gardenia (Gardenia jasminoides) is a medicinal herb for clearing heat, detoxifying the liver, providing natural yellow food coloring, and serving as a fragrant ornamental plant. It belongs to the Rubiaceae family. It prefers 5-7 hours of direct sun, acidic moist soil (pH 5.0-6.0), daily watering, and is harvested in summer (flowers) and winter (fruit).",
+    "seasonality": {
+      "north": "Flowers bloom from April to July; fruit harvested in late autumn/early winter (October-December).",
+      "central": "Grown year-round.",
+      "south": "Blooms multiple times a year under warm sun.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12
+      ],
+      "warning": "People with weak spleen/stomach or frequent diarrhea should not consume the fruit decoction."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears heat, detoxifies the body, reduces high fever, and calms restlessness",
+        "Supports liver/gallbladder health, treats jaundice and acute cholecystitis",
+        "Natural yellow-orange pigment for cooking"
+      ],
+      "folk_remedies": [
+        "Fever reduction: 12g Gardenia fruit, 10g Scutellaria, 4g Licorice boiled in 500ml water.",
+        "Bruises/sprains: Crushed fruit mixed with flour and vinegar applied to the affected area."
+      ],
+      "preparation": [
+        "Dried fruit steeped for yellow water to cook sticky rice",
+        "Charred fruit (sao den) to treat nosebleeds",
+        "Fresh flowers used to scent premium tea"
+      ],
+      "toxicity_warning": "Benign, but the fruit has a very cold nature, so avoid long-term high-dose use if the spleen is weak.",
+      "disclaimer": "A classic heat-clearing herb according to the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Rubiaceae",
+      "native_range": "Native to tropical and subtropical Asia, grown throughout Vietnam",
+      "active_compounds": [
+        "Geniposide & Genipin (fever reduction, liver protection)",
+        "Crocin & Crocetin (natural yellow pigment, sedative)",
+        "Gardenoside (anti-inflammatory, antibacterial)"
+      ],
+      "soil_ph": "5.0 - 6.0",
+      "ideal_temp": "18C - 32C",
+      "pot_size": "35cm - 40cm diameter, 30cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Cuttings in acidic soil",
+        "instruction": "Gardenia loves acidic soil (pH 5.0-6.0). Plant 15cm cuttings in soil mixed with 40% acidic coconut coir and 20% rice husk ash."
+      },
+      {
+        "step": 2,
+        "title": "Sunlight and fertilization",
+        "instruction": "Place in 5-7 hours of direct sun. Needs iron; periodically water with fermented soybean water or iron chelate to keep leaves dark green."
+      },
+      {
+        "step": 3,
+        "title": "Harvesting",
+        "instruction": "Enjoy the fragrant flowers in early summer. In late autumn, harvest the yellow-orange oval fruits and sun-dry for medicinal use."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Difference between single and double-flowered Gardenia?",
+        "answer": "Single-flowered varieties produce more fruit rich in crocin for medicinal/culinary use. Double-flowered varieties are primarily for ornamental purposes."
+      },
+      {
+        "question": "Why do leaves turn yellow with green veins?",
+        "answer": "This is iron chlorosis caused by high soil pH (>7.0). Lower the pH by watering with diluted vinegar or pineapple peel water."
+      }
+    ],
+    "monetization_tips": [
+      "Sell dried Gardenia fruit as a natural food coloring (200,000 - 280,000 VND/kg).",
+      "Sell double-flowered bonsai Gardenia (150,000 - 350,000 VND/pot)."
+    ]
+  },
+
+  'herb-60': {
+    "common_name": "Stemona Root",
+    "aliases": [
+      "Bach Bo",
+      "Day Ba Muoi",
+      "Stemona tuberosa"
+    ],
+    "description": "A top-tier herb for treating persistent coughs, tuberculosis, pinworms, and external parasites like lice. The vine grows clusters of dozens of tuberous roots resembling bananas, containing Stemonine, which paralyzes the central cough reflex.",
+    "growth_time": "1-2 years for tuber clusters to develop",
+    "tags": [
+      "Cough treatment",
+      "Pinworm treatment",
+      "Shady vine",
+      "Tuberous root"
+    ],
+    "quick_answer": "Stemona (Stemona tuberosa) is a classic herb for persistent coughs, bronchitis, pinworms, and external antisepsis. It belongs to the Stemonaceae family. It prefers partial shade (3-5 hours/day), loose forest soil (pH 5.8-6.8), moderate watering, and is harvested after 1-2 years.",
+    "seasonality": {
+      "north": "Plant in spring (Feb-April); harvest in late autumn/early winter.",
+      "central": "Plant in mountain areas from September-October.",
+      "south": "Grows well under fruit tree shade.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "warning": "People with weak spleen/stomach or diarrhea should not use high doses alone."
+    },
+    "medical_info": {
+      "uses": [
+        "Treats whooping cough, chronic cough, bronchitis, and tuberculosis",
+        "Kills pinworms and roundworms in children",
+        "External wash for scabies, itching, and lice"
+      ],
+      "folk_remedies": [
+        "Cough syrup: 20g dried Stemona, 15g Ophiopogon, 10g Platycodon boiled in 600ml water down to 300ml, add honey.",
+        "Pinworm treatment: 30g Stemona decoction used as an enema before sleep."
+      ],
+      "preparation": [
+        "Roots washed, steamed, split, and dried",
+        "Honey-fried Stemona for dry coughs",
+        "Concentrated liquid extract for cough syrup"
+      ],
+      "toxicity_warning": "Overdose of stemonine can cause mild respiratory paralysis; follow dosage (6-12g dried/day).",
+      "disclaimer": "A classic cough-suppressing herb recorded in the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Stemonaceae",
+      "native_range": "Native to tropical and subtropical Asia, grows wild in Vietnamese midlands",
+      "active_compounds": [
+        "Stemonine & Tuberostemonine (inhibits cough reflex)",
+        "Stemofoline (antibacterial, kills pinworms/parasites)",
+        "Neotuberostemonine (antiviral, thins mucus)"
+      ],
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "45cm diameter, 40cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Deep pot and forest soil",
+        "instruction": "Needs a large pot (45cm wide, 40cm deep) for the tuber clusters. Mix 40% soil, 30% leaf mold, and 30% rice husk ash/sand."
+      },
+      {
+        "step": 2,
+        "title": "Planting and trellising",
+        "instruction": "Bury tubers 4-5cm deep. Provide a trellis in a shady spot; direct sun will burn the leaves."
+      },
+      {
+        "step": 3,
+        "title": "Harvesting",
+        "instruction": "Fertilize with worm castings every 2 months. After 1.5-2 years, harvest in late autumn when leaves turn yellow."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why must the roots be steamed before drying?",
+        "answer": "Fresh roots contain high moisture and sap; steaming kills enzymes and prevents mold, ensuring the roots dry quickly while retaining active compounds."
+      },
+      {
+        "question": "Can it be grown as an ornamental vine?",
+        "answer": "Yes, it has beautiful heart-shaped leaves and unique greenish-red flowers, making it a great shade-loving balcony plant."
+      }
+    ],
+    "monetization_tips": [
+      "Sell honey-fried Stemona root to traditional pharmacies (180,000 - 250,000 VND/kg).",
+      "Produce herbal cough syrup."
+    ]
+  },
+
+  'fruit-38': {
+    "common_name": "Yellow Passion Fruit",
+    "aliases": [
+      "Golden Passion Fruit",
+      "Taiwanese Golden Passion Fruit",
+      "Yellow Passion Fruit"
+    ],
+    "description": "The Golden Passion Fruit is a highly popular tropical vine, perfect for rooftop trellises. Unlike the traditional purple variety, the golden passion fruit has a thick, glossy yellow skin and sweet, fragrant pulp with notes of guava and ripe mango. It can be eaten directly with a spoon without adding sugar.",
+    "quick_answer": "Yellow Passion Fruit (Passiflora edulis f. flavicarpa) grows rapidly. It requires a container of at least 50L with a sturdy trellis, 6-8 hours of full sun daily, well-draining nutrient-rich soil (pH 5.5 - 6.8), and daily watering to keep the vine lush and productive.",
+    "growth_time": "Fruits in 6-9 months from seedlings",
+    "seasonality": {
+      "north": "Plant in spring when temperatures rise; protect from cold winter winds.",
+      "central": "Plant at the beginning of the rainy season; ensure drainage during storm season.",
+      "south": "Plant year-round, best at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in the container during the rainy season."
+    },
+    "medical_info": {
+      "uses": [
+        "Passiflorin (natural compound in the passion flower family helps soothe the nervous system and supports sleep)",
+        "Rich in Vitamin A & C",
+        "Natural Potassium and Iron"
+      ],
+      "disclaimer": "Consult a healthcare professional for medical use."
+    },
+    "botanical_details": {
+      "family": "Passifloraceae",
+      "native_range": "Native to South America (Brazil), selectively domesticated in Taiwan and the Central Highlands of Vietnam",
+      "active_compounds": [
+        "Passiflorin",
+        "Vitamin A & C",
+        "Potassium and Iron"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "18C - 32C",
+      "pot_size": "Container >= 50L - 80L (with 2m x 3m trellis)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare large containers and trellis",
+        "instruction": "Use a 60-80L plastic container with multiple drainage holes. Build a sturdy trellis using plastic-coated steel or tensioned cables on the rooftop to support the weight of the vine."
+      },
+      {
+        "step": 2,
+        "title": "Prune to stimulate branching",
+        "instruction": "When the main vine reaches the trellis (about 1.5m - 2m), prune the main stem to encourage 4 primary branches to grow in different directions. Continue pruning primary branches to produce secondary branches, which are the main fruit-bearing stems."
+      },
+      {
+        "step": 3,
+        "title": "Artificial pollination during sunny hours",
+        "instruction": "Flowers usually bloom from 10 AM to 2 PM. Use your hand or a brush to transfer yellow pollen from the anthers to the 3 stigmas in the center of the flower to maximize fruit set."
+      },
+      {
+        "step": 4,
+        "title": "Supplement potassium and harvest",
+        "instruction": "Every 15 days, apply banana peel extract or worm compost tea. When the fruit turns deep yellow, it will naturally fall onto the trellis net; this is when it is sweetest and most fragrant."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take for a potted yellow passion fruit to bear fruit?",
+        "answer": "The yellow variety grows very fast. From a 40cm seedling, it will cover the trellis and start flowering within 4-6 months during the warm season."
+      },
+      {
+        "question": "Why does the plant flower heavily but the flowers turn yellow and drop without fruiting?",
+        "answer": "Yellow passion fruit has high self-incompatibility (difficult to self-pollinate by wind) and there are few bees on high rooftops. Hand-pollinating at 11 AM will ensure a heavy fruit set."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate ornamental seedlings for urban balconies",
+      "Provide mature plants with organic care guides"
+    ],
+    "tags": [
+      "Fruit-bearing vine",
+      "Shade trellis",
+      "Rooftop garden"
+    ]
+  },
+
+  'fruit-39': {
+    "common_name": "Dwarf Lychee",
+    "aliases": [
+      "Layered Lychee",
+      "Potted Dwarf Lychee",
+      "Thanh Ha Potted Lychee"
+    ],
+    "description": "Thanh Ha Lychee is a pride of Vietnamese agriculture, featuring thin red skin with fine spikes, thick translucent white flesh, and small seeds. With compact layered branches, urban gardeners can cultivate them in large pots on rooftops, enjoying spring blossoms and harvesting lychee clusters in early summer.",
+    "quick_answer": "Dwarf Lychee (Litchi chinensis) requires a pot at least 60cm deep, 6-8 hours of full sun, organic-rich loam (pH 5.5 - 6.5), and a period of cool winter weather to trigger flowering in early spring.",
+    "growth_time": "Layered plants fruit in 3-4 years",
+    "seasonality": {
+      "north": "Plant in spring when temperatures rise; protect from cold winter winds.",
+      "central": "Plant at the beginning of the rainy season; ensure drainage during storm season.",
+      "south": "Plant year-round, best at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in the container during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Sapindaceae",
+      "native_range": "Southern China and Northern Vietnam (famous in Thanh Ha, Luc Ngan)",
+      "active_compounds": [
+        "Oligonol (antioxidant polyphenol)",
+        "Vitamin C",
+        "Copper, Potassium, and amino acids"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15C - 33C (requires a cool winter period below 18C for flower differentiation)",
+      "pot_size": "Diameter >= 60cm, depth >= 50cm (80L - 100L volume)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Choose a large pot and fertile soil",
+        "instruction": "Use a pot with a diameter of 60cm or more. Mix 50% river silt or basalt soil, 25% composted manure (cow/worm), 15% rice husk/coconut coir, and 10% lightweight gravel at the bottom."
+      },
+      {
+        "step": 2,
+        "title": "Prune to shape",
+        "instruction": "Keep the tree height between 1.5m - 1.8m. Prune vertical branches and keep horizontal branches to allow light to reach the canopy and stimulate fruit buds."
+      },
+      {
+        "step": 3,
+        "title": "Winter water restriction",
+        "instruction": "In the 11th-12th lunar months, minimize watering to inhibit winter foliage growth. Cold, dry weather will stimulate flower bud differentiation, leading to blooms around February."
+      },
+      {
+        "step": 4,
+        "title": "Fruit care and protection",
+        "instruction": "When fruit reaches the size of a corn kernel, resume regular watering and apply potassium-rich organic fertilizer. Cover fruit clusters with mesh bags to protect them from borers and birds."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can lychee trees grown in pots in the South bear fruit?",
+        "answer": "Lychee requires a cool winter period (below 18-20C for several weeks) to stimulate flower differentiation. In the South, where it is sunny and warm year-round, the tree grows lush leaves but rarely flowers."
+      },
+      {
+        "question": "How long does it take for a potted lychee to bear fruit?",
+        "answer": "With layered seedlings from healthy parent trees, the plant will start bearing fruit after 2-3 years of proper care in a large pot."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate ornamental seedlings for urban balconies",
+      "Provide mature plants with organic care guides"
+    ],
+    "tags": [
+      "Potted fruit tree",
+      "Lychee",
+      "Northern Vietnam"
+    ]
+  },
+
+  'fruit-40': {
+    "common_name": "Docynia (Son Tra)",
+    "aliases": [
+      "Native Son Tra",
+      "Northwest Docynia",
+      "Sapa Wild Apple"
+    ],
+    "description": "Docynia (Son Tra) is a small, hardy mountain tree that withstands wind and frost. It blooms with pure white flowers in early spring and produces clusters of yellow, peach-blushed fruit in autumn. The fruit has a characteristic tart, crunchy taste and is a famous ingredient for honey-soaked wine to lower blood lipids and aid digestion in traditional herbal medicine.",
+    "quick_answer": "Docynia (Docynia indica / Docynia delavayi) prefers cool, breezy mountain climates. Grow in a large pot (50cm+), well-draining loam (pH 5.5 - 7.0). It is drought-tolerant but needs protection from harsh summer midday sun when grown in lowlands.",
+    "growth_time": "Grafted plants fruit in 3-5 years",
+    "seasonality": {
+      "north": "Plant in spring when temperatures rise; protect from cold winter winds.",
+      "central": "Plant at the beginning of the rainy season; ensure drainage during storm season.",
+      "south": "Plant year-round, best at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in the container during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Rosaceae",
+      "native_range": "High mountains of Northwest Vietnam (Mu Cang Chai, Tram Tau, Son La, Sapa) and Southwest China",
+      "active_compounds": [
+        "Ursolic acid and Oleanolic acid",
+        "Natural Flavonoids",
+        "Citric acid, Tartaric acid, and Vitamin C"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "12C - 28C (prefers cool highland climate)",
+      "pot_size": "Diameter 50cm - 60cm, depth 45cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare mineral-rich, airy substrate",
+        "instruction": "Docynia is accustomed to well-draining mountain soil. Mix 45% hill soil or basalt soil with 30% coal slag/pumice, 20% composted organic fertilizer, and 5% rice husks."
+      },
+      {
+        "step": 2,
+        "title": "Arrange in a breezy spot and provide summer cooling",
+        "instruction": "Place the tree where it gets morning sun and good airflow. During peak summer heat (above 35C), use black shade cloth to block 30% of harsh sunlight to prevent young shoots from wilting."
+      },
+      {
+        "step": 3,
+        "title": "Moderate watering",
+        "instruction": "Water when the soil is dry. The tree is drought-tolerant but hates waterlogging; ensure water drains completely within minutes."
+      },
+      {
+        "step": 4,
+        "title": "Organic fertilization and autumn harvest",
+        "instruction": "Apply worm compost in early spring when the tree blooms white flowers. Fruit ripens around August-October when the skin turns yellow with a peach-pink blush."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Docynia be grown in the lowlands or Ho Chi Minh City?",
+        "answer": "Docynia is a native high-mountain tree that prefers cool climates. When grown in hot lowlands, it will survive and grow leaves, but fruit set is usually much lower than in the Northwest highlands."
+      },
+      {
+        "question": "What is Docynia fruit used for in cuisine and health?",
+        "answer": "The fruit is typically washed, sliced, and soaked in sugar or honey to make digestive syrup, used in medicinal wine, or dried as a traditional medicine to lower blood lipids."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate ornamental seedlings for urban balconies",
+      "Provide mature plants with organic care guides"
+    ],
+    "tags": [
+      "Mountain plant",
+      "Son tra",
+      "Medicinal fruit"
+    ]
+  },
+
+  'fruit-41': {
+    "common_name": "Star Fruit",
+    "aliases": [
+      "Bonsai Star Fruit",
+      "Potted Star Fruit",
+      "Sour Star Fruit"
+    ],
+    "description": "The Star Fruit tree is a familiar image associated with childhood and Vietnamese garden culture. It has small, romantic pink-purple flowers that bloom year-round, and five-ridged yellow fruit with a refreshing sour taste used for cooking sour soup in summer. Star fruit is easy to shape as bonsai and bears fruit even in balcony pots.",
+    "quick_answer": "Star Fruit (Averrhoa carambola) is easy to grow in pots from 45cm, prefers 5-7 hours of sun daily, well-draining moist soil (pH 5.5 - 7.0), and flowers/fruits year-round. Individuals with kidney disease should limit consumption due to natural oxalate content.",
+    "growth_time": "Grafted plants fruit in 1-2 years",
+    "seasonality": {
+      "north": "Plant in spring when temperatures rise; protect from cold winter winds.",
+      "central": "Plant at the beginning of the rainy season; ensure drainage during storm season.",
+      "south": "Plant year-round, best at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid waterlogging in the container during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Oxalidaceae",
+      "native_range": "Tropical Southeast Asia",
+      "active_compounds": [
+        "Natural Oxalic acid",
+        "Vitamin C",
+        "Calcium, Potassium, Phosphorus, and soluble fiber"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Diameter 45cm - 55cm, depth 40cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare pot and organic-rich soil",
+        "instruction": "Star fruit prefers moist, fertile soil. Mix 45% silt + 30% coconut coir/rice husks + 25% composted manure or worm compost; ensure the pot has good drainage."
+      },
+      {
+        "step": 2,
+        "title": "Place in sunny spot and water regularly",
+        "instruction": "Place the pot where it gets at least 5 hours of sun daily. Star fruit likes moisture, so water once every morning; avoid letting the soil dry out, which causes flower buds to drop."
+      },
+      {
+        "step": 3,
+        "title": "Prune to stimulate branching and flowering",
+        "instruction": "Prune long branches to stimulate tiny purple flower buds from the axils of old branches. When the tree sets young fruit, thin out smaller ones so the remaining fruit grows evenly."
+      },
+      {
+        "step": 4,
+        "title": "Organic fertilization and harvest",
+        "instruction": "Apply a layer of worm compost monthly. When the fruit turns from green to golden yellow, it is ready to harvest for cooking or fresh eating."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why should people with kidney failure or kidney stones be cautious when eating star fruit?",
+        "answer": "Star fruit contains natural oxalic acid and caramboxin. In healthy individuals, the kidneys filter these easily; but in those with severe kidney failure, toxins can accumulate, potentially causing hiccups or neurotoxicity. Consult a doctor before consumption."
+      },
+      {
+        "question": "Does potted star fruit often drop young flowers and fruit?",
+        "answer": "Star fruit sets fruit easily if the soil is moist. Flower drop is mainly due to lack of water during hot spells or sudden cold waterings at midday. Keep moisture consistent, and it will fruit year-round."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate ornamental seedlings for urban balconies",
+      "Provide mature plants with organic care guides"
+    ],
+    "tags": [
+      "Potted fruit tree",
+      "Star fruit",
+      "Sun-loving"
+    ]
+  },
+
+  'herb-53': {
+    "common_name": "Asian Mint (Vietnamese Mint)",
+    "aliases": [
+      "Wild Mint",
+      "Nam Mint",
+      "Field Mint",
+      "Fragrant Mint"
+    ],
+    "description": "A native medicinal mint variety rich in natural Menthol, superior to European mint lines in pungency and sinus-clearing effects. The plant spreads rapidly, repels mosquitoes, and provides immediate relief for sore throats.",
+    "quick_answer": "Asian Mint (Mentha arvensis) is a medicinal herb rich in natural menthol (70-85%), used for clearing sinuses, reducing fever, soothing sore throats, and repelling mosquitoes. It belongs to the Lamiaceae family. It prefers partial to moderate sun (4-6 hours/day), loose, moist soil with pH 6.2-7.0, daily watering, and can be harvested 25-30 days after planting.",
+    "growth_time": "25-30 days from cutting to full harvest",
+    "seasonality": {
+      "north": "Thrives from February to October; growth pauses during winter frost and sprouts again in early spring.",
+      "central": "Plant from September to April in cool, shaded, moist soil conditions.",
+      "south": "Grows year-round if shaded from 30% of harsh midday sun and kept adequately moist.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "warning": "Do not use pure peppermint essential oil for infants and children under 2 years old due to the risk of laryngeal spasm."
+    },
+    "medical_info": {
+      "uses": [
+        "Immediate sinus and throat relief, reducing nasal congestion, sinusitis, colds, and headaches",
+        "Stimulates digestion, reduces stomach spasms, and prevents motion sickness",
+        "Essential oil diffusion repels mosquitoes, flies, and cockroaches"
+      ],
+      "folk_remedies": [
+        "Sinus-clearing mint tea: Gently crush 10-15 fresh mint leaves, add to 200ml of boiling water, cover for 5 minutes; inhale the steam then drink warm.",
+        "Fever and cold relief: 15g mint leaves, 10g Vietnamese balm (Kinh gioi), 10g perilla leaves; boil for 3 minutes and drink warm."
+      ],
+      "preparation": [
+        "Brew fresh or freeze-dried leaves for herbal tea",
+        "Extract essential oil for topical application on temples",
+        "Use in mojitos or mint syrup"
+      ],
+      "toxicity_warning": "Never apply pure peppermint essential oil directly into the nose of infants as it may inhibit respiration.",
+      "disclaimer": "A classic medicinal herb for clearing heat and releasing the exterior in the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Lamiaceae",
+      "native_range": "Native to temperate and tropical Asia, widely grown in Vietnam",
+      "active_compounds": [
+        "Natural Menthol (70-85%, cools nerve receptors, clears nasal passages)",
+        "Menthone & Isomenthone (activates TRPM8 cold receptors, reduces fever and itching)",
+        "Luteolin-7-O-rutinoside (anti-allergic, soothes dry coughs and laryngeal spasms)"
+      ],
+      "soil_ph": "6.2 - 7.0",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "Long or wide round pot, 35cm diameter, 20cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Propagate healthy mint cuttings in loose medium",
+        "instruction": "Cut 10cm semi-hardwood stems, remove leaves from the bottom two nodes. Plant at a 45-degree angle in a mix of 40% soil, 30% coconut coir, and 30% worm castings; keep moist, roots will appear in 3-5 days."
+      },
+      {
+        "step": 2,
+        "title": "Water regularly and provide morning light",
+        "instruction": "Mint loves water but dislikes waterlogging; water thoroughly every morning. Place in a spot with 4-5 hours of gentle morning sun to maintain deep green leaves."
+      },
+      {
+        "step": 3,
+        "title": "Prune to stimulate growth",
+        "instruction": "After 25 days, when the plant covers the pot, cut stems 3-5cm above the soil. Add a layer of worm castings; new shoots will emerge within a week."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does Asian Mint (Mentha arvensis) differ from Spearmint (Mentha spicata)?",
+        "answer": "Asian Mint has elongated leaves with serrated edges and a sharp, cooling scent due to high Menthol content, used for medicine. Spearmint has smaller, rounder, wrinkled leaves with a mild, sweet scent used for culinary purposes."
+      },
+      {
+        "question": "Why do mint stems become spindly and lose lower leaves?",
+        "answer": "This happens due to lack of light or root-bound conditions. Simply prune back to the base, thin out old roots, and refresh the soil with organic fertilizer."
+      }
+    ],
+    "monetization_tips": [
+      "Extract natural Asian mint essential oil, selling for 220,000 VND - 300,000 VND per 20ml bottle.",
+      "Provide mini desk mint pots for air purification and insect repellent."
+    ],
+    "tags": [
+      "Rich in natural Menthol",
+      "Sinus and cough relief",
+      "Mosquito repellent",
+      "Easy to propagate"
+    ]
+  },
+
+  'herb-54': {
+    "common_name": "Bo Chinh Ginseng (Tho Hao Ginseng)",
+    "aliases": [
+      "Tho Hao Ginseng",
+      "Poor Man's Ginseng",
+      "Bo Trach Mountain Ginseng"
+    ],
+    "description": "A precious southern ginseng once offered to the Nguyen Dynasty, featuring stunning red flowers and roots that nourish the spleen, lungs, and bowels. The root contains 40% natural mucilage and saponins, aiding rapid recovery for the convalescent and those with chronic gastritis.",
+    "quick_answer": "Bo Chinh Ginseng (Abelmoschus sagittifolius) is a medicinal herb that nourishes the lungs and spleen, promotes body fluids, and restores strength. It belongs to the Malvaceae family. It prefers 6-8 hours of direct sun, sandy loam soil with pH 6.0-7.0, daily watering, and is harvested after 8-10 months.",
+    "growth_time": "8-10 months for roots to reach 200g-400g",
+    "seasonality": {
+      "north": "Sow in spring (February-March) for warm rains; harvest in winter (November-December).",
+      "central": "Plant from September to October to catch the rainy season; thrives in sandy, sloped soil.",
+      "south": "Sow at the start of the rainy season (April-May); blooms with red flowers year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "warning": "Those with bloating or diarrhea due to cold-dampness should stir-fry the ginseng with ginger before decocting."
+    },
+    "medical_info": {
+      "uses": [
+        "Restores strength for the weak, poor appetite, insomnia, and elderly joint fatigue",
+        "Protects gastric and duodenal mucosa, reduces pain from ulcers due to natural mucilage",
+        "Nourishes lungs to treat chronic dry coughs and chronic pharyngitis"
+      ],
+      "folk_remedies": [
+        "Spleen-nourishing tonic: 20g dried Bo Chinh ginseng, 15g lotus seeds, 15g stir-fried Job's tears, 6g dried tangerine peel; decoct with 600ml water down to 300ml, drink twice daily.",
+        "Ginseng chicken soup: 150g fresh ginseng sliced, stewed with half a chicken, goji berries, and red dates."
+      ],
+      "preparation": [
+        "Soak in alcohol for vitality",
+        "Slice, dry, and powder for pills",
+        "Stew with pigeon or pork trotters for postpartum recovery"
+      ],
+      "toxicity_warning": "The root is non-toxic, neutral, and cooling; safe for the elderly and frail children.",
+      "disclaimer": "A traditional tonic herb recorded in the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Malvaceae",
+      "native_range": "Native to Bo Trach mountains (Quang Binh), found across Central Vietnam and the Central Highlands",
+      "active_compounds": [
+        "Natural Mucilage (35-40%, coats gastric mucosa)",
+        "Triterpenoid steroid saponins (boosts energy and muscle strength)",
+        "Essential fatty acids & starch (linoleic and palmitic acid for nourishing the spleen)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22C - 34C",
+      "pot_size": "Deep container, minimum 40cm-50cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare seeds and deep containers",
+        "instruction": "Scarify seeds, soak in warm water (2 parts boiling, 3 parts cold) for 6 hours, incubate in a damp cloth for 24 hours. Use a 40-50cm deep container with drainage, filled with 50% sandy loam, 30% manure, and 20% rice husk ash."
+      },
+      {
+        "step": 2,
+        "title": "Sow and provide sunlight",
+        "instruction": "Sow 1cm deep, 25-30cm apart. Place in a spot with 6-8 hours of direct sun. Flowers appear after 2 months."
+      },
+      {
+        "step": 3,
+        "title": "Prune flowers to focus energy on roots",
+        "instruction": "To grow large roots, prune young fruits after flowering to prevent energy loss. Supplement with organic potassium monthly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does container-grown Bo Chinh ginseng have the same medicinal value as wild ginseng?",
+        "answer": "If grown in sandy loam with organic fertilizer and sufficient sun for over 8 months, the saponin and mucilage content reaches 90-95% of wild ginseng."
+      },
+      {
+        "question": "Are the flowers edible?",
+        "answer": "Yes, they are sweet and cooling. They can be used in soups, stir-fries, or dried for tea to aid sleep."
+      }
+    ],
+    "monetization_tips": [
+      "Sell fresh organic Bo Chinh ginseng (Grade 1) for 350,000 VND - 500,000 VND/kg.",
+      "Provide F1 seeds and potted red-flowered ginseng for 120,000 VND - 180,000 VND/pot."
+    ],
+    "tags": [
+      "Poor man's ginseng",
+      "Nourishes spleen and lungs",
+      "Beautiful red flowers",
+      "Nutritious root"
+    ]
+  },
+
+  'herb-55': {
+    "common_name": "Southern Chaff Flower (Nguu Tat Nam)",
+    "aliases": [
+      "Nguu Tat Nam",
+      "Bach Boi Plant",
+      "Red-root Chaff Flower"
+    ],
+    "description": "A nemesis of joint pain, knee degeneration, polyarthritis, and numbness in the elderly. This hardy herb features a deep taproot rich in Oleanolic Acid saponins that help eliminate rheumatism and improve blood circulation.",
+    "quick_answer": "Southern Chaff Flower (Achyranthes aspera) is a classic herb for treating joint pain, numbness, spinal degeneration, and high blood lipids. It belongs to the Amaranthaceae family. It prefers full sun (5-7 hours/day), loose, nutrient-rich soil with pH 6.0-7.5, moderate watering, and is harvested after 5-6 months.",
+    "growth_time": "5-6 months from sowing to root harvest",
+    "seasonality": {
+      "north": "Sow in spring (February-April); harvest roots in late autumn/early winter (October-December) when leaves yellow.",
+      "central": "Plant from August to September; drought-tolerant and thrives in poor soil.",
+      "south": "Grows year-round; seeds spread easily via clothing.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "warning": "Pregnant women or those with heavy menstrual bleeding must not use this root."
+    },
+    "medical_info": {
+      "uses": [
+        "Treats knee pain, rheumatism, back pain, and joint degeneration",
+        "Supports lowering cholesterol and blood pressure in the elderly",
+        "Diuretic, supports uric acid excretion to prevent gout"
+      ],
+      "folk_remedies": [
+        "Joint pain remedy: 20g dried root, 15g grapefruit root, 12g wild ginger, 10g Alpinia; decoct with 700ml water down to 300ml, drink twice daily.",
+        "Urinary relief: 30g fresh root, 20g plantain, 20g goosegrass; decoct and drink daily."
+      ],
+      "preparation": [
+        "Wash, dry, slice, and stir-fry with earth",
+        "Soak in ginger alcohol to enhance medicinal properties",
+        "Cook into joint-strengthening pastes"
+      ],
+      "toxicity_warning": "The root has strong blood-stasis-breaking activity; forbidden for pregnant women as it may cause miscarriage.",
+      "disclaimer": "A standard herb for activating blood and removing dampness in the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Amaranthaceae",
+      "native_range": "Native to tropical Asia and Africa, grows wild across Vietnamese villages",
+      "active_compounds": [
+        "Achyranthine (alkaloid, dilates blood vessels, lowers blood pressure)",
+        "Oleanolic Acid (anti-inflammatory for joints, prevents cartilage degeneration)",
+        "Ecdysterone (stimulates cartilage regeneration, increases bone density)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "20C - 35C",
+      "pot_size": "Minimum 35cm-40cm deep for taproot development"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Collect seeds and sow",
+        "instruction": "Seeds have hooks that stick to clothing. Sow directly in damp soil; they germinate in 3-5 days."
+      },
+      {
+        "step": 2,
+        "title": "Plant in deep containers",
+        "instruction": "Use a container at least 35cm deep. Mix 40% sandy loam, 30% manure, and 30% rice husk ash for loose soil."
+      },
+      {
+        "step": 3,
+        "title": "Care and harvest",
+        "instruction": "Provide 6-8 hours of sun. After 5 months, when leaves yellow, stop watering for 3 days before digging up the roots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Southern Chaff Flower the same as imported Chinese Nguu Tat?",
+        "answer": "They are in the same family and have similar pharmacological effects. The native Vietnamese variety has high ecdysterone content and is an effective substitute."
+      },
+      {
+        "question": "Are the young leaves edible?",
+        "answer": "Yes, young leaves can be boiled or used in soups to help with cooling and digestion."
+      }
+    ],
+    "monetization_tips": [
+      "Sell dried, stir-fried root slices (500g bags) for 150,000 VND - 220,000 VND.",
+      "Create herbal tea bags combining Chaff Flower with other joint-support herbs."
+    ],
+    "tags": [
+      "Treats joint pain",
+      "Lowers uric acid",
+      "Activates blood",
+      "Extremely hardy"
+    ]
+  },
+
+  'herb-56': {
+    "common_name": "Purple Ba Kich (Morinda officinalis)",
+    "aliases": [
+      "Ba Kich Thien",
+      "Chicken Intestine Vine",
+      "Chau Phong Xi"
+    ],
+    "description": "A legendary tonic for kidney yang, strengthening tendons and bones, and enhancing male physiological endurance. This perennial vine features fleshy roots resembling chicken intestines, turning deep purple when soaked in alcohol.",
+    "quick_answer": "Purple Ba Kich (Morinda officinalis) is a tonic herb for kidney health, bone strength, and physical endurance. It belongs to the Rubiaceae family. It prefers partial shade or light sun (4-6 hours/day), acidic soil with pH 5.0-6.5, watering every 2 days, and is harvested after 3 years.",
+    "growth_time": "3 years for roots to accumulate active compounds",
+    "seasonality": {
+      "north": "Plant in spring (February-April); harvest in winter (November-December).",
+      "central": "Plant in hilly areas from September to October, provide shade.",
+      "south": "Can be grown in cool red soil areas of the Southeast and Central Highlands under shade netting.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "The woody core must be removed before use to avoid cardiovascular irritation."
+    },
+    "medical_info": {
+      "uses": [
+        "Tonifies kidneys, enhances male physiology, improves premature ejaculation",
+        "Strengthens bones and tendons, treats back pain and cold limbs",
+        "Prevents osteoporosis, stimulates bone formation in menopausal women"
+      ],
+      "folk_remedies": [
+        "Ba Kich wine: 1kg fresh roots, washed, split, and core removed. Soak in 3-4 liters of 40-degree rice wine for 3 months until it turns dark purple.",
+        "Back pain remedy: 15g Ba Kich, 12g salt-stir-fried Eucommia, 10g Achyranthes; decoct and drink."
+      ],
+      "preparation": [
+        "Remove core then soak in rice wine",
+        "Slice and stir-fry with wine or dry for pills",
+        "Stew with oxtail or pork kidneys"
+      ],
+      "toxicity_warning": "The woody core contains substances that may cause heart palpitations; it must be removed.",
+      "disclaimer": "A premium yang-tonifying herb in the Vietnamese Pharmacopoeia."
+    },
+    "botanical_details": {
+      "family": "Rubiaceae",
+      "native_range": "Native to northern mountainous regions of Vietnam (Quang Ninh, Vinh Phuc, Phu Tho)",
+      "active_compounds": [
+        "Monotropein & Asperuloside (prevents osteoporosis, reduces pain)",
+        "Rubiadin & Physcion (boosts immunity, stimulates male hormones)",
+        "Polysaccharide Morinda (fights fatigue, increases muscle endurance)"
+      ],
+      "soil_ph": "5.0 - 6.5",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "Large container, 50cm diameter, 60cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare deep containers and acidic soil",
+        "instruction": "Use a 100L container or 50cm diameter pot. Mix 50% red feralit soil, 30% manure, and 20% gravel for drainage."
+      },
+      {
+        "step": 2,
+        "title": "Plant and provide trellis",
+        "instruction": "Plant in the center, provide a 1.5m-2m A-frame trellis. Place in partial shade (4-5 hours sun)."
+      },
+      {
+        "step": 3,
+        "title": "Fertilize and harvest",
+        "instruction": "Fertilize twice yearly with organic matter and potassium-rich ash. Harvest after 3 years in early winter."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why must the core be removed when soaking in wine?",
+        "answer": "The woody core contains no beneficial compounds and can cause heart palpitations. It is a strict traditional rule to remove it."
+      },
+      {
+        "question": "How long does it take for the wine to turn purple?",
+        "answer": "After 20-30 days, it turns purple-pink. After 3-6 months, it turns dark purple and becomes aromatic."
+      }
+    ],
+    "monetization_tips": [
+      "Sell premium Ba Kich wine (5L jars) for 600,000 VND - 1,200,000 VND.",
+      "Supply healthy seedlings for 35,000 VND - 50,000 VND each."
+    ],
+    "tags": [
+      "Kidney tonic",
+      "Strengthens bones",
+      "Premium purple wine",
+      "Perennial medicinal plant"
+    ]
+  },
+
+  'orn-33': {
+    "common_name": "Dieffenbachia (Dumb Cane)",
+    "aliases": [
+      "Van Nien Thanh",
+      "Van Nien Thanh Bui",
+      "Mon Dom Loc Khi",
+      "Dumb Cane"
+    ],
+    "description": "Dieffenbachia is a luxurious tropical indoor foliage plant featuring large, broad leaves with deep green borders and artistic creamy-yellow spots. Symbolizing sustainable prosperity and long-lasting good fortune, it grows vigorously in shady conditions and is scientifically recognized for its ability to filter indoor air pollutants.",
+    "quick_answer": "Dieffenbachia seguine prefers shade and indirect scattered light, along with moist, well-aerated soil (pH 5.5 - 6.5). Water to maintain moisture every 2-3 days. Note that the sap contains calcium oxalate crystals that cause a burning sensation if chewed, so keep it out of reach of young children.",
+    "growth_time": "Grows rapidly when adequately moist",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during cold snaps below 10 degrees C.",
+      "central": "Good drainage is required during the rainy and storm season.",
+      "south": "Grows favorably year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Araceae",
+      "native_range": "Tropical rainforests of Central and South America",
+      "active_compounds": [
+        "Needle-like calcium oxalate crystals (raphides causing temporary stinging and numbness in mucous membranes when chewed)",
+        "Ability to adsorb toxic gases such as formaldehyde, xylene, and toluene in enclosed spaces (NASA)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "18 degrees C - 32 degrees C",
+      "pot_size": "30cm - 40cm diameter, 35cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare loose and breathable potting mix",
+        "instruction": "Mix 45% alluvial clean soil + 30% decomposed coconut fiber and rice husk + 20% vermicompost + 5% perlite. Ensure the pot has large drainage holes to prevent waterlogging."
+      },
+      {
+        "step": 2,
+        "title": "Place in a location with soft, indirect light",
+        "instruction": "Place the plant in areas with diffused natural light such as living rooms, stairwells, or skylight corridors. Avoid direct, harsh sunlight which can scorch and yellow the leaves."
+      },
+      {
+        "step": 3,
+        "title": "Control watering based on surface dryness",
+        "instruction": "Water when the soil is dry 2cm deep. In hot seasons, water every 2-3 days; in rainy or cold seasons, reduce watering so roots can breathe properly within the soil ball."
+      },
+      {
+        "step": 4,
+        "title": "Wear protective gloves when pruning old foliage",
+        "instruction": "When pruning old yellow leaves at the base, wear nylon gloves to prevent sap from contacting the skin and causing irritation. Periodically wipe leaf surfaces clean with a damp cloth."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Dieffenbachia commonly called Dumb Cane in English?",
+        "answer": "The name Dumb Cane comes from the fact that accidentally chewing the leaves or stems releases microscopic needle-like calcium oxalate crystals that trigger temporary swelling and a burning sensation in the tongue and throat, making speech difficult. Simply wash your hands after handling and keep away from children and pets for complete safety."
+      },
+      {
+        "question": "Can Dieffenbachia be grown hydroponically in water?",
+        "answer": "Yes, absolutely. Wash the soil off the root system and place the plant in a glass vase filled with clean water mixed with hydroponic nutrient solution. The plant will develop beautiful, bright white roots."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and sell commercial potted plants for urban balconies",
+      "Supply mature plants packaged with organic care guides"
+    ],
+    "tags": [
+      "Cay noi that",
+      "La lon",
+      "Can luu y doc"
+    ]
+  },
+
+  'orn-34': {
+    "common_name": "Cooper's Haworthia",
+    "aliases": [
+      "Sen Da Da Quang",
+      "Sen Da Pha Le",
+      "Cooper's Haworthia",
+      "Haworthia Cooperi"
+    ],
+    "description": "Haworthia cooperi is a miniature succulent masterpiece featuring plump, crystal-clear leaf tips that reflect light like jade-green gemstones. Growing compactly in symmetrical rosette forms and preferring gentle light, it is a highly sought-after ornamental plant for office desks, bookshelves, and windowsills.",
+    "quick_answer": "Haworthia cooperi prefers gentle, indirect light or bright shade, avoiding direct harsh sunlight. Use specialized gritty, fast-draining mineral soil (pH 6.0 - 7.0), and water only once every 1-2 weeks when the soil is completely dry to maintain clear, plump leaf tips.",
+    "growth_time": "Grows slowly",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during cold snaps below 10 degrees C.",
+      "central": "Good drainage is required during the rainy and storm season.",
+      "south": "Grows favorably year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Asphodelaceae",
+      "native_range": "Eastern Cape Province (South Africa), widely tissue-cultured in Da Lat",
+      "active_compounds": [
+        "Specialized water-storage cell tissue featuring transparent epidermal windows",
+        "Crassulacean Acid Metabolism (CAM) photosynthesis absorbing CO2 at night"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "15 degrees C - 28 degrees C",
+      "pot_size": "Mini pot 8cm - 15cm diameter, 8cm - 10cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix ultra-draining mineral potting media",
+        "instruction": "Use a terracotta or ceramic pot with bottom drainage holes. Mix 70% coarse mineral stones (pumice, perlite, cinder, akadama) + 30% vermicompost or peat moss; do not use heavy, dense garden soil."
+      },
+      {
+        "step": 2,
+        "title": "Place in soft light or under a spectrum grow light",
+        "instruction": "Place the plant next to a glass window or workspace with indirect light. Harsh midday direct sunlight will turn the leaf tips brown and destroy their transparency."
+      },
+      {
+        "step": 3,
+        "title": "Bottom-water the plant via capillary action",
+        "instruction": "Water only when the bottom of the pot is completely dry (about every 7-10 days). The best method is to place the pot into a 2cm deep tray of water for 5 minutes, allowing moisture to soak upward into the roots."
+      },
+      {
+        "step": 4,
+        "title": "Propagate offsets when clumps grow large",
+        "instruction": "After 1-2 years, the plant will produce multiple offsets around its base. Use a sharp blade to separate offsets that already have roots, let the cut dry for 2 days, then plant them in new pots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why are the tips of my Haworthia leaves flat and wrinkled?",
+        "answer": "Wrinkled and flattened leaves are usually caused by prolonged underwatering which causes the succulent cells to shrink, or by damaged roots unable to absorb water. Check the roots and water accordingly if the soil is too dry."
+      },
+      {
+        "question": "Is Haworthia cooperi toxic?",
+        "answer": "Haworthia cooperi is completely non-toxic, making it safe and friendly to place on personal office desks or in homes with young children and pets."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and sell commercial potted plants for urban balconies",
+      "Supply mature plants packaged with organic care guides"
+    ],
+    "tags": [
+      "Sen da",
+      "De ban",
+      "It tuoi"
+    ]
+  },
+
+  'orn-35': {
+    "common_name": "Chinese Evergreen (Aglaonema Silver Bay)",
+    "aliases": [
+      "Cay Ngoc Ngan",
+      "Cay Valentine",
+      "Cay Van Loc Bac",
+      "Chinese Evergreen Silver Bay"
+    ],
+    "description": "Aglaonema is dubbed the plant of love and good fortune, featuring exquisite lance-shaped leaves coated in an elegant metallic silver layer bordered in jade green. Growing in lush, bushy clumps with remarkable shade endurance, it holds auspicious feng shui value for attracting wealth and is a renowned indoor air-purifying plant recommended by NASA.",
+    "quick_answer": "Aglaonema 'Silver Bay' tolerates indoor shade exceptionally well. Grow in 25-35cm pots using loose, nutrient-rich soil (pH 5.8 - 6.5). Water twice a week when the soil surface dries out. It is ideal for decorating office desks, living rooms, and corporate hallways.",
+    "growth_time": "Grows steadily",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during cold snaps below 10 degrees C.",
+      "central": "Good drainage is required during the rainy and storm season.",
+      "south": "Grows favorably year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Araceae",
+      "native_range": "Tropical rainforests of Southeast Asia (Thailand, Malaysia, Indonesia)",
+      "active_compounds": [
+        "Natural calcium oxalate crystals within cell tissues",
+        "Ability to filter volatile organic compounds including formaldehyde and benzene (NASA Clean Air Study)"
+      ],
+      "soil_ph": "5.8 - 6.5",
+      "ideal_temp": "18 degrees C - 32 degrees C",
+      "pot_size": "25cm - 35cm diameter, 25cm - 30cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix moisture-retentive, loose potting soil",
+        "instruction": "Blend 45% alluvial clean soil + 30% decomposed coconut husk and rice hull + 20% vermicompost + 5% perlite, ensuring the bottom of the pot has clear drainage holes."
+      },
+      {
+        "step": 2,
+        "title": "Place in soft, diffused light",
+        "instruction": "Place the plant in indirect natural light or under office fluorescent lighting. The silver coating on the leaves helps the plant absorb dim light with extreme efficiency."
+      },
+      {
+        "step": 3,
+        "title": "Water moderately and clean leaf dust",
+        "instruction": "Water when the topsoil becomes dry to the touch (about twice a week). Use a soft damp cloth to periodically wipe dust off leaf surfaces so the plant stays bright and photosynthesizes healthily."
+      },
+      {
+        "step": 4,
+        "title": "Apply organic microbial fertilizer periodically",
+        "instruction": "Every 2 months, spread a handful of vermicompost around the base of the plant. Snip off young flower buds if they appear so the plant can focus its nutrition on growing lush silver foliage."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Aglaonema be grown hydroponically in vases of water?",
+        "answer": "It is very well suited for hydroponics. Wash the soil from the roots and place the plant in a glass vase filled with clean water mixed with a few drops of hydroponic nutrient solution. It will develop pristine white roots and glossy, elegant leaves."
+      },
+      {
+        "question": "Why are the leaves of my Aglaonema turning yellow from the base?",
+        "answer": "Leaves turning yellow and mushy from the base are typically caused by overwatering, which starves the roots of oxygen. Extend the watering intervals, check the drainage hole at the bottom of the pot, and water only when the topsoil is dry."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and sell commercial potted plants for urban balconies",
+      "Supply mature plants packaged with organic care guides"
+    ],
+    "tags": [
+      "Cay noi that",
+      "Chiu bong",
+      "La dom"
+    ]
+  },
+
+  'orn-36': {
+    "common_name": "Yellow Apricot Bonsai (Mai Vang)",
+    "aliases": [
+      "Hoang Mai Nam Bo",
+      "Mai Vang Chau Tet",
+      "Mai Bonsai Co Truyen",
+      "Ochna integerrima"
+    ],
+    "description": "Southern Yellow Apricot is the soul and sacred symbol of spring in southern Vietnam. The tree bears brilliant five-petaled yellow flowers blooming in unison, heralding good luck, prosperity, and abundance. Growing apricot trees in bonsai pots is an elegant pastime requiring meticulous pruning and the art of defoliating to ensure blooms open right on the Lunar New Year.",
+    "quick_answer": "Yellow Apricot Bonsai (Ochna integerrima) strongly prefers full sun (over 6 hours/day). Grow in pots ranging from 45-60cm using loose, organic-rich sandy loam (pH 5.5 - 7.0). Defoliate all leaves uniformly about 60 to 75 days before Tet depending on weather forecasts to ensure flowers bloom right on New Year's Day.",
+    "growth_time": "Blooms during Tet after defoliation",
+    "seasonality": {
+      "north": "Avoid leaving the plant outdoors during cold snaps below 10 degrees C.",
+      "central": "Good drainage is required during the rainy and storm season.",
+      "south": "Grows favorably year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "warning": "Reduce watering during cold weather to prevent root rot."
+    },
+    "botanical_details": {
+      "family": "Ochnaceae",
+      "native_range": "Indigenous to the Truong Son mountains and southern Vietnam (Hoang Mai, Mickey Mouse Plant)",
+      "active_compounds": [
+        "Natural biflavonoid ochnaflavone compounds in bark and flowers",
+        "Plant flavonoids and tannins protecting cellular structures"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "22 degrees C - 36 degrees C (prefers warm, sunny tropical climates)",
+      "pot_size": "45cm - 60cm diameter, 35cm - 40cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare ornamental pots and rich organic media",
+        "instruction": "Mix 50% alluvial loam or basaltic red soil + 25% charred rice husk and coconut fiber + 25% composted animal manure (cow/vermicompost). The pot must have large drainage holes to prevent waterlogging."
+      },
+      {
+        "step": 2,
+        "title": "Place the plant in a fully sunlit location",
+        "instruction": "Apricot trees require direct sunlight for 6-8 hours daily to keep branches sturdy and stimulate plenty of plump flower buds along the leaf axils."
+      },
+      {
+        "step": 3,
+        "title": "Apply fertilizer according to seasonal cycles",
+        "instruction": "Early in the year (February-May), apply nitrogen-rich fertilizer to encourage branching and canopy growth; mid-year (June-September) apply high phosphorus fertilizer to stimulate flower bud differentiation; late in the year (October-December) supplement with potassium to make flower buds robust."
+      },
+      {
+        "step": 4,
+        "title": "Defoliation technique to time blooms for Lunar New Year",
+        "instruction": "Following southern gardening wisdom, observe flower buds around the middle of the 12th lunar month (13th-16th). If buds are still small, defoliate earlier (13th-14th); if buds are already plump and cracking their husks, defoliate later (16th-17th), and regulate watering to force brilliant blooms on New Year's Day."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do apricot trees often bloom a month early before Tet?",
+        "answer": "Early blooming is usually triggered by unexpected sudden rain showers making the tree think spring has arrived, or by underwatering causing old leaves to drop prematurely and forcing buds to open. Keep soil moisture steady and shield the tree from late-season temperature shocks."
+      },
+      {
+        "question": "How should an exhausted apricot tree be cared for to recover after Tet?",
+        "answer": "After Tet, prune away all spent flowers and young seed pods to prevent exhaustion. Replace the top 1/3 of the potting soil with fresh vermicompost, place the tree in gentle light, and apply root stimulants to help it recover for the new spring foliage flush."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate and sell commercial potted plants for urban balconies",
+      "Supply mature plants packaged with organic care guides"
+    ],
+    "tags": [
+      "Cay Tet",
+      "Mai vang",
+      "Bonsai"
+    ]
+  },
+
+  'space-16': {
+    "common_name": "Ultra-Small Apartment Balcony Vertical Aeroponic System (< 2m²)",
+    "aliases": [
+      "Balcony Aeroponic Tower",
+      "Micro Apartment Garden",
+      "Vertical Aeroponics"
+    ],
+    "description": "A layout solution for narrow apartment balconies ranging from 1.5m² to 2.0m², utilizing a vertical aeroponic tower combined with a closed-loop drainage recycling tray. It allows for cultivating 28 to 36 clean leafy greens and herbs while keeping pathways clear and ensuring safe concrete floor load limits.",
+    "quick_answer": "This apartment balcony layout under 2m² uses a 45cm diameter vertical aeroponic tower, quadrupling planting density compared to traditional horizontal containers. The system operates with a 25W submersible pump on a 15-minute timer cycle, maintaining nutrient solution pH at 5.8 - 6.5, yielding clean greens after 25 - 35 days. The key factor is placing the tower in a corner receiving at least 4 hours of sunlight per day and keeping reservoir temperature below 28°C.",
+    "growth_time": "Installation completed in 3 - 4 hours; first harvest of greens in 25 - 35 days",
+    "seasonality": {
+      "north": "Grow year-round; in winter prioritize lettuce, spinach, pak choi; in summer grow water spinach, Malabar spinach, sweet basil.",
+      "central": "During hot sunny seasons, install 50% shade netting and wrap the nutrient reservoir with reflective silver insulation foam.",
+      "south": "Grows stably year-round; during the rainy season, cover the reservoir opening to prevent rainwater from diluting PPM nutrient concentration.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Do not place the nutrient reservoir directly against a harsh west-facing balcony rail without insulation to avoid root death from water temperatures exceeding 32°C."
+    },
+    "botanical_details": {
+      "family": "Soilless Vertical Aeroponics",
+      "native_range": "Widely applied in high-density urban apartments in Vietnam",
+      "active_compounds": [
+        "Hydroponic A+B nutrient solution (N-P-K, Ca, Mg, Fe chelate)",
+        "EC level 1.2 - 1.8 mS/cm",
+        "pH level 5.8 - 6.5"
+      ],
+      "soil_ph": "Nutrient solution pH 5.8 - 6.5 (soil-free)",
+      "ideal_temp": "20°C - 28°C (reservoir solution temperature)",
+      "pot_size": "Tower footprint 50x50cm, height 150 - 170cm, reservoir capacity 40 - 50L"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Measure Space & Arrange Balcony Sunlight Corner",
+        "instruction": "Select a balcony corner receiving at least 4 hours of morning/midday sun. Ensure a flat floor near a waterproof-capped electrical outlet (IP65 standard) and maintain a minimum 60cm clearance for walking and AC maintenance."
+      },
+      {
+        "step": 2,
+        "title": "Install Reservoir, Submersible Pump & Tower Body",
+        "instruction": "Place the 45L reservoir at the lowest point, install a 25W submersible pump with a 2.0m head connected to a 21mm PVC central pipe. Stack 6-7 tower sections (4-6 planting sites each), and secure safety anchoring straps to the railing to prevent wind gusts."
+      },
+      {
+        "step": 3,
+        "title": "Pre-sprout Seedlings in Foam Sponges or Coir Pellets",
+        "instruction": "Sow brassica, lettuce, and basil seeds into pre-moistened hydroponic sponge cubes. When seedlings develop 2 - 3 true leaves and 2 - 3cm long white roots (after 10 - 12 days), transfer net cups into the tower body slots."
+      },
+      {
+        "step": 4,
+        "title": "Mix Nutrient Solution & Configure Automatic Timer",
+        "instruction": "Mix hydroponic A+B nutrient solution into the reservoir at a ratio of 5ml A + 5ml B per 1 liter of clean water (reaching 700 - 900 PPM for leafy greens), adjust pH to 6.0. Set the timer to run 15 minutes / rest 45 minutes during daytime and run 15 minutes / rest 90 minutes at night."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is there a risk of high-rise apartment winds knocking over the aeroponic tower?",
+        "answer": "When the reservoir is filled with 45L of water, the total tower weight is about 55 - 60kg, making its center of gravity quite stable. However, for apartments on the 10th floor and above, it is mandatory to use plastic-coated steel straps to anchor the tower body to the railing and avoid stacking more than 7 sections."
+      },
+      {
+        "question": "What is the monthly utility cost for a balcony aeroponic tower?",
+        "answer": "The 25W pump runs for a total of about 6 hours per day, consuming less than 5 kWh per month (approx. 15,000 VND). Water consumption is reduced by up to 85% compared to traditional soil watering due to closed-loop recycling."
+      }
+    ],
+    "monetization_tips": [
+      "Suitable for producing premium culinary herbs (sweet basil, crystal lettuce, mini kale) at home, saving 500,000 VND - 800,000 VND on clean greens monthly."
+    ],
+    "tags": [
+      "aeroponics",
+      "small balcony",
+      "apartment",
+      "vertical hydroponics",
+      "narrow space"
+    ]
+  },
+
+  'space-17': {
+    "common_name": "Low-Light Tubular Skylight Indoor Garden (Full-Spectrum LED Solution)",
+    "aliases": [
+      "Skylight Garden",
+      "Growing Plants Under LED Lights",
+      "Tube House Garden"
+    ],
+    "description": "A green landscaping design for urban tube house skylights lacking natural light (intensity < 1,000 Lux), combining full-spectrum grow lights with shade-tolerant, mold-resistant, air-purifying foliage plants.",
+    "quick_answer": "This low-light skylight garden overcomes stunted, shedding plants by using full-spectrum LED grow lights (3500K - 4000K, PPFD 100 - 200 umol/m²/s) turned on for 10 - 12 hours a day. Combine shade-tolerant plants like Pothos, Chinese Evergreen, and Snake Plant on a breathable LECA lightweight expanded clay medium. The key factor is installing a convection exhaust fan to prevent mold caused by high humidity.",
+    "growth_time": "Installation completed in 1 day; plants resume stable growth after 2 - 3 weeks of lighting",
+    "seasonality": {
+      "north": "During the humid spring season (Feb - Apr), limit watering, turn on convection fans, and scatter perlite on the soil surface to deter fungus gnats.",
+      "central": "Indoor temperature is stable; dust leaves every 2 weeks to optimize photosynthesis under artificial lighting.",
+      "south": "Ensure good ventilation during the rainy season; use saucer trays with pebbles for complete drainage.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Never use standard household lightbulbs instead of specialized grow lights, as they lack the red/blue PAR wavelengths required, causing plants to stretch and weaken."
+    },
+    "botanical_details": {
+      "family": "Controlled Environment Agriculture (CEA)",
+      "native_range": "Urban townhouses and tube houses lacking exterior open facades",
+      "active_compounds": [
+        "PAR spectrum (400 - 700nm)",
+        "Natural color temperature 3500K - 4000K (CRI > 90)",
+        "Pumice stone & LECA lightweight expanded clay drainage materials"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "22°C - 28°C, humidity 60% - 75%",
+      "pot_size": "Ceramic or composite pots with large drainage holes and catch trays; depth 25 - 40cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Measure Light Intensity & Choose LED Grow Light Wattage",
+        "instruction": "Use a Lux meter app to measure light at the base of the skylight. If below 1,500 Lux, hang full-spectrum LEDs rated at 20W - 36W per square meter of canopy area, keeping a distance of 40 - 60cm from the bulb to the leaf tips."
+      },
+      {
+        "step": 2,
+        "title": "Mix Super-Draining Potting Soil to Prevent Indoor Rot",
+        "instruction": "Never use 100% heavy garden soil which causes anaerobic conditions and indoor odors. Mix in the following ratio: 30% pine bark/coarse coir + 30% pumice/perlite + 20% clean soil + 20% slow-release worm castings."
+      },
+      {
+        "step": 3,
+        "title": "Arrange Multi-Tiered Shade-Tolerant & Air-Purifying Plants",
+        "instruction": "Place corn plants or dracaena in the upper tier; Chinese evergreen, adanson's monstera, and ferns in the middle tier; cover the base layer with white pebbles or decorative stones. These plants thrive under 100 - 150 PPFD."
+      },
+      {
+        "step": 4,
+        "title": "Set Lighting Cycles & Prevent Indoor Pests",
+        "instruction": "Use a timer outlet to keep lights on from 7:00 AM to 6:00 PM (establishing a biological day-night cycle). Every 15 days, wipe both sides of the leaves with a damp cloth diluted with neem oil to eliminate mealybugs and maximize photosynthesis."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do plant LED lights with a pinkish-purple glow cause eye strain in the living room?",
+        "answer": "Older generations of grow lights used blue-red chips creating an uncomfortable purple glare. Today, you should choose Full-Spectrum warm white LEDs (3500K - 4000K, CRI > 90), which provide sufficient photosynthetic spectrum while offering elegant decorative lighting for the skylight."
+      },
+      {
+        "question": "How do I prevent mosquitoes and soil gnats in indoor skylight planters?",
+        "answer": "Spread a 2 - 3cm layer of LECA or pumice stones over the potting surface to prevent fungus gnats from laying eggs in moist soil, and only water when the top 5cm of soil is completely dry."
+      }
+    ],
+    "monetization_tips": [
+      "Turnkey indoor skylight garden installation integrated with full-spectrum lighting for tube houses is a high-margin interior landscaping service (40% - 50%)."
+    ],
+    "tags": [
+      "skylight",
+      "tube house",
+      "grow lights",
+      "shade plants",
+      "indoor foliage"
+    ]
+  },
+
+  'space-18': {
+    "common_name": "Steel Pergola & Shading Trellis System for Rooftop Orchards",
+    "aliases": [
+      "Rooftop Pergola",
+      "Attic Heat Insulation Frame",
+      "Rooftop Climbing Vine Trellis"
+    ],
+    "description": "A structural solution utilizing galvanized steel box-frame pergolas combined with edible climbing vines (passion fruit, grapes, luffa, gac fruit) to lower top-floor concrete ceiling temperatures by 4°C - 7°C in summer, while creating an ideal diffused shaded canopy for orchards and herbs below.",
+    "quick_answer": "This rooftop shading pergola uses 40x80mm galvanized steel box tubing at a height of 2.4 - 2.6m combined with welded wire mesh as a trellis for edible vines like golden passion fruit. The overhead canopy blocks 50% - 70% of thermal radiation onto the concrete roof and shades the plants underneath. The decisive factor is anchoring columns through waterproofing layers using correct technical methods and leaving wind ventilation gaps to withstand storms.",
+    "growth_time": "Frame fabrication and installation in 1 - 2 days; vines cover the canopy roof in 2.5 - 4 months",
+    "seasonality": {
+      "north": "Plant climbing vines in Feb - Apr to cover harsh summer sun in Jun - Aug; prune canopy branches in winter to let warm sunlight reach lower plants.",
+      "central": "Reinforce cross-bracing and steel anchor cables to withstand heavy storms during Sept - Nov.",
+      "south": "Maintain green shading canopy year-round; increase potassium fertilization and prune older branches after each fruit harvest.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "warning": "Do not drill directly through the rooftop waterproofing layer without applying Sika sealant and base plates elevated by at least 10cm."
+    },
+    "botanical_details": {
+      "family": "Green Architecture & Urban Microclimate Engineering (Bioclimatic Pergola)",
+      "native_range": "Vietnamese west/south-facing townhouses",
+      "active_compounds": [
+        "Galvanized steel box frame 1.4 - 1.8mm with powder coating",
+        "Plastic-coated steel cable or 15x15cm welded wire mesh",
+        "Planters with a minimum capacity of 80 - 120L"
+      ],
+      "soil_ph": "6.0 - 6.8 (for edible climbing vine varieties)",
+      "ideal_temp": "Reduces concrete roof surface temperature from 45°C down to 32°C - 35°C",
+      "pot_size": "Brick planter beds or 100L plastic drums/smart pots placed against column bases"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Design Load-Bearing Steel Frame & Protect Rooftop Waterproofing",
+        "instruction": "Erect columns using 50x50mm galvanized steel tubing with a 1.8mm thickness, linked by base plates resting on rubber pads or elevated brick pedestals to avoid tearing the waterproofing membrane. Maintain 40 - 50cm spacing between roof louvers."
+      },
+      {
+        "step": 2,
+        "title": "String Trellis Netting & Guide Main Stems",
+        "instruction": "Tension 15x15cm welded wire mesh or 3mm stainless steel cables across the pergola roof. Use ropes or bamboo poles to guide stems from ground planters up to the 2.4m high trellis surface."
+      },
+      {
+        "step": 3,
+        "title": "Plant Heat-Tolerant Edible Vines & Arrange Lower-Tier Plants",
+        "instruction": "Place 2 - 4 large 100L planters against column bases to grow golden Taiwanese passion fruit, Blackfinger grapes, or tonkin jasmine. Below the diffused canopy shade, arrange dwarf mango trees, grafted pomelos, and leafy herbs to prevent sunburn during hot summer noons."
+      },
+      {
+        "step": 4,
+        "title": "Prune and Regulate Sunlight Seasonally",
+        "instruction": "When vines cover the trellis, pinch primary shoot tips to encourage secondary branches to spread evenly across the roof. Periodically prune 20 - 30% of older leaves to allow airflow through the trellis, preventing red spider mite buildup and reducing wind resistance during storms."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the optimal rooftop pergola height for plant care and ventilation?",
+        "answer": "The ideal height is between 2.3m and 2.5m. Lower than 2.1m causes a stuffy and hot feeling when tending plants; higher than 2.8m makes it difficult to reach for pollination, pruning, or fruit bagging on the trellis."
+      },
+      {
+        "question": "What vines should be planted to cool the house and harvest clean fruit?",
+        "answer": "Taiwanese golden passion fruit is a top choice due to its rapid canopy coverage (only 2.5 - 3 months), glossy green foliage with minimal leaf drop, and year-round sweet fruit production."
+      }
+    ],
+    "monetization_tips": [
+      "Heat-insulating pergolas reduce top-floor air conditioning electricity bills by 20% - 30% in summer while providing an on-site harvest of clean fruit."
+    ],
+    "tags": [
+      "rooftop pergola",
+      "attic heat insulation",
+      "vines",
+      "rooftop",
+      "passion fruit"
+    ]
+  },
+
+  'recycle-16': {
+    "common_name": "Garbage Enzyme Kitchen Waste Fermentation",
+    "aliases": [
+      "Eco-Enzyme",
+      "GE Plant Fertilizer",
+      "Kitchen Waste Men",
+      "Fruit Peel Enzyme"
+    ],
+    "description": "An anaerobic fermentation method utilizing leftover fruit peels (pineapple, orange, lemon, pomelo) combined with raw sugar or molasses in the golden ratio of 1:3:10, developed by Dr. Rosukon Poompanvong. The resulting product, after 90 days, is an organic acid and natural enzyme solution that stimulates root growth, improves compacted soil, and acts as a safe spray to repel mealybugs and harmful fungi.",
+    "quick_answer": "Garbage Enzyme (Eco-Enzyme) is fermented using a standard formula of 1 part molasses to 3 parts fresh fruit peels to 10 parts clean water in a sealed container for 90 days. The finished solution has a pH of 3.5 - 4.0, rich in acetic acid and hydrolytic enzymes. Dilute at a ratio of 1:500 for root stimulation or 1:200 to repel mealybugs. The critical factor is periodically releasing gas during the first month and avoiding fruit peels containing oil or grease.",
+    "growth_time": "Exact completion fermentation time of 90 days (3 months)",
+    "seasonality": {
+      "north": "In cold winters (below 18 degrees C), the fermentation process is slower; fermentation can be extended by 15 - 20 days to achieve a mild alcoholic aroma.",
+      "central": "Warm temperatures help fermentation proceed quickly; during the first month, loosen the bottle cap slightly every 2 days to prevent container explosion caused by CO2 gas.",
+      "south": "Ideal year-round temperature of 27 degrees C - 33 degrees C; the enzyme standard is achieved very quickly with a pleasant citrus essential oil aroma.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "ABSOLUTELY DO NOT use tightly sealed glass bottles without gas release mechanisms (prone to shattering/explosion) and DO NOT use the solution directly for watering without dilution, as the low pH will burn young roots."
+    },
+    "botanical_details": {
+      "family": "Home Organic Fermentation Biotechnology (Anaerobic Bio-fermentation)",
+      "native_range": "Popular in Thailand, Malaysia, Taiwan, and the green living movement in Vietnam",
+      "active_compounds": [
+        "Acetic acid",
+        "Lipase, Protease, and Amylase enzymes",
+        "Limonene essential oil (from citrus peels) and Bromelain (from pineapple peels)"
+      ],
+      "soil_ph": "Stock solution pH 3.5 - 4.0 (reaches ~6.0 after dilution)",
+      "ideal_temp": "25 degrees C - 35 degrees C throughout the 90-day fermentation period",
+      "pot_size": "HDPE plastic jugs or containers of 10L - 20L capacity with wide mouths and screw caps"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare ingredients according to the golden ratio of 1 : 3 : 10",
+        "instruction": "Weigh accurately: 100g red sugar or molasses (do not use refined white sugar) + 300g chopped fresh vegetable and fruit peels (prioritize pineapple, orange, lemon, and pomelo peels for aroma and pest-repelling essential oils) + 1 liter of clean water."
+      },
+      {
+        "step": 2,
+        "title": "Mix and ferment in a plastic container leaving 20% air space",
+        "instruction": "Dissolve molasses into water in an HDPE plastic container (fill up to a maximum of 80% of the container capacity to leave space for gas generation). Add the fruit peels, stir well, and close the lid."
+      },
+      {
+        "step": 3,
+        "title": "Release gas in the first month and monitor the white yeast layer",
+        "instruction": "During the first 30 days, slightly open the lid every 2 - 3 days to release accumulated gas, then seal it again. If a white film layer appears, it is a sign of good fermentation; if black maggots or a foul odor appear, it indicates a lack of sugar (supplement with 1 part sugar)."
+      },
+      {
+        "step": 4,
+        "title": "Filter the liquid after 90 days and dilute for use",
+        "instruction": "After exactly 90 days, the solution turns amber brown with a mild sour aroma. Filter out the residue (the residue is great for composting soil), store the liquid extract in sealed bottles in a cool place, and it can be used for many years without refrigeration."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does my Eco-Enzyme container have black scum or a foul odor?",
+        "answer": "This is due to too much air entering during fermentation or a shortage of sugar, causing putrefactive bacteria to grow. The remedy is to add 1 part molasses, stir well, seal tightly, and place in light sunlight for the first 1 - 2 days so acid-fermenting bacteria can re-establish dominance."
+      },
+      {
+        "question": "Can I use the filtered pineapple/orange peel residue from GE to fertilize plants immediately?",
+        "answer": "You should not bury acidic residue directly near the roots of living plants. Mix this residue into a compost bin or dry it thoroughly before mixing it into plant potting media."
+      }
+    ],
+    "monetization_tips": [
+      "Reduce daily household organic waste sent to landfills by 30% - 40% and completely replace expensive chemical pesticides for balcony gardens."
+    ],
+    "tags": [
+      "eco-enzyme",
+      "garbage enzyme",
+      "kitchen waste recycling",
+      "organic pest control",
+      "zero-waste gardening"
+    ]
+  },
+
+  'recycle-17': {
+    "common_name": "Bio-Fermented Potassium & Amino Acid Liquid Fertilizer from Ripe Bananas, Eggs & Soymilk",
+    "aliases": [
+      "Banana Egg Milk Fertilizer",
+      "Banana Egg Extract",
+      "Self-Fermented Amino Fertilizer",
+      "Soybean Fish Protein"
+    ],
+    "description": "A formula for fermenting rapid organic foliar fertilizer rich in potassium (from overripe bananas), calcium, and protein (from eggs and expired soymilk) using EM/Trichoderma microbial inoculants. This is a source of easily absorbed amino acids that help container-grown fruit trees set heavy fruit, sweeten intensely, and burst into brilliant flower buds without causing foul odors.",
+    "quick_answer": "Organic fertilizer made from ripe bananas, eggs, and soymilk fermented with EM microbial products and molasses for 25 - 30 days creates a liquid fertilizer rich in potassium, calcium, and amino acids. Dilute at a 1:100 ratio for root watering or foliar spraying every 10 days to sweeten fruit and maintain flower color longevity. The decisive factor is adding sufficient EM microbial inoculants to eliminate 100% of protein odors.",
+    "growth_time": "Complete fermentation time of 25 - 30 days",
+    "seasonality": {
+      "north": "In winter, fermentation may take 35 - 40 days due to low temperatures slowing microbial activity.",
+      "central": "Warm temperatures help protein breakdown very quickly; note to stir every 3 days during the first week.",
+      "south": "Favorable for fermentation year-round; during the budding/fruit-nourishing stage, increase the amount of ripe bananas to boost natural potassium levels.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Do not ferment eggs and soymilk without EM microbial inoculants or yeast, as the protein decomposition process will produce H2S gas causing heavy odors that attract flies."
+    },
+    "botanical_details": {
+      "family": "Organic Protein & Potassium Hydrolysis Biological Fertilizer",
+      "native_range": "Widespread application in rose and container fruit tree cultivation in Vietnam",
+      "active_compounds": [
+        "Natural potassium (from ripe bananas)",
+        "Amino acids & short-chain peptides (from eggs & soybeans)",
+        "Soluble calcium (from eggshells soaked in organic acid)",
+        "Lactobacillus & Saccharomyces probiotics (EM)"
+      ],
+      "soil_ph": "4.5 - 5.5 (should be diluted before watering)",
+      "ideal_temp": "25 degrees C - 35 degrees C during fermentation",
+      "pot_size": "18L - 20L paint buckets with tightly fitted lids"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare ingredients rich in protein, potassium, and microbes",
+        "instruction": "Prepare: 2kg overripe mashed bananas (including peels) + 5 chicken eggs (crushed with shells crumbled) + 2 liters of soymilk (or soybean pulp) + 500ml molasses + 200ml stock EM microbial inoculant + 5 liters of clean water."
+      },
+      {
+        "step": 2,
+        "title": "Blend and activate the odorless hydrolysis process",
+        "instruction": "Put all ingredients into a 20L plastic container, stir well to dissolve molasses and EM microbes. Cover loosely or use a one-way airlock valve to vent CO2 gas during the first week without letting flies lay eggs."
+      },
+      {
+        "step": 3,
+        "title": "Periodic mixing & checking fermented aroma",
+        "instruction": "Open the lid to stir well once a week to help microorganisms completely decompose the fat scum layer. After 25 - 30 days, the liquid turns yellowish-brown, stops bubbling, and smells sour like rice wine or yogurt."
+      },
+      {
+        "step": 4,
+        "title": "Filter sediment & dilute to fertilize for flower stimulation and fruit development",
+        "instruction": "Filter the liquid extract through a wire mesh sieve. Dilute 10ml of fertilizer liquid into 1 liter of clean water (1:100) to water the roots of fruit trees (mango, pomelo, lime) or roses, camellias regularly every 10 - 15 days."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can banana-egg-milk liquid fertilizer completely replace chemical NPK fertilizer?",
+        "answer": "Banana-egg-milk fertilizer provides abundant potassium, amino nitrogen, and trace elements, enough to replace up to 80% of chemical foliar fertilizers for home gardens. However, for long-term fruit trees during the heavy fruiting stage, it is still recommended to combine it with vermicompost or fused phosphate fertilizer as a basal soil amendment."
+      },
+      {
+        "question": "Why does watering with banana-egg-milk fertilizer sometimes attract ants to plant bases?",
+        "answer": "This happens because the fermentation is incomplete with remaining sugar, or the mixture is applied too strongly. Always ferment for a full 30 days for microbes to consume all sugar, dilute at a minimum of 1:100, and lightly flush with clean water after 2 hours if grown in residential yards."
+      }
+    ],
+    "monetization_tips": [
+      "Replace imported amino acid fertilizer bottles priced at 150,000 VND - 300,000 VND/liter with kitchen byproduct sources costing nearly zero."
+    ],
+    "tags": [
+      "banana extract",
+      "egg milk fertilizer",
+      "organic fertilizer",
+      "amino acids",
+      "food recycling"
+    ]
+  },
+
+  'recycle-18': {
+    "common_name": "DIY Smart Wi-Fi Automated Drip & Misting Irrigation System",
+    "aliases": [
+      "Wifi Automated Watering",
+      "Balcony Misting",
+      "Timed Drip Irrigation"
+    ],
+    "description": "Instructions for building an automated drip and smart misting irrigation system controlled via smartphone using cheap Tuya/Sonoff Wi-Fi switches/solenoid valves (< 400,000 VND). This completely solves the worry of plants drying out during business trips, vacations, or hot summer noons.",
+    "quick_answer": "A budget-friendly Wi-Fi automated watering system connects a 12V/24V solenoid valve (or mini pump) with a Tuya/Sonoff smart switch and 6mm/16mm PE tubing. Simply schedule watering on your phone twice a day (3 - 5 minutes each time) to save 60% of water and maintain even moisture. The most important factor is installing a head-end debris filter to prevent clogging the misting nozzles.",
+    "growth_time": "Complete installation in 2 - 3 hours for a garden of 20 - 30 pots",
+    "seasonality": {
+      "north": "In harsh summer heat, add a foliar cooling misting cycle for 2 minutes at 12:30 PM for orchids and foliage plants.",
+      "central": "During hot, dry foehn winds, increase the duration of root drip irrigation to 6 - 8 minutes per cycle.",
+      "south": "During the rainy season, integrate a rain sensor or turn off watering schedules remotely right on your smartphone with a single tap.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "It is mandatory to use a 12V/24V DC power source or place the Wi-Fi switch in an IP65 waterproof technical box to ensure absolute electrical safety outdoors."
+    },
+    "botanical_details": {
+      "family": "IoT Urban Agriculture Automation Technology (Smart Micro-Irrigation)",
+      "native_range": "Rooftops and townhouses in Vietnam",
+      "active_compounds": [
+        "Brass/plastic 12V-24V solenoid valves or mini booster pumps",
+        "Tuya/Sonoff smart Wi-Fi switches",
+        "16mm PE tubing & 4/7mm branch tubing with pressure-compensating drippers"
+      ],
+      "soil_ph": "Does not affect soil pH",
+      "ideal_temp": "Misting helps lower rooftop garden temperatures by 3 degrees C - 5 degrees C",
+      "pot_size": "Simultaneously serves 15 - 40 pots of any size"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Install head-end assembly: Disc filter, Solenoid valve & Wi-Fi switch",
+        "instruction": "Connect the balcony water source through a sediment filter (mandatory to prevent nozzle clogging), followed by a normally closed 12V/24V solenoid valve. Wire the solenoid valve to the smart Wi-Fi switch (neatly placed in a waterproof electrical box)."
+      },
+      {
+        "step": 2,
+        "title": "Run main 16mm PE pipe & branch to individual pots",
+        "instruction": "Run the 16mm main PE pipe along the base of the wall or railing, securing it with pipe clamps. Use a hole puncher to attach 6mm connectors and pull 4/7mm soft PE tubing into each plant pot."
+      },
+      {
+        "step": 3,
+        "title": "Attach root drippers & cooling misting nozzles separately",
+        "instruction": "For fruit and vegetable pots, use 2L - 4L/hour root drippers inserted directly into the base so water soaks deeply without splashing dirt. For hanging orchids or foliage plants, attach brass misting nozzles to overhead branches."
+      },
+      {
+        "step": 4,
+        "title": "Connect smartphone app & calibrate flow rate per pot",
+        "instruction": "Connect the switch to the Smart Life/Tuya or eWeLink app on your phone. Run a 5-minute test to adjust the dripping volume of each nozzle so large plants receive more water while succulents and drought-tolerant plants receive less."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "If power or Wi-Fi drops, will the water valve open and flood the area?",
+        "answer": "No. By using a 'Normally Closed' solenoid valve, when power fails, the spring automatically snaps shut to instantly stop water flow. Meanwhile, scheduled timers saved in the switch chip continue to run normally even if Wi-Fi drops."
+      },
+      {
+        "question": "Is water pressure from an attic tank directly above too weak for misting?",
+        "answer": "Low pressure below 1 bar is only suitable for root drip irrigation. If you want to install fine-particle cooling misting for a rooftop, replace the solenoid valve with a 12V-60W mini booster pump wired directly to the Wi-Fi switch."
+      }
+    ],
+    "monetization_tips": [
+      "Self-installation costs only about 350,000 VND - 550,000 VND (70% cheaper than hiring a full-service contractor), saving millions of dong in plant costs when the homeowner is away."
+    ],
+    "tags": [
+      "automated watering",
+      "tuya wifi",
+      "drip irrigation",
+      "misting",
+      "smart garden"
+    ]
+  },
+
+  'recycle-19': {
+    "common_name": "Upcycled Motorcycle Tire Hanging Planters",
+    "aliases": [
+      "Old Tire Planter",
+      "Upcycled Motorcycle Rubber",
+      "Herb Hanging Planter"
+    ],
+    "description": "Transforming discarded motorcycle tires from repair shops into durable herb planters capable of withstanding sun and rain for decades. Unlike brittle plastics that easily crack under rooftop UV rays, rubber tires have high elasticity and hold their shape exceptionally well when painted with bright colors to prevent heat absorption.",
+    "quick_answer": "Planters upcycled from old motorcycle tires have an outdoor lifespan of over 15 years, withstanding UV rays and rooftop gales. Simply cut drainage grooves at the bottom of the tire, line it with soil-retention mesh, and apply a white/pastel exterior coating to reduce heat absorption. The most important factor is using them exclusively for ornamental flowers, woody herbs, or lining them with HDPE film inside when growing edible greens.",
+    "growth_time": "Complete a hanging or floor-standing planter in 1 - 1.5 hours",
+    "seasonality": {
+      "north": "Withstands 40 degrees C heat and northeast monsoons without cracking.",
+      "central": "It is mandatory to apply white or cream reflective exterior paint on the outside of the tire to prevent high temperatures from heating plant roots.",
+      "south": "Drill at least 5 - 6 drainage holes of 8mm at the bottom of the tire to prevent standing water during the rainy season, which breeds mosquitoes.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Do not leave stagnant water inside tire cavities without soil, as it easily breeds mosquito larvae; furthermore, line the interior with geotextile fabric or a planting bag if growing edible vegetables/herbs directly."
+    },
+    "botanical_details": {
+      "family": "Urban Rubber Material Upcycling Design (Rubber Upcycling)",
+      "native_range": "Motorcycle repair shop byproducts nationwide",
+      "active_compounds": [
+        "UV-resistant vulcanized rubber",
+        "Safe outdoor water-based paint (Acrylic)",
+        "Geotextile fabric inner lining to prevent direct contact"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "Endures surface temperatures from 5 degrees C - 55 degrees C",
+      "pot_size": "Standard motorcycle tire diameter 40 - 45cm, inner width 12 - 15cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Collect, clean grease & drill drainage holes",
+        "instruction": "Request a used tubeless motorcycle tire from a repair shop, scrub away mud and grease with soap. Use an 8 - 10mm drill bit to drill 6 holes along the lowest point of the tire circumference for complete drainage."
+      },
+      {
+        "step": 2,
+        "title": "Paint with bright colors to prevent heat absorption (Mandatory)",
+        "instruction": "Dry the tire completely, then roll 2 coats of white, mint green, or cream-yellow exterior acrylic paint. Light-colored paint helps lower the soil temperature inside the tire by 5 degrees C - 8 degrees C compared to black rubber."
+      },
+      {
+        "step": 3,
+        "title": "Line barrier membrane & secure load-bearing hanging ropes",
+        "instruction": "If used as a hanging planter, thread 2 chains or plastic-coated cables through 2 balanced points on the tire rim. Lay a layer of geotextile fabric or insect mesh at the bottom cavity to keep soil from falling through drainage holes."
+      },
+      {
+        "step": 4,
+        "title": "Pour potting mix & plant trailing herbs",
+        "instruction": "Pour lightweight growing media (40% coconut coir + 30% clean soil + 20% rice husk ash + 10% vermicompost). Plant sun-loving cascading plants such as Rosemary, Mint, Portulaca, or trailing Strawberries."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will growing vegetables and herbs for consumption in old tires cause lead or heavy metal contamination?",
+        "answer": "Tires contain zinc additives and stabilizers; although the rate of leaching into neutral soil is very slow, for absolute health safety, line the interior with a planting fabric (or clean burlap/HDPE tarp) to separate the soil from the rubber wall."
+      },
+      {
+        "question": "Are car tires too heavy to hang on railings?",
+        "answer": "Car tires should not be hung on railings because they are too heavy. Only use small motorcycle tires (weighing about 2 - 3kg) for hanging, while car tires should only be stacked flat on garden floors."
+      }
+    ],
+    "monetization_tips": [
+      "Helps process non-biodegradable urban rubber waste, saves 100% of the cost of buying composite hanging pots, and allows selling hand-painted art planters at green fairs."
+    ],
+    "tags": [
+      "tire upcycling",
+      "hanging planter",
+      "herbs",
+      "zero-waste",
+      "rooftop"
+    ]
+  },
+
+  'culinary-16': {
+    "common_name": "Roasted Green-Core Black Bean Tea with Charred Ginger for Heat-Clearing and Lipid Reduction",
+    "aliases": [
+      "Tra Dau Den Xanh Long",
+      "Nuoc Do Den Rang",
+      "Tra Dau Den Gung"
+    ],
+    "description": "A traditional wellness drink made from green-core black beans (featuring a green interior rich in anthocyanins and polyphenols, far exceeding white-core black beans). Roasted until fragrant and brewed with a few slices of charred ginger, it helps clear internal heat, nourish the kidneys, support lipid metabolism, and promote safe weight management.",
+    "quick_answer": "Roasted green-core black bean tea with charred ginger is prepared by dry-roasting 100g of dry beans over low heat until the hulls crack and release an aroma, then simmering with 1.5 liters of boiling water and 3 slices of charred ginger for 15 minutes. The seeds are rich in anthocyanins and soluble fiber to support heat clearing and antioxidant defense. Drink only 1 to 2 glasses daily and do not use it as a complete substitute for plain drinking water.",
+    "growth_time": "Roasted and fully brewed in 25 minutes",
+    "seasonality": {
+      "north": "Drink warm with charred ginger during autumn and winter to warm the stomach and spleen and prevent colds.",
+      "central": "During hot summer days, ginger can be omitted and replaced with a few fragrant pandan leaves for a cooling, heat-relieving drink.",
+      "south": "Suitable for year-round use by office workers with sedentary habits or those consuming oily foods.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Individuals with a cold constitution, prone to diarrhea with loose stools, or currently taking medication for diabetes or blood pressure should consult a doctor and avoid drinking on an empty stomach."
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family - Traditional Culinary Medicine)",
+      "native_range": "Widely cultivated in the midland provinces of Northern Vietnam, the Central Highlands, and the Southeast region",
+      "active_compounds": [
+        "Anthocyanins (Cyanidin-3-glucoside in black seed coats)",
+        "Isoflavones & Saponins",
+        "Antioxidant polyphenols & Gingerol (from ginger)"
+      ],
+      "soil_ph": "Black beans grow well in soil with pH 6.0 - 6.8",
+      "ideal_temp": "Store roasted beans in an airtight glass jar at room temperature",
+      "pot_size": "1L airtight glass jar to store roasted beans for a 2-week supply"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select green-core black beans & clean preparation",
+        "instruction": "Choose shiny black beans that reveal a green interior when bitten (green-core black beans). Rinse quickly with clean water to remove dust and dirt, pick out shriveled or damaged seeds, and dry thoroughly."
+      },
+      {
+        "step": 2,
+        "title": "Roast beans evenly over low heat until fragrant",
+        "instruction": "Heat a cast-iron or thick-bottomed pan, add 200g of beans, and roast over medium-low heat while stirring continuously for 12 - 15 minutes. When a light popping sound is heard, the seed coats crack slightly to reveal a light yellow-green interior and release a nutty aroma, turn off the heat (avoid burning)."
+      },
+      {
+        "step": 3,
+        "title": "Char fresh ginger & steep the black bean tea",
+        "instruction": "Cut 3 slices of fresh ginger and lightly char them on the stove to release a warm, aromatic scent (helping neutralize the cooling nature of the beans). Combine 50g of roasted beans and 3 slices of ginger in a thermos or pot with 1 liter of boiling water for 10 - 15 minutes."
+      },
+      {
+        "step": 4,
+        "title": "Enjoy properly & utilize the leftover bean pulp",
+        "instruction": "Strain the amber-brown liquid to drink warm or chilled during the day (avoid adding white sugar if weight loss is the goal). The softened bean pulp can be eaten with brown rice or mixed into salads to add dietary fiber."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is it good to drink roasted black bean water instead of plain water every day?",
+        "answer": "No. Black beans contain natural phytic acid; drinking excessive amounts in place of plain water over a long period can slightly reduce iron and zinc absorption from food. The scientific dosage is 1 - 2 glasses (300 - 500ml/day), while drinking normal plain water for the remainder."
+      },
+      {
+        "question": "Why does black bean water often spoil or turn sour when left overnight?",
+        "answer": "Because the beans contain high levels of plant protein and soluble starch, which ferment easily at room temperature. Cook only enough for a single day; any leftover portion must be placed in the refrigerator immediately after cooling."
+      }
+    ],
+    "monetization_tips": [
+      "Packaging pre-roasted green-core black bean tea bags combined with brown rice and dried ginger is a best-selling wellness tea product on e-commerce platforms."
+    ],
+    "tags": [
+      "green core black bean",
+      "wellness tea",
+      "heat clearing",
+      "weight loss",
+      "medicinal cuisine"
+    ]
+  },
+
+  'culinary-17': {
+    "common_name": "Traditional Herbal Shampoo Infusion with Charred Honey Locust, Ocimum & Pomelo Peel",
+    "aliases": [
+      "Nuoc Goi Bo Ket",
+      "Goi Dau Thao Moc",
+      "Bo Ket Huong Nhu Vo Buoi"
+    ],
+    "description": "A 100% natural hair-washing formula free of chemical detergents (SLS/Silicone) made from crispy charred honey locust pods (rich in Saponin for gentle cleansing lather), combined with holy basil (ocimum) leaves and homegrown pomelo peel (rich in Eugenol and Limonene essential oils) to clear dandruff, reduce breakage, and stimulate smooth, dark hair growth.",
+    "quick_answer": "Traditional shampoo uses 5 - 7 aromatic charred honey locust pods broken into pieces, simmered for 15 minutes with a handful of holy basil leaves, a handful of bruised lemongrass, and the peel of 1 fresh pomelo. The saponin active compounds in honey locust provide natural scalp cleansing, while pomelo peel essential oil helps reduce hair shedding. Note: remove the honey locust seeds before boiling to prevent the hair from becoming sticky.",
+    "growth_time": "Fully brewed in 25 minutes",
+    "seasonality": {
+      "north": "During dry winter days, add a small amount of swamp crabgrass (co man trau) and a few drops of coconut oil to prevent dry, coarse hair.",
+      "central": "Hot and dry summer Foehn winds pair exceptionally well with honey locust combined with pomelo leaves or mint to cool the scalp and clear dandruff.",
+      "south": "Raw materials such as holy basil leaves, lemongrass, and pomelo peel are available year-round in home gardens.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Avoid letting the honey locust infusion splash directly into the eyes, as saponins can strongly irritate and sting the mucous membranes."
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Honey locust) & Lamiaceae (Holy Basil) & Rutaceae (Pomelo peel)",
+      "native_range": "Familiar folk herbs widespread across rural and urban areas of Vietnam",
+      "active_compounds": [
+        "Saponins (Gleditsioside in honey locust pods)",
+        "Eugenol (in holy basil leaves)",
+        "Limonene & Naringin (in pomelo peel)",
+        "Citral (in lemongrass)"
+      ],
+      "soil_ph": "Natural shampoo pH ~ 5.5 - 6.0 (compatible with the scalp)",
+      "ideal_temp": "Simmer and brew on low heat below 95 degrees C after adding pomelo peel to prevent essential oil evaporation",
+      "pot_size": "Stainless steel pot with a 3 - 4 liter capacity and a tight-fitting lid"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Char honey locust pods until fragrant & discard seeds",
+        "instruction": "Take 5 - 7 dry honey locust pods, char them over a charcoal stove or pan-roast over low heat until the pods blister, turn dark brown, and release a rich aroma (avoid burning). Break the pods into pieces and discard all internal black seeds to prevent sticky hair."
+      },
+      {
+        "step": 2,
+        "title": "Simmer honey locust thoroughly to extract cleansing saponins",
+        "instruction": "Place the broken honey locust pieces (can be wrapped in a cloth filter bag) into a pot with 2.5 liters of water, simmer over low heat for about 15 minutes until the liquid turns a deep cockroach-brown color with a light foam."
+      },
+      {
+        "step": 3,
+        "title": "Add essential oil herbs in the final stage & cover tightly",
+        "instruction": "Wash a handful of holy basil leaves, 3 bruised stalks of lemongrass, and the green peel of 1 pomelo (squeeze gently to rupture the oil glands). Drop everything into the pot, cover tightly, simmer for another 5 minutes, then turn off the heat and steep for 10 minutes to retain the essential oils."
+      },
+      {
+        "step": 4,
+        "title": "Dilute warm for shampooing & rinse with diluted lime water",
+        "instruction": "Add cold water to make the shampoo warm at about 38 degrees C, use a ladle to pour it slowly while gently massaging the scalp for 5 - 7 minutes (squeeze the herbal bag to create foam). Finally, rinse with clean water mixed with half a fresh lime for instant glossy hair."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is feeling hair roughness when switching from commercial shampoo to honey locust normal or caused by incorrect preparation?",
+        "answer": "This is a completely normal reaction during the first 2 - 3 weeks as the artificial silicone coating from the old shampoo washes away gradually. To reduce roughness, remember to remove the honey locust seeds before boiling and rinse the final step with a basin of water mixed with half a lime."
+      },
+      {
+        "question": "Can I brew a concentrated batch and store it in the refrigerator for a week's use?",
+        "answer": "You can concentrate it (boil with only 1 liter of water), strain out all the pulp, and store it in a glass bottle in the refrigerator for 5 - 7 days. For each shampoo session, take 150ml and mix it into 2 liters of warm water."
+      }
+    ],
+    "monetization_tips": [
+      "Utilizing holy basil leaves, lemongrass, and pomelo peel from the home garden; dried herbal shampoo filter bag packaging models offer very attractive retail profit margins."
+    ],
+    "tags": [
+      "honey locust",
+      "holy basil",
+      "pomelo peel",
+      "herbal shampoo",
+      "reduce hair loss"
+    ]
+  },
+
+  'culinary-18': {
+    "common_name": "Homegrown Fresh-Leaf Green Caper Jelly Naturally Set from Backyard Vines",
+    "aliases": [
+      "Thach Suong Sam",
+      "Sam Long Giai Nhiet",
+      "Suong Sam Tu Vo"
+    ],
+    "description": "Methods for growing hairy green caper vines on a balcony and the secret to squeezing fresh leaves into a cooling green jelly using only pure drinking water without any additives or agar powder, thanks to the exceptionally high natural pectin content within the leaf blades.",
+    "quick_answer": "Hairy green caper jelly is made by squeezing 100g of clean fresh green caper leaves with 1 liter of cooled boiled water for 7 - 10 minutes, then straining out the pulp through a fine sieve. Due to the natural pectin in the leaves, the liquid naturally sets into a firm, cooling green jelly after 2 hours in the refrigerator. The key factor is avoiding overly hot water that denatures pectin and selecting medium-mature leaves.",
+    "growth_time": "Squeezed and strained in 15 minutes; natural setting wait time 2 hours",
+    "seasonality": {
+      "north": "Caper vines thrive from April to October; hot summer weather makes this jelly an excellent cooling relief.",
+      "central": "Very suitable for growing along fences or on shaded balcony trellises.",
+      "south": "A popular folk refreshment available year-round in the Southern region.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Wash the hairy surfaces of the green caper leaves thoroughly under running water before squeezing, as the fine hairs easily trap outdoor fine dust."
+    },
+    "botanical_details": {
+      "family": "Menispermaceae (Moonseed Family - Hairy Green Caper Vine)",
+      "native_range": "Vietnam and tropical Southeast Asian countries",
+      "active_compounds": [
+        "Plant pectin (self-gelling soluble dietary fiber)",
+        "Bisbenzylisoquinoline alkaloids (trace amounts)",
+        "Chlorophyll & polyphenols"
+      ],
+      "soil_ph": "6.0 - 6.8 (loam soil mixed with vermicompost for climbing vines)",
+      "ideal_temp": "Leaf extraction water at room temperature 25 degrees C - 30 degrees C; jelly storage at 4 degrees C - 8 degrees C",
+      "pot_size": "Long planter or 40cm foam box with climbing stakes"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Harvest medium-mature caper leaves & clean the hairy fuzz",
+        "instruction": "Harvest about 100g of medium-mature hairy green caper leaves (dark green leaves, neither too young nor overly withered) in the early morning. Gently wash 2 - 3 times to remove dust trapped on the leaf hairs, then drain."
+      },
+      {
+        "step": 2,
+        "title": "Macerate leaves with cooled boiled water at the correct ratio",
+        "instruction": "Place 100g of leaves in a large bowl with 1 liter of filtered water (or fully cooled boiled water). Wear clean gloves to squeeze and knead vigorously and continuously for 7 - 10 minutes until the leaves break down and the liquid turns a slightly viscous jade green."
+      },
+      {
+        "step": 3,
+        "title": "Strain quickly through cheesecloth & skim air bubbles",
+        "instruction": "Quickly strain out the pulp using a fine cloth filter bag or a double-layer sieve into a clean glass bowl (straining must happen quickly before pectin begins to gel). Use a spoon to skim off any green foam floating on the surface to ensure a smooth, glossy final jelly."
+      },
+      {
+        "step": 4,
+        "title": "Wait for natural setting & serve with ginger palm sugar syrup",
+        "instruction": "Cover the bowl of herbal liquid and place it in the refrigerator for about 2 - 3 hours until it naturally sets into a smooth, flexible jelly without separating water. Cut into bite-sized blocks, serve with palm sugar syrup infused with ginger, chia seeds, and a few drops of banana extract."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does my green caper liquid remain runny and refuse to set even after leaving it all day?",
+        "answer": "There are 3 common reasons: using too much water relative to the leaf amount (the standard ratio is 100g leaves : 1 liter water), harvesting entirely young leaves with low pectin, or using tap water with high chlorine/temperature. If using smooth green caper leaves (which contain less pectin), you can add 1/4 teaspoon of powdered cuttlefish bone or reduce the water amount to 800ml."
+      },
+      {
+        "question": "Does eating a lot of green caper jelly have a laxative effect?",
+        "answer": "Yes. Because it contains large amounts of soluble pectin fiber, green caper jelly strongly supports individuals experiencing constipation or internal heat; however, toddlers under 2 years old should consume small amounts to avoid bloating."
+      }
+    ],
+    "monetization_tips": [
+      "Hairy green caper vines are very easy to grow on balconies and yield fresh leaves continuously every 2 weeks; selling fresh clean leaves or pre-squeezed jelly is a low-capital, high-profit home business model."
+    ],
+    "tags": [
+      "green caper",
+      "cooling jelly",
+      "fresh leaf squeezing",
+      "natural pectin",
+      "summer cuisine"
+    ]
+  },
+
+  'forest-16': {
+    "common_name": "Ca Mau Cape National Park (World Ramsar Site & Southernmost Mangrove Biosphere Reserve)",
+    "aliases": [
+      "VQG Mui Ca Mau",
+      "Rung Ngap Man Dat Mui",
+      "Khu Ramsar So 2088"
+    ],
+    "description": "Located at the southernmost point of Vietnam (in Ca Mau Province), Ca Mau Cape National Park spans 41,862 hectares and forms the core zone of the Ca Mau Cape World Biosphere Reserve (UNESCO) and Ramsar Site No. 2088. It harbors a unique primary mangrove ecosystem of Rhizophora and Avicennia forests, serving as a natural coastal shield against erosion and a rich natural breeding ground for aquatic species in the Mekong Delta.",
+    "quick_answer": "Ca Mau Cape National Park covers a total area of 41,862 hectares (including 15,262 hectares of land and 26,600 hectares of coastal waters), making it Vietnam's 5th Ramsar site and a core area of a UNESCO Biosphere Reserve. The ecosystem is characterized by red mangroves (Rhizophora apiculata) and white mangroves (Avicennia alba) acting as pioneers in land accretion, protecting hundreds of waterbird species, mudskippers, and valuable seafood.",
+    "growth_time": "Primary mangrove forests formed and expanded seaward over hundreds of years",
+    "seasonality": {
+      "north": "Not applicable for widespread planting outside mangrove ecosystems.",
+      "central": "Reference coastal mangrove wave-break planting models.",
+      "south": "The dry season (December - April) is the most favorable time for tourism, ecological research, and migratory bird observation.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        12
+      ],
+      "warning": "All forest resource exploitation, illegal fishing, or encroachment into strict conservation core zones is strictly prohibited under Vietnam's Forestry Law."
+    },
+    "botanical_details": {
+      "family": "Rhizophoraceae (Red Mangrove Family) & Acanthaceae (Mangrove Avicennia Genus)",
+      "native_range": "Ngoc Hien and Nam Can Districts, Ca Mau Province, Vietnam",
+      "active_compounds": [
+        "Natural tannins in red mangrove bark (Rhizophora apiculata)",
+        "Blue carbon sequestration capacity 3-5 times higher than terrestrial forests"
+      ],
+      "soil_ph": "Saline alluvial mud soil pH 6.2 - 7.5",
+      "ideal_temp": "26 degrees C - 32 degrees C",
+      "pot_size": "National Nature Reserve (Non-potted)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Natural pioneer succession of white mangroves on mudflats",
+        "instruction": "On newly formed alluvial mudflats expanding toward the West Sea, white mangroves (Avicennia alba) act as pioneers with upward-growing breathing roots that trap silt and stabilize soft muddy beds against ocean waves."
+      },
+      {
+        "step": 2,
+        "title": "Development of red mangrove communities to stabilize the ecosystem",
+        "instruction": "Once mudflats stabilize, red mangroves (Rhizophora apiculata) flourish with dense stilt root systems, creating an ideal shelter environment for shrimp, Ca Mau mud crabs, and mudskippers."
+      },
+      {
+        "step": 3,
+        "title": "Biodiversity conservation in the Ramsar wetland",
+        "instruction": "The intertwined network of canals protects over 90 bird species, 26 mammal species, and over 130 fish species. Patrol and monitoring operations maintain the pristine status of strict core zones."
+      },
+      {
+        "step": 4,
+        "title": "Sustainable ecotourism development & blue carbon retention",
+        "instruction": "Implement livelihood models under forest canopies (natural shrimp and blood cockle farming) coupled with forest protection, transforming Ca Mau Cape mangroves into a key national blue carbon sink."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why are the mangrove forests of Ca Mau Cape called the green wall protecting the southernmost point?",
+        "answer": "Thanks to the dense stilt and breathing root systems of red and white mangroves, they dissipate 70% - 80% of ocean wave energy while trapping millions of tons of silt annually, helping the cape expand naturally toward the West Sea."
+      },
+      {
+        "question": "What is the best time to visit Ca Mau Cape National Park for ecotourism?",
+        "answer": "The dry season from December to April of the following year is ideal, featuring sunny weather, clear river water, and fewer forest mosquitoes, making motorized boat trips through the forest convenient."
+      }
+    ],
+    "monetization_tips": [
+      "Organic aquaculture models under mangrove canopies (ecological shrimp, sea crabs, U Minh/Ca Mau forest honey) and blue carbon credits deliver high sustainable economic value."
+    ],
+    "tags": [
+      "ca mau cape national park",
+      "mangrove forest",
+      "ramsar",
+      "blue carbon",
+      "unesco"
+    ]
+  },
+
+  'forest-17': {
+    "common_name": "Tam Dao National Park - Subtropical Cloud Forest",
+    "aliases": [
+      "VQG Tam Dao",
+      "Rung Quoc Gia Tam Dao",
+      "Day Nui Tam Dao"
+    ],
+    "description": "Spanning Vinh Phuc, Thai Nguyen, and Tuyen Quang provinces with a total area of 34,995 hectares, Tam Dao National Park preserves a high-mountain subtropical humid evergreen closed forest ecosystem at nearly 1,592 meters altitude. This is a famous cloud forest region harboring hundreds of valuable medicinal species (Ba kich, Seven-leaf single-flower, Yellow camellia) and serves as the endemic habitat of the extremely rare Tam Dao Salamander.",
+    "quick_answer": "Tam Dao National Park covers 34,995 hectares across limestone and slate mountain ranges nearly 1,600 meters high in northern Vietnam. The forest possesses over 1,280 plant species (including numerous wild orchids, rhododendrons, and yellow camellias) and over 1,140 animal species, highlighted by the endemic Tam Dao Salamander (Paramesotriton deloustali). Its prominent feature is year-round heavy fog.",
+    "growth_time": "High-mountain evergreen rainforest ecosystem formed over millions of years",
+    "seasonality": {
+      "north": "Summer (May - September) is cool at 18 C - 25 C, with abundant forest vegetation and waterfalls; winter brings dense fog and severe cold.",
+      "central": "Not directly applicable.",
+      "south": "Not directly applicable.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "warning": "Strictly prohibit hunting Tam Dao Salamanders or uprooting wild orchids and natural yellow camellia trees within the conservation forest area."
+    },
+    "botanical_details": {
+      "family": "High-Mountain Subtropical Humid Evergreen Closed Forest Ecosystem",
+      "native_range": "Vinh Phuc, Thai Nguyen, Tuyen Quang (Northern Vietnam)",
+      "active_compounds": [
+        "Camellia tamdaoensis (Tam Dao Yellow Camellia)",
+        "Ba kich, Hoang lien, That diep nhat chi hoa under the forest canopy",
+        "Cool stream habitats conserving the Tam Dao Salamander"
+      ],
+      "soil_ph": "High-mountain humic feralit soil pH 5.0 - 6.0",
+      "ideal_temp": "15 C - 24 C year-round",
+      "pot_size": "National Nature Reserve (No pot planting)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Biodiversity Zonation across Altitude Belts from 100m to 1,592m",
+        "instruction": "From the foot of the mountain to the peak of Rung Rinh, Tam Dao 1, and Tam Dao 2, the vegetation clearly differentiates from tropical evergreen forests to subtropical cloud forests with Pumu, Thong tre, and Rhododendron species."
+      },
+      {
+        "step": 2,
+        "title": "Conservation of Medicinal Plant Treasures and Native Yellow Camellias",
+        "instruction": "Under the cool, humid forest canopy is the natural growth home for over 600 rare medicinal plant species and high-value medicinal populations of Tam Dao Yellow Camellias."
+      },
+      {
+        "step": 3,
+        "title": "Protection of Headwater Spring Sources for the Tam Dao Salamander",
+        "instruction": "The endemic tailed amphibian species Paramesotriton deloustali lives only in crystal-clear stream crevices with cool water temperatures below 22 C within the core zone of Tam Dao National Park."
+      },
+      {
+        "step": 4,
+        "title": "Forest Fire Prevention Monitoring and Biodiversity Protection",
+        "instruction": "Forest ranger authorities coordinate with buffer zone communities to ex-situ propagate native medicinal plant species to reduce exploitation pressure on the natural forest."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is the Tam Dao Salamander placed in the Red Book requiring strict protection?",
+        "answer": "The Tam Dao Salamander (Paramesotriton deloustali) is a rare endemic tailed amphibian of Vietnam, extremely sensitive to water pollution and climate change. Its existence serves as a biological indicator showing that the Tam Dao forest stream ecosystem remains pristine."
+      },
+      {
+        "question": "Is the famous Chayote vegetable of Tam Dao a wild plant growing in the National Park?",
+        "answer": "No. Chayote is an agricultural crop cultivated by local residents in the town and buffer zones thanks to the year-round cool and humid climate, creating sustainable livelihoods for locals."
+      }
+    ],
+    "monetization_tips": [
+      "Develop buffer zone medicinal plant nurseries (Yellow Camellia, Purple Ba kich) and controlled trekking ecotourism to protect the core forest effectively."
+    ],
+    "tags": [
+      "vqg tam dao",
+      "rung suong mu",
+      "ca coc tam dao",
+      "tra hoa vang",
+      "bao ton"
+    ]
+  },
+
+  'forest-18': {
+    "common_name": "Xuan Thuy National Park - First Southeast Asian Ramsar Site",
+    "aliases": [
+      "VQG Xuan Thuy",
+      "Ramsar Xuan Thuy",
+      "Rung Ngap Man Giao Thuy"
+    ],
+    "description": "Located at the Red River estuary (Giao Thuy district, Nam Dinh province) with a 7,100-hectare core zone, Xuan Thuy National Park made history by becoming the first Ramsar site in Vietnam and Southeast Asia (in 1989). This is one of the most important international transit stations on the East Asian-Australasian Flyway, serving as the wintering ground for the critically endangered Black-faced Spoonbill.",
+    "quick_answer": "Xuan Thuy National Park covers 7,100 hectares of core zone at the Ba Lat estuary (Red River, Nam Dinh), acting as Southeast Asia's first Ramsar site (joined in 1989) and a core area of the Red River Delta Biosphere Reserve (UNESCO). The forest features mangrove populations of Kandelia, Sonneratia, and Sugi, and welcomes over 200 species of waterbirds, highlighted by the rare Black-faced Spoonbill.",
+    "growth_time": "Estuarine tidal flat ecosystem continuously shaped by sediment flows over hundreds of years",
+    "seasonality": {
+      "north": "Migratory bird season from the north peaks from October to March of the following year; summer features lush Kandelia and Sonneratia forests blooming to nourish honeybees.",
+      "central": "Not directly applicable.",
+      "south": "Not directly applicable.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Strictly prohibit the use of electric shocks, fine-mesh nets to overexploit aquatic resources, or making loud noises in the core bird wintering zone."
+    },
+    "botanical_details": {
+      "family": "Rhizophoraceae (Kandelia, Bruguiera), Sonneratiaceae (Sonneratia) & Primulaceae (Aegiceras)",
+      "native_range": "Giao Thuy District, Nam Dinh Province (Ba Lat Estuary, Red River)",
+      "active_compounds": [
+        "Kandelia obovata mangrove tolerates cold better than southern mangroves",
+        "Sonneratia caseolaris creates a famous natural floral nectar source"
+      ],
+      "soil_ph": "Tidal estuarine alluvial soil pH 6.5 - 7.5",
+      "ideal_temp": "15 C - 32 C",
+      "pot_size": "Ramsar wetland conservation area (No pot planting)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Planting Kandelia and Sonneratia Adapted to Northern Cold Climates",
+        "instruction": "Unlike mangrove forests in Ca Mau, the Red River estuary experiences cold winters, so the main mangrove species are Kandelia obovata, Aegiceras corniculatum, and Sonneratia caseolaris capable of withstanding freezing temperatures below 10 C."
+      },
+      {
+        "step": 2,
+        "title": "Protecting Con Lu and Con Ngan Tidal Flats for Migratory Birds",
+        "instruction": "The vast sand and mud tidal flats at Con Lu and Con Ngan provide safe feeding grounds for tens of thousands of migratory waterbirds flying down from Siberia to escape the cold each autumn and winter."
+      },
+      {
+        "step": 3,
+        "title": "Monitoring the Black-faced Spoonbill Population (Platalea minor)",
+        "instruction": "Every year, ornithologists conduct periodic individual counts at Xuan Thuy to monitor the recovery rate of the globally rare Black-faced Spoonbill."
+      },
+      {
+        "step": 4,
+        "title": "Developing Mangrove Nectar Beekeeping and Birdwatching Ecotourism",
+        "instruction": "During the summer when Sonneratia and Aegiceras flowers bloom, buffer zone residents develop pure mangrove honey beekeeping combined with birdwatching ecotourism to enhance sustainable income."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Xuan Thuy National Park so important to international migratory birds?",
+        "answer": "Xuan Thuy lies precisely at a nodal transfer point on the East Asian-Australasian Flyway. The tidal flats rich in polychaetes, crabs, and shrimp help flocks of birds store enough energy before flying thousands of kilometers further."
+      },
+      {
+        "question": "What is the famous specialty associated with the conservation of Xuan Thuy mangrove forests?",
+        "answer": "It is mangrove honey (harvested in summer from natural pesticide-free mangrove blossoms) and clean Giao Thuy hard clams."
+      }
+    ],
+    "monetization_tips": [
+      "Birdwatching ecotourism, sand dune experiences, and the Xuan Thuy Mangrove Honey brand serve as exemplary green economic models of the Red River Delta."
+    ],
+    "tags": [
+      "vqg xuan thuy",
+      "ramsar dau tien",
+      "chim di cu",
+      "co thia mat den",
+      "su vet"
+    ]
+  },
+
+  'herb-63': {
+    "common_name": "Basil (E Que)",
+    "aliases": [
+      "Rau Que",
+      "Hung Cho",
+      "E Que"
+    ],
+    "description": "A familiar culinary herb in Vietnamese meals with a distinctive sweet and warm aroma. The leaves contain high amounts of Linalool, Eugenol, and Estragole essential oils which help stimulate digestion, warm the stomach, relieve wind-cold colds, and naturally repel mosquitoes.",
+    "quick_answer": "Basil (Ocimum basilicum) is a culinary herb and remedy for colds and digestion, prominent for its Linalool and Eugenol essential oils. The plant prefers 5 - 6 hours of sun daily, loose soil with pH 6.0 - 7.0, watering once daily in early morning, and harvesting tips after 30 - 35 days. The key factor when growing in pots is pinching flower tips promptly so the plant branches out extensively without becoming woody and aged.",
+    "growth_time": "30 - 35 days from seed sowing or 15 days from stem cuttings",
+    "seasonality": {
+      "north": "Best sown from February to September; severe winter cold requires placing in sheltered spots and shielding from frost.",
+      "central": "Thrives year-round; intense summer sun requires deep watering in early morning and late afternoon.",
+      "south": "Grows lush year-round; rainy season requires elevating pot bases to prevent waterlogging and root rot.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "warning": "Do not water foliage late in the evening as it easily causes downy mildew and rotting of young leaves."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieve wind-cold colds, reduce bloating and indigestion after protein-rich meals",
+        "Gargle with warm basil leaf water to help reduce bad breath and mild sore throats",
+        "Essential oils help relax the nervous system and repel mosquitoes"
+      ],
+      "folk_remedies": [
+        "Digestive cold-relief tea: Use 15g of fresh washed basil leaves brewed with 2 slices of fresh ginger in 300ml of boiling water for 10 minutes, drink warm."
+      ],
+      "preparation": [
+        "Eat raw directly as a culinary herb",
+        "Brew fresh tea or shade-dry for later use"
+      ],
+      "toxicity_warning": "Using daily food amounts is very safe; pregnant women should not overuse highly concentrated basil essential oil.",
+      "disclaimer": "Information is for botanical and traditional medicine reference, not a substitute for doctor consultation."
+    },
+    "botanical_details": {
+      "family": "Lamiaceae (Mint Family)",
+      "native_range": "Tropical Asia, widespread across Vietnam",
+      "active_compounds": [
+        "Linalool (mild aromatic essential oil)",
+        "Eugenol (antibacterial, warms the stomach)",
+        "Estragole (Methyl chavicol)",
+        "Rosmarinic acid (antioxidant)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22 C - 32 C",
+      "pot_size": "Rectangle planter 40 - 60cm or round pot 20 - 25cm diameter, minimum depth 20cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix Porous Soil Media & Choose Draining Pots",
+        "instruction": "Mix 40% clean loam soil + 30% washed coconut coir + 20% earthworm castings + 10% rice husk ash or Perlite. Choose pots at least 20cm deep with multiple drainage holes at the bottom."
+      },
+      {
+        "step": 2,
+        "title": "Sow Seeds or Quickly Root Stem Cuttings",
+        "instruction": "Directly sow seeds covered with a 0.3cm thin layer of soil to retain moisture, or take 10 - 12cm semi-hardwood stems from market vegetable bunches and place them in a glass of clean water for 5 - 7 days until white roots appear before planting."
+      },
+      {
+        "step": 3,
+        "title": "Pinch Tips Regularly to Stimulate Branching (Crucial)",
+        "instruction": "When plants reach 15 - 20cm tall (3 - 4 pairs of leaves), use scissors to pinch off the main shoot tip. Weekly pluck off all newly emerging flower buds so the plant channels nutrients into growing large, thick, and pungent leaves."
+      },
+      {
+        "step": 4,
+        "title": "Organic Topdressing & Safe Mealybug Control",
+        "instruction": "Every 15 days, apply a handful of earthworm castings around the base or water with diluted banana enzyme. If white mealybugs or thrips appear on the undersides of leaves, spray diluted Neem oil in the late afternoon."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do potted basil plants stretch tall, become woody, and produce smaller leaves?",
+        "answer": "This happens because the plant lacks sunlight or the grower forgot to pluck off flower buds. When flowering, growth hormones shift toward seed production, causing leaves to shrink and lose flavor. Place the plant in a location with 5 - 6 hours of sunlight and cut off flower spikes as soon as they emerge."
+      },
+      {
+        "question": "How does Vietnamese basil differ from Sweet Basil used on pizza?",
+        "answer": "Vietnamese Basil features purple-tinted stems, slender leaves, a pungent aroma mixed with anise/licorice due to rich Estragole content, and handles heat and pests in Vietnam far better than broad-leaved Sweet Basil varieties."
+      }
+    ],
+    "monetization_tips": [
+      "Intercrop with tomatoes to repel pests and enhance balcony garden flavors while providing daily clean culinary herbs."
+    ],
+    "tags": [
+      "hung que",
+      "rau gia vi",
+      "giai cam",
+      "trong chau",
+      "tinh dau"
+    ]
+  },
+
+  'herb-64': {
+    "common_name": "Vietnamese Coriander (Rau Ram)",
+    "aliases": [
+      "Rau Ram",
+      "Thuy Lieu Thom",
+      "Vietnamese Coriander"
+    ],
+    "description": "A culinary herb with a pungent, warm flavor that disperses cold, stimulates digestion, and neutralizes fishy food odors exceptionally well. Rau Ram loves high humidity and multiplies extremely fast through stem cuttings right on a semi-shaded balcony corner.",
+    "quick_answer": "Vietnamese Coriander (Persicaria odorata) is a warming culinary herb prominent for stimulating digestion, relieving bloating, and mild disinfection. The plant thrives under partial sun of 3 - 4 hours/day, high moisture-retention soil with pH 5.5 - 6.5, watering 1 - 2 times/day, and harvesting after 20 - 25 days. The critical factor is keeping the soil constantly moist and cool and periodically pruning back close to the base for plump young shoots.",
+    "growth_time": "20 - 25 days after stem cuttings, allowing continuous pruning and harvesting",
+    "seasonality": {
+      "north": "Thrives in spring, summer, and autumn; cold winter requires moderate moisture and protection from drying drafts.",
+      "central": "Best grown under large tree canopies or 50% sun-shade netting to keep leaves lush without leaf margins scorching.",
+      "south": "Lush year-round, especially surging strongly during the rainy season.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Do not let the coriander pot dry out completely during scorching midday sun because the plant demands high moisture and easily wilts en masse."
+    },
+    "medical_info": {
+      "uses": [
+        "Stimulate digestion, combat bloating when eaten with balut eggs and cooling seafood",
+        "Mash and apply topically to help reduce itching from insect bites or mild ringworm"
+      ],
+      "folk_remedies": [
+        "Treat abdominal bloating from coldness: Mash 15 - 20g of fresh Vietnamese coriander, extract the juice, mix with a little warm water and drink."
+      ],
+      "preparation": [
+        "Eat raw as a culinary garnish",
+        "Mash for topical application"
+      ],
+      "toxicity_warning": "Pregnant women and individuals experiencing prolonged menstruation should avoid high continuous doses.",
+      "disclaimer": "Information is for traditional medicine reference, not a substitute for medical indications."
+    },
+    "botanical_details": {
+      "family": "Polygonaceae (Knotweed Family)",
+      "native_range": "Southeast Asia, native to Vietnam",
+      "active_compounds": [
+        "Decanal & Dodecanal (aldehydes creating the characteristic pungent scent)",
+        "Flavonoids (Quercetin, Kaempferol)",
+        "Sesquiterpene essential oils"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20 C - 30 C",
+      "pot_size": "Long rectangular tray 45 - 60cm, 15 - 20cm deep (can be grown semi-hydroponically)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare High Moisture-Retention Soil Trays",
+        "instruction": "Mix 50% alluvial loam soil + 30% clean moisture-retaining coir + 20% earthworm castings. Vietnamese coriander loves moisture so it does not need as much perlite as succulents."
+      },
+      {
+        "step": 2,
+        "title": "Take Stem Cuttings from Market Vegetables",
+        "instruction": "Choose firm, fresh coriander stems, remove lower leaves leaving 3 - 4 top leaves. Insert slanted at a 45-degree angle 4 - 5cm deep into moist soil trays or soak in water for 4 days to sprout node roots before planting."
+      },
+      {
+        "step": 3,
+        "title": "Place in Semi-Shaded Spots & Water Evenly",
+        "instruction": "Place trays in areas with 3 - 4 hours of morning sun or under fruit tree canopies. Water once daily (twice daily in hot summer mornings/afternoons) to prevent leaves from hardening and turning dry."
+      },
+      {
+        "step": 4,
+        "title": "Harvest by Cutting Tips to Stimulate New Shoots",
+        "instruction": "When shoots reach 15 - 20cm long, use scissors to cut 4 - 5cm above the soil level (leaving 2 basal leaf nodes). After each harvest, spread a thin layer of earthworm castings and water thoroughly to make the plant sprout plump new branches."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Vietnamese coriander be grown hydroponically in plastic bottles?",
+        "answer": "Very well. Vietnamese coriander is naturally semi-aquatic (loving wet stream banks), so you can completely place stems in glass jars or hydroponic net cups submerged in water, changing water every 5 days while keeping them lush."
+      },
+      {
+        "question": "Does eating a lot of Vietnamese coriander affect health?",
+        "answer": "According to traditional medicine experience, eating moderate amounts of Vietnamese coriander warms the abdomen and aids digestion. However, pregnant women (especially in the first 3 months) or people with hot body constitutions prone to internal heat should not consume excessive amounts continuously."
+      }
+    ],
+    "monetization_tips": [
+      "Very easy to intercrop under rooftop fruit trees (guava, mango, pomelo) to both utilize shade and retain moisture in the pot surface for larger plants."
+    ],
+    "tags": [
+      "rau ram",
+      "rau gia vi",
+      "ua am",
+      "giam canh",
+      "tieu hoa"
+    ]
+  },
+
+  'herb-65': {
+    "common_name": "Dill",
+    "aliases": [
+      "Thi La",
+      "Thia La",
+      "Tieu Hoi Thao",
+      "Dill"
+    ],
+    "description": "An essential herb for fish braising dishes, fish cakes, crab noodle soup, and an herbal remedy rich in Carvone essential oil that aids digestion, reduces flatulence, relieves stomach spasms, and supports lactation in postpartum women.",
+    "quick_answer": "Dill (Anethum graveolens) is an umbelliferous herb rich in Carvone and Limonene essential oils that help reduce flatulence and support milk production. It prefers 5-6 hours of sunlight daily, loose well-drained soil with pH 5.8 - 6.8, moderate watering every morning, and leaf harvest 40-45 days after seeding. The critical factor is sowing seeds directly into the permanent container because its taproot is extremely sensitive to transplanting.",
+    "growth_time": "40 - 45 days from sowing to young leaf harvest; 75 - 90 days for seed harvest",
+    "seasonality": {
+      "north": "Main season from September to March next year during cool weather, yielding aromatic leaves with low pest incidence.",
+      "central": "Best grown in Autumn - Winter (October - March).",
+      "south": "Can be grown year-round but needs shade from harsh noon sun and heat-tolerant seed selection.",
+      "best_months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "warning": "Dill features fragile taproots; do not pull and transplant seedlings as it easily stunts or kills the plant."
+    },
+    "medical_info": {
+      "uses": [
+        "Helps relieve flatulence, abdominal bloating, heartburn, and mild gastrointestinal spasms",
+        "Supports increased milk secretion in postpartum women when used as a culinary herb or mild seed tea",
+        "Freshens breath and promotes restful sleep"
+      ],
+      "folk_remedies": [
+        "Warm dill seed tea for a comfortable stomach: Take 1 teaspoon of dried dill seeds (about 3g), crush lightly, steep with 250ml boiling water for 10 minutes, and drink warm after meals."
+      ],
+      "preparation": [
+        "Use fresh leaves in fish soup or fish cakes",
+        "Steep dried seed tea"
+      ],
+      "toxicity_warning": "Individuals allergic to Apiaceae family plants (celery, carrots, cilantro) should exercise caution. Do not use concentrated essential oils for pregnant women.",
+      "disclaimer": "Information is for culinary and herbal reference only and does not replace a doctor's prescription."
+    },
+    "botanical_details": {
+      "family": "Apiaceae",
+      "native_range": "Mediterranean and Western Asia, widely cultivated throughout Vietnam",
+      "active_compounds": [
+        "D-Carvone (primary active compound in seed and leaf oil)",
+        "D-Limonene",
+        "Alpha-Phellandrene",
+        "Flavonoids (Kaempferol, Vicenin)"
+      ],
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "16C - 26C",
+      "pot_size": "Long container or foam box with a minimum depth of 25cm for straight taproot development"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Soak seeds & prepare deep draining pot",
+        "instruction": "Soak dill seeds in warm water (2 parts boiling to 3 parts cold) for 4 - 6 hours, then incubate in a damp cloth for 1 day until sprouted. Mix 40% clean soil + 30% coco coir + 20% vermicompost + 10% rice husk ash in a pot at least 25cm deep."
+      },
+      {
+        "step": 2,
+        "title": "Sow seeds directly without transplanting",
+        "instruction": "Distribute seeds evenly in rows or scatter thinly across the pot surface, cover with a 0.5cm layer of fine soil, and mist to maintain moisture. Seeds germinate in 7 - 12 days."
+      },
+      {
+        "step": 3,
+        "title": "Thin seedlings & stake to prevent lodging",
+        "instruction": "When plants reach 10cm, thin them out to keep an 8 - 10cm spacing between plants for airy foliage free of white fungus. Hollow dill stems grow up to 60cm, requiring thin bamboo stakes to maintain shape in windy conditions."
+      },
+      {
+        "step": 4,
+        "title": "Harvest outer leaves & save seeds",
+        "instruction": "After 40 - 45 days, prune outer leaf sheaths for immediate use, leaving the central shoot for continued leaf production. If saving seeds for pickling, keep the plant until flower clusters turn yellowish-brown."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did my dill plants bolt and wither when they were only 20cm tall?",
+        "answer": "Due to excessive heat (above 32C) or lack of water causing heat stress, leading to early bolting. Grow during cooler seasons or place in a location sheltered from harsh afternoon sun and maintain consistent soil moisture."
+      },
+      {
+        "question": "Can dill seeds be used to make lactation-support tea?",
+        "answer": "Yes. In folk tradition and herbal literature, crushed dill seeds brewed into a warm tea help reduce gas in mothers and support milk production; however, consume in moderation (3 - 5g seeds/day)."
+      }
+    ],
+    "monetization_tips": [
+      "Fresh organic dill grown on a balcony during cold seasons has high household utility and attracts beneficial pollinators to vegetable and fruit gardens."
+    ],
+    "tags": [
+      "dill",
+      "herb",
+      "lactation",
+      "digestion",
+      "seeding"
+    ]
+  },
+
+  'herb-66': {
+    "common_name": "Coriander",
+    "aliases": [
+      "Ngo Ri",
+      "Huong Tuy",
+      "Ngo Ta",
+      "Cilantro"
+    ],
+    "description": "A beloved national herb from North to South where leaves, stems, roots, and seeds are rich in Linalool and Coriandrol essential oils. Beyond culinary uses, aged coriander seeds boiled in bath water relieve colds, cleanse indoor air during Tet, and aid digestion extremely effectively.",
+    "quick_answer": "Coriander (Coriandrum sativum) is a short-term herbal spice highlighted by Linalool essential oil that stimulates digestion, alongside aged coriander seed baths for cold relief. It prefers 4-5 hours of gentle sunlight daily, loose soil with pH 6.0 - 6.8, daily misting to retain moisture, and harvest after 30-35 days. The secret to nearly 100% seed germination is gently cracking the seed coat in half before soaking.",
+    "growth_time": "30 - 35 days for fresh leaf harvest; 80 - 95 days for mature coriander plant harvest",
+    "seasonality": {
+      "north": "Best grown in Autumn - Winter - Spring (September - April); mature coriander for Tet (Lunar December) is the most fragrant of the year.",
+      "central": "Prefers cool weather in October - March; use 50% shade cloth during sunny seasons.",
+      "south": "Can be grown year-round in locations with gentle morning sun, avoiding harsh midday sun that causes early bolting.",
+      "best_months": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Do not sow hard whole-shell seeds without cracking them in half, as germination time will double and emergence rate will be very low."
+    },
+    "medical_info": {
+      "uses": [
+        "Stimulates digestion, promotes appetite, and reduces abdominal bloating",
+        "Aged coriander seed decoction for steaming or warm baths helps relieve colds and soothe mild itching",
+        "Roots and leaves are rich in antioxidants to support body cleansing"
+      ],
+      "folk_remedies": [
+        "Cold-relief and year-end cleansing bath: Boil 1 bunch of mature coriander plants with seeds (about 100g) washed clean in 3 liters of water for 10 minutes, dilute to a warm temperature for bathing or steaming."
+      ],
+      "preparation": [
+        "Eat raw, cook in soups, or use as a seasoning herb",
+        "Boil decoction for steam baths using mature seed-bearing plants"
+      ],
+      "toxicity_warning": "Benign for culinary use and external baths; individuals with damaged skin from atopic dermatitis should avoid soaking in herbal bath water.",
+      "disclaimer": "Information is for traditional reference and does not replace medical treatment guidance."
+    },
+    "botanical_details": {
+      "family": "Apiaceae",
+      "native_range": "Mediterranean, widely cultivated throughout Vietnam",
+      "active_compounds": [
+        "Linalool (accounting for 60-70% of coriander seed essential oil)",
+        "Decenal & Dodecanal (in fresh leaves)",
+        "Borneol & Geraniol",
+        "Quercetin & Vitamin K"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "17C - 26C",
+      "pot_size": "Rectangular tray with 15 - 20cm depth and good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Crack seed shells & soak to stimulate germination (Secret tip)",
+        "instruction": "Each coriander fruit actually contains 2 fused seeds. Roll a glass bottle gently over the seeds to split the hull in half (without crushing the kernel), then soak in warm water for 6 - 8 hours and incubate in a damp cloth for 2 days before sowing."
+      },
+      {
+        "step": 2,
+        "title": "Prepare fine growing medium tray & sow thinly",
+        "instruction": "Mix 45% clean soil + 30% coco coir + 25% vermicompost. Scatter seeds evenly across the tray surface, cover with a thin 0.5cm layer of fine soil, and mist evenly with water."
+      },
+      {
+        "step": 3,
+        "title": "Care for seedlings to prevent waterlogging and lodging",
+        "instruction": "After 7 - 10 days, seeds germinate profusely. Place the tray in an area with gentle morning sun for 4 hours/day, water lightly at the base every early morning, and avoid heavy watering that breaks young stems."
+      },
+      {
+        "step": 4,
+        "title": "Harvest by pruning leaves or growing mature coriander for year-end",
+        "instruction": "After 30 - 35 days, outer leaves can be pruned for gradual consumption, or whole roots pulled for dish seasoning. If harvesting mature coriander for Tet cold-relief baths, keep the plant until the 3rd month when seeds turn brownish-yellow."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do some people find coriander very fragrant while others think it tastes like soap?",
+        "answer": "Genetic research points to variations in the OR6A2 olfactory gene, making some individuals highly sensitive to aldehyde compounds in fresh coriander leaves (while dry coriander seeds rich in Linalool present a pleasant citrus aroma to almost everyone)."
+      },
+      {
+        "question": "Are there any precautions for bathing young children in water boiled with mature coriander plants?",
+        "answer": "Warm aged coriander water cleanses the skin and provides great relaxation, but it should not be brewed too strong for children with sensitive skin or active weeping atopic dermatitis; test a small amount on the child's arm skin before bathing."
+      }
+    ],
+    "monetization_tips": [
+      "Stagger plantings by sowing a small tray every 2 weeks to ensure the family always has fresh organic cilantro ready to eat without pesticide residue worries."
+    ],
+    "tags": [
+      "coriander",
+      "cilantro",
+      "aged coriander",
+      "cold relief",
+      "seeding"
+    ]
+  },
+
+  'herb-67': {
+    "common_name": "Garlic Chives",
+    "aliases": [
+      "Cuu Thai",
+      "Khoi Duong Thao",
+      "Garlic Chives"
+    ],
+    "description": "A mild 'natural antibiotic' herb in folk medicine used steamed with rock sugar to treat coughs and phlegm for children and adults. Chives planted once from bulb cloves can regenerate and be harvested continuously for many years on a balcony.",
+    "quick_answer": "Garlic Chives (Allium tuberosum) are a seasoning herb containing sulfur compounds Allicin and Saponin that help disinfect the throat and loosen phlegm. Plants prefer 4-6 hours of sunlight daily, loose well-drained soil with pH 6.0 - 7.0, watering once daily, and leaf harvest 30 days after planting bulbs. The secret to thick, plump chive leaves is cutting close to the base leaving 2cm and applying vermicompost after each harvest.",
+    "growth_time": "30 - 40 days after planting bulb clusters; regenerate cutting every 20 days",
+    "seasonality": {
+      "north": "Grows well year-round; spring and autumn chive leaves are plump, dark green, and sweetest.",
+      "central": "Tolerates sun well, ensure good drainage at pot bottoms during storm seasons.",
+      "south": "Develops stably year-round on sunny balconies.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "warning": "Do not cut across the upper leaves at the tip; instead, cut close to the base 2cm above ground so new shoots emerge wide and thick."
+    },
+    "medical_info": {
+      "uses": [
+        "Helps reduce cough with phlegm, hoarseness, and mildly disinfects the upper respiratory tract",
+        "Warms the middle burner, regulates qi, aids digestion, and relieves abdominal pain from cold"
+      ],
+      "folk_remedies": [
+        "Chives steamed with rock sugar for coughs: 15g fresh garlic chives cut into segments, double-steamed with 15g rock sugar for 15 minutes, strain out the warm liquid to drink in 2 - 3 doses daily."
+      ],
+      "preparation": [
+        "Double-steam with rock sugar",
+        "Cook in minced pork soup or stir-fry"
+      ],
+      "toxicity_warning": "Individuals with yin deficiency and effulgent fire, internal heat, red eyes, or high fever should not consume excessive chives. Do not use honey with chives for infants under 12 months old.",
+      "disclaimer": "Folk reference information; if children have coughs accompanied by high fever or breathing difficulty, take them to a doctor immediately."
+    },
+    "botanical_details": {
+      "family": "Amaryllidaceae",
+      "native_range": "East Asia and Southeast Asia, widely cultivated throughout Vietnam",
+      "active_compounds": [
+        "Allicin & Diallyl disulfide (allium phytoncides)",
+        "Saponin & Flavonoids",
+        "Vitamin C and Beta-carotene"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "Rectangular tray 20cm deep (planting clusters of multiple cloves spaced 10cm apart)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix humus-rich soil with good drainage",
+        "instruction": "Mix 40% clean loam + 30% burnt rice husk or composted rice hulls + 20% vermicompost + 10% coco coir. Chives have bulbs that easily rot if soil waterlogs."
+      },
+      {
+        "step": 2,
+        "title": "Split bulb cloves for clump planting (3 times faster than seeds)",
+        "instruction": "Purchase clumped chive stock with established roots and bulbs from markets or nurseries, separate into clusters of 3 - 4 cloves, trim old roots and long leaves leaving 5cm of stem base, plant 3 - 4cm deep spaced 10cm apart."
+      },
+      {
+        "step": 3,
+        "title": "Provide adequate sunlight & organic fertilizer",
+        "instruction": "Place pots in locations with 4 - 6 hours of sunlight daily to keep leaves thick and rich in antibacterial compounds. Water once daily in early morning, and apply vermicompost or diluted fish amino acid fertilizer every 15 days."
+      },
+      {
+        "step": 4,
+        "title": "Flat base cutting technique encourages plump chive regeneration",
+        "instruction": "After 30 days when leaves reach 20 - 25cm, use a sharp knife/scissors to cut flat near the base 2cm above the ground (best done in early morning). Lightly mound vermicompost around the base after each harvest."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How to safely steam garlic chive leaves with rock sugar for children's coughs?",
+        "answer": "Use 10 - 15g of fresh chive leaves (about a small handful), wash and chop, place in a bowl with 1 - 2 small rock sugar pieces, double-steam for 15 minutes, then strain for warm liquid. Note: Absolutely DO NOT replace rock sugar with honey for children under 1 year old to prevent botulism poisoning risks."
+      },
+      {
+        "question": "Should white flower scapes be kept when chive plants bloom?",
+        "answer": "Young chive flower scapes (chive blossoms) are very sweet and crunchy when stir-fried. However, if leaf medicinal use is prioritized, remove flower scapes early to prevent plants from maturing woody."
+      }
+    ],
+    "monetization_tips": [
+      "Growing 2 trays of garlic chives on a balcony provides an ample supply of clean leaves year-round for families with young children and makes soup preparation extremely economical."
+    ],
+    "tags": [
+      "garlic chives",
+      "children cough remedy",
+      "rock sugar",
+      "natural antibiotic",
+      "cuu thai"
+    ]
+  },
+
+  'herb-68': {
+    "common_name": "Black Turmeric",
+    "aliases": [
+      "Nga Truat",
+      "Bong Nga Truat",
+      "Ngai Tim"
+    ],
+    "description": "A valued medicinal herb in Traditional Oriental Medicine with blackish-purple rhizomes containing high levels of Curcuminoids, Zedoarone, and Curzerene. Black turmeric is famous for its functions of moving qi, breaking blood stasis, improving digestion, and supporting menstrual regulation, though it requires extreme caution and correct target usage.",
+    "quick_answer": "Black Turmeric (Curcuma zedoaria) is a ginger-family medicinal plant containing Zedoarone and Curzerene essential oils that move qi, break stasis, and stimulate digestion. It prefers 4-5 hours of filtered sunlight daily, loose sandy loam with pH 5.5 - 6.5, moderate watering, and rhizome harvest after 8-10 months. YMYL note: Black turmeric MUST NOT be used to treat stomach bleeding and is contraindicated for pregnant women.",
+    "growth_time": "8 - 10 months from planting rhizome shoots until leaves turn yellow and dry for harvest",
+    "seasonality": {
+      "north": "Plant rhizome seed pieces in spring (February - April), harvest rhizomes in winter (November - January) when foliage withers.",
+      "central": "Plant at the start of the rainy season or spring, elevate pots for good drainage during rainy flood seasons.",
+      "south": "Plant at the start of the rainy season (May - June), harvest during the dry season at year-end.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Strictly avoid confusing its function with yellow turmeric: Black turmeric has very strong blood-breaking properties; it is banned for pregnant women, women with menorrhagia, or individuals with active gastric bleeding."
+    },
+    "medical_info": {
+      "uses": [
+        "Moves qi, breaks blood stasis, helps relieve menstrual pain caused by stagnant qi and blood",
+        "Stimulates digestion, reduces bloating and indigestion of cold syndromes"
+      ],
+      "folk_remedies": [
+        "Supports digestive bloating (according to Vietnamese Pharmacopoeia V): Decoht 3 - 6g dried sliced black turmeric with Aucklandia root (moc huong) or tangerine peel (tran bi) for drinking."
+      ],
+      "preparation": [
+        "Slice, sun-dry, and decoct into medicine",
+        "Grind into fine powder for small doses prescribed by practitioners"
+      ],
+      "toxicity_warning": "ABSOLUTELY CONTRAINDICATED for pregnant women (risk of inducing miscarriage), individuals with menorrhagia, blood clotting disorders, or active gastrointestinal bleeding.",
+      "contraindications": [
+        "Pregnant women",
+        "Individuals with active bleeding, menorrhagia, bleeding stomach ulcers"
+      ],
+      "disclaimer": "Medicinal herb with strong blood-breaking properties according to Vietnamese Pharmacopoeia V; consulting a Traditional Oriental Medicine doctor before treating illnesses is mandatory."
+    },
+    "botanical_details": {
+      "family": "Zingiberaceae",
+      "native_range": "India and tropical Southeast Asia, widely distributed in Vietnam",
+      "active_compounds": [
+        "Zedoarone & Curzerene (characteristic sesquiterpenes)",
+        "Furanodienone",
+        "Curcuminoids (lower amounts than yellow turmeric)",
+        "1,8-Cineole"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22C - 32C",
+      "pot_size": "Planting bags, foam boxes, or deep pots with a minimum depth of 35 - 40cm for rhizome expansion"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sprout rhizome seed pieces before planting",
+        "instruction": "Select mature, firm, disease-free black turmeric rhizome pieces (cut 4 - 5cm long pieces with 2 - 3 sprout nodes). Bury in damp sand in a shady area for 10 - 15 days until green shoots emerge before planting."
+      },
+      {
+        "step": 2,
+        "title": "Prepare deep pots & sandy loam media rich in organics",
+        "instruction": "Use 35 - 40cm deep pots, mix 40% sandy loam + 30% rotted manure/vermicompost + 20% burnt rice husk + 10% coco coir. Plant sprouted rhizomes 6 - 8cm deep with sprout eyes facing upward."
+      },
+      {
+        "step": 3,
+        "title": "Mound soil around the base as plants tiller",
+        "instruction": "After 3 - 4 months when plants produce multiple side shoots and begin forming primary rhizomes, apply organic potassium fertilizer (wood ash/banana peel extract) and mound an extra 5cm of soil over the base to prevent rhizomes from greening in sunlight."
+      },
+      {
+        "step": 4,
+        "title": "Withhold water & harvest when leaves turn completely yellow",
+        "instruction": "From months 8 - 9, turmeric leaves begin to yellow and dry naturally. Stop watering for 2 weeks to harden rhizome skins, then dig up, wash, slice, and shade-dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can black turmeric mixed with honey cure bleeding peptic ulcers?",
+        "answer": "NO. This is a very dangerous misunderstanding. Black turmeric (Nga truat) has strong blood-breaking and qi-moving properties, so it is only used to support indigestion and stagnation caused by stagnant qi and blood; if someone with bleeding stomach ulcers drinks it, the bleeding ulcers will become harder to clot (people with stomach ulcers should only use yellow turmeric Curcuma longa)."
+      },
+      {
+        "question": "How do black turmeric leaves differ from yellow turmeric leaves in pots?",
+        "answer": "Black turmeric leaves usually feature a purplish-brown vein stripe running along the center midrib of the leaf blade, making them easily distinguishable, whereas yellow turmeric leaves are entirely green."
+      }
+    ],
+    "monetization_tips": [
+      "Clean organic black turmeric rhizomes grown at home command selling prices 2 - 3 times higher than regular turmeric at reputable Oriental pharmacies."
+    ],
+    "tags": [
+      "black turmeric",
+      "nga truat",
+      "ginger family",
+      "moving qi",
+      "medicinal herb"
+    ]
+  },
+
+  'herb-69': {
+    "common_name": "Greater Galangal",
+    "aliases": [
+      "Rieng Nep",
+      "Cao Luong Khuong",
+      "Rieng Am",
+      "Rieng Thuoc"
+    ],
+    "description": "A prized spice and medicinal herb known in Oriental medicine for warming the middle jiao and expelling cold. The rhizome of greater galangal contains galangin, 1'-chavicol acetate (ACA), and 1,8-cineole, which help warm the spleen and stomach, relieve cold-induced abdominal pain, prevent nausea, and effectively treat external fungal infections.",
+    "quick_answer": "Greater Galangal (Alpinia galanga) is a ginger-family spice and medicinal herb rich in galangin and cineole essential oil, which helps dispel cold, relieve cold-induced abdominal pain, and inhibit fungi. The plant tolerates partial sun for 4-5 hours/day, prefers loose, humus-rich soil with a pH of 5.5-6.5, requires regular moisture, and yields rhizomes after 8-12 months. Note: Plant in a large pot at least 40cm deep to accommodate the horizontally creeping rhizomes.",
+    "growth_time": "8 - 12 months for rhizomes to develop medicinal pungency and aroma",
+    "seasonality": {
+      "north": "Plant in early spring (February - April); the plant tolerates cold quite well, keep the root dry in winter.",
+      "central": "Grows vigorously year-round under garden shade or on rooftops.",
+      "south": "Suitable for planting at the beginning of the rainy season (May - July), keep pots well-drained.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Galangal rhizomes spread horizontally with great vigor; use thick plastic pots or planting tubs instead of thin ceramic pots which can easily crack."
+    },
+    "medical_info": {
+      "uses": [
+        "Warms the middle and dispels cold, relieves cold-induced abdominal pain, vomiting, and diarrhea",
+        "Inhibits external skin fungi (ringworm, tinea versicolor) when mashed and soaked in alcohol/vinegar for topical application",
+        "Warms the body when used in stews and hot pots"
+      ],
+      "folk_remedies": [
+        "Relieving cold-induced abdominal pain: Decoct 6 - 10g of sliced dried galangal rhizome with 300ml of water and drink warm."
+      ],
+      "preparation": [
+        "Mashed for daily seasoning in cooking",
+        "Sliced, sun-dried, decocted for drinking, or soaked in alcohol for topical liniment"
+      ],
+      "toxicity_warning": "Individuals with yin deficiency with internal heat, frequent constipation, or mouth ulcers should avoid consuming excessive amounts of galangal.",
+      "disclaimer": "Information is for traditional medicine reference and does not replace professional medical advice."
+    },
+    "botanical_details": {
+      "family": "Zingiberaceae (Ginger family)",
+      "native_range": "Southeast Asia, native to Vietnam",
+      "active_compounds": [
+        "1'-Acetoxychavicol acetate (ACA - antifungal, anti-inflammatory)",
+        "Galangin (flavonoid)",
+        "1,8-Cineole & Methyl cinnamate"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22C - 32C",
+      "pot_size": "Wide pots with a diameter of 45 - 50cm and a depth of 35 - 40cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select healthy semi-mature galangal rhizomes with strong buds",
+        "instruction": "Select a 6 - 8cm section of greater galangal rhizome with at least 2 fresh buds, dab wood ash or lime powder on the cut, and let dry for 1 day to prevent rotting."
+      },
+      {
+        "step": 2,
+        "title": "Plant in a wide pot with airy potting mix",
+        "instruction": "Mix 45% loam soil + 25% vermicompost/rotted cow manure + 20% rice husk ash + 10% coconut coir. Place the rhizome horizontally 5 - 7cm deep below the soil surface."
+      },
+      {
+        "step": 3,
+        "title": "Maintain moisture and prune old foliage",
+        "instruction": "Water evenly every 2 - 3 days (avoid waterlogging). When the galangal clump grows dense, prune older, yellowing stems and leaves at the pot's edge to nourish new rhizomes."
+      },
+      {
+        "step": 4,
+        "title": "Harvest rhizomes selectively without digging up the whole root",
+        "instruction": "After 8 months, gently dig the soil at the pot's edge to harvest semi-mature rhizomes for daily use, then backfill with mixed organic fertilizer soil so the plant continues to sprout for years."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does greater galangal differ from common market galangal?",
+        "answer": "Greater galangal has more compact rhizomes with short nodes, light pink skin, very firm ivory-yellow flesh, fewer fibers, and a significantly sharper, more pungent aroma than large, spongy, and bland common galangal."
+      },
+      {
+        "question": "What is the traditional folk use of fresh galangal for tinea versicolor?",
+        "answer": "Folk medicine often uses a slice of fresh galangal rhizome crushed and rubbed gently onto the affected skin 1 - 2 times a day (or soaked in alcohol/vinegar for external application) thanks to ACA's natural antifungal activity."
+      }
+    ],
+    "monetization_tips": [
+      "Growing a clump of greater galangal in the corner of a rooftop creates a green windbreak barrier while providing a continuous, self-harvested supply of clean rhizomes year-round."
+    ],
+    "tags": [
+      "greater galangal",
+      "cao luong khuong",
+      "ginger family",
+      "dispels cold",
+      "container gardening"
+    ]
+  },
+
+  'herb-70': {
+    "common_name": "Sand Ginger",
+    "aliases": [
+      "Dia Lien",
+      "Son Nai",
+      "Tam Nai",
+      "Kaempferia galanga"
+    ],
+    "description": "A compact medicinal herb with leaves resting close to the ground, highly suitable for shaded balconies. Sand ginger rhizomes contain highly aromatic ethyl p-methoxycinnamate (EPMC), specialized for soaking in alcohol as a liniment to relieve bone and joint pain, rheumatic stiffness, and bruises.",
+    "quick_answer": "Sand Ginger (Kaempferia galanga) is a compact ginger-family herb featuring ethyl p-methoxycinnamate used for muscle and joint pain relief liniment. The plant prefers shade with 2-3 hours of gentle sunlight/day, loose well-draining soil with a pH of 5.5-6.5, moderate watering, and harvesting after 8-10 months. The most important factor is placing the plant in a shaded area beneath other foliage to prevent leaf scorching.",
+    "growth_time": "8 - 10 months for rhizomes to accumulate enough aromatic essential oil",
+    "seasonality": {
+      "north": "Plant rhizomes in February - April; in winter, leaves wither for a natural dormancy period, keep soil slightly dry to harvest or let it rest until spring regrowth.",
+      "central": "Prefers cool spots under eaves or fruit tree canopies.",
+      "south": "Grows well year-round if protected from harsh direct midday sun.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Winter leaf drop is a normal physiological dormancy, not plant death; strictly avoid overwatering during this stage to prevent rhizome rot."
+    },
+    "medical_info": {
+      "uses": [
+        "Soaked in alcohol as a liniment to relieve bone and joint pain, backache, knee soreness, and rheumatism",
+        "Warms the middle and dispels cold, relieves cold-induced stomach pain and indigestion",
+        "Steam inhalation or mild nasal drops (according to traditional remedies) to support nasal passage clearing"
+      ],
+      "folk_remedies": [
+        "Bone and joint pain liniment: 100g of sliced dried sand ginger rhizome (or combined with 50g of Kadsura coccinea) soaked in 1 liter of 40-proof rice wine for 30 days, used to massage aching joints."
+      ],
+      "preparation": [
+        "Sliced and sun-dried for alcohol liniment",
+        "Decocted in small doses (3 - 6g) in herbal formulas"
+      ],
+      "toxicity_warning": "Alcohol liniment is for external use only; do not apply to open wounds and keep out of reach of children.",
+      "disclaimer": "Information is for traditional medicine reference and does not replace medical treatment."
+    },
+    "botanical_details": {
+      "family": "Zingiberaceae (Ginger family)",
+      "native_range": "India, China, Vietnam, and Southeast Asia",
+      "active_compounds": [
+        "Ethyl p-methoxycinnamate (EPMC - anti-inflammatory, analgesic)",
+        "Ethyl cinnamate",
+        "Kaempferol & Borneol"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20C - 30C",
+      "pot_size": "Wide pot with a diameter of 25 - 30cm and a depth of 20cm (due to flat-spreading leaves)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare loose, sandy soil mix with good bottom drainage",
+        "instruction": "Mix 40% sandy loam soil + 30% rice husk ash + 20% vermicompost + 10% perlite/crushed coal slag to ensure clean rhizome development without waterlogging."
+      },
+      {
+        "step": 2,
+        "title": "Plant sand ginger rhizomes at a shallow depth",
+        "instruction": "Select semi-mature sand ginger rhizomes with buds, lay them horizontally, and bury them only 3 - 4cm deep, spacing them 12 - 15cm apart so their two round leaves spread flat across the pot surface."
+      },
+      {
+        "step": 3,
+        "title": "Place in a shaded location (ideally under a large tree canopy)",
+        "instruction": "Sand ginger is a shade-loving understory plant. Place pots on north/east-facing balconies or directly under dwarf pomelo or mango trees so they produce pretty white-purple flowers and glossy green leaves."
+      },
+      {
+        "step": 4,
+        "title": "Harvest rhizomes and make liniment",
+        "instruction": "At the end of the year when leaves turn yellow and wither, dig up rhizomes, wash, slice, and sun-dry them (or crush fresh) and soak in 40 - 45 proof white liquor at a 1:5 ratio for 1 month to massage sore joints."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can sand ginger be interplanted in pots with fruit trees?",
+        "answer": "Extremely ideal. Sand ginger has shallow roots and leaves that spread flat near the soil, helping retain moisture for large fruit tree pots (guava, star fruit, lime) without competing for light."
+      },
+      {
+        "question": "Can sand ginger alcohol be consumed or is it strictly for topical use?",
+        "answer": "Sand ginger alcohol is primarily used externally to treat bone pain and bruises. If oral use is desired (in very small doses of 2 - 4g for decoctions against cold stomach pain), it should be prepared as a decoction under the guidance of an Oriental medicine practitioner."
+      }
+    ],
+    "monetization_tips": [
+      "The symmetric rounded leaves spreading flat near the soil paired with pretty white-purple flowers make it attractive as a ground-cover ornamental plant combined with valuable medicinal harvests."
+    ],
+    "tags": [
+      "sand ginger",
+      "dia lien",
+      "joints",
+      "shade tolerant",
+      "ginger family"
+    ]
+  },
+
+  'herb-71': {
+    "common_name": "Betel Leaf",
+    "aliases": [
+      "La Trau",
+      "Tho Lau Dang",
+      "Piper betle"
+    ],
+    "description": "A premier cultural vine and traditional medicinal herb in Vietnam. Betel leaves contain chavicol, eugenol, and hydroxychavicol essential oils with strong natural antibacterial and antifungal properties, commonly used for preparing external wash water, steam baths for colds, and warm compresses.",
+    "quick_answer": "Betel Leaf (Piper betle) is a pepper-family medicinal vine featuring chavicol and hydroxychavicol with strong antibacterial and antifungal skin properties. The plant prefers filtered light for 3-4 hours/day, loose humus-rich soil with a pH of 6.0-6.8, even watering, and harvesting leaves after 3 months. The secret to preventing leaf curl and spots is maintaining cool ambient humidity and avoiding direct midday sun.",
+    "growth_time": "3 months after stem cuttings before regular harvesting of semi-mature leaves",
+    "seasonality": {
+      "north": "Thrives in spring, summer, and autumn; during severe winter cold below 12C, move indoors to a wind-protected porch to prevent leaf drop.",
+      "central": "Well-suited for growing on shaded porches or trellises.",
+      "south": "Lush and green year-round with large, thick leaves.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Betel leaves are very sensitive to high concentrations of chemical fertilizers and harsh afternoon sun, which easily scorch leaf tips."
+    },
+    "medical_info": {
+      "uses": [
+        "Natural antiseptic and antifungal wash for external skin, treating rashes and prickly heat",
+        "Warmed leaves applied to the chest/back to help reduce coughs and phlegm according to folk tradition",
+        "Betel leaf mouthwash helps reduce gingivitis and bad breath"
+      ],
+      "folk_remedies": [
+        "Antibacterial external wash: Boil 5 - 7 fresh betel leaves gently crushed with 1.5 liters of water and 1 teaspoon of clean salt for 5 minutes, let cool to a warm temperature, and use for external washing."
+      ],
+      "preparation": [
+        "Boiled for washes, steam baths, or mouthwash",
+        "Warmed and applied externally"
+      ],
+      "toxicity_warning": "For external use or mouthwash only; do not arbitrarily drink strong betel leaf juice in high doses; avoid applying to bleeding open wounds.",
+      "disclaimer": "Information is for traditional reference and does not replace doctor guidance."
+    },
+    "botanical_details": {
+      "family": "Piperaceae (Pepper family)",
+      "native_range": "Southeast Asia, native to Vietnam",
+      "active_compounds": [
+        "Chavicol & Eugenol (strong antibacterial essential oils)",
+        "Hydroxychavicol (antifungal)",
+        "Betelphenol & Allylpyrocatechol"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "22C - 32C",
+      "pot_size": "Pot with a diameter of 35 - 40cm equipped with a moss pole or wooden stake for adventitious roots to climb"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Take stem cuttings with adventitious roots (node roots)",
+        "instruction": "Select a 20 - 25cm section of semi-mature betel vine with 3 - 4 nodes (prioritize nodes with sprouted brown climbing roots). Plant two lower nodes in moist coconut coir in a shaded spot for 2 weeks to root."
+      },
+      {
+        "step": 2,
+        "title": "Plant in a container with a climbing support stake",
+        "instruction": "Mix 40% loam soil + 30% vermicompost + 20% rice husk ash + 10% coconut coir. Insert a wooden or coir pole in the middle of the pot and gently tie the betel vine close to the pole so adventitious roots can grip and absorb moisture."
+      },
+      {
+        "step": 3,
+        "title": "Regulate filtered light and leaf moisture",
+        "instruction": "Place pots where they receive gentle morning sun or 50% shade cloth. Water every morning, and lightly mist the climbing pole to help betel leaves open wide, stay glossy green, and accumulate essential oils."
+      },
+      {
+        "step": 4,
+        "title": "Harvest semi-mature leaves and pinch tips to stimulate lateral shoots",
+        "instruction": "When the vine reaches 1.5m, harvest lower semi-mature leaves for use and gently pinch the growing tip to encourage the plant to branch out thickly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do balcony-grown betel leaves often develop black spots and rot away?",
+        "answer": "This is usually anthracnose or bacterial spot caused by intense sun combined with splashing rain pooling on the leaf surface. Cut off diseased leaves immediately, move the pot to a sheltered, airy porch, and apply Trichoderma antagonistic fungi to the soil."
+      },
+      {
+        "question": "Is washing with diluted betel leaf water safe for daily skin hygiene?",
+        "answer": "Betel leaf water boiled dilute with a little salt is excellent for mild disinfection during skin itching or periodic hygiene 2 - 3 times a week. Do not boil it too strong and avoid overusing deep daily douches, which can dry out and disrupt natural skin pH balance."
+      }
+    ],
+    "monetization_tips": [
+      "Clean organic betel leaves are regularly sought after by families with newborns, postpartum women, and for ancestral worship, maintaining steady demand year-round."
+    ],
+    "tags": [
+      "betel leaf",
+      "antibacterial",
+      "climbing vine",
+      "traditional medicine",
+      "skin hygiene"
+    ]
+  },
+
+  'herb-72': {
+    "common_name": "Goosegrass",
+    "aliases": [
+      "Co Man Trau",
+      "Ngu Can Thao",
+      "Co Bac",
+      "Eleusine indica"
+    ],
+    "description": "A humble folk medicinal weed with high pharmacological value in remedies for clearing heat, cooling the liver, reducing fever, and notably indispensable when combined with soap pods (bo ket) to brew hair-washing water for smooth, shiny hair and reduced hair fall.",
+    "quick_answer": "Goosegrass (Eleusine indica) is a grass-family medicinal herb notable for clearing heat, cooling the liver, diuresis, and brewing hair-washing herbal water. The plant tolerates full sun for 6-8 hours/day, thrives in any soil with a pH of 5.5-7.5, requires moderate watering, and is harvested after 40 days. The most crucial factor is harvesting from clean cultivation sites while strictly avoiding roadside weeds contaminated with herbicides.",
+    "growth_time": "40 - 45 days from seeds or divided clumps",
+    "seasonality": {
+      "north": "Flourishes best from March to October; growth slows down in winter.",
+      "central": "Tolerates drought and heat very well.",
+      "south": "Lush year-round, very easy to propagate naturally.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Never harvest goosegrass growing wild along highways or in public parks as it is prone to herbicide residues and heavy metal accumulation."
+    },
+    "medical_info": {
+      "uses": [
+        "Brewed into hair-washing water to smooth hair, reduce breakage, and soothe the scalp",
+        "Clears heat, cools the liver, acts as a diuretic, and supports mild fever reduction in folk medicine"
+      ],
+      "folk_remedies": [
+        "Heat-clearing and liver-cooling drink: Use 40 - 60g of fresh goosegrass (or 20g dried) washed thoroughly, decocted with 1 liter of water down to 500ml, and drunk throughout the day."
+      ],
+      "preparation": [
+        "Decocted into a cooling drink",
+        "Brewed into hair-washing water combined with soap pods"
+      ],
+      "toxicity_warning": "Wash extremely thoroughly to remove soil; individuals with low blood pressure or cold constitutions should not drink goosegrass decoction continuously for many days.",
+      "disclaimer": "Information is for folk reference and does not replace doctor consultation."
+    },
+    "botanical_details": {
+      "family": "Poaceae (Grass family)",
+      "native_range": "Global tropical and subtropical regions, common throughout Vietnam",
+      "active_compounds": [
+        "Flavonoids (Vitexin, Isovitexin)",
+        "Beta-sitosterol",
+        "Alkaloids & mild Saponins",
+        "Natural potassium nitrate"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "20C - 35C",
+      "pot_size": "Pot or long tray of 40cm placed in a sunny rooftop corner"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Divide clean planting clumps or sow mature seed heads",
+        "instruction": "Find a clean, chemical-free patch of wild goosegrass (identified by its 5 - 7 fingered flower cluster at the top), separate a corner clump with roots, or sprinkle mature seed heads onto the soil surface."
+      },
+      {
+        "step": 2,
+        "title": "Plant in ordinary clean garden soil containers",
+        "instruction": "Goosegrass is not picky about soil; use 60% clean garden soil + 20% coconut coir + 20% vermicompost. Plant securely in a pot 15 - 20cm deep."
+      },
+      {
+        "step": 3,
+        "title": "Provide strong sun care and harvest stems/leaves via pruning",
+        "instruction": "Place pots in intense rooftop sunlight, watering every 2 days. Cut stems and leaves 4cm above the base when the plant flowers for fresh use or sun-drying."
+      },
+      {
+        "step": 4,
+        "title": "Combine in herbal hair-washing water preparations",
+        "instruction": "Take 100g of fresh goosegrass, wash, and boil with 5 roasted soap pods and pomelo peel for 15 minutes to create an herbal shampoo that removes dandruff and leaves hair glossy."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do many people proactively grow goosegrass in pots at home?",
+        "answer": "Wild weeds by roadsides are frequently sprayed with weed killers or coated in vehicle lead dust and parasites. Growing a small tray on your rooftop provides an absolutely clean supply of grass for cooling teas or hair washes for postpartum women and children."
+      },
+      {
+        "question": "Is fresh or dried goosegrass better for use?",
+        "answer": "Fresh grass is best for brewing hair water to yield a mild fresh herbal scent; for cooling liver decoctions, either fresh or dried stored in a sealed jar works well."
+      }
+    ],
+    "monetization_tips": [
+      "Bundle with herbal shampoo kits (Soap pods + Sweet basil + Pomelo peel + dried cleaned goosegrass) to offer strong added value."
+    ],
+    "tags": [
+      "goosegrass",
+      "hair care",
+      "liver cooling",
+      "heat clearing",
+      "herbal shampoo"
+    ]
+  },
+
+  'fruit-44': {
+    "common_name": "Purple Dwarf Longan",
+    "aliases": [
+      "Nhan Tim Phong Thuy",
+      "Nhan Lun Ghep Chau",
+      "Longan"
+    ],
+    "description": "A mutant longan variety with unique ruby-purple fruit skin, young shoots, and branches, originating from Soc Trang. The dwarf grafted tree is easy to cultivate in large pots on rooftops, serving both as a lucky feng shui ornamental plant and producing sweet, thick-fleshed, fragrant fruit clusters.",
+    "quick_answer": "Purple Dwarf Longan (Dimocarpus longan) is a special purple-skinned fruit tree variety notable for its ability to bear fruit clusters in a 60cm diameter pot. The tree prefers 6 - 8 hours of sun/day, sandy loam soil with good drainage, pH 5.5 - 6.5, watering every 2 days, and bears fruit after 18 - 24 months of planting grafted branches. The secret to heavy fruiting on rooftops is low canopy pruning and water stress to stimulate flower bud differentiation.",
+    "growth_time": "18 - 24 months from dwarf grafted tree to the first fruit season",
+    "seasonality": {
+      "north": "Plant in early spring (February - April); mild winter cold helps purple longan naturally differentiate flower buds better.",
+      "central": "Tolerates full sun well, needs shelter from strong storms that can break fruit-bearing branches.",
+      "south": "Grows fast year-round; proactively apply light water stress for 2 - 3 weeks at the end of the rainy season to stimulate uniform flowering.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Do not apply high nitrogen fertilizer before the tree prepares to flower, as it will stimulate young leaf flushes (winter/autumn flushes) and cause flower drop."
+    },
+    "botanical_details": {
+      "family": "Sapindaceae (Soapberry family)",
+      "native_range": "Southeast Asia, mutant variety from Soc Trang - Vietnam",
+      "active_compounds": [
+        "Polyphenols & Gallic Acid (in flesh and seed)",
+        "Vitamin C & Potassium",
+        "Anthocyanins (creates purple pigment in skin and young leaves)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "24C - 34C",
+      "pot_size": "Large pot with 55 - 65cm diameter or 100 - 120L container with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select Grafted Seedling & Prepare 100L Pot",
+        "instruction": "Choose an eye-grafted or wedge-grafted longan tree with a strong rootstock and low canopy below 60cm. Mix 50% alluvial loam soil + 20% smoked rice hulls + 20% composted manure/earthworm castings + 10% coir into a pot with a minimum diameter of 55cm."
+      },
+      {
+        "step": 2,
+        "title": "Prune Branches to Form an Open Cushion Canopy",
+        "instruction": "When the tree reaches 1m in height, pinch the main tip to keep 3 - 4 primary branches spreading evenly in all directions. Remove thin twigs and overly vigorous vertical shoots to allow sunlight to penetrate the center of the canopy."
+      },
+      {
+        "step": 3,
+        "title": "Water Stress & Apply Phosphorus-Potassium for Flowering",
+        "instruction": "When the final leaf flush turns dark green and semi-mature, stop watering for 10 - 14 days (only apply very light moisture if leaves wilt severely) combined with organic Phosphorus-Potassium fertilizer to stimulate flower clusters."
+      },
+      {
+        "step": 4,
+        "title": "Thin Young Fruits & Bag Clusters Against Bats & Fruit Borers",
+        "instruction": "When young fruits are the size of peas, thin out small, deformed fruits, keeping 25 - 30 fruits per cluster for large size and thick flesh. Bag the cluster with a white mesh net 1 month before harvest."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does potted purple longan grow very healthy leaves but refuse to flower for years?",
+        "answer": "Because the tree receives too much nitrogen or continuous watering year-round, causing it to continuously produce young shoots without flower bud differentiation. A light 2-week water stress period is required when the foliage matures, along with organic potassium supplementation (wood ash/banana peel tea)."
+      },
+      {
+        "question": "Does the purple longan taste like Cuu Longan or Tieu Da Bo Longan?",
+        "answer": "Purple longan has a mild sweet taste, relatively thick flesh, and a subtle aroma with eye-catching brownish-purple skin, making it especially popular as a feng shui fruit bonsai."
+      }
+    ],
+    "monetization_tips": [
+      "Potted bonsai purple longan trees bearing fruits have high aesthetic value and are favored by rooftop gardening enthusiasts during Tet holidays."
+    ],
+    "tags": [
+      "purple longan",
+      "potted fruit tree",
+      "rooftop",
+      "dwarf grafted",
+      "mekong delta specialty"
+    ]
+  },
+
+  'fruit-45': {
+    "common_name": "Changai Super Early Jackfruit",
+    "aliases": [
+      "Mit Sieu Som Changai",
+      "Mit Thai La Bau",
+      "Jackfruit"
+    ],
+    "description": "A famous super-early grafted jackfruit variety known for its ability to bear fruit in just 14 - 18 months of planting and its unique characteristic of producing fruit directly on the main trunk at a height of under 1m, extremely impressive when grown in a 100L drum on a rooftop.",
+    "quick_answer": "Super Early Thai Jackfruit (Artocarpus heterophyllus) is a grafted fruit tree variety that can bear fruit on the trunk within a 100L pot after 14 - 18 months. The tree needs full sun 6 - 8 hours/day, loose, perfectly draining soil with pH 5.5 - 6.5, and watering every 2 days. The survival factor when growing in pots is to keep a maximum of 1 - 2 fruits per tree per season to avoid exhausting the rootstock.",
+    "growth_time": "14 - 18 months from grafted tree to first fruit harvest",
+    "seasonality": {
+      "north": "Plant in spring (February - April); pay attention to preventing root waterlogging during the heavy rainy season in July - August.",
+      "central": "Tolerates hot sun very well, needs ropes to anchor the trunk against strong storms.",
+      "south": "Flowers and fruits year-round, grows very fast.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Jackfruit roots are extremely sensitive to waterlogging (just 2 - 3 days of standing water can cause gum exudation, root rot, and plant death)."
+    },
+    "botanical_details": {
+      "family": "Moraceae (Mulberry family)",
+      "native_range": "India and tropical Southeast Asia",
+      "active_compounds": [
+        "Beta-carotene & Lutein (yellow-orange pigment in jackfruit bulbs)",
+        "Jacalin (natural lectin in seeds)",
+        "Vitamin C, Potassium, and dietary fiber"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "24C - 35C",
+      "pot_size": "Cut drum or smart pot of 100 - 150L elevated on bricks at the base"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Elevate Pot Base for Absolute Waterlogging Prevention",
+        "instruction": "Use a container/pot of at least 100L with many drainage holes on the sides 3cm above the base, resting on 4 bricks so water drains instantly. Mix 50% clean loamy soil + 25% smoked rice hulls + 15% composted manure/earthworm castings + 10% pumice stone."
+      },
+      {
+        "step": 2,
+        "title": "Plant Grafted Tree with Exposed Root Collar & Prune Low Branches",
+        "instruction": "Position the root ball so the top sits 2 - 3cm higher than the pot soil surface (avoid burying the root crown deeply to prevent gum rot). Pinch the tip when the tree reaches 1.5m so energy focuses on thickening the trunk."
+      },
+      {
+        "step": 3,
+        "title": "Supplementary Pollination & Selecting Desirable Fruit on Trunk",
+        "instruction": "Jackfruit trees have male flowers (small, drop early) and female flowers (thick stem, smooth spines) separately. You can use a brush to transfer pollen from male to female flowers in early morning, then select to keep only 1 - 2 evenly round fruits close to the main trunk."
+      },
+      {
+        "step": 4,
+        "title": "Fruit Bagging Against Fruit Flies & Potassium Supplementation",
+        "instruction": "When fruits are fist-sized, use specialized mesh or paper bags to tightly cover the fruit stem to prevent fruit flies from causing rot. Apply supplemental organic potassium (banana peel extract, wood ash) to help jackfruit bulbs crisp, sweet, and rich in orange-yellow color."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is growing Thai jackfruit in a pot on a rooftop afraid of roots cracking the floor or the tree being too heavy?",
+        "answer": "Growing in independent containers/pots does not let roots penetrate the concrete floor. Simply place the container right over a load-bearing beam or house pillar on the rooftop and limit the tree height below 2m."
+      },
+      {
+        "question": "Why do young jackfruit fruits the size of a wrist develop black core fibers or rot in patches?",
+        "answer": "Due to Calcium-Boron deficiency and fungal/bacterial infection through fruit fly stings when fruits are young. Bag fruits early, periodically supplement crushed eggshells/agricultural lime, and spray Trichoderma preventatively."
+      }
+    ],
+    "monetization_tips": [
+      "Potted Thai super-early jackfruit trees bearing heavy fruit clusters right at the base create a unique highlight for family rooftop gardens."
+    ],
+    "tags": [
+      "super early thai jackfruit",
+      "100l container planting",
+      "rooftop",
+      "fruit tree",
+      "dwarf grafted"
+    ]
+  },
+
+  'fruit-46': {
+    "common_name": "Dwarf Grafted Soursop",
+    "aliases": [
+      "Mang Cau Gai",
+      "Na Xiem",
+      "Soursop"
+    ],
+    "description": "A tropical fruit tree rich in Vitamin C, fiber, and well-known acetogenin compounds. When grafted onto dwarf pond apple rootstock or kept low through pruning, the tree easily flowers and fruits in 80 - 100L pots on rooftops.",
+    "quick_answer": "Dwarf Grafted Soursop (Annona muricata) yields sweet-tart aromatic fruits for refreshing smoothies rich in Vitamin C. The tree prefers 6 - 8 hours of sun/day, loose moisture-retentive soil pH 5.5 - 6.5, watering evenly every 1 - 2 days, and harvesting fruit after 18 - 24 months. The most important secret when growing on balconies with low insect traffic is hand pollination with a brush in the early morning (6am - 9am).",
+    "growth_time": "18 - 24 months from grafted tree to ripe fruit harvest",
+    "seasonality": {
+      "north": "Plant in early spring; winter cold below 12C causes leaf drop easily, needs a wind-sheltered corner.",
+      "central": "Grows well, provide adequate moisture when the tree is flowering and fruiting.",
+      "south": "The ideal climate for soursop to fruit year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Do not eat soursop seeds (contain small amounts of the neurotoxin annonacin); consume only the flesh and avoid prolonged excessive use of leaf tea."
+    },
+    "botanical_details": {
+      "family": "Annonaceae (Custard apple family)",
+      "native_range": "Central America & Caribbean, widely cultivated in Southern Vietnam",
+      "active_compounds": [
+        "Vitamin C & Potassium",
+        "Annonaceous acetogenins (in leaves and seeds)",
+        "Isoquinoline alkaloids & Flavonoids"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "24C - 34C",
+      "pot_size": "Pot with 55 - 60cm diameter or 90 - 120L container"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select Pond Apple/Dwarf Custard Apple Rootstock & Porous Medium",
+        "instruction": "Choose a healthy grafted scion (grafting on pond apple rootstock helps tolerate waterlogging better). Mix 45% loamy soil + 25% earthworm castings/composted manure + 20% coir + 10% smoked rice hulls into a 90L pot."
+      },
+      {
+        "step": 2,
+        "title": "Shape Dwarf Canopy & Remove Inward-Growing Branches",
+        "instruction": "Maintain a main trunk height of about 1m then pinch the tip to branch out 3 - 4 strong lateral branches (soursop flowers typically emerge directly from mature trunks and branches)."
+      },
+      {
+        "step": 3,
+        "title": "Manual Hand Pollination (Determines Fruit Set Rate)",
+        "instruction": "Soursop flowers have stigmas and stamens maturing at different times, leading to very poor self-pollination on rooftops. The previous evening, collect pollen from opening flowers into a dry box; early next morning from 6am - 8am, use a soft brush to dab pollen onto the newly opened female stigma."
+      },
+      {
+        "step": 4,
+        "title": "Thin Misshapen Fruits & Bag Fruits Against Mealybugs",
+        "instruction": "Keep only 2 - 3 balanced round fruits per potted tree. Use Neem oil to spray preventatively against white mealybugs clinging around fruit stems and cover with loose mesh bags."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do soursop flowers bloom profusely but drop entirely or result in distorted fruits?",
+        "answer": "Due to lack of cross-pollination or uneven pollination across the multi-ovule ovary. Dabbing pollen evenly in the early morning with a soft brush will help yield round, beautiful fruits with uniformly expanded spines and a weight of 1 - 2kg right in containers."
+      },
+      {
+        "question": "Can soursop leaves be brewed into drinking water?",
+        "answer": "In folk tradition, some countries dry leaves for herbal tea, however health agencies (such as NIH/ANSES) advise against arbitrarily drinking strong soursop leaf decoction daily over long periods because high concentrations of acetogenins can be neurotoxic."
+      }
+    ],
+    "monetization_tips": [
+      "Home-grown clean organic soursop smoothies hold high nutritional value and are very easy to share or sell fresh fruit within residential communities."
+    ],
+    "tags": [
+      "soursop",
+      "prickly custard apple",
+      "hand pollination",
+      "rooftop",
+      "fruit tree"
+    ]
+  },
+
+  'fruit-47': {
+    "common_name": "Dwarf Thai Rambutan",
+    "aliases": [
+      "Chom Chom Rongrien",
+      "Chom Chom Thai Lan",
+      "Rambutan"
+    ],
+    "description": "The Thai Rongrien rambutan variety with free-stone seeds and crisp, sweet flesh, propagated via grafting to restrict height to just 1.8 - 2.2m, successfully cultivable in large rooftop containers in the South.",
+    "quick_answer": "Dwarf Thai Rambutan (Nephelium lappaceum) produces free-stone, crisp, and sweet fruit clusters when grown in large 120L pots in warm climates. The tree prefers 6 - 8 hours of sun/day, loose, slightly acidic soil pH 5.0 - 6.0, regular moisture watering, and yields fruit after 2.5 - 3 years. The most important factor is mulching with straw to keep the root zone cool and protected from dry, hot winds.",
+    "growth_time": "2.5 - 3 years from grafted tree to first harvest",
+    "seasonality": {
+      "north": "Not recommended for outdoor cultivation in the North as trees are very sensitive to winter cold below 15C.",
+      "central": "Can be grown in south-central provinces with warm sun year-round, needs windbreaks against dry Foehn winds.",
+      "south": "Grows very well in the Southeast and Southwest regions.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Rambutan is extremely sensitive to alkaline lime soils (pH > 7.0) and excessively dry, hot air; leaf margins will scorch and dry if moisture is lacking."
+    },
+    "botanical_details": {
+      "family": "Sapindaceae (Soapberry family)",
+      "native_range": "Southeast Asia (Malaysia, Indonesia, Thailand, Vietnam)",
+      "active_compounds": [
+        "Vitamin C & Manganese",
+        "Corilagin & Ellagic acid (polyphenols in fruit peel)",
+        "Geraniin"
+      ],
+      "soil_ph": "5.0 - 6.0 (prefers slightly acidic soil)",
+      "ideal_temp": "24C - 34C",
+      "pot_size": "Built planter or large 120 - 150L drum on a spacious rooftop"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select Grafted Thai Rongrien Seedling (Hermaphrodite Tree)",
+        "instruction": "Crucial: Must select grafted scions from a hermaphrodite mother tree (naturally flowers and fruits) instead of seedlings which easily turn into male trees without fruits."
+      },
+      {
+        "step": 2,
+        "title": "Mix Slightly Acidic Humus-Rich Medium & Mulch Base",
+        "instruction": "Mix 45% alluvial soil + 30% leaching-treated coir + 15% composted manure/earthworm castings + 10% smoked rice hulls. Cover the pot surface with a 5cm layer of dry straw or bean hulls to keep roots cool."
+      },
+      {
+        "step": 3,
+        "title": "Control Height & Maintain Atmospheric Humidity During Flowering",
+        "instruction": "Prune and shape the canopy not to exceed 2m to receive even sunlight and prevent wind battering. Water once daily in the early morning; during flower bud differentiation (late dry season), reduce water slightly for 2 weeks then water thoroughly again."
+      },
+      {
+        "step": 4,
+        "title": "Supplement Potassium for Fruit Development & Bag Clusters Against Bats/Birds",
+        "instruction": "When young fruits reach chopstick-head size, apply banana peel extract or organic potassium-rich fertilizer every 15 days to help fruits turn bright red, spines green, and flesh crisp and free-stone."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do rambutan leaves grown on rooftops often scorch and dry from the leaf tips inward?",
+        "answer": "Due to dry, hot rooftop winds causing excessive water loss or soil salinity/alkalinity in containers. Apply straw mulch to retain container moisture, place pots near other plant setups to create a humid microclimate, and check soil pH around 5.5."
+      },
+      {
+        "question": "Does growing rambutan from seeds after eating bear fruit as early as grafted trees?",
+        "answer": "No. Seed-grown trees take 6 - 8 years to fruit, possess huge canopies, and carry a 50% chance of becoming male trees that do not set fruit. Always purchase true-to-type grafted trees."
+      }
+    ],
+    "monetization_tips": [
+      "Dwarf grafted rambutan trees laden with bright red clusters on rooftops serve as a unique landscaping highlight for Southern urban courtyard homes."
+    ],
+    "tags": [
+      "thai rambutan",
+      "rongrien",
+      "dwarf grafted tree",
+      "southern rooftop",
+      "soapberry family"
+    ]
+  },
+
+  'herb-77': {
+    "common_name": "Pandan Leaf",
+    "aliases": [
+      "La Nep",
+      "Dua Thom",
+      "Pandan"
+    ],
+    "description": "An essential herb imparting a distinctive aromatic fragrance reminiscent of young sticky rice and natural green chlorophyll in Vietnamese cuisine. The leaves contain the aromatic compound 2-acetyl-1-pyrroline, perfect for herbal drinks, sweet soups, sticky rice, and naturally deodorizing cars and enclosed spaces.",
+    "quick_answer": "Pandan Leaf (Pandanus amaryllifolius) is a tropical herb prized for its 2-acetyl-1-pyrroline sticky-rice aroma, used in culinary flavoring and natural deodorization. It prefers partial sun (3 to 4 hours/day), moist organic-rich soil with a pH of 5.5 to 6.8, watering once daily, and harvesting leaves 2 to 3 months after planting offshoots. The secret to dark green, highly aromatic leaves is avoiding harsh midday sun and applying nitrogen-rich organic fertilizers.",
+    "growth_time": "60 - 90 days after planting separated sucker shoots",
+    "seasonality": {
+      "north": "Thrives in spring, summer, and autumn; cold winter slows growth, protect from northern winds.",
+      "central": "Best grown under large tree shade or netted shelters with regular moisture.",
+      "south": "Lush year-round, producing vigorous offshoots.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Direct harsh sunlight over 5 hours/day causes leaves to turn pale yellow and tips to burn."
+    },
+    "medical_info": {
+      "uses": [
+        "Provides a soothing aroma for mental relaxation and naturally deodorizes enclosed spaces",
+        "Brewed into herbal drinks with sugarcane, black beans, and ginger to cool the body and relieve stress",
+        "Traditional Malaysian and Vietnamese use of brewed pandan water to mildly support balanced blood sugar"
+      ],
+      "folk_remedies": [
+        "Cooling Pandan Tea: Boil 5 - 6 washed fresh knotted pandan leaves with 1.5 liters of water and 2 slices of ginger for 10 minutes. Drink warm or chilled throughout the day."
+      ],
+      "preparation": [
+        "Blended and strained for green culinary coloring",
+        "Knotted and boiled for herbal drinks",
+        "Bound fresh or dried for room deodorizing"
+      ],
+      "toxicity_warning": "Very safe and benign for culinary use and natural deodorization.",
+      "disclaimer": "Information is for culinary and traditional folk reference, not a substitute for medical treatment."
+    },
+    "botanical_details": {
+      "family": "Pandanaceae",
+      "native_range": "Southeast Asia, widely cultivated throughout Vietnam",
+      "active_compounds": [
+        "2-Acetyl-1-pyrroline (characteristic sticky-rice aroma)",
+        "Chlorophyll (natural food coloring)",
+        "Pandamarine alkaloids & flavonoids"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "22C - 34C",
+      "pot_size": "Pot diameter 30 - 40cm, depth 25 - 30cm (plant features prop roots)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Separate sucker shoots from the mother clump",
+        "instruction": "Pandan rarely flowers or seeds; propagate by splitting offshoots growing around the base (each shoot should have a few sturdy roots)."
+      },
+      {
+        "step": 2,
+        "title": "Prepare moist organic-rich soil and plant firmly",
+        "instruction": "Mix 45% loamy soil + 30% moisture-retaining coir + 25% vermicompost. Plant the shoot 5 - 7cm deep and press soil firmly around the base."
+      },
+      {
+        "step": 3,
+        "title": "Provide a semi-shaded spot and continuous moisture",
+        "instruction": "Place the pot in gentle morning sun or under fruit tree shade. Water thoroughly every morning (they love moisture; a shallow tray of water can be placed underneath without prolonged waterlogging)."
+      },
+      {
+        "step": 4,
+        "title": "Harvest outer mature leaves and separate propagating shoots",
+        "instruction": "Trim mature lower leaves near the stem for sticky rice, herbal tea, or to tie in bundles for cars and bedrooms to eliminate musty odors."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do my pandan leaves lack aroma and turn yellow in direct harsh sun?",
+        "answer": "Pandan is a tropical semi-shade lover. Direct harsh sunlight evaporates chlorophyll and aromatic compounds quickly, causing leaves to yellow. Move it to a shady spot with gentle morning sun for dark green, highly aromatic leaves."
+      },
+      {
+        "question": "Can pandan be grown hydroponically in a vase of water?",
+        "answer": "Absolutely! Cut pandan stems, wash off the soil, and place them in clean water; they will stay green and healthy for months. Remember to change the water weekly to prevent mosquitoes."
+      }
+    ],
+    "monetization_tips": [
+      "Organic pandan leaves are in high demand by bakeries, sweet soup shops, sticky-rice vendors, and for natural car sachet bags."
+    ],
+    "tags": [
+      "pandan leaf",
+      "la nep",
+      "pandan",
+      "natural deodorizer",
+      "culinary"
+    ]
+  },
+
+  'herb-78': {
+    "common_name": "Cutleaf Groundcherry",
+    "aliases": [
+      "Thu Lu Canh",
+      "Long Den",
+      "Bom Bop"
+    ],
+    "description": "A rustic, vigorous wild vegetable and medicinal plant featuring edible berries encased in charming lantern-like calyces. Groundcherry contains physalin, withanolide, and abundant vitamin C, making it great for stir-fries, hot pots, cooling internal heat, relieving phlegm, and supporting blood sugar levels.",
+    "quick_answer": "Cutleaf Groundcherry (Physalis angulata) is a solanaceous medicinal vegetable rich in physalins and vitamin C, used to cool heat, reduce phlegm, and support healthy blood sugar levels. It requires 5 - 6 hours of sun daily, loose humus-rich soil with a pH of 6.0 - 7.0, once-daily watering, and tender shoot harvest after 35 - 40 days from seed. Only consume fully ripe golden-yellow berries, avoiding green berries which contain bitter, harsh compounds.",
+    "growth_time": "35 - 40 days for tender shoots; 60 - 75 days for ripe lantern berries",
+    "seasonality": {
+      "north": "Best planted from February to September; autumn produces abundant lantern fruits.",
+      "central": "Thrives year-round except during stormy, waterlogged rainy seasons.",
+      "south": "Green and fruitful year-round on sunny balconies.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "warning": "Do not eat unripe green groundcherry fruits as they contain minor natural solanines common in the nightshade family; only eat ripe yellow sweet berries."
+    },
+    "medical_info": {
+      "uses": [
+        "Cools internal heat, relieves phlegm, reduces phlegmy coughs, and eases mild sore throats",
+        "Vegetable food supporting body detoxification and stable blood sugar balance",
+        "Ripe berries are rich in vitamin C and antioxidants beneficial for vision"
+      ],
+      "folk_remedies": [
+        "Cooling and Phlegm Relief: Decoress 20 - 30g of dried whole groundcherry plant (roots removed) in 500ml water down to 250ml, drink throughout the day."
+      ],
+      "preparation": [
+        "Harvest tender shoots for garlic stir-fries or hot pots",
+        "Dry the whole plant for herbal decoctions"
+      ],
+      "toxicity_warning": "Do not eat green fruits; pregnant women and individuals with cold spleen/stomach constitutions should consume in moderate amounts.",
+      "disclaimer": "Information is for traditional medicine reference, not a substitute for professional medical advice."
+    },
+    "botanical_details": {
+      "family": "Solanaceae",
+      "native_range": "Tropical Americas, widely distributed in Vietnam",
+      "active_compounds": [
+        "Physalins A, B, D, F (anti-inflammatory, cooling secosteroids)",
+        "Withanolides",
+        "Vitamin C & Beta-carotene in ripe fruits"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20C - 32C",
+      "pot_size": "Pot diameter 30 - 35cm, depth 25cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Extract seeds from ripe fruits or sow clean seeds",
+        "instruction": "Mash ripe golden groundcherry fruits with damp sand, spread evenly over potting soil mix, and mist gently. Seeds germinate in 7 - 10 days."
+      },
+      {
+        "step": 2,
+        "title": "Mix breathable organic soil",
+        "instruction": "Blend 45% clean loamy soil + 30% coir + 20% vermicompost + 5% rice husk ash. Keep only 1 - 2 healthiest plants per 30cm pot for broad branching."
+      },
+      {
+        "step": 3,
+        "title": "Tip-prune to keep plants compact and prevent tipping",
+        "instruction": "When plants reach 25cm tall, pinch the main growing tip to encourage lateral branching for abundant tender shoots. Stake lightly if grown on a windy rooftop."
+      },
+      {
+        "step": 4,
+        "title": "Harvest tender shoots for greens and ripe berries for medicine",
+        "instruction": "Harvest 12 - 15cm tender tips for garlic stir-fries or hot pots, offering a slightly bitter-sweet taste. Leave lantern calyx branches to mature golden berries."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do native Vietnamese groundcherries differ from South American Golden Berries?",
+        "answer": "Vietnamese groundcherry (Physalis angulata) has smaller stems, pale yellow sweet-sour ripe berries, and leaves used in soups/hot pots and herbal remedies. South American golden berries (Physalis peruviana) grow taller with velvety hairs and larger dark orange fruits eaten fresh like fruit."
+      },
+      {
+        "question": "Are groundcherry greens prone to pests?",
+        "answer": "The plant is quite hardy, though occasional whiteflies or aphids may appear on the undersides of tender leaves; simply spray with pressurized water or diluted neem oil in the cool afternoon."
+      }
+    ],
+    "monetization_tips": [
+      "Organic groundcherry greens are specialty vegetables sought after by urban hot pot restaurants and food enthusiasts at premium prices."
+    ],
+    "tags": [
+      "groundcherry",
+      "thu lu",
+      "medicinal greens",
+      "cooling",
+      "lantern fruit"
+    ]
+  },
+
+  'herb-79': {
+    "common_name": "Greater Plantain",
+    "aliases": [
+      "Xa Tien Thao",
+      "Bong Ma De",
+      "Suoi Ma De"
+    ],
+    "description": "A classic diuretic and anti-inflammatory herb for the urinary tract listed in the Vietnamese Pharmacopoeia. It forms a neat basal rosette with prominent curved leaf veins, ideal for container or balcony box gardening.",
+    "quick_answer": "Greater Plantain (Plantago major) is a plantain family herb highlighted by aucubin and mucilage compounds that act as diuretics, liver coolers, and respiratory soothers. It prefers 4 - 6 hours of sun daily, moist humus-rich soil with a pH of 6.0 - 7.0, once-daily watering, and leaf harvest after 45 days. YMYL caution: individuals with chronic kidney failure, pregnant women, and frequent night-time urinators should avoid excessive use.",
+    "growth_time": "45 - 60 days from seed to mature harvestable leaf rosettes",
+    "seasonality": {
+      "north": "Thrives from February to October; warm summer sun brings abundant flower spikes.",
+      "central": "Tolerates sun well but requires adequate moisture to prevent leaf wilting.",
+      "south": "Green year-round if soil drains well without waterlogging.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "warning": "Do not drink plantain decoctions late at night to avoid nighttime urination; exercise extreme caution for those with impaired kidney function."
+    },
+    "medical_info": {
+      "uses": [
+        "Diuretic, relieves painful or difficult urination caused by internal heat",
+        "Cools internal heat, relieves phlegm, and eases coughs via soothing mucilage",
+        "Crushed fresh leaves applied externally soothe insect bites and boils"
+      ],
+      "folk_remedies": [
+        "Diuretic Cooling Tea: Decoress 15 - 20g fresh plantain leaves (or 10g dried) in 500ml water for 10 minutes, drink during daylight hours."
+      ],
+      "preparation": [
+        "Cook tender leaf soups",
+        "Dry and decoress into daytime herbal teas",
+        "Crush fresh leaves for topical poultices"
+      ],
+      "toxicity_warning": "CONTRAINDICATED for pregnant women, individuals with chronic renal failure, or those experiencing frequent nocturia.",
+      "contraindications": [
+        "Pregnant women",
+        "Chronic kidney failure patients"
+      ],
+      "disclaimer": "Information follows the Vietnamese Pharmacopoeia V reference standards, not a substitute for professional diagnosis and treatment."
+    },
+    "botanical_details": {
+      "family": "Plantaginaceae",
+      "native_range": "Europe and Asia, widespread throughout Vietnam",
+      "active_compounds": [
+        "Aucubin (anti-inflammatory iridoid glycoside, hepatoprotective)",
+        "Plantagin & mucilage (throat soothing, laxative)",
+        "Ursolic acid & flavonoids"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "Rectangular window box or pot diameter 25 - 30cm, depth 20cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow seeds from mature plantain spikes",
+        "instruction": "Scatter tiny plantain seeds over fine potting soil, press lightly into contact with soil, and DO NOT cover deeply (seeds need light to germinate in 7 - 10 days)."
+      },
+      {
+        "step": 2,
+        "title": "Mix moisture-retaining yet well-draining growing media",
+        "instruction": "Blend 50% clean loamy soil + 25% vermicompost + 25% leached coir. When seedlings show 4 true leaves, thin out to maintain 15cm spacing between rosettes."
+      },
+      {
+        "step": 3,
+        "title": "Water regularly and prune flower spikes if harvesting leaves",
+        "instruction": "Water once daily in the early morning. If harvesting large leaves for medicinal greens, pinch out emerging flower spikes; keep spikes if collecting seeds."
+      },
+      {
+        "step": 4,
+        "title": "Harvest outer rosette leaves and wash thoroughly",
+        "instruction": "Trim large outer leaves close to the base for fresh soups, herbal infusions, or drying. Always wash the leaf bases near the soil thoroughly before use."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can greater plantain be eaten as a daily vegetable?",
+        "answer": "Tender plantain leaves can make a cooling lean pork soup, but due to its strong diuretic effect, consume or drink the decoction in moderation (2 - 3 times a week), not as a daily drinking water replacement."
+      },
+      {
+        "question": "What is the difference between plantain seeds (Xa Tien Tu) and plantain leaves (Xa Tien Thao)?",
+        "answer": "Plantain leaves are ideal for cooling, detoxifying, cooling the liver, and diuresis. Plantain seeds are rich in mucilage which swells in water to promote bowel regularity and soothe painful urination."
+      }
+    ],
+    "monetization_tips": [
+      "Lush green plantain rosettes are neat, attractive, and easy to grow in clean herbal balcony boxes without roadside contamination."
+    ],
+    "tags": [
+      "plantain",
+      "xa tien thao",
+      "diuretic",
+      "cooling",
+      "phlegm relief"
+    ]
+  },
+
+  'herb-80': {
+    "common_name": "Lance-leaf Bitterweed",
+    "aliases": [
+      "Xuong Song",
+      "Xuong Xong",
+      "Hoat Loc Thao"
+    ],
+    "description": "A well-known culinary herb and folk medicine from northern Vietnam, used not only to wrap grilled meat rolls with rich aroma but also as an exceptional remedy for phlegmy coughs, sore throats, and bloating thanks to methyl thymol essential oil.",
+    "quick_answer": "Lance-leaf Bitterweed (Blumea lanceolaria) is an asteraceous culinary and medicinal herb containing methyl thymol and p-Cymene essential oils that help relieve phlegm, reduce coughs, and warm the stomach. It prefers moderate sun (4 - 5 hours/day), loose humus-rich soil with a pH of 6.0 - 7.0, once-daily watering, and leaf harvest 45 days after planting. The most important step is early tip-pruning when plants reach 50cm to form a bushy, low canopy rich in tender leaves.",
+    "growth_time": "45 days after stem cutting for regular tender leaf harvests",
+    "seasonality": {
+      "north": "Thrives year-round, especially lush from spring through autumn; winter is the primary season for cough remedy leaf use.",
+      "central": "Easily grown in balcony corners with morning sun or light overhead shading.",
+      "south": "Grows fast and tall if planted in sufficiently large pots.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "warning": "Leaves are broad and moisture-loving; lack of water during hot summer noons causes rapid wilting and toughening."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports phlegm clearance, cough relief, sore throat treatment, and hoarseness",
+        "Improves digestion, reduces bloating and indigestion when eaten with high-protein meats",
+        "Crushed and heated warm for external poultices to ease mild joint pain"
+      ],
+      "folk_remedies": [
+        "Phlegmy Cough Remedy: Finely chop 3 semi-mature bitterweed leaves, steam double-boiler style with 2 spoons of honey (or rock sugar) for 10 minutes, drink warm twice daily."
+      ],
+      "preparation": [
+        "Roll for grilled or fried meat dishes",
+        "Double-boiler steam with honey or rock sugar"
+      ],
+      "toxicity_warning": "Do not give honey-steamed bitterweed to children under 1 year old (substitute rock sugar). Individuals with Asteraceae allergies should exercise caution.",
+      "disclaimer": "Information is for traditional folk reference, not a substitute for professional medical consultation."
+    },
+    "botanical_details": {
+      "family": "Asteraceae",
+      "native_range": "Vietnam, southern China, and Southeast Asia",
+      "active_compounds": [
+        "Methyl thymol & p-Cymene (respiratory antimicrobial essential oils)",
+        "Limonene & linalool",
+        "Anti-inflammatory flavonoids"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20C - 30C",
+      "pot_size": "Pot diameter 30 - 40cm, depth 25 - 30cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Take semi-mature stem cuttings or separate root suckers",
+        "instruction": "Cut 15 - 20cm semi-hardwood stem sections (choose firm stems, not too soft), trim lower leaves keeping only 2 tip leaves, and insert 5 - 7cm deep into moist potting soil."
+      },
+      {
+        "step": 2,
+        "title": "Mix moisture-retaining, nutrient-rich media",
+        "instruction": "Blend 45% loamy soil + 30% coir + 20% vermicompost + 5% rice husk ash. Place in shade for the first 10 days until new roots form and shoots sprout."
+      },
+      {
+        "step": 3,
+        "title": "Tip-prune to control height on balconies",
+        "instruction": "Bitterweed grown in ground can reach 1.5 - 2m. When container-grown plants reach 45 - 50cm tall, pinch the main tip to encourage lateral branches, keeping the canopy compact and leaves large and tender."
+      },
+      {
+        "step": 4,
+        "title": "Harvest semi-mature leaves and provide post-harvest care",
+        "instruction": "Pluck semi-mature leaves that are not overly tough for meat rolls or cough remedies. Apply a handful of vermicompost around the base monthly to keep leaves lush and thick."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do you prepare bitterweed steamed with honey or rock sugar for coughs?",
+        "answer": "Take 2 - 3 semi-mature bitterweed leaves, wash, chop finely, place in a bowl with 2 - 3 spoons of honey (or rock sugar for kids under 1), double-boiler steam for 10 - 15 minutes, and drink the warm liquid to thin mucus and soothe the throat."
+      },
+      {
+        "question": "Is lance-leaf bitterweed easily confused with lolot pepper leaves when wrapping meat?",
+        "answer": "Bitterweed grows on upright straight stems, has elongated blades with small serrated edges and a distinct pungent aromatic scent (unlike heart-shaped glossy lolot leaves with a peppery spicy scent)."
+      }
+    ],
+    "monetization_tips": [
+      "Very easy to grow on urban balconies, serving as both a fresh culinary herb for specialty meat roll dishes and an herbal cough remedy for cold seasons."
+    ],
+    "tags": [
+      "lance-leaf bitterweed",
+      "cough remedy",
+      "culinary herb",
+      "asteraceae",
+      "methyl thymol"
+    ]
+  },
+
+  'fruit-48': {
+    "common_name": "Dwarf Grafted Mangosteen",
+    "aliases": [
+      "Queen of Fruits",
+      "Grafted Mangosteen",
+      "Mangosteen"
+    ],
+    "description": "Dubbed the \"Queen of Fruits\" for its exquisite sweet flavor and exceptionally high content of antioxidant Xanthones. The grafted version shortens the growing period to 3.5 - 4 years and keeps the canopy compact for garden containers.",
+    "quick_answer": "Dwarf Grafted Mangosteen (Garcinia mangostana) is a premium fruit tree rich in Xanthones that can be domesticated in large 120 - 150L pots. It prefers semi-direct sunlight when young and moderate sunlight when mature, organic-rich moist soil with a pH of 5.5 - 6.5, and regular watering to maintain moisture. The vital survival factor in the first 2 years is mandatory 50% shade cloth coverage to prevent young leaf scorching.",
+    "growth_time": "3.5 - 4 years from grafted tree to the first fruit batch (faster than 4 - 5 years from seed)",
+    "seasonality": {
+      "north": "Unsuitable for outdoor cultivation in the North due to winter temperatures dropping too low below 15 degrees Celsius.",
+      "central": "Can only be grown in the warm South-Central region and must be provided with a shade and wind protection net.",
+      "south": "The year-round humid tropical climate in the South is very suitable.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Mangosteen root systems lack root hairs that develop strongly like other plants, making them extremely sensitive to high-concentration chemical fertilizers and prolonged drought."
+    },
+    "botanical_details": {
+      "family": "Clusiaceae",
+      "native_range": "Insular Southeast Asia, widely cultivated in Lai Thieu, Ben Tre, and Dong Nai",
+      "active_compounds": [
+        "Alpha-Mangostin and Gamma-Mangostin (strong antioxidant Xanthones group)",
+        "Catechin and Proanthocyanidin",
+        "Vitamin C"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "25C - 32C",
+      "pot_size": "Built-in raised beds or extra-large containers with a capacity of 120 - 150L placed under a semi-shaded trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select a healthy grafted tree and prepare a 50% sunshade",
+        "instruction": "Purchase a grafted mangosteen tree (choose one with at least 2 - 3 healthy leaf tiers). During the first 2 years of rooftop or garden cultivation, you must stretch black shade netting to block 50% of direct sunlight."
+      },
+      {
+        "step": 2,
+        "title": "Mix absolutely loose and humus-rich growing media",
+        "instruction": "Mangosteen roots are weak so the medium must be extremely airy: 40% alluvial loam + 30% vermicompost/well-rotted manure + 20% washed coco coir + 10% rice husk ash."
+      },
+      {
+        "step": 3,
+        "title": "Maintain even moisture and apply diluted organic fertilizer",
+        "instruction": "Keep the soil consistently moist and cool without water stagnation at the bottom of the pot. Never apply chemical NPK fertilizer near the base; only water with diluted fish amino acid, banana extract, or periodic monthly vermicompost."
+      },
+      {
+        "step": 4,
+        "title": "Gradually remove shade netting from year 3 and prevent thrips",
+        "instruction": "Once the tree develops a thick, stable canopy from the third year, gradually acclimate it to sunlight. Periodically spray Neem oil to protect young leaf shoots and young fruits from thrips causing rough peel deformations."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do mangosteen trees grow very slowly even with full fertilization?",
+        "answer": "This is a natural biological characteristic of the Clusiaceae family (few root hairs, slow growth in the first 2 years). Applying too much chemical nitrogen fertilizer does not make the tree grow faster and easily causes root burn; persistently use micro-organic fertilizers and keep the tree cool and moist for strong shoot sprouting."
+      },
+      {
+        "question": "Can mangosteen peels be used as medicine or boiled for drinking water?",
+        "answer": "Mangosteen peels contain high amounts of Tannins and Alpha-Mangostin; in Vietnamese folk tradition, they are often sun-dried and brewed into water to treat mild diarrhea or as a mouthwash, but daily high-dose consumption should be avoided."
+      }
+    ],
+    "monetization_tips": [
+      "Potted mangosteen trees hold high collector value for rooftop gardeners who enjoy challenging rare specialty fruit species."
+    ],
+    "tags": [
+      "mangosteen",
+      "grafted tree",
+      "xanthones",
+      "lai thieu",
+      "rare fruit tree"
+    ]
+  },
+
+  'fruit-49': {
+    "common_name": "Dwarf Cavendish Banana",
+    "aliases": [
+      "Thai Dwarf Banana",
+      "Short Yellow Banana",
+      "Dwarf Cavendish Banana"
+    ],
+    "description": "A wondrous tropical dwarf banana variety growing only 1.5 - 1.8m tall yet bearing heavy bunches of sweet, fragrant fruit right in pots or large foam boxes on rooftops, while bringing an extremely luxurious tropical aesthetic to urban spaces.",
+    "quick_answer": "Dwarf Cavendish Banana (Musa acuminata) is a banana variety reaching only 1.5 - 1.8m in height, suitable for cultivation in 80 - 100L pots on rooftops. The plant prefers 6 - 8 hours of sunlight per day, potassium-rich organic soil with a pH of 5.5 - 6.5, daily deep watering, and fruits after 9 - 11 months. The deciding factor for large sweet fruits is pruning away all suckers around the base so the mother plant concentrates energy on the fruit bunch, keeping only 1 successor sucker.",
+    "growth_time": "9 - 11 months from tissue-cultured seedling to bunching and harvest",
+    "seasonality": {
+      "north": "Plant in early spring (February - April) to time the fruit bunching in warm autumn before severe winter cold.",
+      "central": "Tolerates sun well, note to tie support ropes against lodging during storm seasons.",
+      "south": "Extremely favorable year-round planting and harvesting.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Large banana leaves easily catch wind on high-rise rooftops; it is necessary to anchor the trunk to balconies or walls when the plant prepares to bear a heavy fruit bunch."
+    },
+    "botanical_details": {
+      "family": "Musaceae",
+      "native_range": "Southeast Asia, selective Dwarf Cavendish variety",
+      "active_compounds": [
+        "High potassium and magnesium",
+        "Vitamin B6 and tryptophan (supports relaxation)",
+        "Pectin and resistant starch (in green bananas)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Container or tub with 80 - 100L capacity, minimum depth of 45cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select disease-free tissue-cultured Dwarf Cavendish seedlings",
+        "instruction": "Purchase tissue-cultured seedlings of true Dwarf Cavendish variety (plump dwarf false stem, tightly overlapping leaf sheaths) to ensure freedom from Panama wilt disease and maintain the dwarf height under 1.8m."
+      },
+      {
+        "step": 2,
+        "title": "Plant in a 100L tub with ultra potassium- and organic-rich soil",
+        "instruction": "Mix 45% loam soil + 30% rotted manure/vermicompost + 15% coco coir + 10% rice husk ash. Bananas consume heavy amounts of organic fertilizer and water."
+      },
+      {
+        "step": 3,
+        "title": "Prune suckers leaving 1 mother plant and 1 successor",
+        "instruction": "When the plant reaches about 1m in height, it will produce multiple suckers around the base. Use a sharp knife to cut away weak suckers, leaving only 1 plump, healthy sucker as the next generation after the mother is harvested."
+      },
+      {
+        "step": 4,
+        "title": "Cut the male flower bud and support the bunch once hands set",
+        "instruction": "When the banana bunch has emerged with all female hands (usually 5 - 7 hands for potted plants), cut off the male flower bud at the end of the bunch so the plant channels nutrients to grow large, rounded fruits. Insert support stakes for the bunch stem to prevent bending or breaking."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the mother plant die after harvesting the banana bunch?",
+        "answer": "Yes, according to banana plant biology, it fruits only once in its lifetime. After cutting the bunch, chop the mother stem horizontally (used for making excellent compost) so the successor sucker rises faster for the second fruit crop."
+      },
+      {
+        "question": "What should be applied to potted bananas to keep the fruit sweet, fragrant, and free of blemishes?",
+        "answer": "During the stage when the plant prepares to bunch and nourish fruits, apply fermented ripe banana liquid extract or supplement with wood ash and vermicompost every 10 days to supply maximum potassium."
+      }
+    ],
+    "monetization_tips": [
+      "Besides providing safe organic bananas for baby food, fresh organic banana leaves are also very convenient for wrapping banh chung, banh tet, and spring rolls."
+    ],
+    "tags": [
+      "dwarf cavendish banana",
+      "dwarf cavendish",
+      "rootpot gardening",
+      "tropical",
+      "fruit tree"
+    ]
+  },
+
+  'fruit-50': {
+    "common_name": "MD2 Pineapple Grown From Crown Cutting",
+    "aliases": [
+      "MD2 Pineapple",
+      "Potted Pineapple",
+      "Pineapple"
+    ],
+    "description": "A miraculous food regeneration project right on your balcony: transform the discarded crown top of a super-sweet MD2 pineapple into a plant laden with golden-yellow fruit inside a small 30 - 35cm diameter pot, featuring extreme drought and blazing sun tolerance.",
+    "quick_answer": "MD2 Pineapple (Ananas comosus) is easily regenerated from the crown of a daily consumed pineapple in a 30 - 35cm diameter pot. The plant prefers intense sunlight of 6 - 8 hours/day, slightly acidic sandy loam soil with a pH of 4.5 - 5.5, watering every 2 - 3 days, and harvests golden ripe fruits after 14 - 18 months. A trick for natural simultaneous indoor flowering is placing 1 ripe apple into the center of the leaf funnel and covering it with a clear plastic bag for 5 - 7 days.",
+    "growth_time": "14 - 18 months from crown cutting to golden ripe fruit harvest",
+    "seasonality": {
+      "north": "Plant from March to September; winter cold requires keeping the soil dry to prevent crown rot.",
+      "central": "Tolerates intense heat and Foehn winds extremely well.",
+      "south": "Thrives healthily year-round on west-facing sunny balconies.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Do not use tap water with overly high alkaline pH or soil mixed with lime; pineapples need slightly acidic soil and absolute avoidance of root waterlogging."
+    },
+    "botanical_details": {
+      "family": "Bromeliaceae",
+      "native_range": "Tropical South America, widely cultivated in Vietnam",
+      "active_compounds": [
+        "Bromelain enzyme (supports protein digestion, anti-inflammatory)",
+        "Vitamin C and manganese",
+        "Citric and malic acid"
+      ],
+      "soil_ph": "4.5 - 5.5 (prefers slight acidity)",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Pot diameter 30 - 35cm, depth 25 - 30cm (pineapples have shallow root systems)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Process the eaten pineapple crown to prevent base rot",
+        "instruction": "Gently twist to separate the fresh green crown from a recently eaten MD2 pineapple (avoid crowns with rotting centers). Peel off 4 - 5 layers of small leaves near the base to expose the white woody stem containing root nodes, then air-dry in the shade for 2 - 3 days to seal the cut."
+      },
+      {
+        "step": 2,
+        "title": "Root in water or plant directly into slightly acidic media",
+        "instruction": "You can submerge the base of the crown in a glass of clean water for 7 - 10 days to produce white roots, or plant it directly into a pot medium consisting of 40% sandy loam + 30% coco coir + 20% rice husk ash + 10% vermicompost."
+      },
+      {
+        "step": 3,
+        "title": "Water into leaf crevices and provide minimalist care",
+        "instruction": "Place the pot in a location with maximum direct sunlight. Pineapples belong to the CAM plant group and excel at drought tolerance, so water only every 2 - 3 days (gently pour water into the leaf funnel and around the base). Apply vermicompost or diluted banana liquid once a month."
+      },
+      {
+        "step": 4,
+        "title": "Induce natural flowering using Ethylene gas from a ripe apple",
+        "instruction": "After 12 months when the plant reaches 30 - 35 large healthy leaves and has not flowered naturally, cut a ripe apple in half (producing Ethylene gas) and place it right against the center funnel, then seal the entire pot with a clear plastic bag for 5 days. After 4 - 6 weeks, red-purple flowers will emerge."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does a pineapple grown from a crown produce huge leaves but wait forever without fruiting?",
+        "answer": "Pineapple plants need sufficient maturity (about 12 - 14 months, reaching over 30 leaves) and growth stimulation signals. Applying the bag-covering trick with a ripe apple for 5 days will activate flower bud differentiation extremely effectively."
+      },
+      {
+        "question": "How many times does a pineapple plant bear fruit?",
+        "answer": "The main stem yields a single fruit, but while nourishing the fruit, the mother plant will produce 2 - 3 basal offshoots (side shoots) that develop very quickly and take only 10 months to produce the next batch of fruit."
+      }
+    ],
+    "monetization_tips": [
+      "Seedling cost is 0 VND from kitchen organic waste; the MD2 pineapple variety is thornless on leaves, making it very safe and aesthetically pleasing for apartment balcony decoration."
+    ],
+    "tags": [
+      "md2 pineapple",
+      "grow pineapple from crown",
+      "food recycling",
+      "sun and drought tolerant",
+      "bromelain"
+    ]
+  },
+
+  'fruit-51': {
+    "common_name": "Balcony Cherry Tomato",
+    "aliases": [
+      "Cherry Tomato",
+      "Dwarf Cherry Tomato",
+      "Cherry Tomato"
+    ],
+    "description": "The most beloved short-term fruit vegetable for apartment balconies and rooftops due to its high yield of hundreds of juicy red fruits rich in antioxidant Lycopene. Harvest the first batch of fruit in just 65 - 75 days from sowing.",
+    "quick_answer": "Cherry Tomato (Solanum lycopersicum) is a short-term fruit vegetable rich in Lycopene, easy to grow in pots, and yields plentiful fruit in just 65 - 75 days. The plant needs 5 - 7 hours of direct sunlight per day, loose calcium- and potassium-rich soil with a pH of 6.0 - 6.8, and regular root watering 1 - 2 times/day. The secret to preventing flower drop and blossom-end rot is timely side-shoot pruning, gently shaking flowers in the morning, and supplementing with crushed eggshells.",
+    "growth_time": "65 - 75 days from seed sowing to red ripe fruit harvest",
+    "seasonality": {
+      "north": "Best season from September to April next year (avoiding June - August sun and rain which easily cause leaf curl virus).",
+      "central": "Growing in the Winter-Spring season (October - March) yields extremely high fruit set rates.",
+      "south": "Choose heat-tolerant cherry tomato varieties to grow year-round in well-ventilated areas.",
+      "best_months": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Never eat green tomato leaves and stems (containing solanine/tomatine alkaloids); consume only the ripe fruit portion."
+    },
+    "botanical_details": {
+      "family": "Solanaceae",
+      "native_range": "South America (Andes), widely cultivated globally",
+      "active_compounds": [
+        "Lycopene (strong antioxidant carotenoid)",
+        "Vitamin C and Vitamin A",
+        "Potassium and folate acid"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "18C - 28C",
+      "pot_size": "Pot diameter 30 - 35cm, depth 30cm (with support stakes or trellis netting)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Raise seedlings and plant deep to bury stem for adventitious roots",
+        "instruction": "Sow seeds in nursery trays for 20 days until plants reach 15cm in height. When transferring to a large pot (minimum 15L of soil), pinch off the bottom 2 cotyledon leaves and bury an additional 5cm of the stem into the soil so the plant develops exceptionally strong adventitious roots."
+      },
+      {
+        "step": 2,
+        "title": "Mix calcium-rich growing media to prevent blossom-end rot",
+        "instruction": "Mix 45% clean soil + 25% vermicompost + 20% coco coir + 10% rice husk ash along with 2 handfuls of washed, roasted, and crushed chicken eggshells to supply natural calcium."
+      },
+      {
+        "step": 3,
+        "title": "Prune side shoots and shake flower clusters for morning pollination",
+        "instruction": "With climbing cherry tomato varieties, prune away side shoots growing in leaf axils to channel energy into 1 - 2 main stems. When yellow flowers bloom fully between 8 AM - 10 AM, gently tap the support stakes to help pollen fall evenly and increase fruit set."
+      },
+      {
+        "step": 4,
+        "title": "Water roots to avoid wetting leaves and prevent whiteflies",
+        "instruction": "Water only at the root base in the morning (avoid watering leaves in the evening which causes late blight). Hang yellow sticky traps and spray garlic-chili Neem oil if whiteflies appear."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do young tomato fruits have sunken black patches at the bottom end?",
+        "answer": "This is \"Blossom End Rot\", caused not by pests or diseases but by a sudden calcium deficiency when watering is erratic (too dry at one time, too wet at another). Keep soil moisture consistent and supplement with water soaked in eggshell vinegar or agricultural lime."
+      },
+      {
+        "question": "Do cherry tomatoes need 2 plants to set fruit?",
+        "answer": "No. Tomato flowers are bisexual and self-pollinating; you only need to grow 1 plant with a breeze (or gently shake the stake each morning) for it to bear a heavy load of fruit."
+      }
+    ],
+    "monetization_tips": [
+      "Intercropping basil or marigolds under tomato bases helps repel root-knot nematodes and whiteflies extremely effectively."
+    ],
+    "tags": [
+      "cherry tomato",
+      "cherry tomato",
+      "balcony gardening",
+      "lycopene",
+      "short-term crop"
+    ]
+  },
+
+  'fruit-52': {
+    "common_name": "Wild Bird's Eye Chili Bonsai",
+    "aliases": [
+      "Ot Chi Thien Rung",
+      "Ot Moi",
+      "Bird's Eye Chili"
+    ],
+    "description": "An indigenous native chili variety with small, upward-facing fruits characterized by an intense, uniquely fragrant heat that no hybrid chili can match. The perennial plant can be trained and pruned into a rounded bonsai shape bearing hundreds of bright red fruits on the balcony.",
+    "quick_answer": "Wild Bird's Eye Chili (Capsicum frutescens) is a perennial spice plant rich in Capsaicin, extremely easy to grow and continuously producing fruits in small 20 - 25cm pots. The plant prefers 5 - 8 hours of sun/day, loose and well-draining soil with pH 6.0 - 6.8, daily moderate watering, and harvest after 75 - 90 days. The secret to keeping chili plants thriving for 3 - 5 years is to rejuvenate-prune the canopy after each heavy fruiting season and prevent thrips from curling the shoots.",
+    "growth_time": "75 - 90 days from seed to harvest of the first ripe fruit batch",
+    "seasonality": {
+      "north": "Sow seeds in February - April; during cold winters, keep the plant in a sunny, warm spot with little north wind so it survives the winter.",
+      "central": "Native specialty plant of the Central - Central Highlands region, extremely resilient to drought and sun.",
+      "south": "Blooms and fruits profusely year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Capsaicin spice sap sticks to hands when harvesting or pruning; remember to wash hands thoroughly with soap before touching your eyes."
+    },
+    "botanical_details": {
+      "family": "Solanaceae",
+      "native_range": "Central & South America, long-time indigenous cultivation in Vietnam",
+      "active_compounds": [
+        "Capsaicin (heat-producing compound, stimulates circulation & peripheral pain relief)",
+        "Vitamin C & Beta-carotene",
+        "Lutein"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Pot diameter 22 - 28cm, depth 20 - 25cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow seeds from naturally fully ripe wild chili fruits",
+        "instruction": "Extract seeds from naturally fully ripe red wild chili fruits, soak in warm water for 4 hours, then sow in a tray of fine, moist soil. When seedlings have 4 - 5 true leaves, transplant to individual pots."
+      },
+      {
+        "step": 2,
+        "title": "Mix fast-draining soil to prevent bud drop",
+        "instruction": "Mix 45% loamy soil + 25% smoked rice hulls + 20% vermicompost + 10% coir. Chili plants are very sensitive to waterlogging which causes yellow leaves and mass flower drop."
+      },
+      {
+        "step": 3,
+        "title": "Tip-prune to shape low bonsai & prevent thrip leaf curl",
+        "instruction": "When plants reach 20cm height and branch into a Y-shape, gently pinch the tall tips to create a lush rounded canopy. Spray Neem oil + garlic-chilli-ginger regularly every 10 days on the underside of young leaves to prevent thrips from causing shoot curling disease."
+      },
+      {
+        "step": 4,
+        "title": "Harvest fruits & rejuvenate prune the plant yearly",
+        "instruction": "Harvest green or ripe red fruits for seasoning or soaking in garlic vinegar. After 1 year when old branches bear few fruits, trim back 1/3 of the canopy and replace 30% of the topsoil layer with vermicompost; the plant will sprout new shoots and fruit heavily again."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did the wild chili plant suddenly have tightly curled young shoots, thick hard leaves, and no flowers?",
+        "answer": "This is caused by thrips or red spider mites sucking sap from the young shoots. Immediately cut off heavily curled shoots and dispose of them (do not put them in the compost bin), then spray Neem oil evenly on the underside of leaves 3 times, spaced 4 days apart."
+      },
+      {
+        "question": "Are potted wild bird's eye chilis as spicy as those growing wild in the mountains?",
+        "answer": "Heat level (Capsaicin) is directly proportional to sunlight intensity and a slightly restricted watering schedule. If placed in 6 - 8 hours of sun/day and not overwatered, the fruits will be extremely spicy and fragrant."
+      }
+    ],
+    "monetization_tips": [
+      "Organic wild bird's eye chili soaked in garlic vinegar or made into natural fermented chili sauce (culinary-12) are highly sought-after artisanal products."
+    ],
+    "tags": [
+      "wild bird's eye chili",
+      "capsaicin",
+      "edible bonsai",
+      "sun-loving",
+      "spice"
+    ]
+  },
+
+  'fruit-53': {
+    "common_name": "Sticky Rice Cluster Fig Bonsai",
+    "aliases": [
+      "Sung Nep Qua Chum",
+      "Uu Dam Thu",
+      "Cluster Fig"
+    ],
+    "description": "A feng shui plant belonging to the Four Sacred Animals and traditional Vietnamese five-fruit tray, symbolizing fullness and completion. Unlike ordinary figs with few fruits, the Sticky Rice Fig variety produces fruits in dense clusters covering the woody trunk spectacularly when using water-stress squeezing techniques.",
+    "quick_answer": "Sticky Rice Fig Bonsai (Ficus racemosa) is an edible fruit and famous feng shui bonsai plant that produces fruit in clusters clinging densely to the trunk. The plant prefers 5 - 8 hours of sun/day, loamy soil rich in organic matter with pH 6.0 - 7.0, and daily watering (tolerates high moisture very well). The secret to forcing sticky rice figs to fruit in heavy clusters is withholding water for 7 - 10 days until leaves droop and turn yellow, then thoroughly watering with Potassium fertilizer again.",
+    "growth_time": "12 - 18 months from layered/cutting sticky rice fig to first fruit forcing",
+    "seasonality": {
+      "north": "Grows vigorously in spring - summer - autumn; sheds some leaves in winter and bursts into beautiful new buds in spring.",
+      "central": "Resistant to sun and wind.",
+      "south": "Produces shoots and fruits year-round, very easy to train into bonsai shapes.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Do not cut off fruiting spurs/thorns (fig beards) growing on the old trunk because fig fruits in subsequent seasons will continue to grow from these very branches."
+    },
+    "botanical_details": {
+      "family": "Moraceae",
+      "native_range": "India, Southeast Asia, native to Vietnam",
+      "active_compounds": [
+        "Tannins & Catechins (characteristic astringent taste)",
+        "Beta-sitosterol & Lupeol",
+        "Soluble fiber & Calcium"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20C - 35C",
+      "pot_size": "Bonsai pot or round pot with 35 - 50cm diameter (can place a shallow water tray underneath)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select the correct Sticky Rice Fig layered cutting from a fruiting mother tree",
+        "instruction": "Exclusively buy layered or grafted branches from Sticky Rice Fig trees that have previously produced heavy clusters of fruit (compact leaves, slightly wavy margins, trunk with many fruit beards); avoid growing random seed-grown plants which easily result in male/ordinary figs that rarely fruit."
+      },
+      {
+        "step": 2,
+        "title": "Mix loamy soil that retains moisture well for Moraceae family plants",
+        "instruction": "Figs naturally grow along pond banks and love high moisture. Mix 55% alluvial loamy soil + 20% vermicompost + 15% smoked rice hulls + 10% coir."
+      },
+      {
+        "step": 3,
+        "title": "Water-stress & defoliation technique to force cluster fruiting",
+        "instruction": "When branches are mature (trunk as thick as a wrist or larger), stop watering for 7 - 10 days until soil is completely dry and leaves turn yellow and drop by 50% (can lightly slash 1 - 2 shallow cuts on the base), then water thoroughly mixed with organic Potassium fertilizer. The plant will sprout fruit beards en masse along the trunk."
+      },
+      {
+        "step": 4,
+        "title": "Protect fruit spurs & create bonsai shape",
+        "instruction": "Bend branches using plastic-coated aluminum wire while pliable. Always retain the spiky fruit beard clusters on the woody trunk for successive crops year-round."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why has my fig plant been lush and green for several years without bearing fruit?",
+        "answer": "There are 2 reasons: planting a seedling ordinary fig, or pampering it too much (excess nitrogen, watering fully year-round) so the plant only focuses on leaf growth without entering the reproductive stage. Apply the 10-day water restriction method combined with Potassium fertilization."
+      },
+      {
+        "question": "Are young fig fruits and fig leaves edible?",
+        "answer": "Sliced young fig fruits pickled in salt or eaten raw with fermented pork rind and fish salad are extremely delicious and aid digestion; young fig leaves with warts are traditionally used to wrap rolls."
+      }
+    ],
+    "monetization_tips": [
+      "Sticky rice fig bonsai in semi-cascading or upright stone-clinging styles loaded with fruit clusters have a commercial value ranging from hundreds of thousands to tens of millions of VND during Tet."
+    ],
+    "tags": [
+      "sticky rice fig bonsai",
+      "fig fruit forcing",
+      "four sacred animals",
+      "feng shui",
+      "five-fruit tray"
+    ]
+  },
+
+  'fruit-54': {
+    "common_name": "Vinh Long Sweet Marian Plum Grafted Potted Tree",
+    "aliases": [
+      "Thanh Tra Ngot",
+      "Marian Plum",
+      "Maprang"
+    ],
+    "description": "A famous bright yellow fruit specialty from the Binh Minh region (Vinh Long). The grafted sweet marian plum variety has a neat, beautiful canopy, striking pinkish-purple young shoots that taste amazing with salads, and ripe fruits with a mild mango fragrance, sweet flavor without a harsh sourness.",
+    "quick_answer": "Vinh Long Sweet Marian Plum (Bouea macrophylla) is a grafted mango-family fruit tree producing sweet, fragrant yellow fruits in large 80 - 100L pots. The tree prefers 6 - 8 hours of sun/day, loose soil with pH 5.5 - 6.5, watering every 2 days, and fruits after 2.5 - 3 years. Pay attention to pruning vigorous branches to keep the canopy low and prevent mango leaf hoppers when blooming.",
+    "growth_time": "2.5 - 3 years from grafted branch to first fruit crop",
+    "seasonality": {
+      "north": "Not recommended for outdoor planting during harsh northern winters.",
+      "central": "Grows well in South-Central Vietnam, keep moist during hot and windy seasons.",
+      "south": "Flowers in the dry season (December - February) and peaks harvest in March - May annually.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Sap from raw fruit peel and stems of Anacardiaceae family trees can cause mild skin irritation/itching in sensitive individuals."
+    },
+    "botanical_details": {
+      "family": "Anacardiaceae",
+      "native_range": "Southeast Asia, specialty of Binh Minh - Vinh Long Vietnam",
+      "active_compounds": [
+        "Beta-carotene & Vitamin C",
+        "Mangiferin & Antioxidant Polyphenols",
+        "Soluble dietary fiber"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "24C - 35C",
+      "pot_size": "Large pot or 80 - 100L container with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select the correct grafted Sweet Marian Plum variety",
+        "instruction": "Distinguish Sweet Marian Plum (elongated fruit, smooth orange-yellow skin when ripe, sweet taste) from sour marian plum. Always choose grafted trees from reputable nurseries to cut the waiting time for fruit in half."
+      },
+      {
+        "step": 2,
+        "title": "Prepare a 100L pot with sandy loam soil and open drainage base",
+        "instruction": "Mix 50% alluvial loamy soil + 20% smoked rice hulls + 20% composted cow manure/vermicompost + 10% coir. Elevate pot bases with bricks for drainage during the rainy season."
+      },
+      {
+        "step": 3,
+        "title": "Prune for an airy canopy & prevent flower pests",
+        "instruction": "After each harvest or when flushing new leaves, prune internal crowded twigs. When the tree prepares to bloom in the dry season, spray preventive Neem oil to avoid flower hoppers and thrips."
+      },
+      {
+        "step": 4,
+        "title": "Boost organic Potassium to help fruits sweeten and color nicely",
+        "instruction": "During the final 2 fruit-ripening months, apply fermented ripe banana liquid fertilizer every 15 days and bag fruit clusters to prevent fruit flies."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can young marian plum leaves be eaten raw?",
+        "answer": "Yes. Young marian plum leaf shoots have a very beautiful pinkish-purple color, a mildly sour and astringent taste, and are often picked by Westerners as raw greens to wrap savory pancakes or mix salads."
+      },
+      {
+        "question": "How long does it take for rooftop-planted marian plums to fruit in the southern climate?",
+        "answer": "With standard grafted trees, proper sunlight, and balanced nutrition in a 100L container, trees will start producing trial flowers in their 2nd or 3rd year."
+      }
+    ],
+    "monetization_tips": [
+      "Sweet marian plum is a seasonal specialty fruit with high market prices (60,000 VND - 120,000kg); potted grafted trees with striking purple young foliage are extremely eye-catching."
+    ],
+    "tags": [
+      "sweet marian plum",
+      "vinh long",
+      "mango family",
+      "potted grafted tree",
+      "mekong delta specialty"
+    ]
+  },
+
+  'fruit-55': {
+    "common_name": "Buddha's Hand Citron Tet Bonsai & Medicinal Plant",
+    "aliases": [
+      "Qua Phat Thu",
+      "Cam Ngon Tay Phat",
+      "Buddha's Hand"
+    ],
+    "description": "A citrus family plant featuring fruits split into multiple fingers spreading like the hand of Buddha, emitting a pure essential oil fragrance for months during Tet displays. Buddha's hand fruit peel is also a valuable medicinal herb treating phlegm cough, chest tightness, and bloating in Traditional Oriental Medicine.",
+    "quick_answer": "Buddha's Hand Bonsai (Citrus medica var. sarcodactylis) is a Tet ornamental fruit tree and precious medicinal plant rich in Limonene and Citral essential oils. The plant prefers 5 - 7 hours of sun/day, loose and well-draining soil with pH 5.5 - 6.5, watering every 2 days, and fruits year-round (actively forcing Tet crops from the 5th - 6th lunar months). Key factors are preventing red spider mites, leaf miners, and preventing young fruit drop.",
+    "growth_time": "12 - 18 months from grafted/layered plant to Tet display fruit crop",
+    "seasonality": {
+      "north": "Grows exceptionally well in the Northern Delta region (Dac So - Hoai Duc); autumn-winter weather helps fruits turn vibrant yellow right in time for Tet.",
+      "central": "Grows well in airy, windy locations, avoiding harsh sunlight that burns young fruit.",
+      "south": "Blooms and fruits year-round but ripens faster, requiring later flower-forcing timing than the North.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Citrus family plants are very susceptible to Huanglongbing (Greening) transmitted by Asian citrus psyllids; always buy disease-free seedlings and prevent vectors regularly."
+    },
+    "medical_info": {
+      "uses": [
+        "Regulate Qi and harmonize the liver, harmonize the stomach and relieve pain, resolve phlegm and stop coughing (according to Vietnamese Pharmacopoeia V)",
+        "Supports relief of phlegm coughs, chest tightness, bloating, nausea, and fragrance relaxes the mind"
+      ],
+      "folk_remedies": [
+        "Treating phlegm cough with Buddha's hand: Slice 15g fresh Buddha's hand thinly and steam double-boiler with 15g rock sugar for 20 minutes, drink warm water and eat the fruit slices."
+      ],
+      "preparation": [
+        "Slice and dry for herbal tea",
+        "Double-boiler steam with rock sugar"
+      ],
+      "toxicity_warning": "Individuals with Yin deficiency and internal heat (prone to flushes, dry mouth) should not consume too much dried Buddha's hand.",
+      "disclaimer": "Medicinal information referenced from Vietnamese Pharmacopoeia V, does not replace medical treatment."
+    },
+    "botanical_details": {
+      "family": "Rutaceae",
+      "native_range": "Southeast & East Asia, famous in Dac So (Hanoi)",
+      "active_compounds": [
+        "D-Limonene & Citral (fragrant fruit peel essential oil)",
+        "Hesperidin & Naringin (flavonoids)",
+        "Natural Coumarins (Citropten)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20C - 32C",
+      "pot_size": "Ceramic or cement pot with 45 - 55cm diameter and good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select disease-free grafted seedlings & prepare draining pots",
+        "instruction": "Choose healthy layered or grafted Buddha's hand plants free of leaf curl. Mix 45% alluvial loamy soil + 25% vermicompost/composted manure + 20% smoked rice hulls + 10% coir."
+      },
+      {
+        "step": 2,
+        "title": "Time fruit retention for Tet display blooms",
+        "instruction": "In the North, Buddha's hand flowers blooming in the 5th - 6th lunar months will produce large, beautiful yellow fruits just in time for Lunar New Year. Pinch and prune early-year flower batches so the plant concentrates energy on mid-year blooms."
+      },
+      {
+        "step": 3,
+        "title": "Fruit pruning to retain 1 - 2 long beautiful fingered fruits & prop branches",
+        "instruction": "When young fruits reach chicken-egg size, prune deformed fruits, retaining only 2 - 4 healthy ones distributed evenly around the canopy. Tie ropes to support fruit-bearing branches to prevent breakage when fruits weigh 0.8 - 1.5kg."
+      },
+      {
+        "step": 4,
+        "title": "Prevent leaf miners, red spider mites & harvest for medicine",
+        "instruction": "Spray Neem oil + garlic chili regularly whenever new flush emerges to treat leaf miners and red spider mites that scar fruit skin. After Tet display, slice, dry, or soak fruits in rock sugar for excellent cough treatment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Buddha's hand fruit used for after Tet since it has no juicy segments inside?",
+        "answer": "Although lacking juicy segments for fresh eating, the entire pith and peel of Buddha's hand are fragrant and benign: they can be sliced thin and soaked in rock sugar/honey for phlegm-relieving steam, dried for fragrant tea, or made into candied Buddha's hand."
+      },
+      {
+        "question": "How to keep potted Buddha's hand fruits fresh until after New Year's?",
+        "answer": "Place pots in a cool, airy place with mild sunlight, water the base moderately to maintain moisture (do not wet the fruits), and avoid placing them near hot incense burners."
+      }
+    ],
+    "monetization_tips": [
+      "A Buddha's hand bonsai pot with 3 - 5 long golden fingered fruits during Tet has a commercial value ranging from 1.5 million to over 5 million VND."
+    ],
+    "tags": [
+      "buddha's hand",
+      "tet bonsai",
+      "cough remedy",
+      "citrus family",
+      "dac so"
+    ]
+  },
+
+  'orn-39': {
+    "common_name": "Sanh & Si Bonsai",
+    "aliases": [
+      "Si Nhat",
+      "Sanh Nam Dien",
+      "Gua Tau",
+      "Chinese Banyan"
+    ],
+    "description": "A core symbol in traditional Vietnamese bonsai art (\"Nhat Sanh, Nhi Si...\"). The plant features glossy green leaves year-round, fierce vitality, and the ability to drop aerial roots that embrace rocks, creating majestic miniature ancient bonsai masterpieces.",
+    "quick_answer": "Sanh & Si Bonsai (Ficus microcarpa) is one of the most resilient artistic bonsai lines, distinguished by its drooping aerial roots embracing rocks. The plant prefers 4 - 6 hours of sunlight/day (tolerates strong filtered morning light), well-draining loamy soil with pH 6.0 - 7.0, and watering 1 time/day. The secret to miniaturizing leaves and developing dense branching is periodic pruning combined with defoliation (leaf stripping) during the growing season.",
+    "growth_time": "Grows year-round; 6 - 12 months to shape basic canopy structure from raw stock",
+    "seasonality": {
+      "north": "Grows vigorously from March to October; keep winter moisture moderate, avoid complete defoliation during severe cold spells.",
+      "central": "Tolerates sun and wind very well, highly suitable for rooftop gardening.",
+      "south": "Lush green year-round, aerial roots grow very fast during the humid rainy season.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "The white latex sap of the Ficus genus can cause mild irritation to sensitive skin and upset pets' stomachs if leaves are chewed; wear gloves during heavy pruning."
+    },
+    "botanical_details": {
+      "family": "Moraceae (Mulberry family)",
+      "native_range": "Southeast Asia & East Asia, native to Vietnam",
+      "active_compounds": [
+        "Plant Triterpenoids & Sterols",
+        "Flavonoids",
+        "Natural Latex"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 35C",
+      "pot_size": "Shallow rectangular or oval bonsai pots with a diameter of 30 - 60cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix root-gripping & well-draining bonsai potting media",
+        "instruction": "Mix 40% loamy soil or Akadama/baked clay + 30% fine Pumice/coal slag + 20% burnt rice husk + 10% vermicompost. This helps fibrous roots develop densely without rotting."
+      },
+      {
+        "step": 2,
+        "title": "Train aerial roots down to the pot surface or rock embrace",
+        "instruction": "During the humid season, use plastic straws or moist moss to guide aerial root tips from large branches down to touch the pot soil; once roots touch the soil, they lignify into thick, woody trunks creating an ancient tree shape."
+      },
+      {
+        "step": 3,
+        "title": "Prune and defoliate to reduce leaf size",
+        "instruction": "When branches grow past 6 - 8 leaves, cut back leaving only 2 leaf nodes. 1 to 2 times a year during warm seasons, mature leaves can be completely stripped, prompting the plant to flush out much smaller, thicker, and glossier new leaves."
+      },
+      {
+        "step": 4,
+        "title": "Control scale insects and thrips causing leaf curl",
+        "instruction": "Spray Neem oil periodically on the undersides of young leaves to prevent thrips from curling tender leaves (a very common si leaf curl issue)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Si bonsai survive inside a living room?",
+        "answer": "Ficus microcarpa can tolerate partial shade indoors for a short period, but if placed in a spot that is too dark, it will drop leaves en masse. Place it right next to a bright window or rotate it to a mild sunny balcony every 2 weeks."
+      },
+      {
+        "question": "How to treat si bonsai leaves when they curl up like cigarettes?",
+        "answer": "This is caused by the thrips species Gynaikothrips ficorum laying eggs and sucking sap, causing leaf margins to fold. Pluck off all curled leaves and destroy them, then thoroughly spray Neem oil 3 times at 5-day intervals."
+      }
+    ],
+    "monetization_tips": [
+      "Nam Dien Ficus and Taiwan Si trained in village or rock-attached penjing styles consistently hold the highest resale value among bonsai in Vietnam."
+    ],
+    "tags": [
+      "sanh si bonsai",
+      "gua tau",
+      "ficus microcarpa",
+      "aerial roots",
+      "ancient tree"
+    ]
+  },
+
+  'orn-40': {
+    "common_name": "Moth Orchid",
+    "aliases": [
+      "Ho Diep",
+      "Nu Hoang Cac Loai Lan",
+      "Moth Orchid"
+    ],
+    "description": "A premium orchid prized for Tet with the longest-lasting blooms (2 - 3 months), but often suffers root rot and dies post-Tet unless repotted from soft sphagnum moss into breathable pine bark and pruned for next season's spikes.",
+    "quick_answer": "Moth Orchid (Phalaenopsis amabilis) prefers 60% - 70% filtered light, breathable pine bark and charcoal media with pH 5.5 - 6.5, and watering only when roots turn silvery-gray (every 5 - 7 days). The secret to post-Tet rescue and triggering new flower spikes is cutting spent spikes, removing excessive moisture-retaining white sphagnum moss, replacing it with pine bark, and creating a 5C - 7C day-night temperature differential in autumn.",
+    "growth_time": "Recovers roots and leaves 4 - 6 months post-Tet; initiates new flower spikes toward year-end",
+    "seasonality": {
+      "north": "Natural day-night temperature drops in September - October prompt moth orchids to naturally set flower spikes for Tet.",
+      "central": "Hang in well-ventilated areas, absolutely providing shade against harsh midday sun.",
+      "south": "Vegetative leaf and root growth is very robust year-round; to trigger blooming, place in cool nighttime spots or use phosphorus-rich fertilizer.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "ABSOLUTELY avoid getting water pooled in the center leaf crown during late afternoons, as it causes crown rot and kills the plant in just 2 days."
+    },
+    "botanical_details": {
+      "family": "Orchidaceae (Orchid family)",
+      "native_range": "Southeast Asia, epiphytic orchids clinging to tree trunks",
+      "active_compounds": [
+        "CAM photosynthesis (absorbs CO2 at night, safe for bedrooms)",
+        "Completely non-toxic to dogs and cats (ASPCA)"
+      ],
+      "soil_ph": "5.5 - 6.5 (pine bark media)",
+      "ideal_temp": "18C - 28C (requires cool 16C - 18C nights for 3 weeks to trigger blooming)",
+      "pot_size": "Clear plastic pots with multiple side ventilation holes, 12 - 18cm in diameter"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Cut spent flower spikes & remove moisture-trapping moss plug",
+        "instruction": "When 80% of flowers have faded, use sterilized shears to cut the flower spike 3cm above the base (or cut above the 3rd sleeping node if the plant is very vigorous). Lift the plant out of its small plastic cup and completely remove the dense white sphagnum moss wrapping the roots."
+      },
+      {
+        "step": 2,
+        "title": "Trim rotten roots & repot with breathable pine bark",
+        "instruction": "Cut away soft, mushy, or hollow roots, keep firm green/silver roots, apply agricultural lime or cinnamon powder to cuts, and let dry for 1 day. Plant in a multi-hole pot using 80% pre-soaked, treated clean pine bark + 20% charcoal."
+      },
+      {
+        "step": 3,
+        "title": "Water based on root color & stimulate roots with Vitamin B1/aloe vera",
+        "instruction": "Water the media thoroughly only when observing that the roots inside the clear plastic pot have turned from green to silvery-white (typically every 5 - 7 days). Never spray water into the leaf crown."
+      },
+      {
+        "step": 4,
+        "title": "Induce mild thermal shock to trigger new season flower spikes",
+        "instruction": "When the plant has grown 2 - 3 large, healthy new leaves (typically in September - October), slightly reduce watering and place in a spot where nighttime temperatures are about 6C cooler than daytime, combined with organic phosphorus fertilizer to prompt spike emergence."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why are my moth orchid leaves wrinkled and limp like dog ears?",
+        "answer": "There are two contrasting possibilities with identical symptoms: chronic underwatering OR complete root rot from overwatering, preventing water uptake. Inspect through the clear plastic pot: if roots are dark brown and mushy, it is root rot requiring unpotting, root trimming, and repotting in fresh pine bark immediately."
+      },
+      {
+        "question": "Is it safe to place moth orchids in the bedroom?",
+        "answer": "Very safe! Moth orchids perform CAM photosynthesis, releasing oxygen at night, and are confirmed by the ASPCA to be completely non-toxic to children and pets."
+      }
+    ],
+    "monetization_tips": [
+      "Offering post-Tet orchid boarding, recovery, and re-blooming services is a highly lucrative business model in major cities."
+    ],
+    "tags": [
+      "moth orchid",
+      "post tet orchid care",
+      "orchid bloom booster",
+      "pet safe",
+      "phalaenopsis"
+    ]
+  },
+
+  'orn-41': {
+    "common_name": "Azalea Bonsai",
+    "aliases": [
+      "Do Quyen Do",
+      "Anh Son Hong",
+      "Azalea Bonsai"
+    ],
+    "description": "A prestigious spring flower that blooms so densely across the canopy it obscures the green foliage, highly favored for Tet holiday bonsai styling in Northern Vietnam and Da Lat. Azaleas require high soil acidity (pH 4.5 - 5.5) and cool air.",
+    "quick_answer": "Azalea Bonsai (Rhododendron simsii) stands out for its ability to bloom densely across the canopy in early spring in acidic soil (pH 4.5 - 5.5). The plant prefers partial shade with 3 - 4 hours of gentle sunlight/day, and requires regular moisture maintenance using lime-free water. YMYL & ASPCA warning: all parts of the azalea contain Grayanotoxin, which causes severe poisoning if ingested by humans or dogs and cats.",
+    "growth_time": "Established healthy growth after 3 months; blooms most profusely from January to April",
+    "seasonality": {
+      "north": "Fits the cool winter-spring climate of Northern Vietnam very well; summer heat above 35C requires 50% shade netting and a cool placement.",
+      "central": "Grows beautifully in Da Lat, the Central Highlands, and cool high-altitude mountain regions.",
+      "south": "Difficult to sustain through hot seasons in Ho Chi Minh City due to the lack of a cold winter and cool humidity.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "ASPCA TOXICITY WARNING: Azalea plants contain Grayanotoxin in leaves, flowers, and nectar; do not ingest flowers or allow pets to chew leaves (can cause vomiting, heart rhythm disorders)."
+    },
+    "botanical_details": {
+      "family": "Ericaceae (Heath family)",
+      "native_range": "East Asia and high-altitude mountains of Vietnam (Fansipan, Tam Dao, Da Lat)",
+      "active_compounds": [
+        "Grayanotoxin (andromedotoxin - natural plant defense toxin)",
+        "Anthocyanins & Quercetin"
+      ],
+      "soil_ph": "4.5 - 5.5 (strictly acidic, well-draining soil)",
+      "ideal_temp": "15C - 25C",
+      "pot_size": "Shallow, bottom-drained bonsai pots with a diameter of 25 - 35cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix specialized acidic soil media for the Ericaceae family",
+        "instruction": "Never use lime or limestone-mixed soil. Mix 40% Kanuma soil (or decomposed pine forest needle mold) + 30% pine bark nuggets/desalted coir + 20% Pumice stone + 10% vermicompost to maintain pH 4.5 - 5.5."
+      },
+      {
+        "step": 2,
+        "title": "Apply soft water continuously to maintain root moisture without drying the root ball",
+        "instruction": "Azalea roots are as fine as hair; if the root ball dries white for even 1 day, leaves will wither and drop, making recovery difficult. Water with rainwater or tap water left out to evaporate chlorine once a day at the base (do not spray directly onto blooming petals)."
+      },
+      {
+        "step": 3,
+        "title": "Promptly remove spent flowers & prune canopy in early summer",
+        "instruction": "As soon as flowers fade, pluck off old flower stems to prevent seed production which weakens the plant. Prune to shape a neat canopy before the 6th lunar month so the plant can set new buds for next Tet."
+      },
+      {
+        "step": 4,
+        "title": "Provide summer heat shading & atmospheric humidity",
+        "instruction": "During scorching summer days in the North, place pots under large tree canopies or 60% shade cloth, and set a tray of wet pebbles under the pot base to increase cool humidity."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do newly purchased azaleas for Tet drop all their leaves and dry out after only 2 weeks at home?",
+        "answer": "The most common reason is that the buyer forgot to water the delicate root ball adequately (which dries out very quickly in air-conditioned or living rooms) or watered flowers directly, inviting fungal attacks. Check root ball moisture daily with your finger."
+      },
+      {
+        "question": "How to maintain soil pH 5.0 for growing azaleas at home?",
+        "answer": "Once a month, dilute 1 teaspoon of apple cider vinegar (or mildly fermented rice wash water) in 2 liters of clean water to water and maintain a mildly acidic environment for the roots."
+      }
+    ],
+    "monetization_tips": [
+      "Ancient cascading azaleas or multi-colored Da Lat azaleas consistently rank among high-end Tet flowers in high demand."
+    ],
+    "tags": [
+      "hoa do quyen",
+      "azalea",
+      "tet bonsai",
+      "acidic soil",
+      "aspca warning"
+    ]
+  },
+
+  'orn-42': {
+    "common_name": "Moss Rose",
+    "aliases": [
+      "Hoa Muoi Gio",
+      "Sam Hoa",
+      "Moss Rose"
+    ],
+    "description": "An exceptionally easy-to-grow, resilient flower that tolerates 40C heat, perfect for beginner gardeners. Just stick a few small stem cuttings into a sandy pot, and after 20 days your west-facing balcony will burst into a multicolored floral carpet every morning.",
+    "quick_answer": "Moss Rose (Portulaca grandiflora) is a premier drought-tolerant, heat-loving succulent flower for west-facing balconies. The plant needs 6 - 8 hours of direct sunlight/day, fast-draining sandy loam soil with pH 6.0 - 7.0, watering every 2 - 3 days, and blooms 20 - 30 days after stem propagation. The secret to keeping plants blooming profusely and long-term is pruning older stems after 2 months and avoiding overwatering.",
+    "growth_time": "20 - 30 days after stem cuttings to vibrant blooming",
+    "seasonality": {
+      "north": "Blooms most profusely from March to October; winter cold slows flowering but plants survive if waterlogging is avoided.",
+      "central": "Tolerates Lao hot dry winds extremely well.",
+      "south": "Blooms brilliantly year-round under sunny balcony conditions.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "warning": "Do not water in the evening during rainy, humid weather as it easily causes succulent stems to rot; avoid shady locations lacking sun or flowers will fail to open."
+    },
+    "botanical_details": {
+      "family": "Portulacaceae (Purslane family)",
+      "native_range": "South America (Argentina, Brazil), widespread across Vietnam",
+      "active_compounds": [
+        "Betalains & Portulacaxanthin (vibrant floral pigments)",
+        "Flavonoids & Organic acids"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22C - 38C",
+      "pot_size": "Balcony hanging baskets or shallow rectangular trays 12 - 15cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix ultra-fast draining sandy soil",
+        "instruction": "Mix 40% sandy loamy soil + 30% coal slag/Perlite/burnt rice husk + 20% coir + 10% vermicompost. Moss rose strongly dislikes water-retaining clay soil."
+      },
+      {
+        "step": 2,
+        "title": "Direct stem propagation with 99% survival rate",
+        "instruction": "Cut 7 - 10cm stem lengths, insert 2 - 3cm deep into moist pot soil spaced 4 - 5cm apart. No need for prolonged shade rooting; place directly in mild morning sun for 2 days before moving to blazing sunlight."
+      },
+      {
+        "step": 3,
+        "title": "Water sparingly & catch morning sun",
+        "instruction": "Water only when the topsoil feels dry (about every 2 days). Ensure the plant receives full sun from 8 AM to 12 PM for petals to open fully and brilliantly."
+      },
+      {
+        "step": 4,
+        "title": "Rejuvenate the pot every 2 months through pruning",
+        "instruction": "When stems trail over the pot edges and flowers shrink, use shears to cut the entire clump back to 5cm above the soil line, topdress with vermicompost, and propagate cuttings into new pots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do my moss rose leaves grow very plump but produce zero flowers?",
+        "answer": "The plant lacks direct sunlight or receives excessive nitrogen (N) fertilizer. Move the pot to the sunniest balcony railing, cut back on nitrogen, and supplement with a little potassium banana peel tea."
+      },
+      {
+        "question": "How to treat white mealybugs clinging to moss rose stem axils?",
+        "answer": "Immediately prune off heavily infested branches, then spray with organic dish soap mixed with Neem oil during cool late afternoons twice at 4-day intervals."
+      }
+    ],
+    "monetization_tips": [
+      "Very easy to combine into multicolored hanging baskets or use as living ground cover around fruit trees on west-facing balconies."
+    ],
+    "tags": [
+      "moss rose",
+      "hoa muoi gio",
+      "west balcony",
+      "easy to grow",
+      "drought tolerant"
+    ]
+  },
+
+  'fruit-56': {
+    "common_name": "Huong Tich Apricot",
+    "aliases": [
+      "Mai Mo",
+      "Mo Trang Chua Huong",
+      "O Mai",
+      "Japanese Apricot"
+    ],
+    "description": "A famous fruit and spring ornamental flower tree native to the limestone mountains of Huong Son (Hanoi). The tree produces pure white, mildly fragrant flowers in late winter to early spring before the leaves emerge, followed by yellow, rosy-cheeked apricots traditionally used to make rock-sugar syrup for summer cooling or processed into o mai to relieve coughs.",
+    "quick_answer": "Huong Tich Apricot (Prunus mume) is both a fruit tree and a white-flowered bonsai that blooms profusely during Tet in northern mountainous regions. It prefers 5 - 6 hours of sun daily, loose and lightly calcareous well-draining soil with a pH of 6.0 - 7.0, moderate watering, and bears fruit in March - April. YMYL Warning: The seed kernels contain amygdalin, so never crack them open to eat raw.",
+    "growth_time": "2 - 3 years from grafted/layered plants to flower and fruit in large pots",
+    "seasonality": {
+      "north": "Very suitable for the 4-season climate of the North and Northwest (requires winter cold to drop leaves and induce flower buds).",
+      "central": "Suitable for cool high-altitude areas like Da Lat, the Central Highlands, or the North Central region.",
+      "south": "Difficult to flower and fruit in the southern plains due to the lack of a cold winter accumulating chill hours.",
+      "best_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "warning": "Never bite open apricot seeds to eat the raw kernel (the kernel contains amygdalin which can metabolize into cyanide causing poisoning); only use the fruit flesh."
+    },
+    "medical_info": {
+      "uses": [
+        "Aged rock-sugar soaked apricot juice to relieve heat, generate body fluids, quench thirst, and prevent summer heatstroke",
+        "O Mai (processed apricot fruit) helps astringe the lungs, relieve coughs, soothe hoarseness, and support digestion"
+      ],
+      "folk_remedies": [
+        "Cooling apricot juice: Mix 2 - 3 tablespoons of long-aged rock-sugar apricot syrup with filtered water and ice cubes for a refreshing summer drink."
+      ],
+      "preparation": [
+        "Soaked with rock sugar for a refreshing drink",
+        "Salted and sun-dried to make ginger o mai"
+      ],
+      "toxicity_warning": "Do not eat raw apricot kernels; individuals with severe stomach ulcers suffering from high acid reflux should not drink sour apricot juice on an empty stomach.",
+      "disclaimer": "Information is for culinary and herbal reference purposes, and does not replace professional medical advice."
+    },
+    "botanical_details": {
+      "family": "Rosaceae",
+      "native_range": "East Asia and northern mountainous regions of Vietnam (Huong Son, Son La)",
+      "active_compounds": [
+        "Citric Acid & Malic Acid (creates a refreshing sour taste)",
+        "Polyphenols & Chlorogenic acid",
+        "Amygdalin (concentrated only in the seed kernel)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "12 deg C - 26 deg C (requires a cool, cold winter to bloom)",
+      "pot_size": "Pot with a diameter of 40 - 50cm, depth of 35 - 40cm with fast drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select grafted saplings & exceptionally well-draining media",
+        "instruction": "Apricot roots hate waterlogging. Mix 40% sandy loam + 25% pumice stone/crushed coal slag + 20% earthworm vermicompost + 15% rice husk ash."
+      },
+      {
+        "step": 2,
+        "title": "Prune and shape branches after the fruit harvest season (May)",
+        "instruction": "After harvesting fruit in April - May, prune long branches and keep only short ones carrying buds for the next season. Provide shade against harsh afternoon sunlight in summer if temperatures exceed 37 deg C."
+      },
+      {
+        "step": 3,
+        "title": "Autumn-winter care to stimulate leaf drop and spring blooming",
+        "instruction": "From October to November when the weather turns chilly, reduce watering so the tree naturally sheds all old leaves and plumps up its pearly white flower buds just in time to welcome spring."
+      },
+      {
+        "step": 4,
+        "title": "Harvest yellow rosy-cheeked apricots for cooling syrup",
+        "instruction": "In lunar March - April, pick moderately ripe apricots (yellowish with a blush, still firm), wash them, soak in diluted saltwater, and layer in glass jars alternating with rock sugar to make summer cooling apricot juice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Huong Tich Apricot trees flower and fruit when grown in Ho Chi Minh City?",
+        "answer": "Very difficult. The Prunus mume variety requires a period of cold temperatures (below 15 deg C in winter) to break dormancy for flower buds, so the tree only fruits and flowers abundantly in the North, Northwest, and cool high-altitude plateaus like Da Lat."
+      },
+      {
+        "question": "What should I do if my soaked apricot jar develops a white film or turns into sour wine?",
+        "answer": "This happens because the jar or apricots still had unboiled water clinging to them and were not thoroughly dried, or there was too little sugar (standard ratio is 1kg apricots to 1kg sugar). Wipe each fruit dry and use boiling-water-rinsed glass jars dried upside down before soaking."
+      }
+    ],
+    "monetization_tips": [
+      "Long-aged rock-sugar soaked apricots and traditionally handcrafted Huong Tich apricot o mai are highly popular specialty gift items."
+    ],
+    "tags": [
+      "huong tich apricot",
+      "chua huong apricot",
+      "o mai",
+      "soaked apricot juice",
+      "northern bonsai"
+    ]
+  },
+
+  'fruit-57': {
+    "common_name": "Red Nep Gac Fruit Vine",
+    "aliases": [
+      "Gac Nep",
+      "Moc Miet Tu",
+      "Gac Fruit"
+    ],
+    "description": "A climbing vine prized for its fruit, known as the 'Fruit from Heaven' due to its lycopene and beta-carotene content being many times higher than that of tomatoes and carrots. Excellent for climbing rooftop trellises to shade top-floor ceilings, lowering indoor temperatures while yielding red fruits for sticky rice (xoi) and gac oil extraction.",
+    "quick_answer": "Red Nep Gac (Momordica cochinchinensis) is a perennial vine ideal for rooftop trellis shade, rich in lycopene and beta-carotene. It prefers 6 - 8 hours of sun daily, humus-rich well-draining soil with a pH of 6.0 - 7.0, and daily watering. The key to success is that Gac plants have separate male and female individuals, requiring both to be planted or grafted, along with hand pollination in the early morning.",
+    "growth_time": "6 - 8 months from planting female tuber cuttings to harvesting ripe red fruits",
+    "seasonality": {
+      "north": "Grows vigorously on trellises from March to October, with heavy harvesting of bright red ripe fruits from November to January just in time for Tet; in winter, cut back the base to let the tuber hibernate.",
+      "central": "Excellent for sun-shading trellises; ensure vines are securely tied to steel frames to withstand storms.",
+      "south": "Vines grow lush and flower year-round on rooftop trellises.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Gac seeds (Moc miet tu) contain natural toxicity: ABSOLUTELY do not eat raw Gac seeds or drink alcohol infused with Gac seeds on your own; Gac seed alcohol is strictly for external topical massage to treat swelling and bruises."
+    },
+    "botanical_details": {
+      "family": "Cucurbitaceae",
+      "native_range": "Southeast Asia, native to Vietnam",
+      "active_compounds": [
+        "Lycopene & Beta-carotene (ultra-high content in the red aril)",
+        "Alpha-Tocopherol (Vitamin E)",
+        "Moc miet tu saponin (present only in seed kernels - for external use)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22 deg C - 35 deg C",
+      "pot_size": "Large planting container or basin with a volume of 80 - 120L placed right at the base of rooftop trellises"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select the correct female tuber/cuttings & 1 male plant (or graft)",
+        "instruction": "Gac grown from seed has up to a 70% chance of turning out male with no fruit. Buy stem cuttings or tubers separated from heavy-fruiting female mother plants (you can graft a male branch directly onto a female trunk to save container space)."
+      },
+      {
+        "step": 2,
+        "title": "Plant in a 100L container & build a steel-framed trellis",
+        "instruction": "Mix 40% loam soil + 30% earthworm vermicompost/rotted manure + 15% rice husk ash + 10% coir dust. Train the vine straight up a 2.4m high trellis frame and pinch the growing tip at the trellis top to encourage lateral branching."
+      },
+      {
+        "step": 3,
+        "title": "Early morning hand pollination achieves >90% fruit set",
+        "instruction": "Female flowers have a small green fruit ovary beneath the flower calyx; male flowers have slender stalks without an ovary. Around 6:00 AM - 8:00 AM, pluck a freshly opened male flower, peel back the petals, and gently dab the yellow anthers onto the stigma of the female flower."
+      },
+      {
+        "step": 4,
+        "title": "Harvest deep red ripe fruit & prune to rejuvenate at year-end",
+        "instruction": "About 60 - 75 days after pollination, when the fruit turns brilliant red-orange, harvest it to cook sticky rice or extract Gac oil for weaning food. At the end of winter, trim old vines 40cm above the pot surface to trigger new shoots in spring."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does my Gac trellis grow lush and green with plenty of shade, but only drops flowers without producing any fruit?",
+        "answer": "This happens because you planted a male Gac plant (or have a female plant lacking male flowers and insect pollinators). Check if the flower has a small fruit ovary at the stem: if not, it is male — simply graft a bud from a female Gac branch onto the base, and it will bear fruit heavily next year."
+      },
+      {
+        "question": "Is homemade Gac oil made from the red aril safe for young children?",
+        "answer": "The red aril surrounding the seeds (Gac flesh) is extremely safe and rich in provitamin A. Simply discard all black seed kernels inside, steam or simmer on low heat with vegetable cooking oil to extract pure Gac oil."
+      }
+    ],
+    "monetization_tips": [
+      "Hand-pressed pure sticky Gac oil for baby weaning food and skin beauty fetches a very good price within mother-and-baby communities."
+    ],
+    "tags": [
+      "gac nep",
+      "rooftop vine",
+      "lycopene",
+      "beta-carotene",
+      "hand pollination"
+    ]
+  },
+
+  'orn-37': {
+    "common_name": "Five-Color Bonsai Paperflower",
+    "aliases": [
+      "Thai Bougainvillea",
+      "Hoa Giay Ngu Sac",
+      "Paperflower"
+    ],
+    "description": "An exceptional sun-loving and drought-resistant ornamental plant ideal for west-facing balconies, rooftops, and entrance gates in Vietnam. Utilizing a technique of grafting 5 vibrant colors (red, orange, yellow, pink, white) onto American bougainvillea rootstock combined with water-stress flower forcing, the plant blooms brilliantly throughout the sunny season and right in time for Tet.",
+    "quick_answer": "Five-Color Bonsai Paperflower (Bougainvillea glabra) is a top-tier drought-tolerant succulent-like blooming plant that flowers brilliantly year-round on west-facing balconies. It requires 6 - 8 hours of direct sun daily, fast-draining soil with a pH of 5.5 - 6.5, and watering every 2 - 3 days. The secret to forcing uniform blooms for Tet is pruning branch tips 55 - 60 days before Tet and water-stressing for 7 - 10 days until leaves droop slightly.",
+    "growth_time": "6 - 12 months to shape a bonsai canopy; 55 - 60 day flower-forcing cycle",
+    "seasonality": {
+      "north": "Force blooms for Tet starting in early lunar November; deep winter chills below 15 deg C require placing the plant in the sunniest spot to prevent bud drop.",
+      "central": "Blooms exceptionally vibrantly during the dry, hot Lao wind season.",
+      "south": "Blooms year-round; best during the dry season from December to April.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12
+      ],
+      "warning": "Paperflower stems and branches have sharp thorns; thorn sap can cause mild irritation during pruning, so wear thick gloves."
+    },
+    "botanical_details": {
+      "family": "Nyctaginaceae",
+      "native_range": "South America (Brazil), widely naturalized in Vietnam",
+      "active_compounds": [
+        "Betacyanin & Betaxanthin (vibrant pigments on bracts)",
+        "Pinitol (supports antioxidant activity)",
+        "Flavonoids"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22 deg C - 38 deg C",
+      "pot_size": "Bonsai container or ceramic pot with a diameter of 35 - 50cm with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Blend ultra-well-draining growing media for bonsai rootstock",
+        "instruction": "Mix 40% loam soil + 25% rice husk ash + 20% pumice stone/coal slag + 15% earthworm vermicompost. Line the bottom of the pot with a 3cm thick layer of lightweight gravel to ensure roots never waterlog."
+      },
+      {
+        "step": 2,
+        "title": "Place in maximum harsh sunlight (At least 6 hours/day)",
+        "instruction": "The more sunlight paperflowers receive, the deeper the flower color and the more abundant the blooms. If grown in shade, the plant will only produce lush green foliage without blooming."
+      },
+      {
+        "step": 3,
+        "title": "Pruning & water-stress technique to force heavy blooms (Crucial)",
+        "instruction": "55 - 60 days before the desired full bloom date, neatly prune the branch canopy, apply a light potassium-phosphorus fertilizer, and STOP watering for 7 - 10 days until leaves droop slightly and older leaves shed. Then, resume watering in small amounts gradually; flower buds will emerge densely at branch tips."
+      },
+      {
+        "step": 4,
+        "title": "Care to maintain long-lasting flower color without premature dropping",
+        "instruction": "Once flower buds clearly emerge, maintain moderate moisture at the base every 2 days (do not water too heavily all at once, which causes rapid flower drop and pushes new leaf growth)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does my five-color paperflower plant display only pinkish-purple colors overpowering the other colors?",
+        "answer": "Pink/purple varieties generally grow stronger than yellow, white, and orange ones. When pruning and shaping, trim back the aggressive purple branches shorter and allow the yellow, white, and orange grafted branches to grow longer so all 5 colors bloom in balance."
+      },
+      {
+        "question": "Are paperflowers toxic to dogs and cats if they accidentally nibble on the leaves?",
+        "answer": "According to the ASPCA, paperflowers are not in the heavy toxicity group causing fatalities, but thorn sap can cause mild mouth irritation or transient digestive upset; place pots high or trim lower thorns."
+      }
+    ],
+    "monetization_tips": [
+      "American bougainvillea grafted with multi-colored double flowers in cascade or upright literati styles command very high prices during the Lunar New Year."
+    ],
+    "tags": [
+      "five-color paperflower",
+      "sun-tolerant bonsai",
+      "tet flower forcing",
+      "west-facing balcony",
+      "bougainvillea"
+    ]
+  },
+
+  'orn-38': {
+    "common_name": "Thai Desert Rose Bonsai",
+    "aliases": [
+      "Desert Rose",
+      "Thai Adenium",
+      "Sua Sa Mac"
+    ],
+    "description": "A bonsai masterpiece featuring an artistic, bulbous swollen root caudex and clusters of vibrant double flowers. Desert roses tolerate extraordinary drought under blazing sun, requiring very little watering effort but demanding instant-draining media to prevent root rot during the rainy season.",
+    "quick_answer": "Thai Desert Rose Bonsai (Adenium obesum) is a standout drought-tolerant succulent featuring an artistic caudex and colorful double flowers. It requires 6 - 8 hours of full sun daily, ultra-draining sandy/pumice media with a pH of 6.0 - 7.0, and watering every 3 - 5 days. YMYL & ASPCA Warning: The white sap of the Desert Rose contains toxic cardiac glycosides if ingested; wear gloves when pruning and keep away from young children, dogs, and cats.",
+    "growth_time": "12 - 18 months to grow the caudex and shape; blooms continuously throughout the sunny season",
+    "seasonality": {
+      "north": "Vibrant from April to October; humid winter cold below 15 deg C causes deciduous dormancy, requiring stopped watering and shelter under a porch.",
+      "central": "Very well-suited to the intense heat of the Central region.",
+      "south": "Thrives exceptionally year-round; the rainy season requires elevated pots for complete drainage or shelter from prolonged downpours.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "TOXICITY WARNING (ASPCA): The white milky sap of the Desert Rose contains cardiac glycosides which are highly toxic if ingested by humans, dogs, or cats. Wear gloves when pruning branches and wash hands thoroughly."
+    },
+    "botanical_details": {
+      "family": "Apocynaceae",
+      "native_range": "East Africa and Arabian Peninsula, widely propagated in Thailand & Vietnam",
+      "active_compounds": [
+        "Cardiac glycosides (in plant sap - toxic if ingested)",
+        "Flavonoids & Triterpenoids"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "24 deg C - 38 deg C",
+      "pot_size": "Shallow, wide-mouthed pot with a diameter of 30 - 45cm to showcase the exposed root caudex"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Blend instant-draining desert growing media",
+        "instruction": "Never plant adiniums in 100% loam soil. Mix 40% screened pumice stone/coal slag + 25% rice husk ash + 20% coarse construction sand + 15% earthworm vermicompost. Water poured in must drain out completely within 3 seconds."
+      },
+      {
+        "step": 2,
+        "title": "Hang and elevate roots during annual routine repotting",
+        "instruction": "Each year at the start of the sunny season, pull the plant from the pot, wash off old soil, trim unsightly feeder roots, and hang the plant in a shaded area for 3 - 5 days to dry wounds before replanting, lifting the caudex 3 - 5cm higher to expose an attractive root base."
+      },
+      {
+        "step": 3,
+        "title": "Prune branches heavily to stimulate dense flower branching",
+        "instruction": "Cut back long-reaching branches, apply wound sealing paste or lime to cuts (wear gloves to avoid sap contact). After only 3 weeks, the plant will sprout 2 - 3 new shoots at each cut tip and bloom profusely."
+      },
+      {
+        "step": 4,
+        "title": "Prevent caudex rot in the rainy season using lime & Trichoderma",
+        "instruction": "During prolonged rainy spells, minimize watering to the absolute minimum. If soft, mushy spots are discovered on the caudex, use a sharp knife to carve out all rotted tissue down to healthy white flesh, apply potassium permanganate/agricultural lime, and let it dry completely for 1 week before replanting."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is my Thai desert rose's caudex soft and mushy or wrinkled?",
+        "answer": "If the caudex is wrinkled but still firm and hard, it's a sign of prolonged underwatering (a thorough soaking will plump it back up). Conversely, if the caudex is soft and mushy accompanied by a foul odor, it's suffering from root rot caused by waterlogging or fungal infection; you must unpot it and immediately cut away the rotted parts."
+      },
+      {
+        "question": "Can desert roses be grown indoors in an air-conditioned room?",
+        "answer": "They should not be grown long-term in enclosed rooms lacking sunlight because the plant will grow weak, spindly stems and rot at the caudex. Place them on a balcony receiving at least 5 - 6 hours of sun daily."
+      }
+    ],
+    "monetization_tips": [
+      "Thai desert roses grafted with multi-colored double flowers or featuring monstrous root caudexes carry high collectible value and are extremely resilient in hot, humid climates."
+    ],
+    "tags": [
+      "thai adenium",
+      "desert rose",
+      "desert bonsai",
+      "drought tolerant",
+      "aspca warning"
+    ]
+  },
+
+  'orn-43': {
+    "common_name": "Rangoon Creeper",
+    "aliases": [
+      "Day Giun",
+      "Quan Tu Hoa",
+      "Combretum indicum"
+    ],
+    "description": "A magnificent balcony and gate trellis climber featuring clusters of flowers that change through three magical colors in a single day (pure white in the evening, light pink in the morning, and deep red in the afternoon) accompanied by a rich, captivating fragrance and exceptional sun-shielding capability.",
+    "quick_answer": "Rangoon Creeper (Combretum indicum) is a vigorous climber notable for its fragrant, color-changing white-pink-red flower clusters and excellent western sun shading. The plant prefers 6 - 8 hours of sunlight per day, a soil pH of 6.0 - 7.0, watering every 1 - 2 days, and blooms after 6 - 9 months. YMYL note: Do not consume dried seeds in excessive amounts (contains quisqualic acid).",
+    "growth_time": "6 - 9 months from potted nursery plant to full trellis coverage and heavy blooming",
+    "seasonality": {
+      "north": "Blooms profusely from April to October; during the cold winter, the plant drops leaves to rest temporarily and flushes vigorous new growth in spring.",
+      "central": "Endures hot Foehn winds exceptionally well and quickly greens up balconies.",
+      "south": "Blooms continuously almost year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Do not chew or ingest fresh or roasted Rangoon Creeper seeds exceeding 5 - 10 seeds, as they contain quisqualic acid which can cause hiccups, nausea, and dizziness."
+    },
+    "botanical_details": {
+      "family": "Combretaceae",
+      "native_range": "Tropical Asia, native to Vietnam",
+      "active_compounds": [
+        "Quisqualic acid (deworming active ingredient in seed kernels)",
+        "Anthocyanins & Flavonoids (responsible for color-changing flowers)",
+        "Linalool aromatic essential oil"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22C - 36C",
+      "pot_size": "Large container with a diameter of 45 - 55cm or a built-in planter with a sturdy climbing trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select cutting/layered nursery plants (Dwarf or climbing variety)",
+        "instruction": "For small apartment balconies, prioritize dwarf Thai Rangoon Creeper varieties that do not stretch excessively; for rooftop trellises, choose traditional climbing varieties for ultra-fast shade coverage."
+      },
+      {
+        "step": 2,
+        "title": "Plant in a large container and train vines onto the trellis frame",
+        "instruction": "Mix 50% loamy soil + 20% vermicompost/rotted cow manure + 20% rice husk ash + 10% coir pith. Guide the vines to wrap around the steel frame or balcony cable system."
+      },
+      {
+        "step": 3,
+        "title": "Prune thin branches and pinch growing tips to stimulate terminal blooms",
+        "instruction": "Rangoon Creeper flowers bloom at the tips of semi-woody young branches. After each flowering cycle, cut back the spent flower tips by about 15 - 20cm to stimulate the branching of numerous new stems that will bloom simultaneously."
+      },
+      {
+        "step": 4,
+        "title": "Apply organic Potassium to encourage heavy, vibrant flower clusters",
+        "instruction": "Every 20 days, apply banana enzyme liquid or potassium-rich organic fertilizer, and maintain even moisture during intense sunny spells."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does the Rangoon Creeper grow very long vines but produce mostly foliage and few flowers?",
+        "answer": "This is due to insufficient sunlight (less than 4 hours of sun/day) or a lack of pruning and tip pinching, which causes the plant to continuously stretch its vines. Prune back the extending tips, move the plant to a sunnier location, and apply a phosphorus-potassium-rich fertilizer."
+      },
+      {
+        "question": "Will the roots of a rooftop planter-grown Rangoon Creeper damage concrete walls?",
+        "answer": "In a pot or a properly waterproofed built-in planter, it is completely safe; however, if planted directly into the ground right next to an old house foundation, the woody root system develops quite vigorously."
+      }
+    ],
+    "monetization_tips": [
+      "Highly sought after for designing fragrant floral archways or green cooling walls for apartment balconies and garden cafes."
+    ],
+    "tags": [
+      "rangoon creeper",
+      "balcony climber",
+      "fragrant color-changing flowers",
+      "sun tolerant",
+      "combretum indicum"
+    ]
+  },
+
+  'orn-44': {
+    "common_name": "Spider Plant",
+    "aliases": [
+      "Lan Chi",
+      "Mau Tu",
+      "Chlorophytum comosum"
+    ],
+    "description": "One of the most effective indoor air-purifying plants according to the NASA Clean Air Study (removing up to 90% of formaldehyde and carbon monoxide in test chambers) and certified 100% safe for dogs, cats, and young children by the ASPCA.",
+    "quick_answer": "Spider Plant (Chlorophytum comosum) is an indoor foliage plant notable for its formaldehyde-filtering capability per the NASA Clean Air Study and is completely non-toxic to pets (ASPCA). The plant prefers indirect indoor light for 2 - 3 hours/day, loose and well-draining soil with pH 6.0 - 7.0, watering every 2 - 3 days, and easily propagates from plantlets on runners. Note: Avoid tap water high in fluorine to prevent brown, burnt leaf tips.",
+    "growth_time": "Forms a beautiful cascading clump in 1 - 2 months; plantlets root in 7 days",
+    "seasonality": {
+      "north": "Lush and green year-round indoors and on covered balconies.",
+      "central": "Highly suitable for hanging in hallways, loggias, or on work desks.",
+      "south": "Grows rapidly and produces numerous runner plantlets year-round.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Although completely non-toxic to dogs and cats, cats often love chewing on spider plant leaves due to their swaying, dangling shape; hang them high if you want to keep the foliage pristine."
+    },
+    "botanical_details": {
+      "family": "Asparagaceae",
+      "native_range": "South Africa, globally popular as an indoor ornamental plant",
+      "active_compounds": [
+        "Filters formaldehyde, carbon monoxide & xylene (NASA Clean Air Study)",
+        "Natural saponins non-toxic to pets (ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "Hanging basket or desktop pot with a 15 - 22cm diameter and good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix a light, airy potting medium for hanging or desktop pots",
+        "instruction": "Mix 40% clean soil + 30% coir pith + 20% perlite/rice husk ash + 10% vermicompost. Spider plants have thick tuberous roots that store water very efficiently."
+      },
+      {
+        "step": 2,
+        "title": "Place in bright indirect light to avoid harsh sun scorching",
+        "instruction": "Place the pot near a window, on a work desk, or hang it beneath a tall canopy where there is bright indirect light (direct summer noon sun will fade the white stripes and scorch the leaves)."
+      },
+      {
+        "step": 3,
+        "title": "Water with settled water free of chlorine and fluorine",
+        "instruction": "Water every 2 - 3 days when the topsoil layer feels dry. A tip to prevent leaf tips from turning brown is to let tap water sit overnight to dissipate chlorine/fluorine or use filtered water."
+      },
+      {
+        "step": 4,
+        "title": "Propagate effortlessly from runner plantlets",
+        "instruction": "When the runners elongate and carry small plantlet clusters with pre-formed aerial roots, simply cut them off and plant them into moist soil or a hydroponic water vase to get a brand new pot."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do the tips of spider plant leaves often turn dry and black for about 1 - 2cm?",
+        "answer": "This is due to the plant's sensitivity to chlorine/fluorine in tap water, overly dry air in air-conditioned rooms, or excessive chemical fertilizer salts. Trim off the dried leaf tips diagonally with clean scissors and switch to watering with water that has been left to settle overnight."
+      },
+      {
+        "question": "Is it safe to grow spider plants in a home with cats and small children?",
+        "answer": "Completely safe! According to the ASPCA database, Chlorophytum comosum is one of the 100% safe (non-toxic) indoor air-purifying plant species for children, dogs, and cats alike."
+      }
+    ],
+    "monetization_tips": [
+      "Easily propagated in mass from a single mother clump into dozens of office hanging baskets or desktop hydroponic pots."
+    ],
+    "tags": [
+      "spider plant",
+      "lan chi",
+      "nasa clean air",
+      "pet safe",
+      "office plant"
+    ]
+  },
+
+  'orn-45': {
+    "common_name": "Golden Pothos",
+    "aliases": [
+      "Trau Ba Leo",
+      "Hoang Tam Diep",
+      "Golden Pothos"
+    ],
+    "description": "The world's most popular \"immortal\" indoor plant, famous for its resilient vitality in low-light offices and its ability to absorb VOCs (formaldehyde, benzene, xylene) according to NASA research. Can be grown in soil climbing a moss pole or cleanly cultivated hydroponically.",
+    "quick_answer": "Golden Pothos (Epipremnum aureum) is one of the easiest indoor foliage plants to grow, supporting VOC air filtration per the NASA Clean Air Study. The plant thrives under office lighting or indirect light, soil pH 6.0 - 6.8, and watering every 3 - 5 days. ASPCA note: Leaves and stems contain insoluble calcium oxalate crystals that cause mouth irritation if chewed by pets.",
+    "growth_time": "7 - 10 days to root when water-propagated; covers hanging baskets in 1 - 2 months",
+    "seasonality": {
+      "north": "Lush year-round indoors; during cold winters, limit heavy watering to prevent base root rot.",
+      "central": "Grows rapidly and is easy to grow in any indoor space or skylight atrium.",
+      "south": "Climbs vigorously and develops very large leaves when allowed to cling to a moist coir pole on a shaded balcony.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "PET WARNING (ASPCA): Belongs to the Araceae family containing calcium oxalate crystals; hang pots high out of reach of pets and young children who might put things in their mouths."
+    },
+    "botanical_details": {
+      "family": "Araceae",
+      "native_range": "Mo'orea Island (French Polynesia), globally popular",
+      "active_compounds": [
+        "Absorbs formaldehyde, benzene, toluene (NASA Clean Air Study)",
+        "Calcium oxalate raphide crystals (causes mucosal irritation if chewed or ingested)"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "18C - 32C",
+      "pot_size": "Hanging basket, 15 - 25cm tabletop pot, or hydroponic vase"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Super-fast propagation in water or moist soil",
+        "instruction": "Cut a pothos stem section with 2 - 3 leaf nodes (choose one with visible brown root bumps at the node). Submerge one node in a glass of clean water or gently bury it in moist potting mix, and white roots will emerge after 7 days."
+      },
+      {
+        "step": 2,
+        "title": "Mix breathable potting media to prevent indoor root rot",
+        "instruction": "Mix 35% clean soil + 30% chunky coir + 25% perlite/rice husk ash + 10% vermicompost. If growing hydroponically, submerge only 2/3 of the root system and change the water once a week."
+      },
+      {
+        "step": 3,
+        "title": "Adjust lighting to maintain attractive marble-yellow variegation",
+        "instruction": "The plant can survive in dark areas, but if placed near a window with bright indirect light (avoiding harsh sun), the golden flecks on the leaf blades will become much more vibrant."
+      },
+      {
+        "step": 4,
+        "title": "Pinch tips regularly to keep pots bushy and prevent bare bases",
+        "instruction": "When the vines grow too long and lose lower leaves near the base, trim off the long stems and replant them back into the center of the pot to create a full, rounded canopy."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do the leaves of an indoor Golden Pothos suddenly turn yellow one by one?",
+        "answer": "If the leaves are soft and mushy at the base, it is a sign of overwatering causing root rot; if the leaves turn solid green and lose their yellow speckles, it is due to insufficient lighting. Reduce watering frequency and gently wipe dust off the leaves."
+      },
+      {
+        "question": "Do pole-climbing Golden Pothos leaves grow as large as a Monstera?",
+        "answer": "Yes! In nature or when allowed to climb a moist moss pole on a shaded porch with indirect sunlight, Golden Pothos leaves can grow as large as an adult's hand and even develop lovely splits."
+      }
+    ],
+    "monetization_tips": [
+      "Easily propagated endlessly as green gifts or low-cost decor for green walls in offices and cafes."
+    ],
+    "tags": [
+      "golden pothos",
+      "hoang tam diep",
+      "pothos",
+      "nasa clean air",
+      "hydroponic"
+    ]
+  },
+
+  'orn-46': {
+    "common_name": "Areca Palm",
+    "aliases": [
+      "Cau Kieng Vang",
+      "Cau Nhat",
+      "Chrysalidocarpus lutescens"
+    ],
+    "description": "Ranking at the top of NASA's list for air purification capabilities (especially xylene and toluene from wall paint/printers) while acting as a \"natural biological humidifier\" for air-conditioned living rooms and offices, and is entirely safe for pets.",
+    "quick_answer": "Areca Palm (Chrysalidocarpus lutescens) is a top-tier air-purifying indoor plant per the NASA Clean Air Study, helping humidify air in air-conditioned rooms and 100% safe for cats and dogs (ASPCA). The plant prefers strong indirect light for 3 - 4 hours/day, well-draining soil with pH 6.0 - 6.8, and watering every 2 - 3 days. The secret to keeping leaf tips from drying and scorching is increasing surrounding humidity and using clean water low in mineral salts.",
+    "growth_time": "Grows steadily year-round; produces lush new fronds every 3 - 6 months",
+    "seasonality": {
+      "north": "Beautiful year-round; during dry winters in air-conditioned rooms, misting is needed to keep foliage humid.",
+      "central": "Place in lobbies or covered porches protected from harsh direct sun that scorches and yellows fronds.",
+      "south": "Grows extremely vigorously, easily propagated by clump division.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Do not place areca palms under direct harsh midday sun (unless acclimated to full sun since youth) as the leaves easily bleach, yellow, and sunburn."
+    },
+    "botanical_details": {
+      "family": "Arecaceae",
+      "native_range": "Madagascar, widely cultivated throughout Vietnam",
+      "active_compounds": [
+        "Removes xylene, toluene & formaldehyde (NASA Clean Air Study)",
+        "High biological transpiration rate helps balance air conditioning humidity",
+        "Contains no toxins (ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "20C - 32C",
+      "pot_size": "Elegant upright planter 30 - 45cm in diameter and 35 - 45cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix breathable, organic-rich soil for fibrous root systems",
+        "instruction": "Mix 45% loamy soil + 25% coir pith + 20% rice husk ash/pumice stone + 10% vermicompost. Line the bottom of the pot with a layer of lightweight gravel to ensure good drainage."
+      },
+      {
+        "step": 2,
+        "title": "Choose an indirect light location near a window or lobby",
+        "instruction": "Areca palms suit living room corners near glass windows with sheer curtains or porches with 3 hours of morning sun."
+      },
+      {
+        "step": 3,
+        "title": "Water with settled chlorine-free water and prune old outer fronds to the base",
+        "instruction": "Water every 2 - 3 days when the top 3cm of soil dries out (mist foliage in summer to help control spider mites). Use sharp shears to cut yellowed outer fronds flush to the base."
+      },
+      {
+        "step": 4,
+        "title": "Prevent mealybugs and spider mites in enclosed rooms",
+        "instruction": "Every 2 weeks, wipe dust off the fronds using a damp cloth diluted with neem oil to help the plant photosynthesize and filter fine dust effectively."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do areca palms placed in air-conditioned offices often develop dry, black leaf tips?",
+        "answer": "This is due to overly dry air-conditioned air or mineral salt accumulation from tap water/fertilizers. Place a tray of moist gravel beneath the pot, mist lightly each week, and flush the soil salts out with clean water every 2 months."
+      },
+      {
+        "question": "Are areca palms safe if the household keeps dogs and cats?",
+        "answer": "100% safe. The ASPCA lists Areca Palm in the Non-Toxic category for both dogs and cats."
+      }
+    ],
+    "monetization_tips": [
+      "A premier flagship corporate office plant for plant rental services, hotel lobbies, and living room decor."
+    ],
+    "tags": [
+      "areca palm",
+      "cau vang",
+      "nasa clean air",
+      "pet safe",
+      "natural humidifier"
+    ]
+  },
+
+  'herb-73': {
+    "common_name": "Spiny Amaranth",
+    "aliases": [
+      "Den Gai",
+      "Cay Den Gai",
+      "Rau Den Gai"
+    ],
+    "description": "A familiar traditional medicinal plant often grown to support the relief of bone and joint pain, spinal spurs, and to act as a diuretic and heat-clearing agent. The stems, young leaves, and roots are rich in Potassium, Rutin, Saponin, and mineral salts.",
+    "growth_time": "45 - 60 days from seed to harvest of stems and roots for medicinal use",
+    "tags": [
+      "spiny amaranth",
+      "bones and joints",
+      "spinal spurs",
+      "traditional medicinal plant",
+      "diuretic"
+    ],
+    "quick_answer": "Spiny Amaranth (Amaranthus spinosus) is a native medicinal plant of the Amaranthaceae family, prominent in folk remedies for bone and joint support and as a diuretic. It prefers 5-8 hours of sun/day, loose well-draining soil with pH 6.0-7.5, watering every 2-3 days, and harvesting after 45-60 days. Note: plant in a separate corner or wear thick gloves when harvesting due to sharp thorns at the leaf axils.",
+    "seasonality": {
+      "north": "Develops most strongly from March to October.",
+      "central": "Highly drought-tolerant, few pests.",
+      "south": "Grows year-round on sunny balconies or rooftops.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Leaf axils have pairs of sharp, hard thorns; keep pots away from children and always wear protective gloves when pruning or harvesting."
+    },
+    "medical_info": {
+      "uses": [
+        "Support for relieving bone and joint pain, back pain, and spinal degeneration according to folk experience",
+        "Heat-clearing, diuretic, and support for reducing mild swelling and inflammation"
+      ],
+      "folk_remedies": [
+        "Folk remedy for joint pain: Use 30-50g of dried stems and roots combined with 20g of Achyranthes bidentata (co xuoc) and 20g of Piper lolot (la lot), decocted with 1.2 liters of water down to 500ml, divided for daily consumption."
+      ],
+      "preparation": [
+        "Slice and dry to decoct with Achyranthes bidentata and Piper lolot",
+        "Crush and apply externally to swollen areas"
+      ],
+      "toxicity_warning": "Individuals with oxalate kidney stones, acute gout, pregnant women, or those with diarrhea due to cold stomach should not use it.",
+      "disclaimer": "Information is for folk reference only and does not replace a doctor's treatment regimen for bone and joint diseases."
+    },
+    "botanical_details": {
+      "family": "Amaranthaceae",
+      "native_range": "Tropical Americas, naturalized throughout Vietnam",
+      "active_compounds": [
+        "Rutin & Quercetin (flavonoids for vascular strength, anti-inflammatory)",
+        "Beta-sitosterol & Stigmasterol",
+        "Triterpenoid Saponins & Potassium nitrate"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Pot diameter 30-35cm, depth 25-30cm for strong root development"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Direct sowing on loose soil",
+        "instruction": "Sprinkle seeds on soil mix (50% topsoil + 30% coconut coir + 20% vermicompost), cover with a thin 0.3cm layer of soil, and mist lightly."
+      },
+      {
+        "step": 2,
+        "title": "Thinning for healthy plants & large roots",
+        "instruction": "When plants are 10cm tall, thin to 2-3 plants per 30cm pot to ensure thick stems and deep root development."
+      },
+      {
+        "step": 3,
+        "title": "Maximize sun & limit watering when mature",
+        "instruction": "Place in the sunniest spot on the rooftop. Once mature, water only every 2-3 days (when the soil surface is dry) to concentrate medicinal compounds."
+      },
+      {
+        "step": 4,
+        "title": "Harvesting the whole plant for drying",
+        "instruction": "After 2-3 months, pull the whole plant (or cut above the base for regrowth), wash off soil, slice, and dry for storage in airtight bags."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should people with calcium oxalate kidney stones consume much Spiny Amaranth?",
+        "answer": "Caution is advised. Species in the Amaranthaceae family often contain natural oxalic acid, so those with a history of calcium oxalate kidney stones or acute gout should not consume it frequently."
+      },
+      {
+        "question": "Are the young tips of Spiny Amaranth edible like regular amaranth?",
+        "answer": "They can be boiled or used in soups if very young and before thorns harden, but most people grow it primarily for the stems and roots for medicinal use."
+      }
+    ],
+    "monetization_tips": [
+      "Growing a trio of bone-health medicinal plants at home (Spiny Amaranth + Achyranthes bidentata + Piper lolot) is very practical for families with elderly members."
+    ]
+  },
+
+  'herb-74': {
+    "common_name": "Stonebreaker",
+    "aliases": [
+      "Diep Ha Chau",
+      "Cho De Rang Cua",
+      "Diep Ha Chau Dang",
+      "Tran Chau Thao"
+    ],
+    "description": "A top-tier herb in Eastern medicine for liver-clearing, cooling, and protecting liver cells thanks to the Lignan pair Phyllanthin and Hypophyllanthin. Easily identified by the tiny round fruits growing in rows under the leaves.",
+    "growth_time": "45 - 60 days from seed to harvest when fruits appear under leaves",
+    "tags": [
+      "stonebreaker",
+      "liver cooling",
+      "phyllanthin",
+      "heat clearing"
+    ],
+    "quick_answer": "Stonebreaker (Phyllanthus urinaria) is a medicinal plant of the Phyllanthaceae family containing Phyllanthin and Hypophyllanthin, which help clear heat, protect liver cells, and act as a diuretic. It prefers 4-6 hours of sun/day, loose moisture-retaining soil with pH 5.8-6.8, daily watering, and harvest after 45-60 days. Note: Do not drink as a daily water substitute for long periods due to its cooling nature, which may cause cold stomach and low blood pressure.",
+    "seasonality": {
+      "north": "Grows and develops most strongly from March to October.",
+      "central": "Develops well in spring-summer; keep soil evenly moist.",
+      "south": "Grows year-round, self-seeds and regenerates very quickly.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Stonebreaker has a bitter taste and strong cooling (cold) properties: absolutely do not abuse by drinking continuously for more than 2-3 weeks without a break to avoid digestive disorders and blood pressure issues."
+    },
+    "medical_info": {
+      "uses": [
+        "Clear liver, benefit bile, support lowering liver enzymes, and protect liver cells (according to preclinical pharmacological studies and traditional medicine)",
+        "Support diuretic, detoxifying, and reducing heat-related acne"
+      ],
+      "folk_remedies": [
+        "Support liver cooling (use in short 7-10 day cycles): Decoction of 15-20g dried Stonebreaker with 600ml water reduced to 300ml, divided into 2 doses after meals."
+      ],
+      "preparation": [
+        "Dry and lightly roast before decocting",
+        "Combine with Cat's Whiskers (Ca gai leo) in traditional formulas"
+      ],
+      "toxicity_warning": "CONTRAINDICATED for pregnant women (may cause uterine contractions), people with weak spleen/stomach or diarrhea, and people with low blood pressure.",
+      "contraindications": [
+        "Pregnant women",
+        "People with low blood pressure, cold constitution"
+      ],
+      "disclaimer": "Liver patients (Hepatitis B/C, cirrhosis) must follow their specialist's treatment regimen and should not stop Western medication on their own."
+    },
+    "botanical_details": {
+      "family": "Phyllanthaceae",
+      "native_range": "Tropical Asia, native to Vietnam",
+      "active_compounds": [
+        "Phyllanthin & Hypophyllanthin (Lignan compounds for liver protection)",
+        "Corilagin & Geraniin (hydrolyzable tannins)",
+        "Flavonoids (Quercetin, Rutin)"
+      ],
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "22C - 34C",
+      "pot_size": "Rectangular tray or pot diameter 25-30cm, depth 15-20cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow seeds from ripe fruit or transplant clean seedlings",
+        "instruction": "Take the tiny round fruits from under mature leaves, crush gently, mix with fine sand, and spread on the surface of moist soil (or transplant seedlings found in the garden)."
+      },
+      {
+        "step": 2,
+        "title": "Mix moist, well-draining substrate",
+        "instruction": "Mix 50% topsoil + 30% coconut coir + 20% vermicompost. Seeds will germinate quickly after 7-10 days if kept moist."
+      },
+      {
+        "step": 3,
+        "title": "Provide mild to moderate sun & remove weeds",
+        "instruction": "Place in a spot with 4-6 hours of sun/day, water daily. Identify correctly by the reddish stem and rows of round seeds under leaves (avoid confusion with spurge or wood sorrel)."
+      },
+      {
+        "step": 4,
+        "title": "Harvest the whole plant when fruits are present",
+        "instruction": "After 50-60 days, cut at the base (or pull up with roots), wash, dry in the shade until crisp, then store in a glass jar for short-term use."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which is more potent: the red-stemmed (bitter) or green-stemmed (sweet) variety?",
+        "answer": "The red-stemmed Stonebreaker (Phyllanthus urinaria) is generally recognized by Pharmacopoeias and studies to contain higher levels of Phyllanthin and bitter compounds than the green-stemmed type (Phyllanthus amarus), though both are used for liver health."
+      },
+      {
+        "question": "Should healthy people drink Stonebreaker tea daily to prevent liver disease?",
+        "answer": "No, do not drink it as a substitute for water daily. According to Eastern medicine practitioners, healthy individuals without liver/biliary indications who use it long-term may experience spleen/stomach weakness, bloating, loose stools, and fatigue."
+      }
+    ],
+    "monetization_tips": [
+      "Organic, shade-dried Stonebreaker combined with Cat's Whiskers (Ca gai leo) makes a liver-detox herbal tea highly sought after in the market."
+    ]
+  },
+
+  'herb-75': {
+    "common_name": "Voi Tree",
+    "aliases": [
+      "Cay Voi",
+      "Voi Nep",
+      "Cleistocalyx operculatus"
+    ],
+    "description": "A traditional woody plant associated with the rustic 'Voi water' drink of the Vietnamese people. The leaves and buds are rich in Tannins, Flavonoids, and antibacterial essential oils that help stimulate digestion, support blood sugar stabilization after meals, and eliminate uric acid.",
+    "growth_time": "6 months after planting cuttings/seedlings to reach harvestable size",
+    "tags": [
+      "voi leaves",
+      "voi buds",
+      "wellness tea",
+      "digestion",
+      "blood sugar"
+    ],
+    "quick_answer": "Voi Tree (Syzygium nervosum) is a woody medicinal plant of the Myrtaceae family, notable for buds and leaves rich in Flavonoids and Polyphenols that support digestion and blood sugar stabilization. It prefers full sun (6-8 hours/day), loose soil with pH 5.5-6.5, watering every 2 days, and harvesting leaves after 6 months in a large pot. Tip: Prune the top to create a dwarf canopy under 1.5m for more young leaves.",
+    "seasonality": {
+      "north": "Native plant, highly tolerant of cold and heat; sprouts new growth strongly in spring and summer.",
+      "central": "Tolerates sun and wind well on large rooftops.",
+      "south": "Grows fast year-round, evergreen canopy.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Do not drink strong Voi water on an empty stomach as it may stimulate gastric acid secretion, causing stomach discomfort or dizziness."
+    },
+    "medical_info": {
+      "uses": [
+        "Stimulate digestion, prevent bloating after greasy meals",
+        "Support reduction of post-meal blood sugar, uric acid, and mild lipid levels",
+        "Strong fresh Voi leaf decoction used externally to support treatment of impetigo, acne, and mild skin fungus"
+      ],
+      "folk_remedies": [
+        "Wellness Voi bud tea: Use 10-15g of dried buds, wash, and steep in 1 liter of boiling water in a thermos for 15 minutes; drink after meals."
+      ],
+      "preparation": [
+        "Steep dried Voi buds as tea",
+        "Ferment dried leaves to brew water",
+        "Boil fresh leaves for external skin wash"
+      ],
+      "toxicity_warning": "Do not drink very strong Voi water on an empty stomach; individuals who are very thin, anemic, or iron-deficient should avoid drinking it strong right before meals as tannins may slightly reduce iron absorption.",
+      "disclaimer": "Information is for nutritional and medicinal reference, not a replacement for diabetes or gout medication."
+    },
+    "botanical_details": {
+      "family": "Myrtaceae",
+      "native_range": "Vietnam, Southern China, and Southeast Asia",
+      "active_compounds": [
+        "2',4'-Dihydroxy-6'-methoxy-3',5'-dimethylchalcone (DMC - antioxidant, supports blood sugar)",
+        "Polyphenols & Tannins",
+        "Beta-sitosterol & Flavonoids"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20C - 35C",
+      "pot_size": "Large pot diameter 45-55cm or 80-100L container on rooftops"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Choose Voi Nep cuttings or seedlings",
+        "instruction": "Prioritize 'Voi Nep' variety (small, slender, light green-yellow leaves, mild fragrance, not as astringent as the large-leaf 'Voi Te'). Choose grafted or layered plants for earlier budding."
+      },
+      {
+        "step": 2,
+        "title": "Plant in large pots to keep canopy dwarf",
+        "instruction": "Mix 50% alluvial soil + 25% rice husk ash + 15% vermicompost/manure + 10% coconut coir. Plant in a pot at least 45cm in diameter."
+      },
+      {
+        "step": 3,
+        "title": "Prune tops to control height & stimulate leaves",
+        "instruction": "When the plant reaches 1.2m, prune the main top to encourage lateral branching and a rounded canopy, making it easier to harvest leaves and buds."
+      },
+      {
+        "step": 4,
+        "title": "Ferment leaves or dry buds for daily tea",
+        "instruction": "Wash fresh leaves and crush slightly or ferment (pile up for 2-3 days until brown) to reduce raw smell and improve sweetness, then steep in boiling water for 15 minutes."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which is better and more fragrant: fresh Voi leaf water or fermented dried leaf water?",
+        "answer": "Fermented leaves (piled in a moist heap for 2-3 days until brown, then dried) have a mild, sweet, and pleasant aroma, lacking the raw, grassy smell of fresh leaves and are gentler on the stomach."
+      },
+      {
+        "question": "Does drinking Voi bud tea really help reduce uric acid or support diabetes?",
+        "answer": "Many pharmacological studies (such as those by the National Institute of Nutrition and international journals on the DMC compound in Syzygium nervosum buds) note that Voi bud extract helps inhibit alpha-glucosidase, slowing post-meal blood sugar spikes and supporting lipid metabolism, though it only plays a supportive role alongside a scientific diet."
+      }
+    ],
+    "monetization_tips": [
+      "Clean, naturally dried Voi Nep buds from organic plants have a stable market price and year-round consumer demand."
+    ]
+  },
+
+  'herb-76': {
+    "common_name": "Hoan Ngoc",
+    "aliases": [
+      "Xuan Hoa",
+      "Nhat Nguyet",
+      "Cay Con Khi"
+    ],
+    "description": "A garden medicinal plant that is extremely easy to propagate by cuttings, thriving even in semi-shaded balcony corners. Hoan Ngoc leaves are rich in Flavonoids, Beta-sitosterol, and Saponins; in folk medicine, a few fresh leaves are often chewed to soothe digestive disorders and mild colitis.",
+    "growth_time": "60 days after cutting propagation to harvest semi-mature leaves",
+    "tags": [
+      "hoan ngoc",
+      "xuan hoa",
+      "digestion",
+      "shade tolerant",
+      "cuttings"
+    ],
+    "quick_answer": "Hoan Ngoc (Pseuderanthemum palatiferum) is an Acanthaceae herb famous in medicinal gardens for supporting digestive stability and mild colitis. It prefers partial shade (3-4 hours of sun/day), loose soil with pH 6.0-7.0, watering every 2 days, and leaf harvest after 2 months of propagation. Key factor: avoid waterlogging to prevent root rot and do not exceed the recommended chewing dosage.",
+    "seasonality": {
+      "north": "Develops strongly in spring-summer-autumn; growth slows in cold winter but remains green.",
+      "central": "Very suitable for balconies with roofs or under large trees.",
+      "south": "Green year-round, nearly 100% cutting survival rate.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "warning": "Distinguish clearly from 'White Hoan Ngoc' (light green leaves, most commonly used) and do not abuse by chewing more than 10-14 leaves/day for long periods."
+    },
+    "medical_info": {
+      "uses": [
+        "Support soothing digestive disorders, mild diarrhea, stomach aches, and chronic colitis",
+        "Crush and apply externally to support stopping bleeding from small wounds or soothing swelling"
+      ],
+      "folk_remedies": [
+        "Support mild digestive disorders: Wash 5-7 fresh Hoan Ngoc leaves, chew thoroughly with a pinch of salt 30 minutes before meals."
+      ],
+      "preparation": [
+        "Chew fresh washed leaves",
+        "Dry and decoct for tea"
+      ],
+      "toxicity_warning": "Does not completely replace medication for acute digestive diseases or severe chronic conditions; individuals with low blood pressure should use small doses and monitor body reactions.",
+      "disclaimer": "Information is for folk reference; if diarrhea persists or fever occurs, seek medical attention."
+    },
+    "botanical_details": {
+      "family": "Acanthaceae",
+      "native_range": "Vietnam and Southeast Asia",
+      "active_compounds": [
+        "Beta-sitosterol & Stigmasterol",
+        "Lupeol & Betulin (anti-inflammatory triterpenoids)",
+        "Flavonoids & Polyphenols"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20C - 32C",
+      "pot_size": "Pot diameter 25-35cm, depth 25cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Propagate semi-mature cuttings for fast rooting",
+        "instruction": "Cut a 15-20cm semi-mature stem with 3-4 nodes, remove lower leaves, keep only 2 top leaves, and insert 5cm deep into moist soil."
+      },
+      {
+        "step": 2,
+        "title": "Mix clean, well-draining soil",
+        "instruction": "Mix 45% topsoil + 30% coconut coir + 15% rice husk ash + 10% vermicompost. Place in a shaded area for the first 10 days to root."
+      },
+      {
+        "step": 3,
+        "title": "Prune to keep a compact bush for balconies",
+        "instruction": "When the plant is 40-50cm tall, prune the top to encourage branching. Water every 2 days when the soil surface is dry, add vermicompost monthly."
+      },
+      {
+        "step": 4,
+        "title": "Harvest semi-mature leaves correctly",
+        "instruction": "Select clean, semi-mature leaves from the middle layer (not too young, not too old/withered), wash with diluted salt water before chewing or decocting."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many Hoan Ngoc leaves should I chew when having digestive disorders?",
+        "answer": "According to folk experience, adults usually wash 5-7 fresh leaves, chew thoroughly with a few grains of salt, and swallow the juice (pulp can also be swallowed) twice a day before meals; do not consume too many at once."
+      },
+      {
+        "question": "Can Hoan Ngoc grow indoors near a window?",
+        "answer": "Yes. Hoan Ngoc is very shade-tolerant; just place it near a window or loggia with 3-4 hours of strong diffused light/day for lush green leaves."
+      }
+    ],
+    "monetization_tips": [
+      "Very suitable for growing as a lush indoor ornamental bush, serving as both a dust-filtering plant and a source of emergency digestive medicine at home."
+    ]
+  },
+
+  'orn-47': {
+    "common_name": "Balcony Hanging Petunia",
+    "aliases": [
+      "Trailing Petunia",
+      "Hanging Bell Flower",
+      "Petunia"
+    ],
+    "description": "The queen of balcony hanging baskets, featuring soft, cascading waterfalls of flowers in vibrant colors (purple, pink, red, star-striped). They bloom continuously throughout spring and summer if pruned correctly and watered carefully at the base to avoid bruising the delicate petals.",
+    "quick_answer": "Petunia (Petunia x atkinsiana) is a prominent balcony trailing hanging basket flower featuring hundreds of brilliant trumpet-shaped blossoms. Plants prefer 4 - 6 hours of sunlight daily, loose nutrient-rich soil with pH 5.5 - 6.5, and direct watering at the base every day. The secret to keeping baskets blooming densely without bare bases is pinching off spent flowers with their calyxes and pruning regularly.",
+    "growth_time": "60 - 75 days from seeds, or 20 days from seedlings transplanted to hanging baskets until full bloom",
+    "seasonality": {
+      "north": "Blooms most brilliantly from October to May of the following year (prefers cool spring-winter weather).",
+      "central": "Grows beautifully in Autumn - Winter - Spring; protect from heavy storms that can snap tender stems.",
+      "south": "Choose double petunias or heat-tolerant varieties, hanging them under a porch with morning sun and away from heavy rain.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Petunia petals are very delicate; never use a high-pressure hose directly on flower faces, and avoid prolonged heavy rain which causes base leaves to rot."
+    },
+    "botanical_details": {
+      "family": "Solanaceae",
+      "native_range": "South America (global commercial hybrids)",
+      "active_compounds": [
+        "Anthocyanins & Petunidin (distinctive purple-blue pigments)",
+        "Flavonoids",
+        "Non-toxic to dogs and cats (ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15C - 28C",
+      "pot_size": "Hanging basket with 22 - 28cm diameter and good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare light, moist-retentive soil mix for hanging baskets",
+        "instruction": "Mix 35% treated coconut coir + 30% clean soil + 20% rice husk ash/Perlite + 15% earthworm compost. Lightweight pots ensure balcony hook safety."
+      },
+      {
+        "step": 2,
+        "title": "Pinch the growing tips when young to create a lush, round canopy",
+        "instruction": "When seedlings develop 5 - 6 pairs of leaves and begin stretching stems, pinch off the main growing tips to stimulate the plant to produce multiple side branches that spread evenly over the basket rim."
+      },
+      {
+        "step": 3,
+        "title": "Water close to the base in the morning & supply continuous bloom nutrients",
+        "instruction": "Part leaves gently and water directly into the base soil every early morning, avoiding wetting the flowers. Because petunias produce heavy blooms, apply diluted organic fertilizer (banana peel tea/worm compost) every 7 - 10 days."
+      },
+      {
+        "step": 4,
+        "title": "Pluck spent flowers down to the stem (Deadheading) to stimulate new buds",
+        "instruction": "Daily, pinch off withered flowers along with the green calyx beneath the stem so the plant does not set seeds, channeling all energy into flushing out a new wave of flower buds."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did my newly bought petunia basket bloom heavily, but after 1 month only blooms sparsely at the ends of long stems?",
+        "answer": "This is due to a lack of fertilizer to support flowering and failure to remove spent flowers or prune long, leggy stems. Cut back the old sparse stems by about 1/3, fertilize with worm compost + banana tea, and the plant will flush out new blooming shoots within 2 weeks."
+      },
+      {
+        "question": "Are petunias safe for pets?",
+        "answer": "Yes, according to the ASPCA, Petunias are non-toxic to dogs and cats."
+      }
+    ],
+    "monetization_tips": [
+      "Best-selling hanging flower line for Tet holidays and decorating apartment balconies or cafes."
+    ],
+    "tags": [
+      "petunia",
+      "hanging basket",
+      "balcony",
+      "pet safe",
+      "tet flowers"
+    ]
+  },
+
+  'orn-48': {
+    "common_name": "Baby Rubber Plant",
+    "aliases": [
+      "American Pepper",
+      "Radiator Plant",
+      "Peperomia"
+    ],
+    "description": "A feng shui desk plant symbolizing longevity, robust health, and enduring bonds. It features thick, succulent, glossy green round leaves year-round, tolerates office air conditioning exceptionally well, and is confirmed by the ASPCA to be 100% non-toxic to young children and pets.",
+    "quick_answer": "Baby Rubber Plant (Peperomia obtusifolia) is a thick-leafed succulent office desk plant that tolerates low light well and is completely non-toxic to dogs, cats, and small children (ASPCA). Plants prefer fluorescent office lighting or bright indirect light, extremely well-draining soil with pH 6.0 - 7.0, and light watering every 4 - 6 days. The critical success factor is avoiding overwatering to prevent black stem rot in succulent tissues.",
+    "growth_time": "Forms lush green clumps year-round; leaf/stem cuttings root in 2 - 3 weeks",
+    "seasonality": {
+      "north": "Thrives year-round on work desks; reduce watering frequency to every 7 days during humid spring seasons.",
+      "central": "Protect from harsh midday sunlight shining directly through glass windows, which can scorch and yellow leaves.",
+      "south": "Lush and green year-round in air-conditioned office environments.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Fleshy stems and leaves are highly sensitive to root rot; water only when the soil is completely dry 3 - 4cm deep."
+    },
+    "botanical_details": {
+      "family": "Piperaceae",
+      "native_range": "Florida, Mexico, and the Caribbean",
+      "active_compounds": [
+        "Succulent leaves retain natural moisture to withstand AC environments",
+        "Free of calcium oxalate or toxins (100% ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 28C",
+      "pot_size": "Ceramic desk pot with drainage hole, 12 - 18cm diameter"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare semi-succulent, fast-draining potting mix",
+        "instruction": "Mix 35% clean soil + 30% Perlite/Pumice + 25% small pine bark/coconut coir + 10% earthworm compost. Always choose pots with drainage holes at the bottom."
+      },
+      {
+        "step": 2,
+        "title": "Place on a desk with indirect light or LED lighting",
+        "instruction": "Plants thrive under 8 - 10 hours of office fluorescent lighting daily or near a bright window (avoid harsh direct outdoor sunlight)."
+      },
+      {
+        "step": 3,
+        "title": "Water sparingly & check leaf elasticity (Pro tip)",
+        "instruction": "When rubber plant leaves remain firm and crisp, the plant is not thirsty; apply moderate water (about 100 - 150ml for a 15cm pot) every 5 days only when the soil surface is completely dry."
+      },
+      {
+        "step": 4,
+        "title": "Propagate simply via leaf or stem tip cuttings",
+        "instruction": "Cut a healthy leaf with a 2cm stem or a shoot tip with 2 leaves, insert into moist sand or coconut coir in a ventilated shaded spot, and new baby plants will sprout after 3 weeks."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is this Baby Rubber Plant the same as Bryophyllum (Kalanchoe pinnata)?",
+        "answer": "No. Although sometimes misnamed, this desk Rubber Plant is Peperomia obtusifolia (family Piperaceae, smooth round leaves without teeth, no plantlets on leaf margins), whereas Bryophyllum is Kalanchoe pinnata (leaf margins have teeth that produce plantlets)."
+      },
+      {
+        "question": "Is the baby rubber plant toxic if small children or cats accidentally bite the leaves?",
+        "answer": "Completely non-toxic! According to the ASPCA, Peperomia obtusifolia is extremely friendly and safe for families with young children and pets."
+      }
+    ],
+    "monetization_tips": [
+      "Best-selling feng shui gift plant (\"Wishes for Lasting Health\") in desk plant shops."
+    ],
+    "tags": [
+      "baby rubber plant",
+      "peperomia",
+      "office desk plant",
+      "pet safe",
+      "feng shui"
+    ]
+  },
+
+  'space-20': {
+    "common_name": "Mini Rooftop Greenhouse & Insect Netting System",
+    "aliases": [
+      "Mini Rooftop Greenhouse",
+      "Insect-Proof Net House",
+      "Urban Greenhouse"
+    ],
+    "description": "A modular steel-framed mini greenhouse construction solution (6 - 12m2) right on urban townhouse rooftops: UV-resistant PE film roofing prevents acid rain from cracking and rotting melons and strawberries, combined with 50-mesh insect-proof side netting that blocks 100% of fruit flies and whiteflies without chemical pesticides.",
+    "quick_answer": "Mini Rooftop Greenhouse (6 - 12m2) uses 27 - 34mm galvanized steel frames covered with 150-micron PE film roofing and 50-mesh side netting to protect plants from heavy rain, caterpillars, and fruit flies. Thanks to 4-sided net convection ventilation, internal temperatures do not become stuffy. The critical success factor is anchoring steel frames securely against rooftop windstorms and including a roof vent window to release hot air.",
+    "growth_time": "Completed installation in 1 - 2 weekend days; durable service life of 5 - 7 years",
+    "seasonality": {
+      "north": "During severe cold winters, closing the side tarps effectively retains heat for growing net melons and cherry tomatoes.",
+      "central": "Pay attention to anchoring steel cable bracing to withstand category 10 - 12 windstorms or design quick-release roof film options for typhoon warnings.",
+      "south": "Rainy season provides absolute protection for berries, strawberries, and net melons against root rot and fruit splitting.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Do not build a fully sealed 4-sided nylon greenhouse on tropical rooftops because internal temperatures will skyrocket above 48C and kill plants; all 4 surrounding walls must use breathable insect netting."
+    },
+    "botanical_details": {
+      "family": "Urban Protected Cultivation Engineering",
+      "native_range": "Rooftops of townhouses with areas from 10m2 and up",
+      "active_compounds": [
+        "150-micron UV-resistant PE film (Israel/Thailand)",
+        "32 - 50 mesh insect netting (blocks fruit flies, thrips, whiteflies)",
+        "Galvanized steel pipe frame + C-channel & zigzag spring wire for film tensioning"
+      ],
+      "soil_ph": "Suitable for all potting media for melons, strawberries, cherry tomatoes, and leafy greens",
+      "ideal_temp": "22C - 35C (well-ventilated through 4 mesh walls)",
+      "pot_size": "Compound area 2m x 3m (6m2) or 3m x 4m (12m2), roof peak height 2.5m"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Erect galvanized steel frame & secure base plates against wind",
+        "instruction": "Use 27mm or 34mm galvanized steel pipes connected with T-joints or cross fittings. Secure frame bases firmly to brick masonry planters or rooftop parapet walls using heavy-duty steel anchor bolts."
+      },
+      {
+        "step": 2,
+        "title": "Install arched PE film roof with a heat-release ridge vent",
+        "instruction": "Design an arched or slanted roof with a convective air gap at the ridge (about 30cm wide with netting) to let rising hot air escape. Secure the PE film using C-channels and plastic-coated steel zigzag wires for extreme tautness."
+      },
+      {
+        "step": 3,
+        "title": "Enclose 4 surrounding walls with 50-mesh insect netting",
+        "instruction": "Wrap the 4 walls with white 50-mesh insect netting that allows 85% light transmission while blocking 100% of egg-laying moths, fruit flies, and Asian citrus psyllids."
+      },
+      {
+        "step": 4,
+        "title": "Set up drip irrigation & manual pollination inside",
+        "instruction": "Install a timed drip irrigation system inside the greenhouse. Note that for fruiting crops requiring insect pollination (net melons, squashes), you must perform manual morning pollination since bees cannot fly inside the netting."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a rooftop greenhouse get stuffier than the outdoors at noon?",
+        "answer": "If only the roof is covered with PE film and the 4 surrounding walls use breathable insect netting combined with a roof ridge vent, internal temperatures only exceed the outdoors by 1 - 2C while completely avoiding rain damage."
+      },
+      {
+        "question": "How much does it cost to DIY a 6m2 mini rooftop greenhouse?",
+        "answer": "Buying galvanized pipes, connectors, PE film, and 50-mesh netting for assembly yourself brings total costs to between 2,800,000 VND and 4,200,000 VND."
+      }
+    ],
+    "monetization_tips": [
+      "Enables successful cultivation of high-value, ultra-picky crops like Japanese net melons, Korean strawberries, and Shine Muscat grapes directly on urban rooftops year-round."
+    ],
+    "tags": [
+      "mini greenhouse",
+      "rooftop",
+      "insect netting",
+      "growing melons",
+      "fruit fly prevention"
+    ]
+  },
+
+  'space-21': {
+    "common_name": "Non-Circulating Balcony Hydroponic System",
+    "aliases": [
+      "Kratky Hydroponics",
+      "Electricity-Free Hydroponics",
+      "Pump-Free Balcony Garden"
+    ],
+    "description": "Professor Bernard Kratky's smart balcony hydroponic growing method from the University of Hawaii requires NO water pump, NO electricity, and makes NO noise. A single filling of nutrient solution supplies lettuce and greens from planting until harvest.",
+    "quick_answer": "Kratky Non-Circulating Hydroponics is a balcony vegetable growing model requiring no electric pumps, naturally creating an air-root zone as water levels drop. Simply use a light-blocked 20L container, solution pH 5.8 - 6.5, and harvest after 30 - 35 days. The critical rule is NEVER fill the container completely to submerge the air roots once plants mature.",
+    "growth_time": "Installed in 30 minutes; harvest first batch of greens after 25 - 35 days",
+    "seasonality": {
+      "north": "Extremely effective for lettuce, sweet mustard greens, and bok choy from September to April.",
+      "central": "Place in a shaded ventilated spot with 4 hours of morning sun, wrap storage containers in reflective silver insulation to prevent water heating.",
+      "south": "Thrives year-round with water spinach, green mustard greens, and basil.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Never use clear plastic containers without black lining because sunlight entering the water will trigger green algae growth and kill roots; also ensure no gaps allow mosquitoes to lay eggs."
+    },
+    "botanical_details": {
+      "family": "Passive Kratky Hydroponics",
+      "native_range": "Invented at the University of Hawaii (CTAHR), widely applied on apartment balconies",
+      "active_compounds": [
+        "A+B Hydroponic nutrient solution (600 - 900 PPM)",
+        "Natural air-pocket zone nourishing root oxygen (Air-root zone)"
+      ],
+      "soil_ph": "5.8 - 6.5",
+      "ideal_temp": "20C - 28C (solution temperature)",
+      "pot_size": "Dark foam boxes or plastic storage bins of 18 - 25L for 6 - 8 leafy green net pots"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare dark-colored containers & drill lid holes for net pots",
+        "instruction": "Use dark plastic bins or foam boxes lined with black plastic bags (blocking 100% of light entering water to prevent algae). Drill 6 - 8 circular holes on the lid to snugly fit 5cm hydroponic net pots, spaced 15cm center-to-center."
+      },
+      {
+        "step": 2,
+        "title": "Pre-sprout seedlings in rockwool until roots reach 3cm",
+        "instruction": "Sow lettuce or mustard seeds into moist rockwool cubes in a seedling tray for 10 - 12 days until plants have 2 - 3 true leaves and white roots protruding 3cm through the sponge bottom."
+      },
+      {
+        "step": 3,
+        "title": "Mix nutrient solution once to submerge 1cm of net pot bases",
+        "instruction": "Pour clean water into the bin, mix A+B hydroponic nutrients to 700 PPM, and adjust pH to 6.0 so water levels touch exactly 1cm of the plastic net pot bottoms when seedlings are placed."
+      },
+      {
+        "step": 4,
+        "title": "Let plants grow naturally & follow the rule NOT to submerge air roots",
+        "instruction": "As plants grow and drink water, the airspace created above nurtures oxygen-absorbing roots. If water runs too low near harvest, top up with plain water only to half the original height to avoid suffocating air roots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will standing, un-aerated water cause vegetable roots to rot?",
+        "answer": "No, this is Professor Kratky's brilliant principle: as water levels drop matching plant consumption, roots remaining in the moist airspace above automatically convert into 'oxygen-absorbing roots', while lower submerged roots absorb nutrients."
+      },
+      {
+        "question": "How do you keep mosquitoes from laying larvae in static hydroponic bins?",
+        "answer": "Simply cut lid holes to fit net pots snugly (no gaps) and seal container lids tightly; mosquitoes will have no access to lay eggs."
+      }
+    ],
+    "monetization_tips": [
+      "Investment cost is only about 100,000 VND per bin, uses zero electricity, ideal for apartment balconies lacking outdoor electrical outlets."
+    ],
+    "tags": [
+      "static hydroponics",
+      "kratky",
+      "electricity-free",
+      "apartment balcony",
+      "clean vegetables"
+    ]
+  },
+
+  'recycle-20': {
+    "common_name": "Container Potting Soil Regeneration with Trichoderma & Vermicompost",
+    "aliases": [
+      "Tai Tao Dat Cu",
+      "Xu Ly Dat Trong Lai",
+      "Phuc Hoi Gia The Chau"
+    ],
+    "description": "The ultimate solution for urban gardeners whose potted soil has become hardened, nutrient-depleted, and prone to fungal pathogens after 2 to 3 growing seasons. Transform 100% of discarded old soil into a loose, nutrient-rich potting medium teeming with beneficial microorganisms in just 14 days using a sun-drying, lime/Trichoderma, and vermicompost process.",
+    "quick_answer": "Regenerating old potted soil is carried out in 4 steps over 14 days: pick out rotted roots, sun-dry for 2 days and mix with agricultural lime (or heat treat) to kill pathogens, then compost with 20% vermicompost, 20% rice husk ash/coir, and Trichoderma antagonistic fungi. The crucial secret is never mixing Trichoderma simultaneously with quicklime; leave at least 5 to 7 days between applications.",
+    "growth_time": "Complete soil recovery composting in 10 - 14 days",
+    "seasonality": {
+      "north": "Best soil sun-drying during dry, sunny spells; during humid rainy seasons, compost in tied sacks placed under a shelter.",
+      "central": "Abundant sunshine helps eliminate fungal pathogens in old soil extremely fast.",
+      "south": "Cover soil bags securely with a tarp during the rainy season to prevent nutrient runoff.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "ABSOLUTELY DO NOT mix Trichoderma antagonistic fungi directly at the exact moment of spreading agricultural lime, because the high alkaline pH of lime will kill all beneficial microorganisms."
+    },
+    "botanical_details": {
+      "family": "Soil Microbiome & Urban Substrate Recycling",
+      "native_range": "Applicable to all rooftop gardens and apartment balconies",
+      "active_compounds": [
+        "Trichoderma harzianum / viride antagonistic fungi (inhibits Fusarium and Phytophthora fungi)",
+        "Humic & Fulvic acid (in vermicompost)",
+        "Agricultural lime CaCO3 (balances acidic soil pH)"
+      ],
+      "soil_ph": "Brings acidic old soil (< 5.0) back to the standard 6.2 - 6.8 range",
+      "ideal_temp": "25 C - 35 C during microbial composting",
+      "pot_size": "Woven plastic sack or 50 - 100L composting bin"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Screen out old roots & preliminary sun-drying for pathogen control",
+        "instruction": "Dump old soil onto a tarp, pick out all rotted plant roots (especially if the previous plant suffered from wilt or nematodes), break apart soil clumps, and sun-dry under harsh sunlight for 2 - 3 days."
+      },
+      {
+        "step": 2,
+        "title": "De-acidify with agricultural lime powder (If the old plant had fungal issues)",
+        "instruction": "Mix in a small handful of agricultural lime powder (about 30g for a 20kg bag of soil), lightly moisten, and let sit for 5 - 7 days for the soil pH to stabilize."
+      },
+      {
+        "step": 3,
+        "title": "Supplement aeration & organic nutrients",
+        "instruction": "After 7 days, blend into the old soil: 20% vermicompost (or well-rotted manure) + 15% rice husk ash + 15% leached coconut coir to recreate an airy structure."
+      },
+      {
+        "step": 4,
+        "title": "Inoculate Trichoderma fungi & compost for 7 days before replanting",
+        "instruction": "Dissolve 20g of Trichoderma preparation in 5 liters of clean water, evenly water into the mixed soil pile (moisture should hold tightly when squeezed without water dripping), put into a loosely tied sack in a shaded spot for 7 days before starting a new crop."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can planting soil from a previous plant that died of root rot or bacterial wilt be regenerated for reuse?",
+        "answer": "If plants suffered from mild fungal wilt, it can be fully regenerated through thorough sun-drying + lime + double-dose Trichoderma. Specifically, if the soil is heavily infected with bacterial wilt (Ralstonia) in solanaceous crops (tomatoes, peppers), treat it by ultra-dry solarization or only use it to grow plants from different families (such as leafy greens, ornamental flowers)."
+      },
+      {
+        "question": "How often should soil be regenerated?",
+        "answer": "For short-term leafy greens, dump and remix the soil after every 2 - 3 harvests; for long-term fruit trees, lightly till the top 15cm of surface soil annually to replace and supplement with vermicompost + Trichoderma."
+      }
+    ],
+    "monetization_tips": [
+      "Save 100% of the cost of buying heavy new bags of soil and the labor of hauling waste soil down from high-rise apartments."
+    ],
+    "tags": [
+      "tai sinh dat cu",
+      "trichoderma",
+      "trun que",
+      "xu ly dat trong",
+      "tai che"
+    ]
+  },
+
+  'culinary-19': {
+    "common_name": "Psidium guajava & Syzygium nervosum Herbal Infusion",
+    "aliases": [
+      "Tra La Oi Non",
+      "Tra Giam Duong Huyet",
+      "Tra La Oi La Voi"
+    ],
+    "description": "A wellness beverage combining two highly accessible leaves from urban rooftops: young guava leaf buds (rich in Quercetin, Polyphenols, and Tannins to help slow post-meal sugar absorption and soothe mild diarrhea) along with fresh/dried voi leaves and buds (supporting digestion and lowering blood lipids).",
+    "quick_answer": "Young Guava & Voi Leaf Tea is brewed from 5 - 7 fresh young guava leaf buds (or 10g dried) combined with 10g of voi leaves steeped in 1 liter of boiling water for 15 minutes. Rich in Quercetin and Polyphenols, it aids digestion, soothes the stomach, and slows post-meal blood sugar spikes. Note: do not drink it too strong on an empty stomach or if suffering from severe constipation.",
+    "growth_time": "Preparation & tea brewing in 15 minutes",
+    "seasonality": {
+      "north": "Drink warm after meals year-round, especially good in the cold season when digestive disorders are common.",
+      "central": "Use cool or warm after high-fat meals.",
+      "south": "Abundant source of Taiwanese guava leaf buds and voi leaves on rooftops year-round.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Due to its high natural tannin content, individuals with chronic constipation or iron deficiency anemia should not drink strong guava leaf tea continuously for many days."
+    },
+    "botanical_details": {
+      "family": "Myrtaceae (Myrtle Family - Guava & Voi)",
+      "native_range": "Balcony and rooftop gardens across Vietnam",
+      "active_compounds": [
+        "Quercetin & Guaijaverin (guava leaf flavonoids helping inhibit alpha-glucosidase)",
+        "Tannins (astringent effect on intestinal mucosa)",
+        "DMC & Polyphenols (from voi leaves)"
+      ],
+      "soil_ph": "6.0 - 6.5",
+      "ideal_temp": "Steep in boiling water at 90 C - 100 C for 10 - 15 minutes",
+      "pot_size": "Ceramic teapot or 1-liter thermos"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Harvest clean young guava leaf buds & home-grown voi leaves",
+        "instruction": "Pick about 7 - 10 pesticide-free, medium-mature young guava leaves (from the Taiwanese Guava tree on the balcony) and 5 - 7 dried voi leaves (or 10g dried voi buds)."
+      },
+      {
+        "step": 2,
+        "title": "Initial processing by light pan-roasting or crushing fresh leaves",
+        "instruction": "Wash leaves with diluted salt water and rinse with clean water. If you want a milder fragrance and less astringent taste, shred the guava leaves, let them wither, and lightly pan-roast them on a hot pan for 3 minutes."
+      },
+      {
+        "step": 3,
+        "title": "Brew tea at the correct temperature to retain Polyphenols",
+        "instruction": "Put all ingredients into a teapot or thermos, pour in 1 liter of boiling water (95 C - 100 C), cover tightly, and steep for 15 minutes until the water turns an amber-yellow color with a mild fragrance."
+      },
+      {
+        "step": 4,
+        "title": "Enjoy 20 - 30 minutes after meals",
+        "instruction": "Sip warm after main meals by about 20 - 30 minutes to aid digestion and stabilize postprandial blood sugar. A slice of fresh ginger can be added during the cold season."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can drinking guava leaf tea replace diabetes medications for diabetic patients?",
+        "answer": "NO. Guava leaf tea is merely a supportive beverage that helps slow down carbohydrate absorption after meals through polyphenol compounds that mildly inhibit digestive enzymes. Diabetics must still strictly use medication and monitor blood sugar as prescribed by their doctor."
+      },
+      {
+        "question": "How can young guava leaf buds be used to treat acute diarrhea at home?",
+        "answer": "According to folk experience, when experiencing loose stools due to mild coldness in the abdomen, chewing 5 - 7 washed young guava leaf buds with a few grains of salt (or decocting them into a strong tea to drink) helps stop diarrhea quickly; however, if diarrhea is accompanied by high fever or lasts more than 2 days, seek medical attention immediately."
+      }
+    ],
+    "monetization_tips": [
+      "Utilize pruned leaf trimmings from rooftop guava trees to produce organic cold-dried guava bud filter tea bags."
+    ],
+    "tags": [
+      "tra la oi",
+      "la voi",
+      "duong huyet",
+      "tieu hoa",
+      "tra duong sinh"
+    ]
+  },
+
+  'forest-19': {
+    "common_name": "Cat Ba National Park - UNESCO Biosphere & Marine Reserve",
+    "aliases": [
+      "VQG Cat Ba",
+      "Quan Dao Cat Ba",
+      "Bao Ton Vooc Cat Ba"
+    ],
+    "description": "Located on Cat Ba Island (Cat Hai District, Hai Phong City) with a total area of 17,362 hectares (including limestone island forests and adjacent marine areas), Cat Ba National Park is the core zone of the UNESCO World Biosphere Reserve and the Ha Long Bay - Cat Ba Archipelago World Natural Heritage. This is the only home on Earth for the critically endangered Cat Ba Langur.",
+    "quick_answer": "Cat Ba National Park, spanning 17,362 hectares in Hai Phong, is a World Natural Heritage and UNESCO Biosphere Reserve prominent for its tropical rainforest ecosystem on Karst limestone islands, mangrove forests, and coral reefs. It protects over 1,500 plant species (including rare kim giao and lat hoa trees) and is the sole habitat of the Cat Ba Langur (Trachypithecus poliocephalus).",
+    "growth_time": "Forest ecosystem on marine Karst limestone mountains formed over millions of years",
+    "seasonality": {
+      "north": "The best weather to explore the Cat Ba forest ecosystem is from April to October; winters are chilly with little rain.",
+      "central": "Not directly applicable.",
+      "south": "Not directly applicable.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Strictly prohibit all wildlife hunting, coral breaking, or entering the strictly protected cliff habitats of the Cat Ba Langur."
+    },
+    "botanical_details": {
+      "family": "Tropical Rainforest Ecosystem on Karst Limestone Islands & Coral Reefs",
+      "native_range": "Cat Hai District, Hai Phong City, Vietnam",
+      "active_compounds": [
+        "Ancient Kim Giao forest (Nageia fleuryi) on Ngu Lam peak",
+        "Endemic limestone vegetation & Phu Long mangrove forest",
+        "Cat Ba Langur conservation (Trachypithecus poliocephalus)"
+      ],
+      "soil_ph": "Humus soil on Karst limestone base pH 6.5 - 7.5",
+      "ideal_temp": "16 C - 32 C",
+      "pot_size": "World Heritage Nature Reserve (No container cultivation)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Conserve the endemic Kim Giao forest ecosystem on limestone mountains",
+        "instruction": "The Kim Giao forest (Nageia fleuryi) grows naturally on the limestone mountain range of Ngu Lam peak, forming a year-round green canopy and preserving precious fresh water resources for the island."
+      },
+      {
+        "step": 2,
+        "title": "Strictly protect the Cat Ba Langur (White-headed Langur) population",
+        "instruction": "One of the world's rarest endemic primates, with fewer than 100 individuals remaining in the wild, living on steep coastal limestone cliffs of Lan Ha Bay."
+      },
+      {
+        "step": 3,
+        "title": "Connect terrestrial forest - mangrove - coral reef corridors",
+        "instruction": "The interconnected ecosystem from highland timber forests down to Phu Long mangroves and seagrass beds, coral reefs in the bay creates a rich marine food chain."
+      },
+      {
+        "step": 4,
+        "title": "Develop responsible ecotourism & community monitoring",
+        "instruction": "Visitors exploring the Ngu Lam peak trekking routes, Quan Y cave, and Ao Ech are guided to protect the environment by not littering plastic and maintaining quietness."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is the Cat Ba Langur considered one of the most endangered primates in the world?",
+        "answer": "Because Trachypithecus poliocephalus is an endemic species existing exclusively on Cat Ba Island (nowhere else in the wild on Earth). Thanks to strict conservation efforts by the National Park and the Cat Ba Langur Conservation Project, population numbers are recovering positively."
+      },
+      {
+        "question": "What is special about Ao Ech located on the mountain peak in Cat Ba National Park?",
+        "answer": "Ao Ech is a natural freshwater lake located at a high altitude amidst limestone mountain forests, notable for its population of water-submerged trees growing in the center of the lake, creating a unique and stunning landscape in northern Vietnam."
+      }
+    ],
+    "monetization_tips": [
+      "Kim Giao forest trekking ecotourism, Lan Ha Bay kayaking, and Cat Ba wild flower honey generate sustainable livelihoods for island residents."
+    ],
+    "tags": [
+      "vqg cat ba",
+      "unesco",
+      "vooc cat ba",
+      "rung kim giao",
+      "hai phong"
+    ]
+  },
+
+  'forest-20': {
+    "common_name": "Phu Quoc National Park - Kien Giang UNESCO Biosphere Reserve",
+    "aliases": [
+      "VQG Phu Quoc",
+      "Rung Nguyen Sinh Phu Quoc",
+      "Khu DTSQ Kien Giang"
+    ],
+    "description": "Spanning 31,422 hectares in the northern part of pearl island Phu Quoc (Kien Giang Province), Phu Quoc National Park is a rare island primary forest conservation area that maintains an intact tropical evergreen broad-leaved forest structure, while protecting coral reefs and seagrass beds that harbor the rare Dugong.",
+    "quick_answer": "Phu Quoc National Park, covering 31,422 hectares within the Kien Giang World Biosphere Reserve (UNESCO 2006), protects an island primary forest ecosystem with over 1,160 plant species (including Dipterocarps, Venven, Agarwood, and wild myrtle) and marine seagrass beds sheltering Dugongs. The dry season from November to April is the best time to explore.",
+    "growth_time": "Island rain forest ecosystem formed over hundreds of thousands of years",
+    "seasonality": {
+      "north": "Not directly applicable.",
+      "central": "Not directly applicable.",
+      "south": "Dry season (November - April) offers gorgeous sunshine and dry forests, ideal for visiting Suoi Tranh, Nui Chua Peak, and Ganh Dau Cape.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        12
+      ],
+      "warning": "High wildfire risk during the dry season (February - April); lighting fires, smoking, or illegally harvesting agarwood and wild orchids within the National Park is strictly prohibited."
+    },
+    "botanical_details": {
+      "family": "Island Closed Evergreen Forest & Dugong Seagrass Ecosystem",
+      "native_range": "Phu Quoc City, Kien Giang Province, Vietnam",
+      "active_compounds": [
+        "Dipterocarpaceae family tree populations, Agarwood (Aquilaria crassna) & Wild Myrtle",
+        "Melaleuca flooded forest ecosystem & Seagrass beds",
+        "Conservation of Dugong (Dugong dugon) & Silvered langur"
+      ],
+      "soil_ph": "Red-yellow feralit soil & coastal sandy soil pH 5.0 - 6.5",
+      "ideal_temp": "25 C - 32 C",
+      "pot_size": "National Nature Reserve (No container cultivation)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Conserve large timber tree layers of Dipterocarps & native medicinal plants",
+        "instruction": "The flora of the northern island forest features over 1,160 higher plant species, highlighted by ancient Dipterocarpus, Hopea, and Shorea trees over 30m tall along with precious medicinal plants like tuber fleeceflower, Indian wormwood, and wild myrtle."
+      },
+      {
+        "step": 2,
+        "title": "Preserve the Melaleuca wetland buffer zone & headwater stream systems",
+        "instruction": "The primary forest plays a role in regulating fresh water resources for the entire island through famous streams such as Suoi Tranh, Da Ban Stream, and Da Ngon Stream."
+      },
+      {
+        "step": 3,
+        "title": "Protect seagrass beds & rare Dugongs",
+        "instruction": "The coastal waters of Phu Quoc National Park possess some of Vietnam's largest seagrass beds - the sole food source of the endangered Dugong (Dugong dugon)."
+      },
+      {
+        "step": 4,
+        "title": "Dry season forest fire prevention & sustainable ecotourism",
+        "instruction": "Deploy watchtower systems and continuous patrols throughout the Southern dry season to protect the pristine vegetation of the island primary forest."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does Phu Quoc National Park protect both terrestrial forests and marine seagrass beds?",
+        "answer": "Due to its island national park characteristics, headwater forests on the mountains help filter fresh water and prevent soil erosion from washing into the sea, thereby keeping coastal waters clear for seagrass beds and coral reefs to thrive and sustain Dugongs."
+      },
+      {
+        "question": "Is the specialty Phu Quoc sim wine made from fruits harvested from the strict core zone of the National Park?",
+        "answer": "Currently, the majority of wild myrtle fruits (Rhodomyrtus tomentosa) used for making sim wine are cultivated and harvested by locals in buffer zone hillside gardens outside the strict conservation core boundaries of the National Park."
+      }
+    ],
+    "monetization_tips": [
+      "Ecotourism exploring primary forests, streams, controlled coral reef snorkeling, alongside buffer-zone specialty products like Phu Quoc pepper, forest honey, and wild myrtle wine."
+    ],
+    "tags": [
+      "vqg phu quoc",
+      "khu dtsq kien giang",
+      "bo bien dugong",
+      "rung hai dao",
+      "unesco"
+    ]
+  },
+
+  'herb-85': {
+    "common_name": "Oriental Sigesbeckia",
+    "aliases": [
+      "Hy Thiem",
+      "Co Di",
+      "Chu Cao"
+    ],
+    "description": "A classic traditional Vietnamese medicinal herb listed in the Vietnamese Pharmacopoeia V, specifically used to expel wind and dampness, strengthen tendons and bones, and support the relief of bone and joint pain and mild gout. The plant grows compactly into a low bush and is very easy to grow from seeds in balcony trays.",
+    "quick_answer": "Sigesbeckia orientalis is an Asteraceae medicinal plant containing darutoside and kirenol, which exhibit anti-arthritic and anti-rheumatic properties. It prefers 4 to 6 hours of sunlight per day, loose soil with a pH of 6.0 to 7.0, moderate watering, and harvesting of aerial parts at the onset of flowering after 60 to 75 days. Harvest from clean cultivation sites to avoid unknown weeds.",
+    "growth_time": "60 - 75 days from seeding to harvesting the whole plant at early flowering",
+    "seasonality": {
+      "north": "Best planted from March to September; harvest before flowers fade and drop seeds.",
+      "central": "Grows vigorously during spring and summer.",
+      "south": "Green and thriving year-round on sunny balconies.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "warning": "Do not confuse with Ageratum or wild Asteraceae roadside weeds; Sigesbeckia seeds are sticky and easily cling to clothing."
+    },
+    "medical_info": {
+      "uses": [
+        "Expels wind and dampness, strengthens tendons and bones; primary treatment for rheumatic aches, bone and joint pain, numbness in limbs (according to Vietnamese Pharmacopoeia V)",
+        "Supports the reduction of joint swelling and pain, and mild blood pressure reduction"
+      ],
+      "folk_remedies": [
+        "Joint pain relief: Decoilt 12 - 16g of dried Sigesbeckia (wine-processed or lightly roasted) with 12g of Caleana cordata (day dau xuong), drink in 2 split doses daily."
+      ],
+      "preparation": [
+        "Sun-dried, lightly roasted, or honey-wine processed for decoction"
+      ],
+      "toxicity_warning": "Individuals with blood deficiency without rheumatic conditions, those prone to Asteraceae allergies, and pregnant women should not use it arbitrarily.",
+      "contraindications": [
+        "Pregnant women",
+        "Individuals with blood deficiency and yin deficiency with excessive fire"
+      ],
+      "disclaimer": "Reference information according to Vietnamese Pharmacopoeia V, not a substitute for medical treatment."
+    },
+    "botanical_details": {
+      "family": "Asteraceae (Daisy Family)",
+      "native_range": "East Asia, South Asia, and Vietnam",
+      "active_compounds": [
+        "Darutoside & Kirenol (specific anti-arthritic diterpenoids)",
+        "Orientin & Flavonoids",
+        "Melampolides"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20°C - 32°C",
+      "pot_size": "Tray or pot 30cm in diameter, 20 - 25cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow seeds on moist, well-draining soil",
+        "instruction": "Mix 50% clean soil + 30% coconut coir + 20% vermicompost. Scatter seeds on the surface, cover with a thin 0.3cm layer of soil, and mist to maintain moisture."
+      },
+      {
+        "step": 2,
+        "title": "Thin seedlings to keep plants robust",
+        "instruction": "When seedlings reach 8 - 10cm, thin them to maintain a 20cm spacing so branches grow thick and triangular serrated leaves develop strongly."
+      },
+      {
+        "step": 3,
+        "title": "Place in adequate sunlight and prevent waterlogging",
+        "instruction": "Place the pot in a location receiving 5 hours of sunlight per day, watering every 2 days when the surface soil dries."
+      },
+      {
+        "step": 4,
+        "title": "Harvest at the onset of small yellow flowers",
+        "instruction": "When the plant begins to form small yellow flowers at the tips (after 2 - 2.5 months), cut the entire stem and leaves 10cm above the base (discarding roots), wash, sun-dry, or steam with honey and wine according to traditional Oriental methods."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does Oriental medicine usually process Sigesbeckia with wine and honey before use?",
+        "answer": "Fresh Sigesbeckia has a slightly dry nature and a pungent, raw odor. According to Vietnamese Pharmacopoeia V, steaming with wine and honey followed by drying (processing) helps reduce the pungent odor, enhances the therapeutic delivery to the liver and kidney meridians, and is gentler on the stomach."
+      },
+      {
+        "question": "Does Sigesbeckia help reduce gout symptoms?",
+        "answer": "Pharmacological studies note that the active compound kirenol in Sigesbeckia supports anti-arthritic effects and reduces peripheral joint swelling, and it is often combined in remedies supporting chronic gout."
+      }
+    ],
+    "monetization_tips": [
+      "Very easy to intercrop in family herbal gardens, providing clean, pharmacopoeia-standard raw materials for the elderly."
+    ],
+    "tags": [
+      "sigesbeckia",
+      "hy thiem",
+      "kirenol",
+      "joints",
+      "pharmacopoeia"
+    ]
+  },
+
+  'herb-86': {
+    "common_name": "Indian Coral Tree",
+    "aliases": [
+      "La Vong",
+      "Thich Dong Bi",
+      "Erythrina variegata"
+    ],
+    "description": "A famous folk medicinal plant whose young leaves are cooked in soup or boiled to promote natural sedation and restful sleep without causing addiction. Growing it in rooftop pots and pruning the tips regularly keeps it as a compact 1.2m bush with a constant supply of fresh green young leaves.",
+    "quick_answer": "Erythrina variegata is a legume medicinal plant notable for leaves containing erythrin alkaloids that soothe nerves and improve natural sleep. It prefers 5 to 8 hours of sunlight daily, loose soil with a pH of 6.0 to 7.0, watering every 2 days, and harvesting young leaves after 3 months in containers. YMYL Note: ABSOLUTELY DO NOT eat the seeds (which contain toxins) and use only semi-mature young leaves.",
+    "growth_time": "2 - 3 months after stem cuttings for young leaf harvest",
+    "seasonality": {
+      "north": "Grows vigorously in spring, summer, and autumn; drops leaves in winter and flushes new shoots strongly in February - March.",
+      "central": "Tolerates sun and wind very well on rooftops.",
+      "south": "Green year-round, produces young side shoots very quickly after pruning.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Stems and leaf petioles have short thorns; notably, the SEEDS are toxic and cause muscle paralysis. Never eat the seeds, and only use young leaves or processed stem bark according to traditional medicine."
+    },
+    "medical_info": {
+      "uses": [
+        "Sedative, nourishes the heart, helps improve insomnia and poor sleep quality",
+        "Stem bark (Hai Dong Bi) in Oriental medicine is used to expel wind-dampness and relieve joint pain"
+      ],
+      "folk_remedies": [
+        "Sleep-promoting soup: Use 10 - 15g of fresh young coral tree leaves, washed and chopped, to cook with minced pork soup or boil to eat with dinner; can be combined with a decoction of 15g Passiflora foetida."
+      ],
+      "preparation": [
+        "Boiled or cooked in soup with young leaves",
+        "Sun-dried semi-mature leaves brewed as tea with Passiflora foetida and lotus embryos"
+      ],
+      "toxicity_warning": "ABSOLUTELY do not eat the seeds; individuals with low blood pressure or those taking prescription sleeping pills should not use high doses long-term.",
+      "contraindications": [
+        "Do not eat seeds",
+        "Individuals taking strong sedatives"
+      ],
+      "disclaimer": "Information is for culinary and medicinal reference, not a substitute for doctor consultation."
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Tropical Asia and the Pacific, native to Vietnam",
+      "active_compounds": [
+        "Erythrinine & Erysodine (isoquinoline alkaloids with mild sedative action)",
+        "Flavonoids & Saponins",
+        "Seed alkaloids (toxic - do not use)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Pot 40 - 50cm in diameter, 35 - 40cm deep on rooftops"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Propagate semi-hardwood cuttings (95% high survival rate)",
+        "instruction": "Cut coral tree stem sections 2 - 3cm in diameter and 30 - 40cm long, insert 12cm deep into moist soil in a shady spot for the first 2 weeks, and green shoots will emerge very quickly."
+      },
+      {
+        "step": 2,
+        "title": "Mix nutrient-rich substrate for legumes",
+        "instruction": "Mix 50% loamy soil + 20% vermicompost + 20% husk ash + 10% coconut coir. Coral tree roots harbor nitrogen-fixing bacteria and grow very strongly."
+      },
+      {
+        "step": 3,
+        "title": "Prune to maintain a dwarf height of 1.2m for leaf harvesting",
+        "instruction": "Regularly pinch the tips when branches exceed 1.2m to stimulate the plant to produce many soft young leaf shoots (more pruning yields plumper, less thorny leaves)."
+      },
+      {
+        "step": 4,
+        "title": "Harvest semi-mature leaves for soup or sleep tea",
+        "instruction": "Pick 5 - 7 semi-mature young leaves, wash, chop, and cook in shrimp/pork soup for dinner or sun-dry and brew with Passiflora foetida 1 hour before bedtime."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does eating coral tree leaf soup in the evening cause daytime drowsiness?",
+        "answer": "No. Coral tree leaves provide a gentle peripheral nervous relaxation that helps induce sleep and deeper rest without causing fatigue or sluggishness the next morning."
+      },
+      {
+        "question": "Besides sleep support, what other uses do coral tree leaves have?",
+        "answer": "In folk tradition, fresh leaves are washed, mashed, warmed, and applied externally to help shrink mild external hemorrhoids or relieve pain."
+      }
+    ],
+    "monetization_tips": [
+      "Clean coral tree leaves and dried leaf packs combined with Passiflora foetida are consistent bestsellers for office workers dealing with stress and insomnia."
+    ],
+    "tags": [
+      "erythrina",
+      "sedative",
+      "sleep",
+      "herbal",
+      "cuttings"
+    ]
+  },
+
+  'herb-87': {
+    "common_name": "Glabrous Stemona",
+    "aliases": [
+      "Cu Binh Voi",
+      "Ngai Tuong",
+      "Ca Tom"
+    ],
+    "description": "A rare medicinal plant with a swollen, spherical tuber resembling an ancient ceramic lime pot, highly sought after by office bonsai enthusiasts. The tuber contains L-tetrahydropalmatine (rotundin), used as a raw material for formulating sedatives and painkillers.",
+    "quick_answer": "Stephania glabra is a feng shui bonsai tuber and medicinal plant containing rotundin (L-tetrahydropalmatine), noted for its sedative properties. It prefers partial light for 3 - 4 hours daily, highly draining pumice-based media with a pH of 6.0 - 7.0, and sparse watering every 4 - 6 days. Strict YMYL Warning: DO NOT arbitrarily consume raw tubers or drink concentrated fresh decoctions, as it may cause neurotoxicity.",
+    "growth_time": "Tubers develop sustainably for decades; vines climb green from spring through autumn",
+    "seasonality": {
+      "north": "Sprouts lush green leaves from March to October; in winter, vines shed and enter natural dormancy—completely withhold water during this rest period.",
+      "central": "Place in a cool, ventilated area, avoiding harsh afternoon direct sunlight which can scorch the tuber skin.",
+      "south": "Thrives well in balcony corners with shading nets or bright windows.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "STRICT YMYL WARNING: Stephania tubers contain high levels of potent alkaloids (rotundin, stepharin, etc.); ABSOLUTELY DO NOT arbitrarily use raw tubers in excessive decoctions beyond recommended doses (maximum 3 - 6g of properly processed dry tuber) to avoid poisoning leading to dizziness and respiratory depression."
+    },
+    "medical_info": {
+      "uses": [
+        "Extracts rotundin active ingredient for sedatives, sleep support, and pain relief (in standardized pharmaceutical manufacturing)",
+        "Cultivated as a unique 'peace and wealth-attracting' feng shui bonsai tuber"
+      ],
+      "folk_remedies": [
+        "Pharmacopoeia dosage for dried herbs: Use only 3 - 6g of properly prepared dry Stephania tuber for decoction as directed by a traditional medicine practitioner."
+      ],
+      "preparation": [
+        "Grown as a desktop bonsai",
+        "Medicinal material must undergo standardized processing"
+      ],
+      "toxicity_warning": "CONTRAINDICATED for pregnant women, nursing mothers, children, drivers/machinery operators (causes drowsiness), and depressed individuals. Overdose causes severe poisoning.",
+      "contraindications": [
+        "Pregnant women and young children",
+        "Machinery operators",
+        "Patients with liver impairment"
+      ],
+      "disclaimer": "Information is for botanical education only; do not arbitrarily process and drink fresh tubers in excessive amounts."
+    },
+    "botanical_details": {
+      "family": "Menispermaceae (Moonseed Family)",
+      "native_range": "Limestone mountain regions of Vietnam (Hoa Binh, Ninh Binh, Lang Son) and South Asia",
+      "active_compounds": [
+        "L-Tetrahydropalmatine (Rotundin - sedative, analgesic)",
+        "Stepharine & Roemerine",
+        "Cycleanine"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Ceramic bonsai pot 20 - 30cm in diameter, exposing 2/3 of the tuber above the surface"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix absolutely draining gravel-stone media to prevent tuber rot",
+        "instruction": "Stephania grows on limestone mountains and intensely dislikes waterlogging. Mix 40% Pumice/Perlite + 30% sandy loam + 20% rice husk ash + 10% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Plant with 2/3 of the tuber exposed for artistic bonsai styling",
+        "instruction": "Bury only the root-bearing base 2 - 3cm deep into the medium, leaving 2/3 of the rough spherical tuber exposed above the pot rim and cover with white decorative gravel."
+      },
+      {
+        "step": 3,
+        "title": "Set up a trellis ring to guide the small round heart-shaped leaves",
+        "instruction": "Insert a circular wire frame or small bamboo trellis for the lush green round-leaf Stephania vines to twine around, placing it in a spot with strong filtered light."
+      },
+      {
+        "step": 4,
+        "title": "Water very sparingly and manage the dormancy period",
+        "instruction": "Lightly water around the pot rim every 4 - 5 days (avoid splashing water onto the tuber apex). When vines yellow and drop in winter, trim them neatly and completely withhold water until spring."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do desktop Stephania tubers naturally shed all leaves in winter and leave bare bulbs?",
+        "answer": "This is the normal physiological dormancy cycle of Stephania tubers. As long as you do not water them to prevent rot, the tubers will naturally sprout lush green shoots again in warm February - March."
+      },
+      {
+        "question": "Should I soak fresh Stephania tubers bought online in alcohol to drink for insomnia?",
+        "answer": "NO, do not arbitrarily soak and drink them because alkaloid concentrations vary widely among wild Stephania species, easily causing overdose or liver damage. Use standardized herbal preparations or follow a practitioner's prescription."
+      }
+    ],
+    "monetization_tips": [
+      "Stephania bonsai tubers combined with round-leaf training trellises are highly popular desktop feng shui plants among office workers."
+    ],
+    "tags": [
+      "stephania",
+      "binh voi",
+      "bonsai",
+      "rotundin",
+      "ymyl"
+    ]
+  },
+
+  'herb-88': {
+    "common_name": "Katuk",
+    "aliases": [
+      "Rau Ngot",
+      "Bo Ngot",
+      "Sauropus androgynus"
+    ],
+    "description": "One of the most nutritious green vegetables for every Vietnamese family, rich in Vitamin C, plant protein, iron, and calcium. Extremely easy to grow by stem cuttings right in foam boxes on balconies and harvest continuously for many years, though thorough cooking is required and raw juice consumption should be avoided.",
+    "quick_answer": "Breynia androgyna is a perennial leafy vegetable rich in Vitamin C, iron, and plant protein that is extremely easy to grow in containers. It prefers partial light for 3 - 5 hours daily, loose soil rich in organic nitrogen with a pH of 6.0 - 7.0, daily watering, and harvesting 40 days after cuttings. YMYL Warning: ABSOLUTELY DO NOT drink raw Katuk leaf juice in high doses long-term due to the risk of papaverine poisoning causing bronchiolitis obliterans.",
+    "growth_time": "40 - 45 days after stem cuttings before cutting tips for year-round eating",
+    "seasonality": {
+      "north": "Grows lush green from March to November; in cold winter, plants shed leaves temporarily before sprouting vigorously in spring.",
+      "central": "Prefers cool spots with morning sun, watering to maintain constant moisture.",
+      "south": "Green and continuously produces young shoots year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "CRITICAL YMYL WARNING: According to international medical reports (Taiwan/PubMed), consuming or drinking RAW Katuk leaf juice in high doses for weight loss can cause papaverine poisoning leading to irreversible lung damage (bronchiolitis obliterans). Always cook thoroughly like regular vegetable soup."
+    },
+    "medical_info": {
+      "uses": [
+        "Provides Vitamin C, iron, calcium, and natural fiber to cool the body and promote lactation for postpartum women (in cooked soup form)",
+        "Supports relief of constipation and mild oral thrush in young children (according to traditional experience using very small external mucosal amounts)"
+      ],
+      "folk_remedies": [
+        "Nutritious minced pork Katuk soup: Crumple 100g of clean Katuk leaves slightly, boil thoroughly with minced lean pork to cool the body and aid postpartum lactation."
+      ],
+      "preparation": [
+        "Must be thoroughly cooked into soups or stir-fries"
+      ],
+      "toxicity_warning": "ABSOLUTELY DO NOT drink raw Katuk leaf juice; pregnant women in their first trimester with a history of threatened miscarriage should limit excessive consumption.",
+      "contraindications": [
+        "Do not drink raw juice",
+        "Exercise caution during the first trimester of pregnancy"
+      ],
+      "disclaimer": "Nutritional information and medical warnings are based on clinical toxicology reports on PubMed."
+    },
+    "botanical_details": {
+      "family": "Phyllanthaceae (Leaf-flower Family)",
+      "native_range": "Southeast Asia and South Asia, common throughout Vietnam",
+      "active_compounds": [
+        "High levels of Vitamin C & Beta-carotene",
+        "Iron, Calcium & Plant proteins",
+        "Papaverine (natural alkaloid - partially broken down during cooking)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22°C - 34°C",
+      "pot_size": "Foam box or pot 25 - 35cm deep (planted closely in rows)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Propagate semi-hardwood stem cuttings (No rooting hormone needed)",
+        "instruction": "Utilize slightly woody green Katuk stems (about the thickness of a chopstick) after stripping leaves for soup, cutting 20cm segments and inserting them at a 45-degree angle 8cm deep into moist soil."
+      },
+      {
+        "step": 2,
+        "title": "Mix organic nitrogen-rich substrate for lush green leaves",
+        "instruction": "Mix 45% loamy soil + 30% vermicompost/rotted cow manure + 15% coconut coir + 10% rice husk ash. Place the pot in an area with 3 - 4 hours of morning sun."
+      },
+      {
+        "step": 3,
+        "title": "Prune lower stems to stimulate continuous young shoot flushes",
+        "instruction": "When plants exceed 80cm, do not just strip leaves; use shears to cut stems horizontally 30cm above the base to prompt the plant to produce masses of plump, tender young shoots."
+      },
+      {
+        "step": 4,
+        "title": "Control mealybugs and spider mites with neem oil",
+        "instruction": "Outdoor Katuk plants are susceptible to white mealybugs or aphids on leaf undersides; simply prune dense foliage and spray with neem oil solution in the cool afternoon to clear them completely."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why should you absolutely avoid drinking raw Katuk juice for weight loss as trending online?",
+        "answer": "International medical literature (documented in numerous cases in Taiwan and on PubMed) warns that raw Katuk leaves contain natural papaverine alkaloids that can cause vascular spasms and obstructive bronchiolitis if consumed as raw juice in large doses over time. Cooking it into soup breaks down this compound and is extremely nutritious."
+      },
+      {
+        "question": "Is it safe for pregnant women to eat thoroughly cooked Katuk soup?",
+        "answer": "For normal pregnant women, eating 1 - 2 bowls of thoroughly cooked Katuk soup per week in normal dietary amounts is generally safe. However, women with a history of recurrent miscarriages in the first trimester are often advised to limit excessive intake due to concerns over mild papaverine content."
+      }
+    ],
+    "monetization_tips": [
+      "Market Katuk is often sprayed with growth stimulants; growing a single foam box of ultra-clean vegetables at home provides continuous harvests for 5 - 7 years."
+    ],
+    "tags": [
+      "katuk",
+      "rau ngot",
+      "balcony garden",
+      "nutrition",
+      "ymyl"
+    ]
+  },
+
+  'herb-81': {
+    "common_name": "Blackberry Lily (Xacan)",
+    "aliases": [
+      "Cay Re Quat",
+      "Bien Truc",
+      "Belamcanda chinensis",
+      "Iris domestica"
+    ],
+    "description": "A traditional medicinal plant with fan-like leaf arrangements, extremely beautiful for urban balconies. Blackberry lily rhizomes contain valuable isoflavonoids such as tectoridin and irisflorentin — classic medicinal ingredients in the Vietnam Pharmacopoeia V specialized in treating granular pharyngitis, swollen and painful tonsils, and hoarseness.",
+    "quick_answer": "Blackberry Lily (Iris domestica) is an iris family ornamental medicinal plant rich in tectoridin and irisflorentin, specialized in treating sore throat, swollen tonsils, and phlegm cough. The plant prefers 4 - 6 hours of sun/day, well-draining sandy loam soil with pH 6.0 - 7.0, watering once every 2 days, and harvesting rhizomes after 10 - 12 months. YMYL warning: strictly prohibited for pregnant women and individuals with spleen-stomach deficiency or diarrhea.",
+    "growth_time": "10 - 12 months for standard medicinal rhizome harvest; blooms orange flowers with red spots in summer",
+    "seasonality": {
+      "north": "Grows very vigorously year-round, good cold tolerance; blooms brilliant orange-spotted flowers in June - August.",
+      "central": "Tolerates drought and sun well on balconies and rooftop terraces.",
+      "south": "Stays green year-round, producing offshoots very quickly.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Fresh leaves or fresh rhizomes have a very pungent, bitter taste that causes throat irritation if consumed raw in excessive doses; when gargling, only sip small amounts of juice diluted with salted water or use sun-dried rhizomes decocted for medicine."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears heat, detoxifies, resolves phlegm, and disperses lumps; primary treatment for sore throat, swollen and painful tonsils, and hoarseness (according to Vietnam Pharmacopoeia V)",
+        "Supports reducing cough with thick phlegm and mild mastitis"
+      ],
+      "folk_remedies": [
+        "Decoction for granular pharyngitis: Use 3 - 6g of dried blackberry lily rhizomes (combined with 6g platycodon root and 4g ground licorice) decocted with 400ml water down to 200ml, divided into 2 warm doses during the day."
+      ],
+      "preparation": [
+        "Slice rhizomes, soak in rice washing water overnight, then sun-dry for decoction"
+      ],
+      "toxicity_warning": "CONTRAINDICATED for pregnant women (risk of uterine contraction) and individuals with spleen-stomach deficiency, prone to abdominal pain or loose stools.",
+      "contraindications": [
+        "Pregnant women",
+        "Individuals with spleen-stomach deficiency and diarrhea"
+      ],
+      "disclaimer": "Medicinal information is for reference according to Vietnam Pharmacopoeia V and does not replace antibiotics or a doctor's treatment protocol.",
+      "confusion_risk": {
+        "confused_with": "Other bulbous ornamentals without fan-like leaves",
+        "distinguishing_features": "Flat, fan-shaped leaf arrangement and orange-red spotted blossoms."
+      }
+    },
+    "botanical_details": {
+      "family": "Iridaceae",
+      "native_range": "East Asia and Vietnam",
+      "active_compounds": [
+        "Tectoridin & Tectorigenin (throat anti-inflammatory isoflavonoids)",
+        "Irisflorentin & Belamcandin",
+        "Iridin"
+      ],
+      "ecological_features": ["Thrives in sunny, open spaces and handles urban heat well."],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 34C",
+      "pot_size": "Wide pot with a diameter of 30 - 35cm and depth of 25cm"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Rhizome division or glossy black seed sowing",
+        "instruction": "Separate offshoots from the mother plant including a yellowish-orange rhizome segment and white fibrous roots for rapid propagation (survival rate > 95%)."
+      },
+      {
+        "step": 2,
+        "title": "Mix well-draining sandy potting medium to prevent tuber rot",
+        "instruction": "Mix 45% sandy loam soil + 25% rice husk ash + 20% vermicompost + 10% coir pith. Do not allow standing water at the bottom of the pot."
+      },
+      {
+        "step": 3,
+        "title": "Place in bright to moderate sunlight and maintain flat fan shape",
+        "instruction": "Place pots in a spot with 4 - 6 hours of sun/day; prune older outer yellowing leaves to keep the fan-shaped foliage neat and attractive."
+      },
+      {
+        "step": 4,
+        "title": "Harvest rhizomes, sun-dry, and process for medicine",
+        "instruction": "After 10 - 12 months, dig up mature dark yellow rhizome branches, scrub off rootlets, wash, slice, and sun-dry (or soak in rice washing water for 1 day to reduce pungency before drying)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can fresh blackberry lily leaves be chewed raw to treat a sore throat?",
+        "answer": "Folk medicine sometimes uses a small piece of fresh leaf crushed with a few grains of salt to extract juice for gargling, but only in very small amounts and the residue must be spit out because the live sap is quite harsh and may irritate sensitive throat mucosa; the safest method remains using 3 - 6g of dried rhizomes decocted in water."
+      },
+      {
+        "question": "Can blackberry lily be grown as an indoor houseplant?",
+        "answer": "The plant needs at least 4 hours of direct sun daily to keep its leaves stiff, upright, and able to produce orange-spotted flowers; if kept in a dark room, the leaves will elongate weakly and easily topple over."
+      }
+    ],
+    "monetization_tips": [
+      "Unique fan-shaped leaves and brilliantly blooming summer orange-spotted flowers make it ideal for planting along rooftop flowerbed borders, serving as both decoration and a home medicine cabinet."
+    ],
+    "tags": [
+      "blackberry lily",
+      "xacan",
+      "sore throat",
+      "hoarseness",
+      "pharmacopoeia"
+    ]
+  },
+
+  'herb-82': {
+    "common_name": "Spearmint (Hung Lui)",
+    "aliases": [
+      "Hung Dui",
+      "Rau Hung Lang",
+      "Spearmint",
+      "Mentha spicata"
+    ],
+    "description": "One of the most popular national culinary herbs in Vietnamese cuisine (bun cha, pho, fried spring rolls, fresh spring rolls). Unlike European peppermint with its pungent menthol, spearmint is rich in carvone and limonene, giving it a sweet, mild, refreshing aroma that stimulates digestion and soothes the stomach.",
+    "quick_answer": "Spearmint (Mentha spicata) is an Lamiaceae herb rich in carvone essential oil that freshens breath, stimulates digestion, and makes cooling herbal tea. The plant prefers partial sun of 4 - 5 hours/day, moist organic-rich soil with pH 6.0 - 7.0, daily watering, and tip harvesting 25 days after stem cuttings. The secret to preventing tip borers is periodic pruning down to the base to stimulate new shoots.",
+    "growth_time": "20 - 25 days after stem cutting for continuous continuous pruning harvest year-round",
+    "seasonality": {
+      "north": "Grows lush green especially in spring, autumn, and winter; shade slightly during harsh summer midday sun.",
+      "central": "Place under 50% shade netting and maintain even soil moisture.",
+      "south": "Thrives year-round on morning-sun balconies.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11
+      ],
+      "warning": "Underground stolons (creeping stems) of spearmint spread very rapidly; plant them separately in independent pots rather than mixing with other plants to avoid choking out neighboring roots."
+    },
+    "medical_info": {
+      "uses": [
+        "Stimulates digestion, relieves bloating and nausea, and naturally freshens breath",
+        "Steeping fresh tea helps relax the mind and relieves mild stress"
+      ],
+      "folk_remedies": [
+        "Warm belly spearmint tea: Steep 10g of washed fresh spearmint leaves lightly crushed with 300ml boiling water and 1 slice of fresh lime, drink warm after meals."
+      ],
+      "preparation": [
+        "Eaten raw as an aromatic herb",
+        "Steeped as fresh tea or used in alcohol-free mojito drinks"
+      ],
+      "toxicity_warning": "Very safe and benign for daily use; individuals with severe acid reflux should avoid drinking overly concentrated mint juice on an empty stomach.",
+      "disclaimer": "Information is for culinary and traditional medicine reference and does not replace medical advice."
+    },
+    "botanical_details": {
+      "family": "Lamiaceae",
+      "native_range": "Europe and Asia, widespread throughout Vietnam",
+      "active_compounds": [
+        "R-(-)-Carvone (constituting 50-70% of essential oil, creating sweet aroma)",
+        "Limonene",
+        "Rosmarinic Acid (antioxidant)"
+      ],
+      "ecological_features": ["Extremely hardy grower, spreads via underground runners."],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "Rectangular tray 45 - 60cm long or hanging basket 25cm in diameter"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Stem cuttings from a market bunch of spearmint",
+        "instruction": "Select slightly firm, semi-hardwood spearmint stems, pluck off lower leaves leaving only 3 - 4 terminal leaves, then place in a glass of clean water for 4 - 5 days until pure white roots emerge."
+      },
+      {
+        "step": 2,
+        "title": "Planting into humus-rich moist soil trays",
+        "instruction": "Mix 45% loam soil + 30% moisture-retaining coir pith + 25% vermicompost. Space rooted cuttings 8 - 10cm apart."
+      },
+      {
+        "step": 3,
+        "title": "Morning sunlight care and regular moisture watering",
+        "instruction": "Place trays in a spot with 4 hours of gentle morning sun, watering once daily in the early morning. If green caterpillars or aphids appear on tender shoots, prune damaged tips and spray with diluted neem oil."
+      },
+      {
+        "step": 4,
+        "title": "Pruning harvest at the base & top-dressing with vermicompost",
+        "instruction": "When shoots reach 15 - 20cm, use shears to cut 3 - 4cm above the soil level to force the plant to flush numerous tender new shoots simultaneously, then spread vermicompost over the potting surface."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the easiest identifying differences between spearmint and peppermint?",
+        "answer": "Spearmint (Mentha spicata) has sessile or very short-petioled leaves, wrinkled leaf surfaces with prominent veins, and a sweet mellow aroma without a harsh cooling throat burn (because it contains carvone and practically no menthol); whereas peppermint (Mentha piperita) has long-petioled leaves, slightly purple stems, and a distinct, sharp, icy-cool sensation."
+      },
+      {
+        "question": "Why do spearmint plants sometimes develop blackened stems and sparse leaves after a while?",
+        "answer": "This happens when the soil becomes heavily compacted over time or the creeping root system has filled the entire pot. Every 4 - 5 months, pull out about 50% of the old root runners, remix fresh soil with vermicompost, and replant the young shoot tips."
+      }
+    ],
+    "monetization_tips": [
+      "Household culinary herbs consumed daily; a 60cm long tray of spearmint is sufficient to supply continuous clean aromatic greens year-round."
+    ],
+    "tags": [
+      "spearmint",
+      "hung lui",
+      "culinary herbs",
+      "cuttings",
+      "mint"
+    ]
+  },
+
+  'herb-83': {
+    "common_name": "Noni Tree (Gia Nhau)",
+    "aliases": [
+      "Nhau Nui",
+      "Nga Co",
+      "Noni",
+      "Morinda citrifolia"
+    ],
+    "description": "A familiar medicinal plant widespread across Southern and Central Vietnam where ripe fruits, roots, and leaves are all valuable remedies. Noni fruit is rich in scopoletin, damnacanthal, and xeronine, supporting the relief of bone and joint pain, backache, and mild blood pressure regulation.",
+    "quick_answer": "Noni Tree (Morinda citrifolia) is a Rubiaceae medicinal plant notable for its fruits and roots rich in scopoletin, which helps alleviate bone-joint pain and stabilize blood pressure. The plant prefers 6 - 8 hours of sun/day, well-draining loam soil with pH 5.5 - 7.0, watering every 2 days, and fruits year-round after 18 months in an 80L container. YMYL warning: noni fruit is high in potassium; chronic kidney disease patients or those with hyperkalemia should avoid use.",
+    "growth_time": "15 - 18 months from layered/cutting plant to first fruit yield",
+    "seasonality": {
+      "north": "Less cold-tolerant than the south; northern winters require placement in a wind-sheltered corner to avoid severe cold drops below 12C.",
+      "central": "Grows very strongly in the coastal provinces of Central Vietnam.",
+      "south": "Blooms and fruits continuously year-round, extremely easy to grow.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Noni fruit contains high potassium levels and medical reports note potential liver/kidney stress from prolonged consumption of concentrated juice; chronic kidney or liver disease patients should consult a physician."
+    },
+    "medical_info": {
+      "uses": [
+        "Roots and noni fruits are used in Eastern medicine to relieve bone and joint pain, backache, and knee soreness",
+        "Mild laxative support, mild blood pressure regulation"
+      ],
+      "folk_remedies": [
+        "Dried noni fruit tea for joint support: Decoct 20 - 30g of sliced dried noni fruit with 800ml water down to 400ml, divided for daily consumption after meals."
+      ],
+      "preparation": [
+        "Slice and sun-dry, lightly roast for decoction",
+        "Slice roots to steep in alcohol for liniment or decoction"
+      ],
+      "toxicity_warning": "CONTRAINDICATED for chronic kidney disease patients (due to high potassium content), individuals with hyperkalemia, low blood pressure, or pregnant women.",
+      "contraindications": [
+        "Chronic kidney disease / hyperkalemia patients",
+        "Pregnant women",
+        "Individuals with low blood pressure"
+      ],
+      "disclaimer": "Information is for traditional medicine reference; individuals taking blood pressure medication or with liver/kidney conditions should consult a doctor.",
+      "confusion_risk": {
+        "confused_with": "Other large-leaved tropical shrubs",
+        "distinguishing_features": "Distinct warty, multinucleate oval aggregate fruits and glossy, dark green veins."
+      }
+    },
+    "botanical_details": {
+      "family": "Rubiaceae",
+      "native_range": "Southeast Asia and the Pacific, common in Southern Vietnam",
+      "active_compounds": [
+        "Scopoletin (coumarin for pain relief and mild vasodilation)",
+        "Damnacanthal & Nordamnacanthal (anthraquinones in roots)",
+        "Proxeronine & Potassium"
+      ],
+      "ecological_features": ["Adapted to tropical coastal and inland soils, highly resilient."],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Large pot or container 50 - 60cm in diameter (70 - 100L) to maintain dwarf shape"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select cutting propagation or ripe seed sowing",
+        "instruction": "Noni is easily propagated via stem layers/cuttings (fruiting early after 1.5 years) or by sowing seeds extracted from ripe fruits washed free of pulp."
+      },
+      {
+        "step": 2,
+        "title": "Planting in large 80L containers with organic-rich loam",
+        "instruction": "Mix 50% alluvial loam soil + 20% vermicompost / aged manure + 20% rice husk ash + 10% coir pith. Noni roots are vigorous and tolerate slightly acidic soils."
+      },
+      {
+        "step": 3,
+        "title": "Pruning tips to constrain height under 1.8m for rooftop setups",
+        "instruction": "When the plant reaches 1.2m, pinch off the main growing tip to encourage 3 - 4 lateral branches. Noni produces small white flowers on young fruit clusters along leaf axils continuously year-round."
+      },
+      {
+        "step": 4,
+        "title": "Harvesting semi-ripe mature fruits & processing with rock sugar/drying",
+        "instruction": "Harvest noni fruits when the skin turns pale green to off-white (firm to the touch, about to soften), wash, cut in half, sun-dry for tea decoction, or ferment with rock sugar to extract juice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ripe noni fruit has a very pungent, unpalatable odor; how can it be processed for easier consumption?",
+        "answer": "If unaccustomed to the strong aroma of fresh ripe noni fruits, harvest them at the mature stage (turning off-white, not yet softened), slice them thinly, sun-dry completely, and gently roast over low heat before brewing tea for a much more pleasant, mild flavor."
+      },
+      {
+        "question": "Besides medicinal use, what else are young noni leaves used for?",
+        "answer": "Semi-hardwood noni leaves washed and stripped of their midribs are an indispensable ingredient in famous Southern dishes such as grilled snakehead fish wrapped in noni leaves, or braised frog with noni leaves."
+      }
+    ],
+    "monetization_tips": [
+      "Sliced dried noni fruit and organic noni tea enjoy high demand in domestic markets and for export to South Korea and Japan."
+    ],
+    "tags": [
+      "noni tree",
+      "noni fruit",
+      "joints",
+      "noni",
+      "southern medicine"
+    ]
+  },
+
+  'herb-84': {
+    "common_name": "Tinospora Stem (Day Dau Xuong)",
+    "aliases": [
+      "Khoan Can Dang",
+      "Tuc Cot Dang",
+      "Day Dau Xuong",
+      "Tinospora sinensis"
+    ],
+    "description": "An indigenous medicinal vine leading the category of traditional remedies for rheumatism, bone and joint pain, and numbness in limbs. The vine is easy to grow along fences or balcony trellises by rooting mature stem segments with knotted nodes; the older the vine, the richer its stems in alkaloids and tinosporin.",
+    "quick_answer": "Tinospora Stem (Tinospora sinensis) is a Menispermaceae medicinal vine famously containing tinosporin and berberine, which dispel wind-dampness and relieve joint pain. The plant prefers moderate sun of 4 - 6 hours/day, loose well-draining soil with pH 6.0 - 7.0, watering every 2 - 3 days, and harvesting stems after 8 - 12 months. The most advantageous propagation method is using 20cm semi-hardwood vine cuttings with a very high survival rate.",
+    "growth_time": "8 - 12 months after vine cutting propagation for pruning mature stems for medicine",
+    "seasonality": {
+      "north": "Grows and climbs trellises vigorously from spring to autumn; sheds some leaves in winter while stems remain fully alive.",
+      "central": "Tolerates drought and sun well on fences and rooftops.",
+      "south": "Climbs and stays green year-round, sending down vigorous aerial roots.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Vines have a very bitter taste; when steeping in alcohol for liniment, label clearly to avoid confusion with drinking liquor."
+    },
+    "medical_info": {
+      "uses": [
+        "Expels wind, eliminates dampness, strengthens tendons and bones; supports relief of bone-joint pain, backache, knee soreness, and numb limbs",
+        "Fresh crushed leaves applied topically help reduce swelling and pain from minor sprains and bruises"
+      ],
+      "folk_remedies": [
+        "Traditional remedy for joint pain: Decoct 15 - 20g of dried, lightly roasted tinospora stems combined with 15g achyranthes root and 10g betel leaves with 800ml water down to 350ml, divided for consumption after meals."
+      ],
+      "preparation": [
+        "Slice, sun-dry, and roast for decoction",
+        "Steep in alcohol for topical liniment"
+      ],
+      "toxicity_warning": "Pregnant women and individuals with spleen-stomach deficiency or diarrhea should avoid use.",
+      "contraindications": [
+        "Pregnant women",
+        "Individuals with cold-stomach diarrhea"
+      ],
+      "disclaimer": "Information is for traditional medicine reference and does not replace medical treatment protocols.",
+      "confusion_risk": {
+        "confused_with": "Tinospora cordifolia (Guduchi) or other wild woody vines",
+        "distinguishing_features": "Broad heart-shaped leaves with velvety fine hairs on the underside and warty stem nodes."
+      }
+    },
+    "botanical_details": {
+      "family": "Menispermaceae",
+      "native_range": "Vietnam, Southern China, and Southeast Asia",
+      "active_compounds": [
+        "Tinosporin & Columbin (anti-arthritic diterpenoids)",
+        "Berberine & Palmatine (alkaloids)",
+        "Dinorditerpene glucosides"
+      ],
+      "ecological_features": ["Robust climber that adapts well to trellis structures and harsh sunlight."],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20C - 34C",
+      "pot_size": "Pot with a diameter of 35 - 40cm equipped with a stake or balcony trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Extremely easy-to-grow mature stem cuttings",
+        "instruction": "Cut semi-hardwood to mature tinospora stem segments (diameter 0.8 - 1.2cm) about 20 - 25cm long with 2 - 3 growth nodes, let the cut heal for 1 day, then insert at a 45-degree angle 10cm deep into moist potting mix."
+      },
+      {
+        "step": 2,
+        "title": "Mix well-draining soil & erect balcony trellises",
+        "instruction": "Mix 50% loam soil + 20% rice husk ash + 20% vermicompost + 10% coir pith. Guide the climbing vines along wire mesh frames or balcony fences."
+      },
+      {
+        "step": 3,
+        "title": "Minimalist care & periodic pruning of old branches",
+        "instruction": "The plant is extremely drought-tolerant, requiring watering only every 2 - 3 days when the soil surface is dry. Excessive chemical nitrogen fertilizer is unnecessary."
+      },
+      {
+        "step": 4,
+        "title": "Harvesting mature stems for decoction or liniment",
+        "instruction": "Cut mature stem sections (featuring rough, bumpy barks with numerous nodes), wash, slice thinly, sun-dry, roast until golden, or crush fresh leaves to apply externally over painful joints."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can tinospora stems be distinguished from heart-leaved moonseed (da ky ninh)?",
+        "answer": "Both belong to the genus Tinospora and look very similar (both feature warty stem barks and bitter tastes), but tinospora stem (Tinospora sinensis) has a soft velvety layer of fine hairs on the underside of its broad heart-shaped leaves."
+      },
+      {
+        "question": "Will drinking tinospora stem decoction affect individuals with stomach ulcers?",
+        "answer": "Because the stems are bitter and cooling, individuals with a history of peptic ulcers or frequent cold stomach/diarrhea should consume it after a full meal and combine it with fresh ginger or warming betel leaves to neutralize the chill."
+      }
+    ],
+    "monetization_tips": [
+      "Green climbing vines provide excellent balcony shade while supplying a clean medicinal herb source for elderly family members."
+    ],
+    "tags": [
+      "tinospora stem",
+      "khoan can dang",
+      "rheumatism",
+      "joints",
+      "medicinal vine"
+    ]
+  },
+
+  'herb-89': {
+    "common_name": "Common Purslane",
+    "aliases": [
+      "Ma Xi Hien",
+      "Rau Sam Chua",
+      "Common Purslane"
+    ],
+    "description": "A low-growing super-vegetable and medicinal herb praised by nutritionists as one of the top land-based sources of Omega-3 fatty acids (Alpha-linolenic acid - ALA) and Vitamin E, combined with properties to clear heat, detoxify, and disinfect the intestines.",
+    "quick_answer": "Common Purslane (Portulaca oleracea) is a succulent medicinal vegetable rich in Omega-3 fatty acids (ALA) and antioxidants that help clear heat, cool the blood, and combat intestinal bacteria. It thrives in full sun for 5 - 8 hours/day, grows well in sandy loam soil with a pH of 6.0 - 7.5, needs watering every 2 - 3 days, and can be harvested for tender shoots after 25 days. Note that individuals with oxalate kidney stones or cold diarrhea should limit consumption.",
+    "growth_time": "25 - 30 days from seeds or cuttings for continuous shoot harvesting",
+    "seasonality": {
+      "north": "Thrives most vigorously from March to October; grows lusher and plumper during the hot summer sun.",
+      "central": "Extremely tolerant to drought and intense sun on rooftops.",
+      "south": "Green and healthy year-round, self-seeds very easily.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "warning": "Purslane contains a relatively high amount of natural oxalic acid; individuals with a history of calcium oxalate kidney stones or diarrhea due to cold deficiency should avoid eating large amounts."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears heat and detoxifies, cools the blood, helps soothe summer heat rashes and boils",
+        "Supports intestinal antibacterial action in mild dysentery (according to the Vietnam Pharmacopoeia V)",
+        "Provides plant-based Omega-3 fatty acids beneficial for cardiovascular health"
+      ],
+      "folk_remedies": [
+        "Summer heat detoxification: Use 50 - 100g of fresh purslane, washed and cooked in shrimp soup or boiled and dipped in garlic fish sauce, consumed 1 - 2 times per week."
+      ],
+      "preparation": [
+        "Cook in crab soup or boil and eat like regular greens",
+        "Mash and apply externally to hot, swollen boils"
+      ],
+      "toxicity_warning": "Individuals with calcium oxalate kidney stones, pregnant women, and people with cold-induced diarrhea should avoid using it.",
+      "contraindications": [
+        "Patients with oxalate kidney stones",
+        "Pregnant women",
+        "Individuals with weak spleen and stomach due to cold deficiency"
+      ],
+      "disclaimer": "Reference information according to the Vietnam Pharmacopoeia V and nutritional science, not a substitute for medical advice.",
+      "confusion_risk": {
+        "confused_with": "Moss Rose (Portulaca grandiflora)",
+        "distinguishing_features": "Purslane has edible fleshy stems and yellow flowers with sour-tasting leaves, whereas moss rose is strictly ornamental with colorful petals."
+      }
+    },
+    "botanical_details": {
+      "family": "Portulacaceae",
+      "native_range": "Widespread across tropical and temperate regions, native to Vietnam",
+      "active_compounds": [
+        "Alpha-Linolenic Acid (high plant-based Omega-3 content)",
+        "Betacyanin & Glutathione (antioxidants)",
+        "Natural Oxalic Acid"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "20C - 36C",
+      "pot_size": "Shallow tray or wide ground cover pot with a 30cm diameter"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Take stem cuttings or sow micro-seeds",
+        "instruction": "Cut 8 - 10cm purslane stems and lay them horizontally or stick them gently into moist soil trays; they will sprout strong white roots in just 4 - 5 days."
+      },
+      {
+        "step": 2,
+        "title": "Mix light, fast-draining sandy soil",
+        "instruction": "Blend 50% sandy loam + 25% rice husk ash + 15% vermicompost + 10% coir. Can be used as ground cover under large fruit trees in pots."
+      },
+      {
+        "step": 3,
+        "title": "Expose to strong sun to reduce sliminess and enhance tart flavor",
+        "instruction": "Purslane grown in adequate sunlight produces thicker, crunchier leaves richer in Omega-3 than shade-grown plants."
+      },
+      {
+        "step": 4,
+        "title": "Harvest tender shoots before yellow flowers bloom",
+        "instruction": "Cut 10 - 12cm tender shoots (leaving 3cm at the base to sprout new branches) for boiling, crab soup, or refreshing salads."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does eating raw purslane in salads preserve more Omega-3 than cooking?",
+        "answer": "Yes, eating it raw preserves more vitamin C and Omega-3, but unwashed plants carry soil bacteria (due to their creeping growth habit) and higher oxalic acid levels. Blanched or cooked purslane reduces soluble oxalic acid and is safer for hygiene."
+      },
+      {
+        "question": "Can purslane be planted in the same pot as moss rose flowers?",
+        "answer": "They belong to the same family and share identical sun and soil requirements; however, creeping purslane grows very fast and can crowd out moss rose. It is best to plant them in separate trays for clean vegetable harvesting."
+      }
+    ],
+    "monetization_tips": [
+      "Ideal as a ground cover plant to prevent water evaporation in west-facing rooftop fruit tree pots."
+    ],
+    "tags": [
+      "purslane",
+      "ma xi hien",
+      "plant omega 3",
+      "heat clearing",
+      "drought tolerant"
+    ]
+  },
+
+  'herb-90': {
+    "common_name": "Northern Nhan Tran",
+    "aliases": [
+      "Nhan Tran Nam",
+      "Che Noi",
+      "Hoac Huong Nui"
+    ],
+    "description": "An herb associated with the famous northern Vietnamese summer cooling herbal tea. The plant possesses a soothing aromatic essential oil containing triterpenoid saponins, coumarins, and flavonoids that help clear heat, promote bile flow, cool the liver, and stimulate digestion.",
+    "quick_answer": "Northern Nhan Tran (Adenosma glutinosum) is a well-known heat-clearing and bile-promoting herb used to brew liver-cooling tea in the summer. It prefers 5 - 6 hours of sun/day, loose moisture-retentive soil with a pH of 5.5 - 6.5, watering every 2 days, and harvesting when purple flower buds appear after 70 - 90 days. YMYL Warning: DO NOT brew nhan tran together with licorice root (cam thao) as it can cause water retention and high blood pressure.",
+    "growth_time": "70 - 90 days from seeding to harvesting dried stems and flowers for tea",
+    "seasonality": {
+      "north": "Sow seeds in February - April; harvest heavily during the warm summer sun when the plants produce the most fragrant blooms.",
+      "central": "Grows well in warm, sunny regions with maintained soil moisture.",
+      "south": "Grows well year-round in well-draining pots.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "YMYL WARNING: Absolutely DO NOT brew nhan tran together with licorice root (cam thao) for daily drinking (these two herbs have opposing water-retention/diuretic properties, and combining them can cause sodium-water retention, edema, and high blood pressure)."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears heat, drains dampness, promotes bile flow, supports liver cell protection, and alleviates mild jaundice (according to Vietnam Pharmacopoeia V)",
+        "Supports digestion, reduces bloating, and relieves summer anorexia"
+      ],
+      "folk_remedies": [
+        "Summer cooling nhan tran tea: Wash 15g of dried nhan tran, steep with 1 liter of boiling water for 10 minutes, and drink cool during the day (DO NOT mix with licorice root)."
+      ],
+      "preparation": [
+        "Shade-dry (am can), cut into segments, and steep as a standalone tea"
+      ],
+      "toxicity_warning": "Pregnant women, individuals with low blood pressure, or those experiencing diarrhea should not consume large amounts of nhan tran; do not combine with licorice root.",
+      "contraindications": [
+        "Pregnant women",
+        "Avoid arbitrary combination with licorice root"
+      ],
+      "disclaimer": "Medicinal information referenced from Vietnam Pharmacopoeia V, not a substitute for medical treatment.",
+      "confusion_risk": {
+        "confused_with": "Adenosma capitatum or Capillaries",
+        "distinguishing_features": "Adenosma glutinosum features glandular hairs with a strong, distinct aromatic scent and purple flowers native to northern Vietnam."
+      }
+    },
+    "botanical_details": {
+      "family": "Plantaginaceae",
+      "native_range": "Vietnam and Southern China",
+      "active_compounds": [
+        "L-Fenchone & Limonene (characteristic aromatic essential oils)",
+        "Coumarin & Flavonoid (bile-promoting, liver-protecting)",
+        "Triterpenoid Saponins"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20C - 34C",
+      "pot_size": "Pot or long tray 20 - 25cm deep placed in a sunny location"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow microscopic nhan tran seeds mixed with fine sand",
+        "instruction": "Because nhan tran seeds are as fine as dust, mix 1 spoonful of seeds with half a bowl of dry fine sand and scatter evenly over moist soil, without covering with thick soil; mist lightly instead."
+      },
+      {
+        "step": 2,
+        "title": "Mix slightly acidic, well-draining potting medium",
+        "instruction": "Blend 50% hill loam or alluvial soil + 25% rice husk ash + 15% coir + 10% vermicompost."
+      },
+      {
+        "step": 3,
+        "title": "Provide ample sunlight for robust essential oil fragrance",
+        "instruction": "Place pots in a spot with at least 5 hours of sunlight/day. When plants reach 15cm, thin them to 15cm apart so stems and leaves develop fine downy hairs and diffuse a fragrant aroma."
+      },
+      {
+        "step": 4,
+        "title": "Harvest whole plants with flowers and shade-dry",
+        "instruction": "When purple flowers begin to open, cut stems 5cm above the base (leaving the base to regenerate a second crop), wash, and shade-dry to preserve the aromatic essential oils."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is it forbidden to brew nhan tran tea with licorice like street vendors sell?",
+        "answer": "Nhan tran has a cooling nature with diuretic and eliminative functions; conversely, licorice contains glycyrrhizin, which causes sodium and water retention. Traditional medicine practitioners warn that combining these two for daily water replacement can cause adverse interactions for hypertensive individuals and pregnant women."
+      },
+      {
+        "question": "Is it good for normal people to drink nhan tran tea every day?",
+        "answer": "Nhan tran is excellent for heat relief on hot summer days in moderate amounts (10 - 15g brewed in water daily); it should not be brewed strongly and consumed continuously year-round when the body has no damp-heat symptoms."
+      }
+    ],
+    "monetization_tips": [
+      "Home-grown clean nhan tran tea free from mold and chemical flavorings is highly trusted by urban residents."
+    ],
+    "tags": [
+      "nhan tran",
+      "cooling tea",
+      "bile promotion",
+      "liver cooling",
+      "pharmacopoeia"
+    ]
+  },
+
+  'herb-91': {
+    "common_name": "Common Thyme",
+    "aliases": [
+      "Xa Huong",
+      "Thyme",
+      "Bach Ly Huong"
+    ],
+    "description": "A famous Mediterranean culinary herb featured in steaks, soups, and herbal teas. Its tiny leaves contain extremely high levels of Thymol and Carvacrol, which help combat respiratory bacteria, relieve coughs, and provide powerful antioxidant benefits.",
+    "quick_answer": "Common Thyme (Thymus vulgaris) is a small bushy herb rich in Thymol that disinfects the throat and seasons food. It prefers 5 - 6 hours of sun/day, super-draining sandy/pumice media with a pH of 6.0 - 7.5, sparse watering every 2 - 3 days, and pruning/harvesting after 45 days. The survival factor in Vietnam's hot and humid climate is absolute protection from waterlogging during the rainy season.",
+    "growth_time": "45 - 60 days from seedlings or 25 days after stem cuttings",
+    "seasonality": {
+      "north": "Thrives brilliantly from September to May of the following year; summer downpours require rain shelter to prevent root rot.",
+      "central": "Prefers sunny, dry, and airy conditions, protected from crushing rainstorms.",
+      "south": "Place on sunny balconies with rain shelters; use media rich in pumice stone.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Thyme originates from the Mediterranean and fears waterlogged soil and stagnant humidity; always elevate pots in airy spots and water at the base only when the soil is dry."
+    },
+    "medical_info": {
+      "uses": [
+        "Helps relieve coughs, phlegm, and mild throat disinfection due to high Thymol content",
+        "Stimulates digestion and reduces bloating when used as a meat and fish seasoning"
+      ],
+      "folk_remedies": [
+        "Soothing Thyme Tea: Steep 3 - 4 fresh thyme sprigs (or 2g dried) with 250ml boiling water and 1 spoon of honey for 7 minutes, drink warm."
+      ],
+      "preparation": [
+        "Use fresh or dried for European culinary seasonings",
+        "Steep warm honey tea"
+      ],
+      "toxicity_warning": "Pregnant women should use only normal culinary amounts and avoid concentrated thyme essential oil.",
+      "disclaimer": "Information is for herbal reference, not a substitute for medical advice.",
+      "confusion_risk": {
+        "confused_with": "Lemon Thyme (Thymus citriodorus)",
+        "distinguishing_features": "Common thyme has a pungent, medicinal thymol scent, whereas lemon thyme features distinct citrus undertones in its foliage."
+      }
+    },
+    "botanical_details": {
+      "family": "Lamiaceae",
+      "native_range": "Mediterranean, widely cultivated in Da Lat and urban balconies in Vietnam",
+      "active_compounds": [
+        "Thymol (accounts for 40-50% of potent respiratory-antibacterial essential oil)",
+        "Carvacrol & p-Cymene",
+        "Luteolin & Apigenin (flavonoids)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "16C - 28C",
+      "pot_size": "Terracotta or hanging pot 18 - 25cm in diameter with fast drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix Mediterranean super-aerated root media",
+        "instruction": "Blend 35% light loam + 30% pumice/perlite + 20% rice husk ash + 15% vermicompost. Terracotta pots help roots breathe and dry out efficiently."
+      },
+      {
+        "step": 2,
+        "title": "Take semi-hardwood cuttings or buy climate-acclimatized seedlings",
+        "instruction": "Select semi-hardwood stems 8 - 10cm long, strip the lower 3cm of leaves, and stick them into moist sand/perlite media in the shade for 2 weeks to root."
+      },
+      {
+        "step": 3,
+        "title": "Water at the base when soil surface is dry & place in airy spots",
+        "instruction": "Never drench thick foliage in the late afternoon to avoid black leaf fungus. Water lightly at the base every 2 - 3 days."
+      },
+      {
+        "step": 4,
+        "title": "Prune 1/3 of shoot foliage to keep bushes from woody decline",
+        "instruction": "Frequently prune 1/3 of branch tips for cooking or drying into tea to keep the bush rejuvenated and prevent the base stems from dying off."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does a newly bought thyme bush look lush initially but turn black and rot from the base upward after a few weeks?",
+        "answer": "Because nursery plants from Da Lat are typically grown in coconut coir potting mix that retains heavy moisture; bringing them to hot urban settings with daily watering and splashing rain causes root rot. Re-pot into pumice/perlite-rich media and reduce watering frequency immediately."
+      },
+      {
+        "question": "Can thyme tea relieve coughs like Indian borage (hung chanh)?",
+        "answer": "Yes! Thyme contains Thymol, similar to Indian borage, and is widely used in European medicine as a tea or syrup to relieve coughs, phlegm, and mild bronchitis."
+      }
+    ],
+    "monetization_tips": [
+      "European herb combo sets (Rosemary + Thyme + Sweet Marjoram) sell extremely well in upscale urban areas and apartments."
+    ],
+    "tags": [
+      "common thyme",
+      "thyme",
+      "european herbs",
+      "thymol",
+      "cough relief"
+    ]
+  },
+
+  'herb-92': {
+    "common_name": "Oregano",
+    "aliases": [
+      "La Oregano",
+      "Kinh Gioi Cay",
+      "Wild Marjoram"
+    ],
+    "description": "The soul herb of Italian cuisine (Pizza, Pasta) boasting one of the world's highest herbal antioxidant capacity (ORAC) scores due to Carvacrol and Thymol essential oils that offer powerful antibacterial defense.",
+    "quick_answer": "Oregano (Origanum vulgare) is a low-growing bushy herb rich in Carvacrol that offers natural antibacterial benefits and enhances European dishes. It prefers 5 - 6 hours of sun/day, fast-draining soil with a pH of 6.5 - 7.5, watering every 2 - 3 days, and harvesting shoot tips after 35 days. The secret to growing it in Vietnam is regular tip pruning and shelter from downpours to preserve its pungent aroma.",
+    "growth_time": "35 - 45 days after cuttings before harvesting leaves continuously year-round",
+    "seasonality": {
+      "north": "Grows brilliantly from September to May of the following year; highly cold-tolerant.",
+      "central": "Prefers warm, sunny, airy conditions with light shade cloth during summer noons exceeding 37C.",
+      "south": "Thrives on balconies with 4 - 5 hours of morning sun and shelter from beating rains.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Overwatering or excessive nitrogen fertilizer will cause leaves to enlarge, lose flavor, and shed their characteristic aroma."
+    },
+    "medical_info": {
+      "uses": [
+        "Provides powerful natural antibacterial and antioxidant effects via Carvacrol and Rosmarinic acid",
+        "Supports digestion, reduces bloating, and soothes mild coughs and colds"
+      ],
+      "folk_remedies": [
+        "Oregano digestive tea: Steep 1 teaspoon of dried oregano leaves in 250ml boiling water for 8 minutes and drink warm after heavy oily meals."
+      ],
+      "preparation": [
+        "Use fresh or shade-dried for tomato sauces, pizza seasoning",
+        "Steep as tea"
+      ],
+      "toxicity_warning": "Pregnant women should use only standard culinary amounts; avoid oral ingestion of pure oregano essential oil.",
+      "disclaimer": "Information is for nutritional and herbal reference, not a substitute for medical advice.",
+      "confusion_risk": {
+        "confused_with": "Vietnamese Balm (Elsholtzia ciliata)",
+        "distinguishing_features": "Vietnamese balm has pointed serrated leaves eaten with bun dau for cold relief, whereas oregano has rounded leaves with fine hairs and a pungent Mediterranean aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Lamiaceae",
+      "native_range": "Mediterranean and Eurasia",
+      "active_compounds": [
+        "Carvacrol (accounts for 60-80% of antibacterial essential oils)",
+        "Thymol",
+        "Rosmarinic Acid"
+      ],
+      "soil_ph": "6.5 - 7.5",
+      "ideal_temp": "16C - 30C",
+      "pot_size": "Terracotta or hanging pots 20 - 25cm in diameter"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix airy, slightly alkaline potting media",
+        "instruction": "Blend 35% loam + 30% pumice/perlite + 20% rice husk ash + 15% vermicompost (crushed eggshells can be added)."
+      },
+      {
+        "step": 2,
+        "title": "Fast-root via cuttings or root division",
+        "instruction": "Separate rooted branches from the mother plant's periphery or stick 10cm shoot cuttings into moist sand/perlite; roots form in 12 - 14 days."
+      },
+      {
+        "step": 3,
+        "title": "Place in adequate sun & water sparingly",
+        "instruction": "Place pots in 5 hours of sunlight/day; water only when the top 3cm of soil has dried out (approx. every 2 - 3 days)."
+      },
+      {
+        "step": 4,
+        "title": "Harvest before flowering for peak essential oil concentration",
+        "instruction": "Cut 10cm shoots when flower buds form (Carvacrol content peaks here), tie into bundles, and hang upside down in a shady, airy spot to dry before jarring."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is oregano the same as Vietnamese kinh gioi (Elsholtzia ciliata)?",
+        "answer": "They are completely different plant genera and flavor profiles: Vietnamese balm has serrated leaves used in noodle dishes for colds, whereas oregano has rounded leaves with fine hairs and a pungent Mediterranean scent."
+      },
+      {
+        "question": "Why is home-grown oregano less fragrant than dried store-bought leaves?",
+        "answer": "Essential oils in oregano concentrate much more strongly when leaves are shade-dried (or freeze-dried), and plants grown in ample sun with slight water stress smell much more aromatic than shade-grown plants."
+      }
+    ],
+    "monetization_tips": [
+      "Pairs exceptionally well when planted alongside balcony cherry tomatoes (fruit-51) to enhance fruit flavor and naturally repel pests."
+    ],
+    "tags": [
+      "oregano",
+      "wild marjoram",
+      "european herbs",
+      "carvacrol",
+      "drought tolerant"
+    ]
+  },
+
+  'herb-93': {
+    "common_name": "Heat-Tolerant Lavender",
+    "aliases": [
+      "Lavender Rang Cua",
+      "French Lavender",
+      "Lavandula dentata"
+    ],
+    "description": "Unlike English Lavender which struggles to survive hot and humid Vietnamese summers, the fringed lavender (Lavandula dentata) possesses superior heat and humidity tolerance, easily blooming fragrant purple flowers that help relax the nervous system and repel mosquitoes on balconies.",
+    "quick_answer": "Heat-Tolerant Lavender (Lavandula dentata) is a fringed leaf lavender variety that adapts much better to Vietnam's hot and humid climate than English Lavender. It prefers 5 - 6 hours of sun/day, super-draining pumice substrate with pH 6.5 - 7.5, and light watering at the base every 3 days. The secret to surviving summer is using unglazed terracotta pots for rapid moisture evaporation and keeping it away from heavy prolonged rains.",
+    "growth_time": "3 - 4 months for stable acclimatization; produces multiple flushes of purple flowers throughout the year",
+    "seasonality": {
+      "north": "Grows exceptionally well and blooms profusely from October to May; in summer, place in a well-ventilated, rain-sheltered spot.",
+      "central": "Suits sunny, windy, and well-ventilated climates; avoid waterlogging during rainy and stormy seasons.",
+      "south": "Significantly more heat-tolerant than L. angustifolia; place in a location with 4 - 5 hours of morning/direct sun and rain shelter.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Lavender's #1 enemy is root rot fungus caused by dense, water-retaining soil combined with heat and humidity; strictly avoid planting in heavy clay or water-retentive coco coir."
+    },
+    "medical_info": {
+      "uses": [
+        "Natural essential oil aroma helps relax the nervous system, reduce stress, and support sleep",
+        "Repels mosquitoes and insects around balconies and windows"
+      ],
+      "folk_remedies": [
+        "Relaxing scent pouch: Harvest purple flowers, dry them in a cool shady area, and place them in small mesh fabric pouches near your pillow or in the wardrobe to prevent moisture and mold."
+      ],
+      "preparation": [
+        "Sun-dry for scent pouches, steam relaxation externally"
+      ],
+      "toxicity_warning": "For external aromatherapy and room scenting only; avoid letting young children or pets ingest large amounts of leaves and flowers.",
+      "disclaimer": "Information is for natural aromatherapy reference and does not replace medical treatment."
+    },
+    "botanical_details": {
+      "family": "Lamiaceae (Mint Family)",
+      "native_range": "Mediterranean (fringed leaf variety with high heat tolerance)",
+      "active_compounds": [
+        "1,8-Cineole & Camphor",
+        "Linalool & Linalyl acetate (relaxing scent, mosquito repellent)",
+        "Rosmarinic Acid"
+      ],
+      "soil_ph": "6.5 - 7.5",
+      "ideal_temp": "16°C - 30°C",
+      "pot_size": "Unglazed terracotta pot with a diameter of 22 - 28cm for ultra-fast drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix 50% pumice substrate to prevent summer root rot",
+        "instruction": "Mix 50% Pumice/Perlite/clean rice husk charcoal + 25% light loam + 15% burnt rice husk + 10% vermicompost. Line the bottom of the pot with 3cm of lightweight gravel."
+      },
+      {
+        "step": 2,
+        "title": "Choose the true Fringed Lavender (Dentata) instead of English varieties",
+        "instruction": "Identify leaves with small grayish-green serrated edges scented with eucalyptus blended with lavender; this variety is much hardier and blooms easier in the lowlands than straight-leaved varieties."
+      },
+      {
+        "step": 3,
+        "title": "Water near the base in the morning & keep foliage dry",
+        "instruction": "Water at the base only when the top 4cm of soil is completely dry (every 2 - 3 days). Place the pot in a well-ventilated area so the foliage stays dry and free of fungus."
+      },
+      {
+        "step": 4,
+        "title": "Prune after flowering & create scented wardrobe pouches",
+        "instruction": "When the purple flowers begin to fade, cut off the flower stalks along with 2 - 3cm of leaf tips to keep the bush compact and rounded. Dry the flowers to make scented pouches for wardrobes or bedside tables."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does the fringed lavender have a slightly pungent eucalyptus-like scent instead of the sweet aroma of French Lavender essential oil?",
+        "answer": "Because Lavandula dentata contains higher levels of 1,8-Cineole and Camphor to adapt to harsh sun and heat (which also makes it better at repelling mosquitoes and insects and surviving the Vietnamese heat)."
+      },
+      {
+        "question": "Should Lavandula dentata flowers be brewed for daily tea drinking?",
+        "answer": "Drinking it daily as a tea like Lavandula angustifolia (True Lavender) is not recommended due to its high camphor content; L. dentata is primarily used for landscaping, scented pouches, room aromatherapy, and mosquito repulsion."
+      }
+    ],
+    "monetization_tips": [
+      "Fringed Lavender pots in full purple bloom are very elegant, highly favored as birthday gifts and apartment balcony decorations."
+    ],
+    "tags": [
+      "lavender",
+      "heat tolerant lavender",
+      "lavandula dentata",
+      "mosquito repellent",
+      "scent pouch"
+    ]
+  },
+
+  'herb-94': {
+    "common_name": "Vietnamese Little Onion",
+    "aliases": [
+      "Cu Nen",
+      "Hanh Tam",
+      "Nen Trang",
+      "Chives"
+    ],
+    "description": "A famous specialty spice and botanical antibiotic of people in Central Vietnam (Quang Nam, Nghe An, Ha Tinh). Tiny yet packed with extremely high levels of sulfur compounds allicin and saponin, Cu Nen is renowned for cold-relief rice porridge and exceptional fish odor removal.",
+    "quick_answer": "Cu Nen / Hanh Tam (Allium schoenoprasum) is an allium spice herb rich in allicin that helps relieve colds, warm the body, and provide respiratory antibacterial effects. It prefers 5 - 6 hours of sun/day, loose sandy loam with pH 6.0 - 7.0, watering every 2 days, and bulb harvest after 5 - 6 months. The secret to growing large, plump white bulbs is planting in sandy loam mixed with burnt rice husk to prevent soil compaction.",
+    "growth_time": "45 days for tender leaves; 5 - 6 months for mature white bulbs",
+    "seasonality": {
+      "north": "Plant bulbs in September - November or February - March; grows very vigorously.",
+      "central": "Native plant highly adapted to the sunny and windy climate of Central Vietnam.",
+      "south": "Grows well year-round in well-draining sandy soil trays.",
+      "best_months": [
+        2,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      "warning": "Do not plant in heavy clay soil that retains moisture for a long time because Cu Nen bulbs rot very easily during prolonged heavy rain."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves exterior cold, promotes sweating, warms respiratory tracts, and reduces mild coughs",
+        "Stimulates digestion and eliminates cold humors in seafood dishes"
+      ],
+      "folk_remedies": [
+        "Cold-relief porridge with Cu Nen: Crush 5 - 7 fresh Cu Nen bulbs and add them to a bowl of hot white rice porridge along with 1 egg yolk and a pinch of pepper; eat while hot to induce sweating and relieve colds."
+      ],
+      "preparation": [
+        "Crush, saute for aroma in porridge, braise fish, or cook soups"
+      ],
+      "toxicity_warning": "Individuals with yin deficiency and internal heat, excessive internal fire, or red eyes should not consume too much at once; toxic to dogs and cats.",
+      "disclaimer": "Information is for culinary and herbal reference and does not replace professional medical advice."
+    },
+    "botanical_details": {
+      "family": "Amaryllidaceae (Amaryllis / Onion Family)",
+      "native_range": "Asia & Europe, cultivated for a long time in Central Vietnam",
+      "active_compounds": [
+        "Allicin & Diallyl disulfide (natural allium antibiotics)",
+        "Quercetin & Vitamin C",
+        "Saponins"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18°C - 33°C",
+      "pot_size": "Rectangular tray or foam box 20 - 25cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix loose sandy loam for well-rounded bulb development",
+        "instruction": "Mix 40% sandy loam + 30% burnt rice husk + 20% vermicompost + 10% coco coir. The looser the soil, the whiter and more branched the Cu Nen bulbs will be."
+      },
+      {
+        "step": 2,
+        "title": "Plant seed bulbs 8 - 10cm apart",
+        "instruction": "Choose firm, healthy, mold-free seed bulbs, bury them 2 - 3cm deep with sprout tips facing upward, and water lightly to moisten."
+      },
+      {
+        "step": 3,
+        "title": "Provide adequate sunlight & harvest leaves gradually",
+        "instruction": "Place the tray in a location with 5 hours of sun/day and water every 2 days. While waiting for bulbs to mature, you can harvest tender tubular leaves for seasoning (leave at least 50% of the leaves for photosynthesis to nourish the bulbs)."
+      },
+      {
+        "step": 4,
+        "title": "Withhold water & harvest bulbs when leaves turn yellow and wither",
+        "instruction": "When leaves begin to turn yellow and dry at the tips, withhold water for 1 week to dry the bulb skins, then pull them up for harvest and air-dry in a cool shaded area for year-round storage."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Cu Nen and shallots differ in their cold-relief uses?",
+        "answer": "Cu Nen bulbs are much smaller than shallots, but their pungent sulfur essential oils and warm dispersive energy are much stronger, which is why people in Central Vietnam crush them to cook cold-relief rice porridge with high efficacy."
+      },
+      {
+        "question": "Is it harmful if household dogs or cats eat Cu Nen leaves or bulbs?",
+        "answer": "WARNING: Similar to garlic and onions, all species in the genus Allium (onions, chives, garlic, shallots) can cause hemolytic anemia in dogs and cats if ingested. Keep planting trays away from pets."
+      }
+    ],
+    "monetization_tips": [
+      "Organically grown Central Vietnamese Cu Nen commands high market prices and can be stored dry year-round without spoilage."
+    ],
+    "tags": [
+      "cu nen",
+      "hanh tam",
+      "cold relief",
+      "central vietnam specialty",
+      "allicin"
+    ]
+  },
+
+  'herb-95': {
+    "common_name": "Felt Fern",
+    "aliases": [
+      "Tac Ke Da",
+      "To Phuong",
+      "Hau Khuong",
+      "Dryland Fern"
+    ],
+    "description": "An unusual medicinal fern with creeping rhizomes covered in golden-brown scales resembling a gecko's body, growing epiphytically on driftwood or rock crevices. In Oriental medicine, Felt Fern contains naringin and neoeriocitrin as prized medicinal compounds specializing in tonifying the kidneys, strengthening tendons and bones, and supporting bone injury recovery.",
+    "quick_answer": "Felt Fern (Drynaria roosii) is an epiphytic medicinal fern rich in naringin that tonifies kidneys and strengthens tendons and bones. It prefers partial shade with 2 - 4 hours of gentle sun/day, breathable pine bark/driftwood substrate with pH 5.5 - 6.5, daily misting, and rhizome harvest after 12 - 18 months. The secret to healthy growth is mounting it on driftwood or pine bark baskets like an orchid.",
+    "growth_time": "12 - 18 months to develop thick rhizomes attached to wood/stone",
+    "seasonality": {
+      "north": "Grows very vigorously in orchid gardens or cool, humid skylights.",
+      "central": "Place under 60% shade netting to prevent leaf scorching.",
+      "south": "Stays green year-round when mounted on driftwood hung under tree canopies.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Do not bury the rhizomes of Felt Fern deep under heavy loam because it is an epiphytic surface-dwelling species; deep wet soil will cause rhizome rot."
+    },
+    "medical_info": {
+      "uses": [
+        "Tonifies kidneys, strengthens tendons and bones, promotes blood circulation and relieves pain; supports the relief of lower back and knee pain, tinnitus, and recovery from bone fractures and sprains (according to the Vietnamese Pharmacopoeia V)",
+        "Supports the reduction of mild bleeding gums according to traditional remedies"
+      ],
+      "folk_remedies": [
+        "Decoction for strong bones and tendons: Use 10 - 15g of dried Felt Fern (with fur scraped off and lightly dry-fried) decocted with 500ml of water down to 250ml, consumed in 2 divided doses daily."
+      ],
+      "preparation": [
+        "Scrape/burn off fur scales, slice, sun-dry, dry-fry, and decoct or steep in alcohol for topical massage"
+      ],
+      "toxicity_warning": "Individuals with yin deficiency, internal fire, or lacking kidney deficiency and rheumatic conditions should not use large amounts.",
+      "contraindications": [
+        "Individuals with yin deficiency and internal heat"
+      ],
+      "disclaimer": "Herbal information referenced from the Vietnamese Pharmacopoeia V does not replace medical treatment."
+    },
+    "botanical_details": {
+      "family": "Polypodiaceae (Fern Family)",
+      "native_range": "Vietnam and East Asia",
+      "active_compounds": [
+        "Naringin (flavonoid that stimulates bone regeneration)",
+        "Neoeriocitrin",
+        "Cycloartenol & Beta-sitosterol"
+      ],
+      "soil_ph": "5.5 - 6.5 (pine bark/driftwood substrate)",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Mounted on driftwood, water-absorbing stone, or 25 - 35cm orchid mesh baskets"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare driftwood or breathable pine bark pots",
+        "instruction": "Use decayed driftwood, tree fern plaques, or loose plastic mesh baskets containing 70% large pine bark + 30% wood charcoal/fiber."
+      },
+      {
+        "step": 2,
+        "title": "Secure creeping rhizomes onto the substrate surface",
+        "instruction": "Cut a 15 - 20cm segment of Felt Fern rhizome with green leaf shoots, place it ON TOP of the wood/pine bark surface, and secure it tightly with plastic zip ties so fine roots can grip firmly."
+      },
+      {
+        "step": 3,
+        "title": "Hang in a cool, semi-shaded place & mist to retain moisture",
+        "instruction": "Hang the plant under an orchid shelter or balcony with 60% diffused light, misting to maintain moisture once daily in the early morning."
+      },
+      {
+        "step": 4,
+        "title": "Harvest mature rhizomes, scrape off fur scales for medicine",
+        "instruction": "When rhizomes lengthen and branch out, trim older rhizome sections (leaving growing tips intact), burn or scrape off the outer golden-brown fuzz, slice, and sun-dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does the Felt Fern have two different types of leaves (long lobed green leaves and brown dry shield leaves hugging the base)?",
+        "answer": "That is the unique biological structure of the genus Drynaria: long green leaves are for photosynthesis, while the heart-shaped brown 'nest leaves' hugging the rhizome catch falling leaf litter and rainwater for epiphytic roots."
+      },
+      {
+        "question": "What herbs are typically combined with Felt Fern to treat lower back and knee pain?",
+        "answer": "In Oriental medicine, Felt Fern is commonly combined with Eucommia (Do Trong), Cutch Tree root (Cau Tich), Dipsacus (Tuc Doan), or Spatholobus to nourish liver and kidneys and strengthen bones and tendons."
+      }
+    ],
+    "monetization_tips": [
+      "Driftwood-mounted Felt Fern serves as both a stunning indoor/orchid garden decorative plant and a rare, self-sustaining medicinal source."
+    ],
+    "tags": [
+      "felt fern",
+      "tac ke da",
+      "medicinal fern",
+      "tonify kidney strengthen bone",
+      "driftwood mounting"
+    ]
+  },
+
+  'herb-96': {
+    "common_name": "Cocklebur",
+    "aliases": [
+      "Thuong Nhi Tu",
+      "Xuong Nhi",
+      "Xanthium strumarium"
+    ],
+    "description": "A well-known Vietnamese medicinal plant listed in the Vietnamese Pharmacopoeia V, whose fruits (Thuong Nhi Tu) specialize in clearing nasal passages, supporting chronic sinusitis treatment, nasal discharge, and allergic skin itching. The procedure of roasting until burs char to eliminate natural toxicity in raw fruits must be strictly followed.",
+    "quick_answer": "Cocklebur (Xanthium strumarium) is an asteraceous medicinal herb notable for its bur fruits (Thuong Nhi Tu) which support sinusitis and allergic skin rashes. It prefers 6 - 8 hours of sun/day, loose soil with pH 6.0 - 7.5, moderate watering, and fruit harvest after 90 days. STRICT YMYL WARNING: raw fruits contain the toxin atractyloside which harms the liver and kidneys; they must be roasted until the burs char according to standard protocol before use.",
+    "growth_time": "90 - 110 days from seed to harvesting mature yellowish-brown fruits",
+    "seasonality": {
+      "north": "Sow seeds in March - May, harvest mature fruits in autumn (August - October).",
+      "central": "Grows vigorously during the warm sunny season.",
+      "south": "Grows well year-round on sunny rooftops.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "STRICT TOXICITY WARNING (YMYL): RAW cocklebur fruits and newly germinated seedlings contain carboxyatractyloside, which is highly toxic to the liver and kidneys. Strictly DO NOT eat raw, do not overdose (maximum 6 - 12g of dried fruits ROASTED UNTIL BURS CHAR per day), and keep away from livestock/pets."
+    },
+    "medical_info": {
+      "uses": [
+        "Disperses wind-dampness, clears nasal orifices; supports the treatment of allergic rhinitis, foul nasal discharge, and frontal headaches (according to Vietnamese Pharmacopoeia V)",
+        "Supports reduction of skin itching and dermatological rashes"
+      ],
+      "folk_remedies": [
+        "Support for allergic rhinitis (according to traditional texts): Use 8 - 10g of cocklebur fruits ROASTED UNTIL BURS CHAR, crushed, combined with 8g of magnolia flower (tan di) and 6g of peppermint, decocted and drunk during the day (7-day course)."
+      ],
+      "preparation": [
+        "MANDATORY roasting until burs are completely charred and sifting away bur shells before crushing and decocting"
+      ],
+      "toxicity_warning": "HIGH TOXICITY IF CONSUMED RAW OR OVERDOSING: Prohibition on raw use, liver/kidney failure patients, pregnant women, and patients with blood deficiency headaches.",
+      "contraindications": [
+        "Patients with liver or kidney failure",
+        "Pregnant women",
+        "Do not use raw forms without processing"
+      ],
+      "disclaimer": "Medicinal herb with a narrow safety margin per Vietnamese Pharmacopoeia V; consulting a Traditional Oriental Medicine doctor before use is mandatory."
+    },
+    "botanical_details": {
+      "family": "Asteraceae (Daisy / Aster Family)",
+      "native_range": "Globally distributed, common throughout Vietnam",
+      "active_compounds": [
+        "Sesquiterpene lactone & Xanthatin (anti-sinusitis)",
+        "Carboxyatractyloside (toxin in raw fruit - breaks down under thermal roasting)",
+        "Trace natural iodine"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Pot with 30 - 35cm diameter placed in a sunny rooftop corner"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow seed fruits in separate pots away from kids & pets",
+        "instruction": "Soak mature cocklebur fruits in warm water for 1 night, then bury them 2cm deep in potting soil mixed with 50% loam + 30% coco coir + 20% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Place in full sun & top-prune to keep bushes compact",
+        "instruction": "The plant needs 6 hours of sun/day to produce many fruit clusters. Prune the top when the plant reaches 50cm tall to branch out neatly on the rooftop."
+      },
+      {
+        "step": 3,
+        "title": "Harvest fruits when shells turn dry yellowish-brown",
+        "instruction": "Wear thick gloves to harvest firm fruits that have turned yellowish-brown (preventing hooked burs from clinging to clothes) and dry them thoroughly."
+      },
+      {
+        "step": 4,
+        "title": "Mandatory roasting until burs char to detoxify per Pharmacopoeia standards",
+        "instruction": "Put dried fruits into a hot iron pan, stir constantly over medium heat until all external sharp burs turn charred black and seeds inside turn golden and fragrant, then sift away burned bur ash before crushing for decoction."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why must cocklebur fruits be roasted until burs char before decocting for drinking?",
+        "answer": "Raw cocklebur seed kernels contain protein glycoside toxins like carboxyatractyloside which can cause liver cell necrosis and kidney failure if ingested raw. High-temperature roasting until burs char destroys this toxin according to the processing standards of the Vietnamese Pharmacopoeia V."
+      },
+      {
+        "question": "Can I drink cocklebur decoction continuously for months to treat sinusitis?",
+        "answer": "Drinking it continuously for extended periods without breaks is not advised because there is still a risk of cumulative burden on the liver. Only use for short courses (7 - 10 days) at the correct dose of 6 - 12g processed herbs under the guidance of an Oriental medicine practitioner."
+      }
+    ],
+    "monetization_tips": [
+      "A prized specialized herb for sinusitis that requires precise processing; grow only as an educational medicinal garden specimen or supply for certified Traditional Oriental Medicine practitioners."
+    ],
+    "tags": [
+      "cocklebur",
+      "thuong nhi tu",
+      "sinusitis",
+      "pharmacopoeia",
+      "ymyl"
+    ]
+  },
+
+  'fruit-58': {
+    "common_name": "Luffa Gourd",
+    "aliases": [
+      "Smooth Luffa",
+      "Sponge Gourd",
+      "Vegetable Sponge"
+    ],
+    "description": "A very familiar rooftop climbing vine that provides dense shade to insulate the attic while producing tender, sweet young fruits naturally fragrant like young green rice. Mature gourds yield organic vegetable sponges that can be used for dishwashing or skin exfoliation with zero plastic waste.",
+    "growth_time": "55 - 65 days from seeding to harvesting the first young fruits",
+    "quick_answer": "Luffa Gourd (Luffa aegyptiaca) is an easy-to-grow edible climber for rooftop trellises, offering shade and sweet young fruits in 55 - 65 days. It prefers 6 - 8 hours of sun daily, loose organic-rich soil at pH 6.0 - 7.0, and watering 1 - 2 times daily. The secret to prolific fruiting is pruning the main stem once it reaches the trellis top and hand-pollinating between 5 PM and 7 PM.",
+    "seasonality": {
+      "north": "Best planted from February to August; heavy harvest throughout summer and autumn.",
+      "central": "Exceedingly strong heat-resistant climber; requires adequate afternoon watering.",
+      "south": "Can be grown and harvested year-round on rooftop trellises.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Luffa flowers bloom in the late afternoon (5 PM - 8 PM); do not pollinate during midday sun when flowers are closed and withered."
+    },
+    "botanical_details": {
+      "family": "Cucurbitaceae",
+      "native_range": "Tropical Asia, widely cultivated across Vietnam",
+      "active_compounds": [
+        "Luffein & Saponin (found in mature fruits and fibers)",
+        "Vitamin C & Folate",
+        "Soluble mucilage for body cooling"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Styrofoam box or 40 - 60L container with a minimum depth of 35cm (1 - 2 vines per box)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sprout Seeds & Prepare Humus-Rich 50L Container",
+        "instruction": "Soak luffa seeds in warm water for 4 - 6 hours, then wrap in a damp cloth for 2 days until they sprout. Mix 45% loamy soil + 30% vermicompost/rotted cow manure + 15% rice husk ash + 10% coir."
+      },
+      {
+        "step": 2,
+        "title": "Train Vines to Trellis & Prune Main Tip for Side Branches",
+        "instruction": "When the vine reaches the 2-meter high trellis top, pinch off the main stem tip to force 3 - 4 primary lateral branches (female flowers appear most abundantly on primary and secondary branches)."
+      },
+      {
+        "step": 3,
+        "title": "Evening Hand-Pollination & Fruit Bagging Against Fruit Flies",
+        "instruction": "From 5:30 PM to 7 PM when male and female flowers bloom bright yellow, gently dab a male stamen onto the female stigma (identified by the tiny ovary at the base). When the fruit reaches 10cm, cover with a mesh or paper bag to prevent fruit fly damage."
+      },
+      {
+        "step": 4,
+        "title": "Harvest Young Fruits Timely & Keep One Mature Gourd for Sponge",
+        "instruction": "Harvest fruits 10 - 12 days after pollination while the skin remains tender, green, and smooth. You can leave one mature gourd to dry on the vine at the end of the season to collect seeds and natural luffa sponge."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does my rooftop luffa vine grow lushly, but the young finger-length fruits rot at the tip and drop?",
+        "answer": "This happens because female flowers are not pollinated (due to a lack of insects on high-rise rooftops during late afternoon) or because of fruit fly attacks. Hand-pollinate at 6 PM and bag fruits immediately with mesh or paper bags."
+      },
+      {
+        "question": "How do I process a mature luffa gourd into a clean, white dishwashing sponge?",
+        "answer": "Let the fruit turn yellow and dry completely on the vine, pick it down, peel off the dry skin, shake out all black seeds, soak the fiber in clean water for 1 day to dissolve the slimy membrane, and sun-dry it for storage."
+      }
+    ],
+    "monetization_tips": [
+      "Beyond providing fresh greens for crab soup, homemade organic luffa sponges completely replace plastic dishwashing sponges."
+    ],
+    "tags": [
+      "luffa gourd",
+      "rooftop climber",
+      "evening pollination",
+      "luffa sponge",
+      "cucurbit"
+    ]
+  },
+
+  'fruit-59': {
+    "common_name": "Bitter Melon",
+    "aliases": [
+      "Balsam Pear",
+      "Bitter Gourd",
+      "Carilla Fruit"
+    ],
+    "description": "A climbing vine grown for its edible fruit that doubles as a cooling summer food and a valuable medicinal herb rich in charantin and polypeptide-P to support glucose metabolism. It thrives in rooftop containers and yields heavily if fruits are bagged early against fruit flies.",
+    "growth_time": "50 - 60 days from seeding to harvesting the first batch of fruit",
+    "quick_answer": "Bitter Melon (Momordica charantia) is a trellised climber rich in charantin and Vitamin C to help cool the body and support healthy post-meal blood sugar levels. It prefers 6 - 8 hours of sun daily, loose soil at pH 6.0 - 6.8, watering 1 - 2 times daily, and harvest in 50 - 60 days. Success on rooftops relies on morning hand-pollination and paper bagging as soon as fruits reach pinky-finger size.",
+    "seasonality": {
+      "north": "Plant in Spring-Summer (February - May) and early Autumn-Winter (August - September).",
+      "central": "Tolerates strong sun; requires morning soil moisture retention.",
+      "south": "Thrives and fruits abundantly year-round on rooftop gardens.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "ABSOLUTELY DO NOT consume the red ripe seeds of mature bitter melon (mildly toxic to young children), and pregnant women should avoid consuming excessive raw bitter melon or concentrated juice."
+    },
+    "botanical_details": {
+      "family": "Cucurbitaceae",
+      "native_range": "Tropical Asia & Africa, widespread across Vietnam",
+      "active_compounds": [
+        "Charantin & Polypeptide-P (support blood sugar reduction)",
+        "Momordicin (provides bitter taste to stimulate digestion)",
+        "Vitamin C"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "22C - 34C",
+      "pot_size": "Styrofoam box or 40 - 50L container (1 - 2 plants per box)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nick Seed Coat & Soak for Fast Germination",
+        "instruction": "Bitter melon seed coats are very thick; use nail clippers to gently nick the pointed tip, soak in warm water for 6 hours, and wrap in a damp cloth for 2 - 3 days until sprouted."
+      },
+      {
+        "step": 2,
+        "title": "Plant in 50L Container & Set Up A-Frame or Overhead Trellis",
+        "instruction": "Mix 45% loamy soil + 30% vermicompost + 15% rice husk ash + 10% coir. Prune off lateral branches growing below 50cm to keep the base well-ventilated."
+      },
+      {
+        "step": 3,
+        "title": "Morning Hand-Pollination & Early Fruit Bagging Against Fruit Flies",
+        "instruction": "Flowers bloom in the morning (7 AM - 10 AM). Pluck a male flower and dab its stamen onto the female stigma; when the fruit reaches 3 - 4cm, immediately cover it with a white paper bag or fine mesh bag to prevent fruit flies from laying eggs."
+      },
+      {
+        "step": 4,
+        "title": "Harvest at Crisp Glossy Stage & Fertilize with Potassium",
+        "instruction": "Harvest 14 - 16 days after fruit set when the skin tubercles are firm, glossy, and vibrant green (avoid letting them ripen yellow)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do container-grown bitter melons turn yellowish and contain maggots inside even though the leaves look green?",
+        "answer": "100% caused by fruit flies! These flies pierce and lay eggs in the fruit when it is no larger than a chopstick tip. The only chemical-free solution is to bag the fruit with paper or non-woven fabric bags 3 days after petals drop."
+      },
+      {
+        "question": "Does drinking dried bitter melon tea daily allow diabetics to stop taking medication?",
+        "answer": "NO. Bitter melon only serves as a supportive food to help manage post-meal blood sugar; patients taking glucose-lowering drugs must monitor closely to avoid hypoglycemia when combining them."
+      }
+    ],
+    "monetization_tips": [
+      "Small-fruited wild bitter melon grown in pots holds high medicinal value, and dried forms make top-selling teas."
+    ],
+    "tags": [
+      "bitter melon",
+      "bitter gourd",
+      "trellis climber",
+      "charantin",
+      "fruit fly prevention"
+    ]
+  },
+
+  'fruit-60': {
+    "common_name": "Baby Cucumber",
+    "aliases": [
+      "Mini Cucumber",
+      "Parthenocarpic F1 Cucumber",
+      "Gherkin"
+    ],
+    "description": "An ultra-short-cycle mini cucumber variety specially bred for apartment balconies with low pollinator activity: every leaf axil produces 1 - 3 female flowers that naturally develop into crisp, sweet fruits WITHOUT needing pollination, ready to harvest in just 35 - 40 days.",
+    "growth_time": "35 - 40 days from seeding to harvesting crisp baby fruits",
+    "seasonality": {
+      "north": "Best grown in Spring (February - April) and Autumn (August - October).",
+      "central": "Grows fast in spots with morning-to-noon sun; shade from harsh afternoon sun.",
+      "south": "Can be grown year-round; rainy season requires prevention of powdery and downy mildew.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "warning": "Do not let the plant experience sudden water stress under scorching midday sun, as this triggers the production of Cucurbitacin, causing stem bitterness."
+    },
+    "botanical_details": {
+      "family": "Cucurbitaceae",
+      "native_range": "South Asia, globally bred parthenocarpic F1 varieties",
+      "active_compounds": [
+        "Cucurbitacin C (trace amounts - increases under drought stress)",
+        "Vitamin K & Potassium",
+        "95% structured water rich in electrolytes"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "20C - 30C",
+      "pot_size": "Pot diameter 28 - 35cm (15 - 20L soil/plant) with vertical climbing net"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select True Parthenocarpic F1 Baby Cucumber Seeds",
+        "instruction": "Seed packets clearly state 'Self-pollinating / Greenhouse & Balcony suitable'. Sow seeds directly into pots or starter trays for 10 days before transplanting into a 20L container."
+      },
+      {
+        "step": 2,
+        "title": "Prune All Flowers & Axillary Shoots on Lower 4 Nodes (Important)",
+        "instruction": "From ground level up to 40cm (first 4 - 5 leaf nodes), pinch off all young flower buds and side shoots to direct energy toward sturdy stem growth and deep root development before bearing fruit."
+      },
+      {
+        "step": 3,
+        "title": "Consistent Watering & Potassium Boosting from Week 4",
+        "instruction": "Cucumbers need ample water for crisp, juicy fruits; water 1 - 2 times daily at the base (avoid wetting leaves in the evening). Feed with banana peel tea + vermicompost every 7 days."
+      },
+      {
+        "step": 4,
+        "title": "Harvest 10 - 14cm Baby Fruits Continuously Every Day",
+        "instruction": "Pick fruits with scissors when the skin remains tender and green (do not let them overgrow, which halts upper-tier flowering). Fruits emerge continuously for 30 - 40 days."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do balcony-grown cucumbers often taste bitter near the stem end?",
+        "answer": "Bitterness is caused by Cucurbitacin accumulation when plants suffer from drought, heat stress, or potassium deficiency. Simply maintain regular morning watering and shade from harsh afternoon sun to keep cucumbers crisp and sweet from stem to tip."
+      },
+      {
+        "question": "How can I organically treat powdery mildew spots spreading on cucumber leaves?",
+        "answer": "Immediately prune off heavily infected lower leaves, then mix 1 teaspoon of baking soda + a few drops of Neem oil in 1 liter of water and spray during cool late afternoons twice, 3 days apart."
+      }
+    ],
+    "monetization_tips": [
+      "Ideal for vertical towers or 1.5m² wall-mounted balcony trellises, yielding crisp, sweet organic snacks directly for children."
+    ],
+    "tags": [
+      "baby cucumber",
+      "self-pollinating",
+      "short-cycle",
+      "apartment balcony",
+      "parthenocarpic"
+    ]
+  },
+
+  'fruit-61': {
+    "common_name": "Lemon Winter Melon",
+    "aliases": [
+      "Fragrant Winter Melon",
+      "Lemon Gourd",
+      "Wax Gourd"
+    ],
+    "description": "A compact round winter melon variety (1 - 1.5kg per fruit) with a distinctive aroma resembling pandan leaves and lemon, perfectly suited for heavy-duty rooftop trellises. The fruits can be cooked in cooling soups or brewed into winter melon tea to cleanse the body.",
+    "growth_time": "75 - 85 days from seeding to harvesting tender or mature white-waxy fruits",
+    "seasonality": {
+      "north": "Plant in Spring-Summer (February - May) and Autumn (August - September).",
+      "central": "Thrives on rooftop trellises; ensure base soil moisture is maintained.",
+      "south": "Grows year-round on rooftop beam trellises.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Lemon winter melon fruits are quite heavy (1 - 1.5kg); build sturdy steel trellises or welded wire mesh, and use fabric slings to support fruit stems if fruits grow large."
+    },
+    "botanical_details": {
+      "family": "Cucurbitaceae",
+      "native_range": "Southeast Asia, widely cultivated across Vietnam",
+      "active_compounds": [
+        "Trigonelline & Cucurbitine",
+        "Vitamin C, Vitamin B2 & Potassium",
+        "Low-calorie soluble fiber (great for weight loss and cooling)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22C - 34C",
+      "pot_size": "Large drum or 60 - 80L Styrofoam container (1 vine per container)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sprout Seeds in Seedlings & Prepare 60L Organic Container",
+        "instruction": "Soak winter melon seeds in warm water for 6 hours, then wrap in a damp cloth for 2 days to sprout. Mix 50% loamy soil + 25% vermicompost/rotted cow manure + 15% rice husk ash + 10% coir."
+      },
+      {
+        "step": 2,
+        "title": "Train Vines to Strong Trellis & Pinch Tips to Keep 2 - 3 Main Branches",
+        "instruction": "Guide the main stem up the trellis, and when it reaches 1.5m, pinch the tip to encourage 2 - 3 strong lateral branches to spread evenly across the trellis."
+      },
+      {
+        "step": 3,
+        "title": "Morning Hand-Pollination & Sling Support for Heavy Fruits",
+        "instruction": "Pollinate flowers between 7 AM and 10 AM. When fruits reach fist size, use mesh bags or soft twine to hang and support them from the trellis frame to prevent stem breakage."
+      },
+      {
+        "step": 4,
+        "title": "Harvest for Soups or Mature Wax-Coated Storage for Melon Tea",
+        "instruction": "Pick tender green fruits 20 days after setting for soft, aromatic soups; if you want to make cooling winter melon tea or store them for 3 - 6 months, wait until the skin develops a thick white waxy coating."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do container-grown winter melons fail to develop a white waxy powder and spoil quickly?",
+        "answer": "This happens when growers harvest the fruit too early (under 25 days post-pollination). Properly matured winter melon fruits (45 - 50 days post-pollination) develop a natural waxy coating that allows them to be stored at room temperature for 4 - 6 months without spoiling."
+      },
+      {
+        "question": "Can raw winter melon juice be used for weight loss?",
+        "answer": "Winter melon has a cooling nature. In traditional medicine and cuisine, it is usually cooked into soups or boiled into tea with Luo Han Guo and pandan leaves for safe internal cooling, as consuming large amounts of raw juice can easily cause cold stomach and diarrhea."
+      }
+    ],
+    "monetization_tips": [
+      "Fragrant lemon winter melon brewed into pandan-scented winter melon tea bottled in glass is a top-selling wellness beverage during hot weather."
+    ],
+    "tags": [
+      "lemon winter melon",
+      "fragrant wax gourd",
+      "rooftop trellis",
+      "winter melon tea",
+      "body cooling"
+    ]
+  },
+
+  'fruit-62': {
+    "common_name": "Sao & Bottle Gourd Trellis Vine",
+    "aliases": [
+      "Sao Gourd",
+      "Feng Shui Bottle Gourd",
+      "Bottle Gourd"
+    ],
+    "description": "A traditional vigorous vine with large leaves providing exceptional shade for summer balconies. Not only does it yield young, sweet, and refreshing gourds for crab and shrimp soups, but mature dried bottle gourds can also be used as water containers or feng shui wealth-attracting items.",
+    "quick_answer": "The Sao and Bottle Gourd (Lagenaria siceraria) is a vigorous trellis vine yielding sweet, refreshing fruits after 60 - 70 days, with mature shells that can be kept as feng shui gourds. It prefers 6 - 8 hours of sun daily, organic-rich soil with pH 6.0 - 7.0, and watering 1 - 2 times daily. The secret to fruit setting is pinching the main vine's tip at trellis height because female flowers primarily grow on secondary branches and pollinate at night.",
+    "growth_time": "60 - 70 days from sowing to harvesting young fresh fruit",
+    "seasonality": {
+      "north": "Plant in Spring-Summer crop (February - May) and early Autumn (August).",
+      "central": "Tolerates strong sun well when provided with sufficient water and large soil containers.",
+      "south": "Grows very well year-round on rooftop trellises.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "warning": "Crucial note: If the gourd tastes unusually BITTER, DISCARD IMMEDIATELY and do not eat as it may contain natural Cucurbitacin toxins causing digestive poisoning."
+    },
+    "medical_info": {
+      "uses": [],
+      "toxicity_warning": "Wild or mutated gourds containing high levels of Cucurbitacins are extremely bitter and toxic, causing severe gastrointestinal distress.",
+      "disclaimer": "Information is for reference based on traditional horticultural uses."
+    },
+    "botanical_details": {
+      "family": "Cucurbitaceae",
+      "native_range": "Africa & Asia, long cultivated throughout Vietnam",
+      "active_compounds": [
+        "Soluble dietary fiber & Vitamin C",
+        "Saponin & Choline",
+        "Cucurbitacin (appears only in bitter mutant varieties - do not consume)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22C - 35C",
+      "pot_size": "Drum or 80 - 100L container (gourd roots spread widely and require significant moisture)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sprout seeds & prepare an extra-large 80L soil container",
+        "instruction": "Soak gourd seeds in warm water for 6 - 8 hours, incubate in a damp cloth for 2 - 3 days. Mix 45% loamy soil + 30% vermicompost/rotted cow manure + 15% rice husk ash + 10% coir into an 80 - 100L container."
+      },
+      {
+        "step": 2,
+        "title": "Pinch the main stem tip when climbing the trellis (Critical)",
+        "instruction": "The main stem of the gourd mostly produces male flowers! Once the main vine grows 50cm past the trellis top, you must pinch the main tip to stimulate primary and secondary branches bearing many female flowers."
+      },
+      {
+        "step": 3,
+        "title": "Pollinate white flowers at dusk (18:00 - 21:00)",
+        "instruction": "Unlike luffa which blooms yellow, gourd flowers are pure white and bloom from dusk to midnight. Use a cotton swab or pluck a male flower to gently dab pollen onto the female flower stigma around 19:00 - 20:00 at night."
+      },
+      {
+        "step": 4,
+        "title": "Harvest young fruit for soup or mature for dry bottle gourd",
+        "instruction": "Pick young fruits 12 - 15 days after fruit set when your fingernail easily indents the skin. If making a feng shui gourd, keep the fruit on the trellis until the stem turns completely dry and yellow, then sun-dry to empty the seeds."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does my gourd trellis produce entirely male white flowers and absolutely no female ones?",
+        "answer": "Because you let the main vine grow straight up without pinching the tip! Biologically, gourds produce female flowers mainly on secondary and tertiary side branches. Pinching the main stem tip and applying Potassium-Phosphorus fertilizer will trigger abundant female blooms."
+      },
+      {
+        "question": "Is a bitter gourd caused by cross-pollinating with bitter melon grown nearby?",
+        "answer": "No, it is not caused by cross-pollination in the same season, but rather by severe heat/drought stress or seed genetic mutation causing the fruit to produce Cucurbitacin. Taste a tiny slice before cooking; if bitter, discard the entire fruit immediately."
+      }
+    ],
+    "monetization_tips": [
+      "Dry bottle gourds carved with calligraphy or painted for feng shui decoration are popular handcrafted items that sell very well during the Tet holiday."
+    ],
+    "tags": [
+      "sao gourd",
+      "bottle gourd",
+      "rooftop trellis",
+      "tip pinching",
+      "cucurbits"
+    ]
+  },
+
+  'fruit-63': {
+    "common_name": "Xoan Orange & Dwarf Grafted Sanh Orange",
+    "aliases": [
+      "Lai Vung Xoan Orange",
+      "Potted Sanh Orange",
+      "Sweet Orange"
+    ],
+    "description": "The sweet, low-seed Dong Thap Xoan orange variety grafted onto pomelo/dwarf sweet orange rootstock, allowing the tree to reach only 1.2 - 1.5m while heavy with juicy fruits even in a 60cm rooftop pot, providing a fresh Vitamin C source for the whole family.",
+    "quick_answer": "The Dwarf Grafted Xoan Orange (Citrus x sinensis) yields intensely sweet fruit right in a 55 - 60cm diameter pot after 18 - 24 months. It prefers 6 - 8 hours of sun daily, well-draining loamy soil with pH 5.5 - 6.5, and watering every 2 days. The secret to juicy segments without dry pulp is regular supplementation of Calcium-Boron, organic Potassium, and early control of citrus psyllids.",
+    "growth_time": "18 - 24 months from dwarf grafted tree to the first fruit crop",
+    "seasonality": {
+      "north": "Plant in early spring (February - April); cool autumn-winter weather helps fruit develop a beautiful orange-yellow color and deep sweetness.",
+      "central": "Grows vigorously; regular moisture retention is needed during the young fruit stage to prevent fruit drop.",
+      "south": "Lai Vung Xoan orange variety suits Southern climate very well, bearing fruit year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Citrus plants fear waterlogging and root rot (causing yellow leaf and root decay) along with Greening disease; always elevate pot bases and control citrus psyllids early."
+    },
+    "medical_info": {
+      "uses": [],
+      "toxicity_warning": "Safe to consume; avoid excessive intake of acidic fruit if suffering from acute gastritis.",
+      "disclaimer": "Information is for reference based on traditional horticultural uses."
+    },
+    "botanical_details": {
+      "family": "Rutaceae",
+      "native_range": "Southeast Asia, Xoan Orange specialty of the Mekong Delta",
+      "active_compounds": [
+        "Vitamin C & Hesperidin (vascular-stable flavonoid)",
+        "Limonene (in peel)",
+        "Citric Acid & Potassium"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22C - 33C",
+      "pot_size": "55 - 60cm diameter pot or 90 - 100L container"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select disease-free grafted Xoan Orange seedlings",
+        "instruction": "Buy grafted trees from standard nurseries with disease-free certification tags for greening disease. Mix 50% alluvial loamy soil + 20% rice husk ash + 20% vermicompost/rotted cow manure + 10% coir."
+      },
+      {
+        "step": 2,
+        "title": "Form a dwarf canopy with 3 open primary branches",
+        "instruction": "Prune away all wild shoots emerging from the rootstock below the graft union. Maintain a 1.2 - 1.5m canopy height, pruning inner weak twigs to ensure even sunlight."
+      },
+      {
+        "step": 3,
+        "title": "Nurture flowers, set fruit & supplement Calcium-Boron against fruit drop",
+        "instruction": "When marble-sized young fruits appear, thin them to keep 1 - 2 healthiest fruits per cluster. Apply soaked eggshell vinegar (Calcium) and banana extract (Potassium) periodically every 15 days."
+      },
+      {
+        "step": 4,
+        "title": "Prevent leaf miners & red spiders with Neem oil",
+        "instruction": "Whenever new shoots flush, spray diluted Neem oil in the cool afternoon to keep young leaves flat and free from serpentine leaf miner damage."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do potted oranges develop dry, spongy segments (water-soaked pith) at harvest?",
+        "answer": "Because the tree lacked Potassium and Calcium-Boron during fruit development or experienced erratic watering in the final 2 months before harvest. Maintain consistent soil moisture and apply fermented ripe banana tea regularly."
+      },
+      {
+        "question": "How do Xoan Orange and Sanh Orange differ when grown in pots?",
+        "answer": "Xoan Orange has thin, smooth yellow-green skin with a sweet, mild flavor free of sharp acidity, making it ideal for fresh eating; Sanh Orange has thick, rough dark green skin and a strong sweet-sour flavor primarily used for juicing."
+      }
+    ],
+    "monetization_tips": [
+      "100% clean organic Xoan oranges grown without pesticides are extremely safe for juicing or making orange peel jam for young children."
+    ],
+    "tags": [
+      "xoan orange",
+      "sanh orange",
+      "dwarf grafted",
+      "citrus family",
+      "vitamin c"
+    ]
+  },
+
+  'fruit-64': {
+    "common_name": "Meyer Lemon Potted",
+    "aliases": [
+      "Meyer Lemon",
+      "Sweet Western Lemon"
+    ],
+    "description": "A famous hybrid of lemon and mandarin widely known worldwide for its compact size ideal for pot cultivation, fragrant purple-white flowers, vibrant yellow ripe fruits, and thin peel with less sharp acidity than native limes, making it perfect for baking and honey lemon tea.",
+    "quick_answer": "The Meyer Lemon (Citrus x meyeri) is the ideal dwarf lemon-mandarin hybrid for balcony pot cultivation, yielding aromatic bright yellow fruits year-round. It prefers 5 - 7 hours of sun daily, porous well-aerated soil with pH 5.5 - 6.5, watering every 2 days, and fruits after 12 months from grafted stock. The deciding factor is rapid soil drainage to prevent leaf drop during the rainy season.",
+    "growth_time": "10 - 12 months from grafted/layered plant to flowering and yellow fruit set in pots",
+    "seasonality": {
+      "north": "Suits Northern climate very well; cool autumn-winter weather helps fruits turn a gorgeous vibrant orange-yellow.",
+      "central": "Grows vigorously in sunny, airy locations.",
+      "south": "Blooms and bears fruit year-round (though in hot climates fruit skin may turn yellowish-green instead of deep yellow).",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Deep winter cold below 10C or scorching summer midday sun above 39C can cause young flower drop; maintain stable soil moisture."
+    },
+    "medical_info": {
+      "uses": [],
+      "toxicity_warning": "Safe for consumption; limit excessive intake if prone to acid reflux.",
+      "disclaimer": "Information is for reference based on traditional horticultural uses."
+    },
+    "botanical_details": {
+      "family": "Rutaceae",
+      "native_range": "bred in China (introduced to USA by F.N. Meyer), globally popular",
+      "active_compounds": [
+        "D-Limonene & Linalool (peel essential oil with mild mandarin aroma)",
+        "Vitamin C & Mild Citric Acid",
+        "Hesperidin"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "35 - 45cm diameter pot with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix porous potting medium with rapid drainage for western lemon",
+        "instruction": "Mix 40% loamy soil + 25% small pine bark/coir + 20% Pumice stone/rice husk ash + 15% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Place pot in a location with 5 - 7 hours of sun daily",
+        "instruction": "Meyer lemons need plenty of sun to flower heavily and develop bright yellow fruit color. Rotate the pot every 2 weeks for even canopy development."
+      },
+      {
+        "step": 3,
+        "title": "Water when top 3cm of soil dries & supplement iron-magnesium micronutrients",
+        "instruction": "Water every 2 days. If young leaves show green-veined yellowing (iron/zinc deficiency), apply liquid seaweed organic fertilizer or vermicompost."
+      },
+      {
+        "step": 4,
+        "title": "Harvest ripe fruits with deep yellow, thin skin and rich aroma",
+        "instruction": "Meyer lemons ripen to a deep yolk-yellow color, yielding slightly to soft pressure when they reach peak juiciness and fragrance for teas or sauces."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do newly bought American yellow lemon pots drop all their green leaves abruptly?",
+        "answer": "Because the plant suffered environmental shock from shifting light (moving from a sunny nursery to a low-light indoor corner) or waterlogging due to poor drainage. Place it in a sunny, airy spot and check pot drainage holes immediately."
+      },
+      {
+        "question": "Can Meyer lemon peel be eaten directly or zested for baking?",
+        "answer": "Deliciously so! When grown organically at home without pesticides, the thin yellow peel of Meyer lemons has a mild fragrance without the harsh bitterness of green limes, making it perfect for zesting in baking, honey soaking, or dropping into hot tea."
+      }
+    ],
+    "monetization_tips": [
+      "Organic yellow lemons retail at 4 - 5 times the price of regular limes; potted plants laden with yellow fruits are highly sought after for balcony decoration."
+    ],
+    "tags": [
+      "meyer lemon",
+      "potted lemon",
+      "citrus family",
+      "baking",
+      "balcony fruit"
+    ]
+  },
+
+  'fruit-65': {
+    "common_name": "Mini Sweet Bell Pepper Balcony",
+    "aliases": [
+      "Mini Sweet Pepper",
+      "Baby Bell Pepper"
+    ],
+    "description": "A mini bell pepper variety that is crunchy, sweet, and entirely non-spicy (Scoville score = 0), rich in Vitamin C three times that of oranges, with vibrant red, yellow, and orange colors. The bite-sized fruits are perfect for fresh salads or baby food, and fruit sets abundantly in small balcony pots.",
+    "quick_answer": "The Mini Sweet Bell Pepper (Capsicum annuum) is a crisp, sweet, non-spicy edible crop that easily sets fruit in 25 - 30cm pots after 65 - 75 days. It prefers 5 - 6 hours of sun daily, loose calcium-rich soil with pH 6.0 - 6.8, and watering every morning. The secret to supporting dozens of large, crunchy fruits is pinching off the first flower bud at the Y-junction.",
+    "growth_time": "65 - 75 days from seed sowing to harvesting brightly colored ripe fruits",
+    "seasonality": {
+      "north": "Best grown in Autumn-Winter-Spring (September - April) during cool temperatures of 18C - 28C.",
+      "central": "Grow in Winter-Spring crop; use light shade cloth in summer to reduce harsh midday heat and prevent flower drop.",
+      "south": "Choose heat-tolerant mini sweet pepper varieties and plant in gentle morning sun areas to avoid harsh afternoon heat.",
+      "best_months": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "When temperatures exceed 34C for extended periods, pepper pollen easily sterilizes causing mass flower drop; 30% shade cloth is needed during summer midday."
+    },
+    "medical_info": {
+      "uses": [],
+      "toxicity_warning": "Edible and safe; avoid contact with sensitive eye areas after handling spicy peppers (though mini sweet varieties lack capsaicin).",
+      "disclaimer": "Information is for reference based on traditional horticultural uses."
+    },
+    "botanical_details": {
+      "family": "Solanaceae",
+      "native_range": "Central & South America, global mini hybrid variety for pot cultivation",
+      "active_compounds": [
+        "Extremely high Vitamin C content",
+        "Capsanthin & Beta-carotene (antioxidants)",
+        "Lutein & Zeaxanthin (eye health)"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "18C - 28C",
+      "pot_size": "25 - 30cm diameter pot (12 - 15L soil/plant)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sow seeds & transplant into Calcium-Potassium rich soil",
+        "instruction": "Soak seeds in warm water for 4 hours then sow in seedling trays for 20 days. When seedlings have 5 true leaves, transplant to a 15L pot mixed with 45% clean soil + 25% vermicompost + 20% coir + 10% rice husk ash + crushed eggshells."
+      },
+      {
+        "step": 2,
+        "title": "Pinch off the first flower bud at the Y-junction (High yield trick)",
+        "instruction": "When the plant reaches 20cm and branches into a Y-shape, pluck off the first flower blooming right at that fork so the plant directs energy to grow quickly and produce 3 times more fruiting branches."
+      },
+      {
+        "step": 3,
+        "title": "Prevent thrips causing leaf curl & gently shake flowers for pollination",
+        "instruction": "Spray Neem oil every 10 days on the underside of young leaves to deter thrips. At 9:00 AM, gently shake the plant stem to help flowers self-pollinate evenly."
+      },
+      {
+        "step": 4,
+        "title": "Wait for fruits to change color brightly before harvesting for peak sweetness",
+        "instruction": "Fruits are green when young; wait 2 more weeks for them to turn fully bright red, orange, or golden yellow, at which point Brix sweetness and Vitamin C reach their peak."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do balcony mini bell peppers develop a rotten dark spot on the side while still green?",
+        "answer": "Similar to tomatoes, this is localized Calcium deficiency caused by erratic watering (letting soil dry out completely then soaking it) or fruit borers. Maintain even soil moisture and supplement eggshell vinegar water."
+      },
+      {
+        "question": "Does the mini sweet pepper die after harvesting one round of fruit?",
+        "answer": "No, it does not die! If well cared for with vermicompost top-dressing and light pruning after the first fruit batch, the plant can live and bear 2 - 3 more rounds of fruit within a year."
+      }
+    ],
+    "monetization_tips": [
+      "Organic mini bell peppers sold in supermarkets command high prices; growing 4 pots on your balcony provides a sufficient supply of clean weekly salad peppers."
+    ],
+    "tags": [
+      "mini bell pepper",
+      "sweet pepper",
+      "balcony salad",
+      "vitamin c",
+      "capsicum annuum"
+    ]
+  },
+
+  'fruit-66': {
+    "common_name": "Green and Red Okra Container Variety",
+    "aliases": [
+      "Red Okra",
+      "West Indian Gherkin",
+      "Okra"
+    ],
+    "description": "An exceptional sun-loving vegetable and fruit plant for west-facing rooftops. The hotter the weather from 38 degrees C to 40 degrees C, the more profusely the okra blooms and sets fruit rapidly. The fruits are rich in plant mucilage Pectin, which is extremely good for the digestive system and joints.",
+    "quick_answer": "Okra (Abelmoschus esculentus) is an excellent vegetable and fruit plant that tolerates scorching heat up to 40 degrees C, harvesting tender pods continuously just 50 to 55 days after seeding. The plant requires full sun for 6 to 8 hours daily, loose soil rich in organic matter with a pH of 6.0 to 7.0, and watering once a day. The secret to keeping okra crispy, sweet, and non-fibrous is harvesting the pods every 2 days when they reach 8 to 10 cm in length.",
+    "growth_time": "50 to 55 days from seeding to harvesting the first crop",
+    "seasonality": {
+      "north": "Grows vigorously during the hot summer months from March to September.",
+      "central": "Exhibits outstanding tolerance to dry, hot Foehn winds among vegetable crops.",
+      "south": "Flowers and sets fruit continuously year-round.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "The stems and leaves of okra have small trichomes that can cause mild skin irritation during harvesting; wear thin gloves or use scissors to cut the pods."
+    },
+    "botanical_details": {
+      "family": "Malvaceae (Mallow family)",
+      "native_range": "Northeast Africa and South Asia, widely cultivated throughout Vietnam",
+      "active_compounds": [
+        "Polysaccharide and Pectin mucilage (protects gastric mucosa, lubricates joints)",
+        "Quercetin and Catechin",
+        "Anthocyanin (in red okra varieties)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "24 degrees C - 38 degrees C",
+      "pot_size": "Pot depth 30 cm, diameter 28 to 35 cm (1 to 2 plants per pot)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Soak seeds in warm water for 8 hours and sow directly into fixed containers",
+        "instruction": "Soak okra seeds in warm water (2 parts boiling to 3 parts cold water) for 8 hours to soften the hard seed coat, then sow directly 2 cm deep into containers (okra has a taproot and does not transplant well)."
+      },
+      {
+        "step": 2,
+        "title": "Mix nutrient-rich soil and place in the sunniest spot",
+        "instruction": "Blend 50% loamy soil + 25% vermicompost + 15% rice husk ash + 10% coir pith. Place the container in the location that receives the most sunlight on the rooftop."
+      },
+      {
+        "step": 3,
+        "title": "Prune lower old leaves as the plant grows tall",
+        "instruction": "Once the plant begins setting fruit from the 5th node upward, prune away the older leaves below the fruiting zone to keep the canopy airy and prevent ants and mealybugs."
+      },
+      {
+        "step": 4,
+        "title": "Harvest continuously every 2 days using scissors",
+        "instruction": "From the time the yellow flowers wither and drop, it takes only 4 to 5 days for the tender pods to reach the standard size of 8 to 10 cm. Use scissors to harvest every 2 days; leaving mature woody pods on the plant will stop new flower production."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does red okra retain its beautiful purple-red color when boiled?",
+        "answer": "The purple-red Anthocyanin pigment of red okra is sensitive to temperature and easily turns green when boiled for a long time. To best preserve the color and mucilage, quick-roast, pan-sear, or briefly blanch and plunge into ice water."
+      },
+      {
+        "question": "Why do ants swarm the tips of the okra flower buds?",
+        "answer": "The buds and leaves of okra secrete natural sweet nectar that attracts ants (along with aphids). Simply spray and wash them with organic soapy water infused with Neem oil in the cool afternoon and scatter cinnamon or coffee grounds around the base to repel ants."
+      }
+    ],
+    "monetization_tips": [
+      "Grow 6 to 8 red okra plants interspersed with green okra on your rooftop to supply enough fresh, crispy pods for weekly boiling or roasting without buying from the market."
+    ],
+    "tags": [
+      "okra",
+      "red okra",
+      "40 degree heat tolerance",
+      "pectin",
+      "west-facing rooftop"
+    ]
+  },
+
+  'fruit-67': {
+    "common_name": "Dwarf Japanese Eggplant for Balconies",
+    "aliases": [
+      "Mini Eggplant",
+      "Japanese Eggplant",
+      "Dwarf Eggplant"
+    ],
+    "description": "A Japanese eggplant variety bearing slender, glossy purple fruits with dense flesh and few seeds, offering a sweet, rich flavor without bitterness. It is specially bred with a dwarf growth habit for heavy fruit production in 30 cm pots on balconies.",
+    "quick_answer": "Dwarf Japanese Eggplant (Solanum melongena) is a vegetable and fruit plant rich in Nasunin (an antioxidant found in purple skin) that easily sets fruit in 30 to 35 cm containers after 70 to 80 days. The plant prefers 6 to 8 hours of sun per day, loose soil with a pH of 5.8 to 6.8, and daily watering. The secret to shiny, non-bitter fruits is pruning off all lower side shoots below the Y-junction and regularly supplementing potassium.",
+    "growth_time": "70 to 80 days from seeding to harvesting the first crop",
+    "seasonality": {
+      "north": "Grow during the Spring-Summer season (February to May) and early Autumn (August to September).",
+      "central": "Thrives well under intense sunlight; ensure adequate moisture retention.",
+      "south": "Flowers and sets fruit continuously year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Do not consume raw, uncooked eggplants (they contain small amounts of natural solanine common in the nightshade family); cook thoroughly or roast before eating."
+    },
+    "botanical_details": {
+      "family": "Solanaceae (Nightshade family)",
+      "native_range": "India and East Asia, container-adapted Japanese variety",
+      "active_compounds": [
+        "Nasunin (potent anthocyanin in the purple skin protecting cell membranes)",
+        "Chlorogenic acid",
+        "Dietary fiber and Potassium"
+      ],
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "22 degrees C - 32 degrees C",
+      "pot_size": "Container diameter 30 - 35 cm, depth 30 cm (1 plant per pot)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nursery propagation and transplanting into 20L organic-rich containers",
+        "instruction": "Soak seeds in warm water for 6 hours, then sow in seed trays for 25 days. Transplant seedlings into 20L containers mixed with 45% loamy soil + 30% vermicompost + 15% rice husk ash + 10% coir pith."
+      },
+      {
+        "step": 2,
+        "title": "Prune lower shoots below the Y-junction and install support stakes",
+        "instruction": "When plants reach 25 cm and branch into a Y-shape, pinch off all lateral buds and older leaves below the branching point to keep the base airy and prevent whiteflies. Stake the main stem to prevent heavy fruits from breaking branches."
+      },
+      {
+        "step": 3,
+        "title": "Hand-pollinate in early morning and manage red spider mites",
+        "instruction": "Purple flowers are self-pollinating, but gently shaking the branches around 8 AM to 9 AM increases fruit set close to 100%. The undersides of eggplant leaves often host red spider mites causing yellow mottled spots; spray the undersides weekly with pressurized water and Neem oil."
+      },
+      {
+        "step": 4,
+        "title": "Harvest when the skin is mirror-glossy and purple",
+        "instruction": "Cut fruits with scissors when they reach 15 to 18 cm in long, with glossy purple skin and firm elasticity upon gentle pressing (leaving them too long makes the skin dull and develops hard seeds)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do container-grown eggplants have rough skins lacking luster and taste slightly bitter?",
+        "answer": "This happens when red spider mites or thrips feed on young fruits, or when irregular watering causes the fruit to age prematurely before reaching full size."
+      },
+      {
+        "question": "How many fruits can a single Japanese eggplant plant yield?",
+        "answer": "With good care, adequate sunlight, and supplemental vermicompost or banana peel fertilizer after each harvest, a single plant can live healthily for 8 to 10 months and produce 15 to 25 fruits."
+      }
+    ],
+    "monetization_tips": [
+      "Organic Japanese eggplants free from pesticide residues are extremely safe for preparing grilled eggplant with scallion oil or crispy fried dishes for the family."
+    ],
+    "tags": [
+      "japanese eggplant",
+      "balcony container gardening",
+      "nasunin",
+      "nightshade family",
+      "heavy yield"
+    ]
+  },
+
+  'fruit-68': {
+    "common_name": "Heat-Tolerant Red Raspberry",
+    "aliases": [
+      "Phuc Bon Tu",
+      "Red Raspberry",
+      "Raspberry"
+    ],
+    "description": "A premium berry variety rich in ellagic acid, anthocyanin, and vitamin C for top-tier anti-aging benefits. By selecting heat-tolerant strains (such as Heritage, Bababerry, or tropical hybrid raspberries), these plants can be grown in balcony containers and produce fragrant clusters of bright red berries.",
+    "quick_answer": "Heat-Tolerant Red Raspberry (Rubus idaeus) is a berry shrub rich in ellagic acid suited for long planters or 40 cm pots. The plant prefers morning sun for 4 to 5 hours (with midday summer shade), slightly acidic soil rich in humus with a pH of 5.5 to 6.5, and evenly moist watering. The key factor is completely pruning away harvested canes to redirect nutrients to new shoots.",
+    "growth_time": "6 to 8 months from climate-adapted stock plants to the first crop of ripe red berries",
+    "seasonality": {
+      "north": "Well-suited to northern climates (cool weather from October to May promotes vigorous growth and heavy fruiting); provide 50% shade cloth in summer.",
+      "central": "Thrives wonderfully in Da Lat, the Central Highlands, and cool climate regions.",
+      "south": "Must select heat-tolerant lines (Heritage/Ruby) and place in spots sheltered from harsh afternoon sun.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "Do not select pure temperate raspberry varieties (which require over 800 chilling hours) for hot lowland plains, as they will only produce foliage without flowering."
+    },
+    "botanical_details": {
+      "family": "Rosaceae (Rose family)",
+      "native_range": "Temperate zones and selected subtropical heat-tolerant cultivars",
+      "active_compounds": [
+        "Ellagic acid and Anthocyanin (potent antioxidants)",
+        "Raspberry Ketone",
+        "Vitamin C and Dietary fiber"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16 degrees C - 28 degrees C",
+      "pot_size": "Long planters 50 - 60 cm or round pots 35 - 40 cm with soft cane support frames"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Blend loose, slightly acidic potting mix that retains moisture and cools roots",
+        "instruction": "Mix 35% light loamy soil + 25% crushed pine bark/leached coir pith + 20% vermicompost + 20% perlite/rice husk ash."
+      },
+      {
+        "step": 2,
+        "title": "Arrange for 4 to 5 hours of morning sun and wire trellis support for stems",
+        "instruction": "Raspberry canes are slender and tend to trail or droop. Set up steel wire frames or bamboo stakes around the pots to tie and keep stems upright for morning sun exposure (provide 40% shade cloth during harsh midday summer sun)."
+      },
+      {
+        "step": 3,
+        "title": "Water root zones evenly and stimulate flowering with organic potassium",
+        "instruction": "Mulch the pot surface with straw or pine bark to keep roots cool, and water the base daily (avoid wetting flowers and ripening fruits). Apply fermented banana liquid fertilizer every 10 days when flower buds appear."
+      },
+      {
+        "step": 4,
+        "title": "Prune spent fruiting canes (The golden rule of growing raspberries)",
+        "instruction": "Each raspberry cane gradually dries up and dies after finishing fruit production. Use pruning shears to cut all spent canes back to the ground so new shoots sprouting from the roots can produce the next crop."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does my raspberry plant sprout many suckers around the pot, but the fruits drop or crumble into tiny drupelets?",
+        "answer": "This is caused by poor pollination or boron deficiency during flowering. When white flowers bloom, you can use a soft brush to gently sweep back and forth between flowers in the morning so all tiny stigmas receive pollen to form uniformly rounded berries."
+      },
+      {
+        "question": "How long do harvested raspberries keep?",
+        "answer": "Ripe raspberries are extremely delicate and succulent. Harvest them gently when they turn dark red and easily detach from the core, then consume fresh immediately or freeze for smoothies."
+      }
+    ],
+    "monetization_tips": [
+      "Fresh, clean raspberries are very expensive in the market; growing them at home allows young children to enjoy completely safe, organic berries."
+    ],
+    "tags": [
+      "red raspberry",
+      "phuc bon tu",
+      "raspberry",
+      "berries",
+      "ellagic acid"
+    ]
+  },
+
+  'fruit-69': {
+    "common_name": "Grafted Dwarf Canistel (Eggfruit / Lucuma)",
+    "aliases": [
+      "Eggfruit Tree",
+      "Lekima Fruit",
+      "Canistel"
+    ],
+    "description": "A nostalgic childhood fruit tree bearing bright yellow ripe fruits with a mealy, buttery texture and sweet flavor resembling boiled egg yolks, exceptionally rich in beta-carotene (provitamin A). The grafted dwarf variety features a compact canopy well-suited for growing in 80 to 100L tubs on rooftops.",
+    "quick_answer": "Grafted Dwarf Canistel (Pouteria campechiana) is a sun- and drought-tolerant fruit tree producing yellow, mealy, nutritious fruits rich in beta-carotene in 80 to 100L tubs after 2 years. The tree prefers full sun for 6 to 8 hours daily, well-draining loose soil with a pH of 5.5 to 6.5, and watering every 2 to 3 days. The trick to enjoying delicious, non-astringent fruit is harvesting when the skin turns golden-yellow and ripening them indoors in a rice container for 2 to 3 days.",
+    "growth_time": "2 to 2.5 years from grafted saplings to the first crop of fruits",
+    "seasonality": {
+      "north": "Can be grown in sunny northern regions; keep the root zone dry during severe winter chills.",
+      "central": "Tolerates intense heat and dry, barren soils very well.",
+      "south": "Grows vigorously and flowers/fruits year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Do not eat canistel fruits when they have just turned pale yellow and remain firm, as the white sap inside is very astringent and sticks to the mouth; ripen them until completely soft before eating."
+    },
+    "botanical_details": {
+      "family": "Sapotaceae (Sapodilla family)",
+      "native_range": "Central America and Mexico, widely cultivated throughout Vietnam",
+      "active_compounds": [
+        "Beta-carotene and Carotenoids (super high concentrations)",
+        "Niacin (Vitamin B3) and Vitamin C",
+        "Dietary fiber and Polyphenols"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22 degrees C - 35 degrees C",
+      "pot_size": "Cut half-drums or large containers of 80 - 100L capacity"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select large-fruited, pliable grafted varieties (heart-shaped or elongated)",
+        "instruction": "Choose scion-grafted saplings from mother trees bearing large, low-fiber, sweet and buttery fruits. Blend 50% alluvial loamy soil + 20% rice husk ash + 20% vermicompost/rotted manure + 10% coir pith."
+      },
+      {
+        "step": 2,
+        "title": "Prune to maintain a dwarf canopy of 1.5 to 1.8 meters for rooftops",
+        "instruction": "Canistel trees grow quite tall in the ground, but in containers, simply top the main stem at a height of 1.2 meters to maintain a neat, spreading, wind-resistant canopy."
+      },
+      {
+        "step": 3,
+        "title": "Care with low pest incidence and moderate watering",
+        "instruction": "The Sapodilla family features natural protective latex, resulting in very low pest and disease incidence. Simply water every 2 to 3 days and apply organic fertilizer monthly."
+      },
+      {
+        "step": 4,
+        "title": "Harvest and ripen until fully soft to eliminate astringency",
+        "instruction": "When the fruit skin turns dark yellow-orange and the stem drops off easily, harvest, wipe clean, and place them in a rice container or paper basket for 2 to 3 days until soft to the touch for exceptionally fragrant and buttery consumption."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the health benefits of eating fresh canistel or blending it into smoothies?",
+        "answer": "Thanks to very high levels of beta-carotene (provitamin A precursor) and vitamin B3, canistel supports vision, skin health, and provides healthy energy (it can be blended with fresh milk or condensed milk into a delicious beverage)."
+      },
+      {
+        "question": "How long does a seed-grown canistel tree take to bear fruit?",
+        "answer": "Seed-grown trees take 5 to 7 years to flower and grow very tall, whereas grafted saplings fruit in about 2 years with a canopy size perfectly proportioned for rooftops."
+      }
+    ],
+    "monetization_tips": [
+      "Requires minimal maintenance and virtually no pesticides, perfect for busy families who love nostalgic fruit trees."
+    ],
+    "tags": [
+      "canistel",
+      "eggfruit",
+      "beta-carotene",
+      "grafted dwarf",
+      "rooftop"
+    ]
+  },
+
+  'fruit-70': {
+    "common_name": "Xinjiang Red Date (Da Zao) Pot Plant",
+    "aliases": [
+      "Dai Zao",
+      "Hong Zao",
+      "Chinese Date Pot"
+    ],
+    "description": "A famous dual-purpose fruit and medicinal tree known for nourishing qi and blood (featured in almost all traditional Eastern medicine formulas). The plant has small, beautiful bonsai-like leaves, extreme tolerance to drought and full sun, and produces clusters of sweet, crunchy fruits to be eaten fresh or dried to make red date and goji berry tea.",
+    "quick_answer": "Xinjiang Red Date (Ziziphus jujuba) is a blood-nourishing fruit and medicinal tree easily cultivated in pots of 45 - 55 cm. It prefers full sun for 6 - 8 hours/day, well-draining sandy loam with pH 6.0 - 7.5, watering every 2 - 3 days, and bears fruit after 12 - 18 months when using grafted saplings. The secret to prolific fruiting is pruning twiggy branches in late winter and avoiding waterlogging during the rainy season.",
+    "growth_time": "12 - 18 months from standard grafted sapling to sweet fruit production",
+    "seasonality": {
+      "north": "Very suitable for the 4-season climate of the North (naturally deciduous and dormant in winter, then sprouting abundant flower buds in spring).",
+      "central": "Tolerates drought and sun very well.",
+      "south": "Choose tropical red date varieties or cultivars grafted onto native ziziphus rootstocks to facilitate flowering and fruiting.",
+      "best_months": [
+        1,
+        2,
+        3,
+        11,
+        12
+      ],
+      "warning": "Branches have small, sharp thorns; place the pot neatly away from narrow pathways and wear gloves when pruning."
+    },
+    "botanical_details": {
+      "family": "Rhamnaceae",
+      "native_range": "East Asia & Central Asia, grafted Da Zao varieties cultivated in Vietnam",
+      "active_compounds": [
+        "Cyclic AMP (cAMP - valuable bioactive compound in jujube fruit)",
+        "Jujuboside Saponins (mild sedative)",
+        "Vitamin C & Polysaccharides"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "15°C - 35°C",
+      "pot_size": "Pot with 45 - 55 cm diameter and excellent drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix light, fast-draining sandy soil",
+        "instruction": "Mix 45% sandy loam + 25% rice husk ash + 15% Pumice/coal slag + 15% vermicompost. Red dates tolerate drought well but hate waterlogged soil."
+      },
+      {
+        "step": 2,
+        "title": "Place in full sun & prune branches in late winter",
+        "instruction": "The plant needs at least 6 hours of direct sunlight for flowers to set fruit and accumulate rich sweetness. In late winter, cut away dry, overgrown branches to keep the canopy airy."
+      },
+      {
+        "step": 3,
+        "title": "Gently ringbark or pinch tips during blooming (Increase fruit set)",
+        "instruction": "Jujube flowers are very small. When in full bloom at the start of summer, gently pinch the tips of growing shoots so the plant channels energy into nourishing flowers and setting fruit instead of growing leaves."
+      },
+      {
+        "step": 4,
+        "title": "Harvest for fresh, crunchy eating or dry into Da Zao",
+        "instruction": "When fruits turn glossy brownish-red over 70% of the skin, they reach peak crunchiness and sweetness for fresh consumption, or let them wrinkle on the tree, pick, sun-dry or dehydrate, and store in jars for health tea."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do red date trees drop all their leaves in winter, leaving bare branches like firewood?",
+        "answer": "This is the completely normal winter dormancy cycle of Ziziphus jujuba (similar to northern apricot and peach trees). No need to worry or discard; just reduce watering and wait for February - March when the plant will sprout lush green new buds."
+      },
+      {
+        "question": "How many dried red dates (Da Zao) is it reasonable to eat per day?",
+        "answer": "According to the Vietnam Pharmacopoeia V and traditional medicine, consuming about 3 - 5 dried da zao (10 - 20g) daily brewed as tea or stewed in soup helps nourish the spleen, replenish qi, and calm the mind; diabetics must account for natural sugar content."
+      }
+    ],
+    "monetization_tips": [
+      "Bonsai red date trees offer high aesthetic value alongside a harvest of clean red dates free of commercial sulfur preservatives."
+    ],
+    "tags": [
+      "xinjiang red date",
+      "da zao",
+      "ziziphus jujuba",
+      "blood tonic",
+      "drought tolerant"
+    ]
+  },
+
+  'fruit-71': {
+    "common_name": "Hue Fig (Sweet Roxburgh Fig) Pot Plant",
+    "aliases": [
+      "Cay Va",
+      "Sung Va",
+      "Roxburgh Fig"
+    ],
+    "description": "A famous specialty fruit tree from the ancient capital of Hue featuring large, round, lush green leaves and large flattened clusters of fruit growing directly around the trunk base. Young figs are slightly astringent and chewy, perfect for salads, while ripe figs offer smooth, honey-like sweetness and rich fiber.",
+    "quick_answer": "Hue Fig (Ficus auriculata) is a mulberry family fruit tree notable for its large shade leaves and fruit clusters growing along the woody trunk inside an 80L pot. It prefers 5 - 7 hours of sun/day, moist organic-rich loam with pH 6.0 - 7.0, daily watering, and yields fruit after 18 months when grown from air-layered saplings. The secret to keeping it heavily fruited in pots is maintaining even moisture and not cutting off fruiting spurs on the trunk.",
+    "growth_time": "18 - 24 months from air-layered branch to first cluster of fruit around the trunk",
+    "seasonality": {
+      "north": "Grows very vigorously in the North; leaves remain large and beautiful from spring through autumn.",
+      "central": "An indigenous specialty of Hue and Central Vietnam, extremely robust.",
+      "south": "Lush and produces fruit year-round on rooftop gardens.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Do not cut off the short, bumpy branches growing directly from the main trunk because these are fruiting spurs that yield continuous harvests over multiple years."
+    },
+    "botanical_details": {
+      "family": "Moraceae",
+      "native_range": "Southeast Asia, South Asia, and Central Vietnam",
+      "active_compounds": [
+        "Polyphenols & Flavonoids",
+        "Soluble Dietary Fiber & Potassium",
+        "White latex containing natural digestive enzymes (Ficin)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Large pot or container with 50 - 60 cm diameter (80 - 100L)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Select air-layered saplings from a currently fruiting mother tree",
+        "instruction": "Air-layered fig trees bear fruit quickly after just 1.5 years and maintain a nice, compact canopy. Mix 50% alluvial loam + 25% vermicompost/rotted cow manure + 15% rice husk ash + 10% coir."
+      },
+      {
+        "step": 2,
+        "title": "Plant in an 80 - 100L container & maintain steady moisture",
+        "instruction": "Figs love high moisture (similar to glutinous figs). Water once daily in the early morning and mulch the pot surface with straw during sunny weather."
+      },
+      {
+        "step": 3,
+        "title": "Prune excess upper foliage to let light reach the trunk",
+        "instruction": "Fig fruits grow directly on the trunk and old branch bases; keep the upper canopy trimmed to 1.5 - 1.8m for good air circulation and light penetration."
+      },
+      {
+        "step": 4,
+        "title": "Harvest semi-ripe fruits for salads or fully ripe honey figs",
+        "instruction": "Pick semi-ripe fruits with green skin tinged pink to slice and mix into shrimp and pork salad (Hue fig salad), or let them ripen soft and dark red for a sweet, fibrous fresh snack."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does the Hue fig differ from American Figs and native sticky figs?",
+        "answer": "The Hue fig (Ficus auriculata) is large and flattened, 5 - 8 cm in diameter, growing in dense clusters around the base of the trunk with very large heart-shaped leaves; this differs from the American fig (Ficus carica), which bears fruit in leaf axils on new shoots, and the native fig (Ficus racemosa), which has smaller fruits."
+      },
+      {
+        "question": "Can young fig leaves be used for anything?",
+        "answer": "Young bronze-red leaves are very pretty when uncurling; some regions use young leaves as a vegetable wrap or in soups, while the large canopy provides excellent shade for smaller potted plants underneath."
+      }
+    ],
+    "monetization_tips": [
+      "Clean fig fruits are highly sought after in Hue cuisine (mixed fig salads, vegetarian braised figs); potted trees also carry auspicious feng shui meaning for prosperity."
+    ],
+    "tags": [
+      "hue fig",
+      "sung va",
+      "ficus auriculata",
+      "hue specialty",
+      "potted fruit tree"
+    ]
+  },
+
+  'orn-49': {
+    "common_name": "Imperial Red Philodendron",
+    "aliases": [
+      "De Vuong Do",
+      "Philodendron Imperial Red",
+      "Imperial Red"
+    ],
+    "description": "A premium indoor foliage plant featuring large, thick, glossy purplish-red leaves that transition into deep majestic dark green, symbolizing power and rising fortune. The plant thrives in offices with artificial lighting and helps absorb VOC indoor air pollutants.",
+    "quick_answer": "Imperial Red Philodendron (Philodendron erubescens) is a shade-tolerant feng shui foliage plant ideal for desks and living rooms. It prefers indoor indirect light for 2 - 3 hours/day, airy bark-based potting mix with pH 5.5 - 6.5, and watering every 3 - 4 days. ASPCA warning: contains calcium oxalate crystals that cause mouth irritation if chewed by dogs or cats.",
+    "growth_time": "Grows year-round; produces a deep red new leaf every 3 - 4 weeks",
+    "seasonality": {
+      "north": "Lush year-round indoors; reduce watering during humid spring monsoons to prevent stem rot.",
+      "central": "Place in airy shaded areas, avoiding direct midday sun shining through glass which scorches leaves.",
+      "south": "Grows very rapidly in indoor spaces and shaded porches.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "PET WARNING (ASPCA): Belongs to the Araceae family containing insoluble calcium oxalate crystals; keep pots out of reach of cats, dogs, and small children."
+    },
+    "botanical_details": {
+      "family": "Araceae",
+      "native_range": "Colombia (South America), widely popular as a global indoor plant",
+      "active_compounds": [
+        "Anthocyanins (creates purplish-red pigmentation in young leaves and sheaths)",
+        "Calcium Oxalate Raphides (causes irritation if chewed or swallowed)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 30°C",
+      "pot_size": "Upright ceramic pot with 22 - 30 cm diameter and bottom drainage holes"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix airy aroid potting media that prevents root compaction",
+        "instruction": "Mix 30% small pine bark/chunk coir + 30% Pumice/Perlite + 25% clean soil + 15% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Provide indirect light to help new leaves develop rich wine-red color",
+        "instruction": "Place near a sheer-curtained window or under office LED lights. In too little light, new leaves will fade in color and stems will stretch out weakly."
+      },
+      {
+        "step": 3,
+        "title": "Water when top 3 cm of soil dries & wipe leaf surfaces",
+        "instruction": "Water every 3 - 4 days (do not let water pool in the bottom tray). Every 2 weeks, wipe leaf surfaces with a damp cloth to keep them glossy and photosynthesizing efficiently."
+      },
+      {
+        "step": 4,
+        "title": "Propagate by division or stem cuttings with node roots",
+        "instruction": "When the plant grows large and produces basal offshoots, use a clean knife to separate a section with existing roots into a new pot."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do newly emerged Imperial Red leaves lack red color and appear dull green instead?",
+        "answer": "This happens because the plant is placed in a corner with too little light or lacks micronutrients. Move the pot closer to a window with bright indirect light and supplement with slow-release organic fertilizer."
+      },
+      {
+        "question": "Will dry air in an air-conditioned room cause leaf edges to burn on the Imperial Red?",
+        "answer": "If indoor air humidity drops below 45% for extended periods, leaf edges can turn brown and dry. Place the pot away from direct air conditioner drafts and set a pebble tray with water underneath."
+      }
+    ],
+    "monetization_tips": [
+      "Highly sought after as a congratulatory gift for business openings, promotions, and decorating executive desks or reception counters."
+    ],
+    "tags": [
+      "imperial red philodendron",
+      "philodendron",
+      "feng shui",
+      "indoor plant",
+      "aspca warning"
+    ]
+  },
+
+  'orn-50': {
+    "common_name": "Caladium (Multicolored Heart of Jesus)",
+    "aliases": [
+      "Mon Thai",
+      "Caladium",
+      "Heart of Jesus"
+    ],
+    "description": "A vibrant tropical foliage plant bursting with colorful, painting-like, delicate heart-shaped leaves blending pink, red, ivory-white, and turquoise. Caladiums love humidity and shady balconies, and propagate rapidly via tubers.",
+    "quick_answer": "Caladium bicolor is a tropical foliage plant notable for its multi-colored pink-red-white heart-shaped leaves. It prefers partial light with 2 - 4 hours of gentle sun/day, loose moisture-retentive potting mix with pH 5.5 - 6.5, and watering every 2 days. ASPCA warning: all leaves and tubers contain toxic calcium oxalate crystals if chewed by pets.",
+    "growth_time": "3 - 4 weeks after planting tubers to burst into a vibrant canopy",
+    "seasonality": {
+      "north": "Vibrant from March to October; in cold winters, plants drop leaves to go dormant in tubers, keeping soil dry to prevent tuber rot.",
+      "central": "Place under house eaves or shade netting to prevent harsh midday sun from scorching thin leaves.",
+      "south": "Grows exceptionally well year-round during mild sunny and rainy seasons.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "PET WARNING (ASPCA): Caladium tubers and leaves contain calcium oxalate crystals causing mouth swelling, pain, and vomiting in cats and dogs if ingested."
+    },
+    "botanical_details": {
+      "family": "Araceae",
+      "native_range": "South America (Amazon), widely hybridized in Thailand & Florida",
+      "active_compounds": [
+        "Anthocyanins & Chlorophyll (creates multicolored leaf patterns)",
+        "Calcium Oxalate Raphides (mildly toxic when chewed or swallowed)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22°C - 32°C",
+      "pot_size": "Pot with 20 - 28 cm diameter and good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix loose, well-aerated potting media for caladium tubers",
+        "instruction": "Mix 35% washed coir + 25% Perlite/rice husk ash + 25% clean soil + 15% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Plant tubers 3 - 4 cm deep with eye sprouts facing upward",
+        "instruction": "Bury planting tubers 3 - 4 cm deep, water lightly at first until new shoots poke through the soil surface before increasing water volume."
+      },
+      {
+        "step": 3,
+        "title": "Adjust indirect light to keep leaf colors sharp",
+        "instruction": "Place pots in gentle morning sun for 2 - 3 hours/day (insufficient light causes leaves to turn pale green and lose pink-red veins; harsh midday sun scorches leaves)."
+      },
+      {
+        "step": 4,
+        "title": "Store tubers through winter when plants shed leaves and go dormant",
+        "instruction": "In late autumn when leaves yellow and die back, cut away old foliage, dig up tubers to dry in sawdust/dry coir or leave them undisturbed in dry soil without watering until spring."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did my caladium suddenly drop all its leaves at the end of the year without disease?",
+        "answer": "This is the natural dormancy cycle of tuberous Caladium plants when weather turns cold or light decreases. Do not throw away the pot because tubers below remain healthy; just keep them dry until warm weather returns and they sprout again."
+      },
+      {
+        "question": "How can I divide and propagate one caladium tuber into multiple pots?",
+        "answer": "When tubers are large in early spring, use a clean knife to cut tubers into small pieces with at least 1 - 2 eye sprouts per piece, dust with lime or healing sealant, let dry for 1 day, and plant."
+      }
+    ],
+    "monetization_tips": [
+      "Mutated Thai caladium varieties with pink, snow-white, or red-veined patterns hold very high collector value in the foliage plant community."
+    ],
+    "tags": [
+      "caladium",
+      "tropical foliage plant",
+      "mon thai",
+      "heart of jesus",
+      "aspca warning"
+    ]
+  },
+
+  'orn-51': {
+    "common_name": "Bird of Paradise",
+    "aliases": [
+      "Chim Thien Duong",
+      "Hoa Thien Duong",
+      "Bird of Paradise"
+    ],
+    "description": "An architectural symbol for tropical luxury interiors featuring tall, proud dark green leaves and exquisite orange-blue bird-shaped flowers. The plant is extremely hardy, tolerating partial sun as well as bright living rooms.",
+    "quick_answer": "Strelitzia reginae is a premium architectural foliage plant distinguished by its luxurious leaf shape and unique bird-shaped flowers. It prefers moderate sunlight of 4 - 6 hours/day or a bright living room near a glass window, porous soil with pH 6.0 - 7.0, and watering every 2 - 3 days. ASPCA note: seeds and flowers contain mild toxins causing nausea if ingested by pets.",
+    "growth_time": "Grows year-round; mature plants bloom brilliantly at 3 - 4 years of age",
+    "seasonality": {
+      "north": "Grows very vigorously year-round; in winter, place in a wind-sheltered corner to prevent severe cold from crisping leaf edges.",
+      "central": "Tolerates sun and wind well; place in a airy spot sheltered from strong storms that tear leaves.",
+      "south": "Lush green year-round in building lobbies, balconies, or gardens.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "The thick taproot system grows very vigorously and can crack thin ceramic pots after 2 - 3 years; sturdy terrazzo or composite pots are recommended."
+    },
+    "botanical_details": {
+      "family": "Strelitziaceae",
+      "native_range": "South Africa, globally popular as an architectural plant",
+      "active_compounds": [
+        "Plant bilirubin (rare pigment creating the characteristic orange-yellow flower color)",
+        "Tannins & mild saponins in seeds"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 32C",
+      "pot_size": "Large upright pot 35 - 45cm in diameter, 40cm deep with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix well-draining loamy soil to nourish thick roots",
+        "instruction": "Mix 45% loam soil + 25% pumice/rice husk ash + 20% coir + 10% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Place in bright light (living room glass door or sunny balcony)",
+        "instruction": "If grown strictly for indoor foliage, the plant needs strong indirect light; if vibrant bird of paradise flowers are desired, provide 4 - 6 hours of direct sunlight daily."
+      },
+      {
+        "step": 3,
+        "title": "Water when top 4cm of soil is dry and keep leaves misted to prevent edge tears",
+        "instruction": "Water every 2 - 3 days (reduce to every 5 - 7 days in cold seasons). Regularly wipe large leaf surfaces with a damp cloth."
+      },
+      {
+        "step": 4,
+        "title": "Clump division for propagation & prune old base leaves",
+        "instruction": "When pups crowd the pot densely, divide clumps into new pots in the spring."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do bird of paradise leaves often tear into small strips?",
+        "answer": "This is a natural adaptation of the banana/strelitzia family allowing wind to blow through the leaves without breaking the stems; additionally, a lack of air humidity makes leaf edges brittle and prone to tearing."
+      },
+      {
+        "question": "What is the difference between the large-leaf bird of paradise (Strelitzia nicolai) and the orange-flower variety (Strelitzia reginae)?",
+        "answer": "S. reginae forms a compact clump 1 - 1.5m tall grown for brilliant orange-blue flowers; S. nicolai (giant bird of paradise) has banana-like leaves 2 - 4m tall used for architectural foliage in high-ceiling living rooms and produces white-purple flowers."
+      }
+    ],
+    "monetization_tips": [
+      "Top-tier architectural plant for Indochine, Minimalist, Tropical apartments and photo studios."
+    ],
+    "tags": [
+      "chuoi thien dieu",
+      "chim thien duong",
+      "strelitzia",
+      "tropical luxury",
+      "noi that"
+    ]
+  },
+
+  'orn-52': {
+    "common_name": "Silver Dollar Gum",
+    "aliases": [
+      "Khuynh Diep La Tron",
+      "Bach Dan Do La",
+      "Silver Dollar Gum"
+    ],
+    "description": "A trendy Nordic-style foliage plant featuring round, silver-blue leaves covered in white powder arranged symmetrically like coins. It releases a refreshing eucalyptus oil (Eucalyptol) fragrance that clears sinuses, repels mosquitoes, and makes extremely long-lasting cut flower stems.",
+    "quick_answer": "Eucalyptus cinerea is a fragrant foliage plant notable for its powdery silver-blue round leaves and mosquito-repelling eucalyptol essential oil. It prefers full sun 6 hours/day, extremely fast-draining soil with pH 5.5 - 6.5, and moderate watering. ASPCA warning: eucalyptus essential oil is toxic to dogs and cats if leaves are heavily chewed or swallowed; place out of pets' reach.",
+    "growth_time": "4 - 6 months from seedling to large pot for effortless stem harvesting",
+    "seasonality": {
+      "north": "Grows exceptionally well in autumn, winter, and spring; during heavy summer rains, excellent drainage is required to prevent root rot.",
+      "central": "Prefers sunny, airy wind conditions; highly suited for highland climates.",
+      "south": "Place on sunny, well-ventilated balconies, avoiding water stagnation at the pot base.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "PET WARNING (ASPCA): Leaves contain high levels of eucalyptol essential oil which is toxic if ingested by dogs or cats."
+    },
+    "botanical_details": {
+      "family": "Myrtaceae",
+      "native_range": "Australia, grown for decoration and cut stems in Da Lat & Vietnamese cities",
+      "active_compounds": [
+        "1,8-Cineole (Eucalyptol - sinus-clearing, mosquito-repelling aroma)",
+        "Alpha-Pinene",
+        "Flavonoids"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15C - 28C",
+      "pot_size": "Deep pot 35 - 40cm, 30 - 35cm diameter (deep taproot system)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix porous sandy potting medium with good bottom drainage",
+        "instruction": "Mix 40% light loam + 25% pumice/perlite + 20% rice husk ash + 15% vermicompost. Do not use excessive chemical nitrogen fertilizers as they strip the silver powdery color from the leaves."
+      },
+      {
+        "step": 2,
+        "title": "Place in direct sunlight for at least 5 - 6 hours/day",
+        "instruction": "Silver eucalyptus cannot survive in dark, enclosed rooms; the more sun it receives, the thicker and more fragrant the silver-white powdery layer on the round leaves will be."
+      },
+      {
+        "step": 3,
+        "title": "Water at the base, avoiding letting the root ball dry out completely for too long",
+        "instruction": "Although moderately drought-tolerant, if grown in a small pot and allowed to dry out completely, the leaves will become brittle and drop en masse. Water every 2 days in the morning."
+      },
+      {
+        "step": 4,
+        "title": "Tip pruning for dwarf bush form & harvesting stems for vase arrangement",
+        "instruction": "Regularly pinch the tips at a height of 1m to keep the plant producing young round leaves (as mature, older plants transition to long leaves)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did my newly bought potted silver eucalyptus dry out, become brittle, and drop all its leaves after a month?",
+        "answer": "Two main reasons: placement in a dark room with poor ventilation, or allowing the root ball to dry out suddenly, breaking fine roots (once eucalyptus roots dry out, they are very hard to recover). It must be placed on a sunny, airy balcony and kept evenly moist."
+      },
+      {
+        "question": "What are the benefits of cutting silver eucalyptus stems for vases or bathroom hanging?",
+        "answer": "Warm steam in the bathroom helps the eucalyptol essential oil release a relaxing, sinus-clearing aroma, while dried stems retain their beautiful silver-green color for months."
+      }
+    ],
+    "monetization_tips": [
+      "Eucalyptus cut foliage sells at high prices in modern flower shops; growing 1 - 2 pots on the rooftop saves flower arrangement costs year-round."
+    ],
+    "tags": [
+      "bach dan bac",
+      "khuynh diep",
+      "eucalyptus",
+      "cam hoa",
+      "aspca warning"
+    ]
+  },
+
+  'orn-53': {
+    "common_name": "Nerve Plant",
+    "aliases": [
+      "La May Man",
+      "Cam Nhung Hong",
+      "Nerve Plant"
+    ],
+    "description": "An adorable mini tabletop plant featuring a network of pink, red, or silver-white leaf veins standing out against a velvety green background. It tolerates office fluorescent lighting well, is ideal for terrariums, and is 100% certified by the ASPCA as safe for cats and dogs.",
+    "quick_answer": "Fittonia albivenis is a mini tabletop foliage plant notable for its intricate pink-white leaf veins and 100% non-toxic safety for pets (ASPCA). It prefers office lighting or low indirect light, moisture-retentive porous soil with pH 6.0 - 6.8, and watering every 2 - 3 days. The secret is maintaining high humidity (ideal for terrariums) and pinching tips to keep the clump rounded.",
+    "growth_time": "Grows year-round; stem cuttings root in 10 - 14 days",
+    "seasonality": {
+      "north": "Lush green year-round on office desks; dry winter air calls for misting to maintain humidity for the leaves.",
+      "central": "Place indoors in a cool spot away from direct sunlight.",
+      "south": "Thrives beautifully in air-conditioned rooms with gentle misting or glass terrarium jars.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Do not expose to direct sunlight as it will instantly burn and wilt the leaves; however, if forgotten and underwatered, the plant will droop dramatically but bounce back fresh within hours upon watering."
+    },
+    "botanical_details": {
+      "family": "Acanthaceae",
+      "native_range": "South American tropical rainforests (Peru)",
+      "active_compounds": [
+        "Anthocyanins (producing pink/red leaf veins)",
+        "Free of toxins (100% ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "18C - 28C (prefers 60% - 80% humidity)",
+      "pot_size": "Mini ceramic tabletop pot 10 - 15cm diameter or glass terrarium jar"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix moisture-retentive yet porous potting medium",
+        "instruction": "Mix 40% fine coir/sphagnum moss + 30% clean soil + 20% perlite + 10% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Place on an office desk under lighting or indirect light",
+        "instruction": "As a rainforest understory plant, nerve plants grow healthily under 8 hours of office LED lighting daily."
+      },
+      {
+        "step": 3,
+        "title": "Water to maintain even moisture & mist velvety leaves",
+        "instruction": "Water in small amounts every 2 days to keep soil lightly moist at all times (not bone dry, not waterlogged). In air-conditioned rooms, mist lightly every morning."
+      },
+      {
+        "step": 4,
+        "title": "Pinch tips to maintain a rounded bush & easy propagation",
+        "instruction": "Cut long trailing tips and stick them directly into damp soil alongside to multiply lush rounded foliage clumps."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did my nerve plant suddenly droop lifelessly as if about to die?",
+        "answer": "Fittonia is famous as the \"drama queen\" of houseplants: whenever soil moisture dips slightly, the plant instantly wilts completely to signal thirst. Simply water the base gently, and within 2 - 4 hours the plant will perk back up as if it was never withered!"
+      },
+      {
+        "question": "Is the nerve plant safe for pet cats and young children?",
+        "answer": "Absolute 100% safety! The ASPCA confirms that Fittonia albivenis is completely non-toxic."
+      }
+    ],
+    "monetization_tips": [
+      "Essential staple material for designing semi-closed terrariums for office desk gifts."
+    ],
+    "tags": [
+      "cam nhung",
+      "fittonia",
+      "terrarium",
+      "pet safe",
+      "de ban"
+    ]
+  },
+
+  'orn-54': {
+    "common_name": "Maidenhair Fern",
+    "aliases": [
+      "Toc Than Ve Nu",
+      "Duong Xi Toc May",
+      "Maidenhair Fern"
+    ],
+    "description": "One of the most delicate and graceful ferns featuring glossy black stems resembling strands of hair supporting hundreds of tiny, lush green leaflets. Highly suited for humid skylight corners, bathrooms with windows, and 100% safe for pets (ASPCA).",
+    "quick_answer": "Adiantum raddianum is a delicate, moisture-loving foliage fern for skylights and bright bathrooms, entirely safe for cats and dogs (ASPCA). It prefers low indirect light, porous humus-rich soil with pH 6.0 - 7.0, and daily misting without letting the root ball dry out. The key factor is maintaining air humidity > 60% to prevent leaf scorch and drying.",
+    "growth_time": "Grows year-round; divide clumps for propagation in spring",
+    "seasonality": {
+      "north": "Very lush in humid spring; in dry summer and winter, pebble trays are needed to maintain humidity.",
+      "central": "Place in skylights or cool, bright bathrooms away from hot, dry foehn winds.",
+      "south": "Lush green year-round under tree canopies or cool, humid indoor corners.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Maidenhair ferns are extremely sensitive to dry, hot air and direct air-conditioning drafts; if the soil dries out completely even once, the fronds will turn brittle and crisp."
+    },
+    "botanical_details": {
+      "family": "Pteridaceae",
+      "native_range": "Tropical South America, globally cultivated",
+      "active_compounds": [
+        "Flavonoids & triterpenoids (in ferns)",
+        "Free of toxins for pets (100% ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18C - 26C (prefers high humidity 60% - 80%)",
+      "pot_size": "Pot 15 - 22cm diameter placed on a tray of moist pebbles"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix moisture-retentive yet non-waterlogged potting medium",
+        "instruction": "Mix 40% fine coir/sphagnum moss + 30% clean soil + 20% perlite + 10% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Place in a humid, cool spot (Skylight or bathroom with a window)",
+        "instruction": "Keep away from harsh sunny windows and AC drafts. Place the pot on a bed of pebbles with water pooled just below the pebble surface so rising vapor nourishes the fronds."
+      },
+      {
+        "step": 3,
+        "title": "Water to maintain even daily moisture using soft water",
+        "instruction": "Check the soil surface daily, keeping it consistently cool and moist like a wrung-out sponge."
+      },
+      {
+        "step": 4,
+        "title": "Prune dry yellow fronds back to the base to stimulate new coiled fiddleheads",
+        "instruction": "If fronds happen to dry out, do not discard the plant: cut all dry foliage back to the base, water, and loosely cover with a plastic bag for 2 weeks to retain moisture, and the plant will flush fresh green curled shoots."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do maidenhair ferns easily dry out and turn black in batches after just a few days without watering?",
+        "answer": "Adiantum fronds are extremely delicate without a thick waxy moisture-retaining layer, causing rapid transpiration. Using a self-watering wick pot or placing them in a semi-open terrarium is the easiest way to keep them moist."
+      },
+      {
+        "question": "Is the maidenhair fern toxic to pet cats?",
+        "answer": "Completely non-toxic! According to the ASPCA, Adiantum raddianum (Maidenhair Fern) is 100% safe for cats and dogs."
+      }
+    ],
+    "monetization_tips": [
+      "Creates a soft, fairy-tale aesthetic for skylight miniatures, paludariums, and premium terrarium jars."
+    ],
+    "tags": [
+      "duong xi toc than",
+      "toc ve nu",
+      "adiantum",
+      "pet safe",
+      "gieng troi"
+    ]
+  },
+
+  'orn-55': {
+    "common_name": "Pink-Spotted Calathea",
+    "aliases": [
+      "Pink Prayer Plant",
+      "Prayer Plant",
+      "Calathea Roseopicta"
+    ],
+    "description": "An exquisite indoor foliage masterpiece featuring ruby-pink leaf margins finely brush-stroked against a dark emerald-green background, with a deep wine-purple leaf underside. Belongs to the Prayer Plant group, automatically folding its leaves upright at night, and is 100% pet-safe for dogs and cats according to the ASPCA.",
+    "quick_answer": "Pink-Spotted Calathea (Goeppertia roseopicta) is a premium indoor foliage plant known for its nocturnal leaf-folding habit and complete non-toxicity to pets (ASPCA). It prefers indirect bright light indoors, breathable moisture-retaining soil with a pH of 6.0 - 6.8, and low-chlorine filtered water every 3 days. The secret to preventing dry leaf edges is maintaining ambient humidity above 55%.",
+    "growth_time": "Stable growth year-round; propagate by division during repotting",
+    "seasonality": {
+      "north": "Thrives indoors year-round; dry winter months require a humidifier or a pebble water tray.",
+      "central": "Place in a cool spot away from direct sunlight which fades the pink leaf coloration.",
+      "south": "Grows exceptionally well in softly lit indoor spaces.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Highly sensitive to chlorine, fluorine, and minerals in untreated tap water, easily leading to scorched leaf margins."
+    },
+    "botanical_details": {
+      "family": "Marantaceae",
+      "native_range": "Northwestern Brazilian Rainforests",
+      "active_compounds": [
+        "Nyctinasty leaf movement mechanism (folding at night, opening during day)",
+        "Anthocyanin (purple leaf underside)",
+        "Non-toxic compounds (100% ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "6.0 - 6.8",
+      "ideal_temp": "20C - 28C",
+      "pot_size": "18 - 25 cm diameter pot with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare a moisture-retaining, breathable potting mix tailored for Marantaceae",
+        "instruction": "Mix 35% washed coconut coir + 25% Perlite/Pumice + 25% clean soil + 15% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Place in indirect bright light (avoid harsh sun which causes leaves to curl)",
+        "instruction": "Place in the living room or near a sheer curtained window; excessive light causes leaves to curl inward for self-protection."
+      },
+      {
+        "step": 3,
+        "title": "Water with filtered or low-mineral rainwater",
+        "instruction": "Use RO filtered water or tap water left out for 24 hours to evaporate, watering every 3 days when the top 2 cm of soil feels slightly dry, keeping the soil lightly moist."
+      },
+      {
+        "step": 4,
+        "title": "Increase ambient humidity & prevent spider mites on leaf undersides",
+        "instruction": "Place the pot on a moist pebble tray and periodically wipe the leaf undersides with a damp cloth diluted with Neem oil to deter spider mites."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do the leaves of the Pink-Spotted Calathea stand upright and cluster together at night?",
+        "answer": "This is a normal and fascinating biological response (nyctinasty) typical of the Marantaceae family to retain moisture and catch night dew; the next morning when light appears, the leaves automatically lower and spread wide again."
+      },
+      {
+        "question": "Is the Pink-Spotted Calathea safe for dogs and cats?",
+        "answer": "100% safe! The ASPCA classifies all Calathea and Goeppertia species as Non-Toxic to pets."
+      }
+    ],
+    "monetization_tips": [
+      "A premium collectible foliage plant highly favored by office workers and pet owners."
+    ],
+    "tags": [
+      "pink spotted calathea",
+      "calathea roseopicta",
+      "pet safe",
+      "prayer plant",
+      "indoor"
+    ]
+  },
+
+  'orn-56': {
+    "common_name": "String of Pearls",
+    "aliases": [
+      "Pearl Necklace",
+      "Pea-Leaf succulent",
+      "Curio rowleyanus"
+    ],
+    "description": "One of the most unique cascading succulents featuring hundreds of bright green spherical beads strung along long jade-like curtains. Perfect for hanging pots on brightly lit balconies or breezy windows with an extremely sparing watering regime.",
+    "quick_answer": "String of Pearls (Curio rowleyanus) is a trailing succulent highlighted by strings of vibrant green beads. It prefers bright indirect light or morning sun for 3 - 4 hours/day, ultra-draining pumice-based soil with a pH of 6.0 - 7.0, and sparse watering every 7 - 10 days. ASPCA warning: plant sap contains mild toxins causing digestive upset if ingested by pets.",
+    "growth_time": "Vigorous growth in cool seasons; stems lengthen by 20 - 30 cm each season",
+    "seasonality": {
+      "north": "Thrives brilliantly from October to April; hot humid summers require a well-ventilated, rain-protected spot.",
+      "central": "Hang in a cool, airy spot with morning sun, avoiding scorching afternoon sun.",
+      "south": "Hang under a bright, rain-sheltered porch, strictly using a medium high in Pumice/Perlite.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "PET WARNING (ASPCA): The sap of Curio species (formerly Senecio) contains mild toxins causing vomiting and diarrhea if ingested by dogs and cats; hang out of reach."
+    },
+    "botanical_details": {
+      "family": "Asteraceae",
+      "native_range": "Southwest Africa, cultivated globally in hanging pots",
+      "active_compounds": [
+        "Transparent epidermal leaf windows (allowing light penetration for internal photosynthesis)",
+        "Trace pyrrolizidine alkaloids (non-edible)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "16C - 26C",
+      "pot_size": "Terracotta or shallow hanging pots 15 - 20 cm in diameter"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Blend 70% instant-draining volcanic rock",
+        "instruction": "String of Pearls is extremely prone to root rot. Mix 70% fine Pumice/Perlite/Akadama + 20% rice husk ash/fine coconut coir + 10% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Hang where light strikes the top of the pot surface",
+        "instruction": "Crucial: Hang the pot so the soil surface at the top receives direct light (if hung too close to a dark ceiling, the top soil surface will become bald and rot at the base)."
+      },
+      {
+        "step": 3,
+        "title": "Observe the 'leaf windows' to determine watering needs",
+        "instruction": "When the pearl beads are plump and shiny, the plant has enough water; only water lightly and thoroughly, allowing complete drying out when the beads appear slightly wrinkled (typically every 7 - 10 days)."
+      },
+      {
+        "step": 4,
+        "title": "Propagate by looping stems over moist soil",
+        "instruction": "Place a 10 cm cut stem in a flat circle pressed against the surface of a new potting mix; the leaf nodes will root on their own and produce dense cascading branches."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why are the trailing stems of my String of Pearls still green at the bottom, but the base at the top of the pot has rotted black?",
+        "answer": "This is caused by insufficient light on the soil surface or overwatering that rots the root collar. Immediately cut off the healthy green stems below, coil them onto a new potting mix with 70% Pumice to save the plant."
+      },
+      {
+        "question": "What is the difference between String of Pearls and String of Watermelons?",
+        "answer": "String of Pearls (Curio rowleyanus) has perfectly round marble-like beads; whereas String of Watermelons (Curio herreanus) has oval pointed beads with green stripes resembling mini watermelons."
+      }
+    ],
+    "monetization_tips": [
+      "Hanging pots of String of Pearls with 50 - 80 cm cascading waterfalls always command high prices at succulent shops and decorated cafes."
+    ],
+    "tags": [
+      "string of pearls",
+      "trailing succulent",
+      "curio rowleyanus",
+      "aspca warning",
+      "pearl necklace"
+    ]
+  },
+
+  'orn-57': {
+    "common_name": "Jungle Geranium",
+    "aliases": [
+      "Red Ixora",
+      "Flame of the Woods",
+      "Ixora coccinea"
+    ],
+    "description": "A traditional bonsai shrub of extreme resilience, withstanding harsh sunlight and blooming vibrant red-orange flower clusters year-round. Highly favored for bonsai shaping on rooftop terraces or west-facing balcony pots, and completely non-toxic to pets according to the ASPCA.",
+    "quick_answer": "Jungle Geranium / Ixora (Ixora coccinea) is a sun-hardy bonsai shrub that blooms vibrant flower clusters year-round and is 100% safe for dogs and cats (ASPCA). It prefers 5 - 8 hours of sun daily, slightly acidic soil with a pH of 5.5 - 6.5, and watering every 2 days. The secret to dense canopy blooming is synchronized pruning after each flowering cycle and maintaining mild soil acidity.",
+    "growth_time": "6 - 12 months to shape a dense flowering round bonsai canopy; blooms profusely throughout the sunny season",
+    "seasonality": {
+      "north": "Blooms most brilliantly from April to November; tolerates cold well, with reduced blooming in winter.",
+      "central": "Exhibits outstanding endurance against central region heat and sun.",
+      "south": "Blooms exuberantly across all four seasons of the year.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "If the soil becomes alkaline (pH > 7.0) or receives heavy lime application, young ixora leaves easily develop iron-deficiency chlorosis with yellowing between green veins."
+    },
+    "botanical_details": {
+      "family": "Rubiaceae",
+      "native_range": "South & Southeast Asia, widespread across Vietnam",
+      "active_compounds": [
+        "Ixorin & Ursolic acid",
+        "Anthocyanin & Flavonoid",
+        "No toxic compounds (100% ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "5.5 - 6.5 (prefers slightly acidic soil)",
+      "ideal_temp": "20C - 36C",
+      "pot_size": "Bonsai or ceramic pots 28 - 40 cm in diameter"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare a slightly acidic, humus-rich potting mix",
+        "instruction": "Mix 45% loamy soil + 25% washed coconut coir + 20% rice husk ash + 10% vermicompost (avoid mixing agricultural lime directly into ixora soil)."
+      },
+      {
+        "step": 2,
+        "title": "Place in full sun for at least 5 hours/day",
+        "instruction": "The more sunlight it receives, the larger the flower clusters, the richer the red-orange color, and the longer the blooms last."
+      },
+      {
+        "step": 3,
+        "title": "Prune uniformly after flowering to trigger new flower buds",
+        "instruction": "After each flowering flush, use shears to trim back old branch tips by about 3 - 5 cm to stimulate simultaneous uniform growth of new shoots and dense canopy blooming."
+      },
+      {
+        "step": 4,
+        "title": "Supplement organic potassium & prevent mealybugs on flower nodes",
+        "instruction": "Apply diluted banana peel tea every 15 days. If white mealybugs or black aphids appear on flower buds, spray with diluted Neem oil in the cool afternoon."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do the young leaves of my ixora turn light yellow while the veins remain green?",
+        "answer": "This is a sign of iron deficiency chlorosis due to long-term soil alkalinization in the pot. Simply supplement vermicompost, water with slightly fermented rice water, or use humic acid organic fertilizer to bring the pH back to 5.5 - 6.2 and leaves will turn dark green again."
+      },
+      {
+        "question": "Is the jungle geranium safe if dogs or cats nibble on it?",
+        "answer": "Completely safe! According to the ASPCA, Ixora coccinea has no toxicity toward dogs and cats."
+      }
+    ],
+    "monetization_tips": [
+      "Small-leaved ixora varieties trained into ancient bonsai or cascade styles command high collectible value."
+    ],
+    "tags": [
+      "jungle geranium",
+      "ixora coccinea",
+      "red ixora",
+      "sun hardy bonsai",
+      "pet safe"
+    ]
+  },
+
+  'orn-58': {
+    "common_name": "Bigleaf Hydrangea (Color-Changing by Soil pH)",
+    "aliases": [
+      "Hydrangea",
+      "Bigleaf Hydrangea",
+      "French Hydrangea"
+    ],
+    "description": "A magnificent globose flower known for its magical ability to change color depending on soil pH and aluminum ions: acidic soil (pH < 5.5) yields vivid blue blooms, while neutral to slightly alkaline soil (pH > 6.5) produces sweet pastel pink blooms.",
+    "quick_answer": "Hydrangea (Hydrangea macrophylla) is a cool-climate favorite noted for its color-changing ability to blue (acidic soil pH 5.0 - 5.5) or pink (soil pH 6.5 - 7.0). It prefers soft morning sun for 3 - 4 hours/day, moisture-retentive soil, and daily watering at the base. ASPCA warning: leaves and flower buds contain cyanogenic glycosides causing mild toxicity if ingested by pets.",
+    "growth_time": "3 - 4 months from semi-hardwood cuttings to large flower heads",
+    "seasonality": {
+      "north": "Thrives brilliantly in cool winter-spring-autumn; harsh summers require placement under shady canopies.",
+      "central": "Blooms most magnificently in Da Lat, Mang Den, and the Central Highlands.",
+      "south": "Choose heat-tolerant varieties and plant in shady balcony corners receiving only 2 - 3 hours of morning sun.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "warning": "PET & YMYL WARNING (ASPCA): Hydrangea leaves, buds, and flowers contain hydrangin (cyanogenic glycoside); strictly avoid ingestion by humans or pets."
+    },
+    "botanical_details": {
+      "family": "Hydrangeaceae",
+      "native_range": "Japan, widely cultivated in Da Lat & urban Vietnam",
+      "active_compounds": [
+        "Delphinidin-3-glucoside combined with Al3+ ions (creates blue color in acidic soil)",
+        "Hydrangin / Amygdalin-like glycosides (mildly toxic if ingested)"
+      ],
+      "soil_ph": "5.0 - 5.5 (blue flowers) or 6.5 - 7.0 (pink flowers)",
+      "ideal_temp": "15C - 26C",
+      "pot_size": "30 - 40 cm diameter pot with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Mix moisture-retentive soil & adjust pH to 'dye' flower colors",
+        "instruction": "Mix 40% loamy soil + 30% coconut coir + 20% vermicompost + 10% Perlite. For BLUE flowers: dilute 1 teaspoon aluminum sulfate (or agricultural sulfur) and water every 2 weeks; for PINK flowers: mix in eggshell powder or dolomite lime."
+      },
+      {
+        "step": 2,
+        "title": "Place in soft morning sun & protect completely from midday heat",
+        "instruction": "Place pots where they receive morning sun from 7 AM - 10 AM, keeping afternoons completely shady so large leaves do not wilt or scorch at the edges."
+      },
+      {
+        "step": 3,
+        "title": "Water thoroughly at the base daily (high moisture requirement)",
+        "instruction": "Hydrangeas (Hydrangea = water jar) are very thirsty; water the base every morning (avoid spraying heavy water directly onto heavy flower heads which can snap stems)."
+      },
+      {
+        "step": 4,
+        "title": "Prune spent flowers at the right time to avoid cutting next season's buds",
+        "instruction": "Cut just above the first pair of healthy leaves directly beneath the faded flower; avoid heavy pruning in late autumn as it may remove next year's flower buds."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did the blue hydrangea I bought from Da Lat gradually turn light pink after planting at home?",
+        "answer": "Because city tap water is usually slightly alkaline (pH > 7.0) or home potting soil lacks soluble aluminum ions, causing the flower pigments to revert to their natural pink. Simply lower the soil pH to 5.2 using humic acid fertilizer or very diluted aluminum sulfate."
+      },
+      {
+        "question": "Cut hydrangea stems often wilt quickly in vases, how do I keep them fresh longer?",
+        "answer": "After cutting the stems, split the bottom 2 cm of the stem vertically (or briefly dip the stem base in warm water) and mist water directly onto the petals, as hydrangeas absorb water through their petals as well."
+      }
+    ],
+    "monetization_tips": [
+      "Cut hydrangea flowers and color-changing potted plants hold high commercial value in the event floral industry and cool garden landscaping."
+    ],
+    "tags": [
+      "hydrangea",
+      "bigleaf hydrangea",
+      "ph color changing",
+      "cut flowers",
+      "aspca warning"
+    ]
+  },
+
+  'forest-21': {
+    "common_name": "Nui Chua National Park - UNESCO Dry Coastal Forest Biosphere",
+    "aliases": [
+      "Nui Chua National Park",
+      "Nui Chua Biosphere Reserve",
+      "Ninh Thuan Dry Forest"
+    ],
+    "description": "Located in Ninh Hai District (Ninh Thuan Province) with a total area of 29,865 hectares, Nui Chua National Park is the core zone of the UNESCO World Biosphere Reserve (recognized in 2021). It boasts the only standard dry coastal forest ecosystem in Vietnam, along with Bai Thit Beach — one of the very few remaining natural nesting sites for sea turtles on the mainland.",
+    "quick_answer": "Nui Chua National Park covers 29,865 hectares in Ninh Thuan and is a UNESCO World Biosphere Reserve (2021), featuring Vietnam's unique dry coastal forest ecosystem. It conserves over 1,500 drought-resistant plant species, the rare black-shanked douc langur population, Vinh Hy Bay coral reefs, and the Bai Thit sea turtle nesting beach.",
+    "growth_time": "Semi-arid coastal forest ecosystem formed over thousands of years",
+    "seasonality": {
+      "north": "Not directly applicable.",
+      "central": "Best season from January to August with sunny weather; sea turtles nesting at Bai Thit from April to October.",
+      "south": "Favorable for combining eco-tourism in Vinh Hy - Hang Rai - Nui Chua.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "The dry season in Ninh Thuan is extremely hot and windy with a very high risk of forest fires; absolutely no fire is allowed in the forest, and nighttime sea turtle protection guidelines must be strictly followed."
+    },
+    "botanical_details": {
+      "family": "Dry Coastal Forest Ecosystem & Marine Turtle Conservation",
+      "native_range": "Ninh Hai District, Ninh Thuan Province, Vietnam",
+      "active_compounds": [
+        "Thorny drought-resistant flora and rare medicinal plants of arid regions",
+        "Closed evergreen forest on the peak of Nui Chua (1,039m altitude)",
+        "Conservation of black-shanked douc langur (Pygathrix nigripes) & green turtle (Chelonia mydas)"
+      ],
+      "soil_ph": "Dry granitic sandy soil pH 6.0 - 7.2",
+      "ideal_temp": "25C - 36C",
+      "pot_size": "UNESCO World Biosphere Reserve (Not grown in pots)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Conservation of rare dry forest ecosystem in Southeast Asia",
+        "instruction": "With the lowest rainfall in the country (~700mm/year), Nui Chua's vegetation has uniquely evolved from low thorny drought-resistant shrubs to humid forests on the 1,039m high mountain peak."
+      },
+      {
+        "step": 2,
+        "title": "Protection of natural sea turtle nesting grounds at Bai Thit",
+        "instruction": "Rangers and volunteers patrol at night from April to October to protect green turtle (Chelonia mydas) egg clutches, safely hatch them, and release baby turtles back to the sea."
+      },
+      {
+        "step": 3,
+        "title": "Preservation of black-shanked douc langur population & Vinh Hy Bay coral reefs",
+        "instruction": "The Nui Chua marine ecosystem protects over 350 species of coral forming vibrant reefs beneath the ancient rock shelf of Hang Rai."
+      },
+      {
+        "step": 4,
+        "title": "Sustainable eco-tourism development tied with the Raglai community",
+        "instruction": "Support indigenous Raglai people in developing community-based trekking tourism and protecting watershed forests instead of logging for firewood."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is the Nui Chua forest in Ninh Thuan recognized by UNESCO as a World Biosphere Reserve?",
+        "answer": "Because it is the most unique standard model of a dry coastal forest ecosystem in Vietnam and Southeast Asia, converging 3 ecological spaces: dry forest, alpine forest, and coral reef sea in the same area."
+      },
+      {
+        "question": "Can visitors watch sea turtles lay eggs at Bai Thit?",
+        "answer": "Visitors can register for controlled eco-tours with the National Park Management Board during the turtle nesting season (April - October) with strict regulations against using flashlights and making noise."
+      }
+    ],
+    "monetization_tips": [
+      "Eco-tourism exploring Hang Rai - Vinh Hy Bay - Nui Chua peak trekking and local buffer zone specialties such as grapes, green apples, and aloe vera in Ninh Thuan."
+    ],
+    "tags": [
+      "nui chua national park",
+      "unesco",
+      "ninh thuan",
+      "dry forest",
+      "sea turtle"
+    ]
+  },
+
+  'forest-22': {
+    "common_name": "Cu Lao Cham - Hoi An UNESCO World Biosphere & Marine Reserve",
+    "aliases": [
+      "Cu Lao Cham",
+      "Cu Lao Cham Marine Reserve",
+      "Hoi An Biosphere Reserve"
+    ],
+    "description": "With a total area of 33,475 hectares including a cluster of 8 small islands off the coast of Hoi An (Quang Nam) and the downstream Thu Bon River basin, the Cu Lao Cham - Hoi An World Biosphere Reserve (UNESCO 2009) is a pioneering national model for the 'Say no to plastic bags' movement, island special-use forest conservation, and the restoration of coral reefs and seagrass beds.",
+    "quick_answer": "The Cu Lao Cham - Hoi An World Biosphere Reserve covers 33,475 hectares in Quang Nam (UNESCO 2009), featuring island special-use forests, coral reefs, stone crabs, and a plastic-bag-free island model since 2009. The dry season from March to August with calm seas and sunny weather is the ideal time to visit.",
+    "growth_time": "Island forest ecosystem and coral reefs conserved over centuries",
+    "seasonality": {
+      "north": "Not directly applicable.",
+      "central": "Sunny season with calm seas (March - August) is most favorable for traveling to the island; stormy season with rough seas (October - December) often restricts high-speed boats.",
+      "south": "Not directly applicable.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Do not bring single-use plastic bags to Cu Lao Cham Island, and do not step on or break corals when diving."
+    },
+    "botanical_details": {
+      "family": "Island Special-Use Forest & Marine Conservation Ecosystem",
+      "native_range": "Tan Hiep Island Commune, Hoi An City, Quang Nam Province",
+      "active_compounds": [
+        "Special-use island forest with over 600 plant species (including various medicinal Cu Lao Cham forest leaves)",
+        "Conservation of Cu Lao Cham stone crab (Gecarcoidea lalandii) & natural swiftlet nests",
+        "Over 300 species of hard/soft corals & seagrass beds"
+      ],
+      "soil_ph": "Ferrallitic soil on island granitic rocks pH 5.5 - 6.5",
+      "ideal_temp": "22C - 34C",
+      "pot_size": "UNESCO World Biosphere Reserve (Not grown in pots)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Pioneering the 'Plastic-Bag-Free Island' model to protect the ocean",
+        "instruction": "Since 2009, the Tan Hiep residential community and local authorities have controlled 100% of non-biodegradable plastic bags right at Cua Dai pier, replacing them with sedge baskets and paper bags."
+      },
+      {
+        "step": 2,
+        "title": "Conservation of special-use forest canopy & native forest leaf medicines",
+        "instruction": "More than 1,500 hectares of natural forest on Hon Lao maintain year-round fresh water sources and provide valuable traditional medicinal plants (Cu Lao Cham forest leaf water)."
+      },
+      {
+        "step": 3,
+        "title": "Coral reef restoration & sustainable stone crab harvesting management",
+        "instruction": "The Cu Lao Cham Marine Protected Area zones strict functional areas (core zones forbidden from fishing, coral restoration zones) and eco-labels stone crab harvesting by size."
+      },
+      {
+        "step": 4,
+        "title": "Community eco-tourism development tied with Hoi An cultural preservation",
+        "instruction": "Connect the ecological corridor from Hoi An Ancient Town - Bay Mau Nipa Palm Forest in Cam Thanh out to the Cu Lao Cham island cluster."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What plants are included in the famous Cu Lao Cham forest leaf water on the island?",
+        "answer": "The traditional forest leaf water of Cu Lao Cham fishermen usually combines over 10 types of wild herbal leaves growing naturally in the island's forests and mountains (such as wild forest ivy, Schefflera, Bidens pilosa, Tongkat Ali, passionflower...) which help cool the body, detoxify, and boost resistance."
+      },
+      {
+        "question": "Why are visitors not allowed to bring plastic bags to Cu Lao Cham Island?",
+        "answer": "Plastic bags drifting into the sea are a direct threat causing suffocation for sea turtles and smothering coral reefs to death. Thanks to this ban since 2009, Cu Lao Cham's marine environment maintains one of the cleanest conditions in the central region."
+      }
+    ],
+    "monetization_tips": [
+      "Model green economy combining coral-viewing scuba tourism, zero-plastic waste homestays, and controlled local forest leaf tea products."
+    ],
+    "tags": [
+      "cu lao cham",
+      "hoi an",
+      "unesco",
+      "plastic bag free",
+      "marine conservation"
+    ]
+  },
+
+  'recycle-21': {
+    "common_name": "Eco Mosquito Control with Guppies & Duckweed in Aquatic Planters",
+    "aliases": [
+      "Guppy Mosquito Control",
+      "Mosquito-Free Lotus Planter",
+      "Aquatic Balance System"
+    ],
+    "description": "A zero-cost biological solution for urban gardeners growing lotus, water lilies, or balcony aquatics to completely solve mosquito larvae breeding and green algae issues: introducing 5-10 guppies combined with duckweed or water lettuce to absorb excess nitrates.",
+    "quick_answer": "The ecosystem model of Guppies (Poecilia reticulata) and duckweed in balcony lotus and water lily planters helps eliminate 100% of mosquito larvae without chemicals. Floating plants provide shade to reduce green algae and absorb nitrates, while heat-tolerant guppies readily consume mosquito eggs. The critical survival step is removing all chlorine from tap water before introducing fish and avoiding direct chemical fertilizers.",
+    "growth_time": "Establishes a balanced ecosystem in just 30 minutes; naturally stable year-round",
+    "seasonality": {
+      "north": "Guppies thrive in spring, summer, and autumn; during severe winter cold below 14°C, place the planter in a wind-sheltered north corner.",
+      "central": "Highly effective for mosquito control in outdoor ornamental planters.",
+      "south": "Fish breed and develop extremely well year-round.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Strictly DO NOT apply chemical NPK fertilizers directly into planters containing guppies because soaring ammonia concentrations will cause mass fish mortality; for lotus and water lilies, wrap slow-release fertilizer pellets in tissue paper and bury them deep under the bottom mud layer."
+    },
+    "botanical_details": {
+      "family": "Urban Aquatic Biocontrol Ecosystem",
+      "native_range": "Balcony lotus planters, water lilies, rockeries, and decorative urban water jars",
+      "active_compounds": [
+        "Guppies Poecilia reticulata (top mosquito larva predator)",
+        "Duckweed / Water Lettuce / Hornwort (absorbs nitrates, generates dissolved oxygen)",
+        "Nitrobacter bacteria converting fish waste into nutrients for lotuses"
+      ],
+      "soil_ph": "Water pH 6.5 - 7.5",
+      "ideal_temp": "20°C - 32°C",
+      "pot_size": "Lotus/water lily planters with a diameter of 40cm or larger"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Remove all tap water chlorine before adding fish (Mandatory)",
+        "instruction": "Pour tap water into the established lotus planter, sun it with the lid open for at least 24 - 48 hours to evaporate all chlorine gas (or use aquarium dechlorinator drops) before introducing fish."
+      },
+      {
+        "step": 2,
+        "title": "Introduce floating aquatic plants (Duckweed, Hornwort) for shade",
+        "instruction": "Drop a cluster of hornwort into the water and let duckweed cover about 30% of the surface (providing shade against green algae and absorbing fish waste)."
+      },
+      {
+        "step": 3,
+        "title": "Release 5 - 10 heat-tolerant guppies (or flagfish / mollies)",
+        "instruction": "Float the bag of fish on the water surface for 15 minutes to equalize temperature before releasing them. No air pump is required if the planter is wide and contains green hornwort."
+      },
+      {
+        "step": 4,
+        "title": "Prune duckweed periodically & follow the \"feed very little\" rule",
+        "instruction": "Each week sprinkle just a tiny pinch of fish food (or let fish naturally hunt mosquito larvae and soft algae). Remove excess duckweed when it covers over 50% of the planter surface so lotus and water lilies receive full sunlight."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why did newly bought guppies all die within 2 days of being placed into the lotus planter?",
+        "answer": "Usually caused by 3 mistakes: tap water still containing unevaporated chlorine, fresh fertilizer in the lotus mud causing ammonia shock, or the planter being too shallow and overheating above 36°C in the midday sun. Wait for the lotus mud to settle clear for 3 days after planting before adding fish, and use floating plants to shade a corner of the water surface."
+      },
+      {
+        "question": "Can pruned duckweed be used for anything?",
+        "answer": "Extremely useful! Wilt pruned duckweed in the sun for 1 day and use it as mulch to retain moisture for fruit tree pots or add it to compost bins, as it is very rich in nitrogen and trace minerals."
+      }
+    ],
+    "monetization_tips": [
+      "A perfect solution helping urban residents grow lotus, water lilies, and water gardens hygienically while preventing dengue fever as recommended by public health authorities."
+    ],
+    "tags": [
+      "guppies",
+      "mosquito larva control",
+      "lotus planter",
+      "duckweed",
+      "aquatics"
+    ]
+  },
+
+  'recycle-22': {
+    "common_name": "Upcycled Spent Coffee Grounds & Eggshells Organic Soil Amendment",
+    "aliases": [
+      "Coffee Ground Fertilizer",
+      "Coffee Grounds Snail Repellent",
+      "Eggshell Coffee Fertilizer"
+    ],
+    "description": "A popular free kitchen waste duo in Vietnam: spent coffee grounds (~2% nitrogen, magnesium, potassium, and aromatic compounds repelling snails) combined with chicken eggshells (>90% calcium carbonate neutralizing coffee acidity, creating a fluffy organic fertilizer and mechanical barrier against leaf-eating snails.",
+    "quick_answer": "Composting spent coffee grounds with chicken eggshells creates an organic fertilizer rich in nitrogen and calcium while balancing pH. Mix sun-dried coffee grounds and roasted, crushed eggshells at a 4:1 ratio with old soil, and ferment with microbial inoculants for 14 - 21 days. Note: DO NOT pour wet coffee grounds thickly onto the base because they easily form white mold that blocks water penetration.",
+    "growth_time": "Completely decomposed and matured in 14 - 21 days",
+    "seasonality": {
+      "north": "Easy to compost year-round; during humid rainy seasons, dry the coffee grounds thoroughly beforehand to prevent blue mold.",
+      "central": "Abundant sunlight helps dry coffee grounds and eggshells extremely quickly.",
+      "south": "Abundant source of brewed coffee grounds from home or local cafes year-round.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Strictly DO NOT spread a wet coffee ground layer thicker than 1cm directly onto the pot surface, as drying grounds will agglomerate into a waterproof crust and easily foster mold."
+    },
+    "botanical_details": {
+      "family": "Urban Food Waste Composting",
+      "native_range": "Vietnamese households and urban cafes",
+      "active_compounds": [
+        "Nitrogen (~2%), Potassium & Magnesium (in brewed coffee grounds)",
+        "Calcium Carbonate CaCO3 (>90% in eggshells helping balance pH)",
+        "Mild residual caffeine (repels snails & slugs)"
+      ],
+      "soil_ph": "Brewed coffee grounds have a near-neutral pH ~ 6.2 - 6.8; combined with eggshells maintains stable pH",
+      "ideal_temp": "25°C - 35°C during composting",
+      "pot_size": "10 - 20L composting bin or mixed directly into recycled soil bins"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Sun-dry coffee grounds & roast/crush chicken eggshells",
+        "instruction": "Collect coffee grounds from a cafe (or home filter) and spread them thin to sun-dry for 1 day to remove moisture and prevent mold. Clean the inner membrane of chicken eggshells, dry or pan-roast until crisp, and crush into small fragments."
+      },
+      {
+        "step": 2,
+        "title": "Blend balanced Nitrogen-Calcium ratio (4 : 1)",
+        "instruction": "Mix 4 parts dry coffee grounds + 1 part crushed eggshells + 10 parts old planting soil or coir/rice husk ash (coffee grounds should occupy at most 15 - 20% of total soil volume)."
+      },
+      {
+        "step": 3,
+        "title": "Compost with Trichoderma / EM microbial inoculant for 14 days",
+        "instruction": "Moisten lightly with water mixed with Trichoderma or EM microbial inoculant, cover the compost bin for 2 - 3 weeks so microorganisms completely decompose organic waste before applying to plant bases."
+      },
+      {
+        "step": 4,
+        "title": "Spread a thin circular ring around the base to repel leaf-eating snails",
+        "instruction": "To repel night-time snails on the balcony, sprinkle a thin ring of coarsely crushed eggshells mixed with a little dry coffee grounds around the pot rim (creating a mechanical barrier and caffeine scent that keeps snails away)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do coffee grounds make the soil overly acidic and harm leafy greens?",
+        "answer": "In reality, the acid in coffee beans dissolves mostly into the drinking water during brewing; the remaining coffee grounds have a nearly neutral pH (6.2 - 6.8). When combined with calcium carbonate-rich eggshell powder, the mixture does not acidify the soil and actually balances pH very well."
+      },
+      {
+        "question": "Can red wigglers eat coffee grounds?",
+        "answer": "They love them! Red wigglers digest cooled coffee grounds extremely fast (just avoid pouring grounds too thickly in one spot to prevent overheating the worm bin)."
+      }
+    ],
+    "monetization_tips": [
+      "Utilize free coffee ground sources from local street cafes to self-produce tens of kilograms of clean organic fertilizer for rooftop gardens."
+    ],
+    "tags": [
+      "coffee grounds",
+      "chicken eggshells",
+      "snail repellent",
+      "kitchen waste recycling",
+      "organic fertilizer"
+    ]
+  },
+
+  'culinary-20': {
+    "common_name": "Chinese Chive, Fresh Calamondin & Rock Sugar Pediatric Cough Syrup",
+    "aliases": [
+      "Chive Rock Sugar Syrup",
+      "Baby Cough Syrup",
+      "Steamed Chive Calamondin Rock Sugar"
+    ],
+    "description": "A gentle folk remedy specifically used to help relieve coughs, phlegm, and hoarseness in young children, completely replacing honey with purified crystallized rock sugar (safe for children under 1 year old according to medical guidelines preventing infant botulism from honey).",
+    "quick_answer": "Chinese Chive Calamondin Rock Sugar Syrup is double-steamed for 20 minutes from 30g of fresh home-grown Chinese chives, 3 halved seedless green calamondins, and 40g of rock sugar. Thanks to allicin in chives and essential oils in calamondin peel, it helps soothe the throat and loosen phlegm. YMYL Note: absolute rule to use rock sugar and DO NOT substitute with honey if given to infants under 12 months old.",
+    "growth_time": "Preparation and double-steaming completed in 25 minutes",
+    "seasonality": {
+      "north": "Highly necessary for prevention during seasonal autumn-winter transitions and humid spring weather.",
+      "central": "Used when weather turns chilly and windy.",
+      "south": "Used to support children coughing from sleeping in cold air-conditioning or seasonal transitions.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "MEDICAL ETHICS WARNING (YMYL): Strictly DO NOT use honey for children under 1 year old (risk of containing Clostridium botulinum spores); always filter out calamondin seeds and monitor closely if a child coughs with a high fever > 38.5°C or experiences chest retractions, requiring immediate pediatric medical evaluation."
+    },
+    "botanical_details": {
+      "family": "Amaryllidaceae (Chinese Chives) & Rutaceae (Calamondin)",
+      "native_range": "Potted herbs in every Vietnamese household",
+      "active_compounds": [
+        "Allicin & Odorin (mild antibacterial agents from chives)",
+        "Limonene & Vitamin C (from calamondin peel and juice)",
+        "Crystallized rock sugar soothing the throat mucosa"
+      ],
+      "soil_ph": "Not applicable",
+      "ideal_temp": "Double-steamed keeping steam heat at 100°C for 20 minutes",
+      "pot_size": "Heat-resistant ceramic bowl with lid + sterilized glass jar"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Harvest clean chives & calamondins from home garden, remove all seeds",
+        "instruction": "Cut 30g of fresh, clean Chinese chives (about 1 handful), wash in dilute saltwater, and cut into 1cm segments. Wash 3 - 4 ripe or green calamondins, cut in half and REMOVE ALL SEEDS (to avoid bitterness)."
+      },
+      {
+        "step": 2,
+        "title": "Arrange ingredients with rock sugar in a heat-resistant ceramic bowl",
+        "instruction": "Place chives and gently squeezed calamondins into the ceramic bowl, scatter 40g of crushed rock sugar over top (strictly do not use honey if preparing for babies under 1 year old)."
+      },
+      {
+        "step": 3,
+        "title": "Double-steam on low heat for 20 minutes (Do not add plain water)",
+        "instruction": "Place the ceramic bowl into a steamer pot with the bowl tightly covered (to prevent condensation water from diluting the syrup), steam on low heat for 20 minutes until rock sugar dissolves completely and chives are soft."
+      },
+      {
+        "step": 4,
+        "title": "Strain warm syrup & store properly",
+        "instruction": "Strain the clear golden syrup into a clean glass jar. Give the baby small warm sips (2.5 - 5ml/dose, 2 - 3 times daily); store any leftover in the refrigerator fridge for up to 3 days (reheat slightly before drinking)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does this remedy emphasize using Rock Sugar instead of Honey?",
+        "answer": "According to World Health Organization (WHO) and American Academy of Pediatrics (AAP) recommendations, children under 12 months old must never be given honey because their immature digestive systems cannot resist spores of the bacterium *Clostridium botulinum* that may contaminate natural honey. Crystallized rock sugar is safer and has a mild, palatable sweetness."
+      },
+      {
+        "question": "How many days of drinking chive-calamondin syrup before stopping if there is no improvement?",
+        "answer": "Herbal syrup only supports throat soothing and phlegm loosening during mild cold-induced coughs. If after 2 - 3 days the child's cough does not subside, or if there are signs of high fever, wheezing, or rapid breathing, take the child to a doctor immediately."
+      }
+    ],
+    "monetization_tips": [
+      "Growing a tray of Chinese chives and a pot of Four-Season Calamondins on the balcony is the most practical \"green medicine cabinet\" solution for families with young children."
+    ],
+    "tags": [
+      "chive syrup",
+      "infant cough remedy",
+      "rock sugar",
+      "ymyl medical ethics",
+      "healing culinary"
+    ]
+  },
+
+  'culinary-21': {
+    "common_name": "Piper Sarmentosum & Black Sesame Macrobiotic Herbal Salt",
+    "aliases": [
+      "Lolot Pepper Salt",
+      "Black Sesame Macrobiotic Salt",
+      "Macrobiotic Herbal Condiment"
+    ],
+    "description": "A unique macrobiotic variation using fresh balcony-grown lolot pepper leaves (rich in piperine and warming essential oils) dried and crisped, combined with fragrant roasted black sesame seeds rich in calcium, sesamin, and kiln-fired sea salt to warm the spleen and stomach, support digestion, and nourish the kidneys.",
+    "quick_answer": "Lolot Pepper & Black Sesame Macrobiotic Salt is prepared by crisp-drying 30g of home-grown lolot leaves and crushing them with 150g of fragrant roasted black sesame seeds and 25g of kiln-fired sea salt. Rich in sesamin and piperine, it warms the stomach, aids digestion, and provides plant-based calcium. Store in an airtight glass jar for 3 - 4 weeks.",
+    "growth_time": "Preparation completed in 30 minutes",
+    "seasonality": {
+      "north": "Delicious and healthy when eaten with brown rice during cold autumn and winter.",
+      "central": "Used daily to warm the stomach and assist individuals prone to cold hands and feet.",
+      "south": "Abundant balcony lolot leaf supply year-round to make macrobiotic condiments.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Individuals with high blood pressure or kidney disease should reduce the sea salt amount to 10 - 15g and consume moderate portions per meal."
+    },
+    "botanical_details": {
+      "family": "Piperaceae (Lolot Pepper) & Pedaliaceae (Black Sesame)",
+      "native_range": "East Asian & Vietnamese macrobiotic cuisine",
+      "active_compounds": [
+        "Piperine & Beta-caryophyllene (in lolot leaves helping warm the stomach)",
+        "Sesamin & Sesamolin (antioxidant lignans in black sesame)",
+        "Plant-based Calcium & Iron"
+      ],
+      "soil_ph": "Not applicable",
+      "ideal_temp": "Store in a tightly sealed glass jar in a cool, dry place",
+      "pot_size": "300 - 500ml airtight glass jar"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Process & crisp-dry fresh home-grown lolot leaves",
+        "instruction": "Harvest 30g of mature lolot leaves, wash thoroughly, pat dry, and slice into thin strips. Stir-fry on low heat in a dry pan (or dehydrate in an air fryer at 110°C for 10 minutes) until the lolot leaves are dry and crispy."
+      },
+      {
+        "step": 2,
+        "title": "Roast black sesame seeds on low heat until popping and fragrant",
+        "instruction": "Rinse 150g of black sesame seeds, drain, and roast in a thick-bottomed pan on low heat for 10 - 12 minutes until seeds pop evenly with a fragrant aroma, then turn off heat."
+      },
+      {
+        "step": 3,
+        "title": "Roast kiln-fired sea salt until dry and crispy",
+        "instruction": "Take 25g of coarse sea salt (or 15g for low-sodium diets) and dry-roast in a pan until white salt crystals are completely dry without remaining moisture."
+      },
+      {
+        "step": 4,
+        "title": "Pestle grind, mix thoroughly & store in airtight glass jar",
+        "instruction": "Wait for all ingredients to cool completely, use a mortar to coarsely crush the black sesame seeds (crushing only 70% to retain aromatic oils without clumping), crumble the crispy lolot leaves, mix thoroughly with the roasted salt, and store in a sealed jar."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why must lolot leaves and salt cool completely before mixing and bottling?",
+        "answer": "If sealed while ingredients are still warm and hot, condensation will form inside the glass jar, making the lolot leaves limp and chewy and causing sesame oil to turn rancid quickly."
+      },
+      {
+        "question": "What dishes go best with lolot pepper sesame salt?",
+        "answer": "Exceptionally delicious sprinkled over hot brown rice, white sticky rice, white porridge, or used as a dip for boiled vegetables, offering a fragrant, nutty, and warming stomach experience."
+      }
+    ],
+    "monetization_tips": [
+      "Handcrafted preservative-free macrobiotic condiment products packed in glass jars are highly loved by the vegetarian and macrobiotic community."
+    ],
+    "tags": [
+      "sesame salt",
+      "lolot pepper",
+      "black sesame",
+      "macrobiotics",
+      "macrobiotic cuisine"
+    ]
+  },
+
+  'orn-59': {
+    "common_name": "Tonkin Creeper",
+    "aliases": [
+      "Day Thien Ly",
+      "Da Ly Huong Vang",
+      "Tonkin Creeper"
+    ],
+    "description": "A versatile climbing vine that creates a cooling sunshade for balconies while releasing a pure fragrance in the evening and yielding clusters of sweet, crunchy flower buds used in crab soup and stir-fried beef to calm the mind and promote a good night's sleep.",
+    "quick_answer": "Tonkin Creeper (Telosma cordata) is a versatile vine that provides shade for rooftop trellises, releases a gentle fragrance, and yields highly nutritious flower buds that support sleep. It prefers 6-8 hours of sun daily, loose organic-rich soil with a pH of 6.0-7.0, daily watering, and blooms 4-5 months after planting. The secret to prolific flowering is pinching the side shoots and promptly preventing black aphids.",
+    "growth_time": "4 - 5 months from cutting to full trellis coverage and heavy flowering",
+    "seasonality": {
+      "north": "Blooms most profusely from May to October during summer and autumn; prune vines neatly in winter and wait for spring sprouts.",
+      "central": "Grows extremely vigorously as a sunshade trellis with abundant blooms.",
+      "south": "Flowers continuously almost year-round with regular pruning and fertilization.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "warning": "Young flower buds strongly attract black/green aphids and ants; inspect the underside of flower clusters regularly for early treatment with Neem oil."
+    },
+    "botanical_details": {
+      "family": "Apocynaceae",
+      "native_range": "Southeast Asia & Southern China, native to Vietnam",
+      "active_compounds": [
+        "Aromatic essential oils Geraniol & Linalool (in flowers)",
+        "Vitamin C, Zinc & Fiber",
+        "Mild sedative flavonoids"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "22 deg C - 35 deg C",
+      "pot_size": "Large pot or container of 50 - 80L placed right at the base of the climbing trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Take a 20 - 25cm semi-hardwood vine cutting",
+        "instruction": "Cut a semi-hardwood tonkin creeper vine segment with 3 - 4 leaf nodes, insert it diagonally 8cm deep into moist potting mix in a shaded spot for 2 weeks to develop strong roots."
+      },
+      {
+        "step": 2,
+        "title": "Plant in a large 60L container & guide the vine onto the trellis",
+        "instruction": "Mix 45% loamy soil + 30% vermicompost/rotted manure + 15% rice husk ash + 10% coir. Guide the climbing vine up a steel frame trellis."
+      },
+      {
+        "step": 3,
+        "title": "Pinch the tips to create multiple lateral branches & fertilize with Potassium to stimulate flowering",
+        "instruction": "Once the vine covers the trellis, pinch the tips regularly to promote numerous young shoot branches bearing flower bud clusters at leaf axils. Apply banana enzyme or vermicompost every 15 days."
+      },
+      {
+        "step": 4,
+        "title": "Harvest greenish-yellow buds before fully open & practice organic aphid control",
+        "instruction": "Harvest flower clusters that are just revealing their greenish-yellow buds in the early morning for crab soup or garlic stir-fry. If black aphids appear on the tips, spray with a strong stream of water then apply diluted Neem oil."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do tonkin creeper trellises easily get infested with black aphids clustering at the flower tips?",
+        "answer": "Because tonkin creeper buds secrete a mild nectar that attracts black ants, which farm the aphids. Spray with Neem oil + eco dish soap in the cool afternoon and wrap tape or grease around the base of the trellis columns to prevent ants from climbing."
+      },
+      {
+        "question": "Does eating tonkin creeper soup help with sleep?",
+        "answer": "Yes. According to traditional Vietnamese nutrition, tonkin creeper flowers are rich in vitamins, zinc, and gentle aromas that help clear heat, reduce fatigue, and support deeper sleep."
+      }
+    ],
+    "monetization_tips": [
+      "Pesticide-free clean tonkin creeper flowers fetch a very high retail price at markets (100,000 VND - 150,000 VND/kg); growing a small rooftop trellis provides enough harvest to eat throughout the summer."
+    ],
+    "tags": [
+      "tonkin creeper",
+      "edible flower vine",
+      "rooftop trellis",
+      "fragrant and cooling",
+      "sedative"
+    ]
+  },
+
+  'orn-60': {
+    "common_name": "Hedge Bamboo",
+    "aliases": [
+      "Truc Can Cau",
+      "Truc Hang Rao",
+      "Hedge Bamboo"
+    ],
+    "description": "A bamboo species that grows in straight clumps without spreading roots that damage foundations, creating a lush green screen that blocks dust, sun, and wind for apartment balconies, rooftops, and townhouse fences. 100% safe for dogs and cats according to ASPCA.",
+    "quick_answer": "Hedge Bamboo (Bambusa multiplex) is a clumping bamboo used for feng shui hedging that grows straight without running roots, helping block dust and create privacy for balconies. It prefers 5-8 hours of sun daily, well-draining loamy soil with a pH of 5.5-6.8, and daily watering. Completely safe for dogs and cats (ASPCA). The secret to keeping the clump lush green is pruning old stems and providing adequate moisture.",
+    "growth_time": "Grows year-round; continuously pushes out new shoots after 2 - 3 months of rooting",
+    "seasonality": {
+      "north": "Stays green year-round, tolerating cold and intense heat very well.",
+      "central": "Provides excellent wind and sun protection for townhouse facades.",
+      "south": "Grows rapidly and forms dense clumps year-round.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Do not let hedge bamboo pots dry out for multiple consecutive days because the fine bamboo leaves curl easily and turn yellow en masse."
+    },
+    "botanical_details": {
+      "family": "Poaceae",
+      "native_range": "East & Southeast Asia, widespread across Vietnam",
+      "active_compounds": [
+        "Natural silica makes bamboo stems rigid yet flexible against wind",
+        "Flavonoids in bamboo leaves",
+        "Toxin-free (100% ASPCA Pet-Safe)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "15 deg C - 36 deg C",
+      "pot_size": "Long rectangular composite pot 80 - 100cm, 35 - 40cm deep"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Choose a long, heavy-bottomed pot to resist wind & a good moisture-retaining growing medium",
+        "instruction": "Use long composite or lightweight cement pots with a stable base. Mix 50% alluvial loamy soil + 25% coir + 15% rice husk ash + 10% vermicompost."
+      },
+      {
+        "step": 2,
+        "title": "Plant clumps close together to create a private screen",
+        "instruction": "Place 3 - 4 hedge bamboo clumps into a 1m long pot, keep stems upright, and gently tie/secure them to the railing for the first month."
+      },
+      {
+        "step": 3,
+        "title": "Water daily & mist to wash dust off leaves",
+        "instruction": "Water the base thoroughly once daily in the early morning. Periodically spray water to wash off dust accumulated on the foliage to keep leaves vibrant green."
+      },
+      {
+        "step": 4,
+        "title": "Prune old, yellowing stems down to the base to make room for new shoots",
+        "instruction": "When old bamboo stems turn yellow and aged or grow too crowded, use pruners to cut them flush to the base so lush green new shoots can emerge evenly."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will planting Hedge Bamboo in pots near walls or on rooftops puncture waterproofing?",
+        "answer": "Unlike running bamboos (monopodial), Bambusa multiplex belongs to the clumping bamboo group (sympodial - clustering in place) and absolutely does not run or spread roots that break floors or walls when grown in pots."
+      },
+      {
+        "question": "What to do when Hedge Bamboo leaves develop tiny white spots or dry out and turn yellow en masse?",
+        "answer": "This is usually caused by two factors: underwatering or spider mites/mealybugs clinging to the leaf sheaths. Check the undersides of leaves, apply high-pressure water combined with Neem oil, and ensure adequate daily watering."
+      }
+    ],
+    "monetization_tips": [
+      "The #1 green fencing solution replacing concrete partitions for apartment balconies, townhouses, spas, and garden restaurants."
+    ],
+    "tags": [
+      "hedge bamboo",
+      "feng shui fence",
+      "bambusa multiplex",
+      "pet safe",
+      "dust barrier"
+    ]
+  },
+
+  'space-22': {
+    "common_name": "Vertical PVC Pipe Hydroponic Herb Wall Blueprint",
+    "aliases": [
+      "Thuy Canh Ong PVC",
+      "Tuong Xanh Ong Nhua",
+      "Gian Chu A Ban Con"
+    ],
+    "description": "DIY technical blueprint for a 3-4 tier NFT recirculating hydroponic vertical green wall using 90mm PVC pipes mounted against a balcony wall. Grows 24-40 heads of lettuce, mustard greens, and water mint cleanly without dirty soil while occupying almost no floor space.",
+    "quick_answer": "A vertical PVC pipe hydroponic green wall featuring 3-4 tiers of 90mm pipes sloped at a 2% gradient, recirculating nutrient solution to a 40L reservoir via a 25W submersible pump. The system grows 24-40 leafy greens in a narrow wall space with a pH of 5.8-6.5 (700-900 PPM), ready for harvest after 28-35 days. The key factor is painting or insulating the pipes white to prevent the nutrient solution from overheating.",
+    "growth_time": "Completed installation in 3 - 4 hours; first harvest of greens after 28 - 35 days",
+    "seasonality": {
+      "north": "Grow leafy greens year-round; lettuce and chard grow extremely fast in winter.",
+      "central": "Wrap reservoirs in silver insulation foam to keep water temperature below 28 deg C.",
+      "south": "Operates stably year-round; shade the reservoir to prevent nutrient dilution from rain.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Must use lead-free potable grade uPVC pipes and place the reservoir in the shade to prevent green algae growth."
+    },
+    "botanical_details": {
+      "family": "Vertical NFT Hydroponics System",
+      "native_range": "Apartment balconies, townhouse rooftop walls",
+      "active_compounds": [
+        "Lead-free 90mm uPVC pipes & 90-27mm reducing connectors",
+        "A+B hydroponic nutrient solution (EC 1.2 - 1.6 mS/cm)",
+        "25W timer-controlled submersible pump"
+      ],
+      "soil_ph": "5.8 - 6.5",
+      "ideal_temp": "20 deg C - 28 deg C (nutrient solution temperature)",
+      "pot_size": "1.5 - 2.0m long x 0.35m wide mounted against balcony wall"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Drill 90mm PVC pipe holes & create a 2% recirculation slope",
+        "instruction": "Use a 50mm hole saw to drill net cup holes spaced 18cm apart along the 90mm PVC pipe. Mount the support frame on the wall to create a slight 2% downward slope (2cm drop per linear meter) between consecutive tiers in a zig-zag pattern."
+      },
+      {
+        "step": 2,
+        "title": "Install the 40L reservoir, submersible pump & return plumbing",
+        "instruction": "Place the 40L reservoir directly beneath the lowest tier. The submersible pump pushes water through a 16mm flexible hose to the highest tier, allowing water to flow in a thin film across tiers and drain back into the reservoir."
+      },
+      {
+        "step": 3,
+        "title": "Mix A+B nutrients & set timer operation cycles",
+        "instruction": "Mix nutrient solution to 750 PPM, pH 6.0. Set the timer to run the pump for 15 minutes / off 30 minutes during the day (allowing roots to both absorb water and breathe oxygen)."
+      },
+      {
+        "step": 4,
+        "title": "Place seedlings in net cups & practice sequential harvesting",
+        "instruction": "Nursery-germinate seedlings in sponge cubes for 10 days until roots lengthen, then place them into the net cups on the pipes. Harvest by leaf trimming or whole plant removal after 30 days."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do outdoor hydroponic pipes easily overheat under the sun and cause plant roots to rot?",
+        "answer": "Gray PVC plastic absorbs heat very strongly under direct sunlight. Choose white PVC pipes (or paint them white / apply reflective silver decals) and place the reservoir in a shady corner."
+      },
+      {
+        "question": "Are hydroponic greens grown with A+B nutrient solutions safe and free of excess nitrates?",
+        "answer": "If mixed at the recommended dosage (700-900 PPM) and flushed with plain pure water for the final 3-4 days before harvest (to clear nitrates), hydroponic vegetables are extremely clean and safe."
+      }
+    ],
+    "monetization_tips": [
+      "The ultimate solution for households wanting 100% self-sufficiency in clean lettuce and culinary herbs right on narrow balcony walls."
+    ],
+    "tags": [
+      "green wall",
+      "pvc pipe hydroponics",
+      "small balcony",
+      "nft hydroponics",
+      "clean vegetables"
+    ]
+  },
+
+  'space-23': {
+    "common_name": "Rooftop Load-Bearing & Waterproofing Guide for Urban Orchards",
+    "aliases": [
+      "Tai Trong San Thuong",
+      "Chong Tham Trong Cay",
+      "Ky Thuat Ket Cau Vuon Mai"
+    ],
+    "description": "Crucial engineering manual before bringing 100L drums or fruit tree containers onto rooftops/balconies: how to calculate safe load capacities according to Vietnamese construction standards (TCVN 2737), placing containers over load-bearing beams, and multi-layer root-barrier waterproofing processes.",
+    "quick_answer": "Calculating floor load capacity is a mandatory step before building a rooftop garden: standard townhouse/apartment floors support live loads of 150-300 kg/m². For absolute safety, always place large 100L containers along structural load-bearing beams and columns, use lightweight growing media (coir + rice husk ash reduces weight by 40% compared to loamy soil), and use elevated drainage feet to prevent counter-seepage.",
+    "growth_time": "Survey & complete waterproofing setup within 1 day before placing plants",
+    "seasonality": {
+      "north": "Inspect and clear rooftop drain funnels before the storm season in June - September.",
+      "central": "Ensure tall containers are securely strapped to steel railings against storms.",
+      "south": "Ensure clearance gaps under container bases remain clear of roots to prevent standing water during the rainy season.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Never pour soil directly onto rooftop concrete slabs without laying specialized HDPE/Sika waterproofing membranes; roots and prolonged moisture will destroy waterproofing mortar and cause ceiling leaks."
+    },
+    "botanical_details": {
+      "family": "Green Roof Engineering & Structural Construction",
+      "native_range": "Rooftops, apartment console balconies and townhouses in Vietnam",
+      "active_compounds": [
+        "Floor live load standard TCVN 2737 (150 - 300 kg/m²)",
+        "Plastic drainage cells & Geotextile fabric",
+        "Lightweight growing media (moist density ~ 0.6 - 0.8 tons/m³ vs loamy soil ~ 1.6 tons/m³)"
+      ],
+      "soil_ph": "Not applicable",
+      "ideal_temp": "Protects concrete structures from thermal shock of sun and rain",
+      "pot_size": "Elevate containers on pot feet at least 5 - 10cm off the floor surface"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Calculate actual weight of a 100L container filled and watered thoroughly",
+        "instruction": "A 100L container filled with 100% wet loamy soil weighs up to 160 - 180kg. Using a lightweight media formula (40% coir/pine bark + 30% rice husk ash/perlite + 20% loamy soil + 10% vermicompost) reduces weight down to 85 - 100kg."
+      },
+      {
+        "step": 2,
+        "title": "Identify load-bearing Beams & Columns (Avoid placing in the middle of floor spans)",
+        "instruction": "On cantilevered balconies (consoles) or thin floor spans, do not cluster multiple heavy containers together. Arrange 100L fruit tree containers to run along walls with concrete beams or directly above house columns."
+      },
+      {
+        "step": 3,
+        "title": "Elevate with drainage feet & install drain funnel guards",
+        "instruction": "Every container placed on a rooftop must be elevated on brick pedestals, iron stands, or Plastic Cell drainage sheets 3 - 5cm high so airflow can dry the floor surface, preventing moss and root penetration into waterproofing layers."
+      },
+      {
+        "step": 4,
+        "title": "Apply multi-layer waterproofing for built-in planters (Drainage cells + Geotextile)",
+        "instruction": "If building permanent brick planters on the roof, you must apply 2 coats of cement-polymer waterproofing (Sika TopSeal/Kova), lay an HDPE root barrier membrane, arrange Plastic Cell drainage sheets, and cover with geotextile fabric before adding growing media."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many large plant containers can cantilevered apartment balconies safely hold?",
+        "answer": "Standard apartment balconies are designed for standard live loads of about 200 - 300 kg/m². Limit total weight of plants + containers + wet soil under 120 - 150 kg/m², prioritizing lightweight plastic/composite pots and coir-rice husk media over heavy cement pots and raw loamy soil."
+      },
+      {
+        "question": "How to prevent soil washing out of containers and clogging rooftop drains?",
+        "answer": "Line the bottom of each container with geotextile fabric or insect mesh before adding soil, place a stainless steel mesh strainer over rooftop drain funnels, and clear fallen leaves weekly."
+      }
+    ],
+    "monetization_tips": [
+      "Following proper load-bearing and waterproofing techniques from the start saves tens of millions of VND in future repair costs for ceiling water damage."
+    ],
+    "tags": [
+      "rooftop load capacity",
+      "green roof waterproofing",
+      "tcvn 2737",
+      "drainage cell",
+      "lightweight media"
+    ]
+  },
+
+  'fruit-36': {
+    "common_name": "Wampee",
+    "aliases": [
+      "Hong Bi",
+      "Quat Hong Bi",
+      "Hoang Bi Bac Bo",
+      "Wampee"
+    ],
+    "description": "Wampee is a rustic fruit tree characteristic of the midlands and delta region of northern Vietnam. The tree produces tiny white flowers in early spring and heavy clusters of golden-yellow fruit in early summer. The fruit has a refreshing sweet-and-sour taste, and the thin peel is rich in aromatic essential oils. It is a nutritious, traditional fruit and a popular home remedy when soaked in honey to relieve coughs and phlegm.",
+    "quick_answer": "Wampee (Clausena lansium) adapts well in containers starting from 50 cm, prefers bright morning sun to light partial shade, well-draining loamy soil mixed with coconut coir (pH 5.5 - 7.0), withstands northern winter cold, and bears vibrant clusters of fruit around June and July.",
+    "growth_time": "Grafted/layered trees bear fruit after 3-4 years",
+    "seasonality": {
+      "north": "Plant in spring as temperatures warm up, and provide shelter against cold winter winds.",
+      "central": "Plant at the beginning of the rainy season, ensuring good drainage during the rainy and stormy season.",
+      "south": "Plant year-round, most favorably at the start of the rainy season.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "warning": "Avoid letting water pool in the container during the rainy season."
+    },
+    "botanical_details": {
+      "family": "Rutaceae",
+      "native_range": "Southern China and Northern Vietnam",
+      "active_compounds": [
+        "Natural clausenamide essential oil in fruit peel and leaves",
+        "Vitamin C and natural organic acids for cooling",
+        "Carbazole alkaloids and phenolic compounds with anti-inflammatory effects"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "18C - 34C",
+      "pot_size": "50cm - 60cm diameter, 45cm depth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Prepare Nutrient-Rich Pots and Soil",
+        "instruction": "Choose a pot with a diameter of 50-60 cm. Mix garden soil with 30% decomposed coconut coir husk and 20% aged organic compost to ensure loose, well-aerated soil that does not compact over time."
+      },
+      {
+        "step": 2,
+        "title": "Arrange a Sunny Spot and Water Moderately",
+        "instruction": "Wampee trees prefer gentle morning sun to full sun. Water every 1-2 days depending on soil moisture, avoiding prolonged drought while the tree is supporting young fruit clusters."
+      },
+      {
+        "step": 3,
+        "title": "Prune Twigs After Harvesting Fruit Clusters",
+        "instruction": "After the summer harvest (July), use pruning shears to trim off old flower stalk bases and diseased twigs to help the tree recover its vitality and prepare for flower bud development next season."
+      },
+      {
+        "step": 4,
+        "title": "Apply Periodic Organic Microbial Fertilizer",
+        "instruction": "Apply earthworm organic fertilizer around the pot rim once every 2 months. Before the flowering season in February-March, apply supplemental organic phosphorus and potassium to encourage simultaneous blooming and high fruit set."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do wampee fruits soaked in honey or rock sugar relieve coughs?",
+        "answer": "According to folk experience, wash wampee fruits with diluted saltwater, let them dry, lightly score around the fruit, and soak them with pure honey or rock sugar at a 1:1 ratio. After about 2-3 weeks, the resulting syrup can be used to soothe throat irritation."
+      },
+      {
+        "question": "Can wampee be grown and bear fruit in the southern region?",
+        "answer": "The tree grows well in the south, but flower and fruit yields are generally highest in the north and central regions due to the transitional cool weather phase that stimulates floral bud differentiation."
+      }
+    ],
+    "monetization_tips": [
+      "Propagate commercial potted saplings for urban balconies",
+      "Supply mature trees accompanied by organic care manuals"
+    ],
+    "tags": [
+      "Fruit tree",
+      "Wampee",
+      "Large pot"
+    ]
+  },
+
+  'space-19': {
+    "common_name": "Japanese Zen Pocket Garden",
+    "aliases": [
+      "Japanese Zen Garden",
+      "Pebble Stone Landscape",
+      "Karesansui Dry Garden"
+    ],
+    "description": "The art of designing small urban courtyard landscapes (3m² - 8m²) in the Karesansui (Japanese Zen Garden) style, combining white gravel/pebbles, natural moss mats, natural landscape stones, and slender bamboo to create a meditative, low-maintenance space.",
+    "quick_answer": "Zen pocket gardens for small courtyards use asymmetric layouts (the Golden Ratio of Three Talents) with natural boulders, raked white gravel wave patterns, green moss, and slender plants like Japanese Bamboo or Podocarpus. The garden base is lined with geotextile fabric for complete weed control. The core element is maintaining 60% open space on the gravel floor for visual depth and easy cleaning.",
+    "growth_time": "Fully installed in 1 day; moss carpets establish stably after 3 - 4 weeks",
+    "seasonality": {
+      "north": "Moss and bamboo thrive during cool, humid spring and autumn; harsh summers require eaves or light shade netting.",
+      "central": "Prioritize dark river pebbles and drought-tolerant plants if the courtyard faces west and gets strong sun.",
+      "south": "The dry season requires misting to keep moss moist; the rainy season requires ensuring rapid base drainage to prevent muddy splashes on white gravel.",
+      "best_months": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "warning": "Never spread gravel directly onto bare soil without laying geotextile fabric first, as mud will push through within 2 months, staining the gravel yellow and causing weeds to sprout."
+    },
+    "botanical_details": {
+      "family": "East Asian Minimalist Landscape (Karesansui Landscape)",
+      "native_range": "Front yard, backyard, or urban porch corner",
+      "active_compounds": [
+        "PP geotextile fabric for weed control",
+        "Artificial tumbled white gravel / stream pebbles 1-2cm size",
+        "Velvet moss / star moss and conifers / ornamental bamboo"
+      ],
+      "soil_ph": "5.5 - 6.5 (for moss and bamboo planting areas)",
+      "ideal_temp": "18C - 30C",
+      "pot_size": "Minimum area 1.5m x 2.0m or raised bed with wood/stone borders"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Level the Base and Lay Geotextile Fabric to Prevent Weeds",
+        "instruction": "Create a 1.5% - 2% drainage slope toward the drain. Compact the soil or fine sand base, then cover the entire surface with non-woven geotextile fabric to block 100% of weeds from growing through the gravel layer."
+      },
+      {
+        "step": 2,
+        "title": "Place Main Boulder Clusters (Iwakura) Following the Three Talents Principle",
+        "instruction": "Choose 3 or 5 natural stones with rugged shapes and place them off-center (avoiding dead center), burying 1/3 of the stone body into the sand base to create a natural appearance of stones emerging from the earth."
+      },
+      {
+        "step": 3,
+        "title": "Plant Accent Foliage and Apply Green Moss Around Stone Bases",
+        "instruction": "Plant a cluster of yellow-spotted Japanese Bamboo or variegated Terminalia in a corner, mound peat-mixed loam around the stone bases, and apply velvet moss carpets on top."
+      },
+      {
+        "step": 4,
+        "title": "Spread White Gravel and Use a Wooden Rake to Create Zen Waves",
+        "instruction": "Wash 1 - 1.5 cm white gravel, spread it evenly in a 4 - 5 cm thick layer over the geotextile fabric. Use a wide-toothed wooden rake to draw concentric ripple lines around the stone cluster to symbolize still water."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How to handle white outdoor gravel that develops black moss over time?",
+        "answer": "Periodically every 6 months, gather the gravel into a sparse mesh basket, spray-wash with a high-pressure water nozzle, or soak in water diluted with hydrogen peroxide or baking soda to restore the gravel's bright whiteness."
+      },
+      {
+        "question": "Can a fully covered courtyard be used to build a Zen garden?",
+        "answer": "Absolutely. For a partially shaded courtyard with a roof, replace sun-loving plants with yellow-spotted Japanese Bamboo or ferns, and install warm 2700K landscape spotlights to highlight the tranquil atmosphere at night."
+      }
+    ],
+    "monetization_tips": [
+      "Zen garden styles save up to 70% of periodic maintenance costs compared to regular turf lawns because monthly mowing is not required."
+    ],
+    "tags": [
+      "Zen garden",
+      "Japanese landscape",
+      "Small courtyard",
+      "Pebbles",
+      "Japanese bamboo"
+    ]
   }
 };
 
