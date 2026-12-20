@@ -31,6 +31,7 @@ import {
 } from '../features/web3';
 import type { Web3TestnetPassport } from '../types/index.ts';
 import type { Web3MissionId } from '../engines/web3/web3SandboxEngine.ts';
+import { BrandHeart } from './brand/BrandHeart.tsx';
 
 const VALID_STUDIO_TABS: Web3StudioTabId[] = ['learn', 'faucet', 'mint', 'verify', 'escrow', 'defi'];
 
@@ -847,7 +848,7 @@ export const Web3SandboxSection: React.FC = () => {
         {rewardNotice && (
           <div className="p-3.5 rounded-2xl bg-gradient-to-r from-rose-50 via-amber-50 to-emerald-50 dark:from-rose-950/60 dark:via-charcoal-900 dark:to-emerald-950/60 border border-rose-300/60 dark:border-rose-800/60 text-xs flex items-center justify-between gap-3 shadow-xs">
             <div className="flex items-center gap-3">
-              <span className="text-xl">❤️</span>
+              <BrandHeart className="w-6 h-6" />
               <div>
                 <span className="font-bold text-rose-800 dark:text-rose-300 block">{rewardNotice.title}</span>
                 <span className="text-forest-700 dark:text-gray-300 text-[11px]">{rewardNotice.desc}</span>

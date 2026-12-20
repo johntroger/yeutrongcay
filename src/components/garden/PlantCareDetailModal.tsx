@@ -15,7 +15,6 @@ import {
   BookOpen,
   Trash2,
   Lock,
-  Heart,
   Sparkles,
   Pencil,
   Stethoscope,
@@ -29,6 +28,7 @@ import {
   GARDEN_ECO_ITEMS,
   playGardenSound
 } from '../../services/gardenGameService.ts';
+import { BrandHeart } from '../brand/BrandHeart.tsx';
 
 export interface PlantCareDetailModalProps {
   isOpen: boolean;
@@ -345,7 +345,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                 {isEn ? `Planted ${daysPlanted} days ago` : `Đã trồng ${daysPlanted} ngày`}
               </span>
               <span className={`px-2.5 py-1 rounded-lg backdrop-blur-md flex items-center gap-1 ${health >= 80 ? 'bg-emerald-950/80 text-emerald-300' : 'bg-red-950/80 text-red-300'}`}>
-                <Heart className="w-3 h-3 text-rose-400 fill-rose-400" />
+                <BrandHeart className="w-3 h-3" />
                 <span>{health}%</span>
               </span>
             </div>

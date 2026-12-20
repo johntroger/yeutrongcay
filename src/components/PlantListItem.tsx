@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { Plant } from '../types/index.ts';
 import { getCategoryConfig, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
-import { ArrowUpRight, Droplets, Sun, Sprout, Heart } from 'lucide-react';
+import { ArrowUpRight, Droplets, Sun, Sprout } from 'lucide-react';
+import { BrandHeart } from './brand/BrandHeart.tsx';
 
 interface PlantListItemProps {
   plant: Plant;
@@ -66,7 +67,7 @@ export const PlantListItem: React.FC<PlantListItemProps> = ({ plant, onTagClick,
 
             {heartSummary.total_reviews > 0 ? (
               <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-600 dark:bg-rose-950/60 dark:text-rose-300 flex items-center gap-1 border border-rose-200/50 dark:border-rose-900/50">
-                <Heart className="w-3 h-3 fill-rose-500 text-rose-500" />
+                <BrandHeart className="w-3 h-3" />
                 <span>{heartSummary.average_hearts.toFixed(1)}</span>
                 <span className="text-[10px] opacity-75 font-normal">({heartSummary.total_reviews})</span>
               </span>

@@ -8,6 +8,7 @@ import { getPlantSubcategory } from '../data/collections.ts';
 import { plantPassportRegistryService, RegisteredPlantPassport } from '../services/plantPassportRegistryService.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { getCategoryConfig, getNftClassConfig, resolvePlantNftClass, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
+import { BrandHeart } from './brand/BrandHeart.tsx';
 
 interface PlantCardProps {
   plant: Plant;
@@ -126,7 +127,7 @@ export const PlantCard: React.FC<PlantCardProps> = ({ plant: rawPlant, onSelect,
               title={`${heartSummary.average_hearts.toFixed(1)} / 5 tim (${heartSummary.total_reviews} đánh giá)`}
               className="px-2.5 py-1 rounded-full text-xs font-bold bg-white/95 dark:bg-charcoal-900/95 backdrop-blur-md text-rose-600 dark:text-rose-400 shadow-sm flex items-center gap-1 border border-rose-200/50 dark:border-rose-900/50"
             >
-              <span>❤️</span>
+              <BrandHeart className="w-3.5 h-3.5" />
               <span>{heartSummary.average_hearts.toFixed(1)}</span>
               <span className="text-[10px] text-gray-500 dark:text-gray-400 font-normal">({heartSummary.total_reviews})</span>
             </div>

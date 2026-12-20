@@ -8,7 +8,6 @@ import {
   Copy,
   Edit3,
   Flag,
-  Heart,
   Lock,
   MapPin,
   Package,
@@ -17,12 +16,13 @@ import {
   ShieldCheck,
   Sparkles,
   Truck,
-  X,
+  X
 } from 'lucide-react';
 import type { SwapOffer, UserProfile } from '../../types/index.ts';
 import type { SwapRequest } from './types.ts';
 import { DEFAULT_SWAP_IMAGE, normalizeSwapImage } from '../../engines/swap/swapEngine.ts';
 import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
+import { BrandHeart } from '../../components/brand/BrandHeart.tsx';
 
 interface SwapDetailAndRequestModalProps {
   offer: SwapOffer | null;
@@ -482,7 +482,7 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
               className="p-4 sm:p-5 rounded-2xl bg-cream-50/90 dark:bg-charcoal-800/80 border border-forest-100 dark:border-slate-700 space-y-3"
             >
               <div className="flex items-center gap-2">
-                <Heart className="w-4 h-4 text-rose-500" />
+                <BrandHeart className="w-4 h-4" />
                 <h4 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50">
                   {offer.offer_type === 'seek'
                     ? isEn ? 'Offer Your Plant / Contact Seeker' : 'Ngỏ Ý Chia Sẻ Giống Cho Người Tìm'

@@ -15,7 +15,6 @@ import {
   Clock,
   BarChart3,
   Sparkles,
-  Heart,
   Star,
   ShoppingBag,
   Gift,
@@ -38,6 +37,7 @@ import type { RegionKey } from '../../data/seasonalCalendar.ts';
 import type { DailyQuestsState } from '../../components/garden/DailyGardenQuestsHud.tsx';
 import type { GardenAnalyticsResult } from '../../engines/garden/gardenStudioEngine.ts';
 import type { GardenKarmaSummary, GardenTabId } from './types.ts';
+import { BrandHeart } from '../../components/brand/BrandHeart.tsx';
 
 interface GardenHeaderProps {
   activeTab: GardenTabId;
@@ -417,7 +417,7 @@ export const GardenHeader: React.FC<GardenHeaderProps> = ({
             </div>
             <div className="flex items-center gap-3 mt-0.5">
               <span className="text-base sm:text-lg font-bold text-rose-600 dark:text-rose-400 flex items-center gap-1">
-                <Heart className="w-4 h-4 fill-rose-500 text-rose-500" />
+                <BrandHeart className="w-4 h-4" />
                 {totalHearts.toLocaleString()}
               </span>
               <span className="text-base sm:text-lg font-bold text-amber-600 dark:text-amber-400 flex items-center gap-1">

@@ -25,6 +25,7 @@ import {
   type Web3MissionId
 } from '../../engines/web3/web3SandboxEngine.ts';
 import type { Web3StudioTabId } from './types.ts';
+import { BrandHeart } from '../../components/brand/BrandHeart.tsx';
 
 interface Web3StudioHeaderProps {
   isEn: boolean;
@@ -166,7 +167,7 @@ export const Web3StudioHeader: React.FC<Web3StudioHeaderProps> = ({
           <div className="flex items-center gap-2 flex-wrap shrink-0">
             {/* Garden Hearts Pill */}
             <div className="flex items-center gap-2 px-3 py-2 rounded-2xl bg-white/90 dark:bg-charcoal-800/90 border border-rose-200 dark:border-rose-900/60 text-xs shadow-xs">
-              <span className="text-base leading-none">{karmaBadgeIcon || '❤️'}</span>
+              {karmaBadgeIcon ? <span className="text-base leading-none">{karmaBadgeIcon}</span> : <BrandHeart className="w-4 h-4" />}
               <div>
                 <span className="text-[10px] text-rose-700 dark:text-rose-300 font-medium block leading-none">
                   {isEn ? 'Garden Hearts' : 'Trái Tim Yêu Vườn'}

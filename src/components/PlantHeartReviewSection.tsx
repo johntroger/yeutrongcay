@@ -3,7 +3,6 @@ import { PlantHeartReview, PlantHeartSummary } from '../types/index.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import {
-  Heart,
   Camera,
   Trash2,
   ShieldCheck,
@@ -15,6 +14,7 @@ import {
   CheckCircle2,
   MessageCircle,
 } from 'lucide-react';
+import { BrandHeart } from './brand/BrandHeart.tsx';
 
 interface PlantHeartReviewSectionProps {
   plantSlug: string;
@@ -202,7 +202,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 text-xs font-bold mb-2 border border-rose-200/60 dark:border-rose-900/60">
-            <span>❤️</span>
+            <BrandHeart className="w-4 h-4" />
             <span>{isEn ? 'Community Love & Reviews' : 'Trái Tim Đỏ Từ Cộng Đồng'}</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-serif font-bold text-forest-900 dark:text-cream-50">
@@ -219,7 +219,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
         <div className="flex items-center gap-4 p-4 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-sm shrink-0">
           <div className="text-center pr-4 border-r border-forest-100 dark:border-forest-800">
             <div className="text-3xl font-serif font-bold text-rose-600 dark:text-rose-400 flex items-center justify-center gap-1">
-              <span>❤️</span>
+              <BrandHeart className="w-4 h-4" />
               <span>{summary.average_hearts.toFixed(1)}</span>
             </div>
             <p className="text-[11px] text-gray-500 font-medium">{isEn ? 'Average Rating' : 'Điểm Yêu Thích'}</p>
@@ -269,12 +269,9 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
                       className="p-1 rounded-full transition-transform hover:scale-125 focus:outline-none cursor-pointer"
                       title={`${star} tim`}
                     >
-                      <Heart
-                        className={`w-8 h-8 sm:w-9 sm:h-9 transition-colors ${
-                          isFilled
-                            ? 'fill-rose-500 text-rose-500 drop-shadow-[0_2px_8px_rgba(244,63,94,0.4)]'
-                            : 'fill-transparent text-gray-300 dark:text-charcoal-700 hover:text-rose-300'
-                        }`}
+                      <BrandHeart
+                        variant={isFilled ? 'brand' : 'muted'}
+                        className={`w-8 h-8 sm:w-9 sm:h-9 ${isFilled ? 'drop-shadow-[0_2px_6px_rgba(229,57,53,0.35)]' : ''}`}
                       />
                     </button>
                   );
@@ -471,7 +468,7 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
           ) : reviews.length === 0 ? (
             <div className="p-10 rounded-3xl bg-forest-50/50 dark:bg-charcoal-900/50 border border-forest-100 dark:border-forest-800 text-center">
               <div className="w-12 h-12 rounded-full bg-rose-100 dark:bg-rose-950/60 text-rose-500 flex items-center justify-center mx-auto mb-3">
-                <Heart className="w-6 h-6 fill-rose-500" />
+                <BrandHeart className="w-6 h-6" />
               </div>
               <h4 className="text-sm font-bold text-forest-900 dark:text-cream-50 mb-1">
                 {isEn ? 'No reviews yet' : 'Chưa có đánh giá nào'}
@@ -526,13 +523,10 @@ export const PlantHeartReviewSection: React.FC<PlantHeartReviewSectionProps> = (
                       {/* Hearts */}
                       <div className="flex items-center gap-0.5 shrink-0" title={`${rev.hearts}/5 tim`}>
                         {([1, 2, 3, 4, 5] as const).map((s) => (
-                          <Heart
+                          <BrandHeart
                             key={s}
-                            className={`w-3.5 h-3.5 ${
-                              s <= rev.hearts
-                                ? 'fill-rose-500 text-rose-500'
-                                : 'fill-transparent text-gray-200 dark:text-charcoal-700'
-                            }`}
+                            variant={s <= rev.hearts ? 'brand' : 'muted'}
+                            className="w-3.5 h-3.5"
                           />
                         ))}
                       </div>
