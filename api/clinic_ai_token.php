@@ -17,22 +17,16 @@ ytcApplyCors(['GET', 'POST', 'OPTIONS']);
 require_once __DIR__ . '/db.php';
 $pdo = getDbConnection();
 
-// Đọc cấu hình clinic_ai từ config.php (nếu có) hoặc biến môi trường
+// Đọc cấu hình clinic_ai qua trình nạp đa tầng getYtcConfig() (api/config.php, ../config.php, ../../config.php...)
 $clinicAiConfig = [
     'hmac_secret'        => getenv('CLINIC_CF_AI_SECRET') ?: '',
     'global_daily_limit' => 85,
     'ip_daily_limit'     => 12,
 ];
 
-$configPath = __DIR__ . '/config.php';
-if (file_exists($configPath)) {
-    if (!defined('YTC_APP')) {
-        define('YTC_APP', true);
-    }
-    $loadedConfig = @include $configPath;
-    if (is_array($loadedConfig) && isset($loadedConfig['clinic_ai']) && is_array($loadedConfig['clinic_ai'])) {
-        $clinicAiConfig = array_merge($clinicAiConfig, $loadedConfig['clinic_ai']);
-    }
+$loadedConfig = function_exists('getYtcConfig') ? getYtcConfig() : [];
+if (is_array($loadedConfig) && isset($loadedConfig['clinic_ai']) && is_array($loadedConfig['clinic_ai'])) {
+    $clinicAiConfig = array_merge($clinicAiConfig, $loadedConfig['clinic_ai']);
 }
 
 $hmacSecret = trim((string)($clinicAiConfig['hmac_secret'] ?? ''));
