@@ -46,7 +46,7 @@ import { CADENCE_META, getCadenceLabel } from '../services/agritechNewsService.t
 import type { NewsCadence } from '../types/agritechNews.ts';
 
 // Thứ tự danh mục trong menu "Thư viện cây" (hàng 2 header desktop)
-// Trái tim hai màu đỏ - xanh trong logo yeutrongcay, vẽ lại dạng vector cho sắc nét
+// Trái tim hai màu đỏ - xanh trong logo yeutrongcay, đường giữa là đường cong âm dương (vector cho sắc nét)
 const BrandHeart: React.FC<{ className?: string }> = ({ className }) => (
   <svg viewBox="0 0 32 30" className={className} aria-hidden="true">
     <defs>
@@ -56,7 +56,9 @@ const BrandHeart: React.FC<{ className?: string }> = ({ className }) => (
     </defs>
     <g clipPath="url(#ytc-heart-clip)">
       <rect x="0" y="0" width="32" height="30" fill="#6cbf3f" />
-      <path d="M0 0H16C14.2 6 18.4 11 16.6 17.5 15.6 21.2 14.4 25 16 30H0Z" fill="#e53935" />
+      {/* Đường chia âm dương: nửa trên lồi sang trái, nửa dưới lồi sang phải, bán kính theo dáng trái tim */}
+      <path d="M0 0H16V5.5A7 7 0 0 0 16 19.5A4 4 0 0 1 16 27.5V30H0Z" fill="#e53935" />
+      <path d="M16 5.5A7 7 0 0 0 16 19.5A4 4 0 0 1 16 27.5V30" fill="none" stroke="#ffffff" strokeWidth="0.9" />
     </g>
   </svg>
 );
