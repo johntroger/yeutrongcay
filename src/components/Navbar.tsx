@@ -431,12 +431,12 @@ export const Navbar: React.FC<NavbarProps> = ({
     },
   ];
   const navLinkClass = (active: boolean) =>
-    `relative h-11 px-1.5 xl:px-2 2xl:px-3 inline-flex items-center gap-1 xl:gap-1.5 2xl:gap-2 text-xs 2xl:text-[13px] font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-1.5 after:right-1.5 xl:after:left-2 xl:after:right-2 2xl:after:left-3 2xl:after:right-3 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
+    `relative h-11 px-1.5 xl:px-2 2xl:px-2 inline-flex items-center gap-1 text-[11.5px] xl:text-xs 2xl:text-[12.5px] font-semibold whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-1.5 after:right-1.5 xl:after:left-2 xl:after:right-2 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
       active
         ? 'text-white after:bg-herbal-400'
         : 'text-white/85 hover:text-white after:bg-transparent hover:after:bg-white/40'
     }`;
-  const navIconClass = 'hidden 2xl:block w-4 h-4 text-herbal-400 shrink-0';
+  const navIconClass = 'hidden 2xl:block w-3.5 h-3.5 text-herbal-400 shrink-0';
 
   return (
     <header className="sticky top-0 z-40 bg-white/90 dark:bg-charcoal-900/90 backdrop-blur-md border-b border-forest-100 dark:border-forest-900 transition-colors duration-200">
@@ -1465,11 +1465,11 @@ export const Navbar: React.FC<NavbarProps> = ({
       </div>
       {/* Hàng 2: dải điều hướng xanh rừng toàn chiều rộng (lg+) */}
       <div className="hidden lg:block bg-forest-900 dark:bg-forest-950 border-t border-forest-950/40">
-        <div className="max-w-[1560px] mx-auto px-4 xl:px-6 2xl:px-8">
+        <div className="max-w-[1560px] mx-auto px-3 xl:px-4 2xl:px-5">
           {/* Desktop Navigation Row (lg+ screens): hàng 2 của header */}
           <nav
             aria-label={tx({ vi: 'Điều hướng chính', en: 'Main navigation', zh: '主导航' })}
-            className="relative flex items-center h-11 -mx-1.5 xl:-mx-2 2xl:-mx-3"
+            className="relative flex items-center justify-between gap-0.5 xl:gap-1 h-11"
           >
             {/* Nhóm 1: tra cứu nội dung */}
             <div className="relative group">
@@ -1480,7 +1480,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <BookOpen className={navIconClass} />
                 <span>{tx({ vi: 'Thư Viện Cây', en: 'Plant Library', zh: '植物库' })}</span>
-                <ChevronDown className="w-3.5 h-3.5 opacity-60 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="w-3 h-3 shrink-0 opacity-60 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </button>
               <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-[600px] p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)]">
@@ -1521,7 +1521,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span>{tx({ vi: 'Lịch Nông Vụ', en: 'Planting Calendar', zh: '农事历' })}</span>
             </Link>
 
-            <span className="w-px h-5 bg-white/20 mx-1.5 xl:mx-2" aria-hidden="true" />
+            <span className="hidden xl:block w-px h-5 bg-white/20 mx-0.5 shrink-0" aria-hidden="true" />
 
             {/* Nhóm 2: công cụ & cộng đồng */}
             {/* Đổi Cây: dropdown 4 mục riêng */}
@@ -1534,7 +1534,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <MapPin className={navIconClass} />
                 <span>{t('nav.swap')}</span>
-                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1579,9 +1579,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                 title={t('nav.clinicFull')}
               >
                 <HeartHandshake className={navIconClass} />
-                <span className="2xl:hidden">{t('nav.clinicShort')}</span>
-                <span className="hidden 2xl:inline">{t('nav.clinic')}</span>
-                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <span className="min-[1600px]:hidden">{t('nav.clinicShort')}</span>
+                <span className="hidden min-[1600px]:inline">{t('nav.clinic')}</span>
+                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1632,7 +1632,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <Coins className={navIconClass} />
                 <span>{t('nav.monetization')}</span>
-                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute left-2 right-2 xl:left-3 xl:right-3 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="p-5 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_20px_48px_-16px_rgba(15,46,30,0.35)]">
@@ -1708,7 +1708,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <Newspaper className={navIconClass} />
                 <span>{t('nav.agritechNews')}</span>
-                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1759,7 +1759,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <ShieldCheck className={navIconClass} />
                 <span>{tx({ vi: 'Hộ Chiếu Cây', en: 'Web3', zh: 'Web3 护照' })}</span>
-                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-80 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1798,14 +1798,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* CTA duy nhất của header */}
             <Link
               to="/vuon-cua-toi"
-              className={`ml-auto mr-2 xl:mr-3 px-3.5 py-1.5 rounded-full text-[13px] font-semibold flex items-center gap-1.5 whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-forest-900 focus-visible:ring-white ${
+              className={`ml-1 shrink-0 px-3 py-1.5 rounded-full text-xs 2xl:text-[12.5px] font-semibold flex items-center gap-1.5 whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-forest-900 focus-visible:ring-white ${
                 isPathActive('/vuon-cua-toi')
                   ? 'bg-white text-forest-950'
                   : 'bg-herbal-500 hover:bg-herbal-400 text-forest-950'
               }`}
               title={t('nav.myGardenFull')}
             >
-              <Leaf className="w-4 h-4" />
+              <Leaf className="w-3.5 h-3.5 shrink-0" />
               <span>{t('nav.myGarden')}</span>
             </Link>
           </nav>
