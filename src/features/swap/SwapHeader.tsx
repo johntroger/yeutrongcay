@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import {
   MapPin,
   Sparkles,
@@ -11,6 +12,13 @@ import {
 } from 'lucide-react';
 import type { SwapTabId } from './types.ts';
 import { tx } from '../../utils/localeUtils.ts';
+
+export const SWAP_TAB_PATHS: Record<SwapTabId, string> = {
+  marketplace: '/trao-doi-cay/kham-pha-ban-do',
+  matcher: '/trao-doi-cay/khop-cap-doi-cay',
+  my_swaps: '/trao-doi-cay/tin-cua-toi',
+  biosecurity: '/trao-doi-cay/cach-ly-dong-goi',
+};
 
 interface SwapHeaderProps {
   activeTab: SwapTabId;
@@ -39,30 +47,35 @@ export const SwapHeader: React.FC<SwapHeaderProps> = ({
 }) => {
   const tabs: Array<{
     id: SwapTabId;
+    to: string;
     label: string;
     icon: React.ReactNode;
     badge?: number;
   }> = [
     {
       id: 'marketplace',
+      to: SWAP_TAB_PATHS.marketplace,
       label: tx({ vi: "Khám Phá & Bản Đồ", en: "Explore & Map", zh: "探索与地图" }),
       icon: <Compass className="w-3.5 h-3.5" />,
       badge: totalOffers,
     },
     {
       id: 'matcher',
+      to: SWAP_TAB_PATHS.matcher,
       label: tx({ vi: "Khớp Cặp Đổi Cây", en: "Smart Matcher", zh: "智能匹配" }),
       icon: <GitCompare className="w-3.5 h-3.5" />,
       badge: matchCount > 0 ? matchCount : undefined,
     },
     {
       id: 'my_swaps',
+      to: SWAP_TAB_PATHS.my_swaps,
       label: tx({ vi: "Tin Của Tôi & Đã Lưu", en: "My Swaps & Saved", zh: "我的交换与收藏" }),
       icon: <Bookmark className="w-3.5 h-3.5" />,
       badge: myItemsCount > 0 ? myItemsCount : undefined,
     },
     {
       id: 'biosecurity',
+      to: SWAP_TAB_PATHS.biosecurity,
       label: tx({ vi: "Cách Ly 7 Ngày & Đóng Gói", en: "7-Day Quarantine & Packing", zh: "7 天隔离与打包" }),
       icon: <ShieldCheck className="w-3.5 h-3.5" />,
     },
@@ -137,8 +150,8 @@ export const SwapHeader: React.FC<SwapHeaderProps> = ({
               {exchangeCount}
             </p>
           </div>
-          <button
-            type="button"
+          <Link
+            to={SWAP_TAB_PATHS.matcher}
             onClick={() => onTabChange('matcher')}
             className="text-left rounded-2xl bg-white/85 dark:bg-charcoal-800/80 hover:bg-emerald-50/70 dark:hover:bg-emerald-950/30 border border-forest-100 dark:border-slate-700 px-3.5 py-2.5 transition group"
           >
@@ -149,19 +162,23 @@ export const SwapHeader: React.FC<SwapHeaderProps> = ({
             <p className="text-lg sm:text-xl font-serif font-bold text-amber-700 dark:text-amber-400 group-hover:underline">
               {matchCount}
             </p>
-          </button>
+          </Link>
         </div>
       </div>
 
-      {/* 4-Tab Navigation Strip */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
+      {/* 4-Tab Navigation Strip (Real SEO Links) */}
+      <nav
+        aria-label={tx({ vi: "Các mục Trạm Trao Đổi Cây", en: "Plant Swap Station sections", zh: "植物交换站栏目" })}
+        className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none"
+      >
         <div className="bg-cream-200 dark:bg-charcoal-800 p-1.5 rounded-2xl inline-flex items-center gap-1 border border-forest-100 dark:border-slate-700 min-w-max">
           {tabs.map((tab) => {
             const isActive = activeTab === tab.id;
             return (
-              <button
+              <Link
                 key={tab.id}
-                type="button"
+                to={tab.to}
+                aria-current={isActive ? 'page' : undefined}
                 onClick={() => onTabChange(tab.id)}
                 className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap ${
                   isActive
@@ -182,11 +199,11 @@ export const SwapHeader: React.FC<SwapHeaderProps> = ({
                     {tab.badge}
                   </span>
                 )}
-              </button>
+              </Link>
             );
           })}
         </div>
-      </div>
+      </nav>
     </div>
   );
 };

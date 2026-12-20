@@ -35,7 +35,10 @@ import {
   Cpu,
   Newspaper,
   ClipboardList,
-  MessageSquare
+  MessageSquare,
+  Compass,
+  GitCompare,
+  Bookmark
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -266,6 +269,51 @@ export const Navbar: React.FC<NavbarProps> = ({
     isPathActive('/tin-agritech') ||
     isPathActive('/tin-tuc-agritech') ||
     isPathActive('/tin-tuc-nong-nghiep-cnc');
+  const isSwapActive =
+    isPathActive('/trao-doi-cay') ||
+    isPathActive('/doi-cay');
+  const swapMenuItems = [
+    {
+      to: '/trao-doi-cay/kham-pha-ban-do',
+      labelVi: 'Khám Phá & Bản Đồ',
+      labelEn: 'Explore & Map',
+      labelZh: '探索与地图',
+      descVi: 'Tìm kiếm & bản đồ 63 tỉnh/thành (H8)',
+      descEn: 'Marketplace & 63-province H8 map',
+      descZh: '筛选列表与 63 省市 H8 地图',
+      icon: Compass,
+    },
+    {
+      to: '/trao-doi-cay/khop-cap-doi-cay',
+      labelVi: 'Khớp Cặp Đổi Cây',
+      labelEn: 'Smart Matcher',
+      labelZh: '智能匹配',
+      descVi: 'Tự động ghép cặp tặng/đổi & cần tìm',
+      descEn: 'Auto-match giveaways, swaps & seeks',
+      descZh: '自动匹配赠送、互换与求购',
+      icon: GitCompare,
+    },
+    {
+      to: '/trao-doi-cay/tin-cua-toi',
+      labelVi: 'Tin Của Tôi & Đã Lưu',
+      labelEn: 'My Swaps & Saved',
+      labelZh: '我的交换与收藏',
+      descVi: 'Quản lý tin đăng, yêu cầu & tin lưu',
+      descEn: 'Manage listings, requests & bookmarks',
+      descZh: '管理发布、申请与收藏列表',
+      icon: Bookmark,
+    },
+    {
+      to: '/trao-doi-cay/cach-ly-dong-goi',
+      labelVi: 'Cách Ly 7 Ngày & Đóng Gói',
+      labelEn: '7-Day Quarantine & Packing',
+      labelZh: '7 天隔离与打包',
+      descVi: 'Checklist cách ly, gửi xa & Sách Đỏ',
+      descEn: 'Quarantine log, packing & ban checker',
+      descZh: '隔离清单、邮寄打包与合规核查',
+      icon: ShieldCheck,
+    },
+  ];
   const isClinicActive =
     isPathActive('/bac-si-cay-trong') ||
     isPathActive('/bac-si-cay') ||
@@ -1185,32 +1233,50 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
               </Link>
 
-              {/* Trạm Đổi Cây & Hạt Giống */}
-              <Link
-                to="/trao-doi-cay"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setIsMenuOpen(false)}
-                className="p-3 rounded-2xl bg-forest-50/60 hover:bg-forest-100/80 dark:bg-charcoal-800/80 dark:hover:bg-charcoal-700 border border-forest-100 dark:border-forest-700/60 flex items-center justify-between transition group"
-              >
-                <div className="flex items-center gap-3 min-w-0">
-                  <div className="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                    <MapPin className="w-4 h-4 text-white" />
-                  </div>
-                  <div className="min-w-0">
-                    <div className="flex items-center gap-1.5">
-                      <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
-                        {t('nav.swapFull')}
-                      </span>
-                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">Bản đồ</span>
+              {/* Trạm Đổi Cây & Hạt Giống (4 mục riêng) */}
+              <div className="rounded-2xl bg-forest-50/60 dark:bg-charcoal-800/80 border border-forest-100 dark:border-forest-700/60 overflow-hidden">
+                <Link
+                  to="/trao-doi-cay"
+                  onClick={() => setIsMenuOpen(false)}
+                  className="p-3 hover:bg-forest-100/80 dark:hover:bg-charcoal-700 flex items-center justify-between transition group"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                      <MapPin className="w-4 h-4 text-white" />
                     </div>
-                    <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {tx({ vi: "Bản đồ tương tác trao đổi hạt giống 3 miền", en: "3-region interactive plant seed swap map", zh: "3 区域互动植物种子交换地图" })}
-                    </p>
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-1.5">
+                        <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
+                          {t('nav.swapFull')}
+                        </span>
+                        <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">
+                          {tx({ vi: 'Bản đồ', en: 'Map', zh: '地图' })}
+                        </span>
+                      </div>
+                      <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
+                        {tx({ vi: "Bản đồ tương tác trao đổi hạt giống 3 miền", en: "3-region interactive plant seed swap map", zh: "3 区域互动植物种子交换地图" })}
+                      </p>
+                    </div>
                   </div>
+                  <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
+                </Link>
+                <div className="grid grid-cols-2 gap-1.5 px-3 pb-3 pt-1 border-t border-forest-100/80 dark:border-forest-700/50">
+                  {swapMenuItems.map((item) => {
+                    const IconComp = item.icon;
+                    return (
+                      <Link
+                        key={item.to}
+                        to={item.to}
+                        onClick={() => setIsMenuOpen(false)}
+                        className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 text-[11px] font-semibold text-forest-900 dark:text-cream-100 hover:border-herbal-500 flex items-center gap-1.5 truncate"
+                      >
+                        <IconComp className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400 shrink-0" />
+                        <span className="truncate">{isZh ? item.labelZh : isEn ? item.labelEn : item.labelVi}</span>
+                      </Link>
+                    );
+                  })}
                 </div>
-                <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
-              </Link>
+              </div>
 
               {/* Liên Hệ & Trạm Bảo Tồn */}
               <Link
@@ -1372,10 +1438,51 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span className="w-px h-5 bg-white/20 mx-1.5 xl:mx-2" aria-hidden="true" />
 
             {/* Nhóm 2: công cụ & cộng đồng */}
-            <Link to="/trao-doi-cay" className={navLinkClass(isPathActive('/trao-doi-cay'))} title={t('nav.swapFull')}>
-              <MapPin className={navIconClass} />
-              <span>{t('nav.swap')}</span>
-            </Link>
+            {/* Đổi Cây: dropdown 4 mục riêng */}
+            <div className="relative group">
+              <Link
+                to="/trao-doi-cay"
+                aria-haspopup="true"
+                className={navLinkClass(isSwapActive)}
+                title={t('nav.swapFull')}
+              >
+                <MapPin className={navIconClass} />
+                <span>{t('nav.swap')}</span>
+                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+              </Link>
+              <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+                <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
+                  {swapMenuItems.map((item) => {
+                    const IconComp = item.icon;
+                    const itemActive =
+                      location.pathname === item.to ||
+                      (item.to === '/trao-doi-cay/kham-pha-ban-do' &&
+                        location.pathname === '/trao-doi-cay');
+                    return (
+                      <Link
+                        key={item.to}
+                        to={item.to}
+                        className={`flex items-start gap-2.5 p-2.5 rounded-xl transition-colors ${
+                          itemActive
+                            ? 'bg-herbal-50 dark:bg-emerald-950/60 text-herbal-700 dark:text-herbal-300'
+                            : 'hover:bg-forest-50 dark:hover:bg-charcoal-800 text-forest-950 dark:text-cream-100'
+                        }`}
+                      >
+                        <IconComp className="w-4 h-4 text-herbal-600 dark:text-herbal-400 mt-0.5 shrink-0" />
+                        <div>
+                          <div className="text-xs font-bold">
+                            {isZh ? item.labelZh : isEn ? item.labelEn : item.labelVi}
+                          </div>
+                          <div className="text-[11px] text-forest-600 dark:text-slate-400">
+                            {isZh ? item.descZh : isEn ? item.descEn : item.descVi}
+                          </div>
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
 
             {/* Bác Sĩ Cây: dropdown 4 mục riêng */}
             <div className="relative group">

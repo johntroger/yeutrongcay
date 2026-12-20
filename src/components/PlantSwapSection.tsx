@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { AlertTriangle, CheckCircle2, X } from 'lucide-react';
 import type { PlantCategory, SwapOffer, SwapOfferType, UserProfile } from '../types/index.ts';
 import type {
@@ -44,7 +44,7 @@ import {
 import { checkCommunityModeration } from '../utils/moderation.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useKarma } from '../context/KarmaContext.tsx';
-import { SwapHeader } from '../features/swap/SwapHeader.tsx';
+import { SwapHeader, SWAP_TAB_PATHS } from '../features/swap/SwapHeader.tsx';
 import { SwapMarketplaceTab } from '../features/swap/SwapMarketplaceTab.tsx';
 import { SwapMatcherTab } from '../features/swap/SwapMatcherTab.tsx';
 import { MySwapsTab } from '../features/swap/MySwapsTab.tsx';
@@ -56,6 +56,7 @@ import { tx } from '../utils/localeUtils.ts';
 
 interface PlantSwapSectionProps {
   currentUser?: UserProfile | null;
+  initialTab?: SwapTabId;
 }
 
 const DEFAULT_FILTERS: SwapFilterState = {
@@ -71,9 +72,13 @@ const DEFAULT_FILTERS: SwapFilterState = {
   sortBy: 'newest',
 };
 
-export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser }) => {
+export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
+  currentUser,
+  initialTab = 'marketplace',
+}) => {
   const { language, isEn, zhContentRev } = useLanguage();
   const { awardKarma } = useKarma();
+  const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
 
   const currentUserId = useMemo(
@@ -84,8 +89,12 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
   const [activeTab, setActiveTab] = useState<SwapTabId>(() => {
     const t = searchParams.get('tab');
     if (t === 'matcher' || t === 'my_swaps' || t === 'biosecurity') return t;
-    return 'marketplace';
+    return initialTab;
   });
+
+  useEffect(() => {
+    setActiveTab(initialTab);
+  }, [initialTab]);
 
   const [offers, setOffers] = useState<SwapOffer[]>(() => {
     const localOffers = getLocalUserOffers();
@@ -207,10 +216,9 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({ currentUser 
 
   const handleTabChange = (tab: SwapTabId) => {
     setActiveTab(tab);
-    const next = new URLSearchParams(searchParams);
-    if (tab === 'marketplace') next.delete('tab');
-    else next.set('tab', tab);
-    setSearchParams(next, { replace: true });
+    const targetPath = SWAP_TAB_PATHS[tab];
+    const offerParam = searchParams.get('offer');
+    navigate(offerParam ? `${targetPath}?offer=${encodeURIComponent(offerParam)}` : targetPath);
   };
 
   const handleOpenOfferDetail = (offer: SwapOffer) => {

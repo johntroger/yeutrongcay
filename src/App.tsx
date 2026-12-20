@@ -458,7 +458,11 @@ export default function App() {
             {/* Các Tính Năng Chuyên Sâu Độc Lập - Giải Phóng Cho Trang Chủ */}
             <Route path="/vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
             <Route path="/khu-vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
-            <Route path="/trao-doi-cay" element={<SwapPage currentUser={currentUser} />} />
+            <Route path="/trao-doi-cay" element={<SwapPage currentUser={currentUser} initialTab="marketplace" />} />
+            <Route path="/trao-doi-cay/kham-pha-ban-do" element={<SwapPage currentUser={currentUser} initialTab="marketplace" />} />
+            <Route path="/trao-doi-cay/khop-cap-doi-cay" element={<SwapPage currentUser={currentUser} initialTab="matcher" />} />
+            <Route path="/trao-doi-cay/tin-cua-toi" element={<SwapPage currentUser={currentUser} initialTab="my_swaps" />} />
+            <Route path="/trao-doi-cay/cach-ly-dong-goi" element={<SwapPage currentUser={currentUser} initialTab="biosecurity" />} />
             <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} initialTab="studio" />} />
             <Route path="/bac-si-cay-trong/phong-kham-ai" element={<ClinicPage currentUser={currentUser} initialTab="studio" />} />
             <Route path="/bac-si-cay-trong/kho-benh-pha-che" element={<ClinicPage currentUser={currentUser} initialTab="encyclopedia" />} />

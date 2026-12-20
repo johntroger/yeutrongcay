@@ -140,10 +140,31 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $cleanDesc = 'Thực hành Web3 an toàn 0đ tiền thật: trắc nghiệm chống lừa đảo, vòi Faucet 5 mạng Testnet, đúc Hộ Chiếu Cây Dynamic NFT ERC-721, tra cứu SHA-256 không cần ví, mô phỏng Escrow 7 ngày và Agri-DeFi ReFi DAO.';
     $pageUrl = "{$baseUrl}/web3-sandbox";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
-} elseif ($route === 'trao-doi-cay' || $route === 'doi-cay') {
-    $pageTitle = 'Trạm Trao Đổi Cây & Hạt Giống 3 Miền (An Toàn Sinh Học H8) | Yêu Trồng Cây';
-    $cleanDesc = 'Sàn trao đổi cành giâm, cây con và hạt giống sạch 3 miền: bản đồ làm mờ vị trí H8, gợi ý khớp cặp đổi cây thông minh và cẩm nang cách ly 7 ngày.';
-    $pageUrl = "{$baseUrl}/trao-doi-cay";
+} elseif (
+    $route === 'trao-doi-cay' ||
+    $route === 'doi-cay' ||
+    $route === 'trao-doi-cay/kham-pha-ban-do' ||
+    $route === 'trao-doi-cay/khop-cap-doi-cay' ||
+    $route === 'trao-doi-cay/tin-cua-toi' ||
+    $route === 'trao-doi-cay/cach-ly-dong-goi'
+) {
+    $swapOgMap = [
+        'trao-doi-cay/khop-cap-doi-cay' => [
+            'title' => 'Khớp Cặp Đổi Cây Thông Minh — Trạm Trao Đổi Cây | Yêu Trồng Cây',
+            'desc'  => 'Tự động ghép cặp tin Tặng/Đổi giống với tin Cần Tìm và nhu cầu đổi chéo 2 chiều theo loài cây, khu vực H8 và hỗ trợ gửi bưu điện.',
+        ],
+        'trao-doi-cay/tin-cua-toi' => [
+            'title' => 'Tin Của Tôi, Yêu Cầu & Tin Đã Lưu — Trạm Trao Đổi Cây | Yêu Trồng Cây',
+            'desc'  => 'Quản lý tin đăng tặng/đổi giống của bạn, duyệt yêu cầu nhận cây, tự động trừ suất và theo dõi danh sách tin đã lưu.',
+        ],
+        'trao-doi-cay/cach-ly-dong-goi' => [
+            'title' => 'Cách Ly 7 Ngày, Đóng Gói Gửi Xa & Kiểm Tra Sách Đỏ | Yêu Trồng Cây',
+            'desc'  => 'Sổ theo dõi cách ly cây mới 7 ngày tương tác, công cụ tính vật liệu đóng gói cành giâm/hạt/bầu đất và bộ kiểm tra loài cấm theo NĐ 06/2019 & TT 35/2018.',
+        ],
+    ];
+    $pageTitle = $swapOgMap[$route]['title'] ?? 'Khám Phá & Bản Đồ Trạm Đổi Cây 63 Tỉnh/Thành (Chuẩn H8) | Yêu Trồng Cây';
+    $cleanDesc = $swapOgMap[$route]['desc'] ?? 'Sàn trao đổi cành giâm, cây con và hạt giống sạch 3 miền: bản đồ làm mờ vị trí H8, gợi ý khớp cặp đổi cây thông minh và cẩm nang cách ly 7 ngày.';
+    $pageUrl = "{$baseUrl}/" . ($route === 'doi-cay' ? 'trao-doi-cay' : $route);
     $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
 
     $offerParam = isset($_GET['offer']) ? preg_replace('/[^a-zA-Z0-9\-_]/', '', trim($_GET['offer'])) : '';

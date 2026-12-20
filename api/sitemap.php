@@ -98,6 +98,30 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/trao-doi-cay/kham-pha-ban-do',
+        'changefreq' => 'daily',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/trao-doi-cay/khop-cap-doi-cay',
+        'changefreq' => 'daily',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/trao-doi-cay/tin-cua-toi',
+        'changefreq' => 'weekly',
+        'priority'   => '0.6',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/trao-doi-cay/cach-ly-dong-goi',
+        'changefreq' => 'monthly',
+        'priority'   => '0.7',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/vuon-cua-toi',
         'changefreq' => 'weekly',
         'priority'   => '0.7',
