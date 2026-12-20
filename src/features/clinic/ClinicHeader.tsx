@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import {
   Stethoscope,
   Sparkles,
@@ -13,7 +14,14 @@ import type { UserAIConfig } from '../../services/userAIService.ts';
 
 export type ClinicTabId = 'studio' | 'encyclopedia' | 'history' | 'community';
 
-interface ClinicHeaderProps {
+export const CLINIC_TAB_PATHS: Record<ClinicTabId, string> = {
+  studio: '/bac-si-cay-trong/phong-kham-ai',
+  encyclopedia: '/bac-si-cay-trong/kho-benh-pha-che',
+  history: '/bac-si-cay-trong/so-kham-benh',
+  community: '/bac-si-cay-trong/hoi-quan-nha-vuon',
+};
+
+export interface ClinicHeaderProps {
   activeTab: ClinicTabId;
   onTabChange: (tab: ClinicTabId) => void;
   userAIConfig: UserAIConfig;
@@ -38,34 +46,56 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
 
   const tabs: Array<{
     id: ClinicTabId;
+    to: string;
     label: string;
     icon: React.ReactNode;
     badge?: number | string;
   }> = [
     {
       id: 'studio',
+      to: CLINIC_TAB_PATHS.studio,
       label: isEn ? 'AI Clinic Studio' : 'Phòng Khám AI',
       icon: <Sparkles className="w-3.5 h-3.5" />,
     },
     {
       id: 'encyclopedia',
+      to: CLINIC_TAB_PATHS.encyclopedia,
       label: isEn ? 'Atlas & H15 Mixer' : 'Kho Bệnh & Pha Chế',
       icon: <BookOpen className="w-3.5 h-3.5" />,
       badge: diseaseCount,
     },
     {
       id: 'history',
+      to: CLINIC_TAB_PATHS.history,
       label: isEn ? 'Health Log' : 'Sổ Khám Bệnh',
       icon: <ClipboardList className="w-3.5 h-3.5" />,
       badge: historyCount > 0 ? historyCount : undefined,
     },
     {
       id: 'community',
+      to: CLINIC_TAB_PATHS.community,
       label: isEn ? 'Community Club' : 'Hội Quán Nhà Vườn',
       icon: <MessageSquare className="w-3.5 h-3.5" />,
       badge: communityCount,
     },
   ];
+
+  const activeHeading =
+    activeTab === 'encyclopedia'
+      ? isEn
+        ? 'Disease Atlas & H15 Remedy Mixer'
+        : 'Kho Bệnh & Pha Chế Hữu Cơ H15'
+      : activeTab === 'history'
+      ? isEn
+        ? 'Plant Health & Recovery Log'
+        : 'Sổ Khám Bệnh & Theo Dõi 14 Ngày'
+      : activeTab === 'community'
+      ? isEn
+        ? 'Community Gardeners Clinic Club'
+        : 'Hội Quán Nhà Vườn & Ca Bệnh Thực Tế'
+      : isEn
+      ? 'Urban Plant Doctor Clinic'
+      : 'Bác Sĩ Cây Trồng Đô Thị';
 
   return (
     <div className="mb-5 space-y-4">
@@ -79,7 +109,7 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
             <div className="space-y-1">
               <div className="flex flex-wrap items-center gap-2">
                 <h1 className="text-xl sm:text-2xl lg:text-3xl font-serif font-bold text-forest-950 dark:text-cream-50 tracking-tight">
-                  {isEn ? 'Urban Plant Doctor Clinic' : 'Bác Sĩ Cây Trồng Đô Thị'}
+                  {activeHeading}
                 </h1>
                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 text-[11px] font-semibold border border-emerald-200 dark:border-emerald-800">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
@@ -133,15 +163,16 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
         </div>
       </div>
 
-      {/* 4-Tab Navigation Strip */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
+      {/* 4-Tab Navigation Strip (Real SEO Links) */}
+      <nav aria-label={isEn ? 'Plant Doctor sections' : 'Các mục Bác Sĩ Cây Trồng'} className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
         <div className="bg-cream-200 dark:bg-charcoal-800 p-1.5 rounded-2xl inline-flex items-center gap-1 border border-forest-100 dark:border-slate-700 min-w-max">
           {tabs.map((tab) => {
             const isActive = activeTab === tab.id;
             return (
-              <button
+              <Link
                 key={tab.id}
-                type="button"
+                to={tab.to}
+                aria-current={isActive ? 'page' : undefined}
                 onClick={() => onTabChange(tab.id)}
                 className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 whitespace-nowrap ${
                   isActive
@@ -162,11 +193,11 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
                     {tab.badge}
                   </span>
                 )}
-              </button>
+              </Link>
             );
           })}
         </div>
-      </div>
+      </nav>
     </div>
   );
 };

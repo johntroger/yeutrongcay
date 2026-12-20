@@ -275,7 +275,7 @@ export const DiseaseDetailPage: React.FC = () => {
           </Link>
           <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
           <Link
-            to="/bac-si-cay-trong?tab=encyclopedia"
+            to="/bac-si-cay-trong/kho-benh-pha-che"
             className="hover:text-forest-950 dark:hover:text-white"
           >
             {isEn ? 'Disease Atlas' : 'Kho Bệnh'}
@@ -366,7 +366,7 @@ export const DiseaseDetailPage: React.FC = () => {
           {/* Action Toolbar */}
           <div className="px-5 sm:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3 border-b border-forest-100 dark:border-slate-800 print:hidden">
             <Link
-              to="/bac-si-cay-trong?tab=encyclopedia"
+              to="/bac-si-cay-trong/kho-benh-pha-che"
               className="text-xs font-semibold text-forest-800 dark:text-emerald-400 hover:underline flex items-center gap-1"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
@@ -678,7 +678,7 @@ export const DiseaseDetailPage: React.FC = () => {
                     : 'Tải tối đa 3 ảnh lá hoặc chọn triệu chứng tại Phòng Khám AI để chẩn đoán phân biệt Top 3 miễn phí.'}
                 </p>
                 <Link
-                  to="/bac-si-cay-trong"
+                  to="/bac-si-cay-trong/phong-kham-ai"
                   className="w-full py-2.5 px-3 rounded-xl bg-white text-forest-950 font-bold text-xs flex items-center justify-center gap-1.5 hover:bg-emerald-50 transition"
                 >
                   <Sparkles className="w-4 h-4 text-herbal-600" />

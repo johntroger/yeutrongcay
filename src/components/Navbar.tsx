@@ -33,7 +33,9 @@ import {
   Recycle,
   Wheat,
   Cpu,
-  Newspaper
+  Newspaper,
+  ClipboardList,
+  MessageSquare
 } from 'lucide-react';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
@@ -275,6 +277,44 @@ export const Navbar: React.FC<NavbarProps> = ({
     isPathActive('/tin-agritech') ||
     isPathActive('/tin-tuc-agritech') ||
     isPathActive('/tin-tuc-nong-nghiep-cnc');
+  const isClinicActive =
+    isPathActive('/bac-si-cay-trong') ||
+    isPathActive('/bac-si-cay') ||
+    isPathActive('/benh-cay');
+  const clinicMenuItems = [
+    {
+      to: '/bac-si-cay-trong/phong-kham-ai',
+      labelVi: 'Phòng Khám AI',
+      labelEn: 'AI Clinic Studio',
+      descVi: 'Chẩn đoán ảnh & triệu chứng tức thì',
+      descEn: 'Instant photo & symptom diagnosis',
+      icon: Sparkles,
+    },
+    {
+      to: '/bac-si-cay-trong/kho-benh-pha-che',
+      labelVi: 'Kho Bệnh & Pha Chế',
+      labelEn: 'Atlas & H15 Mixer',
+      descVi: '32 hồ sơ bệnh & máy tính pha hữu cơ',
+      descEn: '32 diseases & organic dosage mixer',
+      icon: BookOpen,
+    },
+    {
+      to: '/bac-si-cay-trong/so-kham-benh',
+      labelVi: 'Sổ Khám Bệnh',
+      labelEn: 'Health Log',
+      descVi: 'Theo dõi hồi phục 14 ngày & in phiếu',
+      descEn: '14-day recovery tracker & print card',
+      icon: ClipboardList,
+    },
+    {
+      to: '/bac-si-cay-trong/hoi-quan-nha-vuon',
+      labelVi: 'Hội Quán Nhà Vườn',
+      labelEn: 'Community Club',
+      descVi: 'Hỏi đáp ca bệnh thực tế 3 miền',
+      descEn: 'Real-world cases & verified remedies',
+      icon: MessageSquare,
+    },
+  ];
   const navLinkClass = (active: boolean) =>
     `relative h-11 px-1.5 xl:px-2 2xl:px-3 inline-flex items-center gap-1 xl:gap-1.5 2xl:gap-2 text-xs 2xl:text-[13px] font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-1.5 after:right-1.5 xl:after:left-2 xl:after:right-2 2xl:after:left-3 2xl:after:right-3 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
       active
@@ -973,31 +1013,47 @@ export const Navbar: React.FC<NavbarProps> = ({
               </Link>
 
               {/* Bác Sĩ Cây Trồng AI */}
-              <Link
-                to="/bac-si-cay-trong"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setIsMenuOpen(false)}
-                className="p-3 rounded-2xl bg-forest-50/60 hover:bg-forest-100/80 dark:bg-charcoal-800/80 dark:hover:bg-charcoal-700 border border-forest-100 dark:border-forest-700/60 flex items-center justify-between transition group"
-              >
-                <div className="flex items-center gap-3 min-w-0">
-                  <div className="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                    <HeartHandshake className="w-4 h-4 text-white" />
-                  </div>
-                  <div className="min-w-0">
-                    <div className="flex items-center gap-1.5">
-                      <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
-                        {t('nav.clinicFull')}
-                      </span>
-                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">AI 3s</span>
+              <div className="rounded-2xl bg-forest-50/60 dark:bg-charcoal-800/80 border border-forest-100 dark:border-forest-700/60 overflow-hidden">
+                <Link
+                  to="/bac-si-cay-trong"
+                  onClick={() => setIsMenuOpen(false)}
+                  className="p-3 hover:bg-forest-100/80 dark:hover:bg-charcoal-700 flex items-center justify-between transition group"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                      <HeartHandshake className="w-4 h-4 text-white" />
                     </div>
-                    <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                      {isEn ? 'Instant vision diagnosis & organic recipes' : 'Chẩn đoán ảnh bệnh & phác đồ hữu cơ H15'}
-                    </p>
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-1.5">
+                        <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
+                          {t('nav.clinicFull')}
+                        </span>
+                        <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-forest-800 dark:text-cream-100 border border-forest-200 dark:border-forest-600 shrink-0">AI 3s</span>
+                      </div>
+                      <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
+                        {isEn ? 'Instant vision diagnosis & organic recipes' : 'Chẩn đoán ảnh bệnh & phác đồ hữu cơ H15'}
+                      </p>
+                    </div>
                   </div>
+                  <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
+                </Link>
+                <div className="grid grid-cols-2 gap-1.5 px-3 pb-3 pt-1 border-t border-forest-100/80 dark:border-forest-700/50">
+                  {clinicMenuItems.map((item) => {
+                    const IconComp = item.icon;
+                    return (
+                      <Link
+                        key={item.to}
+                        to={item.to}
+                        onClick={() => setIsMenuOpen(false)}
+                        className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-700 text-[11px] font-semibold text-forest-900 dark:text-cream-100 hover:border-herbal-500 flex items-center gap-1.5 truncate"
+                      >
+                        <IconComp className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400 shrink-0" />
+                        <span className="truncate">{isEn ? item.labelEn : item.labelVi}</span>
+                      </Link>
+                    );
+                  })}
                 </div>
-                <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
-              </Link>
+              </div>
 
               {/* Bất Động Sản Đa Dụng */}
               <Link
@@ -1323,11 +1379,52 @@ export const Navbar: React.FC<NavbarProps> = ({
               <span>{t('nav.swap')}</span>
             </Link>
 
-            <Link to="/bac-si-cay-trong" className={navLinkClass(isPathActive('/bac-si-cay-trong'))} title={t('nav.clinicFull')}>
-              <HeartHandshake className={navIconClass} />
-              <span className="2xl:hidden">{t('nav.clinicShort')}</span>
-              <span className="hidden 2xl:inline">{t('nav.clinic')}</span>
-            </Link>
+            {/* Bác Sĩ Cây: dropdown 4 mục riêng */}
+            <div className="relative group">
+              <Link
+                to="/bac-si-cay-trong"
+                aria-haspopup="true"
+                className={navLinkClass(isClinicActive)}
+                title={t('nav.clinicFull')}
+              >
+                <HeartHandshake className={navIconClass} />
+                <span className="2xl:hidden">{t('nav.clinicShort')}</span>
+                <span className="hidden 2xl:inline">{t('nav.clinic')}</span>
+                <ChevronDown className="w-3.5 h-3.5 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+              </Link>
+              <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+                <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
+                  {clinicMenuItems.map((item) => {
+                    const IconComp = item.icon;
+                    const itemActive =
+                      location.pathname === item.to ||
+                      (item.to === '/bac-si-cay-trong/phong-kham-ai' &&
+                        location.pathname === '/bac-si-cay-trong');
+                    return (
+                      <Link
+                        key={item.to}
+                        to={item.to}
+                        className={`flex items-start gap-2.5 p-2.5 rounded-xl transition-colors ${
+                          itemActive
+                            ? 'bg-herbal-50 dark:bg-emerald-950/60 text-herbal-700 dark:text-herbal-300'
+                            : 'hover:bg-forest-50 dark:hover:bg-charcoal-800 text-forest-950 dark:text-cream-100'
+                        }`}
+                      >
+                        <IconComp className="w-4 h-4 text-herbal-600 dark:text-herbal-400 mt-0.5 shrink-0" />
+                        <div>
+                          <div className="text-xs font-bold">
+                            {isEn ? item.labelEn : item.labelVi}
+                          </div>
+                          <div className="text-[11px] text-forest-600 dark:text-slate-400">
+                            {isEn ? item.descEn : item.descVi}
+                          </div>
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
 
             <Link to="/bds-da-dung" className={navLinkClass(isPathActive('/bds-da-dung'))} title={t('nav.multiUseEstateFull')}>
               <Landmark className={navIconClass} />

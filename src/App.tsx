@@ -457,7 +457,11 @@ export default function App() {
             <Route path="/vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
             <Route path="/khu-vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
             <Route path="/trao-doi-cay" element={<SwapPage currentUser={currentUser} />} />
-            <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} />} />
+            <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} initialTab="studio" />} />
+            <Route path="/bac-si-cay-trong/phong-kham-ai" element={<ClinicPage currentUser={currentUser} initialTab="studio" />} />
+            <Route path="/bac-si-cay-trong/kho-benh-pha-che" element={<ClinicPage currentUser={currentUser} initialTab="encyclopedia" />} />
+            <Route path="/bac-si-cay-trong/so-kham-benh" element={<ClinicPage currentUser={currentUser} initialTab="history" />} />
+            <Route path="/bac-si-cay-trong/hoi-quan-nha-vuon" element={<ClinicPage currentUser={currentUser} initialTab="community" />} />
             <Route path="/bac-si-cay-trong/:slug" element={<DiseaseDetailPage />} />
             <Route path="/benh-cay/:slug" element={<DiseaseDetailPage />} />
             <Route path="/kiem-tien-tu-vuon" element={<MonetizationPage />} />

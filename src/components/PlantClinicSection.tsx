@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { AlertTriangle } from 'lucide-react';
 import type { ClinicQuestion, GardenPlant, UserProfile } from '../types/index.ts';
 import type {
@@ -49,7 +49,11 @@ import {
   toggleRecordMilestone,
   updateRecordStatus,
 } from '../services/clinicHistoryService.ts';
-import { ClinicHeader, type ClinicTabId } from '../features/clinic/ClinicHeader.tsx';
+import {
+  CLINIC_TAB_PATHS,
+  ClinicHeader,
+  type ClinicTabId,
+} from '../features/clinic/ClinicHeader.tsx';
 import {
   DiagnosticIntakeForm,
   type UploadedClinicPhoto,
@@ -70,22 +74,22 @@ import { useLanguage } from '../context/LanguageContext.tsx';
 
 interface PlantClinicSectionProps {
   currentUser?: UserProfile | null;
+  activeTabOverride?: ClinicTabId;
 }
 
-export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({ currentUser }) => {
+export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
+  currentUser,
+  activeTabOverride = 'studio',
+}) => {
   const { isEn } = useLanguage();
-  const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
   const sectionRef = useRef<HTMLElement>(null);
 
-  // Navigation & Core State
-  const initialTabParam = searchParams.get('tab');
-  const [activeTab, setActiveTab] = useState<ClinicTabId>(
-    initialTabParam === 'encyclopedia' ||
-      initialTabParam === 'history' ||
-      initialTabParam === 'community'
-      ? initialTabParam
-      : 'studio'
-  );
+  // Navigation & Core State synced with dedicated URL routes
+  const activeTab = activeTabOverride;
+  const setActiveTab = (tab: ClinicTabId) => {
+    navigate(CLINIC_TAB_PATHS[tab]);
+  };
   const [selectedRecipeId, setSelectedRecipeId] = useState<string>(ORGANIC_RECIPES[0].id);
   const [calculatorOpenTrigger, setCalculatorOpenTrigger] = useState<number>(0);
 

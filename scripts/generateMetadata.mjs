@@ -134,7 +134,32 @@ export async function generateMetadataFiles() {
     };
   }
 
-  const clinicDiseasesMetadata = {};
+  const clinicDiseasesMetadata = {
+    'bac-si-cay-trong/phong-kham-ai': {
+      title: 'Phòng Khám AI — Bác Sĩ Cây Trồng Đô Thị (32+ Bệnh) | Yêu Trồng Cây',
+      description:
+        'Chẩn đoán miễn phí 32+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Gemini 2.5), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.',
+      image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
+    },
+    'bac-si-cay-trong/kho-benh-pha-che': {
+      title: 'Kho Bệnh Cây & Máy Tính Pha Chế Phẩm Hữu Cơ H15 | Yêu Trồng Cây',
+      description:
+        'Tra cứu 32 hồ sơ sâu bệnh, nấm hại, thiếu dinh dưỡng & rối loạn môi trường kèm ảnh thật/minh họa chuẩn, bộ lọc sidebar TMĐT và máy tính chia liều 6 chế phẩm hữu cơ H15.',
+      image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
+    },
+    'bac-si-cay-trong/so-kham-benh': {
+      title: 'Sổ Khám Bệnh Cây & Lộ Trình Hồi Phục 14 Ngày | Yêu Trồng Cây',
+      description:
+        'Lưu trữ hồ sơ khám bệnh cây ban công cục bộ, tích chọn tiến độ điều trị từng mốc Ngày 1–14, in phiếu khám và đồng bộ sang Nhật Ký Vườn Số.',
+      image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
+    },
+    'bac-si-cay-trong/hoi-quan-nha-vuon': {
+      title: 'Hội Quán Nhà Vườn — Hỏi Đáp Ca Bệnh Thực Tế | Yêu Trồng Cây',
+      description:
+        'Cộng đồng chia sẻ ca bệnh cây trồng thực tế 3 miền: lọc theo vùng miền/trạng thái đã kiểm chứng, phóng to ảnh lá bệnh và thảo luận kinh nghiệm hữu cơ an toàn.',
+      image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
+    },
+  };
   for (const disease of clinicDiseases) {
     if (!disease?.slug) continue;
     const routeKey = `bac-si-cay-trong/${disease.slug}`;

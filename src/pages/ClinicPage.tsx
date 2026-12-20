@@ -1,19 +1,95 @@
 import React, { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, Navigate, useSearchParams } from 'react-router-dom';
 import { Home, ChevronRight, Stethoscope, ChevronDown, ChevronUp, HelpCircle } from 'lucide-react';
 import type { UserProfile } from '../types/index.ts';
 import { PlantClinicSection } from '../components/PlantClinicSection.tsx';
+import { CLINIC_TAB_PATHS, type ClinicTabId } from '../features/clinic/ClinicHeader.tsx';
 import { useSEO } from '../utils/useSEO.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { PLANT_DISEASES } from '../data/plantDiseases.ts';
 
 interface ClinicPageProps {
   currentUser?: UserProfile | null;
+  initialTab?: ClinicTabId;
 }
 
-export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
+export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab = 'studio' }) => {
   const { t, isEn } = useLanguage();
+  const [searchParams] = useSearchParams();
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
+
+  // Backwards compatibility: redirect old ?tab= links to dedicated URLs
+  const legacyTabParam = searchParams.get('tab');
+  if (legacyTabParam === 'encyclopedia') {
+    return <Navigate to={CLINIC_TAB_PATHS.encyclopedia} replace />;
+  }
+  if (legacyTabParam === 'history') {
+    return <Navigate to={CLINIC_TAB_PATHS.history} replace />;
+  }
+  if (legacyTabParam === 'community') {
+    return <Navigate to={CLINIC_TAB_PATHS.community} replace />;
+  }
+
+  const tabMeta = useMemo(() => {
+    const map: Record<
+      ClinicTabId,
+      {
+        titleVi: string;
+        titleEn: string;
+        descVi: string;
+        descEn: string;
+        crumbVi: string;
+        crumbEn: string;
+        canonical: string;
+      }
+    > = {
+      studio: {
+        titleVi: 'Phòng Khám AI — Bác Sĩ Cây Trồng Đô Thị (32+ Bệnh) | Yêu Trồng Cây',
+        titleEn: 'AI Plant Clinic Studio — 32+ Disease Diagnostics | Yeu Trong Cay',
+        descVi:
+          'Chẩn đoán miễn phí 32+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Gemini 2.5), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.',
+        descEn:
+          'Free instant urban plant diagnostics across 32+ diseases with optional Gemini 2.5 multi-photo Vision AI, differential diagnosis, and H15 organic protocols.',
+        crumbVi: 'Phòng Khám AI',
+        crumbEn: 'AI Clinic Studio',
+        canonical: `https://yeutrongcay.com${CLINIC_TAB_PATHS.studio}`,
+      },
+      encyclopedia: {
+        titleVi: 'Kho Bệnh Cây & Máy Tính Pha Chế Phẩm Hữu Cơ H15 | Yêu Trồng Cây',
+        titleEn: 'Plant Disease Atlas & H15 Organic Dosage Calculator | Yeu Trong Cay',
+        descVi:
+          'Tra cứu 32 hồ sơ sâu bệnh, nấm hại, thiếu dinh dưỡng & rối loạn môi trường kèm ảnh thật/minh họa chuẩn, bộ lọc sidebar TMĐT và máy tính chia liều 6 chế phẩm hữu cơ H15.',
+        descEn:
+          'Browse 32 urban plant disease profiles with e-commerce sidebar filters, real/AI reference covers, and an interactive H15 organic remedy dosage calculator.',
+        crumbVi: 'Kho Bệnh & Pha Chế',
+        crumbEn: 'Disease Atlas & H15 Mixer',
+        canonical: `https://yeutrongcay.com${CLINIC_TAB_PATHS.encyclopedia}`,
+      },
+      history: {
+        titleVi: 'Sổ Khám Bệnh Cây & Lộ Trình Hồi Phục 14 Ngày | Yêu Trồng Cây',
+        titleEn: 'Plant Health Log & 14-Day Recovery Tracker | Yeu Trong Cay',
+        descVi:
+          'Lưu trữ hồ sơ khám bệnh cây ban công cục bộ, tích chọn tiến độ điều trị từng mốc Ngày 1–14, in phiếu khám và đồng bộ sang Nhật Ký Vườn Số.',
+        descEn:
+          'Save plant diagnosis records locally, check off 14-day organic recovery milestones, print prescription cards, and log updates to your Digital Garden.',
+        crumbVi: 'Sổ Khám Bệnh',
+        crumbEn: 'Health Log',
+        canonical: `https://yeutrongcay.com${CLINIC_TAB_PATHS.history}`,
+      },
+      community: {
+        titleVi: 'Hội Quán Nhà Vườn — Hỏi Đáp Ca Bệnh Thực Tế | Yêu Trồng Cây',
+        titleEn: 'Community Gardeners Clinic Club — Real Cases & Remedies | Yeu Trong Cay',
+        descVi:
+          'Cộng đồng chia sẻ ca bệnh cây trồng thực tế 3 miền: lọc theo vùng miền/trạng thái đã kiểm chứng, phóng to ảnh lá bệnh và thảo luận kinh nghiệm hữu cơ an toàn.',
+        descEn:
+          'Real-world balcony & rooftop plant cases across Vietnam with regional/verified filters, zoomable leaf photos, and community-tested organic remedies.',
+        crumbVi: 'Hội Quán Nhà Vườn',
+        crumbEn: 'Community Club',
+        canonical: `https://yeutrongcay.com${CLINIC_TAB_PATHS.community}`,
+      },
+    };
+    return map[initialTab];
+  }, [initialTab]);
 
   const clinicFaqs = useMemo(
     () =>
@@ -33,7 +109,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
             },
             {
               q: 'How do I measure the exact ml of Neem oil or Trichoderma for my sprayer?',
-              a: 'Open the "Atlas & H15 Mixer" tab or click any linked recipe button on your diagnosis card to enter your sprayer volume (0.5L to 50L) and get exact ml/gram amounts.',
+              a: 'Open the "Atlas & H15 Mixer" page (/bac-si-cay-trong/kho-benh-pha-che) or click any linked recipe button on your diagnosis card to enter your sprayer volume (0.5L to 50L) and get exact ml/gram amounts.',
             },
           ]
         : [
@@ -51,7 +127,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
             },
             {
               q: 'Làm sao để chia liều pha Dầu Neem hay Trichoderma đúng với dung tích bình xịt?',
-              a: 'Hãy chuyển sang tab "Kho Bệnh & Pha Chế" hoặc bấm nút công thức ngay trong kết quả chẩn đoán, chọn dung tích bình (0.5L – 50L) để máy tính quy đổi chính xác số ml/gam và thời gian cách ly thu hoạch.',
+              a: 'Hãy mở mục "Kho Bệnh & Pha Chế" (/bac-si-cay-trong/kho-benh-pha-che) hoặc bấm nút công thức ngay trong kết quả chẩn đoán, chọn dung tích bình (0.5L – 50L) để máy tính quy đổi chính xác số ml/gam và thời gian cách ly thu hoạch.',
             },
           ],
     [isEn]
@@ -62,10 +138,8 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
       {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
-        name: isEn
-          ? 'Urban Plant Doctor Clinic (AI & H15 Organic)'
-          : 'Bác Sĩ Cây Trồng Đô Thị (AI & Hữu Cơ H15)',
-        url: 'https://yeutrongcay.com/bac-si-cay-trong',
+        name: isEn ? tabMeta.crumbEn : tabMeta.crumbVi,
+        url: tabMeta.canonical,
         applicationCategory: 'EducationalApplication',
         operatingSystem: 'All',
         offers: {
@@ -73,9 +147,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
           price: '0',
           priceCurrency: 'VND',
         },
-        description: isEn
-          ? `Diagnose ${PLANT_DISEASES.length} urban balcony & rooftop plant diseases with differential diagnosis, H15 organic dosage calculator, and 14-day recovery tracking.`
-          : `Chẩn đoán ${PLANT_DISEASES.length} bệnh cây ban công & sân thượng với chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15 và sổ theo dõi hồi phục 14 ngày.`,
+        description: isEn ? tabMeta.descEn : tabMeta.descVi,
       },
       {
         '@context': 'https://schema.org',
@@ -90,8 +162,14 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
           {
             '@type': 'ListItem',
             position: 2,
-            name: isEn ? 'Urban Plant Doctor Clinic' : 'Bác Sĩ Cây Trồng Đô Thị',
+            name: isEn ? 'Urban Plant Doctor Clinic' : 'Bác Sĩ Cây Trồng',
             item: 'https://yeutrongcay.com/bac-si-cay-trong',
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: isEn ? tabMeta.crumbEn : tabMeta.crumbVi,
+            item: tabMeta.canonical,
           },
         ],
       },
@@ -108,17 +186,13 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
         })),
       },
     ],
-    [clinicFaqs, isEn]
+    [clinicFaqs, isEn, tabMeta]
   );
 
   useSEO({
-    title: isEn
-      ? 'Urban Plant Doctor Clinic - 32+ Disease Diagnostics & H15 Organic Remedies | Yeu Trong Cay'
-      : 'Bác Sĩ Cây Trồng AI & Phác Đồ Hữu Cơ H15 (32+ Bệnh) | Yêu Trồng Cây',
-    description: isEn
-      ? 'Free instant urban plant diagnostics across 32+ diseases, multi-photo Gemini 2.5 Vision AI, H15 organic dosage calculator, and 14-day recovery tracker.'
-      : 'Chẩn đoán miễn phí 32+ bệnh cây ban công sân thượng tức thì: AI Thị Giác đa góc (Gemini 2.5), máy tính liều pha chế phẩm hữu cơ H15, sổ theo dõi 14 ngày & Hội Quán nhà vườn.',
-    canonicalUrl: 'https://yeutrongcay.com/bac-si-cay-trong',
+    title: isEn ? tabMeta.titleEn : tabMeta.titleVi,
+    description: isEn ? tabMeta.descEn : tabMeta.descVi,
+    canonicalUrl: tabMeta.canonical,
     jsonLdSchemas,
   });
 
@@ -128,7 +202,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
       <div className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 pt-6 w-full print:hidden">
         <nav
           aria-label="Breadcrumb"
-          className="flex items-center gap-1.5 text-xs text-forest-700 dark:text-slate-300"
+          className="flex flex-wrap items-center gap-1.5 text-xs text-forest-700 dark:text-slate-300"
         >
           <Link
             to="/"
@@ -138,16 +212,23 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser }) => {
             <span>{t('plantDetail.breadcrumbHome')}</span>
           </Link>
           <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
-          <span className="font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1">
+          <Link
+            to="/bac-si-cay-trong"
+            className="hover:text-forest-950 dark:hover:text-white flex items-center gap-1 transition"
+          >
             <Stethoscope className="w-3.5 h-3.5 text-herbal-600 dark:text-emerald-400" />
-            <span>{isEn ? 'Urban Plant Doctor Clinic' : 'Bác Sĩ Cây Trồng Đô Thị'}</span>
+            <span>{isEn ? 'Urban Plant Doctor' : 'Bác Sĩ Cây Trồng'}</span>
+          </Link>
+          <ChevronRight className="w-3 h-3 text-slate-400 shrink-0" />
+          <span className="font-bold text-forest-950 dark:text-cream-50">
+            {isEn ? tabMeta.crumbEn : tabMeta.crumbVi}
           </span>
         </nav>
       </div>
 
       {/* Main Dedicated Content */}
       <main className="flex-1">
-        <PlantClinicSection currentUser={currentUser} />
+        <PlantClinicSection currentUser={currentUser} activeTabOverride={initialTab} />
 
         {/* AEO / SEO FAQ Section */}
         <section className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 pb-12 print:hidden">
