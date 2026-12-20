@@ -404,9 +404,9 @@ export const Navbar: React.FC<NavbarProps> = ({
       labelVi: 'Kho Bệnh & Pha Chế',
       labelEn: 'Atlas & H15 Mixer',
       labelZh: '病害图谱与配比',
-      descVi: '32 hồ sơ bệnh & máy tính pha hữu cơ',
-      descEn: '32 diseases & organic dosage mixer',
-      descZh: '32种病害档案与有机制剂计算器',
+      descVi: 'Kho hồ sơ bệnh & máy tính pha hữu cơ',
+      descEn: 'Disease atlas & organic dosage mixer',
+      descZh: '病害图谱与有机制剂计算器',
       icon: BookOpen,
     },
     {

@@ -1,3 +1,4 @@
+import { PLANT_DISEASES } from '../data/plantDiseases.ts';
 import type {
   AffectedPart,
   ClinicCloudflareQuota,
@@ -206,7 +207,7 @@ export async function testUserAIKey(
   if (provider === 'offline') {
     return {
       success: true,
-      message: 'Động cơ Nông học 32 bệnh tích hợp sẵn luôn hoạt động miễn phí, không cần API key.',
+      message: `Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn luôn hoạt động miễn phí, không cần API key.`,
     };
   }
 
@@ -511,9 +512,9 @@ function sanitizeDiagnosisFromAI(
     disclaimer:
       parsed.disclaimer ||
       (lang === 'vi'
-        ? 'Phân tích AI Thị Giác đã được đối chiếu qua Hồ sơ Sơ khám Nông học 32 bệnh (100% hữu cơ chuẩn H15). Khuyến nghị kiểm tra thực tế tại chậu trước khi xử lý.'
+        ? `Phân tích AI Thị Giác đã được đối chiếu qua Hồ sơ Sơ khám Nông học ${PLANT_DISEASES.length} bệnh (100% hữu cơ chuẩn H15). Khuyến nghị kiểm tra thực tế tại chậu trước khi xử lý.`
         : lang === 'zh'
-        ? 'AI 视觉分析已通过 32 种病害农艺初筛档案交叉核验（100% H15 有机标准）。处理前建议结合实盆状况确认。'
+        ? `AI 视觉分析已通过 ${PLANT_DISEASES.length} 种病害农艺初筛档案交叉核验（100% H15 有机标准）。处理前建议结合实盆状况确认。`
         : 'Algorithm-grounded Vision AI botanical assessment (100% H15 organic). Confirm key signs at the pot before treatment.'),
   };
 }
@@ -572,7 +573,7 @@ PROTOCOL — VERIFY OR OVERRIDE PRE-SCREENING:
 Our client-side Agronomic Engine + Leaf Color Analyzer has already produced a structured Evidence Pack below.
 1. Inspect the actual photo(s) carefully and compare them against the Top pre-screening candidates.
 2. If the photo confirms one of the candidates, set "matched_disease_id" to that exact disease_id, set "ai_confirmed_prescreening": true, and briefly explain in "verification_note" which visual cues in the photo confirm it.
-3. If the photo contradicts pre-screening (e.g., a different disorder or co-infection), OVERRIDE it: set "matched_disease_id" to the correct disease_id (or "other" if outside our 32 urban disorders), set "ai_confirmed_prescreening": false, and explain clearly in "verification_note" why the photo overrides the pre-screening.
+3. If the photo contradicts pre-screening (e.g., a different disorder or co-infection), OVERRIDE it: set "matched_disease_id" to the correct disease_id (or "other" if outside our ${PLANT_DISEASES.length} urban disorders), set "ai_confirmed_prescreening": false, and explain clearly in "verification_note" why the photo overrides the pre-screening.
 4. Pay attention to "negated_clues" (symptoms the gardener explicitly stated are NOT present) and "signal_conflict" if true.
 
 CRITICAL COMPLIANCE (H15):
@@ -681,7 +682,7 @@ export async function diagnoseWithUserAI(params: {
   const visualAnalysis =
     inputFiles.length > 0 ? await analyzeLeafImages(inputFiles) : undefined;
 
-  // Layer 1 + Layer 3: Always compute 32-disease Agronomic Rule v2 + Late Fusion Evidence Pack
+  // Layer 1 + Layer 3: Always compute Agronomic Rule v2 + Late Fusion Evidence Pack
   const baselineDiagnosis = runRuleBasedDiagnosis({
     plantName: params.plantName,
     region,
@@ -718,7 +719,7 @@ export async function diagnoseWithUserAI(params: {
     if (!workerUrl) {
       providerError =
         lang === 'vi'
-          ? 'Chế độ AI Thị Giác Cộng Đồng (Cloudflare) chưa được kích hoạt trên máy chủ. Đã chuyển mượt về Chế độ Bình thường (Thuật toán 32 bệnh + Phân tích sắc độ lá).'
+          ? `Chế độ AI Thị Giác Cộng Đồng (Cloudflare) chưa được kích hoạt trên máy chủ. Đã chuyển mượt về Chế độ Bình thường (Thuật toán ${PLANT_DISEASES.length} bệnh + Phân tích sắc độ lá).`
           : lang === 'zh'
           ? '社区视觉 AI（Cloudflare）端点尚未配置，已自动切换至标准农艺模式。'
           : 'Community Vision AI (Cloudflare) endpoint is not configured yet. Switched smoothly to Standard Agronomic Mode.';
@@ -924,13 +925,13 @@ export async function diagnoseWithUserAI(params: {
         };
       }
       providerError = isEn
-        ? `Gemini (${targetModel}) could not complete scan (${attempt.errorMessage || 'unknown error'}). Switched cleanly to the Built-in 32-Disease Engine.`
-        : `Gemini (${targetModel}) không phản hồi (${attempt.errorMessage || 'lỗi kết nối'}). Hệ thống đã tự động chuyển sang Động cơ Nông học 32 bệnh tích hợp sẵn.`;
+        ? `Gemini (${targetModel}) could not complete scan (${attempt.errorMessage || 'unknown error'}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
+        : `Gemini (${targetModel}) không phản hồi (${attempt.errorMessage || 'lỗi kết nối'}). Hệ thống đã tự động chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : String(err);
       providerError = isEn
-        ? `Gemini error (${msg}). Switched cleanly to the Built-in 32-Disease Engine.`
-        : `Lỗi xử lý Gemini (${msg}). Đã chuyển sang Động cơ Nông học 32 bệnh tích hợp sẵn.`;
+        ? `Gemini error (${msg}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
+        : `Lỗi xử lý Gemini (${msg}). Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
     }
   }
 
@@ -998,18 +999,18 @@ export async function diagnoseWithUserAI(params: {
         const errJson = (await res.json().catch(() => ({}))) as OpenAIApiResponse;
         const errMsg = errJson.error?.message || `HTTP ${res.status}`;
         providerError = isEn
-          ? `OpenAI (${targetModel}) returned an error (${errMsg}). Switched cleanly to the Built-in 32-Disease Engine.`
-          : `OpenAI (${targetModel}) báo lỗi (${errMsg}). Đã chuyển sang Động cơ Nông học 32 bệnh tích hợp sẵn.`;
+          ? `OpenAI (${targetModel}) returned an error (${errMsg}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
+          : `OpenAI (${targetModel}) báo lỗi (${errMsg}). Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
       }
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : String(err);
       providerError = isEn
-        ? `OpenAI network error (${msg}). Switched cleanly to the Built-in 32-Disease Engine.`
-        : `Lỗi mạng OpenAI (${msg}). Đã chuyển sang Động cơ Nông học 32 bệnh tích hợp sẵn.`;
+        ? `OpenAI network error (${msg}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
+        : `Lỗi mạng OpenAI (${msg}). Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
     }
   }
 
-  // Fallback to Built-in 32-Disease Engine
+  // Fallback to Built-in Agronomic Engine
   if (effectiveMode === 'byok' && !providerError && !config.apiKey) {
     providerError =
       lang === 'vi'

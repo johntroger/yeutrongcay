@@ -578,9 +578,9 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
           </span>
           <span className="text-[10px] text-slate-500 dark:text-slate-400">
             {tx({
-              vi: 'Tất cả đều qua lớp Thuật toán 32 bệnh',
-              en: 'All modes grounded by 32-Disorder Engine',
-              zh: '所有模式均经过 32 种病害引擎初筛',
+              vi: 'Tất cả đều qua lớp Thuật toán nông học',
+              en: 'All modes grounded by Agronomic Engine',
+              zh: '所有模式均经过农艺引擎初筛',
             })}
           </span>
         </div>
@@ -607,9 +607,9 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             </div>
             <p className="text-[10px] text-slate-600 dark:text-slate-400 leading-snug">
               {tx({
-                vi: 'Thuật toán 32 bệnh + Quét sắc độ lá tức thì (<30ms). Dùng tham khảo không giới hạn.',
-                en: '32-disease rules + instant leaf color scan (<30ms). Unlimited reference use.',
-                zh: '32 种病害算法 + 即时叶色扫描（<30ms），无限次参考。',
+                vi: 'Thuật toán nông học + Quét sắc độ lá tức thì (<30ms). Dùng tham khảo không giới hạn.',
+                en: 'Agronomic rules + instant leaf color scan (<30ms). Unlimited reference use.',
+                zh: '农艺病害算法 + 即时叶色扫描（<30ms），无限次参考。',
               })}
             </p>
           </button>

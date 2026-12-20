@@ -312,7 +312,11 @@ export const DiagnosisReportCard: React.FC<DiagnosisReportCardProps> = ({
                 ? tx({ vi: "OpenAI Vision Cá Nhân (Grounded)", en: "Personal OpenAI Vision (Grounded)", zh: "个人 OpenAI 视觉（初筛校验）" })
                 : usedProvider === 'cloudflare_ai'
                 ? tx({ vi: "AI Thị Giác Cộng Đồng (Cloudflare)", en: "Community Vision AI (Cloudflare)", zh: "社区视觉 AI（Cloudflare）" })
-                : tx({ vi: "Động Cơ Nông Học 32 Bệnh (Tham Khảo)", en: "Built-in 32-Disorder Engine (Reference)", zh: "内置 32 种病害引擎（参考）" })}
+                : tx({
+                    vi: `Động Cơ Nông Học ${PLANT_DISEASES.length} Bệnh (Tham Khảo)`,
+                    en: `Built-in ${PLANT_DISEASES.length}-Disorder Engine (Reference)`,
+                    zh: `内置 ${PLANT_DISEASES.length} 种病害引擎（参考）`,
+                  })}
             </span>
             <h3 className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50 leading-snug">
               {diagnosis.disease_name}

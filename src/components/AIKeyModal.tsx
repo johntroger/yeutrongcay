@@ -138,7 +138,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
               {tx({ vi: "Chế Độ Chẩn Đoán & API Key Cá Nhân", en: "Plant Doctor Engine & AI Key (BYOK)", zh: "植物医生引擎与个人 API Key (BYOK)" })}
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
-              {tx({ vi: "Dùng miễn phí ngay với Động cơ 32 bệnh tích hợp, hoặc gắn API Key cá nhân để phân tích ảnh lá chuyên sâu.", en: "Run free anytime with our built-in 32-disease engine, or connect your own key for multi-photo Vision AI.", zh: "使用内置的 32 种病害引擎免费运行，或连接您自己的 Key 以启用多图 Vision AI。" })}
+              {tx({ vi: "Dùng miễn phí ngay với Động cơ bệnh cây tích hợp, hoặc gắn API Key cá nhân để phân tích ảnh lá chuyên sâu.", en: "Run free anytime with our built-in agronomic engine, or connect your own key for multi-photo Vision AI.", zh: "使用内置农艺引擎免费运行，或连接您自己的 Key 以启用多图 Vision AI。" })}
             </p>
           </div>
         </div>
@@ -150,7 +150,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
             <span>{tx({ vi: "Bảo Mật Tuyệt Đối • Không Qua Trung Gian", en: "100% Client-Side & Private", zh: "100% 客户端运行与隐私保护" })}</span>
           </p>
           <p className="text-[11px] leading-relaxed text-emerald-900/90 dark:text-emerald-200/90">
-            {tx({ vi: "API Key chỉ lưu trong trình duyệt của bạn và gọi thẳng đến Google/OpenAI. Nếu API bận hoặc hết hạn mức, hệ thống tự động chuyển sang Động cơ 32 bệnh mà không làm gián đoạn việc khám cây.", en: "Your API key stays strictly in your browser localStorage and calls Google/OpenAI directly. If an API call fails, the clinic seamlessly switches to the Built-in 32-Disease Engine.", zh: "您的 API Key 仅保存在浏览器 localStorage 中并直接调用 Google/OpenAI。如果 API 调用失败，诊所将无缝切换至内置的 32 种病害引擎。" })}
+            {tx({ vi: "API Key chỉ lưu trong trình duyệt của bạn và gọi thẳng đến Google/OpenAI. Nếu API bận hoặc hết hạn mức, hệ thống tự động chuyển sang Động cơ nông học tích hợp mà không làm gián đoạn việc khám cây.", en: "Your API key stays strictly in your browser localStorage and calls Google/OpenAI directly. If an API call fails, the clinic seamlessly switches to the Built-in Agronomic Engine.", zh: "您的 API Key 仅保存在浏览器 localStorage 中并直接调用 Google/OpenAI。如果 API 调用失败，诊所将无缝切换至内置农艺引擎。" })}
           </p>
         </div>
 
@@ -174,7 +174,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 <span>{tx({ vi: "Miễn Phí Sẵn", en: "Built-in Free", zh: "内置免费版" })}</span>
               </div>
               <span className="text-[10px] text-emerald-700 dark:text-emerald-400 mt-1 font-medium">
-                {tx({ vi: "32 bệnh • Không cần key", en: "32 disorders • No key", zh: "32 种病害 • 无需 Key" })}
+                {tx({ vi: "Kho bệnh tích hợp • Không cần key", en: "Built-in atlas • No key", zh: "内置病害库 • 无需 Key" })}
               </span>
             </button>
 

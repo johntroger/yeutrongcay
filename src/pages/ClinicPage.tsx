@@ -45,12 +45,12 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
       }
     > = {
       studio: {
-        titleVi: 'Phòng Khám AI — Bác Sĩ Cây Trồng Đô Thị (32+ Bệnh) | Yêu Trồng Cây',
-        titleEn: 'AI Plant Clinic Studio — 32+ Disease Diagnostics | Yeu Trong Cay',
+        titleVi: `Phòng Khám AI — Bác Sĩ Cây Trồng Đô Thị (${PLANT_DISEASES.length}+ Bệnh) | Yêu Trồng Cây`,
+        titleEn: `AI Plant Clinic Studio — ${PLANT_DISEASES.length}+ Disease Diagnostics | Yeu Trong Cay`,
         descVi:
-          'Chẩn đoán miễn phí 32+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Gemini 2.5), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.',
+          `Chẩn đoán miễn phí ${PLANT_DISEASES.length}+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Cloudflare / Gemini 2.5), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.`,
         descEn:
-          'Free instant urban plant diagnostics across 32+ diseases with optional Gemini 2.5 multi-photo Vision AI, differential diagnosis, and H15 organic protocols.',
+          `Free instant urban plant diagnostics across ${PLANT_DISEASES.length}+ diseases with optional Cloudflare / Gemini 2.5 multi-photo Vision AI, differential diagnosis, and H15 organic protocols.`,
         crumbVi: 'Phòng Khám AI',
         crumbEn: 'AI Clinic Studio',
         canonical: `https://yeutrongcay.com${CLINIC_TAB_PATHS.studio}`,
@@ -59,9 +59,9 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
         titleVi: 'Kho Bệnh Cây & Máy Tính Pha Chế Phẩm Hữu Cơ H15 | Yêu Trồng Cây',
         titleEn: 'Plant Disease Atlas & H15 Organic Dosage Calculator | Yeu Trong Cay',
         descVi:
-          'Tra cứu 32 hồ sơ sâu bệnh, nấm hại, thiếu dinh dưỡng & rối loạn môi trường kèm ảnh thật/minh họa chuẩn, bộ lọc sidebar TMĐT và máy tính chia liều 6 chế phẩm hữu cơ H15.',
+          `Tra cứu ${PLANT_DISEASES.length} hồ sơ sâu bệnh, nấm hại, thiếu dinh dưỡng & rối loạn môi trường kèm ảnh thật/minh họa chuẩn, bộ lọc sidebar TMĐT và máy tính chia liều 6 chế phẩm hữu cơ H15.`,
         descEn:
-          'Browse 32 urban plant disease profiles with e-commerce sidebar filters, real/AI reference covers, and an interactive H15 organic remedy dosage calculator.',
+          `Browse ${PLANT_DISEASES.length} urban plant disease profiles with e-commerce sidebar filters, real/AI reference covers, and an interactive H15 organic remedy dosage calculator.`,
         crumbVi: 'Kho Bệnh & Pha Chế',
         crumbEn: 'Disease Atlas & H15 Mixer',
         canonical: `https://yeutrongcay.com${CLINIC_TAB_PATHS.encyclopedia}`,

@@ -747,9 +747,9 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
     evidence_pack: pack,
     signal_conflict: pack.signalConflict,
     disclaimer: tx({
-      vi: 'Kết quả tham khảo từ Thuật toán Nông học 32 bệnh + Phân tích sắc độ lá cục bộ (100% hữu cơ chuẩn H15). Để xác thực sâu hơn trên ảnh thực tế, hãy chọn chế độ AI Thị Giác Cộng Đồng hoặc gắn Gemini/OpenAI Key cá nhân.',
-      en: 'Reference estimate from our 32-Disorder Agronomic Engine + local leaf color telemetry (100% H15 Organic). For deeper visual verification on your photos, switch to Community Vision AI or connect your personal Gemini/OpenAI key.',
-      zh: '本结果为 32 种病害农艺引擎与本地叶片色彩分析的参考评估（100% H15 有机）。如需深度图像核验，请切换至社区视觉 AI 或绑定个人 Gemini/OpenAI 密钥。',
+      vi: `Kết quả tham khảo từ Thuật toán Nông học ${PLANT_DISEASES.length} bệnh + Phân tích sắc độ lá cục bộ (100% hữu cơ chuẩn H15). Để xác thực sâu hơn trên ảnh thực tế, hãy chọn chế độ AI Thị Giác Cộng Đồng hoặc gắn Gemini/OpenAI Key cá nhân.`,
+      en: `Reference estimate from our ${PLANT_DISEASES.length}-Disorder Agronomic Engine + local leaf color telemetry (100% H15 Organic). For deeper visual verification on your photos, switch to Community Vision AI or connect your personal Gemini/OpenAI key.`,
+      zh: `本结果为 ${PLANT_DISEASES.length} 种病害农艺引擎与本地叶片色彩分析的参考评估（100% H15 有机）。如需深度图像核验，请切换至社区视觉 AI 或绑定个人 Gemini/OpenAI 密钥。`,
     }),
   };
 }
