@@ -31,15 +31,15 @@ return [
         'page_id'           => 'YOUR_FACEBOOK_PAGE_ID',
         'page_access_token' => 'YOUR_NEVER_EXPIRING_PAGE_ACCESS_TOKEN',
         'graph_version'     => 'v21.0',
-        'cron_secret'       => 'ytc_fb_cron_2026_secret_key',
+        'cron_secret'       => 'THAY_BANG_CRON_SECRET_MANH_32_KY_TU',
         'base_url'          => 'https://yeutrongcay.com'
     ],
     'r2' => [
-        'enabled'           => true,
-        'account_id'        => '4d46e32e5c27ff522ee857308a53e729',
-        'bucket'            => 'yeutrongcay-tiktok',
+        'enabled'           => false,
+        'account_id'        => 'YOUR_R2_ACCOUNT_ID',
+        'bucket'            => 'YOUR_R2_BUCKET_NAME',
         'prefix'            => '',
-        'public_url'        => 'https://pub-28f496e1941c4c8e8506c8d802702dfe.r2.dev',
+        'public_url'        => 'https://YOUR_R2_PUBLIC_URL',
         'access_key_id'     => 'YOUR_R2_ACCESS_KEY_ID',
         'secret_access_key' => 'YOUR_R2_SECRET_ACCESS_KEY'
     ]

@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
+import React, { createContext, useContext, useState, useEffect, useCallback, useMemo } from 'react';
 import { awardKarmaPoints, getKarmaState, KarmaState } from '../services/karmaService.ts';
 import { useLanguage } from './LanguageContext.tsx';
 
@@ -48,15 +48,15 @@ export const KarmaProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     [isEn]
   );
 
+  const value = useMemo(() => ({
+    karmaState,
+    rewardNotice,
+    setRewardNotice,
+    awardKarma
+  }), [karmaState, rewardNotice, awardKarma]);
+
   return (
-    <KarmaContext.Provider
-      value={{
-        karmaState,
-        rewardNotice,
-        setRewardNotice,
-        awardKarma
-      }}
-    >
+    <KarmaContext.Provider value={value}>
       {children}
     </KarmaContext.Provider>
   );

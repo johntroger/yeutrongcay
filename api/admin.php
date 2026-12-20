@@ -9,29 +9,9 @@
  * - Có cơ chế Fallback Offline khi cơ sở dữ liệu chưa sẵn sàng
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-// CORS headers
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-$allowed_origins = [
-    'https://yeutrongcay.com',
-    'http://localhost:5173',
-    'http://localhost:3000',
-    'http://127.0.0.1:5173'
-];
-if (in_array($origin, $allowed_origins, true)) {
-    header("Access-Control-Allow-Origin: $origin");
-    header("Access-Control-Allow-Credentials: true");
-    header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
-    header("Access-Control-Allow-Headers: Content-Type, Authorization, X-Requested-With, X-Admin-Token");
-}
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['GET', 'POST', 'OPTIONS'], ['X-Admin-Token']);
 
 require_once __DIR__ . '/db.php';
 
@@ -41,14 +21,16 @@ $masterToken = trim($config['security']['admin_token'] ?? '');
 $adminUser = trim($config['security']['admin_username'] ?? '');
 $adminPass = trim($config['security']['admin_password'] ?? '');
 
-// Nếu chưa cấu hình bảo mật, chặn toàn bộ để tránh rò rỉ hoặc bypass
-if (empty($masterToken) || empty($adminUser) || empty($adminPass)) {
-    http_response_code(503);
-    echo json_encode([
-        'success' => false,
-        'message' => 'Cổng quản trị chưa được kích hoạt bảo mật. Vui lòng thiết lập admin_token, admin_username và admin_password trong config.php'
-    ], JSON_UNESCAPED_UNICODE);
-    exit;
+// Nếu chưa cấu hình bảo mật hoặc còn giữ chuỗi mẫu công khai, chặn toàn bộ
+if (
+    ytcIsPlaceholderSecret($masterToken) ||
+    empty($adminUser) ||
+    ytcIsPlaceholderSecret($adminPass)
+) {
+    ytcJsonError(
+        503,
+        'Cổng quản trị chưa được kích hoạt bảo mật. Vui lòng thiết lập admin_token, admin_username và admin_password mạnh trong config.php'
+    );
 }
 
 // Lấy dữ liệu gửi lên
@@ -57,13 +39,20 @@ $requestData = json_decode($rawInput, true) ?: $_POST;
 $action = $_GET['action'] ?? $requestData['action'] ?? 'stats';
 
 // ----------------------------------------------------
-// 1. XỬ LÝ ĐĂNG NHẬP ADMIN (Không cần token trước)
+// 1. XỬ LÝ ĐĂNG NHẬP ADMIN (Có Rate Limit chống brute-force)
 // ----------------------------------------------------
 if ($action === 'login') {
+    if (!ytcCheckRateLimit('admin_login', 10, 900)) {
+        ytcJsonError(429, 'Quá nhiều lần đăng nhập sai. Vui lòng thử lại sau 15 phút.');
+    }
+
     $username = trim($requestData['username'] ?? '');
     $password = trim($requestData['password'] ?? '');
 
-    if (($username === $adminUser && $password === $adminPass) || $password === $masterToken) {
+    $validUserPass = ytcSafeEquals($adminUser, $username) && ytcVerifyPassword($adminPass, $password);
+    $validMasterToken = ytcSafeEquals($masterToken, $password);
+
+    if ($validUserPass || $validMasterToken) {
         echo json_encode([
             'success' => true,
             'token' => $masterToken,
@@ -78,33 +67,17 @@ if ($action === 'login') {
         exit;
     }
 
-    http_response_code(401);
-    echo json_encode([
-        'success' => false,
-        'message' => 'Tên đăng nhập hoặc mật khẩu quản trị không chính xác'
-    ], JSON_UNESCAPED_UNICODE);
-    exit;
+    ytcJsonError(401, 'Tên đăng nhập hoặc mật khẩu quản trị không chính xác');
 }
 
 // ----------------------------------------------------
 // 2. XÁC THỰC ADMIN TOKEN CHO TẤT CẢ TÁC VỤ TIẾP THEO
+//    (Chỉ nhận qua Header X-Admin-Token hoặc Authorization: Bearer, KHÔNG nhận qua URL query string)
 // ----------------------------------------------------
-$authHeader = $_SERVER['HTTP_AUTHORIZATION'] ?? '';
-$xAdminToken = $_SERVER['HTTP_X_ADMIN_TOKEN'] ?? '';
-$bearerToken = '';
-if (preg_match('/Bearer\s+(\S+)/', $authHeader, $matches)) {
-    $bearerToken = $matches[1];
-}
+$clientToken = ytcExtractAuthToken('HTTP_X_ADMIN_TOKEN');
 
-$clientToken = $xAdminToken ?: ($bearerToken ?: ($requestData['token'] ?? ($_GET['token'] ?? '')));
-
-if ($clientToken !== $masterToken) {
-    http_response_code(403);
-    echo json_encode([
-        'success' => false,
-        'message' => 'Yêu cầu quyền Quản trị viên (Admin Token không hợp lệ hoặc đã hết hạn)'
-    ], JSON_UNESCAPED_UNICODE);
-    exit;
+if (!ytcSafeEquals($masterToken, $clientToken)) {
+    ytcJsonError(403, 'Yêu cầu quyền Quản trị viên (Admin Token không hợp lệ hoặc đã hết hạn)');
 }
 
 $pdo = getDbConnection();

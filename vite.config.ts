@@ -35,6 +35,9 @@ export default defineConfig({
           if (id.includes('src/data/plants.ts')) {
             return 'botanical-database';
           }
+          if (id.includes('src/i18n/plantTranslations.ts')) {
+            return 'botanical-translations';
+          }
           if (id.includes('src/data/clinicCases.ts')) {
             return 'clinic-database';
           }

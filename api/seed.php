@@ -6,35 +6,23 @@
  * Bảo mật: Chỉ chạy khi có đúng token bí mật từ config.php
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-require_once __DIR__ . '/db.php';
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
 
 require_once __DIR__ . '/db.php';
 
 $config = function_exists('getYtcConfig') ? getYtcConfig() : [];
 $expectedKey = trim($config['security']['seed_key'] ?? '');
 
-if (empty($expectedKey)) {
-    http_response_code(503);
-    echo json_encode([
-        'success' => false,
-        'message' => 'Hệ thống chưa cấu hình seed_key trong config.php'
-    ], JSON_UNESCAPED_UNICODE);
-    exit;
+if (ytcIsPlaceholderSecret($expectedKey)) {
+    ytcJsonError(503, 'Hệ thống chưa cấu hình seed_key an toàn trong config.php');
 }
 
-$providedKey = $_GET['token'] ?? $_POST['token'] ?? '';
+// Ưu tiên token qua Header X-Seed-Token / Authorization: Bearer hoặc POST body
+$providedKey = ytcExtractAuthToken('HTTP_X_SEED_TOKEN') ?: trim($_POST['token'] ?? '');
 
-if (empty($providedKey) || $providedKey !== $expectedKey) {
-    http_response_code(403);
-    echo json_encode([
-        'success' => false,
-        'message' => 'Mã bảo mật seed token không hợp lệ hoặc thiếu tham số ?token='
-    ], JSON_UNESCAPED_UNICODE);
-    exit;
+if (!ytcSafeEquals($expectedKey, $providedKey)) {
+    ytcJsonError(403, 'Mã bảo mật seed token không hợp lệ (gửi qua header X-Seed-Token hoặc POST token)');
 }
 
 $pdo = getDbConnection();

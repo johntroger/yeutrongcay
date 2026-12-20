@@ -329,6 +329,9 @@ export const HomePage: React.FC<HomePageProps> = ({
   // Lọc cây đa chiều: Category, Subcategory, Collection, Tag, Điều kiện sinh trưởng, Tìm kiếm
   const filteredPlants = useMemo(() => {
     const hasSearchQuery = Boolean(searchQuery.trim());
+    const collectionPlantIds = deferredFilters.collection
+      ? new Set(getPlantsForCollection(deferredFilters.collection, allPlants).map((cp) => cp.id))
+      : null;
 
     const matched = allPlants.filter((plant) => {
       // 1. Lọc theo từ khóa tìm kiếm (Khi người dùng gõ tìm kiếm, tìm thông minh xuyên suốt toàn bộ kho cây)
@@ -351,12 +354,9 @@ export const HomePage: React.FC<HomePageProps> = ({
         }
       }
 
-      // 3. Lọc theo Collection (Bộ sưu tập)
-      if (deferredFilters.collection) {
-        const colPlants = getPlantsForCollection(deferredFilters.collection, allPlants);
-        if (!colPlants.some((cp) => cp.id === plant.id)) {
-          return false;
-        }
+      // 3. Lọc theo Collection (Bộ sưu tập) - tra cứu O(1)
+      if (collectionPlantIds && !collectionPlantIds.has(plant.id)) {
+        return false;
       }
 
       // 4. Lọc theo Thẻ Tag

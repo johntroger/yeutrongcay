@@ -46,8 +46,14 @@ export async function getPlants(category?: string, query?: string): Promise<{ pl
     const json = await res.json();
     if (json.success && Array.isArray(json.data) && json.data.length > 0) {
       // Kết hợp dữ liệu database với thông tin mở rộng từ SEED_PLANTS (để giữ nguyên SEO, HowTo, FAQs)
+      const seedBySlug = new Map<string, Plant>();
+      const seedById = new Map<string, Plant>();
+      for (const s of SEED_PLANTS) {
+        if (s.slug) seedBySlug.set(s.slug, s);
+        if (s.id) seedById.set(s.id, s);
+      }
       const mergedPlants: Plant[] = json.data.map((dbPlant: any) => {
-        const seedMatch = SEED_PLANTS.find((s) => s.slug === dbPlant.slug || s.id === dbPlant.id);
+        const seedMatch = (dbPlant.slug ? seedBySlug.get(dbPlant.slug) : undefined) || seedById.get(dbPlant.id);
         return {
           ...(seedMatch || {}),
           ...dbPlant,

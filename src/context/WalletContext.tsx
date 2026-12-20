@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
+import React, { createContext, useContext, useState, useEffect, useCallback, useMemo } from 'react';
 import { web3WalletService, WalletState } from '../services/web3WalletService.ts';
 
 interface WalletContextType {
@@ -148,23 +148,23 @@ export const WalletProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
   const hasInstalledWallet = web3WalletService.hasInjectedProvider();
 
+  const value = useMemo(() => ({
+    wallet,
+    setWallet,
+    isConnecting,
+    walletError,
+    setWalletError,
+    connectWallet,
+    disconnectWallet,
+    switchNetwork,
+    toggleNetwork,
+    switchToSpecificNetwork,
+    refreshBalance,
+    hasInstalledWallet
+  }), [wallet, isConnecting, walletError, connectWallet, disconnectWallet, switchNetwork, toggleNetwork, switchToSpecificNetwork, refreshBalance, hasInstalledWallet]);
+
   return (
-    <WalletContext.Provider
-      value={{
-        wallet,
-        setWallet,
-        isConnecting,
-        walletError,
-        setWalletError,
-        connectWallet,
-        disconnectWallet,
-        switchNetwork,
-        toggleNetwork,
-        switchToSpecificNetwork,
-        refreshBalance,
-        hasInstalledWallet
-      }}
-    >
+    <WalletContext.Provider value={value}>
       {children}
     </WalletContext.Provider>
   );

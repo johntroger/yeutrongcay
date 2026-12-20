@@ -4,35 +4,15 @@
  * Quản lý hồ sơ vườn, cây trồng đô thị và mốc nhật ký hình ảnh theo thời gian
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-// CORS headers
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-$allowed_origins = [
-    'https://yeutrongcay.com',
-    'http://localhost:5173',
-    'http://localhost:3000',
-    'http://127.0.0.1:5173'
-];
-if (in_array($origin, $allowed_origins)) {
-    header("Access-Control-Allow-Origin: $origin");
-    header("Access-Control-Allow-Credentials: true");
-    header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
-    header("Access-Control-Allow-Headers: Content-Type, Authorization, X-Requested-With");
-}
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['GET', 'POST', 'OPTIONS']);
 
 require_once __DIR__ . '/db.php';
 $pdo = getDbConnection();
 
-// Tự động khởi tạo bảng vườn số và nhật ký nếu chưa tồn tại
-if ($pdo) {
+// Chỉ chạy khởi tạo/nâng cấp schema 1 lần duy nhất thay vì chạy 24 lệnh DDL mỗi request (tránh MySQL MDL lock)
+if ($pdo && ytcNeedsSchemaBootstrap('garden_v7')) {
     try {
         $pdo->exec("CREATE TABLE IF NOT EXISTS gardens (
             id VARCHAR(50) PRIMARY KEY,
@@ -155,6 +135,7 @@ if ($pdo) {
                 $pdo->exec($colSql);
             } catch (PDOException $e) {}
         }
+        ytcMarkSchemaBootstrapped('garden_v7');
     } catch (PDOException $e) {
         error_log("Failed to auto-create garden tables: " . $e->getMessage());
     }

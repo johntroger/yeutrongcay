@@ -4,12 +4,12 @@ import { Sprout } from 'lucide-react';
 import { PlantCategory, UserProfile } from './types/index.ts';
 import { Navbar } from './components/Navbar.tsx';
 import { Footer } from './components/Footer.tsx';
-import { HomePage } from './pages/HomePage.tsx';
+const HomePage = lazy(() => import('./pages/HomePage.tsx').then((m) => ({ default: m.HomePage })));
 import { PrivacyModal } from './components/PrivacyModal.tsx';
 import { OfflineBanner } from './components/OfflineBanner.tsx';
 import { MobileBottomNav } from './components/MobileBottomNav.tsx';
+import { ErrorBoundary } from './components/ErrorBoundary.tsx';
 import { useLanguage } from './context/LanguageContext';
-import { savePlantToMyGarden } from './services/apiService.ts';
 import { ECOSYSTEM_DETAIL_PATHS } from './config/ecosystemRegistry.ts';
 import { tx } from './utils/localeUtils.ts';
 
@@ -221,6 +221,7 @@ export default function App() {
 
       {/* 2. Main Router Pages với Suspense code-splitting */}
       <div className="flex-1">
+        <ErrorBoundary>
         <Suspense fallback={<PageLoadingFallback isEn={isEn} />}>
           <Routes>
             {/* Trang chủ mặc định */}
@@ -434,7 +435,7 @@ export default function App() {
                   <PlantDetailPage
                     onOpenMyGarden={() => setIsMyGardenOpen(true)}
                     onAddPlantToGarden={(plant) => {
-                      savePlantToMyGarden(plant);
+                      import('./services/apiService.ts').then(({ savePlantToMyGarden }) => savePlantToMyGarden(plant));
                     }}
                   />
                 }
@@ -448,7 +449,7 @@ export default function App() {
                 <PlantDetailPage
                   onOpenMyGarden={() => setIsMyGardenOpen(true)}
                   onAddPlantToGarden={(plant) => {
-                    savePlantToMyGarden(plant);
+                    import('./services/apiService.ts').then(({ savePlantToMyGarden }) => savePlantToMyGarden(plant));
                   }}
                 />
               }
@@ -516,6 +517,7 @@ export default function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Suspense>
+        </ErrorBoundary>
       </div>
 
       {/* 3. Footer */}
@@ -528,6 +530,7 @@ export default function App() {
 
       {/* 4. Auth Modal */}
       {isAuthOpen && (
+        <ErrorBoundary>
         <Suspense fallback={null}>
           <AuthModal
             isOpen={isAuthOpen}
@@ -538,10 +541,12 @@ export default function App() {
             }}
           />
         </Suspense>
+        </ErrorBoundary>
       )}
 
       {/* 5. My Digital Garden Modal */}
       {currentUser && isMyGardenOpen && (
+        <ErrorBoundary>
         <Suspense fallback={null}>
           <MyGardenModal
             isOpen={isMyGardenOpen}
@@ -554,6 +559,7 @@ export default function App() {
             }}
           />
         </Suspense>
+        </ErrorBoundary>
       )}
 
       {/* 6. Privacy & Medical Disclaimer Modal (H13) */}

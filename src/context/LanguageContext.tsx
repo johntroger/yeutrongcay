@@ -83,9 +83,19 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
-    const handleLoaded = () => setZhContentRev((r) => r + 1);
+    let batchTimer: number | null = null;
+    const handleLoaded = () => {
+      if (batchTimer !== null) return;
+      batchTimer = window.setTimeout(() => {
+        batchTimer = null;
+        setZhContentRev((r) => r + 1);
+      }, 40);
+    };
     window.addEventListener(ZH_CONTENT_LOADED_EVENT, handleLoaded);
-    return () => window.removeEventListener(ZH_CONTENT_LOADED_EVENT, handleLoaded);
+    return () => {
+      if (batchTimer !== null) window.clearTimeout(batchTimer);
+      window.removeEventListener(ZH_CONTENT_LOADED_EVENT, handleLoaded);
+    };
   }, []);
 
   // Hàm dịch theo đường dẫn key tuân thủ Language Purity Matrix:

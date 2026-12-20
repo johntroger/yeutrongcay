@@ -37,7 +37,6 @@ if (!function_exists('getYtcConfig')) {
             '../config.php'         => __DIR__ . '/../config.php',
             '../../config.php'      => __DIR__ . '/../../config.php',
             '../../../config.php'   => __DIR__ . '/../../../config.php',
-            'api/config.sample.php' => __DIR__ . '/config.sample.php'
         ];
 
         foreach ($candidates as $label => $file) {
@@ -46,7 +45,8 @@ if (!function_exists('getYtcConfig')) {
                 if (is_array($loaded)) {
                     $hasDb = !empty($loaded['db']['database']) && $loaded['db']['database'] !== 'yeutrongcay_db';
                     $hasFb = !empty($loaded['facebook']['page_access_token']) && strpos($loaded['facebook']['page_access_token'], 'YOUR_') === false;
-                    if ($hasDb || $hasFb) {
+                    $hasSec = !empty($loaded['security']['admin_token']) && strpos($loaded['security']['admin_token'], 'THAY_BANG_') === false;
+                    if ($hasDb || $hasFb || $hasSec) {
                         $cfg = $loaded;
                         $GLOBALS['ytc_config_source'] = $label;
                         return $cfg;

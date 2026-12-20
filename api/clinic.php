@@ -5,35 +5,15 @@
  * tính điểm Karma (H9) và kiểm duyệt tự động Sách Đỏ / loài xâm hại (H6, H15)
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-// CORS headers
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-$allowed_origins = [
-    'https://yeutrongcay.com',
-    'http://localhost:5173',
-    'http://localhost:3000',
-    'http://127.0.0.1:5173'
-];
-if (in_array($origin, $allowed_origins)) {
-    header("Access-Control-Allow-Origin: $origin");
-    header("Access-Control-Allow-Credentials: true");
-    header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
-    header("Access-Control-Allow-Headers: Content-Type, Authorization, X-Requested-With");
-}
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['GET', 'POST', 'OPTIONS']);
 
 require_once __DIR__ . '/db.php';
 $pdo = getDbConnection();
 
-// Tự động khởi tạo bảng clinic_answers & user_events & prohibited_species nếu chưa có
-if ($pdo) {
+// Chỉ khởi tạo bảng 1 lần duy nhất thay vì chạy DDL mỗi request
+if ($pdo && ytcNeedsSchemaBootstrap('clinic_v1')) {
     try {
         $pdo->exec("CREATE TABLE IF NOT EXISTS clinic_answers (
             id VARCHAR(50) PRIMARY KEY,
@@ -62,6 +42,7 @@ if ($pdo) {
             INDEX idx_user (user_id),
             INDEX idx_event (event_type)
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+        ytcMarkSchemaBootstrapped('clinic_v1');
     } catch (PDOException $e) {
         error_log('Auto create clinic tables error: ' . $e->getMessage());
     }

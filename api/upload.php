@@ -4,27 +4,20 @@
  * Tự động kiểm tra Magic Bytes, tẩy sạch EXIF GPS, chuyển đổi WebP
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-// CORS hỗ trợ yeutrongcay.com và môi trường dev
-$allowed_origins = ['https://yeutrongcay.com', 'http://localhost:5173', 'http://localhost:3000', 'http://127.0.0.1:5173'];
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-if (in_array($origin, $allowed_origins, true)) {
-    header('Access-Control-Allow-Origin: ' . $origin);
-}
-header('Access-Control-Allow-Methods: POST, OPTIONS');
-header('Access-Control-Allow-Headers: Content-Type, Accept');
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['POST', 'OPTIONS']);
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
     echo json_encode(['error' => 'Method not allowed']);
+    exit;
+}
+
+// Chống spam làm đầy ổ đĩa: giới hạn 20 lượt upload / 10 phút / IP
+if (!ytcCheckRateLimit('image_upload', 20, 600)) {
+    http_response_code(429);
+    echo json_encode(['error' => 'Bạn đã tải ảnh quá nhanh. Vui lòng thử lại sau vài phút.']);
     exit;
 }
 
@@ -37,17 +30,27 @@ if (!isset($_FILES['image']) || $_FILES['image']['error'] !== UPLOAD_ERR_OK) {
 $file = $_FILES['image'];
 $max_size = 5 * 1024 * 1024; // Tối đa 5MB
 
-if ($file['size'] > $max_size) {
+if ($file['size'] <= 0 || $file['size'] > $max_size) {
     http_response_code(400);
     echo json_encode(['error' => 'Dung lượng ảnh không được vượt quá 5MB']);
     exit;
 }
 
-// 1. Kiểm tra Magic Bytes bằng getimagesize
+// 1. Kiểm tra Magic Bytes và kích thước pixel bằng getimagesize (chống Image Decompression Bomb)
 $image_info = @getimagesize($file['tmp_name']);
 if ($image_info === false) {
     http_response_code(400);
     echo json_encode(['error' => 'Tệp tải lên không phải là ảnh hợp lệ']);
+    exit;
+}
+
+$width = (int)($image_info[0] ?? 0);
+$height = (int)($image_info[1] ?? 0);
+$max_side = 6000;
+$max_pixels = 25000000; // 25 megapixels tối đa để bảo vệ RAM PHP-FPM
+if ($width <= 0 || $height <= 0 || $width > $max_side || $height > $max_side || ($width * $height) > $max_pixels) {
+    http_response_code(400);
+    echo json_encode(['error' => 'Kích thước ảnh quá lớn (tối đa 6000px mỗi cạnh và 25MP)']);
     exit;
 }
 

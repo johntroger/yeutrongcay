@@ -8,29 +8,9 @@
  * - Kiểm duyệt tự động Sách Đỏ / Loài ngoại lai xâm hại (H6, H15) & thưởng Karma (H9)
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-// CORS headers
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-$allowed_origins = [
-    'https://yeutrongcay.com',
-    'http://localhost:5173',
-    'http://localhost:3000',
-    'http://127.0.0.1:5173'
-];
-if (in_array($origin, $allowed_origins)) {
-    header("Access-Control-Allow-Origin: $origin");
-    header("Access-Control-Allow-Credentials: true");
-    header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
-    header("Access-Control-Allow-Headers: Content-Type, Authorization, X-Requested-With");
-}
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['GET', 'POST', 'OPTIONS']);
 
 require_once __DIR__ . '/db.php';
 $pdo = getDbConnection();
@@ -152,8 +132,8 @@ function verifyOfferOwnership(array $offer, string $actorUserId, string $ownerTo
     return false;
 }
 
-// Tự động khởi tạo & nâng cấp bảng swap_offers và swap_requests nếu chưa tồn tại
-if ($pdo) {
+// Chỉ khởi tạo & nâng cấp bảng swap_offers và swap_requests 1 lần duy nhất
+if ($pdo && ytcNeedsSchemaBootstrap('swap_v2')) {
     try {
         $pdo->exec("CREATE TABLE IF NOT EXISTS swap_offers (
             id VARCHAR(50) PRIMARY KEY,
@@ -208,6 +188,7 @@ if ($pdo) {
             INDEX idx_requester (requester_id),
             INDEX idx_owner (offer_owner_id)
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+        ytcMarkSchemaBootstrapped('swap_v2');
     } catch (PDOException $e) {
         error_log("Failed to auto-create/migrate swap tables: " . $e->getMessage());
     }
