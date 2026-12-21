@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-21",
+  "published_at": "2026-12-21T08:28:00+07:00",
+  "reading_minutes": 4,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-21",
+    "period_range": {
+      "from": "2026-12-21",
+      "to": "2026-12-21"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "ai-drone-robot",
+      "nha-mang-thuy-canh",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Mục tiêu chiến dịch Đắk Lắk",
+          "en": "Dak Lak campaign target"
+        },
+        "value": "10,000 ha",
+        "change": {
+          "vi": "Mục tiêu, không phải kết quả",
+          "en": "Target, not a result"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Mục tiêu tiếp cận Agri-AI",
+          "en": "Agri-AI outreach target"
+        },
+        "value": "100,000",
+        "change": {
+          "vi": "Nông dân, mục tiêu dự án",
+          "en": "Farmers, project target"
+        },
+        "trend": "neutral"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "muc-tieu-agri-ai",
+      "type": "bar",
+      "title": {
+        "vi": "Mục tiêu dự án Agri-AI tại Việt Nam",
+        "en": "Agri-AI project targets in Vietnam"
+      },
+      "subtitle": {
+        "vi": "Mục tiêu, không phải kết quả; hai nhóm có thể chồng lấp",
+        "en": "Targets, not results; the groups may overlap"
+      },
+      "unit": {
+        "vi": "nông dân",
+        "en": "farmers"
+      },
+      "x_labels": {
+        "vi": [
+          "Tiếp cận",
+          "Đào tạo chuyên sâu"
+        ],
+        "en": [
+          "Outreach",
+          "In-depth training"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Mục tiêu dự án",
+            "en": "Project target"
+          },
+          "values": [
+            100000,
+            15000
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Edufarmers, công bố ngày 16/12/2026",
+        "en": "Edufarmers, published December 16, 2026"
+      },
+      "as_of": "2026-12-16"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 21/12: Truy xuất vùng trồng và bài học AI nông nghiệp",
+    "en": "December 21: Crop traceability and farm AI lessons"
+  },
+  "excerpt": {
+    "vi": "Dữ liệu vùng trồng tại Đắk Lắk và các ứng dụng AI nông nghiệp ở châu Á đặt ra câu hỏi về xác minh và quyền dữ liệu.",
+    "en": "Dak Lak crop data and Asian agricultural AI applications raise questions about verification and data rights."
+  },
+  "tldr": {
+    "vi": "Truy xuất cần nhật ký đúng thực tế; các dự án AI cần được xác minh trong điều kiện ứng dụng.",
+    "en": "Traceability needs accurate records; AI projects require verification in their conditions of use."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Mục tiêu 10.000 ha đã hoàn thành chưa?",
+        "a": "Nguồn tin mô tả đây là mục tiêu chiến dịch, không xác nhận đã hoàn thành."
+      },
+      {
+        "q": "Có thể cộng 100.000 và 15.000 nông dân không?",
+        "a": "Không. Hai chỉ tiêu đo các nhóm có thể chồng lấp và đều là mục tiêu."
+      }
+    ],
+    "en": [
+      {
+        "q": "Has the 10,000-hectare target been achieved?",
+        "a": "The source describes a campaign target and does not establish completion."
+      },
+      {
+        "q": "Can the targets of 100,000 and 15,000 farmers be added?",
+        "a": "No. They measure potentially overlapping groups and are targets."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Chỉ tiêu 100.000 nông dân của dự án Agri-AI thể hiện điều gì?",
+      "options": [
+        "Mục tiêu tiếp cận",
+        "Số người đã được đào tạo",
+        "Lượng carbon đã loại bỏ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đây là mục tiêu tiếp cận do Edufarmers công bố."
+    },
+    "en": {
+      "prompt": "What does the Agri-AI figure of 100,000 farmers represent?",
+      "options": [
+        "The outreach target",
+        "People already trained",
+        "Carbon removed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Edufarmers announced this as an outreach target."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/khoi-dong-chien-dich-so-hoa-10000-ha-cay-trong-d846232.html",
+        "title": "Khoi dong chien dich so hoa 10000 ha cay trong",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://technosports.co.in/google-deepmind-ai-planet-accelerator-indian-startups/",
+        "title": "Google DeepMind Backs 4 Indian Agri-AI Startups",
+        "publisher": "Techno Sports",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+        "title": "AI for the Planet Demo Day",
+        "publisher": "Google",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://edufarmers.org/field-notes/edufarmers-has-officially-launches-agri-ai-assistant-in-viet-nam-to-support-100000-rice-and-coffee-farmers",
+        "title": "Agri-AI Assistant in Viet Nam",
+        "publisher": "Edufarmers",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://www.baodaklak.vn/kinh-te/nong-nghiep-nong-thon/202612/ra-mat-htx-nong-nghiep-cong-nghe-cao-dala-va-trung-tam-kiem-nghiem-bazan-lab-9a33904/",
+        "title": "DaLa cooperative and Bazan Lab launch",
+        "publisher": "Dak Lak newspaper",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://apnews.com/article/climate-rock-weathering-agriculture-lime-basalt-farming-8bd4a5d24b36ac4d7a097ec2ef57cf44",
+        "title": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
+        "publisher": "Associated Press",
+        "accessed_at": "2026-12-21"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/khoi-dong-chien-dich-so-hoa-10000-ha-cay-trong-d846232.html",
+        "title": "Khoi dong chien dich so hoa 10000 ha cay trong",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://technosports.co.in/google-deepmind-ai-planet-accelerator-indian-startups/",
+        "title": "Google DeepMind Backs 4 Indian Agri-AI Startups",
+        "publisher": "Techno Sports",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+        "title": "AI for the Planet Demo Day",
+        "publisher": "Google",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://edufarmers.org/field-notes/edufarmers-has-officially-launches-agri-ai-assistant-in-viet-nam-to-support-100000-rice-and-coffee-farmers",
+        "title": "Agri-AI Assistant in Viet Nam",
+        "publisher": "Edufarmers",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://www.baodaklak.vn/kinh-te/nong-nghiep-nong-thon/202612/ra-mat-htx-nong-nghiep-cong-nghe-cao-dala-va-trung-tam-kiem-nghiem-bazan-lab-9a33904/",
+        "title": "DaLa cooperative and Bazan Lab launch",
+        "publisher": "Dak Lak newspaper",
+        "accessed_at": "2026-12-21"
+      },
+      {
+        "url": "https://apnews.com/article/climate-rock-weathering-agriculture-lime-basalt-farming-8bd4a5d24b36ac4d7a097ec2ef57cf44",
+        "title": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
+        "publisher": "Associated Press",
+        "accessed_at": "2026-12-21"
+      }
+    ]
+  }
+}
