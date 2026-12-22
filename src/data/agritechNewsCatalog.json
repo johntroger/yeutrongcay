@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-21T01:28:42.222Z",
-  "count": 4,
+  "generated_at": "2026-12-22T00:51:42.469Z",
+  "count": 5,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-22",
+      "published_at": "2026-12-22T07:49:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-22",
+      "period_range": {
+        "from": "2026-12-22",
+        "to": "2026-12-22"
+      },
+      "focus_tags": [
+        "truy-xuat-chuoi-lanh",
+        "cong-nghe-sinh-hoc-giong",
+        "ai-drone-robot"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 22/12: Khoảng trống dữ liệu truy xuất và hai trung tâm nghiên cứu nông nghiệp",
+        "excerpt": "Dữ liệu đăng ký chưa đồng nghĩa với truy xuất được từng lô; ICRISAT mở hai trung tâm về chọn giống và công nghệ số.",
+        "tldr": "Ngày 15/12, 12,55% sản phẩm đăng ký trong hệ thống của Bộ có dữ liệu truy xuất; ICRISAT khánh thành hai trung tâm ngày 18/12.",
+        "kpi_strip": [
+          {
+            "label": "Sản phẩm đã đăng ký",
+            "value": "1,316,558",
+            "change": "Hệ thống Bộ NN&MT, 15/12",
+            "trend": "neutral"
+          },
+          {
+            "label": "Có dữ liệu truy xuất",
+            "value": "12.55%",
+            "change": "165.204 trong 1.316.558 sản phẩm",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 22: The traceability data gap and two agricultural research centers",
+        "excerpt": "Registration alone does not establish lot-level traceability; ICRISAT opens two centers focused on crop improvement and digital innovation.",
+        "tldr": "As of December 15, 12.55% of products registered in the ministry system had traceability data; ICRISAT inaugurated two centers on December 18.",
+        "kpi_strip": [
+          {
+            "label": "Registered products",
+            "value": "1,316,558",
+            "change": "Ministry system, Dec 15",
+            "trend": "neutral"
+          },
+          {
+            "label": "With traceability data",
+            "value": "12.55%",
+            "change": "165,204 of 1,316,558 products",
+            "trend": "neutral"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-21",
       "published_at": "2026-12-21T08:28:00+07:00",

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-22",
+  "published_at": "2026-12-22T07:49:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-22",
+    "period_range": {
+      "from": "2026-12-22",
+      "to": "2026-12-22"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "cong-nghe-sinh-hoc-giong",
+      "ai-drone-robot"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Sản phẩm đã đăng ký",
+          "en": "Registered products"
+        },
+        "value": "1,316,558",
+        "change": {
+          "vi": "Hệ thống Bộ NN&MT, 15/12",
+          "en": "Ministry system, Dec 15"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Có dữ liệu truy xuất",
+          "en": "With traceability data"
+        },
+        "value": "12.55%",
+        "change": {
+          "vi": "165.204 trong 1.316.558 sản phẩm",
+          "en": "165,204 of 1,316,558 products"
+        },
+        "trend": "neutral"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "du-lieu-truy-xuat-15-12",
+      "type": "bar",
+      "title": {
+        "vi": "Sản phẩm đăng ký và sản phẩm có dữ liệu truy xuất",
+        "en": "Registered products and products with traceability data"
+      },
+      "subtitle": {
+        "vi": "Hệ thống của Bộ NN&MT, chốt ngày 15/12/2026; nhóm có dữ liệu là một phần của nhóm đã đăng ký",
+        "en": "Ministry system, as of December 15, 2026; products with data are a subset of registrations"
+      },
+      "unit": {
+        "vi": "sản phẩm",
+        "en": "products"
+      },
+      "x_labels": {
+        "vi": [
+          "Đã đăng ký",
+          "Có dữ liệu truy xuất"
+        ],
+        "en": [
+          "Registered",
+          "With traceability data"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Số sản phẩm",
+            "en": "Number of products"
+          },
+          "values": [
+            1316558,
+            165204
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Báo Nông nghiệp và Môi trường, ngày 21/12/2026, dẫn Vụ Khoa học và Công nghệ",
+        "en": "Nong Nghiep va Moi Truong, December 21, 2026, citing the Department of Science and Technology"
+      },
+      "as_of": "2026-12-15"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 22/12: Khoảng trống dữ liệu truy xuất và hai trung tâm nghiên cứu nông nghiệp",
+    "en": "December 22: The traceability data gap and two agricultural research centers"
+  },
+  "excerpt": {
+    "vi": "Dữ liệu đăng ký chưa đồng nghĩa với truy xuất được từng lô; ICRISAT mở hai trung tâm về chọn giống và công nghệ số.",
+    "en": "Registration alone does not establish lot-level traceability; ICRISAT opens two centers focused on crop improvement and digital innovation."
+  },
+  "tldr": {
+    "vi": "Ngày 15/12, 12,55% sản phẩm đăng ký trong hệ thống của Bộ có dữ liệu truy xuất; ICRISAT khánh thành hai trung tâm ngày 18/12.",
+    "en": "As of December 15, 12.55% of products registered in the ministry system had traceability data; ICRISAT inaugurated two centers on December 18."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Có mã đăng ký nghĩa là sản phẩm đã truy xuất được chưa?",
+        "a": "Chưa. Theo số liệu được báo dẫn, số sản phẩm có dữ liệu truy xuất chỉ là một phần số sản phẩm đã đăng ký."
+      },
+      {
+        "q": "Hai trung tâm ICRISAT đã chứng minh năng suất tăng chưa?",
+        "a": "Nguồn công bố việc thành lập và mục tiêu nghiên cứu, không đưa ra kết quả tăng năng suất thực tế cho hai trung tâm."
+      }
+    ],
+    "en": [
+      {
+        "q": "Does registration mean a product is traceable?",
+        "a": "Not necessarily. The report shows that products with traceability data are only a subset of registered products."
+      },
+      {
+        "q": "Have the two ICRISAT centers demonstrated yield gains?",
+        "a": "The announcement describes their establishment and research aims; it does not report measured yield gains from the two centers."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Tỷ lệ 12,55% mô tả điều gì?",
+      "options": [
+        "Phần sản phẩm đăng ký có dữ liệu truy xuất trong hệ thống tại ngày 15/12",
+        "Tỷ lệ toàn bộ nông sản Việt Nam đạt an toàn thực phẩm",
+        "Mức tăng năng suất tại trung tâm mới của ICRISAT"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đây là tỷ lệ trong hệ thống của Bộ theo số liệu chốt ngày 15/12, không phải tỷ lệ của toàn bộ nông sản."
+    },
+    "en": {
+      "prompt": "What does 12.55% describe?",
+      "options": [
+        "The share of registered products with traceability data in the system on December 15",
+        "The share of all Vietnamese produce certified food-safe",
+        "A yield increase at the new ICRISAT centers"
+      ],
+      "correctIndex": 0,
+      "explanation": "It is the share within the ministry system as of December 15, not a share of all agricultural products."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/truy-xuat-nguon-goc-de-nong-san-vuon-xa-bai-4-go-diem-nghen-d846045.html",
+        "title": "Traceability for agricultural exports: removing bottlenecks",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "accessed_at": "2026-12-22",
+        "published_at": "2026-12-21"
+      },
+      {
+        "url": "https://pressroom.icrisat.org/icrisat-inaugurates-two-centers-of-excellence-to-accelerate-genetic-gains-and-harness-ai-for-the-worlds-drylands",
+        "title": "ICRISAT inaugurates two centers of excellence",
+        "publisher": "ICRISAT",
+        "accessed_at": "2026-12-22",
+        "published_at": "2026-12-19"
+      },
+      {
+        "url": "https://agfundernews.com/%F0%9F%8E%A5-the-agfundernews-festive-roundtable-food-fights-virtual-fences-and-the-road-to-2027",
+        "title": "AgFunderNews festive roundtable: food fights and virtual fences",
+        "publisher": "AgFunderNews",
+        "accessed_at": "2026-12-22",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/truy-xuat-nguon-goc-de-nong-san-vuon-xa-bai-4-go-diem-nghen-d846045.html",
+        "title": "Traceability for agricultural exports: removing bottlenecks",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "accessed_at": "2026-12-22",
+        "published_at": "2026-12-21"
+      },
+      {
+        "url": "https://pressroom.icrisat.org/icrisat-inaugurates-two-centers-of-excellence-to-accelerate-genetic-gains-and-harness-ai-for-the-worlds-drylands",
+        "title": "ICRISAT inaugurates two centers of excellence",
+        "publisher": "ICRISAT",
+        "accessed_at": "2026-12-22",
+        "published_at": "2026-12-19"
+      },
+      {
+        "url": "https://agfundernews.com/%F0%9F%8E%A5-the-agfundernews-festive-roundtable-food-fights-virtual-fences-and-the-road-to-2027",
+        "title": "AgFunderNews festive roundtable: food fights and virtual fences",
+        "publisher": "AgFunderNews",
+        "accessed_at": "2026-12-22",
+        "published_at": "2026-12-21"
+      }
+    ]
+  }
+}

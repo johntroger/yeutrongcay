@@ -24,6 +24,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-22 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 22/12 với dữ liệu nguồn, nội dung Việt–Anh và overlay tiếng Trung tại `public/i18n/zh/agritech.zh.json`; thực hiện trong worktree riêng để giữ nguyên metadata bệnh cây và `artifacts/` ở worktree dùng chung.
+
 - [x] 2026-12-21 · Codex · Hoàn thiện hai bản tin Nông nghiệp Công nghệ cao ngày 21/12 và tuần ISO 51 (14–20/12), gồm gói nguồn, nội dung xuất bản và bản dịch tiếng Trung trong `public/i18n/zh/agritech.zh.json`; thực hiện trong worktree riêng để giữ nguyên metadata bệnh cây ở worktree dùng chung.
 
 - [x] 2026-12-20 · Antigravity · Rà soát và vá toàn bộ điểm sót tiếng Trung + thiết lập nguyên tắc bắt buộc 3 ngôn ngữ cho mọi nội dung tương lai: bổ sung 10 `ecosystemCategories`, 5 `nftAssetClasses`, 38 `subcategories` vào `public/i18n/zh/calendar.zh.json` và overlay trực tiếp trong `src/config/ecosystemRegistry.ts` & `src/data/collections.ts`; sửa `PlantListItem.tsx` gọi `localizePlant`, bổ sung `zh`/`shortZh` vào `CADENCE_META` & `AGRITECH_FOCUS_TAGS` (`agritechNewsService.ts`), sửa `apiService.ts` (`params.lang !== 'vi'`), bổ sung tiểu sử tiếng Trung cho `FounderPage.tsx`, chuyển các nhãn dropdown/tìm kiếm/template literal còn sót ở `Navbar.tsx`, `HomePage.tsx`, `PlantFilterBar.tsx`, `PlantCard.tsx`, `PlantDetailPage.tsx`; thêm `xhtml:link hreflang="vi|en|zh-Hans|x-default"` vào `api/sitemap.php`; cập nhật quy chuẩn bắt buộc 3 ngôn ngữ vào `AGENTS.md`, `.agents/rules/trilingual-content-policy.md`, `content/TIN_NONG_NGHIEP_CNC_SPEC.md` và nâng cấp kiểm định đối xứng động trong `tests/trilingual.test.mjs`.
