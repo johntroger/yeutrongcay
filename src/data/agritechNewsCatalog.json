@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-22T00:51:42.469Z",
-  "count": 5,
+  "generated_at": "2026-12-23T01:40:41.390Z",
+  "count": 6,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-23",
+      "published_at": "2026-12-23T08:37:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-23",
+      "period_range": {
+        "from": "2026-12-23",
+        "to": "2026-12-23"
+      },
+      "focus_tags": [
+        "truy-xuat-chuoi-lanh",
+        "nha-mang-thuy-canh",
+        "ai-drone-robot"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 23/12: Giữ mã vùng trồng và kiểm tra độ tin cậy của robot nông nghiệp",
+        "excerpt": "Khuyến nông hướng dẫn duy trì mã vùng trồng; nghiên cứu Mỹ nhắc trang trại kiểm tra dữ liệu camera, còn robot Canada cho thấy vai trò thử nghiệm thực địa.",
+        "tldr": "12 lớp ghi nhận 540 lượt học viên; thử nghiệm camera và robot cần được đánh giá đúng phạm vi và điều kiện vận hành.",
+        "kpi_strip": [
+          {
+            "label": "Lớp tập huấn về mã vùng trồng",
+            "value": "12",
+            "change": "Theo báo cáo ngày 22/12",
+            "trend": "neutral"
+          },
+          {
+            "label": "Lượt học viên tập huấn",
+            "value": "540",
+            "change": "Lượt tham dự, không phải người duy nhất",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 23: Maintaining growing-area codes and checking farm robot reliability",
+        "excerpt": "Extension training focuses on maintaining growing-area codes; US research highlights camera-data reliability and a Canadian robot illustrates field trials.",
+        "tldr": "Twelve classes recorded 540 attendances; camera research and robot trials must be assessed within their actual scope and operating conditions.",
+        "kpi_strip": [
+          {
+            "label": "Growing-area code training classes",
+            "value": "12",
+            "change": "Reported December 22",
+            "trend": "neutral"
+          },
+          {
+            "label": "Training attendances",
+            "value": "540",
+            "change": "Attendances, not unique individuals",
+            "trend": "neutral"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-22",
       "published_at": "2026-12-22T07:49:00+07:00",

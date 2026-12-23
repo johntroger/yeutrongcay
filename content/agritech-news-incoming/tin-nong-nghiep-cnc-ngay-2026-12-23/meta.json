@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-23",
+  "published_at": "2026-12-23T08:37:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-23",
+    "period_range": {
+      "from": "2026-12-23",
+      "to": "2026-12-23"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "nha-mang-thuy-canh",
+      "ai-drone-robot"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Lớp tập huấn về mã vùng trồng",
+          "en": "Growing-area code training classes"
+        },
+        "value": "12",
+        "change": {
+          "vi": "Theo báo cáo ngày 22/12",
+          "en": "Reported December 22"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Lượt học viên tập huấn",
+          "en": "Training attendances"
+        },
+        "value": "540",
+        "change": {
+          "vi": "Lượt tham dự, không phải người duy nhất",
+          "en": "Attendances, not unique individuals"
+        },
+        "trend": "neutral"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "tap-huan-ma-vung-trong-2026",
+      "type": "bar",
+      "title": {
+        "vi": "Lượt học viên trong 12 lớp hướng dẫn mã vùng trồng",
+        "en": "Attendances in 12 growing-area code training classes"
+      },
+      "subtitle": {
+        "vi": "Cộng dồn theo nhóm lớp từ tháng 9/2026, báo cáo ngày 22/12; một người có thể tham gia nhiều lượt",
+        "en": "Cumulative attendances by class group since September 2026, reported December 22; individuals may attend more than once"
+      },
+      "unit": {
+        "vi": "lượt học viên",
+        "en": "attendances"
+      },
+      "x_labels": {
+        "vi": [
+          "Người sản xuất và cơ sở đóng gói",
+          "Cán bộ và tổ khuyến nông"
+        ],
+        "en": [
+          "Producers and packing facilities",
+          "Extension staff and community teams"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Lượt tham dự",
+            "en": "Attendances"
+          },
+          "values": [
+            300,
+            240
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Báo Nông nghiệp và Môi trường, ngày 22/12/2026",
+        "en": "Nong Nghiep va Moi Truong, December 22, 2026"
+      },
+      "as_of": "2026-12-22"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 23/12: Giữ mã vùng trồng và kiểm tra độ tin cậy của robot nông nghiệp",
+    "en": "December 23: Maintaining growing-area codes and checking farm robot reliability"
+  },
+  "excerpt": {
+    "vi": "Khuyến nông hướng dẫn duy trì mã vùng trồng; nghiên cứu Mỹ nhắc trang trại kiểm tra dữ liệu camera, còn robot Canada cho thấy vai trò thử nghiệm thực địa.",
+    "en": "Extension training focuses on maintaining growing-area codes; US research highlights camera-data reliability and a Canadian robot illustrates field trials."
+  },
+  "tldr": {
+    "vi": "12 lớp ghi nhận 540 lượt học viên; thử nghiệm camera và robot cần được đánh giá đúng phạm vi và điều kiện vận hành.",
+    "en": "Twelve classes recorded 540 attendances; camera research and robot trials must be assessed within their actual scope and operating conditions."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "540 lượt học viên có phải 540 người khác nhau không?",
+        "a": "Nguồn ghi số lượt tham dự; không có cơ sở xác định số cá nhân duy nhất."
+      },
+      {
+        "q": "Nghiên cứu camera có chứng minh mọi robot nông nghiệp đều hoạt động sai không?",
+        "a": "Không. Nghiên cứu xem xét hai mô hình nhận diện trong bối cảnh thử nghiệm cụ thể."
+      }
+    ],
+    "en": [
+      {
+        "q": "Do 540 attendances mean 540 distinct people?",
+        "a": "The source reports attendances; it does not establish the number of unique individuals."
+      },
+      {
+        "q": "Does the camera study prove every farm robot will fail?",
+        "a": "No. It examined two detection models in a specific experimental context."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Con số 540 trong tin tập huấn là gì?",
+      "options": [
+        "Số lượt học viên của 12 lớp",
+        "Số người duy nhất đã được xác nhận",
+        "Số mã vùng trồng mới được cấp"
+      ],
+      "correctIndex": 0,
+      "explanation": "Báo cáo nêu 540 lượt học viên, không xác nhận số cá nhân duy nhất."
+    },
+    "en": {
+      "prompt": "What does 540 represent in the training report?",
+      "options": [
+        "Attendances across 12 classes",
+        "The confirmed number of unique individuals",
+        "New growing-area codes issued"
+      ],
+      "correctIndex": 0,
+      "explanation": "The report gives 540 attendances, not a confirmed unique-person count."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nong-dan-hoc-cach-giu-ma-so-vung-trong-d846492.html",
+        "title": "Farmers learn to maintain growing-area codes",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-22",
+        "accessed_at": "2026-12-23"
+      },
+      {
+        "url": "https://baosonla.vn/kinh-te/day-manh-san-xuat-nong-nghiep-gan-voi-che-bien-yOcStAidg.html",
+        "title": "Connecting agricultural production and processing in Van Ho",
+        "publisher": "Son La newspaper",
+        "published_at": "2026-12-22",
+        "accessed_at": "2026-12-23"
+      },
+      {
+        "url": "https://news.ufl.edu/2026/12/ai-ag-camera-study/",
+        "title": "AI cameras guiding farm robots and image disruptions",
+        "publisher": "University of Florida",
+        "accessed_at": "2026-12-23"
+      },
+      {
+        "url": "https://agriculture.canada.ca/en/agri-info/meet-sami-quebec-robot-harvesting-fresh-produce",
+        "title": "Meet SAMI: The Quebec robot harvesting fresh produce",
+        "publisher": "Agriculture and Agri-Food Canada",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-23"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nong-dan-hoc-cach-giu-ma-so-vung-trong-d846492.html",
+        "title": "Farmers learn to maintain growing-area codes",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-22",
+        "accessed_at": "2026-12-23"
+      },
+      {
+        "url": "https://baosonla.vn/kinh-te/day-manh-san-xuat-nong-nghiep-gan-voi-che-bien-yOcStAidg.html",
+        "title": "Connecting agricultural production and processing in Van Ho",
+        "publisher": "Son La newspaper",
+        "published_at": "2026-12-22",
+        "accessed_at": "2026-12-23"
+      },
+      {
+        "url": "https://news.ufl.edu/2026/12/ai-ag-camera-study/",
+        "title": "AI cameras guiding farm robots and image disruptions",
+        "publisher": "University of Florida",
+        "accessed_at": "2026-12-23"
+      },
+      {
+        "url": "https://agriculture.canada.ca/en/agri-info/meet-sami-quebec-robot-harvesting-fresh-produce",
+        "title": "Meet SAMI: The Quebec robot harvesting fresh produce",
+        "publisher": "Agriculture and Agri-Food Canada",
+        "published_at": "2026-12-09",
+        "accessed_at": "2026-12-23"
+      }
+    ]
+  }
+}

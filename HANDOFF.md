@@ -24,6 +24,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 23/12, gồm gói nguồn Việt–Anh, biểu đồ số lượt tập huấn và overlay tiếng Trung `public/i18n/zh/agritech.zh.json`; dùng worktree riêng để giữ nguyên các tệp đang sửa ở worktree chính.
+
 - [x] 2026-12-22 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 22/12 với dữ liệu nguồn, nội dung Việt–Anh và overlay tiếng Trung tại `public/i18n/zh/agritech.zh.json`; thực hiện trong worktree riêng để giữ nguyên metadata bệnh cây và `artifacts/` ở worktree dùng chung.
 
 - [x] 2026-12-21 · Codex · Hoàn thiện hai bản tin Nông nghiệp Công nghệ cao ngày 21/12 và tuần ISO 51 (14–20/12), gồm gói nguồn, nội dung xuất bản và bản dịch tiếng Trung trong `public/i18n/zh/agritech.zh.json`; thực hiện trong worktree riêng để giữ nguyên metadata bệnh cây ở worktree dùng chung.
