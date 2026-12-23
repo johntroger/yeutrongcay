@@ -28,7 +28,10 @@ dist-ssr
 .env.*
 !.env.example
 api/config.php
-storage/*.jsonl
+storage/
+
+# Generated at build for search engine crawlers
+api/bot_content/
 
 # Temporary uploads / scratch
 uploads/*

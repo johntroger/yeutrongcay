@@ -141,9 +141,42 @@ if ($pdo && ytcNeedsSchemaBootstrap('garden_v7')) {
     }
 }
 
+// Nới item_type: ENUM cũ thiếu 'seeds' nên hạt giống thu hoạch không lưu được
+if ($pdo && ytcNeedsSchemaBootstrap('garden_v8')) {
+    try {
+        $pdo->exec("ALTER TABLE user_inventory MODIFY COLUMN item_type VARCHAR(20) NOT NULL");
+        ytcMarkSchemaBootstrapped('garden_v8');
+    } catch (PDOException $e) {
+        error_log('garden_v8 schema error: ' . $e->getMessage());
+    }
+}
+
+/** Chậu cây thuộc vườn của người dùng, hoặc dừng với 404 */
+function requireOwnedPlant(PDO $pdo, string $plantId, string $userId): array {
+    $stmt = $pdo->prepare("SELECT gp.* FROM garden_plants gp
+        JOIN gardens g ON gp.garden_id = g.id
+        WHERE gp.id = :pid AND g.user_id = :uid LIMIT 1");
+    $stmt->execute([':pid' => $plantId, ':uid' => $userId]);
+    $plant = $stmt->fetch(PDO::FETCH_ASSOC);
+    if (!$plant) {
+        $msg = 'Không tìm thấy chậu cây trong vườn của bạn';
+        ytcJsonError(404, $msg, ['error' => $msg, 'code' => 'plant_not_owned']);
+    }
+    return $plant;
+}
+
+function gardenHearts(PDO $pdo, string $userId): int {
+    $stmt = $pdo->prepare("SELECT COALESCE(SUM(points), 0) + 50 FROM user_events WHERE user_id = :uid");
+    $stmt->execute([':uid' => $userId]);
+    return (int)$stmt->fetchColumn();
+}
+
+// Vườn trên máy chủ chỉ dành cho thành viên đã đăng nhập; khách lưu vườn trên trình duyệt của mình
+$member = ytcRequireUser();
+$userId = $member['uid'];
+
 // Xử lý GET: Lấy thông tin vườn và danh sách cây + nhật ký
 if ($_SERVER['REQUEST_METHOD'] === 'GET') {
-    $userId = trim($_GET['user_id'] ?? 'usr-local-me');
     $plantId = trim($_GET['plant_id'] ?? '');
 
     if (!$pdo) {
@@ -263,6 +296,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
 
         // 3. Lấy danh sách nhật ký hình ảnh
         if (!empty($plantId)) {
+            requireOwnedPlant($pdo, $plantId, $userId);
             $diaryStmt = $pdo->prepare("SELECT * FROM plant_diaries WHERE garden_plant_id = :plant_id AND status = 'visible' ORDER BY entry_date DESC, created_at DESC");
             $diaryStmt->execute([':plant_id' => $plantId]);
         } else {
@@ -335,12 +369,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         ], JSON_UNESCAPED_UNICODE);
         exit;
     } catch (PDOException $e) {
-        http_response_code(500);
-        echo json_encode([
-            'success' => false,
-            'error' => 'Lỗi truy vấn vườn: ' . $e->getMessage()
-        ], JSON_UNESCAPED_UNICODE);
-        exit;
+        ytcServerError('Garden query', $e, 'Chưa tải được dữ liệu vườn.');
     }
 }
 
@@ -364,6 +393,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     $action = $_GET['action'] ?? $input['action'] ?? '';
+    if (!ytcCheckRateLimit('garden_write', 240, 600, $userId)) {
+        ytcJsonError(429, 'Bạn thao tác quá nhanh. Vui lòng thử lại sau vài phút.', ['error' => 'Bạn thao tác quá nhanh. Vui lòng thử lại sau vài phút.']);
+    }
+    ytcLockUser($userId);
+    ytcEnsureRewardSchema($pdo);
 
     // Hành động 1: Cập nhật hồ sơ vườn
     if ($action === 'update_garden') {
@@ -380,21 +414,28 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
-            $stmt = $pdo->prepare("UPDATE gardens SET garden_name = :name, garden_type = :type, city = :city, description = :desc WHERE id = :id");
+            $stmt = $pdo->prepare("UPDATE gardens SET garden_name = :name, garden_type = :type, city = :city, description = :desc WHERE id = :id AND user_id = :uid");
             $stmt->execute([
                 ':name' => htmlspecialchars($gardenName, ENT_QUOTES, 'UTF-8'),
                 ':type' => $gardenType,
                 ':city' => htmlspecialchars($city, ENT_QUOTES, 'UTF-8'),
                 ':desc' => htmlspecialchars($desc, ENT_QUOTES, 'UTF-8'),
-                ':id' => $gardenId
+                ':id' => $gardenId,
+                ':uid' => $userId
             ]);
+            if ($stmt->rowCount() === 0) {
+                // MySQL trả 0 cả khi dữ liệu không đổi nên phải kiểm tra lại quyền sở hữu
+                $own = $pdo->prepare("SELECT 1 FROM gardens WHERE id = :id AND user_id = :uid");
+                $own->execute([':id' => $gardenId, ':uid' => $userId]);
+                if (!$own->fetchColumn()) {
+                    ytcJsonError(403, 'Bạn không có quyền sửa vườn này', ['error' => 'Bạn không có quyền sửa vườn này']);
+                }
+            }
 
             echo json_encode(['success' => true, 'message' => 'Cập nhật vườn thành công'], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
@@ -402,7 +443,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($action === 'add_plant') {
         $plantId = !empty($input['id']) ? trim($input['id']) : 'gp-' . uniqid();
         $gardenId = trim($input['garden_id'] ?? '');
-        $userId = trim($input['user_id'] ?? '');
         $refPlantId = trim($input['plant_id'] ?? '');
         $customName = trim($input['custom_name'] ?? '');
         $speciesName = trim($input['species_name'] ?? '');
@@ -415,8 +455,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         $notes = trim($input['notes'] ?? '');
 
-        // Tự động tìm hoặc tạo vườn cho người dùng nếu có user_id
-        if (!empty($userId)) {
+        // Luôn dùng vườn của người đang đăng nhập, bỏ qua garden_id gửi lên
+        try {
             $userGardenStmt = $pdo->prepare("SELECT id FROM gardens WHERE user_id = :user_id LIMIT 1");
             $userGardenStmt->execute([':user_id' => $userId]);
             $ug = $userGardenStmt->fetch(PDO::FETCH_ASSOC);
@@ -434,6 +474,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ]);
                 $gardenId = $defaultGardenId;
             }
+        } catch (PDOException $e) {
+            ytcServerError('Garden add_plant lookup', $e);
         }
 
         $wateringInterval = intval($input['watering_interval_days'] ?? 2);
@@ -450,6 +492,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
+            $dup = $pdo->prepare("SELECT garden_id FROM garden_plants WHERE id = :id LIMIT 1");
+            $dup->execute([':id' => $plantId]);
+            $existingGarden = $dup->fetchColumn();
+            if ($existingGarden !== false && $existingGarden !== $gardenId) {
+                // Mã chậu đã thuộc vườn khác (ví dụ cây mẫu gp-01): không ghi đè, cấp mã riêng và cố định cho người gọi
+                $plantId = 'gp-' . substr(sha1($userId . '|' . $plantId), 0, 24);
+            }
             $stmt = $pdo->prepare("INSERT INTO garden_plants (
                 id, garden_id, plant_id, custom_name, species_name,
                 planted_date, pot_type, current_status, cover_image_url, notes,
@@ -512,9 +561,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
@@ -522,7 +569,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($action === 'add_diary') {
         $diaryId = !empty($input['id']) ? trim($input['id']) : 'dir-' . uniqid();
         $gardenPlantId = trim($input['garden_plant_id'] ?? '');
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $entryDate = trim($input['entry_date'] ?? date('Y-m-d'));
         $stage = trim($input['stage'] ?? 'Đang sinh trưởng');
         $note = trim($input['note'] ?? '');
@@ -538,13 +584,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
+            requireOwnedPlant($pdo, $gardenPlantId, $userId);
             $stmt = $pdo->prepare("INSERT INTO plant_diaries (
                 id, garden_plant_id, user_id, entry_date, stage,
                 note, image_url, image_sha256, metrics_json, status
             ) VALUES (
                 :id, :garden_plant_id, :user_id, :entry_date, :stage,
                 :note, :image_url, :image_sha256, :metrics_json, 'visible'
-            )");
+            ) ON DUPLICATE KEY UPDATE id = id");
 
             $stmt->execute([
                 ':id' => $diaryId,
@@ -576,9 +623,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
@@ -596,6 +641,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
+            requireOwnedPlant($pdo, $plantId, $userId);
             if ($careType === 'water') {
                 $stmt = $pdo->prepare("UPDATE garden_plants SET last_watered_at = :date WHERE id = :id");
                 $stmt->execute([':date' => $date, ':id' => $plantId]);
@@ -612,7 +658,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $diaryStmt->execute([
                     ':id' => $diaryId,
                     ':plant_id' => $plantId,
-                    ':user_id' => $input['user_id'] ?? 'usr-local-me',
+                    ':user_id' => $userId,
                     ':date' => $date,
                     ':stage' => $careType === 'water' ? 'Tưới nước định kỳ' : 'Bón phân hữu cơ',
                     ':note' => htmlspecialchars($note, ENT_QUOTES, 'UTF-8')
@@ -627,9 +673,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
@@ -643,6 +687,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
+            requireOwnedPlant($pdo, $plantId, $userId);
             $stmt = $pdo->prepare("DELETE FROM garden_plants WHERE id = :id");
             $stmt->execute([':id' => $plantId]);
 
@@ -652,9 +697,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             echo json_encode(['success' => true, 'message' => 'Đã xóa chậu cây khỏi vườn'], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
@@ -668,15 +711,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
-            $stmt = $pdo->prepare("DELETE FROM plant_diaries WHERE id = :id");
-            $stmt->execute([':id' => $diaryId]);
+            $stmt = $pdo->prepare("DELETE d FROM plant_diaries d
+                JOIN garden_plants p ON p.id = d.garden_plant_id
+                JOIN gardens g ON g.id = p.garden_id
+                WHERE d.id = :id AND g.user_id = :uid");
+            $stmt->execute([':id' => $diaryId, ':uid' => $userId]);
+            if ($stmt->rowCount() === 0) {
+                ytcJsonError(404, 'Không tìm thấy mốc nhật ký trong vườn của bạn', ['error' => 'Không tìm thấy mốc nhật ký trong vườn của bạn', 'code' => 'diary_not_owned']);
+            }
 
             echo json_encode(['success' => true, 'message' => 'Đã xóa mốc nhật ký'], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
@@ -686,9 +733,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     // Hành động 7: Đổi Tim lấy vật phẩm sinh thái (Eco-Supply Shop)
     if ($action === 'buy_item') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $itemType = trim($input['item_type'] ?? '');
-        $quantity = max(1, (int)($input['quantity'] ?? 1));
+        $quantity = max(1, min(99, (int)($input['quantity'] ?? 1)));
 
         $itemPrices = [
             'water' => 10,
@@ -708,10 +754,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         try {
             // Kiểm tra số dư Tim trên server
-            $sumStmt = $pdo->prepare("SELECT COALESCE(SUM(points), 0) + 50 as total FROM user_events WHERE user_id = :uid");
-            $sumStmt->execute([':uid' => $userId]);
-            $sumRow = $sumStmt->fetch(PDO::FETCH_ASSOC);
-            $currentHearts = $sumRow ? (int)$sumRow['total'] : 50;
+            $currentHearts = gardenHearts($pdo, $userId);
 
             if ($currentHearts < $totalCost) {
                 http_response_code(400);
@@ -724,6 +767,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             }
 
+            $pdo->beginTransaction();
             // Ghi nhận sự kiện trừ điểm Tim
             $evStmt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json) 
                 VALUES (:uid, 'spend_heart_shop', :pts, :ref, :meta)");
@@ -737,12 +781,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             // Cộng vật phẩm vào túi đồ
             $invStmt = $pdo->prepare("INSERT INTO user_inventory (user_id, item_type, quantity) 
                 VALUES (:uid, :type, :qty) 
-                ON DUPLICATE KEY UPDATE quantity = quantity + :qty");
+                ON DUPLICATE KEY UPDATE quantity = quantity + VALUES(quantity)");
             $invStmt->execute([
                 ':uid' => $userId,
                 ':type' => $itemType,
                 ':qty' => $quantity
             ]);
+            $pdo->commit();
 
             // Lấy số lượng mới
             $getQtyStmt = $pdo->prepare("SELECT quantity FROM user_inventory WHERE user_id = :uid AND item_type = :type");
@@ -758,15 +803,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động: Thu mua hạt giống đổi Tim hoặc EXP (Eco-Supply Shop)
     if ($action === 'sell_seeds') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $quantity = max(1, (int)($input['quantity'] ?? 1));
         $rewardType = trim($input['reward_type'] ?? 'hearts'); // 'hearts' | 'exp'
 
@@ -786,6 +828,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             }
 
+            $pdo->beginTransaction();
             // Trừ hạt giống
             $updSeed = $pdo->prepare("UPDATE user_inventory SET quantity = quantity - :qty WHERE user_id = :uid AND item_type = 'seeds'");
             $updSeed->execute([':qty' => $quantity, ':uid' => $userId]);
@@ -805,10 +848,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     VALUES (:uid, 'sell_seeds_exp', :pts, 'seeds', :meta)");
                 $evStmt->execute([
                     ':uid' => $userId,
-                    ':pts' => $rewardPoints,
+                    ':pts' => 0, // Đổi EXP: chỉ ghi nhật ký, không cộng vào số dư Tim
                     ':meta' => json_encode(['quantity' => $quantity], JSON_UNESCAPED_UNICODE)
                 ]);
             }
+
+            $pdo->commit();
 
             echo json_encode([
                 'success' => true,
@@ -818,15 +863,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 8: Chăm sóc cây tương tác (Tưới nước, Bón phân, Tắm nắng, Xới đất, Xịt thảo mộc)
     if ($action === 'care_gamified') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $plantId = trim($input['plant_id'] ?? '');
         $careAction = trim($input['care_action'] ?? 'water');
 
@@ -839,17 +881,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         try {
             // 1. Kiểm tra quyền sở hữu chậu cây
-            $plantStmt = $pdo->prepare("SELECT gp.* FROM garden_plants gp 
-                JOIN gardens g ON gp.garden_id = g.id 
-                WHERE gp.id = :pid AND g.user_id = :uid LIMIT 1");
-            $plantStmt->execute([':pid' => $plantId, ':uid' => $userId]);
-            $plant = $plantStmt->fetch(PDO::FETCH_ASSOC);
-
-            if (!$plant) {
-                http_response_code(404);
-                echo json_encode(['success' => false, 'error' => 'Không tìm thấy chậu cây hoặc bạn không có quyền chăm sóc'], JSON_UNESCAPED_UNICODE);
-                exit;
-            }
+            $plant = requireOwnedPlant($pdo, $plantId, $userId);
 
             // 2. Kiểm tra vật phẩm trong túi đồ
             $checkInvStmt = $pdo->prepare("SELECT quantity FROM user_inventory WHERE user_id = :uid AND item_type = :type");
@@ -882,6 +914,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             }
 
+            $pdo->beginTransaction();
             // 4. Trừ 1 vật phẩm trong túi đồ
             $decInvStmt = $pdo->prepare("UPDATE user_inventory SET quantity = quantity - 1 WHERE user_id = :uid AND item_type = :type");
             $decInvStmt->execute([':uid' => $userId, ':type' => $careAction]);
@@ -943,8 +976,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $updPlantStmt = $pdo->prepare("UPDATE garden_plants SET 
                 moisture_level = :m, nutrient_level = :n, sunlight_level = :s, soil_level = :sl,
                 health_score = :h, growth_exp = :e, growth_stage = :stg, current_status = :st,
-                last_watered_at = CASE WHEN :act = 'water' THEN :today ELSE last_watered_at END,
-                last_fertilized_at = CASE WHEN :act = 'fertilizer' THEN :today ELSE last_fertilized_at END,
+                last_watered_at = CASE WHEN :act1 = 'water' THEN :today1 ELSE last_watered_at END,
+                last_fertilized_at = CASE WHEN :act2 = 'fertilizer' THEN :today2 ELSE last_fertilized_at END,
                 last_evaluated_at = NOW()
                 WHERE id = :id");
             $updPlantStmt->execute([
@@ -956,8 +989,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':e' => $newExp,
                 ':stg' => $newStage,
                 ':st' => $status,
-                ':act' => $careAction,
-                ':today' => $today,
+                ':act1' => $careAction,
+                ':today1' => $today,
+                ':act2' => $careAction,
+                ':today2' => $today,
                 ':id' => $plantId
             ]);
 
@@ -985,6 +1020,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ]);
             }
 
+            $pdo->commit();
+
             echo json_encode([
                 'success' => true,
                 'message' => $isLevelUp ? "🎉 Chúc mừng! Cây đã thăng lên Cấp {$newStage}!" : "Chăm sóc thành công (+{$expBoost} EXP)!",
@@ -1006,15 +1043,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 9: Chăm sóc toàn vườn 1-Click (Tưới nước hoặc Tắm nắng hàng loạt)
     if ($action === 'batch_care') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $actionType = in_array($input['action_type'] ?? '', ['water', 'sunlight']) ? $input['action_type'] : 'water';
 
         try {
@@ -1076,15 +1110,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 10: Yêu cầu Voucher đúc NFT On-Chain Thật (EIP-712 Pre-Check)
     if ($action === 'request_mint_voucher') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $plantId = trim($input['plant_id'] ?? '');
         $recipient = trim($input['recipient_address'] ?? '');
 
@@ -1095,16 +1126,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
-            // Kiểm tra chậu cây
-            $stmt = $pdo->prepare("SELECT * FROM garden_plants WHERE id = :id LIMIT 1");
-            $stmt->execute([':id' => $plantId]);
-            $plant = $stmt->fetch(PDO::FETCH_ASSOC);
-
-            if (!$plant) {
-                http_response_code(404);
-                echo json_encode(['success' => false, 'error' => 'Không tìm thấy chậu cây'], JSON_UNESCAPED_UNICODE);
-                exit;
-            }
+            $plant = requireOwnedPlant($pdo, $plantId, $userId);
 
             if (!empty($plant['passport_token_id'])) {
                 http_response_code(400);
@@ -1179,20 +1201,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 11: Xác nhận kết quả đúc NFT on-chain thành công
     if ($action === 'confirm_nft_mint') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $plantId = trim($input['plant_id'] ?? '');
         $txHash = trim($input['tx_hash'] ?? '');
         $tokenId = trim($input['token_id'] ?? '');
 
-        if (empty($plantId) || empty($txHash) || empty($tokenId)) {
+        if (empty($plantId) || !preg_match('/^0x[a-fA-F0-9]{64}$/', $txHash) || !preg_match('/^[0-9]{1,50}$/', ltrim($tokenId, '#'))) {
             http_response_code(400);
             echo json_encode(['success' => false, 'error' => 'Thiếu mã băm giao dịch hoặc Token ID'], JSON_UNESCAPED_UNICODE);
             exit;
@@ -1200,9 +1219,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         try {
             // Chống trục lợi: Kiểm tra xem cây đã đúc NFT trước đó chưa
-            $chkPlant = $pdo->prepare("SELECT passport_token_id FROM garden_plants WHERE id = :pid LIMIT 1");
-            $chkPlant->execute([':pid' => $plantId]);
-            $existPlant = $chkPlant->fetch(PDO::FETCH_ASSOC);
+            $existPlant = requireOwnedPlant($pdo, $plantId, $userId);
             if (!empty($existPlant['passport_token_id'])) {
                 echo json_encode([
                     'success' => true,
@@ -1213,6 +1230,24 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ], JSON_UNESCAPED_UNICODE);
                 exit;
             }
+
+            // Phải có phiếu đúc do máy chủ cấp cho đúng người, đúng chậu cây (đã kiểm tra giai đoạn 5 và 3 ảnh nhật ký)
+            $voucherStmt = $pdo->prepare("SELECT nonce FROM nft_mint_vouchers
+                WHERE user_id = :uid AND garden_plant_id = :pid AND is_claimed = 0
+                AND created_at > DATE_SUB(NOW(), INTERVAL 24 HOUR) ORDER BY created_at DESC LIMIT 1");
+            $voucherStmt->execute([':uid' => $userId, ':pid' => $plantId]);
+            $nonce = $voucherStmt->fetchColumn();
+            if (!$nonce) {
+                $msg = 'Chưa có phiếu đúc hợp lệ cho chậu cây này';
+                ytcJsonError(403, $msg, ['error' => $msg]);
+            }
+            $usedTx = $pdo->prepare("SELECT COUNT(*) FROM garden_plants WHERE passport_tx_hash = :tx");
+            $usedTx->execute([':tx' => $txHash]);
+            if ((int)$usedTx->fetchColumn() > 0) {
+                $msg = 'Giao dịch này đã được dùng cho một chậu cây khác';
+                ytcJsonError(409, $msg, ['error' => $msg]);
+            }
+            $pdo->prepare("UPDATE nft_mint_vouchers SET is_claimed = 1 WHERE nonce = :nonce")->execute([':nonce' => $nonce]);
 
             $stmt = $pdo->prepare("UPDATE garden_plants SET 
                 passport_token_id = :tid,
@@ -1227,14 +1262,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':pid' => $plantId
             ]);
 
-            // Thưởng lớn +100 Tim vào user_events vì đã đúc thành công NFT on-chain
-            $evStmt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json)
-                VALUES (:uid, 'share_seed', 100, :pid, :meta)");
-            $evStmt->execute([
-                ':uid' => $userId,
-                ':pid' => $plantId,
-                ':meta' => json_encode(['tx_hash' => $txHash, 'token_id' => $tokenId], JSON_UNESCAPED_UNICODE)
-            ]);
+            // Thưởng +100 Tim, mỗi chậu cây và mỗi giao dịch một lần
+            ytcAwardPoints($pdo, $userId, 'nft_mint', 100, $plantId, ['tx_hash' => $txHash, 'token_id' => $tokenId], 'nft_mint:' . $plantId, 3);
 
             echo json_encode([
                 'success' => true,
@@ -1245,15 +1274,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 12: Thu hoạch vụ mùa (Harvest Crop)
     if ($action === 'harvest_crop') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $plantId = trim($input['plant_id'] ?? '');
 
         if (empty($plantId)) {
@@ -1263,15 +1289,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         try {
-            $stmt = $pdo->prepare("SELECT * FROM garden_plants WHERE id = :id LIMIT 1");
-            $stmt->execute([':id' => $plantId]);
-            $plant = $stmt->fetch(PDO::FETCH_ASSOC);
-
-            if (!$plant) {
-                http_response_code(404);
-                echo json_encode(['success' => false, 'error' => 'Không tìm thấy chậu cây'], JSON_UNESCAPED_UNICODE);
-                exit;
-            }
+            $plant = requireOwnedPlant($pdo, $plantId, $userId);
 
             $stage = (int)($plant['growth_stage'] ?? 1);
             if ($stage < 5) {
@@ -1280,16 +1298,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             }
 
-            // Thưởng lớn +120 Tim vào user_events
-            $rewardHearts = 120;
-            $evStmt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json)
-                VALUES (:uid, 'share_seed', :pts, :pid, :meta)");
-            $evStmt->execute([
-                ':uid' => $userId,
-                ':pts' => $rewardHearts,
-                ':pid' => $plantId,
-                ':meta' => json_encode(['harvest_date' => date('Y-m-d')], JSON_UNESCAPED_UNICODE)
-            ]);
+            // Thưởng +120 Tim, tối đa 5 lần/ngày
+            $pdo->beginTransaction();
+            $rewardHearts = ytcAwardPoints($pdo, $userId, 'harvest_crop', 120, $plantId, ['harvest_date' => date('Y-m-d')], null, 5) ? 120 : 0;
 
             // Ghi nhật ký thu hoạch
             $logStmt = $pdo->prepare("INSERT INTO garden_harvest_logs (id, garden_plant_id, user_id, harvest_date, reward_hearts, notes)
@@ -1314,8 +1325,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             // Tặng Hạt giống vào túi đồ (item_type = 'seeds')
             $bonusSeeds = $pdo->prepare("INSERT INTO user_inventory (user_id, item_type, quantity)
-                VALUES (:uid, 'seeds', :sqty) ON DUPLICATE KEY UPDATE quantity = quantity + :sqty2");
-            $bonusSeeds->execute([':uid' => $userId, ':sqty' => $seedCount, ':sqty2' => $seedCount]);
+                VALUES (:uid, 'seeds', :sqty) ON DUPLICATE KEY UPDATE quantity = quantity + VALUES(quantity)");
+            $bonusSeeds->execute([':uid' => $userId, ':sqty' => $seedCount]);
 
             // Tặng 1 Túi Phân Hữu Cơ vào túi đồ
             $bonusInv = $pdo->prepare("INSERT INTO user_inventory (user_id, item_type, quantity)
@@ -1333,6 +1344,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':id' => $plantId
             ]);
 
+            $pdo->commit();
+
             echo json_encode([
                 'success' => true,
                 'message' => "🧺 Thu hoạch thành công! Bạn nhận được +{$seedCount} Hạt Giống, +{$rewardHearts} Tim và 1 Túi Phân Hữu Cơ thưởng!",
@@ -1342,18 +1355,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 12.1: Nhận Giọt Sương Sớm Mai (+15 Tim) - Chống trục lợi: Chỉ nhận 1 lần / ngày
     if ($action === 'claim_daily_dew') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         try {
             $checkStmt = $pdo->prepare("SELECT id FROM user_events 
-                WHERE user_id = :uid AND event_type = 'daily_dew' AND DATE(created_at) = CURRENT_DATE() LIMIT 1");
+                WHERE user_id = :uid AND event_type = 'daily_dew' AND created_at >= CURDATE() LIMIT 1");
             $checkStmt->execute([':uid' => $userId]);
             if ($checkStmt->fetch()) {
                 http_response_code(400);
@@ -1365,19 +1375,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             }
 
-            // Ghi nhận sự kiện nhận sương +15 Tim
-            $evStmt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json)
-                VALUES (:uid, 'daily_dew', 15, :today, :meta)");
-            $evStmt->execute([
-                ':uid' => $userId,
-                ':today' => date('Y-m-d'),
-                ':meta' => json_encode(['action' => 'morning_dew_checkin'], JSON_UNESCAPED_UNICODE)
-            ]);
-
-            // Tính lại tổng số dư Tim
-            $sumStmt = $pdo->prepare("SELECT COALESCE(SUM(points), 0) + 50 as total FROM user_events WHERE user_id = :uid");
-            $sumStmt->execute([':uid' => $userId]);
-            $newHearts = (int)($sumStmt->fetch(PDO::FETCH_ASSOC)['total'] ?? 65);
+            if (!ytcAwardPoints($pdo, $userId, 'daily_dew', 15, date('Y-m-d'), ['action' => 'morning_dew_checkin'], null, 1)) {
+                ytcJsonError(500, 'Chưa ghi nhận được phần thưởng. Vui lòng thử lại.', ['error' => 'Chưa ghi nhận được phần thưởng. Vui lòng thử lại.']);
+            }
+            $newHearts = gardenHearts($pdo, $userId);
 
             echo json_encode([
                 'success' => true,
@@ -1387,18 +1388,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 12.2: Nhận Thưởng Nhiệm Vụ Nông Vụ (+5 Tim) - Chống trục lợi: Khóa vĩnh viễn theo task_key
     if ($action === 'claim_seasonal_task') {
-        $userId = trim($input['user_id'] ?? 'usr-local-me');
         $taskKey = trim($input['task_key'] ?? '');
 
-        if (empty($taskKey)) {
+        // Khóa nhiệm vụ do lịch nông vụ sinh ra: tháng_miền_thứ tự
+        if (!preg_match('/^(1[0-2]|[1-9])_(north|central|south)_[0-9]$/', $taskKey)) {
             http_response_code(400);
             echo json_encode(['success' => false, 'error' => 'Thiếu mã khóa nhiệm vụ nông vụ'], JSON_UNESCAPED_UNICODE);
             exit;
@@ -1420,19 +1419,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 exit;
             }
 
-            // Ghi nhận thưởng +5 Tim duy nhất 1 lần
-            $evStmt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json)
-                VALUES (:uid, 'seasonal_task', 5, :key, :meta)");
-            $evStmt->execute([
-                ':uid' => $userId,
-                ':key' => $taskKey,
-                ':meta' => json_encode(['task_key' => $taskKey, 'claimed_at' => date('Y-m-d H:i:s')], JSON_UNESCAPED_UNICODE)
-            ]);
-
-            // Tính lại tổng số dư Tim
-            $sumStmt = $pdo->prepare("SELECT COALESCE(SUM(points), 0) + 50 as total FROM user_events WHERE user_id = :uid");
-            $sumStmt->execute([':uid' => $userId]);
-            $newHearts = (int)($sumStmt->fetch(PDO::FETCH_ASSOC)['total'] ?? 55);
+            // +5 Tim, mỗi nhiệm vụ một lần, tối đa 10 nhiệm vụ/ngày
+            if (!ytcAwardPoints($pdo, $userId, 'seasonal_task', 5, $taskKey, ['task_key' => $taskKey], null, 10)) {
+                echo json_encode([
+                    'success' => true,
+                    'already_claimed' => false,
+                    'points_added' => 0,
+                    'message' => 'Hôm nay bạn đã nhận đủ thưởng nông vụ. Mai quay lại nhé!'
+                ], JSON_UNESCAPED_UNICODE);
+                exit;
+            }
+            $newHearts = gardenHearts($pdo, $userId);
 
             echo json_encode([
                 'success' => true,
@@ -1443,32 +1440,22 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 
     // Hành động 13: Đồng bộ dữ liệu Khách khi Đăng Nhập (Three-Way Merge)
     if ($action === 'sync_guest_data') {
-        $userId = trim($input['user_id'] ?? '');
         $localInv = $input['local_inventory'] ?? [];
-        $localPlants = $input['local_plants'] ?? [];
-
-        if (empty($userId)) {
-            http_response_code(400);
-            echo json_encode(['success' => false, 'error' => 'Thiếu User ID đăng nhập'], JSON_UNESCAPED_UNICODE);
-            exit;
-        }
 
         try {
-            // Merge kho đồ: cộng dồn số lượng local vào DB
-            if (is_array($localInv)) {
+            // Gộp kho đồ của khách đúng một lần cho mỗi tài khoản, mỗi loại tối đa 10 vật phẩm
+            if (is_array($localInv) && ytcClaimOnce($pdo, $userId, 'guest_sync')) {
                 foreach ($localInv as $type => $qty) {
-                    $qty = max(0, (int)$qty);
+                    $qty = max(0, min(10, (int)$qty));
                     if ($qty > 0 && in_array($type, ['water', 'fertilizer', 'soil', 'sunlight', 'spray'])) {
                         $mStmt = $pdo->prepare("INSERT INTO user_inventory (user_id, item_type, quantity)
-                            VALUES (:uid, :type, :qty) ON DUPLICATE KEY UPDATE quantity = quantity + :qty");
+                            VALUES (:uid, :type, :qty) ON DUPLICATE KEY UPDATE quantity = quantity + VALUES(quantity)");
                         $mStmt->execute([':uid' => $userId, ':type' => $type, ':qty' => $qty]);
                     }
                 }
@@ -1480,9 +1467,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], JSON_UNESCAPED_UNICODE);
             exit;
         } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => $e->getMessage()], JSON_UNESCAPED_UNICODE);
-            exit;
+            ytcServerError("Garden {$action}", $e);
         }
     }
 

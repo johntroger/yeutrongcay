@@ -22,6 +22,7 @@ async function loadFirestore() {
 }
 import type { NftAssetClass, PlantCategory } from '../types/index.ts';
 import { inferNftClassFromPassport } from '../config/ecosystemRegistry.ts';
+import { authPostJson, hasMemberSession, notifySaveError, saveErrorText } from './authFetch.ts';
 
 export interface RegisteredPlantPassport {
   id: string;
@@ -228,6 +229,20 @@ const DEFAULT_SEED_REGISTRY: RegisteredPlantPassport[] = [
 
 let hasCloudSynced = false;
 let cloudSyncScheduled = false;
+
+/** Ghi lên sổ cái công khai bằng tài khoản đã đăng nhập; khách chỉ lưu trên máy */
+async function postPassportApi(body: Record<string, unknown>): Promise<boolean> {
+  if (!hasMemberSession()) return false;
+  try {
+    const res = await authPostJson('/api/passports.php', body, { requireUser: true });
+    const json = await res.json().catch(() => ({}));
+    if (res.ok && json.success) return true;
+    notifySaveError(saveErrorText(json.error || json.message));
+  } catch {
+    notifySaveError();
+  }
+  return false;
+}
 
 export const plantPassportRegistryService = {
   /**
@@ -605,13 +620,6 @@ export const plantPassportRegistryService = {
     const mergedList = this.deduplicatePassports(collected);
     localStorage.setItem(REGISTRY_STORAGE_KEY, JSON.stringify(mergedList));
 
-    // Đẩy ngược danh sách đã chuẩn hóa lên Plesk Public API để mọi khách ẩn danh đều nhận được
-    fetch('/api/passports.php', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'sync_passports', passports: mergedList })
-    }).catch(() => {});
-
     window.dispatchEvent(new CustomEvent('ytc_passport_registry_updated'));
     return mergedList;
   },
@@ -621,11 +629,7 @@ export const plantPassportRegistryService = {
    */
   async uploadToCloud(passport: RegisteredPlantPassport): Promise<void> {
     // 1. Ghi lên Plesk Public API (phục vụ khách không đăng nhập)
-    fetch('/api/passports.php', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'save_passport', passport })
-    }).catch(() => {});
+    await postPassportApi({ action: 'save_passport', passport });
 
     // 2. Ghi lên Firestore Cloud
     const fs = await loadFirestore().catch(() => null);
@@ -1023,6 +1027,7 @@ export const plantPassportRegistryService = {
       // ignore
     }
 
+    const renamedPassports: RegisteredPlantPassport[] = [];
     // Nếu người dùng đổi custom_handle, cập nhật creator_username trên các NFT của họ
     if (cleanCustomHandle !== current.original_handle) {
       const allPassports = this.getAllRegistrations();
@@ -1032,7 +1037,7 @@ export const plantPassportRegistryService = {
         if (pHandle === current.original_handle.toLowerCase()) {
           changed = true;
           const nextP = { ...p, creator_username: cleanCustomHandle };
-          this.uploadToCloud(nextP).catch(() => {});
+          renamedPassports.push(nextP);
           return nextP;
         }
         return p;
@@ -1043,11 +1048,13 @@ export const plantPassportRegistryService = {
     }
 
     // 1. Đồng bộ cấu hình hồ sơ lên Plesk Public Server API
-    fetch('/api/passports.php', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'save_profile', profile: updatedProfile })
-    }).catch(() => {});
+    // Hồ sơ đi trước: máy chủ phải biết tên mới rồi mới nhận hộ chiếu đứng tên đó
+    void postPassportApi({ action: 'save_profile', profile: updatedProfile }).then(async (saved) => {
+      if (!saved) return;
+      for (const passport of renamedPassports) {
+        await this.uploadToCloud(passport).catch(() => {});
+      }
+    });
 
     // 2. Đồng bộ cấu hình hồ sơ lên Firestore Cloud
     loadFirestore()

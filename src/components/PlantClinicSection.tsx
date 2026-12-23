@@ -20,6 +20,7 @@ import { INITIAL_CLINIC_QUESTIONS } from '../data/clinicCases.ts';
 import { SEED_PLANTS } from '../data/plants.ts';
 import { PLANT_DISEASES } from '../data/plantDiseases.ts';
 import { ORGANIC_RECIPES } from '../data/organicRecipes.ts';
+import { notifySaveError, saveErrorText } from '../services/authFetch.ts';
 import {
   addPlantDiaryEntry,
   getClinicQuestions,
@@ -450,6 +451,10 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         image_url: serverImg,
       });
 
+      if (!res.success) {
+        notifySaveError(saveErrorText(res.message));
+        return;
+      }
       if (res.data) {
         try {
           const existingRaw = localStorage.getItem('ytc_garden_diaries');
@@ -565,67 +570,31 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
     }
 
     setIsSubmittingCommunity(true);
-    const regionText = isEn
-      ? region === 'north'
-        ? 'Northern'
-        : region === 'central'
-        ? 'Central'
-        : 'Southern'
-      : region === 'north'
-      ? 'Miền Bắc'
-      : region === 'central'
-      ? 'Miền Trung'
-      : 'Miền Nam';
-
-    const symptomsText =
-      selectedSymptomLabels.join(', ') ||
-      (tx({ vi: "Dấu hiệu suy yếu chung", en: "General health decline", zh: "整体健康状况下降" }));
     const questionImages = photos.map((p) => p.serverUrl || '').filter(Boolean);
     const instantDiagnosisText = visionDiagnosis
       ? `${visionDiagnosis.disease_name} (${visionDiagnosis.confidence}%): ${visionDiagnosis.primary_cause}. ${tx({ vi: "Phác đồ", en: "Protocol", zh: "方案" })}: ${visionDiagnosis.organic_prescription.join('; ')}`
       : undefined;
 
     try {
-      const savedQ = await submitClinicQuestion({
+      const { question: savedQ, message: saveMessage } = await submitClinicQuestion({
         plant_name_hint: plantHint || (tx({ vi: "Chưa rõ loài", en: "Unknown species", zh: "未知物种" })),
         description,
         region,
         symptoms: selectedSymptomLabels,
-        user_id: currentUser?.id,
         user_name: currentUser?.name || (tx({ vi: "Bạn (Chủ Vườn)", en: "You (Gardener)", zh: "你 (园丁)" })),
         images: questionImages,
         ai_instant_diagnosis: instantDiagnosisText,
       });
 
-      if (savedQ) {
-        if (instantDiagnosisText && !savedQ.ai_instant_diagnosis) {
-          savedQ.ai_instant_diagnosis = instantDiagnosisText;
-        }
-        setQuestions((prev) => [savedQ, ...prev]);
-      } else {
-        const fallbackQ: ClinicQuestion = {
-          id: `case-${Date.now()}`,
-          user_id: currentUser?.id || 'usr-current',
-          user_name: currentUser?.name || (tx({ vi: "Bạn (Chủ Vườn)", en: "You (Gardener)", zh: "你 (园丁)" })),
-          title: isEn
-            ? `Plant (${plantHint || 'Potted plant'}) condition: ${symptomsText}`
-            : `Cây ${plantHint || 'cảnh'} gặp tình trạng: ${symptomsText}`,
-          description,
-          plant_name_hint: plantHint || (tx({ vi: "Chưa rõ loài", en: "Unknown species", zh: "未知物种" })),
-          region,
-          symptoms: selectedSymptomLabels,
-          images: questionImages,
-          ai_instant_diagnosis:
-            instantDiagnosisText ||
-            (isEn
-              ? `Preliminary AI Analysis (${regionText}): Exhibits ${symptomsText}. Check root drainage and apply organic Neem or Trichoderma protocol.`
-              : `Phân tích AI tức thì (${regionText}): Cây có dấu hiệu ${symptomsText}. Kiểm tra độ thoát nước đáy chậu và áp dụng phác đồ hữu cơ chuẩn H15.`),
-          answers: [],
-          status: 'visible',
-          created_at: tx({ vi: "Vừa xong", en: "Just now", zh: "刚刚" }),
-        };
-        setQuestions((prev) => [fallbackQ, ...prev]);
+      if (!savedQ) {
+        // Giữ nguyên nội dung đã nhập để người dùng gửi lại
+        notifySaveError(saveErrorText(saveMessage));
+        return;
       }
+      if (instantDiagnosisText && !savedQ.ai_instant_diagnosis) {
+        savedQ.ai_instant_diagnosis = instantDiagnosisText;
+      }
+      setQuestions((prev) => [savedQ, ...prev]);
 
       setActiveTab('community');
       handleResetScan();
@@ -637,6 +606,7 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
       localStorage.removeItem('ytc_clinic_hint');
     } catch (err) {
       console.warn('Submit clinic question error:', err);
+      notifySaveError();
     } finally {
       setIsSubmittingCommunity(false);
     }
@@ -662,29 +632,31 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
   };
 
   const handleVerifyAnswer = async (questionId: string, answerId: string) => {
-    let nextVerified = true;
-    setQuestions((prev) =>
-      prev.map((q) => {
-        if (q.id !== questionId) return q;
-        return {
-          ...q,
-          answers: q.answers.map((ans) => {
-            if (ans.id !== answerId) return ans;
-            nextVerified = !ans.is_verified;
-            return { ...ans, is_verified: nextVerified };
-          }),
-        };
-      })
-    );
-    verifyClinicAnswer({
+    const answer = questions.find((q) => q.id === questionId)?.answers.find((a) => a.id === answerId);
+    if (!answer) return;
+    const nextVerified = !answer.is_verified;
+    const setVerified = (value: boolean) =>
+      setQuestions((prev) =>
+        prev.map((q) =>
+          q.id === questionId
+            ? { ...q, answers: q.answers.map((a) => (a.id === answerId ? { ...a, is_verified: value } : a)) }
+            : q
+        )
+      );
+
+    setVerified(nextVerified);
+    const res = await verifyClinicAnswer({
       question_id: questionId,
       answer_id: answerId,
-      user_id: currentUser?.id,
       is_verified: nextVerified,
     });
+    if (!res.success) {
+      setVerified(!nextVerified);
+      notifySaveError(saveErrorText(res.message));
+    }
   };
 
-  const handleReplySubmit = async (questionId: string, content: string) => {
+  const handleReplySubmit = async (questionId: string, content: string): Promise<boolean> => {
     const modCheck = checkCommunityModeration(content);
     if (modCheck.isBlocked) {
       setModerationAlert({
@@ -692,13 +664,12 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
         reason: modCheck.reason || '',
         suggestion: modCheck.suggestion || '',
       });
-      return;
+      return false;
     }
 
     const res = await submitClinicAnswer({
       question_id: questionId,
       content,
-      user_id: currentUser?.id,
       author_name:
         currentUser?.name || (tx({ vi: "Bạn (Thành Viên)", en: "You (Community Member)", zh: "你 (社区成员)" })),
       author_badge:
@@ -728,7 +699,10 @@ export const PlantClinicSection: React.FC<PlantClinicSectionProps> = ({
           q.id === questionId ? { ...q, answers: [...q.answers, newAnswer] } : q
         )
       );
+      return true;
     }
+    notifySaveError(saveErrorText(res.message));
+    return false;
   };
 
   const handleOpenRecipeCalculator = (recipeId: string) => {

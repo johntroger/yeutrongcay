@@ -1,7 +1,7 @@
 <?php
 /**
  * CỔNG CẤP HẠN MỨC & KÝ HMAC TOKEN CHO AI THỊ GIÁC CỘNG ĐỒNG (CLOUDFLARE WORKERS AI)
- * - Chỉ thành viên đã đăng nhập (user_id hợp lệ) mới được cấp lượt
+ * - Chỉ thành viên đã đăng nhập (token Firebase hợp lệ) mới được cấp lượt
  * - Phân cấp lượt/ngày theo đúng 4 bậc Trái Tim (Hearts Standing) trong user_events:
  *     Bậc 1-2 (<150 điểm): 2 lượt/ngày
  *     Bậc 3 (150-299 điểm): 5 lượt/ngày
@@ -122,27 +122,26 @@ if ($method === 'POST') {
 }
 
 $action = trim((string)($method === 'POST' ? ($payload['action'] ?? 'issue_token') : ($_GET['action'] ?? 'quota')));
-$userId = trim((string)($method === 'POST' ? ($payload['user_id'] ?? '') : ($_GET['user_id'] ?? '')));
 
-// Kiểm tra user_id thành viên hợp lệ (từ chối khách / usr-local-me / chuỗi rỗng)
-if (
-    $userId === '' ||
-    $userId === 'usr-local-me' ||
-    strlen($userId) > 64 ||
-    !preg_match('/^[a-zA-Z0-9._:@-]+$/', $userId)
-) {
-    http_response_code(401);
-    echo json_encode([
-        'success' => false,
+// Danh tính lấy từ token đăng nhập đã xác minh, không nhận user_id do trình duyệt gửi lên
+$member = ytcCurrentUser();
+if (!$member) {
+    $unavailable = !empty($GLOBALS['ytc_auth_unavailable']);
+    ytcJsonError($unavailable ? 503 : 401, 'Cần đăng nhập.', [
         'authenticated' => false,
         'eligible' => false,
-        'error' => 'Vui lòng đăng nhập tài khoản thành viên để dùng AI Thị Giác Cộng Đồng.',
-    ], JSON_UNESCAPED_UNICODE);
-    exit;
+        'error' => $unavailable
+            ? 'Máy chủ tạm thời chưa xác minh được phiên đăng nhập. Vui lòng thử lại sau ít phút.'
+            : 'Vui lòng đăng nhập tài khoản thành viên để dùng AI Thị Giác Cộng Đồng.',
+    ]);
+}
+$userId = $member['uid'];
+if ($action === 'issue_token') {
+    ytcLockUser($userId); // Hai yêu cầu cùng lúc không vượt được hạn mức ngày
 }
 
 $today = gmdate('Y-m-d'); // Reset theo ngày UTC giống Cloudflare Neurons
-$clientIp = $_SERVER['HTTP_CF_CONNECTING_IP'] ?? ($_SERVER['REMOTE_ADDR'] ?? '0.0.0.0');
+$clientIp = ytcGetClientIp();
 $ipHash = hash('sha256', $clientIp . '|ytc_clinic_salt');
 
 $karmaPoints = clinicGetMemberPoints($pdo, $userId);
@@ -173,7 +172,7 @@ if ($action === 'quota' || $method === 'GET') {
 }
 
 // POST issue_token: cấp HMAC token ngắn hạn (60 giây)
-if ($hmacSecret === '' || strpos($hmacSecret, 'THAY_BANG_') === 0) {
+if (ytcIsPlaceholderSecret($hmacSecret)) {
     http_response_code(503);
     echo json_encode([
         'success' => false,
@@ -209,6 +208,9 @@ if ($userRemaining <= 0 || $ipRemaining <= 0) {
 }
 
 // Ghi nhận 1 lượt dùng vào DB
+if (!$pdo) {
+    ytcJsonError(503, 'Máy chủ đang bảo trì.', ['error' => 'Chưa cấp được lượt khám AI. Vui lòng thử lại sau ít phút.']);
+}
 if ($pdo) {
     try {
         $ins = $pdo->prepare('INSERT INTO clinic_ai_usage (usage_date, user_id, ip_hash, tier) VALUES (:d, :uid, :ip, :tier)');
@@ -219,7 +221,8 @@ if ($pdo) {
             ':tier' => $tierInfo['tier'],
         ]);
     } catch (Exception $e) {
-        error_log('Insert clinic_ai_usage error: ' . $e->getMessage());
+        // Không ghi được lượt dùng thì không cấp token, nếu không hạn mức ngày sẽ mất tác dụng
+        ytcServerError('Insert clinic_ai_usage', $e, 'Chưa cấp được lượt khám AI. Vui lòng thử lại sau ít phút.');
     }
 }
 

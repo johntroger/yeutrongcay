@@ -31,7 +31,18 @@ $ogLocale = $lang === 'zh' ? 'zh_CN' : ($lang === 'en' ? 'en_US' : 'vi_VN');
 $siteName = $lang === 'zh' ? 'YeuTrongCay' : ($lang === 'en' ? 'Yeu Trong Cay' : 'Yêu Trồng Cây');
 $localePrefix = $lang === 'vi' ? '' : "/{$lang}";
 
+// Đường dẫn cũ mà giao diện chuyển hướng về trang chính
+$routeAliases = [
+    'agritech' => 'san-agritech',
+    'cong-ty-agritech' => 'san-agritech',
+    'tin-agritech' => 'tin-nong-nghiep-cnc',
+    'tin-tuc-agritech' => 'tin-nong-nghiep-cnc',
+    'tin-tuc-nong-nghiep-cnc' => 'tin-nong-nghiep-cnc',
+];
+$route = $routeAliases[$route] ?? $route;
+
 $monetizationItem = null;
+$notFound = false;
 if (!empty($route)) {
     $metaFile = __DIR__ . '/monetization_metadata.json';
     if (file_exists($metaFile)) {
@@ -272,7 +283,12 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $pageUrl = $baseUrl . $localePrefix . $plantPath;
     $ogImageUrl = "{$baseUrl}/api/og_image.php?slug={$slug}";
 } else {
-    // Giá trị mặc định nếu là trang chủ hoặc không tìm thấy slug
+    // Địa chỉ không tồn tại: trả 404 thật, không giả làm trang chủ
+    if ($route !== '' || $slug !== '') {
+        http_response_code(404);
+        header('Cache-Control: no-cache, must-revalidate, max-age=0');
+        $notFound = true;
+    }
     if ($lang === 'zh') {
         $pageTitle = "YeuTrongCay — 越南本土植物百科、阳台园艺与绿色经济";
         $cleanDesc = "探索越南本土药用植物、阳台果树、观赏盆景与绿色经济实用指南。";
@@ -284,8 +300,19 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
         $cleanDesc = "Nền tảng sinh thái thực vật bản địa Việt Nam: Tủ thuốc xanh gia đình, cây ăn trái sân thượng, chẩn đoán bệnh lá AI 3 giây và trạm trao đổi giống cây.";
     }
     $pageUrl = $baseUrl . ($localePrefix !== '' ? $localePrefix . '/' : '/');
-    $ogImageUrl = "{$baseUrl}/public/banner-bg-hero.jpg";
+    $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
 }
+// Nội dung đầy đủ của bài, sinh lúc build bởi scripts/generateBotContent.mjs
+$bodyHtml = '';
+$contentKey = in_array($route, ['bac-si-cay', 'benh-cay'], true) ? 'bac-si-cay-trong' : $route;
+if ($contentKey !== '' && !$notFound) {
+    $contentFile = __DIR__ . '/bot_content/' . str_replace('/', '__', $contentKey) . '.json';
+    if (is_file($contentFile)) {
+        $content = json_decode((string)file_get_contents($contentFile), true);
+        $bodyHtml = (string)($content[$lang === 'vi' ? 'vi' : 'en'] ?? '');
+    }
+}
+
 $baseRoutePath = parse_url($pageUrl, PHP_URL_PATH) ?: '/';
 $baseRoutePath = preg_replace('#^/(?:en|zh)(?=/|$)#i', '', $baseRoutePath);
 if ($baseRoutePath === '' || $baseRoutePath === false) {
@@ -305,11 +332,15 @@ $ctaLabel = $lang === 'zh'
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?php echo $pageTitle; ?></title>
   <meta name="description" content="<?php echo $cleanDesc; ?>">
+<?php if ($notFound): ?>
+  <meta name="robots" content="noindex">
+<?php else: ?>
   <link rel="canonical" href="<?php echo $pageUrl; ?>">
   <link rel="alternate" hreflang="vi" href="<?php echo $hrefVi; ?>">
   <link rel="alternate" hreflang="en" href="<?php echo $hrefEn; ?>">
   <link rel="alternate" hreflang="zh-Hans" href="<?php echo $hrefZh; ?>">
   <link rel="alternate" hreflang="x-default" href="<?php echo $hrefVi; ?>">
+<?php endif; ?>
 
   <!-- OpenGraph / Facebook / Zalo -->
   <meta property="og:type" content="article">
@@ -331,18 +362,15 @@ $ctaLabel = $lang === 'zh'
   <meta name="twitter:title" content="<?php echo $pageTitle; ?>">
   <meta name="twitter:description" content="<?php echo $cleanDesc; ?>">
   <meta name="twitter:image" content="<?php echo $ogImageUrl; ?>">
-
-  <!-- Nếu là người dùng thật vô tình truy cập trực tiếp URL này, chuyển tiếp về trang SPA -->
-  <script>
-    if (!navigator.userAgent.match(/facebookexternalhit|Facebot|meta-externalagent|Twitterbot|Zalo|TelegramBot/i)) {
-      window.location.replace('<?php echo $pageUrl; ?>');
-    }
-  </script>
 </head>
 <body style="font-family: sans-serif; padding: 20px; line-height: 1.6; color: #222;">
   <h1><?php echo $pageTitle; ?></h1>
   <p><?php echo $cleanDesc; ?></p>
   <p><img src="<?php echo $ogImageUrl; ?>" alt="<?php echo $pageTitle; ?>" style="max-width: 600px; height: auto; border-radius: 8px;"></p>
+  <article>
+<?php echo $bodyHtml; ?>
+
+  </article>
   <p><a href="<?php echo $pageUrl; ?>"><?php echo $ctaLabel; ?></a></p>
 </body>
 </html>

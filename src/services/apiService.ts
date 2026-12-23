@@ -24,6 +24,16 @@ import { SEED_PLANTS } from '../data/plants.ts';
 import { INITIAL_CLINIC_QUESTIONS } from '../data/clinicCases.ts';
 import { SEED_SWAP_OFFERS } from '../data/swapOffers.ts';
 import { tx } from '../utils/localeUtils.ts';
+import {
+  authFetch,
+  authPostJson,
+  hasMemberSession,
+  NotSignedInError,
+  notifyBackgroundSaveError,
+  notifySaveError,
+  saveErrorText
+} from './authFetch.ts';
+import { getOrCreateGuestSwapUserId, getOwnerTokensMap } from './swapStoreService.ts';
 
 const API_BASE = '/api';
 
@@ -132,7 +142,7 @@ export async function getPlantBySlug(slug: string): Promise<Plant | null> {
  */
 export async function getClinicQuestions(): Promise<{ questions: ClinicQuestion[]; isLive: boolean }> {
   try {
-    const res = await fetch(`${API_BASE}/clinic.php`, {
+    const res = await authFetch(`${API_BASE}/clinic.php`, {
       headers: { 'Accept': 'application/json' }
     });
 
@@ -161,7 +171,8 @@ export async function getClinicQuestions(): Promise<{ questions: ClinicQuestion[
             is_verified: Boolean(a.is_verified)
           })) : [],
           status: item.status || 'visible',
-          created_at: item.created_at
+          created_at: item.created_at,
+          is_mine: Boolean(item.is_mine)
         }));
 
         // Nếu database đã có câu hỏi, ưu tiên danh sách từ database
@@ -208,7 +219,7 @@ export async function requestAIVisionDiagnosis(params: {
       return { success: json.success, diagnosis: json.diagnosis, message: json.message };
     }
   } catch (err) {
-    console.warn('AI Vision diagnose failed, using offline fallback:', err);
+    console.warn('AI Vision diagnose failed, using failed:', err);
   }
 
   const isEn = params.lang !== 'vi';
@@ -259,27 +270,18 @@ export async function submitClinicQuestion(payload: {
   user_name?: string;
   images?: string[];
   ai_instant_diagnosis?: string;
-}): Promise<ClinicQuestion | null> {
+}): Promise<{ question: ClinicQuestion | null; message?: string }> {
   try {
-    const res = await fetch(`${API_BASE}/clinic.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
-    });
-
-    if (res.ok) {
-      const json = await res.json();
-      if (json.success && json.data) {
-        return {
-          ...json.data,
-          answers: []
-        } as ClinicQuestion;
-      }
+    const res = await authPostJson(`${API_BASE}/clinic.php`, payload);
+    const json = await res.json();
+    if (res.ok && json.success && json.data) {
+      return { question: { ...json.data, answers: [] } as ClinicQuestion };
     }
+    return { question: null, message: json.message };
   } catch (err) {
     console.error('Error submitting clinic question to MySQL:', err);
+    return { question: null };
   }
-  return null;
 }
 
 /**
@@ -288,73 +290,35 @@ export async function submitClinicQuestion(payload: {
 export async function submitClinicAnswer(payload: {
   question_id: string;
   content: string;
-  user_id?: string;
   author_name?: string;
   author_badge?: string;
 }): Promise<{ success: boolean; data?: any; moderation_warning?: string | null; message?: string }> {
   try {
-    const res = await fetch(`${API_BASE}/clinic.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        action: 'submit_answer',
-        ...payload
-      })
-    });
-
-    if (res.ok) {
-      const json = await res.json();
-      return json;
-    }
+    const res = await authPostJson(`${API_BASE}/clinic.php`, { action: 'submit_answer', ...payload });
+    const json = await res.json();
+    return res.ok ? json : { success: false, message: json.message };
   } catch (err) {
-    console.warn('API clinic.php submit_answer failed, falling back:', err);
+    console.warn('API clinic.php submit_answer failed:', err);
+    return { success: false };
   }
-
-  // Fallback offline / local
-  return {
-    success: true,
-    data: {
-      id: `ans-local-${Date.now()}`,
-      question_id: payload.question_id,
-      user_id: payload.user_id || 'usr-local',
-      author_name: payload.author_name || 'Chủ Vườn',
-      author_badge: payload.author_badge || 'Thành Viên Tích Cực',
-      content: payload.content,
-      upvotes: 0,
-      is_verified: false,
-      status: 'visible',
-      created_at: 'Vừa xong'
-    }
-  };
 }
 
 /**
- * Xác nhận câu trả lời hiệu quả (Verified Answer - MS5)
+ * Xác nhận câu trả lời hiệu quả (Verified Answer - MS5). Chỉ người đăng ca bệnh làm được.
  */
 export async function verifyClinicAnswer(payload: {
   question_id: string;
   answer_id: string;
-  user_id?: string;
   is_verified?: boolean;
-}): Promise<boolean> {
+}): Promise<{ success: boolean; message?: string }> {
   try {
-    const res = await fetch(`${API_BASE}/clinic.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        action: 'verify_answer',
-        ...payload
-      })
-    });
-
-    if (res.ok) {
-      const json = await res.json();
-      return Boolean(json.success && json.is_verified);
-    }
+    const res = await authPostJson(`${API_BASE}/clinic.php`, { action: 'verify_answer', ...payload });
+    const json = await res.json();
+    return { success: Boolean(res.ok && json.success), message: json.message };
   } catch (err) {
     console.warn('API verify_answer error:', err);
+    return { success: false };
   }
-  return true; // Cho phép tương tác local mượt mà
 }
 
 /**
@@ -362,15 +326,7 @@ export async function verifyClinicAnswer(payload: {
  */
 export async function upvoteClinicAnswer(answerId: string): Promise<number | null> {
   try {
-    const res = await fetch(`${API_BASE}/clinic.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        action: 'upvote_answer',
-        answer_id: answerId
-      })
-    });
-
+    const res = await authPostJson(`${API_BASE}/clinic.php`, { action: 'upvote_answer', answer_id: answerId });
     if (res.ok) {
       const json = await res.json();
       if (json.success && typeof json.upvotes === 'number') {
@@ -391,9 +347,10 @@ export async function getUserKarma(userId?: string): Promise<{
   badge: { title: string; tier: number; icon: string; color: string };
   events: any[];
 } | null> {
+  if (!hasMemberSession()) return null; // Điểm của khách chỉ nằm trên máy họ
   try {
     const url = userId ? `${API_BASE}/karma.php?user_id=${encodeURIComponent(userId)}` : `${API_BASE}/karma.php`;
-    const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
+    const res = await authFetch(url, { headers: { 'Accept': 'application/json' } });
     if (res.ok) {
       const json = await res.json();
       if (json.success) {
@@ -504,7 +461,7 @@ export async function getSwapOffers(
     if (type && type !== 'all') params.append('type', type);
     if (query) params.append('q', query);
 
-    const res = await fetch(`${API_BASE}/swap.php?${params.toString()}`, {
+    const res = await authFetch(`${API_BASE}/swap.php?${params.toString()}`, {
       headers: { 'Accept': 'application/json' },
     });
 
@@ -559,14 +516,11 @@ export async function submitSwapOffer(
   success: boolean;
   message?: string;
   moderation_warning?: string | null;
+  points_awarded?: number;
   data?: SwapOffer;
 }> {
   try {
-    const res = await fetch(`${API_BASE}/swap.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'create', ...payload }),
-    });
+    const res = await authPostJson(`${API_BASE}/swap.php`, { action: 'create', ...payload });
 
     const json = await res.json();
     if (res.ok && json.success) {
@@ -574,6 +528,7 @@ export async function submitSwapOffer(
         success: true,
         message: json.message,
         moderation_warning: json.moderation_warning ?? null,
+        points_awarded: Number(json.points_awarded || 0),
         data: json.data
           ? { ...json.data, image_url: normalizeSwapImage(json.data.image_url) }
           : undefined,
@@ -588,7 +543,7 @@ export async function submitSwapOffer(
     console.error('Error submitting swap offer to MySQL:', err);
     return {
       success: false,
-      message: 'Không thể kết nối đến máy chủ. Đang lưu cục bộ.',
+      message: saveErrorText(),
     };
   }
 }
@@ -597,11 +552,7 @@ export async function updateSwapOffer(
   payload: Partial<SwapOffer> & { id: string; user_id?: string; owner_token?: string }
 ): Promise<{ success: boolean; message?: string; data?: SwapOffer }> {
   try {
-    const res = await fetch(`${API_BASE}/swap.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'update_offer', ...payload }),
-    });
+    const res = await authPostJson(`${API_BASE}/swap.php`, { action: 'update_offer', ...payload });
     const json = await res.json();
     if (res.ok && json.success) {
       return {
@@ -614,8 +565,8 @@ export async function updateSwapOffer(
     }
     return { success: false, message: json.message || 'Không thể cập nhật tin đăng.' };
   } catch (err) {
-    console.warn('updateSwapOffer offline fallback:', err);
-    return { success: false, message: 'Offline mode' };
+    console.warn('updateSwapOffer failed:', err);
+    return { success: false, message: saveErrorText() };
   }
 }
 
@@ -625,21 +576,17 @@ export async function deleteSwapOffer(
   ownerToken?: string
 ): Promise<{ success: boolean; message?: string }> {
   try {
-    const res = await fetch(`${API_BASE}/swap.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
+    const res = await authPostJson(`${API_BASE}/swap.php`, {
         action: 'delete_offer',
         id,
         user_id: userId,
         owner_token: ownerToken,
-      }),
-    });
+      });
     const json = await res.json();
     return { success: Boolean(res.ok && json.success), message: json.message };
   } catch (err) {
-    console.warn('deleteSwapOffer offline fallback:', err);
-    return { success: false, message: 'Offline mode' };
+    console.warn('deleteSwapOffer failed:', err);
+    return { success: false, message: saveErrorText() };
   }
 }
 
@@ -658,35 +605,30 @@ export async function submitSwapRequest(payload: {
   message: string;
 }): Promise<{ success: boolean; message?: string; data?: SwapRequest }> {
   try {
-    const res = await fetch(`${API_BASE}/swap.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'request_swap', ...payload }),
-    });
+    const res = await authPostJson(`${API_BASE}/swap.php`, { action: 'request_swap', ...payload });
     const json = await res.json();
     if (res.ok && json.success) {
       return { success: true, message: json.message, data: json.data };
     }
     return { success: false, message: json.message || 'Không thể gửi yêu cầu trao đổi.' };
   } catch (err) {
-    console.warn('submitSwapRequest offline fallback:', err);
-    return { success: false, message: 'Offline mode' };
+    console.warn('submitSwapRequest failed:', err);
+    return { success: false, message: saveErrorText() };
   }
 }
 
-export async function getSwapRequests(
-  userId: string
-): Promise<{ requests: SwapRequest[]; isLive: boolean }> {
+export async function getSwapRequests(): Promise<{ requests: SwapRequest[]; isLive: boolean }> {
   try {
-    if (!userId) return { requests: [], isLive: false };
-    const res = await fetch(
-      `${API_BASE}/swap.php?action=requests&user_id=${encodeURIComponent(userId)}`,
-      { headers: { Accept: 'application/json' } }
-    );
+    const guestId = getOrCreateGuestSwapUserId();
+    const res = await authPostJson(`${API_BASE}/swap.php`, {
+      action: 'list_requests',
+      owner_tokens: Object.values(getOwnerTokensMap()).slice(0, 50),
+      guest_id: guestId,
+    });
     if (res.ok) {
       const json = await res.json();
       if (json.success && Array.isArray(json.data)) {
-        return { requests: json.data, isLive: json.database === 'connected' };
+        return { requests: json.data, isLive: true };
       }
     }
   } catch (err) {
@@ -700,18 +642,15 @@ export async function updateSwapRequestStatus(payload: {
   status: SwapRequestStatus;
   actor_user_id: string;
   owner_token?: string;
-}): Promise<{ success: boolean; message?: string; updated_offer?: SwapOffer }> {
+}): Promise<{ success: boolean; message?: string; points_awarded?: number; updated_offer?: SwapOffer }> {
   try {
-    const res = await fetch(`${API_BASE}/swap.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'update_request_status', ...payload }),
-    });
+    const res = await authPostJson(`${API_BASE}/swap.php`, { action: 'update_request_status', ...payload });
     const json = await res.json();
     if (res.ok && json.success) {
       return {
         success: true,
         message: json.message,
+        points_awarded: Number(json.points_awarded || 0),
         updated_offer: json.updated_offer
           ? { ...json.updated_offer, image_url: normalizeSwapImage(json.updated_offer.image_url) }
           : undefined,
@@ -719,8 +658,8 @@ export async function updateSwapRequestStatus(payload: {
     }
     return { success: false, message: json.message || 'Không thể cập nhật trạng thái.' };
   } catch (err) {
-    console.warn('updateSwapRequestStatus offline fallback:', err);
-    return { success: false, message: 'Offline mode' };
+    console.warn('updateSwapRequestStatus failed:', err);
+    return { success: false, message: saveErrorText() };
   }
 }
 
@@ -808,9 +747,11 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
   let isLive = false;
 
   try {
-    const res = await fetch(`${API_BASE}/garden.php?user_id=${encodeURIComponent(userId)}`, {
-      headers: { 'Accept': 'application/json' },
-    });
+    const res = await authFetch(
+      `${API_BASE}/garden.php`,
+      { headers: { 'Accept': 'application/json' } },
+      { requireUser: true }
+    );
     if (res.ok) {
       const json = await res.json();
       if (json.success && json.garden) {
@@ -823,7 +764,9 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
       }
     }
   } catch (err) {
-    console.warn('API garden.php unreachable, using local storage fallback:', err);
+    if (!(err instanceof NotSignedInError)) {
+      console.warn('API garden.php unreachable, using local storage fallback:', err);
+    }
   }
 
   // Luôn nạp dữ liệu từ localStorage để không bao giờ làm mất cây của người dùng
@@ -851,16 +794,13 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
   });
 
   // 2. Thêm cây từ localStorage (nếu chưa có trên server)
+  const unsyncedPlants: GardenPlant[] = [];
   localPlants.forEach((p) => {
     const key = p.plant_id || p.id;
     if (!plantMap.has(p.id) && (!p.plant_id || !plantMap.has(p.plant_id))) {
       p.garden_id = finalGarden.id;
       plantMap.set(key, p);
-
-      // Đẩy cây lên server ngầm nếu server đang online
-      if (isLive && finalGarden) {
-        addGardenPlant({ ...p, garden_id: finalGarden.id, user_id: userId }).catch(() => {});
-      }
+      unsyncedPlants.push(p);
     }
   });
 
@@ -878,14 +818,111 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
   localStorage.setItem('ytc_garden_plants', JSON.stringify(mergedPlants));
   localStorage.setItem('ytc_garden_profile', JSON.stringify(finalGarden));
 
+  // Hợp nhất nhật ký: giữ các mốc mới chỉ có trên máy này cho đến khi gửi được lên server
+  const liveDiaryIds = new Set(liveDiaries.map((d) => d.id));
+  const pendingDiaries = localDiaries.filter((d) => d.pending_sync && !liveDiaryIds.has(d.id));
+  const mergedDiaries = isLive && liveDiaries.length > 0 ? [...pendingDiaries, ...liveDiaries] : localDiaries;
+  localStorage.setItem('ytc_garden_diaries', JSON.stringify(mergedDiaries));
+
+  if (isLive && (unsyncedPlants.length > 0 || pendingDiaries.length > 0)) {
+    void pushPendingGardenItems(
+      unsyncedPlants.map((p) => ({ ...p, garden_id: finalGarden.id, user_id: userId })),
+      pendingDiaries
+    );
+  }
+
   return {
     garden: finalGarden,
     plants: mergedPlants,
-    diaries: liveDiaries.length > 0 ? liveDiaries : localDiaries,
+    diaries: mergedDiaries,
     inventory: liveInventory,
     total_hearts: liveTotalHearts,
     isLive,
   };
+}
+
+type GardenApiResult = { success: boolean; message?: string; error?: string; code?: string; data?: any };
+
+/** Gọi garden.php bằng tài khoản đã đăng nhập. `retryable` nghĩa là lỗi máy chủ hoặc mạng, dữ liệu vẫn hợp lệ. */
+async function gardenPost(action: string, body: unknown): Promise<GardenApiResult & { retryable: boolean }> {
+  try {
+    const res = await authPostJson(`${API_BASE}/garden.php?action=${action}`, body, { requireUser: true });
+    const json = (await res.json().catch(() => ({}))) as GardenApiResult;
+    const retryable = res.status >= 500 || res.status === 401 || res.status === 429 || typeof json.success !== 'boolean';
+    return { ...json, success: Boolean(res.ok && json.success), retryable: !json.success && retryable };
+  } catch (err) {
+    if (err instanceof NotSignedInError) throw err;
+    return { success: false, retryable: true };
+  }
+}
+
+/** Thao tác chơi vườn chạy nền: báo lỗi khi không ghi được lên máy chủ, khách thì chỉ lưu trên máy */
+async function gardenGameAction(action: string, body: unknown): Promise<any> {
+  try {
+    const res = await gardenPost(action, body);
+    if (res.success) return res;
+    if (res.retryable) notifyBackgroundSaveError();
+    return { ...res, error: res.error || res.message || saveErrorText() };
+  } catch (err) {
+    return { success: false, error: (err as Error).message };
+  }
+}
+
+function patchLocalGarden(key: 'ytc_garden_plants' | 'ytc_garden_diaries', id: string, patch: Record<string, unknown>): void {
+  try {
+    const list = JSON.parse(localStorage.getItem(key) || '[]');
+    if (!Array.isArray(list)) return;
+    localStorage.setItem(key, JSON.stringify(list.map((item) => (item.id === id ? { ...item, ...patch } : item))));
+  } catch {
+    // Bộ nhớ trình duyệt đầy hoặc bị chặn: lần tải sau sẽ thử lại
+  }
+}
+
+let pushInFlight = false;
+
+/** Gửi lại những cây và nhật ký mới chỉ nằm trên máy này. Cây đi trước vì nhật ký cần chậu đã có trên máy chủ. */
+async function pushPendingGardenItems(
+  plants: Array<GardenPlant & { user_id: string }>,
+  diaries: PlantDiaryEntry[]
+): Promise<void> {
+  if (pushInFlight) return;
+  pushInFlight = true;
+  try {
+    const newPlantIds = new Map<string, string>();
+    for (const plant of plants) {
+      const res = await gardenPost('add_plant', plant);
+      if (!res.success) continue;
+      if (res.data?.id && res.data.id !== plant.id) {
+        newPlantIds.set(plant.id, res.data.id);
+        patchLocalGarden('ytc_garden_plants', plant.id, { id: res.data.id });
+      }
+    }
+    for (const diary of diaries) {
+      const plantId = newPlantIds.get(diary.garden_plant_id) || diary.garden_plant_id;
+      const res = await gardenPost('add_diary', { ...diary, garden_plant_id: plantId });
+      if (res.success) {
+        patchLocalGarden('ytc_garden_diaries', diary.id, {
+          id: res.data?.id || diary.id,
+          garden_plant_id: plantId,
+          pending_sync: undefined
+        });
+      }
+    }
+  } catch {
+    // Phiên đăng nhập vừa hết: giữ nguyên trên máy, lần sau gửi lại
+  } finally {
+    pushInFlight = false;
+  }
+}
+
+function notifySavedOnDeviceOnly(): void {
+  notifySaveError(
+    tx({
+      vi: 'Đã lưu trên máy này nhưng chưa lên được máy chủ. Hệ thống sẽ tự gửi lại khi bạn mở lại Vườn Của Tôi.',
+      en: 'Saved on this device but not on the server yet. It will be sent again when you reopen My Garden.',
+      zh: '已保存在此设备，但尚未上传到服务器。再次打开“我的花园”时会自动重新发送。'
+    })
+  );
 }
 
 /**
@@ -893,74 +930,71 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
  */
 export async function updateGardenProfile(garden: Partial<UserGarden>): Promise<{ success: boolean; message?: string }> {
   try {
-    const res = await fetch(`${API_BASE}/garden.php?action=update_garden`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(garden),
-    });
-    const json = await res.json();
-    return { success: json.success, message: json.message || json.error };
+    const res = await gardenPost('update_garden', garden);
+    return { success: res.success, message: res.message || res.error };
   } catch {
-    return { success: true, message: 'Đã lưu cấu hình vườn trên trình duyệt (Offline)' };
+    return { success: true }; // Khách: lưu trên máy là đủ
   }
 }
 
 /**
- * Thêm cây mới vào vườn
+ * Thêm hoặc sửa cây trong vườn. Khi máy chủ lỗi, cây mới vẫn giữ trên máy và được gửi lại sau.
  */
-export async function addGardenPlant(plant: Partial<GardenPlant> & { user_id?: string }): Promise<{ success: boolean; data?: GardenPlant; message?: string }> {
+export async function addGardenPlant(
+  plant: Partial<GardenPlant> & { user_id?: string },
+  isEdit = false
+): Promise<{ success: boolean; data?: GardenPlant; message?: string }> {
+  const localPlant: GardenPlant = {
+    ...plant,
+    id: plant.id || `gp-${Date.now()}`,
+    garden_id: plant.garden_id || 'gdn-default-01',
+    custom_name: plant.custom_name || 'Cây Trồng Mới',
+    planted_date: plant.planted_date || new Date().toISOString().split('T')[0],
+    pot_type: plant.pot_type || 'Chậu nhựa 35cm',
+    current_status: plant.current_status || 'healthy',
+    cover_image_url: plant.cover_image_url || '/logo.jpg',
+    created_at: plant.created_at || new Date().toISOString()
+  };
   try {
-    const res = await fetch(`${API_BASE}/garden.php?action=add_plant`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(plant),
-    });
-    const json = await res.json();
-    return { success: json.success, data: json.data, message: json.message || json.error };
+    const res = await gardenPost('add_plant', localPlant);
+    if (res.success) return { success: true, data: res.data || localPlant, message: res.message };
+    if (res.retryable && !isEdit) {
+      notifySavedOnDeviceOnly();
+      return { success: true, data: localPlant };
+    }
+    return { success: false, message: res.message || res.error };
   } catch {
-    const fallbackPlant: GardenPlant = {
-      id: plant.id || `gp-${Date.now()}`,
-      garden_id: plant.garden_id || 'gdn-default-01',
-      plant_id: plant.plant_id,
-      custom_name: plant.custom_name || 'Cây Trồng Mới',
-      species_name: plant.species_name,
-      planted_date: plant.planted_date || new Date().toISOString().split('T')[0],
-      pot_type: plant.pot_type || 'Chậu nhựa 35cm',
-      current_status: plant.current_status || 'healthy',
-      cover_image_url: plant.cover_image_url || '/logo.jpg',
-      notes: plant.notes,
-      created_at: new Date().toISOString()
-    };
-    return { success: true, data: fallbackPlant, message: 'Đã lưu cây vào bộ nhớ máy (Offline)' };
+    return { success: true, data: localPlant };
   }
 }
 
 /**
- * Thêm nhật ký ảnh mới
+ * Thêm nhật ký ảnh mới. Khi máy chủ lỗi, mốc này được đánh dấu để gửi lại sau.
  */
 export async function addPlantDiaryEntry(diary: Partial<PlantDiaryEntry>): Promise<{ success: boolean; data?: PlantDiaryEntry; message?: string }> {
+  const localDiary: PlantDiaryEntry = {
+    ...diary,
+    id: diary.id || `dir-${Date.now()}`,
+    garden_plant_id: diary.garden_plant_id || 'gp-01',
+    user_id: diary.user_id || 'usr-local-me',
+    entry_date: diary.entry_date || new Date().toISOString().split('T')[0],
+    stage: diary.stage || 'Đang sinh trưởng',
+    note: diary.note || 'Cây phát triển tốt',
+    image_url: diary.image_url || '/logo.jpg',
+    status: 'visible',
+    created_at: new Date().toISOString(),
+    pending_sync: true
+  };
   try {
-    const res = await fetch(`${API_BASE}/garden.php?action=add_diary`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(diary),
-    });
-    const json = await res.json();
-    return { success: json.success, data: json.data, message: json.message || json.error };
+    const res = await gardenPost('add_diary', { ...diary, id: localDiary.id });
+    if (res.success) return { success: true, data: res.data, message: res.message };
+    if (res.retryable) {
+      notifySavedOnDeviceOnly();
+      return { success: true, data: localDiary };
+    }
+    return { success: false, message: res.message || res.error };
   } catch {
-    const fallbackDiary: PlantDiaryEntry = {
-      id: diary.id || `dir-${Date.now()}`,
-      garden_plant_id: diary.garden_plant_id || 'gp-01',
-      user_id: diary.user_id || 'usr-local-me',
-      entry_date: diary.entry_date || new Date().toISOString().split('T')[0],
-      stage: diary.stage || 'Đang sinh trưởng',
-      note: diary.note || 'Cây phát triển tốt',
-      image_url: diary.image_url || '/logo.jpg',
-      image_sha256: diary.image_sha256,
-      status: 'visible',
-      created_at: new Date().toISOString()
-    };
-    return { success: true, data: fallbackDiary, message: 'Đã lưu nhật ký trên máy (Offline)' };
+    return { success: true, data: localDiary };
   }
 }
 
@@ -973,16 +1007,21 @@ export async function logCareAction(
   date: string = new Date().toISOString().split('T')[0],
   note?: string
 ): Promise<{ success: boolean; message?: string }> {
+  return gardenGameAction('care_action', { plant_id: plantId, care_type: careType, date, note });
+}
+
+async function deleteGardenItem(
+  action: string,
+  body: unknown,
+  notOnServerCode: string
+): Promise<{ success: boolean; message?: string }> {
   try {
-    const res = await fetch(`${API_BASE}/garden.php?action=care_action`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ plant_id: plantId, care_type: careType, date, note }),
-    });
-    const json = await res.json();
-    return { success: json.success, message: json.message || json.error };
+    const res = await gardenPost(action, body);
+    // Mục chỉ có trên máy này thì máy chủ không có gì để xóa
+    if (res.success || res.code === notOnServerCode) return { success: true };
+    return { success: false, message: res.message || res.error };
   } catch {
-    return { success: true, message: 'Đã lưu lịch chăm sóc trên máy (Offline)' };
+    return { success: true };
   }
 }
 
@@ -990,34 +1029,14 @@ export async function logCareAction(
  * Xóa chậu cây khỏi vườn
  */
 export async function deleteGardenPlant(plantId: string): Promise<{ success: boolean; message?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=delete_plant`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ plant_id: plantId }),
-    });
-    const json = await res.json();
-    return { success: json.success, message: json.message || json.error };
-  } catch {
-    return { success: true, message: 'Đã xóa chậu cây (Offline)' };
-  }
+  return deleteGardenItem('delete_plant', { plant_id: plantId }, 'plant_not_owned');
 }
 
 /**
  * Xóa mốc nhật ký
  */
 export async function deletePlantDiary(diaryId: string): Promise<{ success: boolean; message?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=delete_diary`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ diary_id: diaryId }),
-    });
-    const json = await res.json();
-    return { success: json.success, message: json.message || json.error };
-  } catch {
-    return { success: true, message: 'Đã xóa mốc nhật ký (Offline)' };
-  }
+  return deleteGardenItem('delete_diary', { diary_id: diaryId }, 'diary_not_owned');
 }
 
 /**
@@ -1211,17 +1230,7 @@ export async function buyGardenEcoItem(
   itemType: GardenCareItemType,
   quantity: number = 1
 ): Promise<{ success: boolean; message?: string; new_quantity?: number; new_hearts?: number; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=buy_item`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, item_type: itemType, quantity })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('buy_item', { user_id: userId, item_type: itemType, quantity });
 }
 
 /**
@@ -1232,17 +1241,7 @@ export async function sellGardenSeedsAction(
   quantity: number,
   rewardType: 'hearts' | 'exp'
 ): Promise<{ success: boolean; message?: string; reward_amount?: number; remaining_seeds?: number; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=sell_seeds`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, quantity, reward_type: rewardType })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('sell_seeds', { user_id: userId, quantity, reward_type: rewardType });
 }
 
 /**
@@ -1253,17 +1252,7 @@ export async function careGamifiedPlantAction(
   plantId: string,
   careAction: GardenCareItemType
 ): Promise<{ success: boolean; message?: string; exp_gained?: number; level_up?: boolean; plant?: Partial<GardenPlant>; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=care_gamified`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, plant_id: plantId, care_action: careAction })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('care_gamified', { user_id: userId, plant_id: plantId, care_action: careAction });
 }
 
 /**
@@ -1273,17 +1262,7 @@ export async function batchCarePlantsAction(
   userId: string,
   actionType: 'water' | 'sunlight'
 ): Promise<{ success: boolean; message?: string; cared_count?: number; remaining_stock?: number; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=batch_care`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, action_type: actionType })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('batch_care', { user_id: userId, action_type: actionType });
 }
 
 /**
@@ -1294,17 +1273,7 @@ export async function requestMintVoucherAction(
   plantId: string,
   recipientAddress: string
 ): Promise<{ success: boolean; message?: string; voucher?: any; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=request_mint_voucher`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, plant_id: plantId, recipient_address: recipientAddress })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('request_mint_voucher', { user_id: userId, plant_id: plantId, recipient_address: recipientAddress });
 }
 
 /**
@@ -1316,17 +1285,7 @@ export async function confirmNftMintAction(
   txHash: string,
   tokenId: string
 ): Promise<{ success: boolean; message?: string; explorer_url?: string; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=confirm_nft_mint`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, plant_id: plantId, tx_hash: txHash, token_id: tokenId })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('confirm_nft_mint', { user_id: userId, plant_id: plantId, tx_hash: txHash, token_id: tokenId });
 }
 
 /**
@@ -1336,17 +1295,7 @@ export async function harvestPlantCropAction(
   userId: string,
   plantId: string
 ): Promise<{ success: boolean; message?: string; reward_hearts?: number; total_harvests?: number; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=harvest_crop`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, plant_id: plantId })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('harvest_crop', { user_id: userId, plant_id: plantId });
 }
 
 /**
@@ -1357,17 +1306,7 @@ export async function syncGuestGardenDataAction(
   localInventory: Record<string, number>,
   localPlants: GardenPlant[]
 ): Promise<{ success: boolean; message?: string; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=sync_guest_data`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, local_inventory: localInventory, local_plants: localPlants })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('sync_guest_data', { user_id: userId, local_inventory: localInventory, local_plants: localPlants });
 }
 
 /**
@@ -1376,17 +1315,7 @@ export async function syncGuestGardenDataAction(
 export async function claimDailyDewAction(
   userId: string
 ): Promise<{ success: boolean; message?: string; points_added?: number; total_hearts?: number; already_claimed?: boolean; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=claim_daily_dew`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('claim_daily_dew', { user_id: userId });
 }
 
 /**
@@ -1396,18 +1325,5 @@ export async function claimSeasonalTaskAction(
   userId: string,
   taskKey: string
 ): Promise<{ success: boolean; message?: string; points_added?: number; total_hearts?: number; already_claimed?: boolean; error?: string }> {
-  try {
-    const res = await fetch(`${API_BASE}/garden.php?action=claim_seasonal_task`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ user_id: userId, task_key: taskKey })
-    });
-    const json = await res.json();
-    return json;
-  } catch {
-    return { success: false, error: 'Không thể kết nối máy chủ' };
-  }
+  return gardenGameAction('claim_seasonal_task', { user_id: userId, task_key: taskKey });
 }
-
-
-

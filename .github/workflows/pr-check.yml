@@ -1,0 +1,71 @@
+name: Kiểm tra Pull Request
+
+on:
+  pull_request:
+    branches:
+      - master
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  static:
+    name: Cú pháp PHP, nội dung, kiểu dữ liệu
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Cú pháp PHP
+        run: find api -name '*.php' -print0 | xargs -0 -n1 php -l
+      - name: Nội dung biên tập
+        run: npm run validate:content
+      - name: Kiểu dữ liệu
+        run: npm run typecheck
+
+  test:
+    name: Kiểm thử (gồm quyền truy cập API)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # MySQL có sẵn trên máy chạy của GitHub, chỉ dùng cho kiểm thử
+      DB_HOST: 127.0.0.1
+      DB_NAME: ytc_test
+      DB_USER: root
+      DB_PASS: root
+      REQUIRE_API_TESTS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Khởi động MySQL
+        run: |
+          sudo systemctl start mysql.service
+          mysql -h127.0.0.1 -uroot -proot -e "CREATE DATABASE ytc_test CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+      - name: Kiểm thử
+        run: npm test
+
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build

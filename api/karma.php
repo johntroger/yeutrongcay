@@ -4,37 +4,20 @@
  * Tra cứu điểm Karma, cấp bậc huy hiệu và nhật ký đóng góp cộng đồng (H9)
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-$allowed_origins = [
-    'https://yeutrongcay.com',
-    'http://localhost:5173',
-    'http://localhost:3000',
-    'http://127.0.0.1:5173'
-];
-if (in_array($origin, $allowed_origins)) {
-    header("Access-Control-Allow-Origin: $origin");
-    header("Access-Control-Allow-Credentials: true");
-    header("Access-Control-Allow-Methods: GET, OPTIONS");
-    header("Access-Control-Allow-Headers: Content-Type, Authorization");
-}
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['GET', 'OPTIONS']);
 
 require_once __DIR__ . '/db.php';
 $pdo = getDbConnection();
 
-$user_id = trim($_GET['user_id'] ?? '');
-if (empty($user_id)) {
-    // Nếu không truyền user_id, lấy ID ẩn danh từ IP
-    $user_id = 'usr-' . substr(md5($_SERVER['REMOTE_ADDR'] ?? 'guest'), 0, 8);
+// Tổng điểm là thông tin công khai; nhật ký sự kiện chỉ trả cho chính chủ
+$actor = ytcResolveActor();
+$user_id = ytcSanitizeUserId((string)($_GET['user_id'] ?? ''));
+if ($user_id === '') {
+    $user_id = $actor['id'];
 }
+$isSelf = $actor['verified'] && $actor['id'] === $user_id;
 
 // Bảng tính danh hiệu Trái Tim theo điểm (Hearts Standing)
 function calculateBadge($points) {
@@ -83,19 +66,21 @@ if ($pdo) {
             $total_points += (int)$sum_row['total'];
         }
 
-        // Lấy 10 sự kiện gần nhất
-        $ev_stmt = $pdo->prepare("SELECT * FROM user_events WHERE user_id = :uid ORDER BY created_at DESC LIMIT 10");
-        $ev_stmt->execute([':uid' => $user_id]);
-        $raw_events = $ev_stmt->fetchAll();
+        if ($isSelf) {
+            // Lấy 10 sự kiện gần nhất
+            $ev_stmt = $pdo->prepare("SELECT * FROM user_events WHERE user_id = :uid ORDER BY created_at DESC LIMIT 10");
+            $ev_stmt->execute([':uid' => $user_id]);
+            $raw_events = $ev_stmt->fetchAll();
 
-        foreach ($raw_events as $ev) {
-            $events[] = [
-                'id'         => $ev['id'],
-                'event_type' => $ev['event_type'],
-                'points'     => (int)$ev['points'],
-                'created_at' => $ev['created_at'],
-                'metadata'   => !empty($ev['metadata_json']) ? json_decode($ev['metadata_json'], true) : null
-            ];
+            foreach ($raw_events as $ev) {
+                $events[] = [
+                    'id'         => $ev['id'],
+                    'event_type' => $ev['event_type'],
+                    'points'     => (int)$ev['points'],
+                    'created_at' => $ev['created_at'],
+                    'metadata'   => !empty($ev['metadata_json']) ? json_decode($ev['metadata_json'], true) : null
+                ];
+            }
         }
     } catch (PDOException $e) {
         error_log('Query karma error: ' . $e->getMessage());

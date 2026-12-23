@@ -169,6 +169,15 @@ export async function logoutFirebase(): Promise<void> {
   }
 }
 
+// Lấy ID token của phiên hiện tại để máy chủ xác minh (Firebase tự làm mới khi gần hết hạn)
+export async function getCurrentIdToken(timeoutMs = 6000): Promise<string | null> {
+  const { auth: currentAuth } = initFirebase();
+  if (!currentAuth) return null;
+  const timeout = new Promise<null>((resolve) => setTimeout(() => resolve(null), timeoutMs));
+  const token = currentAuth.authStateReady().then(() => currentAuth.currentUser?.getIdToken() ?? null);
+  return Promise.race([token, timeout]);
+}
+
 // Lắng nghe trạng thái đăng nhập
 export function subscribeToAuthState(callback: (user: UserProfile | null) => void): () => void {
   const { auth: currentAuth } = initFirebase();

@@ -1,7 +1,7 @@
 // SERVICE WORKER - YÊU TRỒNG CÂY (PWA OFFLINE-FIRST)
 // An toàn cache: chỉ xử lý same-origin, không cache API cá nhân, tự dọn cache cũ khi nâng version.
 
-const CACHE_VERSION = 'v2';
+const CACHE_VERSION = 'v3';
 const SHELL_CACHE = `ytc-shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `ytc-runtime-${CACHE_VERSION}`;
 const MAX_RUNTIME_ENTRIES = 120;
@@ -12,6 +12,34 @@ const PRECACHE_URLS = [
   '/logo.jpg',
   '/manifest.json',
 ];
+
+// Máy chủ có thể trả HTML (trang chủ, trang kiểm tra bot) với mã 200 cho một file JS/CSS/ảnh.
+// Lưu nhầm bản đó sẽ làm trang hỏng ở mọi lần mở sau, nên chỉ lưu khi đúng loại nội dung.
+function isCacheableAsset(res) {
+  if (!res || !res.ok || res.type !== 'basic') return false;
+  return !(res.headers.get('content-type') || '').includes('text/html');
+}
+
+// Chỉ lưu trang HTML thật của website (có khung ứng dụng), không lưu trang chặn/kiểm tra của máy chủ
+async function isAppShell(res) {
+  if (!res || !res.ok || res.type !== 'basic') return false;
+  if (!(res.headers.get('content-type') || '').includes('text/html')) return false;
+  return (await res.clone().text()).includes('id="root"');
+}
+
+async function precacheShell(cache) {
+  await Promise.all(
+    PRECACHE_URLS.map(async (path) => {
+      try {
+        const res = await fetch(path, { cache: 'no-cache' });
+        const isPage = path === '/' || path.endsWith('.html');
+        if (isPage ? await isAppShell(res) : isCacheableAsset(res)) await cache.put(path, res);
+      } catch {
+        // Thiếu một file không được chặn việc cập nhật Service Worker
+      }
+    }),
+  );
+}
 
 async function trimCache(cacheName, maxItems) {
   try {
@@ -31,7 +59,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(SHELL_CACHE)
-      .then((cache) => cache.addAll(PRECACHE_URLS))
+      .then(precacheShell)
       .then(() => self.skipWaiting()),
   );
 });
@@ -84,7 +112,7 @@ self.addEventListener('fetch', (event) => {
       caches.match(req).then((cached) => {
         if (cached) return cached;
         return fetch(req).then((res) => {
-          if (res && res.ok && res.type === 'basic') {
+          if (isCacheableAsset(res)) {
             const copy = res.clone();
             caches.open(RUNTIME_CACHE).then((cache) => {
               cache.put(req, copy).then(() => trimCache(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES));
@@ -104,7 +132,7 @@ self.addEventListener('fetch', (event) => {
         cache.match(req).then((cached) => {
           const networkFetch = fetch(req)
             .then((res) => {
-              if (res && res.ok && res.type === 'basic') {
+              if (isCacheableAsset(res)) {
                 cache.put(req, res.clone()).then(() => trimCache(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES));
               }
               return res;
@@ -122,14 +150,17 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          if (res && res.ok && res.type === 'basic') {
-            const copy = res.clone();
-            caches.open(SHELL_CACHE).then((cache) => cache.put(req, copy));
-          }
+          // Mọi đường dẫn dùng chung một khung ứng dụng nên chỉ cần giữ bản mới nhất tại '/'
+          const copy = res.clone();
+          event.waitUntil(
+            isAppShell(copy).then((ok) =>
+              ok ? caches.open(SHELL_CACHE).then((cache) => cache.put('/', copy)) : undefined,
+            ).catch(() => undefined),
+          );
           return res;
         })
         .catch(() =>
-          caches.match(req).then((cached) => cached || caches.match('/')),
+          caches.match(req).then((cached) => cached || caches.match('/')).then((cached) => cached || Response.error()),
         ),
     );
   }

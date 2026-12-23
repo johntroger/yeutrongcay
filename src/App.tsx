@@ -12,6 +12,7 @@ import { ErrorBoundary } from './components/ErrorBoundary.tsx';
 import { useLanguage } from './context/LanguageContext';
 import { ECOSYSTEM_DETAIL_PATHS } from './config/ecosystemRegistry.ts';
 import { tx } from './utils/localeUtils.ts';
+import { SaveErrorNotice } from './components/SaveErrorNotice.tsx';
 
 // Code-splitting các trang thứ cấp để giảm bundle khởi tạo và tăng tốc độ tải
 const CategoryPage = lazy(() => import('./pages/CategoryPage.tsx').then((m) => ({ default: m.CategoryPage })));
@@ -42,7 +43,7 @@ const AgritechNewsDetailPage = lazy(() => import('./pages/AgritechNewsDetailPage
 // Loading fallback chuẩn botanical cho Suspense
 function PageLoadingFallback({ isEn: _isEn }: { isEn: boolean }) {
   return (
-    <div className="min-h-[50vh] flex flex-col items-center justify-center p-8 text-center">
+    <div className="min-h-screen flex flex-col items-center pt-[20vh] px-8 pb-8 text-center">
       <div className="relative mb-4">
         <div className="w-14 h-14 rounded-full bg-emerald-100 dark:bg-emerald-950/60 flex items-center justify-center text-emerald-600 animate-pulse">
           <Sprout className="w-7 h-7" />
@@ -197,6 +198,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-cream-100 dark:bg-charcoal-950 text-charcoal-900 dark:text-cream-100 flex flex-col font-sans transition-colors duration-200 pb-16 md:pb-0">
+      <SaveErrorNotice />
       {/* 1. Header Navigation */}
       <Navbar
         onModeChange={(mode) => {

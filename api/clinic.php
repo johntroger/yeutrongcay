@@ -34,7 +34,7 @@ if ($pdo && ytcNeedsSchemaBootstrap('clinic_v1')) {
         $pdo->exec("CREATE TABLE IF NOT EXISTS user_events (
             id INT AUTO_INCREMENT PRIMARY KEY,
             user_id VARCHAR(50) NOT NULL,
-            event_type ENUM('post_question', 'post_answer', 'verify_answer', 'share_seed', 'like_answer', 'report_accepted') NOT NULL,
+            event_type VARCHAR(40) NOT NULL,
             points INT NOT NULL,
             reference_id VARCHAR(50) DEFAULT NULL,
             metadata_json JSON DEFAULT NULL,
@@ -48,21 +48,18 @@ if ($pdo && ytcNeedsSchemaBootstrap('clinic_v1')) {
     }
 }
 
-// Hàm ghi nhận sự kiện Karma (H9)
-function logUserKarmaEvent($pdo, $user_id, $event_type, $points, $reference_id = null, $metadata = []) {
-    if (!$pdo || empty($user_id)) return;
+// Mỗi người chỉ thích một câu trả lời một lần
+if ($pdo && ytcNeedsSchemaBootstrap('clinic_v2')) {
     try {
-        $stmt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json)
-                               VALUES (:user_id, :event_type, :points, :reference_id, :metadata_json)");
-        $stmt->execute([
-            ':user_id'       => $user_id,
-            ':event_type'    => $event_type,
-            ':points'        => $points,
-            ':reference_id'  => $reference_id,
-            ':metadata_json' => json_encode($metadata, JSON_UNESCAPED_UNICODE)
-        ]);
-    } catch (Exception $e) {
-        error_log('Log Karma Event Error: ' . $e->getMessage());
+        $pdo->exec("CREATE TABLE IF NOT EXISTS clinic_answer_votes (
+            answer_id VARCHAR(50) NOT NULL,
+            voter_id VARCHAR(50) NOT NULL,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            PRIMARY KEY (answer_id, voter_id)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+        ytcMarkSchemaBootstrapped('clinic_v2');
+    } catch (PDOException $e) {
+        error_log('Auto create clinic votes table error: ' . $e->getMessage());
     }
 }
 
@@ -144,8 +141,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
             $params[':region'] = $regionFilter;
         }
         if ($queryFilter !== '') {
-            $whereClauses[] = "(q.title LIKE :q OR q.description LIKE :q OR q.plant_name_hint LIKE :q)";
-            $params[':q'] = '%' . $queryFilter . '%';
+            $whereClauses[] = "(q.title LIKE :q1 OR q.description LIKE :q2 OR q.plant_name_hint LIKE :q3)";
+            $params[':q1'] = $params[':q2'] = $params[':q3'] = '%' . $queryFilter . '%';
         }
         if ($verifiedOnly) {
             $whereClauses[] = "EXISTS (SELECT 1 FROM clinic_answers a WHERE a.question_id = q.id AND a.is_verified = 1 AND a.status = 'visible')";
@@ -181,12 +178,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
             }
         }
 
+        $viewer = ytcResolveActor();
         foreach ($questions as &$q) {
+            $q['is_mine'] = $viewer['has_secret'] && hash_equals((string)$q['user_id'], $viewer['id']);
             $q['symptoms'] = !empty($q['symptoms_json']) ? json_decode($q['symptoms_json'], true) : [];
             $q['images']   = !empty($q['images_json']) ? json_decode($q['images_json'], true) : [];
             $q['answers']  = $answers_by_qid[$q['id']] ?? [];
             unset($q['symptoms_json'], $q['images_json']);
         }
+        unset($q);
 
         echo json_encode([
             'success' => true,
@@ -195,11 +195,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
             'data' => $questions
         ], JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
     } catch (PDOException $e) {
-        http_response_code(500);
-        echo json_encode([
-            'success' => false,
-            'error' => 'Lỗi truy vấn danh sách câu hỏi: ' . $e->getMessage()
-        ], JSON_UNESCAPED_UNICODE);
+        ytcServerError('Clinic questions query', $e, 'Chưa tải được danh sách câu hỏi.');
     }
     exit;
 }
@@ -656,12 +652,25 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
+    // Từ đây trở xuống đều ghi dữ liệu: danh tính lấy từ token đăng nhập hoặc khóa khách, không lấy từ nội dung gửi lên
+    $actor = ytcResolveActor();
+    if (!in_array($action, ['submit_answer', 'verify_answer', 'upvote_answer', 'submit_question'], true)) {
+        ytcJsonError(400, 'Hành động không xác định.');
+    }
+    if (!$pdo) {
+        ytcJsonError(503, 'Máy chủ đang bảo trì, nội dung của bạn chưa được lưu. Vui lòng thử lại sau ít phút.');
+    }
+    ytcEnsureRewardSchema($pdo);
+
     // ----------------------------------------------------
     // ACTION A: GỬI CÂU TRẢ LỜI / LỜI KHUYÊN (ADD ANSWER)
     // ----------------------------------------------------
     if ($action === 'submit_answer') {
+        if (!ytcCheckRateLimit('clinic_answer', 15, 900)) {
+            ytcJsonError(429, 'Bạn gửi quá nhanh. Vui lòng thử lại sau 15 phút.');
+        }
         $question_id  = trim($data['question_id'] ?? '');
-        $user_id      = trim($data['user_id'] ?? ('usr-' . substr(md5($_SERVER['REMOTE_ADDR'] ?? 'guest'), 0, 8)));
+        $user_id      = $actor['id'];
         $author_name  = trim(htmlspecialchars($data['author_name'] ?? 'Chủ Vườn', ENT_QUOTES, 'UTF-8'));
         $author_badge = trim(htmlspecialchars($data['author_badge'] ?? 'Thành Viên Tích Cực', ENT_QUOTES, 'UTF-8'));
         $content      = trim(htmlspecialchars($data['content'] ?? '', ENT_QUOTES, 'UTF-8'));
@@ -672,11 +681,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit;
         }
 
+        // Ca mẫu có sẵn trên giao diện không nằm trong cơ sở dữ liệu nên question_owner có thể rỗng
+        $question_owner = '';
+        try {
+            $q_stmt = $pdo->prepare("SELECT user_id FROM clinic_questions WHERE id = :qid LIMIT 1");
+            $q_stmt->execute([':qid' => $question_id]);
+            $question_owner = (string)($q_stmt->fetchColumn() ?: '');
+        } catch (PDOException $e) {
+            ytcServerError('Clinic answer question lookup', $e);
+        }
+
         // Kiểm duyệt nội dung trả lời (H6, H15)
         $mod_check = checkContentModeration($content);
         $status = $mod_check['flagged'] ? 'pending' : 'visible';
 
-        $answer_id = 'ans-' . time() . '-' . rand(100, 999);
+        $answer_id = 'ans-' . time() . '-' . bin2hex(random_bytes(4));
         $saved = false;
 
         if ($pdo) {
@@ -695,14 +714,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $saved = true;
 
                 // Cộng điểm Karma cho người trả lời (+10 điểm)
-                if ($status === 'visible') {
-                    logUserKarmaEvent($pdo, $user_id, 'post_answer', 10, $answer_id, [
+                // Chỉ thành viên đã đăng nhập, mỗi ca bệnh một lần, tối đa 5 lần/ngày, không tính ca của chính mình
+                if ($status === 'visible' && $actor['verified'] && $question_owner !== $user_id) {
+                    ytcAwardPoints($pdo, $user_id, 'post_answer', 10, $answer_id, [
                         'question_id' => $question_id,
                         'author_name' => $author_name
-                    ]);
+                    ], 'post_answer:' . $question_id, 5);
                 }
             } catch (PDOException $e) {
-                error_log('Insert clinic answer error: ' . $e->getMessage());
+                ytcServerError('Insert clinic answer', $e, 'Lời khuyên chưa được lưu do lỗi máy chủ. Vui lòng thử lại.');
             }
         }
 
@@ -733,7 +753,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($action === 'verify_answer') {
         $question_id = trim($data['question_id'] ?? '');
         $answer_id   = trim($data['answer_id'] ?? '');
-        $actor_id    = trim($data['user_id'] ?? '');
         $target_verified = isset($data['is_verified']) ? (bool)$data['is_verified'] : true;
 
         if (empty($question_id) || empty($answer_id)) {
@@ -742,29 +761,30 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit;
         }
 
-        if ($pdo) {
-            try {
-                // Kiểm tra trạng thái trước khi cập nhật để chỉ thưởng Karma khi chuyển sang verified
-                $ans_info = $pdo->prepare("SELECT user_id, author_name, is_verified FROM clinic_answers WHERE id = :aid AND question_id = :qid");
-                $ans_info->execute([':aid' => $answer_id, ':qid' => $question_id]);
-                $author = $ans_info->fetch();
-
-                $stmt = $pdo->prepare("UPDATE clinic_answers SET is_verified = :verified WHERE id = :aid AND question_id = :qid");
-                $stmt->execute([
-                    ':verified' => $target_verified ? 1 : 0,
-                    ':aid' => $answer_id,
-                    ':qid' => $question_id
-                ]);
-
-                if ($target_verified && $author && empty($author['is_verified']) && !empty($author['user_id'])) {
-                    logUserKarmaEvent($pdo, $author['user_id'], 'verify_answer', 25, $answer_id, [
-                        'question_id' => $question_id,
-                        'verified_by' => $actor_id
-                    ]);
-                }
-            } catch (PDOException $e) {
-                error_log('Verify answer error: ' . $e->getMessage());
+        try {
+            $ans_info = $pdo->prepare("SELECT a.user_id, a.is_verified, q.user_id AS question_owner
+                FROM clinic_answers a JOIN clinic_questions q ON q.id = a.question_id
+                WHERE a.id = :aid AND a.question_id = :qid LIMIT 1");
+            $ans_info->execute([':aid' => $answer_id, ':qid' => $question_id]);
+            $answer = $ans_info->fetch();
+            if (!$answer) {
+                ytcJsonError(404, 'Không tìm thấy câu trả lời.');
             }
+            // Chỉ người đăng ca bệnh mới xác nhận được câu trả lời hiệu quả
+            if (!$actor['has_secret'] || !hash_equals((string)$answer['question_owner'], $actor['id'])) {
+                ytcJsonError(403, 'Chỉ người đăng ca bệnh mới xác nhận được câu trả lời hiệu quả.', ['code' => 'not_question_owner']);
+            }
+
+            $stmt = $pdo->prepare("UPDATE clinic_answers SET is_verified = :verified WHERE id = :aid AND question_id = :qid");
+            $stmt->execute([':verified' => $target_verified ? 1 : 0, ':aid' => $answer_id, ':qid' => $question_id]);
+
+            // +25 cho người trả lời: cả hai bên phải là tài khoản thật khác nhau, mỗi câu trả lời một lần, tối đa 3 lần/ngày
+            $author_id = (string)$answer['user_id'];
+            if ($target_verified && $actor['verified'] && $author_id !== $actor['id'] && !preg_match('/^(gst|usr)-/', $author_id)) {
+                ytcAwardPoints($pdo, $author_id, 'verify_answer', 25, $answer_id, ['question_id' => $question_id], 'verify_answer:' . $answer_id, 3);
+            }
+        } catch (PDOException $e) {
+            ytcServerError('Verify answer', $e);
         }
 
         echo json_encode([
@@ -787,22 +807,31 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit;
         }
 
-        $new_upvotes = 1;
-        if ($pdo) {
-            try {
-                $stmt = $pdo->prepare("UPDATE clinic_answers SET upvotes = upvotes + 1 WHERE id = :aid");
-                $stmt->execute([':aid' => $answer_id]);
-
-                $get_votes = $pdo->prepare("SELECT upvotes, user_id FROM clinic_answers WHERE id = :aid");
-                $get_votes->execute([':aid' => $answer_id]);
-                $row = $get_votes->fetch();
-                if ($row) {
-                    $new_upvotes = (int)$row['upvotes'];
-                    logUserKarmaEvent($pdo, $row['user_id'], 'like_answer', 2, $answer_id);
-                }
-            } catch (PDOException $e) {
-                error_log('Upvote answer error: ' . $e->getMessage());
+        $new_upvotes = 0;
+        try {
+            $get_votes = $pdo->prepare("SELECT upvotes, user_id FROM clinic_answers WHERE id = :aid");
+            $get_votes->execute([':aid' => $answer_id]);
+            $row = $get_votes->fetch();
+            if (!$row) {
+                ytcJsonError(404, 'Không tìm thấy câu trả lời.');
             }
+            $new_upvotes = (int)$row['upvotes'];
+
+            // Khách được tính theo địa chỉ mạng (khóa khách đổi được dễ dàng), thành viên tính theo tài khoản
+            $voter_id = $actor['verified'] ? $actor['id'] : 'ip-' . substr(hash('sha256', 'ytc_vote|' . ytcGetClientIp()), 0, 40);
+            if ((string)$row['user_id'] !== $actor['id']) {
+                $vote = $pdo->prepare("INSERT IGNORE INTO clinic_answer_votes (answer_id, voter_id) VALUES (:aid, :vid)");
+                $vote->execute([':aid' => $answer_id, ':vid' => $voter_id]);
+                if ($vote->rowCount() === 1) {
+                    $pdo->prepare("UPDATE clinic_answers SET upvotes = upvotes + 1 WHERE id = :aid")->execute([':aid' => $answer_id]);
+                    $new_upvotes++;
+                    if ($actor['verified'] && !preg_match('/^(gst|usr)-/', (string)$row['user_id'])) {
+                        ytcAwardPoints($pdo, (string)$row['user_id'], 'like_answer', 2, $answer_id, [], null, 10);
+                    }
+                }
+            }
+        } catch (PDOException $e) {
+            ytcServerError('Upvote answer', $e);
         }
 
         echo json_encode([
@@ -817,12 +846,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // ----------------------------------------------------
     // ACTION D: ĐĂNG CÂU HỎI MỚI (SUBMIT QUESTION)
     // ----------------------------------------------------
+    if (!ytcCheckRateLimit('clinic_question', 8, 900)) {
+        ytcJsonError(429, 'Bạn gửi quá nhanh. Vui lòng thử lại sau 15 phút.');
+    }
     $plant_hint  = isset($data['plant_name_hint']) ? trim(htmlspecialchars($data['plant_name_hint'], ENT_QUOTES, 'UTF-8')) : 'Cây trồng';
     $description = isset($data['description']) ? trim(htmlspecialchars($data['description'], ENT_QUOTES, 'UTF-8')) : '';
     $region      = in_array($data['region'] ?? '', ['north', 'central', 'south']) ? $data['region'] : 'south';
     $symptoms    = is_array($data['symptoms'] ?? null) ? $data['symptoms'] : [];
     $user_name   = isset($data['user_name']) ? trim(htmlspecialchars($data['user_name'], ENT_QUOTES, 'UTF-8')) : 'Chủ Vườn';
-    $user_id     = isset($data['user_id']) ? trim($data['user_id']) : ('usr-' . substr(md5($_SERVER['REMOTE_ADDR'] ?? 'guest'), 0, 8));
+    $user_id     = $actor['id'];
     $images_raw  = is_array($data['images'] ?? null) ? $data['images'] : [];
     $images      = array_slice(array_values(array_filter(array_map(function ($url) {
         return is_string($url) ? trim($url) : '';
@@ -837,7 +869,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
-    $id = 'case-' . time() . '-' . rand(100, 999);
+    $id = 'case-' . time() . '-' . bin2hex(random_bytes(4));
     $symptoms_text = !empty($symptoms) ? implode(', ', $symptoms) : 'Suy yếu chung';
     $title = "Cây {$plant_hint} gặp tình trạng: {$symptoms_text}";
 
@@ -883,11 +915,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $saved_db = true;
 
             // Thưởng Karma cho người đăng ca bệnh (+5 điểm)
-            if ($status === 'visible') {
-                logUserKarmaEvent($pdo, $user_id, 'post_question', 5, $id, ['title' => $title]);
+            if ($status === 'visible' && $actor['verified']) {
+                ytcAwardPoints($pdo, $user_id, 'post_question', 5, $id, ['title' => $title], 'post_question:' . $id, 3);
             }
         } catch (PDOException $e) {
-            error_log('Clinic DB Insert Error: ' . $e->getMessage());
+            ytcServerError('Clinic question insert', $e, 'Ca bệnh chưa được đăng do lỗi máy chủ. Vui lòng thử lại.');
         }
     }
 
@@ -898,6 +930,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'data' => [
             'id' => $id,
             'user_id' => $user_id,
+            'is_mine' => $actor['has_secret'],
             'user_name' => $user_name,
             'title' => $title,
             'description' => $description,

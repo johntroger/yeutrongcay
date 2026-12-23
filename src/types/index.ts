@@ -247,6 +247,7 @@ export interface ClinicQuestion {
   reports_count?: number;
   status: ContentStatus;
   created_at: string;
+  is_mine?: boolean;                     // Máy chủ xác nhận người xem là người đăng ca bệnh
 }
 
 export interface UserGardenPlant {
@@ -462,6 +463,7 @@ export interface PlantDiaryEntry {
   note: string;
   image_url: string;
   image_sha256?: string;
+  pending_sync?: boolean;   // Mới chỉ có trên máy này, chưa lên máy chủ
   metrics?: {
     height_cm?: number;
     fruit_count?: number;

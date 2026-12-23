@@ -138,6 +138,9 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
     }
   };
 
+  // Liên hệ của chủ tin chỉ được máy chủ trả về cho chủ tin và người đã gửi yêu cầu
+  const ownerContact = activeReq?.offer_contact_note || offer.contact_note || '';
+
   const handleCopyContact = async (text: string) => {
     try {
       await navigator.clipboard.writeText(text);
@@ -406,17 +409,17 @@ export const SwapDetailAndRequestModal: React.FC<SwapDetailAndRequestModalProps>
                 </div>
               </div>
 
-              {offer.contact_note && (
+              {ownerContact && (
                 <div className="p-3 rounded-xl bg-white dark:bg-charcoal-900 border border-emerald-200 dark:border-emerald-800 flex items-center justify-between gap-2">
                   <div className="text-xs text-forest-950 dark:text-cream-50">
                     <span className="font-bold text-emerald-700 dark:text-emerald-400 block text-[11px]">
                       {tx({ vi: "Ghi chú liên hệ chủ vườn:", en: "Pickup / Zalo Note:", zh: "自提与备注：" })}
                     </span>
-                    <span>{offer.contact_note}</span>
+                    <span>{ownerContact}</span>
                   </div>
                   <button
                     type="button"
-                    onClick={() => handleCopyContact(offer.contact_note || '')}
+                    onClick={() => handleCopyContact(ownerContact)}
                     className="px-2.5 py-1.5 rounded-lg bg-emerald-100 dark:bg-emerald-900 text-emerald-900 dark:text-emerald-100 text-[11px] font-semibold flex items-center gap-1 shrink-0"
                   >
                     {copiedContact ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}

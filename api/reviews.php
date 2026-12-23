@@ -10,28 +10,9 @@
  * 4. Xác thực chéo ví/tài khoản chủ NFT từ nft_registry_store.json để gắn huy hiệu.
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-$allowed_origins = [
-    'https://yeutrongcay.com',
-    'http://localhost:5173',
-    'http://localhost:3000',
-    'http://127.0.0.1:5173'
-];
-if (in_array($origin, $allowed_origins, true)) {
-    header("Access-Control-Allow-Origin: $origin");
-    header("Access-Control-Allow-Credentials: true");
-    header("Access-Control-Allow-Methods: GET, POST, OPTIONS");
-    header("Access-Control-Allow-Headers: Content-Type, Authorization, X-Admin-Token");
-}
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['GET', 'POST', 'OPTIONS'], ['X-Admin-Token']);
 
 require_once __DIR__ . '/db.php';
 $pdo = getDbConnection();
@@ -72,12 +53,12 @@ function readReviewsStore($file) {
     return is_array($data) && isset($data['reviews']) ? $data : ['reviews' => []];
 }
 
-function writeReviewsStore($file, $data) {
-    @file_put_contents($file, json_encode($data, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX);
+function writeReviewsStore($file, $data): bool {
+    return @file_put_contents($file, json_encode($data, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX) !== false;
 }
 
 // Khởi tạo bảng MySQL nếu có kết nối
-if ($pdo) {
+if ($pdo && ytcNeedsSchemaBootstrap('reviews_v1')) {
     try {
         $pdo->exec("
             CREATE TABLE IF NOT EXISTS ytc_plant_reviews (
@@ -96,6 +77,7 @@ if ($pdo) {
                 INDEX (plant_slug)
             ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
         ");
+        ytcMarkSchemaBootstrapped('reviews_v1');
     } catch (\Throwable $e) {
         error_log('Init ytc_plant_reviews table error: ' . $e->getMessage());
     }
@@ -229,9 +211,10 @@ if ($method === 'POST') {
         $adminToken = $body['admin_token'] ?? ($_SERVER['HTTP_X_ADMIN_TOKEN'] ?? '');
         
         $config = function_exists('getYtcConfig') ? getYtcConfig() : [];
-        $expectedToken = $config['security']['admin_token'] ?? 'YtcAdmin2026Secure';
+        $expectedToken = trim((string)($config['security']['admin_token'] ?? ''));
 
-        if ($adminToken !== $expectedToken) {
+        // Chưa cấu hình mã quản trị thật thì từ chối, không có mã dự phòng
+        if (ytcIsPlaceholderSecret($expectedToken) || !ytcSafeEquals($expectedToken, (string)$adminToken)) {
             http_response_code(403);
             echo json_encode(['success' => false, 'error' => 'Unauthorized admin access'], JSON_UNESCAPED_UNICODE);
             exit;
@@ -301,7 +284,12 @@ if ($method === 'POST') {
     }
 
     // Rate Limit: Tối đa 5 bình luận / 10 phút / IP
-    $ip = $_SERVER['HTTP_CF_CONNECTING_IP'] ?? ($_SERVER['REMOTE_ADDR'] ?? '127.0.0.1');
+    $ip = ytcGetClientIp();
+    if (!ytcCheckRateLimit('review_add', 5, 600)) {
+        http_response_code(429);
+        echo json_encode(['success' => false, 'error' => 'Bạn thao tác quá nhanh. Vui lòng thử lại sau vài phút.'], JSON_UNESCAPED_UNICODE);
+        exit;
+    }
     $ipHash = hash('sha256', $ip);
 
     $store = readReviewsStore($storeFile);
@@ -322,11 +310,17 @@ if ($method === 'POST') {
     }
 
     // Xác thực chéo Chủ sở hữu NFT từ sổ cái nft_registry_store.json
+    // Huy hiệu chủ NFT chỉ xét cho tài khoản đã xác minh, theo tên định danh đã gắn với tài khoản đó
     $isNftOwner = false;
+    $member = ytcCurrentUser();
     $passportStoreFile = $uploadsDir . '/nft_registry_store.json';
-    if (file_exists($passportStoreFile)) {
+    if ($member && file_exists($passportStoreFile)) {
         $rawP = @file_get_contents($passportStoreFile);
         $pData = $rawP ? json_decode($rawP, true) : null;
+        $verifiedHandles = [];
+        foreach ((array)($pData['handle_owners'] ?? []) as $h => $ownerUid) {
+            if ($ownerUid === $member['uid']) $verifiedHandles[] = strtolower((string)$h);
+        }
         if (is_array($pData) && isset($pData['passports'])) {
             foreach ($pData['passports'] as $pass) {
                 $pKey = strtolower($pass['plant_key'] ?? '');
@@ -335,13 +329,9 @@ if ($method === 'POST') {
                 $isMatchPlant = str_contains($pKey, $plantSlug) || str_contains($pSci, $plantSlug) || str_contains($pName, $plantSlug);
 
                 if ($isMatchPlant) {
-                    $ownerAddr = strtolower($pass['owner_address'] ?? '');
                     $creatorName = strtolower($pass['creator_username'] ?? '');
-                    if (!empty($authorWallet) && strtolower($authorWallet) === $ownerAddr) {
-                        $isNftOwner = true;
-                        break;
-                    }
-                    if (!empty($authorHandle) && $authorHandle === $creatorName) {
+                    $currentOwner = strtolower($pass['current_owner_username'] ?? '') ?: $creatorName;
+                    if (in_array($currentOwner, $verifiedHandles, true)) {
                         $isNftOwner = true;
                         break;
                     }
@@ -417,7 +407,8 @@ if ($method === 'POST') {
 
     // Lưu vào JSON Store
     array_unshift($store['reviews'], $reviewItem);
-    writeReviewsStore($storeFile, $store);
+    $savedToFile = writeReviewsStore($storeFile, $store);
+    $savedToDb = false;
 
     // Lưu vào MySQL nếu có
     if ($pdo) {
@@ -440,9 +431,16 @@ if ($method === 'POST') {
                 ':ip' => $ipHash,
                 ':created' => $createdAt
             ]);
+            $savedToDb = true;
         } catch (\Throwable $e) {
             error_log('Insert review error: ' . $e->getMessage());
         }
+    }
+
+    if (!$savedToFile && !$savedToDb) {
+        http_response_code(503);
+        echo json_encode(['success' => false, 'error' => 'Đánh giá chưa được lưu do máy chủ đang bận. Vui lòng thử lại sau ít phút.'], JSON_UNESCAPED_UNICODE);
+        exit;
     }
 
     // Trả về bản ghi vừa tạo
