@@ -156,6 +156,44 @@ function companyBody(c, s) {
   );
 }
 
+/** Giá của bản tin mới nhất có trong mã nguồn, ghi rõ ngày. Giá mới hơn xem trên trang web */
+function marketPriceBody(m, s, prefix) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  const day = m.days.at(-1);
+  if (!day) return '';
+  const date = day.date.split('-').reverse().join('/');
+  const num = (n) => n.toLocaleString(vi ? 'vi-VN' : 'en-US');
+  return join(
+    ...m.MARKET_CROPS.map((crop) =>
+      section(
+        vi ? `Giá ${crop.name.vi.toLowerCase()} ngày ${date}` : `${crop.name.en} prices on ${day.date}`,
+        table(
+          {
+            [`headers${s}`]: vi ? ['Vùng hoặc loại', 'Giá (đồng/kg)'] : ['Region or grade', 'Price (VND/kg)'],
+            [`rows${s}`]: crop.series.filter((x) => day.prices[x.key]).map((x) => [x.label[lang], [...new Set(day.prices[x.key])].map(num).join(' - ')]),
+          },
+          s,
+        ),
+      ),
+    ),
+    section(LABELS[s].faq, faqs(m.PRICE_FAQS.map((f) => ({ question: f.q[lang], answer: f.a[lang] })))),
+    section(LABELS[s].refs, references([{ title: m.PRICE_SOURCE[lang], source: date, url: m.BULLETIN_BASE + day.path }])),
+    linkList([['thi-truong/canh-bao-du-cung', m.MARKET_TABS.oversupply[lang]]], prefix),
+  );
+}
+
+function oversupplyBody(m, s, prefix) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  return join(
+    ...m.OVERSUPPLY_CASES.map((c) => section(`${c.name[lang]}: ${c.when[lang]}`, join(p(c.price[lang]), p(c.why[lang])))),
+    section(vi ? 'Tự kiểm tra trước khi trồng' : 'Check yourself before planting', list(m.RISK_QUESTIONS.map((q) => `${q.q[lang]} ${q.tip[lang]}`))),
+    section(LABELS[s].refs, references(Object.values(m.NEWS_SOURCES).map((n) => ({ title: n.name[lang], url: n.url })))),
+    linkList([['thi-truong', m.MARKET_TABS.prices[lang]]], prefix),
+  );
+}
+
 /** Lịch gieo trồng: mỗi miền một bảng cây x tháng chính, đọc từ cùng dữ liệu với trang web */
 function calendarBody(c, s) {
   const lang = s.toLowerCase();
@@ -190,7 +228,7 @@ const linkList = (links, prefix) =>
   links.length ? `<ul>${links.map(([href, label]) => `<li><a href="${prefix}/${href}">${escapeHtml(label)}</a></li>`).join('')}</ul>` : '';
 
 export async function generateBotContent(data) {
-  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems, cropCalendar } = data;
+  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems, cropCalendar, market } = data;
   const pages = new Map();
   const add = (route, build) => pages.set(route, { vi: build('Vi', ''), en: build('En', '/en') });
 
@@ -206,6 +244,8 @@ export async function generateBotContent(data) {
       join(p(cat[`description${s}`]), section(LABELS[s].articles, linkList(items.map((a) => [`${a.categorySlug}/${a.slug}`, a[`title${s}`]]), prefix))),
     );
   }
+  add('thi-truong', (s, prefix) => marketPriceBody(market, s, prefix));
+  add('thi-truong/canh-bao-du-cung', (s, prefix) => oversupplyBody(market, s, prefix));
   add('lich-nong-vu', (s) => calendarBody(cropCalendar, s));
   add('kiem-tien-tu-vuon', (s, prefix) => linkList(monetizationCategories.map((c) => [c.slug, c[`title${s}`]]), prefix));
   add('bds-da-dung', (s, prefix) =>

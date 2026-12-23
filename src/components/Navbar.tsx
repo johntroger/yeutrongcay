@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import {
+  LineChart,
+  TriangleAlert,
   Search,
   ShieldCheck,
   HeartHandshake,
@@ -44,6 +46,7 @@ import {
   SearchCheck,
   FileCheck2
 } from 'lucide-react';
+import { MARKET_PATHS, MARKET_TABS } from '../data/marketMenu.ts';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useTheme } from '../context/ThemeContext.tsx';
@@ -430,8 +433,22 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: MessageSquare,
     },
   ];
+  const marketMenuItems = [
+    {
+      to: MARKET_PATHS.prices,
+      icon: LineChart,
+      label: MARKET_TABS.prices,
+      desc: { vi: 'Cà phê, hồ tiêu, sầu riêng theo từng vùng', en: 'Coffee, black pepper and durian by region', zh: '咖啡、胡椒、榴莲，按产区' },
+    },
+    {
+      to: MARKET_PATHS.oversupply,
+      icon: TriangleAlert,
+      label: MARKET_TABS.oversupply,
+      desc: { vi: 'Tự kiểm tra rủi ro trước khi xuống giống', en: 'Check your risk before you plant', zh: '种植前自查风险' },
+    },
+  ];
   const navLinkClass = (active: boolean) =>
-    `relative h-11 px-1.5 xl:px-2 2xl:px-2 inline-flex items-center gap-1 text-[11.5px] xl:text-xs 2xl:text-[12.5px] font-semibold whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-1.5 after:right-1.5 xl:after:left-2 xl:after:right-2 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
+    `relative h-11 px-1 min-[1100px]:px-1.5 xl:px-2 inline-flex items-center gap-1 text-[11.5px] xl:text-xs 2xl:text-[12.5px] font-semibold whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white rounded-md after:absolute after:left-1.5 after:right-1.5 xl:after:left-2 xl:after:right-2 after:bottom-0 after:h-[3px] after:rounded-t-full after:transition-colors ${
       active
         ? 'text-white after:bg-herbal-400'
         : 'text-white/85 hover:text-white after:bg-transparent hover:after:bg-white/40'
@@ -1239,6 +1256,27 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
               </Link>
 
+              {/* Thị Trường */}
+              {marketMenuItems.map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setIsMenuOpen(false)}
+                  className="p-3 rounded-2xl bg-forest-50/60 hover:bg-forest-100/80 dark:bg-charcoal-800/80 dark:hover:bg-white/10 border border-forest-100 dark:border-white/10 flex items-center justify-between transition group"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-9 h-9 rounded-xl bg-forest-700 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                      <item.icon className="w-4 h-4 text-white" />
+                    </div>
+                    <div className="min-w-0">
+                      <span className="block font-bold text-forest-950 dark:text-cream-50 truncate">{tx(item.label)}</span>
+                      <p className="text-[11px] text-gray-600 dark:text-gray-400 truncate">{tx(item.desc)}</p>
+                    </div>
+                  </div>
+                  <ChevronRight className="w-4 h-4 text-forest-500 shrink-0 ml-2" />
+                </Link>
+              ))}
+
               {/* Kinh Tế Xanh - Kiếm Tiền Từ Vườn */}
               <Link
                 to="/kiem-tien-tu-vuon"
@@ -1806,6 +1844,36 @@ export const Navbar: React.FC<NavbarProps> = ({
                       </Link>
                     );
                   })}
+                </div>
+              </div>
+            </div>
+
+            {/* Thị Trường: giá nông sản và cảnh báo dư cung */}
+            <div className="relative group">
+              <Link to={MARKET_PATHS.prices} aria-haspopup="true" className={navLinkClass(isPathActive(MARKET_PATHS.prices))} title={tx({ vi: 'Thị Trường', en: 'Market', zh: '市场' })}>
+                <LineChart className={navIconClass} />
+                <span>{tx({ vi: 'Thị Trường', en: 'Market', zh: '市场' })}</span>
+                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+              </Link>
+              <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+                <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-white/10 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
+                  {marketMenuItems.map((item) => (
+                    <Link
+                      key={item.to}
+                      to={item.to}
+                      className={`flex items-start gap-2.5 p-2.5 rounded-xl transition-colors ${
+                        location.pathname === item.to
+                          ? 'bg-herbal-50 dark:bg-emerald-950/60 text-herbal-700 dark:text-herbal-500'
+                          : 'hover:bg-forest-50 dark:hover:bg-charcoal-800 text-forest-950 dark:text-cream-100'
+                      }`}
+                    >
+                      <item.icon className="w-4 h-4 text-herbal-600 dark:text-herbal-500 mt-0.5 shrink-0" />
+                      <div>
+                        <div className="text-xs font-bold">{tx(item.label)}</div>
+                        <div className="text-[11px] text-gray-600 dark:text-slate-400">{tx(item.desc)}</div>
+                      </div>
+                    </Link>
+                  ))}
                 </div>
               </div>
             </div>
