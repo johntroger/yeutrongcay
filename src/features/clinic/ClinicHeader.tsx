@@ -25,9 +25,9 @@ export const ClinicHeader: React.FC<{ tab: ClinicTabId; active: number }> = ({ t
   }[tab];
   const intro = {
     studio: tx({
-      vi: `Chọn những dấu hiệu bạn thấy trên cây. Trang so với ${n} bệnh và lỗi chăm sóc hay gặp ở cây chậu, hỏi thêm vài câu rồi chỉ cách xử lý từng ngày.`,
-      en: `Pick the signs you see. We compare them with ${n} common diseases and care problems of potted plants, ask a few questions, then give you a day-by-day plan.`,
-      zh: `选择您看到的症状。我们将其与 ${n} 种盆栽常见病害和养护问题比对，追问几句后给出逐日处理计划。`,
+      vi: `Chọn những dấu hiệu bạn thấy hoặc thêm ảnh lá. Thuật toán chấm điểm ${n} bệnh và lỗi chăm sóc hay gặp ở cây chậu, hỏi thêm vài câu rồi chỉ cách xử lý từng ngày.`,
+      en: `Pick the signs you see or add a leaf photo. The algorithm scores ${n} common diseases and care problems of potted plants, asks a few questions, then gives you a day-by-day plan.`,
+      zh: `选择您看到的症状或添加叶片照片。算法为 ${n} 种盆栽常见病害和养护问题评分，追问几句后给出逐日处理计划。`,
     }),
     encyclopedia: tx({
       vi: `${n} bệnh, sâu hại, thiếu chất và lỗi chăm sóc, kèm nguồn đối chiếu. Phía dưới là máy tính lượng pha theo bình xịt của bạn.`,

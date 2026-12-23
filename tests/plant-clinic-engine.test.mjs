@@ -377,3 +377,31 @@ test('Tiêu đề, mô tả và số bệnh ghi trên trang khớp với dữ li
   }
   assert.ok(!/H15|Động cơ/.test(text));
 });
+
+test('Khám bằng thuật toán có tính ảnh lá, nhưng ảnh không lật được dấu hiệu rõ ràng', async () => {
+  const { runClinicAlgorithm } = await import('../src/engines/clinic/diagnosticEngine.ts');
+  const photo = (metrics) => ({
+    photoCount: 1, blurScore: 100, brightness: 0.5, foliageRatio: 0.6, isBlurry: false, isTooDark: false, isOverexposed: false,
+    isLikelyPlant: true, qualityScore: 1, qualityFlags: [],
+    metrics: { chlorosisRatio: 0, necrosisRatio: 0, whitePatchRatio: 0, rustOrangeRatio: 0, stippleDensity: 0, edgeScorchRatio: 0, ...metrics },
+  });
+  const base = { region: 'south', affectedParts: [], symptomIds: [] };
+  const onlyPhoto = runClinicAlgorithm({ ...base, visualAnalysis: photo({ rustOrangeRatio: 0.2 }) });
+  assert.equal(onlyPhoto.ranked[0].entry.id, 'rust_fungus');
+  assert.equal(onlyPhoto.level, 'unclear', 'Chỉ có ảnh thì chưa được kết luận');
+  for (const d of PLANT_DISEASES) {
+    const input = { ...base, symptomIds: d.symptomIds };
+    const plain = runClinicAlgorithm(input);
+    if (plain.level !== 'strong') continue;
+    const mixed = runClinicAlgorithm({ ...input, visualAnalysis: photo({ rustOrangeRatio: 0.3 }) });
+    assert.equal(mixed.ranked[0].entry.id, plain.ranked[0].entry.id, d.id);
+  }
+});
+
+test('Không báo vàng lá greening cho cây không thuộc họ cam chanh', async () => {
+  const { runClinicAlgorithm } = await import('../src/engines/clinic/diagnosticEngine.ts');
+  const greening = PLANT_DISEASES.find((d) => d.id === 'citrus_greening');
+  const first = (plantName) => runClinicAlgorithm({ region: 'south', affectedParts: [], symptomIds: greening.symptomIds, plantName }).ranked[0].entry.id;
+  for (const name of ['', 'Chanh', 'Quất', 'Lemon', '柠檬']) assert.equal(first(name), 'citrus_greening', name);
+  assert.notEqual(first('Cà chua'), 'citrus_greening');
+});

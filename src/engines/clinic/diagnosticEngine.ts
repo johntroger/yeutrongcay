@@ -225,6 +225,9 @@ const SYMPTOM_WEIGHT: Record<string, number> = Object.fromEntries(
 );
 const sumWeight = (ids: string[]): number => ids.reduce((sum, id) => sum + (SYMPTOM_WEIGHT[id] ?? 0.5), 0) || 1;
 
+/** Vàng lá greening chỉ có trên họ cam chanh, nên biết là cây khác thì loại hẳn */
+const CITRUS = /\b(cam|quyt|chanh|buoi|quat|tac|hanh|orange|mandarin|tangerine|lemon|lime|pomelo|grapefruit|kumquat|calamondin|citrus)|[柑橘橙柠檬柚桔]/;
+
 function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInput): ScoredDisease {
   let matchedSignals = 0;
   const matchedClues: string[] = [];
@@ -374,7 +377,9 @@ function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInpu
     negationPenalty -
     absentPenalty;
 
-  const ruleScore = round3(clamp01(rawRuleScore));
+  const plant = normalizeVietnamese(input.plantName || '');
+  const wrongHost = entry.id === 'citrus_greening' && plant.length >= 2 && !CITRUS.test(`${plant} ${input.plantName}`);
+  const ruleScore = round3(clamp01(rawRuleScore) * (wrongHost ? 0 : 1));
 
   // 7. Layer 2: Canvas Leaf Visual Fit (0..1)
   const visualFit = scoreVisualFitForDisease(entry.id, entry.category, input.visualAnalysis);
@@ -564,6 +569,21 @@ export function getMatchLevel(ranked: ScoredDisease[]): MatchLevel {
   if (complete && top.totalScore >= 0.34 && gap >= 0.12) return 'strong';
   if (top.totalScore >= 0.22 && gap >= 0.05) return 'likely';
   return 'unclear';
+}
+
+/**
+ * Khám bằng thuật toán: chấm điểm mọi bệnh theo dấu hiệu, cách chăm và màu lá trong ảnh.
+ * Dấu hiệu mắt thấy được ưu tiên: ảnh không lật được kết quả đã khớp nhiều dấu hiệu,
+ * còn khi hai bên chỉ về hai bệnh khác nhau thì coi như chưa đủ căn cứ.
+ */
+export function runClinicAlgorithm(input: ClinicDiagnosticInput): { ranked: ScoredDisease[]; level: MatchLevel; conflict: boolean } {
+  const fused = buildClinicEvidencePack(input);
+  if (!input.visualAnalysis?.isLikelyPlant) return { ranked: fused.ranked, level: getMatchLevel(fused.ranked), conflict: false };
+  const rules = buildClinicEvidencePack({ ...input, visualAnalysis: undefined }).ranked;
+  const level = getMatchLevel(rules);
+  if (fused.ranked[0]?.entry.id === rules[0]?.entry.id) return { ranked: fused.ranked, level, conflict: fused.pack.signalConflict };
+  if (level === 'strong') return { ranked: rules, level, conflict: true };
+  return { ranked: fused.ranked, level: 'unclear', conflict: level === 'likely' };
 }
 
 /** Chọn dấu hiệu chưa hỏi giúp tách các bệnh đang dẫn đầu rõ nhất. null khi không còn gì đáng hỏi */
