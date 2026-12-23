@@ -7,8 +7,10 @@ export const SIM_ROOT = t('Mô Phỏng', 'Simulator', '模拟');
 export const SIM_PATHS = {
   breakeven: '/mo-phong',
   supply: '/mo-phong/cung-cau-gia',
+  weather: '/mo-phong/thoi-tiet-nang-suat',
 } as const;
 export const SIM_TABS: Record<keyof typeof SIM_PATHS, L10n> = {
   breakeven: t('Chi phí và hòa vốn', 'Costs and break-even', '成本与保本'),
   supply: t('Cung cầu và giá', 'Supply, demand and price', '供需与价格'),
+  weather: t('Thời tiết và năng suất', 'Weather and yield', '天气与产量'),
 };

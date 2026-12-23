@@ -146,8 +146,8 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     [$pageTitle, $cleanDesc] = $calendarSeo[$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/lich-nong-vu";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
-} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung', 'mo-phong', 'mo-phong/cung-cau-gia'], true)) {
-    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts , src/data/marketInputs.ts, src/data/breakEvenContent.ts và src/data/supplyDemandContent.ts
+} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung', 'mo-phong', 'mo-phong/cung-cau-gia', 'mo-phong/thoi-tiet-nang-suat'], true)) {
+    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts , src/data/marketInputs.ts, src/data/breakEvenContent.ts, src/data/supplyDemandContent.ts và src/data/weatherYieldContent.ts
     $marketSeo = [
         'thi-truong' => [
             'vi' => ['Giá Nông Sản Hôm Nay: Cà Phê, Hồ Tiêu, Sầu Riêng | Yêu Trồng Cây', 'Xem giá cà phê, hồ tiêu, sầu riêng theo từng vùng, mức tăng giảm so với bản tin trước và một tháng trước, kèm nguồn Sở Công Thương Đắk Lắk cho từng ngày.'],
@@ -178,6 +178,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
             'vi' => ['Mô Phỏng Cung Cầu và Giá Nông Sản | Yêu Trồng Cây', 'Nếu nhiều người cùng trồng, đến lúc thu hoạch giá còn bao nhiêu? Thử với sầu riêng, cà phê, hồ tiêu hoặc cây của bạn, rồi so với giá hòa vốn.'],
             'en' => ['Crop Supply, Demand and Price Simulator | Yeu Trong Cay', 'If many growers plant the same crop, what will the price be at harvest? Try durian, coffee, pepper or your own crop and compare it with your break-even price.'],
             'zh' => ['农产品供需与价格模拟 | YeuTrongCay', '如果大家都种同一种作物，收获时价格还剩多少？可用榴莲、咖啡、胡椒或自己的作物测试，并与保本价比较。'],
+        ],
+        'mo-phong/thoi-tiet-nang-suat' => [
+            'vi' => ['Mô Phỏng Thời Tiết và Năng Suất Cây Trồng | Yêu Trồng Cây', 'Hạn, mặn, nắng nóng làm mất bao nhiêu sản lượng thì vụ này lỗ? Thử với cà phê, hồ tiêu, sầu riêng, lúa, kèm nhận định mùa khô 2026-2027.'],
+            'en' => ['Weather and Crop Yield Simulator for Vietnam | Yeu Trong Cay', 'How much harvest can you lose to drought, salinity or heat before the season makes a loss? Try coffee, pepper, durian or rice, with the 2026-2027 dry season outlook.'],
+            'zh' => ['天气与作物产量模拟 | YeuTrongCay', '干旱、咸潮、高温造成多少减产，这一季就会亏损？可用咖啡、胡椒、榴莲和水稻测试，并附2026-2027年旱季展望。'],
         ],
     ];
     [$pageTitle, $cleanDesc] = $marketSeo[$route][$lang];

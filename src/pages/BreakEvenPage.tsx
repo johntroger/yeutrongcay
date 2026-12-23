@@ -6,7 +6,7 @@ import { STEPS, averageSummary, breakEven, profitAt, toneOf } from '../engines/s
 import { MarketPage, SIM_NAV, day, num, perKg } from '../features/market/shared.tsx';
 import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
-import { HeatTable, INK, SourceLinks, signedPct } from '../features/simulation/shared.tsx';
+import { HeatTable, INK, SourceLinks, outcome, signedMillions, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -14,13 +14,6 @@ type CropId = CropPreset['id'] | 'own';
 type CostMode = 'total' | 'items';
 
 const pct = (n: number): string => `${Math.round(Math.abs(n))}%`;
-const inMillions = (n: number): string => {
-  const m = n / 1e6;
-  return Math.abs(m).toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }), { maximumFractionDigits: Math.abs(m) < 10 ? 1 : 0 });
-};
-const money = (n: number): string => tx({ vi: `${inMillions(n)} triệu đồng`, en: `${inMillions(n)} million VND`, zh: `${inMillions(n)}百万越南盾` });
-/** Luôn ghi chữ lãi hoặc lỗ, không chỉ dựa vào màu */
-const outcome = (n: number): string => (n >= 0 ? tx({ vi: `Lãi ${money(n)}`, en: `Profit ${money(n)}`, zh: `盈利${money(n)}` }) : tx({ vi: `Lỗ ${money(n)}`, en: `Loss ${money(n)}`, zh: `亏损${money(n)}` }));
 
 const Scenario: React.FC<{ title: string; detail: string; profit: number }> = ({ title, detail, profit }) => (
   <div className={`${CARD} space-y-1 p-5 sm:p-6`}>
@@ -39,7 +32,7 @@ const Grid: React.FC<{ cost: number; kg: number; price: number }> = ({ cost, kg,
     rows={[...STEPS].reverse().map((y) => ({ key: y, label: y === 0 ? asSet() : signedPct(y), sub: `${num(kg * (1 + y / 100))} kg` }))}
     cell={(y, s) => {
       const p = profitAt(cost, kg, price, y, s);
-      return { text: inMillions(p) === '0' ? '0' : `${p > 0 ? '+' : '-'}${inMillions(p)}`, tone: toneOf(p, cost), current: y === 0 && s === 0 };
+      return { text: signedMillions(p), tone: toneOf(p, cost), current: y === 0 && s === 0 };
     }}
   />
 );
