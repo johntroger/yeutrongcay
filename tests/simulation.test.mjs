@@ -6,6 +6,8 @@ import * as supply from '../src/data/supplyDemandContent.ts';
 import * as weather from '../src/data/weatherYieldContent.ts';
 import * as insurance from '../src/data/insuranceContent.ts';
 import { SUPPORT_STEPS, netPremium, paidYearsNeeded, payoutOf, tenYearBalance } from '../src/engines/simulation/insurance.ts';
+import * as diversify from '../src/data/diversifyContent.ts';
+import { failLimit, mixProfit, staggerGain } from '../src/engines/simulation/diversify.ts';
 import { averageProfit, priceRiseToCover } from '../src/engines/simulation/weather.ts';
 import { SENSITIVITY, futurePrice, supplyLimitPct } from '../src/engines/simulation/supplyDemand.ts';
 import { averageSummary, breakEven, profitAt, toneOf } from '../src/engines/simulation/breakEven.ts';
@@ -91,6 +93,22 @@ test('Insurance: premium after support, payout and years needed to recover it', 
   for (const l of insurance.SUPPORT_LEVELS) assert.ok(SUPPORT_STEPS.includes(l.pct));
 });
 
+test('Diversify: mixed land and off-season sales', () => {
+  const a = { cost: 100, kg: 10, price: 20 };
+  const b = { cost: 50, kg: 5, price: 30 };
+  assert.equal(mixProfit(a, b, 0, 0, 0), 100);
+  assert.equal(mixProfit(a, b, 100, 0, 0), 100);
+  assert.equal(mixProfit(a, b, 50, 50, 0), 50);
+  // Cộng tay: 70% chính vụ, 30% trái vụ còn 60%
+  assert.ok(Math.abs(staggerGain(1000, 20, 60, 30, 40) - (700 * 20 + 300 * 0.6 * 60 - 1000 * 20)) < 1e-6);
+  const limit = failLimit(22_000, 65_000);
+  assert.ok(Math.abs(staggerGain(1000, 22_000, 65_000, 30, limit)) < 1e-3);
+  assert.equal(failLimit(30, 20), 0);
+  const durian = content.PRESETS.find((p) => p.id === 'durian');
+  assert.equal(diversify.STAGGER_SAMPLE.kg, durian.kg);
+  assert.equal(diversify.STAGGER_SAMPLE.mainPrice, durian.pastPrices[0].price);
+});
+
 test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => {
   const og = read('api/og_render.php');
   for (const p of Object.values(content.SIM_PATHS)) {
@@ -98,7 +116,7 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
     assert.ok(read('api/sitemap.php').includes(`'${p}'`));
     assert.ok(read('src/App.tsx').includes(`path="${p}"`));
   }
-  for (const v of [content.BREAKEVEN_SEO, supply.SUPPLY_SEO, weather.WEATHER_SEO, insurance.INSURANCE_SEO].flatMap((s) => [...Object.values(s.title), ...Object.values(s.description)])) assert.ok(og.includes(`'${v}'`), v);
+  for (const v of [content.BREAKEVEN_SEO, supply.SUPPLY_SEO, weather.WEATHER_SEO, insurance.INSURANCE_SEO, diversify.DIVERSIFY_SEO].flatMap((s) => [...Object.values(s.title), ...Object.values(s.description)])) assert.ok(og.includes(`'${v}'`), v);
   const VN = /[\u00C0-\u00C3\u00C8-\u00CA\u00CC\u00CD\u00D2-\u00D5\u00D9\u00DA\u00DD\u00E0-\u00E3\u00E8-\u00EA\u00EC\u00ED\u00F2-\u00F5\u00F9\u00FA\u00FD\u0102\u0103\u0110\u0111\u0128\u0129\u0168\u0169\u01A0\u01A1\u01AF\u01B0\u1EA0-\u1EF9]/;
   const CJK = /[\u4e00-\u9fff]/;
   let seen = 0;
@@ -109,6 +127,6 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
       assert.ok(n.zh && !VN.test(n.en) && !CJK.test(n.en) && !VN.test(n.zh) && !CJK.test(n.vi), JSON.stringify(n));
     } else Object.values(n).forEach(walk);
   };
-  walk({ ...content, ...supply, ...weather, ...insurance });
+  walk({ ...content, ...supply, ...weather, ...insurance, ...diversify });
   assert.ok(seen > 40);
 });

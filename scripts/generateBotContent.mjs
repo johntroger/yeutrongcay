@@ -249,7 +249,7 @@ function breakEvenBody(b, m, s, prefix) {
     section(T[0], join(table({ [`headers${s}`]: T[1], [`rows${s}`]: b.PRESETS.map((c) => [`${c.name[lang]} (${c.sold[lang]})`, num(c.cost), num(c.kg), num(c.cost / c.kg)]) }, s), list(b.PRESETS.map((c) => `${c.name[lang]}: ${c.note[lang]}`)))),
     marketFaqs(b.BREAKEVEN_FAQS, s),
     section(LABELS[s].refs, references(b.PRESETS.flatMap((c) => c.sources).map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]], ['thi-truong', m.MARKET_TABS.prices[lang]]], prefix),
+    linkList([['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]], ['mo-phong/da-dang-hoa-rai-vu', b.SIM_TABS.diversify[lang]], ['thi-truong', m.MARKET_TABS.prices[lang]]], prefix),
   );
 }
 
@@ -268,7 +268,7 @@ function supplyBody(b, s, prefix) {
     section(T[2], table({ [`headers${s}`]: T[3], [`rows${s}`]: b.PEPPER_STORY.map((r) => [`${r.when[lang]}: ${r.what[lang]}`, num(r.area), r.price[lang]]) }, s)),
     marketFaqs(b.SUPPLY_FAQS, s),
     section(LABELS[s].refs, references(sources.map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]]], prefix),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]], ['mo-phong/da-dang-hoa-rai-vu', b.SIM_TABS.diversify[lang]]], prefix),
   );
 }
 
@@ -284,7 +284,7 @@ function weatherBody(b, s, prefix) {
     section(T[1], table({ [`headers${s}`]: T[2], [`rows${s}`]: b.SEASON_OUTLOOK.map((r) => [r.where[lang], r.forecast[lang], r.prepare[lang]]) }, s)),
     marketFaqs(b.WEATHER_FAQS, s),
     section(LABELS[s].refs, references([...b.WEATHER_PRESETS.flatMap((x) => x.sources), ...b.OUTLOOK_SOURCES].map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]]], prefix),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]], ['mo-phong/da-dang-hoa-rai-vu', b.SIM_TABS.diversify[lang]]], prefix),
   );
 }
 
@@ -303,7 +303,26 @@ function insuranceBody(b, s, prefix) {
     section(T[4], list(b.ASK_BEFORE_BUYING.map((x) => x[lang]))),
     marketFaqs(b.INSURANCE_FAQS, s),
     section(LABELS[s].refs, references([...priced.flatMap((x) => x.sources), b.CONTRACT_TYPES[1].source, ...b.SUPPORT_SOURCES].map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]]], prefix),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['mo-phong/da-dang-hoa-rai-vu', b.SIM_TABS.diversify[lang]]], prefix),
+  );
+}
+
+function diversifyBody(b, s, prefix) {
+  const lang = s.toLowerCase();
+  const T = {
+    vi: ['Ví dụ rải vụ sầu riêng', 'Thực tế ở Tây Nguyên', 'Một vườn xen ở Đắk Lắk thu quanh năm', ['Thời gian', 'Cây'], 'Chọn cây thứ hai thế nào'],
+    en: ['Example: off-season durian', 'What the Central Highlands shows', 'A mixed farm in Dak Lak harvests through the year', ['When', 'Crop'], 'How to choose the second crop'],
+    zh: ['示例：反季节榴莲', '西原地区的实际情况', '多乐省一处间作园全年采收', ['时间', '作物'], '如何选择第二种作物'],
+  }[lang];
+  const sep = lang === 'zh' ? '：' : ': ';
+  return join(
+    section(T[0], list([b.STAGGER_SAMPLE.note[lang]])),
+    section(T[1], list(b.EVIDENCE.map((x) => `${x.title[lang]}${sep}${x.text[lang]}`))),
+    section(T[2], table({ [`headers${s}`]: T[3], [`rows${s}`]: b.HARVEST_CALENDAR.map((r) => [r.when[lang], r.crop[lang]]) }, s)),
+    section(T[4], list(b.SECOND_CROP_TIPS.map((x) => `${x.title[lang]}${sep}${x.text[lang]}`))),
+    marketFaqs(b.DIVERSIFY_FAQS, s),
+    section(LABELS[s].refs, references([...b.STAGGER_SAMPLE.sources, ...b.EVIDENCE.map((x) => x.source), b.CALENDAR_SOURCE].map((r) => ({ title: r.name[lang], url: r.url })))),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]]], prefix),
   );
 }
 
@@ -376,6 +395,7 @@ export async function generateBotContent(data) {
   add('mo-phong/cung-cau-gia', (s, prefix) => supplyBody(simulation, s, prefix));
   add('mo-phong/thoi-tiet-nang-suat', (s, prefix) => weatherBody(simulation, s, prefix));
   add('mo-phong/bao-hiem-nong-nghiep', (s, prefix) => insuranceBody(simulation, s, prefix));
+  add('mo-phong/da-dang-hoa-rai-vu', (s, prefix) => diversifyBody(simulation, s, prefix));
   add('lich-nong-vu', (s) => calendarBody(cropCalendar, s));
   add('kiem-tien-tu-vuon', (s, prefix) => linkList(monetizationCategories.map((c) => [c.slug, c[`title${s}`]]), prefix));
   add('bds-da-dung', (s, prefix) =>
