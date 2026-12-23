@@ -20,6 +20,7 @@ import type {
 } from '../types/index.ts';
 import type { RegionKey } from '../data/seasonalCalendar.ts';
 import { SEASONAL_CALENDAR_DATA } from '../data/seasonalCalendar.ts';
+import { localizeMonthData } from '../data/seasonalCalendarEn.ts';
 import { SEED_PLANTS } from '../data/plants.ts';
 import {
   matchGardenPlantToSeedPlant,
@@ -1073,10 +1074,12 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   };
 
   // Seasonal Calendar Task Handlers
-  const currentMonthData =
+  const currentMonthData = localizeMonthData(
     SEASONAL_CALENDAR_DATA[selectedMonth] ||
-    SEASONAL_CALENDAR_DATA[currentRealMonth] ||
-    SEASONAL_CALENDAR_DATA[1];
+      SEASONAL_CALENDAR_DATA[currentRealMonth] ||
+      SEASONAL_CALENDAR_DATA[1],
+    language
+  );
   const currentRegionalGuide = currentMonthData.regions[selectedRegion];
   const seasonalTasksCount = currentRegionalGuide?.tasks?.length || 0;
   const completedSeasonalCount =

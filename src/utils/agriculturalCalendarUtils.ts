@@ -1,5 +1,5 @@
 /**
- * TIỆN ÍCH LỊCH NÔNG NGHIỆP: 24 TIẾT KHÍ, TUẦN TRĂNG & ĐỒNG BỘ LỊCH (GOOGLE CALENDAR / ICAL)
+ * TIỆN ÍCH LỊCH NÔNG NGHIỆP: 24 TIẾT KHÍ VÀ TẢI FILE LỊCH
  * Hệ thống: Yêu Trồng Cây (yeutrongcay.com)
  */
 
@@ -16,8 +16,6 @@ export interface SolarTermInfo {
 export interface MonthSolarTerms {
   term1: SolarTermInfo;
   term2: SolarTermInfo;
-  moon_phase_advice_vi: string;
-  moon_phase_advice_en: string;
 }
 
 export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
@@ -35,13 +33,11 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       name_vi: 'Đại Hàn (Rét cực độ)',
       name_en: 'Major Cold (Da Han)',
       approx_date: '20/01 - 21/01',
-      meaning_vi: 'Đợt rét đậm nhất trong năm, kết thúc 24 tiết khí trước thềm Tết.',
+      meaning_vi: 'Thường là đợt rét đậm nhất năm, tiết cuối trong 24 tiết khí.',
       meaning_en: 'Peak winter cold marking the final solar term before Lunar New Year.',
       garden_advice_vi: 'Ủ ấm gốc bằng rơm mục hoặc trấu hun, tỉa cành già đón lộc xuân.',
       garden_advice_en: 'Mulch plant bases with rice husks or compost; prune dead twigs for spring buds.'
-    },
-    moon_phase_advice_vi: 'Nửa đầu tháng (trăng lớn) kích thích chồi quất và bưởi cảnh đón Tết; nửa cuối tháng (trăng tàn) bón thúc phân hữu cơ giữ ấm rễ.',
-    moon_phase_advice_en: 'Waxing moon favors foliage bud development; waning moon is ideal for root mulching and slow-release organic feeding.'
+    }
   },
   2: {
     term1: {
@@ -61,9 +57,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Spring rain softens the earth, air humidity rises sharply.',
       garden_advice_vi: 'Hạn chế tưới đẫm khi nồm ẩm, kê cao đáy chậu đề phòng úng rễ non.',
       garden_advice_en: 'Reduce watering during high humidity; elevate pots to safeguard delicate young roots.'
-    },
-    moon_phase_advice_vi: 'Trăng non tiết Lập Xuân có tỉ lệ giâm cành và gieo hạt sống trên 95%; trăng tròn đề phòng nấm mốc trắng do ẩm độ cao.',
-    moon_phase_advice_en: 'New moon germination and cutting success exceeds 95%; watch for fungal spore emergence around full moon.'
+    }
   },
   3: {
     term1: {
@@ -83,9 +77,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Day and night balance evenly; pleasant mild temperatures nationwide.',
       garden_advice_vi: 'Trồng cây ăn quả ban công (ổi lùn, cóc Thái, chanh tứ quý), bón phân trùn quế.',
       garden_advice_en: 'Plant balcony fruit trees (guava, dwarf ambarella, lime); nourish with worm castings.'
-    },
-    moon_phase_advice_vi: 'Tuần trăng lớn tuần 1-2 tháng 3 cực kỳ thích hợp ươm hạt dưa leo, cà chua bi; tuần trăng tàn tập trung bổ sung dinh dưỡng giá thể.',
-    moon_phase_advice_en: 'Waxing moon accelerates tomato and cucumber seed germination; waning moon is best for soil conditioning.'
+    }
   },
   4: {
     term1: {
@@ -105,9 +97,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Early summer rains deliver rich natural nitrogen to container foliage.',
       garden_advice_vi: 'Hứng nước mưa sạch để tưới lan và cây cảnh; kiểm tra giàn leo trước cơn giông chiều.',
       garden_advice_en: 'Collect pristine rainwater for delicate foliage; secure balcony trellises against wind gusts.'
-    },
-    moon_phase_advice_vi: 'Gieo hạt cây gia vị trước tiết Cốc Vũ đón nước mưa đầu mùa; trăng tròn cắt ngọn kích thích phân nhánh bụi.',
-    moon_phase_advice_en: 'Seed herbs before Grain Rain to capture nitrogen-rich moisture; pinch stems on full moon to encourage bushiness.'
+    }
   },
   5: {
     term1: {
@@ -123,13 +113,11 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       name_vi: 'Tiểu Mãn (Hạt bắt đầu mẩy)',
       name_en: 'Small Full (Xiao Man)',
       approx_date: '21/05 - 22/05',
-      meaning_vi: 'Cây cối trĩu hạt và quả non, nước sông dồi dào.',
+      meaning_vi: 'Hạt và quả non bắt đầu mẩy, mưa đầu mùa về.',
       meaning_en: 'Fruitlets swell on stems; natural rivers and moisture crest.',
       garden_advice_vi: 'Bọc bao trái non (ổi, mướp, dưa leo) tránh ruồi vàng chích quả.',
       garden_advice_en: 'Cover young fruit with protective mesh bags to repel fruit flies.'
-    },
-    moon_phase_advice_vi: 'Trăng tròn tháng 5 kiểm tra nhện đỏ và bọ trĩ do nắng nóng hanh khô; trăng khuyết bón phân kali hữu cơ hỗ trợ đậu quả.',
-    moon_phase_advice_en: 'Full moon alert for red spider mites in dry heat; waning moon feed with organic potassium for fruit set.'
+    }
   },
   6: {
     term1: {
@@ -149,9 +137,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Longest daylight duration; intense photosynthesis alongside severe evaporation.',
       garden_advice_vi: 'Tưới bổ sung chiều tắt nắng (sau 17h30); đặt khay sỏi nước bên dưới đáy chậu giải nhiệt rễ.',
       garden_advice_en: 'Provide evening cool-down watering; place gravel pebble trays beneath pots for root cooling.'
-    },
-    moon_phase_advice_vi: 'Tránh tỉa cành nặng vào ngày Hạ Chí; gieo hạt đậu đũa và rau muống nước vào tuần trăng non.',
-    moon_phase_advice_en: 'Avoid heavy pruning on Solstice; sow pole beans and water spinach during new moon.'
+    }
   },
   7: {
     term1: {
@@ -169,11 +155,9 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       approx_date: '22/07 - 23/07',
       meaning_vi: 'Tiết nóng gay gắt nhất mùa hè kết hợp mưa rào nhiệt đới đột ngột.',
       meaning_en: 'Hottest phase of summer punctuated by sporadic intense downpours.',
-      garden_advice_vi: 'Xịt nước làm mát lá sau cơn mưa rào buổi trưa để tránh luộc lá (hiệu ứng thấu kính).',
-      garden_advice_en: 'Rinse foliage following hot mid-day rains to eliminate steam scalding.'
-    },
-    moon_phase_advice_vi: 'Trăng non che chắn bảo vệ cây con mới sang chậu; không bón phân hóa học đậm đặc lúc nắng gắt.',
-    moon_phase_advice_en: 'Shield young transplants around new moon; strictly refrain from concentrated synthetic fertilizers.'
+      garden_advice_vi: 'Che lưới giảm nắng buổi trưa, kiểm tra thoát nước sau mỗi trận mưa rào.',
+      garden_advice_en: 'Use shade netting at midday and check drainage after every downpour.'
+    }
   },
   8: {
     term1: {
@@ -193,9 +177,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Severe heat dissipates, gentle autumn morning dew settles on leaves.',
       garden_advice_vi: 'Bón thúc dịch rong biển hoặc phân trùn quế kích đợt lá mới phát triển.',
       garden_advice_en: 'Apply seaweed extract or worm casting tea to spark lush new autumn foliage.'
-    },
-    moon_phase_advice_vi: 'Trăng non đầu tháng 8 là thời điểm lý tưởng nhất năm để gieo hạt họ cải; trăng rằm kiểm tra sâu tơ ăn lá non.',
-    moon_phase_advice_en: 'New moon in August is the golden window for brassica seeds; inspect for caterpillar larvae near full moon.'
+    }
   },
   9: {
     term1: {
@@ -204,8 +186,8 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       approx_date: '07/09 - 08/09',
       meaning_vi: 'Sương sớm đọng thành hạt trắng như ngọc, trời se lạnh về khuya.',
       meaning_en: 'Cool nights cause dew to coalesce into silvery droplets by dawn.',
-      garden_advice_vi: 'Xịt vòi nước áp lực nhẹ rửa trôi sương đêm trước khi nắng lên để tránh cháy mép lá non.',
-      garden_advice_en: 'Gently rinse night dew from leaves before sunrise to ward off leaf-edge burn.'
+      garden_advice_vi: 'Trời dịu, gieo lứa rau ưa mát đầu tiên và tỉa lá già cho cây thông thoáng.',
+      garden_advice_en: 'Milder days: sow the first cool-season greens and thin old leaves for airflow.'
     },
     term2: {
       name_vi: 'Thu Phân (Điểm giữa mùa thu)',
@@ -215,9 +197,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Crisp clear skies; optimal photosynthetic balance across all crops.',
       garden_advice_vi: 'Chiết cành hoa hồng, nhân giống đinh lăng, giâm cành rau ngót Nhật.',
       garden_advice_en: 'Layer rose cuttings, propagate Ming aralia, and root Japanese sweetleaf.'
-    },
-    moon_phase_advice_vi: 'Trăng tròn tiết Thu Phân ngắm trăng rằm Trung Thu và thu hoạch thảo dược sấy tinh dầu thơm nhất.',
-    moon_phase_advice_en: 'Full moon at Autumn Equinox yields the highest essential oil concentration in harvested culinary herbs.'
+    }
   },
   10: {
     term1: {
@@ -237,9 +217,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Final autumn term; early frost descends and chilly northern winds blow.',
       garden_advice_vi: 'Bón phân hữu cơ hoai mục phủ gốc giữ ấm rễ; chuẩn bị giàn che gió cho cây mẫn cảm.',
       garden_advice_en: 'Mulch with well-rotted organic compost to conserve soil warmth; buffer delicate plants against chill.'
-    },
-    moon_phase_advice_vi: 'Trăng tàn tháng 10 xới nhẹ giá thể bón lót phân lân hữu cơ; trăng non gieo củ cải trắng và cà rốt bi.',
-    moon_phase_advice_en: 'Waning moon loosen topsoil with organic phosphorus; new moon sow mini carrots and winter radishes.'
+    }
   },
   11: {
     term1: {
@@ -259,9 +237,7 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       meaning_en: 'Crisp cold North Vietnam, pleasant dry sunny days in the South.',
       garden_advice_vi: 'Bón thúc kali đón nụ hoa cúc, hoa hồng, đỗ quyên nở rộ dịp cận Tết.',
       garden_advice_en: 'Apply potassium boost to stimulate flower bud formation for upcoming holiday blossoms.'
-    },
-    moon_phase_advice_vi: 'Trăng lớn tháng 11 thích hợp tỉa cành hoa kiểng chơi Tết; trăng tàn dọn cỏ rác quanh chậu ngăn ốc sên trú ngụ.',
-    moon_phase_advice_en: 'Waxing moon is prime for shaping Lunar New Year ornamentals; waning moon clear debris to deter snails.'
+    }
   },
   12: {
     term1: {
@@ -279,86 +255,17 @@ export const TWENTY_FOUR_SOLAR_TERMS: Record<number, MonthSolarTerms> = {
       approx_date: '21/12 - 22/12',
       meaning_vi: 'Đêm dài nhất trong năm, kết thúc một vòng tuần hoàn tiết khí đất trời.',
       meaning_en: 'Longest night of the year, completing the celestial solar cycle.',
-      garden_advice_vi: 'Lặt lá mai vàng miền Nam, tỉa cành đào miền Bắc chuẩn bị đón xuân sang.',
-      garden_advice_en: 'Defoliate apricot blossoms (Mai) in South and prune peach branches (Dao) in North for Spring.'
-    },
-    moon_phase_advice_vi: 'Tuần trăng rằm tháng Chạp canh ngày lặt lá mai đào; trăng tàn tổng vệ sinh vườn phố đón Tết Nguyên Đán.',
-    moon_phase_advice_en: 'Full moon of the 12th lunar month coordinates blossom timing; waning moon deep-cleans garden terraces for Tet.'
+      garden_advice_vi: 'Lên lịch tuốt lá đào, lặt lá mai tính ngược từ ngày Tết của năm đó.',
+      garden_advice_en: 'Plan leaf stripping for peach and yellow Mai blossoms by counting back from this year\'s Tet.'
+    }
   }
 };
 
-/**
- * Tạo URL mở Google Calendar thêm sự kiện nông vụ
- */
-export function buildGoogleCalendarUrl(options: {
-  title: string;
-  details: string;
-  location?: string;
-  month: number;
-  year?: number;
-}): string {
-  const year = options.year || new Date().getFullYear();
-  // Chọn ngày chủ nhật tuần đầu tiên hoặc ngày mùng 5 của tháng
-  const startDate = new Date(year, options.month - 1, 5, 8, 0, 0);
-  const endDate = new Date(year, options.month - 1, 5, 10, 0, 0);
-
-  const formatGCalDate = (d: Date) => {
-    return d.toISOString().replace(/-|:|\.\d\d\d/g, '');
-  };
-
-  const datesParam = `${formatGCalDate(startDate)}/${formatGCalDate(endDate)}`;
-  const params = new URLSearchParams({
-    action: 'TEMPLATE',
-    text: options.title,
-    details: options.details,
-    location: options.location || 'Vườn Ban Công / Sân Thượng',
-    dates: datesParam
-  });
-
-  return `https://calendar.google.com/calendar/render?${params.toString()}`;
-}
-
-/**
- * Tạo nội dung file chuẩn iCalendar (.ics) cho Apple Calendar, Outlook, Google Calendar
- */
-export function generateIcsContent(options: {
-  title: string;
-  description: string;
-  month: number;
-  year?: number;
-  regionLabel: string;
-}): string {
-  const year = options.year || new Date().getFullYear();
-  const pad = (n: number) => (n < 10 ? `0${n}` : `${n}`);
-
-  // Sự kiện diễn ra từ 8:00 đến 10:00 sáng ngày 5 của tháng
-  const startStr = `${year}${pad(options.month)}05T080000Z`;
-  const endStr = `${year}${pad(options.month)}05T100000Z`;
-  const stampStr = new Date().toISOString().replace(/-|:|\.\d\d\d/g, '');
-  const uid = `ytc-calendar-${year}-${options.month}-${Date.now()}@yeutrongcay.com`;
-
-  // Thay thế ký tự ngắt dòng chuẩn ICS (RFC 5545)
-  const escapedDesc = options.description.replace(/\n/g, '\\n').replace(/,/g, '\\,');
-
-  return [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//Yeu Trong Cay//Urban Gardening Calendar//VI',
-    'CALSCALE:GREGORIAN',
-    'METHOD:PUBLISH',
-    'BEGIN:VEVENT',
-    `UID:${uid}`,
-    `DTSTAMP:${stampStr}`,
-    `DTSTART:${startStr}`,
-    `DTEND:${endStr}`,
-    `SUMMARY:${options.title}`,
-    `DESCRIPTION:${escapedDesc}`,
-    `LOCATION:Vườn Ban Công / Sân Thượng (${options.regionLabel})`,
-    'STATUS:CONFIRMED',
-    'RRULE:FREQ=MONTHLY;COUNT=1',
-    'END:VEVENT',
-    'END:VCALENDAR'
-  ].join('\r\n');
+/** Tra tiết khí theo chỉ số hoàng kinh của lunarCalendar.ts, 0 = Xuân phân (tiết thứ hai của tháng 3) */
+export function solarTermInfo(index: number): SolarTermInfo {
+  const slot = (index + 5) % 24;
+  const month = TWENTY_FOUR_SOLAR_TERMS[Math.floor(slot / 2) + 1];
+  return slot % 2 ? month.term2 : month.term1;
 }
 
 /**

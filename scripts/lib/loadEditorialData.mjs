@@ -40,6 +40,8 @@ export async function loadEditorialData() {
     agritechMod,
     clinicDiseasesMod,
     imageUrlMod,
+    cropCalendarMod,
+    cropContentMod,
     agritechNewsCatalog,
   ] = await Promise.all([
     importTsModule('src/data/multiUseEstate/articles.ts'),
@@ -48,6 +50,8 @@ export async function loadEditorialData() {
     importTsModule('src/data/agritech/index.ts'),
     importTsModule('src/data/plantDiseases.ts'),
     importTsModule('src/utils/imageUrl.ts'),
+    importTsModule('src/data/cropCalendar.ts'),
+    importTsModule('src/data/cropCalendarContent.ts'),
     readJsonSafe('src/data/agritechNewsCatalog.json', { items: [] }),
   ]);
 
@@ -58,6 +62,7 @@ export async function loadEditorialData() {
     agritechCompanies: agritechMod.agritechCompanies || [],
     clinicDiseases: clinicDiseasesMod.PLANT_DISEASES || [],
     agritechNewsItems: Array.isArray(agritechNewsCatalog?.items) ? agritechNewsCatalog.items : [],
+    cropCalendar: { ...cropCalendarMod, ...cropContentMod },
     resolveAbsoluteImageUrl: imageUrlMod.resolveAbsoluteImageUrl,
   };
 }
