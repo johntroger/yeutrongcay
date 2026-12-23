@@ -31,6 +31,7 @@ const SeasonalCalendarPage = lazy(() => import('./pages/SeasonalCalendarPage.tsx
 const MarketPricePage = lazy(() => import('./pages/MarketPricePage.tsx').then((m) => ({ default: m.MarketPricePage })));
 const MarketWorldPage = lazy(() => import('./pages/MarketWorldPage.tsx').then((m) => ({ default: m.MarketWorldPage })));
 const MarketFertilizerPage = lazy(() => import('./pages/MarketFertilizerPage.tsx').then((m) => ({ default: m.MarketFertilizerPage })));
+const BreakEvenPage = lazy(() => import('./pages/BreakEvenPage.tsx').then((m) => ({ default: m.BreakEvenPage })));
 const MarketOversupplyPage = lazy(() => import('./pages/MarketOversupplyPage.tsx').then((m) => ({ default: m.MarketOversupplyPage })));
 const PublicProfilePage = lazy(() => import('./pages/PublicProfilePage.tsx').then((m) => ({ default: m.PublicProfilePage })));
 const MonetizationCategoryPage = lazy(() => import('./pages/monetization/MonetizationCategoryPage.tsx').then((m) => ({ default: m.MonetizationCategoryPage })));
@@ -518,6 +519,7 @@ export default function App() {
             <Route path="/thi-truong/gia-the-gioi" element={<MarketWorldPage />} />
             <Route path="/thi-truong/gia-phan-bon" element={<MarketFertilizerPage />} />
             <Route path="/thi-truong/canh-bao-du-cung" element={<MarketOversupplyPage />} />
+            <Route path="/mo-phong" element={<BreakEvenPage />} />
             <Route path="/admin" element={<AdminPage />} />
 
             {/* Các Đường Dẫn Rút Gọn & Alias Điều Hướng Thân Thiện (Tránh bị rơi vào Profile) */}

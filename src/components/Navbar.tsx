@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import {
+  Calculator,
   LineChart,
   Package,
   TriangleAlert,
@@ -48,6 +49,7 @@ import {
   FileCheck2
 } from 'lucide-react';
 import { MARKET_PATHS, MARKET_TABS } from '../data/marketMenu.ts';
+import { SIM_PATHS, SIM_ROOT, SIM_TABS } from '../data/simulationMenu.ts';
 import { PlantCategory, UserProfile, Plant } from '../types/index.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useTheme } from '../context/ThemeContext.tsx';
@@ -458,6 +460,14 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: TriangleAlert,
       label: MARKET_TABS.oversupply,
       desc: { vi: 'Tự kiểm tra rủi ro trước khi xuống giống', en: 'Check your risk before you plant', zh: '种植前自查风险' },
+    },
+  ];
+  const simMenuItems = [
+    {
+      to: SIM_PATHS.breakeven,
+      icon: Calculator,
+      label: SIM_TABS.breakeven,
+      desc: { vi: 'Bán giá bao nhiêu thì không lỗ', en: 'The price you need to avoid a loss', zh: '卖多少钱才不亏' },
     },
   ];
   const navLinkClass = (active: boolean) =>
@@ -1269,8 +1279,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
               </Link>
 
-              {/* Thị Trường */}
-              {marketMenuItems.map((item) => (
+              {/* Thị Trường và Mô Phỏng */}
+              {[...marketMenuItems, ...simMenuItems].map((item) => (
                 <Link
                   key={item.to}
                   to={item.to}
@@ -1600,7 +1610,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <MapPin className={navIconClass} />
                 <span>{t('nav.swap')}</span>
-                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="hidden min-[1152px]:block w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1647,7 +1657,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <HeartHandshake className={navIconClass} />
                 <span className="min-[1600px]:hidden">{t('nav.clinicShort')}</span>
                 <span className="hidden min-[1600px]:inline">{t('nav.clinic')}</span>
-                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="hidden min-[1152px]:block w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1698,7 +1708,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <Coins className={navIconClass} />
                 <span>{t('nav.monetization')}</span>
-                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="hidden min-[1152px]:block w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute left-2 right-2 xl:left-3 xl:right-3 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="p-5 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_20px_48px_-16px_rgba(15,46,30,0.35)]">
@@ -1774,7 +1784,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <Newspaper className={navIconClass} />
                 <span>{t('nav.agritechNews')}</span>
-                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="hidden min-[1152px]:block w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1825,7 +1835,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               >
                 <ShieldCheck className={navIconClass} />
                 <span>{tx({ vi: 'Hộ Chiếu Cây', en: 'Web3', zh: 'Web3 护照' })}</span>
-                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="hidden min-[1152px]:block w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-80 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1866,7 +1876,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <Link to={MARKET_PATHS.prices} aria-haspopup="true" className={navLinkClass(isPathActive(MARKET_PATHS.prices))} title={tx({ vi: 'Thị Trường', en: 'Market', zh: '市场' })}>
                 <LineChart className={navIconClass} />
                 <span>{tx({ vi: 'Thị Trường', en: 'Market', zh: '市场' })}</span>
-                <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+                <ChevronDown className="hidden min-[1152px]:block w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-white/10 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
@@ -1890,6 +1900,12 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </div>
               </div>
             </div>
+
+            {/* Mô Phỏng. Khi có thêm trang thì đổi thành menu xổ như Thị Trường */}
+            <Link to={SIM_PATHS.breakeven} className={navLinkClass(isPathActive(SIM_PATHS.breakeven))} title={tx(SIM_ROOT)}>
+              <Calculator className={navIconClass} />
+              <span>{tx(SIM_ROOT)}</span>
+            </Link>
 
           </nav>
         </div>

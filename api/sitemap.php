@@ -152,6 +152,12 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/mo-phong',
+        'changefreq' => 'weekly',
+        'priority'   => '0.9',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/vuon-cua-toi',
         'changefreq' => 'weekly',
         'priority'   => '0.7',

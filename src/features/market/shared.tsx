@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUp, ChevronRight, Home, Minus } from 'lucide-react';
 import { BULLETIN_BASE, MARKET_PATHS, MARKET_TABS, PRICE_SOURCE } from '../../data/marketContent.ts';
+import { SIM_PATHS, SIM_ROOT, SIM_TABS } from '../../data/simulationMenu.ts';
 import type { MarketData, PriceChange, PricePoint } from '../../engines/market/priceEngine.ts';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import { tx, withLocalePrefix } from '../../utils/localeUtils.ts';
@@ -66,15 +67,33 @@ export const SourceNote: React.FC<{ point: PricePoint }> = ({ point }) => (
   </p>
 );
 
-type PageKey = keyof typeof MARKET_PATHS;
+/** Một nhóm trang có chung khung, ví dụ Thị Trường hay Mô Phỏng */
+export interface PageNav {
+  root: L10n;
+  label: L10n;
+  paths: Record<string, string>;
+  tabs: Record<string, L10n>;
+}
+const MARKET_NAV: PageNav = {
+  root: { vi: 'Thị trường', en: 'Market', zh: '市场' },
+  label: { vi: 'Các trang thị trường', en: 'Market pages', zh: '市场页面' },
+  paths: MARKET_PATHS,
+  tabs: MARKET_TABS,
+};
+export const SIM_NAV: PageNav = {
+  root: SIM_ROOT,
+  label: { vi: 'Các trang mô phỏng', en: 'Simulator pages', zh: '模拟页面' },
+  paths: SIM_PATHS,
+  tabs: SIM_TABS,
+};
 
-export const MarketHeader: React.FC<{ page: PageKey; title: string; intro: string }> = ({ page, title, intro }) => {
+export const MarketHeader: React.FC<{ nav?: PageNav; page: string; title: string; intro: string }> = ({ nav = MARKET_NAV, page, title, intro }) => {
   const tabs = useRef<HTMLElement>(null);
   // Màn hình hẹp: kéo tab đang mở vào giữa, không cuộn cả trang
   useEffect(() => {
-    const nav = tabs.current;
-    const on = nav?.querySelector<HTMLElement>('[aria-current]');
-    if (nav && on) nav.scrollLeft = on.offsetLeft - nav.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2;
+    const el = tabs.current;
+    const on = el?.querySelector<HTMLElement>('[aria-current]');
+    if (el && on) el.scrollLeft = on.offsetLeft - el.offsetLeft - (el.clientWidth - on.offsetWidth) / 2;
   }, [page]);
   return (
   <div className="space-y-6">
@@ -84,21 +103,22 @@ export const MarketHeader: React.FC<{ page: PageKey; title: string; intro: strin
         {tx({ vi: 'Trang chủ', en: 'Home', zh: '首页' })}
       </Link>
       <ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-      <span>{tx({ vi: 'Thị trường', en: 'Market', zh: '市场' })}</span>
+      <span>{L(nav.root)}</span>
       <ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
       <span aria-current="page" className="font-bold text-forest-950 dark:text-cream-50">
-        {L(MARKET_TABS[page])}
+        {L(nav.tabs[page])}
       </span>
     </nav>
     <div className="max-w-3xl space-y-3">
       <h1 className="text-balance font-serif text-3xl font-bold text-forest-950 dark:text-cream-50 sm:text-5xl">{title}</h1>
       <p className={`text-base leading-relaxed sm:text-lg ${MUTED}`}>{intro}</p>
     </div>
-    <nav ref={tabs} aria-label={tx({ vi: 'Các trang thị trường', en: 'Market pages', zh: '市场页面' })} className="flex gap-6 overflow-x-auto border-b border-forest-900/15 dark:border-white/15">
-      {(Object.keys(MARKET_PATHS) as PageKey[]).map((k) => (
+    {Object.keys(nav.paths).length > 1 && (
+    <nav ref={tabs} aria-label={L(nav.label)} className="flex gap-6 overflow-x-auto border-b border-forest-900/15 dark:border-white/15">
+      {Object.keys(nav.paths).map((k) => (
         <Link
           key={k}
-          to={MARKET_PATHS[k]}
+          to={nav.paths[k]}
           aria-current={k === page ? 'page' : undefined}
           className={`-mb-px flex min-h-[44px] items-center whitespace-nowrap border-b-2 text-sm font-bold sm:text-base ${FOCUS} ${
             k === page
@@ -106,10 +126,11 @@ export const MarketHeader: React.FC<{ page: PageKey; title: string; intro: strin
               : 'border-transparent text-gray-600 hover:text-forest-950 dark:text-gray-400 dark:hover:text-cream-50'
           }`}
         >
-          {L(MARKET_TABS[k])}
+          {L(nav.tabs[k])}
         </Link>
       ))}
     </nav>
+    )}
   </div>
   );
 };
@@ -132,18 +153,18 @@ export const LoadState: React.FC<{ failed: boolean; retry: () => void }> = ({ fa
 export const latestDate = (data: MarketData): string => data.days.reduce((m, d) => (d.date > m ? d.date : m), '');
 
 /** Đường dẫn trang chủ và trang hiện tại cho JSON-LD */
-export function useMarketSchemas(page: PageKey, title: string, description: string, faqs?: { q: string; a: string }[]): Record<string, unknown>[] {
+export function useMarketSchemas(page: string, title: string, description: string, faqs?: { q: string; a: string }[], nav: PageNav = MARKET_NAV): Record<string, unknown>[] {
   const { language } = useLanguage();
   const abs = (p: string) => `https://yeutrongcay.com${withLocalePrefix(p, language)}`;
   const inLanguage = language === 'zh' ? 'zh-Hans' : language;
   return [
-    { '@context': 'https://schema.org', '@type': 'WebPage', name: title.split(' | ')[0], description, url: abs(MARKET_PATHS[page]), inLanguage },
+    { '@context': 'https://schema.org', '@type': 'WebPage', name: title.split(' | ')[0], description, url: abs(nav.paths[page]), inLanguage },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: tx({ vi: 'Trang chủ', en: 'Home', zh: '首页' }), item: abs('/') },
-        { '@type': 'ListItem', position: 2, name: L(MARKET_TABS[page]), item: abs(MARKET_PATHS[page]) },
+        { '@type': 'ListItem', position: 2, name: L(nav.tabs[page]), item: abs(nav.paths[page]) },
       ],
     },
     ...(faqs
@@ -154,24 +175,25 @@ export function useMarketSchemas(page: PageKey, title: string, description: stri
 
 /** Khung chung: SEO, đầu trang có tab, nội dung và câu hỏi thường gặp */
 export const MarketPage: React.FC<{
-  page: PageKey;
+  nav?: PageNav;
+  page: string;
   seo: { title: L10n; description: L10n };
   title: string;
   intro: string;
   faqs: { q: L10n; a: L10n }[];
   children: React.ReactNode;
-}> = ({ page, seo, title, intro, faqs, children }) => {
+}> = ({ nav, page, seo, title, intro, faqs, children }) => {
   const seoTitle = L(seo.title);
   const description = L(seo.description);
   // Chuỗi JSON giữ nguyên thì không đổi tham chiếu, tránh ghi lại thẻ SEO mỗi lần vẽ
-  const key = JSON.stringify(useMarketSchemas(page, seoTitle, description, faqs.map((f) => ({ q: L(f.q), a: L(f.a) }))));
+  const key = JSON.stringify(useMarketSchemas(page, seoTitle, description, faqs.map((f) => ({ q: L(f.q), a: L(f.a) })), nav));
   const jsonLdSchemas = useMemo(() => JSON.parse(key), [key]);
   useSEO({ title: seoTitle, description, jsonLdSchemas });
 
   return (
     <div className="min-h-screen bg-cream-100 transition-colors dark:bg-charcoal-900">
       <div className="mx-auto w-full max-w-[1280px] space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8">
-        <MarketHeader page={page} title={title} intro={intro} />
+        <MarketHeader nav={nav} page={page} title={title} intro={intro} />
         {children}
         <Section id="hoi-dap" title={tx({ vi: 'Câu hỏi thường gặp', en: 'Frequently asked questions', zh: '常见问题' })}>
           <div className={`${CARD} divide-y divide-forest-100 px-5 dark:divide-white/10 sm:px-7`}>

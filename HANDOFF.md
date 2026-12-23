@@ -30,6 +30,9 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Mục "Mô Phỏng" ở cuối hàng 2 của header với trang đầu tiên `/mo-phong` (Chi phí và hòa vốn), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng. Bốn trang sau sẽ nằm dưới `/mo-phong/...`.
+  Chi tiết: số mẫu, nguồn, FAQ và SEO ở `src/data/breakEvenContent.ts`; phép tính ở `src/engines/simulation/breakEven.ts`; giá cà phê, hồ tiêu, sầu riêng lấy từ dữ liệu Thị Trường. Khung trang dùng chung `MarketPage` trong `src/features/market/shared.tsx` (thêm trang thì khai báo trong `src/data/simulationMenu.ts`). Dưới 1152px, mũi tên xổ ở hàng 2 của header được ẩn để đủ chỗ.
+
 - [x] 2026-12-23 · Claude · Thêm hai trang Thị Trường `/thi-truong/gia-the-gioi` và `/thi-truong/gia-phan-bon` (nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng)
   Sửa cùng ngày: giá phân bón trong nước chuyển sang khảo sát cửa hàng của Báo Cần Thơ 17/12/2026, vì bảng ban đầu ghi DAP thấp hơn giá bán lẻ thật khoảng 25%. Nhiều bảng "giá phân bón hôm nay" trên mạng để nguyên số nhiều tháng, đừng dùng làm nguồn.
   Chi tiết: giá thế giới lấy từ bảng giá hàng tháng của Ngân hàng Thế giới (CC BY 4.0, bắt buộc ghi nguồn). `public/market/world-seed.json` là 60 tháng đầu; `api/market_world.php` hỏi bản mới tối đa một lần mỗi ngày, đọc file Excel bằng `api/_market_world.php` (cần ZipArchive, thiếu thì dùng bản lưu kèm). Nội dung ở `src/data/marketInputs.ts`, phép tính ở `src/engines/market/worldEngine.ts`. Giá phân bón trong nước KHÔNG tự cập nhật: khi có nguồn mới thì sửa `FERTILIZER_REFS`, `FERTILIZER_REF_DATE`, `FERTILIZER_REF_SOURCE` cùng lúc; quá 45 ngày trang tự ghi là số cũ. Đổi `WORLD_SEO` hoặc `FERTILIZER_SEO` thì đổi cả `api/og_render.php` (có test). Phần đệm và trả lời chung của các API giá nằm ở `ytcMarketServe` trong `api/_market.php`.

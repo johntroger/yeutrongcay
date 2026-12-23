@@ -13,13 +13,12 @@ import { TOO_LOW_PCT, blendCost, compareQuote, type DealerVerdict } from '../eng
 import { daysApart } from '../engines/market/priceEngine.ts';
 import { WorldPrices } from '../features/market/WorldPrices.tsx';
 import { ExtLink, LoadState, MarketPage, day, num, range } from '../features/market/shared.tsx';
+import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useWorldPrices } from '../features/market/useMarketPrices.ts';
-import { CARD, FOCUS, L, MUTED, Section, Segmented, toInputDate } from '../features/calendar/shared.tsx';
+import { CARD, L, MUTED, Section, Segmented, toInputDate } from '../features/calendar/shared.tsx';
 import type { L10n } from '../data/cropCalendar.ts';
 import { tx } from '../utils/localeUtils.ts';
 
-const INPUT = `min-h-[48px] w-full rounded-xl border border-forest-900/20 bg-white px-3 text-base font-normal text-forest-950 dark:border-white/20 dark:bg-charcoal-900 dark:text-cream-50 ${FOCUS}`;
-const LABEL = 'flex flex-col gap-1.5 text-sm font-bold text-forest-950 dark:text-cream-50';
 const dong = () => tx({ vi: 'đồng', en: 'VND', zh: '越南盾' });
 const mid = (id: string): number => {
   const r = FERTILIZER_REFS.find((x) => x.id === id) ?? FERTILIZER_REFS[0];
@@ -58,13 +57,6 @@ const VERDICT: Record<DealerVerdict, { label: L10n; note: L10n }> = {
   },
 };
 
-/** Chỉ giữ chữ số, hiện dấu ngăn hàng nghìn để dễ đọc */
-const PriceInput: React.FC<{ value: number; onChange: (n: number) => void; label: string }> = ({ value, onChange, label }) => (
-  <label className={LABEL}>
-    {label}
-    <input inputMode="numeric" autoComplete="off" placeholder={num(700_000)} value={value ? num(value) : ''} onChange={(e) => onChange(Number(e.target.value.replace(/\D/g, '').slice(0, 8)))} className={INPUT} />
-  </label>
-);
 
 const BagInput: React.FC<{ value: string; onChange: (v: string) => void }> = ({ value, onChange }) => (
   <label className={LABEL}>
@@ -97,7 +89,7 @@ const SingleCheck: React.FC = () => {
             ))}
           </select>
         </label>
-        <PriceInput value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
+        <NumberInput placeholder={num(700_000)} value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
         <BagInput value={bag} onChange={setBag} />
       </div>
       <div aria-live="polite" className="flex flex-col justify-center rounded-2xl bg-forest-50 p-5 dark:bg-white/5 sm:p-7">
@@ -167,7 +159,7 @@ const NpkCheck: React.FC = () => {
             ))}
           </div>
         )}
-        <PriceInput value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
+        <NumberInput placeholder={num(700_000)} value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
         <BagInput value={bag} onChange={setBag} />
       </div>
       <div aria-live="polite" className="flex flex-col justify-center rounded-2xl bg-forest-50 p-5 dark:bg-white/5 sm:p-7">
