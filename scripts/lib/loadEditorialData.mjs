@@ -43,7 +43,9 @@ export async function loadEditorialData() {
     cropCalendarMod,
     cropContentMod,
     marketMod,
+    marketInputsMod,
     marketSeed,
+    worldSeed,
     agritechNewsCatalog,
   ] = await Promise.all([
     importTsModule('src/data/multiUseEstate/articles.ts'),
@@ -55,7 +57,9 @@ export async function loadEditorialData() {
     importTsModule('src/data/cropCalendar.ts'),
     importTsModule('src/data/cropCalendarContent.ts'),
     importTsModule('src/data/marketContent.ts'),
+    importTsModule('src/data/marketInputs.ts'),
     readJsonSafe('public/market/prices-seed.json', { days: [] }),
+    readJsonSafe('public/market/world-seed.json', { months: [], series: {} }),
     readJsonSafe('src/data/agritechNewsCatalog.json', { items: [] }),
   ]);
 
@@ -66,7 +70,7 @@ export async function loadEditorialData() {
     agritechCompanies: agritechMod.agritechCompanies || [],
     clinicDiseases: clinicDiseasesMod.PLANT_DISEASES || [],
     agritechNewsItems: Array.isArray(agritechNewsCatalog?.items) ? agritechNewsCatalog.items : [],
-    market: { ...marketMod, days: marketSeed.days },
+    market: { ...marketMod, ...marketInputsMod, days: marketSeed.days, world: worldSeed },
     cropCalendar: { ...cropCalendarMod, ...cropContentMod },
     resolveAbsoluteImageUrl: imageUrlMod.resolveAbsoluteImageUrl,
   };

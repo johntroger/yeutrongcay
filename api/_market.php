@@ -165,16 +165,20 @@ function ytcMarketRefresh(array $seedDays, array $state, callable $fetch, int $n
 }
 
 function ytcMarketFetch(string $path): ?string {
+    return ytcMarketDownload(YTC_MARKET_HOST . $path);
+}
+
+function ytcMarketDownload(string $url): ?string {
     if (!function_exists('curl_init')) {
         return null;
     }
     $body = '';
-    $ch = curl_init(YTC_MARKET_HOST . $path);
+    $ch = curl_init($url);
     curl_setopt_array($ch, [
         CURLOPT_FOLLOWLOCATION => false,
         CURLOPT_PROTOCOLS => CURLPROTO_HTTPS,
         CURLOPT_CONNECTTIMEOUT => 5,
-        CURLOPT_TIMEOUT => 12,
+        CURLOPT_TIMEOUT => 20,
         CURLOPT_ENCODING => '',
         CURLOPT_USERAGENT => 'Mozilla/5.0 (compatible; MarketPriceReader/1.0)',
         CURLOPT_WRITEFUNCTION => function ($handle, $chunk) use (&$body) {
@@ -184,8 +188,77 @@ function ytcMarketFetch(string $path): ?string {
     ]);
     $ok = curl_exec($ch) && (int)curl_getinfo($ch, CURLINFO_HTTP_CODE) === 200;
     if (!$ok) {
-        error_log('market_prices: ' . $path . ' ' . (curl_error($ch) ?: 'HTTP ' . curl_getinfo($ch, CURLINFO_HTTP_CODE)));
+        error_log('market: ' . $url . ' ' . (curl_error($ch) ?: 'HTTP ' . curl_getinfo($ch, CURLINFO_HTTP_CODE)));
     }
     curl_close($ch);
     return $ok ? $body : null;
+}
+
+/** Bản lưu kèm trong mã nguồn. Trên máy chủ, thư mục public/ được đưa ra gốc web */
+function ytcMarketSeed(string $file): array {
+    foreach (['/market/', '/public/market/'] as $dir) {
+        $path = dirname(__DIR__) . $dir . $file;
+        if (is_file($path)) {
+            $seed = json_decode((string)file_get_contents($path), true);
+            return is_array($seed) ? $seed : [];
+        }
+    }
+    return [];
+}
+
+/**
+ * Trả lời ngay từ dữ liệu đã lưu, sau đó mới hỏi nguồn, để không ai phải chờ trang nguồn.
+ * @param callable $body    nhận trạng thái đệm, trả mảng để gửi đi
+ * @param callable $refresh nhận trạng thái đệm và thời điểm, trả trạng thái mới có checked_at
+ */
+function ytcMarketServe(string $cacheName, int $checkEvery, callable $body, callable $refresh): void {
+    ytcSendSecurityHeaders();
+    ytcApplyCors(['GET', 'OPTIONS']);
+    if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'GET') {
+        ytcJsonError(405, 'Method not allowed');
+        return;
+    }
+    $cacheFile = ytcGetStorageDir('market') . '/' . $cacheName . '.json';
+    $readState = function () use ($cacheFile): array {
+        $s = is_file($cacheFile) ? json_decode((string)@file_get_contents($cacheFile), true) : null;
+        return is_array($s) ? $s : [];
+    };
+    $state = $readState();
+    $json = json_encode($body($state), JSON_UNESCAPED_SLASHES);
+    header('Cache-Control: public, max-age=600');
+    if (time() - (int)($state['checked_at'] ?? 0) < $checkEvery) {
+        echo $json;
+        return;
+    }
+
+    ignore_user_abort(true);
+    if (function_exists('fastcgi_finish_request')) {
+        echo $json;
+        fastcgi_finish_request();
+    } elseif (function_exists('litespeed_finish_request')) {
+        echo $json;
+        litespeed_finish_request();
+    } else {
+        header('Connection: close');
+        header('Content-Length: ' . strlen($json));
+        echo $json;
+        while (ob_get_level() > 0) {
+            ob_end_flush();
+        }
+        flush();
+    }
+
+    $lock = @fopen($cacheFile . '.lock', 'c');
+    if (!$lock || !flock($lock, LOCK_EX | LOCK_NB)) {
+        return;
+    }
+    $state = $readState();
+    if (time() - (int)($state['checked_at'] ?? 0) >= $checkEvery) {
+        @set_time_limit(90);
+        $tmp = $cacheFile . '.tmp';
+        if (@file_put_contents($tmp, json_encode($refresh($state, time()), JSON_UNESCAPED_SLASHES)) !== false) {
+            @rename($tmp, $cacheFile);
+        }
+    }
+    flock($lock, LOCK_UN);
 }

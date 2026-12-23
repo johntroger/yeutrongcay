@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import {
   LineChart,
+  Package,
   TriangleAlert,
   Search,
   ShieldCheck,
@@ -439,6 +440,18 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: LineChart,
       label: MARKET_TABS.prices,
       desc: { vi: 'Cà phê, hồ tiêu, sầu riêng theo từng vùng', en: 'Coffee, black pepper and durian by region', zh: '咖啡、胡椒、榴莲，按产区' },
+    },
+    {
+      to: MARKET_PATHS.world,
+      icon: Globe,
+      label: MARKET_TABS.world,
+      desc: { vi: 'Cà phê, gạo, cao su, ca cao theo tháng', en: 'Coffee, rice, rubber and cocoa by month', zh: '咖啡、大米、橡胶、可可月度价格' },
+    },
+    {
+      to: MARKET_PATHS.fertilizer,
+      icon: Package,
+      label: MARKET_TABS.fertilizer,
+      desc: { vi: 'So giá đại lý báo với mức tham khảo', en: 'Check a dealer quote against reference prices', zh: '将经销商报价与参考价对比' },
     },
     {
       to: MARKET_PATHS.oversupply,

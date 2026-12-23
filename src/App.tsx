@@ -29,6 +29,8 @@ const PlantDetailPage = lazy(() => import('./pages/PlantDetailPage.tsx').then((m
 const AdminPage = lazy(() => import('./pages/AdminPage.tsx').then((m) => ({ default: m.AdminPage })));
 const SeasonalCalendarPage = lazy(() => import('./pages/SeasonalCalendarPage.tsx').then((m) => ({ default: m.SeasonalCalendarPage })));
 const MarketPricePage = lazy(() => import('./pages/MarketPricePage.tsx').then((m) => ({ default: m.MarketPricePage })));
+const MarketWorldPage = lazy(() => import('./pages/MarketWorldPage.tsx').then((m) => ({ default: m.MarketWorldPage })));
+const MarketFertilizerPage = lazy(() => import('./pages/MarketFertilizerPage.tsx').then((m) => ({ default: m.MarketFertilizerPage })));
 const MarketOversupplyPage = lazy(() => import('./pages/MarketOversupplyPage.tsx').then((m) => ({ default: m.MarketOversupplyPage })));
 const PublicProfilePage = lazy(() => import('./pages/PublicProfilePage.tsx').then((m) => ({ default: m.PublicProfilePage })));
 const MonetizationCategoryPage = lazy(() => import('./pages/monetization/MonetizationCategoryPage.tsx').then((m) => ({ default: m.MonetizationCategoryPage })));
@@ -513,6 +515,8 @@ export default function App() {
             <Route path="/nha-sang-lap" element={<Navigate to="/founder" replace />} />
             <Route path="/lich-nong-vu" element={<SeasonalCalendarPage />} />
             <Route path="/thi-truong" element={<MarketPricePage />} />
+            <Route path="/thi-truong/gia-the-gioi" element={<MarketWorldPage />} />
+            <Route path="/thi-truong/gia-phan-bon" element={<MarketFertilizerPage />} />
             <Route path="/thi-truong/canh-bao-du-cung" element={<MarketOversupplyPage />} />
             <Route path="/admin" element={<AdminPage />} />
 

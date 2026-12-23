@@ -1,13 +1,12 @@
-import React, { useMemo, useState } from 'react';
+import React, { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { BULLETIN_BASE, MARKET_CROPS, MARKET_PATHS, PRICES_SEO, PRICE_FAQS, type MarketCrop } from '../data/marketContent.ts';
 import { daysApart, pointsOf, summarize, type MarketData, type PricePoint, type PriceSummary } from '../engines/market/priceEngine.ts';
 import { PriceChart, Sparkline } from '../features/market/PriceChart.tsx';
-import { Change, ExtLink, LoadState, MarketHeader, SourceNote, day, latestDate, perKg, range, useMarketSchemas } from '../features/market/shared.tsx';
+import { Change, ExtLink, LoadState, MarketPage, SourceNote, day, latestDate, perKg, range } from '../features/market/shared.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { BTN_SECONDARY, CARD, FOCUS, L, MUTED, Section, toInputDate } from '../features/calendar/shared.tsx';
-import { useSEO } from '../utils/useSEO.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 interface Row {
@@ -229,56 +228,36 @@ const PriceView: React.FC<{ data: MarketData }> = ({ data }) => {
 
 export const MarketPricePage: React.FC = () => {
   const { data, failed, retry } = useMarketPrices();
-  const title = L(PRICES_SEO.title);
-  const description = L(PRICES_SEO.description);
-  const schemas = useMarketSchemas('prices', title, description, PRICE_FAQS.map((f) => ({ q: L(f.q), a: L(f.a) })));
-  // Chuỗi JSON giữ nguyên thì không đổi tham chiếu, tránh ghi lại thẻ SEO mỗi lần vẽ
-  const key = JSON.stringify(schemas);
-  const jsonLdSchemas = useMemo(() => JSON.parse(key), [key]);
-  useSEO({ title, description, jsonLdSchemas });
-
   return (
-    <div className="min-h-screen bg-cream-100 transition-colors dark:bg-charcoal-900">
-      <div className="mx-auto w-full max-w-[1280px] space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8">
-        <MarketHeader
-          page="prices"
-          title={tx({ vi: 'Giá nông sản hôm nay', en: 'Farm prices today', zh: '今日农产品价格' })}
-          intro={tx({
-            vi: 'Giá cà phê, hồ tiêu và sầu riêng theo từng vùng, lấy từ bản tin của Sở Công Thương Đắk Lắk. Xem giá đang lên hay xuống trước khi bán hoặc tính chuyện trồng thêm.',
-            en: 'Coffee, black pepper and durian prices by region, taken from official bulletins in Dak Lak. Check which way prices are moving before you sell or plant more.',
-            zh: '按产区列出咖啡、胡椒和榴莲价格，数据来自多乐省工贸厅公告。出售或扩种之前，先看看价格走向。',
-          })}
-        />
-        {data ? <PriceView data={data} /> : <LoadState failed={failed} retry={retry} />}
+    <MarketPage
+      page="prices"
+      seo={PRICES_SEO}
+      faqs={PRICE_FAQS}
+      title={tx({ vi: 'Giá nông sản hôm nay', en: 'Farm prices today', zh: '今日农产品价格' })}
+      intro={tx({
+        vi: 'Giá cà phê, hồ tiêu và sầu riêng theo từng vùng, lấy từ bản tin của Sở Công Thương Đắk Lắk. Xem giá đang lên hay xuống trước khi bán hoặc tính chuyện trồng thêm.',
+        en: 'Coffee, black pepper and durian prices by region, taken from official bulletins in Dak Lak. Check which way prices are moving before you sell or plant more.',
+        zh: '按产区列出咖啡、胡椒和榴莲价格，数据来自多乐省工贸厅公告。出售或扩种之前，先看看价格走向。',
+      })}
+    >
+      {data ? <PriceView data={data} /> : <LoadState failed={failed} retry={retry} />}
 
-        <section className={`${CARD} flex flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:justify-between`}>
-          <div className="max-w-2xl space-y-1">
-            <h2 className="text-xl font-bold text-forest-950 dark:text-cream-50">{tx({ vi: 'Đang tính trồng thêm vì giá cao?', en: 'Planning to plant more because prices are high?', zh: '因为价格高而打算扩种？' })}</h2>
-            <p className={MUTED}>
-              {tx({
-                vi: 'Tới lúc cây cho thu, giá có thể đã khác hẳn. Hãy tự kiểm tra rủi ro bằng 7 câu hỏi.',
-                en: 'By the time your crop is ready the price may be very different. Check your risk with 7 questions.',
-                zh: '等到收获时价格可能完全不同。用7个问题自查风险。',
-              })}
-            </p>
-          </div>
-          <Link to={`${MARKET_PATHS.oversupply}#tu-kiem-tra`} className={`${BTN_SECONDARY} shrink-0`}>
-            {tx({ vi: 'Kiểm tra rủi ro', en: 'Check my risk', zh: '自查风险' })}
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
-        </section>
-
-        <Section id="hoi-dap" title={tx({ vi: 'Câu hỏi thường gặp', en: 'Frequently asked questions', zh: '常见问题' })}>
-          <div className={`${CARD} divide-y divide-forest-100 px-5 dark:divide-white/10 sm:px-7`}>
-            {PRICE_FAQS.map((f) => (
-              <details key={f.q.en}>
-                <summary className={`cursor-pointer py-4 text-base font-bold text-forest-950 dark:text-cream-50 ${FOCUS}`}>{L(f.q)}</summary>
-                <p className="max-w-3xl pb-5 text-base leading-relaxed text-gray-700 dark:text-gray-300">{L(f.a)}</p>
-              </details>
-            ))}
-          </div>
-        </Section>
-      </div>
-    </div>
+      <section className={`${CARD} flex flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:justify-between`}>
+        <div className="max-w-2xl space-y-1">
+          <h2 className="text-xl font-bold text-forest-950 dark:text-cream-50">{tx({ vi: 'Đang tính trồng thêm vì giá cao?', en: 'Planning to plant more because prices are high?', zh: '因为价格高而打算扩种？' })}</h2>
+          <p className={MUTED}>
+            {tx({
+              vi: 'Tới lúc cây cho thu, giá có thể đã khác hẳn. Hãy tự kiểm tra rủi ro bằng 7 câu hỏi.',
+              en: 'By the time your crop is ready the price may be very different. Check your risk with 7 questions.',
+              zh: '等到收获时价格可能完全不同。用7个问题自查风险。',
+            })}
+          </p>
+        </div>
+        <Link to={`${MARKET_PATHS.oversupply}#tu-kiem-tra`} className={`${BTN_SECONDARY} shrink-0`}>
+          {tx({ vi: 'Kiểm tra rủi ro', en: 'Check my risk', zh: '自查风险' })}
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
+      </section>
+    </MarketPage>
   );
 };

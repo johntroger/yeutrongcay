@@ -134,6 +134,18 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/thi-truong/gia-the-gioi',
+        'changefreq' => 'monthly',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
+        'loc'        => $baseUrl . '/thi-truong/gia-phan-bon',
+        'changefreq' => 'weekly',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/thi-truong/canh-bao-du-cung',
         'changefreq' => 'weekly',
         'priority'   => '0.8',
