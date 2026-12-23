@@ -2,17 +2,17 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BREAKEVEN_FAQS, BREAKEVEN_SEO, COST_ITEMS, PRESETS, type CropPreset } from '../data/breakEvenContent.ts';
 import { MARKET_PATHS } from '../data/marketMenu.ts';
-import { STEPS, averageSummary, breakEven, profitAt, toneOf, type Tone } from '../engines/simulation/breakEven.ts';
-import { ExtLink, MarketPage, SIM_NAV, day, num, perKg } from '../features/market/shared.tsx';
+import { STEPS, averageSummary, breakEven, profitAt, toneOf } from '../engines/simulation/breakEven.ts';
+import { MarketPage, SIM_NAV, day, num, perKg } from '../features/market/shared.tsx';
 import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
+import { HeatTable, INK, SourceLinks, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
 import { tx } from '../utils/localeUtils.ts';
 
 type CropId = CropPreset['id'] | 'own';
 type CostMode = 'total' | 'items';
 
-const INK = 'text-forest-950 dark:text-cream-50';
 const pct = (n: number): string => `${Math.round(Math.abs(n))}%`;
 const inMillions = (n: number): string => {
   const m = n / 1e6;
@@ -21,15 +21,6 @@ const inMillions = (n: number): string => {
 const money = (n: number): string => tx({ vi: `${inMillions(n)} triệu đồng`, en: `${inMillions(n)} million VND`, zh: `${inMillions(n)}百万越南盾` });
 /** Luôn ghi chữ lãi hoặc lỗ, không chỉ dựa vào màu */
 const outcome = (n: number): string => (n >= 0 ? tx({ vi: `Lãi ${money(n)}`, en: `Profit ${money(n)}`, zh: `盈利${money(n)}` }) : tx({ vi: `Lỗ ${money(n)}`, en: `Loss ${money(n)}`, zh: `亏损${money(n)}` }));
-const signed = (n: number): string => (n > 0 ? `+${n}%` : `${n}%`);
-
-const TONE: Record<Tone, string> = {
-  'loss-strong': 'bg-terracotta-500/50 dark:bg-terracotta-600/70',
-  loss: 'bg-terracotta-500/20 dark:bg-terracotta-600/30',
-  even: 'bg-cream-300 dark:bg-white/10',
-  gain: 'bg-herbal-600/20 dark:bg-herbal-600/30',
-  'gain-strong': 'bg-herbal-600/45 dark:bg-herbal-700/80',
-};
 
 const Scenario: React.FC<{ title: string; detail: string; profit: number }> = ({ title, detail, profit }) => (
   <div className={`${CARD} space-y-1 p-5 sm:p-6`}>
@@ -39,45 +30,18 @@ const Scenario: React.FC<{ title: string; detail: string; profit: number }> = ({
   </div>
 );
 
+const asSet = () => tx({ vi: 'Như nhập', en: 'As set', zh: '当前' });
 const Grid: React.FC<{ cost: number; kg: number; price: number }> = ({ cost, kg, price }) => (
-  <figure className={`${CARD} space-y-4 p-3 sm:p-6`}>
-    <figcaption className={`text-sm ${MUTED}`}>
-      {tx({ vi: 'Lãi (+) hoặc lỗ (-), triệu đồng. Hàng là sản lượng, cột là giá bán.', en: 'Profit (+) or loss (-), million VND. Rows are harvest, columns are price.', zh: '盈利（+）或亏损（-），单位百万越南盾。行为产量，列为售价。' })}
-    </figcaption>
-    <table className="w-full table-fixed border-separate border-spacing-0.5 text-center text-sm tabular-nums sm:text-base">
-      <thead>
-        <tr>
-          <th scope="col" className={`text-left text-xs font-normal sm:text-sm ${MUTED}`}>
-            {tx({ vi: 'Sản lượng \\ Giá', en: 'Harvest \\ Price', zh: '产量 \\ 价格' })}
-          </th>
-          {STEPS.map((s) => (
-            <th key={s} scope="col" className={`py-2 font-bold ${INK}`}>
-              {s === 0 ? tx({ vi: 'Như nhập', en: 'As set', zh: '当前' }) : signed(s)}
-              <span className={`block text-xs font-normal ${MUTED}`}>{num(price * (1 + s / 100))}</span>
-            </th>
-          ))}
-        </tr>
-      </thead>
-      <tbody>
-        {[...STEPS].reverse().map((y) => (
-          <tr key={y}>
-            <th scope="row" className={`pr-1 text-left font-bold ${INK}`}>
-              {y === 0 ? tx({ vi: 'Như nhập', en: 'As set', zh: '当前' }) : signed(y)}
-              <span className={`block text-xs font-normal ${MUTED}`}>{num(kg * (1 + y / 100))} kg</span>
-            </th>
-            {STEPS.map((s) => {
-              const p = profitAt(cost, kg, price, y, s);
-              return (
-                <td key={s} className={`h-12 rounded-md font-bold ${INK} ${TONE[toneOf(p, cost)]} ${y === 0 && s === 0 ? 'outline outline-2 outline-forest-900 dark:outline-cream-50' : ''}`}>
-                  {inMillions(p) === '0' ? '0' : `${p > 0 ? '+' : '-'}${inMillions(p)}`}
-                </td>
-              );
-            })}
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  </figure>
+  <HeatTable
+    caption={tx({ vi: 'Lãi (+) hoặc lỗ (-), triệu đồng. Hàng là sản lượng, cột là giá bán.', en: 'Profit (+) or loss (-), million VND. Rows are harvest, columns are price.', zh: '盈利（+）或亏损（-），单位百万越南盾。行为产量，列为售价。' })}
+    corner={tx({ vi: 'Sản lượng \\ Giá', en: 'Harvest \\ Price', zh: '产量 \\ 价格' })}
+    cols={STEPS.map((s) => ({ key: s, label: s === 0 ? asSet() : signedPct(s), sub: num(price * (1 + s / 100)) }))}
+    rows={[...STEPS].reverse().map((y) => ({ key: y, label: y === 0 ? asSet() : signedPct(y), sub: `${num(kg * (1 + y / 100))} kg` }))}
+    cell={(y, s) => {
+      const p = profitAt(cost, kg, price, y, s);
+      return { text: inMillions(p) === '0' ? '0' : `${p > 0 ? '+' : '-'}${inMillions(p)}`, tone: toneOf(p, cost), current: y === 0 && s === 0 };
+    }}
+  />
 );
 
 export const BreakEvenPage: React.FC = () => {
@@ -229,12 +193,7 @@ export const BreakEvenPage: React.FC = () => {
             </p>
             <p>
               {tx({ vi: 'Nguồn: ', en: 'Source: ', zh: '来源：' })}
-              {preset.sources.map((s, i) => (
-                <React.Fragment key={s.url}>
-                  {i > 0 && '; '}
-                  <ExtLink href={s.url}>{L(s.name)}</ExtLink>
-                </React.Fragment>
-              ))}
+              <SourceLinks sources={preset.sources} />
               .
               {preset.priceKeys.length > 0 && (
                 <>

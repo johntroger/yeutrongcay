@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import {
   Calculator,
+  Scale,
   LineChart,
   Package,
   TriangleAlert,
@@ -468,6 +469,12 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: Calculator,
       label: SIM_TABS.breakeven,
       desc: { vi: 'Bán giá bao nhiêu thì không lỗ', en: 'The price you need to avoid a loss', zh: '卖多少钱才不亏' },
+    },
+    {
+      to: SIM_PATHS.supply,
+      icon: Scale,
+      label: SIM_TABS.supply,
+      desc: { vi: 'Nhiều người cùng trồng thì giá còn bao nhiêu', en: 'What happens to price when everyone plants', zh: '大家都种时价格还剩多少' },
     },
   ];
   const navLinkClass = (active: boolean) =>
@@ -1871,16 +1878,20 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
             </div>
 
-            {/* Thị Trường: giá nông sản và cảnh báo dư cung */}
-            <div className="relative group">
-              <Link to={MARKET_PATHS.prices} aria-haspopup="true" className={navLinkClass(isPathActive(MARKET_PATHS.prices))} title={tx({ vi: 'Thị Trường', en: 'Market', zh: '市场' })}>
-                <LineChart className={navIconClass} />
-                <span>{tx({ vi: 'Thị Trường', en: 'Market', zh: '市场' })}</span>
+            {/* Thị Trường và Mô Phỏng */}
+            {[
+              { to: MARKET_PATHS.prices, icon: LineChart, label: { vi: 'Thị Trường', en: 'Market', zh: '市场' }, items: marketMenuItems },
+              { to: SIM_PATHS.breakeven, icon: Calculator, label: SIM_ROOT, items: simMenuItems },
+            ].map((group) => (
+            <div key={group.to} className="relative group">
+              <Link to={group.to} aria-haspopup="true" className={navLinkClass(isPathActive(group.to))} title={tx(group.label)}>
+                <group.icon className={navIconClass} />
+                <span>{tx(group.label)}</span>
                 <ChevronDown className="hidden min-[1152px]:block w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
               <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-white/10 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
-                  {marketMenuItems.map((item) => (
+                  {group.items.map((item) => (
                     <Link
                       key={item.to}
                       to={item.to}
@@ -1900,12 +1911,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </div>
               </div>
             </div>
-
-            {/* Mô Phỏng. Khi có thêm trang thì đổi thành menu xổ như Thị Trường */}
-            <Link to={SIM_PATHS.breakeven} className={navLinkClass(isPathActive(SIM_PATHS.breakeven))} title={tx(SIM_ROOT)}>
-              <Calculator className={navIconClass} />
-              <span>{tx(SIM_ROOT)}</span>
-            </Link>
+            ))}
 
           </nav>
         </div>

@@ -249,7 +249,26 @@ function breakEvenBody(b, m, s, prefix) {
     section(T[0], join(table({ [`headers${s}`]: T[1], [`rows${s}`]: b.PRESETS.map((c) => [`${c.name[lang]} (${c.sold[lang]})`, num(c.cost), num(c.kg), num(c.cost / c.kg)]) }, s), list(b.PRESETS.map((c) => `${c.name[lang]}: ${c.note[lang]}`)))),
     marketFaqs(b.BREAKEVEN_FAQS, s),
     section(LABELS[s].refs, references(b.PRESETS.flatMap((c) => c.sources).map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['thi-truong', m.MARKET_TABS.prices[lang]]], prefix),
+    linkList([['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['thi-truong', m.MARKET_TABS.prices[lang]]], prefix),
+  );
+}
+
+function supplyBody(b, s, prefix) {
+  const lang = s.toLowerCase();
+  const num = (n) => n.toLocaleString(s === 'Vi' ? 'vi-VN' : 'en-US');
+  const T = {
+    vi: ['Nguồn cung sắp tới', 'Giá nhạy với nguồn cung ra sao', 'Chuyện đã xảy ra với hồ tiêu', ['Giai đoạn', 'Diện tích (ha)', 'Giá (đồng/kg)']],
+    en: ['Supply on its way', 'How price reacts to supply', 'What happened to black pepper', ['Period', 'Area (ha)', 'Price (VND/kg)']],
+    zh: ['即将上市的供应', '价格如何随供应变化', '胡椒的经历', ['时期', '面积（公顷）', '价格（越南盾/公斤）']],
+  }[lang];
+  const sources = [...b.SUPPLY_PRESETS.flatMap((x) => x.sources), ...Object.values(b.SENSITIVITY_SOURCES), ...new Map(b.PEPPER_STORY.map((r) => [r.source.url, r.source])).values()];
+  return join(
+    section(T[0], list(b.SUPPLY_PRESETS.map((x) => `${b.PRESETS.find((c) => c.id === x.id).name[lang]}: ${x.note[lang]}`))),
+    section(T[1], list(Object.values(b.SENSITIVITY_LABELS).map((x) => `${x.name[lang]}: ${x.note[lang]}`))),
+    section(T[2], table({ [`headers${s}`]: T[3], [`rows${s}`]: b.PEPPER_STORY.map((r) => [`${r.when[lang]}: ${r.what[lang]}`, num(r.area), r.price[lang]]) }, s)),
+    marketFaqs(b.SUPPLY_FAQS, s),
+    section(LABELS[s].refs, references(sources.map((r) => ({ title: r.name[lang], url: r.url })))),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]]], prefix),
   );
 }
 
@@ -319,6 +338,7 @@ export async function generateBotContent(data) {
   add('thi-truong/gia-phan-bon', (s, prefix) => fertilizerBody(market, s, prefix));
   add('thi-truong/canh-bao-du-cung', (s, prefix) => oversupplyBody(market, s, prefix));
   add('mo-phong', (s, prefix) => breakEvenBody(simulation, market, s, prefix));
+  add('mo-phong/cung-cau-gia', (s, prefix) => supplyBody(simulation, s, prefix));
   add('lich-nong-vu', (s) => calendarBody(cropCalendar, s));
   add('kiem-tien-tu-vuon', (s, prefix) => linkList(monetizationCategories.map((c) => [c.slug, c[`title${s}`]]), prefix));
   add('bds-da-dung', (s, prefix) =>

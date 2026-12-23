@@ -146,8 +146,8 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     [$pageTitle, $cleanDesc] = $calendarSeo[$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/lich-nong-vu";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
-} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung', 'mo-phong'], true)) {
-    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts , src/data/marketInputs.ts và src/data/breakEvenContent.ts
+} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung', 'mo-phong', 'mo-phong/cung-cau-gia'], true)) {
+    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts , src/data/marketInputs.ts, src/data/breakEvenContent.ts và src/data/supplyDemandContent.ts
     $marketSeo = [
         'thi-truong' => [
             'vi' => ['Giá Nông Sản Hôm Nay: Cà Phê, Hồ Tiêu, Sầu Riêng | Yêu Trồng Cây', 'Xem giá cà phê, hồ tiêu, sầu riêng theo từng vùng, mức tăng giảm so với bản tin trước và một tháng trước, kèm nguồn Sở Công Thương Đắk Lắk cho từng ngày.'],
@@ -173,6 +173,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
             'vi' => ['Tính Chi Phí và Giá Hòa Vốn Cho Vụ Mùa | Yêu Trồng Cây', 'Nhập chi phí, sản lượng và giá để biết bán bao nhiêu thì hòa vốn, và lãi lỗ ra sao khi được mùa mất giá hoặc được giá mất mùa. Có số mẫu cà phê, hồ tiêu, sầu riêng, lúa.'],
             'en' => ['Farm Break-Even Calculator for Vietnam Crops | Yeu Trong Cay', 'Enter costs, harvest and price to see your break-even price and what happens to profit when yields or prices move. Sample figures for coffee, pepper, durian and rice.'],
             'zh' => ['越南农作物成本与保本价计算 | YeuTrongCay', '输入成本、产量和价格，即可得出保本价，并查看产量或价格变动时的盈亏。附咖啡、胡椒、榴莲和水稻参考数据。'],
+        ],
+        'mo-phong/cung-cau-gia' => [
+            'vi' => ['Mô Phỏng Cung Cầu và Giá Nông Sản | Yêu Trồng Cây', 'Nếu nhiều người cùng trồng, đến lúc thu hoạch giá còn bao nhiêu? Thử với sầu riêng, cà phê, hồ tiêu hoặc cây của bạn, rồi so với giá hòa vốn.'],
+            'en' => ['Crop Supply, Demand and Price Simulator | Yeu Trong Cay', 'If many growers plant the same crop, what will the price be at harvest? Try durian, coffee, pepper or your own crop and compare it with your break-even price.'],
+            'zh' => ['农产品供需与价格模拟 | YeuTrongCay', '如果大家都种同一种作物，收获时价格还剩多少？可用榴莲、咖啡、胡椒或自己的作物测试，并与保本价比较。'],
         ],
     ];
     [$pageTitle, $cleanDesc] = $marketSeo[$route][$lang];
