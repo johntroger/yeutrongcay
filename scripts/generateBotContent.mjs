@@ -60,8 +60,8 @@ export function markdownToHtml(markdown) {
 }
 
 const LABELS = {
-  Vi: { metrics: 'Số liệu chính', steps: 'Các bước thực hiện', faq: 'Câu hỏi thường gặp', refs: 'Nguồn tham khảo', signs: 'Dấu hiệu nhận biết', cause: 'Nguyên nhân', protocol: 'Cách xử lý hữu cơ', prevention: 'Phòng ngừa', safety: 'Lưu ý an toàn', solutions: 'Giải pháp', strengths: 'Điểm mạnh', website: 'Website chính thức', articles: 'Bài viết trong chuyên mục', legal: 'Lưu ý pháp lý' },
-  En: { metrics: 'Key figures', steps: 'Step by step', faq: 'Frequently asked questions', refs: 'References', signs: 'Visual signs', cause: 'Cause', protocol: 'Organic treatment', prevention: 'Prevention', safety: 'Safety note', solutions: 'Solutions', strengths: 'Strengths', website: 'Official website', articles: 'Articles in this category', legal: 'Legal note' },
+  Vi: { metrics: 'Số liệu chính', steps: 'Các bước thực hiện', faq: 'Câu hỏi thường gặp', refs: 'Nguồn tham khảo', signs: 'Dấu hiệu nhận biết', cause: 'Nguyên nhân', protocol: 'Cách xử lý', prevention: 'Phòng ngừa', safety: 'Lưu ý an toàn', solutions: 'Giải pháp', strengths: 'Điểm mạnh', website: 'Website chính thức', articles: 'Bài viết trong chuyên mục', legal: 'Lưu ý pháp lý' },
+  En: { metrics: 'Key figures', steps: 'Step by step', faq: 'Frequently asked questions', refs: 'References', signs: 'Visual signs', cause: 'Cause', protocol: 'What to do', prevention: 'Prevention', safety: 'Safety note', solutions: 'Solutions', strengths: 'Strengths', website: 'Official website', articles: 'Articles in this category', legal: 'Legal note' },
 };
 
 const p = (text) => (text ? `<p>${inline(text)}</p>` : '');
@@ -133,14 +133,43 @@ function estateBody(a, s) {
   );
 }
 
-function diseaseBody(d, s) {
+function diseaseBody(d, s, clinic) {
   const L = LABELS[s];
+  const outcome = clinic.OUTCOME_TEXT[clinic.getDiseaseOutcome(d.id)];
+  const lang = s.toLowerCase();
   return join(
+    p(`${outcome.label[lang]}. ${outcome.detail[lang]}`),
     section(L.signs, paragraphs(d[`visualSigns${s}`])),
     section(L.cause, paragraphs(d[`cause${s}`])),
     section(L.protocol, paragraphs(d[`organicProtocol${s}`])),
     section(L.prevention, paragraphs(d[`prevention${s}`])),
     section(L.safety, paragraphs(d[`safetyNote${s}`])),
+    section(L.refs, references(clinic.DISEASE_SOURCES[d.id].map((x) => ({ title: x.title, source: x.publisher, url: x.url })))),
+  );
+}
+
+function clinicBody(diseases, clinic, s, prefix, withFaq) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  const groups = [
+    ['pest', 'Sâu, rệp, côn trùng', 'Pests'],
+    ['fungal', 'Nấm bệnh', 'Fungal diseases'],
+    ['bacterial_viral', 'Vi khuẩn, virus', 'Bacteria and viruses'],
+    ['nutrient', 'Thiếu chất', 'Nutrient problems'],
+    ['environmental', 'Nước, nắng, chăm sóc', 'Water, sun and care'],
+  ];
+  return join(
+    p(clinic.CLINIC_SEO[withFaq ? 'studio' : 'encyclopedia'].description[lang]),
+    ...groups.map(([id, nameVi, nameEn]) =>
+      section(
+        vi ? nameVi : nameEn,
+        `<ul>${diseases
+          .filter((d) => d.category === id)
+          .map((d) => `<li><a href="${prefix}/bac-si-cay-trong/${d.slug}">${escapeHtml(d[`name${s}`])}</a>: ${escapeHtml(d[`visualSigns${s}`][0])}</li>`)
+          .join('')}</ul>`,
+      ),
+    ),
+    withFaq ? section(LABELS[s].faq, faqs(clinic.CLINIC_FAQS.map((f) => ({ question: f.q[lang], answer: f.a[lang] })))) : '',
   );
 }
 
@@ -398,13 +427,13 @@ const linkList = (links, prefix) =>
   links.length ? `<ul>${links.map(([href, label]) => `<li><a href="${prefix}/${href}">${escapeHtml(label)}</a></li>`).join('')}</ul>` : '';
 
 export async function generateBotContent(data) {
-  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems, cropCalendar, market, simulation, about } = data;
+  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, clinic, agritechNewsItems, cropCalendar, market, simulation, about } = data;
   const pages = new Map();
   const add = (route, build) => pages.set(route, { vi: build('Vi', ''), en: build('En', '/en') });
 
   for (const a of monetizationArticles) add(`${a.categorySlug}/${a.slug}`, (s) => monetizationBody(a, s));
   for (const a of estateArticles) add(`bds-da-dung/${a.slug}`, (s) => estateBody(a, s));
-  for (const d of clinicDiseases) if (d?.slug) add(`bac-si-cay-trong/${d.slug}`, (s) => diseaseBody(d, s));
+  for (const d of clinicDiseases) if (d?.slug) add(`bac-si-cay-trong/${d.slug}`, (s) => diseaseBody(d, s, clinic));
   for (const c of agritechCompanies) add(`san-agritech/${c.slug}`, (s) => companyBody(c, s));
 
   // Trang danh mục: liên kết thật tới từng bài để công cụ tìm kiếm đi tiếp được
@@ -429,7 +458,8 @@ export async function generateBotContent(data) {
   add('bds-da-dung', (s, prefix) =>
     section(LABELS[s].articles, linkList(estateArticles.map((a) => [`bds-da-dung/${a.slug}`, a[`title${s}`]]), prefix)),
   );
-  add('bac-si-cay-trong', (s, prefix) => linkList(clinicDiseases.map((d) => [`bac-si-cay-trong/${d.slug}`, d[`name${s}`]]), prefix));
+  add('bac-si-cay-trong', (s, prefix) => clinicBody(clinicDiseases, clinic, s, prefix, true));
+  add('bac-si-cay-trong/kho-benh-pha-che', (s, prefix) => clinicBody(clinicDiseases, clinic, s, prefix, false));
   add('san-agritech', (s, prefix) => linkList(agritechCompanies.map((c) => [`san-agritech/${c.slug}`, c.name]), prefix));
 
   const newsLinks = { Vi: [], En: [] };

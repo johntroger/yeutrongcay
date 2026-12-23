@@ -24,6 +24,7 @@ import {
   Menu,
   X,
   Sparkles,
+  Stethoscope,
   ChevronRight,
   Calendar,
   ChevronDown,
@@ -400,43 +401,43 @@ export const Navbar: React.FC<NavbarProps> = ({
     isPathActive('/benh-cay');
   const clinicMenuItems = [
     {
-      to: '/bac-si-cay-trong/phong-kham-ai',
-      labelVi: 'Phòng Khám AI',
-      labelEn: 'AI Clinic Studio',
-      labelZh: 'AI 智能诊所',
-      descVi: 'Chẩn đoán ảnh & triệu chứng tức thì',
-      descEn: 'Instant photo & symptom diagnosis',
-      descZh: '拍照与症状即时诊断',
-      icon: Sparkles,
+      to: '/bac-si-cay-trong',
+      labelVi: 'Khám Cây',
+      labelEn: 'Check a Plant',
+      labelZh: '植物检查',
+      descVi: 'Chọn dấu hiệu bằng hình, biết cách xử lý',
+      descEn: 'Pick picture signs, get a plan',
+      descZh: '按图选症状，获取处理方法',
+      icon: Stethoscope,
     },
     {
       to: '/bac-si-cay-trong/kho-benh-pha-che',
-      labelVi: 'Kho Bệnh & Pha Chế',
-      labelEn: 'Atlas & H15 Mixer',
-      labelZh: '病害图谱与配比',
-      descVi: 'Kho hồ sơ bệnh & máy tính pha hữu cơ',
-      descEn: 'Disease atlas & organic dosage mixer',
-      descZh: '病害图谱与有机制剂计算器',
+      labelVi: 'Kho Bệnh và Cách Pha',
+      labelEn: 'Problem Library and Mixes',
+      labelZh: '病害库与配制',
+      descVi: 'Tra bệnh, tính lượng pha theo bình xịt',
+      descEn: 'Look up problems, size your spray mix',
+      descZh: '查询病害，计算喷剂用量',
       icon: BookOpen,
     },
     {
       to: '/bac-si-cay-trong/so-kham-benh',
-      labelVi: 'Sổ Khám Bệnh',
+      labelVi: 'Sổ Khám',
       labelEn: 'Health Log',
-      labelZh: '植物健康日志',
-      descVi: 'Theo dõi hồi phục 14 ngày & in phiếu',
-      descEn: '14-day recovery tracker & print card',
-      descZh: '14天康复追踪与处方打印',
+      labelZh: '病历',
+      descVi: 'Theo dõi từng ngày xử lý',
+      descEn: 'Follow the treatment day by day',
+      descZh: '逐日跟进处理进度',
       icon: ClipboardList,
     },
     {
       to: '/bac-si-cay-trong/hoi-quan-nha-vuon',
-      labelVi: 'Hội Quán Nhà Vườn',
-      labelEn: 'Community Club',
-      labelZh: '园艺互助社区',
-      descVi: 'Hỏi đáp ca bệnh thực tế 3 miền',
-      descEn: 'Real-world cases & verified remedies',
-      descZh: '真实病例问答与有机良方交流',
+      labelVi: 'Hỏi Cộng Đồng',
+      labelEn: 'Ask the Community',
+      labelZh: '社区问答',
+      descVi: 'Gửi ảnh cây bệnh để được góp ý',
+      descEn: 'Post photos and get advice',
+      descZh: '发布照片，获取建议',
       icon: MessageSquare,
     },
   ];
@@ -1693,8 +1694,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                     const IconComp = item.icon;
                     const itemActive =
                       location.pathname === item.to ||
-                      (item.to === '/bac-si-cay-trong/phong-kham-ai' &&
-                        location.pathname === '/bac-si-cay-trong');
+                      (item.to === '/bac-si-cay-trong' &&
+                        location.pathname === '/bac-si-cay-trong/phong-kham-ai');
                     return (
                       <Link
                         key={item.to}

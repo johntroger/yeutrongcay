@@ -15,8 +15,10 @@ import type {
   SunlightLevel,
   WateringHabit,
 } from '../../features/clinic/types.ts';
+import { SYMPTOMS } from '../../features/clinic/symptomCatalog.ts';
 import { scoreVisualFitForDisease } from './leafVisionAnalyzer.ts';
 import { tx } from '../../utils/localeUtils.ts';
+import { overlayZhDisease, overlayZhRecipe } from '../../services/zhContentService.ts';
 
 export function normalizeVietnamese(str: string): string {
   if (!str) return '';
@@ -83,7 +85,7 @@ function getSpaceRiskBoost(entry: PlantDiseaseEntry, space?: GrowingSpace): numb
       entry.id === 'spider_mites' ||
       entry.id === 'sunburn_heat_stress' ||
       entry.id === 'thrips' ||
-      entry.id === 'underwatering_wilting' ||
+      entry.id === 'underwatering' ||
       entry.id === 'calcium_blossom_end_rot'
     ) {
       return 1;
@@ -95,7 +97,7 @@ function getSpaceRiskBoost(entry: PlantDiseaseEntry, space?: GrowingSpace): numb
       entry.id === 'root_rot' ||
       entry.id === 'fungus_gnats' ||
       entry.id === 'mealybug' ||
-      entry.id === 'scale_insects'
+      entry.id === 'scale_insect'
     ) {
       return 1;
     }
@@ -105,7 +107,7 @@ function getSpaceRiskBoost(entry: PlantDiseaseEntry, space?: GrowingSpace): numb
       entry.id === 'mealybug' ||
       entry.id === 'powdery_mildew' ||
       entry.id === 'aphids' ||
-      entry.id === 'whiteflies' ||
+      entry.id === 'whitefly' ||
       entry.id === 'sooty_mold'
     ) {
       return 0.7;
@@ -113,9 +115,9 @@ function getSpaceRiskBoost(entry: PlantDiseaseEntry, space?: GrowingSpace): numb
   }
   if (space === 'garden') {
     if (
-      entry.id === 'snails_slugs' ||
+      entry.id === 'slugs_snails' ||
       entry.id === 'caterpillars' ||
-      entry.id === 'fruit_flies' ||
+      entry.id === 'fruit_fly' ||
       entry.id === 'damping_off' ||
       entry.id === 'bacterial_wilt'
     ) {
@@ -125,158 +127,12 @@ function getSpaceRiskBoost(entry: PlantDiseaseEntry, space?: GrowingSpace): numb
   return 0;
 }
 
-export const CLINIC_SYMPTOMS: ClinicSymptomOption[] = [
-  {
-    id: 'white_cotton',
-    labelVi: 'Bông sáp trắng ở nách lá/thân',
-    labelEn: 'White cottony wax on stems/axils',
-    category: 'pest',
-  },
-  {
-    id: 'white_powder',
-    labelVi: 'Phấn trắng / mốc trắng mặt lá',
-    labelEn: 'Powdery white flour on leaves',
-    category: 'fungal',
-  },
-  {
-    id: 'brown_spots_halo',
-    labelVi: 'Đốm nâu/đen có quầng vàng',
-    labelEn: 'Brown/black spots with yellow halo',
-    category: 'fungal',
-  },
-  {
-    id: 'rust_pustules',
-    labelVi: 'Mụn bụi màu cam/nâu dưới lá',
-    labelEn: 'Rusty orange pustules underneath',
-    category: 'fungal',
-  },
-  {
-    id: 'stippled_yellow',
-    labelVi: 'Chấm vàng li ti / tơ nhện mỏng',
-    labelEn: 'Fine yellow stippling / silk webbing',
-    category: 'pest',
-  },
-  {
-    id: 'curled_shoot',
-    labelVi: 'Xoăn đọt non / lá mới biến dạng',
-    labelEn: 'Curled shoots / deformed young leaves',
-    category: 'pest',
-  },
-  {
-    id: 'wilted_wet',
-    labelVi: 'Lá héo rũ dù đất vẫn ẩm',
-    labelEn: 'Wilted foliage despite wet soil',
-    category: 'fungal',
-  },
-  {
-    id: 'stem_black_rot',
-    labelVi: 'Thối đen gốc / cổ rễ mềm nhũn',
-    labelEn: 'Blackened mushy stem collar / roots',
-    category: 'fungal',
-  },
-  {
-    id: 'yellow_lower_leaves',
-    labelVi: 'Vàng rụng hàng loạt lá già tầng dưới',
-    labelEn: 'Lower older leaves yellowing & dropping',
-    category: 'nutrient',
-  },
-  {
-    id: 'green_veins_yellow_leaf',
-    labelVi: 'Vàng phiến lá nhưng gân vẫn xanh',
-    labelEn: 'Yellow leaf blade with green veins',
-    category: 'nutrient',
-  },
-  {
-    id: 'leaf_scorch_margin',
-    labelVi: 'Cháy mép lá hoặc đầu lá khô giòn',
-    labelEn: 'Scorched leaf margins or burnt tips',
-    category: 'environmental',
-  },
-  {
-    id: 'sticky_ants',
-    labelVi: 'Lá dính mật ngọt, kiến bu / muội đen',
-    labelEn: 'Sticky honeydew, ants or black soot',
-    category: 'pest',
-  },
-  {
-    id: 'leaf_tunnels',
-    labelVi: 'Đường hầm trắng ngoằn ngoèo trên lá',
-    labelEn: 'Winding white tunnels inside leaf',
-    category: 'pest',
-  },
-  {
-    id: 'chewed_holes',
-    labelVi: 'Lá bị cắn thủng lỗ / khuyết mép',
-    labelEn: 'Chewed ragged holes or missing edges',
-    category: 'pest',
-  },
-  {
-    id: 'blossom_end_rot',
-    labelVi: 'Thối đen vùng đáy (đít) quả non',
-    labelEn: 'Dark leathery rot at fruit bottom',
-    category: 'nutrient',
-  },
-  {
-    id: 'flower_drop',
-    labelVi: 'Rụng hoa, rụng nụ hoặc quả non',
-    labelEn: 'Premature flower, bud, or fruit drop',
-    category: 'pest',
-  },
-  {
-    id: 'fine_webbing',
-    labelVi: 'Mạng tơ siêu mịn ở nách lá / mặt dưới lá',
-    labelEn: 'Fine gossamer silk webbing on leaf axils',
-    category: 'pest',
-  },
-  {
-    id: 'silvery_scars',
-    labelVi: 'Vết sẹo bạc bóng / xám đồng trên lá non',
-    labelEn: 'Silvery-bronze scarred streaks on young leaves',
-    category: 'pest',
-  },
-  {
-    id: 'small_bugs',
-    labelVi: 'Thấy rầy, rệp, bọ nhỏ di chuyển / bay khi rung lá',
-    labelEn: 'Tiny bugs, aphids, or whiteflies flying when shaken',
-    category: 'pest',
-  },
-  {
-    id: 'yellow_spots',
-    labelVi: 'Đốm vàng loang lổ / khảm loang xanh-vàng',
-    labelEn: 'Mottled yellow spots or mosaic pattern',
-    category: 'bacterial_viral',
-  },
-  {
-    id: 'crusty_bumps',
-    labelVi: 'Vảy cứng nâu / mụn sần bám chặt trên thân cành',
-    labelEn: 'Hard brown scaly bumps stuck on stems/branches',
-    category: 'pest',
-  },
-  {
-    id: 'fruit_rot_puncture',
-    labelVi: 'Vết châm nhỏ trên quả, bên trong thối / có dòi',
-    labelEn: 'Tiny puncture stings on fruit with internal rot',
-    category: 'pest',
-  },
-  {
-    id: 'black_soot',
-    labelVi: 'Lớp muội đen như bồ hóng phủ trên mặt lá',
-    labelEn: 'Black sooty dust coating upper leaf surfaces',
-    category: 'fungal',
-  },
-  {
-    id: 'bleached_patches',
-    labelVi: 'Mảng bạc trắng / cháy khô mặt lá hướng nắng',
-    labelEn: 'Bleached white-tan sun-facing patches on leaves',
-    category: 'environmental',
-  },
-  {
-    id: 'leggy_weak',
-    labelVi: 'Thân vươn dài yếu ớt, đốt lá thưa, lá nhỏ nhạt',
-    labelEn: 'Leggy stretched weak stems with sparse pale leaves',
-    category: 'environmental',
-  },
-];
+export const CLINIC_SYMPTOMS: ClinicSymptomOption[] = SYMPTOMS.map(({ id, label, category }) => ({
+  id,
+  labelVi: label.vi,
+  labelEn: label.en,
+  category,
+}));
 
 export const AFFECTED_PARTS_OPTIONS: Array<{
   id: AffectedPart;
@@ -324,7 +180,9 @@ export const SPACE_OPTIONS: Array<{
   { id: 'garden', labelVi: 'Sân vườn mặt đất', labelEn: 'Ground Garden' },
 ];
 
-interface ScoredDisease {
+export type MatchLevel = 'strong' | 'likely' | 'unclear';
+
+export interface ScoredDisease {
   entry: PlantDiseaseEntry;
   totalScore: number; // normalized 0..1
   ruleScore: number; // normalized 0..1
@@ -359,23 +217,33 @@ function computeFusionWeights(
   return { rule: 0.65, visual: 0.35 };
 }
 
+const SYMPTOM_WEIGHT: Record<string, number> = Object.fromEntries(
+  CLINIC_SYMPTOMS.map(({ id }) => {
+    const count = PLANT_DISEASES.filter((d) => d.symptomIds.includes(id)).length;
+    return [id, 1 / Math.sqrt(Math.max(1, count))];
+  })
+);
+const sumWeight = (ids: string[]): number => ids.reduce((sum, id) => sum + (SYMPTOM_WEIGHT[id] ?? 0.5), 0) || 1;
+
 function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInput): ScoredDisease {
   let matchedSignals = 0;
   const matchedClues: string[] = [];
   const negatedClues: string[] = [];
 
-  // 1. Symptom ID overlap (Overlap Coefficient to eliminate length bias)
+  // 1. Dấu hiệu đã chọn: dấu hiệu càng riêng của ít bệnh thì càng nặng ký
   const symptomSet = new Set(input.symptomIds);
-  let symMatches = 0;
-  for (const sym of entry.symptomIds) {
-    if (symptomSet.has(sym)) {
-      symMatches++;
-      matchedSignals++;
-      matchedClues.push(`symptom:${sym}`);
-    }
-  }
-  const symDenom = Math.max(1, Math.min(input.symptomIds.length || 1, entry.symptomIds.length || 1));
-  const symScore = input.symptomIds.length > 0 ? clamp01(symMatches / symDenom) : 0;
+  const matched = entry.symptomIds.filter((sym) => symptomSet.has(sym));
+  matchedSignals += matched.length;
+  matchedClues.push(...matched.map((sym) => `symptom:${sym}`));
+  const matchedWeight = sumWeight(matched);
+  const symScore = matched.length
+    ? clamp01(0.75 * (matchedWeight / sumWeight(input.symptomIds)) + 0.25 * (matchedWeight / sumWeight(entry.symptomIds)))
+    : 0;
+
+  // Dấu hiệu người dùng trả lời "không thấy": trừ điểm bệnh cần dấu hiệu đó
+  const absent = entry.symptomIds.filter((sym) => input.absentSymptomIds?.includes(sym));
+  negatedClues.push(...absent.map((sym) => `not:${sym}`));
+  const absentPenalty = 0.3 * (sumWeight(absent) / sumWeight(entry.symptomIds));
 
   // 2. Affected part overlap (Overlap Coefficient)
   const partSet = new Set(input.affectedParts);
@@ -503,7 +371,8 @@ function scoreDiseaseEntry(entry: PlantDiseaseEntry, input: ClinicDiagnosticInpu
     0.14 * envScore +
     regionTinyBoost +
     pathognomonicBonus -
-    negationPenalty;
+    negationPenalty -
+    absentPenalty;
 
   const ruleScore = round3(clamp01(rawRuleScore));
 
@@ -680,6 +549,45 @@ export function resolveDiseaseFromAIOutput(
   return undefined;
 }
 
+/**
+ * Mức khớp nói bằng lời thay cho phần trăm, vì điểm số của bộ luật không phải xác suất.
+ * strong: nhiều dấu hiệu riêng cùng trỏ về một bệnh và bỏ xa bệnh thứ hai.
+ */
+export function getMatchLevel(ranked: ScoredDisease[]): MatchLevel {
+  const [top, second] = ranked;
+  if (!top) return 'unclear';
+  const symptoms = top.matchedClues.filter((c) => c.startsWith('symptom:')).length;
+  const words = top.matchedClues.filter((c) => c.startsWith('kw:')).length;
+  if (symptoms + words === 0) return 'unclear';
+  const gap = top.totalScore - (second?.totalScore ?? 0);
+  const complete = symptoms >= 2 || symptoms === top.entry.symptomIds.length || (symptoms >= 1 && words >= 1);
+  if (complete && top.totalScore >= 0.34 && gap >= 0.12) return 'strong';
+  if (top.totalScore >= 0.22 && gap >= 0.05) return 'likely';
+  return 'unclear';
+}
+
+/** Chọn dấu hiệu chưa hỏi giúp tách các bệnh đang dẫn đầu rõ nhất. null khi không còn gì đáng hỏi */
+export function pickNextQuestion(ranked: ScoredDisease[], input: ClinicDiagnosticInput, skipped: string[] = []): string | null {
+  const best = ranked[0]?.totalScore ?? 0;
+  if (best <= 0) return null;
+  const rivals = ranked.slice(0, 6).filter((r) => r.totalScore >= best * 0.45);
+  if (rivals.length < 2) return null;
+  const total = rivals.reduce((sum, r) => sum + r.totalScore, 0);
+  const known = new Set([...input.symptomIds, ...(input.absentSymptomIds ?? []), ...skipped]);
+  let pick: string | null = null;
+  let bestGain = 0;
+  for (const { id } of CLINIC_SYMPTOMS) {
+    if (known.has(id)) continue;
+    const share = rivals.filter((r) => r.entry.symptomIds.includes(id)).reduce((sum, r) => sum + r.totalScore, 0) / total;
+    const gain = share * (1 - share) * SYMPTOM_WEIGHT[id];
+    if (gain > bestGain) {
+      bestGain = gain;
+      pick = id;
+    }
+  }
+  return pick;
+}
+
 export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDiagnosisResult {
   const isEn = input.lang !== 'vi';
   const { pack, ranked } = buildClinicEvidencePack(input);
@@ -688,7 +596,8 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
   const runnerUps = ranked.slice(1, 3).filter((item) => item.totalScore >= 0.14);
 
   // Calibrate confidence honestly based on normalized signal strength
-  const isLowConfidence = pack.signalStrength === 'low';
+  const matchLevel = getMatchLevel(ranked);
+  const isLowConfidence = pack.signalStrength === 'low' || matchLevel === 'unclear';
   const rawConfidence = isLowConfidence
     ? Math.max(42, Math.min(54, 40 + Math.round(top.totalScore * 55)))
     : Math.min(92, 54 + Math.round(top.totalScore * 42));
@@ -715,9 +624,9 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
 
   const baseCause = isEn ? primaryEntry.causeEn : primaryEntry.causeVi;
   const lowConfidencePrefix = tx({
-    vi: 'Chẩn đoán sơ bộ tham khảo do thông tin đầu vào còn ít (hãy chọn thêm bộ phận bệnh, triệu chứng hoặc tải ảnh lá để tăng độ chính xác). ',
-    en: 'Preliminary low-signal reference estimate (add a leaf photo, affected plant part, or detailed symptom description for sharper accuracy). ',
-    zh: '由于输入信息较少，此为初步参考估计（请添加叶片照片、受影响部位或详细症状描述以提高准确度）。',
+    vi: 'Chưa đủ dấu hiệu để kết luận. ',
+    en: 'Not enough signs to be sure yet. ',
+    zh: '症状信息不足，尚不能下结论。',
   });
 
   return {
@@ -726,6 +635,7 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
     scientific_name: primaryEntry.scientificName,
     category: primaryEntry.category,
     confidence: rawConfidence,
+    match_level: matchLevel,
     low_confidence_warning: isLowConfidence,
     severity: primaryEntry.severity,
     contagious: primaryEntry.contagious,
@@ -747,9 +657,9 @@ export function runRuleBasedDiagnosis(input: ClinicDiagnosticInput): ExtendedDia
     evidence_pack: pack,
     signal_conflict: pack.signalConflict,
     disclaimer: tx({
-      vi: `Kết quả tham khảo từ Thuật toán Nông học ${PLANT_DISEASES.length} bệnh + Phân tích sắc độ lá cục bộ (100% hữu cơ chuẩn H15). Để xác thực sâu hơn trên ảnh thực tế, hãy chọn chế độ AI Thị Giác Cộng Đồng hoặc gắn Gemini/OpenAI Key cá nhân.`,
-      en: `Reference estimate from our ${PLANT_DISEASES.length}-Disorder Agronomic Engine + local leaf color telemetry (100% H15 Organic). For deeper visual verification on your photos, switch to Community Vision AI or connect your personal Gemini/OpenAI key.`,
-      zh: `本结果为 ${PLANT_DISEASES.length} 种病害农艺引擎与本地叶片色彩分析的参考评估（100% H15 有机）。如需深度图像核验，请切换至社区视觉 AI 或绑定个人 Gemini/OpenAI 密钥。`,
+      vi: 'Đây là gợi ý dựa trên dấu hiệu bạn chọn, không thay cho người có chuyên môn xem cây tận nơi.',
+      en: 'This is a suggestion based on the signs you picked. It does not replace an expert looking at the plant.',
+      zh: '这是根据您选择的症状给出的建议，不能代替专业人员现场查看。',
     }),
   };
 }
@@ -784,103 +694,115 @@ export function calculateOrganicDosage(
   };
 }
 
+const WATER_STRESS_IDS = ['root_rot', 'damping_off', 'stem_blight_collar_rot', 'bacterial_wilt', 'fungus_gnats', 'edema_blisters'];
+
+/** Trả lời có sẵn khi không dùng AI. Chỉ lấy ý từ hồ sơ bệnh, không tự nghĩ thêm cách chữa. */
 export function answerFollowUpOffline(
   question: string,
   diagnosis: ExtendedDiagnosisResult,
   lang: 'vi' | 'en' | 'zh'
 ): string {
-  const isEn = lang !== 'vi';
-  const qNorm = normalizeVietnamese(question);
-  const diseaseEntry = PLANT_DISEASES.find((d) => d.id === diagnosis.disease_id);
-  const linkedRecipes = ORGANIC_RECIPES.filter((r) =>
-    (diagnosis.recommended_recipe_ids || []).includes(r.id)
+  const say = (vi: string, en: string, zh: string) => (lang === 'vi' ? vi : lang === 'zh' ? zh : en);
+  const q = normalizeVietnamese(question);
+  const has = (...words: string[]) => words.some((w) => q.includes(w));
+  const raw = PLANT_DISEASES.find((d) => d.id === diagnosis.disease_id);
+  const entry = raw && overlayZhDisease(raw, lang);
+  const pick = (vi?: string, en?: string) => (lang === 'vi' ? vi : en) || '';
+  const name = entry ? pick(entry.nameVi, entry.nameEn) : diagnosis.disease_name;
+  const recipes = ORGANIC_RECIPES.filter((r) => (diagnosis.recommended_recipe_ids || []).includes(r.id)).map((r) =>
+    overlayZhRecipe(r, lang)
   );
+  const recipeNames = recipes.map((r) => pick(r.nameVi, r.nameEn)).join(say(', ', ', ', '、'));
+  const safety = entry ? pick(entry.safetyNoteVi, entry.safetyNoteEn) : diagnosis.safety_note || '';
+  const firstStep = entry ? pick(entry.organicProtocolVi[0], entry.organicProtocolEn[0]) : diagnosis.organic_prescription[0] || '';
 
-  // 1. Replacement / Neem oil alternative
-  if (
-    qNorm.includes('thay the') ||
-    qNorm.includes('thay bang') ||
-    qNorm.includes('khong co neem') ||
-    qNorm.includes('khong co dau neem') ||
-    qNorm.includes('chua co dau neem') ||
-    qNorm.includes('chua co neem') ||
-    qNorm.includes('alternative') ||
-    qNorm.includes('substitute') ||
-    qNorm.includes('without neem')
-  ) {
-    if (isEn) {
-      return `If you don't have Neem oil on hand for ${diagnosis.disease_name}, you can substitute: (1) Garlic-Chili-Ginger macerated spray (50ml/1L water + 1.5ml bio soap) for insects, or (2) Potassium/Castile soap (10ml/1L soft water) to strip soft pests/soot, or (3) Baking soda bio-spray (5g/1L + 3ml cooking oil) for fungal surface spots. Open the "Encyclopedia & H15 Recipes" tab to calculate exact ml for your sprayer size.`;
+  if (has('thay the', 'thay bang', 'khong co', 'chua co', 'alternative', 'substitute', 'without', 'instead', '替代', '没有', '代替')) {
+    if (recipes.length === 0) {
+      return say(
+        `Với ${name}, không cần thuốc phun nào. Việc có tác dụng là: ${firstStep}`,
+        `${name} does not need any spray. What helps is: ${firstStep}`,
+        `${name}不需要喷药。真正有用的是：${firstStep}`
+      );
     }
-    return `Nếu chưa có sẵn Dầu Neem để xử lý "${diagnosis.disease_name}", bạn có thể thay thế an toàn theo chuẩn H15 bằng: (1) Dịch Tỏi - Ớt - Gừng (50ml/1L nước + 1.5ml xà phòng sinh học) nếu trị sâu rệp; (2) Xà phòng Kali/Castile (10ml/1L nước mềm) rửa rệp mềm và bồ hóng; hoặc (3) Baking soda (5g + 3ml dầu ăn + 1L nước) nếu trị nấm phấn trắng/đốm lá. Bạn có thể bấm vào mục Công thức pha chế để máy tính tự chia liều chính xác theo dung tích bình xịt.`;
+    return recipes.length === 1
+      ? say(
+          `Với ${name}, trong kho công thức chỉ có ${recipeNames} là phù hợp. Nếu chưa có, bạn cứ làm trước phần không cần thuốc: ${firstStep}`,
+          `For ${name}, ${recipeNames} is the only recipe here that fits. If you do not have it yet, start with the step that needs no spray: ${firstStep}`,
+          `针对${name}，配方库中只有${recipeNames}适用。暂时没有也可以先做不需要用药的步骤：${firstStep}`
+        )
+      : say(
+          `Với ${name}, bạn có thể chọn một trong các loại sau tùy thứ đang có: ${recipeNames}. Không trộn chung các loại trong một lần phun. Nếu chưa có loại nào, hãy làm trước: ${firstStep}`,
+          `For ${name}, use whichever of these you have: ${recipeNames}. Do not mix them in one spray. If you have none, start with: ${firstStep}`,
+          `针对${name}，可任选手边有的一种：${recipeNames}。不要混在一起喷。都没有的话，先做：${firstStep}`
+        );
   }
 
-  // 2. Flowering / fruiting / edible safety & PHI
-  if (
-    qNorm.includes('an duoc') ||
-    qNorm.includes('thu hoach') ||
-    qNorm.includes('dang ra hoa') ||
-    qNorm.includes('dau qua') ||
-    qNorm.includes('edible') ||
-    qNorm.includes('harvest') ||
-    qNorm.includes('flower') ||
-    qNorm.includes('safe to eat')
-  ) {
-    const phiDays = linkedRecipes.length > 0 ? Math.max(...linkedRecipes.map((r) => r.phiDays)) : 1;
-    const safety = diagnosis.safety_note || (diseaseEntry ? (isEn ? diseaseEntry.safetyNoteEn : diseaseEntry.safetyNoteVi) : '');
-    if (isEn) {
-      return `Safety & Harvest Interval (PHI): All recommended treatments here are 100% organic (H15). Wait at least ${phiDays} day(s) after spraying and rinse produce thoroughly before eating. During active flowering, spray only in late afternoon after bees finish foraging and avoid spraying directly inside open blossoms. ${safety}`;
-    }
-    return `An toàn thu hoạch & ra hoa: Toàn bộ phác đồ đều dùng chế phẩm sinh học chuẩn H15 không hóa chất độc. Thời gian cách ly thu hoạch tối thiểu là ${phiDays} ngày (với Xà phòng Kali chỉ cần rửa sạch nước lã). Nếu cây đang nở hoa rộ, chỉ phun vào chiều mát sau 17:30 khi ong đã về tổ và tránh xịt thẳng vào nhụy hoa đang mở. ${safety}`;
+  if (has('an duoc', 'thu hoach', 'ra hoa', 'dau qua', 'edible', 'harvest', 'flower', 'safe to eat', '采收', '能吃', '开花')) {
+    const days = recipes.length > 0 ? Math.max(...recipes.map((r) => r.phiDays)) : 0;
+    return (
+      (days > 0
+        ? say(
+            `Sau khi phun, chờ ít nhất ${days} ngày rồi rửa sạch trước khi ăn. Nếu nhãn sản phẩm ghi thời gian dài hơn thì theo nhãn. `,
+            `After spraying, wait at least ${days} day(s) and wash well before eating. If the product label gives a longer time, follow the label. `,
+            `喷施后至少等待 ${days} 天，洗净再食用。产品标签要求更长时间时，以标签为准。`
+          )
+        : say(
+            'Hướng xử lý này không dùng thuốc phun nên không có thời gian chờ thu hoạch. ',
+            'This approach uses no spray, so there is no waiting time before harvest. ',
+            '此处理方法不喷药，因此没有采收等待期。'
+          )) +
+      say(
+        'Khi cây đang nở hoa, chỉ phun lúc chiều muộn và tránh phun vào hoa để không hại ong. ',
+        'While the plant is in bloom, spray only in the late afternoon and keep it off the flowers to protect bees. ',
+        '开花期只在傍晚喷施，并避开花朵，以免伤害蜜蜂。'
+      ) +
+      safety
+    ).trim();
   }
 
-  // 3. Watering / fertilizing during treatment
-  if (
-    qNorm.includes('tuoi nuoc') ||
-    qNorm.includes('bon phan') ||
-    qNorm.includes('watering') ||
-    qNorm.includes('fertiliz')
-  ) {
-    const isRootOrOverwater =
-      diagnosis.disease_id === 'root_rot' ||
-      diagnosis.disease_id === 'damping_off' ||
-      diagnosis.disease_id === 'stem_blight_collar_rot' ||
-      diagnosis.disease_id === 'fertilizer_burn';
-    if (isEn) {
-      return isRootOrOverwater
-        ? `For ${diagnosis.disease_name}, STOP all fertilizers immediately until fresh shoots recover (14–21 days). Pause watering until the top 2–3cm of soil dries out, elevate the pot base for drainage, and only water in the morning.`
-        : `While treating ${diagnosis.disease_name}, water strictly at the soil base in the early morning (avoid wetting leaves at dusk). Hold off high-nitrogen fertilizers so soft new growth does not attract more pests/fungi; mild vermicompost can resume once recovery starts.`;
+  if (has('tuoi', 'bon phan', 'water', 'fertiliz', 'feed', '浇水', '施肥')) {
+    if (diagnosis.disease_id === 'underwatering') {
+      return say(
+        `Tưới chậm nhiều lần cho đến khi nước chảy ra đáy chậu. Chờ cây tươi lại hẳn rồi mới bón phân.`,
+        `Water slowly in several passes until it drains from the pot. Wait until the plant has fully recovered before feeding.`,
+        `分多次缓慢浇水，直到盆底流出水。待植株完全恢复后再施肥。`
+      );
     }
-    return isRootOrOverwater
-      ? `Với ca "${diagnosis.disease_name}", bạn cần NGƯNG BÓN PHÂN hoàn toàn trong 14–21 ngày cho đến khi rễ hồi phục bật chồi mới. Chỉ tưới lại khi chọc ngón tay sâu 2–3cm thấy đất đã ráo và kê đáy chậu cao thoáng.`
-      : `Trong thời gian điều trị "${diagnosis.disease_name}", chỉ tưới nước vào gốc vào buổi sáng sớm (tránh làm ướt lá chiều tối). Tạm dừng bón phân giàu đạm để tránh kích ra đọt non mềm dễ thu hút sâu nấm; có thể bổ sung nhẹ trùn quế sau 7–10 ngày khi bệnh đã khựng.`;
+    if (diagnosis.category === 'nutrient') {
+      return say(`Với ${name}, việc bón gì và bón ra sao nằm ở bước này: ${firstStep}`, `For ${name}, what to feed and how is in this step: ${firstStep}`, `针对${name}，施什么、怎么施请看这一步：${firstStep}`);
+    }
+    return WATER_STRESS_IDS.includes(diagnosis.disease_id || '')
+      ? say(
+          `Với ${name}, chỉ tưới khi chọc ngón tay sâu 2 đến 3cm thấy đất đã khô, và đổ bỏ nước đọng ở đĩa lót. Ngưng bón phân cho đến khi cây ra lá mới.`,
+          `For ${name}, water only when the soil is dry 2 to 3cm down, and empty the saucer. Hold off feeding until new leaves appear.`,
+          `针对${name}，手指探入 2 至 3 厘米感觉干燥后再浇水，并倒掉托盘积水。长出新叶之前停止施肥。`
+        )
+      : say(
+          `Tưới vào gốc buổi sáng khi mặt đất đã khô, tránh để lá ướt qua đêm. Tạm ngưng phân nhiều đạm cho đến khi cây ổn lại.`,
+          `Water at the base in the morning once the surface is dry, and keep leaves dry overnight. Pause high-nitrogen feed until the plant settles.`,
+          `表土干后早晨浇根部，避免叶片过夜潮湿。植株稳定前暂停高氮肥。`
+        );
   }
 
-  // 4. Contagious / quarantine / pruning
-  if (
-    qNorm.includes('lay lan') ||
-    qNorm.includes('cach ly') ||
-    qNorm.includes('cat bo') ||
-    qNorm.includes('spread') ||
-    qNorm.includes('contagious') ||
-    qNorm.includes('prune')
-  ) {
-    if (isEn) {
-      return diagnosis.contagious
-        ? `Yes, ${diagnosis.disease_name} can spread to nearby pots via wind, water splash, or ants. Move this container at least 1–2 meters away from healthy plants, prune heavily damaged tissue into a sealed bag, and sanitize shears with 70% alcohol.`
-        : `${diagnosis.disease_name} is non-contagious (environmental or physiological imbalance), so you do not need to quarantine it from neighbors—focus on fixing light, watering rhythm, or soil pH as outlined in the protocol.`;
-    }
+  if (has('lay', 'cach ly', 'cat bo', 'spread', 'contagious', 'prune', 'isolate', '传染', '隔离', '修剪')) {
     return diagnosis.contagious
-      ? `Có nguy cơ lây lan: "${diagnosis.disease_name}" lây qua gió, nước bắn hoặc kiến. Bạn nên tách chậu ra cách các cây khỏe 1–2m, cắt bỏ lá bệnh nặng cho vào túi kín và lau kéo bằng cồn 70° trước khi cắt cây khác.`
-      : `"${diagnosis.disease_name}" là rối loạn sinh lý/dinh dưỡng/môi trường KHÔNG lây sang chậu bên cạnh. Bạn không cần cách ly, chỉ cần điều chỉnh đúng ánh sáng, lịch tưới hoặc dinh dưỡng theo phác đồ.`;
+      ? say(
+          `${name} có thể lan sang cây khác. Hãy để chậu này cách xa các cây khỏe, bỏ phần bệnh nặng vào túi kín và lau kéo bằng cồn 70 độ trước khi cắt cây khác.`,
+          `${name} can spread to other plants. Keep this pot away from healthy ones, bag the badly affected parts, and wipe your shears with 70% alcohol before cutting another plant.`,
+          `${name}可能传到其他植株。请将此盆远离健康植株，病重部分装袋丢弃，剪刀用 70% 酒精擦拭后再剪其他植株。`
+        )
+      : say(
+          `${name} không lây sang cây khác nên không cần cách ly. Việc cần làm là: ${firstStep}`,
+          `${name} does not spread, so there is no need to isolate the plant. What matters is: ${firstStep}`,
+          `${name}不会传染，无需隔离。关键是：${firstStep}`
+        );
   }
 
-  // 5. Default structured guidance grounded in active diagnosis
-  const nextStep = diagnosis.organic_prescription[0] || diagnosis.prevention;
-  const clarifying = (diagnosis.clarifying_questions || [])[0];
-  if (isEn) {
-    return `Regarding "${diagnosis.disease_name}" (${diagnosis.confidence}% confidence): Priority #1 right now is: ${nextStep} Also monitor the 14-day recovery timeline. ${clarifying ? `Quick check to confirm: ${clarifying}` : ''} (Tip: Add a free Gemini API key in "Setup Key" for open-ended multimodal image Q&A.)`;
-  }
-  return `Với chẩn đoán "${diagnosis.disease_name}" (độ khớp ${diagnosis.confidence}%), bước ưu tiên số 1 ngay hôm nay là: ${nextStep} Theo dõi tiếp lộ trình 14 ngày để đánh giá chồi non mới. ${clarifying ? `Câu hỏi đối chiếu nhanh: ${clarifying}` : ''} (Mẹo: Gắn Gemini API Key miễn phí ở nút Cài Key nếu bạn muốn Bác Sĩ AI phân tích sâu từng chi tiết ảnh chụp.)`;
+  return say(
+    `Câu này nằm ngoài phần trả lời có sẵn. Phần này chỉ trả lời được về thuốc thay thế, tưới và bón phân, lây lan, thời gian chờ thu hoạch. Việc nên làm trước với ${name} là: ${firstStep} Bạn có thể gửi câu hỏi lên mục Hỏi cộng đồng, hoặc thêm khóa API của riêng bạn để hỏi tự do.`,
+    `This is outside the built-in answers, which only cover substitutes, watering and feeding, spread, and harvest waiting time. The first thing to do for ${name} is: ${firstStep} You can post the question in Ask the community, or add your own API key to ask anything.`,
+    `这个问题超出内置回答范围。内置回答只涵盖替代药剂、浇水施肥、传染和采收等待期。针对${name}，应先做：${firstStep}您可以在“社区问答”提问，或添加自己的 API 密钥自由提问。`
+  );
 }
 
 export function findRelatedEncyclopediaPlants(

@@ -300,14 +300,14 @@ export function scoreVisualFitForDisease(
   const clues: string[] = [];
 
   // Disease-specific visual color signatures
-  if (diseaseId === 'powdery_mildew' || diseaseId === 'mealybug' || diseaseId === 'whiteflies') {
+  if (diseaseId === 'powdery_mildew' || diseaseId === 'mealybug' || diseaseId === 'whitefly') {
     if (m.whitePatchRatio >= 0.08) {
       score += Math.min(0.75, m.whitePatchRatio * 3.0);
       clues.push('visual:white_patch');
     }
   }
 
-  if (diseaseId === 'leaf_rust') {
+  if (diseaseId === 'rust_fungus') {
     if (m.rustOrangeRatio >= 0.04) {
       score += Math.min(0.85, m.rustOrangeRatio * 5.0);
       clues.push('visual:rust_orange');
@@ -326,9 +326,8 @@ export function scoreVisualFitForDisease(
   }
 
   if (
-    diseaseId === 'black_spot' ||
+    diseaseId === 'black_spot_rose' ||
     diseaseId === 'anthracnose' ||
-    diseaseId === 'early_blight' ||
     diseaseId === 'bacterial_leaf_spot' ||
     diseaseId === 'sooty_mold' ||
     diseaseId === 'calcium_blossom_end_rot'
@@ -343,7 +342,8 @@ export function scoreVisualFitForDisease(
     diseaseId === 'iron_magnesium_chlorosis' ||
     diseaseId === 'nitrogen_deficiency' ||
     diseaseId === 'root_rot' ||
-    diseaseId === 'mosaic_virus'
+    diseaseId === 'leaf_curl_virus' ||
+    diseaseId === 'citrus_greening'
   ) {
     if (m.chlorosisRatio >= 0.15) {
       score += Math.min(0.78, m.chlorosisRatio * 1.8);
@@ -354,6 +354,7 @@ export function scoreVisualFitForDisease(
   if (
     diseaseId === 'sunburn_heat_stress' ||
     diseaseId === 'fertilizer_burn' ||
+    diseaseId === 'underwatering' ||
     diseaseId === 'potassium_deficiency'
   ) {
     if (m.edgeScorchRatio >= 0.16) {

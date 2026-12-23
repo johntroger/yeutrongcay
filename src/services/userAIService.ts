@@ -70,10 +70,10 @@ function sanitizeH15Prescription(
   if (safe.length < steps.length) {
     const notice =
       lang === 'vi'
-        ? 'Lưu ý H15: Một khuyến nghị chứa hoạt chất hóa học đã bị bộ lọc sinh học tự động loại bỏ để đảm bảo an toàn cho vườn đô thị.'
+        ? 'Một gợi ý có thuốc hóa học độc đã được bỏ ra.'
         : lang === 'zh'
-        ? 'H15 安全提示：系统已自动过滤含禁用化学农药的建议，仅保留有机生物方案。'
-        : 'H15 Safety Guardrail: A chemical pesticide suggestion was automatically filtered out to keep your urban garden 100% organic.';
+        ? '已移除一条含有毒化学农药的建议。'
+        : 'One suggestion containing a toxic chemical pesticide was removed.';
     return [...safe, notice];
   }
   return safe;
@@ -252,10 +252,10 @@ function sanitizeDiagnosisFromAI(
     disclaimer:
       parsed.disclaimer ||
       (lang === 'vi'
-        ? `Phân tích AI Thị Giác đã được đối chiếu qua Hồ sơ Sơ khám Nông học ${PLANT_DISEASES.length} bệnh (100% hữu cơ chuẩn H15). Khuyến nghị kiểm tra thực tế tại chậu trước khi xử lý.`
+        ? 'Kết quả do AI đọc ảnh, có thể sai. Hãy đối chiếu dấu hiệu trên cây trước khi xử lý.'
         : lang === 'zh'
-        ? `AI 视觉分析已通过 ${PLANT_DISEASES.length} 种病害农艺初筛档案交叉核验（100% H15 有机标准）。处理前建议结合实盆状况确认。`
-        : 'Algorithm-grounded Vision AI botanical assessment (100% H15 organic). Confirm key signs at the pot before treatment.'),
+        ? '此结果由 AI 识图得出，可能有误。处理前请对照植株上的症状。'
+        : 'This result comes from an AI reading your photo and can be wrong. Check the signs on the plant before treating it.'),
   };
 }
 
@@ -316,8 +316,8 @@ Our client-side Agronomic Engine + Leaf Color Analyzer has already produced a st
 3. If the photo contradicts pre-screening (e.g., a different disorder or co-infection), OVERRIDE it: set "matched_disease_id" to the correct disease_id (or "other" if outside our ${PLANT_DISEASES.length} urban disorders), set "ai_confirmed_prescreening": false, and explain clearly in "verification_note" why the photo overrides the pre-screening.
 4. Pay attention to "negated_clues" (symptoms the gardener explicitly stated are NOT present) and "signal_conflict" if true.
 
-CRITICAL COMPLIANCE (H15):
-Recommend ONLY 100% organic, biological, or mechanical remedies (Neem oil, garlic-chili-ginger extract, baking soda, Trichoderma, potassium soap, clarified lime water, pruning, repotting). NEVER recommend banned or synthetic toxic chemical pesticides (paraquat, 2,4-D, chlorpyrifos, glyphosate, fipronil, imidacloprid, abamectin, mancozeb, etc.).
+TREATMENT RULES:
+Recommend ONLY mechanical, cultural or biological remedies (pruning, repotting, watering changes, washing pests off, potassium soap, neem oil, baking soda for powdery mildew only, Trichoderma as prevention). Do not suggest household cures without evidence (eggshells, coffee, banana water, cinnamon, lime water for blossom end rot, dish soap). If a plant cannot be saved (bacterial wilt, citrus greening, viruses, collar rot), say so and advise removing it. NEVER recommend banned or synthetic toxic chemical pesticides (paraquat, 2,4-D, chlorpyrifos, glyphosate, fipronil, imidacloprid, abamectin, mancozeb, etc.).
 Be calibrated and honest: if the photos are blurry or insufficient, lower confidence below 60 and ask clear clarifying questions.
 
 Gardener Context:
@@ -387,6 +387,7 @@ export async function diagnoseWithUserAI(params: {
   plantName?: string;
   affectedParts?: AffectedPart[];
   symptomIds?: string[];
+  absentSymptomIds?: string[];
   symptoms?: string[];
   description?: string;
   wateringHabit?: WateringHabit;
@@ -428,6 +429,7 @@ export async function diagnoseWithUserAI(params: {
     region,
     affectedParts: params.affectedParts || [],
     symptomIds: params.symptomIds || [],
+    absentSymptomIds: params.absentSymptomIds || [],
     customSymptoms: params.symptoms || [],
     description: params.description,
     wateringHabit: params.wateringHabit,
@@ -459,10 +461,10 @@ export async function diagnoseWithUserAI(params: {
     if (!workerUrl) {
       providerError =
         lang === 'vi'
-          ? `Chế độ AI Thị Giác Cộng Đồng (Cloudflare) chưa được kích hoạt trên máy chủ. Đã chuyển mượt về Chế độ Bình thường (Thuật toán ${PLANT_DISEASES.length} bệnh + Phân tích sắc độ lá).`
+          ? 'AI đọc ảnh miễn phí hiện chưa bật. Kết quả bên dưới dựa trên dấu hiệu bạn chọn.'
           : lang === 'zh'
-          ? '社区视觉 AI（Cloudflare）端点尚未配置，已自动切换至标准农艺模式。'
-          : 'Community Vision AI (Cloudflare) endpoint is not configured yet. Switched smoothly to Standard Agronomic Mode.';
+          ? '免费 AI 识图暂未开启。以下结果基于您选择的症状。'
+          : 'Free AI photo reading is not switched on yet. The result below is based on the signs you picked.';
       return {
         success: true,
         diagnosis: { ...baselineDiagnosis, scan_mode: 'standard' },
@@ -474,10 +476,10 @@ export async function diagnoseWithUserAI(params: {
     if (!params.userId || params.userId === 'usr-local-me') {
       providerError =
         lang === 'vi'
-          ? 'Vui lòng đăng nhập tài khoản thành viên để sử dụng lượt khám AI Thị Giác Cộng Đồng (Cloudflare). Hiện đang hiển thị kết quả Chế độ Bình thường.'
+          ? 'Hãy đăng nhập để dùng lượt AI đọc ảnh miễn phí. Kết quả bên dưới dựa trên dấu hiệu bạn chọn.'
           : lang === 'zh'
-          ? '请先登录会员账号以使用社区视觉 AI（Cloudflare）额度。当前已显示标准模式结果。'
-          : 'Please sign in as a member to use Community Vision AI (Cloudflare) daily credits. Showing Standard Mode reference result.';
+          ? '请登录后使用免费 AI 识图次数。以下结果基于您选择的症状。'
+          : 'Sign in to use the free AI photo readings. The result below is based on the signs you picked.';
       return {
         success: true,
         diagnosis: { ...baselineDiagnosis, scan_mode: 'standard' },
@@ -504,8 +506,8 @@ export async function diagnoseWithUserAI(params: {
         providerError =
           tokenJson.error ||
           (lang === 'vi'
-            ? 'Bạn đã dùng hết lượt khám AI Cộng Đồng hôm nay (mở lại lúc 00:00). Đã chuyển sang Chế độ Bình thường.'
-            : 'Daily Community Vision AI quota reached (resets at 00:00). Switched to Standard Mode.');
+            ? 'Bạn đã dùng hết lượt AI đọc ảnh hôm nay, mở lại lúc 0 giờ. Kết quả bên dưới dựa trên dấu hiệu bạn chọn.'
+            : lang === 'zh' ? '今天的 AI 识图次数已用完，零点重置。以下结果基于您选择的症状。' : 'You have used today\'s AI photo readings; they reset at midnight. The result below is based on the signs you picked.');
         return {
           success: true,
           diagnosis: { ...baselineDiagnosis, scan_mode: 'standard' },
@@ -578,15 +580,15 @@ export async function diagnoseWithUserAI(params: {
       } else {
         providerError =
           lang === 'vi'
-            ? `Cloudflare Workers AI tạm thời bận (HTTP ${workerRes.status}). Đã chuyển mượt về Chế độ Bình thường.`
-            : `Cloudflare Workers AI temporarily unavailable (HTTP ${workerRes.status}). Switched cleanly to Standard Mode.`;
+            ? `AI đọc ảnh đang bận (lỗi ${workerRes.status}). Kết quả bên dưới dựa trên dấu hiệu bạn chọn.`
+            : lang === 'zh' ? `AI 识图繁忙（错误 ${workerRes.status}）。以下结果基于您选择的症状。` : `AI photo reading is busy (error ${workerRes.status}). The result below is based on the signs you picked.`;
       }
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : String(err);
       providerError =
         lang === 'vi'
-          ? `Không thể kết nối Cloudflare AI (${msg}). Đã chuyển mượt về Chế độ Bình thường.`
-          : `Could not reach Cloudflare AI (${msg}). Switched cleanly to Standard Mode.`;
+          ? `Không kết nối được AI đọc ảnh (${msg}). Kết quả bên dưới dựa trên dấu hiệu bạn chọn.`
+          : lang === 'zh' ? `无法连接 AI 识图（${msg}）。以下结果基于您选择的症状。` : `Could not reach AI photo reading (${msg}). The result below is based on the signs you picked.`;
     }
 
     return {
@@ -610,9 +612,11 @@ export async function diagnoseWithUserAI(params: {
 
   if (config.provider !== 'offline' && config.apiKey) {
     const name = config.provider === 'gemini' ? 'Gemini' : 'OpenAI';
-    const fallbackNote = isEn
-      ? `Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
-      : `Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
+    const fallbackNote = lang === 'zh'
+      ? '以下结果基于您选择的症状。'
+      : isEn
+      ? 'The result below is based on the signs you picked.'
+      : 'Kết quả bên dưới dựa trên dấu hiệu bạn chọn.';
     try {
       const prompt = buildVisionPrompt({
         plantName: params.plantName,
@@ -646,8 +650,8 @@ export async function diagnoseWithUserAI(params: {
   if (effectiveMode === 'byok' && !providerError && !config.apiKey) {
     providerError =
       lang === 'vi'
-        ? 'Bạn chưa cài API Key Gemini/OpenAI cho chế độ Chuyên sâu. Đã hiển thị kết quả từ Chế độ Bình thường.'
-        : 'No Gemini/OpenAI API key configured for Pro BYOK mode. Showing Standard Mode reference result.';
+        ? 'Bạn chưa thêm khóa Gemini hoặc OpenAI. Kết quả bên dưới dựa trên dấu hiệu bạn chọn.'
+        : lang === 'zh' ? '您尚未添加 Gemini 或 OpenAI 密钥。以下结果基于您选择的症状。' : 'You have not added a Gemini or OpenAI key. The result below is based on the signs you picked.';
   }
 
   return {
@@ -668,13 +672,13 @@ export async function askFollowUpPlantDoctor(params: {
 }): Promise<{ answer: string; usedProvider: ClinicDiagnosisProvider }> {
   const config = getUserAIConfig();
   const contextBlock = `Active diagnosis for "${params.plantName || 'Potted Plant'}" (Region: ${params.region}):
-- Diagnosis: ${params.diagnosis.disease_name} (${params.diagnosis.confidence}% confidence)
+- Diagnosis: ${params.diagnosis.disease_name}
 - Primary cause: ${params.diagnosis.primary_cause}
 - Prescription: ${params.diagnosis.organic_prescription.join(' | ')}
-- Safety note: ${params.diagnosis.safety_note || 'Organic H15 only'}
+- Safety note: ${params.diagnosis.safety_note || 'None'}
 - Previous Q&A: ${params.history.slice(-4).map((m) => `${m.role}: ${m.content}`).join('\n')}
 
-Rules: Keep reply concise (3-5 sentences), practical for urban container gardeners in Vietnam, strictly 100% H15 organic (never recommend toxic synthetic pesticides), and respond in ${getPromptOutputLanguage(params.lang)}.
+Rules: Keep reply concise (3-5 sentences), practical for urban container gardeners in Vietnam, without toxic synthetic pesticides, honest when a plant cannot be saved or when you are not sure, and respond in ${getPromptOutputLanguage(params.lang)}.
 Gardener question: ${params.question}`;
 
   if (config.provider !== 'offline' && config.apiKey) {
