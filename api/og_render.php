@@ -136,6 +136,16 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $cleanDesc = 'Khám phá sứ mệnh, kiến trúc 7 chuyên mục sinh thái, bộ công cụ Bác Sĩ Cây AI 3s, Lịch Nông Vụ 3 Miền, Kinh Tế Vườn và Hộ Chiếu Cây Số minh bạch của Yêu Trồng Cây (yeutrongcay.com).';
     $pageUrl = "{$baseUrl}/about";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
+} elseif ($route === 'lich-nong-vu') {
+    // Giữ khớp với CALENDAR_SEO trong src/data/cropCalendarContent.ts
+    $calendarSeo = [
+        'vi' => ['Lịch Nông Vụ 12 Tháng 3 Miền: Tháng Này Trồng Cây Gì? | Yêu Trồng Cây', 'Tra tháng này nên gieo cây gì ở miền Bắc, Trung, Nam: 36 loại rau, củ, quả, hoa trồng chậu, ngày thu hoạch, việc cần làm, tiết khí và cách tính ngược cho kịp Tết.'],
+        'en' => ['Vietnam Planting Calendar: What to Sow Each Month by Region | Yeu Trong Cay', 'See what to sow this month in Northern, Central and Southern Vietnam: 36 container crops, harvest dates, monthly tasks, solar terms and a countdown planner for Tet.'],
+        'zh' => ['越南三地12个月种植日历：本月种什么？ | YeuTrongCay', '查询越南北部、中部、南部本月适合播种的作物：36种盆栽蔬果花卉、收获日期、每月农事、节气，以及春节倒推计划。'],
+    ];
+    [$pageTitle, $cleanDesc] = $calendarSeo[$lang];
+    $pageUrl = "{$baseUrl}{$localePrefix}/lich-nong-vu";
+    $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'vuon-cua-toi' || $route === 'khu-vuon-cua-toi') {
     $pageTitle = 'Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị (Digital Garden Studio) | Yêu Trồng Cây';
     $cleanDesc = 'Quản lý khu vườn ban công và sân thượng thông minh: chỉ số sức khỏe vườn, lịch chăm sóc 7 ngày xuất .ics, nông vụ 3 miền, nhật ký ảnh Before/After tẩy EXIF (H7) và hộ chiếu cây NFT.';

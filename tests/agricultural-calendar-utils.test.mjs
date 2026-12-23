@@ -1,13 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import {
-  TWENTY_FOUR_SOLAR_TERMS,
-  buildGoogleCalendarUrl,
-  generateIcsContent
-} from '../src/utils/agriculturalCalendarUtils.ts';
+import { TWENTY_FOUR_SOLAR_TERMS, solarTermInfo } from '../src/utils/agriculturalCalendarUtils.ts';
+import { SOLAR_TERMS_ZH } from '../src/data/cropCalendarContent.ts';
 
 // 1. Kiểm tra tính đầy đủ của 24 Tiết khí trong cả 12 tháng
-test('Solar Terms & Moon Phases: All 12 months have 2 complete solar terms and moon phase advice', () => {
+test('Solar Terms: All 12 months have 2 complete solar terms', () => {
   assert.equal(Object.keys(TWENTY_FOUR_SOLAR_TERMS).length, 12, 'Must contain 12 months');
 
   for (let m = 1; m <= 12; m++) {
@@ -25,48 +22,14 @@ test('Solar Terms & Moon Phases: All 12 months have 2 complete solar terms and m
     assert.ok(data.term2.name_en?.length > 0, `Month ${m} term2 name_en missing`);
     assert.ok(data.term2.approx_date?.length > 0, `Month ${m} term2 approx_date missing`);
     assert.ok(data.term2.garden_advice_vi?.length > 0, `Month ${m} term2 garden_advice_vi missing`);
-
-    // Kiểm tra Lời khuyên chu kỳ mặt trăng
-    assert.ok(data.moon_phase_advice_vi?.length > 0, `Month ${m} moon_phase_advice_vi missing`);
-    assert.ok(data.moon_phase_advice_en?.length > 0, `Month ${m} moon_phase_advice_en missing`);
   }
 });
 
-// 2. Kiểm tra bộ tạo URL Google Calendar
-test('Google Calendar URL Generator: Creates compliant template link with encoded parameters', () => {
-  const url = buildGoogleCalendarUrl({
-    title: '[Yêu Trồng Cây] Làm Vườn Tháng 11',
-    details: '1. Tưới cây 10h sáng\n2. Bón lót phân trùn quế',
-    location: 'Ban công chung cư',
-    month: 11,
-    year: 2026
-  });
-
-  assert.ok(url.startsWith('https://calendar.google.com/calendar/render?'), 'Must have correct base URL');
-  assert.ok(url.includes('action=TEMPLATE'), 'Must specify action=TEMPLATE');
-  assert.ok(url.includes('text='), 'Must include title');
-  assert.ok(url.includes('details='), 'Must include details');
-  assert.ok(url.includes('location='), 'Must include location');
-  assert.ok(url.includes('dates='), 'Must include dates');
-  assert.ok(url.includes('202611'), 'Must include year and month in date parameter');
-});
-
-// 3. Kiểm tra bộ sinh nội dung file iCalendar (.ics chuẩn RFC 5545)
-test('iCalendar (.ics) Generator: Conforms to RFC 5545 specification with CRLF line endings', () => {
-  const ics = generateIcsContent({
-    title: 'Lịch Làm Vườn Ban Công Tháng 3',
-    description: 'Treo bẫy dính vàng, phun dầu neem sinh học',
-    month: 3,
-    year: 2026,
-    regionLabel: 'Miền Bắc'
-  });
-
-  assert.ok(ics.includes('BEGIN:VCALENDAR'), 'Must contain BEGIN:VCALENDAR');
-  assert.ok(ics.includes('VERSION:2.0'), 'Must contain VERSION:2.0');
-  assert.ok(ics.includes('BEGIN:VEVENT'), 'Must contain BEGIN:VEVENT');
-  assert.ok(ics.includes('SUMMARY:Lịch Làm Vườn Ban Công Tháng 3'), 'Must contain SUMMARY');
-  assert.ok(ics.includes('LOCATION:Vườn Ban Công / Sân Thượng (Miền Bắc)'), 'Must contain LOCATION');
-  assert.ok(ics.includes('END:VEVENT'), 'Must contain END:VEVENT');
-  assert.ok(ics.includes('END:VCALENDAR'), 'Must contain END:VCALENDAR');
-  assert.ok(ics.includes('\r\n'), 'Must use CRLF line breaks');
+// 2. Chỉ số hoàng kinh phải trỏ đúng tên tiết khí ở cả ba ngôn ngữ
+test('Solar Terms: ecliptic index maps to the right term in every language', () => {
+  assert.equal(SOLAR_TERMS_ZH.length, 24);
+  for (const [index, vi, zh] of [[0, 'Xuân Phân', '春分'], [6, 'Hạ Chí', '夏至'], [18, 'Đông Chí', '冬至'], [19, 'Tiểu Hàn', '小寒'], [21, 'Lập Xuân', '立春'], [23, 'Kinh Trập', '惊蛰']]) {
+    assert.ok(solarTermInfo(index).name_vi.startsWith(vi), `${index} -> ${solarTermInfo(index).name_vi}`);
+    assert.equal(SOLAR_TERMS_ZH[index].name, zh);
+  }
 });

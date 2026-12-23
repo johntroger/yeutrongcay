@@ -38,14 +38,14 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
     regions: {
       north: {
         climate_tag: 'Rét ngọt, sương muối về đêm',
-        climate_desc: 'Nhiệt độ xuống thấp 11-16°C. Cây phát triển chậm, cần tránh tưới nước muộn làm lạnh rễ.',
+        climate_desc: 'Trung bình 14-20°C, có đợt rét đậm. Cây phát triển chậm, tránh tưới muộn làm lạnh rễ.',
         tasks: [
           'Tưới cây vào khoảng 10h trưa khi có nắng ấm',
           'Rải một lớp trấu hun hoặc rơm mục phủ gốc giữ ấm rễ',
           'Tỉa dọn cành lá già úa đón đợt lộc xuân cận Tết'
         ],
         pest_alert: 'Rệp muội bám đọt non quất/bưởi cảnh, nấm phấn trắng',
-        pro_tip: 'Xịt nước ấm nhẹ 25°C rửa trôi sương muối đọng trên mặt lá vào sáng sớm để tránh cháy lá.',
+        pro_tip: 'Sáng có sương muối thì phun nhẹ nước sạch rửa lá trước khi nắng lên.',
         recommended_plant_ids: ['herb-02', 'herb-03', 'fruit-01', 'orn-04', 'herb-07']
       },
       central: {
@@ -77,7 +77,7 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
   2: {
     month: 2,
     title_vi: 'Tháng 2 - Tiết Lập Xuân & Vũ Thủy',
-    title_en: 'February - Spring Equinox & Sprouting Rains',
+    title_en: 'February - Start of Spring & Rain Water',
     solar_term_vi: 'Mưa phùn đầu xuân, chồi non đâm lộc',
     solar_term_en: 'Gentle drizzle, green shoots awake',
     regions: {
@@ -85,7 +85,7 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
         climate_tag: 'Mưa phùn ẩm ướt, trời ấm dần',
         climate_desc: 'Độ ẩm không khí tăng trên 85%, đất ẩm mềm. Thời điểm giâm cành và gieo hạt tốt nhất năm.',
         tasks: [
-          'Giâm cành đinh lăng, húng chanh, tía tô, lá lốt tỉ lệ sống 98%',
+          'Giâm cành đinh lăng, húng chanh, lá lốt khi trời ẩm, cành dễ bén rễ',
           'Thay đất sang chậu to hơn cho cây lâu năm',
           'Bón thúc phân hữu cơ rong biển để cây bật mầm mạnh'
         ],
@@ -225,7 +225,7 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
           'Thu hái lá đinh lăng, húng chanh, bạc hà phơi trong bóng râm'
         ],
         pest_alert: 'Nhện đỏ, rầy mềm phá búp non',
-        pro_tip: 'Không tưới nước vào trưa nắng chang chang vì hạt nước hoạt động như kính lúp làm cháy lá.',
+        pro_tip: 'Tưới trước 8h hoặc sau 17h. Tưới giữa trưa hao nước vì bốc hơi nhanh, nước nóng đọng trong ống còn làm hại rễ.',
         recommended_plant_ids: ['herb-04', 'herb-08', 'fruit-02', 'orn-01']
       },
       central: {
@@ -398,7 +398,7 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
     regions: {
       north: {
         climate_tag: 'Mùa thu vàng, nắng dịu mát',
-        climate_desc: 'Nhiệt độ 22-28°C, độ ẩm vừa phải. Các loại cây thảo dược cho dược tính thơm và đậm đà nhất.',
+        climate_desc: 'Nhiệt độ 25-31°C, cuối tháng mát dần, độ ẩm vừa phải. Các loại cây thảo dược cho dược tính thơm và đậm đà nhất.',
         tasks: [
           'Thu hoạch lá cành thảo dược làm trà thảo mộc',
           'Bón đón hoa cho các loại cây cảnh ra hoa mùa lạnh',
@@ -409,8 +409,8 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
         recommended_plant_ids: ['herb-01', 'herb-02', 'herb-03', 'fruit-01', 'orn-02', 'orn-04']
       },
       central: {
-        climate_tag: 'Đỉnh điểm mùa mưa lũ miền Trung',
-        climate_desc: 'Mưa xối xả kéo dài. Cây cần được bảo vệ chống thối rễ triệt để.',
+        climate_tag: 'Vào mùa mưa lũ miền Trung',
+        climate_desc: 'Mưa trung bình khoảng 350 mm ở Đà Nẵng và còn tăng tiếp trong tháng 10. Ưu tiên chống úng, chống thối rễ.',
         tasks: [
           'Tạm ngưng toàn bộ việc bón phân rễ',
           'Kê chậu lên cao khỏi dòng nước chảy sàn',
@@ -437,40 +437,40 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
   10: {
     month: 10,
     title_vi: 'Tháng 10 - Tiết Hàn Lộ & Sương Giáng',
-    title_en: 'October - Chill Dew & Autumn Frost',
+    title_en: 'October - Cold Dew & Frost Descent',
     solar_term_vi: 'Gió mùa đông bắc tràn về, đêm lạnh ngày hanh',
     solar_term_en: 'Northeast monsoon, cool nights crisp days',
     regions: {
       north: {
-        climate_tag: 'Chớm đông, heo may lạnh khô',
-        climate_desc: 'Độ ẩm giảm mạnh dưới 50%, đất chậu nhanh khô mặt. Cây bắt đầu tích trữ dinh dưỡng ở rễ.',
+        climate_tag: 'Thu mát, hanh khô dần',
+        climate_desc: 'Trung bình 22-29°C, mưa giảm. Ngày hanh đất chậu khô mặt nhanh. Tháng gieo chính của rau vụ đông.',
         tasks: [
-          'Tưới nước đều đặn vào khoảng 9h sáng',
-          'Ủ gốc bằng xơ dừa hoặc trấu hun giữ ẩm chống rét',
-          'Trồng các loại thảo dược củ: gừng gió, nghệ nếp, ngải cứu'
+          'Gieo hoặc cấy rau vụ đông: su hào, cải bắp, cà rốt, xà lách, cải cúc',
+          'Đặt củ khoai tây từ 25/10, trồng tỏi trong tháng',
+          'Phủ gốc bằng xơ dừa hoặc trấu hun để giữ ẩm ngày hanh'
         ],
         pest_alert: 'Rầy phấn trắng, bệnh khô cháy mép lá do gió hanh',
-        pro_tip: 'Phun sương nhẹ làm ẩm không gian quanh ban công vào buổi chiều để giảm bớt độ khô hanh khó chịu.',
+        pro_tip: 'Kiểm tra độ ẩm bằng cách ấn ngón tay sâu 2 cm, khô mới tưới. Mặt đất khô chưa chắc bên dưới đã khô.',
         recommended_plant_ids: ['herb-02', 'herb-06', 'fruit-01', 'orn-02', 'orn-04']
       },
       central: {
-        climate_tag: 'Mưa dứt dần, se lạnh cuối thu',
-        climate_desc: 'Thời tiết ổn định trở lại sau bão lũ. Bắt đầu phục hồi bộ rễ cây cối.',
+        climate_tag: 'Đỉnh mùa mưa lũ',
+        climate_desc: 'Tháng mưa nhiều nhất năm, trung bình khoảng 630 mm ở Đà Nẵng. Chưa nên gieo ngoài trời.',
         tasks: [
-          'Thay lớp đất mặt bị rửa trôi sau mùa mưa',
-          'Tưới kích rễ bằng dịch rong biển hoặc axit humic',
-          'Gieo đợt rau thơm mới đón Tết'
+          'Kê cao chậu, kiểm tra lỗ thoát nước và cống ban công sau mỗi trận mưa',
+          'Ươm sẵn cây con dưới mái che để trồng khi mưa giảm',
+          'Cố định giàn, hạ chậu treo khi có tin bão'
         ],
-        pest_alert: 'Rễ bị nghẹt, thán thư còn sót lại',
-        pro_tip: 'Xới nhẹ lớp đất mặt sâu 2-3cm để oxy len lỏi vào nuôi hệ vi sinh vật có lợi giúp rễ hồi phục nhanh.',
+        pest_alert: 'Thối rễ, lở cổ rễ cây con, ốc sên',
+        pro_tip: 'Tạm ngừng bón phân khi mưa liên tục: phân bị rửa trôi và rễ úng không hút được.',
         recommended_plant_ids: ['herb-01', 'herb-03', 'fruit-02', 'orn-01']
       },
       south: {
         climate_tag: 'Cuối mùa mưa, chuẩn bị sang mùa khô',
         climate_desc: 'Mưa thưa dần, chỉ còn mưa rào ngắn. Nắng ban ngày dài hơn, thích hợp ủ phân và bón đón hoa.',
         tasks: [
-          'Bón thúc phân hữu cơ chứa kali cao đón nụ Tết',
-          'Vặt lá kích hoa mai vàng hoặc hoa giấy nếu trồng ban công',
+          'Gieo vụ rau mùa mát: cà chua, cải bắp, xà lách khi mưa thưa dần',
+          'Ngừng bón đạm cho mai vàng, chuyển sang phân nhiều lân và kali',
           'Tỉa gọn tán cây ăn quả'
         ],
         pest_alert: 'Sâu đục nụ hoa, bọ trĩ phá cánh hoa non',
@@ -482,38 +482,38 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
   11: {
     month: 11,
     title_vi: 'Tháng 11 - Tiết Lập Đông & Tiểu Tuyết',
-    title_en: 'November - Winter Frost & Cozy Roots',
-    solar_term_vi: 'Đầu đông giá rét miền Bắc, nắng vàng rực rỡ phương Nam',
+    title_en: 'November - Early Winter & Cool-Season Greens',
+    solar_term_vi: 'Đầu đông se lạnh miền Bắc, nắng vàng rực rỡ phương Nam',
     solar_term_en: 'Crisp winter North, golden sunshine South',
     regions: {
       north: {
-        climate_tag: 'Mùa đông lạnh, sương muối sớm',
-        climate_desc: 'Nhiệt độ 13-19°C. Cây thảo dược thân thảo như tía tô, húng chanh cần che chắn gió mùa Đông Bắc.',
+        climate_tag: 'Se lạnh, khô hanh',
+        climate_desc: 'Trung bình 19-25°C, ít mưa. Thời tiết đẹp cho hầu hết rau vụ đông.',
         tasks: [
-          'Dời các chậu cây nhạy cảm rét vào nơi khuất gió',
-          'Tưới cây bằng nước ấm vào khoảng 10h trưa',
-          'Rải một lớp vôi bột mỏng quanh thành chậu giữ ấm và diệt mầm nấm',
-          'Chăm sóc cà chua bi lùn vụ đông đang vào giai đoạn đậu quả'
+          'Đặt củ khoai tây trước ngày 15/11',
+          'Gieo nối lứa xà lách, cải cúc, rau mùi, củ cải',
+          'Tưới buổi sáng khi đã có nắng',
+          'Chăm sóc cà chua bi vụ đông đang đậu quả'
         ],
-        pest_alert: 'Sương muối làm cháy mép lá, bọ trĩ, nấm xám',
-        pro_tip: 'Dùng túi ni-lông trong suốt trùm nhẹ lên ngọn cây thảo dược vào ban đêm nếu nhiệt độ xuống dưới 12°C.',
+        pest_alert: 'Sâu tơ và rệp trên rau họ cải, bọ trĩ, nấm xám',
+        pro_tip: 'Trùm túi ni-lông trong lên cây ưa ấm vào ban đêm nếu nhiệt độ xuống dưới 13°C, sáng mở ra cho thoáng.',
         recommended_plant_ids: ['fruit-01', 'herb-02', 'herb-03', 'herb-06', 'orn-04']
       },
       central: {
-        climate_tag: 'Thời tiết mát mẻ, nắng nhẹ',
-        climate_desc: 'Nhiệt độ 20-26°C, rất lý tưởng để chăm sóc vườn ban công đón mùa xuân.',
+        climate_tag: 'Mưa còn nhiều, trời mát dần',
+        climate_desc: 'Đà Nẵng còn mưa trung bình khoảng 450 mm. Chuẩn bị đất và cây con cho vụ đông xuân.',
         tasks: [
-          'Gieo hạt rau xà lách, ngò rí, thì là, húng quế',
-          'Bón phân trùn quế thúc cây ăn trái nuôi quả lớn',
-          'Tỉa cành tạo thế cho cây cảnh chơi Tết'
+          'Thay lớp đất mặt bị rửa trôi, trộn thêm phân hữu cơ hoai mục',
+          'Ươm cải bắp, su hào, cà chua dưới mái che',
+          'Tỉa cành gãy, lá bệnh sau mưa bão'
         ],
-        pest_alert: 'Sâu xanh ăn lá rau thơm, rệp mềm',
-        pro_tip: 'Xịt nước vo gạo lên men chua nhẹ pha loãng vừa cung cấp vitamin nhóm B vừa xua đuổi rệp mềm tự nhiên.',
+        pest_alert: 'Thối rễ, thán thư, ốc sên',
+        pro_tip: 'Gieo rải lứa cách nhau 7 đến 10 ngày để mưa lớn không làm mất hết cây con cùng lúc.',
         recommended_plant_ids: ['herb-01', 'herb-04', 'fruit-02', 'orn-01']
       },
       south: {
         climate_tag: 'Mùa khô nắng ấm chan hòa',
-        climate_desc: 'Thời tiết đẹp nhất trong năm của miền Nam (24-32°C). Cây cối phát triển sung mãn.',
+        climate_desc: 'Trung bình 23-31°C, mưa giảm nhanh. Mùa trồng rau thuận lợi nhất trong năm ở miền Nam.',
         tasks: [
           'Chăm sóc bưởi da xanh mini, chanh tứ quý nuôi quả vàng đón Tết',
           'Tưới nước 2 lần/ngày sáng sớm và chiều mát',
@@ -521,7 +521,7 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
           'Nhân giống các loại thảo dược bằng cành giâm'
         ],
         pest_alert: 'Bọ trĩ phá hoa mai và hoa kiểng, nhện đỏ',
-        pro_tip: 'Dùng dầu khoáng nông nghiệp SK Enspray 99 EC hữu cơ xịt phòng bọ trĩ lúc sáng sớm khi trời chưa nắng gắt.',
+        pro_tip: 'Bọ trĩ thích chỗ khô nóng: phun nước mặt dưới lá buổi sáng và treo bẫy dính để theo dõi.',
         recommended_plant_ids: ['fruit-03', 'fruit-04', 'fruit-05', 'herb-04', 'orn-01', 'orn-03']
       }
     }
@@ -534,25 +534,25 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
     solar_term_en: 'Deep winter chill, countdown to Spring Tet',
     regions: {
       north: {
-        climate_tag: 'Rét đậm rét hại, sương buốt',
-        climate_desc: 'Nhiệt độ có thể xuống dưới 10°C. Cây hạn chế ra rễ mới, cần bảo tồn cây sống qua mùa đông.',
+        climate_tag: 'Lạnh khô, có đợt rét đậm',
+        climate_desc: 'Trung bình 16-22°C, đợt rét mạnh có thể xuống dưới 10°C. Rau ưa lạnh vẫn lớn tốt, cây ưa ấm gần như ngừng phát triển.',
         tasks: [
-          'Tưới lượng nước tối thiểu vừa đủ ẩm, không để sũng nước đọng ban đêm',
-          'Bọc màng bọc thực phẩm quanh thân chậu để cách nhiệt giá thể',
-          'Thu hoạch cà chua bi chín mọng',
-          'Tưới nước rửa sương sớm mỗi bình minh'
+          'Gieo nối lứa cải, xà lách, cải cúc, rau mùi để ăn Tết',
+          'Tưới vừa đủ ẩm vào buổi sáng, không để đọng nước qua đêm',
+          'Dời cây ưa ấm vào chỗ khuất gió',
+          'Thu hoạch cà chua bi chín'
         ],
-        pest_alert: 'Vàng lá rụng do lạnh rễ, nấm mốc xám rễ',
-        pro_tip: 'Tưới nước ấm 30°C pha 1 thìa mật ong nhỏ giúp cây tăng sức đề kháng chống chọi sương giá buốt.',
+        pest_alert: 'Vàng lá do lạnh rễ, nấm xám, rệp',
+        pro_tip: 'Đêm dưới 13°C, trùm màng hoặc túi ni-lông lên cây ưa ấm và mở ra khi có nắng.',
         recommended_plant_ids: ['fruit-01', 'herb-02', 'herb-06', 'orn-04']
       },
       central: {
-        climate_tag: 'Mát lạnh dễ chịu, nắng nhẹ',
-        climate_desc: 'Nhiệt độ 18-24°C, thời tiết giao hòa. Chuẩn bị đón hoa Tết và quả ngọt mùa xuân.',
+        climate_tag: 'Mưa giảm dần, trời mát',
+        climate_desc: 'Trung bình 20-25°C, mưa còn khoảng 220 mm ở Đà Nẵng. Mở đầu vụ rau đông xuân.',
         tasks: [
-          'Bón thúc phân kali hữu cơ cho quả ngọt và hoa thắm màu',
-          'Che sương sớm cho cây cảnh mỏng manh',
-          'Tưới nhẹ buổi trưa ấm áp'
+          'Gieo rau đông xuân khi trời ráo: cải, xà lách, đậu cô ve, củ cải',
+          'Trồng cây con cà chua, cải bắp, su hào ra chậu lớn',
+          'Làm luống và chậu thoát nước tốt vì vẫn có đợt mưa'
         ],
         pest_alert: 'Rệp bông bám cuống quả, sâu ăn cánh hoa',
         pro_tip: 'Vệ sinh gốc chậu sạch sẽ, gom sạch lá rụng để triệt tiêu nơi trú ẩn mùa đông của côn trùng.',
@@ -562,10 +562,9 @@ export const SEASONAL_CALENDAR_DATA: Record<number, MonthSeasonalData> = {
         climate_tag: 'Nắng ấm hanh nhẹ, se lạnh về đêm',
         climate_desc: 'Nhiệt độ 21-31°C. Vụ mùa thu hoạch quả ngọt và chuẩn bị hoa xuân tưng bừng đón Tết.',
         tasks: [
-          'Tuốt lá mai vàng trước Tết 14-16 ngày',
-          'Chăm sóc chậu quất cảnh, ớt cảnh chín đỏ rực rỡ',
-          'Tưới đẫm giữ cây luôn tươi tốt trong kỳ nghỉ Tết',
-          'Lắp bình tưới tự thấm nước bằng bấc hút nếu về quê dài ngày'
+          'Lên lịch tuốt lá mai vàng, thường khoảng rằm tháng Chạp, sớm hay muộn tùy nụ',
+          'Chăm sóc quất cảnh, ớt cảnh đang nuôi quả',
+          'Lắp bình tưới bấc hoặc hẹn giờ nếu về quê dài ngày'
         ],
         pest_alert: 'Bọ trĩ cắn cánh hoa, kiến mang rệp lên ngọn',
         pro_tip: 'Quấn một vòng băng dính hai mặt quanh gốc chậu để ngăn đàn kiến tha rệp sáp trèo lên ngọn cây.',

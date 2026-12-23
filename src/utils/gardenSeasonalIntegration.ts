@@ -93,6 +93,13 @@ export function evaluatePlantSeasonality(
     south: seasonality?.south || 'Sinh trưởng mạnh quanh năm dưới nắng nhiệt đới, cần tưới đẫm sáng sớm.'
   };
 
+  // Dữ liệu cây chỉ có lời khuyên tiếng Việt, nên bản EN/ZH dùng câu chung theo miền thay vì ghép tiếng Việt vào
+  const regionAdviceEn = {
+    north: 'Give full light and keep the mix evenly moist.',
+    central: 'Make sure pots drain fast in long rain and shade them from harsh midday sun.',
+    south: 'Water deeply in the early morning under strong tropical sun.'
+  }[region];
+
   const sunlightAdviceMap = {
     full_sun: { vi: 'Cần nắng trực tiếp tối thiểu 5-6 tiếng/ngày', en: 'Requires 5-6 hours of direct sun daily' },
     partial_shade: { vi: 'Ưa nắng tán xạ nhẹ buổi sáng, tránh nắng gắt trưa', en: 'Prefers gentle morning sun, avoid harsh midday sun' },
@@ -108,9 +115,9 @@ export function evaluatePlantSeasonality(
       statusLabelEn: 'Peak Growth Season',
       statusColor: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-300 dark:border-emerald-700',
       regionalAdviceVi: regionAdviceMap[region],
-      regionalAdviceEn: `Optimal climate this month. ${regionAdviceMap[region]}`,
+      regionalAdviceEn: `Optimal climate this month. ${regionAdviceEn}`,
       warningVi: seasonality?.warning,
-      warningEn: seasonality?.warning ? `Caution: ${seasonality.warning}` : undefined,
+      warningEn: undefined,
       sunlightNoteVi: sunlightNote.vi,
       sunlightNoteEn: sunlightNote.en
     };
@@ -122,9 +129,9 @@ export function evaluatePlantSeasonality(
     statusLabelEn: 'Maintenance Season',
     statusColor: 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border-amber-300 dark:border-amber-700',
     regionalAdviceVi: regionAdviceMap[region],
-    regionalAdviceEn: `Moderate growth window. ${regionAdviceMap[region]}`,
+    regionalAdviceEn: `Moderate growth window. ${regionAdviceEn}`,
     warningVi: seasonality?.warning || 'Hạn chế bón phân hóa học đậm đặc, ưu tiên giữ ẩm gốc và phòng ngừa sâu bệnh.',
-    warningEn: seasonality?.warning || 'Avoid strong synthetic fertilizers; focus on root health and pest prevention.',
+    warningEn: 'Avoid strong synthetic fertilizers; focus on root health and pest prevention.',
     sunlightNoteVi: sunlightNote.vi,
     sunlightNoteEn: sunlightNote.en
   };

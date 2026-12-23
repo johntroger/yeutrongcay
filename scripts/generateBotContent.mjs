@@ -156,11 +156,41 @@ function companyBody(c, s) {
   );
 }
 
+/** Lịch gieo trồng: mỗi miền một bảng cây x tháng chính, đọc từ cùng dữ liệu với trang web */
+function calendarBody(c, s) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  const months = (sow, level) => [...sow].flatMap((v, i) => (Number(v) === level ? [i + 1] : [])).join(', ') || '-';
+  const sources = [...Object.values(c.CROP_SOURCES), ...c.GENERAL_SOURCES].map((r) => ({
+    title: vi ? r.title : r.titleEn,
+    source: vi ? r.source : r.sourceEn,
+    url: r.url,
+  }));
+  return join(
+    ...Object.entries(c.REGION_LABELS).map(([region, label]) =>
+      section(
+        vi ? `Lịch gieo trồng ${label.vi.toLowerCase()} theo tháng` : `Planting calendar for ${label.en}`,
+        table(
+          {
+            [`headers${s}`]: vi
+              ? ['Cây', 'Tháng chính', 'Gieo được, cần chăm kỹ', 'Ngày tới lứa thu đầu']
+              : ['Crop', 'Prime months', 'Possible with care', 'Days to first harvest'],
+            [`rows${s}`]: c.CROPS.map((crop) => [crop.name[lang], months(crop.sow[region], 2), months(crop.sow[region], 1), crop.days.join('-')]),
+          },
+          s,
+        ),
+      ),
+    ),
+    section(LABELS[s].faq, faqs(c.CALENDAR_FAQS.map((f) => ({ question: f.q[lang], answer: f.a[lang] })))),
+    section(LABELS[s].refs, references(sources)),
+  );
+}
+
 const linkList = (links, prefix) =>
   links.length ? `<ul>${links.map(([href, label]) => `<li><a href="${prefix}/${href}">${escapeHtml(label)}</a></li>`).join('')}</ul>` : '';
 
 export async function generateBotContent(data) {
-  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems } = data;
+  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems, cropCalendar } = data;
   const pages = new Map();
   const add = (route, build) => pages.set(route, { vi: build('Vi', ''), en: build('En', '/en') });
 
@@ -176,6 +206,7 @@ export async function generateBotContent(data) {
       join(p(cat[`description${s}`]), section(LABELS[s].articles, linkList(items.map((a) => [`${a.categorySlug}/${a.slug}`, a[`title${s}`]]), prefix))),
     );
   }
+  add('lich-nong-vu', (s) => calendarBody(cropCalendar, s));
   add('kiem-tien-tu-vuon', (s, prefix) => linkList(monetizationCategories.map((c) => [c.slug, c[`title${s}`]]), prefix));
   add('bds-da-dung', (s, prefix) =>
     section(LABELS[s].articles, linkList(estateArticles.map((a) => [`bds-da-dung/${a.slug}`, a[`title${s}`]]), prefix)),

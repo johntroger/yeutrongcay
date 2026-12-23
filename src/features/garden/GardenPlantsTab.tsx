@@ -17,6 +17,8 @@ import {
 import type { GardenPlant, GardenCareItemType } from '../../types/index.ts';
 import type { RegionKey } from '../../data/seasonalCalendar.ts';
 import { SEASONAL_CALENDAR_DATA } from '../../data/seasonalCalendar.ts';
+import { localizeMonthData } from '../../data/seasonalCalendarEn.ts';
+import { detectPathnameLanguage } from '../../utils/localeUtils.ts';
 import { SEED_PLANTS } from '../../data/plants.ts';
 import {
   matchGardenPlantToSeedPlant,
@@ -122,7 +124,10 @@ export const GardenPlantsTab: React.FC<GardenPlantsTabProps> = ({
   onOpenNftTab,
   onNotify
 }) => {
-  const monthData = SEASONAL_CALENDAR_DATA[currentRealMonth] || SEASONAL_CALENDAR_DATA[1];
+  const monthData = localizeMonthData(
+    SEASONAL_CALENDAR_DATA[currentRealMonth] || SEASONAL_CALENDAR_DATA[1],
+    detectPathnameLanguage()
+  );
   const regionalGuide = monthData.regions[region];
 
   if (plants.length === 0) {

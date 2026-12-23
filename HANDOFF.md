@@ -30,6 +30,10 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Nâng cấp toàn diện trang `/lich-nong-vu` (nhánh `claude/project-thread-vbaej6`, PR theo yêu cầu người dùng)
+  Chi tiết: trang mới nằm ở `src/features/calendar/`, thay `SeasonalCalendarSection.tsx` và `CropTimelineCalculator.tsx` (đã xóa). Dữ liệu 36 cây theo tháng và miền ở `src/data/cropCalendar.ts` (có nguồn thì ghi `src`, không có thì là ước lượng của ban biên tập), nhãn và FAQ ở `src/data/cropCalendarContent.ts`, phép tính ở `src/engines/calendar/cropCalendarEngine.ts`, âm lịch/Tết/tiết khí ở `src/utils/lunarCalendar.ts`.
+  Gửi Antigravity: `buildGoogleCalendarUrl` và `generateIcsContent` đã bỏ, dùng `googleCalendarUrl` và `buildIcs` trong engine. Khi hiện dữ liệu `SEASONAL_CALENDAR_DATA` thì gọi `localizeMonthData(month, lang)` (`src/data/seasonalCalendarEn.ts`) để EN/ZH không lộ tiếng Việt. Sửa `tasks` tiếng Việt thì sửa cả bản EN và `calendar.zh.json` cho cùng số mục. Đổi `CALENDAR_SEO` thì đổi cả `api/og_render.php` (có test kiểm tra).
+
 - [x] 2026-12-23 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 23/12, gồm gói nguồn Việt–Anh, biểu đồ số lượt tập huấn và overlay tiếng Trung `public/i18n/zh/agritech.zh.json`; dùng worktree riêng để giữ nguyên các tệp đang sửa ở worktree chính.
 
 - [x] 2026-12-22 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 22/12 với dữ liệu nguồn, nội dung Việt–Anh và overlay tiếng Trung tại `public/i18n/zh/agritech.zh.json`; thực hiện trong worktree riêng để giữ nguyên metadata bệnh cây và `artifacts/` ở worktree dùng chung.
