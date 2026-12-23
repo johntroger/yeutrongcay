@@ -140,7 +140,7 @@ export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) 
           <h2 id="home-latest-title" className="font-serif text-2xl font-bold text-forest-950 dark:text-cream-50 sm:text-3xl">
             {tx({ vi: "Bài viết chuyên sâu mới cập nhật", en: "Latest in-depth guides", zh: "最新深度指南" })}
           </h2>
-          <p className="mt-1 text-sm text-forest-700 dark:text-forest-300">
+          <p className="mt-1 text-sm text-forest-700 dark:text-gray-400">
             {tx({ vi: "Hướng dẫn thực hành có dẫn nguồn về kinh tế xanh và bất động sản đa dụng.", en: "Practical, source-backed guides on green economy and multi-use estates.", zh: "关于绿色经济和多用途生态地产的实用、有据可查的指南。" })}
           </p>
         </div>
@@ -181,10 +181,10 @@ export const HomeLatestArticles: React.FC<{ limit?: number }> = ({ limit = 6 }) 
                   <span className="mt-2 line-clamp-3 font-serif text-lg font-bold leading-snug text-forest-950 group-hover:text-forest-700 dark:text-cream-50">
                     {article.title}
                   </span>
-                  <span className="mt-2 line-clamp-2 text-sm leading-relaxed text-forest-700 dark:text-forest-300">
+                  <span className="mt-2 line-clamp-2 text-sm leading-relaxed text-forest-700 dark:text-gray-400">
                     {article.description}
                   </span>
-                  <span className="mt-auto flex items-center gap-1.5 pt-4 text-xs text-forest-600 dark:text-forest-400">
+                  <span className="mt-auto flex items-center gap-1.5 pt-4 text-xs text-forest-600 dark:text-gray-400">
                     <Clock className="h-3.5 w-3.5" aria-hidden="true" />
                     <time dateTime={article.lastmod}>
                       {tx({ vi: "Cập nhật ", en: "Updated ", zh: "更新于 " })}

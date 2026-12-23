@@ -132,9 +132,14 @@ if (!$plant && !empty($slug)) {
 
 // 3. Chuẩn bị tiêu đề, mô tả và ảnh cho thẻ OpenGraph
 if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') {
-    $pageTitle = 'Giới Thiệu Yêu Trồng Cây | Kho Tri Thức Cây Bản Địa, Bác Sĩ Cây 3s & Nông Nghiệp Số';
-    $cleanDesc = 'Khám phá sứ mệnh, kiến trúc 7 chuyên mục sinh thái, bộ công cụ Bác Sĩ Cây AI 3s, Lịch Nông Vụ 3 Miền, Kinh Tế Vườn và Hộ Chiếu Cây Số minh bạch của Yêu Trồng Cây (yeutrongcay.com).';
-    $pageUrl = "{$baseUrl}/about";
+    // Giữ khớp với ABOUT_SEO trong src/data/aboutContent.ts
+    $route = 'about';
+    [$pageTitle, $cleanDesc] = [
+        'vi' => ['Giới Thiệu Yêu Trồng Cây: Tra Cứu Cây, Giá Nông Sản, Mô Phỏng Vụ Mùa', 'Yêu Trồng Cây giúp người Việt trồng cây có căn cứ: bách khoa cây trồng, lịch nông vụ, giá nông sản và công cụ tính lãi lỗ. Xem ai đứng sau và số liệu lấy từ đâu.'],
+        'en' => ['About Yeu Trong Cay: Plant Guides, Farm Prices and Crop Simulators', 'Yeu Trong Cay helps people in Vietnam grow with evidence: plant profiles, a sowing calendar, farm prices and profit calculators. See who runs it and where the data comes from.'],
+        'zh' => ['关于 YeuTrongCay：植物百科、农产品价格与种植模拟', 'YeuTrongCay 帮助越南种植者有据可依：植物百科、农事历、农产品价格与盈亏测算工具。了解网站由谁运营、数据来自哪里。'],
+    ][$lang];
+    $pageUrl = "{$baseUrl}{$localePrefix}/about";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'lich-nong-vu') {
     // Giữ khớp với CALENDAR_SEO trong src/data/cropCalendarContent.ts

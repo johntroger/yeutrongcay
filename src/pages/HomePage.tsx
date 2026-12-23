@@ -15,19 +15,14 @@ import { matchPlantSearch, calculateRelevance } from '../utils/searchUtils.ts';
 import { interleaveMarketplaceItems, getCategoryConfig, getAllEcosystemCategories } from '../config/ecosystemRegistry.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { HomeHero } from '../components/home/HomeHero.tsx';
+import { HomeTools } from '../components/home/HomeTools.tsx';
 import { HomeCategoryGrid } from '../components/home/HomeCategoryGrid.tsx';
 import { HomeLatestArticles } from '../components/home/HomeLatestArticles.tsx';
 import { HomeAgritechNews } from '../components/home/HomeAgritechNews.tsx';
 import {
   Filter,
   Sparkles,
-  MapPin,
-  Stethoscope,
-  Coins,
-  MessageCircle,
   ArrowUpRight,
-  Calendar,
-  ShieldCheck,
   RotateCcw,
   ChevronDown,
   Check,
@@ -48,101 +43,6 @@ const SORT_OPTIONS: { id: SortOption; labelVi: string; labelEn: string; icon: Re
   { id: 'name_asc', labelVi: 'Tên thực vật A → Z', labelEn: 'Name (A → Z)', icon: '🔤' },
   { id: 'drought', labelVi: 'Ít tốn công tưới (Chịu hạn)', labelEn: 'Drought Tolerant', icon: '💧' },
   { id: 'newest', labelVi: 'Mới cập nhật gần đây', labelEn: 'Recently Added', icon: '⏱️' },
-];
-
-interface UtilityFeatureItem {
-  id: string;
-  titleVi: string;
-  titleEn: string;
-  descVi: string;
-  descEn: string;
-  icon?: React.ComponentType<{ className?: string }>;
-  emoji?: string;
-  badge?: string;
-  path: string;
-  bgIcon: string;
-  hoverBorder: string;
-}
-
-const UTILITY_FEATURES: UtilityFeatureItem[] = [
-  {
-    id: 'calendar',
-    titleVi: 'Lịch Nông Vụ',
-    titleEn: 'Seasonal Calendar',
-    descVi: 'Lịch gieo trồng 12 tháng 3 miền',
-    descEn: '12-month farming timetable',
-    icon: Calendar,
-    path: '/lich-nong-vu',
-    bgIcon: 'bg-teal-50 dark:bg-teal-950/60 text-teal-600 dark:text-teal-400 border-teal-200/60 dark:border-teal-800/60',
-    hoverBorder: 'hover:border-teal-400 dark:hover:border-teal-500',
-  },
-  {
-    id: 'garden',
-    titleVi: 'Vườn Của Tôi',
-    titleEn: 'My Garden',
-    descVi: 'Quản lý chậu cây & ảnh lớn lên',
-    descEn: 'Manage balcony pots & milestones',
-    emoji: '🏡',
-    path: '/vuon-cua-toi',
-    bgIcon: 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 border-emerald-200/60 dark:border-emerald-800/60',
-    hoverBorder: 'hover:border-emerald-400 dark:hover:border-emerald-500',
-  },
-  {
-    id: 'clinic',
-    titleVi: 'Bác Sĩ Cây (3s)',
-    titleEn: 'AI Plant Clinic',
-    descVi: 'Chẩn đoán sâu bệnh qua ảnh lá',
-    descEn: 'Instant 3s leaf diagnosis',
-    icon: Stethoscope,
-    path: '/bac-si-cay-trong',
-    bgIcon: 'bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 border-rose-200/60 dark:border-rose-800/60',
-    hoverBorder: 'hover:border-rose-400 dark:hover:border-rose-500',
-  },
-  {
-    id: 'swap',
-    titleVi: 'Trạm Đổi Cây',
-    titleEn: 'Plant Swap',
-    descVi: 'Tặng hạt giống, đổi cành giâm',
-    descEn: 'Share seeds & cuttings safely',
-    icon: MapPin,
-    path: '/trao-doi-cay',
-    bgIcon: 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 border-emerald-200/60 dark:border-emerald-800/60',
-    hoverBorder: 'hover:border-emerald-400 dark:hover:border-emerald-500',
-  },
-  {
-    id: 'web3',
-    titleVi: 'Hộ Chiếu Cây',
-    titleEn: 'Plant Passport',
-    badge: 'MS8',
-    descVi: 'Đúc hộ chiếu số, bảo vệ nguồn gen',
-    descEn: 'Digital passport on Testnet',
-    icon: ShieldCheck,
-    path: '/web3-sandbox',
-    bgIcon: 'bg-orange-50 dark:bg-orange-950/60 text-orange-600 dark:text-orange-400 border-orange-200/60 dark:border-orange-800/60',
-    hoverBorder: 'hover:border-orange-400 dark:hover:border-orange-500',
-  },
-  {
-    id: 'monetization',
-    titleVi: 'Kinh Tế Xanh',
-    titleEn: 'Green Economy',
-    descVi: 'Thu nhập từ vườn ban công',
-    descEn: 'Monetize urban gardening',
-    icon: Coins,
-    path: '/kiem-tien-tu-vuon',
-    bgIcon: 'bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 border-amber-200/60 dark:border-amber-800/60',
-    hoverBorder: 'hover:border-amber-400 dark:hover:border-amber-500',
-  },
-  {
-    id: 'contact',
-    titleVi: 'Liên Hệ & Hợp Tác',
-    titleEn: 'Contact Hub',
-    descVi: 'Gửi góp ý, đăng ký đối tác',
-    descEn: 'Feedback & nursery partnership',
-    icon: MessageCircle,
-    path: '/lien-he',
-    bgIcon: 'bg-forest-50 dark:bg-charcoal-800 text-forest-600 dark:text-forest-300 border-forest-200/60 dark:border-forest-700/60',
-    hoverBorder: 'hover:border-forest-400 dark:hover:border-forest-400',
-  },
 ];
 
 interface HomePageProps {
@@ -608,9 +508,11 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   useSEO({
     title: tx({ vi: "Yêu Trồng Cây: Cẩm Nang Cây Bản Địa & Làm Vườn Đô Thị", en: "Yeu Trong Cay: Vietnamese Native Plants & Urban Gardening Guide", zh: "YeuTrongCay：越南本土植物与城市园艺指南" }),
-    description: isEn
-      ? `Look up ${roundedPlantCount}+ Vietnamese medicinal herbs, fruit trees, ornamentals and endemic plants, with balcony growing guides, a plant doctor and green-economy guides.`
-      : `Tra cứu ${roundedPlantCount}+ loài cây thuốc nam, cây ăn trái, cây cảnh, thực vật đặc hữu Việt Nam; hướng dẫn trồng ban công, bác sĩ cây và kinh tế vườn có dẫn nguồn.`,
+    description: tx({
+      vi: `Tra cứu ${roundedPlantCount}+ hồ sơ cây thuốc nam, cây ăn trái, cây cảnh, cây đặc hữu. Xem lịch gieo trồng, giá nông sản hôm nay và tính lãi lỗ vụ mùa miễn phí.`,
+      en: `Look up ${roundedPlantCount}+ profiles of Vietnamese herbs, fruit trees, ornamentals and endemic plants, with a sowing calendar, farm prices and break-even tools.`,
+      zh: `查询 ${roundedPlantCount}+ 份越南草药、果树、观赏与特有植物档案，并提供农事历、农产品价格和保本测算工具。`,
+    }),
     canonicalUrl: 'https://yeutrongcay.com/',
     ogImage: 'https://yeutrongcay.com/og-home.jpg',
     jsonLdSchemas: homeJsonLd,
@@ -627,67 +529,12 @@ export const HomePage: React.FC<HomePageProps> = ({
               categoryCount={ecosystemCategories.length}
               onExploreCatalog={scrollToCatalog}
             />
+            <HomeTools />
             <HomeCategoryGrid categories={ecosystemCategories} countByCategory={countByCategory} />
             <HomeLatestArticles />
             <HomeAgritechNews />
           </div>
         )}
-
-        {/* Hệ Sinh Thái Tiện Ích Chuyên Sâu (Compact Quick Ribbon) */}
-        <section aria-label={tx({ vi: "Tiện ích chuyên sâu", en: "Quick Ecosystem Tools", zh: "核心生态工具" })} className="w-full">
-          <div className="flex items-center justify-between mb-2.5 px-0.5">
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <h2 className="text-xs sm:text-[13px] font-bold uppercase tracking-wider text-forest-900 dark:text-cream-100 flex items-center gap-1.5 font-serif">
-                <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                <span>{tx({ vi: "Công Cụ Làm Vườn", en: "Garden Tools", zh: "园艺工具" })}</span>
-              </h2>
-              <span className="hidden sm:inline text-xs text-forest-600 dark:text-forest-400 font-normal">
-                • {tx({ vi: "7 công cụ miễn phí cho người làm vườn", en: "7 free garden tools", zh: "7款免费园艺工具" })}
-              </span>
-            </div>
-          </div>
-
-          <div className="flex sm:grid gap-2 sm:gap-2.5 overflow-x-auto pb-2 sm:pb-0 scrollbar-none snap-x sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
-            {UTILITY_FEATURES.map((feat) => {
-              const IconComponent = feat.icon;
-              return (
-                <Link
-                  key={feat.id}
-                  to={feat.path}
-                  className={`group relative p-2.5 sm:p-3 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100/90 dark:border-forest-800/80 shadow-2xs hover:shadow-md ${feat.hoverBorder} hover:scale-[1.01] transition-all duration-200 flex flex-col justify-between w-[150px] sm:w-auto shrink-0 snap-start`}
-                >
-                  <div className="flex items-center justify-between gap-1 mb-1.5">
-                    <div className={`w-7 h-7 rounded-lg flex items-center justify-center text-xs border ${feat.bgIcon}`}>
-                      {feat.emoji ? (
-                        <span>{feat.emoji}</span>
-                      ) : IconComponent ? (
-                        <IconComponent className="w-3.5 h-3.5" />
-                      ) : null}
-                    </div>
-                    <div className="flex items-center gap-1">
-                      {feat.badge && (
-                        <span className="px-1.5 py-0.2 rounded-full text-[9px] font-bold bg-orange-600 text-white">
-                          {feat.badge}
-                        </span>
-                      )}
-                      <ArrowUpRight className="w-3.5 h-3.5 text-forest-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" />
-                    </div>
-                  </div>
-
-                  <div>
-                    <h4 className="font-serif font-bold text-xs sm:text-[13px] text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors line-clamp-1">
-                      {isEn ? feat.titleEn : feat.titleVi}
-                    </h4>
-                    <p className="text-[10px] sm:text-[11px] text-forest-600/80 dark:text-forest-400/80 line-clamp-1 mt-0.5 leading-tight">
-                      {isEn ? feat.descEn : feat.descVi}
-                    </p>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
 
         <div id="bach-khoa" className="scroll-mt-24" aria-hidden="true" />
 

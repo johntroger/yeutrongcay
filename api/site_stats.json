@@ -1,0 +1,16 @@
+{
+  "plants": 473,
+  "plantsByCategory": {
+    "herb": 92,
+    "fruit": 70,
+    "ornamental": 60,
+    "space": 23,
+    "recycle": 22,
+    "culinary": 21,
+    "forest": 30,
+    "multipurpose": 28,
+    "endemic": 107,
+    "preservation": 20
+  },
+  "articles": 270
+}
