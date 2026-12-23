@@ -44,8 +44,8 @@ function useLoader<T>(load: () => Promise<T>): Loaded<T> {
   return { data, failed, retry: () => setAttempt((n) => n + 1) };
 }
 
-const loadPrices = makeLoader('/api/market_prices.php', '/market/prices-seed.json', isMarketData);
-const loadWorld = makeLoader('/api/market_world.php', '/market/world-seed.json', isWorldData);
+export const loadPrices = makeLoader('/api/market_prices.php', '/market/prices-seed.json', isMarketData);
+export const loadWorld = makeLoader('/api/market_world.php', '/market/world-seed.json', isWorldData);
 
 export const useMarketPrices = (): Loaded<MarketData> => useLoader(loadPrices);
 export const useWorldPrices = (): Loaded<WorldData> => useLoader(loadWorld);

@@ -4,6 +4,7 @@ import { WorldPrices } from '../features/market/WorldPrices.tsx';
 import { LoadState, MarketPage } from '../features/market/shared.tsx';
 import { useWorldPrices } from '../features/market/useMarketPrices.ts';
 import { CARD, Section } from '../features/calendar/shared.tsx';
+import { pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 export const MarketWorldPage: React.FC = () => {
@@ -40,6 +41,7 @@ export const MarketWorldPage: React.FC = () => {
       page="world"
       seo={WORLD_SEO}
       faqs={WORLD_FAQS}
+      facts={pageFacts([tx({ vi: 'Bảng giá nông sản thế giới. Số liệu nằm ở nhóm giá thế giới.', en: 'The world crop price table. The figures are in the world prices group.', zh: '国际农产品价格表，数字见国际价格部分。' })])}
       title={tx({ vi: 'Giá nông sản thế giới', en: 'World crop prices', zh: '国际农产品价格' })}
       intro={tx({
         vi: 'Giá cà phê, gạo, cao su, ca cao và vài mặt hàng khác trên thị trường quốc tế, trung bình theo tháng, lấy từ Ngân hàng Thế giới.',

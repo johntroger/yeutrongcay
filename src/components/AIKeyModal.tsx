@@ -15,32 +15,36 @@ import {
   BookOpen,
 } from 'lucide-react';
 import {
+  currentModel,
   getUserAIConfig,
   saveUserAIConfig,
   clearUserAIConfig,
   testUserAIKey,
   GEMINI_MODELS,
   OPENAI_MODELS,
-  AIProvider,
-  UserAIConfig,
-} from '../services/userAIService.ts';
-import { useLanguage } from '../context/LanguageContext.tsx';
+  type AIProvider,
+  keyOwner,
+  type UserAIConfig,
+} from '../services/aiProviders.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 interface AIKeyModalProps {
   isOpen: boolean;
+  /** Báo cáo chuyên sâu bắt buộc có khóa nên không có chế độ miễn phí sẵn */
+  purpose?: 'clinic' | 'report';
   onClose: () => void;
   onConfigSaved?: (config: UserAIConfig) => void;
 }
 
 export const AIKeyModal: React.FC<AIKeyModalProps> = ({
   isOpen,
+  purpose = 'clinic',
   onClose,
   onConfigSaved,
 }) => {
-  const { isEn } = useLanguage();
+  const forReport = purpose === 'report';
   const [provider, setProvider] = useState<AIProvider>('offline');
-  const [model, setModel] = useState<string>('gemini-2.5-flash');
+  const [model, setModel] = useState<string>(GEMINI_MODELS[0].id);
   const [apiKey, setApiKey] = useState('');
   const [showKey, setShowKey] = useState(false);
   const [isTesting, setIsTesting] = useState(false);
@@ -50,28 +54,25 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
   useEffect(() => {
     if (isOpen) {
       const current = getUserAIConfig();
-      setProvider(current.provider);
+      const start = forReport && current.provider === 'offline' ? keyOwner(current.apiKey) : current.provider;
+      setProvider(start);
       setApiKey(current.apiKey);
-      setModel(
-        current.provider === 'openai'
-          ? current.model || OPENAI_MODELS[0].id
-          : current.model || GEMINI_MODELS[0].id
-      );
+      setModel(currentModel(start, current.model));
       setHasSavedKey(Boolean(current.apiKey));
       setTestResult(null);
     }
-  }, [isOpen]);
+  }, [isOpen, forReport]);
 
   if (!isOpen) return null;
 
   const handleProviderChange = (nextProvider: AIProvider) => {
     setProvider(nextProvider);
     setTestResult(null);
-    if (nextProvider === 'gemini') {
-      setModel(GEMINI_MODELS[0].id);
-    } else if (nextProvider === 'openai') {
-      setModel(OPENAI_MODELS[0].id);
-    }
+    if (nextProvider === 'offline') return;
+    setModel(currentModel(nextProvider));
+    // Không để khóa của hãng này bị gửi sang hãng kia
+    const saved = getUserAIConfig().apiKey;
+    setApiKey([apiKey, saved].find((k) => k.trim() && keyOwner(k) === nextProvider) ?? '');
   };
 
   const handleTest = async () => {
@@ -92,7 +93,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
   };
 
   const handleSave = () => {
-    const cleanKey = provider === 'offline' ? apiKey.trim() : apiKey.trim();
+    const cleanKey = apiKey.trim();
     const config: UserAIConfig = {
       provider,
       apiKey: cleanKey,
@@ -107,7 +108,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
   const handleClear = () => {
     clearUserAIConfig();
     setApiKey('');
-    setProvider('offline');
+    setProvider(forReport ? 'gemini' : 'offline');
     setModel(GEMINI_MODELS[0].id);
     setHasSavedKey(false);
     setTestResult(null);
@@ -135,10 +136,14 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
           </div>
           <div>
             <h3 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
-              {tx({ vi: "Chế Độ Chẩn Đoán & API Key Cá Nhân", en: "Plant Doctor Engine & AI Key (BYOK)", zh: "植物医生引擎与个人 API Key (BYOK)" })}
+              {forReport
+                ? tx({ vi: "API Key để viết báo cáo", en: "API key for your report", zh: "用于生成报告的 API Key" })
+                : tx({ vi: "Chế Độ Chẩn Đoán & API Key Cá Nhân", en: "Plant Doctor Engine & AI Key (BYOK)", zh: "植物医生引擎与个人 API Key (BYOK)" })}
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
-              {tx({ vi: "Dùng miễn phí ngay với Động cơ bệnh cây tích hợp, hoặc gắn API Key cá nhân để phân tích ảnh lá chuyên sâu.", en: "Run free anytime with our built-in agronomic engine, or connect your own key for multi-photo Vision AI.", zh: "使用内置农艺引擎免费运行，或连接您自己的 Key 以启用多图 Vision AI。" })}
+              {forReport
+                ? tx({ vi: "Khóa này dùng chung với Bác sĩ cây. Google có gói miễn phí với giới hạn mỗi ngày, OpenAI thì trả tiền theo lượng dùng.", en: "This key is shared with the Plant Doctor. Google has a free tier with daily limits; OpenAI charges for what you use.", zh: "此 Key 与植物医生共用。Google 提供有每日限额的免费额度，OpenAI 按用量收费。" })
+                : tx({ vi: "Dùng miễn phí ngay với Động cơ bệnh cây tích hợp, hoặc gắn API Key cá nhân để phân tích ảnh lá chuyên sâu.", en: "Run free anytime with our built-in agronomic engine, or connect your own key for multi-photo Vision AI.", zh: "使用内置农艺引擎免费运行，或连接您自己的 Key 以启用多图 Vision AI。" })}
             </p>
           </div>
         </div>
@@ -147,19 +152,24 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
         <div className="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/60 text-xs text-emerald-950 dark:text-emerald-200 space-y-1">
           <p className="font-bold flex items-center gap-1.5 text-emerald-900 dark:text-emerald-300">
             <ShieldCheck className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-            <span>{tx({ vi: "Bảo Mật Tuyệt Đối • Không Qua Trung Gian", en: "100% Client-Side & Private", zh: "100% 客户端运行与隐私保护" })}</span>
+            <span>{tx({ vi: "Khóa chỉ nằm trong trình duyệt này", en: "Your key stays in this browser", zh: "Key 仅保存在此浏览器中" })}</span>
           </p>
           <p className="text-[11px] leading-relaxed text-emerald-900/90 dark:text-emerald-200/90">
-            {tx({ vi: "API Key chỉ lưu trong trình duyệt của bạn và gọi thẳng đến Google/OpenAI. Nếu API bận hoặc hết hạn mức, hệ thống tự động chuyển sang Động cơ nông học tích hợp mà không làm gián đoạn việc khám cây.", en: "Your API key stays strictly in your browser localStorage and calls Google/OpenAI directly. If an API call fails, the clinic seamlessly switches to the Built-in Agronomic Engine.", zh: "您的 API Key 仅保存在浏览器 localStorage 中并直接调用 Google/OpenAI。如果 API 调用失败，诊所将无缝切换至内置农艺引擎。" })}
+            {forReport
+              ? tx({ vi: "Khóa và nội dung được gửi thẳng tới Google hoặc OpenAI, không qua máy chủ của trang. Đừng lưu khóa trên máy dùng chung. Với gói miễn phí của Gemini, Google có thể dùng nội dung bạn gửi để cải thiện sản phẩm.", en: "The key and your content go straight to Google or OpenAI, not through our server. Do not save a key on a shared computer. On the free Gemini tier, Google may use what you send to improve its products.", zh: "Key 和内容直接发送给 Google 或 OpenAI，不经过本站服务器。请勿在公用电脑上保存 Key。使用 Gemini 免费额度时，Google 可能会用您发送的内容改进产品。" })
+              : tx({ vi: "API Key chỉ lưu trong trình duyệt của bạn và gọi thẳng đến Google/OpenAI. Nếu API bận hoặc hết hạn mức, hệ thống tự động chuyển sang Động cơ nông học tích hợp mà không làm gián đoạn việc khám cây.", en: "Your API key stays strictly in your browser localStorage and calls Google/OpenAI directly. If an API call fails, the clinic seamlessly switches to the Built-in Agronomic Engine.", zh: "您的 API Key 仅保存在浏览器 localStorage 中并直接调用 Google/OpenAI。如果 API 调用失败，诊所将无缝切换至内置农艺引擎。" })}
           </p>
         </div>
 
         {/* Provider Selection */}
         <div className="space-y-2 text-xs">
           <label className="font-bold text-forest-900 dark:text-cream-100 block">
-            {tx({ vi: "Chọn chế độ chẩn đoán:", en: "Choose Diagnostic Mode:", zh: "选择诊断模式：" })}
+            {forReport
+              ? tx({ vi: "Khóa của bạn là của hãng nào?", en: "Which company is your key from?", zh: "您的 Key 来自哪家公司？" })
+              : tx({ vi: "Chọn chế độ chẩn đoán:", en: "Choose Diagnostic Mode:", zh: "选择诊断模式：" })}
           </label>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+          <div className={`grid grid-cols-1 gap-2 ${forReport ? 'sm:grid-cols-2' : 'sm:grid-cols-3'}`}>
+            {!forReport && (
             <button
               type="button"
               onClick={() => handleProviderChange('offline')}
@@ -177,6 +187,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 {tx({ vi: "Kho bệnh tích hợp • Không cần key", en: "Built-in atlas • No key", zh: "内置病害库 • 无需 Key" })}
               </span>
             </button>
+            )}
 
             <button
               type="button"
@@ -192,7 +203,9 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 <span>Google Gemini</span>
               </div>
               <span className="text-[10px] text-emerald-700 dark:text-emerald-400 mt-1 font-medium">
-                {tx({ vi: "Soi ảnh 3 góc • Miễn phí", en: "Vision AI • Free tier", zh: "Vision AI • 免费额度" })}
+                {forReport
+                  ? tx({ vi: "Có gói miễn phí", en: "Free tier available", zh: "有免费额度" })
+                  : tx({ vi: "Soi ảnh 3 góc • Miễn phí", en: "Vision AI • Free tier", zh: "Vision AI • 免费额度" })}
               </span>
             </button>
 
@@ -207,10 +220,12 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
             >
               <div className="flex items-center gap-1.5 text-xs font-semibold">
                 <Cpu className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0" />
-                <span>OpenAI Vision</span>
+                <span>{forReport ? 'OpenAI' : 'OpenAI Vision'}</span>
               </div>
               <span className="text-[10px] text-slate-500 dark:text-slate-400 mt-1">
-                {tx({ vi: "Dùng key cá nhân", en: "BYO Key (sk-...)", zh: "自带 Key (sk-...)" })}
+                {forReport
+                  ? tx({ vi: "Trả tiền theo lượng dùng", en: "Pay for what you use", zh: "按用量付费" })
+                  : tx({ vi: "Dùng key cá nhân", en: "BYO Key (sk-...)", zh: "自带 Key (sk-...)" })}
               </span>
             </button>
           </div>
@@ -226,7 +241,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                     {tx({ vi: "Chưa có API Key Gemini?", en: "Need a free Gemini API Key?", zh: "需要免费的 Gemini API Key 吗？" })}
                   </p>
                   <p className="text-[10px] text-amber-800/90 dark:text-amber-300/90">
-                    {tx({ vi: "Tạo miễn phí trong 10 giây bằng tài khoản Google tại AI Studio.", en: "Takes 10 seconds with any Google account. No credit card required.", zh: "使用任意 Google 账号只需 10 秒即可完成，无需信用卡。" })}
+                    {tx({ vi: "Tạo miễn phí bằng tài khoản Google tại AI Studio.", en: "Create one with your Google account in AI Studio.", zh: "用 Google 账号在 AI Studio 免费创建。" })}
                   </p>
                 </div>
                 <a
@@ -255,7 +270,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
               >
                 {activeModels.map((m) => (
                   <option key={m.id} value={m.id}>
-                    {isEn ? m.labelEn : m.labelVi}
+                    {tx(m.label)}
                   </option>
                 ))}
               </select>
@@ -284,7 +299,7 @@ export const AIKeyModal: React.FC<AIKeyModalProps> = ({
                 <button
                   type="button"
                   onClick={() => setShowKey(!showKey)}
-                  aria-label={showKey ? 'Hide key' : 'Show key'}
+                  aria-label={showKey ? tx({ vi: "Ẩn khóa", en: "Hide key", zh: "隐藏 Key" }) : tx({ vi: "Hiện khóa", en: "Show key", zh: "显示 Key" })}
                   className="absolute right-2.5 top-2.5 text-slate-400 hover:text-slate-700 dark:hover:text-cream-200"
                 >
                   {showKey ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}

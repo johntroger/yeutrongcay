@@ -5,11 +5,12 @@ import { SIM_PATHS } from '../data/simulationMenu.ts';
 import { OUTLOOK_SOURCES, SEASON_OUTLOOK, WEATHER_FAQS, WEATHER_PRESETS, WEATHER_SEO, type WeatherPreset } from '../data/weatherYieldContent.ts';
 import { averageSummary, breakEven, profitAt, toneOf } from '../engines/simulation/breakEven.ts';
 import { BAD_YEAR_STEPS, LOSS_STEPS, averageProfit, priceRiseToCover } from '../engines/simulation/weather.ts';
-import { MarketPage, SIM_NAV, day } from '../features/market/shared.tsx';
+import { MarketPage, SIM_NAV, day, num } from '../features/market/shared.tsx';
 import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, outcome, signedMillions, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 type CropId = WeatherPreset['id'] | 'own';
@@ -45,6 +46,22 @@ export const WeatherYieldPage: React.FC = () => {
     setLoss(WEATHER_PRESETS.find((p) => p.id === id)?.lossPct ?? 20);
   };
 
+  const facts = pageFacts([
+    fact(F.crop(), farm ? L(farm.name) : F.other()),
+    farm && F.perHectare(),
+    fact(F.cost(), num(costNow), cost !== null),
+    fact(tx({ vi: 'Sản lượng năm thường (kg)', en: 'Normal harvest (kg)', zh: '正常年份产量（公斤）' }), num(kgNow), kg !== null),
+    fact(tx({ vi: 'Giá năm thường (đồng/kg)', en: 'Normal price (VND/kg)', zh: '正常售价（越南盾/公斤）' }), num(priceNow), price !== null ? true : market ? undefined : false),
+    fact(tx({ vi: 'Giả định sản lượng mất vì thời tiết', en: 'Assumed harvest lost to weather', zh: '假设因天气减产' }), `${loss}%`),
+    fact(tx({ vi: 'Giả định giá bán so với bình thường', en: 'Assumed price against normal', zh: '假设售价与平常相比' }), signedPct(rise)),
+    normal && fact(tx({ vi: 'Kết quả năm thường', en: 'Result in a normal year', zh: '正常年份结果' }), outcome(normal.profit)),
+    normal && fact(tx({ vi: 'Kết quả theo giả định trên', en: 'Result under these assumptions', zh: '按上述假设的结果' }), outcome(profit)),
+    normal && loss > 0 && cover !== null && fact(tx({ vi: 'Giá phải tăng để bù phần đã mất', en: 'Price rise needed to make up for the loss', zh: '弥补损失所需涨价幅度' }), signedPct(cover)),
+    normal && fact(tx({ vi: 'Bắt đầu lỗ khi mất quá', en: 'Losses begin once more than this share is lost', zh: '减产超过此值开始亏损' }), `${Math.round(limit)}%`),
+    ...(normal ? BAD_YEAR_STEPS.map((y) => fact(tx({ vi: `Bình quân mỗi năm nếu 10 năm có ${y} năm mất ${loss}%`, en: `Yearly average if ${y} in 10 years lose ${loss}%`, zh: `十年中${y}年减产${loss}%时的年均结果` }), outcome(averageProfit(costNow, kgNow, priceNow, y, loss)))) : []),
+    preset && fact(tx({ vi: 'Vì sao chọn mức mất mùa mẫu', en: 'Why this sample loss', zh: '减产参考值的依据' }), L(preset.note)),
+  ]);
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -57,6 +74,7 @@ export const WeatherYieldPage: React.FC = () => {
         zh: '干旱、咸潮、高温带走一部分收成后，这一季还有盈利吗？',
       })}
       faqs={WEATHER_FAQS}
+      facts={facts}
     >
       <Section id="thu-mat-mua" title={tx({ vi: 'Mất mùa thì còn lại bao nhiêu?', en: 'What is left after a poor harvest?', zh: '歉收后还剩多少？' })}>
         <Segmented<CropId>

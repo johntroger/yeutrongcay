@@ -205,7 +205,7 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'bac-si-cay-trong' || $route === 'bac-si-cay' || $route === 'benh-cay') {
     $pageTitle = 'Bác Sĩ Cây Trồng AI & Phác Đồ Hữu Cơ H15 | Yêu Trồng Cây';
-    $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini 2.5 đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
+    $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
     $pageUrl = "{$baseUrl}/bac-si-cay-trong";
     $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
 } elseif (
