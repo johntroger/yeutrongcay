@@ -30,6 +30,10 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Báo cáo chuyên sâu bằng API Key của người dùng trên 9 trang Thị Trường và Mô Phỏng, nhánh `claude/project-thread-8u3v3j`, PR theo yêu cầu người dùng.
+  Chi tiết: giao diện ở `src/features/report/DeepReport.tsx`, lời nhắc và khuôn dữ liệu ở `src/engines/report/deepReport.ts`, số liệu nền ở `src/features/report/contextFacts.ts`. Trang mới dùng `MarketPage` phải truyền `facts` (viết bằng `src/features/report/facts.ts`). Trình duyệt gọi thẳng Google hoặc OpenAI, khóa không qua máy chủ.
+  Danh sách mô hình AI chỉ sửa ở `src/services/aiProviders.ts`, dùng chung với Bác sĩ cây. Mô hình cũ (Gemini 2.5, GPT-4o) đã thay; khi hãng ngừng mô hình nào thì thêm vào `RETIRED`. Nội dung trang không ghi số phiên bản mô hình nữa.
+
 - [x] 2026-12-23 · Claude · Trang mô phỏng thứ năm `/mo-phong/da-dang-hoa-rai-vu` (Đa dạng hóa và rải vụ), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng. Đủ 5 trang đã thống nhất.
   Chi tiết: nội dung ở `src/data/diversifyContent.ts`, phép tính ở `src/engines/simulation/diversify.ts`. Chi phí, sản lượng và giá của từng cây dùng chung `PRESETS` với trang Chi phí và hòa vốn.
 

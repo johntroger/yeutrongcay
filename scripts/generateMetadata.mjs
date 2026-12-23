@@ -140,7 +140,7 @@ export async function generateMetadataFiles() {
     'bac-si-cay-trong/phong-kham-ai': {
       title: 'Phòng Khám AI — Bác Sĩ Cây Trồng Đô Thị (32+ Bệnh) | Yêu Trồng Cây',
       description:
-        'Chẩn đoán miễn phí 32+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Gemini 2.5), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.',
+        'Chẩn đoán miễn phí 32+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Gemini), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.',
       image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
     },
     'bac-si-cay-trong/kho-benh-pha-che': {

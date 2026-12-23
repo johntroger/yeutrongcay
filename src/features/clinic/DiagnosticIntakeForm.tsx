@@ -686,9 +686,9 @@ export const DiagnosticIntakeForm: React.FC<DiagnosticIntakeFormProps> = ({
             </div>
             <p className="text-[10px] text-slate-600 dark:text-slate-400 leading-snug">
               {tx({
-                vi: 'Gemini 2.5 / GPT-4o cá nhân kết hợp Hồ sơ Sơ khám, soi tới 3 ảnh sắc nét.',
-                en: 'Personal Gemini 2.5 / GPT-4o grounded with Evidence Pack, up to 3 HD photos.',
-                zh: '个人 Gemini 2.5 / GPT-4o 结合初筛档案，支持 3 张高清叶照。',
+                vi: 'Gemini / OpenAI cá nhân kết hợp Hồ sơ Sơ khám, soi tới 3 ảnh sắc nét.',
+                en: 'Personal Gemini / OpenAI grounded with Evidence Pack, up to 3 HD photos.',
+                zh: '个人 Gemini / OpenAI 结合初筛档案，支持 3 张高清叶照。',
               })}
             </p>
           </button>

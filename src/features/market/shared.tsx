@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowDown, ArrowUp, ChevronRight, Home, Minus } from 'lucide-react';
+import { ArrowDown, ArrowUp, ChevronRight, Home, Minus, Sparkles } from 'lucide-react';
 import { BULLETIN_BASE, MARKET_PATHS, MARKET_TABS, PRICE_SOURCE } from '../../data/marketContent.ts';
 import { SIM_PATHS, SIM_ROOT, SIM_TABS } from '../../data/simulationMenu.ts';
 import type { MarketData, PriceChange, PricePoint } from '../../engines/market/priceEngine.ts';
@@ -8,6 +8,8 @@ import { useLanguage } from '../../context/LanguageContext.tsx';
 import { tx, withLocalePrefix } from '../../utils/localeUtils.ts';
 import { CARD, FOCUS, L, MUTED, Section, formatDate, fromInputDate } from '../calendar/shared.tsx';
 import type { L10n } from '../../data/cropCalendar.ts';
+import { DeepReport } from '../report/DeepReport.tsx';
+import type { ReportFacts } from '../../engines/report/deepReport.ts';
 import { useSEO } from '../../utils/useSEO.ts';
 
 export const day = (iso: string, withYear = false): string => {
@@ -112,6 +114,10 @@ export const MarketHeader: React.FC<{ nav?: PageNav; page: string; title: string
     <div className="max-w-3xl space-y-3">
       <h1 className="text-balance font-serif text-3xl font-bold text-forest-950 dark:text-cream-50 sm:text-5xl">{title}</h1>
       <p className={`text-base leading-relaxed sm:text-lg ${MUTED}`}>{intro}</p>
+      <button type="button" onClick={() => document.getElementById('bao-cao')?.scrollIntoView()} className={`inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-forest-900 underline underline-offset-4 dark:text-cream-100 ${FOCUS}`}>
+        <Sparkles className="h-4 w-4" aria-hidden="true" />
+        {tx({ vi: 'Báo cáo chuyên sâu bằng AI', en: 'In-depth AI report', zh: 'AI 深度报告' })}
+      </button>
     </div>
     {Object.keys(nav.paths).length > 1 && (
     <nav ref={tabs} aria-label={L(nav.label)} className="flex gap-6 overflow-x-auto border-b border-forest-900/15 dark:border-white/15">
@@ -181,8 +187,10 @@ export const MarketPage: React.FC<{
   title: string;
   intro: string;
   faqs: { q: L10n; a: L10n }[];
+  /** Những gì người dùng đang xem và đã nhập, để gửi cho AI viết báo cáo */
+  facts: ReportFacts;
   children: React.ReactNode;
-}> = ({ nav, page, seo, title, intro, faqs, children }) => {
+}> = ({ nav, page, seo, title, intro, faqs, facts, children }) => {
   const seoTitle = L(seo.title);
   const description = L(seo.description);
   // Chuỗi JSON giữ nguyên thì không đổi tham chiếu, tránh ghi lại thẻ SEO mỗi lần vẽ
@@ -195,6 +203,7 @@ export const MarketPage: React.FC<{
       <div className="mx-auto w-full max-w-[1280px] space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8">
         <MarketHeader nav={nav} page={page} title={title} intro={intro} />
         {children}
+        <DeepReport topic={title} facts={facts} />
         <Section id="hoi-dap" title={tx({ vi: 'Câu hỏi thường gặp', en: 'Frequently asked questions', zh: '常见问题' })}>
           <div className={`${CARD} divide-y divide-forest-100 px-5 dark:divide-white/10 sm:px-7`}>
             {faqs.map((f) => (

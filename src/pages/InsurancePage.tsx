@@ -6,11 +6,12 @@ import { ASK_BEFORE_BUYING, CONTRACT_TYPES, INSURANCE_FAQS, INSURANCE_PRESETS, I
 import { averageSummary, breakEven, profitAt, toneOf } from '../engines/simulation/breakEven.ts';
 import { SUPPORT_STEPS, netPremium, paidYearsNeeded, payoutOf, tenYearBalance } from '../engines/simulation/insurance.ts';
 import { BAD_YEAR_STEPS } from '../engines/simulation/weather.ts';
-import { MarketPage, SIM_NAV } from '../features/market/shared.tsx';
+import { MarketPage, SIM_NAV, num } from '../features/market/shared.tsx';
 import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, money, outcome, signedMillions } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 type CropId = InsurancePreset['id'] | 'own';
@@ -55,6 +56,28 @@ export const InsurancePage: React.FC = () => {
     setLoss(p?.lossPct ?? 50);
   };
 
+  const facts = pageFacts([
+    fact(F.crop(), farm ? L(farm.name) : F.other()),
+    farm && F.perHectare(),
+    premium > 0 && fact(tx({ vi: 'Phí bảo hiểm một năm (đồng)', en: 'Yearly premium (VND)', zh: '每年保费（越南盾）' }), num(premium), premium !== preset?.premium),
+    sum > 0 && fact(tx({ vi: 'Số tiền bảo hiểm (đồng)', en: 'Sum insured (VND)', zh: '保额（越南盾）' }), num(sum), sum !== preset?.sum),
+    !hasQuote && tx({ vi: 'Chưa có báo giá bảo hiểm', en: 'No insurance quote yet', zh: '尚无保险报价' }),
+    fact(tx({ vi: 'Giả định Nhà nước hỗ trợ phí', en: 'Assumed state support for the premium', zh: '假设国家保费补贴' }), pct(Number(support))),
+    fact(tx({ vi: 'Giả định sản lượng mất trong năm xấu', en: 'Assumed harvest lost in a bad year', zh: '假设歉收年减产' }), pct(loss)),
+    fact(tx({ vi: 'Giả định phần số tiền bảo hiểm được trả', en: 'Assumed share of the sum insured that is paid', zh: '假设赔付占保额比例' }), pct(share)),
+    fact(F.cost(), num(costNow), cost !== null),
+    fact(F.harvest(), num(kgNow), kg !== null),
+    fact(F.price(), num(priceNow), price !== null ? true : market ? undefined : false),
+    hasFarm && fact(tx({ vi: 'Vụ mất mùa, không bảo hiểm', en: 'Bad season, not insured', zh: '歉收季，没有保险' }), outcome(without)),
+    hasFarm && hasQuote && fact(tx({ vi: 'Vụ mất mùa, có bảo hiểm', en: 'Bad season, insured', zh: '歉收季，有保险' }), outcome(without - net + payout)),
+    hasQuote && fact(tx({ vi: 'Phí tự trả mỗi năm', en: 'Premium paid each year after support', zh: '每年自付保费' }), money(net)),
+    hasQuote && fact(tx({ vi: 'Nhận được trong năm xấu', en: 'Paid out in a bad year', zh: '歉收年获赔' }), money(payout)),
+    hasQuote && fact(tx({ vi: 'Số năm được trả tiền trong 10 năm để đủ bù phí', en: 'Paid years in ten needed to cover the premiums', zh: '十年中抵回保费所需获赔年数' }), years === null ? tx({ vi: 'không đủ dù năm nào cũng được trả', en: 'not covered even if paid every year', zh: '年年获赔也不够' }) : String(years)),
+    ...SUPPORT_LEVELS.map((r) => fact(tx({ vi: 'Mức hỗ trợ phí tối đa theo Nghị định 346/2026/NĐ-CP, tỉnh quyết định mức thật', en: 'Maximum premium support under Decree 346/2026/ND-CP, provinces set the actual level', zh: '第346/2026/ND-CP号议定的保费补贴上限，实际比例由各省决定' }), `${L(r.who)}, ${r.pct}%`)),
+    ...CONTRACT_TYPES.map((c) => fact(L(c.name), `${L(c.how)} ${L(c.watch)}`)),
+    preset && fact(F.about(), L(preset.note)),
+  ]);
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -67,6 +90,7 @@ export const InsurancePage: React.FC = () => {
         zh: '每年交保费，歉收时能拿回多少，值不值得买？',
       })}
       faqs={INSURANCE_FAQS}
+      facts={facts}
     >
       <Section id="tinh-thu" title={tx({ vi: 'Năm mất mùa, có bảo hiểm thì khác gì?', en: 'What does insurance change in a bad year?', zh: '歉收年有保险会有什么不同？' })}>
         <Segmented<CropId>

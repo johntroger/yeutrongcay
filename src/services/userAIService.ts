@@ -21,105 +21,12 @@ import {
 } from '../engines/clinic/diagnosticEngine.ts';
 import { analyzeLeafImages } from '../engines/clinic/leafVisionAnalyzer.ts';
 import { stripExifCleanWebp } from '../utils/watermark.ts';
+import { hasBannedChemical } from '../utils/bannedChemicals.ts';
+import { aiErrorText, callUserAI, getUserAIConfig } from './aiProviders.ts';
 
-export type AIProvider = 'gemini' | 'openai' | 'offline';
+export { getUserAIConfig } from './aiProviders.ts';
+export type { UserAIConfig } from './aiProviders.ts';
 
-export interface UserAIConfig {
-  provider: AIProvider;
-  apiKey: string;
-  model?: string;
-}
-
-export interface AIModelOption {
-  id: string;
-  labelVi: string;
-  labelEn: string;
-}
-
-export const GEMINI_MODELS: AIModelOption[] = [
-  {
-    id: 'gemini-2.5-flash',
-    labelVi: 'Gemini 2.5 Flash (Mặc định • Nhanh & chính xác)',
-    labelEn: 'Gemini 2.5 Flash (Default • Fast & Accurate)',
-  },
-  {
-    id: 'gemini-2.5-flash-lite',
-    labelVi: 'Gemini 2.5 Flash-Lite (Siêu tiết kiệm quota)',
-    labelEn: 'Gemini 2.5 Flash-Lite (Ultra Quota Saver)',
-  },
-  {
-    id: 'gemini-2.5-pro',
-    labelVi: 'Gemini 2.5 Pro (Phân tích sâu ca bệnh khó)',
-    labelEn: 'Gemini 2.5 Pro (Deep Pathology Analysis)',
-  },
-];
-
-export const OPENAI_MODELS: AIModelOption[] = [
-  {
-    id: 'gpt-4o-mini',
-    labelVi: 'GPT-4o Mini (Tiết kiệm & nhanh)',
-    labelEn: 'GPT-4o Mini (Fast & Economical)',
-  },
-  {
-    id: 'gpt-4o',
-    labelVi: 'GPT-4o (Thị giác độ chính xác cao)',
-    labelEn: 'GPT-4o (High-Precision Vision)',
-  },
-];
-
-const DEFAULT_GEMINI_MODEL = 'gemini-2.5-flash';
-const FALLBACK_GEMINI_MODEL = 'gemini-2.0-flash';
-const DEFAULT_OPENAI_MODEL = 'gpt-4o-mini';
-
-const STORAGE_KEY_PROVIDER = 'ytc_user_ai_provider';
-const STORAGE_KEY_API_KEY = 'ytc_user_ai_key';
-const STORAGE_KEY_MODEL = 'ytc_user_ai_model';
-
-function normalizeGeminiModel(rawModel?: string | null): string {
-  if (!rawModel || rawModel.includes('1.5')) {
-    return DEFAULT_GEMINI_MODEL;
-  }
-  return rawModel;
-}
-
-export function getUserAIConfig(): UserAIConfig {
-  if (typeof localStorage === 'undefined') {
-    return { provider: 'offline', apiKey: '', model: DEFAULT_GEMINI_MODEL };
-  }
-  const apiKey = (localStorage.getItem(STORAGE_KEY_API_KEY) || '').trim();
-  const savedProvider = localStorage.getItem(STORAGE_KEY_PROVIDER) as AIProvider | null;
-  const savedModel = localStorage.getItem(STORAGE_KEY_MODEL);
-
-  const provider: AIProvider =
-    savedProvider === 'gemini' || savedProvider === 'openai' || savedProvider === 'offline'
-      ? savedProvider
-      : apiKey
-      ? 'gemini'
-      : 'offline';
-
-  const model =
-    provider === 'openai'
-      ? savedModel || DEFAULT_OPENAI_MODEL
-      : normalizeGeminiModel(savedModel);
-
-  return { provider, apiKey, model };
-}
-
-export function saveUserAIConfig(config: UserAIConfig): void {
-  if (typeof localStorage === 'undefined') return;
-  localStorage.setItem(STORAGE_KEY_PROVIDER, config.provider);
-  localStorage.setItem(STORAGE_KEY_API_KEY, config.apiKey.trim());
-  if (config.model) {
-    localStorage.setItem(STORAGE_KEY_MODEL, config.model.trim());
-  }
-}
-
-export function clearUserAIConfig(): void {
-  if (typeof localStorage === 'undefined') return;
-  localStorage.removeItem(STORAGE_KEY_PROVIDER);
-  localStorage.removeItem(STORAGE_KEY_API_KEY);
-  localStorage.removeItem(STORAGE_KEY_MODEL);
-}
 
 export function fileToBase64(file: File): Promise<{ base64: string; mimeType: string }> {
   return new Promise((resolve, reject) => {
@@ -140,148 +47,6 @@ export function fileToBase64(file: File): Promise<{ base64: string; mimeType: st
   });
 }
 
-interface GeminiInlinePart {
-  text?: string;
-  inline_data?: {
-    mime_type: string;
-    data: string;
-  };
-}
-
-interface GeminiApiResponse {
-  candidates?: Array<{
-    content?: {
-      parts?: Array<{ text?: string }>;
-    };
-  }>;
-  error?: { message?: string };
-}
-
-interface OpenAIApiResponse {
-  choices?: Array<{
-    message?: { content?: string };
-  }>;
-  error?: { message?: string };
-}
-
-async function callGeminiEndpoint(
-  model: string,
-  apiKey: string,
-  parts: GeminiInlinePart[],
-  jsonMode: boolean,
-  temperature: number = 0.2
-): Promise<{ ok: boolean; status: number; text?: string; errorMessage?: string }> {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey.trim())}`;
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts }],
-      generationConfig: jsonMode
-        ? { response_mime_type: 'application/json', temperature }
-        : { temperature },
-    }),
-  });
-
-  if (!res.ok) {
-    const errJson = (await res.json().catch(() => ({}))) as GeminiApiResponse;
-    return {
-      ok: false,
-      status: res.status,
-      errorMessage: errJson.error?.message || `HTTP ${res.status}`,
-    };
-  }
-
-  const json = (await res.json()) as GeminiApiResponse;
-  const text = json.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!text) {
-    return { ok: false, status: res.status, errorMessage: 'Empty response from Gemini API' };
-  }
-  return { ok: true, status: res.status, text };
-}
-
-export async function testUserAIKey(
-  provider: AIProvider,
-  apiKey: string,
-  model?: string
-): Promise<{ success: boolean; message: string }> {
-  if (provider === 'offline') {
-    return {
-      success: true,
-      message: `Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn luôn hoạt động miễn phí, không cần API key.`,
-    };
-  }
-
-  if (!apiKey.trim()) {
-    return { success: false, message: 'Vui lòng nhập API Key.' };
-  }
-
-  try {
-    if (provider === 'gemini') {
-      const targetModel = normalizeGeminiModel(model);
-      let attempt = await callGeminiEndpoint(
-        targetModel,
-        apiKey,
-        [{ text: 'Respond strictly with JSON: {"status":"OK"}' }],
-        true,
-        0
-      );
-
-      if (!attempt.ok && attempt.status === 404 && targetModel !== FALLBACK_GEMINI_MODEL) {
-        attempt = await callGeminiEndpoint(
-          FALLBACK_GEMINI_MODEL,
-          apiKey,
-          [{ text: 'Respond strictly with JSON: {"status":"OK"}' }],
-          true,
-          0
-        );
-      }
-
-      if (!attempt.ok) {
-        return {
-          success: false,
-          message: `Lỗi kết nối Gemini (${targetModel}): ${attempt.errorMessage}`,
-        };
-      }
-      return {
-        success: true,
-        message: `Kết nối Google Gemini (${targetModel}) thành công! API Key hợp lệ.`,
-      };
-    }
-
-    if (provider === 'openai') {
-      const targetModel = model || DEFAULT_OPENAI_MODEL;
-      const res = await fetch('https://api.openai.com/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${apiKey.trim()}`,
-        },
-        body: JSON.stringify({
-          model: targetModel,
-          messages: [{ role: 'user', content: 'Say OK' }],
-          max_tokens: 5,
-        }),
-      });
-
-      if (!res.ok) {
-        const errJson = (await res.json().catch(() => ({}))) as OpenAIApiResponse;
-        const errMsg = errJson.error?.message || `HTTP ${res.status}`;
-        return { success: false, message: `Lỗi kết nối OpenAI (${targetModel}): ${errMsg}` };
-      }
-      return {
-        success: true,
-        message: `Kết nối OpenAI (${targetModel}) thành công! API Key hợp lệ.`,
-      };
-    }
-
-    return { success: false, message: 'Nhà cung cấp không xác định.' };
-  } catch (err: unknown) {
-    const msg = err instanceof Error ? err.message : String(err);
-    return { success: false, message: `Lỗi mạng hoặc CORS: ${msg}` };
-  }
-}
-
 function stripJsonCodeFence(raw: string): string {
   const trimmed = raw.trim();
   if (trimmed.startsWith('```')) {
@@ -291,29 +56,6 @@ function stripJsonCodeFence(raw: string): string {
       .trim();
   }
   return trimmed;
-}
-
-const BANNED_CHEMICAL_TERMS = [
-  'paraquat',
-  '2,4-d',
-  'chlorpyrifos',
-  'glyphosate',
-  'fipronil',
-  'carbofuran',
-  'monocrotophos',
-  'methamidophos',
-  'endosulfan',
-  'cypermethrin',
-  'imidacloprid',
-  'abamectin',
-  'carbendazim',
-  'mancozeb',
-  'chlorothalonil',
-];
-
-function hasBannedChemical(text: string): boolean {
-  const lower = text.toLowerCase();
-  return BANNED_CHEMICAL_TERMS.some((term) => lower.includes(term));
 }
 
 function sanitizeH15Prescription(
@@ -866,9 +608,11 @@ export async function diagnoseWithUserAI(params: {
     }
   }
 
-  // 3a. User Gemini BYOK
-  if (config.provider === 'gemini' && config.apiKey) {
-    const targetModel = normalizeGeminiModel(config.model);
+  if (config.provider !== 'offline' && config.apiKey) {
+    const name = config.provider === 'gemini' ? 'Gemini' : 'OpenAI';
+    const fallbackNote = isEn
+      ? `Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
+      : `Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
     try {
       const prompt = buildVisionPrompt({
         plantName: params.plantName,
@@ -883,124 +627,18 @@ export async function diagnoseWithUserAI(params: {
         evidencePack: baselineDiagnosis.evidence_pack,
         lang,
       });
-
-      const parts: GeminiInlinePart[] = [{ text: prompt }];
-      for (const img of encodedImages) {
-        parts.push({
-          inline_data: {
-            mime_type: img.mimeType,
-            data: img.base64,
-          },
-        });
-      }
-
-      let attempt = await callGeminiEndpoint(targetModel, config.apiKey, parts, true, 0.2);
-      if (!attempt.ok && attempt.status === 404 && targetModel !== FALLBACK_GEMINI_MODEL) {
-        attempt = await callGeminiEndpoint(
-          FALLBACK_GEMINI_MODEL,
-          config.apiKey,
-          parts,
-          true,
-          0.2
-        );
-      }
-
-      if (attempt.ok && attempt.text) {
-        const diagnosis = sanitizeDiagnosisFromAI(
-          attempt.text,
-          baselineDiagnosis,
-          lang,
-          'byok'
-        );
+      const res = await callUserAI(config, { prompt, images: encodedImages, json: true, effort: 'low' });
+      if (res.ok) {
         return {
           success: true,
-          diagnosis,
-          usedProvider: 'user_gemini',
+          diagnosis: sanitizeDiagnosisFromAI(res.text, baselineDiagnosis, lang, 'byok'),
+          usedProvider: config.provider === 'gemini' ? 'user_gemini' : 'user_openai',
         };
       }
-      providerError = isEn
-        ? `Gemini (${targetModel}) could not complete scan (${attempt.errorMessage || 'unknown error'}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
-        : `Gemini (${targetModel}) không phản hồi (${attempt.errorMessage || 'lỗi kết nối'}). Hệ thống đã tự động chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
+      providerError = `${name} (${config.model}): ${aiErrorText(res.error)} ${fallbackNote}`;
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : String(err);
-      providerError = isEn
-        ? `Gemini error (${msg}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
-        : `Lỗi xử lý Gemini (${msg}). Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
-    }
-  }
-
-  // 3b. User OpenAI BYOK
-  if (config.provider === 'openai' && config.apiKey) {
-    const targetModel = config.model || DEFAULT_OPENAI_MODEL;
-    try {
-      const prompt = buildVisionPrompt({
-        plantName: params.plantName,
-        region,
-        affectedParts: params.affectedParts,
-        symptoms: params.symptoms,
-        description: params.description,
-        wateringHabit: params.wateringHabit,
-        sunlightLevel: params.sunlightLevel,
-        growingSpace: params.growingSpace,
-        imageCount: encodedImages.length,
-        evidencePack: baselineDiagnosis.evidence_pack,
-        lang,
-      });
-
-      const contentParts: Array<
-        | { type: 'text'; text: string }
-        | { type: 'image_url'; image_url: { url: string } }
-      > = [{ type: 'text', text: prompt }];
-
-      for (const img of encodedImages) {
-        contentParts.push({
-          type: 'image_url',
-          image_url: { url: `data:${img.mimeType};base64,${img.base64}` },
-        });
-      }
-
-      const res = await fetch('https://api.openai.com/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${config.apiKey}`,
-        },
-        body: JSON.stringify({
-          model: targetModel,
-          messages: [{ role: 'user', content: contentParts }],
-          response_format: { type: 'json_object' },
-          temperature: 0.2,
-        }),
-      });
-
-      if (res.ok) {
-        const json = (await res.json()) as OpenAIApiResponse;
-        const textResponse = json.choices?.[0]?.message?.content;
-        if (textResponse) {
-          const diagnosis = sanitizeDiagnosisFromAI(
-            textResponse,
-            baselineDiagnosis,
-            lang,
-            'byok'
-          );
-          return {
-            success: true,
-            diagnosis,
-            usedProvider: 'user_openai',
-          };
-        }
-      } else {
-        const errJson = (await res.json().catch(() => ({}))) as OpenAIApiResponse;
-        const errMsg = errJson.error?.message || `HTTP ${res.status}`;
-        providerError = isEn
-          ? `OpenAI (${targetModel}) returned an error (${errMsg}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
-          : `OpenAI (${targetModel}) báo lỗi (${errMsg}). Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
-      }
-    } catch (err: unknown) {
-      const msg = err instanceof Error ? err.message : String(err);
-      providerError = isEn
-        ? `OpenAI network error (${msg}). Switched cleanly to the Built-in ${PLANT_DISEASES.length}-Disease Engine.`
-        : `Lỗi mạng OpenAI (${msg}). Đã chuyển sang Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn.`;
+      providerError = `${name} (${config.model}): ${msg}. ${fallbackNote}`;
     }
   }
 
@@ -1039,58 +677,11 @@ export async function askFollowUpPlantDoctor(params: {
 Rules: Keep reply concise (3-5 sentences), practical for urban container gardeners in Vietnam, strictly 100% H15 organic (never recommend toxic synthetic pesticides), and respond in ${getPromptOutputLanguage(params.lang)}.
 Gardener question: ${params.question}`;
 
-  if (config.provider === 'gemini' && config.apiKey) {
-    const targetModel = normalizeGeminiModel(config.model);
-    try {
-      let attempt = await callGeminiEndpoint(
-        targetModel,
-        config.apiKey,
-        [{ text: contextBlock }],
-        false,
-        0.3
-      );
-      if (!attempt.ok && attempt.status === 404 && targetModel !== FALLBACK_GEMINI_MODEL) {
-        attempt = await callGeminiEndpoint(
-          FALLBACK_GEMINI_MODEL,
-          config.apiKey,
-          [{ text: contextBlock }],
-          false,
-          0.3
-        );
-      }
-      if (attempt.ok && attempt.text) {
-        return { answer: attempt.text.trim(), usedProvider: 'user_gemini' };
-      }
-    } catch {
-      // Fall back cleanly to offline Q&A
-    }
-  }
-
-  if (config.provider === 'openai' && config.apiKey) {
-    const targetModel = config.model || DEFAULT_OPENAI_MODEL;
-    try {
-      const res = await fetch('https://api.openai.com/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${config.apiKey}`,
-        },
-        body: JSON.stringify({
-          model: targetModel,
-          messages: [{ role: 'user', content: contextBlock }],
-          temperature: 0.3,
-          max_tokens: 350,
-        }),
-      });
-      if (res.ok) {
-        const json = (await res.json()) as OpenAIApiResponse;
-        const text = json.choices?.[0]?.message?.content;
-        if (text) {
-          return { answer: text.trim(), usedProvider: 'user_openai' };
-        }
-      }
-    } catch {
-      // Fall back cleanly to offline Q&A
+  if (config.provider !== 'offline' && config.apiKey) {
+    const res = await callUserAI(config, { prompt: contextBlock, effort: 'low' });
+    // Lỗi thì trả lời bằng bộ hỏi đáp có sẵn
+    if (res.ok) {
+      return { answer: res.text, usedProvider: config.provider === 'gemini' ? 'user_gemini' : 'user_openai' };
     }
   }
 

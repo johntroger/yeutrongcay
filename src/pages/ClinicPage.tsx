@@ -48,9 +48,9 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
         titleVi: `Phòng Khám AI — Bác Sĩ Cây Trồng Đô Thị (${PLANT_DISEASES.length}+ Bệnh) | Yêu Trồng Cây`,
         titleEn: `AI Plant Clinic Studio — ${PLANT_DISEASES.length}+ Disease Diagnostics | Yeu Trong Cay`,
         descVi:
-          `Chẩn đoán miễn phí ${PLANT_DISEASES.length}+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Cloudflare / Gemini 2.5), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.`,
+          `Chẩn đoán miễn phí ${PLANT_DISEASES.length}+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Cloudflare / Gemini), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.`,
         descEn:
-          `Free instant urban plant diagnostics across ${PLANT_DISEASES.length}+ diseases with optional Cloudflare / Gemini 2.5 multi-photo Vision AI, differential diagnosis, and H15 organic protocols.`,
+          `Free instant urban plant diagnostics across ${PLANT_DISEASES.length}+ diseases with optional Cloudflare / Gemini multi-photo Vision AI, differential diagnosis, and H15 organic protocols.`,
         crumbVi: 'Phòng Khám AI',
         crumbEn: 'AI Clinic Studio',
         canonical: `https://yeutrongcay.com${CLINIC_TAB_PATHS.studio}`,
@@ -98,7 +98,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
         ? [
             {
               q: 'Do I need an API key to use the Urban Plant Doctor Clinic?',
-              a: `No. Our built-in ${PLANT_DISEASES.length}-disorder agronomic engine works 100% free and instantaneously with no API key required. If you want Vision AI to inspect up to 3 leaf photos directly, you can optionally connect your own free Google Gemini 2.5 Flash key.`,
+              a: `No. Our built-in ${PLANT_DISEASES.length}-disorder agronomic engine works 100% free and instantaneously with no API key required. If you want Vision AI to inspect up to 3 leaf photos directly, you can optionally connect your own free Google Gemini key.`,
             },
             {
               q: 'Are the recommended remedies safe for edible herbs and balcony fruit trees?',
@@ -116,7 +116,7 @@ export const ClinicPage: React.FC<ClinicPageProps> = ({ currentUser, initialTab 
         : [
             {
               q: 'Tôi có cần API Key mới khám được bệnh cây không?',
-              a: `Không bắt buộc. Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn chạy hoàn toàn miễn phí ngay lập tức. Nếu muốn AI Thị Giác đọc trực tiếp tối đa 3 ảnh chụp lá/gốc, bạn có thể tùy chọn gắn Google Gemini 2.5 Flash Key miễn phí của cá nhân.`,
+              a: `Không bắt buộc. Động cơ Nông học ${PLANT_DISEASES.length} bệnh tích hợp sẵn chạy hoàn toàn miễn phí ngay lập tức. Nếu muốn AI Thị Giác đọc trực tiếp tối đa 3 ảnh chụp lá/gốc, bạn có thể tùy chọn gắn Google Gemini Key miễn phí của cá nhân.`,
             },
             {
               q: 'Phác đồ điều trị có an toàn cho rau thơm, cây ăn quả ban công không?',

@@ -10,6 +10,7 @@ import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 type CropId = SupplyPreset['id'] | 'own';
@@ -41,6 +42,19 @@ export const SupplyDemandPage: React.FC = () => {
     setSupply(SUPPLY_PRESETS.find((p) => p.id === id)?.supplyPct ?? 20);
   };
 
+  const facts = pageFacts([
+    fact(F.crop(), farm ? L(farm.name) : F.other()),
+    priceNow > 0 && fact(tx({ vi: 'Giá hôm nay (đồng/kg)', en: 'Price today (VND/kg)', zh: '今日价格（越南盾/公斤）' }), num(priceNow), price !== null ? true : market ? undefined : false),
+    costNow > 0 && fact(F.breakEven(), num(costNow), cost !== null),
+    fact(tx({ vi: 'Giả định nguồn cung lúc thu hoạch thay đổi', en: 'Assumed change in supply at harvest', zh: '假设收获时供应变化' }), signedPct(supply)),
+    fact(tx({ vi: 'Giả định sức mua lúc thu hoạch thay đổi', en: 'Assumed change in demand at harvest', zh: '假设收获时需求变化' }), signedPct(demand)),
+    fact(tx({ vi: 'Giá nhạy với nguồn cung', en: 'How strongly price reacts to supply', zh: '价格对供应的敏感度' }), `${L(SENSITIVITY_LABELS[level].name)}. ${L(SENSITIVITY_LABELS[level].note)}`),
+    future > 0 && fact(tx({ vi: 'Giá có thể còn theo giả định trên', en: 'Possible price under these assumptions', zh: '按上述假设的可能价格' }), `${num(future)} ${perKg()} (${signedPct((future / priceNow - 1) * 100)})`),
+    limit !== null && fact(tx({ vi: 'Nguồn cung tăng quá mức này thì giá dưới hòa vốn', en: 'Price falls below break-even once supply grows by more than', zh: '供应增幅超过此值时价格低于保本价' }), signedPct(limit)),
+    preset && fact(tx({ vi: 'Vì sao chọn mức nguồn cung mẫu', en: 'Why this sample supply change', zh: '供应参考值的依据' }), L(preset.note)),
+    ...PEPPER_STORY.map((r) => fact(tx({ vi: `Hồ tiêu ${L(r.when)}`, en: `Black pepper ${L(r.when)}`, zh: `胡椒 ${L(r.when)}` }), `${L(r.what)}, ${num(r.area)} ha, ${L(r.price)} ${perKg()}`)),
+  ]);
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -53,6 +67,7 @@ export const SupplyDemandPage: React.FC = () => {
         zh: '看到价格好，大家都去种。等自己收获时，价格还剩多少？',
       })}
       faqs={SUPPLY_FAQS}
+      facts={facts}
     >
       <Section id="thu-gia" title={tx({ vi: 'Giá có thể còn bao nhiêu lúc thu hoạch?', en: 'What might the price be at harvest?', zh: '收获时价格可能是多少？' })}>
         <Segmented<CropId>

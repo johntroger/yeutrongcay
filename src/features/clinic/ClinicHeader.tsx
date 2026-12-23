@@ -111,8 +111,8 @@ export const ClinicHeader: React.FC<ClinicHeaderProps> = ({
               </div>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
                 {isEn
-                  ? `Instant free diagnosis across ${diseaseCount} urban plant disorders, optional multi-photo Vision AI (Gemini 2.5), H15 dosage calculator, and 14-day recovery tracking.`
-                  : `Chẩn đoán miễn phí ngay lập tức ${diseaseCount} bệnh cây ban công phổ biến, hỗ trợ AI Thị Giác đa góc (Gemini 2.5), máy tính pha chế phẩm hữu cơ H15 và Sổ theo dõi 14 ngày.`}
+                  ? `Instant free diagnosis across ${diseaseCount} urban plant disorders, optional multi-photo Vision AI (Gemini), H15 dosage calculator, and 14-day recovery tracking.`
+                  : `Chẩn đoán miễn phí ngay lập tức ${diseaseCount} bệnh cây ban công phổ biến, hỗ trợ AI Thị Giác đa góc (Gemini), máy tính pha chế phẩm hữu cơ H15 và Sổ theo dõi 14 ngày.`}
               </p>
             </div>
           </div>

@@ -8,6 +8,7 @@ import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, SourceLinks, outcome, signedMillions, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 type CropId = CropPreset['id'] | 'own';
@@ -83,6 +84,22 @@ export const BreakEvenPage: React.FC = () => {
     ...(preset?.pastPrices ?? []).map((p) => ({ label: L(p.label), price: p.price })),
   ];
 
+  const facts = pageFacts([
+    fact(F.crop(), preset ? L(preset.name) : F.other()),
+    preset && fact(tx({ vi: 'Diện tích (ha)', en: 'Area (hectares)', zh: '面积（公顷）' }), String(ha), area !== '1'),
+    fact(F.cost(), num(costNow), mode === 'items' || cost !== null),
+    ...(mode === 'items' ? COST_ITEMS.filter((c) => items[c.id]).map((c) => fact(L(c.name), num(items[c.id]), true)) : []),
+    fact(F.harvest(), num(kgNow), kg !== null),
+    fact(F.price(), num(priceNow), price !== null ? true : market ? undefined : false),
+    preset && price === null && fact(tx({ vi: 'Giá bán lấy từ', en: 'Selling price taken from', zh: '售价来源' }), L(preset.priceNote)),
+    res && fact(F.breakEven(), num(res.price)),
+    res && fact(tx({ vi: 'Kết quả với số trên', en: 'Result with these figures', zh: '按以上数字的结果' }), outcome(res.profit)),
+    res && fact(tx({ vi: 'Sản lượng tăng 20%, giá giảm 40%', en: 'Harvest up 20%, price down 40%', zh: '产量增20%，价格跌40%' }), outcome(profitAt(costNow, kgNow, priceNow, 20, -40))),
+    res && fact(tx({ vi: 'Sản lượng giảm 40%, giá tăng 40%', en: 'Harvest down 40%, price up 40%', zh: '产量减40%，价格涨40%' }), outcome(profitAt(costNow, kgNow, priceNow, -40, 40))),
+    ...(res ? tests.map((r) => fact(r.label, `${num(r.price)} ${perKg()}, ${outcome(kgNow * r.price - costNow)}`)) : []),
+    preset && fact(F.about(), L(preset.note)),
+  ]);
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -95,6 +112,7 @@ export const BreakEvenPage: React.FC = () => {
         zh: '卖到多少钱才不亏？种植前先算清楚，再试试丰收却跌价的情形。',
       })}
       faqs={BREAKEVEN_FAQS}
+      facts={facts}
     >
       <Section id="tinh" title={tx({ vi: 'Vụ này bán bao nhiêu thì hòa vốn?', en: 'What is your break-even price?', zh: '这一季卖多少才保本？' })}>
         <Segmented<CropId>

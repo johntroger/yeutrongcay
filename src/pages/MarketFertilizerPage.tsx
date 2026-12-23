@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   FERTILIZER_FAQS,
   FERTILIZER_OUTLOOK,
@@ -17,6 +17,7 @@ import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useWorldPrices } from '../features/market/useMarketPrices.ts';
 import { CARD, L, MUTED, Section, Segmented, toInputDate } from '../features/calendar/shared.tsx';
 import type { L10n } from '../data/cropCalendar.ts';
+import { fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 const dong = () => tx({ vi: 'đồng', en: 'VND', zh: '越南盾' });
@@ -68,7 +69,10 @@ const BagInput: React.FC<{ value: string; onChange: (v: string) => void }> = ({ 
 const pctText = (n: number) => `${n > 0 ? '+' : n < 0 ? '-' : ''}${Math.abs(Math.round(n))}%`;
 const Hint: React.FC<{ children: React.ReactNode }> = ({ children }) => <p className={`text-base ${MUTED}`}>{children}</p>;
 
-const SingleCheck: React.FC = () => {
+type OnCheck = (line: string) => void;
+const quoteText = (quote: number, bag: string) => tx({ vi: `${num(quote)} đồng/bao ${bag} kg`, en: `${num(quote)} VND per ${bag} kg bag`, zh: `${num(quote)}越南盾/${bag}公斤袋` });
+
+const SingleCheck: React.FC<{ onCheck: OnCheck }> = ({ onCheck }) => {
   const [id, setId] = useState<string>(FERTILIZER_REFS[0].id);
   const [quote, setQuote] = useState(0);
   const [bag, setBag] = useState('50');
@@ -76,6 +80,8 @@ const SingleCheck: React.FC = () => {
   const kg = Number(bag);
   const ok = quote >= 1000 && kg >= 1 && kg <= 1000;
   const res = ok ? compareQuote(quote, kg, ref) : null;
+  const line = res ? `${fact(tx({ vi: `Giá đại lý báo cho ${L(ref.name)}`, en: `Dealer quote for ${L(ref.name)}`, zh: `${L(ref.name)}的经销商报价` }), quoteText(quote, bag), true)}. ${L(VERDICT[res.verdict].label)} (${pctText(res.pct)})` : '';
+  useEffect(() => onCheck(line), [line, onCheck]);
   return (
     <>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
@@ -125,7 +131,7 @@ const SingleCheck: React.FC = () => {
 
 const FORMULAS = ['16-16-8', '20-20-15', '15-15-15'] as const;
 
-const NpkCheck: React.FC = () => {
+const NpkCheck: React.FC<{ onCheck: OnCheck }> = ({ onCheck }) => {
   const [formula, setFormula] = useState<string>(FORMULAS[0]);
   const [own, setOwn] = useState(['', '', '']);
   const [quote, setQuote] = useState(0);
@@ -136,6 +142,11 @@ const NpkCheck: React.FC = () => {
   const ok = npk.every((n) => n >= 0 && n <= 60) && sum > 0 && sum <= 70 && kg >= 1 && kg <= 1000;
   const b = ok ? blendCost(npk, kg, PER_KG) : null;
   const gap = b && quote >= 1000 ? quote - b.cost : null;
+  const line =
+    b && gap !== null
+      ? `${fact(tx({ vi: `Giá đại lý báo cho NPK ${npk.join('-')}`, en: `Dealer quote for NPK ${npk.join('-')}`, zh: `NPK ${npk.join('-')}的经销商报价` }), quoteText(quote, bag), true)}. ${fact(tx({ vi: 'Giá trị đạm, lân, kali trong bao', en: 'Value of the N, P and K in the bag', zh: '袋中氮磷钾的价值' }), quoteText(b.cost, bag))}`
+      : '';
+  useEffect(() => onCheck(line), [line, onCheck]);
   const kgText = (n: number) => n.toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }), { maximumFractionDigits: 1 });
   return (
     <>
@@ -206,6 +217,7 @@ const NpkCheck: React.FC = () => {
 export const MarketFertilizerPage: React.FC = () => {
   const { data, failed, retry } = useWorldPrices();
   const [kind, setKind] = useState<'single' | 'npk'>('single');
+  const [check, setCheck] = useState('');
   const age = daysApart(FERTILIZER_REF_DATE, toInputDate(new Date()));
   const sourceLink = <ExtLink href={FERTILIZER_REF_SOURCE.url}>{L(FERTILIZER_REF_SOURCE.name)}</ExtLink>;
 
@@ -214,6 +226,10 @@ export const MarketFertilizerPage: React.FC = () => {
       page="fertilizer"
       seo={FERTILIZER_SEO}
       faqs={FERTILIZER_FAQS}
+      facts={pageFacts([
+        check || tx({ vi: 'Chưa nhập giá đại lý báo', en: 'No dealer quote entered yet', zh: '尚未输入经销商报价' }),
+        tx({ vi: 'Bảng giá phân bón trong nước và thế giới. Số liệu nằm ở các nhóm bên dưới.', en: 'Fertilizer prices in Vietnam and worldwide. The figures are in the groups below.', zh: '越南国内与国际化肥价格，数字见下方各部分。' }),
+      ])}
       title={tx({ vi: 'Giá phân bón', en: 'Fertilizer prices', zh: '化肥价格' })}
       intro={tx({
         vi: 'Đại lý báo giá có đắt không, và giá phân đang lên hay xuống? So thử trước khi mua cho cả vụ.',
@@ -236,7 +252,7 @@ export const MarketFertilizerPage: React.FC = () => {
           />
         }
       >
-        <div className={`${CARD} grid gap-6 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-8`}>{kind === 'single' ? <SingleCheck /> : <NpkCheck />}</div>
+        <div className={`${CARD} grid gap-6 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-8`}>{kind === 'single' ? <SingleCheck onCheck={setCheck} /> : <NpkCheck onCheck={setCheck} />}</div>
       </Section>
 
       <Section

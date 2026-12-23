@@ -5,11 +5,12 @@ import { SIM_PATHS } from '../data/simulationMenu.ts';
 import { CALENDAR_SOURCE, DIVERSIFY_FAQS, DIVERSIFY_SEO, EVIDENCE, HARVEST_CALENDAR, SECOND_CROP_TIPS, STAGGER_SAMPLE as S } from '../data/diversifyContent.ts';
 import { averageSummary, toneOf } from '../engines/simulation/breakEven.ts';
 import { FAIL_STEPS, STAGGER_SHARES, failLimit, mixProfit, staggerGain, type CropPlan } from '../engines/simulation/diversify.ts';
-import { MarketPage, SIM_NAV } from '../features/market/shared.tsx';
+import { MarketPage, SIM_NAV, num, perKg } from '../features/market/shared.tsx';
 import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, money, outcome, signedMillions } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 type CropId = CropPreset['id'];
@@ -64,6 +65,21 @@ export const DiversifyPage: React.FC = () => {
   const gain = staggerGain(kg, mainPrice, offPrice, offShare, fail);
   const limit = failLimit(mainPrice, offPrice);
 
+  const mixNames = [nameA, tx({ vi: `${100 - share}% ${nameA} và ${share}% ${nameB}`, en: `${100 - share}% ${nameA} and ${share}% ${nameB}`, zh: `${100 - share}%${nameA}加${share}%${nameB}` }), nameB];
+  const perHa = tx({ vi: 'chi phí, sản lượng, giá mẫu cho 1 ha', en: 'sample cost, harvest and price per hectare', zh: '每公顷参考成本、产量、价格' });
+  const facts = pageFacts([
+    ...[{ n: nameA, p: planA }, { n: nameB, p: planB }].map(({ n, p }) => fact(`${n}, ${perHa}`, `${money(p.cost)}, ${num(p.kg)} kg, ${num(p.price)} ${perKg()}`)),
+    fact(tx({ vi: 'Giả định khi rớt giá thì giảm', en: 'Assumed fall when a price drops', zh: '假设跌价幅度' }), pct(drop)),
+    ...(ready ? rows.map((r) => fact(tx({ vi: `${r.label}, lãi lỗ trên 1 ha`, en: `${r.label}, result per hectare`, zh: `${r.label}，每公顷盈亏` }), [0, share, 100].map((s, i) => `${mixNames[i]}: ${outcome(mixProfit(planA, planB, s, r.a, r.b))}`).join('; '))) : []),
+    fact(tx({ vi: 'Rải vụ, sản lượng cả năm (kg)', en: 'Spreading the harvest, yearly harvest (kg)', zh: '错峰上市，全年产量（公斤）' }), num(kg), kg !== S.kg),
+    fact(tx({ vi: 'Rải vụ, giá chính vụ (đồng/kg)', en: 'Spreading the harvest, main-season price (VND/kg)', zh: '错峰上市，主产季价格（越南盾/公斤）' }), num(mainPrice), mainPrice !== S.mainPrice),
+    fact(tx({ vi: 'Rải vụ, giá trái vụ (đồng/kg)', en: 'Spreading the harvest, off-season price (VND/kg)', zh: '错峰上市，反季节价格（越南盾/公斤）' }), num(offPrice), offPrice !== S.offPrice),
+    fact(tx({ vi: 'Giả định phần để sang trái vụ và phần trái vụ bị mất', en: 'Assumed share moved off-season and share of it that fails', zh: '假设放到反季节的比例及其损失比例' }), `${pct(offShare)}, ${pct(fail)}`),
+    allMain > 0 && offPrice > 0 && fact(tx({ vi: 'Tiền bán thay đổi so với bán hết chính vụ, chưa trừ chi phí thêm (triệu đồng)', en: 'Change in sales against selling all in season, before extra costs (million VND)', zh: '与全部主产季出售相比的销售额变化，未扣额外成本（百万越南盾）' }), signedMillions(gain)),
+    fact(F.about(), L(S.note)),
+    ...EVIDENCE.map((e) => fact(L(e.title), L(e.text))),
+  ]);
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -76,6 +92,7 @@ export const DiversifyPage: React.FC = () => {
         zh: '不要让全年收入只靠一种作物、一次销售。',
       })}
       faqs={DIVERSIFY_FAQS}
+      facts={facts}
     >
       <Section id="hai-cay" title={tx({ vi: 'Trồng một cây hay chia đất cho hai cây?', en: 'One crop, or split the land between two?', zh: '种一种，还是把地分给两种？' })}>
         <div className={`${CARD} grid gap-6 p-5 sm:p-7 lg:grid-cols-2 lg:gap-10`}>

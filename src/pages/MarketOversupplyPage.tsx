@@ -8,6 +8,8 @@ import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { BTN_SECONDARY, CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
 import type { L10n } from '../data/cropCalendar.ts';
 import { useSEO } from '../utils/useSEO.ts';
+import { DeepReport } from '../features/report/DeepReport.tsx';
+import { fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 const TREND: Record<Trend, { icon: typeof Minus; label: L10n; note: L10n }> = {
@@ -96,8 +98,8 @@ const Signals: React.FC<{ data: MarketData }> = ({ data }) => {
   );
 };
 
-const SelfCheck: React.FC = () => {
-  const [answers, setAnswers] = useState<Record<string, 'yes' | 'no'>>({});
+type Answers = Record<string, 'yes' | 'no'>;
+const SelfCheck: React.FC<{ answers: Answers; setAnswers: React.Dispatch<React.SetStateAction<Answers>> }> = ({ answers, setAnswers }) => {
   const answered = Object.keys(answers).length;
   const yes = RISK_QUESTIONS.filter((q) => answers[q.id] === 'yes');
   const complete = answered === RISK_QUESTIONS.length;
@@ -179,6 +181,7 @@ const SelfCheck: React.FC = () => {
 
 export const MarketOversupplyPage: React.FC = () => {
   const { data, failed, retry } = useMarketPrices();
+  const [answers, setAnswers] = useState<Answers>({});
   const { hash } = useLocation();
   const title = L(OVERSUPPLY_SEO.title);
   const description = L(OVERSUPPLY_SEO.description);
@@ -192,12 +195,18 @@ export const MarketOversupplyPage: React.FC = () => {
     return () => clearTimeout(timer);
   }, [hash]);
 
+  const heading = tx({ vi: 'Cây nào đang dễ thừa hàng?', en: 'Which crops are at risk of a glut?', zh: '哪些作物容易过剩？' });
+  const facts = pageFacts([
+    ...RISK_QUESTIONS.filter((q) => answers[q.id]).map((q) => fact(L(q.q), answers[q.id] === 'yes' ? tx({ vi: 'Có', en: 'Yes', zh: '是' }) : tx({ vi: 'Không', en: 'No', zh: '否' }))),
+    fact(tx({ vi: 'Tự kiểm tra trước khi trồng', en: 'Self-check before planting', zh: '种植前自查' }), tx({ vi: `đã trả lời ${Object.keys(answers).length} trên 7 câu, mỗi câu Có là một dấu hiệu dư cung`, en: `${Object.keys(answers).length} of 7 answered, each Yes is one sign of oversupply`, zh: `已回答${Object.keys(answers).length}/7题，每个“是”为一项过剩迹象` })),
+  ]);
+
   return (
     <div className="min-h-screen bg-cream-100 transition-colors dark:bg-charcoal-900">
       <div className="mx-auto w-full max-w-[1280px] space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8">
         <MarketHeader
           page="oversupply"
-          title={tx({ vi: 'Cây nào đang dễ thừa hàng?', en: 'Which crops are at risk of a glut?', zh: '哪些作物容易过剩？' })}
+          title={heading}
           intro={tx({
             vi: 'Giá cao kéo nhiều người cùng trồng một cây. Vài năm sau cùng thu hoạch thì hàng thừa và giá rớt. Trang này giúp bạn nhận ra dấu hiệu đó trước khi xuống giống.',
             en: 'High prices push many farms into the same crop. When everyone harvests a few years later, there is too much and prices drop. This page helps you spot the signs before you plant.',
@@ -222,7 +231,7 @@ export const MarketOversupplyPage: React.FC = () => {
           title={tx({ vi: 'Tự kiểm tra trước khi trồng', en: 'Check yourself before planting', zh: '种植前自查' })}
           intro={tx({ vi: 'Nghĩ tới một cây bạn định trồng rồi trả lời 7 câu.', en: 'Think of one crop you plan to grow and answer 7 questions.', zh: '想好一种打算种的作物，回答7个问题。' })}
         >
-          <SelfCheck />
+          <SelfCheck answers={answers} setAnswers={setAnswers} />
         </Section>
 
         <Section
@@ -256,6 +265,7 @@ export const MarketOversupplyPage: React.FC = () => {
             ))}
           </div>
         </Section>
+        <DeepReport topic={heading} facts={facts} />
       </div>
     </div>
   );
