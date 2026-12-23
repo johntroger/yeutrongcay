@@ -7,6 +7,7 @@
  */
 
 import type {
+  GardenCareLog,
   GardenPlant,
   GardenType,
   PlantDiaryEntry,
@@ -22,6 +23,7 @@ import {
   evaluatePlantSeasonality
 } from '../../utils/gardenSeasonalIntegration.ts';
 import { tx } from '../../utils/localeUtils.ts';
+import { addDays, dayKey, daysBetween, toDayKey } from '../../utils/dayKey.ts';
 
 export type GardenZoneId =
   | 'balcony_sunny'
@@ -34,10 +36,13 @@ export interface GardenZoneMeta {
   id: GardenZoneId;
   labelVi: string;
   labelEn: string;
+  labelZh: string;
   shortVi: string;
   shortEn: string;
+  shortZh: string;
   sunProfileVi: string;
   sunProfileEn: string;
+  sunProfileZh: string;
   badgeClass: string;
 }
 
@@ -46,10 +51,13 @@ export const GARDEN_ZONES: Record<GardenZoneId, GardenZoneMeta> = {
     id: 'balcony_sunny',
     labelVi: 'Ban công nắng gắt (Đông/Tây)',
     labelEn: 'Sunny Balcony (East/West)',
+    labelZh: '强日照阳台（东/西向）',
     shortVi: 'Ban công nắng',
     shortEn: 'Sunny Balcony',
+    shortZh: '向阳阳台',
     sunProfileVi: '4–6 giờ nắng trực tiếp',
     sunProfileEn: '4–6 hrs direct sun',
+    sunProfileZh: '每天4–6小时直射阳光',
     badgeClass:
       'bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-200 border-amber-200 dark:border-amber-800/60'
   },
@@ -57,10 +65,13 @@ export const GARDEN_ZONES: Record<GardenZoneId, GardenZoneMeta> = {
     id: 'balcony_shaded',
     labelVi: 'Ban công bán râm / Mái che',
     labelEn: 'Shaded / Covered Balcony',
+    labelZh: '半阴/有遮挡的阳台',
     shortVi: 'Ban công râm',
     shortEn: 'Shaded Balcony',
+    shortZh: '半阴阳台',
     sunProfileVi: '2–3 giờ nắng tán xạ',
     sunProfileEn: '2–3 hrs filtered light',
+    sunProfileZh: '每天2–3小时散射光',
     badgeClass:
       'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-200 border-emerald-200 dark:border-emerald-800/60'
   },
@@ -68,10 +79,13 @@ export const GARDEN_ZONES: Record<GardenZoneId, GardenZoneMeta> = {
     id: 'rooftop',
     labelVi: 'Sân thượng thoáng gió',
     labelEn: 'Open Rooftop Terrace',
+    labelZh: '通风屋顶',
     shortVi: 'Sân thượng',
     shortEn: 'Rooftop',
+    shortZh: '屋顶',
     sunProfileVi: '6+ giờ nắng toàn phần',
     sunProfileEn: '6+ hrs full sun',
+    sunProfileZh: '每天6小时以上全日照',
     badgeClass:
       'bg-orange-50 dark:bg-orange-950/50 text-orange-800 dark:text-orange-200 border-orange-200 dark:border-orange-800/60'
   },
@@ -79,10 +93,13 @@ export const GARDEN_ZONES: Record<GardenZoneId, GardenZoneMeta> = {
     id: 'window_indoor',
     labelVi: 'Bệ cửa sổ / Trong nhà',
     labelEn: 'Windowsill / Indoor',
+    labelZh: '窗台/室内',
     shortVi: 'Cửa sổ / Nội thất',
     shortEn: 'Indoor Window',
+    shortZh: '室内窗台',
     sunProfileVi: 'Ánh sáng gián tiếp',
     sunProfileEn: 'Bright indirect light',
+    sunProfileZh: '明亮散射光',
     badgeClass:
       'bg-teal-50 dark:bg-teal-950/50 text-teal-800 dark:text-teal-200 border-teal-200 dark:border-teal-800/60'
   },
@@ -90,14 +107,21 @@ export const GARDEN_ZONES: Record<GardenZoneId, GardenZoneMeta> = {
     id: 'courtyard',
     labelVi: 'Sân vườn / Hiên nhà',
     labelEn: 'Courtyard / Patio',
+    labelZh: '庭院/檐下',
     shortVi: 'Sân vườn',
     shortEn: 'Courtyard',
+    shortZh: '庭院',
     sunProfileVi: 'Nắng gió tự nhiên',
     sunProfileEn: 'Natural patio light',
+    sunProfileZh: '自然庭院光照',
     badgeClass:
       'bg-lime-50 dark:bg-lime-950/50 text-lime-800 dark:text-lime-200 border-lime-200 dark:border-lime-800/60'
   }
 };
+
+export const zoneShort = (z: GardenZoneMeta): string => tx({ vi: z.shortVi, en: z.shortEn, zh: z.shortZh });
+export const zoneLabel = (z: GardenZoneMeta): string => tx({ vi: z.labelVi, en: z.labelEn, zh: z.labelZh });
+export const zoneSun = (z: GardenZoneMeta): string => tx({ vi: z.sunProfileVi, en: z.sunProfileEn, zh: z.sunProfileZh });
 
 export interface PlantCareEvaluation {
   daysSinceWater: number;
@@ -171,6 +195,7 @@ export type GardenPlantStatusFilter =
   | 'hungry'
   | 'mature'
   | 'flowering'
+  | 'recovering'
   | 'nft';
 
 export interface GardenPlantFilterCriteria {
@@ -200,6 +225,8 @@ export interface GardenBackupPayload {
   diaries: PlantDiaryEntry[];
   zonesMap: Record<string, GardenZoneId>;
   harvestLogs: HarvestLogRecord[];
+  /** Thêm sau bản v1 đầu tiên nên tệp cũ không có */
+  careLogs?: GardenCareLog[];
 }
 
 /**
@@ -248,16 +275,10 @@ export function inferPlantZone(
   return 'balcony_sunny';
 }
 
-/**
- * Compute whole calendar days elapsed since an ISO/YYYY-MM-DD date string.
- */
+/** Số ngày lịch đã qua theo giờ địa phương; 999 khi chưa có ngày hợp lệ */
 export function calculateDaysBetween(dateStr?: string, now: Date = new Date()): number {
-  if (!dateStr) return 999;
-  const parsed = new Date(dateStr);
-  const pastMs = parsed.getTime();
-  if (Number.isNaN(pastMs)) return 999;
-  const diffDays = Math.floor((now.getTime() - pastMs) / (1000 * 60 * 60 * 24));
-  return Math.max(0, diffDays);
+  const key = toDayKey(dateStr);
+  return key ? Math.max(0, daysBetween(key, dayKey(now))) : 999;
 }
 
 /**
@@ -285,13 +306,11 @@ export function evaluatePlantCareStatus(
   const isStressed = health < 70 || plant.current_status === 'recovering';
   const isMature = stage >= 5;
 
+  // Xếp theo tình trạng thật và số ngày trễ, không theo chỉ số mô phỏng của trò chơi
   let urgencyScore = 0;
-  if (isStressed) urgencyScore += 45 + Math.max(0, 70 - health);
-  if (isThirsty) urgencyScore += 30 + Math.max(0, 50 - moisture);
+  if (plant.current_status === 'recovering') urgencyScore += 45;
   if (needsWater) urgencyScore += 20 + Math.min(20, (daysSinceWater - waterInterval) * 5);
-  if (isHungry) urgencyScore += 15 + Math.max(0, 45 - nutrients);
   if (needsFertilize) urgencyScore += 10;
-  if (isMature) urgencyScore += 8;
 
   return {
     daysSinceWater,
@@ -344,21 +363,13 @@ export function filterAndSortGardenPlants(
 
     if (statusFilter !== 'all') {
       const care = evaluatePlantCareStatus(plant, now);
-      if (statusFilter === 'thirsty' && !care.isThirsty && !care.needsWater) return false;
-      if (statusFilter === 'hungry' && !care.isHungry && !care.needsFertilize) return false;
+      if (statusFilter === 'thirsty' && !care.needsWater) return false;
+      if (statusFilter === 'hungry' && !care.needsFertilize) return false;
       if (statusFilter === 'mature' && !care.isMature) return false;
-      if (statusFilter === 'flowering' && plant.current_status !== 'flowering' && (plant.growth_stage ?? 1) !== 4) {
-        return false;
-      }
+      if (statusFilter === 'flowering' && plant.current_status !== 'flowering') return false;
+      if (statusFilter === 'recovering' && plant.current_status !== 'recovering') return false;
       if (statusFilter === 'nft' && !plant.passport_token_id) return false;
-      if (
-        statusFilter === 'attention' &&
-        !care.isStressed &&
-        !care.isThirsty &&
-        !care.isHungry &&
-        !care.needsWater &&
-        !care.needsFertilize
-      ) {
+      if (statusFilter === 'attention' && !care.needsWater && !care.needsFertilize && plant.current_status !== 'recovering') {
         return false;
       }
     }
@@ -631,16 +642,6 @@ export function computeGardenAnalytics(
 }
 
 /**
- * Format a Date as YYYY-MM-DD in UTC-safe local components.
- */
-function toIsoDateOnly(date: Date): string {
-  const y = date.getFullYear();
-  const m = String(date.getMonth() + 1).padStart(2, '0');
-  const d = String(date.getDate()).padStart(2, '0');
-  return `${y}-${m}-${d}`;
-}
-
-/**
  * Build a deterministic 7-day rolling care forecast (Day 0..Day 6).
  * Overdue tasks are scheduled onto Day 0 (Today).
  */
@@ -648,24 +649,20 @@ export function build7DayCareForecast(
   plants: GardenPlant[],
   startDate: Date = new Date()
 ): GardenForecastDay[] {
-  const baseDay = new Date(startDate.getFullYear(), startDate.getMonth(), startDate.getDate());
-  const days: GardenForecastDay[] = Array.from({ length: 7 }, (_, dayOffset) => {
-    const d = new Date(baseDay);
-    d.setDate(baseDay.getDate() + dayOffset);
-    return {
-      dayOffset,
-      dateIso: toIsoDateOnly(d),
-      waterPlants: [],
-      fertilizePlants: [],
-      totalTasks: 0
-    };
-  });
+  const today = dayKey(startDate);
+  const days: GardenForecastDay[] = Array.from({ length: 7 }, (_, dayOffset) => ({
+    dayOffset,
+    dateIso: addDays(today, dayOffset),
+    waterPlants: [],
+    fertilizePlants: [],
+    totalTasks: 0
+  }));
 
   for (const plant of plants) {
     const waterInterval = Math.max(1, plant.watering_interval_days || 1);
     const fertInterval = Math.max(1, plant.fertilizing_interval_days || 14);
-    const daysSinceWater = calculateDaysBetween(plant.last_watered_at || plant.planted_date, baseDay);
-    const daysSinceFert = calculateDaysBetween(plant.last_fertilized_at || plant.planted_date, baseDay);
+    const daysSinceWater = calculateDaysBetween(plant.last_watered_at || plant.planted_date, startDate);
+    const daysSinceFert = calculateDaysBetween(plant.last_fertilized_at || plant.planted_date, startDate);
 
     // Water schedule across the 7-day window
     if (daysSinceWater >= waterInterval) {
@@ -727,8 +724,7 @@ export function build7DayCareForecast(
  */
 export function buildGardenCareIcs(
   gardenName: string,
-  forecastDays: GardenForecastDay[],
-  isEn: boolean
+  forecastDays: GardenForecastDay[]
 ): string {
   const safeGarden = (gardenName || (tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" })))
     .replace(/[\r\n,;]/g, ' ')
@@ -749,9 +745,12 @@ export function buildGardenCareIcs(
     const waterNames = day.waterPlants.map((p) => p.plantName).join(', ');
     const fertNames = day.fertilizePlants.map((p) => p.plantName).join(', ');
 
-    const summary = isEn
-      ? `[${safeGarden}] Care: ${day.waterPlants.length} water, ${day.fertilizePlants.length} feed`
-      : `[${safeGarden}] Chăm cây: ${day.waterPlants.length} tưới, ${day.fertilizePlants.length} bón phân`;
+    const [w, f] = [day.waterPlants.length, day.fertilizePlants.length];
+    const summary = `[${safeGarden}] ${tx({
+      vi: `Chăm cây: ${w} tưới, ${f} bón phân`,
+      en: `Care: ${w} water, ${f} feed`,
+      zh: `养护：浇水${w}盆，施肥${f}盆`
+    })}`;
 
     const descParts: string[] = [];
     if (waterNames) {
@@ -785,6 +784,7 @@ export function createGardenBackupPayload(input: {
   diaries: PlantDiaryEntry[];
   zonesMap: Record<string, GardenZoneId>;
   harvestLogs: HarvestLogRecord[];
+  careLogs?: GardenCareLog[];
   exportedAt?: string;
 }): GardenBackupPayload {
   return {
@@ -794,7 +794,8 @@ export function createGardenBackupPayload(input: {
     plants: input.plants,
     diaries: input.diaries,
     zonesMap: input.zonesMap,
-    harvestLogs: input.harvestLogs
+    harvestLogs: input.harvestLogs,
+    careLogs: input.careLogs || []
   };
 }
 
@@ -859,7 +860,8 @@ export function parseGardenBackupPayload(rawJson: string):
         plants: validPlants,
         diaries: validDiaries,
         zonesMap: safeZones,
-        harvestLogs: safeHarvests
+        harvestLogs: safeHarvests,
+        careLogs: Array.isArray(parsed.careLogs) ? parsed.careLogs : []
       }
     };
   } catch (err) {

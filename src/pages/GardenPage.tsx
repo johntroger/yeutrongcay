@@ -1,22 +1,20 @@
-import React, { Suspense, lazy, useState, useEffect, useMemo } from 'react';
+import React, { Suspense, lazy, useState, useEffect, useMemo, useRef } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   Home,
   ChevronRight,
   Leaf,
   CheckCircle2,
-  HelpCircle,
-  ChevronDown,
-  ChevronUp
+  ChevronDown
 } from 'lucide-react';
 import type {
   UserGarden,
   GardenPlant,
   PlantDiaryEntry,
-  PlantGrowthStatus,
   UserProfile,
   GardenCareItemType,
-  GardenType
+  GardenCareLog,
+  GardenCareLogType
 } from '../types/index.ts';
 import type { RegionKey } from '../data/seasonalCalendar.ts';
 import { SEASONAL_CALENDAR_DATA } from '../data/seasonalCalendar.ts';
@@ -40,7 +38,6 @@ import {
   applyCareAction,
   consumeInventoryItem,
   GARDEN_ECO_ITEMS,
-  detectRequiredItemForTask,
   calculateHarvestSeedYield,
   sellInventorySeeds,
   playGardenSound
@@ -64,7 +61,6 @@ import {
   addGardenPlant,
   addPlantDiaryEntry,
   getUserKarma,
-  logCareAction,
   deleteGardenPlant,
   deletePlantDiary,
   buyGardenEcoItem,
@@ -74,7 +70,12 @@ import {
   batchCarePlantsAction,
   harvestPlantCropAction,
   claimDailyDewAction,
-  claimSeasonalTaskAction
+  claimSeasonalTaskAction,
+  isSamplePlant,
+  readCareLogs,
+  writeCareLogs,
+  saveCareLogs,
+  deleteCareLogEntry
 } from '../services/apiService.ts';
 import { getKarmaState } from '../services/karmaService.ts';
 import { getClinicHistory } from '../services/clinicHistoryService.ts';
@@ -84,13 +85,10 @@ import {
   savePlantZonesMap,
   getHarvestLogs,
   appendHarvestLog,
-  saveHarvestLogs,
-  getGardenUiPrefs,
-  saveGardenUiPrefs
+  saveHarvestLogs
 } from '../services/gardenStudioStoreService.ts';
 import {
   GARDEN_ZONES,
-  computeGardenAnalytics,
   build7DayCareForecast,
   filterAndSortGardenPlants,
   buildGardenCareIcs,
@@ -98,19 +96,45 @@ import {
   parseGardenBackupPayload,
   evaluatePlantCareStatus,
   inferPlantZone,
+  zoneLabel,
+  zoneShort,
   type GardenZoneId,
   type GardenPlantSortOption,
   type GardenPlantStatusFilter,
   type HarvestLogRecord
 } from '../engines/garden/gardenStudioEngine.ts';
 import {
+  applyCareToPlant,
+  dueTasks,
+  estimateHarvest,
+  previousCareDate,
+  revertCareOnPlant,
+  snoozeKey,
+  sortCareLogs,
+  summarizeLedger,
+  type CareTask,
+  type DueType,
+  type SnoozeMap
+} from '../engines/garden/gardenCareEngine.ts';
+import { findWeatherPlace, weatherTips, type GardenWeather } from '../engines/garden/gardenWeatherEngine.ts';
+import { loadGardenWeather } from '../services/gardenWeatherService.ts';
+import { dayKey } from '../utils/dayKey.ts';
+import { CARE_UI, gardenCity, gardenTitle, tomorrowKey } from '../features/garden/careUi.tsx';
+import { monthName, regionName } from '../components/garden/GardenTasksTab.tsx';
+import {
   GardenHeader,
+  GardenTodayTab,
   GardenPlantsTab,
+  GardenPlayTab,
+  PlantProfileModal,
+  CareLogModal,
   PlantFormModal,
   EditGardenProfileModal,
   AddDiaryModal,
   BeforeAfterCompareModal,
   ConfirmActionModal,
+  type CareLogDraft,
+  type GardenProfileForm,
   type GardenTabId,
   type ConfirmDialogState,
   type GardenKarmaSummary
@@ -122,23 +146,43 @@ import { tx } from '../utils/localeUtils.ts';
 const GardenBookPrintModal = lazy(() =>
   import('../components/GardenBookPrintModal.tsx').then((m) => ({ default: m.GardenBookPrintModal }))
 );
-const BotanicalNftGallery = lazy(() =>
-  import('../components/BotanicalNftGallery.tsx').then((m) => ({ default: m.BotanicalNftGallery }))
-);
 const PlantOnChainMintModal = lazy(() =>
   import('../components/garden/PlantOnChainMintModal.tsx').then((m) => ({ default: m.PlantOnChainMintModal }))
 );
-const GardenAnalyticsTab = lazy(() =>
-  import('../features/garden/GardenAnalyticsTab.tsx').then((m) => ({ default: m.GardenAnalyticsTab }))
+const GardenLedgerTab = lazy(() =>
+  import('../features/garden/GardenLedgerTab.tsx').then((m) => ({ default: m.GardenLedgerTab }))
 );
 
 export interface GardenPageProps {
   currentUser?: UserProfile | null;
+  onSignIn?: () => void;
 }
 
-const VALID_TABS: GardenTabId[] = ['plants', 'tasks', 'timeline', 'analytics', 'nft_gallery'];
+const SNOOZE_KEY = 'ytc_garden_snoozed_v1';
+const readSnoozed = (): SnoozeMap => {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SNOOZE_KEY) || '{}') as SnoozeMap;
+    const today = dayKey();
+    return Object.fromEntries(Object.entries(raw).filter(([, until]) => typeof until === 'string' && until > today));
+  } catch {
+    return {};
+  }
+};
 
-export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser }) => {
+function downloadText(text: string, type: string, name: string): void {
+  const url = URL.createObjectURL(new Blob([text], { type: `${type};charset=utf-8` }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const VALID_TABS: GardenTabId[] = ['today', 'plants', 'tasks', 'timeline', 'analytics', 'nft_gallery'];
+
+export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser, onSignIn }) => {
   const { language, isEn } = useLanguage();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -163,19 +207,17 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
   const tabFromUrl = searchParams.get('tab') as GardenTabId | null;
   const [activeTab, setActiveTab] = useState<GardenTabId>(
-    tabFromUrl && VALID_TABS.includes(tabFromUrl) ? tabFromUrl : 'plants'
+    tabFromUrl && VALID_TABS.includes(tabFromUrl) ? tabFromUrl : 'today'
   );
 
   useEffect(() => {
-    if (tabFromUrl && VALID_TABS.includes(tabFromUrl)) {
-      setActiveTab(tabFromUrl);
-    }
+    setActiveTab(tabFromUrl && VALID_TABS.includes(tabFromUrl) ? tabFromUrl : 'today');
   }, [tabFromUrl]);
 
   const handleTabChange = (tab: GardenTabId) => {
     setActiveTab(tab);
     const nextParams = new URLSearchParams(searchParams);
-    if (tab === 'plants') {
+    if (tab === 'today') {
       nextParams.delete('tab');
     } else {
       nextParams.set('tab', tab);
@@ -187,13 +229,19 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   const [garden, setGarden] = useState<UserGarden | null>(null);
   const [plants, setPlants] = useState<GardenPlant[]>([]);
   const [diaries, setDiaries] = useState<PlantDiaryEntry[]>([]);
+  const [careLogs, setCareLogs] = useState<GardenCareLog[]>(() => readCareLogs());
+  const [isLoaded, setIsLoaded] = useState(false);
+  const [snoozed, setSnoozed] = useState<SnoozeMap>(readSnoozed);
+  const [weather, setWeather] = useState<GardenWeather | null | undefined>(undefined);
+  const [today, setToday] = useState(dayKey);
+  const [profileId, setProfileId] = useState<string | null>(null);
+  const [logForm, setLogForm] = useState<{ type: GardenCareLogType; plantId?: string } | null>(null);
   const [selectedPlantId, setSelectedPlantId] = useState<string | null>(null);
   const [actionNotice, setActionNotice] = useState<string | null>(null);
 
   // Studio Store Data
   const [zonesMap, setZonesMap] = useState<Record<string, GardenZoneId>>(() => getPlantZonesMap());
   const [harvestLogs, setHarvestLogs] = useState<HarvestLogRecord[]>(() => getHarvestLogs());
-  const [uiPrefs, setUiPrefs] = useState(() => getGardenUiPrefs());
   const [clinicHistory, setClinicHistory] = useState(() => getClinicHistory());
 
   // Filter / Search / Sort State
@@ -209,12 +257,6 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     : null;
   const userHandle = userProfileConfig?.custom_handle || rawUserHandle;
   const publicProfileUrl = userHandle ? `https://yeutrongcay.com/${userHandle}` : '';
-
-  const [galleryCount, setGalleryCount] = useState<number>(() =>
-    currentUser?.email
-      ? plantPassportRegistryService.getUserVerifiedGallery(undefined, currentUserId, currentUser?.email).length
-      : 0
-  );
 
   // Karma & Garden EXP
   const [karmaData, setKarmaData] = useState<GardenKarmaSummary | null>(null);
@@ -253,9 +295,9 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   });
 
   // Daily Garden Quests
-  const getTodayKey = () => new Date().toISOString().split('T')[0];
+  const getTodayKey = () => dayKey();
   const [dailyQuests, setDailyQuests] = useState<DailyQuestsState>(() => {
-    const todayKey = new Date().toISOString().split('T')[0];
+    const todayKey = dayKey();
     const dewDateA = localStorage.getItem('ytc_daily_dew_claimed_date');
     const dewDateB = localStorage.getItem('ytc_daily_dew_checkin');
     const dewDoneToday = dewDateA === todayKey || dewDateB === todayKey;
@@ -298,7 +340,9 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   const [mintPlantTarget, setMintPlantTarget] = useState<GardenPlant | null>(null);
   const [detailPlantTarget, setDetailPlantTarget] = useState<GardenPlant | null>(null);
   const [confirmDialog, setConfirmDialog] = useState<ConfirmDialogState | null>(null);
-  const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
+
+  const plantsRef = useRef(plants);
+  plantsRef.current = plants;
 
   const triggerNotice = (msg: string) => {
     setActionNotice(msg);
@@ -309,45 +353,49 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
   // SEO & Schema.org JSON-LD
   const gardenFaqs = useMemo(
-    () =>
-      isEn
-        ? [
-            {
-              q: 'How does the Digital Garden Studio store my plants and photo diaries?',
-              a: 'Your plant list, care intervals, micro-zones, and harvest records work offline-first in browser storage and sync automatically with the Yêu Trồng Cây database when connected. You can also export a complete JSON backup anytime.'
-            },
-            {
-              q: 'How does the EXIF privacy protection (Standard H7) work on uploaded photos?',
-              a: 'Every cover or diary image uploaded through the studio is re-encoded client-side via canvas to strip GPS coordinates and camera metadata before upload, protecting your home balcony location.'
-            },
-            {
-              q: 'How are the 7-day care forecast and .ics calendar export calculated?',
-              a: 'The studio combines each plant watering and fertilizing interval with its last care date. Overdue pots appear on Today, and the .ics file uses RFC 5545 formatting compatible with Google Calendar and Apple Calendar.'
-            },
-            {
-              q: 'What is required to mint a Living Botanical NFT Passport on Ethereum Sepolia?',
-              a: 'A plant must reach Growth Stage 5 (Maturity/Fruiting), accumulate its species target EXP, and have at least 3 EXIF-clean progress photo milestones logged in the diary. Sepolia is a zero-real-money testnet.'
-            }
-          ]
-        : [
-            {
-              q: 'Vườn Số Của Tôi lưu trữ dữ liệu cây và nhật ký ảnh như thế nào?',
-              a: 'Danh sách cây, chu kỳ chăm sóc, tiểu khí hậu và nhật ký thu hoạch hoạt động theo cơ chế Offline-First trên trình duyệt và tự động đồng bộ lên máy chủ Yêu Trồng Cây khi có kết nối. Bạn cũng có thể xuất file sao lưu JSON bất kỳ lúc nào.'
-            },
-            {
-              q: 'Tiêu chuẩn bảo mật ảnh H7 (Tẩy EXIF & Watermark) hoạt động ra sao?',
-              a: 'Mỗi ảnh cây hoặc ảnh nhật ký tải lên đều được xử lý xóa siêu dữ liệu GPS/thiết bị ngay trên trình duyệt trước khi gửi lên máy chủ, giúp bảo vệ riêng tư vị trí ban công gia đình bạn.'
-            },
-            {
-              q: 'Dự báo lịch chăm sóc 7 ngày và file lịch .ics được tính như thế nào?',
-              a: 'Hệ thống tính dựa trên ngày tưới/bón gần nhất và chu kỳ của từng chậu cây. Các chậu đến hạn hoặc quá hạn được đưa vào cột Hôm nay và có thể xuất thành file .ics chuẩn RFC 5545 cho Google Calendar / Apple Calendar.'
-            },
-            {
-              q: 'Cây cần điều kiện gì để đúc Hộ Chiếu NFT Thực Vật trên Ethereum Sepolia?',
-              a: 'Chậu cây cần đạt Giai đoạn 5 (Trưởng thành/Đậu quả), đủ ngưỡng EXP theo loài và có tối thiểu 3 mốc ảnh nhật ký sạch EXIF. Mạng Sepolia là mạng thử nghiệm hoàn toàn miễn phí.'
-            }
-          ],
-    [isEn]
+    () => [
+      {
+        q: tx({ vi: 'Dữ liệu vườn của tôi lưu ở đâu?', en: 'Where is my garden data stored?', zh: '我的花园数据保存在哪里？' }),
+        a: tx({
+          vi: 'Khi chưa đăng nhập, dữ liệu nằm trong trình duyệt trên máy bạn. Sau khi đăng nhập, cây, nhật ký ảnh và sổ vườn được gửi lên máy chủ để xem trên máy khác. Bạn cũng có thể tải bản sao lưu trong tab Sổ vườn.',
+          en: 'Before you sign in, data stays in the browser on your device. After you sign in, your plants, photo diary and garden log are sent to our server so you can open them elsewhere. You can also download a backup in the Garden log tab.',
+          zh: '未登录时，数据保存在您设备的浏览器中。登录后，植物、照片日记和花园账本会上传到服务器，可在其他设备查看。您也可以在“花园账本”中下载备份。'
+        })
+      },
+      {
+        q: tx({ vi: 'Lịch tưới và bón được tính thế nào?', en: 'How is the watering and feeding schedule worked out?', zh: '浇水和施肥计划如何计算？' }),
+        a: tx({
+          vi: 'Lấy ngày bạn tưới hoặc bón gần nhất cộng với chu kỳ đặt cho từng chậu. Đây là lời nhắc, không phải phép đo độ ẩm, nên hãy thử đất bằng ngón tay trước khi tưới.',
+          en: 'It takes the last date you watered or fed a pot and adds the interval you set for it. It is a reminder, not a moisture reading, so check the soil with a finger before watering.',
+          zh: '以您最近一次浇水或施肥的日期，加上为每盆设置的间隔天数。这只是提醒，并非湿度测量，浇水前请先用手指检查土壤。'
+        })
+      },
+      {
+        q: tx({ vi: 'Dự báo thời tiết lấy từ đâu?', en: 'Where does the weather forecast come from?', zh: '天气预报来自哪里？' }),
+        a: tx({
+          vi: 'Từ Viện Khí tượng Na Uy (MET Norway), theo trung tâm tỉnh bạn chọn cho vườn. Trang không dùng vị trí của điện thoại.',
+          en: 'From the Norwegian Meteorological Institute (MET Norway), for the centre of the province you chose. This page does not use your phone location.',
+          zh: '来自挪威气象研究所（MET Norway），按您为花园选择的省市中心获取。本页不使用手机定位。'
+        })
+      },
+      {
+        q: tx({ vi: 'Ngày thu hoạch dự kiến có chính xác không?', en: 'How accurate are the harvest dates?', zh: '预计采收日期准确吗？' }),
+        a: tx({
+          vi: 'Đó là ước tính từ ngày trồng và số ngày thu hoạch thường gặp của loại cây trong Lịch Nông Vụ. Giống, nắng và thời tiết có thể làm lệch vài tuần. Cây lâu năm không được ước tính.',
+          en: 'They are estimates from the planting date and the usual days to harvest in our seasonal calendar. Variety, sunlight and weather can shift them by weeks. Perennials are not estimated.',
+          zh: '这是根据种植日期和农事历中该作物的常见采收天数估算的。品种、光照和天气可能造成数周偏差。多年生植物不作估算。'
+        })
+      },
+      {
+        q: tx({ vi: 'Ảnh tải lên có lộ vị trí nhà tôi không?', en: 'Can uploaded photos reveal where I live?', zh: '上传的照片会暴露我的住址吗？' }),
+        a: tx({
+          vi: 'Ảnh được mã hóa lại ngay trên máy bạn trước khi gửi, nên tọa độ GPS và thông tin máy ảnh không còn trong tệp. Những gì nhìn thấy trong ảnh thì vẫn còn, hãy tránh chụp số nhà.',
+          en: 'Photos are re-encoded on your device before upload, which removes GPS coordinates and camera details. Anything visible in the picture stays, so avoid house numbers.',
+          zh: '照片在上传前会在您的设备上重新编码，从而去除GPS坐标和相机信息。但画面中可见的内容仍会保留，请避免拍到门牌号。'
+        })
+      }
+    ],
+    [language]
   );
 
   const jsonLdSchemas = useMemo(
@@ -355,7 +403,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
-        name: tx({ vi: "Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị", en: "My Digital Garden Studio & Urban Plant Diary", zh: "我的数字花园工作室与都市植物日记" }),
+        name: tx({ vi: 'Vườn Của Tôi', en: 'My Garden', zh: '我的花园' }),
         url: 'https://yeutrongcay.com/vuon-cua-toi',
         applicationCategory: 'LifestyleApplication',
         operatingSystem: 'All',
@@ -364,7 +412,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           price: '0',
           priceCurrency: 'VND'
         },
-        description: tx({ vi: "Quản lý khu vườn ban công sân thượng với Chỉ số Sức khỏe Vườn, dự báo lịch chăm sóc 7 ngày (.ics), nông vụ 3 miền, nhật ký ảnh Before/After tẩy EXIF và liên kết Bác Sĩ Cây Trồng.", en: "Manage balcony and rooftop plants with a 0-100 Garden Health Index, 7-day rolling care forecast (.ics), 3-region seasonal tasks, EXIF-clean Before/After diary, and Plant Clinic integration.", zh: "使用 0-100 健康指数管理阳台和屋顶植物，提供 7 天轮换护理预报 (.ics)、3 个气候区的季节性农事、EXIF 清洁的前后对比日记以及植物医生集成。" })
+        description: tx({
+          vi: 'Mỗi ngày biết chậu nào cần tưới, cần bón, thời tiết ra sao và khi nào hái được. Ghi sổ thu hoạch, chi phí và nhật ký ảnh cho vườn ban công, sân thượng.',
+          en: 'See each day which pots need water or feed, the local forecast and when you can harvest. Log harvests, costs and photos for a balcony or rooftop garden.',
+          zh: '每天了解哪些盆栽需要浇水施肥、当地天气以及何时可以采收。为阳台和屋顶花园记录收获、支出和照片。'
+        })
       },
       {
         '@context': 'https://schema.org',
@@ -379,7 +431,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           {
             '@type': 'ListItem',
             position: 2,
-            name: tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" }),
+            name: tx({ vi: 'Vườn Của Tôi', en: 'My Garden', zh: '我的花园' }),
             item: 'https://yeutrongcay.com/vuon-cua-toi'
           }
         ]
@@ -397,17 +449,23 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         }))
       }
     ],
-    [gardenFaqs, isEn]
+    [gardenFaqs]
   );
 
   useSEO({
-    title: tx({ vi: "Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị | Yêu Trồng Cây", en: "My Digital Garden Studio & Urban Plant Diary | Yeu Trong Cay", zh: "我的数字花园工作室与都市植物日记 | YeuTrongCay" }),
-    description: tx({ vi: "Quản lý vườn ban công & sân thượng: chỉ số sức khỏe vườn, dự báo chăm sóc 7 ngày (.ics), nông vụ 3 miền, nhật ký Before/After tẩy EXIF H7 và sao lưu JSON.", en: "Track urban balcony pots with a Garden Health Index, 7-day .ics care forecast, 3-region seasonal tasks, EXIF-clean Before/After photo timelines, and JSON backups.", zh: "追踪都市阳台盆栽：花园健康指数、7 天 .ics 护理预报、3 个气候区的季节性农事、EXIF 清洁的前后对比照片时间线以及 JSON 备份。" }),
+    title: tx({ vi: 'Vườn Của Tôi: lịch tưới, thời tiết và sổ thu hoạch | Yêu Trồng Cây', en: 'My Garden: watering plan, weather and harvest log | Yeu Trong Cay', zh: '我的花园：浇水计划、天气与收获记录 | YeuTrongCay' }),
+    description: tx({
+          vi: 'Mỗi ngày biết chậu nào cần tưới, cần bón, thời tiết ra sao và khi nào hái được. Ghi sổ thu hoạch, chi phí và nhật ký ảnh cho vườn ban công, sân thượng.',
+          en: 'See each day which pots need water or feed, the local forecast and when you can harvest. Log harvests, costs and photos for a balcony or rooftop garden.',
+          zh: '每天了解哪些盆栽需要浇水施肥、当地天气以及何时可以采收。为阳台和屋顶花园记录收获、支出和照片。'
+        }),
     canonicalUrl: 'https://yeutrongcay.com/vuon-cua-toi',
     ogImage: 'https://yeutrongcay.com/yeutrongcay-nong-nghiep-so.jpg',
     ogType: 'website',
     jsonLdSchemas
   });
+
+  const careVersion = useRef(0);
 
   // Load Garden Data & Sync Listeners
   useEffect(() => {
@@ -417,11 +475,13 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     const guestInventory =
       isMember && localStorage.getItem('ytc_inventory_owner') === 'guest' ? getUserInventory() : null;
     if (!isMember) localStorage.setItem('ytc_inventory_owner', 'guest');
-    getGardenData(currentUserId).then(({ garden: g, plants: p, diaries: d, inventory: inv, total_hearts: th, isLive }) => {
+    getGardenData(currentUserId).then(({ garden: g, plants: p, diaries: d, careLogs: logs, inventory: inv, total_hearts: th, isLive }) => {
       if (!isMounted) return;
       setGarden(g);
       setPlants(p);
       setDiaries(d);
+      setCareLogs(logs);
+      setIsLoaded(true);
       if (inv) {
         setInventory(inv);
         saveUserInventory(inv);
@@ -440,7 +500,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         setDiaryPlantId(p[0].id);
       }
       if (p.length > 0) {
-        checkAndNotifyCareTasks(p, isEn);
+        checkAndNotifyCareTasks(p);
       }
     });
 
@@ -474,22 +534,16 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     };
     window.addEventListener('ytc_karma_awarded', handleKarmaLiveUpdate);
 
-    const handlePassportUpdate = () => {
-      if (isMounted) {
-        setGalleryCount(
-          plantPassportRegistryService.getUserVerifiedGallery(undefined, currentUserId, currentUser?.email).length
-        );
-      }
-    };
-    window.addEventListener('ytc_passport_registry_updated', handlePassportUpdate);
-
     const handleGardenLiveUpdate = () => {
       if (isMounted) {
-        getGardenData(currentUserId).then(({ garden: g, plants: p, diaries: d }) => {
-          if (isMounted) {
+        const startedAt = careVersion.current;
+        getGardenData(currentUserId).then(({ garden: g, plants: p, diaries: d, careLogs: logs }) => {
+          // Người dùng vừa ghi thêm việc trong lúc tải: bản vừa tải đã cũ, bỏ qua
+          if (isMounted && startedAt === careVersion.current) {
             setGarden(g);
             setPlants(p);
             setDiaries(d);
+            setCareLogs(logs);
           }
         });
         setClinicHistory(getClinicHistory());
@@ -504,10 +558,15 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     };
     window.addEventListener('storage', handleStorageChange);
 
+    let lastRefresh = Date.now();
     const handleVisibilityOrFocus = () => {
-      if (document.visibilityState === 'visible') {
-        handleGardenLiveUpdate();
-      }
+      if (document.visibilityState !== 'visible') return;
+      setToday(dayKey());
+      setSnoozed(readSnoozed());
+      // Trình duyệt bắn cả focus lẫn visibilitychange khi quay lại trang
+      if (Date.now() - lastRefresh < 30000) return;
+      lastRefresh = Date.now();
+      handleGardenLiveUpdate();
     };
     window.addEventListener('focus', handleVisibilityOrFocus);
     document.addEventListener('visibilitychange', handleVisibilityOrFocus);
@@ -515,7 +574,6 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     return () => {
       isMounted = false;
       window.removeEventListener('ytc_karma_awarded', handleKarmaLiveUpdate);
-      window.removeEventListener('ytc_passport_registry_updated', handlePassportUpdate);
       window.removeEventListener('ytc_garden_updated', handleGardenLiveUpdate);
       window.removeEventListener('storage', handleStorageChange);
       window.removeEventListener('focus', handleVisibilityOrFocus);
@@ -524,38 +582,37 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   }, [currentUserId, isEn]);
 
   // Computed Studio Metrics, Filtered Plants & Forecast
-  const careTasks = useMemo(() => {
-    return plants.map((p) => {
-      const care = evaluatePlantCareStatus(p);
-      return {
-        plant: p,
-        daysSinceWater: care.daysSinceWater,
-        daysSinceFertilize: care.daysSinceFertilize,
-        needsWater: care.needsWater,
-        needsFertilize: care.needsFertilize
-      };
+  const careTasks = useMemo(() => dueTasks(plants, today, snoozed), [plants, today, snoozed]);
+  const weatherPlace = useMemo(() => findWeatherPlace(garden?.city || 'TP. Hồ Chí Minh'), [garden?.city]);
+
+  useEffect(() => {
+    if (!isLoaded || !weatherPlace) return;
+    let alive = true;
+    setWeather(undefined);
+    loadGardenWeather(weatherPlace.slug).then((w) => {
+      if (alive) setWeather(w);
     });
-  }, [plants]);
+    return () => {
+      alive = false;
+    };
+  }, [isLoaded, weatherPlace?.slug, today]);
 
-  const pendingWaterTasks = useMemo(() => careTasks.filter((t) => t.needsWater), [careTasks]);
-  const pendingFertilizeTasks = useMemo(() => careTasks.filter((t) => t.needsFertilize), [careTasks]);
-  const totalPendingTasks = pendingWaterTasks.length + pendingFertilizeTasks.length;
-
-  const analytics = useMemo(
+  const harvests = useMemo(
     () =>
-      computeGardenAnalytics(
-        plants,
-        diaries,
-        clinicHistory,
-        currentRealMonth,
-        selectedRegion,
-        zonesMap,
-        garden?.garden_type
-      ),
-    [plants, diaries, clinicHistory, currentRealMonth, selectedRegion, zonesMap, garden?.garden_type]
+      plants
+        .flatMap((plant) => {
+          const estimate = estimateHarvest(plant, today);
+          return estimate ? [{ plant, estimate }] : [];
+        })
+        .sort((a, b) => a.estimate.daysLeft - b.estimate.daysLeft),
+    [plants, today]
   );
+  const year = Number(today.slice(0, 4));
+  const harvestKg = useMemo(() => summarizeLedger(careLogs, year).harvestKg, [careLogs, year]);
+  const profilePlant = plants.find((p) => p.id === profileId) || null;
+  const zoneOf = (plant: GardenPlant) => GARDEN_ZONES[inferPlantZone(plant, garden?.garden_type, zonesMap)];
 
-  const forecastDays = useMemo(() => build7DayCareForecast(plants), [plants]);
+  const forecastDays = useMemo(() => build7DayCareForecast(plants), [plants, today]);
 
   const filteredPlants = useMemo(
     () =>
@@ -581,36 +638,138 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     return counts;
   }, [diaries]);
 
-  const attentionCount = useMemo(
-    () =>
-      plants.filter((p) => {
-        const c = evaluatePlantCareStatus(p);
-        return c.isStressed || c.isThirsty || c.isHungry || c.needsWater || c.needsFertilize;
-      }).length,
-    [plants]
-  );
-
-  // Handlers: UI Preferences
-  const handleToggleEcoPanel = () => {
-    const next = { ...uiPrefs, ecoPanelOpen: !uiPrefs.ecoPanelOpen };
-    setUiPrefs(next);
-    saveGardenUiPrefs(next);
+  // Ghi việc chăm thật: lưu trên máy ngay, rồi mới gửi lên máy chủ
+  const persistCare = (nextPlants: GardenPlant[], nextLogs: GardenCareLog[]) => {
+    careVersion.current++;
+    const sorted = sortCareLogs(nextLogs);
+    setPlants(nextPlants);
+    setCareLogs(sorted);
+    localStorage.setItem('ytc_garden_plants', JSON.stringify(nextPlants));
+    writeCareLogs(sorted);
   };
 
-  const handleToggleViewMode = (mode: 'compact' | 'detailed') => {
-    const next = { ...uiPrefs, viewMode: mode };
-    setUiPrefs(next);
-    saveGardenUiPrefs(next);
+  const recordCare = (drafts: CareLogDraft[]) => {
+    const now = new Date();
+    let nextPlants = plants;
+    let nextLogs = careLogs;
+    const added = drafts.map((d, i): GardenCareLog => {
+      const plant = nextPlants.find((p) => p.id === d.plant_id);
+      const log: GardenCareLog = {
+        ...d,
+        id: `cl-${now.getTime()}-${i}${Math.random().toString(36).slice(2, 7)}`,
+        prev_date: plant ? previousCareDate(plant, d.care_type, d.date, nextLogs) : null,
+        created_at: new Date(now.getTime() + i).toISOString(),
+        pending_sync: true
+      };
+      nextLogs = [log, ...nextLogs];
+      if (plant) nextPlants = nextPlants.map((p) => (p.id === plant.id ? applyCareToPlant(p, d.care_type, d.date, now) : p));
+      return log;
+    });
+    persistCare(nextPlants, nextLogs);
+    const count = (t: GardenCareLogType) => drafts.filter((d) => d.care_type === t && d.date === today).length;
+    if (count('water') || count('fertilize')) {
+      updateDailyQuests((q) => ({ ...q, waterCount: (q.waterCount || 0) + count('water'), sunOrFertCount: (q.sunOrFertCount || 0) + count('fertilize') }));
+    }
+    void saveCareLogs(added);
+    const what = CARE_UI[drafts[0].care_type].done();
+    triggerNotice(drafts.length > 1 ? `${what}: ${tx({ vi: `${drafts.length} chậu`, en: `${drafts.length} plants`, zh: `${drafts.length}盆` })}` : `${what}: ${drafts[0].plant_name}`);
+  };
+
+  const quickDraft = (plant: GardenPlant, type: DueType): CareLogDraft => ({
+    plant_id: plant.id,
+    plant_name: plant.custom_name,
+    care_type: type,
+    date: dayKey(),
+    note: null,
+    amount: null,
+    unit: null,
+    value_vnd: null
+  });
+
+  const removeCareLog = async (log: GardenCareLog) => {
+    const removed = await deleteCareLogEntry(log.id);
+    if (!removed.success) {
+      notifySaveError(saveErrorText(removed.message));
+      return;
+    }
+    const current = readCareLogs();
+    const remaining = (current.length ? current : careLogs).filter((l) => l.id !== log.id);
+    const latest = plantsRef.current;
+    persistCare(latest.map((p) => (p.id === log.plant_id ? revertCareOnPlant(p, log, remaining) : p)), remaining);
+    triggerNotice(tx({ vi: 'Đã bỏ dòng này khỏi sổ.', en: 'Removed from the log.', zh: '已从账本删除。' }));
+  };
+
+  const requestRemoveLog = (log: GardenCareLog) => {
+    // Thu hoạch và chi phí là số liệu tự nhập, hỏi lại trước khi xóa
+    if (log.care_type !== 'harvest' && log.care_type !== 'expense') {
+      void removeCareLog(log);
+      return;
+    }
+    setProfileId(null);
+    setConfirmDialog({
+      title: tx({ vi: 'Xóa khỏi sổ vườn', en: 'Delete from garden log', zh: '从账本删除' }),
+      message: tx({ vi: `Xóa dòng của "${log.plant_name}" ngày ${log.date}? Không lấy lại được.`, en: `Delete the entry for "${log.plant_name}" on ${log.date}? This cannot be undone.`, zh: `删除“${log.plant_name}”${log.date}的记录？此操作无法撤销。` }),
+      confirmLabel: tx({ vi: 'Xóa', en: 'Delete', zh: '删除' }),
+      tone: 'danger',
+      onConfirm: () => void removeCareLog(log)
+    });
+  };
+
+  const snoozeTask = (task: CareTask) => {
+    const next = { ...snoozed, [snoozeKey(task.plant.id, task.type)]: tomorrowKey() };
+    setSnoozed(next);
+    localStorage.setItem(SNOOZE_KEY, JSON.stringify(next));
+    triggerNotice(tx({ vi: `Sẽ nhắc lại ngày mai: ${task.plant.custom_name}`, en: `Will remind you tomorrow: ${task.plant.custom_name}`, zh: `明天再提醒：${task.plant.custom_name}` }));
+  };
+
+  const requestClearSamples = () =>
+    setConfirmDialog({
+      title: tx({ vi: 'Xóa cây mẫu', en: 'Remove sample plants', zh: '删除示例植物' }),
+      message: tx({ vi: 'Xóa các cây mẫu cùng ảnh và việc đã ghi cho chúng? Cây của bạn được giữ nguyên.', en: 'Remove the sample plants with their photos and logged tasks? Your own plants stay.', zh: '删除示例植物及其照片和记录？您自己的植物会保留。' }),
+      confirmLabel: tx({ vi: 'Xóa cây mẫu', en: 'Remove samples', zh: '删除示例' }),
+      tone: 'danger',
+      onConfirm: () => {
+        const ids = new Set(plants.filter(isSamplePlant).map((p) => p.id));
+        const nextDiaries = diaries.filter((d) => !ids.has(d.garden_plant_id));
+        setDiaries(nextDiaries);
+        localStorage.setItem('ytc_garden_diaries', JSON.stringify(nextDiaries));
+        persistCare(plants.filter((p) => !ids.has(p.id)), careLogs.filter((l) => !l.plant_id || !ids.has(l.plant_id)));
+      }
+    });
+
+  const openAddPlant = (seedId = '') => {
+    setEditingPlant(null);
+    setQuickSeedId(seedId);
+    setIsPlantFormOpen(true);
+  };
+  const openEditPlant = (p: GardenPlant) => {
+    setProfileId(null);
+    setEditingPlant(p);
+    setQuickSeedId('');
+    setIsPlantFormOpen(true);
+  };
+  const openAddDiary = (plantId?: string) => {
+    if (plants.length === 0) {
+      triggerNotice(tx({ vi: 'Hãy thêm một chậu cây trước khi lưu ảnh.', en: 'Add a plant before saving a photo.', zh: '请先添加植物，再保存照片。' }));
+      openAddPlant();
+      return;
+    }
+    setProfileId(null);
+    setDiaryPlantId(plantId || plants[0].id);
+    setIsAddDiaryOpen(true);
+  };
+  const openPrint = (plantId: string | null) => {
+    setProfileId(null);
+    setPrintTargetPlantId(plantId);
+    setIsGardenBookOpen(true);
+  };
+  const openCompare = (p: GardenPlant) => {
+    setProfileId(null);
+    setComparisonPlant(p);
   };
 
   // Handlers: Edit Garden Profile
-  const handleSaveGardenProfile = async (patch: {
-    garden_name: string;
-    garden_type: GardenType;
-    city: string;
-    description: string;
-    region: RegionKey;
-  }) => {
+  const handleSaveGardenProfile = async (patch: GardenProfileForm) => {
     const updatedGarden: UserGarden = {
       id: garden?.id || 'gdn-default-01',
       user_id: garden?.user_id || currentUserId,
@@ -656,15 +815,13 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       setPlants(updated);
       localStorage.setItem('ytc_garden_plants', JSON.stringify(updated));
       setZonesMap(setPlantZone(mergedPlant.id, zoneId));
-      const savedEdit = await addGardenPlant(plantPayload, true);
+      const savedEdit = await addGardenPlant({ ...mergedPlant, garden_id: plantPayload.garden_id, user_id: currentUserId }, true);
       if (!savedEdit.success) {
         notifySaveError(saveErrorText(savedEdit.message));
         return;
       }
       triggerNotice(
-        isEn
-          ? `Updated "${mergedPlant.custom_name}"!`
-          : `Đã cập nhật thông tin chậu "${mergedPlant.custom_name}"!`
+        tx({ vi: `Đã cập nhật "${mergedPlant.custom_name}".`, en: `Updated "${mergedPlant.custom_name}".`, zh: `已更新“${mergedPlant.custom_name}”。` })
       );
       return;
     }
@@ -684,11 +841,14 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
   // Handlers: Delete Plant & Diary (via ConfirmActionModal)
   const requestDeletePlant = (plantId: string, plantName: string) => {
+    setProfileId(null);
     setConfirmDialog({
       title: tx({ vi: "Xóa Chậu Cây Khỏi Vườn", en: "Remove Plant from Garden", zh: "从花园移除植物" }),
-      message: isEn
-        ? `Are you sure you want to remove "${plantName}" and its associated diary entries?`
-        : `Bạn có chắc muốn xóa chậu cây "${plantName}" cùng toàn bộ nhật ký liên quan khỏi vườn?`,
+      message: tx({
+        vi: `Xóa "${plantName}" cùng ảnh và lịch chăm? Thu hoạch và chi phí đã ghi vẫn còn trong sổ vườn.`,
+        en: `Remove "${plantName}" with its photos and care history? Logged harvests and expenses stay in your garden log.`,
+        zh: `删除“${plantName}”及其照片和养护记录？已记录的收获和支出仍保留在账本中。`
+      }),
       confirmLabel: tx({ vi: "Xóa Chậu Cây", en: "Remove Plant", zh: "移除植物" }),
       tone: 'danger',
       onConfirm: async () => {
@@ -699,11 +859,15 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         }
         const updatedPlants = plants.filter((p) => p.id !== plantId);
         const updatedDiaries = diaries.filter((d) => d.garden_plant_id !== plantId);
-        setPlants(updatedPlants);
         setDiaries(updatedDiaries);
-        localStorage.setItem('ytc_garden_plants', JSON.stringify(updatedPlants));
+        persistCare(
+          updatedPlants,
+          careLogs
+            .filter((l) => l.plant_id !== plantId || l.care_type === 'harvest' || l.care_type === 'expense')
+            .map((l) => (l.plant_id === plantId ? { ...l, plant_id: null } : l))
+        );
         localStorage.setItem('ytc_garden_diaries', JSON.stringify(updatedDiaries));
-        triggerNotice(isEn ? `Removed "${plantName}" from garden.` : `Đã xóa chậu cây "${plantName}".`);
+        triggerNotice(tx({ vi: `Đã xóa "${plantName}".`, en: `Removed "${plantName}".`, zh: `已删除“${plantName}”。` }));
       }
     });
   };
@@ -758,7 +922,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
     const careResult = applyCareAction(plant, action);
     if (!careResult.success) {
-      triggerNotice(isEn ? careResult.message_en : careResult.message_vi);
+      triggerNotice(tx({ vi: careResult.message_vi, en: careResult.message_en, zh: careResult.message_zh }));
       return;
     }
 
@@ -775,19 +939,9 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     setPlants(updated);
     localStorage.setItem('ytc_garden_plants', JSON.stringify(updated));
 
-    if (action === 'water' || action === 'fertilizer') {
-      const today = new Date().toISOString().split('T')[0];
-      logCareAction(plant.id, action === 'fertilizer' ? 'fertilize' : 'water', today).catch(() => {});
-    }
     careGamifiedPlantAction(currentUserId, plant.id, action).catch(() => {});
 
-    triggerNotice(isEn ? careResult.message_en : careResult.message_vi);
-  };
-
-  // Adapter for GardenTasksTab ('water' | 'fertilize' -> unified engine)
-  const handleTaskCareAction = (plant: GardenPlant, type: 'water' | 'fertilize') => {
-    const mapped: GardenCareItemType = type === 'fertilize' ? 'fertilizer' : 'water';
-    handleGamifiedCare(plant, mapped);
+    triggerNotice(tx({ vi: careResult.message_vi, en: careResult.message_en, zh: careResult.message_zh }));
   };
 
   // Unified Batch Care (Water, Sunlight, Fertilizer) using applyCareAction
@@ -802,9 +956,8 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     }
 
     const needyPlants = plants.filter((p) => {
-      const care = evaluatePlantCareStatus(p);
-      if (actionType === 'water') return (p.moisture_level ?? 80) < 75 || care.needsWater;
-      if (actionType === 'fertilizer') return (p.nutrient_level ?? 75) < 70 || care.needsFertilize;
+      if (actionType === 'water') return (p.moisture_level ?? 80) < 75;
+      if (actionType === 'fertilizer') return (p.nutrient_level ?? 75) < 70;
       return (p.sunlight_level ?? 80) < 75;
     });
 
@@ -856,9 +1009,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
     playGardenSound(actionType === 'water' ? 'water' : 'fertilizer');
     triggerNotice(
-      isEn
-        ? `Batch cared for ${caredCount} plant(s) with ${GARDEN_ECO_ITEMS[actionType].name_en}!`
-        : `Đã chăm sóc nhanh ${caredCount} chậu bằng ${GARDEN_ECO_ITEMS[actionType].name_vi}!`
+      tx({
+        vi: `Đã chăm sóc nhanh ${caredCount} chậu bằng ${GARDEN_ECO_ITEMS[actionType].name_vi}!`,
+        en: `Batch cared for ${caredCount} plant(s) with ${GARDEN_ECO_ITEMS[actionType].name_en}!`,
+        zh: `已用${GARDEN_ECO_ITEMS[actionType].name_zh}养护 ${caredCount} 盆植物！`,
+      })
     );
   };
 
@@ -892,8 +1047,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
             ...p,
             total_harvests: (p.total_harvests || 0) + 1,
             growth_stage: 1,
-            growth_exp: 0,
-            current_status: 'healthy' as PlantGrowthStatus
+            growth_exp: 0
           }
         : p
     );
@@ -917,9 +1071,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     harvestPlantCropAction(currentUserId, plant.id).catch(() => {});
 
     triggerNotice(
-      isEn
-        ? `🎉 Harvested "${plant.custom_name}"! +${seedYield.count} ${seedYield.seed_name_en} (🌱), +120 Hearts (❤️) & +1 Compost (👝)!`
-        : `🎉 Thu hoạch "${plant.custom_name}" thành công! Nhận +${seedYield.count} ${seedYield.seed_name_vi} (🌱), +120 Tim (❤️) & +1 Túi Phân (👝)!`
+      tx({
+        vi: `🎉 Thu hoạch "${plant.custom_name}" thành công! Nhận +${seedYield.count} ${seedYield.seed_name_vi} (🌱), +120 Tim (❤️) & +1 Túi Phân (👝)!`,
+        en: `🎉 Harvested "${plant.custom_name}"! +${seedYield.count} ${seedYield.seed_name_en} (🌱), +120 Hearts (❤️) & +1 Compost (👝)!`,
+        zh: `🎉 “${plant.custom_name}”收获成功！+${seedYield.count} 粒种子（🌱）、+120 爱心（❤️）、+1 袋肥料（👝）！`,
+      })
     );
   };
 
@@ -953,8 +1109,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           ...p,
           total_harvests: (p.total_harvests || 0) + 1,
           growth_stage: 1,
-          growth_exp: 0,
-          current_status: 'healthy' as PlantGrowthStatus
+          growth_exp: 0
         };
       }
       return p;
@@ -980,9 +1135,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
     playGardenSound('harvest');
     triggerNotice(
-      isEn
-        ? `🎉 Batch harvested ${maturePlants.length} crops! +${totalSeeds} Seeds, +${maturePlants.length} Compost & +${bonusHearts} Hearts!`
-        : `🎉 Thu hoạch hàng loạt ${maturePlants.length} chậu! Nhận +${totalSeeds} Hạt giống, +${maturePlants.length} Túi phân & +${bonusHearts} Tim!`
+      tx({
+        vi: `🎉 Thu hoạch hàng loạt ${maturePlants.length} chậu! Nhận +${totalSeeds} Hạt giống, +${maturePlants.length} Túi phân & +${bonusHearts} Tim!`,
+        en: `🎉 Batch harvested ${maturePlants.length} crops! +${totalSeeds} Seeds, +${maturePlants.length} Compost & +${bonusHearts} Hearts!`,
+        zh: `🎉 批量收获 ${maturePlants.length} 盆！+${totalSeeds} 粒种子、+${maturePlants.length} 袋肥料、+${bonusHearts} 爱心！`,
+      })
     );
   };
 
@@ -991,7 +1148,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     const currentHearts = karmaData?.total_karma ?? 50;
     const localRes = buyInventoryItem(type, quantity, currentHearts);
     if (!localRes.success) {
-      return { success: false, message: isEn ? localRes.message_en : localRes.message_vi };
+      return { success: false, message: tx({ vi: localRes.message_vi, en: localRes.message_en, zh: localRes.message_zh }) };
     }
 
     setInventory(getUserInventory());
@@ -1000,15 +1157,15 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       localStorage.setItem('ytc_user_karma', localRes.newHearts.toString());
     }
     buyGardenEcoItem(currentUserId, type, quantity).catch(() => {});
-    triggerNotice(isEn ? localRes.message_en : localRes.message_vi);
-    return { success: true, message: isEn ? localRes.message_en : localRes.message_vi };
+    triggerNotice(tx({ vi: localRes.message_vi, en: localRes.message_en, zh: localRes.message_zh }));
+    return { success: true, message: tx({ vi: localRes.message_vi, en: localRes.message_en, zh: localRes.message_zh }) };
   };
 
   const handleSellSeeds = async (quantity: number, rewardType: 'hearts' | 'exp') => {
     const currentHearts = karmaData?.total_karma ?? 50;
     const res = sellInventorySeeds(quantity, rewardType, currentHearts, totalGardenExp);
     if (!res.success) {
-      return { success: false, message: isEn ? res.message_en : res.message_vi };
+      return { success: false, message: tx({ vi: res.message_vi, en: res.message_en, zh: res.message_zh }) };
     }
 
     setInventory(getUserInventory());
@@ -1024,8 +1181,8 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     }
 
     sellGardenSeedsAction(currentUserId, quantity, rewardType).catch(() => {});
-    triggerNotice(isEn ? res.message_en : res.message_vi);
-    return { success: true, message: isEn ? res.message_en : res.message_vi };
+    triggerNotice(tx({ vi: res.message_vi, en: res.message_en, zh: res.message_zh }));
+    return { success: true, message: tx({ vi: res.message_vi, en: res.message_en, zh: res.message_zh }) };
   };
 
   // Unified Daily Dew & Quest Bonus
@@ -1080,87 +1237,30 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       SEASONAL_CALENDAR_DATA[1],
     language
   );
-  const currentRegionalGuide = currentMonthData.regions[selectedRegion];
-  const seasonalTasksCount = currentRegionalGuide?.tasks?.length || 0;
-  const completedSeasonalCount =
-    currentRegionalGuide?.tasks?.filter((_, idx) => completedSeasonalTasks[`${selectedMonth}_${selectedRegion}_${idx}`])
-      .length || 0;
-
   const handleSelectRegion = (r: RegionKey) => {
     setSelectedRegion(r);
     localStorage.setItem('ytc_user_region', r);
-    triggerNotice(
-      isEn
-        ? `Switched regional farming calendar to: ${r === 'north' ? 'North' : r === 'central' ? 'Central' : 'South'}`
-        : `Đã chuyển lịch nông vụ sang: ${r === 'north' ? 'Miền Bắc' : r === 'central' ? 'Miền Trung' : 'Miền Nam'}`
-    );
+    triggerNotice(tx({ vi: `Đang xem nông vụ ${regionName(r)}.`, en: `Showing tasks for the ${regionName(r)}.`, zh: `正在查看${regionName(r)}农事。` }));
   };
 
-  const handleToggleSeasonalTask = (taskIndex: number, taskText: string) => {
+  const handleToggleSeasonalTask = (taskIndex: number) => {
     const taskKey = `${selectedMonth}_${selectedRegion}_${taskIndex}`;
-    const isCurrentlyDone = !!completedSeasonalTasks[taskKey];
-    const newDoneState = !isCurrentlyDone;
+    const done = !completedSeasonalTasks[taskKey];
+    const newMap = { ...completedSeasonalTasks, [taskKey]: done };
+    setCompletedSeasonalTasks(newMap);
+    localStorage.setItem('ytc_completed_seasonal_tasks', JSON.stringify(newMap));
+    if (!done || claimedSeasonalRewards[taskKey]) return;
 
-    if (newDoneState) {
-      const requiredItem = detectRequiredItemForTask(taskText);
-      if (requiredItem) {
-        const stock = inventory[requiredItem] || 0;
-        if (stock <= 0) {
-          const itemDef = GARDEN_ECO_ITEMS[requiredItem];
-          setIsShopOpen(true);
-          triggerNotice(
-            isEn
-              ? `⚠️ You need 1 ${itemDef.name_en} (${itemDef.icon}) in your inventory to perform this task! Opening Eco Shop...`
-              : `⚠️ Bạn cần có ít nhất 1 ${itemDef.name_vi} (${itemDef.icon}) trong túi đồ để làm nhiệm vụ này! Đang mở Cửa Hàng Sinh Thái...`
-          );
-          return;
-        }
-        consumeInventoryItem(requiredItem, 1);
-        setInventory(getUserInventory());
-        if (requiredItem === 'water') {
-          updateDailyQuests((q) => ({ ...q, waterCount: (q.waterCount || 0) + 1 }));
-        } else if (requiredItem === 'fertilizer' || requiredItem === 'sunlight') {
-          updateDailyQuests((q) => ({ ...q, sunOrFertCount: (q.sunOrFertCount || 0) + 1 }));
-        }
-      }
-
-      const newMap = { ...completedSeasonalTasks, [taskKey]: true };
-      setCompletedSeasonalTasks(newMap);
-      localStorage.setItem('ytc_completed_seasonal_tasks', JSON.stringify(newMap));
-
-      if (!claimedSeasonalRewards[taskKey]) {
-        const newClaimed = { ...claimedSeasonalRewards, [taskKey]: true };
-        setClaimedSeasonalRewards(newClaimed);
-        localStorage.setItem('ytc_claimed_seasonal_rewards', JSON.stringify(newClaimed));
-
-        const currentHearts = karmaData?.total_karma ?? 50;
-        const newHearts = currentHearts + 5;
-        if (karmaData) {
-          setKarmaData({ ...karmaData, total_karma: newHearts });
-          localStorage.setItem('ytc_user_karma', newHearts.toString());
-        }
-        claimSeasonalTaskAction(currentUserId, taskKey).catch(() => {});
-
-        const itemDef = requiredItem ? GARDEN_ECO_ITEMS[requiredItem] : null;
-        const usedNotice = itemDef ? ` (-1 ${itemDef.icon})` : '';
-        triggerNotice(
-          isEn
-            ? `Completed seasonal task: "${taskText.slice(0, 32)}..." (+5 Hearts ❤️ earned!${usedNotice})`
-            : `Đã hoàn thành nông vụ: "${taskText.slice(0, 32)}..." (+5 Trái Tim ❤️ đã cộng!${usedNotice})`
-        );
-      } else {
-        triggerNotice(
-          isEn
-            ? `Marked as done: "${taskText.slice(0, 32)}..." (Reward already claimed previously)`
-            : `Đánh dấu đã làm: "${taskText.slice(0, 32)}..." (Nhiệm vụ này đã nhận 5 Tim trước đó rồi)`
-        );
-      }
-    } else {
-      const newMap = { ...completedSeasonalTasks, [taskKey]: false };
-      setCompletedSeasonalTasks(newMap);
-      localStorage.setItem('ytc_completed_seasonal_tasks', JSON.stringify(newMap));
-      triggerNotice(isEn ? `Unchecked: "${taskText.slice(0, 32)}..."` : `Đã bỏ đánh dấu: "${taskText.slice(0, 32)}..."`);
+    const newClaimed = { ...claimedSeasonalRewards, [taskKey]: true };
+    setClaimedSeasonalRewards(newClaimed);
+    localStorage.setItem('ytc_claimed_seasonal_rewards', JSON.stringify(newClaimed));
+    if (karmaData) {
+      const newHearts = karmaData.total_karma + 5;
+      setKarmaData({ ...karmaData, total_karma: newHearts });
+      localStorage.setItem('ytc_user_karma', newHearts.toString());
     }
+    claimSeasonalTaskAction(currentUserId, taskKey).catch(() => {});
+    triggerNotice(tx({ vi: `Đã xong một việc ${monthName(selectedMonth).toLowerCase()}, tặng bạn 5 Tim.`, en: `One ${monthName(selectedMonth)} task done. You earned 5 Hearts.`, zh: `完成一项${monthName(selectedMonth)}农事，获得5颗爱心。` }));
   };
 
   // Care Reminders
@@ -1199,20 +1299,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
 
   // Export .ics 7-Day Care Calendar
   const handleDownloadIcs = () => {
-    const ics = buildGardenCareIcs(
-      garden?.garden_name || (tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" })),
-      forecastDays,
-      isEn
-    );
-    const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `yeutrongcay-garden-care-${getTodayKey()}.ics`;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
+    downloadText(buildGardenCareIcs(gardenTitle(garden), forecastDays), 'text/calendar', `yeutrongcay-garden-care-${getTodayKey()}.ics`);
     triggerNotice(
       tx({ vi: "Đã tải xuống lịch chăm sóc 7 ngày (.ics)!", en: "Downloaded 7-day care schedule (.ics) for your calendar app!", zh: "已为您的日历应用下载 7 天护理日程 (.ics)！" })
     );
@@ -1226,17 +1313,10 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       plants,
       diaries,
       zonesMap,
-      harvestLogs
+      harvestLogs,
+      careLogs
     });
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `yeutrongcay-garden-backup-${getTodayKey()}.json`;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
+    downloadText(JSON.stringify(payload, null, 2), 'application/json', `yeutrongcay-garden-backup-${getTodayKey()}.json`);
     triggerNotice(
       tx({ vi: "Đã xuất file sao lưu toàn bộ khu vườn (.json)!", en: "Exported full garden backup (.json)!", zh: "已导出完整花园备份 (.json)！" })
     );
@@ -1248,7 +1328,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       const parsed = parseGardenBackupPayload(text);
       if (!parsed.ok) {
         triggerNotice(
-          isEn ? `Backup import failed: ${parsed.error}` : `File sao lưu không hợp lệ: ${parsed.error}`
+          tx({ vi: 'Tệp này không phải bản sao lưu vườn hợp lệ.', en: 'This file is not a valid garden backup.', zh: '此文件不是有效的花园备份。' })
         );
         return;
       }
@@ -1256,26 +1336,25 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       const { payload } = parsed;
       setConfirmDialog({
         title: tx({ vi: "Khôi Phục Dữ Liệu Vườn Từ JSON", en: "Restore Garden from Backup", zh: "从备份恢复花园" }),
-        message: isEn
-          ? `Restore "${payload.garden.garden_name}" with ${payload.plants.length} plants and ${payload.diaries.length} diary entries? Current local garden data will be replaced.`
-          : `Khôi phục vườn "${payload.garden.garden_name}" gồm ${payload.plants.length} chậu cây và ${payload.diaries.length} mốc nhật ký? Dữ liệu vườn cục bộ hiện tại sẽ được thay thế.`,
+        message: tx({
+          vi: `Khôi phục "${payload.garden.garden_name}" gồm ${payload.plants.length} cây, ${payload.diaries.length} ảnh và ${payload.careLogs?.length || 0} dòng sổ? Dữ liệu vườn trên máy này sẽ được thay thế.`,
+          en: `Restore "${payload.garden.garden_name}" with ${payload.plants.length} plants, ${payload.diaries.length} photos and ${payload.careLogs?.length || 0} log entries? Garden data on this device will be replaced.`,
+          zh: `恢复“${payload.garden.garden_name}”（${payload.plants.length}株植物、${payload.diaries.length}张照片、${payload.careLogs?.length || 0}条记录）？此设备上的花园数据将被替换。`
+        }),
         confirmLabel: tx({ vi: "Khôi Phục Ngay", en: "Restore Backup", zh: "恢复备份" }),
         tone: 'primary',
         onConfirm: () => {
           setGarden(payload.garden);
-          setPlants(payload.plants);
+          persistCare(payload.plants, (payload.careLogs || []).map((l) => ({ ...l, pending_sync: true })));
           setDiaries(payload.diaries);
           setZonesMap(payload.zonesMap);
           setHarvestLogs(payload.harvestLogs);
           localStorage.setItem('ytc_garden_profile', JSON.stringify(payload.garden));
-          localStorage.setItem('ytc_garden_plants', JSON.stringify(payload.plants));
           localStorage.setItem('ytc_garden_diaries', JSON.stringify(payload.diaries));
           savePlantZonesMap(payload.zonesMap);
           saveHarvestLogs(payload.harvestLogs);
           triggerNotice(
-            isEn
-              ? `Restored ${payload.plants.length} plants from backup!`
-              : `Đã khôi phục thành công ${payload.plants.length} chậu cây từ bản sao lưu!`
+            tx({ vi: `Đã khôi phục ${payload.plants.length} cây.`, en: `Restored ${payload.plants.length} plants.`, zh: `已恢复${payload.plants.length}株植物。` })
           );
         }
       });
@@ -1293,21 +1372,26 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     });
     setMintPlantTarget(null);
     triggerNotice(
-      isEn
-        ? `🎉 On-Chain Minting Verified! Passport Token #${tokenId} stamped on Ethereum Sepolia.`
-        : `🎉 Đúc On-Chain thành công! Hộ Chiếu Token #${tokenId} đã ghi danh trên Ethereum Sepolia.`
+      tx({
+        vi: `🎉 Đúc On-Chain thành công! Hộ Chiếu Token #${tokenId} đã ghi danh trên Ethereum Sepolia.`,
+        en: `🎉 On-Chain Minting Verified! Passport Token #${tokenId} stamped on Ethereum Sepolia.`,
+        zh: `🎉 链上铸造成功！护照 #${tokenId} 已记录在 Ethereum Sepolia。`,
+      })
     );
   };
 
-  const detailZoneId = detailPlantTarget
-    ? inferPlantZone(detailPlantTarget, garden?.garden_type, zonesMap)
-    : 'balcony_sunny';
-  const detailZoneMeta = GARDEN_ZONES[detailZoneId];
+  const seasonNoteOf = (plant: GardenPlant): string | null => {
+    const matched = matchGardenPlantToSeedPlant(plant, SEED_PLANTS);
+    const season = matched ? evaluatePlantSeasonality(matched, currentRealMonth, selectedRegion) : null;
+    return season ? tx({ vi: season.regionalAdviceVi, en: season.regionalAdviceEn, zh: season.regionalAdviceZh }) : null;
+  };
   const detailSeasonalEval = useMemo(() => {
     if (!detailPlantTarget) return null;
     const matched = matchGardenPlantToSeedPlant(detailPlantTarget, SEED_PLANTS);
     return matched ? evaluatePlantSeasonality(matched, currentRealMonth, selectedRegion) : null;
   }, [detailPlantTarget, currentRealMonth, selectedRegion]);
+
+  const tabLoading = <div className="h-48 animate-pulse rounded-3xl bg-white dark:bg-charcoal-800" />;
 
   return (
     <div className="min-h-screen bg-cream-100 dark:bg-charcoal-950 flex flex-col transition-colors">
@@ -1316,9 +1400,9 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         <div
           role="status"
           aria-live="polite"
-          className="fixed top-20 right-4 z-50 bg-forest-900 text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-2 text-xs font-semibold border border-herbal-400 animate-slide-up max-w-md"
+          className="fixed top-20 right-4 z-50 bg-forest-900 text-white px-5 py-3 rounded-2xl shadow-xl flex items-center gap-2 text-sm font-semibold border border-herbal-500 animate-slide-up max-w-md"
         >
-          <CheckCircle2 className="w-4 h-4 text-herbal-400 shrink-0" />
+          <CheckCircle2 className="w-4 h-4 text-herbal-500 shrink-0" />
           <span>{actionNotice}</span>
         </div>
       )}
@@ -1327,7 +1411,7 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       <div className="max-w-[1560px] mx-auto px-3 sm:px-6 lg:px-8 pt-6 w-full print:hidden">
         <nav
           aria-label="Breadcrumb"
-          className="flex items-center gap-1.5 text-xs text-forest-700 dark:text-forest-400"
+          className="flex items-center gap-1.5 text-sm text-forest-700 dark:text-gray-400"
         >
           <Link
             to="/"
@@ -1336,10 +1420,10 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
             <Home className="w-3.5 h-3.5" />
             <span>{tx({ vi: "Trang Chủ", en: "Home", zh: "首页" })}</span>
           </Link>
-          <ChevronRight className="w-3 h-3 text-forest-400 shrink-0" />
+          <ChevronRight className="w-3 h-3 text-gray-500 shrink-0" />
           <span className="font-bold text-forest-950 dark:text-cream-100 flex items-center gap-1">
-            <Leaf className="w-3.5 h-3.5 text-herbal-600 dark:text-herbal-400" />
-            <span>{tx({ vi: "Vườn Số Của Tôi", en: "My Digital Garden", zh: "我的数字花园" })}</span>
+            <Leaf className="w-3.5 h-3.5 text-herbal-600 dark:text-herbal-500" />
+            <span>{tx({ vi: 'Vườn Của Tôi', en: 'My Garden', zh: '我的花园' })}</span>
           </span>
         </nav>
       </div>
@@ -1349,266 +1433,171 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           activeTab={activeTab}
           onTabChange={handleTabChange}
           garden={garden}
-          currentUser={currentUser}
-          userHandle={userHandle}
-          userDisplayName={userProfileConfig?.display_name || currentUser?.name || ''}
-          userAvatarUrl={userProfileConfig?.avatar_url || currentUser?.avatar_url || '/logo.jpg'}
-          userBadge={userProfileConfig?.specialty_tag || currentUser?.badge || ''}
-          publicProfileUrl={publicProfileUrl}
-          region={selectedRegion}
-          analytics={analytics}
-          totalPendingTasks={totalPendingTasks}
-          totalGardenExp={totalGardenExp}
-          karmaData={karmaData}
-          inventory={inventory}
-          dailyQuests={dailyQuests}
-          ecoPanelOpen={uiPrefs.ecoPanelOpen}
-          onToggleEcoPanel={handleToggleEcoPanel}
+          publicProfileUrl={currentUser?.email ? publicProfileUrl : ''}
+          dueCount={careTasks.length}
+          plantsCount={plants.length}
+          harvestSoon={harvests.filter((h) => h.estimate.daysLeft <= 14).length}
+          harvestKg={harvestKg}
+          year={year}
           reminderActive={reminderActive}
-          galleryCount={galleryCount}
-          isEn={isEn}
-          onOpenAddPlant={() => {
-            setEditingPlant(null);
-            setQuickSeedId('');
-            setIsPlantFormOpen(true);
-          }}
-          onOpenAddDiary={() => {
-            if (plants.length === 0) {
-              triggerNotice(
-                tx({ vi: "Hãy thêm ít nhất 1 chậu cây trước khi ghi nhật ký ảnh.", en: "Add a plant first before logging a photo diary.", zh: "记录照片日记前请先添加一株植物。" })
-              );
-              setIsPlantFormOpen(true);
-              return;
-            }
-            setDiaryPlantId(plants[0]?.id || '');
-            setIsAddDiaryOpen(true);
-          }}
-          onOpenGardenBook={() => {
-            setPrintTargetPlantId(null);
-            setIsGardenBookOpen(true);
-          }}
-          onOpenEditGarden={() => setIsEditGardenOpen(true)}
+          onAddPlant={() => openAddPlant()}
+          onAddDiary={() => openAddDiary()}
+          onPrint={() => openPrint(null)}
+          onEditGarden={() => setIsEditGardenOpen(true)}
           onToggleReminder={handleToggleCareReminder}
-          onOpenShop={() => setIsShopOpen(true)}
-          onClaimDailyDew={handleClaimDailyDew}
-          onClaimBonusReward={handleClaimBonusReward}
           onCopyProfileUrl={() => {
-            if (publicProfileUrl) {
-              navigator.clipboard.writeText(publicProfileUrl);
-              triggerNotice(tx({ vi: "Đã sao chép link hồ sơ công khai!", en: "Copied public profile link!", zh: "已复制公开主页链接！" }));
-            }
+            navigator.clipboard
+              .writeText(publicProfileUrl)
+              .then(() => triggerNotice(tx({ vi: 'Đã sao chép link hồ sơ công khai.', en: 'Copied public profile link.', zh: '已复制公开主页链接。' })))
+              .catch(() => {});
           }}
         />
 
-        {/* Tab 1: My Plants */}
-        {activeTab === 'plants' && (
-          <GardenPlantsTab
-            plants={plants}
-            filteredPlants={filteredPlants}
-            diariesByPlantId={diariesByPlantId}
-            zonesMap={zonesMap}
-            gardenType={garden?.garden_type}
-            inventory={inventory}
-            region={selectedRegion}
-            currentRealMonth={currentRealMonth}
-            searchQuery={searchQuery}
-            onSearchChange={setSearchQuery}
-            statusFilter={plantStatusFilter}
-            onStatusFilterChange={setPlantStatusFilter}
-            zoneFilter={zoneFilter}
-            onZoneFilterChange={setZoneFilter}
-            sortBy={sortBy}
-            onSortByChange={setSortBy}
-            viewMode={uiPrefs.viewMode}
-            onViewModeChange={handleToggleViewMode}
-            pendingWaterCount={pendingWaterTasks.length}
-            pendingFertilizeCount={pendingFertilizeTasks.length}
-            thirstyCount={analytics.thirstyCount}
-            hungryCount={analytics.hungryCount}
-            matureCount={analytics.matureCount}
-            attentionCount={attentionCount}
-            galleryCount={galleryCount}
-            isEn={isEn}
-            onOpenAddPlant={() => {
-              setEditingPlant(null);
-              setQuickSeedId('');
-              setIsPlantFormOpen(true);
-            }}
-            onOpenDetail={(p) => setDetailPlantTarget(p)}
-            onEditPlant={(p) => {
-              setEditingPlant(p);
-              setQuickSeedId('');
-              setIsPlantFormOpen(true);
-            }}
-            onDeletePlant={requestDeletePlant}
-            onCareAction={handleGamifiedCare}
-            onBatchCare={(actionType) => handleBatchCareType(actionType)}
-            onBatchFertilize={() => handleBatchCareType('fertilizer')}
-            onBatchHarvest={handleBatchHarvestMaturePlants}
-            onHarvestCrop={handleHarvestPlant}
-            onOpenAddDiary={(pid) => {
-              setDiaryPlantId(pid);
-              setIsAddDiaryOpen(true);
-            }}
-            onComparePlant={(p) => setComparisonPlant(p)}
-            onOpenPrintBook={(pid) => {
-              setPrintTargetPlantId(pid);
-              setIsGardenBookOpen(true);
-            }}
-            onMintNft={(targetPlant) => setMintPlantTarget(targetPlant)}
-            onOpenShop={() => setIsShopOpen(true)}
-            onOpenNftTab={() => handleTabChange('nft_gallery')}
-            onNotify={triggerNotice}
-          />
-        )}
-
-        {/* Tab 2: Smart Care Schedule & 3-Region Farming Calendar */}
-        {activeTab === 'tasks' && (
-          <GardenTasksTab
-            isEn={isEn}
-            plants={plants}
-            selectedRegion={selectedRegion}
-            handleSelectRegion={handleSelectRegion}
-            selectedMonth={selectedMonth}
-            setSelectedMonth={setSelectedMonth}
-            currentRealMonth={currentRealMonth}
-            currentMonthData={currentMonthData as any}
-            currentRegionalGuide={currentRegionalGuide}
-            completedSeasonalTasks={completedSeasonalTasks}
-            claimedSeasonalRewards={claimedSeasonalRewards}
-            handleToggleSeasonalTask={handleToggleSeasonalTask}
-            completedSeasonalCount={completedSeasonalCount}
-            seasonalTasksCount={seasonalTasksCount}
-            handleQuickAddSeedPlant={(seedId) => {
-              setEditingPlant(null);
-              setQuickSeedId(seedId);
-              setIsPlantFormOpen(true);
-            }}
-            pendingWaterTasks={pendingWaterTasks}
-            pendingFertilizeTasks={pendingFertilizeTasks}
-            handleBatchWaterAll={() => handleBatchCareType('water')}
-            handleBatchFertilizeAll={() => handleBatchCareType('fertilizer')}
-            careTasks={careTasks}
-            handleCareAction={handleTaskCareAction}
-            onOpenAddDiary={(plantId) => {
-              setDiaryPlantId(plantId);
-              setIsAddDiaryOpen(true);
-            }}
-            onComparePlant={(plant) => setComparisonPlant(plant)}
-            inventory={inventory}
-            onOpenShop={() => setIsShopOpen(true)}
-          />
-        )}
-
-        {/* Tab 3: Chronological Photo Diary */}
-        {activeTab === 'timeline' && (
-          <GardenTimelineTab
-            isEn={isEn}
-            plants={plants}
-            selectedPlantId={selectedPlantId}
-            setSelectedPlantId={setSelectedPlantId}
-            diaries={diaries}
-            handleDeleteDiary={requestDeleteDiary}
-            onOpenAddDiary={(pid) => {
-              setDiaryPlantId(pid || plants[0]?.id || '');
-              setIsAddDiaryOpen(true);
-            }}
-            onComparePlant={(p) => setComparisonPlant(p)}
-          />
-        )}
-
-        {/* Tab 4: Garden Health, 7-Day Forecast & JSON Backup (Lazy) */}
-        {activeTab === 'analytics' && (
-          <Suspense
-            fallback={
-              <div className="rounded-3xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-800 p-8 animate-pulse space-y-4">
-                <div className="h-6 w-56 bg-forest-100 dark:bg-slate-800 rounded-xl" />
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                  <div className="h-32 bg-forest-50 dark:bg-slate-800 rounded-2xl" />
-                  <div className="h-32 bg-forest-50 dark:bg-slate-800 rounded-2xl" />
-                  <div className="h-32 bg-forest-50 dark:bg-slate-800 rounded-2xl" />
-                </div>
-              </div>
-            }
-          >
-            <GardenAnalyticsTab
-              analytics={analytics}
-              forecastDays={forecastDays}
-              clinicHistory={clinicHistory}
-              harvestLogs={harvestLogs}
-              isEn={isEn}
-              onNavigateTab={handleTabChange}
-              onDownloadIcs={handleDownloadIcs}
-              onExportBackup={handleExportBackup}
-              onImportBackupFile={handleImportBackupFile}
-            />
-          </Suspense>
-        )}
-
-        {/* Tab 5: Living Botanical NFT Gallery (Lazy) */}
-        {activeTab === 'nft_gallery' && (
-          <Suspense
-            fallback={
-              <div className="rounded-3xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-800 p-8 animate-pulse">
-                <div className="h-48 bg-forest-50 dark:bg-slate-800 rounded-2xl" />
-              </div>
-            }
-          >
-            <div className="animate-fade-in">
-              <BotanicalNftGallery
-                currentUserId={currentUserId}
-                userEmail={currentUser?.email}
-                isEn={isEn}
-                onNavigateToMint={() => navigate('/web3-sandbox')}
+        <div id="garden-panel" role="tabpanel" aria-labelledby={`garden-tab-${activeTab}`}>
+          {activeTab === 'today' &&
+            (isLoaded ? (
+              <GardenTodayTab
+                plantsCount={plants.length}
+                hasSamples={plants.some(isSamplePlant)}
+                isGuest={!currentUser}
+                city={gardenCity(garden)}
+                tasks={careTasks}
+                doneToday={careLogs.filter((l) => l.date === today)}
+                forecast={forecastDays}
+                weather={{
+                  status: !weatherPlace ? 'no_place' : weather === undefined ? 'loading' : weather ? 'ready' : 'off',
+                  data: (weatherPlace && weather) || undefined,
+                  tips: weatherPlace && weather ? weatherTips(weather.days, plants.map((p) => zoneOf(p).id)) : []
+                }}
+                harvests={harvests}
+                onDone={(tasks) => recordCare(tasks.map((t) => quickDraft(t.plant, t.type)))}
+                onSnooze={snoozeTask}
+                onUndo={requestRemoveLog}
+                onOpenPlant={(p) => setProfileId(p.id)}
+                onAddPlant={() => openAddPlant()}
+                onClearSamples={requestClearSamples}
+                onSignIn={() => onSignIn?.()}
+                onEditGarden={() => setIsEditGardenOpen(true)}
+                onOpenLog={(type, plantId) => setLogForm({ type, plantId })}
+                onDownloadIcs={handleDownloadIcs}
               />
-            </div>
-          </Suspense>
-        )}
+            ) : (
+              tabLoading
+            ))}
 
-        {/* Collapsible Garden Studio FAQ (for Users & AEO) */}
-        <section
-          aria-labelledby="garden-faq-heading"
-          className="rounded-3xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-slate-800 p-5 sm:p-6 shadow-xs print:hidden"
-        >
-          <div className="flex items-center gap-2 mb-4">
-            <HelpCircle className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-            <h2
-              id="garden-faq-heading"
-              className="text-base sm:text-lg font-serif font-bold text-forest-950 dark:text-cream-50"
-            >
-              {tx({ vi: "Câu Hỏi Thường Gặp Về Vườn Số", en: "Digital Garden Studio FAQ", zh: "数字花园工作室常见问题" })}
-            </h2>
-          </div>
+          {activeTab === 'plants' &&
+            (isLoaded ? (
+              <GardenPlantsTab
+                plants={plants}
+                filteredPlants={filteredPlants}
+                zonesMap={zonesMap}
+                gardenType={garden?.garden_type}
+                searchQuery={searchQuery}
+                onSearchChange={setSearchQuery}
+                statusFilter={plantStatusFilter}
+                onStatusFilterChange={setPlantStatusFilter}
+                zoneFilter={zoneFilter}
+                onZoneFilterChange={setZoneFilter}
+                sortBy={sortBy}
+                onSortByChange={setSortBy}
+                dueWater={plants.filter((p) => evaluatePlantCareStatus(p).needsWater).length}
+                dueFertilize={plants.filter((p) => evaluatePlantCareStatus(p).needsFertilize).length}
+                recovering={plants.filter((p) => p.current_status === 'recovering').length}
+                onOpenAddPlant={() => openAddPlant()}
+                onOpenPlant={(p) => setProfileId(p.id)}
+                onWatered={(p) => recordCare([quickDraft(p, 'water')])}
+              />
+            ) : (
+              tabLoading
+            ))}
 
-          <div className="space-y-2">
-            {gardenFaqs.map((faq, idx) => {
-              const isOpen = openFaqIdx === idx;
-              return (
-                <div
-                  key={faq.q}
-                  className="rounded-2xl border border-forest-100 dark:border-slate-800 bg-cream-50/40 dark:bg-charcoal-800/40 overflow-hidden"
-                >
-                  <button
-                    type="button"
-                    onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
-                    aria-expanded={isOpen}
-                    className="w-full px-4 py-3 text-left flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-forest-950 dark:text-cream-100 cursor-pointer hover:bg-forest-50/60 dark:hover:bg-charcoal-800 transition"
-                  >
-                    <span>{faq.q}</span>
-                    {isOpen ? (
-                      <ChevronUp className="w-4 h-4 text-emerald-600 shrink-0" />
-                    ) : (
-                      <ChevronDown className="w-4 h-4 text-forest-400 shrink-0" />
-                    )}
-                  </button>
-                  {isOpen && (
-                    <div className="px-4 pb-3.5 text-xs sm:text-sm text-forest-700 dark:text-slate-300 leading-relaxed border-t border-forest-100/70 dark:border-slate-800 pt-2.5">
-                      {faq.a}
-                    </div>
-                  )}
-                </div>
-              );
-            })}
+          {activeTab === 'tasks' && (
+            <GardenTasksTab
+              region={selectedRegion}
+              onSelectRegion={handleSelectRegion}
+              month={selectedMonth}
+              currentMonth={currentRealMonth}
+              onSelectMonth={setSelectedMonth}
+              monthData={currentMonthData}
+              completed={completedSeasonalTasks}
+              claimed={claimedSeasonalRewards}
+              onToggleTask={handleToggleSeasonalTask}
+              onAddSeedPlant={openAddPlant}
+            />
+          )}
+
+          {activeTab === 'timeline' && (
+            <GardenTimelineTab
+              plants={plants}
+              selectedPlantId={selectedPlantId}
+              setSelectedPlantId={setSelectedPlantId}
+              diaries={diaries}
+              handleDeleteDiary={requestDeleteDiary}
+              onOpenAddDiary={openAddDiary}
+              onComparePlant={openCompare}
+            />
+          )}
+
+          {activeTab === 'analytics' && (
+            <Suspense fallback={tabLoading}>
+              <GardenLedgerTab
+                logs={careLogs}
+                clinicHistory={clinicHistory}
+                onOpenLog={(type) => setLogForm({ type })}
+                onDeleteLog={requestRemoveLog}
+                onExportCsv={(csv) => downloadText(csv, 'text/csv', `yeutrongcay-garden-log-${getTodayKey()}.csv`)}
+                onExportBackup={handleExportBackup}
+                onImportBackupFile={handleImportBackupFile}
+              />
+            </Suspense>
+          )}
+
+          {activeTab === 'nft_gallery' && (
+            <GardenPlayTab
+              plants={plants}
+              diariesByPlantId={diariesByPlantId}
+              inventory={inventory}
+              hearts={karmaData?.total_karma ?? 50}
+              exp={totalGardenExp}
+              quests={dailyQuests}
+              matureCount={plants.filter((p) => (p.growth_stage ?? 1) >= 5).length}
+              zoneOf={(p) => zoneShort(zoneOf(p))}
+              currentUserId={currentUserId}
+              userEmail={currentUser?.email}
+              isEn={isEn}
+              onClaimDew={handleClaimDailyDew}
+              onClaimBonus={handleClaimBonusReward}
+              onOpenShop={() => setIsShopOpen(true)}
+              onCare={handleGamifiedCare}
+              onBatchCare={handleBatchCareType}
+              onBatchHarvest={handleBatchHarvestMaturePlants}
+              onHarvest={handleHarvestPlant}
+              onAddDiary={openAddDiary}
+              onCompare={openCompare}
+              onPrint={openPrint}
+              onEdit={openEditPlant}
+              onDelete={requestDeletePlant}
+              onMint={setMintPlantTarget}
+              onOpenSandbox={() => navigate('/web3-sandbox')}
+              onNotify={triggerNotice}
+            />
+          )}
+        </div>
+
+        <section aria-labelledby="garden-faq-heading" className="space-y-3 pt-4 print:hidden">
+          <h2 id="garden-faq-heading" className="font-serif text-2xl font-bold text-forest-950 dark:text-cream-50">
+            {tx({ vi: 'Câu hỏi thường gặp', en: 'Common questions', zh: '常见问题' })}
+          </h2>
+          <div className="divide-y divide-forest-100 border-y border-forest-100 dark:divide-white/10 dark:border-white/10">
+            {gardenFaqs.map((faq) => (
+              <details key={faq.q} className="group">
+                <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-4 py-3 text-base font-bold text-forest-950 dark:text-cream-50 [&::-webkit-details-marker]:hidden">
+                  {faq.q}
+                  <ChevronDown className="h-5 w-5 shrink-0 transition-transform group-open:rotate-180" aria-hidden />
+                </summary>
+                <p className="max-w-3xl pb-4 text-base leading-relaxed text-gray-600 dark:text-gray-400">{faq.a}</p>
+              </details>
+            ))}
           </div>
         </section>
       </main>
@@ -1628,30 +1617,68 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
             : 'balcony_sunny'
         }
         initialSeedId={quickSeedId}
-        gardenName={garden?.garden_name || (tx({ vi: "Vườn Phố", en: "Urban Garden", zh: "都市花园" }))}
+        gardenName={gardenTitle(garden)}
         language={language}
         isEn={isEn}
         onSubmitPlant={handleSubmitPlant}
         onNotify={triggerNotice}
       />
 
-      <EditGardenProfileModal
-        isOpen={isEditGardenOpen}
-        onClose={() => setIsEditGardenOpen(false)}
-        garden={garden}
-        region={selectedRegion}
-        isEn={isEn}
-        onSave={handleSaveGardenProfile}
-      />
+      {isEditGardenOpen && (
+        <EditGardenProfileModal garden={garden} region={selectedRegion} onClose={() => setIsEditGardenOpen(false)} onSave={handleSaveGardenProfile} />
+      )}
+
+      {profilePlant && (
+        <PlantProfileModal
+          plant={profilePlant}
+          zone={zoneLabel(zoneOf(profilePlant))}
+          seasonNote={seasonNoteOf(profilePlant)}
+          logs={careLogs.filter((l) => l.plant_id === profilePlant.id)}
+          diaries={diaries.filter((d) => d.garden_plant_id === profilePlant.id)}
+          onClose={() => setProfileId(null)}
+          onCare={(p, type) => recordCare([quickDraft(p, type)])}
+          onOpenLog={(type, plantId) => {
+            setProfileId(null);
+            setLogForm({ type, plantId });
+          }}
+          onDeleteLog={requestRemoveLog}
+          onAddDiary={openAddDiary}
+          onOpenDiaries={(plantId) => {
+            setProfileId(null);
+            setSelectedPlantId(plantId);
+            handleTabChange('timeline');
+          }}
+          onEdit={openEditPlant}
+          onCompare={openCompare}
+          onPrint={openPrint}
+          onPlay={(p) => {
+            setProfileId(null);
+            setDetailPlantTarget(p);
+          }}
+          onDelete={requestDeletePlant}
+        />
+      )}
+
+      {logForm && (
+        <CareLogModal
+          plants={plants}
+          initialType={logForm.type}
+          initialPlantId={logForm.plantId}
+          onClose={() => setLogForm(null)}
+          onSave={(draft) => {
+            recordCare([draft]);
+            setLogForm(null);
+          }}
+        />
+      )}
 
       <AddDiaryModal
         isOpen={isAddDiaryOpen}
         onClose={() => setIsAddDiaryOpen(false)}
         plants={plants}
         initialPlantId={diaryPlantId || plants[0]?.id}
-        gardenName={garden?.garden_name || (tx({ vi: "Vườn Phố", en: "Urban Garden", zh: "都市花园" }))}
+        gardenName={gardenTitle(garden)}
         userId={currentUserId}
-        isEn={isEn}
         onSaveDiary={handleSaveDiary}
         onNotify={triggerNotice}
       />
@@ -1663,16 +1690,10 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         onClose={() => setComparisonPlant(null)}
       />
 
-      <ConfirmActionModal
-        dialog={confirmDialog}
-        onClose={() => setConfirmDialog(null)}
-        isEn={isEn}
-      />
 
       <GardenSupplyShopModal
         isOpen={isShopOpen}
         onClose={() => setIsShopOpen(false)}
-        isEn={isEn}
         totalHearts={karmaData?.total_karma ?? 50}
         totalExp={totalGardenExp}
         inventory={inventory}
@@ -1687,15 +1708,8 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
         onSelectPlant={(p) => setDetailPlantTarget(p)}
         onClose={() => setDetailPlantTarget(null)}
         diariesCount={detailPlantTarget ? diariesByPlantId[detailPlantTarget.id] || 0 : 0}
-        isEn={isEn}
         inventory={inventory}
-        zoneLabel={
-          detailPlantTarget
-            ? isEn
-              ? detailZoneMeta.shortEn
-              : detailZoneMeta.shortVi
-            : undefined
-        }
+        zoneLabel={detailPlantTarget ? zoneShort(zoneOf(detailPlantTarget)) : undefined}
         onCareAction={handleGamifiedCare}
         onOpenAddDiary={(pid) => {
           setDiaryPlantId(pid);
@@ -1744,6 +1758,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
           />
         </Suspense>
       )}
+      {/* Đặt cuối để luôn nằm trên các hộp thoại khác */}
+      <ConfirmActionModal
+        dialog={confirmDialog}
+        onClose={() => setConfirmDialog(null)}
+      />
     </div>
   );
 };

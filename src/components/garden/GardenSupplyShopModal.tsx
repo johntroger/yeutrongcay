@@ -22,7 +22,6 @@ import { tx } from '../../utils/localeUtils.ts';
 export interface GardenSupplyShopModalProps {
   isOpen: boolean;
   onClose: () => void;
-  isEn: boolean;
   totalHearts: number;
   totalExp?: number;
   inventory: Record<GardenCareItemType, number>;
@@ -34,7 +33,6 @@ export interface GardenSupplyShopModalProps {
 export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
   isOpen,
   onClose,
-  isEn,
   totalHearts,
   totalExp = 0,
   inventory,
@@ -60,9 +58,11 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
 
     if (totalHearts < totalCost) {
       setNotice({
-        text: isEn 
-          ? `Not enough Hearts! Need ${totalCost} Hearts, but you only have ${totalHearts}.`
-          : `Không đủ Tim! Bạn cần ${totalCost} Tim nhưng chỉ có ${totalHearts} Tim. Hãy điểm danh hoặc chia sẻ vườn để nhận thêm Tim nhé!`,
+        text: tx({
+          vi: `Không đủ Tim! Bạn cần ${totalCost} Tim nhưng chỉ có ${totalHearts} Tim. Hãy điểm danh hoặc chia sẻ vườn để nhận thêm Tim nhé!`,
+          en: `Not enough Hearts! Need ${totalCost} Hearts, but you only have ${totalHearts}.`,
+          zh: `爱心不足！需要 ${totalCost} 颗，目前只有 ${totalHearts} 颗。`,
+        }),
         isError: true
       });
       return;
@@ -77,7 +77,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
     if (res.success) {
       playGardenSound('levelup');
       setNotice({
-        text: res.message || (isEn ? `Exchanged ${qty}x ${item.name_en}!` : `Đổi thành công ${qty}x ${item.name_vi}!`),
+        text: res.message || (tx({ vi: `Đổi thành công ${qty}x ${item.name_vi}!`, en: `Exchanged ${qty}x ${item.name_en}!`, zh: `已兑换 ${qty} 份${item.name_zh}！` })),
         isError: false
       });
     } else {
@@ -101,9 +101,11 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
 
     if (sellQty <= 0 || sellQty > availableSeeds) {
       setNotice({
-        text: isEn 
-          ? `Invalid quantity! Please enter a number between 1 and ${availableSeeds}.`
-          : `Số lượng không hợp lệ! Vui lòng nhập từ 1 đến ${availableSeeds} hạt giống.`,
+        text: tx({
+          vi: `Số lượng không hợp lệ! Vui lòng nhập từ 1 đến ${availableSeeds} hạt giống.`,
+          en: `Invalid quantity! Please enter a number between 1 and ${availableSeeds}.`,
+          zh: `数量无效！请输入 1 到 ${availableSeeds} 之间的数字。`,
+        }),
         isError: true
       });
       return;
@@ -246,7 +248,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
 
           <div className="text-[11px] text-stone-400 hidden sm:flex items-center gap-1">
             <Star className="w-3 h-3 text-amber-400 fill-amber-400" />
-            <span>{isEn ? `Garden EXP: ${totalExp}` : `Tổng EXP Vườn: ${totalExp}`}</span>
+            <span>{tx({ vi: `Tổng EXP Vườn: ${totalExp}`, en: `Garden EXP: ${totalExp}`, zh: `花园经验：${totalExp}` })}</span>
           </div>
         </div>
 
@@ -289,7 +291,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center justify-between gap-1">
                           <h4 className="font-bold text-sm text-white truncate">
-                            {isEn ? item.name_en : item.name_vi}
+                            {tx({ vi: item.name_vi, en: item.name_en, zh: item.name_zh })}
                           </h4>
                           <div className="flex items-center gap-1 bg-amber-500/20 border border-amber-500/30 px-2 py-0.5 rounded-md shrink-0">
                             <BrandHeart className="w-3 h-3" />
@@ -297,14 +299,14 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                           </div>
                         </div>
                         <p className="text-xs text-stone-400 mt-1 line-clamp-2 leading-relaxed">
-                          {isEn ? item.description_en : item.description_vi}
+                          {tx({ vi: item.description_vi, en: item.description_en, zh: item.description_zh })}
                         </p>
                         <div className="flex items-center gap-2 mt-2 text-[11px] font-semibold">
                           <span className="text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded">
                             +{item.exp_boost} EXP
                           </span>
                           <span className="text-stone-400">
-                            {isEn ? `In bag: ${currentOwned}` : `Đang có: ${currentOwned}`}
+                            {tx({ vi: `Đang có: ${currentOwned}`, en: `In bag: ${currentOwned}`, zh: `已有：${currentOwned}` })}
                           </span>
                         </div>
                       </div>
@@ -425,7 +427,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                     {tx({ vi: "2. Số Lượng Hạt Giống Muốn Bán:", en: "2. Quantity to Sell:", zh: "2. 出售数量：" })}
                   </label>
                   <span className="text-stone-400 font-mono text-[11px]">
-                    {isEn ? `Available: ${availableSeeds} Seeds` : `Trong balo: ${availableSeeds} Hạt`}
+                    {tx({ vi: `Trong balo: ${availableSeeds} Hạt`, en: `Available: ${availableSeeds} Seeds`, zh: `背包中：${availableSeeds} 粒` })}
                   </span>
                 </div>
 
@@ -486,7 +488,7 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                     </span>
                   </div>
                   <span className="text-[11px] text-stone-400">
-                    {isEn ? `Remaining: ${Math.max(0, availableSeeds - sellQty)} seeds` : `Còn lại: ${Math.max(0, availableSeeds - sellQty)} hạt`}
+                    {tx({ vi: `Còn lại: ${Math.max(0, availableSeeds - sellQty)} hạt`, en: `Remaining: ${Math.max(0, availableSeeds - sellQty)} seeds`, zh: `剩余：${Math.max(0, availableSeeds - sellQty)} 粒` })}
                   </span>
                 </div>
 
@@ -504,10 +506,11 @@ export const GardenSupplyShopModal: React.FC<GardenSupplyShopModalProps> = ({
                   <span>
                     {isSelling
                       ? (tx({ vi: "Đang thực hiện quy đổi...", en: "Processing exchange...", zh: "正在处理交易..." }))
-                      : (isEn 
-                          ? `Confirm Sell ${sellQty} Seeds (+${previewReward} ${sellRewardType === 'hearts' ? 'Hearts' : 'EXP'})` 
-                          : `Xác Nhận Bán ${sellQty} Hạt Giống (Nhận +${previewReward} ${sellRewardType === 'hearts' ? 'Tim ❤️' : 'EXP ⭐'})`
-                        )
+                      : tx({
+                          vi: `Xác Nhận Bán ${sellQty} Hạt Giống (Nhận +${previewReward} ${sellRewardType === 'hearts' ? 'Tim ❤️' : 'EXP ⭐'})`,
+                          en: `Confirm Sell ${sellQty} Seeds (+${previewReward} ${sellRewardType === 'hearts' ? 'Hearts' : 'EXP'})`,
+                          zh: `确认出售 ${sellQty} 粒种子（+${previewReward} ${sellRewardType === 'hearts' ? '爱心' : '经验'}）`,
+                        })
                     }
                   </span>
                 </button>

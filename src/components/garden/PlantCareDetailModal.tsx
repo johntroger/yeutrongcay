@@ -38,7 +38,6 @@ export interface PlantCareDetailModalProps {
   allPlants: GardenPlant[];
   onSelectPlant: (plant: GardenPlant) => void;
   diariesCount: number;
-  isEn: boolean;
   inventory: Record<GardenCareItemType, number>;
   onCareAction: (plant: GardenPlant, action: GardenCareItemType) => void;
   onOpenAddDiary: (plantId: string) => void;
@@ -61,7 +60,6 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
   allPlants,
   onSelectPlant,
   diariesCount,
-  isEn,
   inventory,
   onCareAction,
   onOpenAddDiary,
@@ -155,7 +153,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
     const check = canApplyCareAction(livePlant, action);
     if (!check.canApply) {
       if (onNotify) {
-        onNotify((isEn ? check.reason_en : check.reason_vi) || (tx({ vi: "Thao tác chưa phù hợp.", en: "Action unsafe.", zh: "操作无效。" })));
+        onNotify((tx({ vi: check.reason_vi || '', en: check.reason_en || '', zh: check.reason_zh || '' })) || (tx({ vi: "Thao tác chưa phù hợp.", en: "Action unsafe.", zh: "操作无效。" })));
       }
       return;
     }
@@ -321,7 +319,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
             <div className="absolute top-3 left-3 flex flex-wrap items-center gap-2">
               <span className="px-3 py-1 rounded-xl text-xs font-bold shadow-md bg-stone-900/90 text-white backdrop-blur-md border border-emerald-500/40 flex items-center gap-1.5">
                 <span>{currentStageInfo.icon}</span>
-                <span>{isEn ? `Stage ${currentStage}: ${currentStageInfo.name_en}` : `Cấp ${currentStage}: ${currentStageInfo.name_vi}`}</span>
+                <span>{tx({ vi: `Cấp ${currentStage}: ${currentStageInfo.name_vi}`, en: `Stage ${currentStage}: ${currentStageInfo.name_en}`, zh: `第 ${currentStage} 级：${currentStageInfo.name_zh}` })}</span>
               </span>
 
               {livePlant.passport_token_id && (
@@ -341,7 +339,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
             {/* Sức Khỏe & Ngày Trồng */}
             <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs font-semibold text-white">
               <span className="px-2.5 py-1 rounded-lg bg-stone-950/80 backdrop-blur-md">
-                {isEn ? `Planted ${daysPlanted} days ago` : `Đã trồng ${daysPlanted} ngày`}
+                {tx({ vi: `Đã trồng ${daysPlanted} ngày`, en: `Planted ${daysPlanted} days ago`, zh: `已种 ${daysPlanted} 天` })}
               </span>
               <span className={`px-2.5 py-1 rounded-lg backdrop-blur-md flex items-center gap-1 ${health >= 80 ? 'bg-emerald-950/80 text-emerald-300' : 'bg-red-950/80 text-red-300'}`}>
                 <BrandHeart className="w-3 h-3" />
@@ -395,7 +393,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
             <div className="flex items-center justify-between text-xs text-stone-500 dark:text-stone-400 pt-0.5">
               <span>
                 {daysRemaining > 0
-                  ? (isEn ? `Est. harvest in ~${daysRemaining} days` : `Dự kiến thu hoạch sau ~${daysRemaining} ngày`)
+                  ? (tx({ vi: `Dự kiến thu hoạch sau ~${daysRemaining} ngày`, en: `Est. harvest in ~${daysRemaining} days`, zh: `预计约 ${daysRemaining} 天后收获` }))
                   : (tx({ vi: "🌟 Đã đến thời điểm thu hoạch!", en: "🌟 Ready for harvest!", zh: "🌟 可以收获了！" }))}
               </span>
               {inOptimalZone && (
@@ -413,8 +411,8 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     : 'bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60'
                 }`}
               >
-                <span className="font-semibold">{isEn ? seasonalEval.statusLabelEn : seasonalEval.statusLabelVi}</span>
-                <span className="truncate text-stone-600 dark:text-stone-300">{isEn ? seasonalEval.regionalAdviceEn : seasonalEval.regionalAdviceVi}</span>
+                <span className="font-semibold">{tx({ vi: seasonalEval.statusLabelVi, en: seasonalEval.statusLabelEn, zh: seasonalEval.statusLabelZh })}</span>
+                <span className="truncate text-stone-600 dark:text-stone-300">{tx({ vi: seasonalEval.regionalAdviceVi, en: seasonalEval.regionalAdviceEn, zh: seasonalEval.regionalAdviceZh })}</span>
               </div>
             )}
           </div>
@@ -529,7 +527,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-blue-600 hover:bg-blue-500 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={waterCheck.canApply ? (tx({ vi: "Tưới nước cho cây (-1)", en: "Water plant (-1)", zh: "给植物浇水 (-1)" })) : (isEn ? waterCheck.reason_en : waterCheck.reason_vi)}
+                title={waterCheck.canApply ? (tx({ vi: "Tưới nước cho cây (-1)", en: "Water plant (-1)", zh: "给植物浇水 (-1)" })) : (tx({ vi: waterCheck.reason_vi || '', en: waterCheck.reason_en || '', zh: waterCheck.reason_zh || '' }))}
               >
                 <div className="flex items-center gap-0.5">
                   <Droplets className="w-4 h-4" />
@@ -549,7 +547,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-amber-600 hover:bg-amber-500 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={fertCheck.canApply ? (tx({ vi: "Bón phân hữu cơ cho cây (-1)", en: "Fertilize plant (-1)", zh: "给植物施肥 (-1)" })) : (isEn ? fertCheck.reason_en : fertCheck.reason_vi)}
+                title={fertCheck.canApply ? (tx({ vi: "Bón phân hữu cơ cho cây (-1)", en: "Fertilize plant (-1)", zh: "给植物施肥 (-1)" })) : (tx({ vi: fertCheck.reason_vi || '', en: fertCheck.reason_en || '', zh: fertCheck.reason_zh || '' }))}
               >
                 <div className="flex items-center gap-0.5">
                   <Package className="w-4 h-4" />
@@ -569,7 +567,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-yellow-600 hover:bg-yellow-500 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={sunCheck.canApply ? (tx({ vi: "Tắm nắng ban mai (-1)", en: "Sunlight boost (-1)", zh: "补充晨光 (-1)" })) : (isEn ? sunCheck.reason_en : sunCheck.reason_vi)}
+                title={sunCheck.canApply ? (tx({ vi: "Tắm nắng ban mai (-1)", en: "Sunlight boost (-1)", zh: "补充晨光 (-1)" })) : (tx({ vi: sunCheck.reason_vi || '', en: sunCheck.reason_en || '', zh: sunCheck.reason_zh || '' }))}
               >
                 <div className="flex items-center gap-0.5">
                   <Sun className="w-4 h-4" />
@@ -589,7 +587,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                     ? 'bg-stone-700 hover:bg-stone-600 text-white shadow-xs active:scale-95 cursor-pointer'
                     : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
                 }`}
-                title={soilCheck.canApply ? (tx({ vi: "Xới đất chậu (-1)", en: "Aerated soil (-1)", zh: "疏松盆土 (-1)" })) : (isEn ? soilCheck.reason_en : soilCheck.reason_vi)}
+                title={soilCheck.canApply ? (tx({ vi: "Xới đất chậu (-1)", en: "Aerated soil (-1)", zh: "疏松盆土 (-1)" })) : (tx({ vi: soilCheck.reason_vi || '', en: soilCheck.reason_en || '', zh: soilCheck.reason_zh || '' }))}
               >
                 <div className="flex items-center gap-0.5">
                   <Layers className="w-4 h-4" />
@@ -634,7 +632,7 @@ export const PlantCareDetailModal: React.FC<PlantCareDetailModalProps> = ({
                 className="py-2 px-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-800 dark:text-forest-200 text-xs font-bold transition flex items-center justify-center gap-1 cursor-pointer"
               >
                 <Camera className="w-3.5 h-3.5 text-emerald-600" />
-                <span>{isEn ? `Diary (${diariesCount})` : `Nhật ký (${diariesCount})`}</span>
+                <span>{tx({ vi: `Nhật ký (${diariesCount})`, en: `Diary (${diariesCount})`, zh: `日记（${diariesCount}）` })}</span>
               </button>
 
               <button

@@ -3,6 +3,7 @@ import { Camera, X, Upload, Loader2, Check } from 'lucide-react';
 import type { GardenPlant, PlantDiaryEntry } from '../../types/index.ts';
 import { applyWatermarkAndStripExif } from '../../utils/watermark.ts';
 import { uploadPlantImage } from '../../services/apiService.ts';
+import { dayKey } from '../../utils/dayKey.ts';
 import { tx } from '../../utils/localeUtils.ts';
 
 interface AddDiaryModalProps {
@@ -12,19 +13,18 @@ interface AddDiaryModalProps {
   initialPlantId?: string;
   gardenName: string;
   userId: string;
-  isEn: boolean;
   onSaveDiary: (payload: Partial<PlantDiaryEntry>) => Promise<void> | void;
   onNotify?: (msg: string) => void;
 }
 
 const STAGE_OPTIONS = [
-  { vi: 'Mới trồng / Cắm cành', en: 'Freshly Planted / Cutting' },
-  { vi: 'Đâm chồi nảy lộc', en: 'Sprouting New Shoots' },
-  { vi: 'Bấm ngọn kích nhánh', en: 'Pruning / Branch Pinching' },
-  { vi: 'Trổ hoa bói', en: 'First Flowering' },
-  { vi: 'Đậu quả non', en: 'Young Fruit Set' },
-  { vi: 'Thu hoạch đợt 1', en: 'First Harvest' },
-  { vi: 'Hồi sức sau cắt tỉa', en: 'Post-Pruning Recovery' }
+  { vi: 'Mới trồng / Cắm cành', en: 'Freshly Planted / Cutting', zh: '刚种下/扦插' },
+  { vi: 'Đâm chồi nảy lộc', en: 'Sprouting New Shoots', zh: '萌发新芽' },
+  { vi: 'Bấm ngọn kích nhánh', en: 'Pruning / Branch Pinching', zh: '摘心促分枝' },
+  { vi: 'Trổ hoa bói', en: 'First Flowering', zh: '初次开花' },
+  { vi: 'Đậu quả non', en: 'Young Fruit Set', zh: '坐果' },
+  { vi: 'Thu hoạch đợt 1', en: 'First Harvest', zh: '第一次采收' },
+  { vi: 'Hồi sức sau cắt tỉa', en: 'Post-Pruning Recovery', zh: '修剪后恢复' }
 ];
 
 export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
@@ -34,12 +34,11 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
   initialPlantId,
   gardenName,
   userId,
-  isEn,
   onSaveDiary,
   onNotify
 }) => {
   const [plantId, setPlantId] = useState(initialPlantId || plants[0]?.id || '');
-  const [entryDate, setEntryDate] = useState(new Date().toISOString().split('T')[0]);
+  const [entryDate, setEntryDate] = useState(dayKey());
   const [stage, setStage] = useState('Đậu quả non');
   const [note, setNote] = useState('');
   const [imageUrl, setImageUrl] = useState('');
@@ -52,7 +51,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
   useEffect(() => {
     if (isOpen) {
       setPlantId(initialPlantId || plants[0]?.id || '');
-      setEntryDate(new Date().toISOString().split('T')[0]);
+      setEntryDate(dayKey());
       setNote('');
       setImageUrl('');
       setHeightCm('');
@@ -144,7 +143,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
           </button>
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-4 text-xs">
+        <form onSubmit={handleSubmit} className="space-y-4 text-sm">
           <div>
             <label className="block font-bold text-forest-900 dark:text-cream-100 mb-1">
               {tx({ vi: "Chọn cây theo dõi *", en: "Select Plant to Track *", zh: "选择要追踪的植物 *" })}
@@ -152,7 +151,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
             <select
               value={plantId}
               onChange={(e) => setPlantId(e.target.value)}
-              className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
+              className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
             >
               {plants.map((p) => (
                 <option key={p.id} value={p.id}>
@@ -171,7 +170,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
                 type="date"
                 value={entryDate}
                 onChange={(e) => setEntryDate(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
+                className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               />
             </div>
             <div>
@@ -181,11 +180,11 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
               <select
                 value={stage}
                 onChange={(e) => setStage(e.target.value)}
-                className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
+                className="w-full px-3 py-2.5 rounded-xl border border-forest-200 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               >
                 {STAGE_OPTIONS.map((stg) => (
                   <option key={stg.vi} value={stg.vi}>
-                    {isEn ? stg.en : stg.vi}
+                    {tx(stg)}
                   </option>
                 ))}
               </select>
@@ -209,7 +208,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
                 disabled={isUploading}
-                className="px-4 py-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 border border-forest-200 dark:border-forest-700 text-forest-800 dark:text-forest-200 text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                className="px-4 py-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 border border-forest-200 dark:border-forest-700 text-forest-800 dark:text-forest-200 text-sm font-semibold flex items-center gap-1.5 cursor-pointer"
               >
                 {isUploading ? (
                   <Loader2 className="w-3.5 h-3.5 animate-spin text-herbal-600" />
@@ -219,7 +218,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
                 <span>{tx({ vi: "Tải ảnh lá / quả (Tự tẩy EXIF)", en: "Upload Photo (Auto EXIF Strip)", zh: "上传照片 (自动清除 EXIF)" })}</span>
               </button>
               {imageUrl && (
-                <span className="text-[11px] text-emerald-600 font-medium flex items-center gap-1">
+                <span className="text-sm text-emerald-600 font-medium flex items-center gap-1">
                   <Check className="w-3 h-3" /> {tx({ vi: "Đã tải ảnh lên", en: "Photo uploaded", zh: "照片已上传" })}
                 </span>
               )}
@@ -244,7 +243,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
                 value={heightCm}
                 onChange={(e) => setHeightCm(e.target.value)}
                 placeholder="VD: 45"
-                className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
+                className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               />
             </div>
             <div>
@@ -258,7 +257,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
                 value={fruitCount}
                 onChange={(e) => setFruitCount(e.target.value)}
                 placeholder="VD: 6"
-                className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
+                className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
               />
             </div>
           </div>
@@ -275,7 +274,7 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
               }
               value={note}
               onChange={(e) => setNote(e.target.value)}
-              className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
+              className="w-full px-3 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-100 bg-white dark:bg-charcoal-800"
             />
           </div>
 
@@ -283,14 +282,14 @@ export const AddDiaryModal: React.FC<AddDiaryModalProps> = ({
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-xs font-semibold text-forest-800 dark:text-forest-300 cursor-pointer"
+              className="px-4 py-2 rounded-xl border border-forest-200 dark:border-forest-700 text-sm font-semibold text-forest-800 dark:text-forest-300 cursor-pointer"
             >
               {tx({ vi: "Hủy", en: "Cancel", zh: "取消" })}
             </button>
             <button
               type="submit"
               disabled={isSaving || !imageUrl || !note.trim()}
-              className="px-6 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-950 disabled:opacity-50 text-white text-xs font-bold shadow-md cursor-pointer"
+              className="px-6 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-950 disabled:opacity-50 text-white text-sm font-bold shadow-md cursor-pointer"
             >
               {isSaving ? (tx({ vi: "Đang lưu...", en: "Saving...", zh: "正在保存..." })) : tx({ vi: "Lưu Nhật Ký", en: "Save Diary Entry", zh: "保存日记" })}
             </button>

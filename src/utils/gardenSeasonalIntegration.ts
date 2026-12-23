@@ -10,9 +10,11 @@ export interface PlantSeasonalEvaluation {
   isPeakSeason: boolean;
   statusLabelVi: string;
   statusLabelEn: string;
+  statusLabelZh: string;
   statusColor: string;
   regionalAdviceVi: string;
   regionalAdviceEn: string;
+  regionalAdviceZh: string;
   warningVi?: string;
   warningEn?: string;
   sunlightNoteVi: string;
@@ -100,6 +102,12 @@ export function evaluatePlantSeasonality(
     south: 'Water deeply in the early morning under strong tropical sun.'
   }[region];
 
+  const regionAdviceZh = {
+    north: '给足光照，保持基质均匀湿润。',
+    central: '连雨时确保盆土排水快，正午强光时遮阴。',
+    south: '热带阳光强，清晨浇透水。'
+  }[region];
+
   const sunlightAdviceMap = {
     full_sun: { vi: 'Cần nắng trực tiếp tối thiểu 5-6 tiếng/ngày', en: 'Requires 5-6 hours of direct sun daily' },
     partial_shade: { vi: 'Ưa nắng tán xạ nhẹ buổi sáng, tránh nắng gắt trưa', en: 'Prefers gentle morning sun, avoid harsh midday sun' },
@@ -113,9 +121,11 @@ export function evaluatePlantSeasonality(
       isPeakSeason: true,
       statusLabelVi: 'Vụ Vàng Sinh Trưởng',
       statusLabelEn: 'Peak Growth Season',
+      statusLabelZh: '生长旺季',
       statusColor: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-300 dark:border-emerald-700',
       regionalAdviceVi: regionAdviceMap[region],
       regionalAdviceEn: `Optimal climate this month. ${regionAdviceEn}`,
+      regionalAdviceZh: `本月气候适宜。${regionAdviceZh}`,
       warningVi: seasonality?.warning,
       warningEn: undefined,
       sunlightNoteVi: sunlightNote.vi,
@@ -127,9 +137,11 @@ export function evaluatePlantSeasonality(
     isPeakSeason: false,
     statusLabelVi: 'Chăm Sóc Giữ Sức',
     statusLabelEn: 'Maintenance Season',
+    statusLabelZh: '养护期',
     statusColor: 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border-amber-300 dark:border-amber-700',
     regionalAdviceVi: regionAdviceMap[region],
     regionalAdviceEn: `Moderate growth window. ${regionAdviceEn}`,
+    regionalAdviceZh: `本月长势一般。${regionAdviceZh}`,
     warningVi: seasonality?.warning || 'Hạn chế bón phân hóa học đậm đặc, ưu tiên giữ ẩm gốc và phòng ngừa sâu bệnh.',
     warningEn: 'Avoid strong synthetic fertilizers; focus on root health and pest prevention.',
     sunlightNoteVi: sunlightNote.vi,

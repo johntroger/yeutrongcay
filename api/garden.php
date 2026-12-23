@@ -151,6 +151,87 @@ if ($pdo && ytcNeedsSchemaBootstrap('garden_v8')) {
     }
 }
 
+// Sổ vườn: việc chăm, thu hoạch và chi phí thật, tách khỏi trò chơi
+if ($pdo && ytcNeedsSchemaBootstrap('garden_v9')) {
+    try {
+        $pdo->exec("CREATE TABLE IF NOT EXISTS garden_care_logs (
+            user_id VARCHAR(50) NOT NULL,
+            id VARCHAR(50) NOT NULL,
+            garden_plant_id VARCHAR(50) DEFAULT NULL,
+            plant_name VARCHAR(255) NOT NULL DEFAULT '',
+            care_type VARCHAR(20) NOT NULL,
+            log_date DATE NOT NULL,
+            note VARCHAR(500) DEFAULT NULL,
+            amount DECIMAL(10,3) DEFAULT NULL,
+            unit VARCHAR(10) DEFAULT NULL,
+            value_vnd BIGINT DEFAULT NULL,
+            prev_date DATE DEFAULT NULL,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            PRIMARY KEY (user_id, id),
+            INDEX idx_user_date (user_id, log_date),
+            INDEX idx_care_plant (garden_plant_id, care_type, log_date)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+        ytcMarkSchemaBootstrapped('garden_v9');
+    } catch (PDOException $e) {
+        error_log('garden_v9 schema error: ' . $e->getMessage());
+    }
+}
+
+const CARE_DATE_COLUMNS = ['water' => 'last_watered_at', 'fertilize' => 'last_fertilized_at'];
+const CARE_LOG_FIELDS = 'id, garden_plant_id AS plant_id, plant_name, care_type, log_date AS date, note, amount, unit, value_vnd, prev_date, created_at';
+
+function careLogRow(array $row): array {
+    $row['amount'] = $row['amount'] === null ? null : (float)$row['amount'];
+    $row['value_vnd'] = $row['value_vnd'] === null ? null : (int)$row['value_vnd'];
+    return $row;
+}
+
+/** Thu và chi lấy đủ để cộng sổ; việc chăm chỉ lấy phần gần đây */
+function gardenCareLogs(PDO $pdo, string $userId): array {
+    $rows = [];
+    foreach (["care_type IN ('harvest', 'expense')" => 1500, "care_type NOT IN ('harvest', 'expense')" => 400] as $where => $limit) {
+        $stmt = $pdo->prepare('SELECT ' . CARE_LOG_FIELDS . " FROM garden_care_logs WHERE user_id = :uid AND $where ORDER BY log_date DESC, created_at DESC LIMIT $limit");
+        $stmt->execute([':uid' => $userId]);
+        $rows = array_merge($rows, $stmt->fetchAll(PDO::FETCH_ASSOC));
+    }
+    return array_map('careLogRow', $rows);
+}
+
+/** Đọc một dòng sổ vườn gửi lên. null khi dữ liệu không hợp lệ */
+function parseCareLog(mixed $in): ?array {
+    if (!is_array($in)) {
+        return null;
+    }
+    $text = fn(string $key, int $max): string => is_scalar($in[$key] ?? null) ? mb_substr(trim((string)$in[$key]), 0, $max) : '';
+    $id = $text('id', 60);
+    $type = $text('care_type', 20);
+    $date = $text('date', 10);
+    $day = DateTime::createFromFormat('!Y-m-d', $date);
+    $validDate = $day && $day->format('Y-m-d') === $date && $date >= '2000-01-01' && $day->getTimestamp() <= time() + 86400;
+    $money = in_array($type, ['harvest', 'expense'], true);
+    if (!preg_match('/^[A-Za-z0-9_-]{4,50}$/', $id) || !$validDate || !($money || in_array($type, ['water', 'fertilize', 'prune', 'pest', 'repot'], true))) {
+        return null;
+    }
+    $number = function (string $key, float $max) use ($in): ?float {
+        $v = $in[$key] ?? null;
+        return is_numeric($v) && $v > 0 && $v <= $max ? (float)$v : null;
+    };
+    $amount = $type === 'harvest' ? $number('amount', 999999) : null;
+    $unit = $text('unit', 10);
+    $value = $money ? $number('value_vnd', 1e12) : null;
+    if (($type === 'harvest' && ($amount === null || !in_array($unit, ['kg', 'g', 'piece', 'bunch'], true))) || ($type === 'expense' && $value === null)) {
+        return null;
+    }
+    $plantId = $text('plant_id', 50);
+    if ($plantId === '' && !$money) {
+        return null;
+    }
+    return [
+        'id' => $id, 'plant_id' => $plantId ?: null, 'plant_name' => $text('plant_name', 200), 'care_type' => $type, 'date' => $date,
+        'note' => $text('note', 400) ?: null, 'amount' => $amount, 'unit' => $amount === null ? null : $unit, 'value_vnd' => $value === null ? null : (int)round($value),
+    ];
+}
+
 /** Chậu cây thuộc vườn của người dùng, hoặc dừng với 404 */
 function requireOwnedPlant(PDO $pdo, string $plantId, string $userId): array {
     $stmt = $pdo->prepare("SELECT gp.* FROM garden_plants gp
@@ -163,6 +244,16 @@ function requireOwnedPlant(PDO $pdo, string $plantId, string $userId): array {
         ytcJsonError(404, $msg, ['error' => $msg, 'code' => 'plant_not_owned']);
     }
     return $plant;
+}
+
+/** Bản lưu cũ đã mã hóa HTML lúc ghi, trong khi giao diện tự mã hóa lúc hiển thị: giải mã để "&" không thành "&amp;" */
+function plainText(array $row, array $keys): array {
+    foreach ($keys as $key) {
+        if (is_string($row[$key] ?? null)) {
+            $row[$key] = html_entity_decode($row[$key], ENT_QUOTES, 'UTF-8');
+        }
+    }
+    return $row;
 }
 
 function gardenHearts(PDO $pdo, string $userId): int {
@@ -291,7 +382,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
             $p['total_harvests'] = isset($p['total_harvests']) ? (int)$p['total_harvests'] : 0;
             $p['watering_interval_days'] = $waterInterval;
             $p['fertilizing_interval_days'] = $fertInterval;
-            $plants[] = $p;
+            $plants[] = plainText($p, ['custom_name', 'species_name', 'pot_type', 'notes']);
         }
 
         // 3. Lấy danh sách nhật ký hình ảnh
@@ -313,7 +404,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
                     $row['metrics'] = $decoded;
                 }
             }
-            return $row;
+            return plainText($row, ['stage', 'note']);
         }, $diaryStmt->fetchAll(PDO::FETCH_ASSOC));
 
         // 4. Lấy Túi đồ nghề người làm vườn (Inventory)
@@ -361,9 +452,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
 
         echo json_encode([
             'success' => true,
-            'garden' => $garden,
+            'garden' => plainText($garden, ['user_name', 'garden_name', 'city', 'description']),
             'plants' => $plants,
             'diaries' => $diaries,
+            'care_logs' => gardenCareLogs($pdo, $userId),
             'inventory' => $inventory,
             'total_hearts' => $totalHearts
         ], JSON_UNESCAPED_UNICODE);
@@ -677,6 +769,109 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     }
 
+    // Hành động 4.1: Ghi sổ vườn, tối đa 100 dòng mỗi lần. Gửi lại cùng mã không tạo dòng trùng
+    if ($action === 'log_care') {
+        $entries = $input['logs'] ?? null;
+        if (!is_array($entries) || !$entries || count($entries) > 100) {
+            ytcJsonError(400, 'Danh sách ghi sổ không hợp lệ', ['error' => 'Danh sách ghi sổ không hợp lệ']);
+        }
+        try {
+            $results = [];
+            $saved = [];
+            $pdo->beginTransaction();
+            $find = $pdo->prepare('SELECT ' . CARE_LOG_FIELDS . ' FROM garden_care_logs WHERE user_id = :uid AND id = :id');
+            $owned = $pdo->prepare('SELECT gp.id, gp.custom_name, gp.last_watered_at, gp.last_fertilized_at FROM garden_plants gp
+                JOIN gardens g ON gp.garden_id = g.id WHERE gp.id = :pid AND g.user_id = :uid');
+            $sameDay = $pdo->prepare('SELECT prev_date FROM garden_care_logs WHERE user_id = :uid AND garden_plant_id = :pid AND care_type = :type AND log_date = :date LIMIT 1');
+            $insert = $pdo->prepare('INSERT INTO garden_care_logs (user_id, id, garden_plant_id, plant_name, care_type, log_date, note, amount, unit, value_vnd, prev_date)
+                VALUES (:uid, :id, :pid, :name, :type, :date, :note, :amount, :unit, :value, :prev)');
+            foreach (array_values($entries) as $entry) {
+                $id = is_array($entry) && is_string($entry['id'] ?? null) ? $entry['id'] : '';
+                $log = parseCareLog($entry);
+                if (!$log) {
+                    $results[] = ['id' => $id, 'ok' => false, 'code' => 'invalid'];
+                    continue;
+                }
+                $find->execute([':uid' => $userId, ':id' => $log['id']]);
+                if ($existing = $find->fetch(PDO::FETCH_ASSOC)) {
+                    $results[] = ['id' => $log['id'], 'ok' => true];
+                    $saved[] = careLogRow($existing);
+                    continue;
+                }
+                $prev = null;
+                if ($log['plant_id'] !== null) {
+                    $owned->execute([':pid' => $log['plant_id'], ':uid' => $userId]);
+                    $plant = $owned->fetch(PDO::FETCH_ASSOC);
+                    if (!$plant) {
+                        $results[] = ['id' => $log['id'], 'ok' => false, 'code' => 'plant_not_owned'];
+                        continue;
+                    }
+                    $log['plant_name'] = html_entity_decode($plant['custom_name'], ENT_QUOTES, 'UTF-8');
+                    $column = CARE_DATE_COLUMNS[$log['care_type']] ?? null;
+                    if ($column) {
+                        $prev = $plant[$column];
+                        // Lần thứ hai trong ngày: giữ ngày trước của lần đầu để hoàn tác vẫn đúng
+                        $sameDay->execute([':uid' => $userId, ':pid' => $log['plant_id'], ':type' => $log['care_type'], ':date' => $log['date']]);
+                        $first = $sameDay->fetch(PDO::FETCH_ASSOC);
+                        if ($first) {
+                            $prev = $first['prev_date'];
+                        }
+                        $vital = $log['care_type'] === 'water' ? 'moisture_level = GREATEST(moisture_level, 85)' : 'nutrient_level = GREATEST(nutrient_level, 80)';
+                        $pdo->prepare("UPDATE garden_plants SET $vital, $column = :date WHERE id = :pid AND ($column IS NULL OR $column <= :date2)")
+                            ->execute([':date' => $log['date'], ':date2' => $log['date'], ':pid' => $log['plant_id']]);
+                    }
+                }
+                $insert->execute([
+                    ':uid' => $userId, ':id' => $log['id'], ':pid' => $log['plant_id'], ':name' => $log['plant_name'], ':type' => $log['care_type'],
+                    ':date' => $log['date'], ':note' => $log['note'], ':amount' => $log['amount'], ':unit' => $log['unit'], ':value' => $log['value_vnd'], ':prev' => $prev,
+                ]);
+                $results[] = ['id' => $log['id'], 'ok' => true];
+                $saved[] = $log + ['prev_date' => $prev, 'created_at' => date('Y-m-d H:i:s')];
+            }
+            $pdo->commit();
+            echo json_encode(['success' => true, 'results' => $results, 'data' => $saved], JSON_UNESCAPED_UNICODE);
+            exit;
+        } catch (PDOException $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            ytcServerError("Garden {$action}", $e);
+        }
+    }
+
+    // Hành động 4.2: Xóa một dòng sổ vườn. Xóa lần tưới hoặc bón gần nhất thì trả cây về ngày trước đó
+    if ($action === 'delete_care_log') {
+        $logId = is_string($input['id'] ?? null) ? trim($input['id']) : '';
+        try {
+            $stmt = $pdo->prepare('SELECT ' . CARE_LOG_FIELDS . ' FROM garden_care_logs WHERE user_id = :uid AND id = :id');
+            $stmt->execute([':uid' => $userId, ':id' => $logId]);
+            $log = $stmt->fetch(PDO::FETCH_ASSOC);
+            if (!$log) {
+                $msg = 'Không tìm thấy dòng này trong sổ vườn của bạn';
+                ytcJsonError(404, $msg, ['error' => $msg, 'code' => 'care_log_not_found']);
+            }
+            $pdo->beginTransaction();
+            $pdo->prepare('DELETE FROM garden_care_logs WHERE user_id = :uid AND id = :id')->execute([':uid' => $userId, ':id' => $logId]);
+            $column = CARE_DATE_COLUMNS[$log['care_type']] ?? null;
+            if ($column && $log['plant_id'] !== null) {
+                $last = $pdo->prepare('SELECT MAX(log_date) FROM garden_care_logs WHERE user_id = :uid AND garden_plant_id = :pid AND care_type = :type');
+                $last->execute([':uid' => $userId, ':pid' => $log['plant_id'], ':type' => $log['care_type']]);
+                $back = max((string)$last->fetchColumn(), (string)$log['prev_date']) ?: null;
+                $pdo->prepare("UPDATE garden_plants gp JOIN gardens g ON gp.garden_id = g.id SET gp.$column = :back
+                    WHERE gp.id = :pid AND g.user_id = :uid AND gp.$column = :date")
+                    ->execute([':back' => $back, ':pid' => $log['plant_id'], ':uid' => $userId, ':date' => $log['date']]);
+            }
+            $pdo->commit();
+            echo json_encode(['success' => true], JSON_UNESCAPED_UNICODE);
+            exit;
+        } catch (PDOException $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            ytcServerError("Garden {$action}", $e);
+        }
+    }
+
     // Hành động 5: Xóa chậu cây khỏi vườn
     if ($action === 'delete_plant') {
         $plantId = trim($input['plant_id'] ?? '');
@@ -693,6 +888,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             $dStmt = $pdo->prepare("DELETE FROM plant_diaries WHERE garden_plant_id = :id");
             $dStmt->execute([':id' => $plantId]);
+
+            // Giữ thu hoạch và chi phí để sổ cả năm không bị hụt
+            $pdo->prepare("DELETE FROM garden_care_logs WHERE user_id = :uid AND garden_plant_id = :id AND care_type NOT IN ('harvest', 'expense')")
+                ->execute([':uid' => $userId, ':id' => $plantId]);
+            $pdo->prepare('UPDATE garden_care_logs SET garden_plant_id = NULL WHERE user_id = :uid AND garden_plant_id = :id')
+                ->execute([':uid' => $userId, ':id' => $plantId]);
 
             echo json_encode(['success' => true, 'message' => 'Đã xóa chậu cây khỏi vườn'], JSON_UNESCAPED_UNICODE);
             exit;
@@ -962,22 +1163,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             $isLevelUp = ($newStage > $oldStage);
 
-            // Cập nhật trạng thái
-            $status = $plant['current_status'];
-            if ($careAction === 'spray') {
-                $status = 'healthy';
-            } else if ($newStage >= 5) {
-                $status = 'fruiting';
-            } else if ($newStage >= 4) {
-                $status = 'flowering';
-            }
-
-            $today = date('Y-m-d');
+            // Vật phẩm trong trò chơi không đổi tình trạng cây và ngày tưới, bón thật
             $updPlantStmt = $pdo->prepare("UPDATE garden_plants SET 
                 moisture_level = :m, nutrient_level = :n, sunlight_level = :s, soil_level = :sl,
-                health_score = :h, growth_exp = :e, growth_stage = :stg, current_status = :st,
-                last_watered_at = CASE WHEN :act1 = 'water' THEN :today1 ELSE last_watered_at END,
-                last_fertilized_at = CASE WHEN :act2 = 'fertilizer' THEN :today2 ELSE last_fertilized_at END,
+                health_score = :h, growth_exp = :e, growth_stage = :stg,
                 last_evaluated_at = NOW()
                 WHERE id = :id");
             $updPlantStmt->execute([
@@ -988,11 +1177,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':h' => $health,
                 ':e' => $newExp,
                 ':stg' => $newStage,
-                ':st' => $status,
-                ':act1' => $careAction,
-                ':today1' => $today,
-                ':act2' => $careAction,
-                ':today2' => $today,
                 ':id' => $plantId
             ]);
 
@@ -1013,7 +1197,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     ':id' => $diaryId,
                     ':plant_id' => $plantId,
                     ':user_id' => $userId,
-                    ':today' => $today,
+                    ':today' => date('Y-m-d'),
                     ':stage' => "Mốc thăng cấp: {$stgName}",
                     ':note' => "Bé cây \"{$plant['custom_name']}\" đã lớn bổng và chính thức bước vào {$stgName}! Tiếp tục chăm sóc để sớm thu hoạch trái ngọt nhé!",
                     ':img' => $plant['cover_image_url']
@@ -1037,8 +1221,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     'soil_level' => $soil,
                     'health_score' => $health,
                     'growth_exp' => $newExp,
-                    'growth_stage' => $newStage,
-                    'current_status' => $status
+                    'growth_stage' => $newStage
                 ]
             ], JSON_UNESCAPED_UNICODE);
             exit;
@@ -1096,7 +1279,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $ids = array_column($plantsToCare, 'id');
             $inClause = implode(',', array_fill(0, count($ids), '?'));
             if ($actionType === 'water') {
-                $bulkStmt = $pdo->prepare("UPDATE garden_plants SET moisture_level = LEAST(90, moisture_level + 35), growth_exp = growth_exp + 30, last_watered_at = CURDATE(), last_evaluated_at = NOW() WHERE id IN ($inClause)");
+                $bulkStmt = $pdo->prepare("UPDATE garden_plants SET moisture_level = LEAST(90, moisture_level + 35), growth_exp = growth_exp + 30, last_evaluated_at = NOW() WHERE id IN ($inClause)");
             } else {
                 $bulkStmt = $pdo->prepare("UPDATE garden_plants SET sunlight_level = LEAST(95, sunlight_level + 45), growth_exp = growth_exp + 25, last_evaluated_at = NOW() WHERE id IN ($inClause)");
             }
@@ -1337,8 +1520,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $updPlant = $pdo->prepare("UPDATE garden_plants SET 
                 total_harvests = total_harvests + 1,
                 growth_stage = 1,
-                growth_exp = 0,
-                current_status = 'healthy'
+                growth_exp = 0
                 WHERE id = :id");
             $updPlant->execute([
                 ':id' => $plantId

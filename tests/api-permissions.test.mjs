@@ -290,6 +290,46 @@ test('garden: members only reach their own plants and diaries', { skip }, async 
   assert.equal((await garden('delete_plant', owner, { plant_id: plant.id })).json.success, true);
 });
 
+test('garden: the care log is private, repeat-safe and undo restores the schedule', { skip }, async () => {
+  const owner = idToken('logOwner');
+  const other = idToken('logOther');
+  const plant = { id: 'gp-log', custom_name: 'Cà & ớt', planted_date: '2026-06-15', current_status: 'healthy', last_watered_at: '2026-10-01' };
+  assert.equal((await garden('add_plant', owner, plant)).json.success, true);
+  const watered = () => sql("SELECT last_watered_at FROM garden_plants WHERE id='gp-log'")[0].last_watered_at?.slice(0, 10) ?? null;
+  const start = watered();
+
+  const water = { id: 'log-water-1', plant_id: 'gp-log', plant_name: 'giả', care_type: 'water', date: '2026-10-20' };
+  assert.equal((await garden('log_care', undefined, { logs: [water] })).status, 401);
+  assert.equal((await garden('log_care', owner, { logs: [] })).status, 400);
+
+  const sent = await garden('log_care', owner, { logs: [
+    water,
+    { id: 'log-harvest-1', plant_id: 'gp-log', care_type: 'harvest', date: '2026-10-20', amount: 0.5, unit: 'kg', value_vnd: 20000 },
+    { id: 'log-bad-1', plant_id: 'gp-log', care_type: 'harvest', date: '2026-10-20' },
+    { id: 'log-bad-2', plant_id: 'gp-log', care_type: 'water', date: '2099-01-01' },
+  ] });
+  assert.deepEqual(sent.json.results?.map((r) => r.ok), [true, true, false, false], sent.text);
+  assert.equal(watered(), '2026-10-20');
+  await garden('log_care', owner, { logs: [water] });
+
+  const theirs = await garden('log_care', other, { logs: [{ ...water, id: 'log-steal-1' }] });
+  assert.equal(theirs.json.results[0].code, 'plant_not_owned');
+  assert.equal((await garden('delete_care_log', other, { id: water.id })).status, 404);
+  assert.deepEqual((await api('garden', { method: 'GET', token: other })).json.care_logs, []);
+
+  const mine = (await api('garden', { method: 'GET', token: owner })).json;
+  assert.equal(mine.care_logs.length, 2);
+  assert.equal(mine.care_logs.find((l) => l.care_type === 'harvest').amount, 0.5);
+  assert.equal(mine.care_logs[0].plant_name, 'Cà & ớt');
+  assert.equal(mine.plants[0].custom_name, 'Cà & ớt');
+
+  assert.equal((await garden('delete_care_log', owner, { id: water.id })).json.success, true);
+  assert.equal(watered(), start);
+  await garden('delete_plant', owner, { plant_id: 'gp-log' });
+  const left = (await api('garden', { method: 'GET', token: owner })).json.care_logs;
+  assert.deepEqual(left.map((l) => l.care_type), ['harvest'], 'Xóa cây vẫn giữ thu hoạch trong sổ');
+});
+
 test('garden: rewards, purchases and guest import cannot be repeated for free points', { skip }, async () => {
   const token = idToken('gardenPlayer');
   await api('garden', { method: 'GET', token });

@@ -136,7 +136,7 @@ export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
                 {tx({ vi: "Tưới 1 chậu cây", en: "Water 1 Plant", zh: "浇水 1 棵植物" })}
               </div>
               <div className="text-[10px] text-stone-500 dark:text-stone-400">
-                {questsState.waterCount}/1 {tx({ vi: "hoàn tất", en: "done", zh: "完成" })} (+20 {tx({ vi: "Tim 💖", en: "Hearts", zh: "园艺爱心值 💖" })})
+                {questsState.waterCount}/1 {tx({ vi: "hoàn tất", en: "done", zh: "完成" })}
               </div>
             </div>
           </div>
@@ -164,7 +164,7 @@ export const DailyGardenQuestsHud: React.FC<DailyGardenQuestsHudProps> = ({
                 {tx({ vi: "Tắm nắng hoặc Bón phân", en: "Sunlight or Fertilizer", zh: "光照或施肥" })}
               </div>
               <div className="text-[10px] text-stone-500 dark:text-stone-400">
-                {questsState.sunOrFertCount}/1 {tx({ vi: "hoàn tất", en: "done", zh: "完成" })} (+20 {tx({ vi: "Tim 💖", en: "Hearts", zh: "园艺爱心值 💖" })})
+                {questsState.sunOrFertCount}/1 {tx({ vi: "hoàn tất", en: "done", zh: "完成" })}
               </div>
             </div>
           </div>

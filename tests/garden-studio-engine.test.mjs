@@ -228,7 +228,7 @@ test('build7DayCareForecast generates exact 7-day rolling schedule with overdue 
 
 test('buildGardenCareIcs produces valid RFC 5545 iCalendar output with CRLF endings', () => {
   const forecast = build7DayCareForecast(SAMPLE_PLANTS, NOW);
-  const ics = buildGardenCareIcs('Vườn Ban Công Thử Nghiệm', forecast, false);
+  const ics = buildGardenCareIcs('Vườn Ban Công Thử Nghiệm', forecast);
 
   assert.ok(ics.includes('\r\n'), 'iCalendar output must use CRLF line endings');
   assert.ok(ics.startsWith('BEGIN:VCALENDAR\r\n'));

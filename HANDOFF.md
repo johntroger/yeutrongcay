@@ -30,6 +30,11 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Nâng cấp toàn diện `/vuon-cua-toi`, nhánh `claude/project-thread-1wfqvv`, người dùng yêu cầu làm và tự merge.
+  Chi tiết: mở trang là tab "Hôm nay" (việc tưới, bón đến hạn, hoàn tác, để mai, thời tiết theo tỉnh, sắp thu hoạch). Tab "Sổ vườn" ghi thu hoạch và chi phí thật, thay tab phân tích cũ. Trò chơi và NFT gom vào "Góc chơi", không còn lẫn với lịch chăm thật.
+  Phép tính ở `src/engines/garden/gardenCareEngine.ts` và `gardenWeatherEngine.ts`; mọi ngày phải đi qua `src/utils/dayKey.ts` (giờ địa phương, không dùng `toISOString().slice(0, 10)`). Máy chủ: bảng `garden_care_logs`, hành động `log_care` và `delete_care_log` trong `api/garden.php`.
+  Thời tiết lấy từ MET Norway qua `api/garden_weather.php`, có đệm ở máy chủ; nguồn lỗi thì trang ẩn khung dự báo. Tọa độ tỉnh ở `api/weather_places.json` phải khớp `allWeatherPlaces()`, có kiểm thử canh.
+
 - [x] 2026-12-23 · Claude · Báo cáo chuyên sâu bằng API Key của người dùng trên 9 trang Thị Trường và Mô Phỏng, nhánh `claude/project-thread-8u3v3j`, PR theo yêu cầu người dùng.
   Chi tiết: giao diện ở `src/features/report/DeepReport.tsx`, lời nhắc và khuôn dữ liệu ở `src/engines/report/deepReport.ts`, số liệu nền ở `src/features/report/contextFacts.ts`. Trang mới dùng `MarketPage` phải truyền `facts` (viết bằng `src/features/report/facts.ts`). Trình duyệt gọi thẳng Google hoặc OpenAI, khóa không qua máy chủ.
   Danh sách mô hình AI chỉ sửa ở `src/services/aiProviders.ts`, dùng chung với Bác sĩ cây. Mô hình cũ (Gemini 2.5, GPT-4o) đã thay; khi hãng ngừng mô hình nào thì thêm vào `RETIRED`. Nội dung trang không ghi số phiên bản mô hình nữa.

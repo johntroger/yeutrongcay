@@ -9,6 +9,9 @@
  */
 
 import { GardenPlant } from '../types/index.ts';
+import { dueTasks } from '../engines/garden/gardenCareEngine.ts';
+import { dayKey } from '../utils/dayKey.ts';
+import { tx } from '../utils/localeUtils.ts';
 
 const STORAGE_REMINDER_KEY = 'ytc_care_reminders_enabled';
 const STORAGE_LAST_NOTIFIED_KEY = 'ytc_last_care_notified_date';
@@ -101,55 +104,32 @@ export function sendBotanicalNotification(
 /**
  * Quét danh sách cây trong vườn và gửi thông báo nhắc lịch nếu có cây khát nước
  */
-export function checkAndNotifyCareTasks(
-  plants: GardenPlant[],
-  isEn: boolean = false
-): void {
+export function checkAndNotifyCareTasks(plants: GardenPlant[]): void {
   if (!isCareReminderEnabled()) return;
 
-  const todayStr = new Date().toISOString().split('T')[0];
-  const lastNotified = localStorage.getItem(STORAGE_LAST_NOTIFIED_KEY);
-
   // Mỗi ngày chỉ gửi 1 thông báo tổng hợp để tránh làm phiền người dùng
-  if (lastNotified === todayStr) {
-    return;
-  }
+  const today = dayKey();
+  if (localStorage.getItem(STORAGE_LAST_NOTIFIED_KEY) === today) return;
 
-  const thirstyPlants: GardenPlant[] = [];
-  const now = new Date().getTime();
+  const tasks = dueTasks(plants, today).filter((t) => t.type === 'water');
+  if (tasks.length === 0) return;
 
-  for (const plant of plants) {
-    const lastWater = plant.last_watered_at || plant.planted_date;
-    const interval = plant.watering_interval_days || 1;
-    const daysSince = Math.floor((now - new Date(lastWater).getTime()) / (1000 * 60 * 60 * 24));
-
-    if (daysSince >= interval) {
-      thirstyPlants.push(plant);
-    }
-  }
-
-  if (thirstyPlants.length > 0) {
-    const count = thirstyPlants.length;
-    const plantNames = thirstyPlants.slice(0, 2).map((p) => p.custom_name).join(', ');
-    const moreSuffix = count > 2 ? ` và ${count - 2} chậu khác` : '';
-    const moreSuffixEn = count > 2 ? ` and ${count - 2} other plants` : '';
-
-    const title = isEn
-      ? `🌱 Yêu Trồng Cây: ${count} plants need water today!`
-      : `🌱 Yêu Trồng Cây: Hôm nay có ${count} chậu cây cần tưới nước!`;
-
-    const body = isEn
-      ? `Give some love to ${plantNames}${moreSuffixEn}. Tap to open your digital garden.`
-      : `Đến lịch cấp ẩm cho ${plantNames}${moreSuffix}. Bấm vào đây để mở vườn số và xác nhận tưới cây nhé.`;
-
-    const sent = sendBotanicalNotification(title, {
-      body,
+  const count = tasks.length;
+  const names = tasks.slice(0, 2).map((t) => t.plant.custom_name).join(', ');
+  const more = count - 2;
+  const sent = sendBotanicalNotification(
+    tx({
+      vi: `Hôm nay có ${count} chậu đến hạn tưới`,
+      en: `${count} ${count === 1 ? 'plant is' : 'plants are'} due for water today`,
+      zh: `今天有${count}盆植物该浇水了`
+    }),
+    {
+      body: more > 0
+        ? tx({ vi: `${names} và ${more} chậu khác. Bấm để mở danh sách.`, en: `${names} and ${more} more. Tap to open the list.`, zh: `${names}等，另有${more}盆。点击查看清单。` })
+        : tx({ vi: `${names}. Bấm để mở danh sách.`, en: `${names}. Tap to open the list.`, zh: `${names}。点击查看清单。` }),
       tag: 'daily-water-reminder',
       onClickUrl: '/vuon-cua-toi',
-    });
-
-    if (sent) {
-      localStorage.setItem(STORAGE_LAST_NOTIFIED_KEY, todayStr);
     }
-  }
+  );
+  if (sent) localStorage.setItem(STORAGE_LAST_NOTIFIED_KEY, today);
 }

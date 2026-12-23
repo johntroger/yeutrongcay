@@ -20,10 +20,12 @@ export const GARDEN_ECO_ITEMS: Record<GardenCareItemType, Omit<UserInventoryItem
     item_type: 'water',
     name_vi: 'Bình Nước Mưa Ủ Vi Sinh',
     name_en: 'Bio-Conditioned Rainwater',
+    name_zh: '微生物雨水瓶',
     icon: '💧',
     heart_price: 10,
     description_vi: 'Hồi phục +35% độ ẩm cho đất, giải tỏa cơn khát cho rễ non.',
     description_en: 'Restores +35% soil moisture, replenishes hydration for young roots.',
+    description_zh: '土壤湿度 +35%，为嫩根补水。',
     exp_boost: 30,
     vital_target: 'moisture',
     vital_increase: 35
@@ -32,10 +34,12 @@ export const GARDEN_ECO_ITEMS: Record<GardenCareItemType, Omit<UserInventoryItem
     item_type: 'fertilizer',
     name_vi: 'Túi Phân Trùn Quế Hữu Cơ',
     name_en: 'Organic Worm Castings Pouch',
+    name_zh: '有机蚯蚓粪肥袋',
     icon: '👝',
     heart_price: 20,
     description_vi: 'Cung cấp +40% dinh dưỡng vi sinh, kích thích ra rễ và bật chồi.',
     description_en: 'Provides +40% organic nutrients, stimulates rooting and leaf sprouting.',
+    description_zh: '养分 +40%，促进生根发芽。',
     exp_boost: 50,
     vital_target: 'nutrient',
     vital_increase: 40
@@ -44,10 +48,12 @@ export const GARDEN_ECO_ITEMS: Record<GardenCareItemType, Omit<UserInventoryItem
     item_type: 'soil',
     name_vi: 'Bao Đất Vi Sinh Giàu Mùn',
     name_en: 'Bio-Active Humus Potting Soil',
+    name_zh: '富腐殖质盆土',
     icon: '🪴',
     heart_price: 30,
     description_vi: 'Phục hồi +50% độ xốp và phì nhiêu cho đất chậu bị chai cứng.',
     description_en: 'Restores +50% soil structure, prevents compaction in urban pots.',
+    description_zh: '土壤疏松度 +50%，改善板结盆土。',
     exp_boost: 40,
     vital_target: 'soil',
     vital_increase: 50
@@ -56,10 +62,12 @@ export const GARDEN_ECO_ITEMS: Record<GardenCareItemType, Omit<UserInventoryItem
     item_type: 'sunlight',
     name_vi: 'Nắng Ban Mai / Đèn Quang Hợp',
     name_en: 'Morning Sunlight / Growth Light',
+    name_zh: '晨光 / 补光灯',
     icon: '☀️',
     heart_price: 15,
     description_vi: 'Bổ sung +50% năng lượng quang năng, xúc tác quá trình diệp lục.',
     description_en: 'Adds +50% photosynthetic energy, boosts chlorophyll synthesis.',
+    description_zh: '光照 +50%，促进光合作用。',
     exp_boost: 25,
     vital_target: 'sunlight',
     vital_increase: 50
@@ -68,10 +76,12 @@ export const GARDEN_ECO_ITEMS: Record<GardenCareItemType, Omit<UserInventoryItem
     item_type: 'spray',
     name_vi: 'Bình Xịt Thảo Mộc Tỏi Ớt Gừng',
     name_en: 'Herbal Garlic-Ginger Neem Spray',
+    name_zh: '姜蒜辣椒草本喷剂',
     icon: '🌿',
     heart_price: 25,
     description_vi: 'Xua đuổi rệp bọ, nấm trắng, hồi phục cây ốm yếu về trạng thái khỏe mạnh.',
     description_en: 'Repels pests, aphids, and restores wilting plants back to healthy state.',
+    description_zh: '驱除蚜虫等害虫，让萎蔫植株恢复健康。',
     exp_boost: 35,
     vital_target: 'health',
     vital_increase: 50
@@ -80,10 +90,12 @@ export const GARDEN_ECO_ITEMS: Record<GardenCareItemType, Omit<UserInventoryItem
     item_type: 'seeds',
     name_vi: 'Gói Hạt Giống Nông Sản Bản Địa',
     name_en: 'Native Heirloom Harvest Seeds',
+    name_zh: '本地留种种子',
     icon: '🌱',
     heart_price: 15,
     description_vi: 'Hạt giống thuần chủng thu hoạch từ cây trưởng thành, dùng để gửi Staking DeFi hoặc bán đổi Tim/EXP.',
     description_en: 'Native heirloom seeds harvested from mature plants, used for DeFi Staking or trading for Hearts/EXP.',
+    description_zh: '从成熟植株收获的种子，可用于质押或兑换爱心、经验。',
     exp_boost: 0,
     vital_target: 'moisture',
     vital_increase: 0
@@ -172,6 +184,7 @@ export function getPlantGrowthProfile(plantName: string, plantId?: string): Plan
       stage: 1,
       name_vi: 'Hạt mầm nhú mầm',
       name_en: 'Sprouting & Emergence',
+      name_zh: '种子发芽',
       icon: '🌱',
       exp_required: Math.round(targetExp * 0.1),
       day_offset: Math.max(2, Math.round(baseDays * 0.1))
@@ -180,6 +193,7 @@ export function getPlantGrowthProfile(plantName: string, plantId?: string): Plan
       stage: 2,
       name_vi: 'Cây non bén rễ',
       name_en: 'Seedling & Root Establishment',
+      name_zh: '幼苗扎根',
       icon: '🌿',
       exp_required: Math.round(targetExp * 0.3),
       day_offset: Math.max(5, Math.round(baseDays * 0.3))
@@ -188,6 +202,7 @@ export function getPlantGrowthProfile(plantName: string, plantId?: string): Plan
       stage: 3,
       name_vi: 'Sinh trưởng thân lá sum suê',
       name_en: 'Vegetative Foliage Growth',
+      name_zh: '茎叶生长',
       icon: '🌳',
       exp_required: Math.round(targetExp * 0.6),
       day_offset: Math.max(12, Math.round(baseDays * 0.6))
@@ -196,6 +211,7 @@ export function getPlantGrowthProfile(plantName: string, plantId?: string): Plan
       stage: 4,
       name_vi: category === 'herb' || category === 'veggie' ? 'Bật chồi nhánh non' : 'Đơm nụ & trổ hoa',
       name_en: category === 'herb' || category === 'veggie' ? 'Branching & Vigorous Shoots' : 'Budding & Blooming',
+      name_zh: category === 'herb' || category === 'veggie' ? '分枝抽芽' : '现蕾开花',
       icon: '🌸',
       exp_required: Math.round(targetExp * 0.8),
       day_offset: Math.max(18, Math.round(baseDays * 0.8))
@@ -204,6 +220,7 @@ export function getPlantGrowthProfile(plantName: string, plantId?: string): Plan
       stage: 5,
       name_vi: category === 'herb' || category === 'veggie' ? 'Trưởng thành lý tưởng để thu hái' : 'Đậu quả & thu hoạch mùa vàng',
       name_en: category === 'herb' || category === 'veggie' ? 'Prime Maturity for Harvest' : 'Fruiting & Golden Harvest',
+      name_zh: category === 'herb' || category === 'veggie' ? '成熟可采' : '结果收获',
       icon: '🍎',
       exp_required: targetExp,
       day_offset: baseDays
@@ -225,7 +242,7 @@ export function getPlantGrowthProfile(plantName: string, plantId?: string): Plan
 export function canApplyCareAction(
   plant: GardenPlant,
   actionType: GardenCareItemType
-): { canApply: boolean; reason_vi?: string; reason_en?: string } {
+): { canApply: boolean; reason_vi?: string; reason_en?: string; reason_zh?: string } {
   const moisture = plant.moisture_level ?? 80;
   const nutrients = plant.nutrient_level ?? 75;
 
@@ -233,7 +250,8 @@ export function canApplyCareAction(
     return {
       canApply: false,
       reason_vi: 'Đất chậu đang rất ẩm (≥90%). Tưới thêm lúc này dễ gây úng và thối rễ non!',
-      reason_en: 'Soil is already saturated (≥90%). Adding more water risks root rot!'
+      reason_en: 'Soil is already saturated (≥90%). Adding more water risks root rot!',
+      reason_zh: '盆土已经很湿（≥90%），再浇水容易烂根！'
     };
   }
 
@@ -241,7 +259,8 @@ export function canApplyCareAction(
     return {
       canApply: false,
       reason_vi: 'Dinh dưỡng trong đất đang bão hòa (≥85%). Bón thêm lúc này có thể gây xót rễ, cháy lá!',
-      reason_en: 'Nutrient concentration is saturated (≥85%). Adding fertilizer may cause chemical root burn!'
+      reason_en: 'Nutrient concentration is saturated (≥85%). Adding fertilizer may cause chemical root burn!',
+      reason_zh: '土壤养分已接近饱和（≥85%），再施肥可能烧根！'
     };
   }
 
@@ -312,18 +331,6 @@ export function evaluateLazyPlantDecay(plant: GardenPlant, now: Date = new Date(
     }
   }
 
-  // Cập nhật trạng thái hiển thị
-  let status = plant.current_status;
-  if (healthScore <= 40) {
-    status = 'recovering';
-  } else if (evaluatedStage >= 5) {
-    status = 'fruiting';
-  } else if (evaluatedStage >= 4) {
-    status = 'flowering';
-  } else {
-    status = 'healthy';
-  }
-
   return {
     ...plant,
     moisture_level: newMoisture,
@@ -333,7 +340,6 @@ export function evaluateLazyPlantDecay(plant: GardenPlant, now: Date = new Date(
     health_score: healthScore,
     growth_exp: updatedExp,
     growth_stage: evaluatedStage,
-    current_status: status,
     last_evaluated_at: now.toISOString()
   };
 }
@@ -354,6 +360,7 @@ export function applyCareAction(
       success: false,
       message_vi: safetyCheck.reason_vi || 'Thao tác không an toàn cho cây!',
       message_en: safetyCheck.reason_en || 'Action is biologically unsafe!',
+      message_zh: safetyCheck.reason_zh || '此操作对植物不安全！',
       action: actionType,
       exp_gained: 0,
       level_up: false,
@@ -404,18 +411,7 @@ export function applyCareAction(
 
   const isLevelUp = newStage > oldStage;
 
-  // Cập nhật trạng thái
-  let newStatus = plant.current_status;
-  if (actionType === 'spray') {
-    newStatus = 'healthy';
-  } else if (newStage >= 5) {
-    newStatus = 'fruiting';
-  } else if (newStage >= 4) {
-    newStatus = 'flowering';
-  }
-
-  const today = new Date().toISOString().split('T')[0];
-
+  // Vật phẩm trong trò chơi không đổi tình trạng cây và ngày tưới, bón thật mà người dùng tự ghi
   const updatedPlant: GardenPlant = {
     ...plant,
     moisture_level: newMoisture,
@@ -425,9 +421,6 @@ export function applyCareAction(
     health_score: newHealth,
     growth_exp: newExp,
     growth_stage: newStage,
-    current_status: newStatus,
-    last_watered_at: actionType === 'water' ? today : plant.last_watered_at,
-    last_fertilized_at: actionType === 'fertilizer' ? today : plant.last_fertilized_at,
     last_evaluated_at: new Date().toISOString()
   };
 
@@ -439,6 +432,9 @@ export function applyCareAction(
     message_en: isLevelUp 
       ? `🎉 Milestone reached! "${plant.custom_name}" evolved to Stage ${newStage}!`
       : `Applied ${itemDef.name_en} to "${plant.custom_name}" (+${expGained} EXP)!`,
+    message_zh: isLevelUp
+      ? `🎉 “${plant.custom_name}”升到第 ${newStage} 级（${profile.stage_thresholds[newStage - 1].name_zh}）！`
+      : `已对“${plant.custom_name}”使用${itemDef.name_zh}（+${expGained} 经验）！`,
     action: actionType,
     exp_gained: expGained,
     level_up: isLevelUp,
@@ -720,7 +716,7 @@ export function buyInventoryItem(
   type: GardenCareItemType,
   quantity: number = 1,
   currentHearts: number
-): { success: boolean; newHearts: number; newQuantity: number; message_vi: string; message_en: string } {
+): { success: boolean; newHearts: number; newQuantity: number; message_vi: string; message_en: string; message_zh: string } {
   const item = GARDEN_ECO_ITEMS[type];
   const totalCost = item.heart_price * quantity;
 
@@ -730,7 +726,8 @@ export function buyInventoryItem(
       newHearts: currentHearts,
       newQuantity: 0,
       message_vi: `Không đủ Tim! Bạn cần ${totalCost} Tim nhưng chỉ có ${currentHearts} Tim. Hãy điểm danh hoặc chia sẻ vườn để nhận thêm Tim nhé!`,
-      message_en: `Insufficient Hearts! Need ${totalCost} Hearts, but only have ${currentHearts}.`
+      message_en: `Insufficient Hearts! Need ${totalCost} Hearts, but only have ${currentHearts}.`,
+      message_zh: `爱心不足！需要 ${totalCost} 颗，目前只有 ${currentHearts} 颗。`
     };
   }
 
@@ -745,7 +742,8 @@ export function buyInventoryItem(
     newHearts: updatedHearts,
     newQuantity: inv[type],
     message_vi: `Đổi thành công ${quantity}x ${item.name_vi} (${item.icon})! Số dư còn lại: ${updatedHearts} Tim.`,
-    message_en: `Successfully exchanged ${quantity}x ${item.name_en} (${item.icon})! Balance: ${updatedHearts} Hearts.`
+    message_en: `Successfully exchanged ${quantity}x ${item.name_en} (${item.icon})! Balance: ${updatedHearts} Hearts.`,
+    message_zh: `已兑换 ${quantity} 份${item.name_zh}（${item.icon}）！剩余 ${updatedHearts} 颗爱心。`
   };
 }
 
@@ -765,6 +763,7 @@ export function sellInventorySeeds(
   rewardAmount: number;
   message_vi: string;
   message_en: string;
+  message_zh: string;
 } {
   const inv = getUserInventory();
   const currentSeeds = inv.seeds || 0;
@@ -777,7 +776,8 @@ export function sellInventorySeeds(
       newExp: currentExp,
       rewardAmount: 0,
       message_vi: 'Số lượng hạt giống bán phải lớn hơn 0.',
-      message_en: 'Quantity of seeds to sell must be greater than 0.'
+      message_en: 'Quantity of seeds to sell must be greater than 0.',
+      message_zh: '出售数量必须大于 0。'
     };
   }
 
@@ -789,7 +789,8 @@ export function sellInventorySeeds(
       newExp: currentExp,
       rewardAmount: 0,
       message_vi: `Không đủ hạt giống! Bạn muốn bán ${quantity} hạt nhưng trong túi chỉ còn ${currentSeeds} hạt giống.`,
-      message_en: `Not enough seeds! You tried to sell ${quantity} seeds, but only have ${currentSeeds} in your bag.`
+      message_en: `Not enough seeds! You tried to sell ${quantity} seeds, but only have ${currentSeeds} in your bag.`,
+      message_zh: `种子不足！想出售 ${quantity} 粒，但背包里只有 ${currentSeeds} 粒。`
     };
   }
 
@@ -808,7 +809,8 @@ export function sellInventorySeeds(
       newExp: currentExp,
       rewardAmount: rewardHearts,
       message_vi: `Đã bán thành công ${quantity} hạt giống và nhận về +${rewardHearts} Tim Yêu Vườn (❤️)! Số dư mới: ${nextHearts} Tim.`,
-      message_en: `Successfully sold ${quantity} seeds and earned +${rewardHearts} Hearts (❤️)! New balance: ${nextHearts} Hearts.`
+      message_en: `Successfully sold ${quantity} seeds and earned +${rewardHearts} Hearts (❤️)! New balance: ${nextHearts} Hearts.`,
+      message_zh: `已出售 ${quantity} 粒种子，获得 +${rewardHearts} 颗爱心！当前共 ${nextHearts} 颗。`
     };
   } else {
     // Tỷ lệ: 1 hạt giống = 5 Điểm Kinh Nghiệm ⭐
@@ -821,7 +823,8 @@ export function sellInventorySeeds(
       newExp: nextExp,
       rewardAmount: rewardExp,
       message_vi: `Đã bán thành công ${quantity} hạt giống và nhận về +${rewardExp} Điểm Kinh Nghiệm (⭐)! Tổng EXP mới: ${nextExp}.`,
-      message_en: `Successfully sold ${quantity} seeds and earned +${rewardExp} EXP (⭐)! New EXP: ${nextExp}.`
+      message_en: `Successfully sold ${quantity} seeds and earned +${rewardExp} EXP (⭐)! New EXP: ${nextExp}.`,
+      message_zh: `已出售 ${quantity} 粒种子，获得 +${rewardExp} 经验（⭐）！当前经验 ${nextExp}。`
     };
   }
 }

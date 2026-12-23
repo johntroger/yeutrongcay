@@ -11,7 +11,7 @@ import type {
   GardenPlantStatusFilter
 } from '../../engines/garden/gardenStudioEngine.ts';
 
-export type GardenTabId = 'plants' | 'tasks' | 'timeline' | 'analytics' | 'nft_gallery';
+export type GardenTabId = 'today' | 'plants' | 'tasks' | 'timeline' | 'analytics' | 'nft_gallery';
 
 export type { GardenPlantSortOption, GardenPlantStatusFilter, GardenZoneId };
 

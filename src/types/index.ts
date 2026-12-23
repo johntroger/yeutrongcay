@@ -387,6 +387,27 @@ export interface GardenPlant {
   passport_minted_at?: string; // ISO datetime
 }
 
+export type GardenCareLogType = 'water' | 'fertilize' | 'prune' | 'pest' | 'repot' | 'harvest' | 'expense';
+export type HarvestUnit = 'kg' | 'g' | 'piece' | 'bunch';
+
+/** Một dòng trong sổ vườn: việc chăm, thu hoạch hoặc chi phí có thật */
+export interface GardenCareLog {
+  id: string;
+  /** null: chi phí chung của cả vườn, hoặc chậu đã xóa */
+  plant_id: string | null;
+  plant_name: string;
+  care_type: GardenCareLogType;
+  date: string; // YYYY-MM-DD theo giờ địa phương
+  note?: string | null;
+  amount?: number | null;
+  unit?: HarvestUnit | null;
+  value_vnd?: number | null;
+  /** Ngày tưới hoặc bón trước đó, để hoàn tác */
+  prev_date?: string | null;
+  created_at?: string;
+  pending_sync?: boolean;
+}
+
 export type GardenCareItemType = 'water' | 'fertilizer' | 'soil' | 'sunlight' | 'spray' | 'seeds';
 
 export interface UserInventoryItem {
@@ -394,10 +415,12 @@ export interface UserInventoryItem {
   quantity: number;
   name_vi: string;
   name_en: string;
+  name_zh: string;
   icon: string;
   heart_price: number;
   description_vi: string;
   description_en: string;
+  description_zh: string;
   exp_boost: number;
   vital_target: 'moisture' | 'nutrient' | 'soil' | 'sunlight' | 'health';
   vital_increase: number;
@@ -414,6 +437,7 @@ export interface PlantGrowthProfile {
     stage: number;
     name_vi: string;
     name_en: string;
+    name_zh: string;
     icon: string;
     exp_required: number;
     day_offset: number;
@@ -424,6 +448,7 @@ export interface PlantCareActionResult {
   success: boolean;
   message_vi: string;
   message_en: string;
+  message_zh: string;
   action: GardenCareItemType;
   exp_gained: number;
   level_up: boolean;
