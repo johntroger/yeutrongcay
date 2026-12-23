@@ -146,8 +146,8 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     [$pageTitle, $cleanDesc] = $calendarSeo[$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/lich-nong-vu";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
-} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung'], true)) {
-    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts và src/data/marketInputs.ts
+} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung', 'mo-phong'], true)) {
+    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts , src/data/marketInputs.ts và src/data/breakEvenContent.ts
     $marketSeo = [
         'thi-truong' => [
             'vi' => ['Giá Nông Sản Hôm Nay: Cà Phê, Hồ Tiêu, Sầu Riêng | Yêu Trồng Cây', 'Xem giá cà phê, hồ tiêu, sầu riêng theo từng vùng, mức tăng giảm so với bản tin trước và một tháng trước, kèm nguồn Sở Công Thương Đắk Lắk cho từng ngày.'],
@@ -168,6 +168,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
             'vi' => ['Cảnh Báo Dư Cung Nông Sản: Cây Nào Dễ Mất Giá? | Yêu Trồng Cây', 'Sầu riêng, mít, cam sành, dưa hấu, ớt, dứa từng rớt giá trong năm 2026 vì sao. Trả lời 7 câu hỏi để tự kiểm tra rủi ro trước khi xuống giống.'],
             'en' => ['Crop Oversupply Warnings in Vietnam: What May Lose Value | Yeu Trong Cay', 'Why durian, jackfruit, oranges, watermelon, chili and pineapple prices fell in 2026, plus 7 questions to check your own risk before planting.'],
             'zh' => ['越南农产品供过于求预警：哪些作物易跌价？ | YeuTrongCay', '2026年榴莲、菠萝蜜、橙子、西瓜、辣椒和菠萝为何跌价，并用7个问题在种植前自查风险。'],
+        ],
+        'mo-phong' => [
+            'vi' => ['Tính Chi Phí và Giá Hòa Vốn Cho Vụ Mùa | Yêu Trồng Cây', 'Nhập chi phí, sản lượng và giá để biết bán bao nhiêu thì hòa vốn, và lãi lỗ ra sao khi được mùa mất giá hoặc được giá mất mùa. Có số mẫu cà phê, hồ tiêu, sầu riêng, lúa.'],
+            'en' => ['Farm Break-Even Calculator for Vietnam Crops | Yeu Trong Cay', 'Enter costs, harvest and price to see your break-even price and what happens to profit when yields or prices move. Sample figures for coffee, pepper, durian and rice.'],
+            'zh' => ['越南农作物成本与保本价计算 | YeuTrongCay', '输入成本、产量和价格，即可得出保本价，并查看产量或价格变动时的盈亏。附咖啡、胡椒、榴莲和水稻参考数据。'],
         ],
     ];
     [$pageTitle, $cleanDesc] = $marketSeo[$route][$lang];

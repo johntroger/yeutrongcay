@@ -1,31 +1,30 @@
 import React, { useState } from 'react';
 import {
-  BLEND_BASE,
   FERTILIZER_FAQS,
   FERTILIZER_OUTLOOK,
+  FERTILIZER_OUTLOOK_SOURCE,
   FERTILIZER_REFS,
   FERTILIZER_REF_DATE,
   FERTILIZER_REF_SOURCE,
   FERTILIZER_SEO,
   WORLD_FERTILIZERS,
 } from '../data/marketInputs.ts';
-import { NORMAL_PCT, TOO_LOW_PCT, blendCost, compareQuote, type DealerVerdict } from '../engines/market/worldEngine.ts';
+import { TOO_LOW_PCT, blendCost, compareQuote, type DealerVerdict } from '../engines/market/worldEngine.ts';
 import { daysApart } from '../engines/market/priceEngine.ts';
 import { WorldPrices } from '../features/market/WorldPrices.tsx';
 import { ExtLink, LoadState, MarketPage, day, num, range } from '../features/market/shared.tsx';
+import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useWorldPrices } from '../features/market/useMarketPrices.ts';
-import { CARD, FOCUS, L, MUTED, Section, Segmented, toInputDate } from '../features/calendar/shared.tsx';
+import { CARD, L, MUTED, Section, Segmented, toInputDate } from '../features/calendar/shared.tsx';
 import type { L10n } from '../data/cropCalendar.ts';
 import { tx } from '../utils/localeUtils.ts';
 
-const INPUT = `min-h-[48px] w-full rounded-xl border border-forest-900/20 bg-white px-3 text-base font-normal text-forest-950 dark:border-white/20 dark:bg-charcoal-900 dark:text-cream-50 ${FOCUS}`;
-const LABEL = 'flex flex-col gap-1.5 text-sm font-bold text-forest-950 dark:text-cream-50';
 const dong = () => tx({ vi: 'đồng', en: 'VND', zh: '越南盾' });
 const mid = (id: string): number => {
   const r = FERTILIZER_REFS.find((x) => x.id === id) ?? FERTILIZER_REFS[0];
   return (r.lo + r.hi) / 2;
 };
-const PER_KG = { urea: mid(BLEND_BASE.urea) / 50, dap: mid(BLEND_BASE.dap) / 50, kcl: mid(BLEND_BASE.kcl) / 50 };
+const PER_KG = { urea: mid('urea') / 50, dap: mid('dap') / 50, kcl: mid('kali') / 50 };
 
 const VERDICT: Record<DealerVerdict, { label: L10n; note: L10n }> = {
   high: {
@@ -37,8 +36,8 @@ const VERDICT: Record<DealerVerdict, { label: L10n; note: L10n }> = {
     },
   },
   normal: {
-    label: { vi: 'Ngang mức tham khảo', en: 'In line with the reference price', zh: '与参考价相当' },
-    note: { vi: 'Chênh trong khoảng này là bình thường giữa các vùng và đại lý.', en: 'A gap this small is normal between regions and dealers.', zh: '不同地区和经销商之间有这种差距属正常。' },
+    label: { vi: 'Nằm trong khoảng tham khảo', en: 'Within the reference range', zh: '在参考价范围内' },
+    note: { vi: 'Giá này bình thường so với các cửa hàng ở miền Tây. Vùng xa cảng hoặc nhà máy có thể cao hơn do tiền chở.', en: 'This is normal compared with shops in the Mekong Delta. Areas far from ports or factories may pay more for transport.', zh: '与湄公河三角洲的商店相比属正常。远离港口或工厂的地区可能因运费而更高。' },
   },
   low: {
     label: { vi: 'Thấp hơn mức tham khảo', en: 'Below the reference price', zh: '低于参考价' },
@@ -58,13 +57,6 @@ const VERDICT: Record<DealerVerdict, { label: L10n; note: L10n }> = {
   },
 };
 
-/** Chỉ giữ chữ số, hiện dấu ngăn hàng nghìn để dễ đọc */
-const PriceInput: React.FC<{ value: number; onChange: (n: number) => void; label: string }> = ({ value, onChange, label }) => (
-  <label className={LABEL}>
-    {label}
-    <input inputMode="numeric" autoComplete="off" placeholder={num(700_000)} value={value ? num(value) : ''} onChange={(e) => onChange(Number(e.target.value.replace(/\D/g, '').slice(0, 8)))} className={INPUT} />
-  </label>
-);
 
 const BagInput: React.FC<{ value: string; onChange: (v: string) => void }> = ({ value, onChange }) => (
   <label className={LABEL}>
@@ -83,7 +75,7 @@ const SingleCheck: React.FC = () => {
   const ref = FERTILIZER_REFS.find((r) => r.id === id) ?? FERTILIZER_REFS[0];
   const kg = Number(bag);
   const ok = quote >= 1000 && kg >= 1 && kg <= 1000;
-  const res = ok ? compareQuote(quote, kg, (ref.lo + ref.hi) / 2) : null;
+  const res = ok ? compareQuote(quote, kg, ref) : null;
   return (
     <>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
@@ -97,29 +89,29 @@ const SingleCheck: React.FC = () => {
             ))}
           </select>
         </label>
-        <PriceInput value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
+        <NumberInput placeholder={num(700_000)} value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
         <BagInput value={bag} onChange={setBag} />
       </div>
       <div aria-live="polite" className="flex flex-col justify-center rounded-2xl bg-forest-50 p-5 dark:bg-white/5 sm:p-7">
         {res ? (
           <div className="space-y-4">
             <p className="text-2xl font-bold text-forest-950 dark:text-cream-50">{L(VERDICT[res.verdict].label)}</p>
-            <p className="text-4xl font-bold tabular-nums text-forest-950 dark:text-cream-50">
-              {pctText(res.pct)}
-              <span className={`mt-1 block text-base font-normal ${MUTED}`}>
-                {Math.round(res.diff) === 0
-                  ? tx({ vi: 'bằng mức tham khảo', en: 'equal to the reference price', zh: '与参考价相同' })
-                  : res.diff > 0
-                    ? tx({ vi: `cao hơn ${num(res.diff)} đồng mỗi bao ${bag} kg`, en: `${num(res.diff)} VND more per ${bag} kg bag`, zh: `每袋${bag}公斤高${num(res.diff)}越南盾` })
-                    : tx({ vi: `thấp hơn ${num(-res.diff)} đồng mỗi bao ${bag} kg`, en: `${num(-res.diff)} VND less per ${bag} kg bag`, zh: `每袋${bag}公斤低${num(-res.diff)}越南盾` })}
-              </span>
-            </p>
+            {res.diff !== 0 && (
+              <p className="text-4xl font-bold tabular-nums text-forest-950 dark:text-cream-50">
+                {pctText(res.pct)}
+                <span className={`mt-1 block text-base font-normal ${MUTED}`}>
+                  {res.diff > 0
+                    ? tx({ vi: `cao hơn mức cao nhất ${num(res.diff)} đồng mỗi bao ${bag} kg`, en: `${num(res.diff)} VND above the top of the range per ${bag} kg bag`, zh: `每袋${bag}公斤比最高价高${num(res.diff)}越南盾` })
+                    : tx({ vi: `thấp hơn mức thấp nhất ${num(-res.diff)} đồng mỗi bao ${bag} kg`, en: `${num(-res.diff)} VND below the bottom of the range per ${bag} kg bag`, zh: `每袋${bag}公斤比最低价低${num(-res.diff)}越南盾` })}
+                </span>
+              </p>
+            )}
             <p className="text-base leading-relaxed text-gray-700 dark:text-gray-300">{L(VERDICT[res.verdict].note)}</p>
             <p className={`text-sm ${MUTED}`}>
               {tx({
-                vi: `Mức tham khảo ngày ${day(FERTILIZER_REF_DATE, true)}: ${range(ref)} đồng/bao 50 kg. Lệch trong ${NORMAL_PCT}% được coi là bình thường, rẻ hơn từ ${TOO_LOW_PCT}% là bất thường. Hai ngưỡng này do ban biên tập đặt.`,
-                en: `Reference on ${day(FERTILIZER_REF_DATE, true)}: ${range(ref)} VND per 50 kg bag. A gap within ${NORMAL_PCT}% counts as normal and ${TOO_LOW_PCT}% or more below as unusual. Both limits are our own editorial choice.`,
-                zh: `${day(FERTILIZER_REF_DATE, true)}参考价：${range(ref)}越南盾/50公斤袋。相差${NORMAL_PCT}%以内视为正常，低${TOO_LOW_PCT}%以上视为异常。两个界限均由编辑部设定。`,
+                vi: `Khoảng tham khảo ngày ${day(FERTILIZER_REF_DATE, true)}: ${range(ref)} đồng/bao 50 kg. Rẻ hơn mức thấp nhất từ ${TOO_LOW_PCT}% thì trang coi là bất thường, ngưỡng này do ban biên tập đặt.`,
+                en: `Reference range on ${day(FERTILIZER_REF_DATE, true)}: ${range(ref)} VND per 50 kg bag. We flag anything ${TOO_LOW_PCT}% or more below the bottom of the range as unusual; that limit is our own editorial choice.`,
+                zh: `${day(FERTILIZER_REF_DATE, true)}参考范围：${range(ref)}越南盾/50公斤袋。比最低价低${TOO_LOW_PCT}%以上视为异常，该界限由编辑部设定。`,
               })}
             </p>
           </div>
@@ -167,7 +159,7 @@ const NpkCheck: React.FC = () => {
             ))}
           </div>
         )}
-        <PriceInput value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
+        <NumberInput placeholder={num(700_000)} value={quote} onChange={setQuote} label={tx({ vi: 'Giá đại lý báo (đồng/bao)', en: 'Dealer quote (VND per bag)', zh: '经销商报价（越南盾/袋）' })} />
         <BagInput value={bag} onChange={setBag} />
       </div>
       <div aria-live="polite" className="flex flex-col justify-center rounded-2xl bg-forest-50 p-5 dark:bg-white/5 sm:p-7">
@@ -197,9 +189,9 @@ const NpkCheck: React.FC = () => {
             </p>
             <p className={`text-sm ${MUTED}`}>
               {tx({
-                vi: `Tương đương ${kgText(b.urea)} kg urê, ${kgText(b.dap)} kg DAP và ${kgText(b.kcl)} kg kali, tính theo giá Urê Cà Mau, DAP Hàn Quốc và kali bột Cà Mau ngày ${day(FERTILIZER_REF_DATE, true)}. Hàm lượng dùng để tính: urê 46% đạm, DAP 18% đạm và 46% lân, kali 60%.`,
-                en: `Equal to ${kgText(b.urea)} kg of urea, ${kgText(b.dap)} kg of DAP and ${kgText(b.kcl)} kg of potash at the ${day(FERTILIZER_REF_DATE, true)} prices of Ca Mau urea, Korean DAP and Ca Mau potash. Contents used: urea 46% N, DAP 18% N and 46% P2O5, potash 60% K2O.`,
-                zh: `相当于${kgText(b.urea)}公斤尿素、${kgText(b.dap)}公斤磷酸二铵和${kgText(b.kcl)}公斤钾肥，按${day(FERTILIZER_REF_DATE, true)}金瓯尿素、韩国磷酸二铵和金瓯钾肥价格计算。所用含量：尿素含氮46%，磷酸二铵含氮18%、五氧化二磷46%，钾肥含氧化钾60%。`,
+                vi: `Tương đương ${kgText(b.urea)} kg urê, ${kgText(b.dap)} kg DAP và ${kgText(b.kcl)} kg kali, tính theo giá giữa khoảng tham khảo ngày ${day(FERTILIZER_REF_DATE, true)}. Hàm lượng dùng để tính: urê 46% đạm, DAP 18% đạm và 46% lân, kali 60%.`,
+                en: `Equal to ${kgText(b.urea)} kg of urea, ${kgText(b.dap)} kg of DAP and ${kgText(b.kcl)} kg of potash at the middle of the ${day(FERTILIZER_REF_DATE, true)} reference ranges. Contents used: urea 46% N, DAP 18% N and 46% P2O5, potash 60% K2O.`,
+                zh: `相当于${kgText(b.urea)}公斤尿素、${kgText(b.dap)}公斤磷酸二铵和${kgText(b.kcl)}公斤钾肥，按${day(FERTILIZER_REF_DATE, true)}参考范围的中间价计算。所用含量：尿素含氮46%，磷酸二铵含氮18%、五氧化二磷46%，钾肥含氧化钾60%。`,
               })}
             </p>
           </div>
@@ -234,12 +226,12 @@ export const MarketFertilizerPage: React.FC = () => {
         title={tx({ vi: 'Giá đại lý báo có đắt không?', en: 'Is the quoted price fair?', zh: '经销商报价贵吗？' })}
         aside={
           <Segmented
-            label={tx({ vi: 'Nhóm phân', en: 'Type', zh: '类别' })}
+            label={tx({ vi: 'Cách so', en: 'Method', zh: '比较方式' })}
             value={kind}
             onChange={setKind}
             options={[
-              { value: 'single', label: tx({ vi: 'Phân đơn, DAP', en: 'Single types, DAP', zh: '单质肥、磷酸二铵' }) },
-              { value: 'npk', label: tx({ vi: 'Phân NPK', en: 'NPK', zh: 'NPK复合肥' }) },
+              { value: 'single', label: tx({ vi: 'So với giá tham khảo', en: 'Against reference prices', zh: '对比参考价' }) },
+              { value: 'npk', label: tx({ vi: 'Giá trị bao NPK', en: 'What NPK is worth', zh: 'NPK价值估算' }) },
             ]}
           />
         }
@@ -251,9 +243,9 @@ export const MarketFertilizerPage: React.FC = () => {
         id="trong-nuoc"
         title={tx({ vi: `Giá tham khảo trong nước ngày ${day(FERTILIZER_REF_DATE, true)}`, en: `Reference prices in Vietnam, ${day(FERTILIZER_REF_DATE, true)}`, zh: `越南国内参考价（${day(FERTILIZER_REF_DATE, true)}）` })}
         intro={tx({
-          vi: 'Đây không phải giá hôm nay. Giá ở từng đại lý còn tùy vùng, tiền chở và mua thiếu hay trả ngay.',
-          en: 'These are not today\'s prices. What a dealer charges depends on the region, delivery and whether you pay cash or buy on credit.',
-          zh: '这不是今天的价格。各经销商售价还取决于地区、运费以及现付或赊账。',
+          vi: 'Giá bán lẻ khảo sát tại các cửa hàng ở TP Cần Thơ và Đồng bằng sông Cửu Long, không phải giá hôm nay. Vùng khác có thể chênh do tiền chở.',
+          en: 'Retail prices surveyed at shops in Can Tho and the Mekong Delta, not today\'s prices. Other regions may differ because of transport.',
+          zh: '芹苴市和湄公河三角洲商店的零售价调查，并非今日价格。其他地区可能因运费而有差异。',
         })}
       >
         {age > 45 && (
@@ -266,7 +258,7 @@ export const MarketFertilizerPage: React.FC = () => {
             <thead className={`border-b border-forest-100 text-sm dark:border-white/10 ${MUTED}`}>
               <tr>
                 <th className="px-4 py-3 font-bold sm:px-6">{tx({ vi: 'Loại phân', en: 'Fertilizer', zh: '化肥种类' })}</th>
-                <th className="hidden px-3 py-3 font-bold sm:table-cell">{tx({ vi: 'Cung cấp', en: 'Supplies', zh: '提供养分' })}</th>
+                <th className="hidden px-3 py-3 font-bold sm:table-cell">{tx({ vi: 'Nhãn hiệu', en: 'Brands', zh: '品牌' })}</th>
                 <th className="px-4 py-3 text-right font-bold sm:px-6">{tx({ vi: 'Đồng/bao 50 kg', en: 'VND per 50 kg bag', zh: '越南盾/50公斤袋' })}</th>
               </tr>
             </thead>
@@ -275,8 +267,9 @@ export const MarketFertilizerPage: React.FC = () => {
                 <tr key={r.id}>
                   <th scope="row" className="px-4 py-3 font-bold sm:px-6">
                     {L(r.name)}
+                    <span className={`block text-sm font-normal sm:hidden ${MUTED}`}>{L(r.brands)}</span>
                   </th>
-                  <td className={`hidden px-3 py-3 sm:table-cell ${MUTED}`}>{L(r.nutrient)}</td>
+                  <td className={`hidden px-3 py-3 sm:table-cell ${MUTED}`}>{L(r.brands)}</td>
                   <td className="whitespace-nowrap px-4 py-3 text-right font-bold tabular-nums sm:px-6">{range(r)}</td>
                 </tr>
               ))}
@@ -286,11 +279,7 @@ export const MarketFertilizerPage: React.FC = () => {
         <p className={`text-sm ${MUTED}`}>
           {tx({ vi: 'Nguồn: ', en: 'Source: ', zh: '来源：' })}
           {sourceLink}
-          {tx({
-            vi: '. Báo ghi giá theo bao, trang này tính theo bao 50 kg là loại phổ biến.',
-            en: '. The report gives prices per bag; this page assumes the common 50 kg bag.',
-            zh: '。报道按袋标价，本页按常见的50公斤袋计算。',
-          })}
+          .
         </p>
       </Section>
 
@@ -343,7 +332,7 @@ export const MarketFertilizerPage: React.FC = () => {
         </div>
         <p className={`text-sm ${MUTED}`}>
           {tx({ vi: 'Thay đổi so với năm liền trước. Nguồn: Ngân hàng Thế giới, dẫn theo ', en: 'Change from the year before. Source: World Bank, as reported by ', zh: '较上一年的变化。来源：世界银行，转引自' })}
-          {sourceLink}.
+          <ExtLink href={FERTILIZER_OUTLOOK_SOURCE.url}>{L(FERTILIZER_OUTLOOK_SOURCE.name)}</ExtLink>.
         </p>
       </Section>
     </MarketPage>

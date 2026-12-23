@@ -28,15 +28,17 @@ export function monthsBack(points: PricePoint[], n: number): PriceChange | null 
 }
 
 export type DealerVerdict = 'too-low' | 'low' | 'normal' | 'high';
-/** Ngưỡng do ban biên tập đặt: lệch trong 7% là bình thường, rẻ hơn từ 15% là đáng ngờ */
-export const NORMAL_PCT = 7;
+/** Ngưỡng do ban biên tập đặt: thấp hơn mức thấp nhất từ 15% là đáng ngờ */
 export const TOO_LOW_PCT = 15;
 
-/** So giá đại lý báo với mức tham khảo, sau khi quy về cùng khối lượng bao */
-export function compareQuote(quote: number, bagKg: number, refPrice: number, refKg = 50): { pct: number; diff: number; verdict: DealerVerdict } {
-  const ref = (refPrice / refKg) * bagKg;
-  const pct = (quote / ref - 1) * 100;
-  return { pct, diff: quote - ref, verdict: pct > NORMAL_PCT ? 'high' : pct >= -NORMAL_PCT ? 'normal' : pct > -TOO_LOW_PCT ? 'low' : 'too-low' };
+/** So giá đại lý báo với khoảng giá tham khảo, sau khi quy về cùng khối lượng bao. pct và diff tính từ đầu khoảng gần nhất, bằng 0 khi nằm trong khoảng */
+export function compareQuote(quote: number, bagKg: number, ref: { lo: number; hi: number }, refKg = 50): { pct: number; diff: number; verdict: DealerVerdict } {
+  const lo = (ref.lo / refKg) * bagKg;
+  const hi = (ref.hi / refKg) * bagKg;
+  if (quote >= lo && quote <= hi) return { pct: 0, diff: 0, verdict: 'normal' };
+  const edge = quote > hi ? hi : lo;
+  const pct = (quote / edge - 1) * 100;
+  return { pct, diff: quote - edge, verdict: pct > 0 ? 'high' : pct > -TOO_LOW_PCT ? 'low' : 'too-low' };
 }
 
 export interface SinglePrices {

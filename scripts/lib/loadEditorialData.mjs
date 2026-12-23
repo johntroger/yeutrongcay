@@ -44,6 +44,7 @@ export async function loadEditorialData() {
     cropContentMod,
     marketMod,
     marketInputsMod,
+    breakEvenMod,
     marketSeed,
     worldSeed,
     agritechNewsCatalog,
@@ -58,6 +59,7 @@ export async function loadEditorialData() {
     importTsModule('src/data/cropCalendarContent.ts'),
     importTsModule('src/data/marketContent.ts'),
     importTsModule('src/data/marketInputs.ts'),
+    importTsModule('src/data/breakEvenContent.ts'),
     readJsonSafe('public/market/prices-seed.json', { days: [] }),
     readJsonSafe('public/market/world-seed.json', { months: [], series: {} }),
     readJsonSafe('src/data/agritechNewsCatalog.json', { items: [] }),
@@ -71,6 +73,7 @@ export async function loadEditorialData() {
     clinicDiseases: clinicDiseasesMod.PLANT_DISEASES || [],
     agritechNewsItems: Array.isArray(agritechNewsCatalog?.items) ? agritechNewsCatalog.items : [],
     market: { ...marketMod, ...marketInputsMod, days: marketSeed.days, world: worldSeed },
+    simulation: breakEvenMod,
     cropCalendar: { ...cropCalendarMod, ...cropContentMod },
     resolveAbsoluteImageUrl: imageUrlMod.resolveAbsoluteImageUrl,
   };

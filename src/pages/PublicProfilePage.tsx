@@ -62,6 +62,7 @@ const RESERVED_ROUTES = [
   've-chung-toi',
   'lich-nong-vu',
   'thi-truong',
+  'mo-phong',
   'admin'
 ];
 

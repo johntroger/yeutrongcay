@@ -1,0 +1,12 @@
+/** Đường dẫn và tên các trang Mô Phỏng. Để riêng vì menu tải ở mọi trang */
+import type { L10n } from './cropCalendar.ts';
+
+const t = (vi: string, en: string, zh: string): L10n => ({ vi, en, zh });
+
+export const SIM_ROOT = t('Mô Phỏng', 'Simulator', '模拟');
+export const SIM_PATHS = {
+  breakeven: '/mo-phong',
+} as const;
+export const SIM_TABS: Record<keyof typeof SIM_PATHS, L10n> = {
+  breakeven: t('Chi phí và hòa vốn', 'Costs and break-even', '成本与保本'),
+};
