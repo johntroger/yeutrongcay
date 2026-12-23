@@ -812,7 +812,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="px-3 py-2 rounded-full text-[13px] font-semibold text-terracotta-600 hover:text-terracotta-700 hover:bg-terracotta-50 dark:text-terracotta-500 dark:hover:bg-white/5 flex items-center gap-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-500"
             >
               <Coffee className="w-4 h-4 shrink-0" />
-              <span>{t('nav.buyCoffee')}</span>
+              <span className="hidden xl:inline">{t('nav.buyCoffee')}</span>
             </a>
 
             {/* Language Switcher: segmented VI | EN | 中文 */}
@@ -850,6 +850,21 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
 
             <span className="w-px h-6 bg-forest-100 dark:bg-forest-800 mx-1.5" aria-hidden="true" />
+
+            {/* CTA duy nhất của header: Vườn Của Tôi, ngay bên trái nút tài khoản */}
+            <Link
+              to="/vuon-cua-toi"
+              className={`mr-1.5 shrink-0 px-3.5 py-2 rounded-full text-[13px] font-semibold flex items-center gap-1.5 whitespace-nowrap shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-herbal-500 dark:focus-visible:ring-offset-charcoal-900 ${
+                isPathActive('/vuon-cua-toi')
+                  ? 'bg-forest-900 text-white dark:bg-white dark:text-forest-950'
+                  : 'bg-herbal-500 hover:bg-herbal-400 text-forest-950'
+              }`}
+              title={t('nav.myGardenFull')}
+              aria-current={isPathActive('/vuon-cua-toi') ? 'page' : undefined}
+            >
+              <Leaf className="w-4 h-4 shrink-0" />
+              <span>{t('nav.myGarden')}</span>
+            </Link>
 
             {/* User Profile / Login */}
             {currentUser ? (
@@ -1710,7 +1725,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <span>{t('nav.agritechNews')}</span>
                 <ChevronDown className="w-3 h-3 shrink-0 opacity-70 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
               </Link>
-              <div className="absolute left-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
+              <div className="absolute right-0 top-full pt-1 z-50 invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition duration-150 motion-reduce:transition-none">
                 <div className="w-72 p-2 rounded-2xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 shadow-[0_16px_40px_-12px_rgba(15,46,30,0.25)] space-y-1">
                   <Link
                     to="/tin-nong-nghiep-cnc"
@@ -1795,19 +1810,6 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
             </div>
 
-            {/* CTA duy nhất của header */}
-            <Link
-              to="/vuon-cua-toi"
-              className={`ml-1 shrink-0 px-3 py-1.5 rounded-full text-xs 2xl:text-[12.5px] font-semibold flex items-center gap-1.5 whitespace-nowrap transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-forest-900 focus-visible:ring-white ${
-                isPathActive('/vuon-cua-toi')
-                  ? 'bg-white text-forest-950'
-                  : 'bg-herbal-500 hover:bg-herbal-400 text-forest-950'
-              }`}
-              title={t('nav.myGardenFull')}
-            >
-              <Leaf className="w-3.5 h-3.5 shrink-0" />
-              <span>{t('nav.myGarden')}</span>
-            </Link>
           </nav>
         </div>
       </div>

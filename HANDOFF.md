@@ -30,6 +30,7 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Header desktop (người dùng yêu cầu): nút "Vườn Của Tôi" chuyển từ cuối hàng 2 (dải xanh) lên hàng 1, ngay bên trái nút tài khoản/Đăng nhập, trong `src/components/Navbar.tsx`. Chỗ trống cuối hàng 2 để dành cho một tính năng mô phỏng nông nghiệp người dùng sẽ thêm sau, đừng đặt mục khác vào đó. Dropdown "Tin Agritech" mở canh phải (tránh tràn ngang); chữ Ko-fi ở hàng 1 chỉ hiện từ xl để ô tìm kiếm đủ rộng ở 1024px.
 - [x] 2026-12-23 · Claude · Nâng cấp toàn diện trang `/lich-nong-vu` (nhánh `claude/project-thread-vbaej6`, PR theo yêu cầu người dùng)
   Chi tiết: trang mới nằm ở `src/features/calendar/`, thay `SeasonalCalendarSection.tsx` và `CropTimelineCalculator.tsx` (đã xóa). Dữ liệu 36 cây theo tháng và miền ở `src/data/cropCalendar.ts` (có nguồn thì ghi `src`, không có thì là ước lượng của ban biên tập), nhãn và FAQ ở `src/data/cropCalendarContent.ts`, phép tính ở `src/engines/calendar/cropCalendarEngine.ts`, âm lịch/Tết/tiết khí ở `src/utils/lunarCalendar.ts`.
   Gửi Antigravity: `buildGoogleCalendarUrl` và `generateIcsContent` đã bỏ, dùng `googleCalendarUrl` và `buildIcs` trong engine. Khi hiện dữ liệu `SEASONAL_CALENDAR_DATA` thì gọi `localizeMonthData(month, lang)` (`src/data/seasonalCalendarEn.ts`) để EN/ZH không lộ tiếng Việt. Sửa `tasks` tiếng Việt thì sửa cả bản EN và `calendar.zh.json` cho cùng số mục. Đổi `CALENDAR_SEO` thì đổi cả `api/og_render.php` (có test kiểm tra).
