@@ -61,8 +61,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     scientific_name: 'Plectranthus amboinicus & Peristrophe bivalvis',
     item_type: 'Vigorous rooted stem cuttings',
     description: 'Pruning my autumn balcony garden and have around 30 juicy Indian borage cuttings and a dozen magenta plant roots. Free giveaway to anyone building a home herbal pharmacy.',
-    contact_note: 'Pickup after 5 PM or send a message via garden chat',
-    created_at: 'Today, 08:30',
   },
   'swap-02': {
     location_name: 'Ho Chi Minh City - Thu Duc City (Hiep Binh Chanh)',
@@ -72,8 +70,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     item_type: 'Potted seedling in 5L grow bag',
     wanted_in_return: 'Dwarf Ambarella (Coc Thai) or grafted Sweet Starfruit',
     description: 'Air-layered from my mother tree with sweet crisp fruit. Plant is 60cm tall with dense white roots. Looking to exchange for a patio dwarf ambarella or sweet starfruit.',
-    contact_note: 'Swap meetup at Gigamall Pham Van Dong gate on weekends',
-    created_at: 'Yesterday, 15:45',
   },
   'swap-03': {
     location_name: 'Da Nang - Hai Chau District (September 2nd Street)',
@@ -82,8 +78,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     scientific_name: 'Momordica charantia var. muricata',
     item_type: 'Naturally sun-dried seeds',
     description: 'Freshly harvested batch of heirloom seeds with over 90% germination rate. Sharing 20 small seed packets (15 seeds each) for central region gardeners to green their balcony trellises.',
-    contact_note: 'Postal shipping available nationwide, recipient covers small postage',
-    created_at: '2 days ago',
   },
   'swap-04': {
     location_name: 'Can Tho - Ninh Kieu District (Mau Than Embankment)',
@@ -92,8 +86,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     scientific_name: 'Clinacanthus nutans',
     item_type: 'Potted young seedlings',
     description: 'Medicinal garden nursery with rooted snake grass and fragrant ming aralia. Giving away to families needing herbal joint comfort or liver cooling support.',
-    contact_note: 'Saturday morning pickup at Mau Than river walkway or express post',
-    created_at: '3 days ago',
   },
   'swap-05': {
     location_name: 'Ho Chi Minh City - Binh Thanh District (Thanh Da Area)',
@@ -103,8 +95,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     item_type: 'Potted nursery cuttings',
     wanted_in_return: 'Large-leaf Moringa or Sweet Stevia',
     description: 'Thanh Da ecological garden has 8 nursery pots of culinary Premna and Ming Aralia to spare. Looking to exchange for moringa or stevia.',
-    contact_note: 'Morning exchanges on weekends with complimentary lotus tea',
-    created_at: '4 days ago',
   },
   'swap-06': {
     location_name: 'Ho Chi Minh City - District 7 (Phu My Hung)',
@@ -114,8 +104,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     item_type: 'Healthy potted plant',
     wanted_in_return: 'Taiwan Guava air-layered cutting or Black Genoa Fig',
     description: '75cm healthy grafted dwarf ambarella setting crisp green fruit. Looking to swap for a Taiwan Guava air-layered tree or Fig for rooftop cultivation.',
-    contact_note: 'Local meetup at Crescent Mall District 7 or South Saigon',
-    created_at: '2 hours ago',
   },
   'swap-07': {
     location_name: 'Hanoi - Tay Ho District (Trich Sai Street)',
@@ -125,8 +113,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     item_type: 'Vigorous rooted stem cuttings',
     wanted_in_return: 'Can share Chrysanthemum seeds or vermicompost',
     description: 'Looking for 2-3 juicy Indian Borage cuttings in Hanoi to start an indoor herbal pot for seasonal cough relief.',
-    contact_note: 'Happy to pick up in central Hanoi during afternoons or weekends',
-    created_at: '4 hours ago',
   },
   'swap-08': {
     location_name: 'Lam Dong - Da Lat City (Ward 8)',
@@ -136,8 +122,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     item_type: 'Potted young seedlings',
     wanted_in_return: 'Wild Bitter Gourd seeds or Zebra Haworthia succulent',
     description: '6 well-rooted Tochiotome strawberry runners and Sapa rose cuttings wrapped in damp moss for nationwide express shipping.',
-    contact_note: 'Send message to reserve Monday express parcel dispatch',
-    created_at: '1 day ago',
   },
   'swap-09': {
     location_name: 'Hai Phong - Ngo Quyen District',
@@ -146,8 +130,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     scientific_name: 'Mentha × piperita & Stevia rebaudiana',
     item_type: 'Vigorous rooted stem cuttings',
     description: 'Pruning lush balcony pots of aromatic Peppermint and Stevia. Free giveaway for herbal tea lovers.',
-    contact_note: 'Pickup near Lach Tray or regional postal shipping',
-    created_at: '2 days ago',
   },
   'swap-10': {
     location_name: 'Hue - Phu Hoi Ward (City Center)',
@@ -157,8 +139,6 @@ export const SWAP_ENGLISH_MAP: Record<string, Partial<SwapOffer>> = {
     item_type: 'Naturally sun-dried seeds',
     wanted_in_return: 'Can share Red Garlic bulbs (Eleutherine) or Piper sarmentosum cuttings',
     description: 'Looking for 1 packet of heirloom Wild Bitter Gourd seeds for my south-facing balcony trellis in Hue, via post or local swap.',
-    contact_note: 'Happy to cover postage from Da Nang or nearby provinces',
-    created_at: '5 hours ago',
   },
 };
 
@@ -218,8 +198,6 @@ export function localizeSwapOffer(offer: SwapOffer, lang: 'vi' | 'en' | 'zh'): S
         item_type: enData.item_type || offer.item_type,
         wanted_in_return: enData.wanted_in_return || offer.wanted_in_return,
         description: enData.description || offer.description,
-        contact_note: enData.contact_note || offer.contact_note,
-        created_at: enData.created_at || offer.created_at,
       }
     : offer;
   if (lang === 'en') return base;
@@ -233,7 +211,5 @@ export function localizeSwapOffer(offer: SwapOffer, lang: 'vi' | 'en' | 'zh'): S
     item_type: zh.item_type || base.item_type,
     wanted_in_return: zh.wanted_in_return || base.wanted_in_return,
     description: zh.description || base.description,
-    contact_note: zh.contact_note || base.contact_note,
-    created_at: zh.created_at || base.created_at,
   };
 }

@@ -299,11 +299,11 @@ export const GREEN_ECONOMY_MODELS: Record<GreenModelId, GreenModelProfile> = {
     riskLevel: 'low',
     linkedEngineId: 'substrate-mixer',
     complianceNotesVi: [
-      'Không nhân giống hoặc trao đổi loài nằm trong danh mục thực vật rừng nguy cấp (NĐ 06/2019/NĐ-CP) hay ngoại lai xâm hại (TT 35/2018/TT-BTNMT).',
+      'Không nhân giống hoặc trao đổi loài nằm trong danh mục thực vật rừng nguy cấp (NĐ 06/2019/NĐ-CP) hay ngoại lai xâm hại (TT 47/2026/TT-BNNMT).',
       'Cách ly cành giâm nhập mới ít nhất 7 ngày để tránh lây rệp sáp, nhện đỏ sang cây mẹ.'
     ],
     complianceNotesEn: [
-      'Do not propagate protected wild species (Decree 06/2019/ND-CP) or invasive aliens (Circular 35/2018/TT-BTNMT).',
+      'Do not propagate protected wild species (Decree 06/2019/ND-CP) or invasive aliens (Circular 47/2026/TT-BNNMT).',
       'Quarantine newly acquired mother stock for 7 days to protect nursery hygiene.'
     ],
     pilotChecklistVi: [

@@ -30,6 +30,11 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Nâng cấp toàn diện `/trao-doi-cay`, nhánh `claude/project-thread-7o8f8f`, người dùng yêu cầu làm và tự merge.
+  Chi tiết: bốn mục Bảng tin, Gợi ý cho bạn, Tin của tôi, Cách ly và đóng gói; đường dẫn cũ giữ nguyên, bản chính của bảng tin là `/trao-doi-cay`. Trạng thái ở `src/components/PlantSwapSection.tsx`, giao diện ở `src/features/swap/`, gọi máy chủ qua `src/services/swapApi.ts`. Tiêu đề, mô tả và FAQ ở `src/data/swapContent.ts`, phải khớp `$swapSeo` trong `api/og_render.php` (có kiểm thử canh).
+  Tin mẫu (`swap-01` đến `swap-99`) không hiện trên bảng, không tính vào số liệu. Tin hiện 90 ngày, chủ tin làm mới được từ ngày 14. Đồng ý một yêu cầu thì giữ suất, hủy thì trả lại suất.
+  Danh mục 28 loài thực vật ngoại lai xâm hại ở `src/data/invasivePlants.ts` theo Thông tư 47/2026/TT-BNNMT; sửa danh mục thì sinh lại `api/invasive_plants.json` từ `INVASIVE_TERMS`. Địa danh dùng 34 tỉnh ở `src/data/provinces.ts`, tên tỉnh cũ vẫn nhận ra.
+
 - [x] 2026-12-23 · Claude · Cập nhật trang chủ và `/about`, nhánh `claude/project-thread-0rqvcb`, PR theo yêu cầu người dùng.
   Chi tiết: danh mục công cụ dùng chung cho hai trang ở `SITE_GROUPS` trong `src/data/aboutContent.ts`; ra trang hoặc công cụ mới thì thêm vào đó, bản cho bot tự có theo. Tiêu đề và mô tả `/about` trong `api/og_render.php` phải khớp `ABOUT_SEO` (có kiểm thử canh).
   Số hồ sơ cây và số bài trên `/about` lấy từ `api/site_stats.json`, do `npm run generate:metadata` sinh ra; commit cùng metadata khi thêm cây hoặc bài. Trang chủ có khối giá mới nhất và cây nên gieo trong tháng (`HomeToday.tsx`), thay cho dải "7 công cụ" cũ.

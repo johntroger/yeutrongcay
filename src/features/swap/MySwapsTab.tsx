@@ -1,500 +1,275 @@
 import React, { useState } from 'react';
-import {
-  Bookmark,
-  Check,
-  CheckCircle2,
-  Copy,
-  Edit3,
-  Inbox,
-  MapPin,
-  Plus,
-  Send,
-  Trash2,
-  XCircle,
-} from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 import type { SwapOffer } from '../../types/index.ts';
 import type { SwapRequest, SwapRequestStatus } from './types.ts';
-import { normalizeSwapImage } from '../../engines/swap/swapEngine.ts';
+import { DEFAULT_SWAP_IMAGE, isOpenOffer } from '../../engines/swap/swapEngine.ts';
+import { BTN_PRIMARY, BTN_SECONDARY, CARD, FOCUS, MUTED, Section } from '../calendar/shared.tsx';
+import { ModalShell } from '../garden/careUi.tsx';
 import { tx } from '../../utils/localeUtils.ts';
+import { ageText, Badge, ContactBox, EmptyState, OfferCard, OfferImage, quantityText, STATUS_TONE, statusLabel, TypeBadge } from './shared.tsx';
 
-interface MySwapsTabProps {
-  offers: SwapOffer[];
+interface Props {
+  myOffers: SwapOffer[];
   requests: SwapRequest[];
-  savedOfferIds: string[];
-  currentUserId: string;
-  isOfferOwner: (offer: SwapOffer) => boolean;
-  onOpenOfferDetail: (offer: SwapOffer) => void;
-  onEditOffer: (offer: SwapOffer) => void;
-  onDeleteOffer: (offer: SwapOffer) => void;
-  onToggleFulfilled: (offer: SwapOffer) => void;
-  onToggleSave: (offerId: string) => void;
-  onUpdateRequestStatus: (req: SwapRequest, nextStatus: SwapRequestStatus) => void;
-  onOpenCreate: () => void;
-  isEn: boolean;
+  savedOffers: SwapOffer[];
+  /** Tin đã lưu nhưng không còn trên bảng */
+  goneCount: number;
+  status: 'loading' | 'ready' | 'error';
+  isMember: boolean;
+  onRetry: () => void;
+  onOpen: (offer: SwapOffer) => void;
+  onCreate: () => void;
+  onEdit: (offer: SwapOffer) => void;
+  onShare: (offer: SwapOffer) => void;
+  onSetOpen: (offer: SwapOffer, open: boolean) => Promise<void>;
+  onRenew: (offer: SwapOffer) => Promise<void>;
+  onDelete: (offer: SwapOffer) => Promise<void>;
+  onStatus: (req: SwapRequest, status: SwapRequestStatus) => Promise<void>;
+  onToggleSave: (id: string) => void;
+  onQuarantine: (plantName: string, offerId: string) => void;
 }
 
-export const MySwapsTab: React.FC<MySwapsTabProps> = ({
-  offers,
-  requests,
-  savedOfferIds,
-  currentUserId,
-  isOfferOwner,
-  onOpenOfferDetail,
-  onEditOffer,
-  onDeleteOffer,
-  onToggleFulfilled,
-  onToggleSave,
-  onUpdateRequestStatus,
-  onOpenCreate,
-  isEn,
-}) => {
-  const [subTab, setSubTab] = useState<'my_offers' | 'requests' | 'saved'>('my_offers');
-  const [copiedId, setCopiedId] = useState<string | null>(null);
+const LINK = `min-h-[44px] rounded-xl px-2 text-sm font-bold text-forest-900 underline underline-offset-4 dark:text-cream-100 disabled:opacity-50 ${FOCUS}`;
 
-  const myOffers = offers.filter((o) => isOfferOwner(o));
-  const savedOffers = offers.filter((o) => savedOfferIds.includes(o.id));
-  const myOfferIds = new Set(myOffers.map((o) => o.id));
-
-  const incomingRequests = requests.filter(
-    (r) => myOfferIds.has(r.offer_id) || r.offer_owner_id === currentUserId
-  );
-  const outgoingRequests = requests.filter((r) => r.requester_id === currentUserId);
-
-  const handleCopy = async (id: string, text: string) => {
+export const MySwapsTab: React.FC<Props> = (p) => {
+  const [busy, setBusy] = useState('');
+  const [confirm, setConfirm] = useState<{ title: string; text: string; action: string; run: () => Promise<void> } | null>(null);
+  const run = async (key: string, fn: () => Promise<void>) => {
+    setBusy(key);
     try {
-      await navigator.clipboard.writeText(text);
-      setCopiedId(id);
-      setTimeout(() => setCopiedId(null), 1800);
-    } catch {
-      // ignore
+      await fn();
+    } finally {
+      setBusy('');
     }
   };
 
-  const renderStatusBadge = (status: SwapRequestStatus) => {
-    const map: Record<SwapRequestStatus, { cls: string; vi: string; en: string }> = {
-      pending: {
-        cls: 'bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300',
-        vi: 'Đang chờ duyệt',
-        en: 'Pending',
-      },
-      accepted: {
-        cls: 'bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300',
-        vi: 'Đã chấp nhận',
-        en: 'Accepted',
-      },
-      completed: {
-        cls: 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300',
-        vi: 'Đã trao đổi xong',
-        en: 'Completed',
-      },
-      declined: {
-        cls: 'bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300',
-        vi: 'Đã từ chối',
-        en: 'Declined',
-      },
-      cancelled: {
-        cls: 'bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300',
-        vi: 'Đã hủy',
-        en: 'Cancelled',
-      },
-    };
-    const cfg = map[status] || map.pending;
+  const active = (r: SwapRequest) => r.status === 'pending' || r.status === 'accepted';
+  const received = p.requests.filter((r) => r.role === 'received' && active(r)).sort((a, b) => Number(b.status === 'pending') - Number(a.status === 'pending'));
+  const sent = p.requests.filter((r) => r.role === 'sent' && active(r));
+  const past = p.requests.filter((r) => !active(r));
+
+  const card = (r: SwapRequest) => {
+    const mine = r.role === 'received';
+    const working = busy === r.id;
+    const act = (status: SwapRequestStatus) => () => run(r.id, () => p.onStatus(r, status));
     return (
-      <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold ${cfg.cls}`}>
-        {isEn ? cfg.en : cfg.vi}
-      </span>
+      <li key={r.id} className={`${CARD} flex flex-col gap-4 p-5`}>
+        <div className="flex flex-wrap items-start justify-between gap-2">
+          <div>
+            <h3 className="font-serif text-lg font-bold text-forest-950 dark:text-cream-50">{r.offer_plant_name}</h3>
+            <p className={`text-sm ${MUTED}`}>
+              {mine ? tx({ vi: `${r.requester_name} gửi cho bạn`, en: `From ${r.requester_name}`, zh: `来自 ${r.requester_name}` }) : tx({ vi: `Gửi tới ${r.offer_owner_name}`, en: `To ${r.offer_owner_name}`, zh: `发送给 ${r.offer_owner_name}` })}
+              {' · '}
+              {ageText(r.age_seconds)}
+            </p>
+          </div>
+          <Badge tone={STATUS_TONE[r.status]}>{statusLabel(r.status)}</Badge>
+        </div>
+        <p className="whitespace-pre-line break-words text-base leading-relaxed text-forest-950 dark:text-cream-50">{r.message}</p>
+        <p className={`text-sm ${MUTED}`}>
+          {tx({ vi: `${r.quantity_requested} suất`, en: `Quantity: ${r.quantity_requested}`, zh: `${r.quantity_requested} 份` })}
+          {' · '}
+          {r.delivery_choice === 'postal_ship' ? tx({ vi: 'gửi bưu điện', en: 'by post', zh: '邮寄' }) : tx({ vi: 'gặp nhau', en: 'meet up', zh: '当面' })}
+          {r.offered_in_return && ` · ${tx({ vi: 'đổi bằng', en: 'in return:', zh: '交换物：' })} ${r.offered_in_return}`}
+        </p>
+        {active(r) && <ContactBox title={tx({ vi: 'Liên hệ', en: 'Contact', zh: '联系方式' })} text={(mine ? r.requester_contact : r.offer_contact_note) || tx({ vi: 'Tin đã được gỡ.', en: 'The listing was removed.', zh: '信息已被移除。' })} />}
+        {(active(r) || (!mine && r.status === 'completed')) && (
+          <div className="mt-auto flex flex-wrap items-center gap-2">
+            {mine && r.status === 'pending' && (
+              <>
+                <button type="button" disabled={working} onClick={act('accepted')} className={BTN_PRIMARY}>
+                  {working && <Loader2 className="h-4 w-4 animate-spin" aria-hidden />}
+                  {tx({ vi: 'Đồng ý trao', en: 'Accept', zh: '同意' })}
+                </button>
+                <button type="button" disabled={working} onClick={act('declined')} className={BTN_SECONDARY}>
+                  {tx({ vi: 'Từ chối', en: 'Decline', zh: '婉拒' })}
+                </button>
+              </>
+            )}
+            {mine && r.status === 'accepted' && (
+              <button type="button" disabled={working} onClick={act('completed')} className={BTN_PRIMARY}>
+                {working && <Loader2 className="h-4 w-4 animate-spin" aria-hidden />}
+                {tx({ vi: 'Đã trao cây xong', en: 'Handed over', zh: '已交接' })}
+              </button>
+            )}
+            {!mine && r.status !== 'pending' && (
+              <button type="button" onClick={() => p.onQuarantine(r.offer_plant_name, r.offer_id)} className={BTN_PRIMARY}>
+                {tx({ vi: 'Nhận cây rồi, bắt đầu cách ly', en: 'Received, start quarantine', zh: '已收到，开始隔离' })}
+              </button>
+            )}
+            {active(r) && (!mine || r.status === 'accepted') && (
+              <button
+                type="button"
+                disabled={working}
+                onClick={() =>
+                  setConfirm({
+                    title: tx({ vi: 'Hủy yêu cầu này?', en: 'Cancel this request?', zh: '取消此申请？' }),
+                    text: mine
+                      ? tx({ vi: 'Số suất đã giữ sẽ được trả lại cho tin. Hãy nhắn cho người kia biết.', en: 'The reserved quantity goes back to the listing. Please let the other person know.', zh: '已预留的份额将退回信息，请告知对方。' })
+                      : tx({ vi: 'Chủ tin sẽ thấy yêu cầu đã hủy. Bạn có thể gửi lại sau.', en: 'The owner will see it as cancelled. You can send a new one later.', zh: '发布者会看到申请已取消，之后可重新申请。' }),
+                    action: tx({ vi: 'Hủy yêu cầu', en: 'Cancel request', zh: '取消申请' }),
+                    run: act('cancelled'),
+                  })
+                }
+                className={LINK}
+              >
+                {tx({ vi: 'Hủy yêu cầu', en: 'Cancel request', zh: '取消申请' })}
+              </button>
+            )}
+          </div>
+        )}
+      </li>
     );
   };
 
-  return (
-    <div className="space-y-5">
-      {/* Sub-navigation */}
-      <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-4 border border-forest-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2 flex-wrap">
-          <button
-            type="button"
-            onClick={() => setSubTab('my_offers')}
-            className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 ${
-              subTab === 'my_offers'
-                ? 'bg-forest-900 dark:bg-emerald-600 text-white'
-                : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300'
-            }`}
-          >
-            <span>{tx({ vi: "Tin Tôi Đã Đăng", en: "My Posted Offers", zh: "我发布的植物" })}</span>
-            <span className="px-1.5 py-0.2 rounded-full bg-black/15 text-[10px]">
-              {myOffers.length}
-            </span>
-          </button>
-          <button
-            type="button"
-            onClick={() => setSubTab('requests')}
-            className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 ${
-              subTab === 'requests'
-                ? 'bg-forest-900 dark:bg-emerald-600 text-white'
-                : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300'
-            }`}
-          >
-            <span>{tx({ vi: "Yêu Cầu Trao Đổi", en: "Swap Requests", zh: "交换请求" })}</span>
-            <span className="px-1.5 py-0.2 rounded-full bg-black/15 text-[10px]">
-              {incomingRequests.length + outgoingRequests.length}
-            </span>
-          </button>
-          <button
-            type="button"
-            onClick={() => setSubTab('saved')}
-            className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 ${
-              subTab === 'saved'
-                ? 'bg-forest-900 dark:bg-emerald-600 text-white'
-                : 'bg-cream-50 dark:bg-charcoal-800 text-forest-800 dark:text-slate-300'
-            }`}
-          >
-            <Bookmark className="w-3.5 h-3.5" />
-            <span>{tx({ vi: "Tin Đã Lưu", en: "Saved Listings", zh: "已收藏的列表" })}</span>
-            <span className="px-1.5 py-0.2 rounded-full bg-black/15 text-[10px]">
-              {savedOffers.length}
-            </span>
-          </button>
-        </div>
+  const newPost = (
+    <button type="button" onClick={p.onCreate} className={BTN_PRIMARY}>
+      {tx({ vi: 'Đăng tin đầu tiên', en: 'Post your first listing', zh: '发布第一条信息' })}
+    </button>
+  );
 
-        <button
-          type="button"
-          onClick={onOpenCreate}
-          className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center gap-1.5"
-        >
-          <Plus className="w-3.5 h-3.5" />
-          <span>{tx({ vi: "Đăng tin mới", en: "New Listing", zh: "发布新信息" })}</span>
+  if (p.status === 'loading') return <div role="status" aria-label={tx({ vi: 'Đang tải', en: 'Loading', zh: '正在加载' })} className={`${CARD} h-64 motion-safe:animate-pulse`} />;
+  if (p.status === 'error')
+    return (
+      <EmptyState title={tx({ vi: 'Chưa tải được tin của bạn', en: 'Your listings could not be loaded', zh: '无法加载您的信息' })} text={tx({ vi: 'Máy chủ hoặc mạng đang gặp trục trặc. Vui lòng thử lại.', en: 'The server or your connection has a problem. Please try again.', zh: '服务器或网络出现问题，请重试。' })}>
+        <button type="button" onClick={p.onRetry} className={BTN_PRIMARY}>
+          {tx({ vi: 'Tải lại', en: 'Try again', zh: '重试' })}
         </button>
-      </div>
+      </EmptyState>
+    );
 
-      {/* Sub-tab 1: My Offers */}
-      {subTab === 'my_offers' && (
-        <div className="space-y-4">
-          {myOffers.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {myOffers.map((offer) => {
-                const img = normalizeSwapImage(offer.image_url);
-                const isLogo = img.includes('logo.jpg');
-                const qtyAvail = offer.quantity_available ?? 1;
-                const qtyTotal = offer.quantity_total ?? 1;
-                const isFulfilled = offer.fulfillment_status === 'fulfilled' || qtyAvail <= 0;
-
-                return (
-                  <div
-                    key={offer.id}
-                    className="bg-white dark:bg-charcoal-900 rounded-3xl p-4 border border-forest-100 dark:border-slate-800 shadow-xs flex gap-4 items-start"
-                  >
-                    <div
-                      onClick={() => onOpenOfferDetail(offer)}
-                      className={`w-24 h-24 rounded-2xl overflow-hidden shrink-0 cursor-pointer border border-forest-100 dark:border-slate-700 ${
-                        isLogo ? 'bg-white p-2 flex items-center justify-center' : 'bg-forest-900'
-                      }`}
-                    >
-                      <img
-                        src={img}
-                        alt={offer.plant_name}
-                        className={`w-full h-full ${isLogo ? 'object-contain' : 'object-cover'}`}
-                      />
-                    </div>
-                    <div className="flex-1 min-w-0 space-y-2">
-                      <div>
-                        <div className="flex items-center justify-between gap-2">
-                          <span
-                            className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                              isFulfilled
-                                ? 'bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300'
-                                : 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300'
-                            }`}
-                          >
-                            {isFulfilled
-                              ? tx({ vi: "Đã hết suất", en: "Fulfilled", zh: "已兑完" })
-                              : isEn ? `${qtyAvail}/${qtyTotal} slots` : `Còn ${qtyAvail}/${qtyTotal} suất`}
-                          </span>
-                          <span className="text-[11px] text-slate-500 dark:text-slate-400">
-                            {offer.created_at}
-                          </span>
-                        </div>
-                        <h4
-                          onClick={() => onOpenOfferDetail(offer)}
-                          className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50 mt-1 cursor-pointer hover:underline"
-                        >
-                          {offer.plant_name}
-                        </h4>
-                        <p className="text-xs text-slate-600 dark:text-slate-400 flex items-center gap-1 truncate">
-                          <MapPin className="w-3 h-3 shrink-0" />
-                          <span>{offer.location_name}</span>
-                        </p>
-                      </div>
-
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <button
-                          type="button"
-                          onClick={() => onEditOffer(offer)}
-                          className="px-2.5 py-1.5 rounded-lg bg-forest-50 dark:bg-charcoal-800 border border-forest-200 dark:border-slate-700 text-[11px] font-semibold text-forest-900 dark:text-cream-100 flex items-center gap-1"
-                        >
-                          <Edit3 className="w-3 h-3" />
-                          <span>{tx({ vi: "Sửa", en: "Edit", zh: "编辑" })}</span>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => onToggleFulfilled(offer)}
-                          className="px-2.5 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-[11px] font-semibold text-emerald-800 dark:text-emerald-300 flex items-center gap-1"
-                        >
-                          <Check className="w-3 h-3" />
-                          <span>{isFulfilled ? (tx({ vi: "Mở lại", en: "Reopen", zh: "重新开放" })) : (tx({ vi: "Hết suất", en: "Mark Fulfilled", zh: "标为已满" }))}</span>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => onDeleteOffer(offer)}
-                          className="px-2.5 py-1.5 rounded-lg bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 text-[11px] font-semibold text-rose-700 dark:text-rose-300 flex items-center gap-1"
-                        >
-                          <Trash2 className="w-3 h-3" />
-                          <span>{tx({ vi: "Gỡ tin", en: "Remove", zh: "删除信息" })}</span>
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="text-center py-12 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-6">
-              <p className="text-sm font-bold text-forest-950 dark:text-cream-50 mb-1">
-                {tx({ vi: "Bạn chưa đăng tin tặng/đổi giống nào", en: "You have not posted any swap offers yet", zh: "您尚未发布任何植物赠送或交换信息" })}
-              </p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">
-                {tx({ vi: "Chia sẻ cành giâm hoặc hạt giống dư để nhận ngay +15 điểm Karma cộng đồng!", en: "Share surplus cuttings or heirloom seeds to earn +15 Karma points!", zh: "分享多余的枝条或传家宝种子即可赚取 +15 Karma 积分！" })}
-              </p>
-              <button
-                type="button"
-                onClick={onOpenCreate}
-                className="px-4 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold"
-              >
-                {tx({ vi: "+ Đăng Tin Đầu Tiên", en: "+ Post Your First Listing", zh: "+ 发布您的第一条信息" })}
-              </button>
-            </div>
-          )}
-        </div>
+  return (
+    <div className="space-y-12">
+      {!p.isMember && (p.myOffers.length > 0 || p.requests.length > 0) && (
+        <p className="rounded-2xl bg-herbal-50 px-4 py-3 text-base text-forest-950 dark:bg-herbal-500/10 dark:text-cream-50">
+          {tx({
+            vi: 'Bạn chưa đăng nhập nên quyền sửa tin nằm trong trình duyệt này. Xóa dữ liệu trình duyệt sẽ mất quyền đó.',
+            en: 'You are not signed in, so the right to edit your listings lives in this browser. Clearing its data removes it.',
+            zh: '您尚未登录，编辑权限保存在此浏览器中，清除浏览器数据后将失去权限。',
+          })}
+        </p>
       )}
 
-      {/* Sub-tab 2: Requests (Incoming & Outgoing) */}
-      {subTab === 'requests' && (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-          {/* Incoming */}
-          <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-5 border border-forest-100 dark:border-slate-800 space-y-3">
-            <div className="flex items-center gap-2 pb-2 border-b border-forest-50 dark:border-slate-800">
-              <Inbox className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-              <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50">
-                {tx({ vi: "Yêu Cầu Nhận Giống Gửi Tới Bạn", en: "Incoming Requests for Your Plants", zh: "针对您植物的收到的请求" })} ({incomingRequests.length})
-              </h3>
-            </div>
-
-            {incomingRequests.length > 0 ? (
-              <div className="space-y-3">
-                {incomingRequests.map((req) => (
-                  <div
-                    key={req.id}
-                    className="p-3.5 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2"
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-bold text-forest-950 dark:text-cream-50">
-                        {req.offer_plant_name}
-                      </span>
-                      {renderStatusBadge(req.status)}
-                    </div>
-                    <p className="text-xs text-slate-700 dark:text-slate-300">
-                      <strong>{req.requester_name}</strong> • {req.quantity_requested} {tx({ vi: "suất", en: "slot(s)", zh: "个名额" })} •{' '}
-                      {req.delivery_choice === 'postal_ship'
-                        ? tx({ vi: "Ship bưu điện", en: "Postal", zh: "邮寄" })
-                        : tx({ vi: "Gặp trực tiếp", en: "Meetup", zh: "当面自提" })}
-                    </p>
-                    {req.offered_in_return && (
-                      <p className="text-[11px] text-blue-700 dark:text-blue-300">
-                        {tx({ vi: "Đề xuất đổi lại:", en: "Offers in return:", zh: "回赠交换：" })} {req.offered_in_return}
-                      </p>
-                    )}
-                    <p className="text-xs italic text-slate-600 dark:text-slate-400">"{req.message}"</p>
-                    <div className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 flex items-center justify-between bg-white dark:bg-charcoal-900 px-2.5 py-1.5 rounded-lg border border-emerald-100 dark:border-slate-700">
-                      <span>{tx({ vi: "Liên hệ:", en: "Contact:", zh: "联系方式：" })} {req.requester_contact}</span>
-                      <button
-                        type="button"
-                        onClick={() => handleCopy(req.id, req.requester_contact)}
-                        className="text-forest-800 dark:text-cream-100 flex items-center gap-1"
-                      >
-                        {copiedId === req.id ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
-                      </button>
-                    </div>
-
-                    {req.status === 'pending' && (
-                      <div className="flex items-center gap-2 pt-1">
-                        <button
-                          type="button"
-                          onClick={() => onUpdateRequestStatus(req, 'accepted')}
-                          className="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-semibold flex items-center gap-1"
-                        >
-                          <Check className="w-3 h-3" />
-                          <span>{tx({ vi: "Chấp nhận & Giữ suất", en: "Accept & Reserve", zh: "接受并保留名额" })}</span>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => onUpdateRequestStatus(req, 'declined')}
-                          className="px-3 py-1.5 rounded-lg bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 text-[11px] font-semibold flex items-center gap-1"
-                        >
-                          <XCircle className="w-3 h-3" />
-                          <span>{tx({ vi: "Từ chối", en: "Decline", zh: "拒绝" })}</span>
-                        </button>
-                      </div>
-                    )}
-
-                    {req.status === 'accepted' && (
-                      <button
-                        type="button"
-                        onClick={() => onUpdateRequestStatus(req, 'completed')}
-                        className="px-3 py-1.5 rounded-lg bg-forest-900 dark:bg-emerald-600 text-white text-[11px] font-semibold flex items-center gap-1"
-                      >
-                        <CheckCircle2 className="w-3.5 h-3.5" />
-                        <span>{tx({ vi: "Xác nhận Đã Giao Xong (+10 Karma)", en: "Mark Completed (+10 Karma)", zh: "标为已完成 (+10 Karma)" })}</span>
-                      </button>
-                    )}
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <p className="text-xs text-slate-500 dark:text-slate-400 py-6 text-center">
-                {tx({ vi: "Chưa có ai gửi yêu cầu nhận giống cho tin của bạn.", en: "No incoming requests yet.", zh: "暂无收到任何索取请求。" })}
-              </p>
-            )}
-          </div>
-
-          {/* Outgoing */}
-          <div className="bg-white dark:bg-charcoal-900 rounded-3xl p-5 border border-forest-100 dark:border-slate-800 space-y-3">
-            <div className="flex items-center gap-2 pb-2 border-b border-forest-50 dark:border-slate-800">
-              <Send className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-              <h3 className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50">
-                {tx({ vi: "Yêu Cầu Bạn Đã Gửi", en: "Requests You Sent", zh: "您发出的请求" })} ({outgoingRequests.length})
-              </h3>
-            </div>
-
-            {outgoingRequests.length > 0 ? (
-              <div className="space-y-3">
-                {outgoingRequests.map((req) => (
-                  <div
-                    key={req.id}
-                    className="p-3.5 rounded-2xl bg-cream-50 dark:bg-charcoal-800 border border-forest-100 dark:border-slate-700 space-y-2"
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-bold text-forest-950 dark:text-cream-50">
-                        {req.offer_plant_name}
-                      </span>
-                      {renderStatusBadge(req.status)}
-                    </div>
-                    <p className="text-[11px] text-slate-600 dark:text-slate-400">
-                      {tx({ vi: "Chủ vườn:", en: "Host:", zh: "主理人：" })} <strong>{req.offer_owner_name}</strong> •{' '}
-                      {req.quantity_requested} {tx({ vi: "suất", en: "slot(s)", zh: "个名额" })}
-                    </p>
-                    {req.offer_contact_note && (
-                      <div className="text-[11px] text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/50 px-2.5 py-1.5 rounded-lg border border-emerald-200 dark:border-emerald-800 flex items-center justify-between gap-2">
-                        <span className="truncate">{req.offer_contact_note}</span>
-                        <button
-                          type="button"
-                          onClick={() => handleCopy(req.id, req.offer_contact_note || '')}
-                          className="shrink-0"
-                        >
-                          {copiedId === req.id ? <Check className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
-                        </button>
-                      </div>
-                    )}
-                    {req.status === 'pending' && (
-                      <button
-                        type="button"
-                        onClick={() => onUpdateRequestStatus(req, 'cancelled')}
-                        className="px-3 py-1 rounded-lg bg-white dark:bg-charcoal-900 border border-slate-200 dark:border-slate-700 text-[11px] font-semibold text-slate-700 dark:text-slate-300"
-                      >
-                        {tx({ vi: "Hủy yêu cầu", en: "Cancel Request", zh: "取消请求" })}
-                      </button>
-                    )}
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <p className="text-xs text-slate-500 dark:text-slate-400 py-6 text-center">
-                {tx({ vi: "Bạn chưa gửi yêu cầu nhận giống nào.", en: "You have not sent any swap requests yet.", zh: "您尚未发送任何植物索取请求。" })}
-              </p>
-            )}
-          </div>
-        </div>
+      {received.length > 0 && (
+        <Section id="yeu-cau-nhan" title={tx({ vi: 'Người muốn nhận cây của bạn', en: 'People who want your plants', zh: '想要您植物的人' })}>
+          <ul className="grid gap-5 lg:grid-cols-2">{received.map(card)}</ul>
+        </Section>
+      )}
+      {sent.length > 0 && (
+        <Section id="yeu-cau-gui" title={tx({ vi: 'Yêu cầu bạn đã gửi', en: 'Requests you sent', zh: '您发送的申请' })}>
+          <ul className="grid gap-5 lg:grid-cols-2">{sent.map(card)}</ul>
+        </Section>
       )}
 
-      {/* Sub-tab 3: Saved Listings */}
-      {subTab === 'saved' && (
-        <div>
-          {savedOffers.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {savedOffers.map((offer) => {
-                const img = normalizeSwapImage(offer.image_url);
-                const isLogo = img.includes('logo.jpg');
-                return (
-                  <div
-                    key={offer.id}
-                    className="bg-white dark:bg-charcoal-900 rounded-3xl overflow-hidden border border-forest-100 dark:border-slate-800 shadow-xs flex flex-col"
-                  >
-                    <div
-                      onClick={() => onOpenOfferDetail(offer)}
-                      className={`aspect-[16/9] cursor-pointer overflow-hidden ${
-                        isLogo ? 'bg-white p-5 flex items-center justify-center' : 'bg-forest-900'
-                      }`}
-                    >
-                      <img
-                        src={img}
-                        alt={offer.plant_name}
-                        className={`w-full h-full ${isLogo ? 'object-contain' : 'object-cover'}`}
-                      />
+      <Section id="tin-da-dang" title={tx({ vi: 'Tin bạn đã đăng', en: 'Your listings', zh: '您发布的信息' })}>
+        {p.myOffers.length === 0 ? (
+          <EmptyState title={tx({ vi: 'Bạn chưa đăng tin nào', en: 'You have no listings yet', zh: '您还没有发布信息' })} text={tx({ vi: 'Một nhánh húng dư hay vài hạt mướp cũng có người cần.', en: 'A spare sprig of basil or a few loofah seeds can be just what someone needs.', zh: '一枝多余的罗勒或几粒丝瓜籽，也许正是别人需要的。' })}>
+            {newPost}
+          </EmptyState>
+        ) : (
+          <ul className="space-y-4">
+            {p.myOffers.map((o) => {
+              const open = isOpenOffer(o);
+              const old = (o.age_seconds ?? 0) >= 14 * 86400;
+              const working = busy === o.id;
+              return (
+                <li key={o.id} className={`${CARD} flex flex-col gap-4 p-4 sm:flex-row sm:items-center`}>
+                  <OfferImage offer={o} className={`w-full shrink-0 rounded-2xl sm:h-24 sm:w-24 ${o.image_url && o.image_url !== DEFAULT_SWAP_IMAGE ? 'h-36' : 'max-sm:hidden'}`} />
+                  <div className="min-w-0 flex-1 space-y-1.5">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <TypeBadge type={o.offer_type} />
+                      {o.status === 'pending' && <Badge tone={STATUS_TONE.pending}>{tx({ vi: 'Chờ quản trị viên xem', en: 'Waiting for review', zh: '等待审核' })}</Badge>}
+                      {o.is_expired && <Badge tone={STATUS_TONE.declined}>{tx({ vi: 'Đã ẩn vì quá 90 ngày', en: 'Hidden after 90 days', zh: '超过 90 天已隐藏' })}</Badge>}
                     </div>
-                    <div className="p-4 flex-1 flex flex-col justify-between gap-3">
-                      <div>
-                        <h4
-                          onClick={() => onOpenOfferDetail(offer)}
-                          className="text-sm font-serif font-bold text-forest-950 dark:text-cream-50 cursor-pointer hover:underline"
-                        >
-                          {offer.plant_name}
-                        </h4>
-                        <p className="text-xs text-emerald-700 dark:text-emerald-400 mt-1 flex items-center gap-1">
-                          <MapPin className="w-3 h-3 shrink-0" />
-                          <span className="truncate">{offer.location_name}</span>
-                        </p>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <button
-                          type="button"
-                          onClick={() => onOpenOfferDetail(offer)}
-                          className="flex-1 py-2 rounded-xl bg-forest-900 dark:bg-emerald-600 text-white text-xs font-semibold"
-                        >
-                          {tx({ vi: "Xem chi tiết", en: "View Details", zh: "查看详情" })}
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => onToggleSave(offer.id)}
-                          className="px-3 py-2 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-xs font-semibold"
-                        >
-                          {tx({ vi: "Bỏ lưu", en: "Unsave", zh: "取消收藏" })}
-                        </button>
-                      </div>
-                    </div>
+                    <h3 className="font-serif text-lg font-bold text-forest-950 dark:text-cream-50">
+                      <button type="button" onClick={() => p.onOpen(o)} className={`rounded text-left hover:underline ${FOCUS}`}>
+                        {o.plant_name}
+                      </button>
+                    </h3>
+                    <p className={`text-sm ${MUTED}`}>
+                      {[quantityText(o), tx({ vi: `${o.interest_count ?? 0} lượt hỏi`, en: `${o.interest_count ?? 0} requests`, zh: `${o.interest_count ?? 0} 次申请` }), ageText(o.age_seconds)].join(' · ')}
+                    </p>
                   </div>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="text-center py-12 bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-slate-800 p-6">
-              <Bookmark className="w-9 h-9 text-amber-500 mx-auto mb-2" />
-              <p className="text-sm font-bold text-forest-950 dark:text-cream-50">
-                {tx({ vi: "Chưa có tin nào được lưu", en: "No saved listings yet", zh: "暂无收藏的列表" })}
-              </p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                {tx({ vi: "Bấm biểu tượng đánh dấu trên từng thẻ cây để lưu lại theo dõi.", en: "Tap the bookmark icon on any plant card to keep it here for quick access.", zh: "点击任意植物卡片上的书签图标可在此处快速访问。" })}
-              </p>
-            </div>
-          )}
-        </div>
+                  <div className="flex flex-wrap items-center gap-x-2">
+                    {old && open && (
+                      <button type="button" disabled={working} onClick={() => run(o.id, () => p.onRenew(o))} className={BTN_SECONDARY}>
+                        {tx({ vi: 'Cây vẫn còn', en: 'Still available', zh: '仍然可用' })}
+                      </button>
+                    )}
+                    <button type="button" onClick={() => p.onEdit(o)} className={LINK}>
+                      {tx({ vi: 'Sửa', en: 'Edit', zh: '编辑' })}
+                    </button>
+                    <button type="button" disabled={working} onClick={() => run(o.id, () => p.onSetOpen(o, !open))} className={LINK}>
+                      {open ? tx({ vi: 'Báo hết', en: 'Mark as gone', zh: '标记为已无' }) : tx({ vi: 'Mở lại', en: 'Reopen', zh: '重新开放' })}
+                    </button>
+                    {o.status === 'visible' && (
+                      <button type="button" onClick={() => p.onShare(o)} className={LINK}>
+                        {tx({ vi: 'Chia sẻ', en: 'Share', zh: '分享' })}
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      disabled={working}
+                      onClick={() =>
+                        setConfirm({
+                          title: tx({ vi: `Gỡ tin "${o.plant_name}"?`, en: `Remove "${o.plant_name}"?`, zh: `移除“${o.plant_name}”？` }),
+                          text: tx({ vi: 'Tin biến mất khỏi bảng và các yêu cầu đang chờ sẽ bị từ chối. Bạn không tự khôi phục được.', en: 'It leaves the board and waiting requests are declined. You cannot bring it back yourself.', zh: '信息将从信息板消失，待回复的申请会被婉拒，且无法自行恢复。' }),
+                          action: tx({ vi: 'Gỡ tin', en: 'Remove', zh: '移除' }),
+                          run: () => run(o.id, () => p.onDelete(o)),
+                        })
+                      }
+                      className={`${LINK} text-terracotta-700 dark:text-terracotta-500`}
+                    >
+                      {tx({ vi: 'Gỡ', en: 'Remove', zh: '移除' })}
+                    </button>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </Section>
+
+      {(p.savedOffers.length > 0 || p.goneCount > 0) && (
+        <Section id="tin-da-luu" title={tx({ vi: 'Tin đã lưu', en: 'Saved listings', zh: '收藏的信息' })}>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {p.savedOffers.map((o) => (
+              <OfferCard key={o.id} offer={o} saved onOpen={() => p.onOpen(o)} onToggleSave={() => p.onToggleSave(o.id)} />
+            ))}
+          </div>
+          {p.goneCount > 0 && <p className={`text-base ${MUTED}`}>{tx({ vi: `${p.goneCount} tin bạn lưu không còn trên bảng.`, en: `${p.goneCount} of your saved listings are no longer on the board.`, zh: `${p.goneCount} 条收藏的信息已不在信息板上。` })}</p>}
+        </Section>
+      )}
+
+      {past.length > 0 && (
+        <details className="group">
+          <summary className={`w-fit cursor-pointer rounded-xl py-2 font-serif text-xl font-bold text-forest-950 dark:text-cream-50 ${FOCUS}`}>
+            {tx({ vi: `Đã xong hoặc đã hủy (${past.length})`, en: `Finished or cancelled (${past.length})`, zh: `已完成或已取消（${past.length}）` })}
+          </summary>
+          <ul className="mt-4 grid gap-5 lg:grid-cols-2">{past.map(card)}</ul>
+        </details>
+      )}
+
+      {confirm && (
+        <ModalShell title={confirm.title} label={confirm.title} onClose={() => setConfirm(null)}>
+          <p className="text-base leading-relaxed text-forest-950 dark:text-cream-50">{confirm.text}</p>
+          <div className="mt-5 flex flex-wrap justify-end gap-3">
+            <button type="button" onClick={() => setConfirm(null)} className={BTN_SECONDARY}>
+              {tx({ vi: 'Giữ lại', en: 'Keep it', zh: '保留' })}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                const { run: go } = confirm;
+                setConfirm(null);
+                void go();
+              }}
+              className={`${BTN_PRIMARY} bg-terracotta-700 hover:bg-terracotta-600 dark:bg-terracotta-700 dark:hover:bg-terracotta-600`}
+            >
+              {confirm.action}
+            </button>
+          </div>
+        </ModalShell>
       )}
     </div>
   );

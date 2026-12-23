@@ -332,6 +332,9 @@ export interface SwapOffer {
   fulfillment_status?: 'open' | 'reserved' | 'fulfilled';
   interest_count?: number;
   province_name?: string;
+  is_mine?: boolean;                          // Máy chủ xác nhận tin của người đang xem
+  is_expired?: boolean;                       // Quá 90 ngày chưa làm mới nên không còn trên bảng tin
+  age_seconds?: number;                       // Tuổi của tin tính từ lần đăng hoặc làm mới gần nhất
 }
 
 // ==========================================
