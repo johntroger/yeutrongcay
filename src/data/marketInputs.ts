@@ -97,27 +97,28 @@ export const WORLD_FAQS: { q: L10n; a: L10n }[] = [
   },
 ];
 
-export const FERTILIZER_REF_DATE = '2026-12-14';
+/** Khảo sát cửa hàng vật tư ở TP Cần Thơ và ĐBSCL. Cập nhật bằng tay: sửa ngày, nguồn và giá cùng lúc */
+export const FERTILIZER_REF_DATE = '2026-12-17';
 export const FERTILIZER_REF_SOURCE = {
+  name: t('Báo Cần Thơ, 17/12/2026', 'Can Tho Newspaper, 17 Dec 2026', '芹苴报，2026年12月17日'),
+  url: 'https://www.vietnam.vn/phan-bon-ha-nhiet-nhung-van-con-o-muc-cao',
+};
+
+export type FertilizerId = 'urea' | 'dap' | 'kali' | 'npk-20-20-15' | 'npk-16-16-8';
+/** Đồng mỗi bao 50 kg, khoảng giá bán lẻ */
+export const FERTILIZER_REFS: { id: FertilizerId; name: L10n; brands: L10n; lo: number; hi: number }[] = [
+  { id: 'urea', name: t('Urê', 'Urea', '尿素'), brands: t('Cà Mau, Phú Mỹ, hàng Trung Quốc', 'Ca Mau, Phu My, Chinese brands', '金瓯、富美、中国产'), lo: 620_000, hi: 700_000 },
+  { id: 'dap', name: t('DAP', 'DAP', '磷酸二铵'), brands: t('Cà Mau, Tường Phong, Hồng Hà, Hàn Quốc', 'Ca Mau, Tuong Phong, Hong Ha, Korean', '金瓯、祥丰、红河、韩国产'), lo: 1_440_000, hi: 1_650_000 },
+  { id: 'kali', name: t('Kali', 'Potash', '钾肥'), brands: t('nhiều loại phổ biến', 'common brands', '多种常见品牌'), lo: 580_000, hi: 650_000 },
+  { id: 'npk-20-20-15', name: t('NPK 20-20-15', 'NPK 20-20-15', 'NPK 20-20-15'), brands: t('Đầu Trâu, Con Cò', 'Dau Trau, Con Co', '牛头牌、鹳牌'), lo: 1_050_000, hi: 1_090_000 },
+  { id: 'npk-16-16-8', name: t('NPK 16-16-8', 'NPK 16-16-8', 'NPK 16-16-8'), brands: t('Con Cò, Việt Nhật', 'Con Co, Viet Nhat', '鹳牌、越日'), lo: 855_000, hi: 875_000 },
+];
+
+/** Dự báo tháng 10/2026 của Ngân hàng Thế giới, theo báo Dân trí */
+export const FERTILIZER_OUTLOOK_SOURCE = {
   name: t('Báo Dân trí, 14/12/2026', 'Dan Tri newspaper, 14 Dec 2026', 'Dan Tri报，2026年12月14日'),
   url: 'https://dantri.com.vn/kinh-doanh/ure-the-gioi-lao-doc-hon-50-vi-sao-chi-phi-phan-bon-trong-nuoc-van-cao-20261214111621487.htm',
 };
-
-export type SingleFertilizerId = 'urea-camau' | 'dap-korea' | 'dap-russia' | 'kali-camau' | 'kali-phumy' | 'lan-lamthao' | 'lan-vandien';
-/** Đồng mỗi bao, tính theo bao 50 kg. lo khác hi khi báo ghi khoảng giá */
-export const FERTILIZER_REFS: { id: SingleFertilizerId; name: L10n; nutrient: L10n; lo: number; hi: number }[] = [
-  { id: 'urea-camau', name: t('Urê Cà Mau', 'Ca Mau urea', '金瓯尿素'), nutrient: t('đạm', 'nitrogen', '氮'), lo: 660_000, hi: 690_000 },
-  { id: 'dap-korea', name: t('DAP Hàn Quốc', 'Korean DAP', '韩国磷酸二铵'), nutrient: t('đạm và lân', 'nitrogen and phosphate', '氮和磷'), lo: 1_100_000, hi: 1_100_000 },
-  { id: 'dap-russia', name: t('DAP Nga', 'Russian DAP', '俄罗斯磷酸二铵'), nutrient: t('đạm và lân', 'nitrogen and phosphate', '氮和磷'), lo: 1_220_000, hi: 1_270_000 },
-  { id: 'kali-camau', name: t('Kali bột Cà Mau', 'Ca Mau potash powder', '金瓯粉状钾肥'), nutrient: t('kali', 'potash', '钾'), lo: 560_000, hi: 560_000 },
-  { id: 'kali-phumy', name: t('Kali bột Phú Mỹ', 'Phu My potash powder', '富美粉状钾肥'), nutrient: t('kali', 'potash', '钾'), lo: 545_000, hi: 545_000 },
-  { id: 'lan-lamthao', name: t('Lân Lâm Thao', 'Lam Thao superphosphate', '临洮磷肥'), nutrient: t('lân', 'phosphate', '磷'), lo: 305_000, hi: 305_000 },
-  { id: 'lan-vandien', name: t('Lân Văn Điển', 'Van Dien fused phosphate', '文典磷肥'), nutrient: t('lân', 'phosphate', '磷'), lo: 315_000, hi: 315_000 },
-];
-/** Ba loại dùng để tính giá trị một bao NPK */
-export const BLEND_BASE = { urea: 'urea-camau', dap: 'dap-korea', kcl: 'kali-camau' } as const;
-
-/** Dự báo tháng 10/2026 của Ngân hàng Thế giới, theo bài báo ở trên */
 export const FERTILIZER_OUTLOOK: { name: L10n; y2026: number; y2027: number }[] = [
   { name: t('Urê', 'Urea', '尿素'), y2026: 21, y2027: -16 },
   { name: t('DAP', 'DAP', '磷酸二铵'), y2026: 7, y2027: -18 },
@@ -134,11 +135,11 @@ export const FERTILIZER_FAQS: { q: L10n; a: L10n }[] = [
     ),
   },
   {
-    q: t('Urê thế giới giảm mạnh, sao trong nước vẫn cao?', 'World urea fell sharply, so why is it still dear in Vietnam?', '国际尿素大跌，为何国内仍贵？'),
+    q: t('Urê đã giảm, sao DAP vẫn đắt?', 'Urea has come down, so why is DAP still dear?', '尿素已降价，为何磷酸二铵仍贵？'),
     a: t(
-      'Theo bài báo dẫn ở trên, urê trong nước cơ bản đủ dùng nên ít chạy theo giá thế giới. Kali gần như phải nhập hoàn toàn, còn DAP thì nguồn cung nhập khẩu đang hẹp vì Trung Quốc hạn chế xuất khẩu.',
-      'According to the report cited above, Vietnam makes roughly enough urea for itself, so local prices follow the world market less. Potash is almost entirely imported, and DAP imports are tight because China is restricting exports.',
-      '据上文引用的报道，越南尿素基本自给，因此受国际价格影响较小。钾肥几乎全部依赖进口，而磷酸二铵因中国限制出口，进口供应偏紧。',
+      'Theo Báo Cần Thơ, nhà máy trong nước làm đủ urê và còn dư để xuất khẩu, nên giá đã giảm 300.000 đến 350.000 đồng mỗi bao so với tháng 4 và tháng 5. DAP nhập khẩu thì khan hàng, nguyên liệu đắt và Trung Quốc siết xuất khẩu.',
+      'According to Can Tho Newspaper, local plants make enough urea and export the surplus, so it has dropped by 300,000 to 350,000 VND per bag since April and May. Imported DAP is scarce, its raw materials are expensive and China has tightened exports.',
+      '据芹苴报报道，国内工厂的尿素产量充足且有余量出口，价格较4月和5月每袋下降30万至35万越南盾。进口磷酸二铵则货源紧缺、原料昂贵，且中国收紧出口。',
     ),
   },
   {

@@ -225,14 +225,14 @@ function fertilizerBody(m, s, prefix) {
       table(
         {
           [`headers${s}`]: vi ? ['Loại phân', 'Giá (đồng/bao 50 kg)'] : ['Fertilizer', 'Price (VND per 50 kg bag)'],
-          [`rows${s}`]: m.FERTILIZER_REFS.map((r) => [r.name[lang], [...new Set([r.lo, r.hi])].map(num).join(' - ')]),
+          [`rows${s}`]: m.FERTILIZER_REFS.map((r) => [`${r.name[lang]} (${r.brands[lang]})`, [...new Set([r.lo, r.hi])].map(num).join(' - ')]),
         },
         s,
       ),
     ),
     worldTable(m, m.WORLD_FERTILIZERS, s),
     marketFaqs(m.FERTILIZER_FAQS, s),
-    section(LABELS[s].refs, references([m.FERTILIZER_REF_SOURCE, m.WORLD_SOURCE].map((r) => ({ title: r.name[lang], url: r.url })))),
+    section(LABELS[s].refs, references([m.FERTILIZER_REF_SOURCE, m.FERTILIZER_OUTLOOK_SOURCE, m.WORLD_SOURCE].map((r) => ({ title: r.name[lang], url: r.url })))),
     linkList(['world', 'prices'].map((k) => [m.MARKET_PATHS[k].slice(1), m.MARKET_TABS[k][lang]]), prefix),
   );
 }

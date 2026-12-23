@@ -67,9 +67,11 @@ test('World engine: month steps, gaps, dealer comparison and NPK value', () => {
   assert.equal(monthsBack(pts, 2), null);
   assert.equal(monthsBack(pts, 3).from.date, '2025-11-01');
   assert.equal(monthsBack([], 1), null);
-  assert.deepEqual([720, 675, 600, 500].map((q) => compareQuote(q * 1000, 50, 675_000).verdict), ['normal', 'normal', 'low', 'too-low']);
-  assert.equal(compareQuote(337_500, 25, 675_000).pct, 0);
-  assert.equal(compareQuote(800_000, 50, 675_000).verdict, 'high');
+  const ref = { lo: 620_000, hi: 700_000 };
+  assert.deepEqual([710, 700, 620, 600, 500].map((q) => compareQuote(q * 1000, 50, ref).verdict), ['high', 'normal', 'normal', 'low', 'too-low']);
+  assert.deepEqual(compareQuote(330_000, 25, ref), { pct: 0, diff: 0, verdict: 'normal' });
+  assert.equal(compareQuote(770_000, 50, ref).diff, 70_000);
+  for (const r of inputs.FERTILIZER_REFS) assert.ok(r.lo < r.hi && r.lo > 500_000 && r.hi < 2_000_000, r.id);
   const b = blendCost([16, 16, 8], 50, { urea: 13_500, dap: 22_000, kcl: 11_200 });
   assert.ok(Math.abs(b.dap * 0.46 - 8) < 1e-9 && Math.abs(b.urea * 0.46 + b.dap * 0.18 - 8) < 1e-9 && Math.abs(b.kcl * 0.6 - 4) < 1e-9);
   assert.ok(b.cost > 590_000 && b.cost < 610_000);
