@@ -1,10 +1,10 @@
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { BookmarkPlus, CalendarPlus, Check, ChevronDown, HelpCircle, Loader2, MessageSquare, Printer, RotateCcw, Share2, Sparkles, X } from 'lucide-react';
+import { BookmarkPlus, CalendarPlus, Check, ChevronDown, Cpu, HelpCircle, Loader2, MessageSquare, Printer, RotateCcw, Share2, Sparkles, X } from 'lucide-react';
 import type { GardenPlant, UserProfile } from '../../types/index.ts';
-import type { AffectedPart, ClinicCloudflareQuota, ClinicDiagnosisProvider, ClinicDiagnosticInput, ClinicFollowUpMessage, ClinicRegion, ExtendedDiagnosisResult, GrowingSpace, SunlightLevel, WateringHabit } from './types.ts';
+import type { AffectedPart, ClinicCloudflareQuota, ClinicDiagnosisProvider, ClinicDiagnosticInput, ClinicFollowUpMessage, ClinicRegion, ExtendedDiagnosisResult, GrowingSpace, LeafVisualAnalysis, SunlightLevel, WateringHabit } from './types.ts';
 import { SEED_PLANTS } from '../../data/plants.ts';
-import { buildClinicEvidencePack, getMatchLevel, pickNextQuestion, runRuleBasedDiagnosis, type MatchLevel, type ScoredDisease } from '../../engines/clinic/diagnosticEngine.ts';
+import { pickNextQuestion, runClinicAlgorithm, runRuleBasedDiagnosis, type MatchLevel, type ScoredDisease } from '../../engines/clinic/diagnosticEngine.ts';
 import { analyzeLeafImages } from '../../engines/clinic/leafVisionAnalyzer.ts';
 import { addPlantDiaryEntry, getGardenData, isSamplePlant, uploadPlantImage } from '../../services/apiService.ts';
 import { askFollowUpPlantDoctor, diagnoseWithUserAI, fetchCloudflareClinicQuota, getUserAIConfig } from '../../services/userAIService.ts';
@@ -20,6 +20,7 @@ import { tx } from '../../utils/localeUtils.ts';
 import { BTN_PRIMARY, BTN_SECONDARY, CARD, FOCUS, L, MUTED, Segmented } from '../calendar/shared.tsx';
 import { INPUT, LABEL } from '../garden/careUi.tsx';
 import { CLINIC_TAB_PATHS } from './ClinicHeader.tsx';
+import { AlgorithmReport, algorithmName } from './AlgorithmReport.tsx';
 import { PhotoPicker } from './PhotoPicker.tsx';
 import { SymptomArt } from './SymptomArt.tsx';
 import { PART_OPTIONS, REGION, SPACE, SUNLIGHT, SYMPTOMS, SYMPTOM_BY_ID, WATERING } from './symptomCatalog.ts';
@@ -90,7 +91,9 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
   const [plantName, setPlantName] = useState(initial.plant || stored(HINT_KEY));
   const [note, setNote] = useState(stored(DESC_KEY));
   const [files, setFiles] = useState<File[]>([]);
+  const [photo, setPhoto] = useState<LeafVisualAnalysis>();
   const [photoNote, setPhotoNote] = useState('');
+  const [needInput, setNeedInput] = useState(false);
   const [parts, setParts] = useState<AffectedPart[]>([]);
   const [signs, setSigns] = useState<string[]>(initial.signs);
   const [absent, setAbsent] = useState<string[]>([]);
@@ -116,10 +119,12 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
   useEffect(() => {
     let live = true;
     setPhotoNote('');
+    setPhoto(undefined);
     if (files.length)
       analyzeLeafImages(files).then(
         (r) => {
           if (!live || !r) return;
+          setPhoto(r);
           if (r.isTooDark) setPhotoNote(tx({ vi: 'Ảnh hơi tối. Chụp gần cửa sổ hoặc ngoài trời râm sẽ rõ hơn.', en: 'The photo is a little dark. Try near a window or in open shade.', zh: '照片偏暗，请在窗边或室外阴凉处重拍。' }));
           else if (r.isBlurry) setPhotoNote(tx({ vi: 'Ảnh hơi mờ. Đưa máy gần chỗ bệnh và chạm vào màn hình để lấy nét.', en: 'The photo is a little blurry. Move closer and tap the screen to focus.', zh: '照片有些模糊，请靠近病部并点按屏幕对焦。' }));
           else if (r.isOverexposed) setPhotoNote(tx({ vi: 'Ảnh bị chói. Che bớt nắng rồi chụp lại.', en: 'The photo is overexposed. Shade the plant and retake it.', zh: '照片过曝，请遮光后重拍。' }));
@@ -132,8 +137,8 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
   }, [files, language]);
 
   const input = useMemo<ClinicDiagnosticInput>(
-    () => ({ plantName, region, affectedParts: parts, symptomIds: signs, absentSymptomIds: absent, description: note, wateringHabit: watering, sunlightLevel: sunlight, growingSpace: space, lang }),
-    [plantName, region, parts, signs, absent, note, watering, sunlight, space, lang]
+    () => ({ plantName, region, affectedParts: parts, symptomIds: signs, absentSymptomIds: absent, description: note, wateringHabit: watering, sunlightLevel: sunlight, growingSpace: space, visualAnalysis: photo, lang }),
+    [plantName, region, parts, signs, absent, note, watering, sunlight, space, photo, lang]
   );
   // Đổi dữ kiện nào thì kết quả cũ của AI và lựa chọn tay không còn đúng nữa
   useEffect(() => {
@@ -143,9 +148,8 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
     setSaved(false);
   }, [input.plantName, parts, signs, absent, note, watering, sunlight, space, region, files]);
 
-  const started = signs.length > 0 || note.trim().length > 5;
-  const ranked = useMemo(() => (started ? buildClinicEvidencePack(input).ranked : []), [input, started]);
-  const level: MatchLevel = started ? getMatchLevel(ranked) : 'unclear';
+  const started = signs.length > 0 || note.trim().length > 5 || Boolean(photo?.isLikelyPlant);
+  const { ranked, level, conflict } = useMemo(() => (started ? runClinicAlgorithm(input) : { ranked: [], level: 'unclear' as MatchLevel, conflict: false }), [input, started]);
   const question = started ? pickNextQuestion(ranked, input, skipped) : null;
   const top = ranked.slice(0, 3).filter((r, i) => r.totalScore > 0 && (i === 0 || r.totalScore >= ranked[0].totalScore * 0.35));
   const aiId = ai?.diagnosis.disease_id;
@@ -154,6 +158,14 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
   /** AI gọi tên một vấn đề nằm ngoài kho bệnh của trang */
   const aiOnly = ai && !aiId && !chosen ? ai.diagnosis : null;
 
+  const toResult = () => setTimeout(() => planRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+  const runAlgorithm = () => {
+    setNeedInput(!started);
+    if (!started) return;
+    setAi(null);
+    setChosen(null);
+    toResult();
+  };
   const toggleSign = (id: string) => {
     setAbsent((a) => a.filter((x) => x !== id));
     setSigns((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
@@ -374,18 +386,74 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
               />
             </div>
           </Step>
+
+          <Step
+            n={4}
+            title={tx({ vi: 'Khám bệnh', en: 'Get the diagnosis', zh: '开始诊断' })}
+          >
+            <div className="space-y-4 rounded-2xl bg-forest-50 p-5 dark:bg-white/5">
+              <div className="space-y-1">
+                <p className="flex items-center gap-2 text-lg font-bold text-forest-950 dark:text-cream-50">
+                  <Cpu className="h-5 w-5 text-herbal-700 dark:text-herbal-500" aria-hidden />
+                  {algorithmName()}
+                </p>
+                <p className={BODY}>
+                  {tx({
+                    vi: 'Chấm điểm từng bệnh theo dấu hiệu, cách chăm và màu lá trong ảnh. Miễn phí, không giới hạn, không cần đăng nhập. Ảnh được đọc ngay trên máy bạn.',
+                    en: 'Scores every problem on your signs, care habits and the leaf colors in your photo. Free, unlimited, no sign-in. Photos are read on your device.',
+                    zh: '根据症状、养护习惯和照片中的叶色为每种病害评分。免费、不限次数、无需登录。照片仅在您的设备上分析。',
+                  })}
+                </p>
+              </div>
+              <button type="button" onClick={runAlgorithm} className={`${BTN_PRIMARY} w-full sm:w-auto`}>
+                <Cpu className="h-5 w-5" aria-hidden />
+                {tx({ vi: 'Khám bằng thuật toán', en: 'Diagnose with the algorithm', zh: '用算法诊断' })}
+              </button>
+              {needInput && !started && <p role="alert" className="text-base leading-relaxed text-red-700 dark:text-red-300">{tx({ vi: 'Hãy chọn ít nhất một dấu hiệu ở bước 2, hoặc thêm ảnh lá ở bước 1.', en: 'Pick at least one sign in step 2, or add a leaf photo in step 1.', zh: '请在第 2 步至少选择一个症状，或在第 1 步添加叶片照片。' })}</p>}
+            </div>
+            <div className="space-y-3">
+              <p className="text-base font-bold text-forest-950 dark:text-cream-50">{tx({ vi: 'Muốn thêm ý kiến thứ hai: nhờ AI đọc ảnh', en: 'Want a second opinion? Have an AI read the photos', zh: '需要第二意见？请 AI 识图' })}</p>
+              {files.length === 0 && <p className={BODY}>{tx({ vi: 'Thêm ảnh ở bước 1 để dùng phần này.', en: 'Add a photo in step 1 to use this.', zh: '请先在第 1 步添加照片。' })}</p>}
+              {memberAi && (
+                <button type="button" disabled={aiBusy || files.length === 0} onClick={() => void runAi('cloudflare')} className={`${BTN_PRIMARY} w-full disabled:opacity-60`}>
+                  {aiBusy ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden /> : <Sparkles className="h-5 w-5" aria-hidden />}
+                  {tx({ vi: `Dùng lượt miễn phí (còn ${quota!.remainingToday})`, en: `Use a free reading (${quota!.remainingToday} left)`, zh: `使用免费次数（剩 ${quota!.remainingToday} 次）` })}
+                </button>
+              )}
+              {ownKey && (
+                <button type="button" disabled={aiBusy || files.length === 0} onClick={() => void runAi('byok')} className={`${memberAi ? BTN_SECONDARY : BTN_PRIMARY} w-full disabled:opacity-60`}>
+                  {aiBusy ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden /> : <Sparkles className="h-5 w-5" aria-hidden />}
+                  {tx({ vi: 'Đọc bằng khóa AI của tôi', en: 'Read with my AI key', zh: '使用我的 AI 密钥' })}
+                </button>
+              )}
+              {!ownKey && (
+                <p className={BODY}>
+                  {memberAi ? null : tx({ vi: 'Cần một khóa Gemini (có gói miễn phí) hoặc OpenAI của bạn. Ảnh gửi thẳng tới hãng đó. ', en: 'This needs your own Gemini key (free tier available) or OpenAI key. Photos go straight to that provider. ', zh: '需要您自己的 Gemini（有免费额度）或 OpenAI 密钥，照片直接发送给该服务商。' })}
+                  <button type="button" onClick={() => setKeyOpen(true)} className={LINK}>
+                    {tx({ vi: 'Thêm khóa AI', en: 'Add an AI key', zh: '添加 AI 密钥' })}
+                  </button>
+                </p>
+              )}
+              {ownKey && (
+                <button type="button" onClick={() => setKeyOpen(true)} className={`min-h-[44px] text-base ${LINK}`}>
+                  {tx({ vi: 'Đổi hoặc xóa khóa', en: 'Change or remove key', zh: '更换或删除密钥' })}
+                </button>
+              )}
+              {aiError && <p role="alert" className="text-base leading-relaxed text-red-700 dark:text-red-300">{aiError}</p>}
+            </div>
+          </Step>
         </div>
 
         <aside ref={resultRef} aria-label={tx({ vi: 'Kết quả tạm', en: 'Result so far', zh: '初步结果' })} className="scroll-mt-28 space-y-4 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto">
           <div className={`${CARD} space-y-5 p-5`}>
             {!started ? (
               <div className="space-y-2">
-                <h2 className={HEADING}>{tx({ vi: 'Kết quả hiện ở đây', en: 'Your result shows here', zh: '结果会显示在这里' })}</h2>
+                <h2 className={HEADING}>{algorithmName()}</h2>
                 <p className={BODY}>
                   {tx({
-                    vi: 'Chọn một dấu hiệu để bắt đầu. Kết quả đổi theo mỗi lần bạn chọn, và trang sẽ hỏi thêm để loại dần bệnh dễ nhầm.',
-                    en: 'Pick a sign to begin. The result updates as you go, and we ask a few questions to rule out look-alikes.',
-                    zh: '选择一个症状即可开始。结果会随选择更新，并通过追问排除相似问题。',
+                    vi: 'Chọn một dấu hiệu hoặc thêm ảnh lá để bắt đầu. Kết quả đổi theo mỗi lần bạn chọn, và trang sẽ hỏi thêm để loại dần bệnh dễ nhầm.',
+                    en: 'Pick a sign or add a leaf photo to begin. The result updates as you go, and we ask a few questions to rule out look-alikes.',
+                    zh: '选择一个症状或添加叶片照片即可开始。结果会随选择更新，并通过追问排除相似问题。',
                   })}
                 </p>
               </div>
@@ -410,38 +478,6 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
             </div>
           )}
 
-          {files.length > 0 && (
-            <div className={`${CARD} space-y-3 p-5`}>
-              <p className="text-base font-bold text-forest-950 dark:text-cream-50">{tx({ vi: 'Nhờ AI đọc ảnh', en: 'Have an AI read the photos', zh: '请 AI 识图' })}</p>
-              {memberAi && (
-                <button type="button" disabled={aiBusy} onClick={() => void runAi('cloudflare')} className={`${BTN_PRIMARY} w-full disabled:opacity-60`}>
-                  {aiBusy ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden /> : <Sparkles className="h-5 w-5" aria-hidden />}
-                  {tx({ vi: `Dùng lượt miễn phí (còn ${quota!.remainingToday})`, en: `Use a free reading (${quota!.remainingToday} left)`, zh: `使用免费次数（剩 ${quota!.remainingToday} 次）` })}
-                </button>
-              )}
-              {ownKey && (
-                <button type="button" disabled={aiBusy} onClick={() => void runAi('byok')} className={`${memberAi ? BTN_SECONDARY : BTN_PRIMARY} w-full disabled:opacity-60`}>
-                  {aiBusy ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden /> : <Sparkles className="h-5 w-5" aria-hidden />}
-                  {tx({ vi: 'Đọc bằng khóa AI của tôi', en: 'Read with my AI key', zh: '使用我的 AI 密钥' })}
-                </button>
-              )}
-              {!ownKey && (
-                <p className={BODY}>
-                  {memberAi ? null : tx({ vi: 'Cần một khóa Gemini (có gói miễn phí) hoặc OpenAI của bạn. Ảnh gửi thẳng tới hãng đó. ', en: 'This needs your own Gemini key (free tier available) or OpenAI key. Photos go straight to that provider. ', zh: '需要您自己的 Gemini（有免费额度）或 OpenAI 密钥，照片直接发送给该服务商。' })}
-                  <button type="button" onClick={() => setKeyOpen(true)} className={LINK}>
-                    {tx({ vi: 'Thêm khóa AI', en: 'Add an AI key', zh: '添加 AI 密钥' })}
-                  </button>
-                </p>
-              )}
-              {ownKey && (
-                <button type="button" onClick={() => setKeyOpen(true)} className={`min-h-[44px] text-base ${LINK}`}>
-                  {tx({ vi: 'Đổi hoặc xóa khóa', en: 'Change or remove key', zh: '更换或删除密钥' })}
-                </button>
-              )}
-              {aiError && <p role="alert" className="text-base leading-relaxed text-red-700 dark:text-red-300">{aiError}</p>}
-            </div>
-          )}
-
           {(started || plantName || files.length > 0) && (
             <button type="button" onClick={reset} className={`${BTN_SECONDARY} w-full`}>
               <RotateCcw className="h-4 w-4" aria-hidden />
@@ -454,9 +490,9 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
       {/* Trên điện thoại, kết quả nằm dưới lưới hình nên cần thanh nhắc luôn thấy được */}
       {started && (
         <div className="sticky bottom-[72px] z-30 md:bottom-4 lg:hidden print:hidden">
-          <button type="button" onClick={() => (shownId ? planRef : resultRef).current?.scrollIntoView({ behavior: 'smooth', block: 'start' })} className={`flex min-h-[52px] w-full items-center justify-between gap-3 rounded-2xl bg-forest-900 px-4 py-2 text-left text-white shadow-lg dark:bg-herbal-700 ${FOCUS}`}>
+          <button type="button" onClick={toResult} className={`flex min-h-[52px] w-full items-center justify-between gap-3 rounded-2xl bg-forest-900 px-4 py-2 text-left text-white shadow-lg dark:bg-herbal-700 ${FOCUS}`}>
             <span className="min-w-0">
-              <span className="block text-sm">{ai ? tx({ vi: 'AI đọc ảnh', en: 'AI photo reading', zh: 'AI 识图' }) : LEVEL_TEXT[level]()}</span>
+              <span className="block text-sm">{ai ? tx({ vi: 'AI đọc ảnh', en: 'AI photo reading', zh: 'AI 识图' }) : `${algorithmName()}: ${LEVEL_TEXT[level]()}`}</span>
               <span className="block truncate text-base font-bold">{view?.name ?? aiOnly?.disease_name ?? tx({ vi: 'Trả lời thêm vài câu', en: 'Answer a few more questions', zh: '再回答几个问题' })}</span>
             </span>
             <ChevronDown className="h-5 w-5 shrink-0" aria-hidden />
@@ -465,6 +501,9 @@ export const ClinicStudio: React.FC<{ currentUser?: UserProfile | null; onSaved:
       )}
 
       <div ref={planRef} className="scroll-mt-28 space-y-8">
+        {started && !ai && (
+          <AlgorithmReport top={top} level={level} conflict={conflict} photo={photo} shownId={shownId} lang={lang} levelBadge={<Level level={level} />} onPick={setChosen} />
+        )}
         {ai && (
           <section className={`${CARD} space-y-3 p-5 sm:p-7`}>
             <h2 className={HEADING}>{tx({ vi: `AI đọc ảnh: ${ai.diagnosis.disease_name}`, en: `AI photo reading: ${ai.diagnosis.disease_name}`, zh: `AI 识图：${ai.diagnosis.disease_name}` })}</h2>
@@ -539,6 +578,10 @@ const LivePanel: React.FC<{
   return (
     <div className="space-y-4">
       <div className="space-y-2" aria-live="polite">
+        <p className="flex items-center gap-2 text-base font-bold text-herbal-700 dark:text-herbal-500">
+          <Cpu className="h-5 w-5" aria-hidden />
+          {algorithmName()}
+        </p>
         <Level level={level} />
         <h2 className={HEADING}>
           {level === 'unclear'
