@@ -4,7 +4,7 @@ import { Bookmark, Flag, Loader2, Share2 } from 'lucide-react';
 import type { SwapOffer } from '../../types/index.ts';
 import type { SwapRequest } from './types.ts';
 import { getPlantDetailPath } from '../../config/ecosystemRegistry.ts';
-import { isOpenOffer, normalizeItemFormat } from '../../engines/swap/swapEngine.ts';
+import { DEFAULT_SWAP_IMAGE, isOpenOffer, normalizeItemFormat } from '../../engines/swap/swapEngine.ts';
 import { getSwapProfile, saveSwapProfile } from '../../services/swapStoreService.ts';
 import type { SwapRequestInput } from '../../services/swapApi.ts';
 import { BTN_PRIMARY, BTN_SECONDARY, FOCUS, MUTED } from '../calendar/shared.tsx';
@@ -42,7 +42,7 @@ export const OfferDetailModal: React.FC<Props> = ({ offer, request, saved, defau
     <ModalShell title={offer.plant_name} label={offer.plant_name} onClose={onClose} wide>
       <div className="space-y-6">
         <div className="grid gap-6 sm:grid-cols-[16rem_1fr]">
-          <OfferImage offer={offer} className="h-56 w-full rounded-2xl sm:h-64" />
+          <OfferImage offer={offer} className={`h-56 w-full rounded-2xl sm:h-64 ${offer.image_url && offer.image_url !== DEFAULT_SWAP_IMAGE ? '' : 'max-sm:hidden'}`} />
           <div className="space-y-4">
             <div className="flex flex-wrap items-center gap-2">
               <TypeBadge type={offer.offer_type} />
