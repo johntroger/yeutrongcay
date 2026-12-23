@@ -9,7 +9,7 @@ import { PlantCard } from '../components/PlantCard.tsx';
 import { PlantListItem } from '../components/PlantListItem.tsx';
 import { PlantFilterBar, FilterState, ActiveFilterPills, MobileFilterDrawer } from '../components/PlantFilterBar.tsx';
 import { useLanguage } from '../context/LanguageContext.tsx';
-import { PLANT_ENGLISH_MAP } from '../i18n/plantTranslations.ts';
+import { getPlantEnglishData } from '../i18n/plantTranslationsLazy.ts';
 import { getPlantSubcategory, getPlantsForCollection } from '../data/collections.ts';
 import { matchPlantSearch, calculateRelevance } from '../utils/searchUtils.ts';
 import { interleaveMarketplaceItems, getCategoryConfig, getAllEcosystemCategories } from '../config/ecosystemRegistry.ts';
@@ -362,7 +362,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       // 4. Lọc theo Thẻ Tag
       if (deferredFilters.tag) {
         const targetTag = deferredFilters.tag.toLowerCase();
-        const enData = PLANT_ENGLISH_MAP[plant.id];
+        const enData = getPlantEnglishData(plant.id);
         const enTags = enData?.tags.map((t) => t.toLowerCase()) || [];
         const viTags = plant.tags.map((t) => t.toLowerCase());
         const hasTag = viTags.includes(targetTag) || enTags.includes(targetTag);

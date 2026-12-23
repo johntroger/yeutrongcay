@@ -3,7 +3,7 @@ import { X, Sprout, Plus, Droplets, Calendar, MapPin, Award, Sparkles } from 'lu
 import { UserGardenPlant, UserProfile, GardenPlant } from '../types/index.ts';
 import { SEED_PLANTS } from '../data/plants.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
-import { localizePlant } from '../i18n/plantTranslations.ts';
+import { localizePlant } from '../i18n/plantTranslationsLazy.ts';
 import { getCategoryConfig } from '../config/ecosystemRegistry.ts';
 import { tx } from '../utils/localeUtils.ts';
 

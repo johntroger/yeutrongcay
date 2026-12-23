@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Plant, PlantHeartSummary } from '../types/index.ts';
 import { Sun, Droplets, AlertCircle, ArrowUpRight, ShieldCheck, Sparkles, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
-import { localizePlant } from '../i18n/plantTranslations.ts';
+import { localizePlant } from '../i18n/plantTranslationsLazy.ts';
 import { getPlantSubcategory } from '../data/collections.ts';
 import { plantPassportRegistryService, RegisteredPlantPassport } from '../services/plantPassportRegistryService.ts';
 import { plantReviewService } from '../services/plantReviewService.ts';

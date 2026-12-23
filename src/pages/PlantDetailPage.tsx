@@ -5,7 +5,7 @@ import { SEED_PLANTS } from '../data/plants.ts';
 import { getPlantBySlug, isPlantInMyGarden, savePlantToMyGarden } from '../services/apiService.ts';
 import { useSEO } from '../utils/useSEO.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
-import { localizePlant } from '../i18n/plantTranslations.ts';
+import { localizePlant } from '../i18n/plantTranslationsLazy.ts';
 import { getCollectionsForPlant, getPlantSubcategory } from '../data/collections.ts';
 import {
   ArrowLeft,

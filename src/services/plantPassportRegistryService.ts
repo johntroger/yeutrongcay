@@ -227,6 +227,7 @@ const DEFAULT_SEED_REGISTRY: RegisteredPlantPassport[] = [
 ];
 
 let hasCloudSynced = false;
+let cloudSyncScheduled = false;
 
 export const plantPassportRegistryService = {
   /**
@@ -409,8 +410,19 @@ export const plantPassportRegistryService = {
    */
   getAllRegistrations(): RegisteredPlantPassport[] {
     // Kích hoạt đồng bộ đám mây ngầm nếu chưa sync lần nào
-    if (!hasCloudSynced) {
-      this.syncWithCloud().catch(() => {});
+    if (!hasCloudSynced && !cloudSyncScheduled) {
+      // Hoãn tới lúc trình duyệt rảnh: tránh kéo Firebase (~210 KB gzip) và blockscout vào lần tải trang đầu
+      cloudSyncScheduled = true;
+      const run = () => this.syncWithCloud().catch(() => {});
+      if (typeof window === 'undefined') {
+        run();
+      } else {
+        const idle = (window as any).requestIdleCallback as ((cb: () => void, opts?: { timeout: number }) => number) | undefined;
+        // Chờ trang tải xong thêm vài giây rồi mới chạy lúc rảnh, để không tranh băng thông với lần hiển thị đầu
+        const schedule = () => window.setTimeout(() => (idle ? idle(run, { timeout: 5000 }) : run()), 4000);
+        if (document.readyState === 'complete') schedule();
+        else window.addEventListener('load', schedule, { once: true });
+      }
     }
 
     try {

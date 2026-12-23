@@ -149,6 +149,16 @@ export default function App() {
   // Lắng nghe phiên đăng nhập Firebase Auth tự động
   useEffect(() => {
     // Nạp Firebase Auth sau khi trang đã hiển thị (idle) để không chặn lần tải đầu
+    // Khách chưa từng đăng nhập (không có ytc_user) thì không cần khôi phục phiên: bỏ qua, khỏi tải Firebase.
+    // Mọi lần đăng nhập đều đi qua setCurrentUser nên ytc_user luôn được ghi lại.
+    let hasStoredSession = false;
+    try {
+      hasStoredSession = Boolean(localStorage.getItem('ytc_user'));
+    } catch {
+      hasStoredSession = false;
+    }
+    if (!hasStoredSession) return;
+
     let unsubscribe: (() => void) | null = null;
     let cancelled = false;
     const start = () => {
