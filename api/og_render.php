@@ -146,6 +146,23 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     [$pageTitle, $cleanDesc] = $calendarSeo[$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/lich-nong-vu";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
+} elseif ($route === 'thi-truong' || $route === 'thi-truong/canh-bao-du-cung') {
+    // Giữ khớp với PRICES_SEO và OVERSUPPLY_SEO trong src/data/marketContent.ts
+    $marketSeo = [
+        'thi-truong' => [
+            'vi' => ['Giá Nông Sản Hôm Nay: Cà Phê, Hồ Tiêu, Sầu Riêng | Yêu Trồng Cây', 'Xem giá cà phê, hồ tiêu, sầu riêng theo từng vùng, mức tăng giảm so với bản tin trước và một tháng trước, kèm nguồn Sở Công Thương Đắk Lắk cho từng ngày.'],
+            'en' => ['Vietnam Farm Prices Today: Coffee, Pepper, Durian | Yeu Trong Cay', 'Coffee, black pepper and durian prices by region in Vietnam, with changes since the last bulletin and the last month, each linked to its official source.'],
+            'zh' => ['越南今日农产品价格：咖啡、胡椒、榴莲 | YeuTrongCay', '按产区查看越南咖啡、胡椒和榴莲价格，以及与上期公告和一个月前相比的涨跌，每个日期均附官方来源链接。'],
+        ],
+        'thi-truong/canh-bao-du-cung' => [
+            'vi' => ['Cảnh Báo Dư Cung Nông Sản: Cây Nào Dễ Mất Giá? | Yêu Trồng Cây', 'Sầu riêng, mít, cam sành, dưa hấu, ớt, dứa từng rớt giá trong năm 2026 vì sao. Trả lời 7 câu hỏi để tự kiểm tra rủi ro trước khi xuống giống.'],
+            'en' => ['Crop Oversupply Warnings in Vietnam: What May Lose Value | Yeu Trong Cay', 'Why durian, jackfruit, oranges, watermelon, chili and pineapple prices fell in 2026, plus 7 questions to check your own risk before planting.'],
+            'zh' => ['越南农产品供过于求预警：哪些作物易跌价？ | YeuTrongCay', '2026年榴莲、菠萝蜜、橙子、西瓜、辣椒和菠萝为何跌价，并用7个问题在种植前自查风险。'],
+        ],
+    ];
+    [$pageTitle, $cleanDesc] = $marketSeo[$route][$lang];
+    $pageUrl = "{$baseUrl}{$localePrefix}/{$route}";
+    $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'vuon-cua-toi' || $route === 'khu-vuon-cua-toi') {
     $pageTitle = 'Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị (Digital Garden Studio) | Yêu Trồng Cây';
     $cleanDesc = 'Quản lý khu vườn ban công và sân thượng thông minh: chỉ số sức khỏe vườn, lịch chăm sóc 7 ngày xuất .ics, nông vụ 3 miền, nhật ký ảnh Before/After tẩy EXIF (H7) và hộ chiếu cây NFT.';

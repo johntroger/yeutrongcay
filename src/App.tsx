@@ -28,6 +28,8 @@ const GardenPage = lazy(() => import('./pages/GardenPage.tsx').then((m) => ({ de
 const PlantDetailPage = lazy(() => import('./pages/PlantDetailPage.tsx').then((m) => ({ default: m.PlantDetailPage })));
 const AdminPage = lazy(() => import('./pages/AdminPage.tsx').then((m) => ({ default: m.AdminPage })));
 const SeasonalCalendarPage = lazy(() => import('./pages/SeasonalCalendarPage.tsx').then((m) => ({ default: m.SeasonalCalendarPage })));
+const MarketPricePage = lazy(() => import('./pages/MarketPricePage.tsx').then((m) => ({ default: m.MarketPricePage })));
+const MarketOversupplyPage = lazy(() => import('./pages/MarketOversupplyPage.tsx').then((m) => ({ default: m.MarketOversupplyPage })));
 const PublicProfilePage = lazy(() => import('./pages/PublicProfilePage.tsx').then((m) => ({ default: m.PublicProfilePage })));
 const MonetizationCategoryPage = lazy(() => import('./pages/monetization/MonetizationCategoryPage.tsx').then((m) => ({ default: m.MonetizationCategoryPage })));
 const AuthModal = lazy(() => import('./components/AuthModal.tsx').then((m) => ({ default: m.AuthModal })));
@@ -510,6 +512,8 @@ export default function App() {
             <Route path="/founder" element={<FounderPage />} />
             <Route path="/nha-sang-lap" element={<Navigate to="/founder" replace />} />
             <Route path="/lich-nong-vu" element={<SeasonalCalendarPage />} />
+            <Route path="/thi-truong" element={<MarketPricePage />} />
+            <Route path="/thi-truong/canh-bao-du-cung" element={<MarketOversupplyPage />} />
             <Route path="/admin" element={<AdminPage />} />
 
             {/* Các Đường Dẫn Rút Gọn & Alias Điều Hướng Thân Thiện (Tránh bị rơi vào Profile) */}
