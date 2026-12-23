@@ -38,6 +38,9 @@ $routeAliases = [
     'tin-agritech' => 'tin-nong-nghiep-cnc',
     'tin-tuc-agritech' => 'tin-nong-nghiep-cnc',
     'tin-tuc-nong-nghiep-cnc' => 'tin-nong-nghiep-cnc',
+    'bac-si-cay' => 'bac-si-cay-trong',
+    'benh-cay' => 'bac-si-cay-trong',
+    'bac-si-cay-trong/phong-kham-ai' => 'bac-si-cay-trong',
 ];
 $route = $routeAliases[$route] ?? $route;
 
@@ -211,11 +214,6 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     ][$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/vuon-cua-toi";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
-} elseif ($route === 'bac-si-cay-trong' || $route === 'bac-si-cay' || $route === 'benh-cay') {
-    $pageTitle = 'Bác Sĩ Cây Trồng AI & Phác Đồ Hữu Cơ H15 | Yêu Trồng Cây';
-    $cleanDesc = 'Chẩn đoán 32+ bệnh cây ban công miễn phí ngay lập tức & AI Thị Giác Gemini đa góc: chẩn đoán phân biệt, máy tính pha chế phẩm hữu cơ H15, lộ trình phục hồi 14 ngày và Hội Quán Nhà Vườn.';
-    $pageUrl = "{$baseUrl}/bac-si-cay-trong";
-    $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
 } elseif (
     $route === 'web3-sandbox' ||
     $route === 'web3' ||
@@ -325,8 +323,8 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
         }
     }
 } elseif ($monetizationItem) {
-    $titleVal = ($lang !== 'vi' && !empty($monetizationItem['titleEn'])) ? $monetizationItem['titleEn'] : ($monetizationItem['title'] ?? $siteName);
-    $descVal = ($lang !== 'vi' && !empty($monetizationItem['descriptionEn'])) ? $monetizationItem['descriptionEn'] : ($monetizationItem['description'] ?? '');
+    $titleVal = ($lang === 'zh' && !empty($monetizationItem['titleZh'])) ? $monetizationItem['titleZh'] : (($lang !== 'vi' && !empty($monetizationItem['titleEn'])) ? $monetizationItem['titleEn'] : ($monetizationItem['title'] ?? $siteName));
+    $descVal = ($lang === 'zh' && !empty($monetizationItem['descriptionZh'])) ? $monetizationItem['descriptionZh'] : (($lang !== 'vi' && !empty($monetizationItem['descriptionEn'])) ? $monetizationItem['descriptionEn'] : ($monetizationItem['description'] ?? ''));
     $pageTitle = htmlspecialchars($titleVal, ENT_QUOTES, 'UTF-8');
     $cleanDesc = htmlspecialchars($descVal, ENT_QUOTES, 'UTF-8');
     $pageUrl = "{$baseUrl}{$localePrefix}/{$route}";

@@ -53,94 +53,12 @@ export function deleteClinicRecord(id: string): ClinicHistoryRecord[] {
   return next;
 }
 
-export function toggleRecordMilestone(
-  id: string,
-  milestoneIndex: number
-): ClinicHistoryRecord[] {
-  const next = getClinicHistory().map((item) => {
-    if (item.id !== id) return item;
-    const exists = item.completedMilestones.includes(milestoneIndex);
-    const updatedMilestones = exists
-      ? item.completedMilestones.filter((m) => m !== milestoneIndex)
-      : [...item.completedMilestones, milestoneIndex].sort((a, b) => a - b);
-
-    const totalMilestones = item.diagnosis.recovery_timeline?.length || 4;
-    const nextStatus: ClinicHistoryRecord['status'] =
-      updatedMilestones.length >= totalMilestones
-        ? 'recovered'
-        : updatedMilestones.length > 0
-        ? 'monitoring'
-        : 'treating';
-
-    return {
-      ...item,
-      completedMilestones: updatedMilestones,
-      status: nextStatus,
-    };
+/** Đánh dấu một việc. Không tự đổi tình trạng cây, vì làm đủ việc chưa chắc cây đã khỏe */
+export function toggleRecordMilestone(id: string, milestoneIndex: number): ClinicHistoryRecord[] {
+  const done = getClinicHistory().find((item) => item.id === id)?.completedMilestones ?? [];
+  return updateClinicRecord(id, {
+    completedMilestones: done.includes(milestoneIndex) ? done.filter((m) => m !== milestoneIndex) : [...done, milestoneIndex].sort((a, b) => a - b),
   });
-  persistHistory(next);
-  return next;
-}
-
-export function updateRecordStatus(
-  id: string,
-  status: ClinicHistoryRecord['status']
-): ClinicHistoryRecord[] {
-  return updateClinicRecord(id, { status });
-}
-
-export function formatPrescriptionMarkdown(
-  record: Pick<ClinicHistoryRecord, 'plantName' | 'region' | 'diagnosis' | 'createdAt'>,
-  lang: 'vi' | 'en' | 'zh'
-): string {
-  const isEn = lang !== 'vi';
-  const { diagnosis } = record;
-  const rx = diagnosis.organic_prescription
-    .map((step, idx) => `${idx + 1}. ${step}`)
-    .join('\n');
-  const timeline = (diagnosis.recovery_timeline || [])
-    .map((m) => `- ${m.day}: ${m.action}`)
-    .join('\n');
-
-  if (isEn) {
-    return [
-      `YEU TRONG CAY - URBAN PLANT CLINIC PRESCRIPTION`,
-      `Date: ${record.createdAt}`,
-      `Plant: ${record.plantName || 'Potted Plant'} (${record.region})`,
-      `Diagnosis: ${diagnosis.disease_name}${diagnosis.scientific_name ? ` (${diagnosis.scientific_name})` : ''}`,
-      `Confidence: ${diagnosis.confidence}% | Severity: ${diagnosis.severity.toUpperCase()}`,
-      ``,
-      `Primary Cause:`,
-      diagnosis.primary_cause,
-      ``,
-      `H15 Organic Treatment Protocol:`,
-      rx,
-      timeline ? `\n14-Day Recovery Plan:\n${timeline}` : '',
-      diagnosis.safety_note ? `\nSafety & PHI Note: ${diagnosis.safety_note}` : '',
-      `\nLong-Term Prevention: ${diagnosis.prevention}`,
-    ]
-      .filter(Boolean)
-      .join('\n');
-  }
-
-  return [
-    `PHIẾU KHÁM BÁC SĨ CÂY TRỒNG - YEUTRONGECAY.COM`,
-    `Ngày khám: ${record.createdAt}`,
-    `Cây trồng: ${record.plantName || 'Cây ban công'} (Khu vực: ${record.region})`,
-    `Chẩn đoán: ${diagnosis.disease_name}${diagnosis.scientific_name ? ` (${diagnosis.scientific_name})` : ''}`,
-    `Độ khớp: ${diagnosis.confidence}% | Mức độ: ${diagnosis.severity === 'high' ? 'Nguy cơ cao' : diagnosis.severity === 'medium' ? 'Trung bình' : 'Nhẹ'}`,
-    ``,
-    `Nguyên nhân gốc rễ:`,
-    diagnosis.primary_cause,
-    ``,
-    `Phác đồ xử lý hữu cơ chuẩn H15:`,
-    rx,
-    timeline ? `\nLộ trình theo dõi hồi phục:\n${timeline}` : '',
-    diagnosis.safety_note ? `\nLưu ý an toàn & cách ly thu hoạch: ${diagnosis.safety_note}` : '',
-    `\nPhòng ngừa lâu dài: ${diagnosis.prevention}`,
-  ]
-    .filter(Boolean)
-    .join('\n');
 }
 
 export function getUpvotedAnswerIds(): string[] {

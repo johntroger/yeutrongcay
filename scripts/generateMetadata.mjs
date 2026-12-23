@@ -11,6 +11,7 @@ export async function generateMetadataFiles() {
     monetizationArticles,
     agritechCompanies,
     clinicDiseases,
+    clinic,
     agritechNewsItems,
     resolveAbsoluteImageUrl,
   } = editorialData;
@@ -136,38 +137,29 @@ export async function generateMetadataFiles() {
     };
   }
 
-  const clinicDiseasesMetadata = {
-    'bac-si-cay-trong/phong-kham-ai': {
-      title: 'Phòng Khám AI — Bác Sĩ Cây Trồng Đô Thị (32+ Bệnh) | Yêu Trồng Cây',
-      description:
-        'Chẩn đoán miễn phí 32+ bệnh cây ban công sân thượng tức thì: hỗ trợ AI Thị Giác đa góc (Gemini), chẩn đoán phân biệt Top 3 và phác đồ hữu cơ chuẩn H15.',
+  const clinicDiseasesMetadata = {};
+  for (const seo of Object.values(clinic.CLINIC_SEO)) {
+    clinicDiseasesMetadata[seo.path.slice(1)] = {
+      title: seo.title.vi,
+      titleEn: seo.title.en,
+      titleZh: seo.title.zh,
+      description: seo.description.vi,
+      descriptionEn: seo.description.en,
+      descriptionZh: seo.description.zh,
       image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
-    },
-    'bac-si-cay-trong/kho-benh-pha-che': {
-      title: 'Kho Bệnh Cây & Máy Tính Pha Chế Phẩm Hữu Cơ H15 | Yêu Trồng Cây',
-      description:
-        'Tra cứu 32 hồ sơ sâu bệnh, nấm hại, thiếu dinh dưỡng & rối loạn môi trường kèm ảnh thật/minh họa chuẩn, bộ lọc sidebar TMĐT và máy tính chia liều 6 chế phẩm hữu cơ H15.',
-      image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
-    },
-    'bac-si-cay-trong/so-kham-benh': {
-      title: 'Sổ Khám Bệnh Cây & Lộ Trình Hồi Phục 14 Ngày | Yêu Trồng Cây',
-      description:
-        'Lưu trữ hồ sơ khám bệnh cây ban công cục bộ, tích chọn tiến độ điều trị từng mốc Ngày 1–14, in phiếu khám và đồng bộ sang Nhật Ký Vườn Số.',
-      image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
-    },
-    'bac-si-cay-trong/hoi-quan-nha-vuon': {
-      title: 'Hội Quán Nhà Vườn — Hỏi Đáp Ca Bệnh Thực Tế | Yêu Trồng Cây',
-      description:
-        'Cộng đồng chia sẻ ca bệnh cây trồng thực tế 3 miền: lọc theo vùng miền/trạng thái đã kiểm chứng, phóng to ảnh lá bệnh và thảo luận kinh nghiệm hữu cơ an toàn.',
-      image: resolveAbsoluteImageUrl('/banner-bg-hero.jpg'),
-    },
-  };
+    };
+  }
   for (const disease of clinicDiseases) {
     if (!disease?.slug) continue;
-    const routeKey = `bac-si-cay-trong/${disease.slug}`;
-    clinicDiseasesMetadata[routeKey] = {
-      title: `${disease.nameVi} (${disease.scientificName}) - Cách Trị Hữu Cơ H15 | Yêu Trồng Cây`,
-      description: `${disease.visualSignsVi?.[0] || ''} ${disease.causeVi || ''}`.trim(),
+    const zh = clinic.zh[disease.id];
+    // Tiêu đề giữ khớp với DiseaseDetailPage.tsx
+    clinicDiseasesMetadata[`bac-si-cay-trong/${disease.slug}`] = {
+      title: `${disease.nameVi}: Dấu Hiệu, Nguyên Nhân và Cách Xử Lý | Yêu Trồng Cây`,
+      titleEn: `${disease.nameEn}: Signs, Causes and What to Do | Yeu Trong Cay`,
+      titleZh: `${zh.name}：症状、原因与处理方法 | YeuTrongCay`,
+      description: disease.causeVi,
+      descriptionEn: disease.causeEn,
+      descriptionZh: zh.cause,
       image: resolveAbsoluteImageUrl(disease.imageUrl, '/banner-bg-hero.jpg'),
       imageCredit: disease.imageCredit || '',
       imageLicense: disease.imageLicense || '',

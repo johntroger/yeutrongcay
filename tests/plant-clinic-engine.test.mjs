@@ -10,15 +10,20 @@ import {
   buildClinicEvidencePack,
   calculateOrganicDosage,
   findRelatedEncyclopediaPlants,
+  getMatchLevel,
   matchKeywordWithNegation,
   normalizeVietnamese,
+  pickNextQuestion,
   resolveDiseaseFromAIOutput,
   runRuleBasedDiagnosis,
 } from '../src/engines/clinic/diagnosticEngine.ts';
+import { CLINIC_FAQS, CLINIC_SEO } from '../src/data/clinicContent.ts';
+import { SYMPTOMS } from '../src/features/clinic/symptomCatalog.ts';
+import { DISEASE_SOURCES, RECIPE_EVIDENCE } from '../src/data/clinicSources.ts';
 import { SEED_PLANTS } from '../src/data/plants.ts';
 import { checkCommunityModeration } from '../src/utils/moderation.ts';
 
-test('Plant Clinic Knowledge Base: >= 25 unique disorders with complete VI/EN & H15 compliance', () => {
+test('Plant Clinic Knowledge Base: >= 25 unique disorders with complete VI/EN and no banned chemicals', () => {
   assert.ok(PLANT_DISEASES.length >= 25, `Expected >= 25 diseases, got ${PLANT_DISEASES.length}`);
 
   const seenIds = new Set();
@@ -169,7 +174,7 @@ test('Diagnostic Engine: Accurately differentiates 7 distinct plant disorders & 
     lang: 'vi',
   });
   assert.equal(vague.low_confidence_warning, true);
-  assert.ok(vague.confidence <= 55, `Expected low confidence <= 55, got ${vague.confidence}`);
+  assert.equal(vague.match_level, 'unclear');
 });
 
 test('Offline Follow-Up Q&A & Encyclopedia Matching', () => {
@@ -183,16 +188,16 @@ test('Offline Follow-Up Q&A & Encyclopedia Matching', () => {
   });
 
   const altAns = answerFollowUpOffline('Nếu chưa có Dầu Neem thì thay bằng gì?', diag, 'vi');
-  assert.ok(altAns.includes('Tỏi') || altAns.includes('Xà phòng Kali'));
+  assert.ok(altAns.includes('Xà Phòng Kali') && !altAns.includes('H15'));
 
   const safetyAns = answerFollowUpOffline('Cây đang đậu quả có ăn được không?', diag, 'vi');
-  assert.ok(safetyAns.includes('H15') && safetyAns.includes('ngày'));
+  assert.ok(!safetyAns.includes('H15') && safetyAns.includes('ngày'));
 
   const matchedPlants = findRelatedEncyclopediaPlants('Ổi Lê', SEED_PLANTS, 3);
   assert.ok(matchedPlants.length > 0, 'Should match Guava in SEED_PLANTS');
 });
 
-test('Clinic Image & Dedicated URL Integrity: All 32 diseases + 6 recipes have unique slugs, existing WebP covers, and credit/license', () => {
+test('Clinic Image & Dedicated URL Integrity: All diseases and recipes have unique slugs, existing WebP covers, and credit/license', () => {
   const seenSlugs = new Set();
   const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -320,4 +325,55 @@ test('Rule Engine v2: Zero orphan symptomIds, Vietnamese negation, Late Fusion &
   assert.equal(bySci?.id, 'spider_mites');
   const outside = resolveDiseaseFromAIOutput('other', 'Totally Unknown Exotic Fungus', 'Exoticus fakeus');
   assert.equal(outside, undefined);
+});
+
+test('Bộ hỏi thêm: người trả lời đúng dấu hiệu đi tới đúng bệnh, không kết luận sai một cách chắc chắn', () => {
+  let right = 0;
+  let total = 0;
+  for (const disease of PLANT_DISEASES) {
+    for (const first of disease.symptomIds) {
+      const input = { region: 'south', affectedParts: [], symptomIds: [first], absentSymptomIds: [], lang: 'vi' };
+      for (let i = 0; i < 6; i++) {
+        const ask = pickNextQuestion(buildClinicEvidencePack(input).ranked, input);
+        if (!ask) break;
+        (disease.symptomIds.includes(ask) ? input.symptomIds : input.absentSymptomIds).push(ask);
+      }
+      const { ranked } = buildClinicEvidencePack(input);
+      total++;
+      if (ranked[0].entry.id === disease.id) right++;
+      else assert.equal(getMatchLevel(ranked), 'unclear', `${disease.id} bắt đầu từ ${first} bị kết luận nhầm là ${ranked[0].entry.id}`);
+    }
+  }
+  assert.ok(right / total >= 0.9, `Chỉ đúng ${right}/${total}`);
+});
+
+test('Danh mục dấu hiệu: đủ 3 ngôn ngữ, có hình cho mọi dấu hiệu trong lưới, mọi bệnh và công thức đều có nguồn', () => {
+  const art = fs.readFileSync('src/features/clinic/SymptomArt.tsx', 'utf8');
+  const used = new Set(PLANT_DISEASES.flatMap((d) => d.symptomIds));
+  for (const s of SYMPTOMS) {
+    assert.ok(used.has(s.id), `Dấu hiệu không bệnh nào dùng: ${s.id}`);
+    assert.ok(s.parts.length > 0);
+    for (const text of [s.label, s.how].filter(Boolean)) {
+      assert.ok(text.vi && text.en && text.zh, s.id);
+      assert.ok(!/[à-ỹđ]/i.test(text.en.normalize('NFC')) && /[\u4e00-\u9fff]/.test(text.zh), s.id);
+    }
+    if (!s.detail) assert.ok(art.includes(`  ${s.id}: `), `Thiếu hình ${s.id}`);
+  }
+  for (const d of PLANT_DISEASES) assert.ok(DISEASE_SOURCES[d.id]?.length > 0, `Thiếu nguồn ${d.id}`);
+  for (const r of ORGANIC_RECIPES) assert.ok(RECIPE_EVIDENCE[r.id]?.sources.length > 0, `Thiếu nguồn ${r.id}`);
+});
+
+test('Tiêu đề, mô tả và số bệnh ghi trên trang khớp với dữ liệu thật', () => {
+  const meta = JSON.parse(fs.readFileSync('api/clinic_diseases_metadata.json', 'utf8'));
+  for (const seo of Object.values(CLINIC_SEO)) {
+    const item = meta[seo.path.slice(1)];
+    assert.ok(item, `Thiếu ${seo.path} trong metadata, hãy chạy npm run generate:metadata`);
+    assert.deepEqual([item.title, item.titleEn, item.titleZh], [seo.title.vi, seo.title.en, seo.title.zh]);
+    assert.equal(item.description, seo.description.vi);
+  }
+  const text = JSON.stringify([CLINIC_SEO, CLINIC_FAQS]);
+  for (const [, n] of text.matchAll(/(\d+)(?: bệnh| hồ sơ| common| diseases| problem| 种| 份)/gi)) {
+    assert.equal(Number(n), PLANT_DISEASES.length, `Số bệnh ghi trên trang là ${n}`);
+  }
+  assert.ok(!/H15|Động cơ/.test(text));
 });

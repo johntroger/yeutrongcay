@@ -112,6 +112,7 @@ export interface ExtendedDiagnosisResult extends AIVisionDiagnosisResult {
   scientific_name?: string;
   category?: DiseaseCategory;
   low_confidence_warning?: boolean;
+  match_level?: 'strong' | 'likely' | 'unclear';
   contagious?: boolean;
   differential_diagnoses?: DifferentialDiagnosis[];
   recovery_timeline?: Array<{ day: string; action: string }>;
@@ -130,6 +131,8 @@ export interface ClinicDiagnosticInput {
   region: ClinicRegion;
   affectedParts: AffectedPart[];
   symptomIds: string[];
+  /** Dấu hiệu người dùng đã xem và trả lời là không có */
+  absentSymptomIds?: string[];
   customSymptoms?: string[];
   description?: string;
   wateringHabit?: WateringHabit;
@@ -162,6 +165,7 @@ export interface ClinicHistoryRecord {
   affectedParts: AffectedPart[];
   symptoms: string[];
   description: string;
+  symptomIds?: string[];
   imageUrls: string[];
   provider: ClinicDiagnosisProvider;
   diagnosis: ExtendedDiagnosisResult;

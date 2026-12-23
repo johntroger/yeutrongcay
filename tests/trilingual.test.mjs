@@ -202,7 +202,7 @@ test('Lazy Simplified Chinese content overlays under public/i18n/zh/ are complet
   assert.ok(Object.keys(parsed['calendar.zh.json'].nftAssetClasses || {}).length >= 5);
   assert.ok(Object.keys(parsed['calendar.zh.json'].subcategories || {}).length >= 38);
 
-  assert.ok(Object.keys(parsed['clinic.zh.json'].diseases || {}).length >= 32);
+  assert.ok(Object.keys(parsed['clinic.zh.json'].diseases || {}).length >= 35);
   assert.ok(Object.keys(parsed['clinic.zh.json'].recipes || {}).length >= 6);
 
   // Dynamic parity checks against live metadata so future content MUST include ZH overlays

@@ -448,6 +448,9 @@ if (file_exists($clinicMetaFile)) {
     $clinicData = json_decode(file_get_contents($clinicMetaFile), true);
     if (is_array($clinicData)) {
         foreach ($clinicData as $routeKey => $meta) {
+            if ($routeKey === 'bac-si-cay-trong') {
+                continue; // Đã có trong danh sách trang chính ở trên
+            }
             $loc = $baseUrl . '/' . ltrim($routeKey, '/');
             emitSitemapUrl($baseUrl, $loc, $today, 'monthly', '0.8');
         }
