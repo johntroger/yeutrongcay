@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import * as content from '../src/data/breakEvenContent.ts';
 import * as supply from '../src/data/supplyDemandContent.ts';
+import * as weather from '../src/data/weatherYieldContent.ts';
+import { averageProfit, priceRiseToCover } from '../src/engines/simulation/weather.ts';
 import { SENSITIVITY, futurePrice, supplyLimitPct } from '../src/engines/simulation/supplyDemand.ts';
 import { averageSummary, breakEven, profitAt, toneOf } from '../src/engines/simulation/breakEven.ts';
 
@@ -58,6 +60,18 @@ test('Supply and demand: price moves the right way and matches the figures quote
   assert.equal(supply.SUPPLY_PRESETS[0].supplyPct, Math.round((200_000 / 129_500 - 1) * 100));
 });
 
+test('Weather: price rise to cover a loss and long-run average profit', () => {
+  assert.equal(priceRiseToCover(0), 0);
+  assert.equal(priceRiseToCover(50), 100);
+  assert.equal(priceRiseToCover(100), null);
+  const rise = priceRiseToCover(15);
+  assert.ok(Math.abs(profitAt(100, 10, 20, -15, rise) - 100) < 1e-9);
+  // Bình quân 10 năm phải khớp với cộng tay từng năm
+  assert.ok(Math.abs(averageProfit(100, 10, 20, 3, 50) - (7 * profitAt(100, 10, 20, 0, 0) + 3 * profitAt(100, 10, 20, -50, 0)) / 10) < 1e-9);
+  for (const p of weather.WEATHER_PRESETS) assert.ok(content.PRESETS.some((x) => x.id === p.id) && p.lossPct > 0 && p.lossPct < 100 && p.sources.length);
+  assert.equal(weather.WEATHER_PRESETS.find((p) => p.id === 'rice').lossPct, (6 - 3) * 12);
+});
+
 test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => {
   const og = read('api/og_render.php');
   for (const p of Object.values(content.SIM_PATHS)) {
@@ -65,7 +79,7 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
     assert.ok(read('api/sitemap.php').includes(`'${p}'`));
     assert.ok(read('src/App.tsx').includes(`path="${p}"`));
   }
-  for (const v of [content.BREAKEVEN_SEO, supply.SUPPLY_SEO].flatMap((s) => [...Object.values(s.title), ...Object.values(s.description)])) assert.ok(og.includes(`'${v}'`), v);
+  for (const v of [content.BREAKEVEN_SEO, supply.SUPPLY_SEO, weather.WEATHER_SEO].flatMap((s) => [...Object.values(s.title), ...Object.values(s.description)])) assert.ok(og.includes(`'${v}'`), v);
   const VN = /[\u00C0-\u00C3\u00C8-\u00CA\u00CC\u00CD\u00D2-\u00D5\u00D9\u00DA\u00DD\u00E0-\u00E3\u00E8-\u00EA\u00EC\u00ED\u00F2-\u00F5\u00F9\u00FA\u00FD\u0102\u0103\u0110\u0111\u0128\u0129\u0168\u0169\u01A0\u01A1\u01AF\u01B0\u1EA0-\u1EF9]/;
   const CJK = /[\u4e00-\u9fff]/;
   let seen = 0;
@@ -76,6 +90,6 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
       assert.ok(n.zh && !VN.test(n.en) && !CJK.test(n.en) && !VN.test(n.zh) && !CJK.test(n.vi), JSON.stringify(n));
     } else Object.values(n).forEach(walk);
   };
-  walk({ ...content, ...supply });
+  walk({ ...content, ...supply, ...weather });
   assert.ok(seen > 40);
 });

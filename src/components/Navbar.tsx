@@ -3,6 +3,7 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import {
   Calculator,
   Scale,
+  CloudSun,
   LineChart,
   Package,
   TriangleAlert,
@@ -475,6 +476,12 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: Scale,
       label: SIM_TABS.supply,
       desc: { vi: 'Nhiều người cùng trồng thì giá còn bao nhiêu', en: 'What happens to price when everyone plants', zh: '大家都种时价格还剩多少' },
+    },
+    {
+      to: SIM_PATHS.weather,
+      icon: CloudSun,
+      label: SIM_TABS.weather,
+      desc: { vi: 'Hạn, mặn, nắng nóng làm mất bao nhiêu tiền', en: 'What drought, salt and heat could cost you', zh: '干旱、咸潮、高温会损失多少' },
     },
   ];
   const navLinkClass = (active: boolean) =>

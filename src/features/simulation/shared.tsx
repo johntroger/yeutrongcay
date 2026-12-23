@@ -3,9 +3,19 @@ import type { Tone } from '../../engines/simulation/breakEven.ts';
 import type { SimSource } from '../../data/breakEvenContent.ts';
 import { ExtLink } from '../market/shared.tsx';
 import { CARD, L, MUTED } from '../calendar/shared.tsx';
+import { tx } from '../../utils/localeUtils.ts';
 
 export const INK = 'text-forest-950 dark:text-cream-50';
 export const signedPct = (n: number): string => `${n > 0 ? '+' : ''}${Math.round(n)}%`;
+
+export const inMillions = (n: number): string => {
+  const m = n / 1e6;
+  return Math.abs(m).toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }), { maximumFractionDigits: Math.abs(m) < 10 ? 1 : 0 });
+};
+export const money = (n: number): string => tx({ vi: `${inMillions(n)} triệu đồng`, en: `${inMillions(n)} million VND`, zh: `${inMillions(n)}百万越南盾` });
+/** Luôn ghi chữ lãi hoặc lỗ, không chỉ dựa vào màu */
+export const outcome = (n: number): string => (n >= 0 ? tx({ vi: `Lãi ${money(n)}`, en: `Profit ${money(n)}`, zh: `盈利${money(n)}` }) : tx({ vi: `Lỗ ${money(n)}`, en: `Loss ${money(n)}`, zh: `亏损${money(n)}` }));
+export const signedMillions = (n: number): string => (inMillions(n) === '0' ? '0' : `${n > 0 ? '+' : '-'}${inMillions(n)}`);
 
 const TONE: Record<Tone, string> = {
   'loss-strong': 'bg-terracotta-500/50 dark:bg-terracotta-600/70',
@@ -79,12 +89,12 @@ export const SourceLinks: React.FC<{ sources: SimSource[] }> = ({ sources }) => 
 );
 
 /** Thanh kéo có ghi rõ giá trị đang chọn */
-export const PctSlider: React.FC<{ label: string; value: number; min: number; max: number; onChange: (n: number) => void }> = ({ label, value, min, max, onChange }) => (
+export const PctSlider: React.FC<{ label: string; value: number; min: number; max: number; onChange: (n: number) => void; format?: (n: number) => string }> = ({ label, value, min, max, onChange, format = signedPct }) => (
   <label className={`block text-sm font-bold ${INK}`}>
     <span className="flex items-baseline justify-between gap-3">
       {label}
-      <span className="text-xl tabular-nums">{signedPct(value)}</span>
+      <span className="text-xl tabular-nums">{format(value)}</span>
     </span>
-    <input type="range" min={min} max={max} step={1} value={value} aria-valuetext={signedPct(value)} onChange={(e) => onChange(Number(e.target.value))} className="mt-2 h-11 w-full cursor-pointer accent-herbal-700 dark:accent-herbal-500" />
+    <input type="range" min={min} max={max} step={1} value={value} aria-valuetext={format(value)} onChange={(e) => onChange(Number(e.target.value))} className="mt-2 h-11 w-full cursor-pointer accent-herbal-700 dark:accent-herbal-500" />
   </label>
 );

@@ -30,6 +30,9 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Trang mô phỏng thứ ba `/mo-phong/thoi-tiet-nang-suat` (Thời tiết và năng suất), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng.
+  Chi tiết: nội dung ở `src/data/weatherYieldContent.ts`, phép tính ở `src/engines/simulation/weather.ts`. Bảng nhận định mùa khô 2026-2027 (`SEASON_OUTLOOK`) theo bản tin đầu tháng 12/2026, hết mùa khô thì cần cập nhật hoặc gỡ.
+
 - [x] 2026-12-23 · Claude · Trang mô phỏng thứ hai `/mo-phong/cung-cau-gia` (Cung cầu và giá), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng.
   Chi tiết: nội dung ở `src/data/supplyDemandContent.ts`, phép tính ở `src/engines/simulation/supplyDemand.ts`, thành phần dùng chung của các trang mô phỏng (bảng màu, thanh kéo, nguồn) ở `src/features/simulation/shared.tsx`. Mục Mô Phỏng trên header giờ là menu xổ, dùng chung mã với Thị Trường.
 
