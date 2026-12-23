@@ -27,7 +27,6 @@ import { tx } from '../../utils/localeUtils.ts';
 export interface GamifiedPlantCardProps {
   plant: GardenPlant;
   diariesCount: number;
-  isEn: boolean;
   inventory: Record<GardenCareItemType, number>;
   onCareAction: (plant: GardenPlant, action: GardenCareItemType) => void;
   onOpenAddDiary: (plantId: string) => void;
@@ -46,7 +45,6 @@ export interface GamifiedPlantCardProps {
 export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
   plant,
   diariesCount,
-  isEn,
   inventory,
   onCareAction,
   onOpenAddDiary,
@@ -100,7 +98,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
 
     const check = canApplyCareAction(plant, action);
     if (!check.canApply) {
-      const msg = (isEn ? check.reason_en : check.reason_vi) || (tx({ vi: "Thao tác chưa phù hợp.", en: "Action unsafe.", zh: "操作无效。" }));
+      const msg = (tx({ vi: check.reason_vi || '', en: check.reason_en || '', zh: check.reason_zh || '' })) || (tx({ vi: "Thao tác chưa phù hợp.", en: "Action unsafe.", zh: "操作无效。" }));
       if (onNotify) onNotify(msg);
       return;
     }
@@ -169,7 +167,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
           <div className="absolute top-3 left-3 flex flex-col gap-1.5">
             <span className="px-3 py-1 rounded-xl text-xs font-bold shadow-md bg-stone-900/90 text-white backdrop-blur-md border border-emerald-500/40 flex items-center gap-1.5">
               <span>{currentStageInfo.icon}</span>
-              <span>{isEn ? `Stage ${currentStage}: ${currentStageInfo.name_en}` : `Cấp ${currentStage}: ${currentStageInfo.name_vi}`}</span>
+              <span>{tx({ vi: `Cấp ${currentStage}: ${currentStageInfo.name_vi}`, en: `Stage ${currentStage}: ${currentStageInfo.name_en}`, zh: `第 ${currentStage} 级：${currentStageInfo.name_zh}` })}</span>
             </span>
 
             {/* Vương miện Web3 Verified NFT */}
@@ -213,10 +211,10 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
           {/* Ngày Trồng & Sức Khỏe */}
           <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[11px] font-semibold text-white">
             <span className="px-2 py-0.5 rounded-lg bg-stone-950/80 backdrop-blur-md">
-              {isEn ? `Planted ${daysPlanted} days ago` : `Đã trồng ${daysPlanted} ngày`}
+              {tx({ vi: `Đã trồng ${daysPlanted} ngày`, en: `Planted ${daysPlanted} days ago`, zh: `已种 ${daysPlanted} 天` })}
             </span>
             <span className={`px-2 py-0.5 rounded-lg backdrop-blur-md ${health >= 80 ? 'bg-emerald-950/80 text-emerald-300' : 'bg-red-950/80 text-red-300'}`}>
-              {isEn ? `Health: ${health}%` : `Sức khỏe: ${health}%`}
+              {tx({ vi: `Sức khỏe: ${health}%`, en: `Health: ${health}%`, zh: `健康：${health}%` })}
             </span>
           </div>
         </div>
@@ -264,7 +262,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
             <div className="flex items-center justify-between text-[11px] text-stone-500 dark:text-stone-400 pt-0.5">
               <span>
                 {daysRemaining > 0 
-                  ? (isEn ? `Est. harvest in ~${daysRemaining} days` : `Dự kiến thu hoạch sau ~${daysRemaining} ngày`) 
+                  ? (tx({ vi: `Dự kiến thu hoạch sau ~${daysRemaining} ngày`, en: `Est. harvest in ~${daysRemaining} days`, zh: `预计约 ${daysRemaining} 天后收获` })) 
                   : (tx({ vi: "🌟 Đã đến thời điểm thu hoạch!", en: "🌟 Ready for harvest!", zh: "🌟 可以收获了！" }))}
               </span>
               {inOptimalZone && (
@@ -281,8 +279,8 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                   ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800/60'
                   : 'bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800/60'
               }`}>
-                <span className="font-semibold">{isEn ? seasonalEval.statusLabelEn : seasonalEval.statusLabelVi}</span>
-                <span className="truncate text-stone-600 dark:text-stone-300">{isEn ? seasonalEval.regionalAdviceEn : seasonalEval.regionalAdviceVi}</span>
+                <span className="font-semibold">{tx({ vi: seasonalEval.statusLabelVi, en: seasonalEval.statusLabelEn, zh: seasonalEval.statusLabelZh })}</span>
+                <span className="truncate text-stone-600 dark:text-stone-300">{tx({ vi: seasonalEval.regionalAdviceVi, en: seasonalEval.regionalAdviceEn, zh: seasonalEval.regionalAdviceZh })}</span>
               </div>
             )}
           </div>
@@ -384,7 +382,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-blue-600 hover:bg-blue-500 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={waterCheck.canApply ? (tx({ vi: "Tưới nước cho cây (-1)", en: "Water plant (-1)", zh: "给植物浇水 (-1)" })) : (isEn ? waterCheck.reason_en : waterCheck.reason_vi)}
+            title={waterCheck.canApply ? (tx({ vi: "Tưới nước cho cây (-1)", en: "Water plant (-1)", zh: "给植物浇水 (-1)" })) : (tx({ vi: waterCheck.reason_vi || '', en: waterCheck.reason_en || '', zh: waterCheck.reason_zh || '' }))}
           >
             <div className="flex items-center gap-0.5">
               <Droplets className="w-3.5 h-3.5" />
@@ -404,7 +402,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
                 ? 'bg-amber-600 hover:bg-amber-500 text-white shadow-xs active:scale-95'
                 : 'bg-stone-100 dark:bg-charcoal-800 text-stone-400 dark:text-stone-600 cursor-not-allowed border border-stone-200 dark:border-stone-800'
             }`}
-            title={fertCheck.canApply ? (tx({ vi: "Bón phân trùn quế (-1)", en: "Feed compost (-1)", zh: "施堆肥 (-1)" })) : (isEn ? fertCheck.reason_en : fertCheck.reason_vi)}
+            title={fertCheck.canApply ? (tx({ vi: "Bón phân trùn quế (-1)", en: "Feed compost (-1)", zh: "施堆肥 (-1)" })) : (tx({ vi: fertCheck.reason_vi || '', en: fertCheck.reason_en || '', zh: fertCheck.reason_zh || '' }))}
           >
             <div className="flex items-center gap-0.5">
               <Package className="w-3.5 h-3.5" />
@@ -473,7 +471,7 @@ export const GamifiedPlantCard: React.FC<GamifiedPlantCardProps> = ({
             className="flex-1 py-1.5 px-2 rounded-xl bg-forest-50 dark:bg-charcoal-800 hover:bg-forest-100 dark:hover:bg-charcoal-700 text-forest-800 dark:text-forest-200 text-[11px] font-semibold flex items-center justify-center gap-1 transition"
           >
             <Camera className="w-3 h-3 text-emerald-600" />
-            <span>{isEn ? `Diary (${diariesCount})` : `Nhật Ký (${diariesCount})`}</span>
+            <span>{tx({ vi: `Nhật Ký (${diariesCount})`, en: `Diary (${diariesCount})`, zh: `日记（${diariesCount}）` })}</span>
           </button>
 
           <button

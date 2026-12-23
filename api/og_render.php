@@ -199,9 +199,12 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $pageUrl = "{$baseUrl}{$localePrefix}/{$route}";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'vuon-cua-toi' || $route === 'khu-vuon-cua-toi') {
-    $pageTitle = 'Vườn Số Của Tôi & Nhật Ký Cây Trồng Đô Thị (Digital Garden Studio) | Yêu Trồng Cây';
-    $cleanDesc = 'Quản lý khu vườn ban công và sân thượng thông minh: chỉ số sức khỏe vườn, lịch chăm sóc 7 ngày xuất .ics, nông vụ 3 miền, nhật ký ảnh Before/After tẩy EXIF (H7) và hộ chiếu cây NFT.';
-    $pageUrl = "{$baseUrl}/vuon-cua-toi";
+    [$pageTitle, $cleanDesc] = [
+        'vi' => ['Vườn Của Tôi: lịch tưới, thời tiết và sổ thu hoạch | Yêu Trồng Cây', 'Mỗi ngày biết chậu nào cần tưới, cần bón, thời tiết ra sao và khi nào hái được. Ghi sổ thu hoạch, chi phí và nhật ký ảnh cho vườn ban công, sân thượng.'],
+        'en' => ['My Garden: watering plan, weather and harvest log | Yeu Trong Cay', 'See each day which pots need water or feed, the local forecast and when you can harvest. Log harvests, costs and photos for a balcony or rooftop garden.'],
+        'zh' => ['我的花园：浇水计划、天气与收获记录 | YeuTrongCay', '每天了解哪些盆栽需要浇水施肥、当地天气以及何时可以采收。为阳台和屋顶花园记录收获、支出和照片。'],
+    ][$lang];
+    $pageUrl = "{$baseUrl}{$localePrefix}/vuon-cua-toi";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'bac-si-cay-trong' || $route === 'bac-si-cay' || $route === 'benh-cay') {
     $pageTitle = 'Bác Sĩ Cây Trồng AI & Phác Đồ Hữu Cơ H15 | Yêu Trồng Cây';

@@ -477,8 +477,8 @@ export default function App() {
             />
 
             {/* Các Tính Năng Chuyên Sâu Độc Lập - Giải Phóng Cho Trang Chủ */}
-            <Route path="/vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
-            <Route path="/khu-vuon-cua-toi" element={<GardenPage currentUser={currentUser} />} />
+            <Route path="/vuon-cua-toi" element={<GardenPage currentUser={currentUser} onSignIn={() => setIsAuthOpen(true)} />} />
+            <Route path="/khu-vuon-cua-toi" element={<GardenPage currentUser={currentUser} onSignIn={() => setIsAuthOpen(true)} />} />
             <Route path="/trao-doi-cay" element={<SwapPage currentUser={currentUser} initialTab="marketplace" />} />
             <Route path="/trao-doi-cay/kham-pha-ban-do" element={<SwapPage currentUser={currentUser} initialTab="marketplace" />} />
             <Route path="/trao-doi-cay/khop-cap-doi-cay" element={<SwapPage currentUser={currentUser} initialTab="matcher" />} />

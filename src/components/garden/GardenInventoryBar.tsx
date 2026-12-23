@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import {
   ShoppingBag,
   Droplets,
@@ -31,27 +31,8 @@ export const GardenInventoryBar: React.FC<GardenInventoryBarProps> = ({
   onClaimDailyDew,
   hasClaimedDailyDew = false
 }) => {
-  const [claimedToday, setClaimedToday] = useState(hasClaimedDailyDew);
-
-  useEffect(() => {
-    const today = new Date().toISOString().split('T')[0];
-    const saved = localStorage.getItem('ytc_daily_dew_checkin');
-    if (saved === today) {
-      setClaimedToday(true);
-    }
-  }, [hasClaimedDailyDew]);
-
-  const handleClaim = () => {
-    const today = new Date().toISOString().split('T')[0];
-    localStorage.setItem('ytc_daily_dew_checkin', today);
-    setClaimedToday(true);
-    if (onClaimDailyDew) {
-      onClaimDailyDew();
-    }
-  };
-
   return (
-    <div className="bg-gradient-to-r from-emerald-900/90 via-teal-900/90 to-emerald-950/90 text-white rounded-2xl p-4 md:p-5 shadow-xl border border-emerald-500/20 mb-8 backdrop-blur-md">
+    <div className="bg-gradient-to-r from-emerald-900/90 via-teal-900/90 to-emerald-950/90 text-white rounded-2xl p-4 md:p-5 shadow-xl border border-emerald-500/20 backdrop-blur-md">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         {/* Khối bên trái: Số dư Tim & Nút Cửa Hàng Sinh Thái */}
         <div className="flex flex-wrap items-center gap-3">
@@ -67,9 +48,9 @@ export const GardenInventoryBar: React.FC<GardenInventoryBarProps> = ({
           </div>
 
           {/* Nút Nhận Giọt Sương Sớm Mai (Daily Check-in) */}
-          {!claimedToday ? (
+          {!hasClaimedDailyDew ? (
             <button
-              onClick={handleClaim}
+              onClick={onClaimDailyDew}
               className="flex items-center gap-1.5 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white text-xs font-semibold px-3 py-1.5 rounded-xl shadow-md transition-all transform hover:scale-105 active:scale-95"
               title={tx({ vi: "Điểm danh sớm mai: +15 Tim", en: "Daily Check-in: +15 Hearts", zh: "每日签到：+15 园艺爱心值" })}
             >

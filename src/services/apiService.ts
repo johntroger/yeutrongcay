@@ -14,12 +14,15 @@ import {
   SwapOffer,
   UserGarden,
   GardenPlant,
+  GardenCareLog,
   PlantDiaryEntry,
   GardenCareItemType
 } from '../types/index.ts';
 import type { SwapRequest, SwapRequestStatus } from '../features/swap/types.ts';
 import { normalizeSwapImage } from '../engines/swap/swapEngine.ts';
 import { evaluateLazyPlantDecay } from './gardenGameService.ts';
+import { applyCareToPlant, cleanCareLogs, sortCareLogs } from '../engines/garden/gardenCareEngine.ts';
+import { dayKey } from '../utils/dayKey.ts';
 import { SEED_PLANTS } from '../data/plants.ts';
 import { INITIAL_CLINIC_QUESTIONS } from '../data/clinicCases.ts';
 import { SEED_SWAP_OFFERS } from '../data/swapOffers.ts';
@@ -728,6 +731,10 @@ export const SEED_PLANT_DIARIES: PlantDiaryEntry[] = [
   }
 ];
 
+/** Hai cây mẫu cho khách xem thử, còn nguyên tên. Đổi tên là đã thành cây của người dùng */
+export const isSamplePlant = (p: Pick<GardenPlant, 'id' | 'custom_name'>): boolean =>
+  SEED_GARDEN_PLANTS.some((s) => s.id === p.id && s.custom_name === p.custom_name);
+
 /**
  * Lấy toàn bộ dữ liệu vườn, cây và nhật ký
  */
@@ -735,6 +742,7 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
   garden: UserGarden;
   plants: GardenPlant[];
   diaries: PlantDiaryEntry[];
+  careLogs: GardenCareLog[];
   inventory?: Record<GardenCareItemType, number>;
   total_hearts?: number;
   isLive: boolean;
@@ -742,6 +750,7 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
   let liveGarden: UserGarden | null = null;
   let livePlants: GardenPlant[] = [];
   let liveDiaries: PlantDiaryEntry[] = [];
+  let liveCareLogs: GardenCareLog[] = [];
   let liveInventory: Record<GardenCareItemType, number> | undefined = undefined;
   let liveTotalHearts: number | undefined = undefined;
   let isLive = false;
@@ -758,6 +767,7 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
         liveGarden = json.garden;
         livePlants = json.plants || [];
         liveDiaries = json.diaries || [];
+        liveCareLogs = cleanCareLogs(json.care_logs);
         if (json.inventory) liveInventory = json.inventory;
         if (typeof json.total_hearts === 'number') liveTotalHearts = json.total_hearts;
         isLive = true;
@@ -770,11 +780,13 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
   }
 
   // Luôn nạp dữ liệu từ localStorage để không bao giờ làm mất cây của người dùng
+  let hasLocalList = false;
   let localPlants: GardenPlant[] = [];
   let localDiaries: PlantDiaryEntry[] = [];
   let localGarden: UserGarden | null = null;
   try {
     const savedPlants = localStorage.getItem('ytc_garden_plants');
+    hasLocalList = savedPlants !== null;
     if (savedPlants) localPlants = JSON.parse(savedPlants);
     const savedDiaries = localStorage.getItem('ytc_garden_diaries');
     if (savedDiaries) localDiaries = JSON.parse(savedDiaries);
@@ -784,30 +796,21 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
 
   const finalGarden = liveGarden || localGarden || SEED_GARDEN;
 
-  // Hợp nhất danh sách cây: ưu tiên cây từ server + bảo toàn mọi cây đã lưu ở local
-  const plantMap = new Map<string, GardenPlant>();
+  // Hợp nhất danh sách cây: ưu tiên cây từ server + bảo toàn mọi cây đã lưu ở local.
+  // So theo mã chậu, vì một vườn có thể có nhiều chậu cùng loài
+  const liveIds = new Set(livePlants.map((p) => p.id));
+  const seen = new Set<string>();
+  const unsyncedPlants = localPlants
+    .filter((p) => {
+      if (liveIds.has(p.id) || seen.has(p.id) || (isLive && isSamplePlant(p))) return false;
+      seen.add(p.id);
+      return true;
+    })
+    .map((p) => ({ ...p, garden_id: finalGarden.id }));
+  let mergedPlants = isLive ? [...livePlants, ...unsyncedPlants] : unsyncedPlants;
 
-  // 1. Thêm cây từ server
-  livePlants.forEach((p) => {
-    plantMap.set(p.id, p);
-    if (p.plant_id) plantMap.set(p.plant_id, p);
-  });
-
-  // 2. Thêm cây từ localStorage (nếu chưa có trên server)
-  const unsyncedPlants: GardenPlant[] = [];
-  localPlants.forEach((p) => {
-    const key = p.plant_id || p.id;
-    if (!plantMap.has(p.id) && (!p.plant_id || !plantMap.has(p.plant_id))) {
-      p.garden_id = finalGarden.id;
-      plantMap.set(key, p);
-      unsyncedPlants.push(p);
-    }
-  });
-
-  let mergedPlants = Array.from(new Set(plantMap.values()));
-
-  // Nếu cả server và local đều chưa có cây nào và không kết nối server, dùng seed
-  if (mergedPlants.length === 0 && !isLive) {
+  // Chỉ bày cây mẫu ở lần đầu vào trang; khách đã xóa hết cây thì để vườn trống
+  if (!isLive && !hasLocalList) {
     mergedPlants = [...SEED_GARDEN_PLANTS];
   }
 
@@ -824,10 +827,26 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
   const mergedDiaries = isLive && liveDiaries.length > 0 ? [...pendingDiaries, ...liveDiaries] : localDiaries;
   localStorage.setItem('ytc_garden_diaries', JSON.stringify(mergedDiaries));
 
-  if (isLive && (unsyncedPlants.length > 0 || pendingDiaries.length > 0)) {
+  // Sổ vườn: dòng nào máy chủ chưa có và còn chờ gửi thì giữ lại
+  const localLogs = readCareLogs();
+  const liveLogIds = new Set(liveCareLogs.map((l) => l.id));
+  const sampleIds = new Set(SEED_GARDEN_PLANTS.map((p) => p.id));
+  const pendingLogs = isLive
+    ? localLogs.filter((l) => l.pending_sync && !liveLogIds.has(l.id) && !(l.plant_id && sampleIds.has(l.plant_id) && !mergedPlants.some((p) => p.id === l.plant_id)))
+    : [];
+  const mergedLogs = sortCareLogs(isLive ? [...pendingLogs, ...liveCareLogs] : localLogs);
+  writeCareLogs(mergedLogs);
+  // Lần chăm đang chờ gửi vẫn phải tính vào ngày tưới, bón vừa nhận từ máy chủ
+  for (const log of [...pendingLogs].reverse()) {
+    mergedPlants = mergedPlants.map((p) => (p.id === log.plant_id ? applyCareToPlant(p, log.care_type, log.date) : p));
+  }
+  localStorage.setItem('ytc_garden_plants', JSON.stringify(mergedPlants));
+
+  if (isLive && (unsyncedPlants.length > 0 || pendingDiaries.length > 0 || pendingLogs.length > 0)) {
     void pushPendingGardenItems(
-      unsyncedPlants.map((p) => ({ ...p, garden_id: finalGarden.id, user_id: userId })),
-      pendingDiaries
+      unsyncedPlants.map((p) => ({ ...p, user_id: userId })),
+      pendingDiaries,
+      pendingLogs
     );
   }
 
@@ -835,6 +854,7 @@ export async function getGardenData(userId: string = 'usr-local-me'): Promise<{
     garden: finalGarden,
     plants: mergedPlants,
     diaries: mergedDiaries,
+    careLogs: mergedLogs,
     inventory: liveInventory,
     total_hearts: liveTotalHearts,
     isLive,
@@ -883,7 +903,8 @@ let pushInFlight = false;
 /** Gửi lại những cây và nhật ký mới chỉ nằm trên máy này. Cây đi trước vì nhật ký cần chậu đã có trên máy chủ. */
 async function pushPendingGardenItems(
   plants: Array<GardenPlant & { user_id: string }>,
-  diaries: PlantDiaryEntry[]
+  diaries: PlantDiaryEntry[],
+  logs: GardenCareLog[]
 ): Promise<void> {
   if (pushInFlight) return;
   pushInFlight = true;
@@ -908,11 +929,65 @@ async function pushPendingGardenItems(
         });
       }
     }
+    if (newPlantIds.size) {
+      writeCareLogs(readCareLogs().map((l) => (l.plant_id && newPlantIds.has(l.plant_id) ? { ...l, plant_id: newPlantIds.get(l.plant_id)! } : l)));
+    }
+    // Ghi từ cũ đến mới để ngày trước đó của mỗi lần chăm được tính đúng
+    const queue = [...logs].reverse().map((l) => ({ ...l, plant_id: (l.plant_id && newPlantIds.get(l.plant_id)) || l.plant_id }));
+    for (let i = 0; i < queue.length; i += 100) {
+      await sendCareLogs(queue.slice(i, i + 100));
+    }
+    if (newPlantIds.size) window.dispatchEvent(new CustomEvent('ytc_garden_updated'));
   } catch {
     // Phiên đăng nhập vừa hết: giữ nguyên trên máy, lần sau gửi lại
   } finally {
     pushInFlight = false;
   }
+}
+
+const CARE_LOGS_KEY = 'ytc_garden_care_logs_v1';
+
+export function readCareLogs(): GardenCareLog[] {
+  try {
+    return cleanCareLogs(JSON.parse(localStorage.getItem(CARE_LOGS_KEY) || '[]'));
+  } catch {
+    return [];
+  }
+}
+
+export function writeCareLogs(logs: GardenCareLog[]): void {
+  try {
+    localStorage.setItem(CARE_LOGS_KEY, JSON.stringify(logs));
+  } catch (err) {
+    console.warn('Unable to save garden care logs:', err);
+  }
+}
+
+/** Gửi sổ vườn lên máy chủ. Dòng máy chủ đã nhận, hoặc không bao giờ nhận được, thì thôi đánh dấu chờ gửi */
+async function sendCareLogs(logs: GardenCareLog[]): Promise<boolean> {
+  const res = (await gardenPost('log_care', {
+    logs: logs.map(({ pending_sync: _pending, created_at: _created, prev_date: _prev, ...log }) => log)
+  })) as GardenApiResult & { results?: { id: string; ok: boolean; code?: string }[] };
+  if (!res.success || !Array.isArray(res.results)) return false;
+  // Chậu còn trên máy nhưng chưa lên được máy chủ: giữ dòng sổ để gửi lại sau chậu
+  const localPlantIds = new Set((JSON.parse(localStorage.getItem('ytc_garden_plants') || '[]') as GardenPlant[]).map((p) => p.id));
+  const waiting = new Set(logs.filter((l) => l.plant_id && localPlantIds.has(l.plant_id)).map((l) => l.id));
+  const settled = new Set(res.results.filter((r) => r.ok || r.code !== 'plant_not_owned' || !waiting.has(r.id)).map((r) => r.id));
+  writeCareLogs(readCareLogs().map((l) => (settled.has(l.id) ? { ...l, pending_sync: undefined } : l)));
+  return res.results.every((r) => r.ok);
+}
+
+/** Lưu các dòng sổ vườn mới. Khách và lúc mất mạng: dữ liệu ở lại trên máy, tự gửi khi mở lại vườn */
+export async function saveCareLogs(logs: GardenCareLog[]): Promise<void> {
+  try {
+    if (!(await sendCareLogs(logs))) notifySavedOnDeviceOnly();
+  } catch {
+    // Khách: lưu trên máy là đủ
+  }
+}
+
+export async function deleteCareLogEntry(id: string): Promise<{ success: boolean; message?: string }> {
+  return deleteGardenItem('delete_care_log', { id }, 'care_log_not_found');
 }
 
 function notifySavedOnDeviceOnly(): void {
@@ -949,7 +1024,7 @@ export async function addGardenPlant(
     id: plant.id || `gp-${Date.now()}`,
     garden_id: plant.garden_id || 'gdn-default-01',
     custom_name: plant.custom_name || 'Cây Trồng Mới',
-    planted_date: plant.planted_date || new Date().toISOString().split('T')[0],
+    planted_date: plant.planted_date || dayKey(),
     pot_type: plant.pot_type || 'Chậu nhựa 35cm',
     current_status: plant.current_status || 'healthy',
     cover_image_url: plant.cover_image_url || '/logo.jpg',
@@ -977,7 +1052,7 @@ export async function addPlantDiaryEntry(diary: Partial<PlantDiaryEntry>): Promi
     id: diary.id || `dir-${Date.now()}`,
     garden_plant_id: diary.garden_plant_id || 'gp-01',
     user_id: diary.user_id || 'usr-local-me',
-    entry_date: diary.entry_date || new Date().toISOString().split('T')[0],
+    entry_date: diary.entry_date || dayKey(),
     stage: diary.stage || 'Đang sinh trưởng',
     note: diary.note || 'Cây phát triển tốt',
     image_url: diary.image_url || '/logo.jpg',
@@ -996,18 +1071,6 @@ export async function addPlantDiaryEntry(diary: Partial<PlantDiaryEntry>): Promi
   } catch {
     return { success: true, data: localDiary };
   }
-}
-
-/**
- * Ghi nhận hành động chăm sóc (tưới nước, bón phân)
- */
-export async function logCareAction(
-  plantId: string,
-  careType: 'water' | 'fertilize' | 'prune',
-  date: string = new Date().toISOString().split('T')[0],
-  note?: string
-): Promise<{ success: boolean; message?: string }> {
-  return gardenGameAction('care_action', { plant_id: plantId, care_type: careType, date, note });
 }
 
 async function deleteGardenItem(
@@ -1150,14 +1213,14 @@ export function savePlantToMyGarden(plant: Plant): {
       plant_id: plant.id,
       custom_name: plant.common_name,
       species_name: plant.scientific_name,
-      planted_date: new Date().toISOString().split('T')[0],
+      planted_date: dayKey(),
       pot_type: plant.botanical_details?.pot_size || 'Chậu ban công 35cm',
       current_status: 'healthy',
       cover_image_url: plant.image_url,
       watering_interval_days: plant.watering === 'daily' ? 1 : 2,
       fertilizing_interval_days: 14,
-      last_watered_at: new Date().toISOString().split('T')[0],
-      last_fertilized_at: new Date().toISOString().split('T')[0],
+      last_watered_at: dayKey(),
+      last_fertilized_at: dayKey(),
       notes: plant.quick_answer || (plant.description ? plant.description.slice(0, 160) : undefined),
       created_at: new Date().toISOString(),
     };

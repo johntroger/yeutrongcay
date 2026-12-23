@@ -1,9 +1,13 @@
 export * from './types.ts';
 export { GardenHeader } from './GardenHeader.tsx';
 export { GardenPlantsTab } from './GardenPlantsTab.tsx';
-export { GardenAnalyticsTab } from './GardenAnalyticsTab.tsx';
+export { GardenTodayTab, type WeatherState } from './GardenTodayTab.tsx';
+export { GardenLedgerTab } from './GardenLedgerTab.tsx';
+export { GardenPlayTab } from './GardenPlayTab.tsx';
+export { PlantProfileModal } from './PlantProfileModal.tsx';
+export { CareLogModal, type CareLogDraft } from './CareLogModal.tsx';
 export { PlantFormModal } from './PlantFormModal.tsx';
-export { EditGardenProfileModal } from './EditGardenProfileModal.tsx';
+export { EditGardenProfileModal, type GardenProfileForm } from './EditGardenProfileModal.tsx';
 export { AddDiaryModal } from './AddDiaryModal.tsx';
 export { BeforeAfterCompareModal } from './BeforeAfterCompareModal.tsx';
 export { ConfirmActionModal } from './ConfirmActionModal.tsx';
