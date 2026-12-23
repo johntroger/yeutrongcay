@@ -28,8 +28,7 @@ dist-ssr
 .env.*
 !.env.example
 api/config.php
-storage/*.jsonl
-storage/firebase/
+storage/
 
 # Generated at build for search engine crawlers
 api/bot_content/
