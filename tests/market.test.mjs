@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import * as content from '../src/data/marketContent.ts';
+import * as inputs from '../src/data/marketInputs.ts';
+import { blendCost, compareQuote, isWorldData, monthsBack, worldPoints } from '../src/engines/market/worldEngine.ts';
 import { isMarketData, niceTicks, pointsOf, riskLevel, summarize, trendOf } from '../src/engines/market/priceEngine.ts';
 
 const root = new URL('../', import.meta.url);
@@ -41,14 +43,47 @@ test('Price engine: changes, unchanged run, trend, ticks and risk level', () => 
   assert.equal(content.RISK_QUESTIONS.length, 7);
 });
 
+test('World price seed: 60 straight months, every shown series present', () => {
+  const world = JSON.parse(read('public/market/world-seed.json'));
+  assert.ok(isWorldData(world));
+  assert.equal(world.months.length, 60);
+  world.months.forEach((m, i) => {
+    const [y, mm] = world.months[0].split('-').map(Number);
+    assert.equal(m, new Date(Date.UTC(y, mm - 1 + i, 1)).toISOString().slice(0, 7));
+  });
+  for (const { key, unit } of [...inputs.WORLD_CROPS, ...inputs.WORLD_FERTILIZERS]) {
+    const pts = worldPoints(world, key);
+    assert.ok(pts.length > 48, key);
+    for (const p of pts) assert.ok(unit === 'kg' ? p.mid > 0.1 && p.mid < 50 : p.mid > 50 && p.mid < 3000, `${key} ${p.date}`);
+    assert.ok(monthsBack(pts, 12), key);
+  }
+});
+
+test('World engine: month steps, gaps, dealer comparison and NPK value', () => {
+  const months = ['2025-11', '2025-12', '2026-01', '2026-02'];
+  const pts = worldPoints({ updated: '', months, series: { a: [100, null, 120, 90] } }, 'a');
+  assert.equal(pts.length, 3);
+  assert.equal(monthsBack(pts, 1).diff, -30);
+  assert.equal(monthsBack(pts, 2), null);
+  assert.equal(monthsBack(pts, 3).from.date, '2025-11-01');
+  assert.equal(monthsBack([], 1), null);
+  assert.deepEqual([720, 675, 600, 500].map((q) => compareQuote(q * 1000, 50, 675_000).verdict), ['normal', 'normal', 'low', 'too-low']);
+  assert.equal(compareQuote(337_500, 25, 675_000).pct, 0);
+  assert.equal(compareQuote(800_000, 50, 675_000).verdict, 'high');
+  const b = blendCost([16, 16, 8], 50, { urea: 13_500, dap: 22_000, kcl: 11_200 });
+  assert.ok(Math.abs(b.dap * 0.46 - 8) < 1e-9 && Math.abs(b.urea * 0.46 + b.dap * 0.18 - 8) < 1e-9 && Math.abs(b.kcl * 0.6 - 4) < 1e-9);
+  assert.ok(b.cost > 590_000 && b.cost < 610_000);
+  assert.equal(blendCost([0, 46, 0], 50, { urea: 1, dap: 1, kcl: 1 }).urea, 0);
+});
+
 test('Market pages are wired for crawlers', () => {
-  for (const p of ['|thi-truong|', '|thi-truong/canh-bao-du-cung|']) assert.ok(read('public/.htaccess').includes(p));
+  for (const p of Object.values(content.MARKET_PATHS)) assert.ok(read('public/.htaccess').includes(`|${p.slice(1)}|`), p);
   for (const p of Object.values(content.MARKET_PATHS)) {
     assert.ok(read('api/sitemap.php').includes(`'${p}'`));
     assert.ok(read('src/App.tsx').includes(`path="${p}"`));
   }
   const og = read('api/og_render.php');
-  for (const seo of [content.PRICES_SEO, content.OVERSUPPLY_SEO])
+  for (const seo of [content.PRICES_SEO, content.OVERSUPPLY_SEO, inputs.WORLD_SEO, inputs.FERTILIZER_SEO])
     for (const v of [...Object.values(seo.title), ...Object.values(seo.description)]) assert.ok(og.includes(`'${v}'`), v);
 });
 
@@ -63,7 +98,7 @@ test('Market copy: EN and ZH are clean, sources are https', () => {
       assert.ok(n.zh && !VN.test(n.en) && !CJK.test(n.en) && !VN.test(n.zh) && !CJK.test(n.vi), JSON.stringify(n));
     } else Object.values(n).forEach(walk);
   };
-  walk({ ...content });
+  walk({ ...content, ...inputs });
   assert.ok(seen > 60);
   for (const c of content.OVERSUPPLY_CASES) for (const s of c.sources) assert.match(content.NEWS_SOURCES[s].url, /^https:\/\//);
 });

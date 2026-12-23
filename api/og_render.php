@@ -146,13 +146,23 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     [$pageTitle, $cleanDesc] = $calendarSeo[$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/lich-nong-vu";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
-} elseif ($route === 'thi-truong' || $route === 'thi-truong/canh-bao-du-cung') {
-    // Giữ khớp với PRICES_SEO và OVERSUPPLY_SEO trong src/data/marketContent.ts
+} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung'], true)) {
+    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts và src/data/marketInputs.ts
     $marketSeo = [
         'thi-truong' => [
             'vi' => ['Giá Nông Sản Hôm Nay: Cà Phê, Hồ Tiêu, Sầu Riêng | Yêu Trồng Cây', 'Xem giá cà phê, hồ tiêu, sầu riêng theo từng vùng, mức tăng giảm so với bản tin trước và một tháng trước, kèm nguồn Sở Công Thương Đắk Lắk cho từng ngày.'],
             'en' => ['Vietnam Farm Prices Today: Coffee, Pepper, Durian | Yeu Trong Cay', 'Coffee, black pepper and durian prices by region in Vietnam, with changes since the last bulletin and the last month, each linked to its official source.'],
             'zh' => ['越南今日农产品价格：咖啡、胡椒、榴莲 | YeuTrongCay', '按产区查看越南咖啡、胡椒和榴莲价格，以及与上期公告和一个月前相比的涨跌，每个日期均附官方来源链接。'],
+        ],
+        'thi-truong/gia-the-gioi' => [
+            'vi' => ['Giá Nông Sản Thế Giới: Cà Phê, Gạo, Cao Su, Ca Cao | Yêu Trồng Cây', 'Giá thế giới theo tháng của cà phê, gạo, cao su, ca cao, ngô, đậu tương và đường trong 5 năm, lấy từ Ngân hàng Thế giới, kèm cách đọc cho nhà vườn.'],
+            'en' => ['World Crop Prices: Coffee, Rice, Rubber, Cocoa | Yeu Trong Cay', 'Five years of monthly world prices for coffee, rice, rubber, cocoa, maize, soybeans and sugar from the World Bank, with notes on how growers can use them.'],
+            'zh' => ['国际农产品价格：咖啡、大米、橡胶、可可 | YeuTrongCay', '世界银行发布的咖啡、大米、橡胶、可可、玉米、大豆和食糖近五年月度国际价格，并说明种植者如何参考。'],
+        ],
+        'thi-truong/gia-phan-bon' => [
+            'vi' => ['Giá Phân Bón: Urê, DAP, Kali và Cách So Giá Đại Lý | Yêu Trồng Cây', 'Nhập giá đại lý báo để biết đắt hay rẻ so với mức tham khảo, tính một bao NPK đáng giá bao nhiêu và xem giá urê, DAP, kali thế giới 5 năm qua.'],
+            'en' => ['Fertilizer Prices in Vietnam: Urea, DAP, Potash | Yeu Trong Cay', 'Check a dealer quote against dated reference prices in Vietnam, work out what a bag of NPK is worth, and follow five years of world urea, DAP and potash prices.'],
+            'zh' => ['越南化肥价格：尿素、磷酸二铵、钾肥 | YeuTrongCay', '将经销商报价与注明日期的参考价对比，估算一袋NPK的价值，并查看近五年尿素、磷酸二铵和钾肥的国际价格。'],
         ],
         'thi-truong/canh-bao-du-cung' => [
             'vi' => ['Cảnh Báo Dư Cung Nông Sản: Cây Nào Dễ Mất Giá? | Yêu Trồng Cây', 'Sầu riêng, mít, cam sành, dưa hấu, ớt, dứa từng rớt giá trong năm 2026 vì sao. Trả lời 7 câu hỏi để tự kiểm tra rủi ro trước khi xuống giống.'],

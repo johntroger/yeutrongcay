@@ -2,13 +2,14 @@ import React, { useEffect, useRef, useState } from 'react';
 import { niceTicks, type PricePoint } from '../../engines/market/priceEngine.ts';
 import { tx } from '../../utils/localeUtils.ts';
 import { FOCUS } from '../calendar/shared.tsx';
-import { day, num, perKg, range } from './shared.tsx';
+import { DAILY_VND, type PriceFormat } from './shared.tsx';
 
 const H = 300;
 const M = { top: 16, right: 16, bottom: 32, left: 64 };
 
 /** Một đường giá theo thời gian. Bản tin ghi khoảng giá thì có thêm dải thấp nhất đến cao nhất */
-export const PriceChart: React.FC<{ points: PricePoint[]; label: string }> = ({ points, label }) => {
+export const PriceChart: React.FC<{ points: PricePoint[]; label: string; format?: PriceFormat }> = ({ points, label, format = DAILY_VND }) => {
+  const { day, num, range, unit } = format;
   const box = useRef<HTMLDivElement>(null);
   const [w, setW] = useState(720);
   const [active, setActive] = useState<number | null>(null);
@@ -97,7 +98,7 @@ export const PriceChart: React.FC<{ points: PricePoint[]; label: string }> = ({ 
           style={px < w / 2 ? { left: px + 12 } : { right: w - px + 12 }}
         >
           <div className="text-base font-bold tabular-nums">
-            {range(p)} <span className="text-xs font-normal">{perKg()}</span>
+            {range(p)} <span className="text-xs font-normal">{unit()}</span>
           </div>
           <div className="text-xs">{day(p.date, true)}</div>
         </div>

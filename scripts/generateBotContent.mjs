@@ -183,6 +183,60 @@ function marketPriceBody(m, s, prefix) {
   );
 }
 
+/** Bảng giá thế giới của tháng mới nhất có trong mã nguồn */
+function worldTable(m, items, s) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  const last = m.world.months.length - 1;
+  if (last < 0) return '';
+  const month = m.world.months[last].split('-').reverse().join('/');
+  const num = (n) => n.toLocaleString(vi ? 'vi-VN' : 'en-US', { maximumFractionDigits: 2 });
+  return section(
+    vi ? `Giá thế giới trung bình tháng ${month}` : `World average prices, ${m.world.months[last]}`,
+    table(
+      {
+        [`headers${s}`]: vi ? ['Mặt hàng', 'Loại', 'Giá', 'Đơn vị'] : ['Commodity', 'Specification', 'Price', 'Unit'],
+        [`rows${s}`]: items.filter((x) => m.world.series[x.key]?.[last]).map((x) => [x.name[lang], x.spec[lang], num(m.world.series[x.key][last]), m.WORLD_UNITS[x.unit][lang]]),
+      },
+      s,
+    ),
+  );
+}
+
+const marketFaqs = (list, s) => section(LABELS[s].faq, faqs(list.map((f) => ({ question: f.q[s.toLowerCase()], answer: f.a[s.toLowerCase()] }))));
+
+function worldBody(m, s, prefix) {
+  const lang = s.toLowerCase();
+  return join(
+    worldTable(m, m.WORLD_CROPS, s),
+    marketFaqs(m.WORLD_FAQS, s),
+    section(LABELS[s].refs, references([{ title: m.WORLD_SOURCE.name[lang], source: m.world.updated, url: m.WORLD_SOURCE.url }])),
+    linkList(['prices', 'fertilizer'].map((k) => [m.MARKET_PATHS[k].slice(1), m.MARKET_TABS[k][lang]]), prefix),
+  );
+}
+
+function fertilizerBody(m, s, prefix) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  const num = (n) => n.toLocaleString(vi ? 'vi-VN' : 'en-US');
+  return join(
+    section(
+      vi ? `Giá phân bón tham khảo trong nước ngày ${m.FERTILIZER_REF_DATE.split('-').reverse().join('/')}` : `Reference fertilizer prices in Vietnam, ${m.FERTILIZER_REF_DATE}`,
+      table(
+        {
+          [`headers${s}`]: vi ? ['Loại phân', 'Giá (đồng/bao 50 kg)'] : ['Fertilizer', 'Price (VND per 50 kg bag)'],
+          [`rows${s}`]: m.FERTILIZER_REFS.map((r) => [r.name[lang], [...new Set([r.lo, r.hi])].map(num).join(' - ')]),
+        },
+        s,
+      ),
+    ),
+    worldTable(m, m.WORLD_FERTILIZERS, s),
+    marketFaqs(m.FERTILIZER_FAQS, s),
+    section(LABELS[s].refs, references([m.FERTILIZER_REF_SOURCE, m.WORLD_SOURCE].map((r) => ({ title: r.name[lang], url: r.url })))),
+    linkList(['world', 'prices'].map((k) => [m.MARKET_PATHS[k].slice(1), m.MARKET_TABS[k][lang]]), prefix),
+  );
+}
+
 function oversupplyBody(m, s, prefix) {
   const lang = s.toLowerCase();
   const vi = s === 'Vi';
@@ -245,6 +299,8 @@ export async function generateBotContent(data) {
     );
   }
   add('thi-truong', (s, prefix) => marketPriceBody(market, s, prefix));
+  add('thi-truong/gia-the-gioi', (s, prefix) => worldBody(market, s, prefix));
+  add('thi-truong/gia-phan-bon', (s, prefix) => fertilizerBody(market, s, prefix));
   add('thi-truong/canh-bao-du-cung', (s, prefix) => oversupplyBody(market, s, prefix));
   add('lich-nong-vu', (s) => calendarBody(cropCalendar, s));
   add('kiem-tien-tu-vuon', (s, prefix) => linkList(monetizationCategories.map((c) => [c.slug, c[`title${s}`]]), prefix));

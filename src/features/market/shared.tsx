@@ -1,11 +1,13 @@
-import React from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUp, ChevronRight, Home, Minus } from 'lucide-react';
 import { BULLETIN_BASE, MARKET_PATHS, MARKET_TABS, PRICE_SOURCE } from '../../data/marketContent.ts';
 import type { MarketData, PriceChange, PricePoint } from '../../engines/market/priceEngine.ts';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import { tx, withLocalePrefix } from '../../utils/localeUtils.ts';
-import { FOCUS, L, MUTED, formatDate, fromInputDate } from '../calendar/shared.tsx';
+import { CARD, FOCUS, L, MUTED, Section, formatDate, fromInputDate } from '../calendar/shared.tsx';
+import type { L10n } from '../../data/cropCalendar.ts';
+import { useSEO } from '../../utils/useSEO.ts';
 
 export const day = (iso: string, withYear = false): string => {
   const d = fromInputDate(iso);
@@ -16,6 +18,15 @@ export const day = (iso: string, withYear = false): string => {
 export const num = (n: number): string => Math.round(n).toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }));
 export const range = (p: Pick<PricePoint, 'lo' | 'hi'>): string => (p.lo === p.hi ? num(p.lo) : `${num(p.lo)} - ${num(p.hi)}`);
 export const perKg = (): string => tx({ vi: 'đ/kg', en: 'VND/kg', zh: '越南盾/公斤' });
+
+export interface PriceFormat {
+  day: (iso: string, withYear?: boolean) => string;
+  num: (n: number) => string;
+  range: (p: Pick<PricePoint, 'lo' | 'hi'>) => string;
+  unit: () => string;
+}
+export const DAILY_VND: PriceFormat = { day, num, range, unit: perKg };
+
 const pct = (n: number): string => Math.abs(n).toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }), { maximumFractionDigits: 1 });
 
 /** Tăng, giảm hay đứng giá: luôn có biểu tượng và dấu, không chỉ dựa vào màu */
@@ -57,7 +68,15 @@ export const SourceNote: React.FC<{ point: PricePoint }> = ({ point }) => (
 
 type PageKey = keyof typeof MARKET_PATHS;
 
-export const MarketHeader: React.FC<{ page: PageKey; title: string; intro: string }> = ({ page, title, intro }) => (
+export const MarketHeader: React.FC<{ page: PageKey; title: string; intro: string }> = ({ page, title, intro }) => {
+  const tabs = useRef<HTMLElement>(null);
+  // Màn hình hẹp: kéo tab đang mở vào giữa, không cuộn cả trang
+  useEffect(() => {
+    const nav = tabs.current;
+    const on = nav?.querySelector<HTMLElement>('[aria-current]');
+    if (nav && on) nav.scrollLeft = on.offsetLeft - nav.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2;
+  }, [page]);
+  return (
   <div className="space-y-6">
     <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-sm text-gray-600 dark:text-gray-400">
       <Link to="/" className="flex items-center gap-1 hover:text-forest-950 dark:hover:text-cream-100">
@@ -75,7 +94,7 @@ export const MarketHeader: React.FC<{ page: PageKey; title: string; intro: strin
       <h1 className="text-balance font-serif text-3xl font-bold text-forest-950 dark:text-cream-50 sm:text-5xl">{title}</h1>
       <p className={`text-base leading-relaxed sm:text-lg ${MUTED}`}>{intro}</p>
     </div>
-    <nav aria-label={tx({ vi: 'Các trang thị trường', en: 'Market pages', zh: '市场页面' })} className="flex gap-6 overflow-x-auto border-b border-forest-900/15 dark:border-white/15">
+    <nav ref={tabs} aria-label={tx({ vi: 'Các trang thị trường', en: 'Market pages', zh: '市场页面' })} className="flex gap-6 overflow-x-auto border-b border-forest-900/15 dark:border-white/15">
       {(Object.keys(MARKET_PATHS) as PageKey[]).map((k) => (
         <Link
           key={k}
@@ -92,7 +111,8 @@ export const MarketHeader: React.FC<{ page: PageKey; title: string; intro: strin
       ))}
     </nav>
   </div>
-);
+  );
+};
 
 export const LoadState: React.FC<{ failed: boolean; retry: () => void }> = ({ failed, retry }) => (
   <div className="flex min-h-[420px] flex-col items-center justify-center gap-4 text-center" role="status">
@@ -131,3 +151,39 @@ export function useMarketSchemas(page: PageKey, title: string, description: stri
       : []),
   ];
 }
+
+/** Khung chung: SEO, đầu trang có tab, nội dung và câu hỏi thường gặp */
+export const MarketPage: React.FC<{
+  page: PageKey;
+  seo: { title: L10n; description: L10n };
+  title: string;
+  intro: string;
+  faqs: { q: L10n; a: L10n }[];
+  children: React.ReactNode;
+}> = ({ page, seo, title, intro, faqs, children }) => {
+  const seoTitle = L(seo.title);
+  const description = L(seo.description);
+  // Chuỗi JSON giữ nguyên thì không đổi tham chiếu, tránh ghi lại thẻ SEO mỗi lần vẽ
+  const key = JSON.stringify(useMarketSchemas(page, seoTitle, description, faqs.map((f) => ({ q: L(f.q), a: L(f.a) }))));
+  const jsonLdSchemas = useMemo(() => JSON.parse(key), [key]);
+  useSEO({ title: seoTitle, description, jsonLdSchemas });
+
+  return (
+    <div className="min-h-screen bg-cream-100 transition-colors dark:bg-charcoal-900">
+      <div className="mx-auto w-full max-w-[1280px] space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8">
+        <MarketHeader page={page} title={title} intro={intro} />
+        {children}
+        <Section id="hoi-dap" title={tx({ vi: 'Câu hỏi thường gặp', en: 'Frequently asked questions', zh: '常见问题' })}>
+          <div className={`${CARD} divide-y divide-forest-100 px-5 dark:divide-white/10 sm:px-7`}>
+            {faqs.map((f) => (
+              <details key={f.q.en}>
+                <summary className={`cursor-pointer py-4 text-base font-bold text-forest-950 dark:text-cream-50 ${FOCUS}`}>{L(f.q)}</summary>
+                <p className="max-w-3xl pb-5 text-base leading-relaxed text-gray-700 dark:text-gray-300">{L(f.a)}</p>
+              </details>
+            ))}
+          </div>
+        </Section>
+      </div>
+    </div>
+  );
+};
