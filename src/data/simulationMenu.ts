@@ -8,9 +8,11 @@ export const SIM_PATHS = {
   breakeven: '/mo-phong',
   supply: '/mo-phong/cung-cau-gia',
   weather: '/mo-phong/thoi-tiet-nang-suat',
+  insurance: '/mo-phong/bao-hiem-nong-nghiep',
 } as const;
 export const SIM_TABS: Record<keyof typeof SIM_PATHS, L10n> = {
   breakeven: t('Chi phí và hòa vốn', 'Costs and break-even', '成本与保本'),
   supply: t('Cung cầu và giá', 'Supply, demand and price', '供需与价格'),
   weather: t('Thời tiết và năng suất', 'Weather and yield', '天气与产量'),
+  insurance: t('Bảo hiểm nông nghiệp', 'Crop insurance', '农业保险'),
 };

@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import * as content from '../src/data/breakEvenContent.ts';
 import * as supply from '../src/data/supplyDemandContent.ts';
 import * as weather from '../src/data/weatherYieldContent.ts';
+import * as insurance from '../src/data/insuranceContent.ts';
+import { SUPPORT_STEPS, netPremium, paidYearsNeeded, payoutOf, tenYearBalance } from '../src/engines/simulation/insurance.ts';
 import { averageProfit, priceRiseToCover } from '../src/engines/simulation/weather.ts';
 import { SENSITIVITY, futurePrice, supplyLimitPct } from '../src/engines/simulation/supplyDemand.ts';
 import { averageSummary, breakEven, profitAt, toneOf } from '../src/engines/simulation/breakEven.ts';
@@ -72,6 +74,23 @@ test('Weather: price rise to cover a loss and long-run average profit', () => {
   assert.equal(weather.WEATHER_PRESETS.find((p) => p.id === 'rice').lossPct, (6 - 3) * 12);
 });
 
+test('Insurance: premium after support, payout and years needed to recover it', () => {
+  assert.equal(netPremium(600_000, 50), 300_000);
+  assert.ok(Math.abs(netPremium(600_000, 95) - 30_000) < 1e-6);
+  assert.equal(payoutOf(8_000_000, 25), 2_000_000);
+  assert.equal(tenYearBalance(600_000, 8_000_000, 1), 2_000_000);
+  assert.equal(paidYearsNeeded(600_000, 8_000_000), 1);
+  assert.equal(paidYearsNeeded(600_000, 2_000_000), 3);
+  assert.equal(paidYearsNeeded(600_000, 0), null);
+  assert.equal(paidYearsNeeded(600_000, 500_000), null);
+  // Số năm báo ra phải đúng là năm đầu tiên không còn âm
+  const n = paidYearsNeeded(700_000, 1_900_000);
+  assert.ok(tenYearBalance(700_000, 1_900_000, n) >= 0 && tenYearBalance(700_000, 1_900_000, n - 1) < 0);
+  for (const p of insurance.INSURANCE_PRESETS) assert.ok(content.PRESETS.some((x) => x.id === p.id) && (p.premium === 0) === (p.sources.length === 0) && (p.premium === 0) === (p.sum === 0));
+  assert.equal(insurance.INSURANCE_PRESETS.find((p) => p.id === 'rice').sum, 16_000_000 / 2);
+  for (const l of insurance.SUPPORT_LEVELS) assert.ok(SUPPORT_STEPS.includes(l.pct));
+});
+
 test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => {
   const og = read('api/og_render.php');
   for (const p of Object.values(content.SIM_PATHS)) {
@@ -79,7 +98,7 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
     assert.ok(read('api/sitemap.php').includes(`'${p}'`));
     assert.ok(read('src/App.tsx').includes(`path="${p}"`));
   }
-  for (const v of [content.BREAKEVEN_SEO, supply.SUPPLY_SEO, weather.WEATHER_SEO].flatMap((s) => [...Object.values(s.title), ...Object.values(s.description)])) assert.ok(og.includes(`'${v}'`), v);
+  for (const v of [content.BREAKEVEN_SEO, supply.SUPPLY_SEO, weather.WEATHER_SEO, insurance.INSURANCE_SEO].flatMap((s) => [...Object.values(s.title), ...Object.values(s.description)])) assert.ok(og.includes(`'${v}'`), v);
   const VN = /[\u00C0-\u00C3\u00C8-\u00CA\u00CC\u00CD\u00D2-\u00D5\u00D9\u00DA\u00DD\u00E0-\u00E3\u00E8-\u00EA\u00EC\u00ED\u00F2-\u00F5\u00F9\u00FA\u00FD\u0102\u0103\u0110\u0111\u0128\u0129\u0168\u0169\u01A0\u01A1\u01AF\u01B0\u1EA0-\u1EF9]/;
   const CJK = /[\u4e00-\u9fff]/;
   let seen = 0;
@@ -90,6 +109,6 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
       assert.ok(n.zh && !VN.test(n.en) && !CJK.test(n.en) && !VN.test(n.zh) && !CJK.test(n.vi), JSON.stringify(n));
     } else Object.values(n).forEach(walk);
   };
-  walk({ ...content, ...supply, ...weather });
+  walk({ ...content, ...supply, ...weather, ...insurance });
   assert.ok(seen > 40);
 });

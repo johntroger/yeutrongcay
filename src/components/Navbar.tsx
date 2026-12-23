@@ -4,6 +4,7 @@ import {
   Calculator,
   Scale,
   CloudSun,
+  Umbrella,
   LineChart,
   Package,
   TriangleAlert,
@@ -482,6 +483,12 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: CloudSun,
       label: SIM_TABS.weather,
       desc: { vi: 'Hạn, mặn, nắng nóng làm mất bao nhiêu tiền', en: 'What drought, salt and heat could cost you', zh: '干旱、咸潮、高温会损失多少' },
+    },
+    {
+      to: SIM_PATHS.insurance,
+      icon: Umbrella,
+      label: SIM_TABS.insurance,
+      desc: { vi: 'Đóng phí thì năm mất mùa nhận lại bao nhiêu', en: 'What a premium gives back in a bad year', zh: '交了保费，歉收年能拿回多少' },
     },
   ];
   const navLinkClass = (active: boolean) =>

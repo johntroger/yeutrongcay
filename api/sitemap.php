@@ -170,6 +170,12 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/mo-phong/bao-hiem-nong-nghiep',
+        'changefreq' => 'weekly',
+        'priority'   => '0.8',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/vuon-cua-toi',
         'changefreq' => 'weekly',
         'priority'   => '0.7',

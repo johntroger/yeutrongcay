@@ -146,8 +146,8 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     [$pageTitle, $cleanDesc] = $calendarSeo[$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/lich-nong-vu";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
-} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung', 'mo-phong', 'mo-phong/cung-cau-gia', 'mo-phong/thoi-tiet-nang-suat'], true)) {
-    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts , src/data/marketInputs.ts, src/data/breakEvenContent.ts, src/data/supplyDemandContent.ts và src/data/weatherYieldContent.ts
+} elseif (in_array($route, ['thi-truong', 'thi-truong/gia-the-gioi', 'thi-truong/gia-phan-bon', 'thi-truong/canh-bao-du-cung', 'mo-phong', 'mo-phong/cung-cau-gia', 'mo-phong/thoi-tiet-nang-suat', 'mo-phong/bao-hiem-nong-nghiep'], true)) {
+    // Giữ khớp với các hằng *_SEO trong src/data/marketContent.ts , src/data/marketInputs.ts, src/data/breakEvenContent.ts, src/data/supplyDemandContent.ts, src/data/weatherYieldContent.ts và src/data/insuranceContent.ts
     $marketSeo = [
         'thi-truong' => [
             'vi' => ['Giá Nông Sản Hôm Nay: Cà Phê, Hồ Tiêu, Sầu Riêng | Yêu Trồng Cây', 'Xem giá cà phê, hồ tiêu, sầu riêng theo từng vùng, mức tăng giảm so với bản tin trước và một tháng trước, kèm nguồn Sở Công Thương Đắk Lắk cho từng ngày.'],
@@ -183,6 +183,11 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
             'vi' => ['Mô Phỏng Thời Tiết và Năng Suất Cây Trồng | Yêu Trồng Cây', 'Hạn, mặn, nắng nóng làm mất bao nhiêu sản lượng thì vụ này lỗ? Thử với cà phê, hồ tiêu, sầu riêng, lúa, kèm nhận định mùa khô 2026-2027.'],
             'en' => ['Weather and Crop Yield Simulator for Vietnam | Yeu Trong Cay', 'How much harvest can you lose to drought, salinity or heat before the season makes a loss? Try coffee, pepper, durian or rice, with the 2026-2027 dry season outlook.'],
             'zh' => ['天气与作物产量模拟 | YeuTrongCay', '干旱、咸潮、高温造成多少减产，这一季就会亏损？可用咖啡、胡椒、榴莲和水稻测试，并附2026-2027年旱季展望。'],
+        ],
+        'mo-phong/bao-hiem-nong-nghiep' => [
+            'vi' => ['Có Nên Mua Bảo Hiểm Nông Nghiệp? Tính Thử | Yêu Trồng Cây', 'Nhập phí, số tiền bảo hiểm và mức hỗ trợ để biết năm mất mùa nhận lại bao nhiêu và mấy năm thì đủ phí. Có mức hỗ trợ mới tới 95% từ 20/10/2026.'],
+            'en' => ['Is Crop Insurance Worth It in Vietnam? Simulator | Yeu Trong Cay', 'Enter the premium, sum insured and state support to see what you get back in a bad year and when the premium pays off. Includes the new support of up to 95%.'],
+            'zh' => ['越南农业保险值不值得买？模拟测算 | YeuTrongCay', '输入保费、保额和补贴比例，即可看出歉收年能拿回多少、几年能回本。含2026年10月20日起最高95%的保费补贴。'],
         ],
     ];
     [$pageTitle, $cleanDesc] = $marketSeo[$route][$lang];

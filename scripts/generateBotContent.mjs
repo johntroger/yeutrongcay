@@ -249,7 +249,7 @@ function breakEvenBody(b, m, s, prefix) {
     section(T[0], join(table({ [`headers${s}`]: T[1], [`rows${s}`]: b.PRESETS.map((c) => [`${c.name[lang]} (${c.sold[lang]})`, num(c.cost), num(c.kg), num(c.cost / c.kg)]) }, s), list(b.PRESETS.map((c) => `${c.name[lang]}: ${c.note[lang]}`)))),
     marketFaqs(b.BREAKEVEN_FAQS, s),
     section(LABELS[s].refs, references(b.PRESETS.flatMap((c) => c.sources).map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['thi-truong', m.MARKET_TABS.prices[lang]]], prefix),
+    linkList([['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]], ['thi-truong', m.MARKET_TABS.prices[lang]]], prefix),
   );
 }
 
@@ -268,7 +268,7 @@ function supplyBody(b, s, prefix) {
     section(T[2], table({ [`headers${s}`]: T[3], [`rows${s}`]: b.PEPPER_STORY.map((r) => [`${r.when[lang]}: ${r.what[lang]}`, num(r.area), r.price[lang]]) }, s)),
     marketFaqs(b.SUPPLY_FAQS, s),
     section(LABELS[s].refs, references(sources.map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]]], prefix),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]]], prefix),
   );
 }
 
@@ -284,7 +284,26 @@ function weatherBody(b, s, prefix) {
     section(T[1], table({ [`headers${s}`]: T[2], [`rows${s}`]: b.SEASON_OUTLOOK.map((r) => [r.where[lang], r.forecast[lang], r.prepare[lang]]) }, s)),
     marketFaqs(b.WEATHER_FAQS, s),
     section(LABELS[s].refs, references([...b.WEATHER_PRESETS.flatMap((x) => x.sources), ...b.OUTLOOK_SOURCES].map((r) => ({ title: r.name[lang], url: r.url })))),
-    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]]], prefix),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/cung-cau-gia', b.SIM_TABS.supply[lang]], ['mo-phong/bao-hiem-nong-nghiep', b.SIM_TABS.insurance[lang]]], prefix),
+  );
+}
+
+function insuranceBody(b, s, prefix) {
+  const lang = s.toLowerCase();
+  const T = {
+    vi: ['Mức phí đã công bố', 'Hai kiểu hợp đồng', 'Nhà nước hỗ trợ tối đa bao nhiêu phí', ['Đối tượng', 'Mức tối đa'], 'Trước khi mua nên hỏi'],
+    en: ['Published premiums', 'Two kinds of contract', 'Maximum state support for premiums', ['Who', 'Maximum'], 'What to ask before buying'],
+    zh: ['已公布的保费', '两类合同', '国家保费补贴上限', ['对象', '上限'], '购买前应询问'],
+  }[lang];
+  const priced = b.INSURANCE_PRESETS.filter((x) => x.premium);
+  return join(
+    section(T[0], list(priced.map((x) => `${b.PRESETS.find((c) => c.id === x.id).name[lang]}: ${x.note[lang]}`))),
+    section(T[1], list(b.CONTRACT_TYPES.map((x) => [x.name, x.how, x.watch, x.example].map((v) => v[lang]).join(lang === 'zh' ? '：' : '. ').replace(/\.\. /g, '. ')))),
+    section(T[2], table({ [`headers${s}`]: T[3], [`rows${s}`]: b.SUPPORT_LEVELS.map((r) => [r.who[lang], `${r.pct}%`]) }, s)),
+    section(T[4], list(b.ASK_BEFORE_BUYING.map((x) => x[lang]))),
+    marketFaqs(b.INSURANCE_FAQS, s),
+    section(LABELS[s].refs, references([...priced.flatMap((x) => x.sources), b.CONTRACT_TYPES[1].source, ...b.SUPPORT_SOURCES].map((r) => ({ title: r.name[lang], url: r.url })))),
+    linkList([['mo-phong', b.SIM_TABS.breakeven[lang]], ['mo-phong/thoi-tiet-nang-suat', b.SIM_TABS.weather[lang]]], prefix),
   );
 }
 
@@ -356,6 +375,7 @@ export async function generateBotContent(data) {
   add('mo-phong', (s, prefix) => breakEvenBody(simulation, market, s, prefix));
   add('mo-phong/cung-cau-gia', (s, prefix) => supplyBody(simulation, s, prefix));
   add('mo-phong/thoi-tiet-nang-suat', (s, prefix) => weatherBody(simulation, s, prefix));
+  add('mo-phong/bao-hiem-nong-nghiep', (s, prefix) => insuranceBody(simulation, s, prefix));
   add('lich-nong-vu', (s) => calendarBody(cropCalendar, s));
   add('kiem-tien-tu-vuon', (s, prefix) => linkList(monetizationCategories.map((c) => [c.slug, c[`title${s}`]]), prefix));
   add('bds-da-dung', (s, prefix) =>
