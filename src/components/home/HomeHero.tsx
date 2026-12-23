@@ -52,7 +52,7 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
   const stats = [
     { value: plantCount.toLocaleString(tx({ vi: "vi-VN", en: "en-US", zh: "zh-CN" })), label: tx({ vi: "hồ sơ cây trồng", en: "plant profiles", zh: "植物档案" }) },
     { value: String(categoryCount), label: tx({ vi: "chuyên mục bách khoa", en: "knowledge categories", zh: "知识分类" }) },
-    { value: 'VI · EN', label: tx({ vi: "nội dung song ngữ", en: "bilingual content", zh: "双语内容" }) },
+    { value: 'VI · EN · 中文', label: tx({ vi: "nội dung ba ngôn ngữ", en: "trilingual content", zh: "三语内容" }) },
   ];
 
   return (

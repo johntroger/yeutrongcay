@@ -1,5 +1,5 @@
 import { Plant } from '../types/index.ts';
-import { PLANT_ENGLISH_MAP } from '../i18n/plantTranslations.ts';
+import { getPlantEnglishData } from '../i18n/plantTranslationsLazy.ts';
 
 /**
  * Chuẩn hóa chuỗi tiếng Việt: chuyển chữ thường, bỏ dấu thanh, xử lý ký tự đ/Đ.
@@ -71,7 +71,7 @@ export function matchPlantSearch(plant: Plant, rawQuery: string): boolean {
   }
 
   // Dữ liệu tiếng Anh
-  const enData = PLANT_ENGLISH_MAP[plant.id];
+  const enData = getPlantEnglishData(plant.id);
 
   // Tập hợp các trường tìm kiếm tiếng Việt
   const viFields = [

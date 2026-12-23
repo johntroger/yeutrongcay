@@ -35,9 +35,8 @@ export default defineConfig({
           if (id.includes('src/data/plants.ts')) {
             return 'botanical-database';
           }
-          if (id.includes('src/i18n/plantTranslations.ts')) {
-            return 'botanical-translations';
-          }
+          // plantTranslations.ts không gán manualChunk: nó chỉ được nạp động (plantTranslationsLazy.ts),
+          // gán thủ công sẽ kéo các module dùng chung vào chunk này và buộc trang tiếng Việt tải nó.
           if (id.includes('src/data/clinicCases.ts')) {
             return 'clinic-database';
           }

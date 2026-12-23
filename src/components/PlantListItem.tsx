@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Plant } from '../types/index.ts';
 import { getCategoryConfig, getPlantDetailPath } from '../config/ecosystemRegistry.ts';
-import { localizePlant } from '../i18n/plantTranslations.ts';
+import { localizePlant } from '../i18n/plantTranslationsLazy.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { plantReviewService } from '../services/plantReviewService.ts';
 import { ArrowUpRight, Droplets, Sun, Sprout } from 'lucide-react';

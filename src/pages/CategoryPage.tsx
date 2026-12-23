@@ -10,7 +10,7 @@ import { PlantCard } from '../components/PlantCard.tsx';
 import { PlantFilterBar, FilterState, ActiveFilterPills, MobileFilterDrawer } from '../components/PlantFilterBar.tsx';
 import { CollectionsShowcase } from '../components/CollectionsShowcase.tsx';
 import { useLanguage } from '../context/LanguageContext.tsx';
-import { PLANT_ENGLISH_MAP } from '../i18n/plantTranslations.ts';
+import { getPlantEnglishData } from '../i18n/plantTranslationsLazy.ts';
 import { getPlantSubcategory, getPlantsForCollection } from '../data/collections.ts';
 import { getCategoryConfig } from '../config/ecosystemRegistry.ts';
 import {
@@ -123,7 +123,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({
       // Lọc tag
       if (filters.tag) {
         const targetTag = filters.tag.toLowerCase();
-        const enData = PLANT_ENGLISH_MAP[plant.id];
+        const enData = getPlantEnglishData(plant.id);
         const enTags = enData?.tags.map((t) => t.toLowerCase()) || [];
         const viTags = plant.tags.map((t) => t.toLowerCase());
         const hasTag = viTags.includes(targetTag) || enTags.includes(targetTag);
@@ -146,7 +146,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({
       const q = searchQuery.toLowerCase().trim();
       if (!q) return true;
       
-      const enData = PLANT_ENGLISH_MAP[plant.id];
+      const enData = getPlantEnglishData(plant.id);
       const enCommon = enData?.common_name.toLowerCase() || '';
       const enAliases = enData?.aliases.map((a) => a.toLowerCase()) || [];
       const enTags = enData?.tags.map((t) => t.toLowerCase()) || [];

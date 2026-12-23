@@ -4,7 +4,7 @@ import type { GardenPlant, PlantGrowthStatus } from '../../types/index.ts';
 import type { GardenZoneId } from '../../engines/garden/gardenStudioEngine.ts';
 import { GARDEN_ZONES, normalizeVietnameseText } from '../../engines/garden/gardenStudioEngine.ts';
 import { SEED_PLANTS } from '../../data/plants.ts';
-import { localizePlant } from '../../i18n/plantTranslations.ts';
+import { localizePlant } from '../../i18n/plantTranslationsLazy.ts';
 import { applyWatermarkAndStripExif } from '../../utils/watermark.ts';
 import { uploadPlantImage } from '../../services/apiService.ts';
 import { tx } from '../../utils/localeUtils.ts';
