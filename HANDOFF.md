@@ -30,6 +30,9 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Trang mô phỏng thứ năm `/mo-phong/da-dang-hoa-rai-vu` (Đa dạng hóa và rải vụ), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng. Đủ 5 trang đã thống nhất.
+  Chi tiết: nội dung ở `src/data/diversifyContent.ts`, phép tính ở `src/engines/simulation/diversify.ts`. Chi phí, sản lượng và giá của từng cây dùng chung `PRESETS` với trang Chi phí và hòa vốn.
+
 - [x] 2026-12-23 · Claude · Trang mô phỏng thứ tư `/mo-phong/bao-hiem-nong-nghiep` (Bảo hiểm nông nghiệp), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng.
   Chi tiết: nội dung ở `src/data/insuranceContent.ts`, phép tính ở `src/engines/simulation/insurance.ts`. Mức hỗ trợ phí theo Nghị định 346/2026/NĐ-CP là mức tối đa, từng tỉnh quyết định. Hồ tiêu và sầu riêng chưa có phí công bố nên để trống.
 

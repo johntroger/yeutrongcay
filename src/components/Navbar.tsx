@@ -5,6 +5,7 @@ import {
   Scale,
   CloudSun,
   Umbrella,
+  Layers,
   LineChart,
   Package,
   TriangleAlert,
@@ -489,6 +490,12 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: Umbrella,
       label: SIM_TABS.insurance,
       desc: { vi: 'Đóng phí thì năm mất mùa nhận lại bao nhiêu', en: 'What a premium gives back in a bad year', zh: '交了保费，歉收年能拿回多少' },
+    },
+    {
+      to: SIM_PATHS.diversify,
+      icon: Layers,
+      label: SIM_TABS.diversify,
+      desc: { vi: 'Trồng hai cây, bán nhiều đợt thì đỡ rủi ro ra sao', en: 'How two crops and staggered sales cut risk', zh: '两种作物、分批上市如何降低风险' },
     },
   ];
   const navLinkClass = (active: boolean) =>
