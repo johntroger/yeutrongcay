@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, Stethoscope, Leaf, Sprout, Coins, Apple } from 'lucide-react';
-import { useLanguage } from '../../context/LanguageContext.tsx';
+import { ArrowRight, BookOpen, Stethoscope, Leaf, Sprout, LineChart, Calculator, Apple } from 'lucide-react';
 import { tx } from '../../utils/localeUtils.ts';
 
 interface HomeHeroProps {
@@ -14,45 +13,42 @@ const START_PATHS = [
   {
     to: '/thao-duoc',
     icon: Leaf,
-    vi: 'Trồng cây thuốc nam tại nhà',
-    en: 'Grow native medicinal herbs',
-    hintVi: 'Công dụng, liều dùng an toàn, cách trồng',
-    hintEn: 'Uses, safe dosage, how to grow',
+    label: { vi: 'Trồng cây thuốc nam tại nhà', en: 'Grow native medicinal herbs', zh: '在家种植本土草药' },
+    hint: { vi: 'Công dụng, lưu ý an toàn, cách trồng', en: 'Uses, safety notes, how to grow', zh: '用途、安全提示、种植方法' },
   },
   {
     to: '/cay-an-trai',
     icon: Apple,
-    vi: 'Cây ăn trái cho ban công, sân thượng',
-    en: 'Fruit trees for balconies & rooftops',
-    hintVi: 'Giống lùn, chậu, giá thể, ra trái quanh năm',
-    hintEn: 'Dwarf varieties, pots and substrates',
+    label: { vi: 'Cây ăn trái cho ban công, sân thượng', en: 'Fruit trees for balconies and rooftops', zh: '适合阳台和屋顶的果树' },
+    hint: { vi: 'Chọn giống, chậu và giá thể', en: 'Choosing varieties, pots and substrates', zh: '选择品种、花盆和基质' },
   },
   {
     to: '/bac-si-cay-trong',
     icon: Stethoscope,
-    vi: 'Cây vàng lá, sâu bệnh?',
-    en: 'Yellow leaves or pests?',
-    hintVi: 'Hỏi Bác Sĩ Cây và tra cứu bệnh thường gặp',
-    hintEn: 'Ask the Plant Doctor, browse common disorders',
+    label: { vi: 'Cây vàng lá, sâu bệnh?', en: 'Yellow leaves or pests?', zh: '叶子发黄、有病虫害？' },
+    hint: { vi: 'Hỏi Bác Sĩ Cây và tra cứu bệnh thường gặp', en: 'Ask the Plant Doctor, browse common disorders', zh: '咨询植物医生，查询常见病害' },
   },
   {
-    to: '/kiem-tien-tu-vuon',
-    icon: Coins,
-    vi: 'Tạo thu nhập từ khu vườn',
-    en: 'Earn income from your garden',
-    hintVi: 'Vườn ươm, rau mầm, chế biến dược liệu',
-    hintEn: 'Nursery, microgreens, herbal processing',
+    to: '/thi-truong',
+    icon: LineChart,
+    label: { vi: 'Giá nông sản hôm nay', en: 'Farm prices today', zh: '今日农产品价格' },
+    hint: { vi: 'Cà phê, hồ tiêu, sầu riêng, phân bón', en: 'Coffee, pepper, durian and fertilizer', zh: '咖啡、胡椒、榴莲与化肥' },
+  },
+  {
+    to: '/mo-phong',
+    icon: Calculator,
+    label: { vi: 'Vụ này trồng có lãi không?', en: 'Will this season pay off?', zh: '这一季能赚钱吗？' },
+    hint: { vi: 'Nhập chi phí và giá, xem điểm hòa vốn', en: 'Enter costs and price to see your break-even', zh: '输入成本和价格，查看保本价' },
   },
 ];
 
 export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, onExploreCatalog }) => {
-  const { isEn } = useLanguage();
   const roundedCount = Math.max(10, Math.floor(plantCount / 10) * 10);
 
   const stats = [
     { value: plantCount.toLocaleString(tx({ vi: "vi-VN", en: "en-US", zh: "zh-CN" })), label: tx({ vi: "hồ sơ cây trồng", en: "plant profiles", zh: "植物档案" }) },
     { value: String(categoryCount), label: tx({ vi: "chuyên mục bách khoa", en: "knowledge categories", zh: "知识分类" }) },
-    { value: 'VI · EN · 中文', label: tx({ vi: "nội dung ba ngôn ngữ", en: "trilingual content", zh: "三语内容" }) },
+    { value: '3', label: tx({ vi: 'ngôn ngữ', en: 'languages', zh: '种语言' }) },
   ];
 
   return (
@@ -73,15 +69,17 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
 
           <h1
             id="home-hero-title"
-            className="mt-4 font-serif text-[1.75rem] font-bold leading-tight tracking-tight text-forest-950 dark:text-cream-50 sm:text-4xl lg:text-5xl"
+            className="mt-4 text-balance font-serif text-[1.75rem] font-bold leading-tight tracking-tight text-forest-950 dark:text-cream-50 sm:text-4xl lg:text-5xl"
           >
             {tx({ vi: "Cẩm nang cây bản địa và làm vườn đô thị cho người Việt", en: "Native plants & urban gardening, explained for Vietnamese homes", zh: "本土植物与城市园艺，为越南家庭量身解读" })}
           </h1>
 
           <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-forest-800 dark:text-forest-100 sm:text-lg">
-            {isEn
-              ? `Look up ${roundedCount}+ medicinal herbs, fruit trees, ornamentals and Vietnam-endemic species, with balcony growing guides, a plant doctor and green-economy know-how, all with cited sources.`
-              : `Tra cứu ${roundedCount}+ loài cây thuốc, cây ăn trái, cây cảnh và thực vật đặc hữu Việt Nam, kèm hướng dẫn trồng ban công, bác sĩ cây và kiến thức kinh tế vườn, có dẫn nguồn tham khảo.`}
+            {tx({
+              vi: `Tra cứu ${roundedCount}+ hồ sơ cây thuốc, cây ăn trái, cây cảnh và cây đặc hữu. Xem lịch gieo trồng, giá nông sản và tính thử lãi lỗ trước khi xuống giống.`,
+              en: `Look up ${roundedCount}+ profiles of herbs, fruit trees, ornamentals and endemic plants. Check sowing times, farm prices and your break-even point before planting.`,
+              zh: `查询 ${roundedCount}+ 份草药、果树、观赏植物与特有植物档案。种植前查看播种时间、农产品价格并测算盈亏。`,
+            })}
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3">
@@ -107,7 +105,7 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
               <div key={s.label}>
                 <dt className="sr-only">{s.label}</dt>
                 <dd className="font-serif text-xl sm:text-2xl font-bold text-forest-900 dark:text-cream-50">{s.value}</dd>
-                <dd className="mt-0.5 text-xs text-forest-700 dark:text-forest-300">{s.label}</dd>
+                <dd className="mt-0.5 text-xs text-forest-700 dark:text-gray-400">{s.label}</dd>
               </div>
             ))}
           </dl>
@@ -115,7 +113,7 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
 
         <nav
           aria-label={tx({ vi: "Bắt đầu từ đâu", en: "Where to start", zh: "从哪里开始" })}
-          className="rounded-3xl border border-forest-100 bg-white/90 p-2.5 sm:p-5 shadow-sm backdrop-blur dark:border-forest-800 dark:bg-charcoal-900/90 sm:p-5"
+          className="rounded-3xl border border-forest-100 bg-white/90 p-2.5 sm:p-5 shadow-sm backdrop-blur dark:border-forest-800 dark:bg-charcoal-900/90"
         >
           <p className="px-2 pt-2 sm:pt-0 pb-2 sm:pb-3 text-sm font-semibold text-forest-900 dark:text-cream-100">
             {tx({ vi: "Bạn muốn bắt đầu từ đâu?", en: "Where would you like to start?", zh: "您想从哪里开始？" })}
@@ -133,8 +131,8 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ plantCount, categoryCount, o
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-sm font-semibold text-forest-950 dark:text-cream-50">{isEn ? item.en : item.vi}</span>
-                      <span className="block text-xs text-forest-700 dark:text-forest-300">{isEn ? item.hintEn : item.hintVi}</span>
+                      <span className="block text-sm font-semibold text-forest-950 dark:text-cream-50">{tx(item.label)}</span>
+                      <span className="block text-xs text-forest-700 dark:text-gray-400">{tx(item.hint)}</span>
                     </span>
                     <ArrowRight className="h-4 w-4 shrink-0 text-forest-400 transition group-hover:translate-x-0.5 group-hover:text-forest-800 dark:group-hover:text-cream-100" aria-hidden="true" />
                   </Link>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Coins, Building2, CalendarDays } from 'lucide-react';
+import { ArrowRight, Coins, Building2, Cpu } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext.tsx';
 import type { EcosystemCategoryConfig } from '../../config/ecosystemRegistry.ts';
 import { tx } from '../../utils/localeUtils.ts';
@@ -32,14 +32,14 @@ const HUBS = [
     descZh: '农地法规、运营模式、生态建筑与财务评估。',
   },
   {
-    to: '/lich-nong-vu',
-    icon: CalendarDays,
-    vi: 'Lịch Nông Vụ',
-    en: 'Seasonal Calendar',
-    zh: '农事历',
-    descVi: 'Lịch gieo trồng 12 tháng cho ba miền Bắc, Trung, Nam.',
-    descEn: '12-month planting calendar for northern, central and southern Vietnam.',
-    descZh: '越南北部、中部、南部 12 个月种植农事历。',
+    to: '/san-agritech',
+    icon: Cpu,
+    vi: 'Sàn Agritech',
+    en: 'Agritech Directory',
+    zh: '农业科技名录',
+    descVi: 'Danh bạ công ty công nghệ nông nghiệp, xếp theo lĩnh vực.',
+    descEn: 'A directory of farm technology companies, sorted by field.',
+    descZh: '按领域分类的农业科技企业名录。',
   },
 ];
 
@@ -53,7 +53,7 @@ export const HomeCategoryGrid: React.FC<HomeCategoryGridProps> = ({ categories, 
           <h2 id="home-categories-title" className="font-serif text-2xl font-bold text-forest-950 dark:text-cream-50 sm:text-3xl">
             {tx({ vi: "Khám phá theo chuyên mục", en: "Explore by topic", zh: "按主题探索" })}
           </h2>
-          <p className="mt-1 text-sm text-forest-700 dark:text-forest-300">
+          <p className="mt-1 text-sm text-forest-700 dark:text-gray-400">
             {tx({
               vi: `${categories.length} chuyên mục bách khoa và 3 chuyên trang chuyên sâu.`,
               en: `${categories.length} encyclopedia categories and 3 in-depth hubs.`,
@@ -74,14 +74,14 @@ export const HomeCategoryGrid: React.FC<HomeCategoryGridProps> = ({ categories, 
               >
                 <span className="flex items-center justify-between">
                   <span className="text-xl sm:text-2xl" aria-hidden="true">{cat.icon}</span>
-                  <span className="rounded-full bg-forest-50 px-2 py-0.5 text-xs font-semibold text-forest-700 dark:bg-charcoal-800 dark:text-forest-300">
+                  <span className="rounded-full bg-forest-50 px-2 py-0.5 text-xs font-semibold text-forest-700 dark:bg-charcoal-800 dark:text-gray-400">
                     {count} {tx({ vi: "bài", en: "profiles", zh: "篇文章" })}
                   </span>
                 </span>
                 <span className="mt-2 sm:mt-3 font-serif text-sm sm:text-base font-bold leading-snug text-forest-950 group-hover:text-forest-700 dark:text-cream-50 dark:group-hover:text-herbal-500">
                   {isEn ? cat.labelEn : cat.labelVi}
                 </span>
-                <span className="mt-1 hidden sm:block line-clamp-2 text-[13px] leading-relaxed text-forest-700 dark:text-forest-300">
+                <span className="mt-1 hidden sm:block line-clamp-2 text-[13px] leading-relaxed text-forest-700 dark:text-gray-400">
                   {isEn ? cat.summaryEn || cat.descriptionEn : cat.summaryVi || cat.descriptionVi}
                 </span>
               </Link>

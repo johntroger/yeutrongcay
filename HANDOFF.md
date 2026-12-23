@@ -30,6 +30,10 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Cập nhật trang chủ và `/about`, nhánh `claude/project-thread-0rqvcb`, PR theo yêu cầu người dùng.
+  Chi tiết: danh mục công cụ dùng chung cho hai trang ở `SITE_GROUPS` trong `src/data/aboutContent.ts`; ra trang hoặc công cụ mới thì thêm vào đó, bản cho bot tự có theo. Tiêu đề và mô tả `/about` trong `api/og_render.php` phải khớp `ABOUT_SEO` (có kiểm thử canh).
+  Số hồ sơ cây và số bài trên `/about` lấy từ `api/site_stats.json`, do `npm run generate:metadata` sinh ra; commit cùng metadata khi thêm cây hoặc bài. Trang chủ có khối giá mới nhất và cây nên gieo trong tháng (`HomeToday.tsx`), thay cho dải "7 công cụ" cũ.
+
 - [x] 2026-12-23 · Claude · Nâng cấp toàn diện `/vuon-cua-toi`, nhánh `claude/project-thread-1wfqvv`, người dùng yêu cầu làm và tự merge.
   Chi tiết: mở trang là tab "Hôm nay" (việc tưới, bón đến hạn, hoàn tác, để mai, thời tiết theo tỉnh, sắp thu hoạch). Tab "Sổ vườn" ghi thu hoạch và chi phí thật, thay tab phân tích cũ. Trò chơi và NFT gom vào "Góc chơi", không còn lẫn với lịch chăm thật.
   Phép tính ở `src/engines/garden/gardenCareEngine.ts` và `gardenWeatherEngine.ts`; mọi ngày phải đi qua `src/utils/dayKey.ts` (giờ địa phương, không dùng `toISOString().slice(0, 10)`). Máy chủ: bảng `garden_care_logs`, hành động `log_care` và `delete_care_log` trong `api/garden.php`.

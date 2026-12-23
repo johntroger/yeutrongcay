@@ -116,7 +116,7 @@ export const HomeAgritechNews: React.FC = () => {
                       {lead.kpi_strip.slice(0, 4).map((kpi) => (
                         <div
                           key={kpi.label}
-                          className="p-2 rounded-lg bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800"
+                          className="min-w-0 p-2 rounded-lg bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800"
                         >
                           <div className="text-[10px] text-forest-600 dark:text-slate-400 truncate">
                             {kpi.label}
@@ -126,7 +126,7 @@ export const HomeAgritechNews: React.FC = () => {
                           </div>
                           {kpi.change && (
                             <div
-                              className={`text-[10px] font-semibold inline-flex items-center gap-0.5 ${
+                              className={`text-[10px] font-semibold flex min-w-0 items-center gap-0.5 ${
                                 kpi.trend === 'down'
                                   ? 'text-rose-600 dark:text-rose-400'
                                   : kpi.trend === 'up'

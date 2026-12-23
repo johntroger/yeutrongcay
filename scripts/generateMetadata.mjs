@@ -180,7 +180,18 @@ export async function generateMetadataFiles() {
   const agritechNewsOutPath = path.join(REPO_ROOT, 'api', 'agritech_news_metadata.json');
   const clinicDiseasesOutPath = path.join(REPO_ROOT, 'api', 'clinic_diseases_metadata.json');
 
+  // Số liệu tổng cho trang chủ và trang Giới thiệu, để không phải tải cả kho dữ liệu chỉ để đếm
+  const plants = JSON.parse(await fs.readFile(path.join(REPO_ROOT, 'api', 'plants_data.json'), 'utf8'));
+  const plantsByCategory = {};
+  for (const plant of plants) plantsByCategory[plant.category] = (plantsByCategory[plant.category] || 0) + 1;
+  const siteStats = {
+    plants: plants.length,
+    plantsByCategory,
+    articles: editorialData.monetizationArticles.length + editorialData.estateArticles.length,
+  };
+
   await Promise.all([
+    fs.writeFile(path.join(REPO_ROOT, 'api', 'site_stats.json'), `${JSON.stringify(siteStats, null, 2)}\n`, 'utf8'),
     fs.writeFile(bdsOutPath, `${JSON.stringify(bdsMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(monetizationOutPath, `${JSON.stringify(monetizationMetadata, null, 2)}\n`, 'utf8'),
     fs.writeFile(agritechOutPath, `${JSON.stringify(agritechMetadata, null, 2)}\n`, 'utf8'),

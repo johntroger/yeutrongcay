@@ -367,11 +367,38 @@ function calendarBody(c, s) {
   );
 }
 
+function aboutBody(a, s, prefix) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  return join(
+    p(a.ABOUT_HERO.intro[lang]),
+    ...a.SITE_GROUPS.map((g) =>
+      section(
+        g.title[lang],
+        join(p(g.intro[lang]), `<ul>${g.links.map((l) => `<li><a href="${prefix}${l.to}">${escapeHtml(l.name[lang])}</a>: ${escapeHtml(l.desc[lang])}</li>`).join('')}</ul>`),
+      ),
+    ),
+    section(
+      vi ? 'Số liệu lấy từ đâu?' : 'Where does the data come from?',
+      table(
+        {
+          [`headers${s}`]: vi ? ['Nội dung', 'Nguồn', 'Cập nhật'] : ['Content', 'Source', 'Updated'],
+          [`rows${s}`]: a.DATA_SOURCES.map((d) => [d.what[lang], d.source[lang], d.freshness[lang]]),
+        },
+        s,
+      ),
+    ),
+    section(a.ABOUT_STORY.title[lang], a.ABOUT_STORY.body.map((b) => p(b[lang])).join('')),
+    ...a.PRINCIPLES.map((x) => section(x.title[lang], p(x.body[lang]))),
+    section(LABELS[s].faq, faqs(a.ABOUT_FAQS.map((f) => ({ question: f.q[lang], answer: f.a[lang] })))),
+  );
+}
+
 const linkList = (links, prefix) =>
   links.length ? `<ul>${links.map(([href, label]) => `<li><a href="${prefix}/${href}">${escapeHtml(label)}</a></li>`).join('')}</ul>` : '';
 
 export async function generateBotContent(data) {
-  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems, cropCalendar, market, simulation } = data;
+  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems, cropCalendar, market, simulation, about } = data;
   const pages = new Map();
   const add = (route, build) => pages.set(route, { vi: build('Vi', ''), en: build('En', '/en') });
 
@@ -387,6 +414,7 @@ export async function generateBotContent(data) {
       join(p(cat[`description${s}`]), section(LABELS[s].articles, linkList(items.map((a) => [`${a.categorySlug}/${a.slug}`, a[`title${s}`]]), prefix))),
     );
   }
+  add('about', (s, prefix) => aboutBody(about, s, prefix));
   add('thi-truong', (s, prefix) => marketPriceBody(market, s, prefix));
   add('thi-truong/gia-the-gioi', (s, prefix) => worldBody(market, s, prefix));
   add('thi-truong/gia-phan-bon', (s, prefix) => fertilizerBody(market, s, prefix));
