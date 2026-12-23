@@ -30,6 +30,9 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Trang mô phỏng thứ tư `/mo-phong/bao-hiem-nong-nghiep` (Bảo hiểm nông nghiệp), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng.
+  Chi tiết: nội dung ở `src/data/insuranceContent.ts`, phép tính ở `src/engines/simulation/insurance.ts`. Mức hỗ trợ phí theo Nghị định 346/2026/NĐ-CP là mức tối đa, từng tỉnh quyết định. Hồ tiêu và sầu riêng chưa có phí công bố nên để trống.
+
 - [x] 2026-12-23 · Claude · Trang mô phỏng thứ ba `/mo-phong/thoi-tiet-nang-suat` (Thời tiết và năng suất), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng.
   Chi tiết: nội dung ở `src/data/weatherYieldContent.ts`, phép tính ở `src/engines/simulation/weather.ts`. Bảng nhận định mùa khô 2026-2027 (`SEASON_OUTLOOK`) theo bản tin đầu tháng 12/2026, hết mùa khô thì cần cập nhật hoặc gỡ.
 

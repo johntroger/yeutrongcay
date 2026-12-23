@@ -34,6 +34,7 @@ const MarketFertilizerPage = lazy(() => import('./pages/MarketFertilizerPage.tsx
 const BreakEvenPage = lazy(() => import('./pages/BreakEvenPage.tsx').then((m) => ({ default: m.BreakEvenPage })));
 const SupplyDemandPage = lazy(() => import('./pages/SupplyDemandPage.tsx').then((m) => ({ default: m.SupplyDemandPage })));
 const WeatherYieldPage = lazy(() => import('./pages/WeatherYieldPage.tsx').then((m) => ({ default: m.WeatherYieldPage })));
+const InsurancePage = lazy(() => import('./pages/InsurancePage.tsx').then((m) => ({ default: m.InsurancePage })));
 const MarketOversupplyPage = lazy(() => import('./pages/MarketOversupplyPage.tsx').then((m) => ({ default: m.MarketOversupplyPage })));
 const PublicProfilePage = lazy(() => import('./pages/PublicProfilePage.tsx').then((m) => ({ default: m.PublicProfilePage })));
 const MonetizationCategoryPage = lazy(() => import('./pages/monetization/MonetizationCategoryPage.tsx').then((m) => ({ default: m.MonetizationCategoryPage })));
@@ -524,6 +525,7 @@ export default function App() {
             <Route path="/mo-phong" element={<BreakEvenPage />} />
             <Route path="/mo-phong/cung-cau-gia" element={<SupplyDemandPage />} />
             <Route path="/mo-phong/thoi-tiet-nang-suat" element={<WeatherYieldPage />} />
+            <Route path="/mo-phong/bao-hiem-nong-nghiep" element={<InsurancePage />} />
             <Route path="/admin" element={<AdminPage />} />
 
             {/* Các Đường Dẫn Rút Gọn & Alias Điều Hướng Thân Thiện (Tránh bị rơi vào Profile) */}
