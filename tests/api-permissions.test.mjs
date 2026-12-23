@@ -209,6 +209,59 @@ test('swap: owner contact stays private until a request, only the owner can edit
   assert.equal((await api('swap', { guest: GUEST_A, body: { action: 'delete_offer', id, owner_token: 'owner-token-0123456789abcdef' } })).json.success, true);
 });
 
+test('swap: requests follow a fixed path and reserve what is accepted', { skip }, async () => {
+  const token = 'owner-token-flow-0123456789abcdef';
+  const owner = { guest: 'd'.repeat(48) };
+  const asker = { guest: 'e'.repeat(48) };
+  const created = await api('swap', { ...owner, body: { ...OFFER, plant_name: 'Tía tô & "kinh giới" <tím>', owner_token: token } });
+  assert.equal(created.json.data.plant_name, 'Tía tô & "kinh giới" <tím>', 'lưu chữ thường, không mã hóa HTML');
+  const id = created.json.data.id;
+  const ask = (who, extra = {}) =>
+    api('swap', { ...who, body: { action: 'request_swap', offer_id: id, requester_name: 'E', requester_contact: 'Zalo 0900000005', message: 'Cho mình xin', quantity_requested: 2, delivery_choice: 'meetup', ...extra } });
+
+  const own = await ask(owner);
+  assert.deepEqual([own.status, own.json.code], [409, 'own_offer'], own.text);
+  assert.equal((await ask(asker, { quantity_requested: 9 })).json.code, 'not_enough');
+  const sent = await ask(asker);
+  assert.equal(sent.json.success, true, sent.text);
+  assert.equal((await ask(asker)).json.code, 'already_requested');
+
+  const left = () => sql(`SELECT quantity_available FROM swap_offers WHERE id='${id}'`)[0].quantity_available;
+  const set = (who, status, owner_token = '') => api('swap', { ...who, body: { action: 'update_request_status', request_id: sent.json.data.id, status, owner_token } });
+  assert.equal(Number(left()), 3, 'mới gửi thì chưa trừ suất');
+  assert.equal((await set(owner, 'completed', token)).json.success, false, 'chưa đồng ý thì không thể hoàn tất');
+  assert.equal((await set(owner, 'accepted', token)).json.success, true);
+  assert.equal(Number(left()), 1);
+  assert.equal((await set(asker, 'cancelled')).json.success, true);
+  assert.equal(Number(left()), 3, 'hủy thì trả lại suất');
+  assert.equal((await set(owner, 'accepted', token)).json.success, false, 'đã hủy thì không mở lại');
+
+  const renew = await api('swap', { ...owner, body: { action: 'renew_offer', id, owner_token: token } });
+  assert.equal(renew.json.code, 'too_soon', renew.text);
+  sql(`UPDATE swap_offers SET created_at = DATE_SUB(NOW(), INTERVAL 100 DAY), refreshed_at = NULL WHERE id='${id}'`);
+  assert.ok(!(await api('swap', { method: 'GET' })).text.includes(id), 'quá 90 ngày thì ẩn');
+  assert.equal((await api('swap', { ...owner, body: { action: 'renew_offer', id, owner_token: token } })).json.success, true);
+  assert.ok((await api('swap', { method: 'GET' })).text.includes(id));
+});
+
+test('swap: invasive plants are refused, watched plants wait for review, samples stay hidden', { skip }, async () => {
+  const guest = 'f'.repeat(48);
+  for (const plant_name of ['Lược vàng', 'Cây mai dương']) {
+    const res = await api('swap', { guest, body: { ...OFFER, plant_name } });
+    assert.deepEqual([res.status, res.json.code], [400, 'invasive_species'], res.text);
+  }
+  const token = 'owner-token-orchid-0123456789abcdef';
+  const orchid = await api('swap', { guest, body: { ...OFFER, plant_name: 'Lan hài', owner_token: token } });
+  assert.equal(orchid.json.data?.status, 'pending', orchid.text);
+  const id = orchid.json.data.id;
+  assert.ok(!(await api('swap', { method: 'GET' })).text.includes(id));
+  const mine = await api('swap', { guest, body: { action: 'list_mine', owner_tokens: [token] } });
+  assert.ok(mine.json.data.some((o) => o.id === id && o.is_mine));
+
+  sql(`INSERT INTO swap_offers (id, user_id, user_name, region_zone, location_name, plant_name, offer_type, item_type, description, contact_note, image_url, status) VALUES ('swap-01','x','x','north','Hà Nội','Tin mẫu cũ','giveaway','x','x','x','','visible')`);
+  assert.ok(!(await api('swap', { method: 'GET' })).text.includes('swap-01'));
+});
+
 test('swap: points need an account and stop at the daily cap', { skip }, async () => {
   assert.equal((await api('swap', { guest: GUEST_A, body: OFFER })).json.points_awarded, 0);
   const token = idToken('swapMember');

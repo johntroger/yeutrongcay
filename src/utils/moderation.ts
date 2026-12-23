@@ -2,7 +2,7 @@
  * BỘ LỌC KIỂM DUYỆT TỰ ĐỘNG CỘNG ĐỒNG & SÁCH ĐỎ / LOÀI XÂM HẠI (MS5 - H6, H15)
  * Dựa trên:
  * - Nghị định 06/2019/NĐ-CP & NĐ 84/2021/NĐ-CP (Thực vật rừng nguy cấp, quý, hiếm Nhóm IA/IIA)
- * - Thông tư 35/2018/TT-BTNMT (Danh mục loài ngoại lai xâm hại và có nguy cơ xâm hại)
+ * - Thông tư 47/2026/TT-BNNMT (Danh mục loài ngoại lai xâm hại và có nguy cơ xâm hại)
  * - Thông tư 10/2019/TT-BNNPTNT (Thuốc bảo vệ thực vật cấm sử dụng tại Việt Nam)
  */
 
@@ -31,7 +31,7 @@ const MODERATION_RULES: {
     reason: 'Loài thực vật quý hiếm nằm trong Sách Đỏ hoặc Nhóm IA cấm khai thác hoang dã trái phép (Nghị định 06/2019/NĐ-CP).',
     suggestion: 'Chỉ được phép trao đổi giống cây đã thuần dưỡng có hồ sơ nguồn gốc từ cơ sở ươm tạo giống hợp pháp.'
   },
-  // 2. Loài ngoại lai xâm hại nguy hiểm (Thông tư 35/2018/TT-BTNMT Bộ TN&MT)
+  // 2. Loài ngoại lai xâm hại nguy hiểm (Thông tư 47/2026/TT-BNNMT)
   {
     keywords: [
       'mai dương',
@@ -57,7 +57,7 @@ const MODERATION_RULES: {
     ],
     category: 'invasive',
     isBlocked: true,
-    reason: 'Sinh vật ngoại lai xâm hại nguy hiểm, đe dọa đa dạng sinh học và thảm thực vật bản địa (Quy định tại Thông tư 35/2018/TT-BTNMT của Bộ Tài nguyên & Môi trường).',
+    reason: 'Sinh vật ngoại lai xâm hại nguy hiểm, đe dọa đa dạng sinh học và thảm thực vật bản địa (Quy định tại Thông tư 47/2026/TT-BNNMT của Bộ Nông nghiệp và Môi trường).',
     suggestion: 'Hệ thống Yêu Trồng Cây nghiêm cấm trao đổi, phát tán hoặc tặng giống các loài thuộc danh mục ngoại lai xâm hại.'
   },
   // 3. Hóa chất bảo vệ thực vật cực độc đã bị cấm hoàn toàn tại Việt Nam

@@ -266,27 +266,36 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
     $route === 'trao-doi-cay/tin-cua-toi' ||
     $route === 'trao-doi-cay/cach-ly-dong-goi'
 ) {
-    $swapOgMap = [
+    // Giữ khớp với SWAP_SEO trong src/data/swapContent.ts
+    $swapSeo = [
+        'trao-doi-cay' => [
+            'vi' => ['Trao Đổi Cây, Tặng Cành Giâm và Hạt Giống Miễn Phí | Yêu Trồng Cây', 'Tặng, đổi hoặc tìm cành giâm, cây con, hạt giống với người trồng cây ở 34 tỉnh, thành phố. Không thu phí, xem được trên bản đồ, liên hệ chỉ hiện khi gửi yêu cầu.'],
+            'en' => ['Plant Swap in Vietnam: Free Cuttings, Seedlings and Seeds | Yeu Trong Cay', 'Give away, swap or look for cuttings, seedlings and seeds with growers across Vietnam. No fees, map view, and contacts are shown only after a request.'],
+            'zh' => ['越南植物交换：免费赠送插条、幼苗与种子 | YeuTrongCay', '与越南 34 个省市的种植者赠送、交换或求购插条、幼苗和种子。不收费，可在地图上查看，发送申请后才显示联系方式。'],
+        ],
         'trao-doi-cay/khop-cap-doi-cay' => [
-            'title' => 'Khớp Cặp Đổi Cây Thông Minh — Trạm Trao Đổi Cây | Yêu Trồng Cây',
-            'desc'  => 'Tự động ghép cặp tin Tặng/Đổi giống với tin Cần Tìm và nhu cầu đổi chéo 2 chiều theo loài cây, khu vực H8 và hỗ trợ gửi bưu điện.',
+            'vi' => ['Tìm Người Có Cây Bạn Cần | Trao Đổi Cây | Yêu Trồng Cây', 'Ghi tên cây đang tìm để đối chiếu với các tin tặng và đổi đang mở, xem những tin hợp với cây bạn đã đăng.'],
+            'en' => ['Find Who Has the Plant You Want | Plant Swap | Yeu Trong Cay', 'List the plants you want and check them against open giveaways and swaps, and see which posts fit the plants you have listed.'],
+            'zh' => ['找到拥有您想要植物的人 | 植物交换 | YeuTrongCay', '写下想找的植物，与当前赠送和交换信息比对，并查看与您已发布植物匹配的信息。'],
         ],
         'trao-doi-cay/tin-cua-toi' => [
-            'title' => 'Tin Của Tôi, Yêu Cầu & Tin Đã Lưu — Trạm Trao Đổi Cây | Yêu Trồng Cây',
-            'desc'  => 'Quản lý tin đăng tặng/đổi giống của bạn, duyệt yêu cầu nhận cây, tự động trừ suất và theo dõi danh sách tin đã lưu.',
+            'vi' => ['Tin và Yêu Cầu Của Tôi | Trao Đổi Cây | Yêu Trồng Cây', 'Trả lời người muốn nhận cây, theo dõi yêu cầu đã gửi, sửa hoặc gỡ tin của bạn.'],
+            'en' => ['My Listings and Requests | Plant Swap | Yeu Trong Cay', 'Answer people who want your plants, follow your requests, and edit or remove your listings.'],
+            'zh' => ['我的信息与申请 | 植物交换 | YeuTrongCay', '回复想要植物的人，跟进您的申请，编辑或移除您的信息。'],
         ],
         'trao-doi-cay/cach-ly-dong-goi' => [
-            'title' => 'Cách Ly 7 Ngày, Đóng Gói Gửi Xa & Kiểm Tra Sách Đỏ | Yêu Trồng Cây',
-            'desc'  => 'Sổ theo dõi cách ly cây mới 7 ngày tương tác, công cụ tính vật liệu đóng gói cành giâm/hạt/bầu đất và bộ kiểm tra loài cấm theo NĐ 06/2019 & TT 35/2018.',
+            'vi' => ['Cách Ly Cây Mới, Đóng Gói Gửi Xa, Tra Loài Xâm Hại | Yêu Trồng Cây', 'Sổ nhắc soi sâu bệnh cho cây mới trong 2 đến 3 tuần, cách gói cành giâm, cây con, củ và hạt, cùng danh mục 28 loài thực vật ngoại lai xâm hại áp dụng từ 15/12/2026.'],
+            'en' => ['Quarantine New Plants, Pack Them for Post, Check Invasives | Yeu Trong Cay', 'A 2 to 3 week pest check log for new plants, packing steps for cuttings, seedlings, bulbs and seeds, and Vietnam’s list of 28 invasive plants in force since 15 December 2026.'],
+            'zh' => ['新植物隔离、邮寄打包与入侵物种查询 | YeuTrongCay', '新植物 2 至 3 周病虫检查记录，插条、幼苗、球根和种子的打包方法，以及 2026 年 12 月 15 日起施行的 28 种外来入侵植物名录。'],
         ],
     ];
-    $pageTitle = $swapOgMap[$route]['title'] ?? 'Khám Phá & Bản Đồ Trạm Đổi Cây 63 Tỉnh/Thành (Chuẩn H8) | Yêu Trồng Cây';
-    $cleanDesc = $swapOgMap[$route]['desc'] ?? 'Sàn trao đổi cành giâm, cây con và hạt giống sạch 3 miền: bản đồ làm mờ vị trí H8, gợi ý khớp cặp đổi cây thông minh và cẩm nang cách ly 7 ngày.';
-    $pageUrl = "{$baseUrl}/" . ($route === 'doi-cay' ? 'trao-doi-cay' : $route);
+    $swapRoute = isset($swapSeo[$route]) ? $route : 'trao-doi-cay';
+    [$pageTitle, $cleanDesc] = $swapSeo[$swapRoute][$lang];
+    $pageUrl = "{$baseUrl}{$localePrefix}/{$swapRoute}";
     $ogImageUrl = "{$baseUrl}/banner-bg-hero.jpg";
 
     $offerParam = isset($_GET['offer']) ? preg_replace('/[^a-zA-Z0-9\-_]/', '', trim($_GET['offer'])) : '';
-    if (!empty($offerParam) && file_exists($dbFile)) {
+    if (!empty($offerParam) && !preg_match('/^swap-\d{2}$/', $offerParam) && file_exists($dbFile)) {
         require_once $dbFile;
         if (function_exists('getDbConnection')) {
             $pdoSwap = getDbConnection();
@@ -296,12 +305,12 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
                     $stmtSwap->execute([':id' => $offerParam]);
                     $swapRow = $stmtSwap->fetch();
                     if ($swapRow) {
-                        $sName = htmlspecialchars($swapRow['plant_name'] ?? 'Giống cây cộng đồng', ENT_QUOTES, 'UTF-8');
-                        $sLoc = htmlspecialchars($swapRow['location_name'] ?? '', ENT_QUOTES, 'UTF-8');
-                        $sDesc = htmlspecialchars(mb_substr(strip_tags($swapRow['description'] ?? $cleanDesc), 0, 220, 'UTF-8'), ENT_QUOTES, 'UTF-8');
-                        $pageTitle = "{$sName} ({$sLoc}) - Trạm Trao Đổi Cây | Yêu Trồng Cây";
-                        $cleanDesc = $sDesc;
-                        $pageUrl = "{$baseUrl}/trao-doi-cay?offer=" . urlencode($offerParam);
+                        // Tin cũ lưu sẵn &amp;, tin mới lưu chữ thường
+                        $plain = static fn($v) => htmlspecialchars(html_entity_decode((string)$v, ENT_QUOTES | ENT_HTML5, 'UTF-8'), ENT_QUOTES, 'UTF-8');
+                        $brand = ['vi' => 'Trao đổi cây | Yêu Trồng Cây', 'en' => 'Plant swap | Yeu Trong Cay', 'zh' => '植物交换 | YeuTrongCay'][$lang];
+                        $pageTitle = $plain($swapRow['plant_name']) . ' (' . $plain($swapRow['location_name']) . ") | {$brand}";
+                        $cleanDesc = $plain(mb_substr(html_entity_decode((string)$swapRow['description'], ENT_QUOTES | ENT_HTML5, 'UTF-8'), 0, 220, 'UTF-8'));
+                        $pageUrl = "{$baseUrl}{$localePrefix}/trao-doi-cay?offer=" . urlencode($offerParam);
                         $rawImg = trim((string)($swapRow['image_url'] ?? ''));
                         if ($rawImg !== '' && strpos($rawImg, 'photo-1544005313-94ddf0286df2') === false) {
                             $ogImageUrl = preg_match('#^https?://#i', $rawImg)

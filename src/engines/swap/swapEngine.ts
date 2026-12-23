@@ -1,12 +1,11 @@
 import type { Plant, PlantCategory, SwapOffer } from '../../types/index.ts';
 import type {
-  PackingPlanResult,
   SwapFilterState,
   SwapItemFormat,
   SwapMatchResult,
   SwapPlantCategory,
 } from '../../features/swap/types.ts';
-import { tx } from '../../utils/localeUtils.ts';
+import { PROVINCES, type Province } from '../../data/provinces.ts';
 
 function normalizeVietnamese(str: string): string {
   if (!str) return '';
@@ -36,7 +35,7 @@ export interface H8CoordEntry {
   labelEn: string;
 }
 
-// Bảng tọa độ trung tâm tỉnh/thành phố và quận/huyện trọng điểm đã làm mờ theo tiêu chuẩn H8 (không lưu GPS nhà riêng)
+// Tâm tỉnh, thành phố và một số quận, huyện (tên cũ và mới). Dự báo thời tiết của trang Vườn cũng dùng bảng này
 export const VIETNAM_H8_COORDINATES: Record<string, H8CoordEntry> = {
   // Hà Nội & các quận/huyện
   'cau giay': { lat: 21.0366, lng: 105.7958, region: 'north', labelVi: 'Hà Nội', labelEn: 'Hanoi' },
@@ -177,74 +176,53 @@ export const VIETNAM_H8_COORDINATES: Record<string, H8CoordEntry> = {
   'ca mau': { lat: 9.1768, lng: 105.1524, region: 'south', labelVi: 'Cà Mau', labelEn: 'Ca Mau' },
 };
 
-// Sắp xếp khóa dài nhất trước để quận/huyện cụ thể khớp trước tên thành phố chung
-const SORTED_COORD_KEYS = Object.keys(VIETNAM_H8_COORDINATES).sort(
-  (a, b) => b.length - a.length
-);
+const words = (s: string): string => ` ${normalizeVietnamese(s).replace(/[^a-z0-9]+/g, ' ').trim()} `;
 
-function deterministicHash(input: string | number): number {
-  const str = String(input);
-  let hash = 2166136261;
-  for (let i = 0; i < str.length; i += 1) {
-    hash ^= str.charCodeAt(i);
-    hash = Math.imul(hash, 16777619);
-  }
-  return hash >>> 0;
+const CITY_KEYS = new Set(['ho chi minh', 'tp.hcm', 'tphcm', 'sai gon', 'hanoi', 'ha noi', 'da nang', 'hue', 'can tho', 'hai phong']);
+
+// Khóa dài nhất trước để quận, huyện cụ thể khớp trước tên thành phố chung
+const PLACE_KEYS = Object.keys(VIETNAM_H8_COORDINATES)
+  .sort((a, b) => b.length - a.length)
+  .map((key) => ({ key, text: words(key), wholeCity: CITY_KEYS.has(key), province: provinceOfOld(VIETNAM_H8_COORDINATES[key].labelEn) }));
+
+function provinceOfOld(labelEn: string): Province | undefined {
+  return PROVINCES.find((p) => p.old.includes(labelEn));
 }
+
+/** Tỉnh, thành phố ghi ở đầu địa điểm ("Lâm Đồng - Đà Lạt"), theo tên mới */
+function leadingProvince(location: string): Province | undefined {
+  const head = words(location.split(/\s-\s|,/)[0]);
+  return PROVINCES.find((p) => head === words(p.vi) || head === words(p.en));
+}
+
+export interface SwapPlace {
+  lat: number;
+  lng: number;
+  /** null khi không nhận ra tỉnh nào, khi đó tọa độ là tâm của miền */
+  province: Province | null;
+}
+
+const REGION_CENTER = { north: [21.0285, 105.8542], central: [16.0544, 108.2022], south: [10.7769, 106.7009] } as const;
 
 /**
- * Trả về tọa độ đã làm mờ cấp Quận/Huyện / Tỉnh theo chuẩn bảo mật H8.
- * Độ lệch nhỏ (~300–550m) được tính tất định theo ID tin để không lộ GPS nhà riêng
- * và ghim không bị nhảy vị trí khi người dùng thay đổi bộ lọc.
+ * Tâm quận, huyện hoặc tỉnh ứng với địa điểm người đăng ghi. Không bao giờ là vị trí nhà riêng:
+ * trang không hỏi và không lưu địa chỉ hay GPS.
  */
-export function getFuzzedH8Coordinates(
-  location: string,
-  region: 'north' | 'central' | 'south',
-  seedKey: string | number
-): [number, number] {
-  const norm = normalizeVietnamese(location || '');
-  const hash = deterministicHash(seedKey);
-  const offsetLat = (((hash % 11) - 5) / 5) * 0.0045;
-  const offsetLng = ((((hash >> 5) % 11) - 5) / 5) * 0.0045;
-
-  for (const key of SORTED_COORD_KEYS) {
-    if (norm.includes(key)) {
-      const entry = VIETNAM_H8_COORDINATES[key];
-      return [
-        Number((entry.lat + offsetLat).toFixed(5)),
-        Number((entry.lng + offsetLng).toFixed(5)),
-      ];
-    }
+export function resolveSwapPlace(location: string, region: 'north' | 'central' | 'south'): SwapPlace {
+  const text = words(location || '');
+  const lead = leadingProvince(location || '');
+  const found = PLACE_KEYS.filter((k) => text.includes(k.text) && (!lead || k.province === lead));
+  // "Gò Vấp, TP. Hồ Chí Minh": lấy quận, không lấy tâm thành phố
+  const hit = found.find((k) => !k.wholeCity && k.province === found[0].province) || found[0] || (lead && PLACE_KEYS.find((k) => k.province === lead));
+  if (hit) {
+    const { lat, lng } = VIETNAM_H8_COORDINATES[hit.key];
+    return { lat, lng, province: hit.province || null };
   }
-
-  const fallback: Record<'north' | 'central' | 'south', [number, number]> = {
-    north: [21.0285, 105.8542],
-    central: [16.0544, 108.2022],
-    south: [10.7769, 106.7009],
-  };
-  const base = fallback[region] || fallback.north;
-  return [
-    Number((base[0] + offsetLat).toFixed(5)),
-    Number((base[1] + offsetLng).toFixed(5)),
-  ];
+  const [lat, lng] = REGION_CENTER[region] || REGION_CENTER.north;
+  return { lat, lng, province: null };
 }
 
-export function extractProvinceLabel(
-  location: string,
-  region: 'north' | 'central' | 'south',
-  isEn = false
-): string {
-  const norm = normalizeVietnamese(location || '');
-  for (const key of SORTED_COORD_KEYS) {
-    if (norm.includes(key)) {
-      const entry = VIETNAM_H8_COORDINATES[key];
-      return isEn ? entry.labelEn : entry.labelVi;
-    }
-  }
-  if (region === 'north') return tx({ vi: "Miền Bắc", en: "Northern Vietnam", zh: "越南北部" });
-  if (region === 'central') return tx({ vi: "Miền Trung", en: "Central Vietnam", zh: "越南中部" });
-  return tx({ vi: "Miền Nam", en: "Southern Vietnam", zh: "越南南部" });
-}
+export const offerProvince = (offer: SwapOffer): Province | null => resolveSwapPlace(offer.location_name, offer.region_zone).province;
 
 export function normalizeItemFormat(
   itemType?: string,
@@ -319,14 +297,15 @@ export function inferPlantMatchFromCatalog(
     else if (nameNorm.includes(qNorm) || sciNorm.includes(qNorm)) score += 60;
     else if (aliasesNorm.some((a) => a.includes(qNorm))) score += 50;
     else if (tokens.length > 0) {
-      const combined = `${nameNorm} ${sciNorm} ${aliasesNorm.join(' ')}`;
-      const matchedTokens = tokens.filter((t) => combined.includes(t));
+      // So theo đầu từ, để "oi" không khớp với "toi", "voi"
+      const words = `${nameNorm} ${sciNorm} ${aliasesNorm.join(' ')}`.split(/[^a-z0-9]+/);
+      const matchedTokens = tokens.filter((t) => words.some((w) => w.startsWith(t)));
       if (matchedTokens.length > 0) {
         score += Math.round((matchedTokens.length / tokens.length) * 40);
       }
     }
 
-    if (score >= 25) {
+    if (score >= 27) {
       scored.push({
         item: {
           id: p.id,
@@ -347,6 +326,8 @@ export function inferPlantMatchFromCatalog(
     .map((entry) => entry.item);
 }
 
+export const isOpenOffer = (o: SwapOffer): boolean => o.fulfillment_status !== 'fulfilled' && (o.quantity_available ?? 1) > 0;
+
 export function filterAndSortSwapOffers(
   offers: SwapOffer[],
   filters: SwapFilterState
@@ -357,10 +338,7 @@ export function filterAndSortSwapOffers(
     if (filters.region !== 'all' && offer.region_zone !== filters.region) return false;
 
     if (filters.province && filters.province !== 'all') {
-      const offerProv = offer.province_name || extractProvinceLabel(offer.location_name, offer.region_zone);
-      if (normalizeVietnamese(offerProv) !== normalizeVietnamese(filters.province)) {
-        return false;
-      }
+      if (offerProvince(offer)?.en !== filters.province) return false;
     }
 
     if (filters.offerType !== 'all' && offer.offer_type !== filters.offerType) return false;
@@ -387,11 +365,7 @@ export function filterAndSortSwapOffers(
       }
     }
 
-    const available = offer.quantity_available ?? 1;
-    const isFulfilled = offer.fulfillment_status === 'fulfilled' || available <= 0;
-    if (filters.onlyAvailable && isFulfilled) return false;
-
-    if (filters.onlyQuarantine && !offer.quarantine_pledge) return false;
+    if (filters.onlyAvailable && !isOpenOffer(offer)) return false;
 
     if (qNorm) {
       const haystack = normalizeVietnamese(
@@ -412,9 +386,8 @@ export function filterAndSortSwapOffers(
   });
 
   return filtered.sort((a, b) => {
-    const aFulfilled = a.fulfillment_status === 'fulfilled' || (a.quantity_available ?? 1) <= 0 ? 1 : 0;
-    const bFulfilled = b.fulfillment_status === 'fulfilled' || (b.quantity_available ?? 1) <= 0 ? 1 : 0;
-    if (aFulfilled !== bFulfilled) return aFulfilled - bFulfilled;
+    const closed = Number(!isOpenOffer(a)) - Number(!isOpenOffer(b));
+    if (closed !== 0) return closed;
 
     if (filters.sortBy === 'most_available') {
       return (b.quantity_available ?? 1) - (a.quantity_available ?? 1);
@@ -426,364 +399,79 @@ export function filterAndSortSwapOffers(
   });
 }
 
-const MATCH_STOPWORDS = new Set([
-  'cay',
-  'canh',
-  'giam',
-  'hat',
-  'giong',
-  'con',
-  'bau',
-  'dat',
-  'chau',
-  'la',
-  'tuoi',
-  'khoe',
-  're',
-  'ban',
-  'dia',
-  'nha',
-  'vuon',
-  'va',
-  'hoac',
-  'tuong',
-  'duong',
-  'plant',
-  'seed',
-  'seeds',
-  'cutting',
-  'cuttings',
-  'pot',
-  'potted',
-]);
+const STOPWORDS = new Set(
+  'cay canh giam chiet hat giong con cu bau dat chau tuoi khoe re da ra hoa boi ban nha vuon tim can xin muon doi lay tang seeking plant seed seeds cutting cuttings rooted pot potted seedling seedlings the a an of'.split(' ')
+);
 
-function extractMeaningfulTokens(text?: string): string[] {
-  const norm = normalizeVietnamese(text || '');
-  if (!norm) return [];
-  return norm
-    .split(/[^a-z0-9]+/)
-    .filter((token) => token.length >= 2 && !MATCH_STOPWORDS.has(token));
+/** Tách "Cành giâm Húng Chanh & Lá Cẩm Tím" thành ["hung chanh", "la cam tim"] */
+function plantPhrases(text: string | undefined): string[] {
+  return normalizeVietnamese(text || '')
+    .split(/[,;/&()+\n]|\s-\s|\b(?:va|hoac|hay|or|and)\b/)
+    .map((x) => x.split(/[^a-z0-9]+/).filter((t) => t && !STOPWORDS.has(t)).join(' '))
+    .filter((x) => x.length >= 2);
 }
 
-function countTokenOverlap(aText: string | undefined, bText: string | undefined): string[] {
-  const aTokens = extractMeaningfulTokens(aText);
-  const bSet = new Set(extractMeaningfulTokens(bText));
-  const shared: string[] = [];
-  for (const t of aTokens) {
-    if (bSet.has(t) && !shared.includes(t)) {
-      shared.push(t);
+/**
+ * Hai tên chỉ cùng một cây khi tên ngắn là phần đầu của tên dài: "ổi" khớp "ổi lê Đài Loan",
+ * còn "chanh" không khớp "húng chanh".
+ */
+function samePlant(a: string | undefined, b: string | undefined): boolean {
+  const bs = plantPhrases(b);
+  return plantPhrases(a).some((x) => bs.some((y) => `${y} `.startsWith(`${x} `) || `${x} `.startsWith(`${y} `)));
+}
+
+const givesTo = (giver: SwapOffer, seeker: SwapOffer): boolean =>
+  (Boolean(seeker.linked_plant_slug) && seeker.linked_plant_slug === giver.linked_plant_slug) || samePlant(seeker.plant_name, giver.plant_name);
+
+const REASONS = {
+  species: { vi: 'Đúng loài cây đang tìm', en: 'The plant being looked for', zh: '正是所求的植物' },
+  twoWay: { vi: 'Mỗi bên có cây bên kia muốn', en: 'Each side has what the other wants', zh: '双方都有对方想要的植物' },
+  oneWay: { vi: 'Một bên có cây bên kia muốn', en: 'One side has what the other wants', zh: '一方有另一方想要的植物' },
+  near: { vi: 'Cùng tỉnh, thành phố', en: 'Same province or city', zh: '同省市' },
+  post: { vi: 'Cả hai nhận gửi bưu điện', en: 'Both accept postal delivery', zh: '双方都接受邮寄' },
+};
+
+function placeReason(a: SwapOffer, b: SwapOffer): SwapMatchResult['reasons'] {
+  const pa = offerProvince(a);
+  if (pa && pa === offerProvince(b)) return [REASONS.near];
+  return a.delivery_method !== 'meetup' && b.delivery_method !== 'meetup' ? [REASONS.post] : [];
+}
+
+/** Những tin đang mở có thể ghép với một tin, khớp nhất đứng trước */
+export function matchesForOffer(offer: SwapOffer, offers: SwapOffer[]): SwapMatchResult[] {
+  const out: SwapMatchResult[] = [];
+  for (const other of offers) {
+    if (other.id === offer.id || !isOpenOffer(other)) continue;
+    if (offer.user_id && offer.user_id === other.user_id) continue;
+    let reason: SwapMatchResult['reasons'][number] | null = null;
+    let score = 0;
+    const seeks = [offer, other].filter((o) => o.offer_type === 'seek');
+    if (seeks.length === 1) {
+      const giver = seeks[0] === offer ? other : offer;
+      if (givesTo(giver, seeks[0])) [reason, score] = [REASONS.species, 3];
+    } else if (seeks.length === 0) {
+      const gets = samePlant(offer.wanted_in_return, other.plant_name);
+      const gives = samePlant(other.wanted_in_return, offer.plant_name);
+      if (gets && gives) [reason, score] = [REASONS.twoWay, 4];
+      else if (gets || gives) [reason, score] = [REASONS.oneWay, 2];
     }
+    if (!reason) continue;
+    const place = placeReason(offer, other);
+    if (place.includes(REASONS.near)) score += 1;
+    out.push({ id: [offer.id, other.id].sort().join('::'), offer, other, score, reasons: [reason, ...place] });
   }
-  return shared;
+  return out.sort((x, y) => y.score - x.score);
 }
 
-export function computeSmartSwapMatches(offers: SwapOffer[]): SwapMatchResult[] {
-  const openOffers = offers.filter(
-    (o) =>
-      o.status !== 'hidden' &&
-      o.fulfillment_status !== 'fulfilled' &&
-      (o.quantity_available ?? 1) > 0
-  );
-
-  const results: SwapMatchResult[] = [];
-  const seenPairs = new Set<string>();
-
-  for (let i = 0; i < openOffers.length; i += 1) {
-    for (let j = i + 1; j < openOffers.length; j += 1) {
-      const a = openOffers[i];
-      const b = openOffers[j];
-      if (a.user_id && b.user_id && a.user_id === b.user_id) continue;
-
-      const pairKey = [a.id, b.id].sort().join('::');
-      if (seenPairs.has(pairKey)) continue;
-
-      let primary: SwapOffer = a;
-      let counterpart: SwapOffer = b;
-      let matchType: SwapMatchResult['matchType'] | null = null;
-      let score = 0;
-      const reasonsVi: string[] = [];
-      const reasonsEn: string[] = [];
-
-      const sameRegion = a.region_zone === b.region_zone;
-      const aProv = extractProvinceLabel(a.location_name, a.region_zone);
-      const bProv = extractProvinceLabel(b.location_name, b.region_zone);
-      const sameProvince = normalizeVietnamese(aProv) === normalizeVietnamese(bProv);
-      const canPostal =
-        (a.delivery_method === 'postal_ship' || a.delivery_method === 'both') &&
-        (b.delivery_method === 'postal_ship' || b.delivery_method === 'both');
-
-      // Case 1: One gives/exchanges, the other seeks
-      if (
-        (a.offer_type === 'seek' && b.offer_type !== 'seek') ||
-        (b.offer_type === 'seek' && a.offer_type !== 'seek')
-      ) {
-        const seeker = a.offer_type === 'seek' ? a : b;
-        const giver = a.offer_type === 'seek' ? b : a;
-        primary = seeker;
-        counterpart = giver;
-
-        const slugMatch =
-          Boolean(seeker.linked_plant_slug) &&
-          seeker.linked_plant_slug === giver.linked_plant_slug;
-        const nameOverlap = countTokenOverlap(
-          `${seeker.plant_name} ${seeker.description}`,
-          `${giver.plant_name} ${giver.scientific_name || ''} ${giver.description}`
-        );
-
-        const seekerCat = inferPlantCategory(seeker.plant_name, seeker.plant_category, seeker.linked_plant_category);
-        const giverCat = inferPlantCategory(giver.plant_name, giver.plant_category, giver.linked_plant_category);
-
-        if (slugMatch) {
-          score += 65;
-          reasonsVi.push('Trùng chính xác loài cây đang cần tìm');
-          reasonsEn.push('Exact botanical species match');
-        } else if (nameOverlap.length >= 2) {
-          score += 58;
-          reasonsVi.push(`Khớp từ khóa giống: ${nameOverlap.slice(0, 3).join(', ')}`);
-          reasonsEn.push(`Matched variety keywords: ${nameOverlap.slice(0, 3).join(', ')}`);
-        } else if (nameOverlap.length === 1) {
-          score += 42;
-          reasonsVi.push(`Có điểm chung giống cây "${nameOverlap[0]}"`);
-          reasonsEn.push(`Shared plant keyword "${nameOverlap[0]}"`);
-        } else if (seekerCat === giverCat) {
-          score += 26;
-          reasonsVi.push('Cùng nhóm cây trồng');
-          reasonsEn.push('Same plant category');
-        }
-
-        if (score > 0) {
-          matchType = 'give_to_seek';
-        }
-      }
-      // Case 2: Mutual exchange
-      else if (a.offer_type === 'exchange' && b.offer_type === 'exchange') {
-        const aWantsB = countTokenOverlap(a.wanted_in_return, `${b.plant_name} ${b.description}`);
-        const bWantsA = countTokenOverlap(b.wanted_in_return, `${a.plant_name} ${a.description}`);
-
-        if (aWantsB.length > 0 && bWantsA.length > 0) {
-          score += 75;
-          matchType = 'mutual_exchange';
-          reasonsVi.push('Khớp 2 chiều: đúng cây hai bên đang muốn đổi');
-          reasonsEn.push('2-way reciprocal match: both have what the other wants');
-        } else if (aWantsB.length > 0 || bWantsA.length > 0) {
-          score += 52;
-          matchType = 'mutual_exchange';
-          const matchedWords = aWantsB.length > 0 ? aWantsB : bWantsA;
-          reasonsVi.push(`Đúng giống cây mong muốn đổi (${matchedWords.slice(0, 2).join(', ')})`);
-          reasonsEn.push(`Matches requested swap variety (${matchedWords.slice(0, 2).join(', ')})`);
-        } else if (
-          inferPlantCategory(a.plant_name, a.plant_category) ===
-          inferPlantCategory(b.plant_name, b.plant_category)
-        ) {
-          score += 32;
-          matchType = 'regional_synergy';
-          reasonsVi.push('Cùng nhóm sở thích trao đổi');
-          reasonsEn.push('Matching plant swap category');
-        }
-      }
-
-      if (!matchType || score === 0) continue;
-
-      if (sameProvince) {
-        score += 22;
-        reasonsVi.push(`Cùng khu vực ${aProv} — tiện gặp trực tiếp`);
-        reasonsEn.push(`Same city (${aProv}) — easy local meetup`);
-      } else if (sameRegion) {
-        score += 14;
-        reasonsVi.push('Cùng vùng miền khí hậu');
-        reasonsEn.push('Same climate region');
-      } else if (canPostal) {
-        score += 12;
-        reasonsVi.push('Cả hai đều hỗ trợ gửi bưu điện');
-        reasonsEn.push('Both support postal shipping');
-      }
-
-      if (a.quarantine_pledge && b.quarantine_pledge) {
-        score += 5;
-      }
-
-      if (score >= 45) {
-        seenPairs.add(pairKey);
-        results.push({
-          id: `match-${pairKey}`,
-          primaryOffer: primary,
-          counterpartOffer: counterpart,
-          score: Math.min(99, score),
-          matchType,
-          reasonsVi,
-          reasonsEn,
-        });
-      }
-    }
+/** Mọi cặp tin ghép được với nhau, mỗi cặp một lần. Tin cần tìm (nếu có) đứng ở vế `offer` */
+export function computeSwapMatches(offers: SwapOffer[]): SwapMatchResult[] {
+  const seen = new Map<string, SwapMatchResult>();
+  for (const offer of offers.filter(isOpenOffer).sort((a, b) => Number(b.offer_type === 'seek') - Number(a.offer_type === 'seek'))) {
+    for (const m of matchesForOffer(offer, offers)) if (!seen.has(m.id)) seen.set(m.id, m);
   }
-
-  return results.sort((x, y) => y.score - x.score).slice(0, 24);
+  return [...seen.values()].sort((x, y) => y.score - x.score).slice(0, 24);
 }
 
-export function calculatePackingPlan(
-  itemFormat: SwapItemFormat,
-  distance: 'local' | 'interprovince',
-  quantity = 1
-): PackingPlanResult {
-  const safeQty = Math.max(1, Math.min(50, Math.round(quantity || 1)));
-
-  switch (itemFormat) {
-    case 'seed':
-      return {
-        itemFormat,
-        distance,
-        survivalScore: distance === 'local' ? 99 : 97,
-        transitWindowVi: distance === 'local' ? 'Giao nhận trong ngày' : '3 – 7 ngày (Bưu điện tiêu chuẩn)',
-        transitWindowEn: distance === 'local' ? 'Same-day handoff' : '3–7 days (Standard post)',
-        materialsVi: [
-          `${safeQty} túi zip hoặc phong bì giấy thấm ẩm (chống bí hơi)`,
-          '1 gói hút ẩm thực phẩm nhỏ (nếu gửi liên tỉnh mùa mưa)',
-          'Nhãn ghi rõ tên giống, ngày thu hái và tỷ lệ nảy mầm dự kiến',
-          'Bìa cứng kẹp phẳng chống gãy dập hạt',
-        ],
-        materialsEn: [
-          `${safeQty} small paper seed envelopes or breathable zip pouches`,
-          '1 food-grade desiccant sachet (for humid inter-province shipping)',
-          'Label with variety name, harvest date, and expected germination rate',
-          'Rigid cardboard backing to prevent seed crushing',
-        ],
-        stepsVi: [
-          'Phơi hạt trong bóng râm 2–3 ngày cho khô hoàn toàn trước khi đóng gói để tránh mốc trắng.',
-          'Chia đều vào phong bì giấy, ghi chú tên cây & hướng dẫn ngâm ủ (nhiệt độ nước ấm 2 sôi 3 lạnh nếu vỏ cứng).',
-          'Kẹp giữa 2 tấm bìa carton mỏng trước khi cho vào phong bì gửi.',
-        ],
-        stepsEn: [
-          'Shade-dry seeds thoroughly for 2–3 days before sealing to avoid mold.',
-          'Pack into labeled paper envelopes with germination soaking tips.',
-          'Sandwich between two thin cardboard sheets inside the outer mailer.',
-        ],
-        warningVi: 'Không đựng hạt tươi còn ẩm trong túi nilon kín khí quá 48 giờ.',
-        warningEn: 'Never seal moist freshly harvested seeds in airtight plastic for over 48 hours.',
-      };
-
-    case 'bulb':
-      return {
-        itemFormat,
-        distance,
-        survivalScore: distance === 'local' ? 97 : 93,
-        transitWindowVi: distance === 'local' ? 'Trong ngày' : '2 – 4 ngày (Chuyển phát nhanh)',
-        transitWindowEn: distance === 'local' ? 'Same day' : '2–4 days (Express post)',
-        materialsVi: [
-          'Giấy báo khô hoặc rêu khô thoáng khí (không tưới ướt sũng)',
-          `Hộp carton đục lỗ thoáng khí cỡ vừa cho ${safeQty} củ/rễ`,
-          'Bột quế hoặc vôi nông nghiệp chấm nhẹ vết cắt cũ cho khô mặt',
-        ],
-        materialsEn: [
-          'Dry newspaper or lightly dry sphagnum moss (never soggy)',
-          `Ventilated cardboard box sized for ${safeQty} bulbs/rhizomes`,
-          'Cinnamon powder or agricultural lime to seal cut surfaces',
-        ],
-        stepsVi: [
-          'Rũ sạch đất ướt bám quanh củ, cắt bỏ rễ thối nhũn và để se mặt cắt 12–24 giờ.',
-          'Quấn từng củ bằng giấy báo khô để hút ẩm dư và tránh va đập.',
-          'Xếp gọn vào hộp carton có đục lỗ kim hai bên hông.',
-        ],
-        stepsEn: [
-          'Brush off wet soil, trim any soft roots, and cure cut ends for 12–24 hours.',
-          'Wrap each bulb individually in dry newspaper to absorb excess moisture.',
-          'Pack snugly in a perforated cardboard box.',
-        ],
-        warningVi: 'Tránh gửi củ mới đào còn ướt đất vì nhiệt độ thùng hàng kín dễ gây thối nhũn.',
-        warningEn: 'Avoid shipping freshly dug wet bulbs in sealed boxes as heat triggers rot.',
-      };
-
-    case 'seedling':
-      return {
-        itemFormat,
-        distance,
-        survivalScore: distance === 'local' ? 96 : 86,
-        transitWindowVi: distance === 'local' ? 'Trong 4 – 12 giờ' : 'Tối đa 2 – 3 ngày (Hỏa tốc / Nhanh)',
-        transitWindowEn: distance === 'local' ? 'Within 4–12 hours' : 'Max 2–3 days (Express only)',
-        materialsVi: [
-          `Bầu ươm giữ ẩm vừa đủ (ẩm 60%, không sũng nước) cho ${safeQty} cây`,
-          'Màng bọc thực phẩm hoặc túi nilon buộc kín cổ bầu (chừa phần tán lá thở)',
-          'Ống giấy carton cuộn tròn hoặc chai nhựa cắt dọc bảo vệ thân non',
-        ],
-        materialsEn: [
-          `Moderately moist (60%) root balls for ${safeQty} seedlings`,
-          'Plastic wrap tied tightly around the pot rim only (leaves exposed)',
-          'Rolled cardboard sleeve or cut plastic bottle to shield stems',
-        ],
-        stepsVi: [
-          'Ngừng tưới trước khi gửi 12 giờ để bầu đất nhẹ và không bị nhão khi vận chuyển.',
-          'Quấn cố định miệng bầu để đất không đổ ra lá, giữ nguyên bầu rễ.',
-          'Cuộn bìa cứng bao quanh thân lá, dán băng keo cố định đáy bầu vào thành hộp carton.',
-        ],
-        stepsEn: [
-          'Skip watering 12 hours before shipping so soil stays light and cohesive.',
-          'Wrap and tie the pot rim so substrate cannot spill onto foliage.',
-          'Shield foliage with a cardboard cylinder and tape the pot base to the box.',
-        ],
-        warningVi: 'Với cây con bầu đất gửi xa, nên gửi đầu tuần (Thứ 2–Thứ 3) để tránh kẹt kho bưu cục cuối tuần.',
-        warningEn: 'Ship potted seedlings early in the week (Mon–Tue) to avoid weekend warehouse delays.',
-      };
-
-    case 'potted':
-      return {
-        itemFormat,
-        distance,
-        survivalScore: distance === 'local' ? 98 : 78,
-        transitWindowVi: distance === 'local' ? 'Gặp trực tiếp / Giao nội thành' : '1 – 2 ngày (Khuyến nghị ưu tiên giao trực tiếp)',
-        transitWindowEn: distance === 'local' ? 'Local meetup / Same-city courier' : '1–2 days (Local handoff strongly preferred)',
-        materialsVi: [
-          'Khay đỡ hoặc thùng carton dày gia cố góc cho chậu nặng',
-          'Giấy báo vo tròn chèn kín khoảng trống quanh chậu',
-          'Dây rút hoặc băng keo cố định mặt chậu chống tung đất',
-        ],
-        materialsEn: [
-          'Reinforced heavy-duty carton or carrier tray',
-          'Crumpled paper void-fill around the pot',
-          'Cross-taped cardboard collar locking the soil surface',
-        ],
-        stepsVi: [
-          'Tỉa gọn cành vượt yếu hoặc hoa tàn trước khi di chuyển.',
-          'Đặt miếng bìa chữ X lên mặt chậu ôm quanh gốc, dán băng keo giữ chặt đất.',
-          'Ghi rõ chiều mũi tên "CÂY XANH - ĐỂ THẲNG ĐỨNG" ngoài thùng.',
-        ],
-        stepsEn: [
-          'Trim fragile leggy shoots or spent blooms before transport.',
-          'Fit a split cardboard collar over the soil surface and tape down securely.',
-          'Label box clearly with "LIVE PLANT - THIS SIDE UP".',
-        ],
-        warningVi: 'Cây trồng chậu nặng gửi bưu điện liên tỉnh dễ gãy cành và cước cao; ưu tiên giao lưu cùng thành phố.',
-        warningEn: 'Heavy potted plants face high breakage and shipping cost over long distances; local meetup is recommended.',
-      };
-
-    case 'cutting':
-    default:
-      return {
-        itemFormat: 'cutting',
-        distance,
-        survivalScore: distance === 'local' ? 97 : 91,
-        transitWindowVi: distance === 'local' ? 'Trong ngày' : '2 – 4 ngày (Chuyển phát nhanh)',
-        transitWindowEn: distance === 'local' ? 'Same day' : '2–4 days (Express post)',
-        materialsVi: [
-          'Khăn giấy ướt vắt ráo hoặc bông gòn ẩm bọc gốc cành giâm',
-          'Túi zip nhỏ bó riêng phần gốc (giữ ẩm gốc, phần ngọn lá để thoáng)',
-          `Hộp carton nhỏ cứng cáp cho ${safeQty} suất cành`,
-        ],
-        materialsEn: [
-          'Damp (wrung-out) paper towel or cotton pads for basal stem ends',
-          'Small zip bag securing only the moist base (keep upper leaves airy)',
-          `Crush-proof small cardboard box for ${safeQty} bundle(s)`,
-        ],
-        stepsVi: [
-          'Cắt cành vào sáng sớm khi cây no nước, tỉa bớt 50% diện tích lá để giảm thoát hơi nước.',
-          'Quấn khăn giấy ẩm vắt ráo vào 3–4cm gốc cành, bọc túi nilon nhỏ buộc kín phần gốc.',
-          'Bọc ngoài toàn bộ bó cành bằng 1 lớp giấy báo khô rồi đặt vào hộp carton cứng.',
-        ],
-        stepsEn: [
-          'Harvest cuttings early morning; trim 50% of lower leaves to curb transpiration.',
-          'Wrap 3–4cm of stem bases in wrung-out damp towel and seal only the base in plastic.',
-          'Roll the bundle in dry newspaper and place inside a rigid box.',
-        ],
-        warningVi: 'Tuyệt đối không xịt nước trực tiếp vào túi chứa lá khi gửi bưu điện vì dễ gây thối nhũn lá do hấp hơi.',
-        warningEn: 'Do not mist inside sealed foliage bags for shipping as trapped condensation causes bacterial leaf rot.',
-      };
-  }
-}
+/** Tin tặng hoặc đổi có đúng cây trong danh sách "đang tìm" lưu trên máy người dùng */
+export const offersForWish = (wish: string, offers: SwapOffer[]): SwapOffer[] =>
+  offers.filter((o) => o.offer_type !== 'seek' && isOpenOffer(o) && samePlant(wish, o.plant_name));

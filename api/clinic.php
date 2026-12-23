@@ -72,10 +72,10 @@ function checkContentModeration($text) {
         'lan kim tuyến rừng' => 'Lan kim tuyến rừng thuộc Nhóm IA nghiêm cấm thương mại hoá hoang dã.',
         'anoectochilus' => 'Lan gấm kim tuyến rừng tự nhiên bị nghiêm cấm khai thác trái phép.',
         'sâm ngọc linh rừng' => 'Chỉ trao đổi sâm có chỉ dẫn địa lý và kiểm định vườn ươm.',
-        // Ngoại lai xâm hại nguy hiểm (TT 35/2018/TT-BTNMT Bộ TN&MT)
-        'mai dương' => 'Cây mai dương (trinh nữ móc gai) là loài ngoại lai xâm hại nguy hiểm (TT 35/2018/TT-BTNMT).',
-        'trinh nữ móc gai' => 'Loài xâm hại đe dọa đa dạng sinh học nông nghiệp (TT 35/2018/TT-BTNMT).',
-        'trinh nữ móc' => 'Loài thực vật ngoại lai xâm hại cấm phát tán (TT 35/2018/TT-BTNMT).',
+        // Ngoại lai xâm hại nguy hiểm (TT 47/2026/TT-BNNMT)
+        'mai dương' => 'Cây mai dương (trinh nữ móc gai) là loài ngoại lai xâm hại nguy hiểm (TT 47/2026/TT-BNNMT).',
+        'trinh nữ móc gai' => 'Loài xâm hại đe dọa đa dạng sinh học nông nghiệp (TT 47/2026/TT-BNNMT).',
+        'trinh nữ móc' => 'Loài thực vật ngoại lai xâm hại cấm phát tán (TT 47/2026/TT-BNNMT).',
         'mimosa pigra' => 'Cây mai dương bị cấm phát tán theo quy định môi trường.',
         'mimosa diplotricha' => 'Cây trinh nữ móc gai cấm phát tán theo quy định.',
         'ốc bươu vàng' => 'Loài phá hoại mùa màng, cấm nhân nuôi và phát tán.',

@@ -399,7 +399,7 @@ export const SiloOverviewTab: React.FC<SiloOverviewTabProps> = ({
                   {tx({ vi: "Trạm Trao Đổi Cây & Hạt Giống (/trao-doi-cay)", en: "Plant & Seed Swap Station (/trao-doi-cay)", zh: "植物交换站 (/trao-doi-cay)" })}
                 </p>
                 <p className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">
-                  {tx({ vi: "Trao đổi cành giống sạch 63 tỉnh, kèm sổ theo dõi cách ly 7 ngày an toàn.", en: "Exchange cuttings, test local seed demand & log 7-day biosecurity quarantine.", zh: "交换枝条，测试本地种子需求并记录7天生物安全检疫。" })}
+                  {tx({ vi: "Tặng, đổi cành giâm và hạt giống, kèm sổ cách ly cây mới 2 đến 3 tuần.", en: "Swap cuttings and seeds, with a 2 to 3 week quarantine log for new plants.", zh: "交换插条和种子，并记录新植物 2 至 3 周的隔离情况。" })}
                 </p>
               </div>
               <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-0.5 transition-transform" />

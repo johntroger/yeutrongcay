@@ -288,30 +288,30 @@ export const Navbar: React.FC<NavbarProps> = ({
     isPathActive('/doi-cay');
   const swapMenuItems = [
     {
-      to: '/trao-doi-cay/kham-pha-ban-do',
-      labelVi: 'Khám Phá & Bản Đồ',
-      labelEn: 'Explore & Map',
-      labelZh: '探索与地图',
-      descVi: 'Tìm kiếm & bản đồ 63 tỉnh/thành (H8)',
-      descEn: 'Marketplace & 63-province H8 map',
-      descZh: '筛选列表与 63 省市 H8 地图',
+      to: '/trao-doi-cay',
+      labelVi: 'Bảng Tin & Bản Đồ',
+      labelEn: 'Listings & Map',
+      labelZh: '信息板与地图',
+      descVi: 'Cây đang tặng, đổi, cần tìm theo tỉnh',
+      descEn: 'Giveaways, swaps and wanted by province',
+      descZh: '按省市查看赠送、交换与求购',
       icon: Compass,
     },
     {
       to: '/trao-doi-cay/khop-cap-doi-cay',
-      labelVi: 'Khớp Cặp Đổi Cây',
-      labelEn: 'Smart Matcher',
-      labelZh: '智能匹配',
-      descVi: 'Tự động ghép cặp tặng/đổi & cần tìm',
-      descEn: 'Auto-match giveaways, swaps & seeks',
-      descZh: '自动匹配赠送、互换与求购',
+      labelVi: 'Gợi Ý Cho Bạn',
+      labelEn: 'Suggestions',
+      labelZh: '为您推荐',
+      descVi: 'Ghi cây đang tìm, xem ai đang có',
+      descEn: 'List a plant, see who has it',
+      descZh: '写下想找的植物，看谁有',
       icon: GitCompare,
     },
     {
       to: '/trao-doi-cay/tin-cua-toi',
-      labelVi: 'Tin Của Tôi & Đã Lưu',
-      labelEn: 'My Swaps & Saved',
-      labelZh: '我的交换与收藏',
+      labelVi: 'Tin Của Tôi',
+      labelEn: 'My Swaps',
+      labelZh: '我的交换',
       descVi: 'Quản lý tin đăng, yêu cầu & tin lưu',
       descEn: 'Manage listings, requests & bookmarks',
       descZh: '管理发布、申请与收藏列表',
@@ -319,12 +319,12 @@ export const Navbar: React.FC<NavbarProps> = ({
     },
     {
       to: '/trao-doi-cay/cach-ly-dong-goi',
-      labelVi: 'Cách Ly 7 Ngày & Đóng Gói',
-      labelEn: '7-Day Quarantine & Packing',
-      labelZh: '7 天隔离与打包',
-      descVi: 'Checklist cách ly, gửi xa & Sách Đỏ',
-      descEn: 'Quarantine log, packing & ban checker',
-      descZh: '隔离清单、邮寄打包与合规核查',
+      labelVi: 'Cách Ly & Đóng Gói',
+      labelEn: 'Quarantine & Packing',
+      labelZh: '隔离与打包',
+      descVi: 'Sổ cách ly, cách gói cây, loài xâm hại',
+      descEn: 'Quarantine log, packing, invasive plants',
+      descZh: '隔离记录、打包方法、入侵植物',
       icon: ShieldCheck,
     },
   ];
@@ -1428,7 +1428,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                         </span>
                       </div>
                       <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
-                        {tx({ vi: "Bản đồ tương tác trao đổi hạt giống 3 miền", en: "3-region interactive plant seed swap map", zh: "3 区域互动植物种子交换地图" })}
+                        {tx({ vi: "Tặng, đổi cành giâm và hạt giống", en: "Give away and swap cuttings and seeds", zh: "赠送和交换插条与种子" })}
                       </p>
                     </div>
                   </div>
@@ -1646,8 +1646,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                     const IconComp = item.icon;
                     const itemActive =
                       location.pathname === item.to ||
-                      (item.to === '/trao-doi-cay/kham-pha-ban-do' &&
-                        location.pathname === '/trao-doi-cay');
+                      (item.to === '/trao-doi-cay' &&
+                        location.pathname === '/trao-doi-cay/kham-pha-ban-do');
                     return (
                       <Link
                         key={item.to}

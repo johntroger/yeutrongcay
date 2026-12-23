@@ -1,3 +1,4 @@
+import type { L10n } from '../../data/cropCalendar.ts';
 import type { SwapOffer, SwapOfferType } from '../../types/index.ts';
 
 export type SwapTabId = 'marketplace' | 'matcher' | 'my_swaps' | 'biosecurity';
@@ -25,6 +26,9 @@ export interface SwapRequest {
   status: SwapRequestStatus;
   created_at: string;
   updated_at?: string;
+  /** Người đang xem gửi hay nhận yêu cầu này. Bản lưu cũ trên máy không có */
+  role?: 'sent' | 'received';
+  age_seconds?: number;
 }
 
 export interface SwapFilterState {
@@ -36,39 +40,48 @@ export interface SwapFilterState {
   itemFormat: 'all' | SwapItemFormat;
   deliveryMethod: 'all' | SwapDeliveryMethod;
   onlyAvailable: boolean;
-  onlyQuarantine: boolean;
   sortBy: SwapSortOption;
 }
 
 export interface SwapMatchResult {
   id: string;
-  primaryOffer: SwapOffer;
-  counterpartOffer: SwapOffer;
+  offer: SwapOffer;
+  other: SwapOffer;
   score: number;
-  matchType: 'give_to_seek' | 'mutual_exchange' | 'regional_synergy';
-  reasonsVi: string[];
-  reasonsEn: string[];
+  reasons: L10n[];
 }
 
+/** Sổ cách ly lưu trên máy. completed_days là dữ liệu của bản cũ (sổ 7 ngày), chỉ đọc để không mất */
 export interface QuarantineTrackerEntry {
   id: string;
   plant_name: string;
   source_offer_id?: string;
   received_date: string;
   completed_days: number[];
+  target_days?: number;
+  /** Ngày bắt đầu đếm lại sau khi thấy sâu bệnh */
+  restarted_on?: string;
+  checks?: { date: string; clean: boolean }[];
   notes?: string;
 }
 
-export interface PackingPlanResult {
-  itemFormat: SwapItemFormat;
-  distance: 'local' | 'interprovince';
-  survivalScore: number;
-  transitWindowVi: string;
-  transitWindowEn: string;
-  materialsVi: string[];
-  materialsEn: string[];
-  stepsVi: string[];
-  stepsEn: string[];
-  warningVi: string;
-  warningEn: string;
+export interface SwapOfferDraft {
+  id?: string;
+  plant_name: string;
+  scientific_name: string;
+  offer_type: SwapOfferType;
+  item_format: SwapItemFormat;
+  plant_category: SwapPlantCategory;
+  delivery_method: SwapDeliveryMethod;
+  quantity_total: number;
+  wanted_in_return: string;
+  linked_plant_slug: string;
+  linked_plant_category: string;
+  region_zone: 'north' | 'central' | 'south';
+  location_name: string;
+  description: string;
+  contact_note: string;
+  user_name: string;
+  image_url: string;
+  quarantine_pledge: boolean;
 }
