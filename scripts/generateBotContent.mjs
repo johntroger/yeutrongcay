@@ -1,0 +1,212 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { REPO_ROOT } from './lib/loadEditorialData.mjs';
+
+/**
+ * Sinh nội dung HTML đầy đủ cho api/og_render.php, để công cụ tìm kiếm đọc được đúng bài viết
+ * mà người dùng thấy (không chỉ tiêu đề và mô tả). Thư mục này được tạo lại ở mỗi lần build, không commit.
+ */
+export const BOT_CONTENT_DIR = path.join(REPO_ROOT, 'api', 'bot_content');
+
+const escapeHtml = (value) =>
+  String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+const inline = (text) =>
+  escapeHtml(text)
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g, '<a href="$2">$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+
+/** Markdown rút gọn đúng với những gì bài viết trong repo dùng: tiêu đề, danh sách, đậm, nghiêng, liên kết */
+export function markdownToHtml(markdown) {
+  const out = [];
+  let list = null;
+  const closeList = () => {
+    if (list) out.push(`</${list}>`);
+    list = null;
+  };
+  for (const raw of String(markdown ?? '').split('\n')) {
+    const line = raw.trim();
+    if (!line) {
+      closeList();
+      continue;
+    }
+    const heading = line.match(/^(#{1,6})\s+(.*)$/);
+    const bullet = line.match(/^[*-]\s+(.*)$/);
+    const numbered = line.match(/^\d+\.\s+(.*)$/);
+    if (heading) {
+      closeList();
+      const level = Math.min(Math.max(heading[1].length, 2), 4);
+      out.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+    } else if (bullet || numbered) {
+      const tag = bullet ? 'ul' : 'ol';
+      if (list !== tag) {
+        closeList();
+        out.push(`<${tag}>`);
+        list = tag;
+      }
+      out.push(`<li>${inline((bullet || numbered)[1])}</li>`);
+    } else {
+      closeList();
+      out.push(`<p>${inline(line)}</p>`);
+    }
+  }
+  closeList();
+  return out.join('\n');
+}
+
+const LABELS = {
+  Vi: { metrics: 'Số liệu chính', steps: 'Các bước thực hiện', faq: 'Câu hỏi thường gặp', refs: 'Nguồn tham khảo', signs: 'Dấu hiệu nhận biết', cause: 'Nguyên nhân', protocol: 'Cách xử lý hữu cơ', prevention: 'Phòng ngừa', safety: 'Lưu ý an toàn', solutions: 'Giải pháp', strengths: 'Điểm mạnh', website: 'Website chính thức', articles: 'Bài viết trong chuyên mục', legal: 'Lưu ý pháp lý' },
+  En: { metrics: 'Key figures', steps: 'Step by step', faq: 'Frequently asked questions', refs: 'References', signs: 'Visual signs', cause: 'Cause', protocol: 'Organic treatment', prevention: 'Prevention', safety: 'Safety note', solutions: 'Solutions', strengths: 'Strengths', website: 'Official website', articles: 'Articles in this category', legal: 'Legal note' },
+};
+
+const p = (text) => (text ? `<p>${inline(text)}</p>` : '');
+const section = (title, body) => (body ? `<h2>${escapeHtml(title)}</h2>\n${body}` : '');
+const list = (items) => (items?.length ? `<ul>${items.map((i) => `<li>${inline(i)}</li>`).join('')}</ul>` : '');
+const paragraphs = (value) => (Array.isArray(value) ? list(value) : p(value));
+
+const metrics = (items, s) =>
+  items?.length
+    ? `<ul>${items.map((m) => `<li><strong>${escapeHtml(m[`label${s}`])}:</strong> ${escapeHtml(m.value)}${m.unit ? ` ${escapeHtml(m.unit)}` : ''}${m[`note${s}`] ? `. ${escapeHtml(m[`note${s}`])}` : ''}</li>`).join('')}</ul>`
+    : '';
+
+const table = (t, s) => {
+  const headers = t?.[`headers${s}`];
+  const rows = t?.[`rows${s}`];
+  if (!headers?.length || !rows?.length) return '';
+  return `<table><thead><tr>${headers.map((h) => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>${rows
+    .map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`)
+    .join('')}</tbody></table>`;
+};
+
+const steps = (items) =>
+  items?.length
+    ? `<ol>${items
+        .map((i) => `<li><strong>${inline(i.title)}</strong> ${inline([i.description, i.proTip, i.caution].filter(Boolean).join(' '))}</li>`)
+        .join('')}</ol>`
+    : '';
+
+const faqs = (items) =>
+  items?.length ? items.map((f) => `<h3>${inline(f.question)}</h3>\n${p(f.answer)}`).join('\n') : '';
+
+const references = (items) =>
+  items?.length
+    ? `<ol>${items
+        .map((r) => {
+          const label = escapeHtml([r.title, r.source].filter(Boolean).join('. '));
+          return `<li>${/^https?:\/\//.test(r.url || '') ? `<a href="${escapeHtml(r.url)}">${label}</a>` : label}</li>`;
+        })
+        .join('')}</ol>`
+    : '';
+
+const join = (...parts) => parts.filter(Boolean).join('\n');
+
+function monetizationBody(a, s) {
+  const L = LABELS[s];
+  return join(
+    p(a[`subtitle${s}`]),
+    p(a[`directAnswerSnippet${s}`]),
+    section(L.metrics, join(metrics(a.scientificData?.keyMetrics, s), table(a.scientificData?.comparisonTable, s))),
+    section(L.steps, steps(a[`sopSteps${s}`])),
+    markdownToHtml(a[`deepContent${s}`]),
+    section(L.safety, p(a[`urbanSafetyNotice${s}`])),
+    section(L.faq, faqs(a[`faqs${s}`])),
+    section(L.refs, references(a.references)),
+  );
+}
+
+function estateBody(a, s) {
+  const L = LABELS[s];
+  return join(
+    p(a[`subtitle${s}`]),
+    p(a[`executiveSummary${s}`]),
+    section(L.metrics, join(metrics(a.keyMetrics, s), table(a.comparisonTable, s))),
+    section(L.steps, steps(a[`steps${s}`])),
+    markdownToHtml(a[`deepAnalysis${s}`]),
+    section(L.legal, p(a[`legalNote${s}`])),
+    section(L.faq, faqs(a[`faqs${s}`])),
+    section(L.refs, references(a.references)),
+  );
+}
+
+function diseaseBody(d, s) {
+  const L = LABELS[s];
+  return join(
+    section(L.signs, paragraphs(d[`visualSigns${s}`])),
+    section(L.cause, paragraphs(d[`cause${s}`])),
+    section(L.protocol, paragraphs(d[`organicProtocol${s}`])),
+    section(L.prevention, paragraphs(d[`prevention${s}`])),
+    section(L.safety, paragraphs(d[`safetyNote${s}`])),
+  );
+}
+
+function companyBody(c, s) {
+  const L = LABELS[s];
+  const k = (name) => (s === 'En' ? c[`${name}En`] || c[name] : c[name]);
+  return join(
+    p(k('tagline')),
+    p(k('description')),
+    section(L.solutions, list(k('solutions'))),
+    section(L.strengths, list(k('strengths'))),
+    c.officialUrl ? `<p>${L.website}: <a href="${escapeHtml(c.officialUrl)}" rel="nofollow">${escapeHtml(c.officialUrl)}</a></p>` : '',
+  );
+}
+
+const linkList = (links, prefix) =>
+  links.length ? `<ul>${links.map(([href, label]) => `<li><a href="${prefix}/${href}">${escapeHtml(label)}</a></li>`).join('')}</ul>` : '';
+
+export async function generateBotContent(data) {
+  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, agritechNewsItems } = data;
+  const pages = new Map();
+  const add = (route, build) => pages.set(route, { vi: build('Vi', ''), en: build('En', '/en') });
+
+  for (const a of monetizationArticles) add(`${a.categorySlug}/${a.slug}`, (s) => monetizationBody(a, s));
+  for (const a of estateArticles) add(`bds-da-dung/${a.slug}`, (s) => estateBody(a, s));
+  for (const d of clinicDiseases) if (d?.slug) add(`bac-si-cay-trong/${d.slug}`, (s) => diseaseBody(d, s));
+  for (const c of agritechCompanies) add(`san-agritech/${c.slug}`, (s) => companyBody(c, s));
+
+  // Trang danh mục: liên kết thật tới từng bài để công cụ tìm kiếm đi tiếp được
+  for (const cat of monetizationCategories) {
+    const items = monetizationArticles.filter((a) => a.categorySlug === cat.slug);
+    add(cat.slug, (s, prefix) =>
+      join(p(cat[`description${s}`]), section(LABELS[s].articles, linkList(items.map((a) => [`${a.categorySlug}/${a.slug}`, a[`title${s}`]]), prefix))),
+    );
+  }
+  add('kiem-tien-tu-vuon', (s, prefix) => linkList(monetizationCategories.map((c) => [c.slug, c[`title${s}`]]), prefix));
+  add('bds-da-dung', (s, prefix) =>
+    section(LABELS[s].articles, linkList(estateArticles.map((a) => [`bds-da-dung/${a.slug}`, a[`title${s}`]]), prefix)),
+  );
+  add('bac-si-cay-trong', (s, prefix) => linkList(clinicDiseases.map((d) => [`bac-si-cay-trong/${d.slug}`, d[`name${s}`]]), prefix));
+  add('san-agritech', (s, prefix) => linkList(agritechCompanies.map((c) => [`san-agritech/${c.slug}`, c.name]), prefix));
+
+  const newsLinks = { Vi: [], En: [] };
+  for (const item of agritechNewsItems) {
+    if (!item?.slug) continue;
+    newsLinks.Vi.push([`tin-nong-nghiep-cnc/${item.slug}`, item.vi?.title || item.slug]);
+    newsLinks.En.push([`tin-nong-nghiep-cnc/${item.slug}`, item.en?.title || item.vi?.title || item.slug]);
+    try {
+      const file = path.join(REPO_ROOT, 'public', 'agritech-news-content', `${path.basename(item.slug)}.json`);
+      const body = JSON.parse(await fs.readFile(file, 'utf8'));
+      add(`tin-nong-nghiep-cnc/${item.slug}`, (s) => {
+        const block = body[s.toLowerCase()] || body.vi || {};
+        return join(block.body_html, section(LABELS[s].faq, faqs(block.faq)));
+      });
+    } catch {
+      // Tin chưa có file nội dung: trang vẫn có tiêu đề và mô tả
+    }
+  }
+  add('tin-nong-nghiep-cnc', (s, prefix) => linkList(newsLinks[s], prefix));
+
+  await fs.rm(BOT_CONTENT_DIR, { recursive: true, force: true });
+  await fs.mkdir(BOT_CONTENT_DIR, { recursive: true });
+  await Promise.all(
+    [...pages].map(([route, content]) =>
+      fs.writeFile(path.join(BOT_CONTENT_DIR, `${route.replace(/\//g, '__')}.json`), JSON.stringify(content), 'utf8'),
+    ),
+  );
+  return pages.size;
+}

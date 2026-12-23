@@ -56,6 +56,7 @@ import {
   sendBotanicalNotification,
   checkAndNotifyCareTasks
 } from '../services/notificationService.ts';
+import { notifySaveError, saveErrorText } from '../services/authFetch.ts';
 import {
   getGardenData,
   updateGardenProfile,
@@ -410,7 +411,12 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
   // Load Garden Data & Sync Listeners
   useEffect(() => {
     let isMounted = true;
-    getGardenData(currentUserId).then(({ garden: g, plants: p, diaries: d, inventory: inv, total_hearts: th }) => {
+    // Túi đồ tích lũy khi còn là khách: giữ lại trước khi dữ liệu máy chủ ghi đè, và chỉ gửi đúng một lần
+    const isMember = Boolean(currentUser) && currentUserId !== 'usr-local-me';
+    const guestInventory =
+      isMember && localStorage.getItem('ytc_inventory_owner') === 'guest' ? getUserInventory() : null;
+    if (!isMember) localStorage.setItem('ytc_inventory_owner', 'guest');
+    getGardenData(currentUserId).then(({ garden: g, plants: p, diaries: d, inventory: inv, total_hearts: th, isLive }) => {
       if (!isMounted) return;
       setGarden(g);
       setPlants(p);
@@ -422,8 +428,12 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       if (typeof th === 'number') {
         setKarmaData((prev) => (prev ? { ...prev, total_karma: Math.max(prev.total_karma, th) } : prev));
       }
-      if (currentUser && currentUserId !== 'usr-local-me') {
-        syncGuestGardenDataAction(currentUserId, inv || getUserInventory(), p).catch(() => {});
+      if (isMember && isLive) {
+        localStorage.setItem('ytc_inventory_owner', currentUserId);
+        if (guestInventory) {
+          // Cây đã được getGardenData gửi lên riêng nên ở đây chỉ gộp túi đồ
+          syncGuestGardenDataAction(currentUserId, guestInventory, []).catch(() => {});
+        }
       }
       if (p.length > 0 && !diaryPlantId) {
         setDiaryPlantId(p[0].id);
@@ -616,7 +626,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
     setSelectedRegion(patch.region);
     localStorage.setItem('ytc_user_region', patch.region);
 
-    await updateGardenProfile(updatedGarden);
+    const saved = await updateGardenProfile(updatedGarden);
+    if (!saved.success) {
+      notifySaveError(saveErrorText(saved.message));
+      return;
+    }
     triggerNotice(tx({ vi: "Đã cập nhật hồ sơ khu vườn và vùng khí hậu!", en: "Updated garden profile & climate region!", zh: "已更新花园档案与气候区！" }));
   };
 
@@ -641,7 +655,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       setPlants(updated);
       localStorage.setItem('ytc_garden_plants', JSON.stringify(updated));
       setZonesMap(setPlantZone(mergedPlant.id, zoneId));
-      addGardenPlant(plantPayload).catch(() => {});
+      const savedEdit = await addGardenPlant(plantPayload, true);
+      if (!savedEdit.success) {
+        notifySaveError(saveErrorText(savedEdit.message));
+        return;
+      }
       triggerNotice(
         isEn
           ? `Updated "${mergedPlant.custom_name}"!`
@@ -658,6 +676,8 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       setZonesMap(setPlantZone(res.data.id, zoneId));
       if (!diaryPlantId) setDiaryPlantId(res.data.id);
       triggerNotice(tx({ vi: "Đã thêm chậu cây mới vào vườn số!", en: "Added new plant to your digital garden!", zh: "已向数字花园添加新植物！" }));
+    } else {
+      notifySaveError(saveErrorText(res.message));
     }
   };
 
@@ -671,7 +691,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       confirmLabel: tx({ vi: "Xóa Chậu Cây", en: "Remove Plant", zh: "移除植物" }),
       tone: 'danger',
       onConfirm: async () => {
-        await deleteGardenPlant(plantId);
+        const removed = await deleteGardenPlant(plantId);
+        if (!removed.success) {
+          notifySaveError(saveErrorText(removed.message));
+          return;
+        }
         const updatedPlants = plants.filter((p) => p.id !== plantId);
         const updatedDiaries = diaries.filter((d) => d.garden_plant_id !== plantId);
         setPlants(updatedPlants);
@@ -690,7 +714,11 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       confirmLabel: tx({ vi: "Xóa Nhật Ký", en: "Delete Entry", zh: "删除记录" }),
       tone: 'danger',
       onConfirm: async () => {
-        await deletePlantDiary(diaryId);
+        const removed = await deletePlantDiary(diaryId);
+        if (!removed.success) {
+          notifySaveError(saveErrorText(removed.message));
+          return;
+        }
         const updatedDiaries = diaries.filter((d) => d.id !== diaryId);
         setDiaries(updatedDiaries);
         localStorage.setItem('ytc_garden_diaries', JSON.stringify(updatedDiaries));
@@ -711,6 +739,8 @@ export const GardenPage: React.FC<GardenPageProps> = ({ currentUser: propUser })
       setDiaries(updated);
       localStorage.setItem('ytc_garden_diaries', JSON.stringify(updated));
       triggerNotice(tx({ vi: "Đã lưu mốc nhật ký sinh trưởng!", en: "Logged new photo growth milestone!", zh: "已记录新的照片生长里程碑！" }));
+    } else {
+      notifySaveError(saveErrorText(res.message));
     }
   };
 

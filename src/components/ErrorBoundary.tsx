@@ -9,6 +9,33 @@ interface ErrorBoundaryState {
 
 const CHUNK_RELOAD_KEY = 'ytc_chunk_reload_once';
 
+/** Xóa các file build đã lưu hỏng trong bộ nhớ đệm để lần tải lại lấy bản mới từ máy chủ */
+async function purgeCachedAssets(): Promise<void> {
+  if (typeof caches === 'undefined') return;
+  try {
+    const names = await caches.keys();
+    await Promise.all(
+      names.map(async (name) => {
+        const cache = await caches.open(name);
+        const requests = await cache.keys();
+        await Promise.all(
+          requests
+            .filter((req) => new URL(req.url).pathname.startsWith('/assets/'))
+            .map((req) => cache.delete(req)),
+        );
+      }),
+    );
+  } catch {
+    // Không truy cập được bộ nhớ đệm thì vẫn tải lại trang
+  }
+}
+
+function reloadWithFreshAssets(): void {
+  // Không để việc dọn bộ nhớ đệm treo làm người dùng kẹt ở màn hình lỗi
+  const timeout = new Promise<void>((resolve) => setTimeout(resolve, 1500));
+  void Promise.race([purgeCachedAssets(), timeout]).then(() => window.location.reload());
+}
+
 function isChunkLoadFailure(error: Error | null): boolean {
   if (!error) return false;
   const msg = `${error.name} ${error.message}`.toLowerCase();
@@ -16,7 +43,9 @@ function isChunkLoadFailure(error: Error | null): boolean {
     msg.includes('failed to fetch dynamically imported module') ||
     msg.includes('loading chunk') ||
     msg.includes('loading css chunk') ||
-    msg.includes('importing a module script failed')
+    msg.includes('importing a module script failed') ||
+    msg.includes('unable to preload css') ||
+    msg.includes('is not a valid javascript mime type')
   );
 }
 
@@ -44,7 +73,7 @@ export class ErrorBoundary extends React.Component<
         // Chỉ tự reload 1 lần trong vòng 30 giây để tránh vòng lặp vô hạn
         if (Date.now() - lastReload > 30000) {
           sessionStorage.setItem(CHUNK_RELOAD_KEY, String(Date.now()));
-          window.location.reload();
+          reloadWithFreshAssets();
           return;
         }
       } catch {
@@ -60,7 +89,7 @@ export class ErrorBoundary extends React.Component<
     } catch {
       // Ignore
     }
-    window.location.reload();
+    reloadWithFreshAssets();
   };
 
   render() {

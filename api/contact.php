@@ -4,9 +4,8 @@
  * Bảo vệ chống spam, chống XSS và lưu trữ trực tiếp vào MySQL qua PDO Prepared Statements
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
 
 require_once __DIR__ . '/db.php';
 
@@ -51,8 +50,11 @@ if (empty($fullname) || (empty($email) && empty($phone)) || empty($message)) {
     exit;
 }
 
-$ticket_id = 'TICKET-' . strtoupper(dechex(time())) . '-' . rand(100, 999);
-$ip_address = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';
+$ticket_id = 'TICKET-' . strtoupper(dechex(time()) . '-' . bin2hex(random_bytes(3)));
+$ip_address = ytcGetClientIp();
+if (!ytcCheckRateLimit('contact', 5, 900)) {
+    ytcJsonError(429, 'Bạn đã gửi nhiều tin nhắn gần đây. Vui lòng thử lại sau 15 phút.');
+}
 
 // 1. Lưu vào MySQL qua PDO Prepared Statements nếu đã kết nối
 $pdo = getDbConnection();
@@ -82,11 +84,7 @@ if ($pdo) {
 }
 
 // 2. Dự phòng: Ghi log JSON cục bộ tại hosting
-$storage_dir = __DIR__ . '/../storage';
-if (!is_dir($storage_dir)) {
-    @mkdir($storage_dir, 0755, true);
-    @file_put_contents($storage_dir . '/.htaccess', "Deny from all\n");
-}
+$storage_dir = ytcGetStorageDir();
 
 $contact_entry = [
     'ticket_id'   => $ticket_id,
@@ -101,7 +99,11 @@ $contact_entry = [
 ];
 
 $log_file = $storage_dir . '/contacts.jsonl';
-@file_put_contents($log_file, json_encode($contact_entry, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
+$saved_to_file = @file_put_contents($log_file, json_encode($contact_entry, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX) !== false;
+
+if (!$saved_to_db && !$saved_to_file) {
+    ytcJsonError(503, 'Tin nhắn chưa được gửi do máy chủ đang bận. Vui lòng thử lại sau ít phút.');
+}
 
 // Phản hồi thành công
 echo json_encode([

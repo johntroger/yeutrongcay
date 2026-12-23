@@ -1,8 +1,10 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { loadEditorialData, REPO_ROOT } from './lib/loadEditorialData.mjs';
+import { generateBotContent } from './generateBotContent.mjs';
 
 export async function generateMetadataFiles() {
+  const editorialData = await loadEditorialData();
   const {
     estateArticles,
     monetizationCategories,
@@ -11,7 +13,7 @@ export async function generateMetadataFiles() {
     clinicDiseases,
     agritechNewsItems,
     resolveAbsoluteImageUrl,
-  } = await loadEditorialData();
+  } = editorialData;
 
   const bdsMetadata = {
     'bds-da-dung': {
@@ -186,7 +188,10 @@ export async function generateMetadataFiles() {
     fs.writeFile(clinicDiseasesOutPath, `${JSON.stringify(clinicDiseasesMetadata, null, 2)}\n`, 'utf8'),
   ]);
 
+  const botPageCount = await generateBotContent(editorialData);
+
   return {
+    botPageCount,
     bdsCount: Object.keys(bdsMetadata).length,
     monetizationCategoryCount: Object.keys(monetizationMetadata.categories).length,
     monetizationArticleCount: Object.keys(monetizationMetadata.articles).length,
@@ -203,7 +208,7 @@ if (isDirectRun) {
   generateMetadataFiles()
     .then((summary) => {
       console.log(
-        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}, Agritech=${summary.agritechCount}, AgritechNews=${summary.agritechNewsCount}, ClinicDiseases=${summary.clinicDiseasesCount}`
+        `Generated metadata: BDS=${summary.bdsCount}, Categories=${summary.monetizationCategoryCount}, Articles=${summary.monetizationArticleCount}, Agritech=${summary.agritechCount}, AgritechNews=${summary.agritechNewsCount}, ClinicDiseases=${summary.clinicDiseasesCount}, BotPages=${summary.botPageCount}`
       );
     })
     .catch((err) => {

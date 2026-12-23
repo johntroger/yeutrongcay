@@ -44,6 +44,10 @@
   RewriteCond %{REQUEST_URI} ^/(?:(en|zh)/)?(about|gioi-thieu|ve-chung-toi|vuon-cua-toi|khu-vuon-cua-toi|trao-doi-cay|doi-cay|bac-si-cay-trong|bac-si-cay|benh-cay|web3-sandbox|web3|vuon-uom-web3|bds-da-dung|san-agritech|agritech|cong-ty-agritech|tin-nong-nghiep-cnc|tin-agritech|tin-tuc-agritech|tin-tuc-nong-nghiep-cnc|kiem-tien-tu-vuon|vuon-uom-nhan-giong|che-bien-sau-duoc-lieu|dich-vu-setup-ban-cong|kinh-te-tuan-hoan|canh-tac-sieu-toc|nong-nghiep-thong-minh)/?.*$ [NC]
   RewriteRule ^(?:(en|zh)/)?(.*)$ api/og_render.php?lang=$1&route=$2 [L,QSA]
 
+  # File build cũ không còn tồn tại: trả 404 thật, không trả index.html dưới tên file JS/CSS
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^assets/ - [R=404,L]
+
   # SPA Routing: Route non-existing files/directories to index.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d

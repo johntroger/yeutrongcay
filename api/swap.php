@@ -3,7 +3,7 @@
  * API TRẠM TRAO ĐỔI CÂY & HẠT GIỐNG (PLANT SWAP & SEED EXCHANGE) - YEUTRONGECAY.COM
  * Hỗ trợ:
  * - Danh sách tin trao đổi ba miền kèm lọc đa chiều (miền, loại tin, nhóm cây, quy cách, giao nhận, còn suất)
- * - Đăng tin, chỉnh sửa, đóng/xóa tin bảo vệ bằng owner_token_hash hoặc user_id
+ * - Đăng tin, chỉnh sửa, đóng/xóa tin bảo vệ bằng owner_token_hash hoặc tài khoản đã xác minh
  * - Quy trình Gửi & Duyệt Yêu Cầu Trao Đổi (swap_requests) tự động trừ suất còn lại & mở thông tin liên hệ
  * - Kiểm duyệt tự động Sách Đỏ / Loài ngoại lai xâm hại (H6, H15) & thưởng Karma (H9)
  */
@@ -15,15 +15,22 @@ ytcApplyCors(['GET', 'POST', 'OPTIONS']);
 require_once __DIR__ . '/db.php';
 $pdo = getDbConnection();
 
-function ensureSwapColumnExists($pdo, $table, $column, $definition) {
+/** Thêm cột nếu chưa có. Lỗi được ném ra để bản nâng cấp không bị đánh dấu là đã xong. */
+function ensureSwapColumnExists(PDO $pdo, string $table, string $column, string $definition): void {
+    // SHOW COLUMNS không nhận tham số khi dùng prepared statement thật
+    $stmt = $pdo->prepare("SELECT 1 FROM information_schema.COLUMNS
+        WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = :tbl AND COLUMN_NAME = :col");
+    $stmt->execute([':tbl' => $table, ':col' => $column]);
+    if ($stmt->fetchColumn() !== false) {
+        return;
+    }
     try {
-        $stmt = $pdo->prepare("SHOW COLUMNS FROM `{$table}` LIKE :col");
-        $stmt->execute([':col' => $column]);
-        if (!$stmt->fetch()) {
-            $pdo->exec("ALTER TABLE `{$table}` ADD COLUMN `{$column}` {$definition}");
-        }
+        $pdo->exec("ALTER TABLE `{$table}` ADD COLUMN `{$column}` {$definition}");
     } catch (PDOException $e) {
-        error_log("Column migration warning ({$table}.{$column}): " . $e->getMessage());
+        // 1060: một yêu cầu chạy song song vừa thêm cột này
+        if ((int)($e->errorInfo[1] ?? 0) !== 1060) {
+            throw $e;
+        }
     }
 }
 
@@ -35,7 +42,7 @@ function normalizeSwapImageUrl($url) {
     return $trimmed;
 }
 
-function formatSwapOfferRow(array $item): array {
+function formatSwapOfferRow(array $item, bool $withContact = true): array {
     $item['quarantine_pledge'] = (bool)($item['quarantine_pledge'] ?? true);
     if (($item['offer_type'] ?? '') === 'seeking') {
         $item['offer_type'] = 'seek';
@@ -51,6 +58,10 @@ function formatSwapOfferRow(array $item): array {
         $item['delivery_method'] = 'meetup';
     }
     unset($item['owner_token_hash']);
+    // Liên hệ của chủ tin chỉ mở cho chính chủ hoặc người đã gửi yêu cầu nhận giống
+    if (!$withContact) {
+        unset($item['contact_note']);
+    }
     return $item;
 }
 
@@ -102,38 +113,22 @@ function scanSwapModeration($text): ?string {
     return null;
 }
 
-function checkRateLimit($ip, $bucket, $maxRequests = 15, $windowSec = 900): bool {
-    $rateKeyFile = sys_get_temp_dir() . '/ytc_swap_' . $bucket . '_' . md5($ip) . '.json';
-    $now = time();
-    $rateData = file_exists($rateKeyFile) ? json_decode(@file_get_contents($rateKeyFile), true) : ['count' => 0, 'start' => $now];
-    if (!is_array($rateData) || !isset($rateData['start'], $rateData['count'])) {
-        $rateData = ['count' => 0, 'start' => $now];
+/**
+ * Chủ tin = người giữ mã bí mật của tin, hoặc tài khoản đã xác minh trùng với tài khoản đăng tin.
+ */
+function verifyOfferOwnership(array $offer, array $actor, string $ownerToken): bool {
+    if ($ownerToken !== '' && !empty($offer['owner_token_hash']) && hash_equals($offer['owner_token_hash'], hash('sha256', $ownerToken))) {
+        return true;
     }
-    if ($now - $rateData['start'] < $windowSec) {
-        if ($rateData['count'] >= $maxRequests) {
-            return false;
-        }
-        $rateData['count']++;
-    } else {
-        $rateData = ['count' => 1, 'start' => $now];
-    }
-    @file_put_contents($rateKeyFile, json_encode($rateData));
-    return true;
+    return isSameSwapActor($actor, (string)($offer['user_id'] ?? ''));
 }
 
-function verifyOfferOwnership(array $offer, string $actorUserId, string $ownerToken): bool {
-    $tokenHash = $ownerToken !== '' ? hash('sha256', $ownerToken) : '';
-    if (!empty($offer['owner_token_hash']) && $tokenHash !== '' && hash_equals($offer['owner_token_hash'], $tokenHash)) {
-        return true;
-    }
-    if (!empty($actorUserId) && !empty($offer['user_id']) && $actorUserId === $offer['user_id']) {
-        return true;
-    }
-    return false;
+function isSameSwapActor(array $actor, string $recordedId): bool {
+    return $actor['has_secret'] && $recordedId !== '' && hash_equals($recordedId, $actor['id']);
 }
 
 // Chỉ khởi tạo & nâng cấp bảng swap_offers và swap_requests 1 lần duy nhất
-if ($pdo && ytcNeedsSchemaBootstrap('swap_v2')) {
+if ($pdo && ytcNeedsSchemaBootstrap('swap_v3')) {
     try {
         $pdo->exec("CREATE TABLE IF NOT EXISTS swap_offers (
             id VARCHAR(50) PRIMARY KEY,
@@ -157,6 +152,8 @@ if ($pdo && ytcNeedsSchemaBootstrap('swap_v2')) {
             INDEX idx_status (status)
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
+        // Bảng tạo từ migration 002 thiếu giá trị 'seek'
+        $pdo->exec("ALTER TABLE swap_offers MODIFY COLUMN offer_type ENUM('giveaway', 'exchange', 'seeking', 'seek') NOT NULL");
         ensureSwapColumnExists($pdo, 'swap_offers', 'plant_category', "VARCHAR(40) DEFAULT 'herb'");
         ensureSwapColumnExists($pdo, 'swap_offers', 'item_format', "VARCHAR(30) DEFAULT 'cutting'");
         ensureSwapColumnExists($pdo, 'swap_offers', 'delivery_method', "VARCHAR(20) DEFAULT 'meetup'");
@@ -188,10 +185,66 @@ if ($pdo && ytcNeedsSchemaBootstrap('swap_v2')) {
             INDEX idx_requester (requester_id),
             INDEX idx_owner (offer_owner_id)
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
-        ytcMarkSchemaBootstrapped('swap_v2');
+        ytcMarkSchemaBootstrapped('swap_v3');
     } catch (PDOException $e) {
         error_log("Failed to auto-create/migrate swap tables: " . $e->getMessage());
     }
+}
+
+/**
+ * Trả về các yêu cầu mà người gọi đã gửi hoặc nhận được. Khách chứng minh quyền chủ tin bằng owner_token.
+ */
+function listSwapRequests(?PDO $pdo, array $actor, array $ownerTokens, string $clientGuestId): void {
+    if (!$pdo) {
+        echo json_encode(['success' => true, 'database' => 'not_configured', 'data' => []], JSON_UNESCAPED_UNICODE);
+        exit;
+    }
+    $conditions = [];
+    $params = [];
+    if ($actor['has_secret']) {
+        $conditions[] = 'r.requester_id = ? OR r.offer_owner_id = ?';
+        array_push($params, $actor['id'], $actor['id']);
+    }
+    $hashes = [];
+    foreach (array_slice($ownerTokens, 0, 50) as $token) {
+        if (is_string($token) && strlen($token) >= 16 && strlen($token) <= 128) {
+            $hashes[] = hash('sha256', $token);
+        }
+    }
+    if ($hashes) {
+        $conditions[] = 'o.owner_token_hash IN (' . implode(',', array_fill(0, count($hashes), '?')) . ')';
+        array_push($params, ...$hashes);
+    }
+    if (!$conditions) {
+        echo json_encode(['success' => true, 'database' => 'connected', 'data' => []], JSON_UNESCAPED_UNICODE);
+        exit;
+    }
+    try {
+        $stmt = $pdo->prepare('SELECT r.*, o.user_name AS offer_owner_name, o.contact_note AS offer_contact_note
+            FROM swap_requests r
+            LEFT JOIN swap_offers o ON o.id = r.offer_id
+            WHERE ' . implode(' OR ', $conditions) . '
+            ORDER BY r.created_at DESC
+            LIMIT 100');
+        $stmt->execute($params);
+        $rows = $stmt->fetchAll();
+        foreach ($rows as &$r) {
+            $r['quantity_requested'] = (int)($r['quantity_requested'] ?? 1);
+            if (empty($r['offer_owner_name'])) {
+                $r['offer_owner_name'] = 'Chủ vườn cộng đồng';
+            }
+            // Id lưu trên máy chủ của khách là bản băm: đổi lại thành id mà trình duyệt đó đang dùng
+            if (!$actor['verified'] && $clientGuestId !== '') {
+                if ($r['requester_id'] === $actor['id']) $r['requester_id'] = $clientGuestId;
+                if ($r['offer_owner_id'] === $actor['id']) $r['offer_owner_id'] = $clientGuestId;
+            }
+        }
+        unset($r);
+        echo json_encode(['success' => true, 'database' => 'connected', 'data' => $rows], JSON_UNESCAPED_UNICODE);
+    } catch (PDOException $e) {
+        ytcServerError('Swap requests query', $e, 'Chưa tải được danh sách yêu cầu trao đổi.');
+    }
+    exit;
 }
 
 // ----------------------------------------------------
@@ -201,40 +254,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
     $action = $_GET['action'] ?? 'list';
 
     if ($action === 'requests') {
-        $userId = trim($_GET['user_id'] ?? '');
-        if (!$pdo || $userId === '') {
-            echo json_encode([
-                'success' => true,
-                'database' => $pdo ? 'connected' : 'not_configured',
-                'data' => []
-            ], JSON_UNESCAPED_UNICODE);
-            exit;
-        }
-        try {
-            $stmt = $pdo->prepare("SELECT r.*, o.user_name AS offer_owner_name, o.contact_note AS offer_contact_note
-                FROM swap_requests r
-                LEFT JOIN swap_offers o ON o.id = r.offer_id
-                WHERE r.requester_id = :uid1 OR r.offer_owner_id = :uid2
-                ORDER BY r.created_at DESC
-                LIMIT 100");
-            $stmt->execute([':uid1' => $userId, ':uid2' => $userId]);
-            $rows = $stmt->fetchAll();
-            foreach ($rows as &$r) {
-                $r['quantity_requested'] = (int)($r['quantity_requested'] ?? 1);
-                if (empty($r['offer_owner_name'])) {
-                    $r['offer_owner_name'] = 'Chủ vườn cộng đồng';
-                }
-            }
-            echo json_encode([
-                'success' => true,
-                'database' => 'connected',
-                'data' => $rows
-            ], JSON_UNESCAPED_UNICODE);
-        } catch (PDOException $e) {
-            http_response_code(500);
-            echo json_encode(['success' => false, 'error' => 'Lỗi truy vấn yêu cầu trao đổi: ' . $e->getMessage()], JSON_UNESCAPED_UNICODE);
-        }
-        exit;
+        // Danh sách yêu cầu chứa thông tin liên hệ nên chỉ đọc qua POST list_requests kèm danh tính đã xác minh
+        ytcRequireUser();
+        listSwapRequests($pdo, ytcResolveActor(), [], '');
     }
 
     if (!$pdo) {
@@ -314,9 +336,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         $stmt->execute($params);
         $offers = $stmt->fetchAll();
 
+        $viewer = ytcResolveActor();
         foreach ($offers as &$item) {
-            $item = formatSwapOfferRow($item);
+            $item = formatSwapOfferRow($item, isSameSwapActor($viewer, (string)($item['user_id'] ?? '')));
         }
+        unset($item);
 
         echo json_encode([
             'success' => true,
@@ -325,11 +349,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
             'data' => $offers
         ], JSON_UNESCAPED_UNICODE);
     } catch (PDOException $e) {
-        http_response_code(500);
-        echo json_encode([
-            'success' => false,
-            'error' => 'Lỗi truy vấn tin trao đổi: ' . $e->getMessage()
-        ], JSON_UNESCAPED_UNICODE);
+        ytcServerError('Swap offers query', $e, 'Chưa tải được danh sách tin trao đổi.');
     }
     exit;
 }
@@ -350,19 +370,28 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
-    $ip = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
     $action = $data['action'] ?? 'create';
+    $actor = ytcResolveActor();
+    $clientGuestId = preg_match('/^usr-guest-[a-z0-9\-]{1,30}$/', (string)($data['guest_id'] ?? '')) ? (string)$data['guest_id'] : '';
+
+    if ($action === 'list_requests') {
+        listSwapRequests($pdo, $actor, is_array($data['owner_tokens'] ?? null) ? $data['owner_tokens'] : [], $clientGuestId);
+    }
+
+    if (!$pdo) {
+        ytcJsonError(503, 'Máy chủ đang bảo trì, tin của bạn chưa được gửi đi. Vui lòng thử lại sau ít phút.');
+    }
 
     // -------- ACTION: REQUEST_SWAP (Gửi yêu cầu nhận/đổi giống) --------
     if ($action === 'request_swap') {
-        if (!checkRateLimit($ip, 'req', 20, 900)) {
+        if (!ytcCheckRateLimit('swap_request', 10, 900)) {
             http_response_code(429);
             echo json_encode(['success' => false, 'message' => 'Bạn đã gửi quá nhiều yêu cầu. Vui lòng thử lại sau 15 phút.'], JSON_UNESCAPED_UNICODE);
             exit;
         }
 
         $offerId = trim($data['offer_id'] ?? '');
-        $requesterId = trim($data['requester_id'] ?? ('usr-' . substr(md5($ip), 0, 8)));
+        $requesterId = $actor['id'];
         $requesterName = trim(htmlspecialchars($data['requester_name'] ?? 'Thành viên Yêu Trồng Cây', ENT_QUOTES, 'UTF-8'));
         $requesterContact = trim(htmlspecialchars($data['requester_contact'] ?? '', ENT_QUOTES, 'UTF-8'));
         $offeredInReturn = trim(htmlspecialchars($data['offered_in_return'] ?? '', ENT_QUOTES, 'UTF-8'));
@@ -383,19 +412,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit;
         }
 
-        $reqId = 'sreq-' . time() . '-' . rand(100, 999);
-        $offerPlantName = trim(htmlspecialchars($data['offer_plant_name'] ?? 'Giống cây cộng đồng', ENT_QUOTES, 'UTF-8'));
-        $offerOwnerId = trim($data['offer_owner_id'] ?? '');
-        $offerOwnerName = trim(htmlspecialchars($data['offer_owner_name'] ?? 'Chủ vườn cộng đồng', ENT_QUOTES, 'UTF-8'));
-        $offerContactNote = trim(htmlspecialchars($data['offer_contact_note'] ?? '', ENT_QUOTES, 'UTF-8'));
-
+        $reqId = 'sreq-' . time() . '-' . bin2hex(random_bytes(4));
         if ($pdo) {
             try {
                 $stmtOffer = $pdo->prepare("SELECT id, plant_name, user_id, user_name, contact_note, quantity_available, fulfillment_status FROM swap_offers WHERE id = :id AND status = 'visible' LIMIT 1");
                 $stmtOffer->execute([':id' => $offerId]);
                 $offerRow = $stmtOffer->fetch();
 
-                if ($offerRow) {
+                if (!$offerRow) {
+                    // Tin mẫu có sẵn trên giao diện không nằm trong cơ sở dữ liệu nên không có người nhận yêu cầu
+                    ytcJsonError(404, 'Tin này không còn trên hệ thống nên chưa thể gửi yêu cầu.');
+                } else {
                     if (($offerRow['fulfillment_status'] ?? 'open') === 'fulfilled' || (int)($offerRow['quantity_available'] ?? 1) <= 0) {
                         http_response_code(409);
                         echo json_encode(['success' => false, 'message' => 'Tin này đã tặng/đổi hết suất rồi.'], JSON_UNESCAPED_UNICODE);
@@ -435,7 +462,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         ->execute([':id' => $offerId]);
                 }
             } catch (PDOException $e) {
-                error_log("Swap request DB error: " . $e->getMessage());
+                ytcServerError('Swap request insert', $e, 'Yêu cầu chưa được gửi do lỗi máy chủ. Vui lòng thử lại.');
             }
         }
 
@@ -449,7 +476,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'offer_owner_id' => $offerOwnerId,
                 'offer_owner_name' => $offerOwnerName,
                 'offer_contact_note' => $offerContactNote,
-                'requester_id' => $requesterId,
+                'requester_id' => $clientGuestId !== '' && !$actor['verified'] ? $clientGuestId : $requesterId,
                 'requester_name' => $requesterName,
                 'requester_contact' => $requesterContact,
                 'offered_in_return' => $offeredInReturn,
@@ -467,7 +494,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($action === 'update_request_status') {
         $reqId = trim($data['request_id'] ?? '');
         $nextStatus = trim($data['status'] ?? '');
-        $actorUserId = trim($data['actor_user_id'] ?? '');
         $ownerToken = trim($data['owner_token'] ?? '');
 
         if ($reqId === '' || !in_array($nextStatus, ['accepted', 'completed', 'declined', 'cancelled'], true)) {
@@ -477,6 +503,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         $updatedOffer = null;
+        $awarded = false;
         if ($pdo) {
             try {
                 $stmt = $pdo->prepare("SELECT * FROM swap_requests WHERE id = :id LIMIT 1");
@@ -493,8 +520,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $stmtOffer->execute([':oid' => $reqRow['offer_id']]);
                 $offerRow = $stmtOffer->fetch();
 
-                $isRequester = $actorUserId !== '' && $actorUserId === ($reqRow['requester_id'] ?? '');
-                $isOwner = $offerRow ? verifyOfferOwnership($offerRow, $actorUserId, $ownerToken) : ($actorUserId !== '' && $actorUserId === ($reqRow['offer_owner_id'] ?? ''));
+                $isRequester = isSameSwapActor($actor, (string)($reqRow['requester_id'] ?? ''));
+                $isOwner = $offerRow ? verifyOfferOwnership($offerRow, $actor, $ownerToken) : isSameSwapActor($actor, (string)($reqRow['offer_owner_id'] ?? ''));
 
                 if ($nextStatus === 'cancelled' && !$isRequester && !$isOwner) {
                     http_response_code(403);
@@ -526,21 +553,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     $updatedOffer = formatSwapOfferRow($offerRow);
                 }
 
-                if ($nextStatus === 'completed' && $prevStatus !== 'completed') {
-                    try {
-                        $evt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json)
-                                              VALUES (:uid, 'share_seed', 10, :ref, :meta)");
-                        $evt->execute([
-                            ':uid' => $reqRow['offer_owner_id'] ?: $actorUserId,
-                            ':ref' => $reqId,
-                            ':meta' => json_encode(['offer_id' => $reqRow['offer_id'], 'action' => 'swap_completed'], JSON_UNESCAPED_UNICODE)
-                        ]);
-                    } catch (Exception $e) {}
+                // Chỉ thưởng khi hai bên là hai tài khoản thật khác nhau, mỗi yêu cầu một lần, tối đa 5 lần/ngày
+                $ownerId = (string)($reqRow['offer_owner_id'] ?? '');
+                $requesterId = (string)($reqRow['requester_id'] ?? '');
+                $isAccount = fn(string $id): bool => $id !== '' && !preg_match('/^(gst|usr)-/', $id);
+                if ($nextStatus === 'completed' && $isAccount($ownerId) && $isAccount($requesterId) && $ownerId !== $requesterId) {
+                    $awarded = ytcAwardPoints($pdo, $ownerId, 'swap_completed', 10, $reqId, ['offer_id' => $reqRow['offer_id']], 'swap_completed:' . $reqId, 5);
                 }
             } catch (PDOException $e) {
-                http_response_code(500);
-                echo json_encode(['success' => false, 'message' => 'Lỗi cập nhật trạng thái: ' . $e->getMessage()], JSON_UNESCAPED_UNICODE);
-                exit;
+                ytcServerError('Swap status update', $e);
             }
         }
 
@@ -548,6 +569,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'success' => true,
             'message' => 'Đã cập nhật trạng thái yêu cầu.',
             'status' => $nextStatus,
+            'points_awarded' => $awarded && isSameSwapActor($actor, $ownerId) ? 10 : 0,
             'updated_offer' => $updatedOffer
         ], JSON_UNESCAPED_UNICODE);
         exit;
@@ -556,7 +578,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // -------- ACTION: UPDATE_OFFER (Sửa tin / Đánh dấu hết suất) --------
     if ($action === 'update_offer') {
         $offerId = trim($data['id'] ?? '');
-        $actorUserId = trim($data['user_id'] ?? '');
         $ownerToken = trim($data['owner_token'] ?? '');
 
         if ($offerId === '') {
@@ -575,7 +596,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     echo json_encode(['success' => false, 'message' => 'Không tìm thấy tin đăng.'], JSON_UNESCAPED_UNICODE);
                     exit;
                 }
-                if (!verifyOfferOwnership($existing, $actorUserId, $ownerToken)) {
+                if (!verifyOfferOwnership($existing, $actor, $ownerToken)) {
                     http_response_code(403);
                     echo json_encode(['success' => false, 'message' => 'Bạn không có quyền chỉnh sửa tin này.'], JSON_UNESCAPED_UNICODE);
                     exit;
@@ -639,20 +660,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 echo json_encode(['success' => true, 'message' => 'Đã cập nhật tin đăng.', 'data' => $updated], JSON_UNESCAPED_UNICODE);
                 exit;
             } catch (PDOException $e) {
-                http_response_code(500);
-                echo json_encode(['success' => false, 'message' => 'Lỗi cập nhật tin: ' . $e->getMessage()], JSON_UNESCAPED_UNICODE);
-                exit;
+                ytcServerError('Swap offer update', $e);
             }
         }
 
-        echo json_encode(['success' => true, 'message' => 'Đã cập nhật tin đăng cục bộ.'], JSON_UNESCAPED_UNICODE);
-        exit;
     }
 
     // -------- ACTION: DELETE_OFFER (Ẩn tin của chính chủ) --------
     if ($action === 'delete_offer') {
         $offerId = trim($data['id'] ?? '');
-        $actorUserId = trim($data['user_id'] ?? '');
         $ownerToken = trim($data['owner_token'] ?? '');
 
         if ($offerId === '') {
@@ -667,7 +683,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $stmt->execute([':id' => $offerId]);
                 $existing = $stmt->fetch();
                 if ($existing) {
-                    if (!verifyOfferOwnership($existing, $actorUserId, $ownerToken)) {
+                    if (!verifyOfferOwnership($existing, $actor, $ownerToken)) {
                         http_response_code(403);
                         echo json_encode(['success' => false, 'message' => 'Bạn không có quyền xóa tin này.'], JSON_UNESCAPED_UNICODE);
                         exit;
@@ -675,9 +691,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     $pdo->prepare("UPDATE swap_offers SET status = 'hidden' WHERE id = :id")->execute([':id' => $offerId]);
                 }
             } catch (PDOException $e) {
-                http_response_code(500);
-                echo json_encode(['success' => false, 'message' => 'Lỗi xóa tin: ' . $e->getMessage()], JSON_UNESCAPED_UNICODE);
-                exit;
+                ytcServerError('Swap offer delete', $e);
             }
         }
 
@@ -686,7 +700,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     // -------- ACTION: CREATE (Mặc định - Đăng tin trao đổi mới) --------
-    if (!checkRateLimit($ip, 'create', 10, 900)) {
+    if (!ytcCheckRateLimit('swap_create', 10, 900)) {
         http_response_code(429);
         echo json_encode([
             'success' => false,
@@ -730,15 +744,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
-    $id = 'swap-' . time() . '-' . rand(100, 999);
-    $rawUserId = isset($data['user_id']) ? preg_replace('/[^a-zA-Z0-9_\-]/', '', trim($data['user_id'])) : '';
-    $user_id = $rawUserId !== '' ? substr($rawUserId, 0, 50) : ('usr-' . substr(md5($ip), 0, 8));
+    $id = 'swap-' . time() . '-' . bin2hex(random_bytes(4));
+    $user_id = $actor['id'];
     $ownerToken = trim($data['owner_token'] ?? '');
     $ownerTokenHash = $ownerToken !== '' ? hash('sha256', $ownerToken) : null;
 
     $mod_warning = scanSwapModeration($plant_name . ' ' . $description . ' ' . $wanted_in_return . ' ' . $contact_note);
     $status = $mod_warning !== null ? 'pending' : 'visible';
 
+    $points_awarded = 0;
     if ($pdo) {
         try {
             $stmt = $pdo->prepare("INSERT INTO swap_offers (
@@ -786,34 +800,25 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':owner_token_hash'      => $ownerTokenHash,
             ]);
         } catch (PDOException $e) {
-            error_log("Failed to insert swap offer into MySQL: " . $e->getMessage());
+            ytcServerError('Swap offer insert', $e, 'Tin chưa được đăng do lỗi máy chủ. Vui lòng thử lại.');
         }
 
-        // Thưởng điểm Karma cho hành động chia sẻ mầm xanh (+15 điểm)
-        if ($status === 'visible') {
-            try {
-                $evt = $pdo->prepare("INSERT INTO user_events (user_id, event_type, points, reference_id, metadata_json)
-                                      VALUES (:uid, 'share_seed', 15, :ref, :meta)");
-                $evt->execute([
-                    ':uid'  => $user_id,
-                    ':ref'  => $id,
-                    ':meta' => json_encode(['plant_name' => $plant_name, 'location_name' => $location_name], JSON_UNESCAPED_UNICODE)
-                ]);
-            } catch (Exception $e) {
-                // bỏ qua lỗi log event
-            }
+        // Thưởng Karma cho thành viên đã đăng nhập (+15 điểm, tối đa 3 tin/ngày)
+        if ($status === 'visible' && $actor['verified']) {
+            $points_awarded = ytcAwardPoints($pdo, $user_id, 'swap_offer', 15, $id, ['plant_name' => $plant_name], 'swap_offer:' . $id, 3) ? 15 : 0;
         }
     }
 
     echo json_encode([
         'success' => true,
+        'points_awarded' => $points_awarded,
         'moderation_warning' => $mod_warning,
         'message' => $status === 'pending'
             ? 'Tin đăng của bạn chứa từ khóa cần xem xét (' . ($mod_warning ?: 'kiểm duyệt') . ') và sẽ hiển thị sau khi Ban kiểm duyệt xác minh.'
             : 'Đăng tin trao đổi mầm xanh thành công!',
         'data' => [
             'id'                    => $id,
-            'user_id'               => $user_id,
+            'user_id'               => $clientGuestId !== '' && !$actor['verified'] ? $clientGuestId : $user_id,
             'user_name'             => $user_name,
             'user_avatar'           => $user_avatar,
             'region_zone'           => $region_zone,

@@ -29,6 +29,10 @@ dist-ssr
 !.env.example
 api/config.php
 storage/*.jsonl
+storage/firebase/
+
+# Generated at build for search engine crawlers
+api/bot_content/
 
 # Temporary uploads / scratch
 uploads/*

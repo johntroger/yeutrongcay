@@ -1,3 +1,4 @@
+import { authFetch, authPostJson } from './authFetch.ts';
 import { PLANT_DISEASES } from '../data/plantDiseases.ts';
 import type {
   AffectedPart,
@@ -367,10 +368,7 @@ export async function fetchCloudflareClinicQuota(
   }
 
   try {
-    const res = await fetch(
-      `/api/clinic_ai_token.php?action=quota&user_id=${encodeURIComponent(userId)}`,
-      { method: 'GET', credentials: 'include' }
-    );
+    const res = await authFetch('/api/clinic_ai_token.php?action=quota', {}, { requireUser: true });
     if (!res.ok) return defaultQuota;
     const data = (await res.json()) as Partial<ClinicCloudflareQuota> & { success?: boolean };
     if (!data || data.success === false) return defaultQuota;
@@ -748,15 +746,11 @@ export async function diagnoseWithUserAI(params: {
 
     try {
       // 1. Request short-lived HMAC token & deduct daily quota from PHP gatekeeper
-      const tokenRes = await fetch('/api/clinic_ai_token.php', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        credentials: 'include',
-        body: JSON.stringify({
-          action: 'issue_token',
-          user_id: params.userId,
-        }),
-      });
+      const tokenRes = await authPostJson(
+        '/api/clinic_ai_token.php',
+        { action: 'issue_token' },
+        { requireUser: true }
+      );
       const tokenJson = (await tokenRes.json().catch(() => ({}))) as {
         success?: boolean;
         token?: string;

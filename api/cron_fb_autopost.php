@@ -45,7 +45,7 @@ if (!$isCli) {
     }
 
     $providedToken = $_GET['token'] ?? $_POST['token'] ?? '';
-    if (empty($providedToken) || $providedToken !== $cronSecret) {
+    if (!is_string($providedToken) || !hash_equals($cronSecret, $providedToken)) {
         http_response_code(403);
         echo json_encode([
             'success' => false,

@@ -23,7 +23,7 @@ interface CommunityClinicTabProps {
   upvotedAnswerIds: string[];
   onUpvote: (questionId: string, answerId: string) => void;
   onVerifyAnswer: (questionId: string, answerId: string) => void;
-  onReplySubmit: (questionId: string, content: string) => Promise<void>;
+  onReplySubmit: (questionId: string, content: string) => Promise<boolean>;
   onReportQuestion: (question: ClinicQuestion) => void;
   onBackToStudio: () => void;
   isEn: boolean;
@@ -87,7 +87,8 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
     if (!replyText.trim() || isSendingReply) return;
     setIsSendingReply(true);
     try {
-      await onReplySubmit(questionId, replyText.trim());
+      const sent = await onReplySubmit(questionId, replyText.trim());
+      if (!sent) return; // Giữ nội dung để người dùng gửi lại
       setReplyText('');
       setActiveReplyId(null);
     } finally {
@@ -368,8 +369,10 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                         </span>
                       </button>
 
+                      {(q.is_mine || ans.is_verified) && (
                       <button
                         type="button"
+                        disabled={!q.is_mine}
                         onClick={() => onVerifyAnswer(q.id, ans.id)}
                         className={`text-[11px] font-semibold flex items-center gap-1 transition ${
                           ans.is_verified
@@ -384,6 +387,7 @@ export const CommunityClinicTab: React.FC<CommunityClinicTabProps> = ({
                             : tx({ vi: "Xác nhận hiệu quả", en: "Verify Remedy", zh: "验证秘方" })}
                         </span>
                       </button>
+                      )}
                     </div>
                   </div>
                 );

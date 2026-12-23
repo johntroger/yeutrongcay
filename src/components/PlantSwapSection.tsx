@@ -41,6 +41,7 @@ import {
   computeSmartSwapMatches,
   normalizeSwapImage,
 } from '../engines/swap/swapEngine.ts';
+import { notifySaveError, saveErrorText } from '../services/authFetch.ts';
 import { checkCommunityModeration } from '../utils/moderation.ts';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useKarma } from '../context/KarmaContext.tsx';
@@ -143,13 +144,16 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
         const mergedMap = new Map<string, SwapOffer>();
         for (const o of liveOffers) mergedMap.set(o.id, o);
         for (const lo of localOffers) {
-          if (!mergedMap.has(lo.id)) mergedMap.set(lo.id, lo);
+          const live = mergedMap.get(lo.id);
+          if (!live) mergedMap.set(lo.id, lo);
+          // Danh sách công khai không kèm liên hệ: giữ ghi chú của chính mình để sửa tin
+          else if (!live.contact_note && lo.contact_note) mergedMap.set(lo.id, { ...live, contact_note: lo.contact_note });
         }
         setOffers(Array.from(mergedMap.values()));
       }
     });
 
-    getSwapRequests(currentUserId).then(({ requests: liveReqs, isLive }) => {
+    getSwapRequests().then(({ requests: liveReqs, isLive }) => {
       if (!mounted || !isLive) return;
       if (liveReqs && liveReqs.length > 0) {
         const localReqs = getLocalSwapRequests();
@@ -316,6 +320,10 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
         user_id: currentUserId,
         owner_token: token,
       });
+      if (!res.success) {
+        notifySaveError(saveErrorText(res.message));
+        return;
+      }
 
       const updatedItem: SwapOffer = res.data || {
         ...(existing || ({} as SwapOffer)),
@@ -347,43 +355,16 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
       quantity_available: payload.quantity_total,
     });
 
-    let createdOffer: SwapOffer;
-    if (res.success && res.data) {
-      createdOffer = {
-        ...res.data,
-        image_url: normalizeSwapImage(res.data.image_url),
-      };
-    } else {
-      createdOffer = {
-        id: `usr-swap-${Date.now()}`,
-        user_id: currentUserId,
-        user_name: payload.user_name,
-        user_avatar: payload.user_avatar,
-        region_zone: payload.region_zone,
-        location_name: payload.location_name,
-        province_name: payload.province_name,
-        plant_name: payload.plant_name,
-        scientific_name: payload.scientific_name,
-        offer_type: payload.offer_type,
-        item_type: payload.item_type,
-        item_format: payload.item_format,
-        plant_category: payload.plant_category,
-        delivery_method: payload.delivery_method,
-        quantity_total: payload.quantity_total,
-        quantity_available: payload.quantity_total,
-        wanted_in_return: payload.wanted_in_return,
-        linked_plant_slug: payload.linked_plant_slug,
-        linked_plant_category: payload.linked_plant_category,
-        description: payload.description,
-        quarantine_pledge: payload.quarantine_pledge,
-        image_url: normalizeSwapImage(payload.image_url),
-        status: 'visible',
-        fulfillment_status: 'open',
-        interest_count: 0,
-        created_at: tx({ vi: "Vừa xong", en: "Just now", zh: "刚刚" }),
-        contact_note: payload.contact_note,
-      };
+    if (!res.success || !res.data) {
+      // Giữ biểu mẫu đang mở để người dùng gửi lại, không giả vờ đã đăng
+      notifySaveError(saveErrorText(res.message));
+      return;
     }
+    const createdOffer: SwapOffer = {
+      ...res.data,
+      image_url: normalizeSwapImage(res.data.image_url),
+      contact_note: res.data.contact_note || payload.contact_note,
+    };
 
     saveOwnerToken(createdOffer.id, newToken);
     setOwnerTokens((prev) => ({ ...prev, [createdOffer.id]: newToken }));
@@ -394,13 +375,17 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
     setIsCreateModalOpen(false);
     setEditingOffer(null);
 
-    awardKarma(
-      15,
-      `Chia sẻ mầm xanh "${createdOffer.plant_name}" tại Trạm Đổi Cây`,
-      `Shared "${createdOffer.plant_name}" on Plant Swap Station`
-    );
+    if (res.points_awarded) {
+      awardKarma(
+        res.points_awarded,
+        `Chia sẻ mầm xanh "${createdOffer.plant_name}" tại Trạm Đổi Cây`,
+        `Shared "${createdOffer.plant_name}" on Plant Swap Station`
+      );
+    }
     showToast(
-      tx({ vi: "Đã đăng tin chia sẻ giống thành công! (+15 điểm Karma)", en: "Offer published! (+15 Karma awarded)", zh: "发布成功！(+15 Karma 积分)" })
+      res.points_awarded
+        ? tx({ vi: "Đã đăng tin chia sẻ giống thành công! (+15 điểm Karma)", en: "Offer published! (+15 Karma awarded)", zh: "发布成功！(+15 Karma 积分)" })
+        : tx({ vi: "Đã đăng tin chia sẻ giống thành công!", en: "Offer published!", zh: "发布成功！" })
     );
   };
 
@@ -411,13 +396,17 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
     const nextAvail = nextFulfilled ? 0 : Math.max(1, offer.quantity_total ?? 1);
     const nextStatus = nextFulfilled ? 'fulfilled' : 'open';
 
-    await updateSwapOffer({
+    const res = await updateSwapOffer({
       id: offer.id,
       user_id: currentUserId,
       owner_token: ownerTokens[offer.id],
       quantity_available: nextAvail,
       fulfillment_status: nextStatus,
     });
+    if (!res.success) {
+      notifySaveError(saveErrorText(res.message));
+      return;
+    }
 
     const nextOffers = offers.map((o) =>
       o.id === offer.id
@@ -434,7 +423,14 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
   };
 
   const handleDeleteOffer = async (offer: SwapOffer) => {
-    await deleteSwapOffer(offer.id, currentUserId, ownerTokens[offer.id]);
+    // Tin mã "usr-swap-" chỉ từng lưu trên máy này nên không cần gọi máy chủ
+    if (!offer.id.startsWith('usr-swap-')) {
+      const res = await deleteSwapOffer(offer.id, currentUserId, ownerTokens[offer.id]);
+      if (!res.success) {
+        notifySaveError(saveErrorText(res.message));
+        return;
+      }
+    }
     const nextOffers = offers.filter((o) => o.id !== offer.id);
     setOffers(nextOffers);
     persistLocalOfferChange(nextOffers);
@@ -455,6 +451,16 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
       throw new Error(modCheck.reason || 'Blocked content');
     }
 
+    if (SEED_SWAP_OFFERS.some((s) => s.id === payload.offer.id)) {
+      throw new Error(
+        tx({
+          vi: 'Đây là tin mẫu để minh họa nên chưa có chủ vườn nhận yêu cầu. Bạn hãy chọn tin do thành viên đăng hoặc đăng tin cần tìm.',
+          en: 'This is a sample listing, so there is no owner to receive a request. Please choose a listing posted by a member, or post what you are looking for.',
+          zh: '这是示例信息，没有园主可接收请求。请选择会员发布的信息，或发布您的求购信息。',
+        })
+      );
+    }
+
     const res = await submitSwapRequest({
       offer_id: payload.offer.id,
       offer_plant_name: payload.offer.plant_name,
@@ -470,23 +476,10 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
       message: payload.message,
     });
 
-    const createdReq: SwapRequest = res.data || {
-      id: `sreq-local-${Date.now()}`,
-      offer_id: payload.offer.id,
-      offer_plant_name: payload.offer.plant_name,
-      offer_owner_id: payload.offer.user_id,
-      offer_owner_name: payload.offer.user_name,
-      offer_contact_note: payload.offer.contact_note,
-      requester_id: currentUserId,
-      requester_name: payload.requester_name,
-      requester_contact: payload.requester_contact,
-      offered_in_return: payload.offered_in_return,
-      quantity_requested: payload.quantity_requested,
-      delivery_choice: payload.delivery_choice,
-      message: payload.message,
-      status: 'pending',
-      created_at: tx({ vi: "Vừa xong", en: "Just now", zh: "刚刚" }),
-    };
+    if (!res.success || !res.data) {
+      throw new Error(saveErrorText(res.message));
+    }
+    const createdReq: SwapRequest = res.data;
 
     const nextReqs = [createdReq, ...requests];
     setRequests(nextReqs);
@@ -513,6 +506,10 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
       actor_user_id: currentUserId,
       owner_token: ownerTokens[req.offer_id],
     });
+    if (!res.success) {
+      notifySaveError(saveErrorText(res.message));
+      return;
+    }
 
     const prevStatus = req.status;
     const nextReqs = requests.map((r) => (r.id === req.id ? { ...r, status: nextStatus } : r));
@@ -541,13 +538,17 @@ export const PlantSwapSection: React.FC<PlantSwapSectionProps> = ({
     }
 
     if (nextStatus === 'completed' && prevStatus !== 'completed') {
-      awardKarma(
-        10,
-        `Hoàn tất trao đổi giống "${req.offer_plant_name}"`,
-        `Completed swap for "${req.offer_plant_name}"`
-      );
+      if (res.points_awarded) {
+        awardKarma(
+          res.points_awarded,
+          `Hoàn tất trao đổi giống "${req.offer_plant_name}"`,
+          `Completed swap for "${req.offer_plant_name}"`
+        );
+      }
       showToast(
-        tx({ vi: "Hoàn tất trao đổi! (+10 điểm Karma)", en: "Swap completed! (+10 Karma awarded)", zh: "交换完成！(+10 Karma 积分)" })
+        !res.points_awarded
+          ? tx({ vi: "Hoàn tất trao đổi!", en: "Swap completed!", zh: "交换完成！" })
+          : tx({ vi: "Hoàn tất trao đổi! (+10 điểm Karma)", en: "Swap completed! (+10 Karma awarded)", zh: "交换完成！(+10 Karma 积分)" })
       );
     } else {
       showToast(tx({ vi: "Đã cập nhật trạng thái yêu cầu.", en: "Request status updated.", zh: "请求状态已更新。" }));

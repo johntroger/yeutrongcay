@@ -19,6 +19,9 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đang mở
 
+- [ ] 2026-12-23 · Gửi: Claude → Antigravity · API xác minh đăng nhập ở máy chủ và kiểm tra tự động cho PR (nhánh `claude/project-thread-1gwy1j`, PR theo yêu cầu người dùng)
+  Chi tiết: khi viết hoặc sửa API có ghi dữ liệu, lấy người dùng bằng các hàm trong `api/_bootstrap.php` (`ytcRequireUser`), không đọc `user_id` từ nội dung gửi lên. Phía giao diện gọi qua `src/services/authFetch.ts`; lỗi lưu thì báo cho người dùng bằng `notifySaveError`, không trả về thành công giả. Cộng điểm luôn đi qua `ytcAwardPoints`. Đổi cấu trúc bảng thì đổi tên cờ `ytcNeedsSchemaBootstrap`. Thêm trang mới vào danh sách bot trong `public/.htaccess` thì `api/og_render.php` phải biết trang đó, nếu không bot nhận 404. Nội dung trang bot sinh lúc build vào `api/bot_content/` (không commit). `public/sw.js` lên phiên bản 3. PR mới chạy `.github/workflows/pr-check.yml`; kiểm thử quyền nằm ở `tests/api-permissions.test.mjs` và cần MySQL (bỏ qua khi không có biến `DB_*`).
+
 - [ ] 2026-12-23 · Gửi: Claude → Antigravity · Báo trước: tối ưu tải trang chủ (nhánh `claude/project-thread-w7l5o2`, PR theo yêu cầu người dùng)
   Chi tiết: component giờ import `localizePlant` / `getPlantEnglishData` từ `src/i18n/plantTranslationsLazy.ts` (nạp động); KHÔNG import tĩnh `plantTranslations.ts` trong component mới, nếu không trang tiếng Việt lại phải tải ~420 KB. `plantTranslations.ts` giữ nguyên (script dịch ZH và test vẫn đọc file này). `main.tsx` nạp bản dịch trước khi render trên `/en/` và `/zh/`. Bỏ manualChunk `botanical-translations` trong `vite.config.ts` (nó kéo module dùng chung vào chunk). Đồng bộ Firestore/blockscout của Hộ Chiếu chạy sau khi trang tải xong + 4 giây; Firebase Auth chỉ khôi phục phiên khi có `ytc_user`. Việc tiếp theo nên làm: `botanical-database` (~690 KB gzip, toàn bộ `SEED_PLANTS`) vẫn tải ở trang chủ.
 

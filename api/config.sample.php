@@ -26,6 +26,10 @@ return [
         'admin_password' => 'MAT_KHAU_QUAN_TRI_MANH_O_DAY',
         'seed_key'       => 'THAY_BANG_CHUOI_SEED_TOKEN_BI_MAT_2026'
     ],
+    // Không bắt buộc: mã dự án Firebase dùng để xác minh đăng nhập (bỏ trống sẽ dùng dự án mặc định của web)
+    'firebase' => [
+        'project_id' => ''
+    ],
     'facebook' => [
         'enabled'           => true,
         'page_id'           => 'YOUR_FACEBOOK_PAGE_ID',

@@ -3,6 +3,7 @@
  * Quản lý Đánh giá 1-5 Trái Tim Đỏ và Nén ảnh WebP siêu nhẹ phía Client
  */
 
+import { authPostJson } from './authFetch.ts';
 import { PlantHeartReview, PlantHeartSummary } from '../types/index.ts';
 
 const API_BASE = '/api';
@@ -119,17 +120,7 @@ class PlantReviewService {
     images?: string[];
   }): Promise<{ success: boolean; review?: PlantHeartReview; error?: string }> {
     try {
-      const res = await fetch(`${API_BASE}/reviews.php`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          action: 'add_review',
-          ...payload,
-        }),
-      });
+      const res = await authPostJson(`${API_BASE}/reviews.php`, { action: 'add_review', ...payload });
 
       const json = await res.json();
       if (res.ok && json.success) {

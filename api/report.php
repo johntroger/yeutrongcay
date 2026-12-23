@@ -4,29 +4,9 @@
  * Hệ thống: Yêu Trồng Cây (yeutrongcay.com)
  */
 
-header('Content-Type: application/json; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-
-// CORS hỗ trợ yeutrongcay.com và môi trường dev
-$allowed_origins = [
-    'https://yeutrongcay.com',
-    'http://localhost:5173',
-    'http://localhost:3000',
-    'http://127.0.0.1:5173'
-];
-$origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-if (in_array($origin, $allowed_origins, true)) {
-    header('Access-Control-Allow-Origin: ' . $origin);
-    header('Access-Control-Allow-Credentials: true');
-}
-header('Access-Control-Allow-Methods: POST, OPTIONS');
-header('Access-Control-Allow-Headers: Content-Type, Accept, Authorization, X-Requested-With');
-
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
-    http_response_code(200);
-    exit;
-}
+require_once __DIR__ . '/_bootstrap.php';
+ytcSendSecurityHeaders(true);
+ytcApplyCors(['POST', 'OPTIONS']);
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
@@ -67,12 +47,13 @@ if (!in_array($reason, $valid_reasons, true)) {
     $reason = 'other';
 }
 
-$reporter_ip = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
+$reporter_ip = ytcGetClientIp();
 $ticket_id = 'REP-' . strtoupper(substr(md5(uniqid((string)mt_rand(), true)), 0, 8));
 
 if ($pdo) {
     try {
         // Tự động bảo đảm bảng reports tồn tại nếu chưa chạy migration thủ công
+        if (ytcNeedsSchemaBootstrap('reports_v1')) {
         $pdo->exec("CREATE TABLE IF NOT EXISTS reports (
             id INT AUTO_INCREMENT PRIMARY KEY,
             ticket_id VARCHAR(36) NOT NULL UNIQUE,
@@ -86,6 +67,8 @@ if ($pdo) {
             INDEX idx_target (target_type, target_id),
             INDEX idx_status (status)
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;");
+            ytcMarkSchemaBootstrapped('reports_v1');
+        }
 
         // Giới hạn tần suất: Mỗi IP tối đa 5 báo cáo trong 15 phút
         $rate_stmt = $pdo->prepare("SELECT COUNT(*) FROM reports WHERE reporter_ip = :ip AND created_at > DATE_SUB(NOW(), INTERVAL 15 MINUTE)");
@@ -125,9 +108,5 @@ if ($pdo) {
     }
 }
 
-// Fallback nếu tạm thời chưa kết nối được DB
-echo json_encode([
-    'success'   => true,
-    'ticket_id' => $ticket_id,
-    'message'   => 'Đã tiếp nhận báo cáo. Cảm ơn sự hỗ trợ giữ gìn cộng đồng của bạn!'
-], JSON_UNESCAPED_UNICODE);
+// Chưa lưu được thì báo thật để người dùng gửi lại, không trả về "đã tiếp nhận"
+ytcJsonError(503, 'Báo cáo chưa được gửi do máy chủ đang bận. Vui lòng thử lại sau ít phút.');
