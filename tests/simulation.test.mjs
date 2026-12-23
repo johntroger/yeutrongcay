@@ -2,6 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import * as content from '../src/data/breakEvenContent.ts';
+import * as supply from '../src/data/supplyDemandContent.ts';
+import { SENSITIVITY, futurePrice, supplyLimitPct } from '../src/engines/simulation/supplyDemand.ts';
 import { averageSummary, breakEven, profitAt, toneOf } from '../src/engines/simulation/breakEven.ts';
 
 const read = (p) => fs.readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
@@ -41,6 +43,21 @@ test('Presets match the reported figures', () => {
   }
 });
 
+test('Supply and demand: price moves the right way and matches the figures quoted on the page', () => {
+  assert.equal(futurePrice(100, 0, 0, 1.7), 100);
+  assert.equal(futurePrice(100, 30, 30, 1), 100);
+  assert.ok(futurePrice(100, 20, 0, 1) < 100 && futurePrice(100, 0, 20, 1) > 100 && futurePrice(100, -100, 0, 1) < Infinity);
+  const drop = (s) => Math.round(100 - futurePrice(100, 10, 0, s));
+  assert.deepEqual([drop(SENSITIVITY.low), drop(SENSITIVITY.medium), drop(SENSITIVITY.high)], [5, 9, 15]);
+  assert.ok(Math.abs(1 / SENSITIVITY.high - 0.59) < 0.01);
+  // Sầu riêng 2025 đến 2026: 1,8 lên 2,08 triệu tấn, giá loại A 80.000 xuống 70.000
+  const up = (2.08 / 1.8 - 1) * 100;
+  assert.ok(Math.abs(futurePrice(80_000, up, 0, SENSITIVITY.medium) - 70_000) < 1_000);
+  const limit = supplyLimitPct(100, 40, -10, 1.7);
+  assert.ok(Math.abs(futurePrice(100, limit, -10, 1.7) - 40) < 1e-9);
+  assert.equal(supply.SUPPLY_PRESETS[0].supplyPct, Math.round((200_000 / 129_500 - 1) * 100));
+});
+
 test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => {
   const og = read('api/og_render.php');
   for (const p of Object.values(content.SIM_PATHS)) {
@@ -48,7 +65,7 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
     assert.ok(read('api/sitemap.php').includes(`'${p}'`));
     assert.ok(read('src/App.tsx').includes(`path="${p}"`));
   }
-  for (const v of [...Object.values(content.BREAKEVEN_SEO.title), ...Object.values(content.BREAKEVEN_SEO.description)]) assert.ok(og.includes(`'${v}'`), v);
+  for (const v of [content.BREAKEVEN_SEO, supply.SUPPLY_SEO].flatMap((s) => [...Object.values(s.title), ...Object.values(s.description)])) assert.ok(og.includes(`'${v}'`), v);
   const VN = /[\u00C0-\u00C3\u00C8-\u00CA\u00CC\u00CD\u00D2-\u00D5\u00D9\u00DA\u00DD\u00E0-\u00E3\u00E8-\u00EA\u00EC\u00ED\u00F2-\u00F5\u00F9\u00FA\u00FD\u0102\u0103\u0110\u0111\u0128\u0129\u0168\u0169\u01A0\u01A1\u01AF\u01B0\u1EA0-\u1EF9]/;
   const CJK = /[\u4e00-\u9fff]/;
   let seen = 0;
@@ -59,6 +76,6 @@ test('Simulation page is wired for crawlers, copy is clean in EN and ZH', () => 
       assert.ok(n.zh && !VN.test(n.en) && !CJK.test(n.en) && !VN.test(n.zh) && !CJK.test(n.vi), JSON.stringify(n));
     } else Object.values(n).forEach(walk);
   };
-  walk({ ...content });
+  walk({ ...content, ...supply });
   assert.ok(seen > 40);
 });

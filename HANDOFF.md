@@ -30,6 +30,9 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-23 · Claude · Trang mô phỏng thứ hai `/mo-phong/cung-cau-gia` (Cung cầu và giá), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng.
+  Chi tiết: nội dung ở `src/data/supplyDemandContent.ts`, phép tính ở `src/engines/simulation/supplyDemand.ts`, thành phần dùng chung của các trang mô phỏng (bảng màu, thanh kéo, nguồn) ở `src/features/simulation/shared.tsx`. Mục Mô Phỏng trên header giờ là menu xổ, dùng chung mã với Thị Trường.
+
 - [x] 2026-12-23 · Claude · Mục "Mô Phỏng" ở cuối hàng 2 của header với trang đầu tiên `/mo-phong` (Chi phí và hòa vốn), nhánh `claude/project-thread-6plgpu`, PR theo yêu cầu người dùng. Bốn trang sau sẽ nằm dưới `/mo-phong/...`.
   Chi tiết: số mẫu, nguồn, FAQ và SEO ở `src/data/breakEvenContent.ts`; phép tính ở `src/engines/simulation/breakEven.ts`; giá cà phê, hồ tiêu, sầu riêng lấy từ dữ liệu Thị Trường. Khung trang dùng chung `MarketPage` trong `src/features/market/shared.tsx` (thêm trang thì khai báo trong `src/data/simulationMenu.ts`). Dưới 1152px, mũi tên xổ ở hàng 2 của header được ẩn để đủ chỗ.
 
