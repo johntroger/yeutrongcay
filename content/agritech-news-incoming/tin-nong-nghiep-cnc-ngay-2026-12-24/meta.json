@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-24",
+  "published_at": "2026-12-24T07:41:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-24",
+    "period_range": {
+      "from": "2026-12-24",
+      "to": "2026-12-24"
+    },
+    "focus_tags": [
+      "nha-mang-thuy-canh",
+      "cong-nghe-sinh-hoc-giong",
+      "truy-xuat-chuoi-lanh"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Nhà kính tại Lâm Đồng",
+          "en": "Greenhouses in Lam Dong"
+        },
+        "value": "3,200 ha",
+        "change": {
+          "vi": "Theo Báo Lâm Đồng, năm 2026",
+          "en": "Lam Dong newspaper, 2026"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Nông trại trong phân tích Kenya",
+          "en": "Farms in Kenya analysis"
+        },
+        "value": "642",
+        "change": {
+          "vi": "Miền tây Kenya, 2005–2016",
+          "en": "Western Kenya, 2005–2016"
+        },
+        "trend": "neutral"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "ngo-kenya-push-pull",
+      "type": "bar",
+      "title": {
+        "vi": "Năng suất ngô bình quân trong phân tích tại miền tây Kenya",
+        "en": "Average maize yield in the western Kenya analysis"
+      },
+      "subtitle": {
+        "vi": "642 nông trại, dữ liệu 2005–2016; trung bình hai mùa mưa, không khái quát cho nơi khác",
+        "en": "642 farms, data from 2005–2016; average across two rainy seasons, not a universal forecast"
+      },
+      "unit": {
+        "vi": "tấn/ha",
+        "en": "tonnes/ha"
+      },
+      "x_labels": {
+        "vi": [
+          "Ruộng push-pull",
+          "Ruộng so sánh"
+        ],
+        "en": [
+          "Push-pull fields",
+          "Comparison fields"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Năng suất trung bình xấp xỉ",
+            "en": "Approximate average yield"
+          },
+          "values": [
+            4.6,
+            2.1
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Lund University qua Phys.org, ngày 23/12/2026",
+        "en": "Lund University via Phys.org, December 23, 2026"
+      },
+      "as_of": "2026-12-23"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 24/12: Công nghệ trong chuỗi hoa Lâm Đồng và nghiên cứu ngô Kenya",
+    "en": "December 24: Technology in Lam Dong flowers and a Kenya maize study"
+  },
+  "excerpt": {
+    "vi": "Nhà kính, giống và bảo quản là các mắt xích của ngành hoa; nghiên cứu tại Kenya đánh giá trồng xen để hỗ trợ sản xuất ngô.",
+    "en": "Greenhouses, planting material and storage shape the flower supply chain; a Kenya study evaluates companion plants in maize."
+  },
+  "tldr": {
+    "vi": "Số liệu Lâm Đồng phản ánh quy mô năm 2026; kết quả ngô Kenya dựa trên dữ liệu 642 nông trại giai đoạn 2005–2016.",
+    "en": "Lam Dong figures describe 2026 scale; the Kenya maize findings use data from 642 farms during 2005–2016."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Năng suất push-pull trong biểu đồ có áp dụng chắc chắn tại Việt Nam không?",
+        "a": "Không. Đây là bình quân của mẫu nghiên cứu tại miền tây Kenya giai đoạn 2005–2016; cần khảo nghiệm cây trồng, đất và sâu bệnh tại địa phương."
+      },
+      {
+        "q": "3.200 ha nhà kính có phải là diện tích của một cơ sở không?",
+        "a": "Không. Báo Lâm Đồng nêu đây là số liệu toàn tỉnh đến năm 2026."
+      }
+    ],
+    "en": [
+      {
+        "q": "Does the chart guarantee the same push-pull yield in Vietnam?",
+        "a": "No. It reports averages for a western Kenya sample from 2005–2016; local crops, soils and pests require local evaluation."
+      },
+      {
+        "q": "Are 3,200 hectares the greenhouse area of one farm?",
+        "a": "No. Lam Dong newspaper reports this as a province-wide 2026 figure."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Biểu đồ ngô dựa trên dữ liệu ở đâu?",
+      "options": [
+        "642 nông trại tại miền tây Kenya",
+        "Toàn bộ nông trại Việt Nam",
+        "Một nhà kính tại Đà Lạt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nguồn mô tả dữ liệu của 642 nông trại tại miền tây Kenya trong giai đoạn 2005–2016."
+    },
+    "en": {
+      "prompt": "Where does the maize chart data come from?",
+      "options": [
+        "642 farms in western Kenya",
+        "All Vietnamese farms",
+        "One greenhouse in Da Lat"
+      ],
+      "correctIndex": 0,
+      "explanation": "The source describes data from 642 western Kenya farms during 2005–2016."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://baolamdong.vn/dua-cong-nghe-cham-toi-tung-khau-trong-chuoi-gia-tri-hoa-da-lat-480951.html",
+        "title": "Technology across the Da Lat flower value chain",
+        "publisher": "Lam Dong newspaper",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/huong-toi-nhung-mien-que-xanh-hien-dai-bai-3-lam-nong-nghiep-cong-nghe-cao-d846688.html",
+        "title": "High-tech agriculture in Lam Dong",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      },
+      {
+        "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+        "title": "Smart plant combinations could make farming more resilient to climate change",
+        "publisher": "Phys.org / Lund University",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.global-agriculture.com/ag-tech-research-news/cimmyt-bisa-and-mssrf-join-forces-to-make-indian-agriculture-more-sustainable-resilient-and-profitable/",
+        "title": "CIMMYT, BISA and MSSRF join forces for resilient agriculture",
+        "publisher": "Global Agriculture / CIMMYT",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://baolamdong.vn/dua-cong-nghe-cham-toi-tung-khau-trong-chuoi-gia-tri-hoa-da-lat-480951.html",
+        "title": "Technology across the Da Lat flower value chain",
+        "publisher": "Lam Dong newspaper",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/huong-toi-nhung-mien-que-xanh-hien-dai-bai-3-lam-nong-nghiep-cong-nghe-cao-d846688.html",
+        "title": "High-tech agriculture in Lam Dong",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      },
+      {
+        "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+        "title": "Smart plant combinations could make farming more resilient to climate change",
+        "publisher": "Phys.org / Lund University",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      },
+      {
+        "url": "https://www.global-agriculture.com/ag-tech-research-news/cimmyt-bisa-and-mssrf-join-forces-to-make-indian-agriculture-more-sustainable-resilient-and-profitable/",
+        "title": "CIMMYT, BISA and MSSRF join forces for resilient agriculture",
+        "publisher": "Global Agriculture / CIMMYT",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -30,6 +30,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-24 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 24/12, gói Việt–Anh và overlay tiếng Trung `public/i18n/zh/agritech.zh.json`; sử dụng worktree riêng để giữ nguyên các tệp đang sửa ở worktree chính.
+
 - [x] 2026-12-23 · Claude · Nâng cấp toàn diện `/bac-si-cay-trong`, nhánh `claude/project-thread-ghgcl9`, người dùng yêu cầu làm và tự merge.
   Chi tiết: bốn mục Khám cây, Kho bệnh và cách pha, Sổ khám, Hỏi cộng đồng. Bản chính của phòng khám là `/bac-si-cay-trong`; `/phong-kham-ai` vẫn mở được. Trang ở `src/pages/ClinicPage.tsx`, giao diện ở `src/features/clinic/` (`ClinicStudio`, `TreatmentPlan` dùng chung với `DiseaseDetailPage`). Tiêu đề, mô tả, FAQ ở `src/data/clinicContent.ts`; sửa xong chạy `npm run generate:metadata`.
   Dấu hiệu ở `symptomCatalog.ts`, hình vẽ ở `SymptomArt.tsx`. `detail: true` là dấu hiệu chỉ dùng để hỏi thêm. Thêm bệnh mới phải có ít nhất một dấu hiệu riêng, nguồn trong `src/data/clinicSources.ts`, ảnh webp và bản dịch trong `clinic.zh.json`; kiểm thử canh cả bốn điều này và mô phỏng người dùng trả lời đúng.

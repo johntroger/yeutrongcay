@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-23T01:40:41.390Z",
-  "count": 6,
+  "generated_at": "2026-12-24T00:44:43.017Z",
+  "count": 7,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-24",
+      "published_at": "2026-12-24T07:41:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-24",
+      "period_range": {
+        "from": "2026-12-24",
+        "to": "2026-12-24"
+      },
+      "focus_tags": [
+        "nha-mang-thuy-canh",
+        "cong-nghe-sinh-hoc-giong",
+        "truy-xuat-chuoi-lanh"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 24/12: Công nghệ trong chuỗi hoa Lâm Đồng và nghiên cứu ngô Kenya",
+        "excerpt": "Nhà kính, giống và bảo quản là các mắt xích của ngành hoa; nghiên cứu tại Kenya đánh giá trồng xen để hỗ trợ sản xuất ngô.",
+        "tldr": "Số liệu Lâm Đồng phản ánh quy mô năm 2026; kết quả ngô Kenya dựa trên dữ liệu 642 nông trại giai đoạn 2005–2016.",
+        "kpi_strip": [
+          {
+            "label": "Nhà kính tại Lâm Đồng",
+            "value": "3,200 ha",
+            "change": "Theo Báo Lâm Đồng, năm 2026",
+            "trend": "neutral"
+          },
+          {
+            "label": "Nông trại trong phân tích Kenya",
+            "value": "642",
+            "change": "Miền tây Kenya, 2005–2016",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 24: Technology in Lam Dong flowers and a Kenya maize study",
+        "excerpt": "Greenhouses, planting material and storage shape the flower supply chain; a Kenya study evaluates companion plants in maize.",
+        "tldr": "Lam Dong figures describe 2026 scale; the Kenya maize findings use data from 642 farms during 2005–2016.",
+        "kpi_strip": [
+          {
+            "label": "Greenhouses in Lam Dong",
+            "value": "3,200 ha",
+            "change": "Lam Dong newspaper, 2026",
+            "trend": "neutral"
+          },
+          {
+            "label": "Farms in Kenya analysis",
+            "value": "642",
+            "change": "Western Kenya, 2005–2016",
+            "trend": "neutral"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-23",
       "published_at": "2026-12-23T08:37:00+07:00",
