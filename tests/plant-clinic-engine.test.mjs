@@ -405,3 +405,11 @@ test('Không báo vàng lá greening cho cây không thuộc họ cam chanh', as
   for (const name of ['', 'Chanh', 'Quất', 'Lemon', '柠檬']) assert.equal(first(name), 'citrus_greening', name);
   assert.notEqual(first('Cà chua'), 'citrus_greening');
 });
+
+test('Số lượt khám nâng cao ghi trên trang khớp với hạn mức máy chủ', () => {
+  const php = fs.readFileSync('api/clinic_ai_token.php', 'utf8');
+  const tiers = [...php.matchAll(/\$points >= (\d+)\) \{\s*return \[[^\]]*'dailyLimit' => (\d+)/g)].map((m) => `${m[1]}:${m[2]}`);
+  assert.deepEqual(tiers, ['300:10', '150:5', '50:2'], 'Đổi hạn mức thì sửa chữ trong ScanModes.tsx và clinicContent.ts');
+  const ui = fs.readFileSync('src/features/clinic/ScanModes.tsx', 'utf8');
+  assert.match(ui, /2 lượt mỗi ngày, 5 lượt khi đạt 150 điểm Trái Tim và 10 lượt khi đạt 300 điểm/);
+});

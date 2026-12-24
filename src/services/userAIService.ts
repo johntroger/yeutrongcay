@@ -126,6 +126,7 @@ export async function fetchCloudflareClinicQuota(
       globalRemaining: Number(data.globalRemaining || 0),
       resetAt: String(data.resetAt || '00:00'),
       workerConfigured,
+      loaded: true,
     };
   } catch {
     return defaultQuota;
@@ -488,6 +489,7 @@ export async function diagnoseWithUserAI(params: {
       };
     }
 
+    let quota: ClinicCloudflareQuota | undefined;
     try {
       // 1. Request short-lived HMAC token & deduct daily quota from PHP gatekeeper
       const tokenRes = await authPostJson(
@@ -503,19 +505,30 @@ export async function diagnoseWithUserAI(params: {
       };
 
       if (!tokenRes.ok || !tokenJson.success || !tokenJson.token) {
-        providerError =
-          tokenJson.error ||
-          (lang === 'vi'
-            ? 'Bạn đã dùng hết lượt AI đọc ảnh hôm nay, mở lại lúc 0 giờ. Kết quả bên dưới dựa trên dấu hiệu bạn chọn.'
-            : lang === 'zh' ? '今天的 AI 识图次数已用完，零点重置。以下结果基于您选择的症状。' : 'You have used today\'s AI photo readings; they reset at midnight. The result below is based on the signs you picked.');
+        // Lời báo của máy chủ chỉ có tiếng Việt, nên tự viết theo ngôn ngữ đang xem
+        const limited = tokenRes.status === 429;
+        providerError = limited
+          ? lang === 'vi'
+            ? 'Lượt khám nâng cao hôm nay đã hết, lượt mới có lúc 7 giờ sáng (giờ Việt Nam). Khám thường vẫn dùng được.'
+            : lang === 'zh'
+            ? '今天的高级诊断次数已用完，越南时间早上 7 点重置。普通诊断仍可使用。'
+            : 'Today\'s advanced checks are used up. They reset at 7 am Vietnam time. The standard check still works.'
+          : lang === 'vi'
+          ? tokenJson.error || 'Chưa cấp được lượt khám nâng cao. Vui lòng thử lại sau ít phút.'
+          : lang === 'zh'
+          ? '暂时无法使用高级诊断，请几分钟后再试。'
+          : 'The advanced check is not available right now. Please try again in a few minutes.';
         return {
           success: true,
           diagnosis: { ...baselineDiagnosis, scan_mode: 'standard' },
           usedProvider: 'builtin_engine',
           providerError,
-          quota: tokenJson.quota,
+          quota: tokenJson.quota && { ...tokenJson.quota, workerConfigured: true, loaded: true },
         };
       }
+
+      // Lượt đã bị trừ từ đây, kể cả khi AI trả lời lỗi
+      quota = tokenJson.quota && { ...tokenJson.quota, workerConfigured: true, loaded: true };
 
       // 2. Downscale 1 primary clean image to <= 768px to conserve Cloudflare Neurons
       let compactImage: { base64: string; mimeType: string } | undefined;
@@ -573,7 +586,7 @@ export async function diagnoseWithUserAI(params: {
             success: true,
             diagnosis,
             usedProvider: 'cloudflare_ai',
-            quota: tokenJson.quota,
+            quota,
           };
         }
         providerError = workerJson.error || 'Cloudflare AI returned an empty response.';
@@ -596,6 +609,7 @@ export async function diagnoseWithUserAI(params: {
       diagnosis: { ...baselineDiagnosis, scan_mode: 'standard' },
       usedProvider: 'builtin_engine',
       providerError,
+      quota,
     };
   }
 

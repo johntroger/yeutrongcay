@@ -16,7 +16,7 @@ import { useSEO } from '../utils/useSEO.ts';
 
 const ORIGIN = 'https://yeutrongcay.com';
 
-const ClinicPageView: React.FC<{ currentUser?: UserProfile | null; tab: ClinicTabId }> = ({ currentUser, tab }) => {
+const ClinicPageView: React.FC<{ currentUser?: UserProfile | null; tab: ClinicTabId; onOpenAuth?: () => void }> = ({ currentUser, tab, onOpenAuth }) => {
   const { t, language } = useLanguage();
   const [records, setRecords] = useState(getClinicHistory);
   const seo = CLINIC_SEO[tab];
@@ -87,7 +87,7 @@ const ClinicPageView: React.FC<{ currentUser?: UserProfile | null; tab: ClinicTa
             )}
           </nav>
           <ClinicHeader tab={tab} active={records.filter((r) => r.status !== 'recovered').length} />
-          {tab === 'studio' && <ClinicStudio currentUser={currentUser} onSaved={() => setRecords(getClinicHistory())} />}
+          {tab === 'studio' && <ClinicStudio currentUser={currentUser} onOpenAuth={onOpenAuth} onSaved={() => setRecords(getClinicHistory())} />}
           {tab === 'encyclopedia' && <DiseaseLibraryTab />}
           {tab === 'history' && <ClinicHistoryTab records={records} onChange={setRecords} />}
           {tab === 'community' && <CommunityClinicTab currentUser={currentUser} />}
@@ -112,10 +112,10 @@ const ClinicPageView: React.FC<{ currentUser?: UserProfile | null; tab: ClinicTa
   );
 };
 
-export const ClinicPage: React.FC<{ currentUser?: UserProfile | null; initialTab?: ClinicTabId }> = ({ currentUser, initialTab = 'studio' }) => {
+export const ClinicPage: React.FC<{ currentUser?: UserProfile | null; initialTab?: ClinicTabId; onOpenAuth?: () => void }> = ({ currentUser, initialTab = 'studio', onOpenAuth }) => {
   const [params] = useSearchParams();
   // Đường dẫn cũ dạng ?tab=
   const old = params.get('tab') as ClinicTabId | null;
   if (old && old !== 'studio' && old in CLINIC_TAB_PATHS) return <Navigate to={CLINIC_TAB_PATHS[old]} replace />;
-  return <ClinicPageView key={initialTab} currentUser={currentUser} tab={initialTab} />;
+  return <ClinicPageView key={initialTab} currentUser={currentUser} tab={initialTab} onOpenAuth={onOpenAuth} />;
 };

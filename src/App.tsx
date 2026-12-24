@@ -484,8 +484,8 @@ export default function App() {
             <Route path="/trao-doi-cay/khop-cap-doi-cay" element={<SwapPage currentUser={currentUser} initialTab="matcher" />} />
             <Route path="/trao-doi-cay/tin-cua-toi" element={<SwapPage currentUser={currentUser} initialTab="my_swaps" />} />
             <Route path="/trao-doi-cay/cach-ly-dong-goi" element={<SwapPage currentUser={currentUser} initialTab="biosecurity" />} />
-            <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} initialTab="studio" />} />
-            <Route path="/bac-si-cay-trong/phong-kham-ai" element={<ClinicPage currentUser={currentUser} initialTab="studio" />} />
+            <Route path="/bac-si-cay-trong" element={<ClinicPage currentUser={currentUser} initialTab="studio" onOpenAuth={() => setIsAuthOpen(true)} />} />
+            <Route path="/bac-si-cay-trong/phong-kham-ai" element={<ClinicPage currentUser={currentUser} initialTab="studio" onOpenAuth={() => setIsAuthOpen(true)} />} />
             <Route path="/bac-si-cay-trong/kho-benh-pha-che" element={<ClinicPage currentUser={currentUser} initialTab="encyclopedia" />} />
             <Route path="/bac-si-cay-trong/so-kham-benh" element={<ClinicPage currentUser={currentUser} initialTab="history" />} />
             <Route path="/bac-si-cay-trong/hoi-quan-nha-vuon" element={<ClinicPage currentUser={currentUser} initialTab="community" />} />
