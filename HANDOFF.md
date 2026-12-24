@@ -30,6 +30,10 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-24 · Claude · Báo cáo rủi ro bằng thuật toán trên 5 trang Mô Phỏng, tải về máy, nhánh `claude/project-thread-8u3v3j`, PR theo yêu cầu người dùng.
+  Chi tiết: phép tính ở `src/engines/report/algo/core.ts` (thử hàng nghìn trường hợp, dãy số cố định nên cùng số liệu ra cùng kết quả), mỗi trang một file `*Report.ts`, khoảng dao động đặt sẵn và lý do ở `defaults.ts`. Số nào không có nguồn phải ghi "Trang tự đặt". Giao diện ở `src/features/report/AlgorithmReport.tsx`, chọn giữa thuật toán và AI ở `DeepReport.tsx`; trang Thị Trường chỉ có AI.
+  File Word tạo trong trình duyệt (`reportFile.ts`, thư viện `docx` chỉ tải khi bấm nút). Không gửi hay lưu báo cáo ở máy chủ: người dùng yêu cầu vì hosting có giới hạn. Cách ghi tiền và phần trăm dùng chung ở `src/features/simulation/format.ts`.
+
 - [x] 2026-12-24 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 24/12, gói Việt–Anh và overlay tiếng Trung `public/i18n/zh/agritech.zh.json`; sử dụng worktree riêng để giữ nguyên các tệp đang sửa ở worktree chính.
 
 - [x] 2026-12-23 · Claude · Nâng cấp toàn diện `/bac-si-cay-trong`, nhánh `claude/project-thread-ghgcl9`, người dùng yêu cầu làm và tự merge.

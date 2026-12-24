@@ -8,6 +8,7 @@ import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, SourceLinks, outcome, signedMillions, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { breakEvenSpec } from '../engines/report/algo/breakEvenReport.ts';
 import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -100,6 +101,21 @@ export const BreakEvenPage: React.FC = () => {
     preset && fact(F.about(), L(preset.note)),
   ]);
 
+  const algorithm = breakEvenSpec({
+    cropId: crop,
+    cropName: preset ? L(preset.name) : tx({ vi: 'Cây khác', en: 'Other crop', zh: '其他作物' }),
+    cost: costNow,
+    kg: kgNow,
+    price: priceNow,
+    tests,
+    inputs: [
+      ...(preset ? [{ label: tx({ vi: 'Diện tích (ha)', en: 'Area (hectares)', zh: '面积（公顷）' }), value: String(ha), edited: area !== '1' }] : []),
+      { label: F.cost(), value: num(costNow), edited: mode === 'items' || cost !== null },
+      { label: F.harvest(), value: num(kgNow), edited: kg !== null },
+      { label: F.price(), value: num(priceNow), edited: price !== null ? true : market ? undefined : false },
+    ],
+  });
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -113,6 +129,7 @@ export const BreakEvenPage: React.FC = () => {
       })}
       faqs={BREAKEVEN_FAQS}
       facts={facts}
+      algorithm={algorithm}
     >
       <Section id="tinh" title={tx({ vi: 'Vụ này bán bao nhiêu thì hòa vốn?', en: 'What is your break-even price?', zh: '这一季卖多少才保本？' })}>
         <Segmented<CropId>

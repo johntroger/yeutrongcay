@@ -10,6 +10,7 @@ import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { supplySpec } from '../engines/report/algo/supplyReport.ts';
 import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -55,6 +56,24 @@ export const SupplyDemandPage: React.FC = () => {
     ...PEPPER_STORY.map((r) => fact(tx({ vi: `Hồ tiêu ${L(r.when)}`, en: `Black pepper ${L(r.when)}`, zh: `胡椒 ${L(r.when)}` }), `${L(r.what)}, ${num(r.area)} ha, ${L(r.price)} ${perKg()}`)),
   ]);
 
+  const algorithm = supplySpec({
+    cropId: crop,
+    cropName: farm ? L(farm.name) : tx({ vi: 'Cây khác', en: 'Other crop', zh: '其他作物' }),
+    price: priceNow,
+    cost: costNow,
+    supply,
+    demand,
+    sensitivity: s,
+    sources: [...(preset?.sources ?? []), ...(source ? [source] : [])].map((x) => ({ name: L(x.name), url: x.url })),
+    inputs: [
+      { label: tx({ vi: 'Giá hôm nay (đồng/kg)', en: 'Price today (VND/kg)', zh: '今日价格（越南盾/公斤）' }), value: num(priceNow), edited: price !== null ? true : market ? undefined : false },
+      { label: F.breakEven(), value: num(costNow), edited: cost !== null },
+      { label: tx({ vi: 'Nguồn cung lúc thu hoạch', en: 'Supply at harvest', zh: '收获时的供应量' }), value: signedPct(supply), edited: supply !== preset?.supplyPct },
+      { label: tx({ vi: 'Sức mua lúc thu hoạch', en: 'Demand at harvest', zh: '收获时的需求量' }), value: signedPct(demand), edited: demand !== 0 },
+      { label: tx({ vi: 'Giá nhạy với nguồn cung', en: 'How strongly price reacts to supply', zh: '价格对供应的敏感度' }), value: L(SENSITIVITY_LABELS[level].name), edited: level !== 'medium' },
+    ],
+  });
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -68,6 +87,7 @@ export const SupplyDemandPage: React.FC = () => {
       })}
       faqs={SUPPLY_FAQS}
       facts={facts}
+      algorithm={algorithm}
     >
       <Section id="thu-gia" title={tx({ vi: 'Giá có thể còn bao nhiêu lúc thu hoạch?', en: 'What might the price be at harvest?', zh: '收获时价格可能是多少？' })}>
         <Segmented<CropId>

@@ -19,6 +19,7 @@
   "dependencies": {
     "@types/leaflet": "^1.9.22",
     "clsx": "^2.1.1",
+    "docx": "^9.20.0",
     "firebase": "^13.2.0",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.468.0",

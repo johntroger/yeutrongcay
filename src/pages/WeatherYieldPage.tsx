@@ -10,6 +10,7 @@ import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, outcome, signedMillions, signedPct } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { weatherSpec } from '../engines/report/algo/weatherReport.ts';
 import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -62,6 +63,23 @@ export const WeatherYieldPage: React.FC = () => {
     preset && fact(tx({ vi: 'Vì sao chọn mức mất mùa mẫu', en: 'Why this sample loss', zh: '减产参考值的依据' }), L(preset.note)),
   ]);
 
+  const algorithm = weatherSpec({
+    cropId: crop,
+    cropName: farm ? L(farm.name) : tx({ vi: 'Cây khác', en: 'Other crop', zh: '其他作物' }),
+    cost: costNow,
+    kg: kgNow,
+    price: priceNow,
+    loss,
+    rise,
+    inputs: [
+      { label: F.cost(), value: num(costNow), edited: cost !== null },
+      { label: tx({ vi: 'Sản lượng năm thường (kg)', en: 'Normal harvest (kg)', zh: '正常年份产量（公斤）' }), value: num(kgNow), edited: kg !== null },
+      { label: tx({ vi: 'Giá năm thường (đồng/kg)', en: 'Normal price (VND/kg)', zh: '正常售价（越南盾/公斤）' }), value: num(priceNow), edited: price !== null ? true : market ? undefined : false },
+      { label: tx({ vi: 'Sản lượng mất trong năm xấu', en: 'Harvest lost in a poor year', zh: '歉收年减产' }), value: `${loss}%`, edited: loss !== preset?.lossPct },
+      { label: tx({ vi: 'Giá bán năm xấu so với bình thường', en: 'Price in a poor year against normal', zh: '歉收年售价与平常相比' }), value: signedPct(rise), edited: rise !== 0 },
+    ],
+  });
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -75,6 +93,7 @@ export const WeatherYieldPage: React.FC = () => {
       })}
       faqs={WEATHER_FAQS}
       facts={facts}
+      algorithm={algorithm}
     >
       <Section id="thu-mat-mua" title={tx({ vi: 'Mất mùa thì còn lại bao nhiêu?', en: 'What is left after a poor harvest?', zh: '歉收后还剩多少？' })}>
         <Segmented<CropId>

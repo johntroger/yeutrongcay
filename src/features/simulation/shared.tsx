@@ -3,19 +3,10 @@ import type { Tone } from '../../engines/simulation/breakEven.ts';
 import type { SimSource } from '../../data/breakEvenContent.ts';
 import { ExtLink } from '../market/shared.tsx';
 import { CARD, L, MUTED } from '../calendar/shared.tsx';
-import { tx } from '../../utils/localeUtils.ts';
+import { signedPct } from './format.ts';
 
 export const INK = 'text-forest-950 dark:text-cream-50';
-export const signedPct = (n: number): string => `${n > 0 ? '+' : ''}${Math.round(n)}%`;
-
-export const inMillions = (n: number): string => {
-  const m = n / 1e6;
-  return Math.abs(m).toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }), { maximumFractionDigits: Math.abs(m) < 10 ? 1 : 0 });
-};
-export const money = (n: number): string => tx({ vi: `${inMillions(n)} triệu đồng`, en: `${inMillions(n)} million VND`, zh: `${inMillions(n)}百万越南盾` });
-/** Luôn ghi chữ lãi hoặc lỗ, không chỉ dựa vào màu */
-export const outcome = (n: number): string => (n >= 0 ? tx({ vi: `Lãi ${money(n)}`, en: `Profit ${money(n)}`, zh: `盈利${money(n)}` }) : tx({ vi: `Lỗ ${money(n)}`, en: `Loss ${money(n)}`, zh: `亏损${money(n)}` }));
-export const signedMillions = (n: number): string => (inMillions(n) === '0' ? '0' : `${n > 0 ? '+' : '-'}${inMillions(n)}`);
+export { inMillions, money, outcome, signedMillions, signedPct } from './format.ts';
 
 const TONE: Record<Tone, string> = {
   'loss-strong': 'bg-terracotta-500/50 dark:bg-terracotta-600/70',
