@@ -1,11 +1,14 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { BULLETIN_BASE, MARKET_CROPS, MARKET_PATHS, PRICES_SEO, PRICE_FAQS, type MarketCrop } from '../data/marketContent.ts';
+import { BULLETIN_BASE, MARKET_CROPS, MARKET_PATHS, PRICES_SEO, PRICE_SOURCE, PRICE_FAQS, type MarketCrop } from '../data/marketContent.ts';
 import { daysApart, pointsOf, summarize, type MarketData, type PricePoint, type PriceSummary } from '../engines/market/priceEngine.ts';
 import { PriceChart, Sparkline } from '../features/market/PriceChart.tsx';
 import { Change, ExtLink, LoadState, MarketPage, SourceNote, day, latestDate, perKg, range } from '../features/market/shared.tsx';
-import { useMarketPrices } from '../features/market/useMarketPrices.ts';
+import { pricesSpec } from '../engines/report/algo/pricesReport.ts';
+import { worldPoints } from '../engines/market/worldEngine.ts';
+import { WORLD_SOURCE } from '../data/marketInputs.ts';
+import { useMarketPrices, useWorldPrices } from '../features/market/useMarketPrices.ts';
 import { BTN_SECONDARY, CARD, FOCUS, L, MUTED, Section, toInputDate } from '../features/calendar/shared.tsx';
 import { fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
@@ -57,7 +60,7 @@ const CropTile: React.FC<{ crop: MarketCrop; row?: Row; active: boolean; onPick:
   </button>
 );
 
-const PriceView: React.FC<{ data: MarketData; onView: (line: string) => void }> = ({ data, onView }) => {
+const PriceView: React.FC<{ data: MarketData; onView: (line: string, key: string) => void }> = ({ data, onView }) => {
   const [params, setParams] = useSearchParams();
   const crop = MARKET_CROPS.find((c) => c.id === params.get('crop')) ?? MARKET_CROPS[0];
   const [seriesKey, setSeriesKey] = useState('');
@@ -81,7 +84,8 @@ const PriceView: React.FC<{ data: MarketData; onView: (line: string) => void }> 
         row.points.slice(-15).map((p) => `${day(p.date, true)} ${range(p)}`).join('; '),
       )
     : '';
-  useEffect(() => onView(line), [line, onView]);
+  const shownKey = row?.key ?? '';
+  useEffect(() => onView(line, shownKey), [line, shownKey, onView]);
   const latest = latestDate(data);
   const age = daysApart(latest, toInputDate(new Date()));
 
@@ -237,13 +241,30 @@ const PriceView: React.FC<{ data: MarketData; onView: (line: string) => void }> 
 
 export const MarketPricePage: React.FC = () => {
   const { data, failed, retry } = useMarketPrices();
-  const [view, setView] = useState('');
+  const world = useWorldPrices();
+  const [params] = useSearchParams();
+  const [view, setView] = useState({ line: '', key: '' });
+  const onView = useCallback((line: string, key: string) => setView({ line, key }), []);
+  const crop = MARKET_CROPS.find((c) => c.id === params.get('crop')) ?? MARKET_CROPS[0];
+  const rows = data ? rowsOf(data, crop) : [];
+  const algorithm = rows.length
+    ? pricesSpec({
+        cropId: crop.id,
+        cropName: L(crop.name),
+        rows,
+        rowKey: view.key,
+        world: crop.id === 'coffee' && world.data ? worldPoints(world.data, 'coffee-robusta') : undefined,
+        day: (iso) => day(iso, true),
+        sources: [{ name: L(PRICE_SOURCE), url: BULLETIN_BASE + rows[0].sum.latest.path }, ...(crop.id === 'coffee' ? [{ name: L(WORLD_SOURCE.name), url: WORLD_SOURCE.url }] : [])],
+      })
+    : null;
   return (
     <MarketPage
       page="prices"
       seo={PRICES_SEO}
       faqs={PRICE_FAQS}
-      facts={pageFacts([view])}
+      facts={pageFacts([view.line])}
+      algorithm={algorithm}
       title={tx({ vi: 'Giá nông sản hôm nay', en: 'Farm prices today', zh: '今日农产品价格' })}
       intro={tx({
         vi: 'Giá cà phê, hồ tiêu và sầu riêng theo từng vùng, lấy từ bản tin của Sở Công Thương Đắk Lắk. Xem giá đang lên hay xuống trước khi bán hoặc tính chuyện trồng thêm.',
@@ -251,7 +272,7 @@ export const MarketPricePage: React.FC = () => {
         zh: '按产区列出咖啡、胡椒和榴莲价格，数据来自多乐省工贸厅公告。出售或扩种之前，先看看价格走向。',
       })}
     >
-      {data ? <PriceView data={data} onView={setView} /> : <LoadState failed={failed} retry={retry} />}
+      {data ? <PriceView data={data} onView={onView} /> : <LoadState failed={failed} retry={retry} />}
 
       <section className={`${CARD} flex flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:justify-between`}>
         <div className="max-w-2xl space-y-1">

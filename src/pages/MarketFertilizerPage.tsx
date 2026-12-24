@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import {
   FERTILIZER_FAQS,
   FERTILIZER_OUTLOOK,
@@ -8,10 +8,12 @@ import {
   FERTILIZER_REF_SOURCE,
   FERTILIZER_SEO,
   WORLD_FERTILIZERS,
+  WORLD_SOURCE,
 } from '../data/marketInputs.ts';
-import { TOO_LOW_PCT, blendCost, compareQuote, type DealerVerdict } from '../engines/market/worldEngine.ts';
+import { TOO_LOW_PCT, blendCost, compareQuote, worldPoints, type DealerVerdict } from '../engines/market/worldEngine.ts';
 import { daysApart } from '../engines/market/priceEngine.ts';
-import { WorldPrices } from '../features/market/WorldPrices.tsx';
+import { fertilizerSpec, type FertilizerInput } from '../engines/report/algo/fertilizerReport.ts';
+import { WorldPrices, month } from '../features/market/WorldPrices.tsx';
 import { ExtLink, LoadState, MarketPage, day, num, range } from '../features/market/shared.tsx';
 import { INPUT, LABEL, NumberInput } from '../features/market/fields.tsx';
 import { useWorldPrices } from '../features/market/useMarketPrices.ts';
@@ -26,6 +28,18 @@ const mid = (id: string): number => {
   return (r.lo + r.hi) / 2;
 };
 const PER_KG = { urea: mid('urea') / 50, dap: mid('dap') / 50, kcl: mid('kali') / 50 };
+
+/** Phân đơn nào quyết định giá, và góp bao nhiêu phần. NPK tính theo giá trị đạm, lân, kali trong bao */
+const mixOf = (id: string): { key: string; weight: number }[] => {
+  if (!id.startsWith('npk-')) return [{ key: id === 'kali' ? 'kcl' : id, weight: 1 }];
+  const b = blendCost(id.slice(4).split('-').map(Number) as [number, number, number], 50, PER_KG);
+  return (['urea', 'dap', 'kcl'] as const).map((key) => ({ key, weight: (b[key] * PER_KG[key]) / b.cost }));
+};
+/** Dự báo của Ngân hàng Thế giới có riêng cho urê và DAP, loại khác dùng mức chung */
+const outlookOf = (id: string): FertilizerInput['outlook'] => {
+  const o = FERTILIZER_OUTLOOK[id === 'urea' ? 0 : id === 'dap' ? 1 : 2];
+  return { name: L(o.name), pct: o.y2027, year: 2027 };
+};
 
 const VERDICT: Record<DealerVerdict, { label: L10n; note: L10n }> = {
   high: {
@@ -69,7 +83,8 @@ const BagInput: React.FC<{ value: string; onChange: (v: string) => void }> = ({ 
 const pctText = (n: number) => `${n > 0 ? '+' : n < 0 ? '-' : ''}${Math.abs(Math.round(n))}%`;
 const Hint: React.FC<{ children: React.ReactNode }> = ({ children }) => <p className={`text-base ${MUTED}`}>{children}</p>;
 
-type OnCheck = (line: string) => void;
+type Quote = { id: string; per50: number } | null;
+type OnCheck = (line: string, quote: Quote) => void;
 const quoteText = (quote: number, bag: string) => tx({ vi: `${num(quote)} đồng/bao ${bag} kg`, en: `${num(quote)} VND per ${bag} kg bag`, zh: `${num(quote)}越南盾/${bag}公斤袋` });
 
 const SingleCheck: React.FC<{ onCheck: OnCheck }> = ({ onCheck }) => {
@@ -81,7 +96,8 @@ const SingleCheck: React.FC<{ onCheck: OnCheck }> = ({ onCheck }) => {
   const ok = quote >= 1000 && kg >= 1 && kg <= 1000;
   const res = ok ? compareQuote(quote, kg, ref) : null;
   const line = res ? `${fact(tx({ vi: `Giá đại lý báo cho ${L(ref.name)}`, en: `Dealer quote for ${L(ref.name)}`, zh: `${L(ref.name)}的经销商报价` }), quoteText(quote, bag), true)}. ${L(VERDICT[res.verdict].label)} (${pctText(res.pct)})` : '';
-  useEffect(() => onCheck(line), [line, onCheck]);
+  const per50 = ok ? (quote / kg) * 50 : 0;
+  useEffect(() => onCheck(line, per50 ? { id, per50 } : null), [line, id, per50, onCheck]);
   return (
     <>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
@@ -146,7 +162,10 @@ const NpkCheck: React.FC<{ onCheck: OnCheck }> = ({ onCheck }) => {
     b && gap !== null
       ? `${fact(tx({ vi: `Giá đại lý báo cho NPK ${npk.join('-')}`, en: `Dealer quote for NPK ${npk.join('-')}`, zh: `NPK ${npk.join('-')}的经销商报价` }), quoteText(quote, bag), true)}. ${fact(tx({ vi: 'Giá trị đạm, lân, kali trong bao', en: 'Value of the N, P and K in the bag', zh: '袋中氮磷钾的价值' }), quoteText(b.cost, bag))}`
       : '';
-  useEffect(() => onCheck(line), [line, onCheck]);
+  // Chỉ công thức có giá tham khảo mới đưa sang báo cáo
+  const refId = FERTILIZER_REFS.find((r) => r.id === `npk-${formula}`)?.id ?? '';
+  const per50 = ok && refId && quote >= 1000 ? (quote / kg) * 50 : 0;
+  useEffect(() => onCheck(line, per50 ? { id: refId, per50 } : null), [line, refId, per50, onCheck]);
   const kgText = (n: number) => n.toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }), { maximumFractionDigits: 1 });
   return (
     <>
@@ -218,6 +237,34 @@ export const MarketFertilizerPage: React.FC = () => {
   const { data, failed, retry } = useWorldPrices();
   const [kind, setKind] = useState<'single' | 'npk'>('single');
   const [check, setCheck] = useState('');
+  const [quote, setQuote] = useState<Quote>(null);
+  const [reportId, setReportId] = useState<string>(FERTILIZER_REFS[0].id);
+  // Nhập giá ở trên thì báo cáo chuyển theo loại phân đó
+  const onCheck = useCallback<OnCheck>((line, q) => {
+    setCheck(line);
+    setQuote(q);
+    if (q) setReportId(q.id);
+  }, []);
+  const ref = FERTILIZER_REFS.find((r) => r.id === reportId) ?? FERTILIZER_REFS[0];
+  const algorithm = data
+    ? fertilizerSpec({
+        id: ref.id,
+        name: L(ref.name),
+        ref,
+        refDate: day(FERTILIZER_REF_DATE, true),
+        quote: quote?.id === ref.id ? quote.per50 : 0,
+        mix: mixOf(ref.id).map((m) => ({ name: L((WORLD_FERTILIZERS.find((w) => w.key === m.key) ?? WORLD_FERTILIZERS[0]).name), points: worldPoints(data, m.key), weight: m.weight })),
+        outlook: outlookOf(ref.id),
+        month,
+        picker: {
+          label: tx({ vi: 'Loại phân cần mua', en: 'Fertilizer to buy', zh: '要购买的化肥' }),
+          value: ref.id,
+          options: FERTILIZER_REFS.map((r) => ({ value: r.id as string, label: L(r.name) })),
+          onPick: setReportId,
+        },
+        sources: [FERTILIZER_REF_SOURCE, WORLD_SOURCE, FERTILIZER_OUTLOOK_SOURCE].map((x) => ({ name: L(x.name), url: x.url })),
+      })
+    : null;
   const age = daysApart(FERTILIZER_REF_DATE, toInputDate(new Date()));
   const sourceLink = <ExtLink href={FERTILIZER_REF_SOURCE.url}>{L(FERTILIZER_REF_SOURCE.name)}</ExtLink>;
 
@@ -230,6 +277,7 @@ export const MarketFertilizerPage: React.FC = () => {
         check || tx({ vi: 'Chưa nhập giá đại lý báo', en: 'No dealer quote entered yet', zh: '尚未输入经销商报价' }),
         tx({ vi: 'Bảng giá phân bón trong nước và thế giới. Số liệu nằm ở các nhóm bên dưới.', en: 'Fertilizer prices in Vietnam and worldwide. The figures are in the groups below.', zh: '越南国内与国际化肥价格，数字见下方各部分。' }),
       ])}
+      algorithm={algorithm}
       title={tx({ vi: 'Giá phân bón', en: 'Fertilizer prices', zh: '化肥价格' })}
       intro={tx({
         vi: 'Đại lý báo giá có đắt không, và giá phân đang lên hay xuống? So thử trước khi mua cho cả vụ.',
@@ -252,7 +300,7 @@ export const MarketFertilizerPage: React.FC = () => {
           />
         }
       >
-        <div className={`${CARD} grid gap-6 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-8`}>{kind === 'single' ? <SingleCheck onCheck={setCheck} /> : <NpkCheck onCheck={setCheck} />}</div>
+        <div className={`${CARD} grid gap-6 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)] lg:gap-8`}>{kind === 'single' ? <SingleCheck onCheck={onCheck} /> : <NpkCheck onCheck={onCheck} />}</div>
       </Section>
 
       <Section

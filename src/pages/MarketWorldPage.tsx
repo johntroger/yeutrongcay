@@ -1,14 +1,24 @@
 import React from 'react';
-import { WORLD_CROPS, WORLD_FAQS, WORLD_SEO } from '../data/marketInputs.ts';
-import { WorldPrices } from '../features/market/WorldPrices.tsx';
+import { useSearchParams } from 'react-router-dom';
+import { WORLD_CROPS, WORLD_FAQS, WORLD_SEO, WORLD_SOURCE } from '../data/marketInputs.ts';
+import { worldPoints } from '../engines/market/worldEngine.ts';
+import { worldSpec } from '../engines/report/algo/worldReport.ts';
+import { WorldPrices, formatOf, month } from '../features/market/WorldPrices.tsx';
 import { LoadState, MarketPage } from '../features/market/shared.tsx';
 import { useWorldPrices } from '../features/market/useMarketPrices.ts';
-import { CARD, Section } from '../features/calendar/shared.tsx';
+import { CARD, L, Section } from '../features/calendar/shared.tsx';
 import { pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
 export const MarketWorldPage: React.FC = () => {
   const { data, failed, retry } = useWorldPrices();
+  const [params] = useSearchParams();
+  const rows = data ? WORLD_CROPS.map((c) => ({ key: c.key, name: L(c.name), points: worldPoints(data, c.key) })).filter((r) => r.points.length > 24) : [];
+  const item = WORLD_CROPS.find((c) => c.key === params.get('hang')) ?? WORLD_CROPS[0];
+  const format = formatOf(item);
+  const algorithm = rows.some((r) => r.key === item.key)
+    ? worldSpec({ rows, key: item.key, spec: L(item.spec), show: (n) => `${format.num(n)} ${format.unit()}`, month, source: { name: L(WORLD_SOURCE.name), url: WORLD_SOURCE.url } })
+    : null;
   const tips = [
     {
       title: tx({ vi: 'Xem hướng, đừng xem con số', en: 'Follow the direction, not the figure', zh: '看方向，不看具体数字' }),
@@ -42,6 +52,7 @@ export const MarketWorldPage: React.FC = () => {
       seo={WORLD_SEO}
       faqs={WORLD_FAQS}
       facts={pageFacts([tx({ vi: 'Bảng giá nông sản thế giới. Số liệu nằm ở nhóm giá thế giới.', en: 'The world crop price table. The figures are in the world prices group.', zh: '国际农产品价格表，数字见国际价格部分。' })])}
+      algorithm={algorithm}
       title={tx({ vi: 'Giá nông sản thế giới', en: 'World crop prices', zh: '国际农产品价格' })}
       intro={tx({
         vi: 'Giá cà phê, gạo, cao su, ca cao và vài mặt hàng khác trên thị trường quốc tế, trung bình theo tháng, lấy từ Ngân hàng Thế giới.',

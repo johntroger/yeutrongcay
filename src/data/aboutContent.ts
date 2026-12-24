@@ -171,9 +171,9 @@ export const ABOUT_FAQS: { q: L10n; a: L10n }[] = [
   {
     q: t('Tính năng AI cần gì và API Key của tôi được giữ ở đâu?', 'What do the AI features need, and where is my API key kept?', 'AI 功能需要什么？我的 API Key 保存在哪里？'),
     a: t(
-      'Báo cáo bằng AI ở trang Thị Trường, Mô Phỏng và chế độ phân tích ảnh chuyên sâu của Bác Sĩ Cây dùng API Key Gemini hoặc OpenAI của chính bạn. Key được lưu trong trình duyệt trên máy bạn. Trang Mô Phỏng còn có báo cáo bằng thuật toán, miễn phí và không cần Key. Phần còn lại của trang dùng bình thường khi không có Key.',
-      'AI reports on the Market and Simulator pages, and the advanced photo analysis in Plant Doctor, use your own Gemini or OpenAI API key. The key is stored in your browser. The Simulator pages also offer a free report built by an algorithm, with no key. The rest of the site works without one.',
-      '市场和模拟页面的 AI 报告，以及植物医生的高级图片分析，使用您自己的 Gemini 或 OpenAI API Key。密钥保存在您的浏览器中。模拟页面还提供免费的算法报告，无需密钥。没有密钥也可正常使用网站其他功能。',
+      'Báo cáo bằng AI ở trang Thị Trường, Mô Phỏng và chế độ phân tích ảnh chuyên sâu của Bác Sĩ Cây dùng API Key Gemini hoặc OpenAI của chính bạn. Key được lưu trong trình duyệt trên máy bạn. Hai mục Thị Trường và Mô Phỏng còn có báo cáo bằng thuật toán, miễn phí và không cần Key. Phần còn lại của trang dùng bình thường khi không có Key.',
+      'AI reports on the Market and Simulator pages, and the advanced photo analysis in Plant Doctor, use your own Gemini or OpenAI API key. The key is stored in your browser. The Market and Simulator pages also offer a free report built by an algorithm, with no key. The rest of the site works without one.',
+      '市场和模拟页面的 AI 报告，以及植物医生的高级图片分析，使用您自己的 Gemini 或 OpenAI API Key。密钥保存在您的浏览器中。市场和模拟页面还提供免费的算法报告，无需密钥。没有密钥也可正常使用网站其他功能。',
     ),
   },
   {

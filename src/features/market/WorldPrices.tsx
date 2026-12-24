@@ -21,7 +21,7 @@ export const month = (iso: string): string => {
   return tx({ vi: `${m}/${y}`, en: `${EN_MONTHS[m - 1]} ${y}`, zh: `${y}年${m}月` });
 };
 const usd = (n: number): string => n.toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }), n < 50 ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : { maximumFractionDigits: 0 });
-const formatOf = (item: WorldItem): PriceFormat => ({ day: month, num: usd, range: (p) => usd(p.lo), unit: () => L(WORLD_UNITS[item.unit]) });
+export const formatOf = (item: WorldItem): PriceFormat => ({ day: month, num: usd, range: (p) => usd(p.lo), unit: () => L(WORLD_UNITS[item.unit]) });
 
 const lower = (s: string) => tx({ vi: s.charAt(0).toLowerCase() + s.slice(1), en: s, zh: s });
 const vsMonth = () => tx({ vi: 'so với tháng trước', en: 'from the month before', zh: '较上月' });

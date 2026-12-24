@@ -30,8 +30,11 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-24 · Claude · Báo cáo bằng thuật toán trên 4 trang Thị Trường, nhánh `claude/project-thread-8u3v3j`, người dùng yêu cầu làm và tự merge.
+  Chi tiết: mỗi trang một file trong `src/engines/report/algo/`: `pricesReport.ts` (bán ngay hay chờ), `oversupplyReport.ts` (7 câu trả lời cộng phép thử giá), `worldReport.ts` (mọi khoảng thời gian trong 5 năm), `fertilizerReport.ts` (mua hết, mua dần hay chờ). Phép tính trên chuỗi giá ở `history.ts`. Không dự báo giá. Nơi có dưới 20 bản tin hoặc dưới 8 lần đổi giá thì không thử việc chờ mà nói rõ là chưa đủ số liệu.
+  `AlgoSpec` có thêm `text` (lời riêng), `picker` (ô chọn loại) và `missing` dạng hàm. `algorithm` là null khi bảng giá chưa tải xong. Các đợt rớt giá trong `REAL_FALLS` phải khớp `OVERSUPPLY_CASES`, có kiểm thử ở `tests/market-report.test.mjs`.
 - [x] 2026-12-24 · Claude · Báo cáo rủi ro bằng thuật toán trên 5 trang Mô Phỏng, tải về máy, nhánh `claude/project-thread-8u3v3j`, PR theo yêu cầu người dùng.
-  Chi tiết: phép tính ở `src/engines/report/algo/core.ts` (thử hàng nghìn trường hợp, dãy số cố định nên cùng số liệu ra cùng kết quả), mỗi trang một file `*Report.ts`, khoảng dao động đặt sẵn và lý do ở `defaults.ts`. Số nào không có nguồn phải ghi "Trang tự đặt". Giao diện ở `src/features/report/AlgorithmReport.tsx`, chọn giữa thuật toán và AI ở `DeepReport.tsx`; trang Thị Trường chỉ có AI.
+  Chi tiết: phép tính ở `src/engines/report/algo/core.ts` (thử hàng nghìn trường hợp, dãy số cố định nên cùng số liệu ra cùng kết quả), mỗi trang một file `*Report.ts`, khoảng dao động đặt sẵn và lý do ở `defaults.ts`. Số nào không có nguồn phải ghi "Trang tự đặt". Giao diện ở `src/features/report/AlgorithmReport.tsx`, chọn giữa thuật toán và AI ở `DeepReport.tsx`.
   File Word tạo trong trình duyệt (`reportFile.ts`, thư viện `docx` chỉ tải khi bấm nút). Không gửi hay lưu báo cáo ở máy chủ: người dùng yêu cầu vì hosting có giới hạn. Cách ghi tiền và phần trăm dùng chung ở `src/features/simulation/format.ts`.
 
 - [x] 2026-12-24 · Codex · Hoàn thiện bản tin Nông nghiệp Công nghệ cao ngày 24/12, gói Việt–Anh và overlay tiếng Trung `public/i18n/zh/agritech.zh.json`; sử dụng worktree riêng để giữ nguyên các tệp đang sửa ở worktree chính.
