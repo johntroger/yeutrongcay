@@ -1,6 +1,6 @@
-/** Khuôn báo cáo và những phần lời dùng chung cho năm trang mô phỏng */
+/** Khuôn báo cáo và những phần lời dùng chung cho các trang Mô Phỏng và Thị Trường */
 import { tx } from '../../../utils/localeUtils.ts';
-import { money, outcome, signedPct } from '../../../features/simulation/format.ts';
+import { money, num, outcome, signedPct } from '../../../features/simulation/format.ts';
 import { HIGH_RISK, LOW_RISK, RUNS, type Bin, type Level, type Spread, type Summary, type Swing, levelOf, swings } from './core.ts';
 
 export const T = (vi: string, en: string, zh: string): string => tx({ vi, en, zh });
@@ -57,6 +57,8 @@ export interface NumberSetting {
   min: number;
   max: number;
   unit: string;
+  /** Được để 0, nghĩa là không nhập */
+  optional?: boolean;
   why: string;
 }
 export type Setting = SpreadSetting | NumberSetting;
@@ -85,8 +87,12 @@ export interface AlgoSpec {
   resetKey: string;
   slug: string;
   settings: Setting[];
-  /** Có chữ: chưa đủ số để tính, và cần nhập gì */
-  missing: string | null;
+  /** Có chữ: chưa đủ số để tính, và cần nhập gì. Dạng hàm khi còn tùy các ô ở phần báo cáo */
+  missing: string | null | ((settings: Setting[]) => string | null);
+  /** Lời riêng của trang, bỏ trống thì dùng lời của trang mô phỏng */
+  text?: { about: string; askTitle: string; askIntro: string; footer: string };
+  /** Ô chọn loại cây hay loại phân cho báo cáo */
+  picker?: { label: string; value: string; options: { value: string; label: string }[]; onPick: (value: string) => void };
   /** Các con số trên trang, để biết báo cáo có còn khớp không */
   inputs: InputRow[];
   build: (settings: Setting[], inputs: InputRow[]) => Omit<ReportDoc, 'meta' | 'footer'>;
@@ -135,7 +141,9 @@ const originOf = (r: InputRow): string =>
   r.edited === undefined ? T('Theo trang này', 'From this page', '来自本页') : r.edited ? T('Bạn nhập', 'Entered by you', '您输入') : T('Số mẫu', 'Sample figure', '参考数据');
 const settingText = (s: Setting): string =>
   s.kind === 'number'
-    ? `${s.value}${s.unit}`
+    ? s.optional && !s.value
+      ? T('Không nhập', 'Not entered', '未填写')
+      : `${num(s.value)}${/^[%]?$/.test(s.unit) ? '' : ' '}${s.unit}`
     : s.mode === 'relative'
       ? T(`thấp hơn tới ${s.down}%, cao hơn tới ${s.up}%`, `up to ${s.down}% lower, up to ${s.up}% higher`, `最多低${s.down}%，最多高${s.up}%`)
       : T(`thấp hơn tới ${s.down} điểm %, cao hơn tới ${s.up} điểm %`, `up to ${s.down} points lower, up to ${s.up} points higher`, `最多低${s.down}个百分点，最多高${s.up}个百分点`);
@@ -151,19 +159,21 @@ export const inputParts = (inputs: InputRow[], settings: Setting[]): Part => ({
   ],
 });
 
+export const missingOf = (spec: AlgoSpec, settings: Setting[]): string | null => (typeof spec.missing === 'function' ? spec.missing(settings) : spec.missing);
+
 const METHOD = (): Source => ({
   name: T('Lien, Agricultural Systems, 2003: lập ngân sách trang trại có tính tới bất định', 'Lien, Agricultural Systems, 2003: whole-farm stochastic budgeting', 'Lien，Agricultural Systems，2003年：考虑不确定性的农场预算'),
   url: 'https://ideas.repec.org/a/eee/agisys/v76y2003i2p399-413.html',
 });
 
-export const methodPart = (how: string[], limits: string[], sources: Source[] = []): Part => ({
+export const methodPart = (how: string[], limits: string[], sources: Source[] = [], method: Source[] = [METHOD()]): Part => ({
   title: T('Cách tính và giới hạn', 'Method and limits', '计算方法与局限'),
   blocks: [
     { kind: 'list', items: how },
     { kind: 'text', text: T('Báo cáo này không biết:', 'What this report cannot tell you:', '本报告无法说明：') },
     { kind: 'list', items: limits },
     { kind: 'text', text: T('Nguồn tham khảo:', 'Sources:', '参考来源：') },
-    { kind: 'sources', items: [METHOD(), ...sources.filter((s, i) => sources.findIndex((x) => x.url === s.url) === i)] },
+    { kind: 'sources', items: [...method, ...sources.filter((s, i) => sources.findIndex((x) => x.url === s.url) === i)] },
   ],
 });
 
@@ -206,3 +216,32 @@ export const outcomeFigures = (s: Summary, format: (n: number) => string): { lab
   { label: T('1 trong 10 lần xấu hơn mức này', '1 in 10 trials is worse than', '十次中有一次比这更差'), value: format(s.p10) },
   { label: T('1 trong 10 lần tốt hơn mức này', '1 in 10 trials is better than', '十次中有一次比这更好'), value: format(s.p90) },
 ];
+
+/** Phần dùng chung của bốn trang Thị Trường */
+export const marketText = (about: string, askTitle: string): NonNullable<AlgoSpec['text']> => ({
+  about: `${about} ${T('Miễn phí, không cần đăng nhập hay API Key.', 'Free, with no sign-in or API key.', '免费，无需登录或 API Key。')}`,
+  askTitle,
+  askIntro: T('Báo cáo dùng giá đang có trên trang này cùng các con số dưới đây. Sửa lại cho đúng với bạn.', 'The report uses the prices on this page along with the figures below. Change them to match your case.', '报告使用本页价格和以下数字，请按您的实际情况修改。'),
+  footer: T(
+    'Báo cáo thống kê giá đã công bố và thử theo giả định. Đây không phải dự báo giá hay lời khuyên đầu tư. Hãy hỏi giá thật ở nơi mua bán gần bạn trước khi quyết định.',
+    'This report summarizes published prices and tests assumptions. It is not a price forecast or investment advice. Ask for real quotes near you before you decide.',
+    '本报告统计已公布的价格并按假设测试，不是价格预测或投资建议。做决定前请向附近商家询问实际价格。',
+  ),
+});
+export const HISTORY_METHOD = (): Source => ({
+  name: T('Manfredo và Leuthold, Review of Agricultural Economics, 1999: đo rủi ro giá trong nông nghiệp', 'Manfredo and Leuthold, Review of Agricultural Economics, 1999: measuring price risk in agriculture', 'Manfredo 与 Leuthold，Review of Agricultural Economics，1999年：农业价格风险度量'),
+  url: 'https://econpapers.repec.org/RePEc:oup:revage:v:21:y:1999:i:1:p:99-111.',
+});
+export const NO_CHANGE_METHOD = (): Source => ({
+  name: T('Warr, Agricultural Economics, 1990: dự báo giá hàng hóa của Ngân hàng Thế giới chưa hơn cách coi giá giữ nguyên', 'Warr, Agricultural Economics, 1990: World Bank commodity price projections did no better than assuming no change', 'Warr，Agricultural Economics，1990年：世界银行大宗商品价格预测并不优于“价格不变”的假设'),
+  url: 'https://ageconsearch.umn.edu/record/172567/files/agec1990v004i003-004a011.pdf',
+});
+export const LEVEL_RANK: Record<Level, number> = { good: 0, watch: 1, bad: 2 };
+export const ownWhy = (): string => T('Trang tự đặt. Hãy sửa theo trường hợp của bạn.', 'Set by us. Change it to match your case.', '由本站设定，请按您的情况修改。');
+export const optionalWhy = (): string => T('Không bắt buộc. Để 0 nếu chưa biết.', 'Optional. Leave at 0 if you do not know.', '选填，不清楚可填0。');
+/** Tăng 12%, giảm 5%, gần như không đổi */
+export const moved = (pct: number): string => {
+  const n = Math.round(Math.abs(pct));
+  if (n === 0) return T('gần như không đổi', 'almost unchanged', '几乎不变');
+  return pct > 0 ? T(`tăng ${n}%`, `up ${n}%`, `上涨${n}%`) : T(`giảm ${n}%`, `down ${n}%`, `下跌${n}%`);
+};

@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowDown, ArrowUp, Calculator, ChevronRight, Home, Minus, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowUp, Calculator, ChevronRight, Home, Minus } from 'lucide-react';
 import { BULLETIN_BASE, MARKET_PATHS, MARKET_TABS, PRICE_SOURCE } from '../../data/marketContent.ts';
 import { SIM_PATHS, SIM_ROOT, SIM_TABS } from '../../data/simulationMenu.ts';
 import type { MarketData, PriceChange, PricePoint } from '../../engines/market/priceEngine.ts';
@@ -115,10 +115,10 @@ export const MarketHeader: React.FC<{ nav?: PageNav; page: string; title: string
       <h1 className="text-balance font-serif text-3xl font-bold text-forest-950 dark:text-cream-50 sm:text-5xl">{title}</h1>
       <p className={`text-base leading-relaxed sm:text-lg ${MUTED}`}>{intro}</p>
       <button type="button" onClick={() => document.getElementById('bao-cao')?.scrollIntoView()} className={`inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-forest-900 underline underline-offset-4 dark:text-cream-100 ${FOCUS}`}>
-        {nav === SIM_NAV ? <Calculator className="h-4 w-4" aria-hidden="true" /> : <Sparkles className="h-4 w-4" aria-hidden="true" />}
+        <Calculator className="h-4 w-4" aria-hidden="true" />
         {nav === SIM_NAV
           ? tx({ vi: 'Phân tích rủi ro và tải báo cáo', en: 'Analyse the risk and download a report', zh: '分析风险并下载报告' })
-          : tx({ vi: 'Báo cáo chuyên sâu bằng AI', en: 'In-depth AI report', zh: 'AI 深度报告' })}
+          : tx({ vi: 'Phân tích giá và tải báo cáo', en: 'Analyse prices and download a report', zh: '分析价格并下载报告' })}
       </button>
     </div>
     {Object.keys(nav.paths).length > 1 && (
@@ -191,8 +191,8 @@ export const MarketPage: React.FC<{
   faqs: { q: L10n; a: L10n }[];
   /** Những gì người dùng đang xem và đã nhập, để gửi cho AI viết báo cáo */
   facts: ReportFacts;
-  /** Trang mô phỏng: phép tính cho báo cáo bằng thuật toán */
-  algorithm?: AlgoSpec;
+  /** Phép tính cho báo cáo bằng thuật toán, null khi bảng giá chưa tải xong */
+  algorithm: AlgoSpec | null;
   children: React.ReactNode;
 }> = ({ nav, page, seo, title, intro, faqs, facts, algorithm, children }) => {
   const seoTitle = L(seo.title);

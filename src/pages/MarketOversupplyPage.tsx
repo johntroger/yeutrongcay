@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ArrowDown, ArrowUp, Minus } from 'lucide-react';
-import { MARKET_CROPS, MARKET_PATHS, NEWS_SOURCES, OVERSUPPLY_CASES, OVERSUPPLY_SEO, RISK_QUESTIONS } from '../data/marketContent.ts';
+import { MARKET_CROPS, MARKET_PATHS, NEWS_SOURCES, OVERSUPPLY_CASES, PRICE_SOURCE, BULLETIN_BASE, OVERSUPPLY_SEO, RISK_QUESTIONS } from '../data/marketContent.ts';
 import { TREND_PCT, pointsOf, riskLevel, summarize, trendOf, type MarketData, type RiskLevel, type Trend } from '../engines/market/priceEngine.ts';
 import { Change, ExtLink, LoadState, MarketHeader, SourceNote, day, perKg, range, useMarketSchemas } from '../features/market/shared.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
@@ -9,6 +9,9 @@ import { BTN_SECONDARY, CARD, FOCUS, L, MUTED, Section, Segmented } from '../fea
 import type { L10n } from '../data/cropCalendar.ts';
 import { useSEO } from '../utils/useSEO.ts';
 import { DeepReport } from '../features/report/DeepReport.tsx';
+import { oversupplySpec } from '../engines/report/algo/oversupplyReport.ts';
+import { PRESETS } from '../data/breakEvenContent.ts';
+import { WORLD_SOURCE } from '../data/marketInputs.ts';
 import { fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -182,6 +185,7 @@ const SelfCheck: React.FC<{ answers: Answers; setAnswers: React.Dispatch<React.S
 export const MarketOversupplyPage: React.FC = () => {
   const { data, failed, retry } = useMarketPrices();
   const [answers, setAnswers] = useState<Answers>({});
+  const [cropId, setCropId] = useState<string>(MARKET_CROPS[0].id);
   const { hash } = useLocation();
   const title = L(OVERSUPPLY_SEO.title);
   const description = L(OVERSUPPLY_SEO.description);
@@ -200,6 +204,32 @@ export const MarketOversupplyPage: React.FC = () => {
     ...RISK_QUESTIONS.filter((q) => answers[q.id]).map((q) => fact(L(q.q), answers[q.id] === 'yes' ? tx({ vi: 'Có', en: 'Yes', zh: '是' }) : tx({ vi: 'Không', en: 'No', zh: '否' }))),
     fact(tx({ vi: 'Tự kiểm tra trước khi trồng', en: 'Self-check before planting', zh: '种植前自查' }), tx({ vi: `đã trả lời ${Object.keys(answers).length} trên 7 câu, mỗi câu Có là một dấu hiệu dư cung`, en: `${Object.keys(answers).length} of 7 answered, each Yes is one sign of oversupply`, zh: `已回答${Object.keys(answers).length}/7题，每个“是”为一项过剩迹象` })),
   ]);
+
+  const crop = MARKET_CROPS.find((c) => c.id === cropId);
+  const sum = crop && data ? summarize(pointsOf(data.days, crop.series[0].key)) : null;
+  const preset = PRESETS.find((x) => x.id === cropId);
+  const other = tx({ vi: 'Cây khác', en: 'Another crop', zh: '其他作物' });
+  const algorithm = oversupplySpec({
+    cropId,
+    cropName: crop ? L(crop.name) : tx({ vi: 'Cây bạn định trồng', en: 'Your planned crop', zh: '您打算种的作物' }),
+    price: sum?.latest.mid ?? 0,
+    priceNote: sum && crop ? tx({ vi: `Giá ${L(crop.series[0].label)}, bản tin ${day(sum.latest.date, true)}. Sửa theo giá ở vùng bạn.`, en: `${L(crop.series[0].label)}, bulletin of ${day(sum.latest.date, true)}. Change it to your local price.`, zh: `${L(crop.series[0].label)}，${day(sum.latest.date, true)}公告。请改为您当地的价格。` }) : '',
+    cost: preset ? preset.cost / preset.kg : 0,
+    signal: sum?.month ? { trend: trendOf(sum), pct: sum.month.pct } : null,
+    questions: RISK_QUESTIONS.map((q) => ({ id: q.id, q: L(q.q), tip: L(q.tip) })),
+    answers,
+    picker: {
+      label: tx({ vi: 'Cây định trồng', en: 'Crop you plan to grow', zh: '打算种植的作物' }),
+      value: cropId,
+      options: [...MARKET_CROPS.map((c) => ({ value: c.id as string, label: L(c.name) })), { value: 'other', label: other }],
+      onPick: setCropId,
+    },
+    sources: [
+      ...(sum ? [{ name: L(PRICE_SOURCE), url: BULLETIN_BASE + sum.latest.path }] : []),
+      ...(['vnbusiness', 'laodong'] as const).map((k) => ({ name: L(NEWS_SOURCES[k].name), url: NEWS_SOURCES[k].url })),
+      { name: L(WORLD_SOURCE.name), url: WORLD_SOURCE.url },
+    ],
+  });
 
   return (
     <div className="min-h-screen bg-cream-100 transition-colors dark:bg-charcoal-900">
@@ -265,7 +295,7 @@ export const MarketOversupplyPage: React.FC = () => {
             ))}
           </div>
         </Section>
-        <DeepReport topic={heading} facts={facts} />
+        <DeepReport topic={heading} facts={facts} algorithm={algorithm} />
       </div>
     </div>
   );
