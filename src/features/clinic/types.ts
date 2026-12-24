@@ -105,6 +105,8 @@ export interface ClinicCloudflareQuota {
   globalRemaining: number;
   resetAt: string;
   workerConfigured: boolean;
+  /** true khi máy chủ đã trả lời; false là chưa biết hạn mức thật */
+  loaded?: boolean;
 }
 
 export interface ExtendedDiagnosisResult extends AIVisionDiagnosisResult {

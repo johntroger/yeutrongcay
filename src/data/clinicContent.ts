@@ -60,9 +60,9 @@ export const CLINIC_FAQS: { q: L10n; a: L10n }[] = [
   {
     q: t('Có cần đăng nhập hay trả tiền không?', 'Do I need to sign in or pay?', '需要登录或付费吗？'),
     a: t(
-      'Không. Chọn dấu hiệu, xem cách xử lý và lưu sổ khám đều miễn phí và không cần tài khoản. Nhờ AI đọc ảnh là phần thêm, dùng khóa Gemini hoặc OpenAI của bạn.',
-      'No. Picking signs, reading the plan and saving to the log are free and need no account. Having an AI read your photos is optional and uses your own Gemini or OpenAI key.',
-      '不需要。选择症状、查看处理方法和保存病历均免费且无需账号。AI 识图为可选功能，使用您自己的 Gemini 或 OpenAI 密钥。'
+      'Khám thường bằng thuật toán, xem cách xử lý và lưu sổ khám đều miễn phí, không giới hạn và không cần tài khoản. Khám nâng cao nhờ AI đọc ảnh cần đăng nhập và có 2 đến 10 lượt miễn phí mỗi ngày tùy điểm Trái Tim. Dùng khóa Gemini hoặc OpenAI riêng thì không tính vào lượt.',
+      'The standard check by algorithm, the plan and the log are free, unlimited and need no account. The advanced check, where an AI reads your photo, needs you to sign in and gives 2 to 10 free checks a day depending on your Heart points. Checks with your own Gemini or OpenAI key do not count.',
+      '算法普通诊断、处理方法和病历均免费、不限次数且无需账号。由 AI 识图的高级诊断需登录，每日 2 至 10 次免费，次数取决于爱心积分。使用自己的 Gemini 或 OpenAI 密钥不计入次数。'
     ),
   },
   {
