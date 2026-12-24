@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowDown, ArrowUp, ChevronRight, Home, Minus, Sparkles } from 'lucide-react';
+import { ArrowDown, ArrowUp, Calculator, ChevronRight, Home, Minus, Sparkles } from 'lucide-react';
 import { BULLETIN_BASE, MARKET_PATHS, MARKET_TABS, PRICE_SOURCE } from '../../data/marketContent.ts';
 import { SIM_PATHS, SIM_ROOT, SIM_TABS } from '../../data/simulationMenu.ts';
 import type { MarketData, PriceChange, PricePoint } from '../../engines/market/priceEngine.ts';
@@ -8,8 +8,10 @@ import { useLanguage } from '../../context/LanguageContext.tsx';
 import { tx, withLocalePrefix } from '../../utils/localeUtils.ts';
 import { CARD, FOCUS, L, MUTED, Section, formatDate, fromInputDate } from '../calendar/shared.tsx';
 import type { L10n } from '../../data/cropCalendar.ts';
+import { num, perKg } from '../simulation/format.ts';
 import { DeepReport } from '../report/DeepReport.tsx';
 import type { ReportFacts } from '../../engines/report/deepReport.ts';
+import type { AlgoSpec } from '../../engines/report/algo/kit.ts';
 import { useSEO } from '../../utils/useSEO.ts';
 
 export const day = (iso: string, withYear = false): string => {
@@ -17,10 +19,8 @@ export const day = (iso: string, withYear = false): string => {
   return d ? formatDate(d, withYear) : iso;
 };
 
-/** 72.600 trong tiếng Việt, 72,600 trong tiếng Anh và tiếng Trung */
-export const num = (n: number): string => Math.round(n).toLocaleString(tx({ vi: 'vi-VN', en: 'en-US', zh: 'en-US' }));
 export const range = (p: Pick<PricePoint, 'lo' | 'hi'>): string => (p.lo === p.hi ? num(p.lo) : `${num(p.lo)} - ${num(p.hi)}`);
-export const perKg = (): string => tx({ vi: 'đ/kg', en: 'VND/kg', zh: '越南盾/公斤' });
+export { num, perKg };
 
 export interface PriceFormat {
   day: (iso: string, withYear?: boolean) => string;
@@ -115,8 +115,10 @@ export const MarketHeader: React.FC<{ nav?: PageNav; page: string; title: string
       <h1 className="text-balance font-serif text-3xl font-bold text-forest-950 dark:text-cream-50 sm:text-5xl">{title}</h1>
       <p className={`text-base leading-relaxed sm:text-lg ${MUTED}`}>{intro}</p>
       <button type="button" onClick={() => document.getElementById('bao-cao')?.scrollIntoView()} className={`inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-forest-900 underline underline-offset-4 dark:text-cream-100 ${FOCUS}`}>
-        <Sparkles className="h-4 w-4" aria-hidden="true" />
-        {tx({ vi: 'Báo cáo chuyên sâu bằng AI', en: 'In-depth AI report', zh: 'AI 深度报告' })}
+        {nav === SIM_NAV ? <Calculator className="h-4 w-4" aria-hidden="true" /> : <Sparkles className="h-4 w-4" aria-hidden="true" />}
+        {nav === SIM_NAV
+          ? tx({ vi: 'Phân tích rủi ro và tải báo cáo', en: 'Analyse the risk and download a report', zh: '分析风险并下载报告' })
+          : tx({ vi: 'Báo cáo chuyên sâu bằng AI', en: 'In-depth AI report', zh: 'AI 深度报告' })}
       </button>
     </div>
     {Object.keys(nav.paths).length > 1 && (
@@ -189,8 +191,10 @@ export const MarketPage: React.FC<{
   faqs: { q: L10n; a: L10n }[];
   /** Những gì người dùng đang xem và đã nhập, để gửi cho AI viết báo cáo */
   facts: ReportFacts;
+  /** Trang mô phỏng: phép tính cho báo cáo bằng thuật toán */
+  algorithm?: AlgoSpec;
   children: React.ReactNode;
-}> = ({ nav, page, seo, title, intro, faqs, facts, children }) => {
+}> = ({ nav, page, seo, title, intro, faqs, facts, algorithm, children }) => {
   const seoTitle = L(seo.title);
   const description = L(seo.description);
   // Chuỗi JSON giữ nguyên thì không đổi tham chiếu, tránh ghi lại thẻ SEO mỗi lần vẽ
@@ -203,7 +207,7 @@ export const MarketPage: React.FC<{
       <div className="mx-auto w-full max-w-[1280px] space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8">
         <MarketHeader nav={nav} page={page} title={title} intro={intro} />
         {children}
-        <DeepReport topic={title} facts={facts} />
+        <DeepReport topic={title} facts={facts} algorithm={algorithm} />
         <Section id="hoi-dap" title={tx({ vi: 'Câu hỏi thường gặp', en: 'Frequently asked questions', zh: '常见问题' })}>
           <div className={`${CARD} divide-y divide-forest-100 px-5 dark:divide-white/10 sm:px-7`}>
             {faqs.map((f) => (

@@ -11,6 +11,7 @@ import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, money, outcome, signedMillions } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { insuranceSpec } from '../engines/report/algo/insuranceReport.ts';
 import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -78,6 +79,30 @@ export const InsurancePage: React.FC = () => {
     preset && fact(F.about(), L(preset.note)),
   ]);
 
+  const algorithm = insuranceSpec({
+    cropId: crop,
+    cropName: farm ? L(farm.name) : tx({ vi: 'Cây khác', en: 'Other crop', zh: '其他作物' }),
+    cost: costNow,
+    kg: kgNow,
+    price: priceNow,
+    loss,
+    premium,
+    sum,
+    sharePct: share,
+    supportPct: Number(support),
+    sources: (preset?.sources ?? []).map((x) => ({ name: L(x.name), url: x.url })),
+    inputs: [
+      { label: tx({ vi: 'Phí bảo hiểm một năm (đồng)', en: 'Yearly premium (VND)', zh: '每年保费（越南盾）' }), value: num(premium), edited: premium !== preset?.premium },
+      { label: tx({ vi: 'Số tiền bảo hiểm (đồng)', en: 'Sum insured (VND)', zh: '保额（越南盾）' }), value: num(sum), edited: sum !== preset?.sum },
+      { label: tx({ vi: 'Nhà nước hỗ trợ phí', en: 'State support for the premium', zh: '国家保费补贴' }), value: pct(Number(support)), edited: support !== '0' },
+      { label: tx({ vi: 'Sản lượng mất trong năm xấu', en: 'Harvest lost in a poor year', zh: '歉收年减产' }), value: pct(loss), edited: loss !== preset?.lossPct },
+      { label: tx({ vi: 'Phần số tiền bảo hiểm được trả', en: 'Share of the sum insured that is paid', zh: '赔付占保额比例' }), value: pct(share), edited: share !== preset?.sharePct },
+      { label: F.cost(), value: num(costNow), edited: cost !== null },
+      { label: F.harvest(), value: num(kgNow), edited: kg !== null },
+      { label: F.price(), value: num(priceNow), edited: price !== null ? true : market ? undefined : false },
+    ],
+  });
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -91,6 +116,7 @@ export const InsurancePage: React.FC = () => {
       })}
       faqs={INSURANCE_FAQS}
       facts={facts}
+      algorithm={algorithm}
     >
       <Section id="tinh-thu" title={tx({ vi: 'Năm mất mùa, có bảo hiểm thì khác gì?', en: 'What does insurance change in a bad year?', zh: '歉收年有保险会有什么不同？' })}>
         <Segmented<CropId>

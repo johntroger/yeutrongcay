@@ -10,6 +10,7 @@ import { NumberInput } from '../features/market/fields.tsx';
 import { useMarketPrices } from '../features/market/useMarketPrices.ts';
 import { HeatTable, INK, PctSlider, SourceLinks, money, outcome, signedMillions } from '../features/simulation/shared.tsx';
 import { CARD, FOCUS, L, MUTED, Section, Segmented } from '../features/calendar/shared.tsx';
+import { diversifySpec } from '../engines/report/algo/diversifyReport.ts';
 import { LABELS as F, fact, pageFacts } from '../features/report/facts.ts';
 import { tx } from '../utils/localeUtils.ts';
 
@@ -80,6 +81,26 @@ export const DiversifyPage: React.FC = () => {
     ...EVIDENCE.map((e) => fact(L(e.title), L(e.text))),
   ]);
 
+  const algorithm = diversifySpec({
+    a: { id: a, name: nameA, plan: planA },
+    b: { id: b, name: nameB, plan: planB },
+    share,
+    stagger: { kg, mainPrice, offPrice, sharePct: offShare, failPct: fail },
+    sources: S.sources.map((x) => ({ name: L(x.name), url: x.url })),
+    inputs: [
+      ...[{ n: nameA, p: planA }, { n: nameB, p: planB }].flatMap(({ n, p }) => [
+        { label: tx({ vi: `${n}: chi phí 1 ha`, en: `${n}: cost per hectare`, zh: `${n}：每公顷成本` }), value: money(p.cost), edited: false },
+        { label: tx({ vi: `${n}: sản lượng 1 ha`, en: `${n}: harvest per hectare`, zh: `${n}：每公顷产量` }), value: `${num(p.kg)} kg`, edited: false },
+        { label: tx({ vi: `${n}: giá bán`, en: `${n}: price`, zh: `${n}：售价` }), value: `${num(p.price)} ${perKg()}` },
+      ]),
+      { label: tx({ vi: 'Phần đất cho cây thứ hai', en: 'Land for the second crop', zh: '第二种作物占地' }), value: pct(share), edited: share !== 30 },
+      { label: tx({ vi: 'Phần để sang trái vụ', en: 'Share moved off-season', zh: '放到反季节的比例' }), value: pct(offShare), edited: offShare !== S.sharePct },
+      { label: tx({ vi: 'Phần trái vụ bị mất', en: 'Off-season share that fails', zh: '反季节损失比例' }), value: pct(fail), edited: fail !== S.failPct },
+      { label: tx({ vi: 'Rải vụ: sản lượng (kg)', en: 'Harvest spreading: harvest (kg)', zh: '错峰上市：产量（公斤）' }), value: num(kg), edited: kg !== S.kg },
+      { label: tx({ vi: 'Rải vụ: giá chính vụ và trái vụ (đồng/kg)', en: 'Harvest spreading: in-season and off-season price (VND/kg)', zh: '错峰上市：主产季与反季节价格（越南盾/公斤）' }), value: `${num(mainPrice)}, ${num(offPrice)}`, edited: mainPrice !== S.mainPrice || offPrice !== S.offPrice },
+    ],
+  });
+
   return (
     <MarketPage
       nav={SIM_NAV}
@@ -93,6 +114,7 @@ export const DiversifyPage: React.FC = () => {
       })}
       faqs={DIVERSIFY_FAQS}
       facts={facts}
+      algorithm={algorithm}
     >
       <Section id="hai-cay" title={tx({ vi: 'Trồng một cây hay chia đất cho hai cây?', en: 'One crop, or split the land between two?', zh: '种一种，还是把地分给两种？' })}>
         <div className={`${CARD} grid gap-6 p-5 sm:p-7 lg:grid-cols-2 lg:gap-10`}>
