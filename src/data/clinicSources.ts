@@ -1,4 +1,9 @@
 import type { L10n } from './cropCalendar.ts';
+import { BATCH3_PEST_SOURCES, BATCH3_PEST_OUTCOMES } from './clinic/pestsBatch3Meta.ts';
+import { BATCH3_FUNGAL_SOURCES, BATCH3_FUNGAL_OUTCOMES } from './clinic/fungalBatch3Meta.ts';
+import { BATCH3_BACTERIAL_VIRAL_SOURCES, BATCH3_BACTERIAL_VIRAL_OUTCOMES } from './clinic/bacterialViralBatch3Meta.ts';
+import { BATCH3_NUTRIENT_SOURCES, BATCH3_NUTRIENT_OUTCOMES } from './clinic/nutrientBatch3Meta.ts';
+import { BATCH3_ENVIRONMENTAL_SOURCES, BATCH3_ENVIRONMENTAL_OUTCOMES } from './clinic/environmentalBatch3Meta.ts';
 
 export interface ClinicSource {
   title: string;
@@ -259,6 +264,11 @@ export const DISEASE_SOURCES: Record<string, ClinicSource[]> = {
   variegation_reversion: [s('RHS', 'Reversion in variegated plants', 'https://www.rhs.org.uk/problems/reversion')],
   root_girdling_deep_planting: [s('University of Minnesota Extension', 'Planting trees properly', 'https://extension.umn.edu/how/planting-and-transplanting-trees-and-shrubs')],
   pot_heat_root_cooking: [WATER, uc('Leaf Burn or Scorch', 'home-and-landscape/leaf-burn-or-scorch/')],
+  ...BATCH3_PEST_SOURCES,
+  ...BATCH3_FUNGAL_SOURCES,
+  ...BATCH3_BACTERIAL_VIRAL_SOURCES,
+  ...BATCH3_NUTRIENT_SOURCES,
+  ...BATCH3_ENVIRONMENTAL_SOURCES,
 };
 
 export type RecipeEvidenceLevel = 'good' | 'partial' | 'weak';
@@ -402,6 +412,11 @@ const OUTCOME_BY_ID: Record<string, DiseaseOutcome> = {
   ethylene_bud_blast: 'care',
   artificial_light_burn: 'care',
   root_girdling_deep_planting: 'care',
+  ...BATCH3_PEST_OUTCOMES,
+  ...BATCH3_FUNGAL_OUTCOMES,
+  ...BATCH3_BACTERIAL_VIRAL_OUTCOMES,
+  ...BATCH3_NUTRIENT_OUTCOMES,
+  ...BATCH3_ENVIRONMENTAL_OUTCOMES,
 };
 
 export const getDiseaseOutcome = (id: string): DiseaseOutcome => OUTCOME_BY_ID[id] ?? 'treat';

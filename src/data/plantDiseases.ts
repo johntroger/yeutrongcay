@@ -9,6 +9,11 @@ import { BATCH2_FUNGAL_DISEASES } from './clinic/fungalBatch2.ts';
 import { BATCH2_BACTERIAL_VIRAL_DISEASES } from './clinic/bacterialViralBatch2.ts';
 import { BATCH2_NUTRIENT_DISEASES } from './clinic/nutrientBatch2.ts';
 import { BATCH2_ENVIRONMENTAL_DISEASES } from './clinic/environmentalBatch2.ts';
+import { BATCH3_PEST_DISEASES } from './clinic/pestsBatch3.ts';
+import { BATCH3_FUNGAL_DISEASES } from './clinic/fungalBatch3.ts';
+import { BATCH3_BACTERIAL_VIRAL_DISEASES } from './clinic/bacterialViralBatch3.ts';
+import { BATCH3_NUTRIENT_DISEASES } from './clinic/nutrientBatch3.ts';
+import { BATCH3_ENVIRONMENTAL_DISEASES } from './clinic/environmentalBatch3.ts';
 
 export const PLANT_DISEASES: PlantDiseaseEntry[] = [
   // =========================================================================
@@ -2438,4 +2443,9 @@ export const PLANT_DISEASES: PlantDiseaseEntry[] = [
   ...BATCH2_BACTERIAL_VIRAL_DISEASES,
   ...BATCH2_NUTRIENT_DISEASES,
   ...BATCH2_ENVIRONMENTAL_DISEASES,
+  ...BATCH3_PEST_DISEASES,
+  ...BATCH3_FUNGAL_DISEASES,
+  ...BATCH3_BACTERIAL_VIRAL_DISEASES,
+  ...BATCH3_NUTRIENT_DISEASES,
+  ...BATCH3_ENVIRONMENTAL_DISEASES,
 ];

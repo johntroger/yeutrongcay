@@ -1,5 +1,10 @@
 import type { L10n } from '../../data/cropCalendar.ts';
 import type { AffectedPart, DiseaseCategory, GrowingSpace, SunlightLevel, WateringHabit, ClinicRegion } from './types.ts';
+import { BATCH3_PEST_SYMPTOMS } from '../../data/clinic/pestsBatch3Meta.ts';
+import { BATCH3_FUNGAL_SYMPTOMS } from '../../data/clinic/fungalBatch3Meta.ts';
+import { BATCH3_BACTERIAL_VIRAL_SYMPTOMS } from '../../data/clinic/bacterialViralBatch3Meta.ts';
+import { BATCH3_NUTRIENT_SYMPTOMS } from '../../data/clinic/nutrientBatch3Meta.ts';
+import { BATCH3_ENVIRONMENTAL_SYMPTOMS } from '../../data/clinic/environmentalBatch3Meta.ts';
 
 const t = (vi: string, en: string, zh: string): L10n => ({ vi, en, zh });
 
@@ -234,6 +239,11 @@ export const SYMPTOMS: SymptomInfo[] = [
   { id: 'solid_green_shoots_on_variegated_plant', detail: true, label: t('Cây lá đột biến vân trắng vàng bỗng mọc toàn lá xanh trơn trong góc tối', 'Variegated foliage switches to solid-green leaves in low light', '花叶锦化植物在弱光下不断长出全绿新叶'), parts: ['new_shoot'], category: 'environmental' },
   { id: 'telephone_pole_trunk_no_flare', detail: true, label: t('Thân cây cắm thẳng xuống đất phẳng lì không lộ phần cổ rễ loe ra', 'Trunk enters flat soil like a pole with zero visible root flare', '树干如电杆般直插平土完全不见根颈膨大'), parts: ['root_soil'], category: 'environmental' },
   { id: 'hot_black_pot_cooked_outer_roots', detail: true, label: t('Thành chậu nhựa đen trên sân thượng nóng rát tay vào buổi chiều', 'Dark rooftop plastic pot walls scorching hot with cooked outer roots', '屋顶黑塑料盆午后烫手导致外侧须根热死'), parts: ['root_soil'], category: 'environmental' },
+  ...BATCH3_PEST_SYMPTOMS,
+  ...BATCH3_FUNGAL_SYMPTOMS,
+  ...BATCH3_BACTERIAL_VIRAL_SYMPTOMS,
+  ...BATCH3_NUTRIENT_SYMPTOMS,
+  ...BATCH3_ENVIRONMENTAL_SYMPTOMS,
 ];
 
 export const SYMPTOM_BY_ID: Record<string, SymptomInfo> = Object.fromEntries(SYMPTOMS.map((s) => [s.id, s]));
