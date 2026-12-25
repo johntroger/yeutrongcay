@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-25",
+  "published_at": "2026-12-25T07:45:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-25",
+    "period_range": {
+      "from": "2026-12-25",
+      "to": "2026-12-25"
+    },
+    "focus_tags": [
+      "ai-drone-robot",
+      "iot-cam-bien-tu-dong",
+      "truy-xuat-chuoi-lanh",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Thương vụ Deere – Orchard AI",
+          "en": "Deere–Orchard AI acquisition"
+        },
+        "value": "$251M",
+        "change": {
+          "vi": "Giá ròng trong báo cáo SEC ngày 17/12",
+          "en": "Net of cash in Dec 17 SEC filing"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Lưới vệ tinh tưới Spatial CIMIS",
+          "en": "Spatial CIMIS irrigation grid"
+        },
+        "value": "500 m",
+        "change": {
+          "vi": "Giảm từ 2.000 m ở bản Phase 3.0",
+          "en": "Refined from 2,000 m in Phase 3.0"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Tập huấn số tại phường Chũ",
+          "en": "Digital training in Chu ward"
+        },
+        "value": "327",
+        "change": {
+          "vi": "Lượt tham dự 2 lớp từ năm 2023",
+          "en": "Attendances across 2 classes since 2023"
+        },
+        "trend": "neutral"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "spatial-cimis-grid-resolution",
+      "type": "bar",
+      "title": {
+        "vi": "Kích thước ô lưới vệ tinh ước tính bốc thoát hơi nước (Spatial CIMIS)",
+        "en": "Satellite grid cell size for evapotranspiration estimates (Spatial CIMIS)"
+      },
+      "subtitle": {
+        "vi": "Giá trị càng nhỏ thì độ phân giải ước tính ETo cho từng lô vườn càng chi tiết; áp dụng tại California (Mỹ)",
+        "en": "Smaller grid cells provide finer ETo estimates for individual orchard blocks; applies to California, US"
+      },
+      "unit": {
+        "vi": "mét (m)",
+        "en": "meters (m)"
+      },
+      "x_labels": {
+        "vi": [
+          "Trước nâng cấp",
+          "Bản Phase 3.0 (cuối 2026)"
+        ],
+        "en": [
+          "Before upgrade",
+          "Phase 3.0 update (late 2026)"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Cạnh ô lưới vệ tinh",
+            "en": "Satellite grid cell side"
+          },
+          "values": [
+            2000,
+            500
+          ]
+        }
+      ],
+      "source": {
+        "vi": "California DWR qua MyAgLife, ngày 24/12/2026",
+        "en": "California DWR via MyAgLife, December 24, 2026"
+      },
+      "as_of": "2026-12-24"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 25/12: Tập huấn quản trị số HTX, Deere chi 251 triệu USD cho AI vườn cây và Farm Bill 5 năm của Mỹ",
+    "en": "December 25: Co-op digital training in Vietnam, Deere's $251M orchard AI buy, and the five-year US Farm Bill"
+  },
+  "excerpt": {
+    "vi": "TP.HCM và phường Chũ (Bắc Ninh) thúc đẩy quản trị số từ nhật ký đến kế toán HTX; ở Mỹ, Deere lộ giá mua Orchard AI 251 triệu USD, California nâng lưới tưới CIMIS lên 500 m và Farm Bill 5 năm được ký ban hành.",
+    "en": "Ho Chi Minh City and Chu ward (Bac Ninh) push practical co-op digitization; in the US, Deere discloses a $251M Orchard AI price, California refines CIMIS irrigation grids to 500 m, and a five-year Farm Bill becomes law."
+  },
+  "tldr": {
+    "vi": "Tại Việt Nam, các chương trình tập huấn ngày 24/12 nhấn mạnh chọn phần mềm phù hợp và kiểm chứng đầu ra AI. Quốc tế ghi nhận thương vụ camera quét vườn 251 triệu USD của Deere, lưới tưới vệ tinh 500 m miễn phí tại California và đạo luật Farm Bill gần 1,4 nghìn tỷ USD có hiệu lực đến năm 2031.",
+    "en": "In Vietnam, December 24 training programs emphasize right-sized software and verifying AI outputs. Internationally, Deere disclosed a $251M orchard-scanning acquisition, California upgraded free Spatial CIMIS irrigation grids to 500 m, and a nearly $1.4 trillion Farm Bill was signed through 2031."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Độ chính xác trên 95% của hệ thống camera Orchard AI đã được kiểm định độc lập tại Việt Nam chưa?",
+        "a": "Chưa. Mức trên 95% là công bố của chính Orchard AI cho các vườn cây ăn quả như hạnh nhân, hồ trăn, cam quýt, nho và táo tại Mỹ; nông trại cần đối chiếu với sản lượng thu hoạch thực tế và làm rõ quyền sở hữu dữ liệu trước khi đầu tư."
+      },
+      {
+        "q": "Lưới vệ tinh 500 m của Spatial CIMIS có dùng trực tiếp để lập lịch tưới ở Việt Nam được không?",
+        "a": "Không. Hệ thống CIMIS và CIMIS Mobile phục vụ mạng lưới hơn 145 trạm thời tiết tại bang California (Mỹ); tuy nhiên mô hình kết hợp trạm mặt đất với lưới vệ tinh và API mở là kinh nghiệm kỹ thuật đáng tham khảo cho vùng chuyên canh trong nước."
+      }
+    ],
+    "en": [
+      {
+        "q": "Has Orchard AI's claimed 95%+ accuracy been independently verified in Vietnam?",
+        "a": "No. The 95%+ figure is Orchard AI's own claim for crops such as almonds, pistachios, citrus, grapes and apples in the US; growers should benchmark estimates against actual harvest weights and clarify data ownership before subscribing."
+      },
+      {
+        "q": "Can California's 500 m Spatial CIMIS grid be used directly to schedule irrigation in Vietnam?",
+        "a": "No. CIMIS and CIMIS Mobile cover more than 145 weather stations in California, US; however, combining ground stations with satellite grids and a fast public API offers a practical reference architecture for local specialty-crop zones."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Sau bản cập nhật Phase 3.0 của California DWR, kích thước ô lưới vệ tinh Spatial CIMIS thay đổi như thế nào?",
+      "options": [
+        "Giảm từ 2.000 m xuống 500 m",
+        "Tăng từ 500 m lên 2.000 m",
+        "Giữ nguyên 2.000 m và chỉ đổi giao diện"
+      ],
+      "correctIndex": 0,
+      "explanation": "California DWR thu hẹp ô lưới Spatial CIMIS từ 2 km (2.000 m) xuống 500 m để ước tính bốc thoát hơi nước tham chiếu (ETo) sát hơn cho các lô vườn nằm xa trạm thời tiết."
+    },
+    "en": {
+      "prompt": "How did California DWR's Phase 3.0 update change the Spatial CIMIS satellite grid cell size?",
+      "options": [
+        "Reduced from 2,000 m to 500 m",
+        "Expanded from 500 m to 2,000 m",
+        "Kept at 2,000 m with only an interface change"
+      ],
+      "correctIndex": 0,
+      "explanation": "California DWR refined Spatial CIMIS from a 2-kilometer (2,000 m) grid to a 500-meter grid to deliver finer reference evapotranspiration (ETo) estimates for blocks far from weather stations."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nang-cao-ky-nang-chuyen-doi-so-cho-cac-chu-the-kinh-te-nong-thon-d846867.html",
+        "title": "Nâng cao kỹ năng chuyển đổi số cho các chủ thể kinh tế nông thôn",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/cong-nghe-so-thay-doi-phuong-thuc-tieu-thu-nong-san-o-phuong-chu-d846753.html",
+        "title": "Công nghệ số thay đổi phương thức tiêu thụ nông sản ở phường Chũ",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      },
+      {
+        "url": "https://myaglife.com/2026/12/24/agtech-intelligence-december-24-2026/",
+        "title": "AgTech Intelligence: Deere's $251M Orchard-Scanning Buy, a Free CIMIS Weather App and More",
+        "publisher": "MyAgLife",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      },
+      {
+        "url": "https://farmpolicynews.illinois.edu/2026/12/trump-signs-farm-bill-into-law-first-since-2018/",
+        "title": "Trump Signs Farm Bill Into Law, First Since 2018",
+        "publisher": "Farm Policy News, University of Illinois",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nang-cao-ky-nang-chuyen-doi-so-cho-cac-chu-the-kinh-te-nong-thon-d846867.html",
+        "title": "Enhancing digital transformation skills for rural economic actors",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/cong-nghe-so-thay-doi-phuong-thuc-tieu-thu-nong-san-o-phuong-chu-d846753.html",
+        "title": "Digital technology reshapes agricultural distribution in Chu ward",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      },
+      {
+        "url": "https://myaglife.com/2026/12/24/agtech-intelligence-december-24-2026/",
+        "title": "AgTech Intelligence: Deere's $251M Orchard-Scanning Buy, a Free CIMIS Weather App and More",
+        "publisher": "MyAgLife",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      },
+      {
+        "url": "https://farmpolicynews.illinois.edu/2026/12/trump-signs-farm-bill-into-law-first-since-2018/",
+        "title": "Trump Signs Farm Bill Into Law, First Since 2018",
+        "publisher": "Farm Policy News, University of Illinois",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-25"
+      }
+    ]
+  }
+}

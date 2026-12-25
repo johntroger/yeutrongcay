@@ -30,6 +30,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-25 · Antigravity · Hoàn thiện và xuất bản bản tin Nông nghiệp Công nghệ cao ngày 25/12/2026 (`tin-nong-nghiep-cnc-ngay-2026-12-25`), đủ 3 ngôn ngữ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`), biểu đồ Spatial CIMIS 500 m và metadata SEO; dùng worktree riêng từ `origin/master`.
+
 - [x] 2026-12-24 · Claude · Báo cáo bằng thuật toán trên 4 trang Thị Trường, nhánh `claude/project-thread-8u3v3j`, người dùng yêu cầu làm và tự merge.
   Chi tiết: mỗi trang một file trong `src/engines/report/algo/`: `pricesReport.ts` (bán ngay hay chờ), `oversupplyReport.ts` (7 câu trả lời cộng phép thử giá), `worldReport.ts` (mọi khoảng thời gian trong 5 năm), `fertilizerReport.ts` (mua hết, mua dần hay chờ). Phép tính trên chuỗi giá ở `history.ts`. Không dự báo giá. Nơi có dưới 20 bản tin hoặc dưới 8 lần đổi giá thì không thử việc chờ mà nói rõ là chưa đủ số liệu.
   `AlgoSpec` có thêm `text` (lời riêng), `picker` (ô chọn loại) và `missing` dạng hàm. `algorithm` là null khi bảng giá chưa tải xong. Các đợt rớt giá trong `REAL_FALLS` phải khớp `OVERSUPPLY_CASES`, có kiểm thử ở `tests/market-report.test.mjs`.

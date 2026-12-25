@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-24T00:44:43.017Z",
-  "count": 7,
+  "generated_at": "2026-12-25T00:43:23.815Z",
+  "count": 8,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-25",
+      "published_at": "2026-12-25T07:45:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-25",
+      "period_range": {
+        "from": "2026-12-25",
+        "to": "2026-12-25"
+      },
+      "focus_tags": [
+        "ai-drone-robot",
+        "iot-cam-bien-tu-dong",
+        "truy-xuat-chuoi-lanh",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 25/12: Tập huấn quản trị số HTX, Deere chi 251 triệu USD cho AI vườn cây và Farm Bill 5 năm của Mỹ",
+        "excerpt": "TP.HCM và phường Chũ (Bắc Ninh) thúc đẩy quản trị số từ nhật ký đến kế toán HTX; ở Mỹ, Deere lộ giá mua Orchard AI 251 triệu USD, California nâng lưới tưới CIMIS lên 500 m và Farm Bill 5 năm được ký ban hành.",
+        "tldr": "Tại Việt Nam, các chương trình tập huấn ngày 24/12 nhấn mạnh chọn phần mềm phù hợp và kiểm chứng đầu ra AI. Quốc tế ghi nhận thương vụ camera quét vườn 251 triệu USD của Deere, lưới tưới vệ tinh 500 m miễn phí tại California và đạo luật Farm Bill gần 1,4 nghìn tỷ USD có hiệu lực đến năm 2031.",
+        "kpi_strip": [
+          {
+            "label": "Thương vụ Deere – Orchard AI",
+            "value": "$251M",
+            "change": "Giá ròng trong báo cáo SEC ngày 17/12",
+            "trend": "neutral"
+          },
+          {
+            "label": "Lưới vệ tinh tưới Spatial CIMIS",
+            "value": "500 m",
+            "change": "Giảm từ 2.000 m ở bản Phase 3.0",
+            "trend": "up"
+          },
+          {
+            "label": "Tập huấn số tại phường Chũ",
+            "value": "327",
+            "change": "Lượt tham dự 2 lớp từ năm 2023",
+            "trend": "neutral"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 25: Co-op digital training in Vietnam, Deere's $251M orchard AI buy, and the five-year US Farm Bill",
+        "excerpt": "Ho Chi Minh City and Chu ward (Bac Ninh) push practical co-op digitization; in the US, Deere discloses a $251M Orchard AI price, California refines CIMIS irrigation grids to 500 m, and a five-year Farm Bill becomes law.",
+        "tldr": "In Vietnam, December 24 training programs emphasize right-sized software and verifying AI outputs. Internationally, Deere disclosed a $251M orchard-scanning acquisition, California upgraded free Spatial CIMIS irrigation grids to 500 m, and a nearly $1.4 trillion Farm Bill was signed through 2031.",
+        "kpi_strip": [
+          {
+            "label": "Deere–Orchard AI acquisition",
+            "value": "$251M",
+            "change": "Net of cash in Dec 17 SEC filing",
+            "trend": "neutral"
+          },
+          {
+            "label": "Spatial CIMIS irrigation grid",
+            "value": "500 m",
+            "change": "Refined from 2,000 m in Phase 3.0",
+            "trend": "up"
+          },
+          {
+            "label": "Digital training in Chu ward",
+            "value": "327",
+            "change": "Attendances across 2 classes since 2023",
+            "trend": "neutral"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-24",
       "published_at": "2026-12-24T07:41:00+07:00",
