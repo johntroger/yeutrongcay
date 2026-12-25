@@ -20,6 +20,21 @@ export const DiseaseLibraryTab: React.FC = () => {
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState<'all' | DiseaseCategory>('all');
   const [part, setPart] = useState<'all' | AffectedPart>('all');
+  const PAGE_SIZE = 24;
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  const resetAndSetQuery = (val: string) => {
+    setQuery(val);
+    setVisibleCount(PAGE_SIZE);
+  };
+  const resetAndSetCategory = (val: 'all' | DiseaseCategory) => {
+    setCategory(val);
+    setVisibleCount(PAGE_SIZE);
+  };
+  const resetAndSetPart = (val: 'all' | AffectedPart) => {
+    setPart(val);
+    setVisibleCount(PAGE_SIZE);
+  };
 
   const all = useMemo(
     () =>
@@ -32,6 +47,8 @@ export const DiseaseLibraryTab: React.FC = () => {
   );
   const words = normalizeVietnamese(query).split(/\s+/).filter(Boolean);
   const list = all.filter(({ view, text }) => (category === 'all' || view.entry.category === category) && (part === 'all' || view.entry.affectedParts.includes(part)) && words.every((w) => text.includes(w)));
+  const shown = list.slice(0, visibleCount);
+  const remaining = Math.max(0, list.length - shown.length);
 
   const recipe = ORGANIC_RECIPES.find((r) => r.id === params.get('ct')) ?? ORGANIC_RECIPES[0];
 
@@ -45,14 +62,14 @@ export const DiseaseLibraryTab: React.FC = () => {
             </label>
             <div className="relative">
               <Search className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-gray-500" aria-hidden />
-              <input id="tim-benh" type="search" value={query} onChange={(e) => setQuery(e.target.value)} className={`${INPUT} pl-11`} />
+              <input id="tim-benh" type="search" value={query} onChange={(e) => resetAndSetQuery(e.target.value)} className={`${INPUT} pl-11`} />
             </div>
           </div>
           <div>
             <label htmlFor="cho-benh" className={LABEL}>
               {tx({ vi: 'Chỗ bị bệnh', en: 'Affected part', zh: '受害部位' })}
             </label>
-            <select id="cho-benh" value={part} onChange={(e) => setPart(e.target.value as typeof part)} className={INPUT}>
+            <select id="cho-benh" value={part} onChange={(e) => resetAndSetPart(e.target.value as typeof part)} className={INPUT}>
               <option value="all">{tx({ vi: 'Tất cả', en: 'All', zh: '全部' })}</option>
               {PART_OPTIONS.map((p) => (
                 <option key={p.id} value={p.id}>
@@ -66,7 +83,7 @@ export const DiseaseLibraryTab: React.FC = () => {
               label={tx({ vi: 'Nhóm', en: 'Group', zh: '类别' })}
               options={[{ value: 'all', label: tx({ vi: 'Tất cả', en: 'All', zh: '全部' }) }, ...(Object.keys(CATEGORY_LABEL) as DiseaseCategory[]).map((c) => ({ value: c, label: L(CATEGORY_LABEL[c]) }))]}
               value={category}
-              onChange={setCategory}
+              onChange={resetAndSetCategory}
             />
           </div>
         </div>
@@ -90,21 +107,38 @@ export const DiseaseLibraryTab: React.FC = () => {
             </button>
           </div>
         ) : (
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {list.map(({ view, signs }) => (
-              <li key={view.id}>
-                <Link to={`/bac-si-cay-trong/${view.slug}`} className={`${CARD} group flex h-full flex-col overflow-hidden ${FOCUS}`}>
-                  <img src={view.entry.imageUrl} alt={view.alt} loading="lazy" className="aspect-[16/10] w-full object-cover" />
-                  <span className="flex flex-1 flex-col gap-2 p-5">
-                    <span className={`text-sm font-semibold ${MUTED}`}>{L(CATEGORY_LABEL[view.entry.category])}</span>
-                    <span className="font-serif text-lg font-bold leading-snug text-forest-950 group-hover:underline dark:text-cream-50">{view.name}</span>
-                    <span className="text-base leading-relaxed text-gray-700 dark:text-gray-300">{signs[0]}</span>
-                    <span className="mt-auto pt-1 text-sm font-bold text-forest-900 dark:text-cream-100">{L(OUTCOME_TEXT[getDiseaseOutcome(view.id)].label)}</span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <div className="space-y-6">
+            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {shown.map(({ view, signs }) => (
+                <li key={view.id}>
+                  <Link to={`/bac-si-cay-trong/${view.slug}`} className={`${CARD} group flex h-full flex-col overflow-hidden ${FOCUS}`}>
+                    <img src={view.entry.imageUrl} alt={view.alt} loading="lazy" className="aspect-[16/10] w-full object-cover" />
+                    <span className="flex flex-1 flex-col gap-2 p-5">
+                      <span className={`text-sm font-semibold ${MUTED}`}>{L(CATEGORY_LABEL[view.entry.category])}</span>
+                      <span className="font-serif text-lg font-bold leading-snug text-forest-950 group-hover:underline dark:text-cream-50">{view.name}</span>
+                      <span className="text-base leading-relaxed text-gray-700 dark:text-gray-300">{signs[0]}</span>
+                      <span className="mt-auto pt-1 text-sm font-bold text-forest-900 dark:text-cream-100">{L(OUTCOME_TEXT[getDiseaseOutcome(view.id)].label)}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            {remaining > 0 && (
+              <div className="flex justify-center pt-2">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+                  className={BTN_SECONDARY}
+                >
+                  {tx({
+                    vi: `Xem thêm ${Math.min(PAGE_SIZE, remaining)} bệnh (còn ${remaining})`,
+                    en: `Show ${Math.min(PAGE_SIZE, remaining)} more (${remaining} left)`,
+                    zh: `加载更多 ${Math.min(PAGE_SIZE, remaining)} 项（剩余 ${remaining} 项）`,
+                  })}
+                </button>
+              </div>
+            )}
+          </div>
         )}
       </div>
 

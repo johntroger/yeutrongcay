@@ -1,4 +1,9 @@
 import type { PlantDiseaseEntry } from '../features/clinic/types.ts';
+import { EXTRA_PEST_DISEASES } from './clinic/pestsExtra.ts';
+import { EXTRA_FUNGAL_DISEASES } from './clinic/fungalExtra.ts';
+import { EXTRA_BACTERIAL_VIRAL_DISEASES } from './clinic/bacterialViralExtra.ts';
+import { EXTRA_NUTRIENT_DISEASES } from './clinic/nutrientExtra.ts';
+import { EXTRA_ENVIRONMENTAL_DISEASES } from './clinic/environmentalExtra.ts';
 
 export const PLANT_DISEASES: PlantDiseaseEntry[] = [
   // =========================================================================
@@ -2418,4 +2423,9 @@ export const PLANT_DISEASES: PlantDiseaseEntry[] = [
       'Does the plant wilt at midday and recover in the evening?',
     ],
   },
+  ...EXTRA_PEST_DISEASES,
+  ...EXTRA_FUNGAL_DISEASES,
+  ...EXTRA_BACTERIAL_VIRAL_DISEASES,
+  ...EXTRA_NUTRIENT_DISEASES,
+  ...EXTRA_ENVIRONMENTAL_DISEASES,
 ];
