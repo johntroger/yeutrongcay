@@ -93,11 +93,21 @@ export interface AgritechSeed {
   transferReady?: boolean;
   featured?: boolean;
   tags: string[];
+  verifiedAt?: string;
+}
+
+function stripVietnameseDiacritics(input: string): string {
+  return input
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D');
 }
 
 export function buildAgritechCompany(seed: AgritechSeed): AgritechCompany {
   const cat = CATEGORY_MAP[seed.categorySlug];
-  const hqEn = seed.headquartersEn ?? HQ_EN_MAP[seed.headquarters] ?? seed.headquarters;
+  const hqEn = seed.headquartersEn ?? HQ_EN_MAP[seed.headquarters] ?? stripVietnameseDiacritics(seed.headquarters);
+  const nameEn = stripVietnameseDiacritics(seed.name);
 
   return {
     id: seed.id,
@@ -131,10 +141,10 @@ export function buildAgritechCompany(seed: AgritechSeed): AgritechCompany {
       `Phù hợp cho nhà vườn, hợp tác xã và doanh nghiệp nông nghiệp tìm hiểu giải pháp, thiết bị hoặc hợp tác chuỗi giá trị với ${seed.name}.`,
     cooperationOpportunityEn:
       seed.cooperationOpportunityEn ??
-      `Suitable for farms, cooperatives, and agribusinesses seeking technology solutions, equipment, or value-chain partnerships with ${seed.name}.`,
+      `Suitable for farms, cooperatives, and agribusinesses seeking technology solutions, equipment, or value-chain partnerships with ${nameEn}.`,
     transferReady: seed.transferReady ?? true,
     featured: seed.featured,
     tags: seed.tags,
-    verifiedAt: '2026-12-19',
+    verifiedAt: seed.verifiedAt ?? '2026-12-19',
   };
 }

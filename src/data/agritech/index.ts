@@ -24,6 +24,26 @@ import { batch21SupplyChainEcommerceRetailFintech } from './batch21SupplyChainEc
 import { batch22PostHarvestColdChainPackaging } from './batch22PostHarvestColdChainPackaging.ts';
 import { batch23AquacultureSeafoodTech } from './batch23AquacultureSeafoodTech.ts';
 import { batch24LivestockFeedBiogasDairyTech } from './batch24LivestockFeedBiogasDairyTech.ts';
+import { batch25GlobalSmartAgriIoT } from './batch25GlobalSmartAgriIoT.ts';
+import { batch26SatelliteGISRemoteSensing } from './batch26SatelliteGISRemoteSensing.ts';
+import { batch27GreenhouseClimateSubstrates } from './batch27GreenhouseClimateSubstrates.ts';
+import { batch28DripIrrigationWaterTech } from './batch28DripIrrigationWaterTech.ts';
+import { batch29AgriDronesRoboticsAuto } from './batch29AgriDronesRoboticsAuto.ts';
+import { batch30TractorsHarvestersImplements } from './batch30TractorsHarvestersImplements.ts';
+import { batch31GlobalSeedsHorticultureGenetics } from './batch31GlobalSeedsHorticultureGenetics.ts';
+import { batch32VietnamSeedsPlantingMaterials } from './batch32VietnamSeedsPlantingMaterials.ts';
+import { batch33BioInputsMicrobialsCropNutrition } from './batch33BioInputsMicrobialsCropNutrition.ts';
+import { batch34SpecialtyFertilizersCropProtection } from './batch34SpecialtyFertilizersCropProtection.ts';
+import { batch35VietnamCoffeeSpecialtyRoasters } from './batch35VietnamCoffeeSpecialtyRoasters.ts';
+import { batch36VietnamTeaCacaoHerbsSpices } from './batch36VietnamTeaCacaoHerbsSpices.ts';
+import { batch37RiceGrainsFruitExportFarms } from './batch37RiceGrainsFruitExportFarms.ts';
+import { batch38CashewPepperCoconutRubberFarms } from './batch38CashewPepperCoconutRubberFarms.ts';
+import { batch39PostHarvestDryingMillingSorting } from './batch39PostHarvestDryingMillingSorting.ts';
+import { batch40ColdChainPackagingTestingQA } from './batch40ColdChainPackagingTestingQA.ts';
+import { batch41AgriSupplyChainB2BCommerce } from './batch41AgriSupplyChainB2BCommerce.ts';
+import { batch42AquacultureShrimpPangasiusProducers } from './batch42AquacultureShrimpPangasiusProducers.ts';
+import { batch43AquaFeedHealthHatcheryTech } from './batch43AquaFeedHealthHatcheryTech.ts';
+import { batch44SmartLivestockDairyFeedAnimalHealth } from './batch44SmartLivestockDairyFeedAnimalHealth.ts';
 
 export { agritechCategories };
 
@@ -52,6 +72,26 @@ export const agritechCompanies: AgritechCompany[] = [
   ...batch22PostHarvestColdChainPackaging,
   ...batch23AquacultureSeafoodTech,
   ...batch24LivestockFeedBiogasDairyTech,
+  ...batch25GlobalSmartAgriIoT,
+  ...batch26SatelliteGISRemoteSensing,
+  ...batch27GreenhouseClimateSubstrates,
+  ...batch28DripIrrigationWaterTech,
+  ...batch29AgriDronesRoboticsAuto,
+  ...batch30TractorsHarvestersImplements,
+  ...batch31GlobalSeedsHorticultureGenetics,
+  ...batch32VietnamSeedsPlantingMaterials,
+  ...batch33BioInputsMicrobialsCropNutrition,
+  ...batch34SpecialtyFertilizersCropProtection,
+  ...batch35VietnamCoffeeSpecialtyRoasters,
+  ...batch36VietnamTeaCacaoHerbsSpices,
+  ...batch37RiceGrainsFruitExportFarms,
+  ...batch38CashewPepperCoconutRubberFarms,
+  ...batch39PostHarvestDryingMillingSorting,
+  ...batch40ColdChainPackagingTestingQA,
+  ...batch41AgriSupplyChainB2BCommerce,
+  ...batch42AquacultureShrimpPangasiusProducers,
+  ...batch43AquaFeedHealthHatcheryTech,
+  ...batch44SmartLivestockDairyFeedAnimalHealth,
 ];
 
 export function getAgritechCompanyBySlug(slug: string): AgritechCompany | undefined {

@@ -20,13 +20,13 @@ async function loadTs(relativePath) {
   return import(dataUrl);
 }
 
-test('Agritech directory has 9 valid categories and 500 complete bilingual companies', async () => {
+test('Agritech directory has 9 valid categories and 1000 complete bilingual companies', async () => {
   const { agritechCategories, agritechCompanies, getAgritechCompanyBySlug } = await loadTs(
     'src/data/agritech/index.ts',
   );
 
   assert.equal(agritechCategories.length, 9);
-  assert.equal(agritechCompanies.length, 500);
+  assert.equal(agritechCompanies.length, 1000);
 
   const catSlugs = new Set(agritechCategories.map((c) => c.slug));
   const ids = new Set();
@@ -83,7 +83,7 @@ test('matchAgritechCompany and searchAgritechCompanies support diacritic-insensi
   assert.ok(matchAgritechCompany(agridrone, 'drone phun thuoc'));
   assert.equal(matchAgritechCompany(mimosatek, 'khongton_tai_xyz'), false);
 
-  const results = searchAgritechCompanies(agritechCompanies, 'sau rieng');
+  const results = searchAgritechCompanies(agritechCompanies, 'sau rieng', 50);
   assert.ok(results.length > 0);
   assert.ok(results.some((r) => r.slug === 'enfarm-agritech' || r.slug === 'mimosatek'));
 });
