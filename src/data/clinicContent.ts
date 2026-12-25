@@ -11,19 +11,19 @@ export const CLINIC_SEO: Record<ClinicTabId, { path: string; crumb: L10n; title:
     crumb: t('Khám cây', 'Check a plant', '植物检查'),
     title: t('Bác Sĩ Cây Trồng: Chọn Dấu Hiệu, Biết Bệnh và Cách Xử Lý | Yêu Trồng Cây', 'Plant Doctor: Pick the Signs, Find the Problem and the Fix | Yeu Trong Cay', '植物医生：选择症状，找出病因与处理方法 | YeuTrongCay'),
     description: t(
-      'Chọn dấu hiệu bằng hình trên lá, thân, rễ, quả để tìm ra 1 trong 100 bệnh và lỗi chăm sóc hay gặp ở cây chậu. Miễn phí, có lịch xử lý từng ngày và nguồn đối chiếu.',
-      'Pick picture signs on leaves, stems, roots and fruit to narrow down 100 common diseases and care problems of potted plants. Free, with a day-by-day plan and sources.',
-      '通过叶、茎、根、果的图示症状，从 100 种盆栽常见病害和养护问题中找出原因。免费，附逐日处理计划与参考来源。'
+      'Chọn dấu hiệu bằng hình trên lá, thân, rễ, quả để tìm ra 1 trong 200 bệnh và lỗi chăm sóc hay gặp ở cây chậu. Miễn phí, có lịch xử lý từng ngày và nguồn đối chiếu.',
+      'Pick picture signs on leaves, stems, roots and fruit to narrow down 200 common diseases and care problems of potted plants. Free, with a day-by-day plan and sources.',
+      '通过叶、茎、根、果的图示症状，从 200 种盆栽常见病害和养护问题中找出原因。免费，附逐日处理计划与参考来源。'
     ),
   },
   encyclopedia: {
     path: '/bac-si-cay-trong/kho-benh-pha-che',
     crumb: t('Kho bệnh và cách pha', 'Problem library and mixes', '病害库与配制'),
-    title: t('100 Bệnh Cây Thường Gặp và Máy Tính Pha Thuốc Sinh Học | Yêu Trồng Cây', '100 Common Plant Problems and a Spray Mix Calculator | Yeu Trong Cay', '100 种常见植物问题与喷剂配比计算 | YeuTrongCay'),
+    title: t('200 Bệnh Cây Thường Gặp và Máy Tính Pha Thuốc Sinh Học | Yêu Trồng Cây', '200 Common Plant Problems and a Spray Mix Calculator | Yeu Trong Cay', '200 种常见植物问题与喷剂配比计算 | YeuTrongCay'),
     description: t(
-      'Tra 100 bệnh, sâu hại, thiếu chất và lỗi chăm sóc theo tên hoặc dấu hiệu. Tính lượng dầu neem, xà phòng kali, baking soda, Trichoderma theo dung tích bình, ghi rõ loại nào có bằng chứng.',
-      'Look up 100 diseases, pests, deficiencies and care problems by name or sign. Work out neem, potassium soap, baking soda and Trichoderma amounts for your sprayer, with the evidence for each.',
-      '按名称或症状查询 100 种病害、虫害、缺素与养护问题。按喷壶容量计算印楝油、钾皂、小苏打和木霉菌用量，并注明证据强弱。'
+      'Tra 200 bệnh, sâu hại, thiếu chất và lỗi chăm sóc theo tên hoặc dấu hiệu. Tính lượng dầu neem, xà phòng kali, baking soda, Trichoderma theo dung tích bình, ghi rõ loại nào có bằng chứng.',
+      'Look up 200 diseases, pests, deficiencies and care problems by name or sign. Work out neem, potassium soap, baking soda and Trichoderma amounts for your sprayer, with the evidence for each.',
+      '按名称或症状查询 200 种病害、虫害、缺素与养护问题。按喷壶容量计算印楝油、钾皂、小苏打和木霉菌用量，并注明证据强弱。'
     ),
   },
   history: {
@@ -52,9 +52,9 @@ export const CLINIC_FAQS: { q: L10n; a: L10n }[] = [
   {
     q: t('Kết quả khám chính xác đến đâu?', 'How accurate is the result?', '检查结果有多准确？'),
     a: t(
-      'Trang so các dấu hiệu bạn chọn với hồ sơ 100 bệnh rồi hỏi thêm để loại dần, không phải xét nghiệm. Nếu kết quả ghi "Chưa đủ dấu hiệu", đừng vội phun thuốc. Nhiều bệnh do vi khuẩn, virus và tuyến trùng chỉ chắc chắn khi có người chuyên môn xem hoặc gửi mẫu.',
-      'The page compares the signs you pick with 100 problem profiles and asks questions to rule some out. It is not a lab test. If it says “Not enough signs yet”, hold off spraying. Many bacterial, viral and nematode problems can only be confirmed by an expert or a lab sample.',
-      '本页将您选择的症状与 100 份病害档案比对，并通过追问逐步排除，并非实验室检测。若显示“症状信息不足”，请勿急于喷药。许多细菌、病毒和线虫问题需专业人员或送样检测才能确诊。'
+      'Trang so các dấu hiệu bạn chọn với hồ sơ 200 bệnh rồi hỏi thêm để loại dần, không phải xét nghiệm. Nếu kết quả ghi "Chưa đủ dấu hiệu", đừng vội phun thuốc. Nhiều bệnh do vi khuẩn, virus và tuyến trùng chỉ chắc chắn khi có người chuyên môn xem hoặc gửi mẫu.',
+      'The page compares the signs you pick with 200 problem profiles and asks questions to rule some out. It is not a lab test. If it says “Not enough signs yet”, hold off spraying. Many bacterial, viral and nematode problems can only be confirmed by an expert or a lab sample.',
+      '本页将您选择的症状与 200 份病害档案比对，并通过追问逐步排除，并非实验室检测。若显示“症状信息不足”，请勿急于喷药。许多细菌、病毒和线虫问题需专业人员或送样检测才能确诊。'
     ),
   },
   {
