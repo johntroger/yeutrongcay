@@ -27736,6 +27736,467 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       warning: "Never harvest wild seeds or dig clumps inside protected Central Highlands forests."
     },
     tags: ["Vietnam Endemic", "Medicinal Plant", "Cardamom", "Conamomum", "Zingiberaceae"]
+  },
+  // === ENDEMIC BATCH 11: ENDEMIC MEDICINAL PLANTS PART 2 (endemic-108..117) ===
+  "endemic-108": {
+    common_name: "Central Highlands Dwarf Mallotus (Mallotus nanus)",
+    aliases: ["Dwarf Vietnamese mallotus", "Highland medicinal mallotus"],
+    growth_time: "Compact perennial medicinal shrub (0.5–1.2 m); pale cream flower spikes at rainy-season onset",
+    description: "A strictly Vietnam-endemic dwarf medicinal shrub of the Central Highlands (described by H.K. Airy Shaw in 1968). Traditionally used in highland folk remedies for skin care and inflammation, modern studies highlight its high phenolic acid and flavonoid content with concentration-dependent antibacterial activity against Staphylococcus aureus and Escherichia coli.",
+    quick_answer: "Mallotus nanus is a strictly Vietnam-endemic medicinal shrub of the Central Highlands (400–900 m), described in 1968. Thrives with 4–6 hours of daily sun in well-drained basalt soil (pH 5.2–6.5) and shows strong in-vitro antibacterial phenolics.",
+    botanical_details: {
+      family: "Euphorbiaceae (Spurge Family)",
+      native_range: "Endemic to Vietnam — open basalt woodlands and forest margins of the Central Highlands (Gia Lai, Dak Lak, Kon Tum)",
+      soil_ph: "Well-drained red basalt or sandy loam, pH 5.2–6.5",
+      ecological_features: [
+        "Described in 1968 by H.K. Airy Shaw; compact woody habit adapted to sunny highland slopes",
+        "Toothed dark-green leaves with pale stellate hairs beneath that reduce dry-season transpiration",
+        "Leaf, stem, and root extracts rich in phenolic acids and flavonoids with potent antibacterial activity",
+        "Propagates cleanly ex situ from seed or semi-hardwood cuttings"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Central Highlands folk remedies traditionally apply leaf washes externally for minor skin irritation and blemishes",
+        "Phytochemical studies report strong in-vitro antibacterial activity against S. aureus and E. coli"
+      ],
+      preparation: [
+        "Parts studied / used: Leaves, young stems, and roots (sustainably harvested from cultivated conservation stock)",
+        "Key compounds: Phenolic acids, flavonoids, tannins, and Euphorbiaceae diterpenoids"
+      ],
+      disclaimer: "For botanical and ethnomedicinal reference only; not a substitute for professional medical treatment."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Propagate from legal nursery seeds or cuttings", instruction: "Sow fresh conservation seeds at rainy-season onset or root semi-hardwood cuttings in damp sand." },
+      { step: 2, title: "Grow in sunny well-drained basalt loam", instruction: "Provide 4–6 hours of direct sun in pots or garden beds blended with coarse sand and compost." },
+      { step: 3, title: "Water moderately and prune after blooming", instruction: "Water twice weekly in dry spells and tip-prune aging stems to promote fresh foliage." }
+    ],
+    faqs: [
+      { question: "How does Mallotus nanus differ from Mallotus apelta?", answer: "M. nanus is a dwarf shrub 100% endemic to Vietnam’s Central Highlands, whereas M. apelta is a larger widespread Asian treelet." },
+      { question: "Can Mallotus nanus tolerate sunny balconies?", answer: "Yes, its open-woodland origin suits sunny ventilated balconies with fast-draining pots." }
+    ],
+    seasonality: {
+      north: "Thrives in sunny pots spring–autumn; reduce watering during cold winters.",
+      central: "Native to the Central Highlands; blooms peak April–July.",
+      south: "Grows vigorously year-round in bright morning sun with regular dry-season watering.",
+      best_months: [4, 5, 6, 7],
+      warning: "Do not dig wild shrubs from natural Central Highlands woodlands."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Mallotus", "Central Highlands", "Euphorbiaceae"]
+  },
+  "endemic-109": {
+    common_name: "Leonid’s Endemic Turmeric (Curcuma leonidii)",
+    aliases: ["Bu Gia Map curcuma", "Binh Phuoc wild turmeric"],
+    growth_time: "Dry-season dormant rhizome; pale green lavender-tipped bracts and yellow-white blooms in May–August",
+    description: "A strictly Vietnam-endemic wild turmeric discovered in Bu Gia Map National Park (Binh Phuoc Province) and published by J. Leong-Skornickova & Luu Hong Truong in 2013 honoring Prof. Leonid Averyanov. Assessed as Critically Endangered (IUCN CR) due to its tiny forest range, its aromatic rhizomes are studied for sesquiterpenoid essential oils.",
+    quick_answer: "Curcuma leonidii is a Critically Endangered (IUCN CR) wild turmeric endemic exclusively to Bu Gia Map National Park (Binh Phuoc, 300–600 m), published in 2013. Prefers 50–65% shade, airy forest humus (pH 5.5–6.5), blooming May–August.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — lowland evergreen rainforests of Bu Gia Map National Park, Binh Phuoc Province",
+      soil_ph: "Loose humus-rich basalt forest loam with crisp drainage, pH 5.5–6.5",
+      ecological_features: [
+        "Published in 2013 by J. Leong-Skornickova and Dr. Luu Hong Truong honoring Prof. Leonid Averyanov",
+        "Critically Endangered (CR) due to an extremely localized range inside Bu Gia Map",
+        "Aromatic rhizomes studied for sesquiterpenoid essential oils and antioxidant phenolics",
+        "Complete dry-season dormancy followed by rapid early-monsoon flowering"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Precious native Zingiberaceae genetic resource studied for anti-inflammatory and antioxidant sesquiterpenoids",
+        "Strictly reserved for scientific conservation rather than commercial harvesting due to CR status"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes (strictly from legal ex-situ conservation stock)",
+        "Key compounds: Sesquiterpenoid essential oils (curcumenol, germacrone) and natural polyphenols"
+      ],
+      disclaimer: "Critically Endangered (IUCN CR): wild collection is strictly prohibited. Phytochemical details are for scientific reference only."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Conserve ex situ solely from botanical-garden divisions", instruction: "Never acquire wild-dug rhizomes; propagate only from documented conservation collections." },
+      { step: 2, title: "Pot in sandy humus under 60% shade", instruction: "Blend 40% light loam, 30% leaf mold, 20% coarse sand/pumice, and 10% aged compost." },
+      { step: 3, title: "Keep bone-dry during seasonal dormancy", instruction: "Water 3 times weekly May–October, then withhold water completely from December to April." }
+    ],
+    faqs: [
+      { question: "Why is Curcuma leonidii Critically Endangered (CR)?", answer: "Its entire known wild population occupies a tiny lowland forest area inside Bu Gia Map National Park." },
+      { question: "Can Curcuma leonidii be used as culinary turmeric?", answer: "No; it is an endangered conservation species without established food-safety evaluations." }
+    ],
+    seasonality: {
+      north: "Maintain only in warm shaded greenhouses with completely dry winter storage.",
+      central: "Suitable for shaded humid southern Central Highlands collections.",
+      south: "Native to Binh Phuoc; blooms May–August and rests dry December–April.",
+      best_months: [5, 6, 7, 8],
+      warning: "Critically Endangered (IUCN CR): never dig wild rhizomes in Bu Gia Map."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Curcuma", "IUCN CR", "Zingiberaceae"]
+  },
+  "endemic-110": {
+    common_name: "Egg-Yolk Endemic Turmeric (Curcuma vitellina)",
+    aliases: ["Vitellina turmeric", "Central Highlands yellow curcuma"],
+    growth_time: "Dry-season dormant rhizome; vivid egg-yolk yellow blossoms in May–August",
+    description: "A strictly Vietnam-endemic wild turmeric of the Central Highlands and southern Vietnam, described by J. Leong-Skornickova & H.D. Tran in 2010. Named vitellina for its luminous egg-yolk yellow blossoms, its aromatic rhizomes represent a valuable native genetic resource for Zingiberaceae phytochemical research.",
+    quick_answer: "Curcuma vitellina is a strictly Vietnam-endemic wild turmeric (Central Highlands & South, 300–1,000 m), published in 2010. Prefers 50–60% filtered sun and sandy humus (pH 5.5–6.5), blooming May–August with dry dormancy December–April.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — evergreen and semi-deciduous woodlands of the Central Highlands (Lam Dong, Dak Nong) and Dong Nai",
+      soil_ph: "Fast-draining sandy basalt humus soil, pH 5.5–6.5",
+      ecological_features: [
+        "Published in 2010 by J. Leong-Skornickova and H.D. Tran",
+        "Vivid egg-yolk golden-yellow blossoms emerging from fresh green ground-level bracts",
+        "Aromatic mildly spicy rhizomes rich in Curcuma essential oils and natural polyphenols",
+        "Well-adapted to seasonal dry-season dormancy and deep container conservation"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Valuable native Curcuma germplasm studied for antioxidant and antimicrobial essential oils",
+        "Local ethnobotanical records note aromatic rhizome uses in warming external rubs"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes (strictly from legal conservation propagation)",
+        "Key compounds: Sesquiterpene essential oils, phenolic compounds, and natural yellow Curcuma pigments"
+      ],
+      disclaimer: "For botanical and phytochemical reference only; not a clinical substitute and never consume unverified wild tubers."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Pot legal rhizomes in fast-draining sandy humus", instruction: "Blend 40% light loam, 30% coarse sand/pumice, and 30% aged organic compost." },
+      { step: 2, title: "Provide 50% filtered sun and steady rainy-season moisture", instruction: "Water 3 times weekly from May through October for lush foliage and golden blooms." },
+      { step: 3, title: "Withhold water completely during dry dormancy", instruction: "Keep containers bone-dry from December to April after foliage dies back." }
+    ],
+    faqs: [
+      { question: "How does Curcuma vitellina differ from culinary Curcuma longa?", answer: "C. vitellina is a wild 100% Vietnam-endemic forest species prized for genetic conservation rather than mass kitchen spice production." },
+      { question: "When should Curcuma vitellina clumps be divided?", answer: "Divide resting rhizomes in late dry season (April) every two years just before new shoots stir." }
+    ],
+    seasonality: {
+      north: "Grow in bright summer pots; store rhizomes dry indoors through cold winters.",
+      central: "Native to the Central Highlands; blooms peak May–August.",
+      south: "Ideal for distinct wet/dry seasons; stop watering during dry dormancy.",
+      best_months: [5, 6, 7, 8],
+      warning: "Do not dig wild rhizomes from Central Highlands protected forests."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Curcuma", "Central Highlands", "Zingiberaceae"]
+  },
+  "endemic-111": {
+    common_name: "Newman’s Endemic Turmeric (Curcuma newmanii)",
+    aliases: ["Southern Vietnam curcuma", "Newman’s wild ginger"],
+    growth_time: "Dry-season dormant rhizome; white-and-blush-pink spikes with yellow-centered blooms in May–August",
+    description: "A strictly Vietnam-endemic wild turmeric of southern Vietnam, described by J. Leong-Skornickova in 2013 in honor of Zingiberaceae specialist Mark Newman. Thriving in open lowland and foothill woodlands, its mildly aromatic rhizomes enrich Vietnam’s native medicinal ginger germplasm.",
+    quick_answer: "Curcuma newmanii is a strictly Vietnam-endemic wild turmeric of southern Vietnam (100–600 m), published in 2013. Prefers 40–60% filtered light, fast-draining sandy humus (pH 5.8–6.8), blooming May–August with dry dormancy December–April.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — lowland open woodlands and evergreen forest edges of Dong Nai, Binh Phuoc, and Lam Dong",
+      soil_ph: "Fast-draining sandy forest humus, pH 5.8–6.8",
+      ecological_features: [
+        "Published in 2013 by J. Leong-Skornickova honoring ginger taxonomist Mark Newman (RBGE)",
+        "Graceful creamy-white coma bracts tinted pale rose framing bright yellow-centered white flowers",
+        "Mildly aromatic rhizomes adapted to warm southern lowland climates",
+        "Strict dry-season tuber dormancy protects plants through intense dry heat"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Native Curcuma germplasm studied for terpenoid essential oils and antioxidant phenolics",
+        "Valued for tropical botanical garden conservation and medicinal-plant education"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes (strictly from legal conservation cultivation)",
+        "Key compounds: Terpenoid essential oils (camphor, germacrone) and natural Zingiberaceae phenolics"
+      ],
+      disclaimer: "For scientific and botanical reference only; never harvest wild rhizomes or use as a medical substitute."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Use gritty sandy-humus potting soil", instruction: "Combine 35% coarse sand/pumice, 45% light loam, and 20% aged compost." },
+      { step: 2, title: "Water regularly in rainy months under soft morning sun", instruction: "Provide 3–4 hours of morning light and irrigate 3 times weekly from May to October." },
+      { step: 3, title: "Withhold water completely during dry dormancy", instruction: "Keep dormant pots completely dry from December to April." }
+    ],
+    faqs: [
+      { question: "Does Curcuma newmanii grow well in Ho Chi Minh City?", answer: "Yes, its lowland southern origin suits warm gardens well as long as pots drain quickly and stay dry in dormancy." },
+      { question: "How does it differ from Curcuma xanthella?", answer: "C. newmanii features white-blush coma bracts and white yellow-centered blooms, whereas C. xanthella produces entirely pale-yellow flowers." }
+    ],
+    seasonality: {
+      north: "Grow in warm summer pots and store dry indoors over winter.",
+      central: "Adapts smoothly to South-Central and lower Central Highlands valleys.",
+      south: "Native to southeastern Vietnam; blooms peak May–August.",
+      best_months: [5, 6, 7, 8],
+      warning: "Do not dig wild rhizomes from southern protected forests."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Curcuma", "Southern Vietnam", "Zingiberaceae"]
+  },
+  "endemic-112": {
+    common_name: "Pale-Yellow Endemic Turmeric (Curcuma xanthella)",
+    aliases: ["Pale yellow Vietnamese curcuma", "Southern lemon curcuma"],
+    growth_time: "Dry-season dormant rhizome; delicate pale-yellow blooms in early rainy season",
+    description: "A strictly Vietnam-endemic wild turmeric of southern Vietnam published alongside C. newmanii by J. Leong-Skornickova in 2013 in Gardens’ Bulletin Singapore. Distinguished by its delicate pale-yellow blossoms emerging from fresh green basal bracts, its aromatic rhizomes enrich Vietnam’s native ginger germplasm.",
+    quick_answer: "Curcuma xanthella is a strictly Vietnam-endemic wild turmeric of southern Vietnam (100–500 m), published in 2013. Prefers 50% filtered shade and sandy humus (pH 5.8–6.8), blooming pale yellow in May–August with dry dormancy December–April.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — lowland evergreen and secondary woodlands of Dong Nai, Binh Phuoc, and Ba Ria - Vung Tau",
+      soil_ph: "Fast-draining organic sandy loam, pH 5.8–6.8",
+      ecological_features: [
+        "Published in 2013 by J. Leong-Skornickova; epithet xanthella refers to its refined pale-yellow blossoms",
+        "Compact 30–50 cm stature ideal for ex-situ medicinal-plant container collections",
+        "Aromatic rhizomes rest completely dormant during the southern dry season",
+        "Enriches Vietnam’s remarkable lowland Zingiberaceae endemism"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Native Curcuma genetic resource studied for essential-oil chemistry and biodiversity conservation",
+        "Valued for ethnobotanical education and tropical medicinal collections"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes (strictly for conservation research from legal stock)",
+        "Key compounds: Sesquiterpene essential oils and natural phenolic compounds"
+      ],
+      disclaimer: "For scientific and botanical reference only; never collect wild rhizomes or use as a substitute for medical care."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Pot in airy sandy-humus mix", instruction: "Blend 35% coarse sand/pumice, 45% light loam, and 20% vermicompost or leaf mold." },
+      { step: 2, title: "Keep evenly moist through rainy-season growth", instruction: "Water 3 times weekly May–October under 40–50% shade away from scorching midday sun." },
+      { step: 3, title: "Keep completely dry from December to April", instruction: "Stop watering once leaves yellow naturally until monsoon rains awaken new shoots." }
+    ],
+    faqs: [
+      { question: "Is Curcuma xanthella easy to maintain in garden pots?", answer: "Yes, provided pots drain rapidly in the rainy season and stay bone-dry during winter–dry dormancy." },
+      { question: "When is the best time to divide Curcuma xanthella?", answer: "Late dry season (April), just before dormant rhizomes break bud." }
+    ],
+    seasonality: {
+      north: "Grow in warm summer containers; keep dormant rhizomes dry indoors in winter.",
+      central: "Suitable for South-Central gardens with distinct wet/dry seasons.",
+      south: "Native to southeastern Vietnam; blooms May–August.",
+      best_months: [5, 6, 7, 8],
+      warning: "Never harvest wild rhizomes from southern protected forests."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Curcuma", "Southern Vietnam", "Zingiberaceae"]
+  },
+  "endemic-113": {
+    common_name: "Deep-Purple Bract Endemic Ginger (Zingiber atroporphyreus)",
+    aliases: ["Purple-cone Vietnamese ginger", "Truong Son burgundy ginger"],
+    growth_time: "Perennial rainforest understory ginger; deep burgundy-purple cone spikes in summer–autumn",
+    description: "A strictly Vietnam-endemic forest medicinal ginger described by J. Leong-Skornickova & Q.B. Nguyen in 2015. Striking for its deep burgundy-purple cone-shaped basal inflorescences, its rhizome essential oil is exceptionally rich in beta-pinene and alpha-pinene, exhibiting notable antimicrobial, antifungal, and antioxidant activities.",
+    quick_answer: "Zingiber atroporphyreus is a strictly Vietnam-endemic medicinal ginger (200–900 m), published in 2015. Prefers 60–70% shade and moist forest humus (pH 5.2–6.2), blooming July–October; its rhizome oil is rich in antimicrobial beta-pinene and alpha-pinene.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — humid evergreen rainforests of central and north-central Vietnam",
+      soil_ph: "Moist humus-rich forest loam with steady drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Published in 2015 by J. Leong-Skornickova and Dr. Nguyen Quoc Binh (VAST)",
+        "Sculptural deep burgundy-purple basal cones contrasting with creamy-yellow orchid-like flowers",
+        "Rhizome essential oil exceptionally rich in volatile monoterpenes (beta-pinene, alpha-pinene) with strong antimicrobial bioactivity",
+        "Propagates cleanly ex situ via rhizome division under humid shade"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Laboratory studies report potent antibacterial, antifungal, and antioxidant activity in rhizome essential oils",
+        "Promising native essential-oil resource for sustainable aromatic and external herbal research"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes for hydrodistilled essential oil (strictly from legal conservation stock)",
+        "Key compounds: Beta-pinene, alpha-pinene, camphene, and natural sesquiterpenes"
+      ],
+      disclaimer: "Bioactivity data derive from laboratory studies; not a substitute for clinical care and wild harvesting is prohibited."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Divide legal conservation rhizomes at rainy-season onset", instruction: "Set 2–3 node rhizome sections in deep shaded humus pots or beds." },
+      { step: 2, title: "Maintain 60–70% canopy shade and steady humidity", instruction: "Keep beneath mature trees or shade cloth away from harsh midday sun." },
+      { step: 3, title: "Water 3–4 times weekly in warm months and mulch roots", instruction: "Apply aged compost bimonthly and ease watering slightly in cool winter months." }
+    ],
+    faqs: [
+      { question: "What are the main compounds in Zingiber atroporphyreus essential oil?", answer: "GC-MS studies show dominance of volatile monoterpenes, especially beta-pinene and alpha-pinene, driving strong antimicrobial properties." },
+      { question: "Where do the purple flower cones appear?", answer: "They emerge directly from the rhizome at ground level beside the tall green leafy shoots." }
+    ],
+    seasonality: {
+      north: "Thrives spring–autumn in humid shade; shelter from cold dry winter winds.",
+      central: "Native to central Truong Son rainforests; blooms peak July–October.",
+      south: "Grows steadily year-round beneath shaded tropical garden canopies.",
+      best_months: [7, 8, 9, 10],
+      warning: "Never dig wild rhizomes inside protected forests or national parks."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Zingiber", "Essential Oil", "Zingiberaceae"]
+  },
+  "endemic-114": {
+    common_name: "Chestnut-Bract Cuc Phuong Ginger (Zingiber castaneum)",
+    aliases: ["Cuc Phuong wild ginger", "Chestnut-cone ginger"],
+    growth_time: "Perennial limestone rainforest ginger; chestnut-brown basal cone spikes in summer–autumn",
+    description: "A strictly Vietnam-endemic forest ginger discovered in Cuc Phuong National Park (Ninh Binh Province) and described by J. Leong-Skornickova & Q.B. Nguyen in 2015. Named castaneum for its warm chestnut-brown cone bracts, its pungent aromatic rhizomes are a prized genetic resource of northern limestone rainforests.",
+    quick_answer: "Zingiber castaneum is a strictly Vietnam-endemic medicinal ginger of Cuc Phuong National Park (Ninh Binh, 150–600 m), published in 2015. Prefers 60–70% shade and limestone forest humus (pH 6.0–7.0), blooming July–October.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — limestone evergreen rainforests of Cuc Phuong National Park (Ninh Binh) and nearby Hoa Binh, Thanh Hoa",
+      soil_ph: "Mineral-rich limestone forest leaf mold with good drainage, pH 6.0–7.0",
+      ecological_features: [
+        "Published in 2015 by J. Leong-Skornickova and Dr. Nguyen Quoc Binh from Cuc Phuong",
+        "Distinctive warm chestnut-brown (castaneum) overlapping cone bracts at soil level",
+        "Pungent aromatic rhizomes rich in warming Zingiber essential oils",
+        "Highly shade-tolerant understory perennial adapted to karst rainforest floors"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Native Zingiber genetic resource studied for warming aromatic essential oils and antimicrobial potential",
+        "Contributes to ex-situ conservation of Cuc Phuong’s endemic medicinal flora"
+      ],
+      preparation: [
+        "Parts studied / used: Aromatic rhizomes (strictly from legal conservation propagation)",
+        "Key compounds: Monoterpene/sesquiterpene essential oils, gingerol-related phenolics, and flavonoids"
+      ],
+      disclaimer: "For botanical and scientific reference only; wild collection inside Cuc Phuong National Park is strictly prohibited."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Grow from legal conservation rhizome divisions", instruction: "Plant healthy budded rhizomes in airy leaf-mold mix with fine pumice." },
+      { step: 2, title: "Provide 60–70% shade and leaf-litter mulch", instruction: "Replicate Cuc Phuong’s cool humid limestone understory out of harsh midday sun." },
+      { step: 3, title: "Water 3 times weekly in summer and ease in winter", instruction: "Keep slightly damp rather than soggy during cool northern winters." }
+    ],
+    faqs: [
+      { question: "How does Zingiber castaneum differ from Zingiber atroporphyreus?", answer: "Z. castaneum inhabits northern karst forests (Cuc Phuong) with warm chestnut-brown bracts, whereas Z. atroporphyreus bears deep burgundy-purple cones in central Vietnam." },
+      { question: "Can it grow in shaded urban courtyards?", answer: "Yes, legally propagated divisions thrive in airy humus pots sheltered from direct midday sun." }
+    ],
+    seasonality: {
+      north: "Native to Cuc Phuong National Park (Ninh Binh); blooms July–October.",
+      central: "Grows steadily in cool shaded humid gardens.",
+      south: "Maintains lush foliage year-round under dense tropical shade.",
+      best_months: [7, 8, 9, 10],
+      warning: "Never dig wild rhizomes inside Cuc Phuong National Park."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Zingiber", "Cuc Phuong", "Zingiberaceae"]
+  },
+  "endemic-115": {
+    common_name: "Skornickova’s Endemic Ginger (Zingiber skornickovae)",
+    aliases: ["Quang Ngai wild ginger", "Central Vietnam zingiber"],
+    growth_time: "Perennial streamside forest ginger; crimson fusiform basal spikes in rainy season",
+    description: "A strictly Vietnam-endemic forest ginger discovered in Quang Ngai Province (central Vietnam) and described by Dr. Ly Ngoc Sam in 2016 in honor of ginger specialist Dr. Jana Leong-Skornickova. Its pungent aromatic rhizomes enrich the native medicinal Zingiberaceae germplasm of central Vietnam.",
+    quick_answer: "Zingiber skornickovae is a strictly Vietnam-endemic medicinal ginger of Quang Ngai (200–700 m), published in 2016. Prefers 60–70% shade and moist streamside forest humus (pH 5.2–6.2), blooming July–October.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — shaded streamside evergreen forests of Quang Ngai Province",
+      soil_ph: "Moist alluvial streamside humus loam with crisp drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Published in 2016 by Dr. Ly Ngoc Sam (ITB) honoring ginger specialist Dr. Jana Leong-Skornickova",
+        "Fusiform ground-level spikes with deep crimson bracts and cream yellow-spotted blossoms",
+        "Pungent aromatic rhizomes rich in Zingiber terpenoid essential oils",
+        "Thrives along cool humid mountain stream banks under dense canopy shade"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Native Zingiber genetic resource studied for antimicrobial and antioxidant essential oils",
+        "Enriches central Vietnam’s endemic medicinal ginger conservation collections"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes (strictly from legal conservation research stock)",
+        "Key compounds: Terpenoid essential oils (alpha-pinene, beta-pinene, cineole) and natural phenolics"
+      ],
+      disclaimer: "For scientific and botanical reference only; do not collect wild rhizomes or use as a medical substitute."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Divide legal conservation rhizomes", instruction: "Set 2–3 bud rhizome pieces in airy humus pots." },
+      { step: 2, title: "Grow under 65% shade sheltered from dry foehn winds", instruction: "Blend light loam, leaf mold, and perlite for humid streamside-like moisture." },
+      { step: 3, title: "Water evenly in warm months and mulch roots", instruction: "Water 3 times weekly during warm weather and apply mild organic compost." }
+    ],
+    faqs: [
+      { question: "Who discovered Zingiber skornickovae?", answer: "Dr. Ly Ngoc Sam (Institute of Tropical Biology) discovered it in Quang Ngai and published it in 2016." },
+      { question: "Is it suitable for shaded gardens?", answer: "Yes, legally grown plants thrive in humus-rich moist shade sheltered from midday heat." }
+    ],
+    seasonality: {
+      north: "Grows well spring–autumn in humid shade; shelter from winter frost.",
+      central: "Native to Quang Ngai Province; blooms peak July–October.",
+      south: "Thrives year-round beneath humid shaded tropical garden canopies.",
+      best_months: [7, 8, 9, 10],
+      warning: "Never harvest wild rhizomes from protected forests in Quang Ngai."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Zingiber", "Quang Ngai", "Zingiberaceae"]
+  },
+  "endemic-116": {
+    common_name: "Vietnamese Endemic Galangal (Alpinia vietnamica)",
+    aliases: ["Vietnam alpinia", "Crimson-lip Vietnamese galangal"],
+    growth_time: "Tall perennial forest galangal (1.5–2.5 m); porcelain-white crimson-gold striped panicles in spring–summer",
+    description: "Bearing Vietnam’s national epithet, this strictly endemic wild galangal was described by H.D. Tran, H.T. Luu & J. Leong-Skornickova in 2019. Forming tall lush clumps in humid mountain forests, it bears porcelain-white floral panicles with crimson-and-gold striped lips alongside aromatic essential-oil-rich rhizomes and leaves.",
+    quick_answer: "Alpinia vietnamica is a strictly Vietnam-endemic medicinal galangal (300–1,100 m), published in 2019. Prefers 50–65% forest shade and moist humus soil (pH 5.2–6.2), blooming April–July.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — humid mountain evergreen forests of central and north-central Vietnam",
+      soil_ph: "Moist humus-rich forest loam with steady drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Published in 2019 by H.D. Tran, H.T. Luu & J. Leong-Skornickova",
+        "Porcelain-white terminal floral panicles with striking crimson-and-gold striped labella",
+        "Rhizomes, pseudostems, and leaves yield aromatic Alpinia essential oils (1,8-cineole, beta-pinene, caryophyllene)",
+        "Well-suited to under-canopy medicinal agroforestry and ecological parks"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Wild Alpinia species are traditionally associated in Vietnamese herbal medicine with warming digestion and aromatic steam baths",
+        "Vietnam-named endemic genetic resource valuable for antimicrobial essential-oil research"
+      ],
+      preparation: [
+        "Parts studied / used: Aromatic rhizomes and leaves (strictly from legal conservation plantations)",
+        "Key compounds: Essential oils (1,8-cineole, alpha/beta-pinene, beta-caryophyllene) and flavonoids"
+      ],
+      disclaimer: "For botanical and ethnomedicinal reference only; not a substitute for clinical care and wild digging is prohibited."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Plant legal rhizome divisions in shaded food forests", instruction: "Space 2–3 stem clumps 1.2–1.5 m apart in deep organic forest soil." },
+      { step: 2, title: "Maintain 50–65% canopy shade and even moisture", instruction: "Water 3 times weekly during dry weather and mulch heavily with fallen leaves." },
+      { step: 3, title: "Prune spent stems after fruiting", instruction: "Cut flowered stems near ground level to channel energy into fresh shoots." }
+    ],
+    faqs: [
+      { question: "Can Alpinia vietnamica grow in small balcony pots?", answer: "No; at 1.5–2.5 m tall it requires spacious gardens, eco-parks, or shaded agroforestry plots." },
+      { question: "How does it differ from culinary Alpinia galanga?", answer: "A. vietnamica is a wild 100% Vietnam-endemic forest species published in 2019 with ornamental crimson-gold striped blossoms and high conservation value." }
+    ],
+    seasonality: {
+      north: "Thrives in humid shaded midland gardens; blooms April–July.",
+      central: "Native to central mountain rainforests; peaks in bloom April–July.",
+      south: "Grows vigorously beneath mature tropical garden shade trees.",
+      best_months: [4, 5, 6, 7],
+      warning: "Never dig wild clumps inside protected forests or national parks."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Alpinia", "Galangal", "Zingiberaceae"]
+  },
+  "endemic-117": {
+    common_name: "Phu Tho Endemic Galangal (Alpinia phuthoensis)",
+    aliases: ["Phu Tho alpinia", "Northern foothill wild galangal"],
+    growth_time: "Perennial foothill medicinal galangal (1.2–2 m); white orange-red lipped blooms in spring, red fruits in autumn",
+    description: "A classic strictly Vietnam-endemic medicinal galangal native to Phu Tho Province in northern Vietnam (named by F. Gagnepain and validly published by Prof. Pham Hoang Ho). Growing along humid foothill stream banks, its aromatic rhizomes and orange-red fruits belong to northern Vietnam’s traditional warming digestive pharmacopeia.",
+    quick_answer: "Alpinia phuthoensis is a strictly Vietnam-endemic medicinal galangal of Phu Tho (100–700 m). Prefers 40–60% filtered shade and organic hill soil (pH 5.2–6.2), blooming April–June and fruiting red capsules August–October.",
+    botanical_details: {
+      family: "Zingiberaceae (Ginger Family)",
+      native_range: "Endemic to Vietnam — humid foothill evergreen forests and stream banks of Phu Tho (Xuan Son area) and Vinh Phuc",
+      soil_ph: "Humus-rich ferrallitic hill loam with good drainage, pH 5.2–6.2",
+      ecological_features: [
+        "Historically named from Phu Tho specimens (F. Gagnepain ex H.H.Pham) and confirmed endemic to Vietnam on Kew POWO",
+        "Creamy-white terminal flower clusters with orange-red lip markings followed by aromatic red-orange spherical fruits",
+        "Hardy in cool northern winters, making it ideal for northern herbal garden conservation",
+        "Propagates reliably via rhizome division or fresh seed from cultivated conservation clumps"
+      ]
+    },
+    medical_info: {
+      uses: [
+        "Northern midland folk medicine traditionally uses aromatic rhizomes and ripe seeds to warm digestion and ease cold-induced bloating",
+        "Signature Phu Tho endemic genetic resource for preserving native Vietnamese herbal heritage"
+      ],
+      preparation: [
+        "Parts studied / used: Rhizomes and ripe aromatic seeds (sustainably harvested from cultivated herbal gardens)",
+        "Key compounds: Essential oils (1,8-cineole, methyl cinnamate, pinene) and Alpinia diarylheptanoids"
+      ],
+      disclaimer: "For traditional herbal and botanical reference only; not a clinical substitute. People with acute gastritis or heat-constitution symptoms should consult a clinician."
+    },
+    how_to_grow_steps: [
+      { step: 1, title: "Plant rhizome divisions in early northern spring", instruction: "Set 2–3 bud rhizomes from legal nursery clumps into large pots or loose hill beds." },
+      { step: 2, title: "Grow under 50% filtered shade", instruction: "Ideal beneath orchard trees or on bright shaded garden borders." },
+      { step: 3, title: "Water steadily in warm months and feed organic compost", instruction: "Water 2–3 times weekly in dry spells and top-dress compost each spring for abundant fruiting." }
+    ],
+    faqs: [
+      { question: "Can Alpinia phuthoensis grow in northern Vietnamese home gardens?", answer: "Yes, its Phu Tho midland origin makes it well-adapted to northern seasons and easy to maintain from legal nursery divisions." },
+      { question: "When do Alpinia phuthoensis fruits ripen?", answer: "Flowers open in April–June and spherical orange-red aromatic fruits ripen in August–October." }
+    ],
+    seasonality: {
+      north: "Native to Phu Tho Province; blooms April–June and fruits August–October.",
+      central: "Grows well in cool shaded foothill gardens under 50% shade.",
+      south: "Stays lush year-round in shaded humid tropical gardens.",
+      best_months: [4, 5, 6, 8, 9, 10],
+      warning: "Do not dig wild rhizomes inside Xuan Son National Park or protected Phu Tho forests."
+    },
+    tags: ["Vietnam Endemic", "Medicinal Plant", "Alpinia", "Phu Tho", "Zingiberaceae"]
   }
 };
 

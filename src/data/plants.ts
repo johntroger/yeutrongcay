@@ -57349,6 +57349,1306 @@ export const SEED_PLANTS: Plant[] = [
       "Zingiberaceae"
     ],
     "image_sha256": "7cd0b2ad9de83d237451621497f9f02c5e53b42f721835f1ab10f8aba4b6a66d"
+  },
+  {
+    "id": "endemic-108",
+    "slug": "ba-bet-lun-tay-nguyen-mallotus-nanus",
+    "common_name": "Ba Bét Lùn Tây Nguyên",
+    "common_name_en": "Central Highlands Dwarf Mallotus (Mallotus nanus)",
+    "scientific_name": "Mallotus nanus",
+    "aliases": [
+      "Cánh kiến lùn",
+      "Ba bét Tây Nguyên",
+      "Dwarf Vietnamese mallotus"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/ba-bet-lun-tay-nguyen-mallotus-nanus.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "Cây bụi nhỏ đa niên (cao 0,5–1,2 m); ra bông hoa kem nhạt vào đầu mùa Mưa",
+    "container_suitable": true,
+    "description": "Loài cây bụi thuốc Nam họ Thầu Dầu **100% đặc hữu Tây Nguyên Việt Nam** (H.K. Airy Shaw mô tả khoa học năm 1968). Được đồng bào Tây Nguyên dùng trong bài thuốc dân gian hỗ trợ tiêu viêm và sát khuẩn ngoài da; nghiên cứu hóa thực vật hiện đại xác nhận dịch chiết lá, thân và rễ giàu axit phenolic và flavonoid với hoạt tính kháng khuẩn rõ rệt đối với *Staphylococcus aureus* và *Escherichia coli*.",
+    "description_en": "A strictly Vietnam-endemic dwarf medicinal shrub of the Central Highlands (described by H.K. Airy Shaw in 1968). Traditionally used in highland folk remedies for skin care and inflammation, modern studies highlight its high phenolic acid and flavonoid content with concentration-dependent antibacterial activity against Staphylococcus aureus and Escherichia coli.",
+    "quick_answer": "Ba Bét Lùn Tây Nguyên (Mallotus nanus) là cây thuốc Nam 100% đặc hữu Tây Nguyên (độ cao 400–900 m), công bố năm 1968. Cây ưa nắng 4–6 giờ/ngày, đất đỏ bazan thoát nước tốt pH 5.2–6.5, tưới 2 lần/tuần; giàu phenolic và flavonoid kháng khuẩn trong nghiên cứu dược học.",
+    "botanical_details": {
+      "family": "Euphorbiaceae (Họ Thầu Dầu)",
+      "native_range": "Đặc hữu Việt Nam — rừng thưa và ven đồi đất đỏ bazan vùng Tây Nguyên (Gia Lai, Đắk Lắk, Kon Tum)",
+      "soil_ph": "Đất đỏ bazan hoặc đất thịt pha cát thoát nước tốt, pH 5.2–6.5",
+      "ecological_features": [
+        "Mô tả khoa học năm 1968 bởi H.K. Airy Shaw; dáng bụi thấp gọn chịu nắng gió tốt trên đất đồi Tây Nguyên",
+        "Lá có răng cưa nhẹ, mặt dưới phủ lông hình sao mịn giúp giữ ẩm trong mùa khô cao nguyên",
+        "Dịch chiết lá, thân, rễ chứa hàm lượng axit phenolic và flavonoid cao, thể hiện hoạt tính kháng khuẩn mạnh trong thử nghiệm in-vitro",
+        "Dễ nhân giống bảo tồn bằng hạt hoặc giâm cành bánh tẻ từ nguồn cây vườn ươm"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm dân gian Tây Nguyên dùng nấu nước rửa ngoài da hỗ trợ làm dịu mụn nhọt, vết trầy xước và viêm da nhẹ",
+        "Nghiên cứu dược học ghi nhận dịch chiết lá, thân, rễ có hoạt tính kháng khuẩn in-vitro rõ rệt với S. aureus và E. coli"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Lá, cành non và rễ (ưu tiên thu hái bền vững từ cây trồng bảo tồn)",
+        "Hoạt chất đặc trưng: Axit phenolic, flavonoid, tanin và diterpenoid họ Thầu Dầu"
+      ],
+      "disclaimer": "Thông tin chỉ nhằm mục đích tham khảo thực vật – dược liệu học, không thay thế phác đồ điều trị y khoa. Không tự ý sắc uống liều cao kéo dài khi chưa có tư vấn bác sĩ hoặc lương y."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Nhân giống bảo tồn từ hạt chín hoặc cành bánh tẻ",
+        "instruction": "Gieo hạt thu hợp pháp từ vườn bảo tồn vào đầu mùa mưa hoặc giâm cành bánh tẻ trong cát ẩm."
+      },
+      {
+        "step": 2,
+        "title": "Trồng nơi nắng thoáng trên nền đất đỏ thoát nước",
+        "instruction": "Đặt chậu hoặc luống nơi có nắng sáng 4–6 giờ/ngày, trộn đất thịt nhẹ với cát thô và phân hữu cơ hoai."
+      },
+      {
+        "step": 3,
+        "title": "Tưới điều độ và tỉa cành sau mùa hoa",
+        "instruction": "Tưới 2 lần/tuần vào mùa khô, tránh úng gốc; tỉa nhẹ cành già để kích thích chồi lá non khỏe."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ba Bét Lùn Tây Nguyên khác gì Ba Bét thường (Mallotus apelta)?",
+        "answer": "M. nanus là loài cây bụi thấp gọn 100% đặc hữu Tây Nguyên Việt Nam, trong khi M. apelta là cây gỗ nhỡ phân bố rộng khắp Việt Nam và Trung Quốc."
+      },
+      {
+        "question": "Cây có chịu được nắng hạn ban công không?",
+        "answer": "Khá tốt nhờ bản chất cây ven rừng thưa cao nguyên, chỉ cần chậu thoát nước nhanh và đất giàu hữu cơ."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu nắng thoáng tốt mùa xuân – thu, hạn chế tưới đẫm khi trời rét đậm.",
+      "central": "Vùng phân bố bản địa tại Tây Nguyên; ra hoa đẹp tháng 4–7.",
+      "south": "Sinh trưởng khỏe quanh năm trong vườn nắng sáng, tưới đều mùa khô.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Không đào bới cây hoang dã trên các trảng rừng tự nhiên Tây Nguyên."
+    },
+    "related_plant_ids": [
+      "endemic-98",
+      "endemic-100",
+      "endemic-104"
+    ],
+    "reference_sources": [
+      {
+        "title": "Mallotus nanus Airy Shaw — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Phytochemical screening and antibacterial activity of endemic Mallotus nanus from the Central Highlands",
+        "organization": "Tay Nguyen Journal of Science",
+        "url": "https://powo.science.kew.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Gia Lai",
+        "Đắk Lắk",
+        "Kon Tum"
+      ],
+      "distribution_provinces_en": [
+        "Gia Lai",
+        "Dak Lak",
+        "Kon Tum"
+      ],
+      "elevation_range_m": "400–900 m (rừng thưa đất đỏ bazan Tây Nguyên)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cây thuốc Nam đặc hữu Tây Nguyên có tiềm năng kháng khuẩn; khuyến khích trồng bảo tồn trong vườn dược liệu.",
+      "conservation_note_en": "Central Highlands endemic medicinal shrub with promising antibacterial phenolics; encourage ex-situ herbal garden conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Ba bét lùn",
+      "Tây Nguyên",
+      "Euphorbiaceae"
+    ],
+    "image_sha256": "6e67bcb066e2ed27fbf3e9ba7e5b91cc933fdb00461db2f900f0a3fc4cab16bb"
+  },
+  {
+    "id": "endemic-109",
+    "slug": "nghe-leonid-bu-gia-map-curcuma-leonidii",
+    "common_name": "Nghệ Leonid (Nghệ Bù Gia Mập)",
+    "common_name_en": "Leonid’s Endemic Turmeric (Curcuma leonidii)",
+    "scientific_name": "Curcuma leonidii",
+    "aliases": [
+      "Nghệ rừng Bù Gia Mập",
+      "Nghệ Bình Phước",
+      "Bu Gia Map curcuma"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/nghe-leonid-bu-gia-map-curcuma-leonidii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "Thân rễ ngủ nghỉ mùa khô; nở cụm hoa trắng vàng phớt tím vào đầu mùa Mưa",
+    "container_suitable": true,
+    "description": "Loài nghệ dược liệu đặc hữu 100% Vườn Quốc gia Bù Gia Mập (tỉnh Bình Phước), được Jana Leong-Škorničková & Lưu Hồng Trường phát hiện và công bố khoa học năm 2013 để vinh danh GS. Leonid Averyanov. Do vùng phân bố cực hẹp trong rừng thường xanh đất thấp, loài hiện bị xếp hạng **Cực kỳ nguy cấp (IUCN CR)** và được nghiên cứu chứa tinh dầu giàu sesquiterpenoid đặc trưng họ Gừng.",
+    "description_en": "A strictly Vietnam-endemic wild turmeric discovered in Bu Gia Map National Park (Binh Phuoc Province) and published by J. Leong-Skornickova & Luu Hong Truong in 2013 honoring Prof. Leonid Averyanov. Assessed as Critically Endangered (IUCN CR) due to its tiny forest range, its aromatic rhizomes are studied for sesquiterpenoid essential oils.",
+    "quick_answer": "Nghệ Leonid (Curcuma leonidii) là loài nghệ Cực kỳ nguy cấp (IUCN CR) đặc hữu duy nhất tại VQG Bù Gia Mập (Bình Phước, độ cao 300–600 m), công bố năm 2013. Cây ưa bóng râm 50–65%, đất mùn thoát nước tốt pH 5.5–6.5, nở hoa tháng 5–8 và nghỉ khô tháng 12–4.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — chỉ ghi nhận trong rừng thường xanh ẩm Vườn Quốc gia Bù Gia Mập, tỉnh Bình Phước",
+      "soil_ph": "Đất bazan giàu mùn lá mục, tơi xốp và thoát nước nhanh, pH 5.5–6.5",
+      "ecological_features": [
+        "Công bố khoa học năm 2013 bởi J. Leong-Škorničková và TS. Lưu Hồng Trường, vinh danh GS. Leonid Averyanov",
+        "Xếp hạng Cực kỳ nguy cấp (CR) do diện tích phân bố tự nhiên cực hẹp tại VQG Bù Gia Mập",
+        "Thân rễ thơm đặc trưng chứa nhóm tinh dầu sesquiterpenoid và hợp chất chống oxy hóa tiềm năng",
+        "Chu kỳ sống theo mùa mưa – khô Nam Bộ: ngủ củ hoàn toàn mùa khô và bật cụm hoa thanh nhã đầu mùa mưa"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nguồn gen dược liệu họ Gừng quý phục vụ nghiên cứu thành phần tinh dầu kháng viêm và chống oxy hóa",
+        "Không dùng khai thác làm dược liệu đại trà do tình trạng Cực kỳ nguy cấp (CR)"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ (chỉ nghiên cứu bảo tồn từ mẫu nhân giống hợp pháp)",
+        "Hoạt chất đặc trưng: Tinh dầu sesquiterpenoid (curcumenol, germacrone) và polyphenol tự nhiên"
+      ],
+      "disclaimer": "Loài Cực kỳ nguy cấp (IUCN CR): nghiêm cấm tuyệt đối việc đào củ hoang dã. Thông tin hoạt chất chỉ mang tính tham khảo khoa học, không thay thế thuốc chữa bệnh."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chỉ bảo tồn chuyển vị từ củ nhân giống vườn thực vật",
+        "instruction": "Tuyệt đối không mua bán củ nghệ rừng; chỉ nhân bản từ bộ sưu tập bảo tồn hợp pháp."
+      },
+      {
+        "step": 2,
+        "title": "Trồng chậu đất mùn pha cát dưới tán râm 60%",
+        "instruction": "Trộn 40% đất thịt nhẹ, 30% mùn lá, 20% cát thô/pumice và 10% phân hữu cơ hoai."
+      },
+      {
+        "step": 3,
+        "title": "Ngưng tưới hoàn toàn trong pha ngủ củ mùa khô",
+        "instruction": "Tưới 3 lần/tuần từ tháng 5–10; khi lá tàn tự nhiên vào tháng 12 giữ chậu khô ráo đến mùa mưa sau."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Nghệ Leonid bị xếp hạng Cực kỳ nguy cấp (CR)?",
+        "answer": "Do toàn bộ quần thể hoang dã chỉ được ghi nhận tại một khu vực rất nhỏ thuộc VQG Bù Gia Mập (Bình Phước)."
+      },
+      {
+        "question": "Nghệ Leonid có dùng nấu ăn hay uống thay nghệ vàng được không?",
+        "answer": "Tuyệt đối không: đây là loài cực hiếm cần bảo tồn khẩn cấp và chưa có đánh giá an toàn thực phẩm."
+      }
+    ],
+    "seasonality": {
+      "north": "Chỉ trồng bảo tồn trong nhà lưới ấm, giữ củ khô ráo hoàn toàn suốt mùa đông.",
+      "central": "Phù hợp vùng chuyển tiếp Nam Tây Nguyên có bóng râm ẩm.",
+      "south": "Vùng phân bố bản địa tại Bình Phước; nở hoa tháng 5–8, ngủ củ tháng 12–4.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Cực kỳ nguy cấp (IUCN CR): nghiêm cấm tuyệt đối khai thác củ trong VQG Bù Gia Mập."
+    },
+    "related_plant_ids": [
+      "endemic-89",
+      "endemic-110",
+      "endemic-78"
+    ],
+    "reference_sources": [
+      {
+        "title": "Curcuma leonidii Škorničk. & Luu — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Curcuma leonidii, a new critically endangered species from southern Vietnam (Phytotaxa, 2013)",
+        "author": "J. Leong-Škorničková & H. T. Luu",
+        "organization": "Viện Sinh thái học Miền Nam (VAST) / MDPI",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "CR",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Bình Phước"
+      ],
+      "distribution_provinces_en": [
+        "Binh Phuoc"
+      ],
+      "elevation_range_m": "300–600 m (rừng thường xanh đất thấp VQG Bù Gia Mập)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Cực kỳ nguy cấp (IUCN CR) đặc hữu VQG Bù Gia Mập; bảo tồn nguyên vị tuyệt đối và nhân giống khoa học tại vườn thực vật.",
+      "conservation_note_en": "Critically Endangered (IUCN CR) endemic of Bu Gia Map National Park; enforce strict in-situ protection."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Nghệ Leonid",
+      "IUCN CR",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "be754740db496afa08d0a40508edf947744f10d1cd2b2fd06b40cc6e815d6f23"
+  },
+  {
+    "id": "endemic-110",
+    "slug": "nghe-long-do-tay-nguyen-curcuma-vitellina",
+    "common_name": "Nghệ Lòng Đỏ (Nghệ Vàng Tây Nguyên)",
+    "common_name_en": "Egg-Yolk Endemic Turmeric (Curcuma vitellina)",
+    "scientific_name": "Curcuma vitellina",
+    "aliases": [
+      "Nghệ vàng Tây Nguyên",
+      "Nghệ rừng lòng đỏ",
+      "Vitellina turmeric"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/nghe-long-do-tay-nguyen-curcuma-vitellina.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân rễ đa niên ngủ nghỉ mùa khô; trổ hoa vàng đậm lòng đỏ rực rỡ vào tháng 5–8",
+    "container_suitable": true,
+    "description": "Loài nghệ dại đặc hữu 100% miền Nam và Tây Nguyên Việt Nam, được Jana Leong-Škorničková & Trần Hữu Đăng công bố khoa học năm 2010. Tên khoa học *vitellina* bắt nguồn từ sắc hoa vàng rực như lòng đỏ trứng gà cực kỳ nổi bật dưới tán rừng. Thân rễ thơm cay nhẹ được ghi nhận chứa tinh dầu và sắc tố tự nhiên họ Gừng có tiềm năng chống oxy hóa và bảo tồn nguồn gen dược liệu.",
+    "description_en": "A strictly Vietnam-endemic wild turmeric of the Central Highlands and southern Vietnam, described by J. Leong-Skornickova & H.D. Tran in 2010. Named vitellina for its luminous egg-yolk yellow blossoms, its aromatic rhizomes represent a valuable native genetic resource for Zingiberaceae phytochemical research.",
+    "quick_answer": "Nghệ Lòng Đỏ (Curcuma vitellina) là loài nghệ dược liệu 100% đặc hữu Tây Nguyên – Nam Bộ (độ cao 300–1.000 m), công bố năm 2010. Cây ưa nắng tán xạ 50–60%, đất mùn pha cát pH 5.5–6.5, nở hoa vàng rực tháng 5–8 và nghỉ khô tháng 12–4.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh và rừng bán rụng lá vùng Tây Nguyên (Lâm Đồng, Đắk Nông) và Đông Nam Bộ",
+      "soil_ph": "Đất đỏ bazan pha cát giàu mùn lá, thoát nước tốt, pH 5.5–6.5",
+      "ecological_features": [
+        "Mô tả khoa học năm 2010 bởi J. Leong-Škorničková và Trần Hữu Đăng (Vườn Thực vật Singapore – Việt Nam)",
+        "Hoa màu vàng cam đậm như lòng đỏ trứng nổi bật trên nền lá bắc xanh tươi sát mặt đất",
+        "Thân rễ giàu tinh dầu thơm cay nhẹ và hợp chất polyphenol tự nhiên đặc trưng chi Curcuma",
+        "Thích nghi chu kỳ ngủ nghỉ mùa khô rõ rệt, dễ trồng bảo tồn trong chậu sâu thoát nước"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nguồn gen dược liệu bản địa họ Gừng phục vụ nghiên cứu tinh dầu kháng khuẩn, chống oxy hóa và lai tạo chọn giống",
+        "Kinh nghiệm dân gian địa phương ghi nhận nhóm nghệ rừng dùng ngoài da xoa bóp hoặc xông hương làm ấm"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ (từ nguồn trồng bảo tồn hợp pháp)",
+        "Hoạt chất đặc trưng: Tinh dầu sesquiterpene, hợp chất phenolic và sắc tố vàng tự nhiên nhóm Curcuma"
+      ],
+      "disclaimer": "Thông tin chỉ mang tính tham khảo thực vật – dược liệu học; không thay thế điều trị y khoa và không tự ý tiêu thụ củ hoang dã chưa qua kiểm định an toàn."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Trồng củ giống bảo tồn trong hỗn hợp đất pha cát",
+        "instruction": "Trộn 40% đất thịt nhẹ, 30% cát thô/pumice và 30% mùn hữu cơ hoai để củ phát triển to khỏe."
+      },
+      {
+        "step": 2,
+        "title": "Đặt nơi nắng sáng dịu 50% và tưới đều mùa mưa",
+        "instruction": "Tưới 3 lần/tuần từ tháng 5–10 khi cây xanh lá và nở cụm hoa vàng lòng đỏ."
+      },
+      {
+        "step": 3,
+        "title": "Cắt nước hoàn toàn khi cây rụi lá ngủ đông",
+        "instruction": "Từ tháng 12 đến tháng 4 giữ chậu khô thoáng tuyệt đối để tránh thối thân rễ."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nghệ Lòng Đỏ có khác Nghệ Vàng trồng bếp (Curcuma longa) không?",
+        "answer": "Khác biệt rõ: C. vitellina là loài hoang dã 100% đặc hữu Việt Nam với hoa màu vàng lòng đỏ đặc trưng nở sát đất, cần ưu tiên bảo tồn nguồn gen."
+      },
+      {
+        "question": "Bao lâu thì tách củ Nghệ Lòng Đỏ một lần?",
+        "answer": "Nên tách củ vào cuối mùa khô (tháng 4) trước khi mầm mới thức giấc, khoảng 2 năm/lần."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu nắng sáng mùa hè, giữ củ khô hoàn toàn trong nhà suốt mùa đông.",
+      "central": "Vùng phân bố bản địa tại Tây Nguyên; nở hoa rực rỡ tháng 5–8.",
+      "south": "Rất hợp khí hậu 2 mùa mưa – khô Nam Bộ; ngưng nước hoàn toàn mùa khô.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Không đào củ hoang dã trong rừng bảo tồn Tây Nguyên."
+    },
+    "related_plant_ids": [
+      "endemic-109",
+      "endemic-111",
+      "endemic-78"
+    ],
+    "reference_sources": [
+      {
+        "title": "Curcuma vitellina Škorničk. & H.Đ.Trần — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Curcuma vitellina (Zingiberaceae), a new species from Vietnam (Gardens’ Bulletin Singapore, 2010)",
+        "author": "J. Leong-Škorničková & H. Đ. Trần",
+        "organization": "Singapore Botanic Gardens / NParks",
+        "url": "https://www.nparks.gov.sg/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Lâm Đồng",
+        "Đắk Nông",
+        "Đồng Nai"
+      ],
+      "distribution_provinces_en": [
+        "Lam Dong",
+        "Dak Nong",
+        "Dong Nai"
+      ],
+      "elevation_range_m": "300–1.000 m (rừng thường xanh và bán rụng lá Tây Nguyên – Đông Nam Bộ)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Loài nghệ đặc hữu có giá trị bảo tồn nguồn gen dược liệu Tây Nguyên; nhân giống hợp pháp bằng tách củ.",
+      "conservation_note_en": "Central Highlands endemic wild turmeric valuable for Zingiberaceae genetic conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Nghệ lòng đỏ",
+      "Tây Nguyên",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "95433dd92253feaaa9383e52c05fe59f9edfb503c36b3cd344e15ad0b9886ec4"
+  },
+  {
+    "id": "endemic-111",
+    "slug": "nghe-newman-nam-bo-curcuma-newmanii",
+    "common_name": "Nghệ Newman (Nghệ Nam Bộ)",
+    "common_name_en": "Newman’s Endemic Turmeric (Curcuma newmanii)",
+    "scientific_name": "Curcuma newmanii",
+    "aliases": [
+      "Nghệ rừng Nam Bộ",
+      "Nghệ Newman Việt Nam",
+      "Southern Vietnam curcuma"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/nghe-newman-nam-bo-curcuma-newmanii.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân rễ ngủ nghỉ mùa khô; trổ cụm hoa trắng phớt hồng họng vàng vào tháng 5–8",
+    "container_suitable": true,
+    "description": "Loài nghệ dại **100% đặc hữu miền Nam Việt Nam**, được Jana Leong-Škorničková mô tả khoa học năm 2013 để vinh danh nhà nghiên cứu họ Gừng nổi tiếng Mark Newman. Sinh trưởng dưới tán rừng thưa Đông Nam Bộ và Nam Tây Nguyên, thân rễ mang hương thơm thảo mộc dịu giàu tinh dầu đặc trưng chi *Curcuma*, góp phần làm phong phú kho tàng nguồn gen dược liệu họ Gừng bản địa Việt Nam.",
+    "description_en": "A strictly Vietnam-endemic wild turmeric of southern Vietnam, described by J. Leong-Skornickova in 2013 in honor of Zingiberaceae specialist Mark Newman. Thriving in open lowland and foothill woodlands, its mildly aromatic rhizomes enrich Vietnam’s native medicinal ginger germplasm.",
+    "quick_answer": "Nghệ Newman (Curcuma newmanii) là loài nghệ dược liệu 100% đặc hữu miền Nam Việt Nam (độ cao 100–600 m), công bố năm 2013. Cây ưa nắng tán xạ 40–60%, đất cát mùn thoát nước nhanh pH 5.8–6.8, nở hoa tháng 5–8 và nghỉ khô tháng 12–4.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thưa và ven rừng thường xanh đất thấp miền Nam Việt Nam (Đồng Nai, Bình Phước, Lâm Đồng)",
+      "soil_ph": "Đất cát pha mùn rừng thoát nước tốt, pH 5.8–6.8",
+      "ecological_features": [
+        "Công bố khoa học năm 2013 bởi J. Leong-Škorničková, vinh danh chuyên gia họ Gừng Mark Newman (RBGE)",
+        "Cụm hoa gọn thanh nhã với lá bắc đỉnh trắng kem ánh hồng phấn và cánh hoa trắng tâm vàng tươi",
+        "Thân rễ thơm dịu chứa tinh dầu terpenoid tự nhiên, thích nghi tốt khí hậu nhiệt đới nóng ẩm miền Nam",
+        "Ngủ củ hoàn toàn mùa khô giúp tồn tại bền bỉ qua mùa nắng gắt Đông Nam Bộ"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nguồn gen dược liệu bản địa chi Curcuma phục vụ nghiên cứu hóa thực vật và tinh dầu kháng viêm, chống oxy hóa",
+        "Có giá trị bảo tồn đa dạng sinh học và làm cây cảnh dược liệu vườn nhiệt đới"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ (chỉ phục vụ nghiên cứu bảo tồn từ nguồn trồng hợp pháp)",
+        "Hoạt chất đặc trưng: Tinh dầu terpenoid (camphor, germacrone) và hợp chất phenolic họ Gừng"
+      ],
+      "disclaimer": "Thông tin chỉ mang tính tham khảo khoa học; không tự ý khai thác củ rừng và không dùng thay thế thuốc điều trị y khoa."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Phối trộn giá thể cát pha tơi xốp cho chậu củ",
+        "instruction": "Trộn 35% cát thô/pumice, 45% đất thịt nhẹ và 20% phân hữu cơ hoai mục."
+      },
+      {
+        "step": 2,
+        "title": "Tưới giữ ẩm đều mùa mưa dưới tán nắng dịu",
+        "instruction": "Từ tháng 5 đến tháng 10 tưới 3 lần/tuần và đặt nơi có nắng sáng 3–4 giờ."
+      },
+      {
+        "step": 3,
+        "title": "Ngưng tưới khi lá tàn bước vào kỳ ngủ nghỉ",
+        "instruction": "Giữ chậu khô hoàn toàn từ tháng 12 đến tháng 4 để bảo vệ thân rễ không bị úng thối."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nghệ Newman có trồng được ở TP.HCM không?",
+        "answer": "Rất thích hợp vì là loài đặc hữu đất thấp miền Nam; chỉ cần chậu thoát nước nhanh và nhớ cắt nước hoàn toàn khi lá tàn mùa khô."
+      },
+      {
+        "question": "Cách phân biệt Nghệ Newman với Nghệ Vàng Nhạt (C. xanthella)?",
+        "answer": "C. newmanii có lá bắc đỉnh trắng phớt hồng dịu và hoa trắng tâm vàng, trong khi C. xanthella mang sắc hoa vàng nhạt toàn phần."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu mùa hè nắng ấm, cất củ khô trong nhà tránh rét ẩm mùa đông.",
+      "central": "Phát triển tốt tại Nam Trung Bộ và Nam Tây Nguyên.",
+      "south": "Vùng phân bố bản địa tại Đông Nam Bộ; nở hoa tháng 5–8.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Không khai thác thân rễ hoang dã trong các khu rừng phòng hộ miền Nam."
+    },
+    "related_plant_ids": [
+      "endemic-112",
+      "endemic-110",
+      "endemic-109"
+    ],
+    "reference_sources": [
+      {
+        "title": "Curcuma newmanii Škorničk. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Two new species of Curcuma from southern Vietnam (Gardens’ Bulletin Singapore, 2013)",
+        "author": "J. Leong-Škorničková",
+        "organization": "Singapore Botanic Gardens / NParks",
+        "url": "https://www.nparks.gov.sg/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Đồng Nai",
+        "Bình Phước",
+        "Lâm Đồng"
+      ],
+      "distribution_provinces_en": [
+        "Dong Nai",
+        "Binh Phuoc",
+        "Lam Dong"
+      ],
+      "elevation_range_m": "100–600 m (rừng thưa đất thấp miền Nam Việt Nam)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Loài nghệ đặc hữu miền Nam Việt Nam; dễ bảo tồn chuyển vị trong vườn dược liệu nhiệt đới.",
+      "conservation_note_en": "Southern Vietnam endemic wild turmeric well-suited to tropical botanical garden conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Nghệ Newman",
+      "Nam Bộ",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "89cab1b6033212f4e3d93fefae52c3be7e028ab505d99e0257e336ada0f86b8a"
+  },
+  {
+    "id": "endemic-112",
+    "slug": "nghe-vang-nhat-nam-bo-curcuma-xanthella",
+    "common_name": "Nghệ Vàng Nhạt Nam Bộ",
+    "common_name_en": "Pale-Yellow Endemic Turmeric (Curcuma xanthella)",
+    "scientific_name": "Curcuma xanthella",
+    "aliases": [
+      "Nghệ vàng chanh Nam Bộ",
+      "Nghệ Xanthella",
+      "Pale yellow Vietnamese curcuma"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/nghe-vang-nhat-nam-bo-curcuma-xanthella.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân rễ ngủ nghỉ mùa khô; trổ hoa vàng nhạt thanh tao vào đầu mùa Mưa",
+    "container_suitable": true,
+    "description": "Loài nghệ dại **100% đặc hữu miền Nam Việt Nam**, được Jana Leong-Škorničková công bố cùng đợt với *C. newmanii* năm 2013 trên *Gardens’ Bulletin Singapore*. Nổi bật với những bông hoa màu vàng chanh nhạt dịu mắt vươn lên từ cụm lá bắc xanh non sát đất; thân rễ chứa tinh dầu thơm nhẹ thuộc kho nguồn gen dược liệu họ Gừng đặc hữu vùng Đông Nam Bộ.",
+    "description_en": "A strictly Vietnam-endemic wild turmeric of southern Vietnam published alongside C. newmanii by J. Leong-Skornickova in 2013 in Gardens’ Bulletin Singapore. Distinguished by its delicate pale-yellow blossoms emerging from fresh green basal bracts, its aromatic rhizomes enrich Vietnam’s native ginger germplasm.",
+    "quick_answer": "Nghệ Vàng Nhạt Nam Bộ (Curcuma xanthella) là loài nghệ dược liệu 100% đặc hữu miền Nam Việt Nam (độ cao 100–500 m), công bố năm 2013. Cây ưa bóng bán phần 50%, đất cát mùn pH 5.8–6.8, nở hoa vàng nhạt tháng 5–8 và nghỉ khô tháng 12–4.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh và rừng thứ sinh đất thấp miền Nam Việt Nam (Đồng Nai, Bình Phước, Bà Rịa - Vũng Tàu)",
+      "soil_ph": "Đất cát pha mùn hữu cơ thoát nước nhanh, pH 5.8–6.8",
+      "ecological_features": [
+        "Công bố khoa học năm 2013 bởi J. Leong-Škorničková; tên loài \"xanthella\" mô tả sắc hoa vàng nhạt tinh tế",
+        "Cây nhỏ gọn cao 30–50 cm, lá xanh mềm bóng, rất phù hợp trồng bảo tồn trong chậu cảnh dược liệu",
+        "Thân rễ tích trữ tinh dầu đặc trưng chi Curcuma và ngủ nghỉ sâu suốt mùa khô Nam Bộ",
+        "Góp phần hoàn thiện bức tranh đa dạng sinh học chi Curcuma đặc hữu Việt Nam"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nguồn gen bản địa chi Curcuma phục vụ nghiên cứu hóa thực vật, tinh dầu và bảo tồn đa dạng sinh học dược liệu",
+        "Ứng dụng trong giáo dục thực vật dược và vườn dược liệu bản địa"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ (chỉ phục vụ nghiên cứu từ nguồn trồng bảo tồn)",
+        "Hoạt chất đặc trưng: Tinh dầu thơm sesquiterpene và hợp chất phenolic tự nhiên"
+      ],
+      "disclaimer": "Thông tin chỉ nhằm mục đích tham khảo khoa học; không tự ý khai thác củ rừng và không dùng thay thế thuốc chữa bệnh."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Dùng giá thể cát pha mùn cực thoáng rễ",
+        "instruction": "Trộn 35% cát thô/pumice, 45% đất thịt nhẹ và 20% phân trùn quế hoặc mùn lá."
+      },
+      {
+        "step": 2,
+        "title": "Giữ ẩm đều mùa mưa dưới tán nắng sáng dịu",
+        "instruction": "Tưới 3 lần/tuần từ tháng 5–10, đặt nơi che nắng 40–50% tránh nắng gắt trưa."
+      },
+      {
+        "step": 3,
+        "title": "Cắt nước hoàn toàn từ tháng 12 đến tháng 4",
+        "instruction": "Khi cây rụi lá ngủ nghỉ tự nhiên, giữ chậu khô ráo đến khi mầm mới bật vào mùa mưa."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Nghệ Vàng Nhạt Nam Bộ có dễ sống trong chậu sân vườn không?",
+        "answer": "Rất dễ nếu đảm bảo chậu thoát nước nhanh mùa mưa và giữ khô hoàn toàn mùa khô khi cây ngủ củ."
+      },
+      {
+        "question": "Khi nào là thời điểm tốt nhất để nhân giống tách củ?",
+        "answer": "Vào cuối mùa khô (tháng 4) trước khi củ bắt đầu nảy mầm mới."
+      }
+    ],
+    "seasonality": {
+      "north": "Trồng chậu ấm áp mùa hè, cất củ khô trong nhà mùa đông.",
+      "central": "Thích nghi tốt khu vực Nam Trung Bộ có mùa khô rõ.",
+      "south": "Vùng phân bố bản địa tại Đông Nam Bộ; nở hoa tháng 5–8.",
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Không thu hái thân rễ hoang dã trong rừng bảo tồn miền Nam."
+    },
+    "related_plant_ids": [
+      "endemic-111",
+      "endemic-110",
+      "endemic-109"
+    ],
+    "reference_sources": [
+      {
+        "title": "Curcuma xanthella Škorničk. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Curcuma xanthella — International Plant Names Index (IPNI) & Gardens’ Bulletin Singapore (2013)",
+        "author": "J. Leong-Škorničková",
+        "organization": "Singapore Botanic Gardens / IPNI",
+        "url": "https://www.ipni.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Đồng Nai",
+        "Bình Phước",
+        "Bà Rịa - Vũng Tàu"
+      ],
+      "distribution_provinces_en": [
+        "Dong Nai",
+        "Binh Phuoc",
+        "Ba Ria - Vung Tau"
+      ],
+      "elevation_range_m": "100–500 m (rừng thường xanh và thứ sinh đất thấp Nam Bộ)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Loài nghệ đặc hữu miền Nam Việt Nam; bảo tồn nguồn gen trong các vườn dược liệu nhiệt đới.",
+      "conservation_note_en": "Southern Vietnam endemic wild turmeric conserved easily in shaded tropical medicinal gardens."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Nghệ vàng nhạt",
+      "Nam Bộ",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "e7968007789b3e6d11ac2a461962bc705485d021d877cf45ecd4fcb6574bab53"
+  },
+  {
+    "id": "endemic-113",
+    "slug": "gung-tia-viet-nam-zingiber-atroporphyreus",
+    "common_name": "Gừng Tía Việt Nam",
+    "common_name_en": "Deep-Purple Bract Endemic Ginger (Zingiber atroporphyreus)",
+    "scientific_name": "Zingiber atroporphyreus",
+    "aliases": [
+      "Gừng rừng tía",
+      "Gừng bông tím đậm",
+      "Purple-cone Vietnamese ginger"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/gung-tia-viet-nam-zingiber-atroporphyreus.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo rừng ẩm đa niên; cụm hoa hình nón màu đỏ tía sẫm nở vào mùa Hè – Thu",
+    "container_suitable": true,
+    "description": "Loài gừng dược liệu **100% đặc hữu Việt Nam**, được Jana Leong-Škorničková & Nguyễn Quốc Bình phát hiện và công bố khoa học năm 2015. Gây ấn tượng mạnh với cụm hoa hình nón sắc đỏ tía rượu vang sẫm vươn sát mặt đất; các nghiên cứu hóa thực vật công bố tinh dầu thân rễ Gừng Tía cực kỳ giàu monoterpene (đặc biệt là β-pinene và α-pinene) với hoạt tính kháng khuẩn, kháng nấm và chống oxy hóa nổi bật.",
+    "description_en": "A strictly Vietnam-endemic forest medicinal ginger described by J. Leong-Skornickova & Q.B. Nguyen in 2015. Striking for its deep burgundy-purple cone-shaped basal inflorescences, its rhizome essential oil is exceptionally rich in beta-pinene and alpha-pinene, exhibiting notable antimicrobial, antifungal, and antioxidant activities.",
+    "quick_answer": "Gừng Tía Việt Nam (Zingiber atroporphyreus) là loài gừng dược liệu 100% đặc hữu Việt Nam (độ cao 200–900 m), công bố năm 2015. Cây ưa bóng râm 60–70%, đất mùn rừng ẩm pH 5.2–6.2, nở hoa tháng 7–10; tinh dầu giàu β-pinene và α-pinene kháng khuẩn.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm miền Trung và Bắc Trung Bộ Việt Nam",
+      "soil_ph": "Đất mùn lá rừng giàu hữu cơ, ẩm đều nhưng thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2015 bởi J. Leong-Škorničková & TS. Nguyễn Quốc Bình (VAST)",
+        "Cụm hoa hình nón bọc lá bắc màu đỏ tía sẫm (atroporphyreus) tương phản với hoa màu kem vàng tinh xảo",
+        "Tinh dầu thân rễ giàu monoterpene bay hơi (β-pinene, α-pinene), ghi nhận hoạt tính kháng khuẩn, kháng nấm và chống oxy hóa rõ rệt",
+        "Phát triển thành bụi xanh mướt dưới tán rừng ẩm, dễ nhân giống bảo tồn bằng tách thân rễ"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nghiên cứu dược học ghi nhận tinh dầu thân rễ có hoạt tính kháng khuẩn, kháng nấm và chống oxy hóa mạnh trong thử nghiệm in-vitro",
+        "Tiềm năng ứng dụng làm nguồn tinh dầu thảo mộc bản địa và dược liệu xông hương/ngoài da khi trồng quy mô hợp pháp"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ cất tinh dầu (từ nguồn trồng bảo tồn nghiên cứu)",
+        "Hoạt chất đặc trưng: Tinh dầu giàu β-pinene, α-pinene, camphene và sesquiterpene tự nhiên"
+      ],
+      "disclaimer": "Thông tin hoạt tính tinh dầu căn cứ trên nghiên cứu phòng thí nghiệm; không thay thế thuốc chữa bệnh và nghiêm cấm đào củ hoang dã trong rừng."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tách thân rễ từ cây trồng bảo tồn vào đầu mùa mưa",
+        "instruction": "Trồng đoạn thân rễ khỏe có 2–3 đốt mầm vào chậu sâu hoặc luống râm giàu mùn lá."
+      },
+      {
+        "step": 2,
+        "title": "Duy trì tán che 60–70% và độ ẩm ổn định",
+        "instruction": "Đặt dưới tán cây lớn hoặc lưới che nắng; tránh nắng gắt trưa làm cháy mép lá."
+      },
+      {
+        "step": 3,
+        "title": "Tưới 3–4 lần/tuần mùa nóng và phủ lá khô giữ ẩm",
+        "instruction": "Bón hữu cơ hoai mục 2 tháng/lần và giảm tưới nhẹ vào mùa đông lạnh."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Tinh dầu Gừng Tía Việt Nam có thành phần nổi bật nào?",
+        "answer": "Các phân tích GC-MS ghi nhận hàm lượng rất cao monoterpene bay hơi như β-pinene và α-pinene, tạo nên đặc tính kháng khuẩn và kháng nấm mạnh."
+      },
+      {
+        "question": "Cụm hoa Gừng Tía mọc ở đâu trên cây?",
+        "answer": "Cụm hoa hình nón màu đỏ tía mọc trực tiếp từ thân rễ sát mặt đất ngay cạnh bụi thân lá xanh."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển tốt mùa xuân – thu trong vườn râm ẩm, che gió rét mùa đông.",
+      "central": "Vùng phân bố bản địa tại rừng ẩm miền Trung; nở cụm hoa đẹp tháng 7–10.",
+      "south": "Thích nghi tốt dưới tán vườn nhiệt đới nhiều cây xanh.",
+      "best_months": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Không đào bới thân rễ hoang dã trong rừng đặc dụng và vườn quốc gia."
+    },
+    "related_plant_ids": [
+      "endemic-114",
+      "endemic-115",
+      "endemic-79"
+    ],
+    "reference_sources": [
+      {
+        "title": "Zingiber atroporphyreus Škorničk. & Q.B.Nguyễn — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Chemical composition and antimicrobial activity of essential oil from endemic Zingiber atroporphyreus",
+        "organization": "VAST Vietnam / Phytochemical Research",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Quảng Bình",
+        "Quảng Trị",
+        "Thừa Thiên Huế"
+      ],
+      "distribution_provinces_en": [
+        "Quang Binh",
+        "Quang Tri",
+        "Thua Thien Hue"
+      ],
+      "elevation_range_m": "200–900 m (rừng thường xanh ẩm dãy Trường Sơn)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Loài gừng tinh dầu đặc hữu Việt Nam giàu tiềm năng dược học; ưu tiên bảo tồn nguyên vị và nhân giống ngoại vị.",
+      "conservation_note_en": "Vietnam-endemic aromatic ginger with potent antimicrobial essential oil; conserve in situ and via nursery division."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Gừng tía",
+      "Tinh dầu",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "06444d754c13e01b2f6c50aa9f7d80cd3fd8089e3671d646788bb02f3ebfcbe6"
+  },
+  {
+    "id": "endemic-114",
+    "slug": "gung-nau-cuc-phuong-zingiber-castaneum",
+    "common_name": "Gừng Nâu Cúc Phương",
+    "common_name_en": "Chestnut-Bract Cuc Phuong Ginger (Zingiber castaneum)",
+    "scientific_name": "Zingiber castaneum",
+    "aliases": [
+      "Gừng rừng Cúc Phương",
+      "Gừng hạt dẻ Ninh Bình",
+      "Cuc Phuong wild ginger"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/gung-nau-cuc-phuong-zingiber-castaneum.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo rừng đá vôi đa niên; cụm hoa nón màu nâu hạt dẻ nở vào mùa Hè – Thu",
+    "container_suitable": true,
+    "description": "Loài gừng rừng dược liệu **100% đặc hữu miền Bắc Việt Nam**, được Jana Leong-Škorničková & Nguyễn Quốc Bình công bố khoa học năm 2015 từ mẫu chuẩn thu tại Vườn Quốc gia Cúc Phương (tỉnh Ninh Bình). Nổi bật với cụm hoa hình nón mang lá bắc màu nâu hạt dẻ ấm áp (*castaneum*) và thân rễ giàu tinh dầu thơm nồng đặc trưng, là nguồn gen quý của hệ thực vật dược trên núi đá vôi Bắc Bộ.",
+    "description_en": "A strictly Vietnam-endemic forest ginger discovered in Cuc Phuong National Park (Ninh Binh Province) and described by J. Leong-Skornickova & Q.B. Nguyen in 2015. Named castaneum for its warm chestnut-brown cone bracts, its pungent aromatic rhizomes are a prized genetic resource of northern limestone rainforests.",
+    "quick_answer": "Gừng Nâu Cúc Phương (Zingiber castaneum) là loài gừng rừng dược liệu 100% đặc hữu miền Bắc Việt Nam (VQG Cúc Phương, độ cao 150–600 m), công bố năm 2015. Cây ưa bóng râm 60–70%, đất mùn đá vôi thoáng pH 6.0–7.0, nở hoa tháng 7–10.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh trên núi đá vôi VQG Cúc Phương (Ninh Bình) và vùng lân cận Hòa Bình, Thanh Hóa",
+      "soil_ph": "Đất mùn lá rừng đá vôi tơi xốp giàu khoáng, thoát nước tốt, pH 6.0–7.0",
+      "ecological_features": [
+        "Công bố khoa học năm 2015 bởi J. Leong-Škorničková & TS. Nguyễn Quốc Bình từ VQG Cúc Phương",
+        "Cụm hoa hình nón sát mặt đất có lá bắc xếp lợp màu nâu hạt dẻ (castaneum) rất dễ phân biệt",
+        "Thân rễ giàu tinh dầu thơm ấm, góp phần nghiên cứu hoạt tính kháng khuẩn – tiêu hóa nhóm Zingiber bản địa",
+        "Thích nghi tuyệt vời với tầng đáy rừng đá vôi ẩm mát, chịu râm tốt"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nguồn gen dược liệu bản địa họ Gừng nghiên cứu tinh dầu thơm kháng khuẩn, làm ấm và hỗ trợ tiêu hóa",
+        "Giá trị bảo tồn đa dạng sinh học hệ thực vật thuốc Nam VQG Cúc Phương"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ thơm (chỉ nghiên cứu bảo tồn từ nguồn trồng hợp pháp)",
+        "Hoạt chất đặc trưng: Tinh dầu monoterpene/sesquiterpene, gingerol-like phenolics và flavonoid"
+      ],
+      "disclaimer": "Thông tin mang tính tham khảo khoa học – thực vật học; nghiêm cấm đào củ hoang dã trong VQG Cúc Phương và không dùng thay thế thuốc chữa bệnh."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Trồng tách thân rễ từ nguồn vườn bảo tồn",
+        "instruction": "Dùng đoạn thân rễ khỏe có mắt ngủ trồng vào chậu đất mùn thoáng pha chút đá pumice."
+      },
+      {
+        "step": 2,
+        "title": "Bố trí dưới tán râm 60–70% tránh nắng gắt",
+        "instruction": "Tái tạo độ ẩm rừng Cúc Phương bằng lớp mùn lá mục phủ mặt chậu."
+      },
+      {
+        "step": 3,
+        "title": "Tưới 3 lần/tuần mùa hè và giảm nước mùa đông",
+        "instruction": "Giữ đất hơi ẩm nhẹ trong mùa đông lạnh miền Bắc để củ nghỉ khỏe không bị úng."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Gừng Nâu Cúc Phương khác gì Gừng Tía (Z. atroporphyreus)?",
+        "answer": "Z. castaneum phân bố tại rừng đá vôi miền Bắc (Cúc Phương) với lá bắc màu nâu hạt dẻ ấm, còn Z. atroporphyreus có lá bắc màu đỏ tía rượu vang sẫm ở miền Trung."
+      },
+      {
+        "question": "Có thể trồng Gừng Nâu Cúc Phương ở vườn râm đô thị không?",
+        "answer": "Được nếu dùng cây giống nhân bản hợp pháp, đất mùn tơi thoáng và tránh nắng trưa chiếu thẳng."
+      }
+    ],
+    "seasonality": {
+      "north": "Vùng phân bố bản địa tại VQG Cúc Phương (Ninh Bình); nở hoa đẹp tháng 7–10.",
+      "central": "Phát triển tốt ở khu vực vườn râm ẩm mát.",
+      "south": "Thích nghi ổn định dưới tán cây lớn có độ ẩm cao.",
+      "best_months": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Nghiêm cấm đào bới thân rễ hoang dã trong VQG Cúc Phương."
+    },
+    "related_plant_ids": [
+      "endemic-113",
+      "endemic-115",
+      "endemic-84"
+    ],
+    "reference_sources": [
+      {
+        "title": "Zingiber castaneum Škorničk. & Q.B.Nguyễn — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Nine new Zingiber species from Vietnam (Gardens’ Bulletin Singapore / Plazi, 2015)",
+        "author": "J. Leong-Škorničková & Q. B. Nguyễn",
+        "organization": "Singapore Botanic Gardens / VAST",
+        "url": "https://www.nparks.gov.sg/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Ninh Bình",
+        "Hòa Bình",
+        "Thanh Hóa"
+      ],
+      "distribution_provinces_en": [
+        "Ninh Binh",
+        "Hoa Binh",
+        "Thanh Hoa"
+      ],
+      "elevation_range_m": "150–600 m (rừng thường xanh núi đá vôi Cúc Phương)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Gừng dược liệu đặc hữu rừng đá vôi Cúc Phương; bảo vệ nguyên vị trong vườn quốc gia.",
+      "conservation_note_en": "Limestone-forest medicinal ginger endemic to Cuc Phuong; strictly protect in situ."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Gừng nâu",
+      "Cúc Phương",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "61cf1567d06669e0f4562826bc40b51846cf50983c45a7f6b573ec36afdd4717"
+  },
+  {
+    "id": "endemic-115",
+    "slug": "gung-skornickova-mien-trung-zingiber-skornickovae",
+    "common_name": "Gừng Škorničková (Gừng Miền Trung)",
+    "common_name_en": "Skornickova’s Endemic Ginger (Zingiber skornickovae)",
+    "scientific_name": "Zingiber skornickovae",
+    "aliases": [
+      "Gừng rừng Quảng Ngãi",
+      "Gừng miền Trung",
+      "Central Vietnam zingiber"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/gung-skornickova-mien-trung-zingiber-skornickovae.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo ven suối rừng đa niên; cụm hoa thoi đỏ tía nở hoa kem đốm vàng vào mùa Mưa",
+    "container_suitable": true,
+    "description": "Loài gừng rừng **100% đặc hữu miền Trung Việt Nam** (phát hiện tại tỉnh Quảng Ngãi), được TS. Lý Ngọc Sâm công bố khoa học năm 2016 nhằm vinh danh TS. Jana Leong-Škorničková — người có đóng góp to lớn cho nghiên cứu họ Gừng Việt Nam. Thân rễ thơm nồng đặc trưng được nghiên cứu thành phần tinh dầu và bảo tồn trong nhóm nguồn gen dược liệu họ Gừng bản địa Trường Sơn Trung.",
+    "description_en": "A strictly Vietnam-endemic forest ginger discovered in Quang Ngai Province (central Vietnam) and described by Dr. Ly Ngoc Sam in 2016 in honor of ginger specialist Dr. Jana Leong-Skornickova. Its pungent aromatic rhizomes enrich the native medicinal Zingiberaceae germplasm of central Vietnam.",
+    "quick_answer": "Gừng Škorničková (Zingiber skornickovae) là loài gừng dược liệu 100% đặc hữu miền Trung (Quảng Ngãi, độ cao 200–700 m), công bố năm 2016. Cây ưa bóng râm 60–70%, đất mùn ven suối pH 5.2–6.2, nở cụm hoa thoi đỏ tía vào tháng 7–10.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm ven suối tỉnh Quảng Ngãi và vùng lân cận miền Trung",
+      "soil_ph": "Đất phù sa ven khe suối giàu mùn lá mục, thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2016 bởi TS. Lý Ngọc Sâm (Viện Sinh học Nhiệt đới) để vinh danh TS. Jana Leong-Škorničková",
+        "Cụm hoa hình thoi sát đất bọc lá bắc đỏ thẫm ôm lấy bông hoa màu kem điểm đốm vàng tinh tế",
+        "Thân rễ giàu tinh dầu thơm cay đặc trưng chi Zingiber, tiềm năng nghiên cứu dược liệu kháng khuẩn – chống oxy hóa",
+        "Ưa độ ẩm ven suối rừng mát, sinh trưởng bền bỉ khi trồng bảo tồn dưới tán râm"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nguồn gen dược liệu bản địa chi Zingiber phục vụ nghiên cứu tinh dầu kháng khuẩn, chống viêm và bảo tồn nguồn gen",
+        "Góp phần làm phong phú bộ sưu tập thực vật dược họ Gừng đặc hữu miền Trung"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ (từ nguồn trồng bảo tồn nghiên cứu)",
+        "Hoạt chất đặc trưng: Tinh dầu terpenoid (α-pinene, β-pinene, cineole) và hợp chất phenolic tự nhiên"
+      ],
+      "disclaimer": "Thông tin chỉ mang tính tham khảo khoa học; không tự ý khai thác củ hoang dã và không thay thế phác đồ điều trị y khoa."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tách thân rễ từ bộ sưu tập vườn bảo tồn hợp pháp",
+        "instruction": "Trồng đoạn thân rễ khỏe có 2–3 mầm vào bầu đất mùn ẩm tơi xốp."
+      },
+      {
+        "step": 2,
+        "title": "Trồng dưới tán che 65% tránh gió Lào khô nóng",
+        "instruction": "Đặt nơi mát gió giàu ẩm độ, phối trộn đất thịt nhẹ với mùn lá mục và đá perlite."
+      },
+      {
+        "step": 3,
+        "title": "Tưới đều mùa mưa – nóng và bón hữu cơ vi sinh nhẹ",
+        "instruction": "Tưới 3 lần/tuần mùa nóng, phủ lá khô giữ ẩm quanh gốc."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Ai là người phát hiện và đặt tên Gừng Škorničková?",
+        "answer": "TS. Lý Ngọc Sâm (Viện Sinh học Nhiệt đới TP.HCM) phát hiện tại Quảng Ngãi và công bố năm 2016."
+      },
+      {
+        "question": "Gừng Škorničková có dễ trồng trong vườn râm không?",
+        "answer": "Khá dễ nếu đất giàu mùn lá, thoát nước tốt và được che nắng gắt buổi trưa."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển tốt mùa xuân – thu trong vườn râm ẩm, che rét mùa đông.",
+      "central": "Vùng phân bố bản địa tại Quảng Ngãi; nở hoa đẹp tháng 7–10.",
+      "south": "Thích nghi tốt dưới tán vườn nhiệt đới có độ ẩm ổn định.",
+      "best_months": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "warning": "Không đào bới thân rễ hoang dã trong rừng phòng hộ Quảng Ngãi."
+    },
+    "related_plant_ids": [
+      "endemic-113",
+      "endemic-114",
+      "endemic-78"
+    ],
+    "reference_sources": [
+      {
+        "title": "Zingiber skornickovae N.S.Lý — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Zingiber skornickovae (Zingiberaceae), a new species from Central Vietnam (Phytotaxa, 2016)",
+        "author": "N. S. Lý",
+        "organization": "Phytotaxa / Institute of Tropical Biology (VAST)",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Quảng Ngãi"
+      ],
+      "distribution_provinces_en": [
+        "Quang Ngai"
+      ],
+      "elevation_range_m": "200–700 m (rừng thường xanh ven suối tỉnh Quảng Ngãi)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Gừng dược liệu đặc hữu hẹp tỉnh Quảng Ngãi; bảo tồn nguyên vị sinh cảnh ven suối rừng.",
+      "conservation_note_en": "Narrowly endemic medicinal ginger of Quang Ngai; protect streamside forest habitats in situ."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Gừng miền Trung",
+      "Quảng Ngãi",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "ef5d475d49213be6ecc46e6b1a42683ab7af25950188168c9507f5a9c9042d02"
+  },
+  {
+    "id": "endemic-116",
+    "slug": "rieng-viet-nam-alpinia-vietnamica",
+    "common_name": "Riềng Việt Nam",
+    "common_name_en": "Vietnamese Endemic Galangal (Alpinia vietnamica)",
+    "scientific_name": "Alpinia vietnamica",
+    "aliases": [
+      "Riềng rừng Việt Nam",
+      "Thảo đậu khấu Việt Nam",
+      "Vietnam alpinia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/rieng-viet-nam-alpinia-vietnamica.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo lớn họ Gừng đa niên (cao 1,5–2,5 m); nở chùm hoa trắng môi sọc đỏ vàng vào mùa Xuân – Hè",
+    "container_suitable": false,
+    "description": "Loài Riềng dược liệu mang quốc hiệu Việt Nam, **100% đặc hữu hệ thực vật Việt Nam** (Trần Hữu Đăng, Lưu Hồng Trường & Jana Leong-Škorničková công bố khoa học năm 2019). Cây mọc thành bụi lớn dưới tán rừng thường xanh ẩm miền Trung và Bắc Trung Bộ, nổi bật với chùm hoa đầu cành sứ trắng điểm môi sọc đỏ vàng rực rỡ cùng thân rễ và lá giàu tinh dầu thơm cay thuộc nhóm dược liệu Riềng bản địa.",
+    "description_en": "Bearing Vietnam’s national epithet, this strictly endemic wild galangal was described by H.D. Tran, H.T. Luu & J. Leong-Skornickova in 2019. Forming tall lush clumps in humid mountain forests, it bears porcelain-white floral panicles with crimson-and-gold striped lips alongside aromatic essential-oil-rich rhizomes and leaves.",
+    "quick_answer": "Riềng Việt Nam (Alpinia vietnamica) là loài dược liệu họ Gừng 100% đặc hữu Việt Nam (độ cao 300–1.100 m), công bố năm 2019. Cây ưa tán rừng che 50–65%, đất mùn ẩm pH 5.2–6.2, nở chùm hoa trắng sọc đỏ vàng vào tháng 4–7.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh ẩm miền Trung và Bắc Trung Bộ Việt Nam",
+      "soil_ph": "Đất mùn rừng giàu hữu cơ, giữ ẩm đều và thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Công bố khoa học năm 2019 bởi Trần Hữu Đăng, Lưu Hồng Trường & J. Leong-Škorničková",
+        "Chùm hoa đầu cành tuyệt đẹp với nụ trắng sứ bung cánh trắng và môi hoa kẻ sọc đỏ thẫm – vàng tươi",
+        "Thân rễ, thân giả và lá giàu tinh dầu thơm cay đặc trưng chi Alpinia (1,8-cineole, β-pinene, caryophyllene)",
+        "Phù hợp làm cây dược liệu tầng dưới trong mô hình vườn rừng sinh thái và nông lâm kết hợp"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Nhóm Riềng rừng (Alpinia) trong Nam dược truyền thống dùng làm ấm tỳ vị, hành khí, hỗ trợ tiêu hóa và xông giải cảm",
+        "Nguồn gen bản địa mang quốc hiệu Việt Nam có giá trị nghiên cứu tinh dầu kháng khuẩn và bảo tồn dược liệu"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ và lá thơm (từ nguồn trồng bảo tồn hợp pháp)",
+        "Hoạt chất đặc trưng: Tinh dầu giàu 1,8-cineole, α/β-pinene, β-caryophyllene và flavonoid"
+      ],
+      "disclaimer": "Thông tin mang tính tham khảo thực vật – dược liệu học; không thay thế điều trị y khoa và không khai thác cây hoang dã trong rừng bảo tồn."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Trồng tách nhánh thân rễ vào vườn rừng râm mát",
+        "instruction": "Chọn bụi giống hợp pháp có 2–3 thân giả, trồng cách nhau 1,2–1,5 m trên đất giàu hữu cơ."
+      },
+      {
+        "step": 2,
+        "title": "Duy trì tán che 50–65% và độ ẩm đất ổn định",
+        "instruction": "Tưới 3 lần/tuần mùa khô và phủ lá khô quanh gốc để giữ ẩm mát."
+      },
+      {
+        "step": 3,
+        "title": "Tỉa thân già sau mùa hoa kết quả",
+        "instruction": "Cắt sát gốc các thân giả đã ra hoa tàn để tập trung dinh dưỡng nuôi măng non vụ sau."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Riềng Việt Nam có trồng được trong chậu nhỏ ban công không?",
+        "answer": "Cây cao 1,5–2,5 m nên không hợp chậu nhỏ; phù hợp nhất với vườn đất rộng, công viên sinh thái hoặc vườn rừng nông lâm kết hợp."
+      },
+      {
+        "question": "Riềng Việt Nam khác gì Riềng nếp (Alpinia galanga)?",
+        "answer": "A. vietnamica là loài hoang dã 100% đặc hữu Việt Nam mới công bố năm 2019, có cấu trúc hoa sọc đỏ vàng nổi bật và giá trị bảo tồn nguồn gen cao."
+      }
+    ],
+    "seasonality": {
+      "north": "Phát triển khỏe trong vườn râm ẩm trung du – miền núi, nở hoa tháng 4–7.",
+      "central": "Vùng phân bố bản địa tại miền Trung; nở hoa rực rỡ tháng 4–7.",
+      "south": "Thích nghi tốt trong vườn nhiệt đới có tán cây lớn che bóng.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Không đào bới thân rễ hoang dã trong các khu bảo tồn và vườn quốc gia."
+    },
+    "related_plant_ids": [
+      "endemic-117",
+      "endemic-107",
+      "endemic-103"
+    ],
+    "reference_sources": [
+      {
+        "title": "Alpinia vietnamica H.Ð.Trần, Luu & Škorničk. — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Alpinia vietnamica (Zingiberaceae), a new species from Vietnam (2019)",
+        "author": "H. Đ. Trần, H. T. Lưu & J. Leong-Škorničková",
+        "organization": "Bảo tàng Thiên nhiên Việt Nam (VNMN / VAST)",
+        "url": "https://vast.gov.vn/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Thừa Thiên Huế",
+        "Quảng Nam",
+        "Nghệ An"
+      ],
+      "distribution_provinces_en": [
+        "Thua Thien Hue",
+        "Quang Nam",
+        "Nghe An"
+      ],
+      "elevation_range_m": "300–1.100 m (rừng thường xanh ẩm miền Trung – Bắc Trung Bộ)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Loài Riềng mang quốc hiệu 100% đặc hữu Việt Nam; tiềm năng bảo tồn kết hợp trồng dưới tán vườn rừng.",
+      "conservation_note_en": "Vietnam-named endemic wild galangal suited to conservation agroforestry under forest canopies."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Riềng Việt Nam",
+      "Alpinia",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "43792b7844b0c4f6b90e0746edf477f9cfe5adffe47b1d8f69ae0454299bf115"
+  },
+  {
+    "id": "endemic-117",
+    "slug": "rieng-phu-tho-alpinia-phuthoensis",
+    "common_name": "Riềng Phú Thọ",
+    "common_name_en": "Phu Tho Endemic Galangal (Alpinia phuthoensis)",
+    "scientific_name": "Alpinia phuthoensis",
+    "aliases": [
+      "Riềng rừng Phú Thọ",
+      "Riềng trung du Bắc Bộ",
+      "Phu Tho alpinia"
+    ],
+    "category": "endemic",
+    "nft_class": "botanical",
+    "image_url": "/images/endemic/rieng-phu-tho-alpinia-phuthoensis.webp",
+    "image_credit": "Ảnh minh họa AI · Yêu Trồng Cây",
+    "image_license": "AI-generated editorial illustration",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "Thân thảo đa niên vùng trung du (cao 1,2–2 m); nở hoa trắng môi cam đỏ vào mùa Xuân – Hè",
+    "container_suitable": true,
+    "description": "Loài Riềng dược liệu cổ điển **100% đặc hữu miền Bắc Việt Nam** (mẫu chuẩn thu tại tỉnh Phú Thọ, được F. Gagnepain đặt tên và GS. Phạm Hoàng Hộ công bố hợp lệ trong *Cây cỏ Việt Nam*). Cây mọc thành khóm dọc bờ suối và chân đồi ẩm vùng trung du Bắc Bộ, thân rễ và quả chín thơm cay nồng được dân gian sử dụng tương tự nhóm Riềng thuốc Nam giúp làm ấm bụng và hỗ trợ tiêu hóa.",
+    "description_en": "A classic strictly Vietnam-endemic medicinal galangal native to Phu Tho Province in northern Vietnam (named by F. Gagnepain and validly published by Prof. Pham Hoang Ho). Growing along humid foothill stream banks, its aromatic rhizomes and orange-red fruits belong to northern Vietnam’s traditional warming digestive pharmacopeia.",
+    "quick_answer": "Riềng Phú Thọ (Alpinia phuthoensis) là loài cây thuốc Nam họ Gừng 100% đặc hữu miền Bắc Việt Nam (Phú Thọ, độ cao 100–700 m). Cây ưa nắng tán xạ 40–60%, đất đồi giàu mùn pH 5.2–6.2, nở hoa trắng môi cam đỏ vào tháng 4–6 và chín quả đỏ tháng 8–10.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Đặc hữu Việt Nam — rừng thường xanh và ven suối vùng trung du tỉnh Phú Thọ (khu vực Xuân Sơn) và lân cận Bắc Bộ",
+      "soil_ph": "Đất đồi feralit giàu mùn lá mục, thoát nước tốt, pH 5.2–6.2",
+      "ecological_features": [
+        "Ghi nhận sớm từ mẫu chuẩn đất Tổ Phú Thọ (F. Gagnepain ex H.H.Pham), xác nhận đặc hữu Việt Nam trên POWO Kew",
+        "Cụm hoa đầu cành màu trắng kem điểm môi hoa cam đỏ nổi bật, kết chùm quả cầu đỏ cam giàu tinh dầu thơm",
+        "Thân rễ thơm cay ấm, sức sống mạnh mẽ ở vùng đồi trung du có mùa đông lạnh miền Bắc",
+        "Dễ nhân giống bảo tồn bằng tách thân rễ hoặc gieo hạt quả chín từ vườn dược liệu"
+      ]
+    },
+    "medical_info": {
+      "uses": [
+        "Kinh nghiệm dân gian vùng trung du Bắc Bộ dùng thân rễ và hạt quả chín hỗ trợ làm ấm bụng, giảm đầy hơi, đau bụng lạnh",
+        "Nguồn gen dược liệu quý gắn với địa danh Phú Thọ phục vụ bảo tồn cây thuốc Nam bản địa"
+      ],
+      "preparation": [
+        "Bộ phận nghiên cứu / dùng: Thân rễ và quả chín (thu hái bền vững từ cây trồng vườn dược liệu)",
+        "Hoạt chất đặc trưng: Tinh dầu thơm (1,8-cineole, methyl cinnamate, pinene) và diarylheptanoid nhóm Alpinia"
+      ],
+      "disclaimer": "Thông tin mang tính tham khảo y học cổ truyền – thực vật học, không thay thế điều trị y khoa. Người có cơ địa nhiệt nặng hoặc viêm loét dạ dày cấp cần thận trọng với dược liệu tính ấm cay."
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Tách thân rễ trồng đầu mùa xuân miền Bắc",
+        "instruction": "Chọn đoạn thân rễ khỏe có 2–3 mắt mầm từ vườn bảo tồn, trồng vào chậu lớn hoặc luống đất đồi tơi xốp."
+      },
+      {
+        "step": 2,
+        "title": "Bố trí nơi nắng sáng dịu che 50% nắng trưa",
+        "instruction": "Thích hợp trồng dưới tán cây ăn quả vườn đồi hoặc góc vườn râm thoáng."
+      },
+      {
+        "step": 3,
+        "title": "Tưới giữ ẩm đều mùa nóng và bón hữu cơ định kỳ",
+        "instruction": "Tưới 2–3 lần/tuần mùa khô, bón phân hữu cơ hoai đầu mùa xuân để cây ra hoa kết quả sai."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Riềng Phú Thọ có trồng làm cây thuốc Nam trong vườn nhà ở miền Bắc được không?",
+        "answer": "Rất phù hợp vì là loài đặc hữu trung du Bắc Bộ, chịu lạnh mùa đông tốt và dễ chăm sóc bằng tách thân rễ từ nguồn giống hợp pháp."
+      },
+      {
+        "question": "Quả Riềng Phú Thọ chín vào tháng mấy?",
+        "answer": "Cây thường ra hoa vào tháng 4–6 và kết chùm quả cầu đỏ cam thơm cay vào tháng 8–10."
+      }
+    ],
+    "seasonality": {
+      "north": "Vùng phân bố bản địa tại Phú Thọ; nở hoa tháng 4–6, chín quả tháng 8–10.",
+      "central": "Sinh trưởng tốt ở vùng đồi núi mát có tán che 50%.",
+      "south": "Phát triển xanh tốt trong vườn râm thoáng ẩm quanh năm.",
+      "best_months": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ],
+      "warning": "Không đào bới thân rễ hoang dã trong VQG Xuân Sơn và rừng phòng hộ Phú Thọ."
+    },
+    "related_plant_ids": [
+      "endemic-116",
+      "endemic-66",
+      "endemic-107"
+    ],
+    "reference_sources": [
+      {
+        "title": "Alpinia phuthoensis Gagnep. ex H.H.Pham — Plants of the World Online (POWO)",
+        "organization": "Royal Botanic Gardens, Kew",
+        "url": "https://powo.science.kew.org/"
+      },
+      {
+        "title": "Cây cỏ Việt Nam (An Illustrated Flora of Vietnam) — Alpinia phuthoensis",
+        "author": "Phạm Hoàng Hộ",
+        "organization": "NXB Trẻ / IPNI",
+        "url": "https://www.ipni.org/"
+      }
+    ],
+    "endemic_spec": {
+      "iucn_status": "NE",
+      "vietnam_decree_84": "Not_Listed",
+      "cites_appendix": "None",
+      "distribution_provinces": [
+        "Phú Thọ",
+        "Vĩnh Phúc"
+      ],
+      "distribution_provinces_en": [
+        "Phu Tho",
+        "Vinh Phuc"
+      ],
+      "elevation_range_m": "100–700 m (rừng thường xanh và ven suối vùng trung du Phú Thọ)",
+      "legal_cultivation_allowed": true,
+      "conservation_note": "Loài Riềng thuốc Nam đặc hữu đất Tổ Phú Thọ; khuyến khích bảo tồn trong vườn dược liệu bản địa Bắc Bộ.",
+      "conservation_note_en": "Classic Phu Tho endemic medicinal galangal well-suited to northern Vietnamese herbal garden conservation."
+    },
+    "tags": [
+      "Đặc hữu VN",
+      "Thuốc Nam",
+      "Riềng Phú Thọ",
+      "Alpinia",
+      "Zingiberaceae"
+    ],
+    "image_sha256": "eddb03b42d52dd7547ef7a78c7f721df69e57c420e0fc1e4866211ef606ab2ce"
   }
 ];
 

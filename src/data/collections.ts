@@ -259,7 +259,7 @@ export const PLANT_COLLECTIONS: PlantCollection[] = [
     badge: 'Đặc Hữu 100% VN',
     badge_en: '100% VN Endemic',
     themeColor: 'rose',
-    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20', 'endemic-21', 'endemic-22', 'endemic-23', 'endemic-24', 'endemic-25', 'endemic-26', 'endemic-27', 'endemic-28', 'endemic-29', 'endemic-30', 'endemic-31', 'endemic-32', 'endemic-33', 'endemic-34', 'endemic-35', 'endemic-36', 'endemic-37', 'endemic-38', 'endemic-39', 'endemic-40', 'endemic-41', 'endemic-42', 'endemic-43', 'endemic-44', 'endemic-45', 'endemic-46', 'endemic-47', 'endemic-48', 'endemic-49', 'endemic-50', 'endemic-51', 'endemic-52', 'endemic-53', 'endemic-54', 'endemic-55', 'endemic-56', 'endemic-57', 'endemic-58', 'endemic-59', 'endemic-60', 'endemic-61', 'endemic-62', 'endemic-63', 'endemic-64', 'endemic-65', 'endemic-66', 'endemic-67', 'endemic-68', 'endemic-69', 'endemic-70', 'endemic-71', 'endemic-72', 'endemic-73', 'endemic-74', 'endemic-75', 'endemic-76', 'endemic-77', 'endemic-78', 'endemic-79', 'endemic-80', 'endemic-81', 'endemic-82', 'endemic-83', 'endemic-84', 'endemic-85', 'endemic-86', 'endemic-87', 'endemic-88', 'endemic-89', 'endemic-90', 'endemic-91', 'endemic-92', 'endemic-93', 'endemic-94', 'endemic-95', 'endemic-96', 'endemic-97', 'endemic-98', 'endemic-99', 'endemic-100', 'endemic-101', 'endemic-102', 'endemic-103', 'endemic-104', 'endemic-105', 'endemic-106', 'endemic-107'],
+    plantIds: ['endemic-01', 'endemic-02', 'endemic-03', 'endemic-04', 'endemic-06', 'endemic-07', 'endemic-08', 'endemic-11', 'endemic-12', 'endemic-13', 'endemic-16', 'endemic-17', 'endemic-18', 'endemic-20', 'endemic-21', 'endemic-22', 'endemic-23', 'endemic-24', 'endemic-25', 'endemic-26', 'endemic-27', 'endemic-28', 'endemic-29', 'endemic-30', 'endemic-31', 'endemic-32', 'endemic-33', 'endemic-34', 'endemic-35', 'endemic-36', 'endemic-37', 'endemic-38', 'endemic-39', 'endemic-40', 'endemic-41', 'endemic-42', 'endemic-43', 'endemic-44', 'endemic-45', 'endemic-46', 'endemic-47', 'endemic-48', 'endemic-49', 'endemic-50', 'endemic-51', 'endemic-52', 'endemic-53', 'endemic-54', 'endemic-55', 'endemic-56', 'endemic-57', 'endemic-58', 'endemic-59', 'endemic-60', 'endemic-61', 'endemic-62', 'endemic-63', 'endemic-64', 'endemic-65', 'endemic-66', 'endemic-67', 'endemic-68', 'endemic-69', 'endemic-70', 'endemic-71', 'endemic-72', 'endemic-73', 'endemic-74', 'endemic-75', 'endemic-76', 'endemic-77', 'endemic-78', 'endemic-79', 'endemic-80', 'endemic-81', 'endemic-82', 'endemic-83', 'endemic-84', 'endemic-85', 'endemic-86', 'endemic-87', 'endemic-88', 'endemic-89', 'endemic-90', 'endemic-91', 'endemic-92', 'endemic-93', 'endemic-94', 'endemic-95', 'endemic-96', 'endemic-97', 'endemic-98', 'endemic-99', 'endemic-100', 'endemic-101', 'endemic-102', 'endemic-103', 'endemic-104', 'endemic-105', 'endemic-106', 'endemic-107', 'endemic-108', 'endemic-109', 'endemic-110', 'endemic-111', 'endemic-112', 'endemic-113', 'endemic-114', 'endemic-115', 'endemic-116', 'endemic-117'],
     benefits: [
       'Chuẩn phân bố đặc hữu nghiêm ngặt 100% tại Việt Nam theo Royal Botanic Gardens, Kew (POWO)',
       'Ẩn tọa độ GPS chi tiết chống săn trộm & minh bạch tình trạng IUCN / CITES / NĐ 84',
@@ -880,6 +880,16 @@ const PLANT_SUBCATEGORY_MAP: Record<string, string> = {
   'endemic-105': 'thuoc-nam-duoc-lieu-dac-huu',
   'endemic-106': 'thuoc-nam-duoc-lieu-dac-huu',
   'endemic-107': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-108': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-109': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-110': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-111': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-112': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-113': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-114': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-115': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-116': 'thuoc-nam-duoc-lieu-dac-huu',
+  'endemic-117': 'thuoc-nam-duoc-lieu-dac-huu',
 
   // Preservation (Bảo Quản Rau - Củ - Quả)
   'pres-01': 'bao-quan-rau-la-thao-moc',

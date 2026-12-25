@@ -1,5 +1,5 @@
 {
-  "plants": 473,
+  "plants": 483,
   "plantsByCategory": {
     "herb": 92,
     "fruit": 70,
@@ -9,7 +9,7 @@
     "culinary": 21,
     "forest": 30,
     "multipurpose": 28,
-    "endemic": 107,
+    "endemic": 117,
     "preservation": 20
   },
   "articles": 270
