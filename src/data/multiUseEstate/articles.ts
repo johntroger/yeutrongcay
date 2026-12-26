@@ -2,6 +2,2162 @@ import { EstateArticle } from './types.ts';
 
 export const ESTATE_ARTICLES: EstateArticle[] = [
   {
+    "id": "bds-117",
+    "slug": "mua-dat-vuon-ven-song-ven-suoi",
+    "pillarId": "phap-ly-quy-hoach",
+    "comparisonTable": {
+      "headersVi": [
+        "Nhóm",
+        "Câu thứ nhất",
+        "Câu thứ hai",
+        "Câu thứ ba"
+      ],
+      "rowsVi": [
+        [
+          "Hồ sơ",
+          "Ai có quyền ký?",
+          "Đất dùng làm gì?",
+          "Còn bao lâu?"
+        ],
+        [
+          "Ranh",
+          "Mốc nằm đâu?",
+          "Ai đo lại?",
+          "Bãi bồi thuộc thửa nào?"
+        ],
+        [
+          "Hành lang",
+          "Có trong danh mục?",
+          "Mốc tính từ đâu?",
+          "Có đê hoặc kênh không?"
+        ],
+        [
+          "Ngập và sạt",
+          "Nước từng tới đâu?",
+          "Đường tắc mấy ngày?",
+          "Bờ lùi ở đâu?"
+        ],
+        [
+          "Dự định",
+          "Được làm lối đi?",
+          "Kè cần thủ tục gì?",
+          "Khi nào hoàn cọc?"
+        ]
+      ],
+      "headersEn": [
+        "Topic",
+        "First question",
+        "Second question",
+        "Third question"
+      ],
+      "rowsEn": [
+        [
+          "Records",
+          "Who can sign?",
+          "What use is recorded?",
+          "What term remains?"
+        ],
+        [
+          "Boundary",
+          "Where are markers?",
+          "Who will survey?",
+          "Whose plot includes the bar?"
+        ],
+        [
+          "Corridor",
+          "Is it listed?",
+          "Where is the baseline?",
+          "Any dike or canal?"
+        ],
+        [
+          "Hazards",
+          "How high did water rise?",
+          "Days cut off?",
+          "Where has the bank receded?"
+        ],
+        [
+          "Plans",
+          "Is access allowed?",
+          "What approvals for bank works?",
+          "When is the deposit refundable?"
+        ]
+      ]
+    },
+    "titleVi": "Mua đất vườn ven sông, ven suối cần kiểm tra gì trước khi đặt cọc?",
+    "subtitleVi": "Chồng bản đồ thửa đất lên bản đồ hành lang và dấu ngập để biết còn bao nhiêu đất dùng được.",
+    "excerptVi": "Một dải đất nhìn ra sông có thể chiếm phần lớn giá chào bán nhưng lại khó dùng đúng việc người mua dự tính.",
+    "executiveSummaryVi": "Một dải đất nhìn ra sông có thể chiếm phần lớn giá chào bán nhưng lại khó dùng đúng việc người mua dự tính. Hãy thử vẽ lại vườn khi bỏ dải đó ra khỏi phương án đầu tư.",
+    "deepAnalysisVi": "Đi từ đường công cộng vào vườn cùng người bán. Ghim trên bản sao trích lục vị trí cổng, hàng cây cuối cùng và mép bờ hôm đó. Ba dấu này giúp đặt câu hỏi cho đơn vị đo đạc. Chúng không xác lập ranh pháp lý. Đặc biệt, bãi bồi mùa khô hoặc phần đất bên kia hàng rào cần được đối chiếu với hồ sơ địa chính và quyền chuyển nhượng [1].\n\nĐiều 24 Nghị định 53/2024/NĐ-CP phân biệt phạm vi hành lang theo chức năng và đặc điểm đoạn sông, suối [2]. Xin cơ quan địa phương cung cấp danh mục, bản đồ và mốc áp dụng đúng đoạn bờ. Kiểm tra riêng hành lang đê, công trình thủy lợi và đường thủy nếu có. Đừng lấy khoảng cách từ mặt nước hôm đi xem để định vị nhà.\n\nHỏi hai hộ lân cận về cùng một trận lũ, ngày nước lên, thời gian rút và đoạn đường bị cô lập. So ảnh có ngày với vệt bùn trên tường kho. Nếu thấy khe nứt song song bờ hay đất mới sụt, dừng tiếp cận và nhờ chuyên gia địa kỹ thuật đánh giá từ vị trí an toàn.\n\nVí dụ thửa 3000 m² có 600 m² cần xác minh hành lang và 500 m² thường ngập, trong đó 200 m² trùng nhau. Tạm dành ra 900 m², còn 2100 m² để tính phương án trồng. Đây là phép lọc rủi ro, chưa xác nhận diện tích được xây. Nếu thiếu lối ra mùa lũ, ngay cả phần cao cũng có thể khó thu hoạch.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Xin hồ sơ",
+        "description": "Lấy số thửa, tờ bản đồ và thông tin quy hoạch hiện hành."
+      },
+      {
+        "step": 2,
+        "title": "Đi lại sau mưa",
+        "description": "Ghi nhận đường vào từ điểm an toàn và hỏi về lịch sử sửa bờ."
+      },
+      {
+        "step": 3,
+        "title": "Chốt điều kiện",
+        "description": "Nhờ người tư vấn rà soát thời hạn xác minh, hoàn tiền và cách xử lý chênh lệch diện tích."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có sổ là làm được nhà ven sông?",
+        "answer": "Cần kiểm tra riêng mục đích sử dụng, quy hoạch và điều kiện xây dựng."
+      },
+      {
+        "question": "Bờ đã kè có thể bỏ qua khảo sát?",
+        "answer": "Hãy xin hồ sơ kè và đánh giá cả hai đầu đoạn gia cố."
+      }
+    ],
+    "legalNoteVi": "Đối chiếu văn bản đang áp dụng và quyết định địa phương cho chính thửa đất trước khi giao tiền.",
+    "coverImageAltVi": "Người xem đất đối chiếu bản đồ bên bờ sông bị xói",
+    "titleEn": "Buying a riverside garden plot in Vietnam: 15 questions before a deposit",
+    "subtitleEn": "Overlay parcel limits, protection corridors and flood marks to estimate usable ground.",
+    "excerptEn": "The strip with the best river view may account for much of the asking price yet be unsuitable for your plans.",
+    "executiveSummaryEn": "The strip with the best river view may account for much of the asking price yet be unsuitable for your plans. Redraw the garden without relying on that strip.",
+    "deepAnalysisEn": "Walk in from the public road with the seller. Mark the gate, last row of trees and current bank on a copy of the cadastral extract. These are questions for a surveyor, not legal boundaries. Check dry-season sandbars and land beyond fences against cadastral records and transfer rights [1].\n\nArticle 24 of Decree 53/2024/ND-CP distinguishes corridor widths by function and river reach [2]. Request the applicable local list, map and markers. Check any separate dike, irrigation and navigation restrictions. The waterline on inspection day cannot set a building line.\n\nAsk two neighbors about the same flood, when it rose, how long it lasted and which road was cut off. Compare dated photos with mud marks on sheds. Stay away from fresh collapses or cracks parallel to the bank and seek a geotechnical assessment.\n\nSuppose a 3000 m² plot has 600 m² pending corridor checks and 500 m² prone to floods, overlapping by 200 m². Set aside 900 m² and plan planting on 2100 m². This screen grants no building rights. Even high ground may be hard to harvest without a flood-season exit.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Collect records",
+        "description": "Obtain parcel and map sheet numbers and current plans."
+      },
+      {
+        "step": 2,
+        "title": "Return after rain",
+        "description": "Check access from a safe point and ask about past repairs."
+      },
+      {
+        "step": 3,
+        "title": "Define terms",
+        "description": "Have an adviser review deadlines, refunds and area discrepancies."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Does a certificate allow a riverside house?",
+        "answer": "Check permitted use, plans and building conditions separately."
+      },
+      {
+        "question": "Can I skip surveying a reinforced bank?",
+        "answer": "Request records and have both ends of the reinforcement assessed."
+      }
+    ],
+    "legalNoteEn": "Verify current rules and parcel-specific local decisions before paying.",
+    "coverImageAltEn": "Visitors checking a map by an eroded riverbank",
+    "keyMetrics": [
+      {
+        "value": "15",
+        "labelVi": "Câu hỏi",
+        "labelEn": "Questions",
+        "noteVi": "Trước đặt cọc",
+        "noteEn": "Before a deposit"
+      },
+      {
+        "value": "2100 m²",
+        "labelVi": "Diện tích còn lại",
+        "labelEn": "Remaining area",
+        "noteVi": "Ví dụ loại trừ phần rủi ro",
+        "noteEn": "Illustrative risk screen"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/mua-dat-vuon-ven-song-ven-suoi/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "River corridors"
+    ],
+    "references": [
+      {
+        "title": "Land Law, consolidated text 44/VBHN-VPQH",
+        "source": "National Assembly Office of Vietnam",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/1/469129-1774926486_v1_1775005859_signed.pdf",
+        "publishedDate": "2026-03-16"
+      },
+      {
+        "title": "Decree 53/2024/ND-CP, Article 24",
+        "source": "Government of Vietnam",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-53-2024-nd-cp-41920-50223?format=pdf",
+        "publishedDate": "2024-05-16"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Khảo sát hiện trạng đất vườn: 6 nhóm dữ liệu trước khi lập mô hình đa dụng",
+        "labelEn": "Garden Property Site Survey: Six Data Groups Before Planning Mixed Uses",
+        "path": "/bds-da-dung/khao-sat-hien-trang-dat-vuon-truoc-khi-lap-mo-hinh"
+      },
+      {
+        "labelVi": "Sử dụng đất kết hợp và chuyển mục đích sử dụng đất: phân biệt trước khi đầu tư",
+        "labelEn": "Combined Land Use and Land-Use Conversion: Distinguish Them Before Investing",
+        "path": "/bds-da-dung/phan-biet-su-dung-dat-ket-hop-va-chuyen-muc-dich"
+      },
+      {
+        "labelVi": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc",
+        "labelEn": "Check Access Routes and Access Rights Before Placing a Garden-Land Deposit",
+        "path": "/bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc"
+      }
+    ]
+  },
+  {
+    "id": "bds-118",
+    "slug": "dat-rung-san-xuat-mo-hinh-kinh-te",
+    "pillarId": "phap-ly-quy-hoach",
+    "comparisonTable": {
+      "headersVi": [
+        "Mô hình",
+        "Chứng cứ đầu ra",
+        "Khoản dễ quên"
+      ],
+      "rowsVi": [
+        [
+          "Gỗ rừng trồng",
+          "Giá tại bãi hay tại cây",
+          "Đường kéo gỗ"
+        ],
+        [
+          "Dược liệu",
+          "Mẫu khô đạt yêu cầu",
+          "Hao hụt sơ chế"
+        ],
+        [
+          "Ong",
+          "Lịch hoa và nơi thu mua",
+          "Di chuyển đàn"
+        ],
+        [
+          "Đi bộ có hướng dẫn",
+          "Đơn nhóm đủ điều kiện",
+          "Ngày đóng tuyến"
+        ]
+      ],
+      "headersEn": [
+        "Model",
+        "Market evidence",
+        "Often missed"
+      ],
+      "rowsEn": [
+        [
+          "Plantation timber",
+          "Landing or standing price",
+          "Extraction road"
+        ],
+        [
+          "Herbs",
+          "Accepted dry sample",
+          "Processing loss"
+        ],
+        [
+          "Bees",
+          "Flower calendar and buyer",
+          "Hive transport"
+        ],
+        [
+          "Guided walk",
+          "Eligible group order",
+          "Closure days"
+        ]
+      ]
+    },
+    "titleVi": "Đất rừng sản xuất có thể khai thác những mô hình kinh tế nào?",
+    "subtitleVi": "Tách quyền với đất, quyền với rừng và nguồn vốn trồng trước khi tính tiền gỗ, dược liệu hay dịch vụ.",
+    "excerptVi": "Hai lô cùng ghi đất rừng sản xuất có thể cho dòng tiền rất khác nhau.",
+    "executiveSummaryVi": "Hai lô cùng ghi đất rừng sản xuất có thể cho dòng tiền rất khác nhau. Điểm bắt đầu là hồ sơ chủ rừng, hiện trạng từng khoảnh và nguồn gốc cây đứng.",
+    "deepAnalysisVi": "Kiểm tra quyết định giao hoặc thuê, bản đồ hiện trạng và hợp đồng khoán nếu có. Phân biệt rừng sản xuất với rừng phòng hộ và đặc dụng. Người nhận khoán bảo vệ rừng cần đọc kỹ phần hưởng lợi, vì tiền công bảo vệ và quyền bán cây đứng là hai khoản khác nhau [1].\n\nTrong rừng sản xuất, đọc riêng Điều 58 về rừng tự nhiên và Điều 59 về rừng trồng [1]. Với rừng trồng, lần theo chứng từ ai đầu tư giống, chăm sóc và đường vận xuất. Đừng đưa doanh thu khai thác vào năm trả nợ khi chưa rõ quyền quyết định, thủ tục và hồ sơ nguồn gốc lâm sản.\n\nĐiều 60 cho phép trồng xen dưới tán với điều kiện không làm suy giảm chất lượng rừng. Trên phần đất chưa có rừng, việc sản xuất kết hợp phải tránh thoái hóa, ô nhiễm và chuyển mục đích đất rừng [1]. Thử dược liệu trên dải nhỏ, giữ ô đối chứng, ghi công làm cỏ và tỷ lệ sống qua mùa khô. Với ong, đối chiếu mùa hoa với lịch phun của vườn lân cận.\n\nMột tuyến đi bộ có thể dùng chung lịch tuần tra nhưng phát sinh người dẫn đoàn, vệ sinh và cứu hộ. Đối chiếu quyền chủ rừng và thủ tục du lịch cụ thể trước khi nhận đặt chỗ. Nếu đối tác chỉ có lãi khi dựng thêm nhà nghỉ, hãy yêu cầu tính lại với doanh thu lưu trú bằng 0.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Khoanh lô",
+        "description": "Ghi mã khoảnh, loại rừng, chủ rừng và bên hưởng lợi trên cùng một phiếu."
+      },
+      {
+        "step": 2,
+        "title": "Thử một vụ",
+        "description": "So tiền bán thực nhận với giống, công, vận chuyển và chi phí bảo vệ."
+      },
+      {
+        "step": 3,
+        "title": "Đặt điều kiện dừng",
+        "description": "Tạm ngừng mở rộng nếu đất trống tăng hoặc cây tái sinh bị tổn thương."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Đất trống có thể san làm bãi xe?",
+        "answer": "Không suy ra quyền san nền từ việc chưa có cây. Kiểm tra mục đích và thủ tục trước."
+      },
+      {
+        "question": "Có nên tính tiền gỗ mỗi năm?",
+        "answer": "Chỉ ghi thu ở năm dự kiến bán hợp lệ, tách riêng giá trị cây chưa bán."
+      }
+    ],
+    "legalNoteVi": "Xác minh với cơ quan lâm nghiệp và đất đai địa phương trước khi tác động vào rừng hoặc ký hợp tác.",
+    "coverImageAltVi": "Hai người kiểm tra thân cây giữa các hàng rừng trồng",
+    "titleEn": "Which businesses fit production forest land in Vietnam?",
+    "subtitleEn": "Separate land rights, forest rights and planting funds before budgeting timber, herbs or services.",
+    "excerptEn": "Two production forest plots can have very different cash flows.",
+    "executiveSummaryEn": "Two production forest plots can have very different cash flows. Start with the forest holder, compartment condition and origin of the trees.",
+    "deepAnalysisEn": "Check allocation or lease decisions, forest maps and any management contract. Distinguish production, protection and special-use forests. A protection contractor should read benefit clauses carefully. Payment for guarding trees is distinct from rights to sell standing timber [1].\n\nFor production forests, read Article 58 on natural forest separately from Article 59 on plantations [1]. Trace who funded seedlings, maintenance and extraction roads. Leave harvest receipts out of debt schedules until authority, procedures and timber origin documents are clear.\n\nArticle 60 allows underplanting provided forest quality is maintained. Combined production on unstocked ground must avoid degradation, pollution and a change in forest land use [1]. Test herbs on a strip, retain a control and log weeding hours and dry-season survival. Match flowering with neighboring spray schedules before introducing bees.\n\nA walking route may share patrol schedules but needs guides, sanitation and emergency cover. Verify holder rights and tourism procedures before booking. If a partner needs cabins to turn a profit, ask for a version with zero accommodation revenue.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Map compartments",
+        "description": "Record compartment, forest type, holder and beneficiary together."
+      },
+      {
+        "step": 2,
+        "title": "Pilot a season",
+        "description": "Compare receipts with planting stock, labor, haulage and protection."
+      },
+      {
+        "step": 3,
+        "title": "Set stop conditions",
+        "description": "Suspend expansion if bare ground spreads or regeneration is damaged."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Can a clearing become parking?",
+        "answer": "Bare ground grants no grading rights. Check use and approvals first."
+      },
+      {
+        "question": "Should timber count as annual income?",
+        "answer": "Book receipts in the expected lawful sale year and track unsold trees separately."
+      }
+    ],
+    "legalNoteEn": "Consult local forestry and land authorities before physical work or partnership commitments.",
+    "coverImageAltEn": "Two people inspecting trunks in a forest plantation",
+    "keyMetrics": [
+      {
+        "value": "4",
+        "labelVi": "Mô hình",
+        "labelEn": "Models",
+        "noteVi": "Đối chiếu đầu ra",
+        "noteEn": "Buyer checks"
+      },
+      {
+        "value": "58–60",
+        "labelVi": "Điều luật",
+        "labelEn": "Articles",
+        "noteVi": "Luật Lâm nghiệp",
+        "noteEn": "Forestry Law"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/dat-rung-san-xuat-mo-hinh-kinh-te/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Production forests"
+    ],
+    "references": [
+      {
+        "title": "Forestry Law, consolidated text 68/VBHN-VPQH, Articles 58–60",
+        "source": "National Assembly Office of Vietnam",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/68-vbhn-vpqh.pdf",
+        "publishedDate": "2026-03-24"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Kết hợp nuôi ong trong vườn cây ăn trái cần chuẩn bị gì trước mùa hoa?",
+        "labelEn": "Keeping bees in an orchard – how to prepare before bloom",
+        "path": "/bds-da-dung/vuon-cay-an-trai-ket-hop-nuoi-ong"
+      },
+      {
+        "labelVi": "Trồng dược liệu dưới tán cây ăn trái – chọn gừng hay nghệ và bán cho ai?",
+        "labelEn": "Ginger or turmeric under fruit trees – choosing a crop and finding buyers",
+        "path": "/bds-da-dung/trong-duoc-lieu-gung-nghe-duoi-tan-cay"
+      },
+      {
+        "labelVi": "Trồng cây lấy gỗ xen cây ăn quả và cây ngắn ngày – Kế hoạch 20 năm",
+        "labelEn": "Combining timber, fruit and annual crops over 20 years",
+        "path": "/bds-da-dung/trong-cay-lay-go-xen-cay-an-qua"
+      }
+    ]
+  },
+  {
+    "id": "bds-119",
+    "slug": "thiet-ke-vuon-thich-ung-xam-nhap-man",
+    "pillarId": "kien-truc-sinh-thai",
+    "comparisonTable": {
+      "headersVi": [
+        "Hạng mục",
+        "5000 m²",
+        "1 ha"
+      ],
+      "rowsVi": [
+        [
+          "Rút nước trong 20 ngày",
+          "150 m³",
+          "300 m³"
+        ],
+        [
+          "Đo và xét nghiệm",
+          "3",
+          "4"
+        ],
+        [
+          "Sửa ao và cống",
+          "25",
+          "42"
+        ],
+        [
+          "Ống và van",
+          "12",
+          "22"
+        ],
+        [
+          "Tổng giả định",
+          "40",
+          "68"
+        ]
+      ],
+      "headersEn": [
+        "Item",
+        "5000 m²",
+        "1 ha"
+      ],
+      "rowsEn": [
+        [
+          "Withdrawal over 20 days",
+          "150 m³",
+          "300 m³"
+        ],
+        [
+          "Testing",
+          "3",
+          "4"
+        ],
+        [
+          "Pond and gate repairs",
+          "25",
+          "42"
+        ],
+        [
+          "Pipes and valves",
+          "12",
+          "22"
+        ],
+        [
+          "Assumed total",
+          "40",
+          "68"
+        ]
+      ]
+    },
+    "titleVi": "Thiết kế vườn thích ứng với xâm nhập mặn ở miền Tây",
+    "subtitleVi": "Từ mẫu nước ngoài cống đến số ngày có thể nuôi cây bằng nước dự trữ.",
+    "excerptVi": "Một ao còn đầy vẫn có thể thiếu nước tưới phù hợp.",
+    "executiveSummaryVi": "Một ao còn đầy vẫn có thể thiếu nước tưới phù hợp. Tách đường lấy nước khỏi đường tiêu, rồi tính lượng nước ngọt dùng được theo từng khu cây.",
+    "deepAnalysisVi": "Đánh số ba điểm lấy mẫu ngoài cống, trong ao và cuối tuyến tưới. Ghi ngày giờ, con nước, đơn vị và lần hiệu chuẩn máy. Sổ tay khuyến nông về hạn mặn hướng dẫn theo dõi độ mặn theo vị trí và thời gian [1]. Một số đo EC phản ánh độ dẫn điện, không thể đọc nguyên con số đó thành phần nghìn muối.\n\nLấy riêng mẫu đất vùng rễ ở đầu và cuối liếp, ghi độ sâu và hỏi phòng thử nghiệm về phương pháp chiết. Nhờ cán bộ địa phương xác định ngưỡng lấy nước theo giống, gốc ghép và giai đoạn sinh trưởng. Đặt cây mới trồng gần nhánh nước sạch có van riêng. Thử giống thay thế trên một liếp trước khi đổi cả vườn.\n\nGiả sử chỉ tưới 60% diện tích, mỗi m² nhận 2 lít mỗi ngày trong 20 ngày. Chia nhu cầu tại rễ cho hiệu suất giả định 80% thì vườn 5000 m² cần rút 150 m³. Cộng riêng phần bốc hơi, thấm và dung tích dưới họng hút khi thiết kế ao. Đo lưu lượng thực tế để thay giả định này.\n\nKhoản dự toán dưới đây tính bằng triệu đồng, giả định tận dụng ao sẵn có. Nếu nước cuối tuyến khác hẳn nước ao, khóa nhánh nghi ngờ và kiểm tra van rò hoặc nối chéo. Chỉ lập phương án rửa mặn khi có nước phù hợp và nơi tiêu thoát được phép.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Vẽ đường nước",
+        "description": "Đánh dấu chỗ có thể chảy ngược khi triều lên."
+      },
+      {
+        "step": 2,
+        "title": "Chạy thử một ngày",
+        "description": "Đo lượng rút và kiểm tra độ đều ở cuối tuyến."
+      },
+      {
+        "step": 3,
+        "title": "Lập lịch ưu tiên",
+        "description": "Tính lại số ngày còn tưới được sau mỗi lần kiểm kê ao."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có dùng chung một ngưỡng cho cả vườn?",
+        "answer": "Tách nhóm theo cây và tuổi, xác nhận ngưỡng cho từng nhóm."
+      },
+      {
+        "question": "Mưa đầu mùa đã mở cống được chưa?",
+        "answer": "Đo lại nguồn và ao trước khi quyết định lấy nước."
+      }
+    ],
+    "legalNoteVi": "Dự toán chưa gồm đào ao mới, đất, điện và công vận hành. Kiểm tra điều kiện công trình tại địa phương.",
+    "coverImageAltVi": "Nhà vườn đo mẫu nước bên mương và cây bưởi",
+    "titleEn": "Designing a Mekong Delta orchard for saltwater intrusion",
+    "subtitleEn": "From canal sampling to days of irrigation from storage.",
+    "excerptEn": "A full pond may still lack suitable irrigation water.",
+    "executiveSummaryEn": "A full pond may still lack suitable irrigation water. Separate intake from drainage and budget usable fresh water by crop zone.",
+    "deepAnalysisEn": "Number sampling points outside the gate, in the pond and at the last emitter. Log time, tide, units and calibration. The extension handbook recommends tracking salinity across sites and times [1]. EC measures conductivity. Its numerical value cannot simply be read as parts per thousand of salt.\n\nSample root-zone soil separately at both ends of a raised bed. Record depth and ask the lab about extraction methods. Seek local intake limits for the cultivar, rootstock and growth stage. Put young trees on a separate freshwater valve. Trial replacement cultivars on one bed first.\n\nAssume 60% of the site receives 2 liters per m² daily for 20 days. Divide root demand by an assumed 80% efficiency. A 5000 m² orchard needs 150 m³ of withdrawals. Size storage separately for evaporation, seepage and water below the intake. Replace assumptions with measured flow.\n\nThe illustrative budget in million VND assumes an existing pond. If outlet readings differ sharply from pond readings, isolate the branch and inspect for valve leakage or cross-connections. Plan leaching only with suitable water and a permitted drainage outlet.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Trace water",
+        "description": "Mark points vulnerable to backflow at high tide."
+      },
+      {
+        "step": 2,
+        "title": "Run a daily trial",
+        "description": "Measure withdrawals and check delivery at the far end."
+      },
+      {
+        "step": 3,
+        "title": "Prioritize zones",
+        "description": "Recalculate days of supply after each pond check."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "One limit for every tree?",
+        "answer": "Group by crop and age and confirm each limit."
+      },
+      {
+        "question": "Open after the first rain?",
+        "answer": "Retest source and pond before taking water."
+      }
+    ],
+    "legalNoteEn": "The estimate excludes new excavation, land, power and operating labor. Check local works requirements.",
+    "coverImageAltEn": "Grower testing water by a canal and pomelo tree",
+    "keyMetrics": [
+      {
+        "value": "20",
+        "labelVi": "Ngày dự trữ",
+        "labelEn": "Reserve days",
+        "noteVi": "Giả định mùa khô",
+        "noteEn": "Dry season example"
+      },
+      {
+        "value": "150 m³",
+        "labelVi": "Lượng rút",
+        "labelEn": "Withdrawal",
+        "noteVi": "Vườn 5000 m²",
+        "noteEn": "5000 m² orchard"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/thiet-ke-vuon-thich-ung-xam-nhap-man/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Salinity"
+    ],
+    "references": [
+      {
+        "title": "Technical handbook on agriculture under drought and saline intrusion",
+        "source": "Vietnam National Agricultural Extension Center",
+        "url": "https://khuyennongvn.gov.vn/data/documents/0/2026/10/06/hangweb/st-hanhan-muakho-2026-2027-full.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập ngân sách nước cho đất vườn: nguồn cấp, nhu cầu theo mùa và dự phòng",
+        "labelEn": "Budgeting Water for a Garden Property: Supply, Seasonal Demand and Contingencies",
+        "path": "/bds-da-dung/lap-ngan-sach-nuoc-cho-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Thu nước mưa và tưới tự chảy cho đất vườn – tính lượng nước và kiểm tra áp lực",
+        "labelEn": "Harvesting rainwater for gravity irrigation – checking yield and pressure",
+        "path": "/bds-da-dung/thu-nuoc-mua-tuoi-tu-chay-dat-vuon"
+      },
+      {
+        "labelVi": "Thiết kế tưới tự động cho nhà vườn – Nhỏ giọt, phun mưa hay thêm cảm biến?",
+        "labelEn": "Planning garden irrigation – drip, sprinklers or sensor control?",
+        "path": "/bds-da-dung/he-thong-tuoi-tu-dong-cho-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-120",
+    "slug": "quy-hoach-2-ha-dat-doi-dong-tien-15-nam",
+    "pillarId": "mo-hinh-dong-tien",
+    "comparisonTable": {
+      "headersVi": [
+        "Năm",
+        "Vốn 300",
+        "Vốn 700",
+        "Vốn 1500"
+      ],
+      "rowsVi": [
+        [
+          "0",
+          "-300",
+          "-700",
+          "-1500"
+        ],
+        [
+          "1",
+          "-40",
+          "-95",
+          "-200"
+        ],
+        [
+          "2",
+          "-40",
+          "-95",
+          "-200"
+        ],
+        [
+          "3",
+          "30",
+          "35",
+          "10"
+        ],
+        [
+          "4",
+          "30",
+          "35",
+          "10"
+        ],
+        [
+          "5",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "6",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "7",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "8",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "9",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "10",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "11",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "12",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "13",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "14",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "15",
+          "80",
+          "185",
+          "340"
+        ]
+      ],
+      "headersEn": [
+        "Year",
+        "Setup 300",
+        "Setup 700",
+        "Setup 1500"
+      ],
+      "rowsEn": [
+        [
+          "0",
+          "-300",
+          "-700",
+          "-1500"
+        ],
+        [
+          "1",
+          "-40",
+          "-95",
+          "-200"
+        ],
+        [
+          "2",
+          "-40",
+          "-95",
+          "-200"
+        ],
+        [
+          "3",
+          "30",
+          "35",
+          "10"
+        ],
+        [
+          "4",
+          "30",
+          "35",
+          "10"
+        ],
+        [
+          "5",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "6",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "7",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "8",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "9",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "10",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "11",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "12",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "13",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "14",
+          "80",
+          "185",
+          "340"
+        ],
+        [
+          "15",
+          "80",
+          "185",
+          "340"
+        ]
+      ]
+    },
+    "titleVi": "Có 2 ha đất đồi nên làm gì? Quy hoạch trang trại và dòng tiền 15 năm",
+    "subtitleVi": "Ba phương án đầu tư cùng dùng một sơ đồ đất nhưng có nhu cầu tiền mặt khác nhau.",
+    "excerptVi": "Với phương án khởi đầu 700 triệu đồng, số tiền cần đến cuối năm thứ hai lên tới 890 triệu.",
+    "executiveSummaryVi": "Với phương án khởi đầu 700 triệu đồng, số tiền cần đến cuối năm thứ hai lên tới 890 triệu. Khoản thiếu xuất hiện khi cây lâu năm chưa tạo đủ doanh thu để trả công chăm vườn.",
+    "deepAnalysisVi": "Trên 20000 m² giả định, dành 6000 m² cho cây ăn quả, 4000 m² cây bản địa và lấy gỗ, 2000 m² dược liệu, 2000 m² cây ngắn ngày và 1000 m² ươm giống. Giữ 1500 m² cho hồ, 1500 m² dự phòng đón khách và 2000 m² đường cùng khu phụ trợ. Đo độ dốc và đường nước trước khi chốt vị trí hồ. Chưa tính thu từ khách hoặc gỗ.\n\nBảng ghi dòng tiền ròng từng năm theo triệu đồng. Vốn năm 0 gồm giống, tưới, đường và thiết bị. Theo thứ tự ba cột vốn, chi mỗi năm 100, 195 và 350 cho nhân công kể cả công nhà theo giá thuê, vật tư, điện, bán hàng và bảo trì. Mức vốn cao giả định diện tích được tưới và lượng hàng đạt chuẩn lớn hơn, cần chứng minh bằng đơn mua.\n\nDoanh thu mỗi năm từ rau và cây giống ở năm 1–2 lần lượt là 60, 100, 150. Thêm dược liệu ở năm 3–4 đưa tổng thu lên 130, 230, 360. Từ năm 5 đến 15, có thêm trái cây, tổng thu đạt 180, 380, 690 mỗi năm. Lấy thu trừ chi rồi cộng dồn từ năm 0 theo cách tính hoàn vốn giản đơn [1].\n\nMức thiếu vốn lớn nhất cuối năm là 380, 890 và 1900. Dòng tiền lũy kế chuyển sang không âm vào năm 8, 9 và 10, kết thúc ở 560, 1215 và 1860. Nếu mọi giá bán giảm 20% suốt kỳ, giữ nguyên sản lượng và chi phí, số dư chỉ còn 88, 247 và 138. Phương án giữa lúc này giữ lại nhiều tiền nhất.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Đi theo đường đồng mức",
+        "description": "Đánh dấu vùng xói và nơi xe thu hoạch quay đầu."
+      },
+      {
+        "step": 2,
+        "title": "Lập sổ tháng",
+        "description": "Tách ngày trả công khỏi ngày người mua thực trả để tìm đỉnh thiếu tiền trong năm."
+      },
+      {
+        "step": 3,
+        "title": "Chia đợt đầu tư",
+        "description": "Chỉ mở rộng tưới khi kiểm tra đủ nước mùa khô và có đầu ra."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "300 triệu có đủ cho phương án nhỏ?",
+        "answer": "Còn thiếu ít nhất 80 triệu theo số dư cuối năm trong ví dụ."
+      },
+      {
+        "question": "Đất mua mới tính ở đâu?",
+        "answer": "Thêm tiền mua và phí vào năm 0, giá bán ròng nếu có vào năm thoái vốn."
+      }
+    ],
+    "legalNoteVi": "Mô phỏng giá cố định trước thuế, chưa vay, chưa tính đất, giá trị thanh lý hay chiết khấu. Kiểm tra quyền sử dụng từng khu.",
+    "coverImageAltVi": "Vườn đồi có hồ, đường cong và các dải cây trồng",
+    "titleEn": "What can you do with 2 hectares of hillside? A 15-year farm plan",
+    "subtitleEn": "Three investment levels share a layout but require different cash reserves.",
+    "excerptEn": "In the 700 million VND setup, funding needs reach 890 million by the end of year two.",
+    "executiveSummaryEn": "In the 700 million VND setup, funding needs reach 890 million by the end of year two. The gap appears before perennial crops earn enough to cover labor.",
+    "deepAnalysisEn": "Allocate 20000 m² to fruit (6000 m²), native and timber trees (4000 m²), herbs (2000 m²), annuals (2000 m²) and seedlings (1000 m²). Reserve 1500 m² for a pond, 1500 m² for possible visits and 2000 m² for access and support. Survey slopes and runoff before siting the pond. No visitor or timber receipts are assumed.\n\nThe table reports annual net flows in million VND. Year 0 covers planting stock, irrigation, roads and equipment. Annual outlays of 100, 195 and 350 respectively include labor at hired rates even for family work, inputs, power, selling and maintenance. Higher investment assumes more irrigated area and marketable output. Check these assumptions against orders.\n\nAnnual seedling and vegetable sales in years 1–2 are 60, 100 and 150. Herbs lift total annual receipts to 130, 230 and 360 in years 3–4. Fruit takes annual totals to 180, 380 and 690 in years 5–15. Subtract expenses and accumulate from year 0 for simple payback [1].\n\nPeak year-end deficits are 380, 890 and 1900. Cumulative flows turn nonnegative in years 8, 9 and 10 and finish at 560, 1215 and 1860. A 20% cut in all selling prices throughout, with unchanged output and costs, leaves 88, 247 and 138. The middle option then retains the most cash.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Walk the contours",
+        "description": "Flag erosion and harvest vehicle turning areas."
+      },
+      {
+        "step": 2,
+        "title": "Budget monthly",
+        "description": "Separate payroll from buyer settlement dates to find intrayear shortfalls."
+      },
+      {
+        "step": 3,
+        "title": "Stage spending",
+        "description": "Expand irrigation after checking dry-season supply and buyers."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is 300 million enough?",
+        "answer": "Year-end balances imply at least 80 million more."
+      },
+      {
+        "question": "Where does land purchase enter?",
+        "answer": "Add purchase and fees at year 0 and any net resale in the exit year."
+      }
+    ],
+    "legalNoteEn": "Fixed-price pretax illustration without debt, land, salvage or discounting. Verify permitted uses for each zone.",
+    "coverImageAltEn": "Hillside orchard with a pond, curved lanes and planted strips",
+    "keyMetrics": [
+      {
+        "value": "2 ha",
+        "labelVi": "Đất đồi",
+        "labelEn": "Hillside",
+        "noteVi": "Tám khu chức năng",
+        "noteEn": "Eight zones"
+      },
+      {
+        "value": "15",
+        "labelVi": "Năm",
+        "labelEn": "Years",
+        "noteVi": "Dòng tiền giả định",
+        "noteEn": "Projected flows"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/quy-hoach-2-ha-dat-doi-dong-tien-15-nam/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Farm cash flow"
+    ],
+    "references": [
+      {
+        "title": "Capital Budgeting Basics (June 2023)",
+        "source": "Iowa State University Extension",
+        "url": "https://www.extension.iastate.edu/AGDm/wholefarm/html/c5-240.html"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Lập bảng dòng tiền 12 tháng cho đất vườn: tính cả mùa thấp điểm và công chủ vườn",
+        "labelEn": "A Twelve-Month Garden Cashflow: Include Slow Months and the Owner’s Labour",
+        "path": "/bds-da-dung/lap-bang-dong-tien-12-thang-dat-vuon-da-dung"
+      },
+      {
+        "labelVi": "Đất vườn đồi dốc – bố trí theo đường đồng mức để hạn chế xói mòn",
+        "labelEn": "Planning contour rows to reduce erosion on sloping garden land",
+        "path": "/bds-da-dung/dat-vuon-doi-doc-duong-dong-muc-chong-xoi-mon"
+      },
+      {
+        "labelVi": "Có 5.000 m² đất vườn, chia thế nào để tạo nhiều nguồn thu?",
+        "labelEn": "How to divide a 5,000 m² garden for several income streams",
+        "path": "/bds-da-dung/chia-dat-vuon-5000m2-nhieu-nguon-thu"
+      }
+    ]
+  },
+  {
+    "id": "bds-121",
+    "slug": "mac-ca-xen-ca-phe-cay-an-qua",
+    "pillarId": "kinh-te-vuon-rung",
+    "comparisonTable": {
+      "headersVi": [
+        "Kỳ",
+        "Thuần ròng",
+        "Xen ròng",
+        "Chênh lũy kế"
+      ],
+      "rowsVi": [
+        [
+          "Đầu kỳ",
+          "0",
+          "-90",
+          "-90"
+        ],
+        [
+          "Năm 1–4 mỗi năm",
+          "60",
+          "45",
+          "-150"
+        ],
+        [
+          "Năm 5–8 mỗi năm",
+          "60",
+          "70",
+          "-110"
+        ],
+        [
+          "Năm 9–15 mỗi năm",
+          "60",
+          "95",
+          "135"
+        ],
+        [
+          "Tổng 15 năm",
+          "900",
+          "1035",
+          "135"
+        ]
+      ],
+      "headersEn": [
+        "Period",
+        "Coffee net",
+        "Mixed net",
+        "Cumulative gap"
+      ],
+      "rowsEn": [
+        [
+          "Initial",
+          "0",
+          "-90",
+          "-90"
+        ],
+        [
+          "Years 1–4 annual",
+          "60",
+          "45",
+          "-150"
+        ],
+        [
+          "Years 5–8 annual",
+          "60",
+          "70",
+          "-110"
+        ],
+        [
+          "Years 9–15 annual",
+          "60",
+          "95",
+          "135"
+        ],
+        [
+          "15-year total",
+          "900",
+          "1035",
+          "135"
+        ]
+      ]
+    },
+    "titleVi": "Trồng mắc ca xen cà phê và cây ăn quả ở Tây Nguyên có đáng làm?",
+    "subtitleVi": "So phần thu tăng thêm với cà phê bị mất, công chăm cây và nước tưới trong 15 năm.",
+    "excerptVi": "Hãy tính tiền trên cùng một hecta trước khi tính tiền trên từng cây mắc ca.",
+    "executiveSummaryVi": "Hãy tính tiền trên cùng một hecta trước khi tính tiền trên từng cây mắc ca. Mỗi khoảng trống dành cho tán mới có thể làm thay đổi sản lượng cà phê bên dưới.",
+    "deepAnalysisVi": "Khuyến nông từng lưu ý sự khác biệt về điều kiện trồng và giống mắc ca [1]. Dùng cảnh báo này để đặt câu hỏi cho vườn gần nhất có cùng cao độ, hướng gió và nguồn nước. Xin xem hồ sơ giống ghép, lịch ra hoa và lượng hạt được người mua chấp nhận qua nhiều vụ. Giá trong tài liệu cũ không dùng cho dự toán hôm nay.\n\nCăng dây mô phỏng đường kính tán trưởng thành theo số đo tại vườn đối chứng. Đo khoảng trống giữa hai mép tán sau khi trừ lối hái. Thử một hàng ở rìa, giữ hàng cà phê tương đương làm đối chứng và đặt cây ăn quả ở dải riêng. Ghi nước tưới và kg cà phê trên mỗi hàng để thấy phần phải đánh đổi.\n\nVí dụ triệu đồng trên 1 ha, cà phê thuần thu 160 trừ 100 mỗi năm. Vườn xen chi thêm 90 ban đầu cho giống, trồng và tưới. Trong ba giai đoạn ở bảng, thu cà phê mỗi năm là 145, 135, 125, thu trái là 10, 25, 30 và thu hạt là 0, 40, 80. Chi tương ứng 110, 130, 140 gồm công, nước, vật tư, thu hái và sơ chế.\n\nSo phần chênh lệch lũy kế theo phương pháp hoàn vốn [2]. Sau năm 8 vườn xen còn kém 110 triệu, đến cuối năm 12 mới vượt cà phê thuần. Nếu doanh thu hạt giảm 25% toàn kỳ mà chi phí giữ nguyên, mất 180 triệu, vườn xen chỉ còn 855 triệu sau 15 năm.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "So giống",
+        "description": "Xác minh nguồn ghép và khả năng phối hợp mùa hoa với đơn vị kỹ thuật."
+      },
+      {
+        "step": 2,
+        "title": "Cân riêng",
+        "description": "Ghi khối lượng trước và sau khi phân loại, kèm độ ẩm theo hợp đồng."
+      },
+      {
+        "step": 3,
+        "title": "Chạy lại sổ",
+        "description": "Thay giá hạt bằng giá thực nhận sau khấu trừ."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Có công thức khoảng cách chung?",
+        "answer": "Cần căn cứ tán, địa hình, hàng cà phê hiện có và lối máy."
+      },
+      {
+        "question": "Có thể dùng giá nhân cho hạt nguyên vỏ?",
+        "answer": "Phải quy về cùng dạng hàng, độ ẩm và tỷ lệ thu hồi."
+      }
+    ],
+    "legalNoteVi": "Đây là giả định trước thuế cho vườn cà phê sẵn có, chưa tính đất, vay, thanh lý hoặc chiết khấu.",
+    "coverImageAltVi": "Người hái cà phê dưới tán cây trồng xen trên đồi",
+    "titleEn": "Is macadamia worth adding to coffee and fruit in the Central Highlands?",
+    "subtitleEn": "Weigh additional receipts against lost coffee, labor and water over 15 years.",
+    "excerptEn": "Compare returns on the same hectare before valuing individual macadamia trees.",
+    "executiveSummaryEn": "Compare returns on the same hectare before valuing individual macadamia trees. Each new canopy opening may change coffee yield below.",
+    "deepAnalysisEn": "Extension guidance highlights variation in site and cultivar suitability [1]. Visit nearby orchards with similar elevation, wind exposure and water supply. Ask about graft records, flowering dates and buyer-accepted nuts across seasons. Historical prices are excluded from this budget.\n\nUse string to mark mature crown diameters measured at a comparable orchard. Measure clearance between crowns after reserving picking access. Trial an edge row, keep a comparable coffee row as control and place fruit on a separate strip. Record irrigation and coffee kilograms by row to expose trade-offs.\n\nIn million VND per 1 ha, coffee alone earns 160 less 100 annually. Mixing adds 90 upfront for stock, planting and irrigation. In the three periods below, annual coffee receipts are 145, 135, 125, fruit 10, 25, 30 and nuts 0, 40, 80. Costs of 110, 130, 140 cover labor, water, inputs, harvest and processing.\n\nTrack cumulative differences using simple payback [2]. The mixed plot trails by 110 million after year 8 and pulls ahead by the end of year 12. Cutting nut receipts by 25% throughout with fixed costs removes 180 million, leaving 855 million over 15 years.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Check stock",
+        "description": "Confirm graft origin and flowering compatibility with a specialist."
+      },
+      {
+        "step": 2,
+        "title": "Weigh separately",
+        "description": "Record weights before and after grading and contract moisture."
+      },
+      {
+        "step": 3,
+        "title": "Recalculate",
+        "description": "Use nut prices actually received after deductions."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Universal spacing?",
+        "answer": "Use crowns, terrain, existing rows and machinery clearance."
+      },
+      {
+        "question": "Use kernel prices for in-shell nuts?",
+        "answer": "Match product form, moisture and recovery first."
+      }
+    ],
+    "legalNoteEn": "Pretax scenario for existing coffee, excluding land, debt, salvage and discounting.",
+    "coverImageAltEn": "Coffee pickers beneath taller trees on a hillside",
+    "keyMetrics": [
+      {
+        "value": "1 ha",
+        "labelVi": "Diện tích",
+        "labelEn": "Area",
+        "noteVi": "Cùng mặt bằng",
+        "noteEn": "Same footprint"
+      },
+      {
+        "value": "135",
+        "labelVi": "Chênh lệch",
+        "labelEn": "Difference",
+        "noteVi": "Triệu đồng sau 15 năm",
+        "noteEn": "Million VND after 15 years"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/mac-ca-xen-ca-phe-cay-an-qua/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Macadamia"
+    ],
+    "references": [
+      {
+        "title": "Caution in developing macadamia in the Central Highlands",
+        "source": "Vietnam National Agricultural Extension Center",
+        "url": "https://khuyennongvn.gov.vn/thong-tin-thi-truong/thi-truong-trong-nuoc/than-trong-khi-phat-trien-cay-mac-ca-o-tay-nguyen-11813.html",
+        "publishedDate": "2015-04-02"
+      },
+      {
+        "title": "Capital Budgeting Basics (June 2023)",
+        "source": "Iowa State University Extension",
+        "url": "https://www.extension.iastate.edu/AGDm/wholefarm/html/c5-240.html"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Chọn cây trồng xen trong vườn cây lâu năm: ánh sáng, nước, công và đầu ra",
+        "labelEn": "Choosing Intercrops for an Established Orchard: Light, Water, Labour and Buyers",
+        "path": "/bds-da-dung/chon-cay-trong-xen-trong-vuon-cay-lau-nam"
+      },
+      {
+        "labelVi": "Quản lý tán cây trong vườn đa tầng: ánh sáng, lối chăm sóc và giới hạn can thiệp",
+        "labelEn": "Managing Canopies in a Multi-Layer Orchard",
+        "path": "/bds-da-dung/quan-ly-tan-cay-vuon-da-tang-anh-sang-loi-cham-soc"
+      },
+      {
+        "labelVi": "Tính chi phí sản xuất thực tế trên mỗi kg nông sản và mỗi mét vuông đất",
+        "labelEn": "Calculating production cost per kilogram and per square metre",
+        "path": "/bds-da-dung/chi-phi-san-xuat-moi-kg-moi-met-vuong"
+      }
+    ]
+  },
+  {
+    "id": "bds-122",
+    "slug": "trong-cay-canh-cong-trinh-tren-dat-vuon",
+    "pillarId": "kinh-te-vuon-rung",
+    "comparisonTable": {
+      "headersVi": [
+        "Quy cách giả định",
+        "Năm 5",
+        "Năm 10"
+      ],
+      "rowsVi": [
+        [
+          "Đường kính thân",
+          "8–10 cm",
+          "14–16 cm"
+        ],
+        [
+          "Số cây đạt",
+          "70",
+          "60"
+        ],
+        [
+          "Chi phí triệu đồng",
+          "132",
+          "210"
+        ],
+        [
+          "Hòa vốn triệu đồng mỗi cây",
+          "1,89",
+          "3,5"
+        ]
+      ],
+      "headersEn": [
+        "Illustrative specification",
+        "Year 5",
+        "Year 10"
+      ],
+      "rowsEn": [
+        [
+          "Trunk diameter",
+          "8–10 cm",
+          "14–16 cm"
+        ],
+        [
+          "Accepted trees",
+          "70",
+          "60"
+        ],
+        [
+          "Cost in million VND",
+          "132",
+          "210"
+        ],
+        [
+          "Break-even in million VND per tree",
+          "1.89",
+          "3.5"
+        ]
+      ]
+    },
+    "titleVi": "Trồng cây cảnh công trình trên đất vườn trong 5–10 năm",
+    "subtitleVi": "Tính giá hòa vốn theo số cây được nghiệm thu và chi phí đưa cây ra khỏi vườn.",
+    "excerptVi": "Một hàng cây lớn có thể chưa bán được nếu xe cẩu không tiếp cận được bầu.",
+    "executiveSummaryVi": "Một hàng cây lớn có thể chưa bán được nếu xe cẩu không tiếp cận được bầu. Hãy đi ngược từ quy cách nghiệm thu của nhà thầu đến sơ đồ trồng.",
+    "deepAnalysisVi": "Xin hai bản yêu cầu mua hàng. Với lộc vừng, hỏi khách mua cây đơn hay cụm nhiều thân. Với giáng hương và sao đen, thống nhất vị trí đo thân, chiều cao phân cành và độ thẳng. Với bằng lăng và kèn hồng, xác nhận loài, màu hoa và độ đều tán. Khi chọn cây bản địa, lưu tên khoa học và chứng từ nguồn giống.\n\nTách lô bán sớm và lô nuôi dài để xe lấy cây không đi qua vùng rễ lô sau. Tài liệu về trồng cây của Đại học Bang Colorado giải thích cách kiểm tra bầu và cổ rễ [1]. Dùng các điểm này khi bàn giao. Thống nhất bên chịu trách nhiệm bó bầu, nâng hạ, vận chuyển và thay cây sau trồng.\n\nGiả sử trồng 100 cây, đến năm 5 còn 85 cây sống nhưng chỉ 70 cây đạt quy cách. Giống và chuẩn bị đất 30 triệu, chăm sóc 12 triệu mỗi năm, giao hàng 0,6 triệu mỗi cây đạt, tổng 132 triệu đồng. Chia cho 70, giá hòa vốn khoảng 1,89 triệu mỗi cây. Cây chưa đạt tạm ghi thu bằng 0.\n\nNếu giữ cả lô đến năm 10, giả định còn 60 cây bán được và giao hàng tăng lên 1 triệu mỗi cây. Tổng chi 210 triệu, hòa vốn 3,5 triệu mỗi cây trước chi phí vốn. Xin giá mua tại vườn và giá giao tận nơi cùng ngày để quyết định có đáng chờ.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Gắn mã",
+        "description": "Chụp thân và tán cùng thước tại điểm đo đã thỏa thuận."
+      },
+      {
+        "step": 2,
+        "title": "Khảo sát lối ra",
+        "description": "Mời đơn vị vận chuyển kiểm tra cổng, nền và dây điện trước báo giá."
+      },
+      {
+        "step": 3,
+        "title": "Bán thử",
+        "description": "Giao lô nhỏ và ghi lý do từng cây bị từ chối."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Cây lớn luôn có giá hơn?",
+        "answer": "Chỉ so giá ròng sau chi phí bầu, xe và bảo hành."
+      },
+      {
+        "question": "Đo chu vi thay đường kính được không?",
+        "answer": "Ghi đúng đại lượng và cao độ mà bên mua yêu cầu."
+      }
+    ],
+    "legalNoteVi": "Kích cỡ là giả định đặt hàng, không dự báo sinh trưởng. Chưa tính thuê đất, thuế, lãi và bảo hành. Kiểm tra nguồn gốc hợp pháp.",
+    "coverImageAltVi": "Người chăm cây hoa hồng phấn có bầu bọc vải trong vườn ươm",
+    "titleEn": "Growing landscape trees for 5–10 years on garden land",
+    "subtitleEn": "Calculate break-even per accepted tree including removal and delivery.",
+    "excerptEn": "A row of large trees can remain unsold if lifting equipment cannot reach the root balls.",
+    "executiveSummaryEn": "A row of large trees can remain unsold if lifting equipment cannot reach the root balls. Work backward from contractor acceptance criteria to the planting layout.",
+    "deepAnalysisEn": "Request two buyer specifications. For Barringtonia ask about single or multiple stems. For padauk and black dammar agree on trunk measurement point, first branch height and straightness. For queen’s crape myrtle and pink trumpet trees confirm species, flower color and crown uniformity. Keep botanical names and provenance for native stock.\n\nSeparate early and late lots so collection traffic avoids the roots of retained trees. Colorado State guidance explains root ball and root flare inspection [1]. Include these at handover. Assign wrapping, lifting, transport and post-plant replacement explicitly.\n\nSuppose 85 of 100 trees survive to year 5 but only 70 qualify. Stock and preparation cost 30 million VND, care 12 million annually and delivery 0.6 million per accepted tree, totaling 132 million. Divide by 70 for about 1.89 million per tree at break-even. Assign zero receipts to rejected trees.\n\nHolding the entire lot to year 10 might leave 60 saleable trees with delivery at 1 million each. Total spending reaches 210 million, or 3.5 million per tree before capital costs. Request same-day farm-gate and delivered bids before deciding to wait.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Tag trees",
+        "description": "Photograph trunk and crown with a scale at agreed points."
+      },
+      {
+        "step": 2,
+        "title": "Check access",
+        "description": "Have a carrier inspect gate, ground and overhead lines before quoting."
+      },
+      {
+        "step": 3,
+        "title": "Pilot delivery",
+        "description": "Ship a small lot and record each rejection reason."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Are larger trees always worth more?",
+        "answer": "Compare net proceeds after handling, freight and warranty."
+      },
+      {
+        "question": "Can girth replace diameter?",
+        "answer": "Record the measure and height required by the buyer."
+      }
+    ],
+    "legalNoteEn": "Sizes illustrate orders, not growth forecasts. Rent, taxes, interest and warranty are excluded. Verify lawful origin.",
+    "coverImageAltEn": "Worker inspecting pink flowering nursery trees with wrapped root balls",
+    "keyMetrics": [
+      {
+        "value": "100",
+        "labelVi": "Cây ban đầu",
+        "labelEn": "Initial trees",
+        "noteVi": "Lô giả định",
+        "noteEn": "Illustrative lot"
+      },
+      {
+        "value": "70",
+        "labelVi": "Cây đạt",
+        "labelEn": "Accepted trees",
+        "noteVi": "Năm thứ 5",
+        "noteEn": "Year 5"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/trong-cay-canh-cong-trinh-tren-dat-vuon/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Landscape trees"
+    ],
+    "references": [
+      {
+        "title": "GardenNotes 630 – Tree Planting",
+        "source": "Colorado State University Extension",
+        "url": "https://cmg.extension.colostate.edu/wp-content/uploads/sites/59/2020/01/GN-630-Tree-Planting.pdf"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Kết hợp vườn ươm, vườn sản xuất và hướng dẫn làm vườn: tổ chức ra sao?",
+        "labelEn": "Combining a Nursery, Production Garden and Gardening Workshops",
+        "path": "/bds-da-dung/ket-hop-vuon-uom-san-xuat-huong-dan-lam-vuon"
+      },
+      {
+        "labelVi": "Mở vườn ươm cây giống thương mại trên 300, 500 hay 1.000 m² đất nhàn rỗi?",
+        "labelEn": "Starting a commercial nursery on 300, 500 or 1,000 m² of idle land",
+        "path": "/bds-da-dung/vuon-uom-cay-giong-thuong-mai-quy-mo-nho"
+      },
+      {
+        "labelVi": "Trồng cây lấy gỗ xen cây ăn quả và cây ngắn ngày – Kế hoạch 20 năm",
+        "labelEn": "Combining timber, fruit and annual crops over 20 years",
+        "path": "/bds-da-dung/trong-cay-lay-go-xen-cay-an-qua"
+      }
+    ]
+  },
+  {
+    "id": "bds-123",
+    "slug": "duong-noi-bo-bai-do-xe-nha-vuon",
+    "pillarId": "kien-truc-sinh-thai",
+    "comparisonTable": {
+      "headersVi": [
+        "Mặt đường",
+        "50 m",
+        "100 m",
+        "200 m"
+      ],
+      "rowsVi": [
+        [
+          "Đất",
+          "6",
+          "12",
+          "24"
+        ],
+        [
+          "Cấp phối",
+          "18",
+          "36",
+          "72"
+        ],
+        [
+          "Sỏi rời",
+          "13,5",
+          "27",
+          "54"
+        ],
+        [
+          "Bê tông",
+          "45",
+          "90",
+          "180"
+        ]
+      ],
+      "headersEn": [
+        "Surface",
+        "50 m",
+        "100 m",
+        "200 m"
+      ],
+      "rowsEn": [
+        [
+          "Earth",
+          "6",
+          "12",
+          "24"
+        ],
+        [
+          "Graded stone",
+          "18",
+          "36",
+          "72"
+        ],
+        [
+          "Loose gravel",
+          "13.5",
+          "27",
+          "54"
+        ],
+        [
+          "Concrete",
+          "45",
+          "90",
+          "180"
+        ]
+      ]
+    },
+    "titleVi": "Thiết kế đường nội bộ, bãi đỗ xe và lối vận chuyển cho nhà vườn",
+    "subtitleVi": "Vẽ đường xe chở hàng vào sáng thu hoạch trước khi chọn vật liệu.",
+    "excerptVi": "Điểm khó nhất có thể là góc lùi xe ngay chỗ khách xuống.",
+    "executiveSummaryVi": "Điểm khó nhất có thể là góc lùi xe ngay chỗ khách xuống. Thử đường đi của người, xe và nước mưa trên ba lớp bản đồ.",
+    "deepAnalysisVi": "Chọn xe lớn nhất thực sự cần vào vườn. Xin nhà xe kích thước, bán kính quay và tải khi đầy. Vẽ vùng quét cả đuôi xe từ cổng đến điểm bốc hàng. Đặt bãi khách gần cổng, nối tới nơi đón bằng lối đi riêng. HSE lưu ý xung đột giữa người đi bộ và xe di chuyển [1].\n\nĐi sau mưa để tìm vệt bùn chảy ngang đường. FAO giải thích nền đường có thể thay đổi dòng chảy mặt và dưới mặt đất [2]. Khảo sát nơi nhận nước trước khi định vị rãnh, cống và điểm tiêu năng. Tránh dồn nước ra bờ dốc yếu hoặc qua đất hàng xóm.\n\nĐường đất cần tính công sửa vệt bánh. Cấp phối đá dăm cần nền phù hợp và lu lèn. Sỏi rời dễ xô lệch khi quay đầu. Bê tông cần xử lý nền, khe và thoát nước. Bảng giả định bề rộng tính giá 3 m, đơn giá lần lượt 40, 120, 90 và 300 nghìn đồng mỗi m². Nhân chiều dài với bề rộng và đơn giá, kết quả là triệu đồng.\n\nVới 100 m, thử tính 20 m bê tông ở đoạn bốc hàng và 80 m cấp phối. Mặt đường tốn 18 cộng 28,8 bằng 46,8 triệu đồng. Tách riêng báo giá chỗ quay xe, bãi đỗ, cống và bảo trì rồi kiểm tra mục đích sử dụng đất trước khi thi công [3].",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Cắm mốc tạm",
+        "description": "Đánh dấu chỗ mở cửa xe và lối thoát khẩn cấp."
+      },
+      {
+        "step": 2,
+        "title": "Tách giờ",
+        "description": "Đặt lịch xe hàng ngoài giờ khách đến nếu chưa tách được lối."
+      },
+      {
+        "step": 3,
+        "title": "So giá",
+        "description": "Yêu cầu cùng tải thiết kế, xử lý nền và kỳ bảo trì."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "3 m có đủ cho xe tránh nhau?",
+        "answer": "Đây chỉ là bề rộng tính chi phí. Cần tính theo xe, lề và điểm tránh."
+      },
+      {
+        "question": "Bãi xe tính theo số khách cả ngày?",
+        "answer": "Dùng số xe cùng có mặt lúc cao điểm và phần lưu thông."
+      }
+    ],
+    "legalNoteVi": "Đơn giá minh họa chưa gồm san nền, thuế và thoát nước. Cần khảo sát kỹ thuật và pháp lý tại chỗ.",
+    "coverImageAltVi": "Xe tải trên đường sỏi cạnh lối đi bộ giữa vườn",
+    "titleEn": "Designing orchard lanes, parking and delivery access",
+    "subtitleEn": "Trace a harvest truck on a busy morning before choosing a surface.",
+    "excerptEn": "The hardest spot may be a reversing corner where visitors get out.",
+    "executiveSummaryEn": "The hardest spot may be a reversing corner where visitors get out. Map pedestrians, vehicles and runoff separately.",
+    "deepAnalysisEn": "Identify the largest necessary vehicle. Ask for dimensions, turning radius and laden weight. Trace tail swing from entrance to loading. Place visitor parking near the gate with a separate path to reception. HSE flags shared pedestrian and moving vehicle space [1].\n\nWalk after rain to locate mud crossing the lane. FAO explains how roads can alter surface and subsurface flows [2]. Survey receiving areas before locating drains, culverts and energy dissipation. Avoid concentrating runoff on unstable slopes or neighboring land.\n\nAllow for rut repairs on earth, foundation and compaction for graded stone, displacement on turns for loose gravel, and base, joints and drainage for concrete. Assume a costing width of 3 m and rates of 40, 120, 90 and 300 thousand VND per m² respectively. Multiply length by width and rate and convert to million VND.\n\nFor 100 m, test 20 m of concrete at loading and 80 m of graded stone. Surfacing costs 18 plus 28.8 or 46.8 million VND. Quote turning space, parking, culverts and maintenance separately and check permitted land use before work [3].",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Mark clearances",
+        "description": "Include open doors and emergency access."
+      },
+      {
+        "step": 2,
+        "title": "Separate slots",
+        "description": "Schedule deliveries outside arrivals if routes overlap."
+      },
+      {
+        "step": 3,
+        "title": "Compare bids",
+        "description": "Request matching loads, ground preparation and maintenance periods."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Is 3 m enough for passing?",
+        "answer": "It is a costing width only. Check vehicles, shoulders and passing bays."
+      },
+      {
+        "question": "Size for all daily visits?",
+        "answer": "Use peak simultaneous vehicles plus circulation."
+      }
+    ],
+    "legalNoteEn": "Illustrative rates exclude grading, tax and drainage. Obtain site engineering and legal review.",
+    "coverImageAltEn": "Truck on a gravel lane beside a garden footpath",
+    "keyMetrics": [
+      {
+        "value": "3 m",
+        "labelVi": "Bề rộng",
+        "labelEn": "Width",
+        "noteVi": "Dùng để tính giá",
+        "noteEn": "Costing only"
+      },
+      {
+        "value": "4",
+        "labelVi": "Vật liệu",
+        "labelEn": "Surfaces",
+        "noteVi": "So cùng chiều dài",
+        "noteEn": "Equal lengths"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/duong-noi-bo-bai-do-xe-nha-vuon/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Farm roads"
+    ],
+    "references": [
+      {
+        "title": "Assess crowd safety risks and identify hazards",
+        "source": "Health and Safety Executive",
+        "url": "https://www.hse.gov.uk/Event-Safety/crowd-management-assess.htm"
+      },
+      {
+        "title": "Chapter 4 – Drainage Design",
+        "source": "FAO",
+        "url": "https://www.fao.org/4/t0099e/T0099e04.htm"
+      },
+      {
+        "title": "Land Law, consolidated text 44/VBHN-VPQH",
+        "source": "National Assembly Office of Vietnam",
+        "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/1/469129-1774926486_v1_1775005859_signed.pdf",
+        "publishedDate": "2026-03-16"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Kiểm tra lối đi và quyền tiếp cận đất vườn trước khi đặt cọc",
+        "labelEn": "Check Access Routes and Access Rights Before Placing a Garden-Land Deposit",
+        "path": "/bds-da-dung/kiem-tra-loi-di-quyen-tiep-can-dat-vuon-truoc-dat-coc"
+      },
+      {
+        "labelVi": "Đất vườn đọng nước sau mưa: ghi nhận gì trước khi cải tạo thoát nước?",
+        "labelEn": "Ponding After Rain: What to Record Before Altering Garden Drainage",
+        "path": "/bds-da-dung/dat-vuon-dong-nuoc-sau-mua-truoc-cai-tao-thoat-nuoc"
+      },
+      {
+        "labelVi": "Thiết kế vườn cho người cao tuổi và người khuyết tật từ lối vào đến luống rau",
+        "labelEn": "Designing a garden for older and disabled gardeners, from gate to bed",
+        "path": "/bds-da-dung/vuon-tiep-can-nguoi-cao-tuoi-khuyet-tat"
+      }
+    ]
+  },
+  {
+    "id": "bds-124",
+    "slug": "dau-tu-dat-vuon-hay-gui-tiet-kiem",
+    "pillarId": "tai-chinh-quan-tri",
+    "comparisonTable": {
+      "headersVi": [
+        "Phương án",
+        "Ròng năm",
+        "Cuối kỳ",
+        "NPV",
+        "IRR",
+        "IRR thực"
+      ],
+      "rowsVi": [
+        [
+          "Gửi hết",
+          "0",
+          "3861",
+          "0",
+          "6,80%",
+          "3,69%"
+        ],
+        [
+          "Giữ đất",
+          "-10",
+          "2872",
+          "-584",
+          "3,26%",
+          "0,25%"
+        ],
+        [
+          "Sản xuất",
+          "100",
+          "2297",
+          "-101",
+          "6,12%",
+          "3,03%"
+        ],
+        [
+          "Đa dụng",
+          "150",
+          "2010",
+          "105",
+          "7,54%",
+          "4,40%"
+        ],
+        [
+          "Chia đôi",
+          "-5",
+          "3367",
+          "-292",
+          "5,15%",
+          "2,08%"
+        ]
+      ],
+      "headersEn": [
+        "Option",
+        "Annual net",
+        "Terminal",
+        "NPV",
+        "IRR",
+        "Real IRR"
+      ],
+      "rowsEn": [
+        [
+          "Deposit",
+          "0",
+          "3861",
+          "0",
+          "6.80%",
+          "3.69%"
+        ],
+        [
+          "Hold",
+          "-10",
+          "2872",
+          "-584",
+          "3.26%",
+          "0.25%"
+        ],
+        [
+          "Grow",
+          "100",
+          "2297",
+          "-101",
+          "6.12%",
+          "3.03%"
+        ],
+        [
+          "Diversify",
+          "150",
+          "2010",
+          "105",
+          "7.54%",
+          "4.40%"
+        ],
+        [
+          "Split",
+          "-5",
+          "3367",
+          "-292",
+          "5.15%",
+          "2.08%"
+        ]
+      ]
+    },
+    "titleVi": "Đầu tư đất vườn hay gửi tiết kiệm? So sánh 2 tỷ đồng trong 10 năm",
+    "subtitleVi": "Năm cách dùng vốn, một mốc chiết khấu và phép thử khi giá đất đi ngang.",
+    "excerptVi": "Tiền bán vườn cuối kỳ chỉ kể một phần câu chuyện.",
+    "executiveSummaryVi": "Tiền bán vườn cuối kỳ chỉ kể một phần câu chuyện. Chi phí giữ đất hay tiền thu về từ sản xuất mỗi năm có thể thay đổi thứ tự các phương án.",
+    "deepAnalysisVi": "Bảng lãi suất trực tuyến VietnamNet ngày 25/12/2026 ghi Vietcombank kỳ hạn 12 tháng ở mức 6,8% một năm [1]. Ngân hàng lưu ý lãi suất có thể thay đổi và tính theo số ngày thực tế trên cơ sở 365 ngày [2]. Ví dụ giả định nhập lãi và tái tục cùng mức suốt 10 năm. Đây là giả định so sánh, không phải báo giá dài hạn.\n\nĐơn vị triệu đồng. Năm 0 bỏ 2000 cho mỗi phương án. Gửi hết hoặc mua đất hết, giữ đất tốn 10 mỗi năm. Sản xuất dành 1600 mua đất và 400 đầu tư, thu 280 trừ 180 mỗi năm. Đa dụng dành 1400 mua đất và 600 đầu tư, thu 450 trừ 300. Chi gồm công chủ, vật tư, duy tu và bán hàng. Chia đôi gửi 1000, mua đất 1000 và tốn 5 mỗi năm.\n\nCột cuối kỳ bằng tiền gửi đáo hạn cộng giá đất tăng giả định 4% mỗi năm sau khi trừ 3% giá bán cho chi phí thoái vốn. Cộng dòng ròng mỗi cuối năm từ năm 1 đến 10, không tái đầu tư khoản này. Chiết khấu từng khoản về năm 0 ở 6,8% rồi trừ 2000 để có NPV. IRR là mức làm NPV bằng 0 [3]. IRR thực bằng (1 + IRR) chia 1,03 rồi trừ 1 nếu lạm phát 3%.\n\nĐa dụng hơn mốc gửi tiền khoảng 105 triệu theo giá trị hiện tại. Nếu đất đi ngang, NPV đa dụng còn âm 233 triệu ở cùng mốc. Nếu gửi ở 5% suốt kỳ, tiền đáo hạn khoảng 3258 triệu. Thử tình huống cần tiền ngay năm 3, hỏi điều kiện rút trước hạn và ước thời gian bán đất ở giá chấp nhận được.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Lấy báo giá",
+        "description": "Lưu lãi suất đúng kênh, kỳ hạn và ngày gửi."
+      },
+      {
+        "step": 2,
+        "title": "Điền đủ chi",
+        "description": "Thêm thuế, phí mua, chi thay thiết bị và năm mất mùa."
+      },
+      {
+        "step": 3,
+        "title": "Đổi giả định",
+        "description": "Thử bán muộn một năm và ghi thêm chi giữ đất."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Năm cuối cộng khoản nào?",
+        "answer": "Vườn đa dụng nhận 150 cộng khoảng 2010 khi bán, trước thuế."
+      },
+      {
+        "question": "Vì sao gửi tiền có NPV bằng 0?",
+        "answer": "Lãi giả định bằng mức chiết khấu, tiền lãi đã nằm trong khoản đáo hạn."
+      }
+    ],
+    "legalNoteVi": "Mô phỏng trước thuế, không vay, bỏ qua phí mua và giá trị còn lại của thiết bị. Không cam kết lợi nhuận hoặc khuyến nghị đầu tư cá nhân.",
+    "coverImageAltVi": "Hai người xem sổ bên máy tính trên hiên nhìn ra vườn",
+    "titleEn": "Garden land or a bank deposit? Comparing 2 billion VND over 10 years",
+    "subtitleEn": "Five allocations, one discount rate and a flat land price test.",
+    "excerptEn": "Resale proceeds tell only part of the story.",
+    "executiveSummaryEn": "Resale proceeds tell only part of the story. Annual holding costs or farm income can change the ranking.",
+    "deepAnalysisEn": "VietnamNet listed a 12-month Vietcombank online rate of 6.8% annually on 25/12/2026 [1]. The bank notes variable quotations and actual days on a 365-day basis [2]. The example assumes annual compounding and renewals at the same rate over 10 years. This is a comparison assumption, not a long-term quote.\n\nFigures are in million VND. Invest 2000 at year 0 in each option. Deposit all or buy only land with annual upkeep of 10. Growing uses 1600 for land and 400 for setup, earning 280 less 180 annually. Diversification uses 1400 for land and 600 for setup, earning 450 less 300. Costs include owner labor, inputs, upkeep and selling. Split 1000 each between deposits and land with upkeep of 5.\n\nTerminal proceeds equal matured deposits plus land appreciating at an assumed 4% annually less exit costs of 3% of sale price. Add net flows at each year-end from year 1 to 10 without reinvestment. Discount each payment at 6.8% to year 0 and subtract 2000 for NPV. IRR makes NPV zero [3]. Real IRR equals (1 + IRR) divided by 1.03 less 1 with 3% inflation.\n\nDiversification clears the deposit benchmark by about 105 million in present value. Flat land prices cut its NPV to negative 233 million at the same benchmark. A constant 5% deposit matures at about 3258 million. Test a cash need in year 3 by checking early withdrawal terms and the time to sell land at an acceptable price.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Get quotes",
+        "description": "Record channel, term and deposit date."
+      },
+      {
+        "step": 2,
+        "title": "Complete costs",
+        "description": "Add taxes, entry fees, replacements and poor harvest years."
+      },
+      {
+        "step": 3,
+        "title": "Stress test",
+        "description": "Delay sale by one year and include extra upkeep."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "What arrives in the final year?",
+        "answer": "Diversification receives 150 plus approximately 2010 on sale before taxes."
+      },
+      {
+        "question": "Why is deposit NPV zero?",
+        "answer": "Interest equals the discount rate and compounds into terminal proceeds."
+      }
+    ],
+    "legalNoteEn": "Pretax illustration without borrowing, entry fees or equipment salvage. No guaranteed return or personal investment advice.",
+    "coverImageAltEn": "Couple reviewing a notebook beside a calculator overlooking a garden",
+    "keyMetrics": [
+      {
+        "value": "2000",
+        "labelVi": "Vốn ban đầu",
+        "labelEn": "Initial capital",
+        "noteVi": "Triệu đồng",
+        "noteEn": "Million VND"
+      },
+      {
+        "value": "10",
+        "labelVi": "Năm",
+        "labelEn": "Years",
+        "noteVi": "Kỳ so sánh",
+        "noteEn": "Comparison period"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/dau-tu-dat-vuon-hay-gui-tiet-kiem/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Capital budgeting"
+    ],
+    "references": [
+      {
+        "title": "Bank rates on December 25, 2026 – online deposit table",
+        "source": "VietnamNet",
+        "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-25-12-2026-gui-2-ty-nhan-88-76-trieu-sau-6-thang-2588434.html",
+        "publishedDate": "2026-12-25"
+      },
+      {
+        "title": "Personal deposit rates and interest calculation basis",
+        "source": "Vietcombank",
+        "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/KHCN---Lai-suat"
+      },
+      {
+        "title": "Capital Budgeting Basics (June 2023)",
+        "source": "Iowa State University Extension",
+        "url": "https://www.extension.iastate.edu/AGDm/wholefarm/html/c5-240.html"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Đầu tư đất vườn bao lâu hoàn vốn? Thử ba kịch bản dòng tiền",
+        "labelEn": "How long until a garden investment pays back? Three cash-flow scenarios",
+        "path": "/bds-da-dung/tinh-hoan-von-dat-vuon-ba-kich-ban"
+      },
+      {
+        "labelVi": "Định giá đất vườn có sẵn cây lâu năm, nhà và hạ tầng – khoản nào dễ tính hai lần?",
+        "labelEn": "Valuing an established garden property without counting assets twice",
+        "path": "/bds-da-dung/dinh-gia-dat-vuon-cay-lau-nam-nha-ha-tang"
+      },
+      {
+        "labelVi": "Một mét vuông đất vườn tạo ra bao nhiêu tiền mỗi năm? So sánh 10 mô hình",
+        "labelEn": "What can a square metre of garden earn? Ten models compared",
+        "path": "/bds-da-dung/hieu-qua-moi-met-vuong-10-mo-hinh-vuon"
+      }
+    ]
+  },
+  {
+    "id": "bds-125",
+    "slug": "yoga-thien-tam-rung-tai-vuon",
+    "pillarId": "thi-truong-khach-hang",
+    "comparisonTable": {
+      "headersVi": [
+        "Gói",
+        "Vé",
+        "Biến phí mỗi khách",
+        "Cố định",
+        "Khách hòa vốn"
+      ],
+      "rowsVi": [
+        [
+          "2 giờ",
+          "250",
+          "50",
+          "1300",
+          "7"
+        ],
+        [
+          "Nửa ngày",
+          "480",
+          "130",
+          "2450",
+          "7"
+        ],
+        [
+          "Cả ngày",
+          "850",
+          "300",
+          "4400",
+          "8"
+        ]
+      ],
+      "headersEn": [
+        "Format",
+        "Ticket",
+        "Variable per guest",
+        "Fixed",
+        "Break-even guests"
+      ],
+      "rowsEn": [
+        [
+          "2 hours",
+          "250",
+          "50",
+          "1300",
+          "7"
+        ],
+        [
+          "Half day",
+          "480",
+          "130",
+          "2450",
+          "7"
+        ],
+        [
+          "Full day",
+          "850",
+          "300",
+          "4400",
+          "8"
+        ]
+      ]
+    },
+    "titleVi": "Kinh doanh trải nghiệm tại vườn với yoga, thiền và tắm rừng",
+    "subtitleVi": "Thiết kế một buổi yên tĩnh và tính số khách trả phí trước khi mở lịch.",
+    "excerptVi": "Một nhóm nhỏ có thể cần nhiều không gian riêng hơn một đoàn tham quan đông.",
+    "executiveSummaryVi": "Một nhóm nhỏ có thể cần nhiều không gian riêng hơn một đoàn tham quan đông. Thử ngồi im tại điểm tập đúng giờ máy bơm chạy và xe giao hàng tới.",
+    "deepAnalysisVi": "Hỏi khách muốn vận động nhẹ, đi chậm hay chỉ ngồi nghe tiếng lá. Buổi 2 giờ có thể gồm 15 phút đón và phổ biến lối ra, 35 phút tập có hướng dẫn, 40 phút đi chậm, 15 phút ngồi yên và 15 phút nghỉ. Tắm rừng ở đây là đi bộ chú ý đến âm thanh, ánh sáng và mùi cây cỏ.\n\nMời người hướng dẫn có năng lực phù hợp, thỏa thuận cách điều chỉnh bài tập và quyền bỏ qua động tác. NCCIH khuyến nghị tập dưới sự hướng dẫn đủ chuyên môn và lưu ý nhu cầu riêng theo tình trạng sức khỏe [1]. Cho khách chọn ghế, lối ngắn và nghỉ bất cứ lúc nào. Tránh lời hứa điều trị.\n\nKiểm tra nơi trơn, điểm nghỉ và lối tiếp cận khẩn cấp. Tách tuyến khỏi xe giao hàng [2]. Nửa ngày thêm nghỉ và trà, cả ngày cần nơi ăn, nghỉ trưa và phương án mưa. Chốt điều kiện hủy cùng người dẫn trước khi nhận tiền.\n\nBảng giả định nghìn đồng mỗi buổi. Chi cố định gồm người hướng dẫn, nhân sự vườn, chuẩn bị và dọn dẹp. Biến phí gồm nước, đồ dùng, suất ăn tùy gói và phí đặt chỗ. Chia chi cố định cho giá vé trừ biến phí rồi làm tròn lên. Gói 2 giờ có 8 khách trả tiền còn 300 nghìn trước chi phí chung.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Nghe thử",
+        "description": "Ghi tiếng máy và giờ xe vào trong một buổi mẫu."
+      },
+      {
+        "step": 2,
+        "title": "Tập dượt",
+        "description": "Phân công người dẫn đầu, người đi cuối và người liên hệ hỗ trợ."
+      },
+      {
+        "step": 3,
+        "title": "Chốt nhóm",
+        "description": "So số vé hòa vốn với sức chứa an toàn của đoạn hẹp nhất."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Chỉ đón được 6 người thì sao?",
+        "answer": "Đổi giá hoặc chi phí trước khi bán, giữ nguyên giới hạn an toàn."
+      },
+      {
+        "question": "Có bắt buộc chụp ảnh nhóm?",
+        "answer": "Cho phép từ chối và chỉ dùng ảnh khi có sự đồng ý phù hợp."
+      }
+    ],
+    "legalNoteVi": "Đây là trải nghiệm thư giãn. Kiểm tra điều kiện địa điểm, kinh doanh, bảo hiểm và thực phẩm. Ví dụ chưa gồm thuế và thuê đất.",
+    "coverImageAltVi": "Nhóm nhỏ ngồi thiền trên thảm dưới tán cây",
+    "titleEn": "Hosting yoga, meditation and forest bathing in a garden",
+    "subtitleEn": "Design a quiet session and calculate paid attendance before opening bookings.",
+    "excerptEn": "A small group may need more privacy than a busy tour.",
+    "executiveSummaryEn": "A small group may need more privacy than a busy tour. Sit quietly at the practice spot when pumps start and deliveries arrive.",
+    "deepAnalysisEn": "Ask whether guests prefer gentle movement, slow walking or listening to leaves. A 2-hour session might include 15 minutes for arrival and exits, 35 for guided movement, 40 for walking, 15 for quiet sitting and 15 for rest. Forest bathing here means walking attentively among sounds, light and plant scents.\n\nEngage a qualified instructor and agree on adaptations and the right to skip movements. NCCIH recommends qualified guidance and consideration of individual health needs [1]. Offer chairs, short routes and breaks at will. Avoid treatment promises.\n\nInspect slippery surfaces, rests and emergency access. Separate guests from delivery traffic [2]. A half day adds breaks and tea. A full day requires meals, midday rest and a rain plan. Agree cancellation terms with the guide before collecting payment.\n\nThe table assumes thousand VND per session. Fixed costs include instruction, garden staff, preparation and cleanup. Variable costs cover drinks, supplies, applicable meals and booking fees. Divide fixed costs by ticket less variable cost and round up. A 2-hour session with 8 paying guests leaves 300 thousand before overhead.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Listen first",
+        "description": "Log machinery and arrivals during a trial."
+      },
+      {
+        "step": 2,
+        "title": "Rehearse",
+        "description": "Assign a leader, rear guide and emergency contact."
+      },
+      {
+        "step": 3,
+        "title": "Confirm group size",
+        "description": "Check break-even against safe capacity at the tightest point."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "Only room for 6?",
+        "answer": "Rework prices or costs and retain the safety cap."
+      },
+      {
+        "question": "Require group photos?",
+        "answer": "Allow refusal and use images only with appropriate consent."
+      }
+    ],
+    "legalNoteEn": "This is recreation. Check venue, business, insurance and food requirements. Tax and rent are excluded.",
+    "coverImageAltEn": "Small group meditating on mats beneath trees",
+    "keyMetrics": [
+      {
+        "value": "2 h",
+        "labelVi": "Gói ngắn",
+        "labelEn": "Short visit",
+        "noteVi": "Có thời gian nghỉ",
+        "noteEn": "Includes breaks"
+      },
+      {
+        "value": "7",
+        "labelVi": "Vé hòa vốn",
+        "labelEn": "Break-even tickets",
+        "noteVi": "Gói ngắn giả định",
+        "noteEn": "Short visit scenario"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/yoga-thien-tam-rung-tai-vuon/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Garden retreats"
+    ],
+    "references": [
+      {
+        "title": "Yoga – Effectiveness and Safety",
+        "source": "NCCIH",
+        "url": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety/"
+      },
+      {
+        "title": "Assess crowd safety risks and identify hazards",
+        "source": "Health and Safety Executive",
+        "url": "https://www.hse.gov.uk/Event-Safety/crowd-management-assess.htm"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Vườn trải nghiệm trong ngày: kiểm tra nhu cầu trước khi đầu tư lưu trú",
+        "labelEn": "Day-Visit Gardens: Test Demand Before Investing in Accommodation",
+        "path": "/bds-da-dung/vuon-trai-nghiem-trong-ngay-kiem-tra-nhu-cau"
+      },
+      {
+        "labelVi": "Định giá buổi trải nghiệm làm vườn: tính đủ chi phí và kiểm tra mức khách chấp nhận",
+        "labelEn": "Pricing a Gardening Experience: Cost the Session and Test Price Acceptance",
+        "path": "/bds-da-dung/dinh-gia-buoi-trai-nghiem-lam-vuon-chi-phi-muc-khach-tra"
+      },
+      {
+        "labelVi": "Thiết kế vườn cho người cao tuổi và người khuyết tật từ lối vào đến luống rau",
+        "labelEn": "Designing a garden for older and disabled gardeners, from gate to bed",
+        "path": "/bds-da-dung/vuon-tiep-can-nguoi-cao-tuoi-khuyet-tat"
+      }
+    ]
+  },
+  {
+    "id": "bds-126",
+    "slug": "chong-that-thoat-tai-san-nong-san-vuon-xa",
+    "pillarId": "van-hanh-hop-tac",
+    "comparisonTable": {
+      "headersVi": [
+        "Quy mô",
+        "Đầu tư triệu đồng",
+        "Mỗi tháng triệu đồng",
+        "Ưu tiên"
+      ],
+      "rowsVi": [
+        [
+          "Một kho",
+          "3",
+          "0,2",
+          "Khóa và sổ"
+        ],
+        [
+          "Hai điểm giao",
+          "9",
+          "0,6",
+          "Đèn và cân"
+        ],
+        [
+          "Nhiều khu",
+          "22",
+          "1,5",
+          "Phân quyền và lưu trữ"
+        ]
+      ],
+      "headersEn": [
+        "Scale",
+        "Setup million VND",
+        "Monthly million VND",
+        "Priority"
+      ],
+      "rowsEn": [
+        [
+          "One shed",
+          "3",
+          "0.2",
+          "Locks and logs"
+        ],
+        [
+          "Two handovers",
+          "9",
+          "0.6",
+          "Lights and scales"
+        ],
+        [
+          "Multiple zones",
+          "22",
+          "1.5",
+          "Access and storage"
+        ]
+      ]
+    },
+    "titleVi": "Chống thất thoát tài sản và trộm nông sản khi chủ vườn ở xa",
+    "subtitleVi": "Đối chiếu từ chiếc chìa khóa kho đến phiếu cân cuối ngày.",
+    "excerptVi": "Một chênh lệch cân chưa đủ để kết luận mất trộm.",
+    "executiveSummaryVi": "Một chênh lệch cân chưa đủ để kết luận mất trộm. Tách sai số cân, hao hụt, hàng loại và hàng chưa bàn giao trước khi xử lý.",
+    "deepAnalysisVi": "Lập danh mục máy bơm, máy cắt, dụng cụ và vật tư dễ di chuyển. Chụp toàn cảnh, số máy và đặc điểm nhận dạng, lưu bản sao ngoài kho. Cảnh sát Dyfed-Powys khuyến nghị lưu ảnh, số sê-ri và danh mục cập nhật [1]. Gắn mỗi chìa với người nhận, ngày trả và biên bản đổi ca.\n\nĐầu ngày có 60 kg, hái thêm 420 kg, giao 380 kg, loại 25 kg và cuối ngày cân được 70 kg. Còn 5 kg phải giải trình. Kiểm tra bì sọt, thời điểm chốt và phiếu hàng mẫu. Nếu tìm thấy phiếu 5 kg gửi thử cho khách, bổ sung người duyệt và đóng sổ.\n\nƯu tiên sửa hàng rào, khóa kho và chiếu sáng điểm giao nhận. Nếu cần camera, xác định mục đích, phạm vi, người có quyền xem và thời hạn xóa. Hướng dẫn về ghi hình nơi công cộng [2] không phải giấy phép giám sát tùy ý trong vườn. Kiểm tra căn cứ xử lý dữ liệu, thông báo phù hợp và tránh quay sang nhà bên.\n\nKhi thấy dấu cạy kho, giữ khoảng cách, không đối đầu. Báo cơ quan chức năng khi nghi có trộm, giữ nguyên hiện trường và lưu bản gốc dữ liệu liên quan cùng giờ hệ thống. Ghi ai đã sao chép và chuyển cho ai. Không đưa hình người bị nghi lên nhóm cộng đồng.",
+    "stepsVi": [
+      {
+        "step": 1,
+        "title": "Chốt đầu ca",
+        "description": "Cân bì và ký số lượng tồn với người giao ca."
+      },
+      {
+        "step": 2,
+        "title": "Đối chiếu chuyến",
+        "description": "Ghép mã lô, phiếu cân, người nhận và khoản thanh toán."
+      },
+      {
+        "step": 3,
+        "title": "Rà soát tuần",
+        "description": "Kiểm kê bất ngờ một nhóm máy và thu hồi quyền truy cập cũ."
+      }
+    ],
+    "faqsVi": [
+      {
+        "question": "Mất mạng thì ghi ở đâu?",
+        "answer": "Dùng phiếu đánh số, chụp khi có mạng và đánh dấu đã nhập."
+      },
+      {
+        "question": "Ai kiểm phiếu điều chỉnh?",
+        "answer": "Để người khác đối chiếu chứng từ gốc trước khi sửa tồn."
+      }
+    ],
+    "legalNoteVi": "Ngân sách giả định gồm thiết bị và duy trì dịch vụ, chưa tính nhân viên bảo vệ, thuế và thay mới. Rà soát nghĩa vụ bảo vệ dữ liệu.",
+    "coverImageAltVi": "Người quản lý ghi sổ bên sọt xoài và kho khóa cửa",
+    "titleEn": "Preventing equipment and harvest losses on a remotely managed farm",
+    "subtitleEn": "Reconcile everything from shed keys to the final weigh slip.",
+    "excerptEn": "A weight discrepancy alone cannot establish theft.",
+    "executiveSummaryEn": "A weight discrepancy alone cannot establish theft. Separate scale errors, shrinkage, rejects and pending deliveries before investigating.",
+    "deepAnalysisEn": "List pumps, cutters, tools and portable supplies. Photograph each item, serial plate and identifying marks and keep copies off-site. Dyfed-Powys Police recommend photographs, serial numbers and current inventories [1]. Assign keys to named holders with return dates and shift handovers.\n\nStart with 60 kg, harvest 420 kg, ship 380 kg, reject 25 kg and weigh 70 kg at close. That leaves 5 kg unexplained. Check crate tare, cutoffs and sample slips. If a 5 kg customer sample is documented, record approval and close the ledger.\n\nPrioritize fences, shed locks and lighting at handover. For cameras define purpose, coverage, viewers and deletion time. Public recording guidance [2] gives no blanket permission for private farm surveillance. Check the basis for data processing, provide appropriate notice and avoid filming neighboring homes.\n\nKeep clear of forced doors and avoid confrontation. Notify authorities of suspected theft, preserve the scene and retain original relevant records with system time. Document who copied and received them. Keep images of suspected individuals off community groups.",
+    "stepsEn": [
+      {
+        "step": 1,
+        "title": "Open the shift",
+        "description": "Check tare and sign opening stock with the outgoing worker."
+      },
+      {
+        "step": 2,
+        "title": "Match shipments",
+        "description": "Link lot, weigh slip, recipient and payment."
+      },
+      {
+        "step": 3,
+        "title": "Review weekly",
+        "description": "Spot-check one equipment group and revoke obsolete access."
+      }
+    ],
+    "faqsEn": [
+      {
+        "question": "No connection?",
+        "answer": "Use numbered slips, photograph on reconnection and mark entered records."
+      },
+      {
+        "question": "Who checks adjustments?",
+        "answer": "Have another person review originals before stock changes."
+      }
+    ],
+    "legalNoteEn": "Illustrative equipment and service budget excludes guards, tax and replacement. Review data protection duties.",
+    "coverImageAltEn": "Manager recording mango crates beside a locked shed",
+    "keyMetrics": [
+      {
+        "value": "5 kg",
+        "labelVi": "Chênh lệch",
+        "labelEn": "Discrepancy",
+        "noteVi": "Trước khi rà phiếu",
+        "noteEn": "Before reconciliation"
+      },
+      {
+        "value": "3",
+        "labelVi": "Quy mô",
+        "labelEn": "Scales",
+        "noteVi": "Dự toán minh họa",
+        "noteEn": "Illustrative estimates"
+      }
+    ],
+    "authorName": "Yeu Trong Cay Editorial Team",
+    "authorRoleVi": "Biên tập đất vườn và vận hành",
+    "authorRoleEn": "Garden Property and Operations Editorial Team",
+    "readTimeMinutes": 4,
+    "lastUpdated": "2026-12-27",
+    "isFeatured": false,
+    "coverImage": "/images/editorial/chong-that-thoat-tai-san-nong-san-vuon-xa/cover.webp",
+    "coverImageCredit": "AI illustration · Yeu Trong Cay",
+    "coverImageLicense": "AI-generated editorial illustration",
+    "coverImageCaptionVi": "Tranh minh họa do AI tạo cho bài viết.",
+    "coverImageCaptionEn": "AI-generated editorial illustration.",
+    "tags": [
+      "Garden property",
+      "Farm inventory"
+    ],
+    "references": [
+      {
+        "title": "Prevention advice following rural burglaries and thefts in Powys",
+        "source": "Dyfed-Powys Police",
+        "url": "https://www.dyfed-powys.police.uk/news/dyfed-powys/news/2024/september-2024/prevention-advice-following-rural-burglaries-and-thefts-in-powys/",
+        "publishedDate": "2024-09-16"
+      },
+      {
+        "title": "Personal data protection for recordings in public places",
+        "source": "Government of Vietnam",
+        "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-bao-ve-du-lieu-ca-nhan-thu-duoc-tu-hoat-dong-ghi-am-ghi-hinh-tai-noi-cong-cong-119250730154729554.htm",
+        "publishedDate": "2025-07-30"
+      }
+    ],
+    "relatedEcosystemLinks": [
+      {
+        "labelVi": "Quản lý vườn từ xa: thiết kế nhật ký công việc và báo cáo bất thường",
+        "labelEn": "Managing a Garden Remotely: Task Logs and Exception Reports",
+        "path": "/bds-da-dung/quan-ly-vuon-tu-xa-nhat-ky-cong-viec-bao-cao-bat-thuong"
+      },
+      {
+        "labelVi": "Theo dõi lô thu hoạch: nối nhật ký vườn với đơn hàng đã giao",
+        "labelEn": "Harvest Lot Tracking from Garden to Delivered Order",
+        "path": "/bds-da-dung/theo-doi-lo-thu-hoach-tu-vuon-den-don-hang"
+      },
+      {
+        "labelVi": "Chuẩn hóa quy trình vận hành vườn bằng SOP để chủ vườn có thể vắng mặt 30 ngày",
+        "labelEn": "Garden operating procedures for a 30-day owner absence",
+        "path": "/bds-da-dung/sop-van-hanh-vuon-vang-mat-30-ngay"
+      }
+    ]
+  },
+  {
     "id": "bds-107",
     "slug": "xay-kho-nha-so-che-dat-nong-nghiep",
     "pillarId": "phap-ly-quy-hoach",
