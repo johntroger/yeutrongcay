@@ -62,7 +62,11 @@ const ClinicPageView: React.FC<{ currentUser?: UserProfile | null; tab: ClinicTa
   const crumbLink = 'flex min-h-[32px] items-center gap-1 hover:text-forest-950 dark:hover:text-cream-100';
   return (
     <div className="min-h-screen bg-cream-100 transition-colors dark:bg-charcoal-900">
-      <div className="mx-auto w-full max-w-[1280px] space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8">
+      <div
+        className={`mx-auto w-full space-y-14 px-4 pb-20 pt-6 sm:px-6 lg:px-8 ${
+          tab === 'encyclopedia' ? 'max-w-none xl:px-10' : 'max-w-[1280px]'
+        }`}
+      >
         <div className="space-y-6">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-sm text-gray-600 dark:text-gray-400 print:hidden">
             <Link to="/" className={crumbLink}>
