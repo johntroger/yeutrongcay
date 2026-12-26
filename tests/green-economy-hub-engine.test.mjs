@@ -175,9 +175,12 @@ test('normalizeVietnameseText and filterHubArticles support accentless search ac
   assert.ok(vermiHits.length >= 1, 'Expected vermicompost hits with accentless search');
   assert.ok(vermiHits.every((a) => a.categorySlug === 'kinh-te-tuan-hoan'));
 
-  const nurseryCount = filterHubArticles(articles, {
+  const nurseryIds = Object.keys(parsed.articles).filter((id) => id.startsWith('vuon-uom-nhan-giong/'));
+  assert.ok(nurseryIds.length > 0, 'Expected nursery articles in metadata');
+  const nurseryHits = filterHubArticles(articles, {
     categorySlug: 'vuon-uom-nhan-giong',
     sortBy: 'title_asc'
   });
-  assert.equal(nurseryCount.length, 24);
+  assert.equal(nurseryHits.length, nurseryIds.length);
+  assert.deepEqual(nurseryHits.map((article) => article.id).sort(), nurseryIds.sort());
 });
