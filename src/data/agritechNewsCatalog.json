@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-25T00:43:23.815Z",
-  "count": 8,
+  "generated_at": "2026-12-26T00:26:17.131Z",
+  "count": 9,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-26",
+      "published_at": "2026-12-26T07:35:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-26",
+      "period_range": {
+        "from": "2026-12-26",
+        "to": "2026-12-26"
+      },
+      "focus_tags": [
+        "thuy-san-chan-nuoi-cnc",
+        "nha-mang-thuy-canh",
+        "iot-cam-bien-tu-dong",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 26/12: Thủy sản đạt mốc 12,5 tỷ USD cần đẩy công nghệ, điện mặt trời ao tôm và nhà kính trữ nhiệt",
+        "excerpt": "VASEP công bố xuất khẩu thủy sản 2026 ước đạt 12,5 tỷ USD nhưng đối mặt rào cản thuế và IUU; Cần Thơ thí điểm điện mặt trời ao tôm. Quốc tế ghi nhận nghiên cứu nhà kính trữ nhiệt giảm gần 60% sưởi mùa đông và nguyên mẫu nhà kính AI–IoT lai điện mặt trời.",
+        "tldr": "Xuất khẩu thủy sản Việt Nam năm 2026 ước đạt 12,5 tỷ USD, đặt yêu cầu chuyển sang cạnh tranh bằng công nghệ nuôi trồng và chế biến; tại Cần Thơ, một hộ nuôi tôm lắp 50,4 kWp điện mặt trời giảm khoảng 2/3 tiền điện bước đầu. Ở quốc tế, mô phỏng nhà kính trữ nhiệt chủ động–thụ động tại Thanh Đảo tiết kiệm ròng 2.202,63 kWh/mùa đông.",
+        "kpi_strip": [
+          {
+            "label": "Xuất khẩu thủy sản VN 2026 (ước)",
+            "value": "$12.5B",
+            "change": "Tăng gần 11% so với 2025 (VASEP)",
+            "trend": "up"
+          },
+          {
+            "label": "Điện mặt trời hộ nuôi tôm Cần Thơ",
+            "value": "50.4 kWp",
+            "change": "70 tấm pin, vốn khoảng 450 triệu đồng",
+            "trend": "neutral"
+          },
+          {
+            "label": "Giảm nhu cầu sưởi nhà kính (W2)",
+            "value": "-59.53%",
+            "change": "Mô phỏng mùa đông tại Thanh Đảo",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 26: Vietnam seafood hits $12.5B amid tech push, solar shrimp ponds, and heat-storing greenhouses",
+        "excerpt": "VASEP estimates 2026 Vietnam seafood exports at $12.5B amid tariff and IUU pressures while Can Tho tests solar power for shrimp ponds. Internationally, researchers report a heat-storing greenhouse cutting winter heating nearly 60% alongside a hybrid solar AI–IoT lettuce prototype.",
+        "tldr": "Vietnam's estimated 2026 seafood exports reached $12.5B, reinforcing the shift toward productivity and processing tech, while a Can Tho shrimp farm installed 50.4 kWp of rooftop solar. Abroad, a validated active–passive heat-storage greenhouse simulation in Qingdao achieved 2,202.63 kWh in net winter energy savings.",
+        "kpi_strip": [
+          {
+            "label": "Vietnam 2026 seafood exports (est.)",
+            "value": "$12.5B",
+            "change": "Up nearly 11% YoY (VASEP)",
+            "trend": "up"
+          },
+          {
+            "label": "Can Tho shrimp farm solar system",
+            "value": "50.4 kWp",
+            "change": "70 panels, ~VND 450M investment",
+            "trend": "neutral"
+          },
+          {
+            "label": "Greenhouse heating cut (W2 model)",
+            "value": "-59.53%",
+            "change": "Winter simulation in Qingdao",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-25",
       "published_at": "2026-12-25T07:45:00+07:00",

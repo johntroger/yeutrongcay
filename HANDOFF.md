@@ -30,6 +30,7 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-26 · Antigravity · Hoàn thiện và xuất bản bản tin Nông nghiệp Công nghệ cao ngày 26/12/2026 (`tin-nong-nghiep-cnc-ngay-2026-12-26`), đủ 3 ngôn ngữ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`), biểu đồ xuất khẩu thủy sản 2026 và metadata SEO; dùng worktree riêng từ `origin/master`.
 - [x] 2026-12-25 · Antigravity · Nâng cấp **Sàn Agritech** (`/san-agritech`) từ 500 lên **1.000 công ty Agritech & Nông nghiệp Công nghệ cao** đủ 3 ngôn ngữ VI / EN / ZH: bổ sung 20 batch mới (`batch25GlobalSmartAgriIoT.ts` → `batch44SmartLivestockDairyFeedAnimalHealth.ts`, ID 501–1000, 500 doanh nghiệp/tổ chức với `officialUrl` HTTPS, 0 trùng ID/slug/tên, 0 dấu tiếng Việt trong trường `*En`), chuẩn hóa romanize tên công ty cho `cooperationOpportunityEn` mặc định trong `src/data/agritech/companyBuilder.ts`, đăng ký vào `src/data/agritech/index.ts`, dịch overlay tiếng Trung Giản thể `public/i18n/zh/agritech.zh.json` (1.000 công ty, 0 dấu tiếng Việt), cập nhật badge `1000` ở mobile menu `src/components/Navbar.tsx`, sinh lại `api/agritech_metadata.json` (1.001 mục), và cập nhật unit tests `tests/agritech-directory.test.mjs` (158/158 test pass, bao gồm `trilingual.test.mjs`).
 - [x] 2026-12-25 · Antigravity · Hoàn thiện và xuất bản bản tin Nông nghiệp Công nghệ cao ngày 25/12/2026 (`tin-nong-nghiep-cnc-ngay-2026-12-25`), đủ 3 ngôn ngữ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`), biểu đồ Spatial CIMIS 500 m và metadata SEO; dùng worktree riêng từ `origin/master`.
 

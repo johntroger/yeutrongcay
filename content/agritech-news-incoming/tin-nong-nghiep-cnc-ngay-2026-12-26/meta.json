@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-26",
+  "published_at": "2026-12-26T07:35:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-26",
+    "period_range": {
+      "from": "2026-12-26",
+      "to": "2026-12-26"
+    },
+    "focus_tags": [
+      "thuy-san-chan-nuoi-cnc",
+      "nha-mang-thuy-canh",
+      "iot-cam-bien-tu-dong",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Xuất khẩu thủy sản VN 2026 (ước)",
+          "en": "Vietnam 2026 seafood exports (est.)"
+        },
+        "value": "$12.5B",
+        "change": {
+          "vi": "Tăng gần 11% so với 2025 (VASEP)",
+          "en": "Up nearly 11% YoY (VASEP)"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Điện mặt trời hộ nuôi tôm Cần Thơ",
+          "en": "Can Tho shrimp farm solar system"
+        },
+        "value": "50.4 kWp",
+        "change": {
+          "vi": "70 tấm pin, vốn khoảng 450 triệu đồng",
+          "en": "70 panels, ~VND 450M investment"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Giảm nhu cầu sưởi nhà kính (W2)",
+          "en": "Greenhouse heating cut (W2 model)"
+        },
+        "value": "-59.53%",
+        "change": {
+          "vi": "Mô phỏng mùa đông tại Thanh Đảo",
+          "en": "Winter simulation in Qingdao"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "xuat-khau-thuy-san-vn-2026",
+      "type": "bar",
+      "title": {
+        "vi": "Ước tính xuất khẩu 3 nhóm thủy sản chủ lực của Việt Nam năm 2026",
+        "en": "Estimated 2026 Vietnam exports across three major seafood groups"
+      },
+      "subtitle": {
+        "vi": "Trong tổng kim ngạch xuất khẩu thủy sản cả năm ước đạt 12,5 tỷ USD; không cộng riêng 3 nhóm làm tổng toàn ngành",
+        "en": "Within total estimated 2026 seafood exports of $12.5B; these three groups are a subset, not the sector total"
+      },
+      "unit": {
+        "vi": "tỷ USD",
+        "en": "USD billion"
+      },
+      "x_labels": {
+        "vi": [
+          "Tôm",
+          "Cá tra",
+          "Cá ngừ"
+        ],
+        "en": [
+          "Shrimp",
+          "Pangasius",
+          "Tuna"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Kim ngạch ước tính 2026",
+            "en": "Estimated 2026 exports"
+          },
+          "values": [
+            5.0,
+            2.4,
+            1.0
+          ]
+        }
+      ],
+      "source": {
+        "vi": "VASEP qua Báo Nông nghiệp và Môi trường, ngày 25/12/2026",
+        "en": "VASEP via Nong Nghiep va Moi Truong, December 25, 2026"
+      },
+      "as_of": "2026-12-25"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 26/12: Thủy sản đạt mốc 12,5 tỷ USD cần đẩy công nghệ, điện mặt trời ao tôm và nhà kính trữ nhiệt",
+    "en": "December 26: Vietnam seafood hits $12.5B amid tech push, solar shrimp ponds, and heat-storing greenhouses"
+  },
+  "excerpt": {
+    "vi": "VASEP công bố xuất khẩu thủy sản 2026 ước đạt 12,5 tỷ USD nhưng đối mặt rào cản thuế và IUU; Cần Thơ thí điểm điện mặt trời ao tôm. Quốc tế ghi nhận nghiên cứu nhà kính trữ nhiệt giảm gần 60% sưởi mùa đông và nguyên mẫu nhà kính AI–IoT lai điện mặt trời.",
+    "en": "VASEP estimates 2026 Vietnam seafood exports at $12.5B amid tariff and IUU pressures while Can Tho tests solar power for shrimp ponds. Internationally, researchers report a heat-storing greenhouse cutting winter heating nearly 60% alongside a hybrid solar AI–IoT lettuce prototype."
+  },
+  "tldr": {
+    "vi": "Xuất khẩu thủy sản Việt Nam năm 2026 ước đạt 12,5 tỷ USD, đặt yêu cầu chuyển sang cạnh tranh bằng công nghệ nuôi trồng và chế biến; tại Cần Thơ, một hộ nuôi tôm lắp 50,4 kWp điện mặt trời giảm khoảng 2/3 tiền điện bước đầu. Ở quốc tế, mô phỏng nhà kính trữ nhiệt chủ động–thụ động tại Thanh Đảo tiết kiệm ròng 2.202,63 kWh/mùa đông.",
+    "en": "Vietnam's estimated 2026 seafood exports reached $12.5B, reinforcing the shift toward productivity and processing tech, while a Can Tho shrimp farm installed 50.4 kWp of rooftop solar. Abroad, a validated active–passive heat-storage greenhouse simulation in Qingdao achieved 2,202.63 kWh in net winter energy savings."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Mức giảm 2/3 tiền điện khi lắp điện mặt trời ở Cần Thơ có bảo đảm áp dụng giống nhau cho mọi trại tôm không?",
+        "a": "Không. Đây là ghi nhận trong hai tháng đầu tại một hộ nuôi 6 ha với hệ thống 50,4 kWp không kèm pin lưu trữ; mức tiết kiệm và thời gian hoàn vốn thực tế còn phụ thuộc bức xạ nắng theo mùa, lịch chạy quạt sục khí ban đêm, giá điện và chi phí bảo trì."
+      },
+      {
+        "q": "Mức giảm 59,53% nhu cầu sưởi nhà kính trong nghiên cứu trên Buildings có áp dụng trực tiếp cho nhà màng Việt Nam không?",
+        "a": "Không. Đây là kết quả mô phỏng cho nhà kính trồng giá thể cát trong điều kiện mùa đông lạnh tại Thanh Đảo (Trung Quốc) với ngưỡng sưởi 8 °C; nhà màng vùng nhiệt đới ở Việt Nam thường đối mặt bài toán làm mát và thông gió hơn là sưởi ấm mùa đông."
+      }
+    ],
+    "en": [
+      {
+        "q": "Does every shrimp farm achieve the same two-thirds electricity bill reduction from rooftop solar?",
+        "a": "No. That figure reflects the first two months at a single 6-hectare farm using a 50.4 kWp system without battery storage; actual savings and payback depend on seasonal irradiance, nighttime aeration loads, tariffs and maintenance."
+      },
+      {
+        "q": "Can the 59.53% greenhouse heating reduction from the Buildings study be applied directly to Vietnam?",
+        "a": "No. The study simulates a sand-culture solar greenhouse under cold winter conditions in Qingdao, China with an 8 °C heating setpoint; tropical greenhouses in Vietnam generally prioritize cooling and ventilation rather than winter heating."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Trong tổng kim ngạch xuất khẩu thủy sản ước đạt 12,5 tỷ USD năm 2026 của Việt Nam theo VASEP, nhóm mặt hàng nào dẫn đầu?",
+      "options": [
+        "Tôm (ước đạt 5 tỷ USD)",
+        "Cá tra (ước đạt 2,4 tỷ USD)",
+        "Cá ngừ (ước đạt 1 tỷ USD)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tại hội nghị ngày 25/12/2026, VASEP cho biết trong tổng kim ngạch ước đạt 12,5 tỷ USD, xuất khẩu tôm dẫn đầu với 5 tỷ USD, tiếp theo là cá tra gần 2,4 tỷ USD và cá ngừ khoảng 1 tỷ USD."
+    },
+    "en": {
+      "prompt": "Within Vietnam's estimated $12.5 billion in 2026 seafood exports reported by VASEP, which product group led?",
+      "options": [
+        "Shrimp (estimated at $5 billion)",
+        "Pangasius (estimated at nearly $2.4 billion)",
+        "Tuna (estimated at about $1 billion)"
+      ],
+      "correctIndex": 0,
+      "explanation": "At its December 25, 2026 conference, VASEP reported shrimp leading at $5 billion, followed by pangasius at nearly $2.4 billion and tuna at roughly $1 billion."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nganh-thuy-san-can-chuyen-manh-sang-canh-tranh-bang-nang-suat-cong-nghe-d847108.html",
+        "title": "Ngành thủy sản cần chuyển mạnh sang cạnh tranh bằng năng suất, công nghệ",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-26"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/video/nang-luong-mat-troi-giam-2-3-chi-phi-dien-cho-nguoi-nuoi-tom-can-tho-tv845100.html",
+        "title": "Năng lượng mặt trời giảm 2/3 chi phí điện cho người nuôi tôm Cần Thơ",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.mdpi.com/2075-5309/17/1/49",
+        "title": "Improving the Nighttime Thermal Environment of a Sand-Culture Solar Greenhouse Using an Active–Passive Composite Heat Storage System",
+        "publisher": "Buildings (MDPI)",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.mdpi.com/2411-5134/11/3/44",
+        "title": "A Smart Greenhouse Integrated with AI, IoT and Renewable Energies for the Optimization of Romaine Lettuce Cultivation",
+        "publisher": "Inventions (MDPI)",
+        "published_at": "2026-06",
+        "accessed_at": "2026-12-26"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nganh-thuy-san-can-chuyen-manh-sang-canh-tranh-bang-nang-suat-cong-nghe-d847108.html",
+        "title": "Seafood sector needs to shift strongly toward competing on productivity and technology",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-26"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/video/nang-luong-mat-troi-giam-2-3-chi-phi-dien-cho-nguoi-nuoi-tom-can-tho-tv845100.html",
+        "title": "Solar power cuts electricity bills by two-thirds for a Can Tho shrimp farmer",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.mdpi.com/2075-5309/17/1/49",
+        "title": "Improving the Nighttime Thermal Environment of a Sand-Culture Solar Greenhouse Using an Active–Passive Composite Heat Storage System",
+        "publisher": "Buildings (MDPI)",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-26"
+      },
+      {
+        "url": "https://www.mdpi.com/2411-5134/11/3/44",
+        "title": "A Smart Greenhouse Integrated with AI, IoT and Renewable Energies for the Optimization of Romaine Lettuce Cultivation",
+        "publisher": "Inventions (MDPI)",
+        "published_at": "2026-06",
+        "accessed_at": "2026-12-26"
+      }
+    ]
+  }
+}
