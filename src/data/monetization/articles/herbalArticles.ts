@@ -1,3 +1,4 @@
+import { HERBAL_PRACTICE } from './herbalPractice';
 import { ArticleFullContent } from '../types';
 import { HERBAL_BATCH_20261204 } from './herbalBatch20261204';
 import { HERBAL_BATCH_20261205 } from './herbalBatch20261205';
@@ -372,4 +373,5 @@ Therefore, the **$63^\\circ - 65^\\circ\\text{Bx}$** bracket is universally reco
   },
   ...HERBAL_BATCH_20261204,
   ...HERBAL_BATCH_20261205,
+  ...HERBAL_PRACTICE,
 ];
