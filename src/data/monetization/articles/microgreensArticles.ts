@@ -1,3 +1,4 @@
+import { MICROGREENS_BATCH3 } from './microgreensBatch3';
 import { ArticleFullContent } from '../types';
 import { microgreensGuide as guide } from './microgreensGuide';
 import { MICROGREENS_BATCH_20261205 } from './microgreensBatch20261205';
@@ -107,4 +108,5 @@ export const MICROGREENS_ARTICLES: ArticleFullContent[] = [
   }),
   ...MICROGREENS_BATCH_20261205,
   ...MICROGREENS_BATCH2_20261205,
+  ...MICROGREENS_BATCH3,
 ];
