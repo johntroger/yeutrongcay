@@ -158,3 +158,5 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 - [x] 2026-12-11 · Claude · Thêm endemic-21 Cọ Hạ Long, endemic-22 Primulina drakei, endemic-23 Cau chuột Cát Tiên (commit 34da155).
 
 - [x] 2026-12-27 · Codex · Lô 4 dịch vụ setup ban công thêm 10 bài VI/EN/ZH và 10 ảnh WebP trong `balconyBatch20261227.ts` và `public/images/editorial/`. Mỗi nhóm thêm hai bài. Chuyên mục có một bài tổng quan và 43 bài con, phân trang 9/9/9/9/7. Các bài mới bao gồm gió biển, trẻ nhỏ, khả năng tiếp cận, mùa hoa, giá thể, chậu cũ, thuần cây, ruồi nhỏ, đào tạo nhân viên và phản hồi sau bàn giao. Đã ghép bản dịch theo slug trên nền `6c8d66c`.
+
+- [x] 2026-12-27 · Codex · Lô 5 setup ban công bổ sung 10 bài VI/EN/ZH ở balconyBatchFive.ts, mỗi tab thêm 2 bài. Có 10 sơ đồ gốc WebP và nguồn RHS, business.gov.au. Tổng 53 bài con trên 6 trang. Không thay đổi hạ tầng.
