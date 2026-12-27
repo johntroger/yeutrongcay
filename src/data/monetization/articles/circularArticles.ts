@@ -1,3 +1,4 @@
+import { CIRCULAR_BATCH_FIVE } from './circularBatchFive';
 import { CIRCULAR_BATCH_FOUR } from './circularBatchFour';
 import { ArticleFullContent } from '../types';
 import { CIRCULAR_BATCH_20261205 } from './circularBatch20261205';
@@ -341,4 +342,5 @@ When kitchen organic scraps traverse the alimentary canal of *Eisenia fetida*, p
   ...CIRCULAR_BATCH_TWO_20261205,
   ...CIRCULAR_BATCH_THREE_20261226,
   ...CIRCULAR_BATCH_FOUR,
+  ...CIRCULAR_BATCH_FIVE,
 ];
