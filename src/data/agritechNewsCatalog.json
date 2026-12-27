@@ -1,7 +1,88 @@
 {
-  "generated_at": "2026-12-26T00:26:17.131Z",
-  "count": 9,
+  "generated_at": "2026-12-27T02:29:33.907Z",
+  "count": 10,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-27",
+      "published_at": "2026-12-27T09:40:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-27",
+      "period_range": {
+        "from": "2026-12-27",
+        "to": "2026-12-27"
+      },
+      "focus_tags": [
+        "thuy-san-chan-nuoi-cnc",
+        "iot-cam-bien-tu-dong",
+        "truy-xuat-chuoi-lanh",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 27/12: Thủy sản Cần Thơ vượt 2,4 tỷ USD, truy xuất 84.052 cơ sở nuôi và AI tưới chè tại biên",
+        "excerpt": "Cục Thủy sản và Kiểm ngư ước xuất khẩu 2026 đạt 12,4 tỷ USD, Cần Thơ đứng thứ hai cả nước; truy xuất mới phủ 84.052 cơ sở nuôi còn nhiều rào cản. Quốc tế: hệ thống tưới chè chạy AI tại biên giảm 33,9% sai lệch khuyến nghị trong mô phỏng.",
+        "tldr": "Ngày 26/12, Cần Thơ báo xuất khẩu thủy sản vượt 2,4 tỷ USD (tăng 15,8%). Truy xuất điện tử cho nuôi trồng đã định danh 84.052 cơ sở nhưng nhiều cơ sở nhỏ lẻ chưa có mã số. Nghiên cứu tưới chè tại Vân Nam là kết quả mô phỏng và thử nghiệm của một nhóm tác giả.",
+        "kpi_strip": [
+          {
+            "label": "Xuất khẩu thủy sản VN 2026 (Cục TS&KN, ước)",
+            "value": "$12.4B",
+            "change": "Mức cao nhất từ trước đến nay",
+            "trend": "up"
+          },
+          {
+            "label": "Xuất khẩu thủy sản Cần Thơ 2026",
+            "value": "$2.4B+",
+            "change": "Tăng 15,8% so với cùng kỳ",
+            "trend": "up"
+          },
+          {
+            "label": "Cơ sở nuôi đã định danh",
+            "value": "84,052",
+            "change": "Cuối năm 2026, gồm 684 cơ sở chủ lực",
+            "trend": "neutral"
+          },
+          {
+            "label": "Sai lệch khuyến nghị tưới (mô hình chè)",
+            "value": "-33.9%",
+            "change": "Phát lại 68 ngày, 3,10 → 2,05 mm",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 27: Can Tho seafood tops $2.4B, 84,052 farms registered for traceability, and edge-AI tea irrigation",
+        "excerpt": "The Directorate of Fisheries estimates 2026 exports at $12.4B with Can Tho ranked second; traceability covers 84,052 farms but barriers remain. Internationally, an edge-AI tea irrigation system cut recommendation deviation by 33.9% in simulation.",
+        "tldr": "On December 26, Can Tho reported seafood exports above $2.4B (up 15.8%). Electronic traceability has registered 84,052 farms, yet many small farms still lack codes. The Yunnan tea irrigation study reports simulation and trial results from one research group.",
+        "kpi_strip": [
+          {
+            "label": "Vietnam 2026 seafood exports (DoF, est.)",
+            "value": "$12.4B",
+            "change": "Highest on record",
+            "trend": "up"
+          },
+          {
+            "label": "Can Tho seafood exports 2026",
+            "value": "$2.4B+",
+            "change": "Up 15.8% year on year",
+            "trend": "up"
+          },
+          {
+            "label": "Aquaculture farms registered",
+            "value": "84,052",
+            "change": "End of 2026, incl. 684 key farms",
+            "trend": "neutral"
+          },
+          {
+            "label": "Irrigation advice deviation (tea model)",
+            "value": "-33.9%",
+            "change": "68-day replay, 3.10 → 2.05 mm",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-26",
       "published_at": "2026-12-26T07:35:00+07:00",

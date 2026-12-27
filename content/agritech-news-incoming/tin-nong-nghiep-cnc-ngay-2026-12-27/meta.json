@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-27",
+  "published_at": "2026-12-27T09:40:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-27",
+    "period_range": { "from": "2026-12-27", "to": "2026-12-27" },
+    "focus_tags": [
+      "thuy-san-chan-nuoi-cnc",
+      "iot-cam-bien-tu-dong",
+      "truy-xuat-chuoi-lanh",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": { "vi": "Xuất khẩu thủy sản VN 2026 (Cục TS&KN, ước)", "en": "Vietnam 2026 seafood exports (DoF, est.)" },
+        "value": "$12.4B",
+        "change": { "vi": "Mức cao nhất từ trước đến nay", "en": "Highest on record" },
+        "trend": "up"
+      },
+      {
+        "label": { "vi": "Xuất khẩu thủy sản Cần Thơ 2026", "en": "Can Tho seafood exports 2026" },
+        "value": "$2.4B+",
+        "change": { "vi": "Tăng 15,8% so với cùng kỳ", "en": "Up 15.8% year on year" },
+        "trend": "up"
+      },
+      {
+        "label": { "vi": "Cơ sở nuôi đã định danh", "en": "Aquaculture farms registered" },
+        "value": "84,052",
+        "change": { "vi": "Cuối năm 2026, gồm 684 cơ sở chủ lực", "en": "End of 2026, incl. 684 key farms" },
+        "trend": "neutral"
+      },
+      {
+        "label": { "vi": "Sai lệch khuyến nghị tưới (mô hình chè)", "en": "Irrigation advice deviation (tea model)" },
+        "value": "-33.9%",
+        "change": { "vi": "Phát lại 68 ngày, 3,10 → 2,05 mm", "en": "68-day replay, 3.10 → 2.05 mm" },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "sai-lech-khuyen-nghi-tuoi-che",
+      "type": "bar",
+      "title": {
+        "vi": "Sai lệch tuyệt đối trung bình của khuyến nghị tưới hằng ngày (vườn chè)",
+        "en": "Mean absolute deviation of daily irrigation recommendations (tea garden)"
+      },
+      "subtitle": {
+        "vi": "Mô phỏng phát lại cân bằng nước 68 ngày; kết quả nghiên cứu tại Vân Nam (Trung Quốc), không phải kết quả thực địa tại Việt Nam",
+        "en": "68-day water-balance replay; research result from Yunnan, China, not a Vietnamese field result"
+      },
+      "unit": { "vi": "mm", "en": "mm" },
+      "x_labels": {
+        "vi": ["Trước khi tự hiệu chỉnh", "Sau khi tự hiệu chỉnh"],
+        "en": ["Before self-correction", "After self-correction"]
+      },
+      "series": [
+        {
+          "name": { "vi": "Sai lệch trung bình hằng ngày", "en": "Mean daily deviation" },
+          "values": [3.1, 2.05]
+        }
+      ],
+      "source": {
+        "vi": "Tạp chí Agriculture (MDPI), số tháng 12/2026",
+        "en": "Agriculture (MDPI), December 2026 issue"
+      },
+      "as_of": "2026-12-27"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 27/12: Thủy sản Cần Thơ vượt 2,4 tỷ USD, truy xuất 84.052 cơ sở nuôi và AI tưới chè tại biên",
+    "en": "December 27: Can Tho seafood tops $2.4B, 84,052 farms registered for traceability, and edge-AI tea irrigation"
+  },
+  "excerpt": {
+    "vi": "Cục Thủy sản và Kiểm ngư ước xuất khẩu 2026 đạt 12,4 tỷ USD, Cần Thơ đứng thứ hai cả nước; truy xuất mới phủ 84.052 cơ sở nuôi còn nhiều rào cản. Quốc tế: hệ thống tưới chè chạy AI tại biên giảm 33,9% sai lệch khuyến nghị trong mô phỏng.",
+    "en": "The Directorate of Fisheries estimates 2026 exports at $12.4B with Can Tho ranked second; traceability covers 84,052 farms but barriers remain. Internationally, an edge-AI tea irrigation system cut recommendation deviation by 33.9% in simulation."
+  },
+  "tldr": {
+    "vi": "Ngày 26/12, Cần Thơ báo xuất khẩu thủy sản vượt 2,4 tỷ USD (tăng 15,8%). Truy xuất điện tử cho nuôi trồng đã định danh 84.052 cơ sở nhưng nhiều cơ sở nhỏ lẻ chưa có mã số. Nghiên cứu tưới chè tại Vân Nam là kết quả mô phỏng và thử nghiệm của một nhóm tác giả.",
+    "en": "On December 26, Can Tho reported seafood exports above $2.4B (up 15.8%). Electronic traceability has registered 84,052 farms, yet many small farms still lack codes. The Yunnan tea irrigation study reports simulation and trial results from one research group."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Vì sao có hai con số 12,4 và 12,5 tỷ USD cho xuất khẩu thủy sản 2026?",
+        "a": "Đây là hai ước tính của hai đơn vị khác nhau: Cục Thủy sản và Kiểm ngư nêu khoảng 12,4 tỷ USD, còn VASEP nêu 12,5 tỷ USD trong bản tin ngày 26/12. Cả hai đều là số ước tính cả năm, chưa phải số chính thức cuối kỳ."
+      },
+      {
+        "q": "Mức giảm sai lệch 33,9% trong nghiên cứu vườn chè có áp dụng được ngay cho nông trại Việt Nam không?",
+        "a": "Không. Đây là kết quả phát lại mô phỏng 68 ngày với dữ liệu 340 ngày từ Đại học Nông nghiệp Vân Nam; vùng chè Việt Nam cần hiệu chỉnh lại theo đất, khí hậu và hạ tầng mạng."
+      }
+    ],
+    "en": [
+      {
+        "q": "Why are there two figures, $12.4B and $12.5B, for 2026 seafood exports?",
+        "a": "They are estimates from two different bodies: the Directorate of Fisheries cites about $12.4B, while VASEP cited $12.5B in our December 26 briefing. Both are full-year estimates rather than final official totals."
+      },
+      {
+        "q": "Does the 33.9% reduction in deviation in the tea-garden study apply directly to Vietnamese farms?",
+        "a": "No. It comes from a 68-day simulated replay using 340 days of data from Yunnan Agricultural University; Vietnamese tea areas would need recalibration for soils, climate and network infrastructure."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Theo Cục Thủy sản và Kiểm ngư, đến cuối năm 2026 ngành đã đăng ký và định danh bao nhiêu cơ sở nuôi?",
+      "options": ["84.052 cơ sở nuôi", "7.180 cơ sở nuôi", "79.599 cơ sở nuôi"],
+      "correctIndex": 0,
+      "explanation": "Cục nêu đã đăng ký và định danh 84.052 cơ sở nuôi; 7.180 là cơ sở sản xuất, ương dưỡng giống và 79.599 là số tàu cá trong hệ thống eCDT."
+    },
+    "en": {
+      "prompt": "According to the Directorate of Fisheries, how many aquaculture farms had been registered and identified by the end of 2026?",
+      "options": ["84,052 farms", "7,180 farms", "79,599 farms"],
+      "correctIndex": 0,
+      "explanation": "The Directorate reported 84,052 registered farms; 7,180 are hatchery and nursery facilities and 79,599 is the number of fishing vessels in the eCDT system."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/xuat-khau-thuy-san-can-tho-vuot-24-ty-usd-d847171.html",
+        "title": "Cần Thơ giữ top 2 cả nước về xuất khẩu thủy sản, vượt 2,4 tỷ USD",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-27"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/video/go-diem-nghen-truy-xuat-nguon-goc-thuy-san-tu-co-so-nuoi-nho-le-tv846219.html",
+        "title": "Gỡ điểm nghẽn truy xuất nguồn gốc thủy sản từ cơ sở nuôi nhỏ lẻ",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-20",
+        "accessed_at": "2026-12-27"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/tang-cuong-phoi-hop-ung-pho-thach-thuc-xuyen-bien-gioi-d847152.html",
+        "title": "Tăng cường phối hợp, ứng phó thách thức xuyên biên giới",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-27"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/16/24/2754",
+        "title": "A Precision Irrigation System for Tea Gardens Based on TensorRT Edge Forecasting and Deviation-Triggered Self-Correction",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12",
+        "accessed_at": "2026-12-27"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/xuat-khau-thuy-san-can-tho-vuot-24-ty-usd-d847171.html",
+        "title": "Can Tho keeps second place nationwide in seafood exports, topping $2.4 billion",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-27"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/video/go-diem-nghen-truy-xuat-nguon-goc-thuy-san-tu-co-so-nuoi-nho-le-tv846219.html",
+        "title": "Removing bottlenecks in seafood traceability for small farms",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-20",
+        "accessed_at": "2026-12-27"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/tang-cuong-phoi-hop-ung-pho-thach-thuc-xuyen-bien-gioi-d847152.html",
+        "title": "Strengthening coordination to address transboundary challenges",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-27"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/16/24/2754",
+        "title": "A Precision Irrigation System for Tea Gardens Based on TensorRT Edge Forecasting and Deviation-Triggered Self-Correction",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12",
+        "accessed_at": "2026-12-27"
+      }
+    ]
+  }
+}
