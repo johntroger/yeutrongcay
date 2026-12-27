@@ -1597,6 +1597,66 @@
       "image": "https://yeutrongcay.com/images/editorial/kinh-doanh-rau-mam-cho-be-an-dam-ban-kinh-2km/cover.jpg",
       "lastmod": "2026-12-05"
     },
+    "nong-nghiep-thong-minh/dong-ho-nuoc-phat-hien-ro-ri-he-tuoi": {
+      "title": "Đồng hồ nước cho hệ tưới: đọc thế nào để phát hiện rò rỉ? | Yêu Trồng Cây",
+      "description": "Đối chiếu lượng nước khi hệ chạy và khi tất cả van đã đóng.",
+      "image": "https://yeutrongcay.com/images/editorial/dong-ho-nuoc-phat-hien-ro-ri-he-tuoi/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/dieu-chinh-lich-tuoi-khi-doi-mua": {
+      "title": "Đổi mùa có cần chỉnh lịch tưới tự động? Cách theo dõi trước khi sửa | Yêu Trồng Cây",
+      "description": "Quan sát độ ẩm, lượng mưa và tốc độ khô của từng nhóm chậu.",
+      "image": "https://yeutrongcay.com/images/editorial/dieu-chinh-lich-tuoi-khi-doi-mua/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/dong-ho-cam-bien-vuon-lech-gio": {
+      "title": "Đồng hồ cảm biến lệch giờ: vì sao đồ thị tưới bị sai? | Yêu Trồng Cây",
+      "description": "Phân biệt giờ đo, giờ nhận và múi giờ trước khi so sự kiện.",
+      "image": "https://yeutrongcay.com/images/editorial/dong-ho-cam-bien-vuon-lech-gio/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/bao-tri-dau-do-am-dat-trong-chau": {
+      "title": "Bảo trì đầu dò ẩm đất trong chậu: kiểm tra trước khi thay cảm biến | Yêu Trồng Cây",
+      "description": "Kiểm tra tiếp xúc giá thể, dây, cặn và phản hồi qua các chu kỳ.",
+      "image": "https://yeutrongcay.com/images/editorial/bao-tri-dau-do-am-dat-trong-chau/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/do-gio-goc-trong-truoc-khi-lap-chan-gio": {
+      "title": "Góc trồng nhiều gió: quan sát gì trước khi lắp tấm chắn? | Yêu Trồng Cây",
+      "description": "Ghi hướng gió, thời điểm và ảnh hưởng lên cây cùng nhiệt độ.",
+      "image": "https://yeutrongcay.com/images/editorial/do-gio-goc-trong-truoc-khi-lap-chan-gio/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/theo-doi-thoi-gian-bong-do-tren-khay": {
+      "title": "Bóng đổ đổi theo giờ: lập lịch ánh sáng cho khay cây non | Yêu Trồng Cây",
+      "description": "Ghi vị trí bóng, thời gian và thay đổi theo thời tiết.",
+      "image": "https://yeutrongcay.com/images/editorial/theo-doi-thoi-gian-bong-do-tren-khay/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/mat-dien-he-thuy-canh-can-kiem-tra-gi": {
+      "title": "Mất điện hệ thủy canh: kiểm tra gì trước khi khởi động lại? | Yêu Trồng Cây",
+      "description": "Bảo vệ an toàn điện và theo dõi nước tới vùng rễ sau khi hệ chạy lại.",
+      "image": "https://yeutrongcay.com/images/editorial/mat-dien-he-thuy-canh-can-kiem-tra-gi/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/chuyen-cay-con-sang-he-thuy-canh": {
+      "title": "Chuyển cây con sang thủy canh: kiểm tra rễ, rọ và mực nước | Yêu Trồng Cây",
+      "description": "Chuẩn bị cây và theo dõi giai đoạn tiếp xúc dung dịch.",
+      "image": "https://yeutrongcay.com/images/editorial/chuyen-cay-con-sang-he-thuy-canh/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/lich-bao-tri-thiet-bi-vuon-bang-bang-tinh": {
+      "title": "Lập lịch bảo trì thiết bị vườn bằng bảng tính | Yêu Trồng Cây",
+      "description": "Ghi ngày kiểm tra, công việc và người phụ trách cho từng thiết bị.",
+      "image": "https://yeutrongcay.com/images/editorial/lich-bao-tri-thiet-bi-vuon-bang-bang-tinh/cover.webp",
+      "lastmod": "2026-12-27"
+    },
+    "nong-nghiep-thong-minh/theo-doi-la-vang-bang-anh-va-nhat-ky": {
+      "title": "Lá vàng dần: ghi ảnh và dữ liệu nào trước khi hỏi AI? | Yêu Trồng Cây",
+      "description": "Ghi lá nào đổi màu, điều kiện rễ và thay đổi gần đây.",
+      "image": "https://yeutrongcay.com/images/editorial/theo-doi-la-vang-bang-anh-va-nhat-ky/cover.webp",
+      "lastmod": "2026-12-27"
+    },
     "nong-nghiep-thong-minh/do-do-dong-deu-dau-nho-giot": {
       "title": "Đầu nhỏ giọt có tưới đều? Đo độ đồng đều bằng cốc hứng | Yêu Trồng Cây",
       "description": "Tính tỷ lệ nhóm cấp ít nhất và kiểm tra nguyên nhân chênh lệch.",
