@@ -1,3 +1,4 @@
+import { NURSERY_FRUIT_GUIDES } from './nurseryFruitGuides';
 import { NURSERY_SEED_GUIDES } from './nurserySeedGuides';
 import { ArticleFullContent } from '../types';
 import { NURSERY_BATCH_20261204 } from './nurseryBatch20261204';
@@ -398,4 +399,5 @@ Our 4D Substrate Framework establishes four protective barriers:
   ...NURSERY_BATCH_20261204,
   ...NURSERY_BATCH_20261206,
   ...NURSERY_SEED_GUIDES,
+  ...NURSERY_FRUIT_GUIDES,
 ];
