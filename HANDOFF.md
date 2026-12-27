@@ -33,6 +33,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-27 · Codex · Lô 4 Kinh tế tuần hoàn, gốc `ce574fd`. Bổ sung 10 bài trong `circularBatchFour.ts`, mỗi nhóm 2 bài, kèm 10 ảnh minh họa AI WebP và bản Trung biên soạn trực tiếp. Tổng 43 bài con, phân trang 9/9/9/9/7. Các ví dụ chi phí và phân bổ trong bài dùng số giả định.
+
 - [x] 2026-12-27 · Antigravity · Xuất bản bản tin Nông nghiệp Công nghệ cao ngày 27/12/2026 (`tin-nong-nghiep-cnc-ngay-2026-12-27`), đủ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`); dùng worktree riêng từ `origin/master`.
 
 - [x] 2026-12-26 · Codex · Lô 3 Kinh tế tuần hoàn: thêm 10 bài VI/EN/ZH, mỗi nhóm 2 bài, giữ 5 tab và phân trang 9 bài; tổng 33 bài con (9/9/9/6). Dữ liệu mới ở `circularBatchThree20261226.ts`, nhập qua `circularArticles.ts`; 10 ảnh bìa AI WebP 1440×960 có alt/caption/credit/license, không phải ảnh thực nghiệm. Nguồn EPA, các trường khuyến nông, RHS và DOE được đọc để giới hạn khẳng định; số tiền/khối lượng trong ví dụ ghi rõ giả định. Bản Trung biên soạn trực tiếp tại local; lệnh `translate-content-zh.mjs --only=monetization` xác nhận pending=0 với mạng bị khóa và placeholder không phải khóa thật, sau khi auto-review từ chối gửi bản thảo qua API. Không thay đổi hạ tầng. Base ban đầu: `fe97362`.
