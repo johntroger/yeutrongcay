@@ -156,3 +156,5 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 - [x] 2026-12-11 · Antigravity · Hiển thị `botanical_details.ecological_features` và nhãn `Chưa đánh giá (NE)` / `Not Evaluated (NE)` cho `iucn_status: 'NE'` ở `PlantDetailPage.tsx` (commit d8ba387).
 - [x] 2026-12-11 · Antigravity · Nới Gate 4 trong `scripts/validateArticleContent.cjs` và `api/content_validator.php` (chấp nhận `ecological_features`, hạ mức Gate 4 xuống cảnh báo đối với `category: 'endemic'`) (commit d8ba387).
 - [x] 2026-12-11 · Claude · Thêm endemic-21 Cọ Hạ Long, endemic-22 Primulina drakei, endemic-23 Cau chuột Cát Tiên (commit 34da155).
+
+- [x] 2026-12-27 · Codex · Lô 4 dịch vụ setup ban công thêm 10 bài VI/EN/ZH và 10 ảnh WebP trong `balconyBatch20261227.ts` và `public/images/editorial/`. Mỗi nhóm thêm hai bài. Chuyên mục có một bài tổng quan và 43 bài con, phân trang 9/9/9/9/7. Các bài mới bao gồm gió biển, trẻ nhỏ, khả năng tiếp cận, mùa hoa, giá thể, chậu cũ, thuần cây, ruồi nhỏ, đào tạo nhân viên và phản hồi sau bàn giao. Đã ghép bản dịch theo slug trên nền `6c8d66c`.
