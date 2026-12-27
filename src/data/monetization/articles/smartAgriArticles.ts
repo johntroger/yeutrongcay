@@ -3,8 +3,10 @@ import { SMART_AGRI_BATCH_ARTICLES } from './smartAgriBatchArticles';
 import { SMART_AGRI_OPERATIONS_ARTICLES } from './smartAgriOperationsArticles';
 import { SMART_AGRI_MONITORING_ARTICLES } from './smartAgriMonitoringArticles';
 import { SMART_AGRI_PRACTICE_ARTICLES } from './smartAgriPracticeArticles';
+import { SMART_AGRI_FIELD_ARTICLES } from './smartAgriFieldArticles';
 
 export const SMART_AGRI_ARTICLES: ArticleFullContent[] = [
+  ...SMART_AGRI_FIELD_ARTICLES,
   ...SMART_AGRI_PRACTICE_ARTICLES,
   ...SMART_AGRI_MONITORING_ARTICLES,
   ...SMART_AGRI_OPERATIONS_ARTICLES,
