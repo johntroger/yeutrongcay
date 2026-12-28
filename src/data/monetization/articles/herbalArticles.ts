@@ -1,3 +1,4 @@
+import { HERBAL_GARDEN } from './herbalGarden';
 import { HERBAL_WORKSHOP } from './herbalWorkshop';
 import { HERBAL_PRACTICE } from './herbalPractice';
 import { ArticleFullContent } from '../types';
@@ -376,4 +377,5 @@ Therefore, the **$63^\\circ - 65^\\circ\\text{Bx}$** bracket is universally reco
   ...HERBAL_BATCH_20261205,
   ...HERBAL_PRACTICE,
   ...HERBAL_WORKSHOP,
+  ...HERBAL_GARDEN,
 ];
