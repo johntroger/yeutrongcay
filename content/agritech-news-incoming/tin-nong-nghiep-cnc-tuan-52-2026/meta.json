@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-tuan-52-2026",
+  "published_at": "2026-12-28T09:16:00+07:00",
+  "reading_minutes": 7,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "weekly",
+    "period_key": "2026-W52",
+    "period_range": {
+      "from": "2026-12-21",
+      "to": "2026-12-27"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "ai-drone-robot",
+      "nha-mang-thuy-canh",
+      "thuy-san-chan-nuoi-cnc"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Xuất khẩu thủy sản VN 2026 (ước)",
+          "en": "Vietnam 2026 seafood exports (est.)"
+        },
+        "value": "$12.5B",
+        "change": {
+          "vi": "Gần +11% so với 2025 (VASEP)",
+          "en": "Nearly +11% YoY (VASEP)"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Tỷ lệ có dữ liệu truy xuất",
+          "en": "Registered products w/ trace data"
+        },
+        "value": "12.55%",
+        "change": {
+          "vi": "Trên 1.316.558 sản phẩm đã đăng ký",
+          "en": "Of 1,316,558 registered products"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Thương vụ Deere – Orchard AI",
+          "en": "Deere – Orchard AI deal"
+        },
+        "value": "$251M",
+        "change": {
+          "vi": "Báo cáo SEC ngày 17/12/2026",
+          "en": "SEC filing disclosed Dec 17, 2026"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Tiết kiệm sưởi nhà kính W2",
+          "en": "W2 greenhouse heating savings"
+        },
+        "value": "-59.53%",
+        "change": {
+          "vi": "Mô phỏng mùa đông Thanh Đảo",
+          "en": "Qingdao winter simulation"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "xuat-khau-thuy-san-vn-tuan-52",
+      "type": "bar",
+      "title": {
+        "vi": "Ước tính xuất khẩu 3 nhóm thủy sản chủ lực Việt Nam năm 2026",
+        "en": "Estimated 2026 Vietnam exports across three core seafood groups"
+      },
+      "subtitle": {
+        "vi": "Nằm trong tổng kim ngạch thủy sản ước đạt 12,5 tỷ USD (không cộng 3 nhóm làm tổng toàn ngành)",
+        "en": "Subset within total estimated 2026 seafood exports of $12.5B"
+      },
+      "unit": {
+        "vi": "tỷ USD",
+        "en": "USD billion"
+      },
+      "x_labels": {
+        "vi": [
+          "Tôm",
+          "Cá tra",
+          "Cá ngừ"
+        ],
+        "en": [
+          "Shrimp",
+          "Pangasius",
+          "Tuna"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Kim ngạch ước tính 2026",
+            "en": "Estimated 2026 exports"
+          },
+          "values": [
+            5.0,
+            2.4,
+            1.0
+          ]
+        }
+      ],
+      "source": {
+        "vi": "VASEP qua Báo Nông nghiệp và Môi trường, ngày 25/12/2026",
+        "en": "VASEP via Nong Nghiep va Moi Truong, December 25, 2026"
+      },
+      "as_of": "2026-12-25"
+    },
+    {
+      "id": "chi-so-mo-hinh-ai-tuan-52",
+      "type": "bar",
+      "title": {
+        "vi": "So sánh chỉ số mAP@0.5 của 2 mô hình thị giác máy nông nghiệp công bố cuối tuần W52",
+        "en": "Reported mAP@0.5 of two agricultural vision models published at the end of Week 52"
+      },
+      "subtitle": {
+        "vi": "Mỗi mô hình được đánh giá trên bộ dữ liệu và cây trồng khác nhau; chỉ mang tính tham chiếu biên độ hiệu năng",
+        "en": "Each model was evaluated on its own crop and dataset; shown for reference range only"
+      },
+      "unit": {
+        "vi": "% (mAP@0.5)",
+        "en": "% (mAP@0.5)"
+      },
+      "x_labels": {
+        "vi": [
+          "DSC-YOLOv13 (nhà kính)",
+          "YOLO-RCF (ngọn bông)"
+        ],
+        "en": [
+          "DSC-YOLOv13 (greenhouse)",
+          "YOLO-RCF (cotton bud)"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "mAP@0.5 báo cáo",
+            "en": "Reported mAP@0.5"
+          },
+          "values": [
+            94.67,
+            95.1
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Agriculture & Agronomy (MDPI), ngày 26–27/12/2026",
+        "en": "Agriculture & Agronomy (MDPI), December 26–27, 2026"
+      },
+      "as_of": "2026-12-27"
+    }
+  ],
+  "title": {
+    "vi": "Bản tin tuần 52/2026: Gỡ điểm nghẽn truy xuất 12,55%, thủy sản 12,5 tỷ USD và kỷ luật kiểm chứng AI nông nghiệp",
+    "en": "Week 52/2026: Closing the 12.55% traceability gap, $12.5B seafood push, and rigorous AI validation"
+  },
+  "excerpt": {
+    "vi": "Tổng hợp tuần 21–27/12: Việt Nam lộ rõ khoảng trống truy xuất (12,55% sản phẩm có dữ liệu), tập huấn mã vùng trồng, điện mặt trời ao tôm và xuất khẩu thủy sản 12,5 tỷ USD. Quốc tế nổi bật thương vụ Deere–Orchard AI 251 triệu USD, Farm Bill 5 năm của Mỹ và nghiên cứu AI–nhà kính.",
+    "en": "Week 52 recap (Dec 21–27): Vietnam spotlights a 12.55% traceability data gap, planting-area code training, solar shrimp ponds, and $12.5B in estimated seafood exports. Globally, Deere discloses a $251M Orchard AI deal, the US enacts a five-year Farm Bill, and new AI and greenhouse studies stress rigorous validation."
+  },
+  "tldr": {
+    "vi": "Tuần 52/2026 xoay quanh một trục xuyên suốt: chuyển từ thí điểm sang vận hành có dữ liệu kiểm chứng được. Ở Việt Nam, mới có 12,55% trong 1.316.558 sản phẩm đăng ký có dữ liệu truy xuất, thúc đẩy chuỗi hoạt động tập huấn giữ mã vùng trồng, cơ giới hóa khoai tây 10 ha và đầu tư điện mặt trời ao tôm. Trên thế giới, vốn lớn đổ vào AI vườn cây (Deere–Orchard AI 251 triệu USD) song hành với yêu cầu kiểm định nghiêm ngặt để tránh rò rỉ dữ liệu.",
+    "en": "Week 52/2026 centers on moving from pilots to verifiable, decision-grade operations. In Vietnam, only 12.55% of 1,316,558 registered products hold traceability data, driving planting-code training, 10 ha mechanized potatoes, and solar shrimp ponds. Globally, major capital flowed into orchard AI (Deere's $251M Orchard AI deal) alongside growing scrutiny over rigorous AI validation and data leakage."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Vì sao không thể so sánh trực tiếp mAP@0.5 của DSC-YOLOv13 và YOLO-RCF để kết luận mô hình nào tốt hơn?",
+        "a": "Hai mô hình giải quyết hai bài toán khác nhau trên hai tập dữ liệu khác nhau (quả nhân sâm trong nhà kính sa mạc bị bụi cát và ngọn bông ngoài đồng cần định vị lập thể 3D), nên điểm mAP@0.5 chỉ giúp tham khảo ngưỡng hiệu năng hiện tại của thị giác máy nông nghiệp."
+      },
+      {
+        "q": "Điểm nghẽn lớn nhất của truy xuất nguồn gốc nông sản Việt Nam trong tuần 52 là gì?",
+        "a": "Theo số liệu được Báo Nông nghiệp và Môi trường nêu ngày 21/12/2026, trên 1.316.558 sản phẩm đã đăng ký mới có 12,55% có dữ liệu truy xuất — tức phần lớn vẫn thiếu nhật ký dữ liệu gốc chuẩn hóa theo lô."
+      }
+    ],
+    "en": [
+      {
+        "q": "Why can't DSC-YOLOv13 and YOLO-RCF mAP@0.5 scores be ranked directly against each other?",
+        "a": "They target different crops and distinct datasets (dust-affected ginseng fruit in desert greenhouses vs. cotton apical buds for 3D laser topping), so their mAP@0.5 values illustrate current performance ranges rather than a head-to-head benchmark."
+      },
+      {
+        "q": "What is the biggest traceability bottleneck highlighted in Vietnam during Week 52?",
+        "a": "According to Nong Nghiep va Moi Truong on December 21, 2026, only 12.55% of 1,316,558 registered products carry traceability data, leaving most products without standardized lot-level source records."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Trong tuần 52/2026, tỷ lệ sản phẩm đã đăng ký có dữ liệu truy xuất nguồn gốc tại Việt Nam là bao nhiêu?",
+      "options": [
+        "12,55% (trên tổng số 1.316.558 sản phẩm)",
+        "59,53% (trên tổng số 1.316.558 sản phẩm)",
+        "95,1% (trên tổng số 1.316.558 sản phẩm)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo bài viết ngày 21/12/2026 trên Báo Nông nghiệp và Môi trường, mới có 12,55% trong tổng số 1.316.558 sản phẩm đăng ký có dữ liệu truy xuất nguồn gốc."
+    },
+    "en": {
+      "prompt": "In Week 52/2026 reporting, what share of registered agricultural products in Vietnam held traceability data?",
+      "options": [
+        "12.55% (of 1,316,558 registered products)",
+        "59.53% (of 1,316,558 registered products)",
+        "95.1% (of 1,316,558 registered products)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nong Nghiep va Moi Truong reported on December 21, 2026 that only 12.55% of 1,316,558 registered products included traceability data."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/truy-xuat-nguon-goc-de-nong-san-vuon-xa-bai-4-go-diem-nghen-d846045.html",
+        "title": "Truy xuất nguồn gốc để nông sản vươn xa (Bài 4): Gỡ điểm nghẽn",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-21",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/nganh-thuy-san-can-chuyen-manh-sang-canh-tranh-bang-nang-suat-cong-nghe-d847108.html",
+        "title": "Ngành thủy sản cần chuyển mạnh sang cạnh tranh bằng năng suất, công nghệ",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/trong-khoai-tay-tap-trung-gia-tri-du-kien-250-trieu-dong-ha-d847237.html",
+        "title": "Trồng khoai tây tập trung, giá trị dự kiến 250 triệu đồng/ha",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/ha-noi-dan-dau-ca-nuoc-ve-chuyen-doi-so-d847146.html",
+        "title": "Hà Nội dẫn đầu cả nước về Chỉ số chuyển đổi số",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://myaglife.com/2026/12/24/agtech-intelligence-december-24-2026/",
+        "title": "AgTech Intelligence: December 24, 2026",
+        "publisher": "MyAgLife",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://farmpolicynews.illinois.edu/2026/12/trump-signs-farm-bill-into-law-first-since-2018/",
+        "title": "Trump Signs Farm Bill Into Law, First Since 2018",
+        "publisher": "Farm Policy News, University of Illinois",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2075-5309/17/1/49",
+        "title": "Active–Passive Hybrid Heat Storage for Sand-Culture Solar Greenhouses",
+        "publisher": "Buildings (MDPI)",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2073-4395/17/1/44",
+        "title": "Spatial Perception Method Based on Stable Localization of Cotton Apical Buds for Robotic Topping",
+        "publisher": "Agronomy (MDPI)",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/41",
+        "title": "DSC-YOLOv13: A Novel Ginseng Fruit Ripeness Detection Model for Desert Greenhouses Based on YOLOv13",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/39",
+        "title": "Data Leakage, Temporal Validation, and Benchmarking of Machine-Learning Yield Prediction in Coffea arabica",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/truy-xuat-nguon-goc-de-nong-san-vuon-xa-bai-4-go-diem-nghen-d846045.html",
+        "title": "Traceability for agricultural exports (Part 4): Clearing bottlenecks",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-21",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/nganh-thuy-san-can-chuyen-manh-sang-canh-tranh-bang-nang-suat-cong-nghe-d847108.html",
+        "title": "Seafood industry urged to shift toward productivity and technology",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-25",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/trong-khoai-tay-tap-trung-gia-tri-du-kien-250-trieu-dong-ha-d847237.html",
+        "title": "Concentrated potato farming with projected value of VND 250 million/ha",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/ha-noi-dan-dau-ca-nuoc-ve-chuyen-doi-so-d847146.html",
+        "title": "Hanoi leads nationwide in the Digital Transformation Index",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://myaglife.com/2026/12/24/agtech-intelligence-december-24-2026/",
+        "title": "AgTech Intelligence: December 24, 2026",
+        "publisher": "MyAgLife",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://farmpolicynews.illinois.edu/2026/12/trump-signs-farm-bill-into-law-first-since-2018/",
+        "title": "Trump Signs Farm Bill Into Law, First Since 2018",
+        "publisher": "Farm Policy News, University of Illinois",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2075-5309/17/1/49",
+        "title": "Active–Passive Hybrid Heat Storage for Sand-Culture Solar Greenhouses",
+        "publisher": "Buildings (MDPI)",
+        "published_at": "2026-12-24",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2073-4395/17/1/44",
+        "title": "Spatial Perception Method Based on Stable Localization of Cotton Apical Buds for Robotic Topping",
+        "publisher": "Agronomy (MDPI)",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/41",
+        "title": "DSC-YOLOv13: A Novel Ginseng Fruit Ripeness Detection Model for Desert Greenhouses Based on YOLOv13",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/39",
+        "title": "Data Leakage, Temporal Validation, and Benchmarking of Machine-Learning Yield Prediction in Coffea arabica",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-28",
+  "vi": {
+    "body_html": "<p>Hưng Yên đẩy mạnh mô hình 10 ha khoai tây nguyên liệu cơ giới hóa đồng bộ gắn bao tiêu cho nhà máy chế biến, còn Hà Nội dẫn đầu cả nước về Chỉ số chuyển đổi số (DTI 2025). Ở quốc tế, loạt nghiên cứu cuối tuần ngày 26–27/12 công bố bước tiến về thị giác máy cho robot bấm ngọn bông, phân loại độ chín trong nhà kính sa mạc và cảnh báo về rò rỉ dữ liệu khi đánh giá AI dự báo năng suất cà phê.</p><h2>Việt Nam</h2><h3>Hưng Yên: 10 ha khoai tây giống FL2215 cơ giới hóa đồng bộ, gắn doanh nghiệp bao tiêu</h3><p>Ngày 27/12, <a href=\"https://nongnghiepmoitruong.vn/trong-khoai-tay-tap-trung-gia-tri-du-kien-250-trieu-dong-ha-d847237.html\">Báo Nông nghiệp và Môi trường</a> đưa tin HTX Dịch vụ nông nghiệp Cộng Hòa (xã Ngự Thiên, tỉnh Hưng Yên) phối hợp với Viện Cây lương thực và Cây thực phẩm triển khai dự án khuyến nông trồng 10 ha khoai tây giống FL2215 tại vùng đất bãi sông Luộc với 90 hộ nông dân tham gia từ tháng 8/2026.</p><p>Các hộ được hỗ trợ 50% củ giống, 50% phân bón và tham gia 3 lớp tập huấn cơ giới hóa đồng bộ từ làm đất, lên luống, rạch hàng, vun xới đến thu hoạch bằng máy. Sau hơn 40 ngày xuống giống, cây phát triển ổn định; dự kiến năng suất đạt 20–25 tấn/ha với giá thu mua dự kiến 9.000 đồng/kg cho củ loại 1 (3,5–9,5 cm) thông qua Công ty TNHH Phát triển Thương mại Giống cây trồng Đức Minh cung ứng cho nhà máy chế biến. Lưu ý biên tập: theo phép tính cơ học, 20–25 tấn/ha × 9.000 đồng/kg tương đương khoảng 180–225 triệu đồng/ha doanh thu gộp trước chi phí, thấp hơn mức giá trị dự kiến 250 triệu đồng/vụ nêu trong bài báo — các HTX cần hạch toán trên tỷ lệ củ loại 1 thực thu.</p><h3>Hà Nội đứng đầu cả nước về Chỉ số chuyển đổi số (DTI) năm 2025</h3><p>Theo tin đăng ngày 26/12 trên <a href=\"https://nongnghiepmoitruong.vn/ha-noi-dan-dau-ca-nuoc-ve-chuyen-doi-so-d847146.html\">Báo Nông nghiệp và Môi trường</a> (dẫn công bố ngày 22/12/2026 của Bộ Khoa học và Công nghệ), Hà Nội dẫn đầu cả nước về Chỉ số chuyển đổi số (DTI) năm 2025 với điểm số 0,8879 (tăng 0,0638 điểm, tương ứng +7,74% so với năm 2024). Xếp sau là TP. Hồ Chí Minh (0,8739) và Hải Phòng (0,8527).</p><figure data-ytc-chart=\"chi-so-chuyen-doi-so-dti-2025\"></figure><p>Trong 8 nhóm chỉ số thành phần, Hà Nội đạt điểm tối đa và đồng xếp thứ nhất ở nhóm nhận thức số và hạ tầng số; hoạt động xã hội số xếp thứ nhất, kinh tế số xếp thứ ba và chính quyền số xếp thứ sáu. Đây là nền tảng hạ tầng quan trọng giúp thu hẹp khoảng cách tiếp cận công nghệ số giữa khu vực đô thị và nông thôn trong số hóa vùng trồng, quản trị HTX và thương mại điện tử nông sản.</p><h2>Quốc tế</h2><h3>Trung Quốc: thị giác 3D YOLO-RCF cho robot bấm ngọn bông đạt mAP@0.5 95,1%</h3><p>Ngày 27/12, nghiên cứu trên tạp chí <a href=\"https://www.mdpi.com/2073-4395/17/1/44\">Agronomy (MDPI)</a> do nhóm nghiên cứu tại Tân Cương (Trung Quốc) công bố đề xuất phương pháp nhận thức không gian cho robot bấm ngọn bông bằng laser, kết hợp mô hình YOLO-RCF nhẹ với thuật toán lọc ngoại lai thống kê (SOR) trên ảnh lập thể và bộ lọc thời gian Kalman để giảm rung lắc hộp giới hạn khi camera di chuyển ngoài đồng.</p><p>Kết quả thực nghiệm cho thấy YOLO-RCF đạt mAP@0.5 là 95,1%, tăng 4,8 điểm phần trăm so với mô hình cơ sở YOLOv11s. Với các HTX và nhà chế tạo máy nông nghiệp, hướng tiếp cận kết hợp phát hiện nhẹ trên thiết bị nhúng với lọc tọa độ theo thời gian là gợi ý thực tiễn để chuyển từ camera giám sát thụ động sang cơ cấu chấp hành chính xác.</p><h3>Nhà kính sa mạc: mô hình DSC-YOLOv13 phân loại độ chín quả dưa lê/nhân sâm</h3><p>Một nghiên cứu công bố ngày 26/12 trên <a href=\"https://www.mdpi.com/2077-0472/17/1/41\">Agriculture (MDPI)</a> giới thiệu mô hình DSC-YOLOv13 phục vụ nhận diện độ chín của quả nhân sâm (ginseng fruit / pepino) trong nhà kính vùng sa mạc Minqin (Trung Quốc), nơi bụi cát bám trên vỏ quả thường gây nhầm lẫn cho thuật toán thị giác máy.</p><p>Trên tập kiểm thử nhà kính Minqin, mô hình đạt độ chính xác (precision) 87,63%, mAP@0.5 là 94,67% và mAP@0.5:0.95 là 69,92% với 4,11 triệu tham số (9,04 GFLOPs) và tốc độ suy luận ngoại tuyến 14,15 FPS. Các tác giả nhấn mạnh đây là sự đánh đổi rõ ràng giữa độ chính xác phân loại cao hơn và tốc độ xử lý thấp hơn — yếu tố bắt buộc phải kiểm tra khi lắp lên dây chuyền phân loại tốc độ cao.</p><h3>Cảnh báo phương pháp: rò rỉ dữ liệu làm “thổi phồng” AI dự báo năng suất cà phê</h3><p>Cũng trên tạp chí <a href=\"https://www.mdpi.com/2077-0472/17/1/39\">Agriculture (MDPI)</a> (ngày 26/12), nhóm tác giả phân tích dữ liệu thử nghiệm 4 năm đối với giống cà phê <em>Coffea arabica</em> var. Esperanza L4A5 tại hệ thống nông lâm kết hợp vùng thấp ở Costa Rica. Tuy có 5.660 bản ghi phát triển, bộ dữ liệu thực chất chỉ đại diện cho 45 phản hồi năng suất năm trên 15 tổ hợp canh tác – bón phân.</p><p>Khi chia ngẫu nhiên theo dòng dữ liệu, độ chính xác mô hình cao giả tạo do rò rỉ các phản hồi trùng lặp giữa tập huấn luyện và kiểm thử. Khi chuyển sang kiểm định theo thời gian chuẩn xác, mô hình SVR (R² = 0,53) và Random Forest (R² = 0,51) đạt RMSE năm 2023 lần lượt là 0,308 và 0,312 kg/cây — cao hơn nhiều so với đường cơ sở đơn giản lấy năng suất năm trước (persistence, RMSE 0,091 kg/cây). Đây là lời nhắc quan trọng cho doanh nghiệp Agritech khi kiểm định mô hình AI trước khi chào bán cho vùng trồng cà phê.</p><h2>Sự kiện Nông nghiệp Công nghệ cao sắp diễn ra</h2><p>Chưa có sự kiện nào được xác minh là đang mở đăng ký.</p>",
+    "charts": [
+      {
+        "id": "chi-so-chuyen-doi-so-dti-2025",
+        "type": "bar",
+        "title": "Top 3 địa phương dẫn đầu Chỉ số chuyển đổi số (DTI) năm 2025",
+        "subtitle": "Theo kết quả đánh giá được Bộ Khoa học và Công nghệ công bố ngày 22/12/2026",
+        "unit": "điểm DTI",
+        "x_labels": [
+          "Hà Nội",
+          "TP. Hồ Chí Minh",
+          "Hải Phòng"
+        ],
+        "series": [
+          {
+            "name": "Điểm DTI năm 2025",
+            "values": [
+              0.8879,
+              0.8739,
+              0.8527
+            ]
+          }
+        ],
+        "source": "Bộ KH&CN qua Báo Nông nghiệp và Môi trường, ngày 26/12/2026",
+        "as_of": "2026-12-22"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Vì sao phép nhân 20–25 tấn/ha × 9.000 đồng/kg thấp hơn mức 250 triệu đồng/ha nêu trong bài báo Hưng Yên?",
+        "a": "20–25 tấn/ha nhân với 9.000 đồng/kg cho doanh thu gộp khoảng 180–225 triệu đồng/ha (chưa trừ chi phí giống, phân bón, nhân công và cơ giới hóa). Con số 250 triệu đồng/vụ là mức giá trị dự kiến do bài báo ghi nhận, nên người trồng cần tính trực tiếp theo sản lượng thực thu và tỷ lệ củ loại 1."
+      },
+      {
+        "q": "Vì sao nghiên cứu cà phê tại Costa Rica cảnh báo về 'rò rỉ dữ liệu' (data leakage) trong AI nông nghiệp?",
+        "a": "Khi chia ngẫu nhiên theo dòng dữ liệu trong bộ thí nghiệm dài hạn 5.660 bản ghi (chỉ tương ứng 45 phản hồi năng suất năm), các quan sát trùng lặp lọt vào cả tập huấn luyện và kiểm thử, tạo ra độ chính xác ảo rất cao. Khi kiểm định đúng theo thời gian, mô hình giữ nguyên năng suất năm trước (persistence) còn có sai số RMSE thấp hơn."
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/trong-khoai-tay-tap-trung-gia-tri-du-kien-250-trieu-dong-ha-d847237.html",
+        "title": "Trồng khoai tây tập trung, giá trị dự kiến 250 triệu đồng/ha",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/ha-noi-dan-dau-ca-nuoc-ve-chuyen-doi-so-d847146.html",
+        "title": "Hà Nội dẫn đầu cả nước về Chỉ số chuyển đổi số",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2073-4395/17/1/44",
+        "title": "Spatial Perception Method Based on Stable Localization of Cotton Apical Buds for Robotic Topping",
+        "publisher": "Agronomy (MDPI)",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/41",
+        "title": "DSC-YOLOv13: A Novel Ginseng Fruit Ripeness Detection Model for Desert Greenhouses Based on YOLOv13",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/39",
+        "title": "Data Leakage, Temporal Validation, and Benchmarking of Machine-Learning Yield Prediction in Coffea arabica var. Esperanza L4A5 Under Lowland Agroforestry Systems",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      }
+    ],
+    "quiz": {
+      "prompt": "Trong nghiên cứu dự báo năng suất cà phê Arabica tại Costa Rica (Agriculture, 26/12/2026), sai số RMSE năm 2023 của mô hình cơ sở lấy năng suất năm trước (persistence) là bao nhiêu?",
+      "options": [
+        "0,091 kg/cây (thấp hơn SVR 0,308 kg/cây)",
+        "0,308 kg/cây (bằng mô hình SVR)",
+        "0,951 kg/cây"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dưới kiểm định theo thời gian có nhận thức đơn vị phản hồi, mô hình persistence (dùng năng suất năm trước) đạt RMSE 0,091 kg/cây năm 2023, thấp hơn SVR (0,308 kg/cây) và Random Forest (0,312 kg/cây)."
+    }
+  },
+  "en": {
+    "body_html": "<p>Hung Yen expands a 10 ha mechanized contract potato model tied to an industrial processor, while Hanoi tops Vietnam's 2025 Digital Transformation Index (DTI). Internationally, weekend peer-reviewed papers published December 26–27 highlight 3D vision for robotic cotton topping, desert greenhouse ripeness grading, and a methodological warning about data leakage in machine-learning coffee yield forecasting.</p><h2>Vietnam</h2><h3>Hung Yen: 10 ha mechanized FL2215 potato pilot linked to processing offtake</h3><p>On December 27, <a href=\"https://nongnghiepmoitruong.vn/trong-khoai-tay-tap-trung-gia-tri-du-kien-250-trieu-dong-ha-d847237.html\">Nong Nghiep va Moi Truong</a> reported that Cong Hoa Agricultural Service Cooperative (Ngu Thien commune, Hung Yen province) partnered with the Field Crops Research Institute to run a 10 ha FL2215 potato pilot along the Luoc river alluvial flats with 90 participating households starting August 2026.</p><p>Farmers received 50% subsidies on seed tubers and fertilizer along with three training courses covering synchronized mechanization from land preparation and ridging to harvesting. More than 40 days after planting, crops show healthy growth, with projected yields of 20–25 tons/ha at an expected price of VND 9,000/kg for grade-1 tubers (3.5–9.5 cm) under an offtake contract supplying a processing plant. Editorial note: mechanically, 20–25 tons/ha at VND 9,000/kg implies VND 180–225M/ha in gross revenue before costs, below the VND 250M/ha figure cited in the report, so cooperatives should budget strictly on actual grade-1 harvest volume.</p><h3>Hanoi ranks first nationwide in the 2025 Digital Transformation Index (DTI)</h3><p>According to a December 26 report in <a href=\"https://nongnghiepmoitruong.vn/ha-noi-dan-dau-ca-nuoc-ve-chuyen-doi-so-d847146.html\">Nong Nghiep va Moi Truong</a> citing Ministry of Science and Technology data released on December 22, 2026, Hanoi topped Vietnam's 2025 DTI at 0.8879 (up 0.0638 points, or 7.74%, from 2024), ahead of Ho Chi Minh City (0.8739) and Hai Phong (0.8527).</p><figure data-ytc-chart=\"chi-so-chuyen-doi-so-dti-2025\"></figure><p>Across eight pillar groups, Hanoi scored maximum points and ranked first in both digital awareness and digital infrastructure, first in digital society, third in digital economy, and sixth in digital government—strengthening the backbone needed to narrow the urban–rural digital divide in crop traceability and cooperative management.</p><h2>International</h2><h3>China: YOLO-RCF 3D vision for robotic cotton topping reaches 95.1% mAP@0.5</h3><p>On December 27, an <a href=\"https://www.mdpi.com/2073-4395/17/1/44\">Agronomy (MDPI)</a> study from Xinjiang, China introduced an intelligent spatial perception method for laser cotton-topping robots, combining lightweight YOLO-RCF detection with statistical outlier removal (SOR) stereo matching and Kalman temporal filtering to suppress dynamic bounding-box jitter in field conditions.</p><p>YOLO-RCF achieved an mAP@0.5 of 95.1%, a 4.8 percentage-point gain over YOLOv11s. Pairing lightweight embedded detection with temporal coordinate smoothing offers a practical template for moving farm robotics from passive scouting to active precision actuation.</p><h3>Desert greenhouses: DSC-YOLOv13 grades ginseng fruit ripeness under dust interference</h3><p>A December 26 paper in <a href=\"https://www.mdpi.com/2077-0472/17/1/41\">Agriculture (MDPI)</a> presented DSC-YOLOv13 to classify ginseng fruit ripeness in desert greenhouses in Minqin, China, where sand and dust adhesion commonly confuses standard vision detectors.</p><p>On the Minqin test set, the model reached 87.63% precision, 94.67% mAP@0.5, and 69.92% mAP@0.5:0.95 with 4.11 million parameters (9.04 GFLOPs) and 14.15 FPS offline inference throughput. The authors note the trade-off between higher detection accuracy and lower throughput—a critical check before deploying on high-speed sorting lines.</p><h3>Methodological warning: data leakage inflates ML coffee yield predictions</h3><p>Also published December 26 in <a href=\"https://www.mdpi.com/2077-0472/17/1/39\">Agriculture (MDPI)</a>, researchers examined a four-year longitudinal trial of <em>Coffea arabica</em> var. Esperanza L4A5 under lowland agroforestry in Costa Rica. Although the dataset contained 5,660 development records, it represented only 45 annual yield responses across 15 recurring management-by-fertilization treatments.</p><p>Random row-level splitting yielded near-perfect apparent accuracy because duplicated responses leaked across training and test sets. Under response-unit-aware temporal validation, Support Vector Regression (R² = 0.53) and Random Forest (R² = 0.51) recorded 2023 RMSEs of 0.308 and 0.312 kg/plant, respectively—well above a simple previous-year persistence baseline at 0.091 kg/plant. The finding underscores the need for leakage-aware benchmarking before deploying commercial AI yield tools in tree crops.</p><h2>Upcoming high-tech agriculture events</h2><p>No upcoming events with open registration could be verified.</p>",
+    "charts": [
+      {
+        "id": "chi-so-chuyen-doi-so-dti-2025",
+        "type": "bar",
+        "title": "Top 3 provinces in Vietnam's 2025 Digital Transformation Index (DTI)",
+        "subtitle": "Results announced by the Ministry of Science and Technology on December 22, 2026",
+        "unit": "DTI score",
+        "x_labels": [
+          "Hanoi",
+          "Ho Chi Minh City",
+          "Hai Phong"
+        ],
+        "series": [
+          {
+            "name": "2025 DTI score",
+            "values": [
+              0.8879,
+              0.8739,
+              0.8527
+            ]
+          }
+        ],
+        "source": "MoST via Nong Nghiep va Moi Truong, December 26, 2026",
+        "as_of": "2026-12-22"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why does 20–25 tons/ha times VND 9,000/kg fall below the VND 250M/ha figure cited in the Hung Yen report?",
+        "a": "At VND 9,000/kg, 20–25 tons/ha equals VND 180–225M/ha in gross revenue before deducting seed, fertilizer, labor, and machinery costs. The VND 250M/ha figure reflects the article's reported economic estimate, so growers should budget using actual harvested grade-1 volume."
+      },
+      {
+        "q": "Why does the Costa Rica coffee study warn about data leakage in agricultural AI?",
+        "a": "Random row-level splitting across 5,660 longitudinal records (representing only 45 annual yield responses) leaked duplicate responses into both training and test sets, producing artificially high accuracy. Under proper temporal validation, a simple previous-year persistence baseline achieved lower RMSE."
+      }
+    ],
+    "citations": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/trong-khoai-tay-tap-trung-gia-tri-du-kien-250-trieu-dong-ha-d847237.html",
+        "title": "Concentrated potato farming with projected value of VND 250 million/ha",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/ha-noi-dan-dau-ca-nuoc-ve-chuyen-doi-so-d847146.html",
+        "title": "Hanoi leads nationwide in the Digital Transformation Index",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2073-4395/17/1/44",
+        "title": "Spatial Perception Method Based on Stable Localization of Cotton Apical Buds for Robotic Topping",
+        "publisher": "Agronomy (MDPI)",
+        "published_at": "2026-12-27",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/41",
+        "title": "DSC-YOLOv13: A Novel Ginseng Fruit Ripeness Detection Model for Desert Greenhouses Based on YOLOv13",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/39",
+        "title": "Data Leakage, Temporal Validation, and Benchmarking of Machine-Learning Yield Prediction in Coffea arabica var. Esperanza L4A5 Under Lowland Agroforestry Systems",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-26",
+        "accessed_at": "2026-12-28"
+      }
+    ],
+    "quiz": {
+      "prompt": "In the Costa Rica Arabica coffee yield study (Agriculture, Dec 26, 2026), what was the 2023 RMSE of the previous-year persistence baseline?",
+      "options": [
+        "0.091 kg/plant (lower than SVR's 0.308 kg/plant)",
+        "0.308 kg/plant (equal to SVR)",
+        "0.951 kg/plant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Under response-unit-aware temporal validation, the previous-year persistence baseline achieved a 2023 RMSE of 0.091 kg/plant, outperforming SVR (0.308 kg/plant) and Random Forest (0.312 kg/plant)."
+    }
+  }
+}

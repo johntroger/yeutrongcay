@@ -1,7 +1,157 @@
 {
-  "generated_at": "2026-12-27T02:29:33.907Z",
-  "count": 10,
+  "generated_at": "2026-12-28T02:31:13.860Z",
+  "count": 12,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-tuan-52-2026",
+      "published_at": "2026-12-28T09:16:00+07:00",
+      "reading_minutes": 7,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "weekly",
+      "period_key": "2026-W52",
+      "period_range": {
+        "from": "2026-12-21",
+        "to": "2026-12-27"
+      },
+      "focus_tags": [
+        "truy-xuat-chuoi-lanh",
+        "ai-drone-robot",
+        "nha-mang-thuy-canh",
+        "thuy-san-chan-nuoi-cnc"
+      ],
+      "chart_count": 2,
+      "vi": {
+        "title": "Bản tin tuần 52/2026: Gỡ điểm nghẽn truy xuất 12,55%, thủy sản 12,5 tỷ USD và kỷ luật kiểm chứng AI nông nghiệp",
+        "excerpt": "Tổng hợp tuần 21–27/12: Việt Nam lộ rõ khoảng trống truy xuất (12,55% sản phẩm có dữ liệu), tập huấn mã vùng trồng, điện mặt trời ao tôm và xuất khẩu thủy sản 12,5 tỷ USD. Quốc tế nổi bật thương vụ Deere–Orchard AI 251 triệu USD, Farm Bill 5 năm của Mỹ và nghiên cứu AI–nhà kính.",
+        "tldr": "Tuần 52/2026 xoay quanh một trục xuyên suốt: chuyển từ thí điểm sang vận hành có dữ liệu kiểm chứng được. Ở Việt Nam, mới có 12,55% trong 1.316.558 sản phẩm đăng ký có dữ liệu truy xuất, thúc đẩy chuỗi hoạt động tập huấn giữ mã vùng trồng, cơ giới hóa khoai tây 10 ha và đầu tư điện mặt trời ao tôm. Trên thế giới, vốn lớn đổ vào AI vườn cây (Deere–Orchard AI 251 triệu USD) song hành với yêu cầu kiểm định nghiêm ngặt để tránh rò rỉ dữ liệu.",
+        "kpi_strip": [
+          {
+            "label": "Xuất khẩu thủy sản VN 2026 (ước)",
+            "value": "$12.5B",
+            "change": "Gần +11% so với 2025 (VASEP)",
+            "trend": "up"
+          },
+          {
+            "label": "Tỷ lệ có dữ liệu truy xuất",
+            "value": "12.55%",
+            "change": "Trên 1.316.558 sản phẩm đã đăng ký",
+            "trend": "neutral"
+          },
+          {
+            "label": "Thương vụ Deere – Orchard AI",
+            "value": "$251M",
+            "change": "Báo cáo SEC ngày 17/12/2026",
+            "trend": "neutral"
+          },
+          {
+            "label": "Tiết kiệm sưởi nhà kính W2",
+            "value": "-59.53%",
+            "change": "Mô phỏng mùa đông Thanh Đảo",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "Week 52/2026: Closing the 12.55% traceability gap, $12.5B seafood push, and rigorous AI validation",
+        "excerpt": "Week 52 recap (Dec 21–27): Vietnam spotlights a 12.55% traceability data gap, planting-area code training, solar shrimp ponds, and $12.5B in estimated seafood exports. Globally, Deere discloses a $251M Orchard AI deal, the US enacts a five-year Farm Bill, and new AI and greenhouse studies stress rigorous validation.",
+        "tldr": "Week 52/2026 centers on moving from pilots to verifiable, decision-grade operations. In Vietnam, only 12.55% of 1,316,558 registered products hold traceability data, driving planting-code training, 10 ha mechanized potatoes, and solar shrimp ponds. Globally, major capital flowed into orchard AI (Deere's $251M Orchard AI deal) alongside growing scrutiny over rigorous AI validation and data leakage.",
+        "kpi_strip": [
+          {
+            "label": "Vietnam 2026 seafood exports (est.)",
+            "value": "$12.5B",
+            "change": "Nearly +11% YoY (VASEP)",
+            "trend": "up"
+          },
+          {
+            "label": "Registered products w/ trace data",
+            "value": "12.55%",
+            "change": "Of 1,316,558 registered products",
+            "trend": "neutral"
+          },
+          {
+            "label": "Deere – Orchard AI deal",
+            "value": "$251M",
+            "change": "SEC filing disclosed Dec 17, 2026",
+            "trend": "neutral"
+          },
+          {
+            "label": "W2 greenhouse heating savings",
+            "value": "-59.53%",
+            "change": "Qingdao winter simulation",
+            "trend": "up"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-28",
+      "published_at": "2026-12-28T09:15:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-28",
+      "period_range": {
+        "from": "2026-12-28",
+        "to": "2026-12-28"
+      },
+      "focus_tags": [
+        "ai-drone-robot",
+        "nha-mang-thuy-canh",
+        "iot-cam-bien-tu-dong",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 28/12: Hưng Yên cơ giới hóa 10 ha khoai tây liên kết, Hà Nội đứng đầu DTI và AI robot bấm ngọn bông",
+        "excerpt": "Hưng Yên triển khai 10 ha khoai tây FL2215 cơ giới hóa đồng bộ gắn bao tiêu tại xã Ngự Thiên; Hà Nội dẫn đầu cả nước về Chỉ số chuyển đổi số (DTI 2025 đạt 0,8879). Quốc tế ghi nhận mô hình thị giác 3D YOLO-RCF cho robot bấm ngọn bông đạt mAP@0.5 95,1% và DSC-YOLOv13 phân loại độ chín trong nhà kính sa mạc.",
+        "tldr": "Trong nước, mô hình 10 ha khoai tây cơ giới hóa đồng bộ tại Hưng Yên liên kết 90 hộ dân với doanh nghiệp bao tiêu, dự kiến năng suất 20–25 tấn/ha; Hà Nội giữ ngôi đầu Chỉ số chuyển đổi số (DTI 2025) ở mức 0,8879. Ở quốc tế, nghiên cứu mới trên Agronomy (27/12) đạt mAP@0.5 95,1% cho bài toán robot bấm ngọn bông, còn nghiên cứu trên Agriculture (26/12) cảnh báo rò rỉ dữ liệu làm sai lệch mô hình AI dự báo năng suất cà phê.",
+        "kpi_strip": [
+          {
+            "label": "Chỉ số DTI Hà Nội (năm 2025)",
+            "value": "0.8879",
+            "change": "Tăng 7,74%, đứng đầu cả nước",
+            "trend": "up"
+          },
+          {
+            "label": "Khoai tây cơ giới hóa Hưng Yên",
+            "value": "10 ha",
+            "change": "90 hộ liên kết, dự kiến 20–25 tấn/ha",
+            "trend": "neutral"
+          },
+          {
+            "label": "YOLO-RCF nhận diện ngọn bông",
+            "value": "95.1%",
+            "change": "mAP@0.5 (+4,8 điểm % so với YOLOv11s)",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 28: Hung Yen mechanizes 10 ha contract potatoes, Hanoi tops DTI, and AI robotic cotton topping",
+        "excerpt": "Hung Yen deploys 10 ha of mechanized contract FL2215 potatoes in Ngu Thien commune, while Hanoi leads Vietnam's 2025 DTI at 0.8879. Globally, a 3D vision model for robotic cotton topping (YOLO-RCF) reaches 95.1% mAP@0.5 alongside DSC-YOLOv13 for desert greenhouse ripeness grading.",
+        "tldr": "In Vietnam, a 10 ha mechanized potato pilot in Hung Yen links 90 households to an industrial offtaker with projected yields of 20–25 tons/ha, while Hanoi tops the 2025 DTI at 0.8879. Globally, an Agronomy paper (Dec 27) reports 95.1% mAP@0.5 for robotic cotton topping, and an Agriculture study (Dec 26) warns that data leakage inflates ML coffee yield forecasts.",
+        "kpi_strip": [
+          {
+            "label": "Hanoi DTI index (2025)",
+            "value": "0.8879",
+            "change": "Up 7.74% YoY, ranked #1 nationwide",
+            "trend": "up"
+          },
+          {
+            "label": "Hung Yen mechanized potato pilot",
+            "value": "10 ha",
+            "change": "90 households, est. 20–25 tons/ha",
+            "trend": "neutral"
+          },
+          {
+            "label": "YOLO-RCF cotton bud detection",
+            "value": "95.1%",
+            "change": "mAP@0.5 (+4.8 pp vs. YOLOv11s)",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-27",
       "published_at": "2026-12-27T09:40:00+07:00",
