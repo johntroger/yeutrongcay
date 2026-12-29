@@ -48,6 +48,7 @@ const AgritechCatalogPage = lazy(() => import('./pages/AgritechCatalogPage.tsx')
 const AgritechDetailPage = lazy(() => import('./pages/AgritechDetailPage.tsx').then((m) => ({ default: m.AgritechDetailPage })));
 const AgritechNewsPage = lazy(() => import('./pages/AgritechNewsPage.tsx').then((m) => ({ default: m.AgritechNewsPage })));
 const AgritechNewsDetailPage = lazy(() => import('./pages/AgritechNewsDetailPage.tsx').then((m) => ({ default: m.AgritechNewsDetailPage })));
+const PriorityMedicinalPlantsPage = lazy(() => import('./pages/PriorityMedicinalPlantsPage.tsx').then((m) => ({ default: m.PriorityMedicinalPlantsPage })));
 
 // Loading fallback chuẩn botanical cho Suspense
 function PageLoadingFallback({ isEn: _isEn }: { isEn: boolean }) {
@@ -419,6 +420,8 @@ export default function App() {
                 />
               }
             />
+            <Route path="/duoc-lieu-trong-diem-2026-2030" element={<PriorityMedicinalPlantsPage />} />
+            <Route path="/danh-muc-duoc-lieu-2026-2030" element={<Navigate to="/duoc-lieu-trong-diem-2026-2030" replace />} />
             <Route
               path="/bao-quan"
               element={

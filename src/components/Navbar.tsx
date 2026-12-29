@@ -272,10 +272,12 @@ export const Navbar: React.FC<NavbarProps> = ({
   // Trạng thái active cho menu desktop
   const isPathActive = (path: string) =>
     location.pathname === path || location.pathname.startsWith(path + '/');
-  const isLibraryActive = LIBRARY_MENU_ORDER.some((id) => {
-    const cat = ECOSYSTEM_CATEGORIES[id];
-    return cat ? isPathActive(cat.dedicatedPath) : false;
-  });
+  const isLibraryActive =
+    isPathActive('/duoc-lieu-trong-diem-2026-2030') ||
+    LIBRARY_MENU_ORDER.some((id) => {
+      const cat = ECOSYSTEM_CATEGORIES[id];
+      return cat ? isPathActive(cat.dedicatedPath) : false;
+    });
   const isGreenEconomyActive =
     isPathActive('/kiem-tien-tu-vuon') ||
     MONETIZATION_CATEGORIES.some((cat) => location.pathname === `/${cat.slug}` || location.pathname.startsWith(`/${cat.slug}/`));
@@ -1254,6 +1256,41 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </div>
               </div>
 
+              {/* Danh Mục 100 Cây Dược Liệu Trọng Điểm 2026-2030 (QĐ 4009/QĐ-BYT) */}
+              <Link
+                to="/duoc-lieu-trong-diem-2026-2030"
+                onClick={() => setIsMenuOpen(false)}
+                className="p-3 rounded-2xl bg-emerald-50/80 hover:bg-emerald-100/80 dark:bg-emerald-950/40 dark:hover:bg-emerald-900/50 border border-emerald-200/80 dark:border-emerald-800/60 flex items-center justify-between transition group"
+              >
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-9 h-9 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-2xs">
+                    <FileCheck2 className="w-4 h-4 text-white" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="font-bold text-forest-950 dark:text-cream-50 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 truncate">
+                        {tx({
+                          vi: 'Dược Liệu Trọng Điểm 2026–2030',
+                          en: 'Priority Medicinal Plants 2026–2030',
+                          zh: '2026–2030年重点药用植物',
+                        })}
+                      </span>
+                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-white dark:bg-charcoal-700 text-emerald-800 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-700 shrink-0">
+                        100
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-forest-600 dark:text-forest-400 truncate">
+                      {tx({
+                        vi: 'Danh mục 100 cây dược liệu giá trị y tế & kinh tế cao (QĐ 4009/QĐ-BYT)',
+                        en: '100 high-value medicinal & economic plants (Decision 4009/QD-BYT)',
+                        zh: '越南卫生部第4009/QD-BYT号决定100种重点药材名录',
+                      })}
+                    </p>
+                  </div>
+                </div>
+                <ChevronRight className="w-4 h-4 text-forest-400 group-hover:text-forest-900 dark:group-hover:text-cream-100 shrink-0 ml-2" />
+              </Link>
+
               {/* Bất Động Sản Đa Dụng */}
               <Link
                 to="/bds-da-dung"
@@ -1611,6 +1648,44 @@ export const Navbar: React.FC<NavbarProps> = ({
                         </Link>
                       );
                     })}
+                  </div>
+                  <div className="mt-1.5 pt-1.5 border-t border-forest-100 dark:border-forest-800">
+                    <Link
+                      to="/duoc-lieu-trong-diem-2026-2030"
+                      className={`p-2.5 rounded-xl flex items-center justify-between gap-3 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-herbal-500 ${
+                        isPathActive('/duoc-lieu-trong-diem-2026-2030')
+                          ? 'bg-emerald-50 dark:bg-emerald-950/50'
+                          : 'bg-forest-50/60 hover:bg-emerald-50 dark:bg-charcoal-800/70 dark:hover:bg-charcoal-800'
+                      }`}
+                    >
+                      <span className="flex items-start gap-3 min-w-0">
+                        <span className="w-9 h-9 shrink-0 rounded-lg bg-emerald-700 text-white flex items-center justify-center" aria-hidden="true">
+                          <FileCheck2 className="w-4 h-4" />
+                        </span>
+                        <span className="min-w-0">
+                          <span className="flex items-center gap-1.5 text-[13px] font-bold text-forest-950 dark:text-cream-50">
+                            <span className="truncate">
+                              {tx({
+                                vi: 'Danh Mục 100 Cây Dược Liệu Trọng Điểm 2026–2030',
+                                en: '100 Priority Medicinal Plants 2026–2030',
+                                zh: '2026–2030年100种重点药用植物名录',
+                              })}
+                            </span>
+                            <span className="px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/80 text-emerald-800 dark:text-emerald-200 shrink-0">
+                              QĐ 4009
+                            </span>
+                          </span>
+                          <span className="block text-xs text-forest-700/75 dark:text-gray-400 truncate">
+                            {tx({
+                              vi: 'Cây dược liệu có giá trị y tế & kinh tế cao theo Quyết định 4009/QĐ-BYT (Bộ Y tế)',
+                              en: 'High-value medicinal & economic plants under MoH Decision 4009/QD-BYT',
+                              zh: '越南卫生部第4009/QD-BYT号决定高医疗与经济价值药用植物',
+                            })}
+                          </span>
+                        </span>
+                      </span>
+                      <ChevronRight className="w-4 h-4 text-forest-400 shrink-0" />
+                    </Link>
                   </div>
                 </div>
               </div>

@@ -62,6 +62,7 @@ export const SITE_GROUPS: SiteGroup[] = [
     intro: t('Hướng dẫn thực hành và tin ngành cho người muốn sống được bằng nghề vườn.', 'Practical guides and industry news for people who want to make a living from growing.', '面向希望以种植为生者的实操指南与行业资讯。'),
     links: [
       { to: '/kiem-tien-tu-vuon', name: t('Kinh Tế Xanh', 'Green Economy', '绿色经济'), desc: t('Vườn ươm, dược liệu, ban công, rau mầm, tự động hóa', 'Nurseries, herbs, balconies, microgreens, automation', '苗圃、草药、阳台、芽苗菜与自动化') },
+      { to: '/duoc-lieu-trong-diem-2026-2030', name: t('Dược Liệu Trọng Điểm 2026–2030', 'Priority Medicinal Plants 2026–2030', '2026–2030年重点药用植物'), desc: t('100 cây dược liệu giá trị y tế và kinh tế cao theo QĐ 4009/QĐ-BYT', '100 high-value medicinal & economic plants under Decision 4009/QD-BYT', '越南卫生部第4009/QD-BYT号决定100种高价值药材') },
       { to: '/bds-da-dung', name: t('BĐS Đa Dụng', 'Multi-use Estates', '多用途生态地产'), desc: t('Pháp lý đất vườn, mô hình khai thác, chi phí', 'Garden land law, operating models and costs', '农地法规、运营模式与成本') },
       { to: '/san-agritech', name: t('Sàn Agritech', 'Agritech Directory', '农业科技名录'), desc: t('Danh bạ công ty công nghệ nông nghiệp', 'A directory of farm technology companies', '农业科技企业名录') },
       { to: '/tin-nong-nghiep-cnc', name: t('Tin Agritech', 'Agritech News', '农业科技资讯'), desc: t('Bản tin theo ngày, tuần, tháng, có dẫn nguồn', 'Daily, weekly and monthly briefings with sources', '每日、每周、每月资讯，附来源') },
@@ -108,6 +109,12 @@ export const DATA_SOURCES: DataSource[] = [
       '越南农业科学院、国家农业推广中心及页面所列其他来源。无来源的地区为编辑部估算',
     ),
     freshness: t('Khi có tài liệu mới', 'When new material is published', '有新资料时'),
+  },
+  {
+    what: t('Danh mục 100 cây dược liệu trọng điểm 2026–2030', '100 priority medicinal plants 2026–2030', '2026–2030年100种重点药用植物名录'),
+    source: t('Bộ Y tế (Quyết định số 4009/QĐ-BYT ngày 23/12/2026)', 'Ministry of Health of Vietnam (Decision 4009/QD-BYT, Dec 23, 2026)', '越南卫生部（2026年12月23日第4009/QD-BYT号决定）'),
+    url: 'https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm',
+    freshness: t('Theo văn bản hiện hành giai đoạn 2026–2030', 'Current official policy list for 2026–2030', '2026–2030年现行官方名录'),
   },
   {
     what: t('Hồ sơ cây trồng và bài viết', 'Plant profiles and articles', '植物档案与文章'),

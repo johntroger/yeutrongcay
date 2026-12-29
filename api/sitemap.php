@@ -32,6 +32,12 @@ $staticPages = [
         'lastmod'    => $today,
     ],
     [
+        'loc'        => $baseUrl . '/duoc-lieu-trong-diem-2026-2030',
+        'changefreq' => 'monthly',
+        'priority'   => '0.9',
+        'lastmod'    => $today,
+    ],
+    [
         'loc'        => $baseUrl . '/cay-an-trai',
         'changefreq' => 'daily',
         'priority'   => '0.9',

@@ -41,6 +41,7 @@ $routeAliases = [
     'bac-si-cay' => 'bac-si-cay-trong',
     'benh-cay' => 'bac-si-cay-trong',
     'bac-si-cay-trong/phong-kham-ai' => 'bac-si-cay-trong',
+    'danh-muc-duoc-lieu-2026-2030' => 'duoc-lieu-trong-diem-2026-2030',
 ];
 $route = $routeAliases[$route] ?? $route;
 
@@ -143,6 +144,16 @@ if ($route === 'about' || $route === 'gioi-thieu' || $route === 've-chung-toi') 
         'zh' => ['关于 YeuTrongCay：植物百科、农产品价格与种植模拟', 'YeuTrongCay 帮助越南种植者有据可依：植物百科、农事历、农产品价格与盈亏测算工具。了解网站由谁运营、数据来自哪里。'],
     ][$lang];
     $pageUrl = "{$baseUrl}{$localePrefix}/about";
+    $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
+} elseif ($route === 'duoc-lieu-trong-diem-2026-2030') {
+    // Giữ khớp với PRIORITY_MEDICINAL_SEO trong src/data/priorityMedicinalPlants.ts
+    $priorityMedicinalSeo = [
+        'vi' => ['Danh Mục 100 Cây Dược Liệu Trọng Điểm 2026-2030 (QĐ 4009/QĐ-BYT) | Yêu Trồng Cây', 'Tra cứu đầy đủ 100 cây dược liệu có giá trị y tế và kinh tế cao để tập trung phát triển giai đoạn 2026-2030 theo Quyết định 4009/QĐ-BYT ngày 23/12/2026 của Bộ Y tế, kèm tên khoa học, họ thực vật và liên kết hồ sơ trồng trọt.'],
+        'en' => ['100 Priority Medicinal Plants of Vietnam 2026-2030 (Decision 4009/QD-BYT) | Yeu Trong Cay', 'Complete searchable directory of 100 high-value medicinal and economic plants prioritized for 2026-2030 under Vietnam Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026), with scientific names, botanical families, and cultivation profiles.'],
+        'zh' => ['越南2026-2030年100种重点药用植物名录（第4009/QD-BYT号决定）| YeuTrongCay', '完整检索越南卫生部2026年12月23日第4009/QD-BYT号决定发布的2026-2030年100种高医疗与经济价值重点药用植物名录，附拉丁学名、植物科属及栽培档案链接。'],
+    ];
+    [$pageTitle, $cleanDesc] = $priorityMedicinalSeo[$lang];
+    $pageUrl = "{$baseUrl}{$localePrefix}/duoc-lieu-trong-diem-2026-2030";
     $ogImageUrl = "{$baseUrl}/yeutrongcay-nong-nghiep-so.jpg";
 } elseif ($route === 'lich-nong-vu') {
     // Giữ khớp với CALENDAR_SEO trong src/data/cropCalendarContent.ts

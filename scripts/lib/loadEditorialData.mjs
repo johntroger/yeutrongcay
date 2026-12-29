@@ -52,6 +52,7 @@ export async function loadEditorialData() {
     insuranceMod,
     diversifyMod,
     aboutMod,
+    priorityMedicinalMod,
     clinicZh,
     marketSeed,
     worldSeed,
@@ -75,6 +76,7 @@ export async function loadEditorialData() {
     importTsModule('src/data/insuranceContent.ts'),
     importTsModule('src/data/diversifyContent.ts'),
     importTsModule('src/data/aboutContent.ts'),
+    importTsModule('src/data/priorityMedicinalPlants.ts'),
     readJsonSafe('public/i18n/zh/clinic.zh.json', { diseases: {} }),
     readJsonSafe('public/market/prices-seed.json', { days: [] }),
     readJsonSafe('public/market/world-seed.json', { months: [], series: {} }),
@@ -92,6 +94,7 @@ export async function loadEditorialData() {
     market: { ...marketMod, ...marketInputsMod, days: marketSeed.days, world: worldSeed },
     simulation: { ...breakEvenMod, ...supplyMod, ...weatherMod, ...insuranceMod, ...diversifyMod },
     about: aboutMod,
+    priorityMedicinal: priorityMedicinalMod,
     cropCalendar: { ...cropCalendarMod, ...cropContentMod },
     resolveAbsoluteImageUrl: imageUrlMod.resolveAbsoluteImageUrl,
   };

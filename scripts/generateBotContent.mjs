@@ -423,11 +423,56 @@ function aboutBody(a, s, prefix) {
   );
 }
 
+function priorityMedicinalBody(pm, s) {
+  const lang = s.toLowerCase();
+  const vi = s === 'Vi';
+  const items = pm?.PRIORITY_MEDICINAL_PLANTS || [];
+  const faqsList = pm?.PRIORITY_MEDICINAL_FAQS || [];
+  const policy = pm?.PRIORITY_MEDICINAL_POLICY;
+  return join(
+    p(pm?.PRIORITY_MEDICINAL_SEO?.description?.[lang]),
+    section(
+      vi
+        ? 'Phụ lục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026-2030 (QĐ 4009/QĐ-BYT)'
+        : 'Annex of 100 Priority Medicinal Plants 2026-2030 (Decision 4009/QD-BYT)',
+      table(
+        {
+          [`headers${s}`]: vi
+            ? ['STT', 'Tên cây dược liệu', 'Tên khoa học', 'Họ thực vật']
+            : ['No.', 'Medicinal Plant', 'Scientific Name', 'Botanical Family'],
+          [`rows${s}`]: items.map((item) => [
+            String(item.stt),
+            vi ? item.nameVi : item.nameEn,
+            item.scientificName,
+            item.family,
+          ]),
+        },
+        s,
+      ),
+    ),
+    section(LABELS[s].faq, faqs(faqsList.map((f) => ({ question: f.q[lang], answer: f.a[lang] })))),
+    policy
+      ? section(
+          LABELS[s].refs,
+          references([
+            {
+              title: vi
+                ? `Quyết định số ${policy.decisionNumber} ngày 23/12/2026 của Bộ trưởng Bộ Y tế`
+                : `Decision No. ${policy.decisionNumberEn} (Dec 23, 2026), Ministry of Health of Vietnam`,
+              source: policy.sourceName[lang],
+              url: policy.officialUrl,
+            },
+          ]),
+        )
+      : '',
+  );
+}
+
 const linkList = (links, prefix) =>
   links.length ? `<ul>${links.map(([href, label]) => `<li><a href="${prefix}/${href}">${escapeHtml(label)}</a></li>`).join('')}</ul>` : '';
 
 export async function generateBotContent(data) {
-  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, clinic, agritechNewsItems, cropCalendar, market, simulation, about } = data;
+  const { estateArticles, monetizationCategories, monetizationArticles, agritechCompanies, clinicDiseases, clinic, agritechNewsItems, cropCalendar, market, simulation, about, priorityMedicinal } = data;
   const pages = new Map();
   const add = (route, build) => pages.set(route, { vi: build('Vi', ''), en: build('En', '/en') });
 
@@ -444,6 +489,7 @@ export async function generateBotContent(data) {
     );
   }
   add('about', (s, prefix) => aboutBody(about, s, prefix));
+  add('duoc-lieu-trong-diem-2026-2030', (s) => priorityMedicinalBody(priorityMedicinal, s));
   add('thi-truong', (s, prefix) => marketPriceBody(market, s, prefix));
   add('thi-truong/gia-the-gioi', (s, prefix) => worldBody(market, s, prefix));
   add('thi-truong/gia-phan-bon', (s, prefix) => fertilizerBody(market, s, prefix));
