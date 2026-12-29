@@ -103,6 +103,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '朝鲜蓟',
     scientificName: 'Cynara scolymus L.',
     family: 'Asteraceae',
+    matchedPlantIds: ['herb-97'],
   },
   {
     stt: 2,
@@ -129,6 +130,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '东革阿里（宽樱东革）',
     scientificName: 'Eurycoma longifolia Jack',
     family: 'Simaroubaceae',
+    matchedPlantIds: ['herb-98'],
   },
   {
     stt: 5,
@@ -146,6 +148,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '白及',
     scientificName: 'Bletilla striata (Thunb.) Rchb.f.',
     family: 'Orchidaceae',
+    matchedPlantIds: ['herb-99'],
   },
   {
     stt: 7,
@@ -154,6 +157,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '白芷',
     scientificName: 'Angelica dahurica (Hoffm.) Benth. & Hook.f. ex Franch. & Sav.',
     family: 'Apiaceae',
+    matchedPlantIds: ['herb-100'],
   },
   {
     stt: 8,
@@ -162,6 +166,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '白芥子',
     scientificName: 'Sinapis alba L.',
     family: 'Brassicaceae',
+    matchedPlantIds: ['herb-101'],
   },
   {
     stt: 9,
@@ -179,6 +184,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '百合',
     scientificName: 'Lilium lancifolium Thunb., Lilium brownii var. viridulum Baker, Lilium pumilum Redouté',
     family: 'Liliaceae',
+    matchedPlantIds: ['herb-102'],
   },
   {
     stt: 11,
@@ -187,6 +193,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '白术',
     scientificName: 'Atractylodes macrocephala Koidz.',
     family: 'Asteraceae',
+    matchedPlantIds: ['herb-103'],
   },
   {
     stt: 12,
@@ -195,6 +202,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '半枝莲',
     scientificName: 'Scutellaria barbata D. Don.',
     family: 'Lamiaceae',
+    matchedPlantIds: ['herb-104'],
   },
   {
     stt: 13,
@@ -204,6 +212,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     scientificName: 'Paris spp.',
     family: 'Trilliaceae',
     isGenusLevel: true,
+    matchedPlantIds: ['herb-105'],
   },
   {
     stt: 14,
@@ -212,6 +221,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '毛麝香（印度腺毛草）',
     scientificName: 'Adenosma indianum (Lour.) Merr.',
     family: 'Scrophulariaceae',
+    matchedPlantIds: ['herb-106'],
   },
   {
     stt: 15,
@@ -220,6 +230,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '山莴苣（印度莴苣）',
     scientificName: 'Lactuca indica L.',
     family: 'Asteraceae',
+    matchedPlantIds: ['herb-107'],
   },
   {
     stt: 16,
@@ -228,6 +239,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '南皂荚',
     scientificName: 'Gleditsia australis Hemsl.',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-108'],
   },
   {
     stt: 17,
@@ -236,6 +248,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '甘草',
     scientificName: 'Glycyrrhiza uralensis Fisch. ex DC., Glycyrrhiza glabra L., Glycyrrhiza inflata Batalin',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-109'],
   },
   {
     stt: 18,
@@ -244,6 +257,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '桔梗',
     scientificName: 'Platycodon grandiflorus (Jacq.) A.DC.',
     family: 'Campanulaceae',
+    matchedPlantIds: ['herb-110'],
   },
   {
     stt: 19,
@@ -252,6 +266,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '牛大力（美丽崖豆藤）',
     scientificName: 'Nanhaia speciosa (Champ. ex Benth.) J.Compton & Schrire (syn. Callerya speciosa (Champ. ex Benth.) Schot)',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-111'],
   },
   {
     stt: 20,
@@ -261,6 +276,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     scientificName: 'Uncaria spp.',
     family: 'Rubiaceae',
     isGenusLevel: true,
+    matchedPlantIds: ['herb-112'],
   },
   {
     stt: 21,
@@ -269,6 +285,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '金毛狗脊',
     scientificName: 'Cibotium barometz (L.) J.Sm.',
     family: 'Dicksoniaceae',
+    matchedPlantIds: ['herb-113'],
   },
   {
     stt: 22,
@@ -277,6 +294,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '虎杖',
     scientificName: 'Reynoutria japonica Houtt.',
     family: 'Polygonaceae',
+    matchedPlantIds: ['herb-114'],
   },
   {
     stt: 23,
@@ -294,6 +312,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '淮山（山药）',
     scientificName: 'Dioscorea hamiltonii Hook.f. (syn. Dioscorea persimilis Prain & Burkill)',
     family: 'Dioscoreaceae',
+    matchedPlantIds: ['herb-115'],
   },
   {
     stt: 25,
@@ -338,6 +357,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '白扁豆',
     scientificName: 'Lablab purpureus (L.) Sweet',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-116'],
   },
   {
     stt: 30,
@@ -364,6 +384,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '苦味叶下珠',
     scientificName: 'Phyllanthus amarus Schumach. & Thonn.',
     family: 'Euphorbiaceae',
+    matchedPlantIds: ['herb-117'],
   },
   {
     stt: 33,
@@ -381,6 +402,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '杜仲',
     scientificName: 'Eucommia ulmoides Oliv.',
     family: 'Eucommiaceae',
+    matchedPlantIds: ['herb-118'],
   },
   {
     stt: 35,
@@ -389,6 +411,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '独活',
     scientificName: 'Angelica biserrata (R.H.Shan & C.Q.Yuan) C.Q.Yuan & R.H.Shan (syn. Angelica pubescens Maxim. biserrata R. H. Shan & C. Q. Yuan)',
     family: 'Apiaceae',
+    matchedPlantIds: ['herb-119'],
   },
   {
     stt: 36,
@@ -397,6 +420,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '当归',
     scientificName: 'Angelica sinensis (Oliv.) Diels',
     family: 'Apiaceae',
+    matchedPlantIds: ['herb-120'],
   },
   {
     stt: 37,
@@ -405,6 +429,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '东当归',
     scientificName: 'Angelica acutiloba (Siebold & Zucc.) Kitag.',
     family: 'Apiaceae',
+    matchedPlantIds: ['herb-121'],
   },
   {
     stt: 38,
@@ -422,6 +447,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '夏枯草',
     scientificName: 'Prunella vulgaris L.',
     family: 'Lamiaceae',
+    matchedPlantIds: ['herb-122'],
   },
   {
     stt: 40,
@@ -439,6 +465,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '广藿香',
     scientificName: 'Pogostemon cablin (Blanco) Benth.',
     family: 'Lamiaceae',
+    matchedPlantIds: ['herb-123'],
   },
   {
     stt: 42,
@@ -447,6 +474,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '黄柏',
     scientificName: 'Phellodendron chinense C.K. Schneid., Phellodendron amurense Rupr.',
     family: 'Rutaceae',
+    matchedPlantIds: ['herb-124'],
   },
   {
     stt: 43,
@@ -455,6 +483,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '木蝴蝶（南黄柏）',
     scientificName: 'Oroxylum indicum (L.) Kurz.',
     family: 'Bignoniaceae',
+    matchedPlantIds: ['herb-125'],
   },
   {
     stt: 44,
@@ -463,6 +492,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '黄藤（天仙藤）',
     scientificName: 'Fibraurea tinctoria Lour., Fibraurea recisa Pierre',
     family: 'Menispermaceae',
+    matchedPlantIds: ['herb-126'],
   },
   {
     stt: 45,
@@ -471,6 +501,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '黄芪',
     scientificName: 'Astragalus mongholicus Bunge (syn. Astragalus membranaceus Fisch. ex Bunge, Astragalus membranaceus var. mongholicus (Bunge) P. K. Hsiao)',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-127'],
   },
   {
     stt: 46,
@@ -479,6 +510,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '黄连',
     scientificName: 'Coptis chinensis Franch., Coptis quinquesecta W.T.Wang, Coptis teeta Wall.',
     family: 'Ranunculaceae',
+    matchedPlantIds: ['herb-128'],
   },
   {
     stt: 47,
@@ -487,6 +519,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '槐花（国槐）',
     scientificName: 'Styphnolobium japonicum (L.) Schott (syn. Sophora japonica L.)',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-129'],
   },
   {
     stt: 48,
@@ -504,6 +537,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '红花',
     scientificName: 'Carthamus tinctorius L.',
     family: 'Asteraceae',
+    matchedPlantIds: ['herb-130'],
   },
   {
     stt: 50,
@@ -521,6 +555,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '玄参',
     scientificName: 'Scrophularia ningpoensis Hemsl.',
     family: 'Scrophulariaceae',
+    matchedPlantIds: ['herb-131'],
   },
   {
     stt: 52,
@@ -529,6 +564,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '剑叶龙血树（血竭）',
     scientificName: 'Dracaena cambodiana Pierre ex Gagnep.',
     family: 'Dracaenaceae',
+    matchedPlantIds: ['herb-132'],
   },
   {
     stt: 53,
@@ -555,6 +591,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '鸡血藤',
     scientificName: 'Spatholobus suberectus Dunn.',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-133'],
   },
   {
     stt: 56,
@@ -572,6 +609,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '广金钱草',
     scientificName: 'Grona styracifolia (Osbeck) H.Ohashi & K.Ohashi (syn. Desmodium styracifolium (Osbeck) Merr.)',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-134'],
   },
   {
     stt: 58,
@@ -580,6 +618,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '罗汉果',
     scientificName: 'Siraitia grosvenorii (Swingle) C.Jeffrey ex A.M.Lu & Zhi Y.Zhang (syn. Momordica grosvenorii Swingle)',
     family: 'Cucurbitaceae',
+    matchedPlantIds: ['herb-135'],
   },
   {
     stt: 59,
@@ -588,6 +627,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '走马胎（大叶紫金牛）',
     scientificName: 'Ardisia gigantifolia Stapf, Ardisia kteniophylla A. DC.',
     family: 'Myrsinaceae',
+    matchedPlantIds: ['herb-136'],
   },
   {
     stt: 60,
@@ -605,6 +645,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '金线莲',
     scientificName: 'Anoectochilus roxburghii (Wall.) Lindl.',
     family: 'Orchidaceae',
+    matchedPlantIds: ['herb-137'],
   },
   {
     stt: 62,
@@ -613,6 +654,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '灵芝',
     scientificName: 'Ganoderma lucidum (Curtis) P. Karst',
     family: 'Ganodermataceae',
+    matchedPlantIds: ['herb-138'],
   },
   {
     stt: 63,
@@ -630,6 +672,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '蔓荆子',
     scientificName: 'Vitex trifolia L., Vitex rotundifolia L.f.',
     family: 'Verbenaceae',
+    matchedPlantIds: ['herb-139'],
   },
   {
     stt: 65,
@@ -638,6 +681,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '木香',
     scientificName: 'Dolomiaea costus (Falc.) Kasana & A.K.Pandey (syn. Saussurea costus (Falc.) Lipsch., Saussurea lappa (Decne.) Sch.Bip., Aucklandia lappa (Decne.) Decne.)',
     family: 'Asteraceae',
+    matchedPlantIds: ['herb-140'],
   },
   {
     stt: 66,
@@ -646,6 +690,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '叉蕊薯蓣（黄姜薯蓣）',
     scientificName: 'Dioscorea collettii Hook. f.',
     family: 'Dioscoreaceae',
+    matchedPlantIds: ['herb-141'],
   },
   {
     stt: 67,
@@ -663,6 +708,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '白簕（三叶五加）',
     scientificName: 'Eleutherococcus trifoliatus (L.) S.Y.Hu (syn. Acanthopanax trifoliatus (L.) Voss)',
     family: 'Araliaceae',
+    matchedPlantIds: ['herb-142'],
   },
   {
     stt: 69,
@@ -671,6 +717,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '细柱五加（五加皮）',
     scientificName: 'Eleutherococcus nodiflorus (Dunn) S.Y.Hu (syn. Acanthopanax gracilistylus W.W.Sm.)',
     family: 'Araliaceae',
+    matchedPlantIds: ['herb-143'],
   },
   {
     stt: 70,
@@ -680,6 +727,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     scientificName: 'Schisandra spp.',
     family: 'Schisandraceae',
     isGenusLevel: true,
+    matchedPlantIds: ['herb-144'],
   },
   {
     stt: 71,
@@ -688,6 +736,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '牛膝',
     scientificName: 'Achyranthes bidentata Blume',
     family: 'Amaranthaceae',
+    matchedPlantIds: ['herb-145'],
   },
   {
     stt: 72,
@@ -696,6 +745,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '蓝花腺毛草（越南茵陈）',
     scientificName: 'Adenosma caeruleum R.Br., Adenosma bracteosum Bonati',
     family: 'Scrophulariaceae',
+    matchedPlantIds: ['herb-146'],
   },
   {
     stt: 73,
@@ -704,6 +754,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '女贞子',
     scientificName: 'Ligustrum lucidum W.T.Aiton',
     family: 'Oleaceae',
+    matchedPlantIds: ['herb-147'],
   },
   {
     stt: 74,
@@ -712,6 +763,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '川乌（附子）',
     scientificName: 'Aconitum carmichaelii Debeaux',
     family: 'Ranunculaceae',
+    matchedPlantIds: ['herb-148'],
   },
   {
     stt: 75,
@@ -729,6 +781,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '砂仁',
     scientificName: 'Wurfbainia villosa (Lour.) Škorničk. & A.D.Poulsen (syn. Amomum villosum Lour.), Wurfbainia villosa var. xanthioides (Wall. ex Baker) Škorničk. & A.D.Poulsen (syn. Amomum villosum var. xanthioides (Wall. ex Baker) T.L.Wu & S.J.Chen), Wurfbainia longiligularis (T.L.Wu) Škorničk. & A.D.Poulsen (syn. Amomum longiligulare T.L.Wu)',
     family: 'Zingiberaceae',
+    matchedPlantIds: ['herb-149'],
   },
   {
     stt: 77,
@@ -737,6 +790,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '莱州参',
     scientificName: 'Panax vietnamensis var. fuscidiscus K.Komatsu, S.Zhu & S.Q.Cai',
     family: 'Araliaceae',
+    matchedPlantIds: ['herb-150'],
   },
   {
     stt: 78,
@@ -754,6 +808,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '莲（莲子/荷叶）',
     scientificName: 'Nelumbo nucifera Gaertn.',
     family: 'Nelumbonaceae',
+    matchedPlantIds: ['herb-151'],
   },
   {
     stt: 80,
@@ -762,6 +817,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '地黄（生地）',
     scientificName: 'Rehmannia glutinosa (Gaertn.) Libosch. ex DC.',
     family: 'Scrophulariaceae',
+    matchedPlantIds: ['herb-152'],
   },
   {
     stt: 81,
@@ -779,6 +835,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '三七',
     scientificName: 'Panax notoginseng (Burkill) F.H.Chen',
     family: 'Araliaceae',
+    matchedPlantIds: ['herb-153'],
   },
   {
     stt: 83,
@@ -787,6 +844,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '桑寄生',
     scientificName: 'Scurrula parasitica L. (syn. Taxillus parasiticus (L.) S.T.Chiu), Taxillus chinensis (DC.) Danser',
     family: 'Loranthaceae',
+    matchedPlantIds: ['herb-154'],
   },
   {
     stt: 84,
@@ -805,6 +863,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '石菖蒲',
     scientificName: 'Acorus gramineus Aiton',
     family: 'Acoraceae',
+    matchedPlantIds: ['herb-155'],
   },
   {
     stt: 86,
@@ -813,6 +872,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '决明子',
     scientificName: 'Senna tora (L.) Roxb. (syn. Cassia tora L.)',
     family: 'Fabaceae',
+    matchedPlantIds: ['herb-156'],
   },
   {
     stt: 87,
@@ -821,6 +881,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '天冬（天门冬）',
     scientificName: 'Asparagus cochinchinensis (Lour.) Merr.',
     family: 'Asparagaceae',
+    matchedPlantIds: ['herb-157'],
   },
   {
     stt: 88,
@@ -829,6 +890,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '千年健',
     scientificName: 'Homalomena occulta (Lour.) Schott',
     family: 'Araceae',
+    matchedPlantIds: ['herb-158'],
   },
   {
     stt: 89,
@@ -837,6 +899,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '土茯苓',
     scientificName: 'Smilax glabra Roxb.',
     family: 'Smilacaceae',
+    matchedPlantIds: ['herb-159'],
   },
   {
     stt: 90,
@@ -861,6 +924,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '侧柏叶',
     scientificName: 'Platycladus orientalis (L.) Franco',
     family: 'Cupressaceae',
+    matchedPlantIds: ['herb-160'],
   },
   {
     stt: 92,
@@ -869,6 +933,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '泽泻',
     scientificName: 'Alisma plantago-aquatica L., Alisma plantago-aquatica subsp. orientale (Sam.) Sam. (syn. Alisma orientale (Sam.) Juz.)',
     family: 'Alismataceae',
+    matchedPlantIds: ['herb-161'],
   },
   {
     stt: 93,
@@ -877,6 +942,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '川续断',
     scientificName: 'Dipsacus asper Wall. ex DC.',
     family: 'Dipsacaceae',
+    matchedPlantIds: ['herb-162'],
   },
   {
     stt: 94,
@@ -885,6 +951,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '粉萆薢（绵萆薢）',
     scientificName: 'Dioscorea collettii var. hypoglauca (Palib.) S.J.Pei & C.T.Ting (syn. Dioscorea hypoglauca Palib.), Dioscorea spongiosa J.Q.Xi, M.Mizuno & W.L.Zhao, Dioscorea futschauensis Uline ex R.Knuth, Dioscorea septemloba Thunb.',
     family: 'Dioscoreaceae',
+    matchedPlantIds: ['herb-163'],
   },
   {
     stt: 95,
@@ -893,6 +960,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '古山龙（黄藤木）',
     scientificName: 'Coscinium fenestratum (Gaertn.) Colebr.',
     family: 'Menispermaceae',
+    matchedPlantIds: ['herb-164'],
   },
   {
     stt: 96,
@@ -901,6 +969,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '远志',
     scientificName: 'Polygala sibirica L., Polygala tenuifolia Willd.',
     family: 'Polygalaceae',
+    matchedPlantIds: ['herb-165'],
   },
   {
     stt: 97,
@@ -918,6 +987,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '蛇床子',
     scientificName: 'Cnidium monnieri (L.) Cusson',
     family: 'Apiaceae',
+    matchedPlantIds: ['herb-166'],
   },
   {
     stt: 99,
@@ -926,6 +996,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '川芎',
     scientificName: 'Ligusticum chuanxiong Hort.',
     family: 'Apiaceae',
+    matchedPlantIds: ['herb-167'],
   },
   {
     stt: 100,
@@ -934,6 +1005,7 @@ export const PRIORITY_MEDICINAL_PLANTS: PriorityMedicinalPlant[] = [
     nameZh: '薏苡仁',
     scientificName: 'Coix lacryma-jobi var. ma-yuen (Rom.Caill.) Stapf',
     family: 'Poaceae',
+    matchedPlantIds: ['herb-168'],
   },
 ];
 

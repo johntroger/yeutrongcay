@@ -58649,7 +58649,9795 @@ export const SEED_PLANTS: Plant[] = [
       "Zingiberaceae"
     ],
     "image_sha256": "eddb03b42d52dd7547ef7a78c7f721df69e57c420e0fc1e4866211ef606ab2ce"
+  },
+  {
+    "id": "herb-97",
+    "slug": "actiso",
+    "common_name": "Actisô",
+    "scientific_name": "Cynara scolymus L.",
+    "aliases": [
+      "Ác-ti-sô",
+      "Atisô Đà Lạt"
+    ],
+    "category": "herb",
+    "description": "Cây dược liệu ôn đới trọng điểm số 1 trong QĐ 4009/QĐ-BYT, giàu Cynarin và Chlorogenic acid giúp mát gan, thông mật, lợi tiểu và tạo giá trị kinh tế cao từ cao mềm, trà túi lọc tại Đà Lạt, Sa Pa.",
+    "image_url": "/images/medicinal/actiso.webp",
+    "image_sha256": "97a54b8e3f6bc25f9829ece73ad8acfdbd1e6d6970dc90750a83cac7703a2964",
+    "image_credit": "Jamain (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "4-5 tháng thu lá dược liệu, 8-10 tháng thu cụm hoa",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Cynara scolymus L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ thanh nhiệt giải độc gan, tăng tiết mật",
+        "Lợi tiểu, giảm cholesterol xấu và hỗ trợ tiêu hóa chất béo",
+        "Chế biến trà túi lọc, cao mềm và thực phẩm bảo vệ sức khỏe"
+      ],
+      "folk_remedies": [
+        "Dùng lá, thân, rễ và cụm hoa (bông actisô) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Actisô trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch lá, thân, rễ và cụm hoa (bông actisô), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Cynarin và Chlorogenic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính khi dùng đúng liều. Không lạm dụng uống thay nước lọc quá 1 lít/ngày gây co thắt cơ trơn tiêu hóa.",
+      "contraindications": [
+        "Người bị tắc ống dẫn mật hoặc sỏi mật kích thước lớn.",
+        "Người dị ứng với thực vật họ Cúc (Asteraceae)."
+      ],
+      "drug_interactions": [
+        "Có thể tăng nhẹ tác dụng của thuốc lợi tiểu hoặc thuốc hạ mỡ máu nhóm statin khi dùng chiết xuất liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Bụp giấm (Hibiscus sabdariffa - thường bị gọi nhầm là Actisô đỏ)",
+        "distinguishing_features": "Actisô thật là cây thảo họ Cúc, lá to xẻ thùy sâu phủ lông trắng mặt dưới, cụm hoa xanh tím hình đầu lớn; không phải đài hoa đỏ của Bụp giấm."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Actisô đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Cynarin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Mát gan",
+      "Thông mật",
+      "Dược liệu ôn đới",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Actisô (Cynara scolymus L.) thuộc Asteraceae (Họ Cúc), đứng STT 1 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Cynarin và Chlorogenic acid. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 15°C - 24°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Asteraceae (Họ Cúc)",
+      "native_range": "Vùng Địa Trung Hải, được trồng tập trung lâu đời tại Đà Lạt (Lâm Đồng), Sa Pa (Lào Cai) và Tam Đảo",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "15°C - 24°C",
+      "pot_size": "Chậu sâu 40-50cm, đường kính tối thiểu 45cm hoặc trồng luống cao vùng mát",
+      "active_compounds": [
+        "Cynarin (kích thích tiết mật, bảo vệ tế bào gan và hỗ trợ hạ cholesterol máu)",
+        "Chlorogenic acid (chống oxy hóa mạnh, trung hòa gốc tự do và giảm viêm gan)",
+        "Luteolin (flavonoid hỗ trợ kiểm soát lipid máu và bảo vệ thành mạch)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Cynara scolymus L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 40-50cm, đường kính tối thiểu 45cm hoặc trồng luống cao vùng mát."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 24°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 24°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch lá, thân, rễ và cụm hoa (bông actisô) sau 4-5 tháng thu lá dược liệu, 8-10 tháng thu cụm hoa khi hoạt chất Cynarin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Actisô được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Actisô (Cynara scolymus L.) đứng STT 1 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Cynarin, Chlorogenic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Actisô chuẩn tránh nhầm lẫn với Bụp giấm?",
+        "answer": "Actisô thật là cây thảo họ Cúc, lá to xẻ thùy sâu phủ lông trắng mặt dưới, cụm hoa xanh tím hình đầu lớn; không phải đài hoa đỏ của Bụp giấm. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Cynara scolymus L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 1) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Actisô (Cynara scolymus L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Cynara scolymus L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-98",
+    "slug": "bach-benh",
+    "common_name": "Bách bệnh",
+    "scientific_name": "Eurycoma longifolia Jack",
+    "aliases": [
+      "Mật nhân",
+      "Hậu phác nam",
+      "Cây bá bệnh"
+    ],
+    "category": "herb",
+    "description": "Cây gỗ nhỏ bản địa nổi tiếng với vị đắng đặc trưng ở rễ (Mật nhân), giàu hoạt chất Eurycomanone giúp bồi bổ sinh lực, hỗ trợ tiêu hóa, giảm mệt mỏi và có giá trị thương mại lớn.",
+    "image_url": "/images/medicinal/bach-benh.webp",
+    "image_sha256": "190e4bb243e8904274e343a09a22445e523060cbeb196e88c99a759c758e0467",
+    "image_credit": "Franz Xaver (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "3-5 năm thu hoạch rễ dược liệu đạt hàm lượng hoạt chất cao",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 4, 5, 6); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Eurycoma longifolia Jack."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ tăng cường thể lực, giảm suy nhược cơ thể",
+        "Hỗ trợ tiêu hóa kém, đầy trướng và ăn không ngon",
+        "Phối hợp trong các chế phẩm bảo vệ sức khỏe và cao chiết xuất"
+      ],
+      "folk_remedies": [
+        "Dùng rễ, vỏ thân và lá (vị rất đắng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bách bệnh trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ, vỏ thân và lá (vị rất đắng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Eurycomanone và Canthin-6-one alkaloids.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Vị rất đắng, dùng liều cao kéo dài có thể gây buồn nôn, mất ngủ hoặc hạ đường huyết nhẹ.",
+      "contraindications": [
+        "Phụ nữ mang thai, đang cho con bú và trẻ em dưới 18 tuổi.",
+        "Người bị bệnh lý gan nặng, huyết áp quá thấp hoặc đang điều trị ung thư phụ thuộc hormone."
+      ],
+      "drug_interactions": [
+        "Có thể tương tác với thuốc hạ đường huyết, thuốc chẹn beta (propranolol) và thuốc điều hòa nội tiết."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Một số loài cây họ Xoan hoặc cây Cơm nguội lá kép",
+        "distinguishing_features": "Lá kép lông chim lẻ dài tới 1m mọc tập trung ở đỉnh thân, vỏ rễ vàng nhạt có vị đắng gắt rất lâu tan đặc trưng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bách bệnh đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Eurycomanone hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Mật nhân",
+      "Bồi bổ sinh lực",
+      "Dược liệu rừng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bách bệnh (Eurycoma longifolia Jack) thuộc Simaroubaceae (Họ Thanh thất), đứng STT 4 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Eurycomanone và Canthin-6-one alkaloids. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 24°C - 33°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Simaroubaceae (Họ Thanh thất)",
+      "native_range": "Bản địa Đông Nam Á, phân bố tự nhiên rộng dưới tán rừng thưa miền Trung, Tây Nguyên và Đông Nam Bộ",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "24°C - 33°C",
+      "pot_size": "Trồng đất vườn rừng thoát nước tốt hoặc chậu lớn sâu 50cm trong 2 năm đầu",
+      "active_compounds": [
+        "Eurycomanone (quassinoid đặc trưng hỗ trợ sinh lực nam giới và điều hòa nội tiết)",
+        "Canthin-6-one alkaloids (kháng khuẩn, hỗ trợ tiêu hóa và giảm mệt mỏi thể chất)",
+        "Beta-carboline alkaloids (chống oxy hóa và hỗ trợ lưu thông khí huyết)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Eurycoma longifolia Jack sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Trồng đất vườn rừng thoát nước tốt hoặc chậu lớn sâu 50cm trong 2 năm đầu."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (24°C - 33°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 24°C - 33°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ, vỏ thân và lá (vị rất đắng) sau 3-5 năm thu hoạch rễ dược liệu đạt hàm lượng hoạt chất cao khi hoạt chất Eurycomanone đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bách bệnh được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bách bệnh (Eurycoma longifolia Jack) đứng STT 4 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Eurycomanone, Canthin-6-one alkaloids và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bách bệnh chuẩn tránh nhầm lẫn với Một số loài cây họ Xoan hoặc cây Cơm nguội lá kép?",
+        "answer": "Lá kép lông chim lẻ dài tới 1m mọc tập trung ở đỉnh thân, vỏ rễ vàng nhạt có vị đắng gắt rất lâu tan đặc trưng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Eurycoma longifolia Jack."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 4) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bách bệnh (Eurycoma longifolia Jack)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Eurycoma longifolia Jack",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-99",
+    "slug": "bach-cap",
+    "common_name": "Bạch cập",
+    "scientific_name": "Bletilla striata",
+    "aliases": [
+      "Lan bạch cập",
+      "Bạch cấp",
+      "Liên cập thảo"
+    ],
+    "category": "herb",
+    "description": "Địa lan dược liệu quý vừa cho hoa tím đẹp vừa cung cấp giả hành giàu polysaccharide (BSP) nổi tiếng về cầm máu, bảo vệ niêm mạc dạ dày và làm lành tổn thương da.",
+    "image_url": "/images/medicinal/bach-cap.webp",
+    "image_sha256": "6a5472a5863c82929bd3fa79b0a4ea4f08bbd80651a38cdd04779d12558c5125",
+    "image_credit": "BS Thurner Hof (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "2-3 năm thu hoạch giả hành (củ Bạch cập) vào mùa thu đông",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Bletilla striata."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ cầm máu, giảm ho ra máu và bảo vệ niêm mạc dạ dày",
+        "Làm dịu nứt nẻ da tay chân, hỗ trợ liền sẹo và mỹ phẩm thiên nhiên",
+        "Trồng làm địa lan cảnh quan kết hợp thu hoạch củ dược liệu giá trị cao"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ (giả hành phơi sấy khô) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bạch cập trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ (giả hành phơi sấy khô), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Bletilla striata polysaccharides (BSP) và Militarine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Củ sống có tính nhớt dính mạnh, cần sơ chế đúng quy trình theo Dược điển; không dùng chung với Ô đầu/Phụ tử theo nguyên tắc Thập bát phản.",
+      "contraindications": [
+        "Không phối hợp chung với các vị thuốc họ Ô đầu (Aconitum).",
+        "Người đang có huyết khối hoặc bệnh lý tăng đông máu cần tham vấn bác sĩ."
+      ],
+      "drug_interactions": [
+        "Có thể ảnh hưởng đến hiệu quả của thuốc chống đông máu (warfarin, aspirin) do tác dụng thúc đẩy đông máu."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Lan hoàng thảo giả hành nhỏ hoặc củ Nưa rừng",
+        "distinguishing_features": "Giả hành dẹt hình tam giác 2-3 nhánh màu trắng ngà như móng tay, lá xếp nếp dọc kiểu lá cau, hoa tím hồng đặc trưng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bạch cập đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Bletilla striata polysaccharides (BSP) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Cầm máu",
+      "Dạ dày",
+      "Địa lan dược liệu",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bạch cập (Bletilla striata) thuộc Orchidaceae (Họ Lan), đứng STT 6 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Bletilla striata polysaccharides (BSP) và Militarine. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 16°C - 26°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Orchidaceae (Họ Lan)",
+      "native_range": "Đông Á và vùng núi cao phía Bắc Việt Nam (Lào Cai, Hà Giang, Cao Bằng)",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16°C - 26°C",
+      "pot_size": "Chậu rộng miệng sâu 20-25cm giá thể mùn tơi xốp thoát nước tốt",
+      "active_compounds": [
+        "Bletilla striata polysaccharides (BSP) (chất nhầy sinh học giúp cầm máu, làm lành niêm mạc dạ dày và tái tạo mô)",
+        "Militarine (phenanthrene glycoside kháng viêm và chống oxy hóa)",
+        "Bibenzyls & Phenanthrenes (kháng khuẩn tự nhiên hỗ trợ làm lành vết thương ngoài da)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Bletilla striata sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Chậu rộng miệng sâu 20-25cm giá thể mùn tơi xốp thoát nước tốt."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 26°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ (giả hành phơi sấy khô) sau 2-3 năm thu hoạch giả hành (củ bạch cập) vào mùa thu đông khi hoạt chất Bletilla striata polysaccharides (BSP) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bạch cập được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bạch cập (Bletilla striata) đứng STT 6 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Bletilla striata polysaccharides (BSP), Militarine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bạch cập chuẩn tránh nhầm lẫn với Lan hoàng thảo giả hành nhỏ hoặc củ Nưa rừng?",
+        "answer": "Giả hành dẹt hình tam giác 2-3 nhánh màu trắng ngà như móng tay, lá xếp nếp dọc kiểu lá cau, hoa tím hồng đặc trưng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Bletilla striata."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 6) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bạch cập (Bletilla striata)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Bletilla striata",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-100",
+    "slug": "bach-chi",
+    "common_name": "Bạch chỉ",
+    "scientific_name": "Angelica dahurica",
+    "aliases": [
+      "Bạch chỉ nam",
+      "Hương bạch chỉ"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc giải biểu tán hàn đầu bảng thuộc họ Hoa tán, nổi tiếng với rễ củ thơm giàu Imperatorin giúp giảm đau đầu vùng trán, thông mũi xoang và trồng hiệu quả vụ đông tại Việt Nam.",
+    "image_url": "/images/medicinal/bach-chi.webp",
+    "image_sha256": "b0fcf213a9a93100caed8dacc8082d00531d19bcf1ef2f703e93262a4494af06",
+    "image_credit": "Alicia-C (Wikimedia Commons)",
+    "image_license": "CC BY 2.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "9-10 tháng trồng vụ đông xuân là thu hoạch rễ củ",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Angelica dahurica."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm cảm lạnh, đau đầu vùng trán và nghẹt mũi viêm xoang",
+        "Giảm đau nhức răng và đau phong hàn ngoài da",
+        "Làm nguyên liệu bài thuốc giải cảm và gia vị hầm thảo mộc"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ phơi sấy khô (vị cay, mùi thơm nồng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bạch chỉ trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ phơi sấy khô (vị cay, mùi thơm nồng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Imperatorin và Isoimperatorin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Chứa furanocoumarin làm tăng nhạy cảm ánh sáng (quang độc nhẹ) nếu dùng liều cao kéo dài hoặc bôi ngoài da rồi ra nắng gắt.",
+      "contraindications": [
+        "Người âm hư huyết nhiệt, bốc hỏa hoặc đang sốt cao không sợ lạnh.",
+        "Phụ nữ mang thai cần tham vấn thầy thuốc trước khi dùng."
+      ],
+      "drug_interactions": [
+        "Có thể tăng nguy cơ nhạy cảm nắng khi dùng chung thuốc nhạy sáng (tetracycline, sulfonamide) hoặc thuốc chống đông máu."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Bạch chỉ nam (Millettia pulchra - khác họ hoàn toàn)",
+        "distinguishing_features": "Rễ củ Bạch chỉ chuẩn hình chùy dài 10-20cm, vỏ nâu xám có nhiều nốt sần ngang, mặt cắt trắng ngà có vòng tầng phát sinh nâu rõ và mùi thơm cay đặc trưng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bạch chỉ đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Imperatorin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Thông xoang",
+      "Giảm đau đầu",
+      "Giải cảm",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bạch chỉ (Angelica dahurica) thuộc Apiaceae (Họ Hoa tán), đứng STT 7 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Imperatorin và Isoimperatorin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 16°C - 26°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Apiaceae (Họ Hoa tán)",
+      "native_range": "Đông Á; được di thực và trồng thành vùng dược liệu lớn ở Đồng bằng sông Hồng (Hưng Yên, Hải Dương) và miền núi phía Bắc",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "16°C - 26°C",
+      "pot_size": "Chậu sâu tối thiểu 40cm hoặc luống đất thịt pha cát tơi xốp để rễ củ thẳng đẹp",
+      "active_compounds": [
+        "Imperatorin (furanocoumarin giúp giảm đau đầu, thông mũi xoang và kháng viêm)",
+        "Isoimperatorin (giãn mạch nhẹ, hỗ trợ giảm đau răng và đau dây thần kinh)",
+        "Byakangelicin (hợp chất đặc trưng hỗ trợ kháng khuẩn và bảo vệ niêm mạc mũi)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Angelica dahurica sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Chậu sâu tối thiểu 40cm hoặc luống đất thịt pha cát tơi xốp để rễ củ thẳng đẹp."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 26°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ phơi sấy khô (vị cay, mùi thơm nồng) sau 9-10 tháng trồng vụ đông xuân là thu hoạch rễ củ khi hoạt chất Imperatorin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bạch chỉ được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bạch chỉ (Angelica dahurica) đứng STT 7 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Imperatorin, Isoimperatorin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bạch chỉ chuẩn tránh nhầm lẫn với Bạch chỉ nam?",
+        "answer": "Rễ củ Bạch chỉ chuẩn hình chùy dài 10-20cm, vỏ nâu xám có nhiều nốt sần ngang, mặt cắt trắng ngà có vòng tầng phát sinh nâu rõ và mùi thơm cay đặc trưng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Angelica dahurica."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 7) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bạch chỉ (Angelica dahurica)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Angelica dahurica",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-101",
+    "slug": "bach-gioi-tu",
+    "common_name": "Bạch giới tử",
+    "scientific_name": "Sinapis alba L.",
+    "aliases": [
+      "Cải bẹ trắng lấy hạt",
+      "Hạt cải trắng"
+    ],
+    "category": "herb",
+    "description": "Cây họ Cải ngắn ngày dễ trồng cho hạt Bạch giới tử giàu Sinalbin — vị thuốc ôn phế hóa đờm, thông lạc giảm đau nhức do hàn thấp và dùng trong liệu pháp dán huyệt đông y.",
+    "image_url": "/images/medicinal/bach-gioi-tu.webp",
+    "image_sha256": "38b990b57b853244a0ec94f948f2265715cca6dfa4522170a430d6f5a32f4ed7",
+    "image_credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "35-45 ngày thu lá non, 85-100 ngày thu hoạch hạt già",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 10, 11, 12); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Sinapis alba L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ làm ấm phế, tiêu đờm loãng do nhiễm lạnh",
+        "Hỗ trợ giảm đau tê mỏi khớp do phong hàn thấp",
+        "Dùng ngoài làm cao dán ấm huyệt đạo (theo chỉ dẫn thầy thuốc)"
+      ],
+      "folk_remedies": [
+        "Dùng hạt chín phơi khô (sao vàng trước khi sắc) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bạch giới tử trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch hạt chín phơi khô (sao vàng trước khi sắc), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Sinalbin và Sinapine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tính cay nóng mạnh, đắp ngoài da quá lâu có thể gây đỏ rát phồng rộp; không dùng liều cao kéo dài gây kích ứng dạ dày.",
+      "contraindications": [
+        "Người ho khan do âm hư phế nhiệt, người bị loét dạ dày tá tràng tiến triển.",
+        "Không đắp trực tiếp lên vùng da trầy xước hoặc trẻ nhỏ da nhạy cảm."
+      ],
+      "drug_interactions": [
+        "Dùng lượng lớn có thể ảnh hưởng nhẹ đến hấp thu iod tuyến giáp (goitrogen) ở người đang điều trị suy giáp."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hạt cải đen (Brassica nigra) hoặc hạt cải dầu (Brassica napus)",
+        "distinguishing_features": "Hạt Bạch giới tử hình cầu đường kính 1.5-2.5mm, vỏ màu vàng trắng đến vàng nhạt, bề mặt mịn có vân lưới rất nhỏ dưới kính lúp."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bạch giới tử đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Sinalbin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Hóa đờm",
+      "Ôn phế",
+      "Ngắn ngày",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bạch giới tử (Sinapis alba L.) thuộc Brassicaceae (Họ Cải), đứng STT 8 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Sinalbin và Sinapine. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 14°C - 24°C, đất pH 6.0 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Brassicaceae (Họ Cải)",
+      "native_range": "Địa Trung Hải và Tây Á, thích nghi rất tốt với vụ đông xuân mát mẻ ở miền Bắc và Tây Nguyên",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "14°C - 24°C",
+      "pot_size": "Khay/chậu sâu 20-25cm đón nắng trực tiếp 5-6 giờ/ngày",
+      "active_compounds": [
+        "Sinalbin (glucosinolate đặc trưng giúp làm ấm phế, hóa đờm lạnh và thông kinh lạc)",
+        "Sinapine (alkaloid phenolic chống oxy hóa và hỗ trợ điều hòa huyết áp nhẹ)",
+        "Myrosinase enzyme (thủy phân glucosinolate tạo hoạt chất cay ấm kích thích tuần hoàn tại chỗ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Sinapis alba L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Khay/chậu sâu 20-25cm đón nắng trực tiếp 5-6 giờ/ngày."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 24°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 14°C - 24°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch hạt chín phơi khô (sao vàng trước khi sắc) sau 35-45 ngày thu lá non, 85-100 ngày thu hoạch hạt già khi hoạt chất Sinalbin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bạch giới tử được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bạch giới tử (Sinapis alba L.) đứng STT 8 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Sinalbin, Sinapine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bạch giới tử chuẩn tránh nhầm lẫn với Hạt cải đen?",
+        "answer": "Hạt Bạch giới tử hình cầu đường kính 1.5-2.5mm, vỏ màu vàng trắng đến vàng nhạt, bề mặt mịn có vân lưới rất nhỏ dưới kính lúp. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Sinapis alba L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 8) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bạch giới tử (Sinapis alba L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Sinapis alba L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-102",
+    "slug": "bach-hop",
+    "common_name": "Bách hợp",
+    "scientific_name": "Lilium lancifolium Thunb.",
+    "aliases": [
+      "Củ bách hợp",
+      "Hoa loa kèn dược liệu"
+    ],
+    "category": "herb",
+    "description": "Dược liệu dưỡng âm nhuận phế, thanh tâm an thần nổi tiếng trong y học cổ truyền và thực dưỡng (chè hạt sen bách hợp), giàu Regaloside và polysaccharide tự nhiên.",
+    "image_url": "/images/medicinal/bach-hop.webp",
+    "image_sha256": "608dab6ee55faa3729e2c70ccdb8f6f7edc17a3fb997d6089b6691b3601fbfe0",
+    "image_credit": "Amada44 (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "10-12 tháng từ khi trồng vảy củ tới khi thu hoạch củ Bách hợp",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Lilium lancifolium Thunb.."
+    },
+    "medical_info": {
+      "uses": [
+        "Nhuận phế giảm ho khan, ho lâu ngày do khô họng",
+        "Thanh tâm an thần, hỗ trợ ngủ ngon và giảm hồi hộp",
+        "Chế biến món ăn dưỡng sinh (chè sen bách hợp, cháo bách hợp)"
+      ],
+      "folk_remedies": [
+        "Dùng vảy thân hành (củ bách hợp tươi hoặc sấy khô) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bách hợp trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch vảy thân hành (củ bách hợp tươi hoặc sấy khô), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Regaloside A & B và Lily polysaccharides.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Củ Bách hợp an toàn cho người khi nấu chín kỹ, nhưng hoa và lá họ Lilium RẤT ĐỘC với mèo (gây suy thận cấp ở mèo).",
+      "contraindications": [
+        "Người đang tiêu chảy do tỳ vị hư hàn hoặc ho có nhiều đờm loãng lạnh.",
+        "Tuyệt đối tránh để mèo tiếp xúc hoặc gặm lá, phấn hoa."
+      ],
+      "drug_interactions": [
+        "Hiếm gặp tương tác thuốc nghiêm trọng; thận trọng khi dùng chung thuốc an thần liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ hoa Thủy tiên hoặc Huệ tây (độc tính cao, không được ăn)",
+        "distinguishing_features": "Củ Bách hợp gồm nhiều vảy thịt xếp ôm rời nhau màu trắng ngà, không có lớp vỏ áo giấy khô bọc kín như củ hành hay thủy tiên."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bách hợp đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Regaloside A & B hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Nhuận phế",
+      "An thần",
+      "Dược thiện",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bách hợp (Lilium lancifolium Thunb.) thuộc Liliaceae (Họ Hành tỏi / Bách hợp), đứng STT 10 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Regaloside A & B và Lily polysaccharides. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 15°C - 25°C, đất pH 5.8 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Liliaceae (Họ Hành tỏi / Bách hợp)",
+      "native_range": "Đông Á và vùng núi mát Việt Nam (Lào Cai, Hà Giang, Lâm Đồng)",
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "15°C - 25°C",
+      "pot_size": "Chậu sâu 30-35cm thoát nước cực tốt, không để úng củ hành",
+      "active_compounds": [
+        "Regaloside A & B (phenylpropanoid glycoside giúp an thần, dịu thần kinh và dưỡng âm)",
+        "Lily polysaccharides (bảo vệ niêm mạc đường hô hấp, giảm ho khan và tăng miễn dịch)",
+        "Steroidal saponins (chống viêm nhẹ và hỗ trợ làm dịu phế quản)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.8 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Lilium lancifolium Thunb. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.8 - 6.8), thoát nước tốt theo quy cách: Chậu sâu 30-35cm thoát nước cực tốt, không để úng củ hành."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 25°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 25°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch vảy thân hành (củ bách hợp tươi hoặc sấy khô) sau 10-12 tháng từ khi trồng vảy củ tới khi thu hoạch củ bách hợp khi hoạt chất Regaloside A & B đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bách hợp được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bách hợp (Lilium lancifolium Thunb.) đứng STT 10 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Regaloside A & B, Lily polysaccharides và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bách hợp chuẩn tránh nhầm lẫn với Củ hoa Thủy tiên hoặc Huệ tây?",
+        "answer": "Củ Bách hợp gồm nhiều vảy thịt xếp ôm rời nhau màu trắng ngà, không có lớp vỏ áo giấy khô bọc kín như củ hành hay thủy tiên. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Lilium lancifolium Thunb.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 10) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bách hợp (Lilium lancifolium Thunb.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Lilium lancifolium Thunb.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-103",
+    "slug": "bach-truat",
+    "common_name": "Bạch truật",
+    "scientific_name": "Atractylodes macrocephala Koidz.",
+    "aliases": [
+      "U truật",
+      "Đông truật"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc kiện tỳ ích khí hàng đầu trong Đông y (chủ vị bài Tứ quân tử thang), giàu Atractylenolide giúp hỗ trợ tiêu hóa kém, đầy bụng, phù thũng nhẹ và mang giá trị kinh tế cao ở vùng núi cao.",
+    "image_url": "/images/medicinal/bach-truat.webp",
+    "image_sha256": "74aff493757effa40562710216939065c77557e7831aad1bcb8b892aa30a45bf",
+    "image_credit": "Hiorenidrmea Noewidfacoo (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 3,
+    "growth_time": "10-12 tháng (gieo hạt hoặc trồng củ giống) để thu hoạch thân rễ",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Atractylodes macrocephala Koidz.."
+    },
+    "medical_info": {
+      "uses": [
+        "Kiện tỳ ích khí, hỗ trợ người ăn uống kém, chậm tiêu và đi ngoài phân lỏng",
+        "Táo thấp lợi thủy, giảm cảm giác nặng nề phù nhẹ",
+        "Cố biểu giảm mồ hôi trộm do khí hư và hỗ trợ an thai theo bài thuốc cổ truyền"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ phơi hoặc sấy khô (thường sao cám hoặc sao đất) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bạch truật trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ phơi hoặc sấy khô (thường sao cám hoặc sao đất), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Atractylenolide I, II, III và Atractylone.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Dược liệu tương đối an toàn; dùng liều cao kéo dài ở người thể nhiệt có thể gây khô miệng táo bón.",
+      "contraindications": [
+        "Người âm hư táo khát, miệng khô táo bón nặng.",
+        "Người dị ứng với thực vật họ Cúc (Asteraceae)."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng nhẹ với thuốc hạ đường huyết hoặc thuốc lợi tiểu khi dùng chiết xuất liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Thương truật (Atractylodes lancea) hoặc Thổ bạch truật",
+        "distinguishing_features": "Thân rễ Bạch truật phình thành củ không đều hình nắm tay, vỏ vàng nâu có vân nhăn dọc, mặt cắt vàng trắng có đốm tinh dầu nâu nhạt, mùi thơm ngọt dịu."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bạch truật đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Atractylenolide I, II, III hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Kiện tỳ",
+      "Tiêu hóa",
+      "Dược liệu vùng cao",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bạch truật (Atractylodes macrocephala Koidz.) thuộc Asteraceae (Họ Cúc), đứng STT 11 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Atractylenolide I, II, III và Atractylone. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 15°C - 24°C, đất pH 5.5 - 6.5, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Asteraceae (Họ Cúc)",
+      "native_range": "Đông Á; được trồng phát triển mạnh tại các vùng núi cao mát mẻ như Sa Pa, Bắc Hà (Lào Cai) và Quản Bạ (Hà Giang)",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15°C - 24°C",
+      "pot_size": "Chậu sâu 35cm hoặc luống cao thoát nước tuyệt đối (rất sợ úng rễ mùa mưa)",
+      "active_compounds": [
+        "Atractylenolide I, II, III (sesquiterpene lactone kiện tỳ, chống viêm ruột và điều hòa nhu động tiêu hóa)",
+        "Atractylone (tinh dầu thơm kháng khuẩn đường ruột và kích thích tiêu hóa)",
+        "Atractylodes polysaccharides (điều hòa miễn dịch niêm mạc ruột và giảm mệt mỏi)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Atractylodes macrocephala Koidz. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Chậu sâu 35cm hoặc luống cao thoát nước tuyệt đối (rất sợ úng rễ mùa mưa)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 24°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 24°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ phơi hoặc sấy khô (thường sao cám hoặc sao đất) sau 10-12 tháng (gieo hạt hoặc trồng củ giống) để thu hoạch thân rễ khi hoạt chất Atractylenolide I, II, III đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bạch truật được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bạch truật (Atractylodes macrocephala Koidz.) đứng STT 11 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Atractylenolide I, II, III, Atractylone và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bạch truật chuẩn tránh nhầm lẫn với Thương truật?",
+        "answer": "Thân rễ Bạch truật phình thành củ không đều hình nắm tay, vỏ vàng nâu có vân nhăn dọc, mặt cắt vàng trắng có đốm tinh dầu nâu nhạt, mùi thơm ngọt dịu. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Atractylodes macrocephala Koidz.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 11) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bạch truật (Atractylodes macrocephala Koidz.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Atractylodes macrocephala Koidz.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-104",
+    "slug": "ban-chi-lien",
+    "common_name": "Bán chi liên",
+    "scientific_name": "Scutellaria barbata D. Don.",
+    "aliases": [
+      "Hoàng cầm râu",
+      "Cỏ nha loát",
+      "Hàn tín thảo"
+    ],
+    "category": "herb",
+    "description": "Thảo dược họ Hoa môi dễ trồng, sinh khối nhanh, giàu Scutellarin — thường phối hợp cùng Bạch hoa xà thiệt thảo trong các bài thuốc thanh nhiệt giải độc, tiêu viêm và lợi tiểu.",
+    "image_url": "/images/medicinal/ban-chi-lien.webp",
+    "image_sha256": "abfbde5ce5eaf65347bd42b073f4ed1fa255e5a2578ee45d4c281f6ba776f85a",
+    "image_credit": "A-Qiao HQ (Wikimedia Commons)",
+    "image_license": "CC BY-SA 2.0",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 1,
+    "growth_time": "60-75 ngày thu hoạch lứa đầu khi cây bắt đầu nở hoa tím, cắt lưu gốc thu 3-4 lứa/năm",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Scutellaria barbata D. Don.."
+    },
+    "medical_info": {
+      "uses": [
+        "Thanh nhiệt giải độc, giảm viêm họng và mụn nhọt ngoài da",
+        "Lợi tiểu nhẹ, hỗ trợ tiêu sưng ứ",
+        "Thường phối hợp cùng Bạch hoa xà thiệt thảo trong thực hành dược liệu cổ truyền"
+      ],
+      "folk_remedies": [
+        "Dùng toàn cây trên mặt đất thu hái lúc ra hoa, phơi khô đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bán chi liên trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn cây trên mặt đất thu hái lúc ra hoa, phơi khô, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Scutellarin và Apigenin & Luteolin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tính hàn, dùng liều cao kéo dài ở người tỳ vị hư hàn có thể gây lạnh bụng, tiêu chảy hoặc ảnh hưởng men gan nếu dùng thảo dược không rõ nguồn.",
+      "contraindications": [
+        "Phụ nữ mang thai và người huyết hư, thể trạng suy nhược lạnh bụng.",
+        "Không dùng thay thế phác đồ điều trị y khoa chuyên sâu cho bệnh lý ác tính."
+      ],
+      "drug_interactions": [
+        "Có thể tương tác với thuốc chuyển hóa qua gan (CYP450) hoặc thuốc chống đông máu khi dùng chiết xuất đậm đặc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Bán biên liên (Lobelia chinensis - khác họ, chứa lobeline có độc tính nếu quá liều)",
+        "distinguishing_features": "Bán chi liên thân vuông họ Hoa môi, lá mọc đối hình mũi mác, hoa tím mọc thành chùm một bên ngọn; Bán biên liên thân tròn bò sát đất, hoa trắng tím xẻ 5 cánh về một phía."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bán chi liên đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Scutellarin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Thanh nhiệt",
+      "Giải độc",
+      "Dễ trồng chậu",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bán chi liên (Scutellaria barbata D. Don.) thuộc Lamiaceae (Họ Hoa môi), đứng STT 12 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Scutellarin và Apigenin & Luteolin. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 18°C - 30°C, đất pH 6.0 - 7.0, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Lamiaceae (Họ Hoa môi)",
+      "native_range": "Đông Á và Việt Nam; mọc tự nhiên ven bờ ruộng ẩm, khe suối từ miền Bắc đến miền Trung",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Khay chữ nhật sâu 20cm giữ ẩm tốt, đặt nơi nắng sáng 4-5 giờ/ngày",
+      "active_compounds": [
+        "Scutellarin (flavonoid chủ lực giúp thanh nhiệt, kháng viêm và bảo vệ tế bào)",
+        "Apigenin & Luteolin (chống oxy hóa mạnh và hỗ trợ điều hòa phản ứng viêm)",
+        "Neo-clerodane diterpenoids (nhóm hoạt chất sinh học được nghiên cứu rộng rãi trong dược lý hiện đại)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Scutellaria barbata D. Don. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Khay chữ nhật sâu 20cm giữ ẩm tốt, đặt nơi nắng sáng 4-5 giờ/ngày."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 30°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn cây trên mặt đất thu hái lúc ra hoa, phơi khô sau 60-75 ngày thu hoạch lứa đầu khi cây bắt đầu nở hoa tím, cắt lưu gốc thu 3-4 lứa/năm khi hoạt chất Scutellarin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bán chi liên được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bán chi liên (Scutellaria barbata D. Don.) đứng STT 12 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Scutellarin, Apigenin & Luteolin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bán chi liên chuẩn tránh nhầm lẫn với Bán biên liên?",
+        "answer": "Bán chi liên thân vuông họ Hoa môi, lá mọc đối hình mũi mác, hoa tím mọc thành chùm một bên ngọn; Bán biên liên thân tròn bò sát đất, hoa trắng tím xẻ 5 cánh về một phía. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Scutellaria barbata D. Don.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 12) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bán chi liên (Scutellaria barbata D. Don.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Scutellaria barbata D. Don.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-105",
+    "slug": "bay-la-mot-hoa",
+    "common_name": "Bảy lá một hoa",
+    "scientific_name": "Paris spp.",
+    "aliases": [
+      "Thất diệp nhất chi hoa",
+      "Trọng lâu",
+      "Độc cước liên"
+    ],
+    "category": "herb",
+    "description": "Dược liệu quý hiếm nhóm cấp chi (Paris spp.) mọc dưới tán rừng ẩm núi cao, thân rễ giàu Polyphyllin có giá trị y tế và kinh tế rất cao nhưng sinh trưởng chậm và cần bảo tồn nghiêm ngặt.",
+    "image_url": "/images/medicinal/bay-la-mot-hoa.webp",
+    "image_sha256": "7db3d6b8cda0bb24dc9665404ed608718b91b3bc409704385a991b3d34331010",
+    "image_credit": "Alnus (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 5,
+    "growth_time": "5-7 năm mới thu hoạch thân rễ đạt chuẩn dược liệu (sinh trưởng rất chậm)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 10); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Paris spp.."
+    },
+    "medical_info": {
+      "uses": [
+        "Nguyên liệu dược phẩm thanh nhiệt giải độc, tiêu sưng viêm và cầm máu",
+        "Dùng ngoài theo bài thuốc dân gian trị sưng đau mụn nhọt, côn trùng đốt",
+        "Bảo tồn nguồn gen dược liệu quý hiếm dưới tán rừng núi cao"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ (củ trọng lâu — chỉ dùng theo chỉ định chuyên môn) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bảy lá một hoa trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ (củ trọng lâu — chỉ dùng theo chỉ định chuyên môn), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Polyphyllin I, II, VI, VII và Diosgenin glycosides.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "CÓ ĐỘC NHẸ (tiểu độc): dùng quá liều gây buồn nôn, nôn mửa, đau đầu, tiêu chảy thậm chí co giật. Tuyệt đối không tự ý sắc uống liều lớn.",
+      "contraindications": [
+        "Phụ nữ mang thai, người thể trạng hư hàn, không có thực nhiệt.",
+        "Trẻ nhỏ và người bệnh lý dạ dày nặng tuyệt đối không tự ý dùng đường uống."
+      ],
+      "drug_interactions": [
+        "Saponin liều cao có thể kích ứng niêm mạc tiêu hóa và tăng độc tính khi phối hợp thuốc chống đông hoặc thuốc gây kích ứng dạ dày."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Các loài củ Nưa hoặc bán hạ rừng mọc dưới tán ẩm",
+        "distinguishing_features": "Thân mọc thẳng đơn độc, mang 1 vòng 5-9 lá xếp tỏa tròn trên đỉnh thân và chỉ 1 hoa xanh vàng duy nhất ở giữa vòng lá; thân rễ có đốt sần dày."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bảy lá một hoa đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Polyphyllin I, II, VI, VII hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Trọng lâu",
+      "Dược liệu quý",
+      "Cấp chi spp.",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bảy lá một hoa (Paris spp.) thuộc Trilliaceae (Họ Trọng lâu / Bảy lá một hoa), đứng STT 13 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Polyphyllin I, II, VI, VII và Diosgenin glycosides. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 14°C - 22°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Trilliaceae (Họ Trọng lâu / Bảy lá một hoa)",
+      "native_range": "Rừng ẩm núi cao từ 1.000-2.000m tại Lào Cai, Hà Giang, Lai Châu, Yên Bái và Tây Nguyên",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "14°C - 22°C",
+      "pot_size": "Chậu sâu 30cm đặt dưới tán che lưới giảm 70-80% nắng, giá thể mùn lá rừng giàu hữu cơ",
+      "active_compounds": [
+        "Polyphyllin I, II, VI, VII (saponin steroid đặc trưng có hoạt tính kháng viêm, kháng khuẩn và cầm máu mạnh)",
+        "Diosgenin glycosides (tiền chất steroid quý trong công nghiệp dược phẩm)",
+        "Ecdysteroids (hợp chất sinh học hỗ trợ chống sưng viêm)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Paris spp. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Chậu sâu 30cm đặt dưới tán che lưới giảm 70-80% nắng, giá thể mùn lá rừng giàu hữu cơ."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 22°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 14°C - 22°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ (củ trọng lâu — chỉ dùng theo chỉ định chuyên môn) sau 5-7 năm mới thu hoạch thân rễ đạt chuẩn dược liệu (sinh trưởng rất chậm) khi hoạt chất Polyphyllin I, II, VI, VII đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bảy lá một hoa được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bảy lá một hoa (Paris spp.) đứng STT 13 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Polyphyllin I, II, VI, VII, Diosgenin glycosides và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bảy lá một hoa chuẩn tránh nhầm lẫn với Các loài củ Nưa hoặc bán hạ rừng mọc dưới tán ẩm?",
+        "answer": "Thân mọc thẳng đơn độc, mang 1 vòng 5-9 lá xếp tỏa tròn trên đỉnh thân và chỉ 1 hoa xanh vàng duy nhất ở giữa vòng lá; thân rễ có đốt sần dày. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Paris spp.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 13) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bảy lá một hoa (Paris spp.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Paris spp.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-106",
+    "slug": "bo-bo",
+    "common_name": "Bồ bồ",
+    "scientific_name": "Adenosma indianum",
+    "aliases": [
+      "Nhân trần đực",
+      "Nhân trần bồ bồ",
+      "Chè nội"
+    ],
+    "category": "herb",
+    "description": "Cây thảo thơm bản địa (còn gọi là Nhân trần bồ bồ / Chè nội), chứa tinh dầu Fenchone và Cineole giúp thanh nhiệt, lợi mật, hỗ trợ tiêu hóa và làm trà uống giải nhiệt mùa hè.",
+    "image_url": "/images/medicinal/bo-bo.webp",
+    "image_sha256": "495b354632d7bfecc2db5bb5f4faced3ef6d2ad4d8f4c33db42c377565f409d9",
+    "image_credit": "Thomas Mesaglio (iNaturalist)",
+    "image_license": "CC BY 4.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "3-4 tháng từ khi gieo hạt là thu hoạch toàn cây có hoa thơm",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Adenosma indianum."
+    },
+    "medical_info": {
+      "uses": [
+        "Hãm trà giải nhiệt mùa hè, hỗ trợ thanh nhiệt lợi mật",
+        "Kích thích tiêu hóa, giảm đầy bụng và giúp phụ nữ sau sinh ăn ngon (theo kinh nghiệm dân gian)",
+        "Cất tinh dầu thảo mộc và phối trộn trà túi lọc mát gan"
+      ],
+      "folk_remedies": [
+        "Dùng toàn cây trên mặt đất thu hái lúc ra hoa, phơi khô làm trà mát gan đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bồ bồ trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn cây trên mặt đất thu hái lúc ra hoa, phơi khô làm trà mát gan, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Fenchone & Cineole và Limonene.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính khi dùng làm trà loãng 10-20g/ngày; tránh uống quá đặc liên tục nhiều tháng gây lợi tiểu mất nước nhẹ.",
+      "contraindications": [
+        "Phụ nữ mang thai không nên uống lượng lớn thường xuyên do tác dụng lợi mật và lợi tiểu.",
+        "Người huyết áp quá thấp cần pha loãng và uống sau ăn."
+      ],
+      "drug_interactions": [
+        "Không nên pha chung với Cam thảo liều cao kéo dài để tránh giữ nước đối nghịch tác dụng lợi tiểu."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Nhân trần Bắc (Adenosma caeruleum - cùng chi nhưng cụm hoa dài hơn)",
+        "distinguishing_features": "Bồ bồ có cụm hoa hình đầu tròn hoặc bầu dục ngắn ở ngọn cành, hoa màu tím xanh, toàn thân nhiều lông mịn và thơm nồng mùi bạc hà-long não nhẹ."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bồ bồ đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Fenchone & Cineole hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Trà mát gan",
+      "Lợi mật",
+      "Nhân trần bồ bồ",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bồ bồ (Adenosma indianum) thuộc Scrophulariaceae (Họ Hoa mõm sói), đứng STT 14 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Fenchone & Cineole và Limonene. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 22°C - 33°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Scrophulariaceae (Họ Hoa mõm sói)",
+      "native_range": "Đông Nam Á; mọc hoang và được trồng phổ biến tại các đồi gò miền Bắc và Bắc Trung Bộ Việt Nam",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "22°C - 33°C",
+      "pot_size": "Khay/chậu sâu 20cm đất pha cát tơi xốp, đặt nơi nắng sáng nhiều",
+      "active_compounds": [
+        "Fenchone & Cineole (tinh dầu thơm kích thích tiêu hóa, lợi mật và giải cảm nhẹ)",
+        "Limonene (chống oxy hóa và tạo hương thơm dịu mát đặc trưng khi hãm trà)",
+        "Flavonoids & Phenolic acids (hỗ trợ bảo vệ gan và kháng viêm nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Adenosma indianum sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Khay/chậu sâu 20cm đất pha cát tơi xốp, đặt nơi nắng sáng nhiều."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 33°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 33°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn cây trên mặt đất thu hái lúc ra hoa, phơi khô làm trà mát gan sau 3-4 tháng từ khi gieo hạt là thu hoạch toàn cây có hoa thơm khi hoạt chất Fenchone & Cineole đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bồ bồ được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bồ bồ (Adenosma indianum) đứng STT 14 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Fenchone & Cineole, Limonene và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bồ bồ chuẩn tránh nhầm lẫn với Nhân trần Bắc?",
+        "answer": "Bồ bồ có cụm hoa hình đầu tròn hoặc bầu dục ngắn ở ngọn cành, hoa màu tím xanh, toàn thân nhiều lông mịn và thơm nồng mùi bạc hà-long não nhẹ. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Adenosma indianum."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 14) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bồ bồ (Adenosma indianum)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Adenosma indianum",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-107",
+    "slug": "bo-cong-anh",
+    "common_name": "Bồ công anh",
+    "scientific_name": "Lactuca indica L.",
+    "aliases": [
+      "Bồ công anh Việt Nam",
+      "Rau bồ cóc",
+      "Diếp dại",
+      "Mũi mác"
+    ],
+    "category": "herb",
+    "description": "Bồ công anh chuẩn Việt Nam (Lactuca indica L. — khác với Bồ công anh thấp Taraxacum của phương Tây), dễ trồng tại nhà, nổi tiếng thanh nhiệt giải độc, thông tia sữa và giảm sưng viêm.",
+    "image_url": "/images/medicinal/bo-cong-anh.webp",
+    "image_sha256": "699b8fde3173398d137663f73e68f0f008382d83c5fed8098ab0f6157d188256",
+    "image_credit": "Σ64 (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "35-45 ngày cắt lá non, 3 tháng thu hoạch toàn cây làm dược liệu",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Lactuca indica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Thanh nhiệt giải độc, hỗ trợ giảm sưng đau mụn nhọt và viêm tuyến vú nhẹ",
+        "Hỗ trợ mát gan, tiêu thực và làm rau ăn bổ dưỡng hằng ngày",
+        "Sấy khô làm trà thảo mộc thanh lọc cơ thể"
+      ],
+      "folk_remedies": [
+        "Dùng lá và toàn cây trên mặt đất (có nhựa mủ trắng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bồ công anh trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch lá và toàn cây trên mặt đất (có nhựa mủ trắng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Lactucin & Lactucopicrin và Chicoric acid & Chlorogenic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính, ăn được như rau xanh; người bụng yếu nên ăn chín hoặc uống nước sắc ấm vừa phải.",
+      "contraindications": [
+        "Người dị ứng với thực vật họ Cúc (Asteraceae).",
+        "Người đang tiêu chảy do lạnh bụng không nên uống nước lá tươi sống liều lớn."
+      ],
+      "drug_interactions": [
+        "Có thể tăng nhẹ tác dụng thuốc lợi tiểu hoặc thuốc hạ đường huyết khi dùng cao chiết đậm đặc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Bồ công anh phương Tây (Taraxacum officinale - cây thấp sát đất, hoa vàng đơn độc)",
+        "distinguishing_features": "Bồ công anh Việt Nam (Lactuca indica) thân đứng cao 0.8-1.5m, lá dài hình mũi mác có răng cưa và nhựa trắng, cụm hoa chùy nhiều bông nhỏ màu vàng nhạt ở ngọn."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bồ công anh đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Lactucin & Lactucopicrin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Thông tia sữa",
+      "Thanh nhiệt",
+      "Rau thuốc",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bồ công anh (Lactuca indica L.) thuộc Asteraceae (Họ Cúc), đứng STT 15 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Lactucin & Lactucopicrin và Chicoric acid & Chlorogenic acid. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 18°C - 30°C, đất pH 6.0 - 7.2, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Asteraceae (Họ Cúc)",
+      "native_range": "Bản địa Đông Á và Việt Nam, mọc khỏe khắp các tỉnh miền Bắc, Trung và Tây Nguyên",
+      "soil_ph": "6.0 - 7.2",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Thùng xốp hoặc chậu sâu 25cm, trồng dày thu hoạch tỉa lá liên tục",
+      "active_compounds": [
+        "Lactucin & Lactucopicrin (sesquiterpene lactone vị đắng nhẹ giúp thanh nhiệt, kháng viêm và dịu thần kinh)",
+        "Chicoric acid & Chlorogenic acid (chống oxy hóa mạnh và hỗ trợ bảo vệ tế bào gan)",
+        "Quercetin & Luteolin (flavonoid giảm sưng viêm tuyến vú và mụn nhọt)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.2",
+        "instruction": "Xác minh đúng nguồn giống Lactuca indica L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.2), thoát nước tốt theo quy cách: Thùng xốp hoặc chậu sâu 25cm, trồng dày thu hoạch tỉa lá liên tục."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 30°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch lá và toàn cây trên mặt đất (có nhựa mủ trắng) sau 35-45 ngày cắt lá non, 3 tháng thu hoạch toàn cây làm dược liệu khi hoạt chất Lactucin & Lactucopicrin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bồ công anh được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bồ công anh (Lactuca indica L.) đứng STT 15 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Lactucin & Lactucopicrin, Chicoric acid & Chlorogenic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bồ công anh chuẩn tránh nhầm lẫn với Bồ công anh phương Tây?",
+        "answer": "Bồ công anh Việt Nam (Lactuca indica) thân đứng cao 0.8-1.5m, lá dài hình mũi mác có răng cưa và nhựa trắng, cụm hoa chùy nhiều bông nhỏ màu vàng nhạt ở ngọn. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Lactuca indica L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 15) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bồ công anh (Lactuca indica L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Lactuca indica L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-108",
+    "slug": "bo-ket",
+    "common_name": "Bồ kết",
+    "scientific_name": "Gleditsia australis Hemsl.",
+    "aliases": [
+      "Tạo giác",
+      "Trư nha tạo",
+      "Bồ kết ta"
+    ],
+    "category": "herb",
+    "description": "Cây gỗ bản địa đa giá trị thuộc họ Đậu, nổi tiếng với quả giàu Saponin triterpenoid dùng nấu dầu gội thảo dược, xông khử khuẩn đường hô hấp và nguyên liệu mỹ phẩm xanh xuất khẩu.",
+    "image_url": "/images/medicinal/bo-ket.webp",
+    "image_sha256": "971523a258949d44937752c4738a89b8f3024e05e46feebdef3920efd082be9e",
+    "image_credit": "AlleinStein (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "3-4 năm bắt đầu cho quả bói (cây ghép), 5-7 năm thu hoạch ổn định hàng chục năm",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Gleditsia australis Hemsl.."
+    },
+    "medical_info": {
+      "uses": [
+        "Nấu nước gội đầu thảo dược sạch gàu, kháng nấm và giảm rụng tóc",
+        "Đốt xông khói nhẹ thông mũi hoặc dùng gai Bồ kết (Tạo giác thích) theo bài thuốc tiêu sưng",
+        "Sản xuất dầu gội cô đặc, nước rửa bát sinh học và mỹ phẩm hữu cơ"
+      ],
+      "folk_remedies": [
+        "Dùng quả chín phơi khô (tạo giác), gai thân (tạo giác thích) và hạt đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Bồ kết trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả chín phơi khô (tạo giác), gai thân (tạo giác thích) và hạt, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Triterpenoid saponins (Australoside) và Flavonoids (Luteolin, Vitexin).",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Saponin trong quả sống gây kích ứng mạnh niêm mạc mắt và có thể gây nôn, tan máu nhẹ nếu uống liều cao chưa sao chế. Tránh để nước gội bắn vào mắt.",
+      "contraindications": [
+        "Phụ nữ mang thai tuyệt đối không uống quả Bồ kết (có thể kích thích co bóp tử cung).",
+        "Người ho ra máu hoặc loét dạ dày không dùng đường uống."
+      ],
+      "drug_interactions": [
+        "Dùng ngoài gội đầu an toàn; nếu dùng đường uống theo đơn đông y không phối hợp bừa bãi với thuốc kích ứng dạ dày."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Bồ kết tây (Gleditsia triacanthos) hoặc Bồ kết rừng (Gleditsia fera)",
+        "distinguishing_features": "Quả Bồ kết ta (G. australis) dẹt, hơi cong, dài 8-12cm, rộng 1.5-2cm, khi chín khô màu nâu đen bóng và tỏa mùi thơm ngào ngạt khi nướng trên than hồng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Bồ kết đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Triterpenoid saponins (Australoside) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Dầu gội thảo dược",
+      "Saponin tự nhiên",
+      "Cây đa dụng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Bồ kết (Gleditsia australis Hemsl.) thuộc Fabaceae (Họ Đậu), đứng STT 16 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Triterpenoid saponins (Australoside) và Flavonoids (Luteolin, Vitexin). Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 35°C, đất pH 5.5 - 7.5, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Bản địa Việt Nam và Nam Trung Quốc, trồng lâu đời khắp làng quê miền Bắc và miền Trung",
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Cây thân gỗ lớn cao 8-12m, trồng đất vườn rộng hoặc bờ rào trang trại (cố định đạm)",
+      "active_compounds": [
+        "Triterpenoid saponins (Australoside) (tạo bọt tự nhiên, kháng nấm da đầu, tiêu đờm và làm sạch dịu nhẹ)",
+        "Flavonoids (Luteolin, Vitexin) (chống oxy hóa, dưỡng nang tóc và kháng viêm)",
+        "Tannins (làm săn chắc da đầu và bảo vệ sợi tóc)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Gleditsia australis Hemsl. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.5), thoát nước tốt theo quy cách: Cây thân gỗ lớn cao 8-12m, trồng đất vườn rộng hoặc bờ rào trang trại (cố định đạm)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 35°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 35°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả chín phơi khô (tạo giác), gai thân (tạo giác thích) và hạt sau 3-4 năm bắt đầu cho quả bói (cây ghép), 5-7 năm thu hoạch ổn định hàng chục năm khi hoạt chất Triterpenoid saponins (Australoside) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Bồ kết được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Bồ kết (Gleditsia australis Hemsl.) đứng STT 16 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Triterpenoid saponins (Australoside), Flavonoids (Luteolin, Vitexin) và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Bồ kết chuẩn tránh nhầm lẫn với Bồ kết tây?",
+        "answer": "Quả Bồ kết ta (G. australis) dẹt, hơi cong, dài 8-12cm, rộng 1.5-2cm, khi chín khô màu nâu đen bóng và tỏa mùi thơm ngào ngạt khi nướng trên than hồng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Gleditsia australis Hemsl.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 16) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Bồ kết (Gleditsia australis Hemsl.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Gleditsia australis Hemsl.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-109",
+    "slug": "cam-thao",
+    "common_name": "Cam thảo",
+    "scientific_name": "Glycyrrhiza uralensis Fisch. ex DC.",
+    "aliases": [
+      "Cam thảo bắc",
+      "Quốc lão"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc điều hòa bách dược (\"Quốc lão\") giàu Glycyrrhizin và Liquiritin, giúp làm dịu cổ họng, bảo vệ niêm mạc dạ dày, giải độc và là nguyên liệu cốt lõi của ngành dược phẩm & trà thảo mộc.",
+    "image_url": "/images/medicinal/cam-thao.webp",
+    "image_sha256": "1a5d440d008c7801bcfeac860882f83439a82f3e8ddc5a50cee3d5e40bd99484",
+    "image_credit": "Stickpen (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 3,
+    "growth_time": "3-4 năm thu hoạch rễ củ ngọt đậm đạt chuẩn Dược điển",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Glycyrrhiza uralensis Fisch. ex DC.."
+    },
+    "medical_info": {
+      "uses": [
+        "Làm dịu ho, giảm đau rát họng và long đờm nhẹ",
+        "Hỗ trợ bảo vệ niêm mạc dạ dày và điều hòa vị thuốc trong các bài thang",
+        "Chiết xuất hoạt chất làm dịu da, tạo ngọt tự nhiên cho trà thảo mộc"
+      ],
+      "folk_remedies": [
+        "Dùng rễ và thân rễ phơi khô (vị ngọt đậm gấp 50 lần đường mía) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Cam thảo trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ và thân rễ phơi khô (vị ngọt đậm gấp 50 lần đường mía), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Glycyrrhizin (Glycyrrhizic acid) và Liquiritin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Dùng liều cao (>5-10g/ngày) kéo dài trên 2 tuần có thể gây giữ muối nước, phù nhẹ, tăng huyết áp và hạ kali máu (giả cường aldosterone).",
+      "contraindications": [
+        "Người tăng huyết áp, suy tim, suy thận, phù thũng hoặc hạ kali máu.",
+        "Phụ nữ mang thai không dùng liều cao kéo dài."
+      ],
+      "drug_interactions": [
+        "Tương tác đáng kể với thuốc lợi tiểu thải kali (furosemide, thiazide), digoxin, corticosteroid và thuốc hạ áp."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Cam thảo dây (Abrus precatorius - hạt có độc tố abrin cực mạnh) hoặc Cam thảo đất (Scoparia dulcis)",
+        "distinguishing_features": "Rễ Cam thảo bắc hình trụ thẳng, vỏ nâu đỏ nhăn dọc, mặt cắt vàng nhạt có tia tủy tỏa tròn như nan hoa, nhai có vị ngọt đậm sâu không chát."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Cam thảo đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Glycyrrhizin (Glycyrrhizic acid) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Dịu họng",
+      "Điều hòa vị thuốc",
+      "Dạ dày",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Cam thảo (Glycyrrhiza uralensis Fisch. ex DC.) thuộc Fabaceae (Họ Đậu), đứng STT 17 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Glycyrrhizin (Glycyrrhizic acid) và Liquiritin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 15°C - 28°C, đất pH 7.0 - 8.2, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Trung Á, Mông Cổ, Bắc Trung Quốc; thử nghiệm trồng tại vùng đất cát khô thoáng phía Bắc",
+      "soil_ph": "7.0 - 8.2",
+      "ideal_temp": "15°C - 28°C",
+      "pot_size": "Chậu rất sâu 50cm đất cát kiềm nhẹ thoát nước cực tốt (rễ cọc ăn sâu)",
+      "active_compounds": [
+        "Glycyrrhizin (Glycyrrhizic acid) (saponin tạo vị ngọt đặc trưng, kháng viêm, bảo vệ niêm mạc dạ dày và long đờm)",
+        "Liquiritin (flavonoid chống co thắt cơ trơn tiêu hóa và làm dịu ho)",
+        "Glabridin (chống oxy hóa mạnh và hỗ trợ dưỡng sáng da trong mỹ phẩm)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 7.0 - 8.2",
+        "instruction": "Xác minh đúng nguồn giống Glycyrrhiza uralensis Fisch. ex DC. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 7.0 - 8.2), thoát nước tốt theo quy cách: Chậu rất sâu 50cm đất cát kiềm nhẹ thoát nước cực tốt (rễ cọc ăn sâu)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 28°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ và thân rễ phơi khô (vị ngọt đậm gấp 50 lần đường mía) sau 3-4 năm thu hoạch rễ củ ngọt đậm đạt chuẩn dược điển khi hoạt chất Glycyrrhizin (Glycyrrhizic acid) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Cam thảo được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Cam thảo (Glycyrrhiza uralensis Fisch. ex DC.) đứng STT 17 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Glycyrrhizin (Glycyrrhizic acid), Liquiritin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Cam thảo chuẩn tránh nhầm lẫn với Cam thảo dây?",
+        "answer": "Rễ Cam thảo bắc hình trụ thẳng, vỏ nâu đỏ nhăn dọc, mặt cắt vàng nhạt có tia tủy tỏa tròn như nan hoa, nhai có vị ngọt đậm sâu không chát. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Glycyrrhiza uralensis Fisch. ex DC.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 17) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Cam thảo (Glycyrrhiza uralensis Fisch. ex DC.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Glycyrrhiza uralensis Fisch. ex DC.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-110",
+    "slug": "cat-canh",
+    "common_name": "Cát cánh",
+    "scientific_name": "Platycodon grandiflorus",
+    "aliases": [
+      "Cánh thảo",
+      "Bạch dược"
+    ],
+    "category": "herb",
+    "description": "Cây hoa chuông tím vừa làm cảnh sang trọng vừa cho rễ Cát cánh giàu Platycodin D — vị thuốc tuyên phế, lợi hầu họng, tiêu đờm và làm sạch đường thở hàng đầu trong Dược điển.",
+    "image_url": "/images/medicinal/cat-canh.webp",
+    "image_sha256": "1ede47d52152f45e0164b1f7e303f72830b743a559c8b5e404cf34f77e6d77d9",
+    "image_credit": "www.biolib.de (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "1-2 năm thu hoạch rễ củ dược liệu, nở hoa chuông xanh tím rất đẹp từ năm đầu",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Platycodon grandiflorus."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ long đờm, giảm ho có đờm, viêm họng và khản tiếng",
+        "Làm sạch đường hô hấp trên và giảm cảm giác tức ngực do đờm ứ",
+        "Trồng cảnh quan sân vườn kết hợp thu hoạch củ dược liệu và làm thực phẩm (gỏi rễ Cát cánh)"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ cạo vỏ phơi khô (vị đắng cay nhẹ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Cát cánh trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ cạo vỏ phơi khô (vị đắng cay nhẹ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Platycodin D và Platycosides.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Saponin trong Cát cánh có thể gây buồn nôn nếu uống liều quá cao; không dùng dạng tiêm do saponin gây tan máu.",
+      "contraindications": [
+        "Người ho khan không đờm do âm hư, người đang ho ra máu hoặc loét dạ dày cấp.",
+        "Phụ nữ mang thai nên tham vấn thầy thuốc khi dùng liều dược liệu."
+      ],
+      "drug_interactions": [
+        "Thận trọng khi dùng đồng thời với thuốc giảm ho ức chế trung ương (codeine, dextromethorphan) vì Cát cánh có tác dụng long đờm."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Rễ Sa sâm nam hoặc rễ Đẳng sâm khô",
+        "distinguishing_features": "Hoa nụ phồng tròn như quả bóng bay trước khi bung 5 cánh hình sao màu xanh tím; rễ củ trắng ngà có nhựa trắng khi tươi, mặt cắt có vòng tầng sinh mạch nâu nhạt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Cát cánh đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Platycodin D hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Long đờm",
+      "Khản tiếng",
+      "Hoa cảnh dược liệu",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Cát cánh (Platycodon grandiflorus) thuộc Campanulaceae (Họ Hoa chuông), đứng STT 18 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Platycodin D và Platycosides. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 15°C - 26°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Campanulaceae (Họ Hoa chuông)",
+      "native_range": "Đông Á; phát triển tốt ở vùng núi cao và trung du mát mẻ phía Bắc Việt Nam (Lào Cai, Hà Giang, Sơn La)",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "15°C - 26°C",
+      "pot_size": "Chậu sâu 35-40cm đất cát pha mùn tơi xốp để rễ củ thẳng không phân nhánh",
+      "active_compounds": [
+        "Platycodin D (saponin triterpenoid chủ lực giúp long đờm mạnh, giảm ho và kháng viêm đường hô hấp)",
+        "Platycosides (hỗ trợ làm dịu cổ họng khản tiếng và tăng tiết dịch đường thở)",
+        "Inulin & Polysaccharides (chất xơ prebiotic hỗ trợ tiêu hóa và miễn dịch)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Platycodon grandiflorus sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 35-40cm đất cát pha mùn tơi xốp để rễ củ thẳng không phân nhánh."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 26°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ cạo vỏ phơi khô (vị đắng cay nhẹ) sau 1-2 năm thu hoạch rễ củ dược liệu, nở hoa chuông xanh tím rất đẹp từ năm đầu khi hoạt chất Platycodin D đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Cát cánh được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Cát cánh (Platycodon grandiflorus) đứng STT 18 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Platycodin D, Platycosides và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Cát cánh chuẩn tránh nhầm lẫn với Rễ Sa sâm nam hoặc rễ Đẳng sâm khô?",
+        "answer": "Hoa nụ phồng tròn như quả bóng bay trước khi bung 5 cánh hình sao màu xanh tím; rễ củ trắng ngà có nhựa trắng khi tươi, mặt cắt có vòng tầng sinh mạch nâu nhạt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Platycodon grandiflorus."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 18) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Cát cánh (Platycodon grandiflorus)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Platycodon grandiflorus",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-111",
+    "slug": "cat-sam",
+    "common_name": "Cát sâm",
+    "scientific_name": "Nanhaia speciosa",
+    "aliases": [
+      "Sâm nam",
+      "Sâm trâu",
+      "Ngưu đại lực",
+      "Sâm đất miền Trung"
+    ],
+    "category": "herb",
+    "description": "Cây dây leo họ Đậu bản địa (Sâm nam núi Dành / Ngưu đại lực) chịu hạn cực tốt, cho rễ củ giàu Isoflavonoid và Polysaccharide giúp bổ phổi, mạnh gân cốt, tăng sức bền và giá trị kinh tế rất cao.",
+    "image_url": "/images/medicinal/cat-sam.webp",
+    "image_sha256": "e3cc03ce0f72c50dd271df97bfe9a3b9ea0428ddc28f072e4f6249c006675726",
+    "image_credit": "A-Qiao HQ (Wikimedia Commons)",
+    "image_license": "CC BY-SA 2.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "2-3 năm thu hoạch củ Cát sâm tươi đạt trọng lượng 1-3kg/gốc",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Nanhaia speciosa."
+    },
+    "medical_info": {
+      "uses": [
+        "Bồi bổ cơ thể suy nhược, mạnh gân cốt và giảm đau mỏi lưng gối",
+        "Nhuận phế giảm ho khan và tăng sức bền lao động",
+        "Hầm canh bổ dưỡng, làm trà sâm nam và cao chiết xuất"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ phình to (củ cát sâm / sâm nam) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Cát sâm trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ phình to (củ cát sâm / sâm nam), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Formononetin & Maackiain và Millettia polysaccharides.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính, không độc; có thể dùng làm thực phẩm hầm canh bồi bổ hằng tuần. Không dùng củ bị mốc hoặc chưa rửa sạch đất cát.",
+      "contraindications": [
+        "Người đang sốt cao cấp tính hoặc đầy trướng bụng khó tiêu nặng."
+      ],
+      "drug_interactions": [
+        "Isoflavonoid tự nhiên ở mức nhẹ; người đang điều trị bệnh lý phụ thuộc estrogen nên dùng lượng vừa phải."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ sắn dây hoặc củ sâm đất (Talinum paniculatum)",
+        "distinguishing_features": "Rễ củ Cát sâm phình thành từng chuỗi củ nối tiếp như củ sen nhỏ, vỏ vàng nâu mỏng, ruột trắng ngà có mùi thơm ngọt nhẹ và ít xơ hơn sắn dây."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Cát sâm đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Formononetin & Maackiain hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Sâm nam",
+      "Mạnh gân cốt",
+      "Bồi bổ",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Cát sâm (Nanhaia speciosa) thuộc Fabaceae (Họ Đậu), đứng STT 19 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Formononetin & Maackiain và Millettia polysaccharides. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 34°C, đất pH 5.5 - 6.5, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Bản địa Việt Nam và Nam Trung Quốc; trồng phát triển mạnh tại Bắc Giang (Sâm nam núi Dành), Quảng Ninh, Nghệ An và Quảng Bình",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "Trồng luống cao đất đồi tơi xốp hoặc bao trồng sâu 50cm để củ phình to dài",
+      "active_compounds": [
+        "Formononetin & Maackiain (isoflavonoid chống oxy hóa, bảo vệ gan và hỗ trợ tăng sức bền)",
+        "Millettia polysaccharides (tăng cường miễn dịch, bồi bổ khí huyết và giảm mệt mỏi)",
+        "Stigmasterol & Betulinic acid (hỗ trợ kháng viêm khớp và bảo vệ phổi)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Nanhaia speciosa sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Trồng luống cao đất đồi tơi xốp hoặc bao trồng sâu 50cm để củ phình to dài."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 34°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 34°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ phình to (củ cát sâm / sâm nam) sau 2-3 năm thu hoạch củ cát sâm tươi đạt trọng lượng 1-3kg/gốc khi hoạt chất Formononetin & Maackiain đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Cát sâm được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Cát sâm (Nanhaia speciosa) đứng STT 19 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Formononetin & Maackiain, Millettia polysaccharides và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Cát sâm chuẩn tránh nhầm lẫn với Củ sắn dây hoặc củ sâm đất?",
+        "answer": "Rễ củ Cát sâm phình thành từng chuỗi củ nối tiếp như củ sen nhỏ, vỏ vàng nâu mỏng, ruột trắng ngà có mùi thơm ngọt nhẹ và ít xơ hơn sắn dây. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Nanhaia speciosa."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 19) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Cát sâm (Nanhaia speciosa)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Nanhaia speciosa",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-112",
+    "slug": "cau-dang",
+    "common_name": "Câu đằng",
+    "scientific_name": "Uncaria spp.",
+    "aliases": [
+      "Dây móc câu",
+      "Song câu đằng"
+    ],
+    "category": "herb",
+    "description": "Dược liệu định hướng cấp chi (Uncaria spp.) nổi tiếng với cành mang móc câu giàu Rhynchophylline giúp bình can tức phong, hỗ trợ giảm đau đầu chóng mặt do huyết áp cao và an thần.",
+    "image_url": "/images/medicinal/cau-dang.webp",
+    "image_sha256": "0783dadc9960dd388e91557c32bdd058e842d1da31bf6970714b750fb860631d",
+    "image_credit": "keisotyo (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "3-4 năm thu hoạch cành mang móc câu (cắt tỉa tái sinh hằng năm)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Uncaria spp.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm đau đầu, hoa mắt chóng mặt do căng thẳng hoặc huyết áp cao",
+        "An thần nhẹ, giảm bồn chồn khó ngủ và co giật do sốt cao ở trẻ nhỏ (theo bài thuốc đông y)",
+        "Nguyên liệu chiết xuất alkaloid bảo vệ thần kinh và tim mạch"
+      ],
+      "folk_remedies": [
+        "Dùng đoạn cành có móc câu phơi khô (sắc sau cùng 5-10 phút để giữ hoạt chất) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Câu đằng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch đoạn cành có móc câu phơi khô (sắc sau cùng 5-10 phút để giữ hoạt chất), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Rhynchophylline và Isorhynchophylline.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Hoạt chất Rhynchophylline dễ bị phân hủy bởi nhiệt nên không sắc quá 15 phút; dùng quá liều có thể gây tụt huyết áp và buồn ngủ.",
+      "contraindications": [
+        "Người huyết áp thấp hoặc đang mệt mỏi suy nhược lạnh người.",
+        "Phụ nữ mang thai chỉ dùng khi có chỉ định bác sĩ."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng mạnh với thuốc hạ huyết áp (amlodipine, losartan) và thuốc an thần gây tụt áp quá mức."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Các loài dây leo có gai khác không thuộc chi Uncaria",
+        "distinguishing_features": "Cành vuông hoặc hơi tròn nhẵn màu nâu đỏ, tại mỗi mấu có 1 hoặc 2 móc câu cong ngược như móc lưỡi câu rất đặc trưng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Câu đằng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Rhynchophylline hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Bình can",
+      "Huyết áp",
+      "Cấp chi spp.",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Câu đằng (Uncaria spp.) thuộc Rubiaceae (Họ Cà phê), đứng STT 20 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Rhynchophylline và Isorhynchophylline. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 20°C - 30°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Rubiaceae (Họ Cà phê)",
+      "native_range": "Rừng thứ sinh ẩm miền núi phía Bắc và miền Trung Việt Nam (Cao Bằng, Lạng Sơn, Lào Cai, Quảng Nam)",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 30°C",
+      "pot_size": "Dây leo thân gỗ cần giàn leo hoặc trồng tựa tán cây rừng độ ẩm cao",
+      "active_compounds": [
+        "Rhynchophylline (alkaloid indole chủ lực giúp giãn mạch, hỗ trợ hạ huyết áp và bảo vệ tế bào thần kinh)",
+        "Isorhynchophylline (an thần, giảm chóng mặt đau đầu và hỗ trợ giấc ngủ)",
+        "Hirsutine (hỗ trợ giãn cơ trơn mạch máu và chống co giật nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Uncaria spp. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Dây leo thân gỗ cần giàn leo hoặc trồng tựa tán cây rừng độ ẩm cao."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 30°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch đoạn cành có móc câu phơi khô (sắc sau cùng 5-10 phút để giữ hoạt chất) sau 3-4 năm thu hoạch cành mang móc câu (cắt tỉa tái sinh hằng năm) khi hoạt chất Rhynchophylline đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Câu đằng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Câu đằng (Uncaria spp.) đứng STT 20 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Rhynchophylline, Isorhynchophylline và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Câu đằng chuẩn tránh nhầm lẫn với Các loài dây leo có gai khác không thuộc chi Uncaria?",
+        "answer": "Cành vuông hoặc hơi tròn nhẵn màu nâu đỏ, tại mỗi mấu có 1 hoặc 2 móc câu cong ngược như móc lưỡi câu rất đặc trưng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Uncaria spp.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 20) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Câu đằng (Uncaria spp.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Uncaria spp.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-113",
+    "slug": "cau-tich",
+    "common_name": "Cẩu tích",
+    "scientific_name": "Cibotium barometz",
+    "aliases": [
+      "Lông cu li",
+      "Kim mao cẩu tích",
+      "Cây lông khỉ"
+    ],
+    "category": "herb",
+    "description": "Loài dương xỉ cổ đặc trưng với lớp lông vàng óng như lông cu li, thân rễ giàu Protocatechuic acid giúp bổ gan thận, mạnh lưng gối và trừ phong thấp (thuộc CITES II — khuyến khích nhân giống bảo tồn).",
+    "image_url": "/images/medicinal/cau-tich.webp",
+    "image_sha256": "5fdc4c10b9a6c2c7a180a0a659c8e8e80943f7ded51623adfc108cacaa6713d8",
+    "image_credit": "From Svenska Familj-Journalen, Vol. 18, 1879 (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 3,
+    "growth_time": "3-5 năm thân rễ phát triển lớn (lưu ý thuộc Phụ lục II CITES — chỉ trồng nguồn giống nhân tạo hợp pháp)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Cibotium barometz."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm đau mỏi lưng gối, tê bì chân tay và thoái hóa khớp ở người lớn tuổi",
+        "Lớp lông vàng sạch dùng đắp ngoài cầm máu vết đứt tay nhỏ theo kinh nghiệm dân gian",
+        "Trồng cảnh quan vườn nhiệt đới bán râm kết hợp bảo tồn nguồn gen"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ đã đốt sạch lông vàng (chế rượu hoặc sao cát) và lớp lông vàng cầm máu ngoài da đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Cẩu tích trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ đã đốt sạch lông vàng (chế rượu hoặc sao cát) và lớp lông vàng cầm máu ngoài da, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Protocatechuic acid & Caffeic acid và Cibotium glycosides & Tannins.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Bắt buộc cạo và đốt sạch lớp lông vàng trước khi sắc uống vì lông gây kích ứng mạnh họng và dạ dày. Không khai thác tự nhiên trái phép.",
+      "contraindications": [
+        "Người thận hư có nhiệt, tiểu vàng buốt hoặc đang sốt cao.",
+        "Nghiêm cấm mua bán cây khai thác trái phép từ rừng tự nhiên (CITES Phụ lục II)."
+      ],
+      "drug_interactions": [
+        "Hiếm tương tác thuốc mạnh; thận trọng khi dùng chung thuốc chống đông máu do hoạt tính hỗ trợ đông máu nhẹ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Dương xỉ thân gỗ lớn (Cyathea spp.) hoặc Ráng ổ phụng",
+        "distinguishing_features": "Thân rễ nằm bò dày phủ kín lớp lông tơ mềm mượt màu vàng kim rực rỡ như thân chó con nằm cuộn; lá kép lông chim 3 lần rất lớn."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Cẩu tích đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Protocatechuic acid & Caffeic acid hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Xương khớp",
+      "Lưng gối",
+      "CITES II",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Cẩu tích (Cibotium barometz) thuộc Dicksoniaceae (Họ Cẩu tích), đứng STT 21 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Protocatechuic acid & Caffeic acid và Cibotium glycosides & Tannins. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 18°C - 28°C, đất pH 5.0 - 6.2, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Dicksoniaceae (Họ Cẩu tích)",
+      "native_range": "Rừng ẩm nhiệt đới và á nhiệt đới Việt Nam từ miền Bắc tới Tây Nguyên",
+      "soil_ph": "5.0 - 6.2",
+      "ideal_temp": "18°C - 28°C",
+      "pot_size": "Chậu rộng sâu 35cm đất chua giàu mùn giữ ẩm, tránh nắng trưa trực diện",
+      "active_compounds": [
+        "Protocatechuic acid & Caffeic acid (kháng viêm, chống oxy hóa và bảo vệ sụn khớp)",
+        "Cibotium glycosides & Tannins (hỗ trợ cầm máu ngoài da và làm săn se vết thương nhỏ)",
+        "Pterosin sesquiterpenes (giảm đau nhức phong thấp và thư giãn cơ lưng)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.0 - 6.2",
+        "instruction": "Xác minh đúng nguồn giống Cibotium barometz sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.0 - 6.2), thoát nước tốt theo quy cách: Chậu rộng sâu 35cm đất chua giàu mùn giữ ẩm, tránh nắng trưa trực diện."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 18°C - 28°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ đã đốt sạch lông vàng (chế rượu hoặc sao cát) và lớp lông vàng cầm máu ngoài da sau 3-5 năm thân rễ phát triển lớn (lưu ý thuộc phụ lục ii cites — chỉ trồng nguồn giống nhân tạo hợp pháp) khi hoạt chất Protocatechuic acid & Caffeic acid đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Cẩu tích được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Cẩu tích (Cibotium barometz) đứng STT 21 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Protocatechuic acid & Caffeic acid, Cibotium glycosides & Tannins và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Cẩu tích chuẩn tránh nhầm lẫn với Dương xỉ thân gỗ lớn?",
+        "answer": "Thân rễ nằm bò dày phủ kín lớp lông tơ mềm mượt màu vàng kim rực rỡ như thân chó con nằm cuộn; lá kép lông chim 3 lần rất lớn. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Cibotium barometz."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 21) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Cẩu tích (Cibotium barometz)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Cibotium barometz",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-114",
+    "slug": "cot-khi-cu",
+    "common_name": "Cốt khí củ",
+    "scientific_name": "Reynoutria japonica Houtt.",
+    "aliases": [
+      "Hổ trượng",
+      "Điền thất nam",
+      "Cốt khí"
+    ],
+    "category": "herb",
+    "description": "Nguồn thực vật tự nhiên giàu Trans-Resveratrol và Polydatin bậc nhất thế giới, giúp hoạt huyết giảm đau khớp, thanh nhiệt lợi mật và là nguyên liệu chiết xuất dược phẩm xuất khẩu giá trị cao.",
+    "image_url": "/images/medicinal/cot-khi-cu.webp",
+    "image_sha256": "7e85d66a6db0cdb4db333facde6061a93381df945ae2c70d9706ba839de377d1",
+    "image_credit": "W.carter (Wikimedia Commons)",
+    "image_license": "CC0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "2-3 năm thu hoạch thân rễ vàng đậm giàu Resveratrol",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Reynoutria japonica Houtt.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm đau nhức xương khớp, phong thấp và tụ máu bầm tím",
+        "Thanh nhiệt lợi mật, hỗ trợ bảo vệ gan và chống oxy hóa tim mạch",
+        "Nguyên liệu công nghiệp chiết xuất Trans-Resveratrol và Polydatin"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ và rễ phơi khô (vỏ nâu, ruột vàng cam) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Cốt khí củ trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ và rễ phơi khô (vỏ nâu, ruột vàng cam), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Trans-Resveratrol và Polydatin (Piceid).",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Chứa Emodin có tác dụng nhuận tràng; dùng liều cao kéo dài dễ gây đau bụng tiêu chảy. Chú ý kiểm soát rễ trong chậu để không lan ra đất tự nhiên.",
+      "contraindications": [
+        "Phụ nữ mang thai tuyệt đối không dùng (hoạt huyết mạnh).",
+        "Người đang tiêu chảy hoặc rối loạn đông máu."
+      ],
+      "drug_interactions": [
+        "Resveratrol và emodin có thể tương tác với thuốc chống đông máu (warfarin, clopidogrel) và thuốc chuyển hóa qua CYP450."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Cốt khí muồng (Senna occidentalis - họ Đậu) hoặc Cốt khí tía (Tephrosia candida)",
+        "distinguishing_features": "Thân rỗng có đốt giống thân trúc nhỏ kèm đốm tím đỏ đặc trưng (nên gọi Hổ trượng), lá hình trứng cụt gốc, thân rễ cắt ngang màu vàng cam rực."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Cốt khí củ đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Trans-Resveratrol hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Resveratrol",
+      "Xương khớp",
+      "Hổ trượng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Cốt khí củ (Reynoutria japonica Houtt.) thuộc Polygonaceae (Họ Rau răm), đứng STT 22 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Trans-Resveratrol và Polydatin (Piceid). Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 15°C - 30°C, đất pH 5.5 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Polygonaceae (Họ Rau răm)",
+      "native_range": "Đông Á và vùng núi phía Bắc Việt Nam (Lào Cai, Hà Giang, Cao Bằng, Lạng Sơn)",
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "15°C - 30°C",
+      "pot_size": "BẮT BUỘC trồng trong chậu lớn dày hoặc bể xây có vách chắn rễ (tránh lan xâm lấn vườn)",
+      "active_compounds": [
+        "Trans-Resveratrol (polyphenol chống oxy hóa nổi tiếng bảo vệ tim mạch, mạch máu và chống lão hóa)",
+        "Polydatin (Piceid) (tiền chất hòa tan của resveratrol giúp bảo vệ gan và giảm viêm khớp)",
+        "Emodin (anthraquinone hỗ trợ thông mật, nhuận tràng nhẹ và kháng khuẩn)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Reynoutria japonica Houtt. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.5), thoát nước tốt theo quy cách: BẮT BUỘC trồng trong chậu lớn dày hoặc bể xây có vách chắn rễ (tránh lan xâm lấn vườn)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 30°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ và rễ phơi khô (vỏ nâu, ruột vàng cam) sau 2-3 năm thu hoạch thân rễ vàng đậm giàu resveratrol khi hoạt chất Trans-Resveratrol đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Cốt khí củ được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Cốt khí củ (Reynoutria japonica Houtt.) đứng STT 22 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Trans-Resveratrol, Polydatin (Piceid) và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Cốt khí củ chuẩn tránh nhầm lẫn với Cốt khí muồng?",
+        "answer": "Thân rỗng có đốt giống thân trúc nhỏ kèm đốm tím đỏ đặc trưng (nên gọi Hổ trượng), lá hình trứng cụt gốc, thân rễ cắt ngang màu vàng cam rực. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Reynoutria japonica Houtt.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 22) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Cốt khí củ (Reynoutria japonica Houtt.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Reynoutria japonica Houtt.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-115",
+    "slug": "cu-mai",
+    "common_name": "Củ mài (Hoài sơn)",
+    "scientific_name": "Dioscorea hamiltonii Hook.f.",
+    "aliases": [
+      "Hoài sơn",
+      "Sơn dược",
+      "Củ chụp"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"bổ bình hòa\" quý báu (Hoài sơn / Sơn dược) vừa là dược liệu trọng điểm vừa là thực phẩm dưỡng sinh cao cấp, giàu Allantoin và Polysaccharide giúp kiện tỳ, bổ phế và ích thận.",
+    "image_url": "/images/medicinal/cu-mai.webp",
+    "image_sha256": "5ccf51ba52c04cf7bdb5c0110bdf5daa921412b2d109bd6d7512145c96d6bdb5",
+    "image_credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "8-10 tháng trồng từ củ giống hoặc dái mài (bulbil) đến khi lá vàng thì đào củ",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Dioscorea hamiltonii Hook.f.."
+    },
+    "medical_info": {
+      "uses": [
+        "Bồi bổ tỳ vị cho người gầy yếu, trẻ em biếng ăn và người mới ốm dậy",
+        "Hỗ trợ ổn định tiêu hóa, giảm tiêu chảy kéo dài và bổ thận",
+        "Chế biến bột Hoài sơn dinh dưỡng, bánh củ mài và món hầm thuốc bắc"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ củ gọt vỏ, phơi sấy trắng (hoài sơn) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Củ mài (Hoài sơn) trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ củ gọt vỏ, phơi sấy trắng (hoài sơn), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Diosgenin và Allantoin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Củ sống có lớp nhựa chứa tinh thể oxalat gây ngứa da tay khi gọt (nên đeo găng tay); nấu chín hoàn toàn an toàn và lành tính.",
+      "contraindications": [
+        "Người đang táo bón nặng hoặc đầy trướng bụng do thực tích không nên ăn quá nhiều."
+      ],
+      "drug_interactions": [
+        "Hiếm gặp tương tác thuốc; người tiểu đường dùng lượng lớn bột củ mài cần theo dõi tổng lượng tinh bột khẩu phần."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ nần độc (Dioscorea hispida - củ tròn có độc tố dioscorine gây say ngộ độc)",
+        "distinguishing_features": "Củ mài cắm thẳng sâu xuống đất hình trụ dài 30-80cm, thịt trắng ngà nhiều bột mịn thơm ngọt, dây nhẵn không gai (khác củ nần thân có gai và củ tròn chùm)."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Củ mài (Hoài sơn) đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Diosgenin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Hoài sơn",
+      "Bổ tỳ vị",
+      "Dược thiện",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Củ mài (Hoài sơn) (Dioscorea hamiltonii Hook.f.) thuộc Dioscoreaceae (Họ Củ nâu), đứng STT 24 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Diosgenin và Allantoin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 32°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Dioscoreaceae (Họ Củ nâu)",
+      "native_range": "Bản địa Việt Nam và Nam Á, nổi tiếng tại vùng núi trung du Hòa Bình, Hà Nội (Chùa Hương), Thanh Hóa và Tây Nguyên",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "20°C - 32°C",
+      "pot_size": "Ống trồng/luống đất cát sâu 60-80cm kèm giàn leo cao 2m cho dây mài vươn nắng",
+      "active_compounds": [
+        "Diosgenin (saponin steroid hỗ trợ cân bằng nội tiết và chuyển hóa lipid)",
+        "Allantoin (thúc đẩy phục hồi niêm mạc dạ dày và tái tạo tế bào)",
+        "Yam Mucilage Polysaccharides (chất nhầy prebiotic kiện tỳ, ổn định đường huyết sau ăn và dễ tiêu)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Dioscorea hamiltonii Hook.f. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Ống trồng/luống đất cát sâu 60-80cm kèm giàn leo cao 2m cho dây mài vươn nắng."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 32°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 32°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ củ gọt vỏ, phơi sấy trắng (hoài sơn) sau 8-10 tháng trồng từ củ giống hoặc dái mài (bulbil) đến khi lá vàng thì đào củ khi hoạt chất Diosgenin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Củ mài (Hoài sơn) được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Củ mài (Hoài sơn) (Dioscorea hamiltonii Hook.f.) đứng STT 24 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Diosgenin, Allantoin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Củ mài (Hoài sơn) chuẩn tránh nhầm lẫn với Củ nần độc?",
+        "answer": "Củ mài cắm thẳng sâu xuống đất hình trụ dài 30-80cm, thịt trắng ngà nhiều bột mịn thơm ngọt, dây nhẵn không gai (khác củ nần thân có gai và củ tròn chùm). Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Dioscorea hamiltonii Hook.f.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 24) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Củ mài (Hoài sơn) (Dioscorea hamiltonii Hook.f.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Dioscorea hamiltonii Hook.f.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-116",
+    "slug": "dau-van-trang",
+    "common_name": "Đậu ván trắng",
+    "scientific_name": "Lablab purpureus",
+    "aliases": [
+      "Bạch biển đậu",
+      "Đậu bạch biển"
+    ],
+    "category": "herb",
+    "description": "Cây dây leo họ Đậu cực dễ trồng, vừa che nắng sân thượng vừa cho hạt Bạch biển đậu giàu protein và polysaccharide giúp kiện tỳ hóa thấp, giải thử mùa hè và ổn định tiêu hóa.",
+    "image_url": "/images/medicinal/dau-van-trang.webp",
+    "image_sha256": "0c8ac6cf6d16c731c81b7b738231f3accf5795f635bd6ae39486411b2e99052d",
+    "image_credit": "AnonymousUnknown author (Wikimedia Commons)",
+    "image_license": "CC BY 4.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "75-90 ngày thu quả non, 110-130 ngày thu hạt già Bạch biển đậu",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Lablab purpureus."
+    },
+    "medical_info": {
+      "uses": [
+        "Kiện tỳ hóa thấp, hỗ trợ giảm tiêu chảy mùa hè, nôn mửa và chán ăn",
+        "Giải thử thanh nhiệt, nấu chè hoặc cháo đậu ván trắng bồi bổ cơ thể",
+        "Cải tạo đất cố định đạm và che mát giàn leo đô thị"
+      ],
+      "folk_remedies": [
+        "Dùng hạt già màu trắng phơi khô (bạch biển đậu — phải sao vàng hoặc nấu chín kỹ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Đậu ván trắng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch hạt già màu trắng phơi khô (bạch biển đậu — phải sao vàng hoặc nấu chín kỹ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Lablab polysaccharides & Dietary fiber và Plant proteins & Essential amino acids.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Hạt già sống chứa lectin và cyanogenic glycoside nhẹ — BẮT BUỘC ngâm nước, bỏ nước ngâm và nấu chín kỹ hoặc sao vàng trước khi ăn/uống.",
+      "contraindications": [
+        "Tuyệt đối không ăn hạt sống hoặc nấu chưa chín nhừ.",
+        "Người đang đầy hơi chướng bụng nặng nên dùng lượng vừa phải."
+      ],
+      "drug_interactions": [
+        "An toàn như thực phẩm đậu đỗ khi đã nấu chín kỹ; ít ghi nhận tương tác thuốc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Đậu ván tím (hạt đen tím — ít dùng làm vị thuốc Bạch biển đậu bằng loại hạt trắng)",
+        "distinguishing_features": "Hạt Bạch biển đậu hình bầu dục dẹt màu trắng ngà bóng, có một đường mào trắng nổi rõ chạy dọc một bên mép hạt như hình lưỡi liềm."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Đậu ván trắng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Lablab polysaccharides & Dietary fiber hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Giải thử",
+      "Kiện tỳ",
+      "Dây leo dễ trồng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Đậu ván trắng (Lablab purpureus) thuộc Fabaceae (Họ Đậu), đứng STT 29 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Lablab polysaccharides & Dietary fiber và Plant proteins & Essential amino acids. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 34°C, đất pH 6.0 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Nhiệt đới châu Phi và châu Á; được trồng leo giàn phổ biến khắp 3 miền Việt Nam",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "Chậu sâu 35-40cm kết hợp giàn leo ban công/sân thượng đón nắng toàn phần",
+      "active_compounds": [
+        "Lablab polysaccharides & Dietary fiber (kiện tỳ hóa thấp, ổn định hệ vi sinh đường ruột và giảm tiêu chảy mùa hè)",
+        "Plant proteins & Essential amino acids (bồi bổ cơ thể, phục hồi sức khỏe sau ốm)",
+        "Flavonoids & Polyphenols (chống oxy hóa và hỗ trợ giải nhiệt mùa hè)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Lablab purpureus sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Chậu sâu 35-40cm kết hợp giàn leo ban công/sân thượng đón nắng toàn phần."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 34°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 34°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch hạt già màu trắng phơi khô (bạch biển đậu — phải sao vàng hoặc nấu chín kỹ) sau 75-90 ngày thu quả non, 110-130 ngày thu hạt già bạch biển đậu khi hoạt chất Lablab polysaccharides & Dietary fiber đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Đậu ván trắng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Đậu ván trắng (Lablab purpureus) đứng STT 29 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Lablab polysaccharides & Dietary fiber, Plant proteins & Essential amino acids và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Đậu ván trắng chuẩn tránh nhầm lẫn với Đậu ván tím?",
+        "answer": "Hạt Bạch biển đậu hình bầu dục dẹt màu trắng ngà bóng, có một đường mào trắng nổi rõ chạy dọc một bên mép hạt như hình lưỡi liềm. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Lablab purpureus."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 29) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Đậu ván trắng (Lablab purpureus)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Lablab purpureus",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-117",
+    "slug": "diep-ha-chau-dang",
+    "common_name": "Diệp hạ châu đắng",
+    "scientific_name": "Phyllanthus amarus Schumach. & Thonn.",
+    "aliases": [
+      "Chó đẻ răng cưa đắng",
+      "Cây chó đẻ thân xanh"
+    ],
+    "category": "herb",
+    "description": "Cây thuốc nam bảo vệ gan nổi tiếng (Chó đẻ răng cưa thân xanh — vị đắng), giàu lignan Phyllanthin và Hypophyllanthin giúp mát gan, giải độc, lợi tiểu và là nguyên liệu chủ lực của nhiều sản phẩm bổ gan.",
+    "image_url": "/images/medicinal/diep-ha-chau-dang.webp",
+    "image_sha256": "b3a066341bbc8208e49fb000f760574ce62e760a049e6ea0ab46fa440a8601c8",
+    "image_credit": "portioid (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "60-75 ngày thu hoạch toàn cây lúc bắt đầu mang quả dưới lá (3-4 lứa/năm)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Phyllanthus amarus Schumach. & Thonn.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ thanh nhiệt mát gan, giải độc và bảo vệ tế bào gan",
+        "Lợi tiểu, hỗ trợ thanh lọc đường tiết niệu và giảm mụn nhọt nóng gan",
+        "Nguyên liệu sản xuất trà túi lọc và viên nang bảo vệ gan chuẩn GACP-WHO"
+      ],
+      "folk_remedies": [
+        "Dùng toàn cây trên mặt đất rửa sạch phơi khô (vị đắng rõ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Diệp hạ châu đắng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn cây trên mặt đất rửa sạch phơi khô (vị đắng rõ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Phyllanthin và Hypophyllanthin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tính mát đắng, không uống thay nước lọc hằng ngày kéo dài nhiều tháng (dễ gây lạnh bụng, hạ huyết áp nhẹ và giảm sức khỏe sinh sản nếu lạm dụng).",
+      "contraindications": [
+        "Phụ nữ mang thai (nguy cơ co bóp tử cung), người đang muốn có con và người thể hàn huyết áp thấp.",
+        "Không dùng thay thế thuốc kháng virus viêm gan B theo chỉ định bác sĩ."
+      ],
+      "drug_interactions": [
+        "Có thể tăng tác dụng thuốc hạ đường huyết, thuốc hạ huyết áp và thuốc chống đông máu."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Diệp hạ châu ngọt thân đỏ (Phyllanthus urinaria - thân đỏ tía, vị ít đắng hơn)",
+        "distinguishing_features": "Diệp hạ châu đắng (P. amarus) thân và cành hoàn toàn màu xanh lục nhạt, lá nhỏ thuôn mỏng, quả tròn nhẵn xếp thành hàng đều dưới mặt lá và vị rất đắng khi nhai."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Diệp hạ châu đắng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Phyllanthin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Mát gan",
+      "Phyllanthin",
+      "Dễ trồng chậu",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Diệp hạ châu đắng (Phyllanthus amarus Schumach. & Thonn.) thuộc Euphorbiaceae (Họ Thầu dầu), đứng STT 32 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Phyllanthin và Hypophyllanthin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 22°C - 35°C, đất pH 5.5 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Euphorbiaceae (Họ Thầu dầu)",
+      "native_range": "Nhiệt đới châu Á và Việt Nam; mọc phổ biến khắp các tỉnh đồng bằng và trung du",
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "22°C - 35°C",
+      "pot_size": "Khay/chậu sâu 18-20cm đất tơi xốp đủ ẩm, mọc cực khỏe và tự gieo hạt",
+      "active_compounds": [
+        "Phyllanthin (lignan chủ lực giúp bảo vệ tế bào gan, hạ men gan và chống oxy hóa mạnh)",
+        "Hypophyllanthin (hỗ trợ giảm viêm gan, giải độc và ức chế tổn thương oxy hóa)",
+        "Corilagin & Ellagitannins (hỗ trợ lợi tiểu, ngăn kết tinh sỏi tiết niệu và kháng khuẩn)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Phyllanthus amarus Schumach. & Thonn. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.0), thoát nước tốt theo quy cách: Khay/chậu sâu 18-20cm đất tơi xốp đủ ẩm, mọc cực khỏe và tự gieo hạt."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 35°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 35°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn cây trên mặt đất rửa sạch phơi khô (vị đắng rõ) sau 60-75 ngày thu hoạch toàn cây lúc bắt đầu mang quả dưới lá (3-4 lứa/năm) khi hoạt chất Phyllanthin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Diệp hạ châu đắng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Diệp hạ châu đắng (Phyllanthus amarus Schumach. & Thonn.) đứng STT 32 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Phyllanthin, Hypophyllanthin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Diệp hạ châu đắng chuẩn tránh nhầm lẫn với Diệp hạ châu ngọt thân đỏ?",
+        "answer": "Diệp hạ châu đắng (P. amarus) thân và cành hoàn toàn màu xanh lục nhạt, lá nhỏ thuôn mỏng, quả tròn nhẵn xếp thành hàng đều dưới mặt lá và vị rất đắng khi nhai. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Phyllanthus amarus Schumach. & Thonn.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 32) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Diệp hạ châu đắng (Phyllanthus amarus Schumach. & Thonn.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Phyllanthus amarus Schumach. & Thonn.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-118",
+    "slug": "do-trong",
+    "common_name": "Đỗ trọng",
+    "scientific_name": "Eucommia ulmoides Oliv.",
+    "aliases": [
+      "Tư trọng",
+      "Mộc miên bì"
+    ],
+    "category": "herb",
+    "description": "Cây gỗ dược liệu ôn đới quý với đặc điểm nhận diện độc nhất: bẻ vỏ thân có hàng trăm sợi tơ nhựa trắng đàn hồi; giàu Pinoresinol diglucoside giúp bổ gan thận, mạnh gân cốt và hỗ trợ ổn định huyết áp.",
+    "image_url": "/images/medicinal/do-trong.webp",
+    "image_sha256": "cea7161bfaa1e08de939662ddde7881384e6d6209460877b6fab96f080557921",
+    "image_credit": "Sten Porse (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "8-10 năm bắt đầu bóc vỏ thân theo kỹ thuật khoanh tái sinh (lá thu hoạch từ năm thứ 3)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 10); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Eucommia ulmoides Oliv.."
+    },
+    "medical_info": {
+      "uses": [
+        "Bổ can thận, mạnh gân cốt, hỗ trợ giảm đau mỏi lưng gối và loãng xương",
+        "Hỗ trợ ổn định huyết áp nhẹ (vỏ và trà lá Đỗ trọng)",
+        "Hỗ trợ an thai trong các bài thuốc cổ truyền có hướng dẫn chuyên môn"
+      ],
+      "folk_remedies": [
+        "Dùng vỏ thân (bẻ có sợi tơ nhựa trắng kéo dài) và lá đỗ trọng làm trà đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Đỗ trọng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch vỏ thân (bẻ có sợi tơ nhựa trắng kéo dài) và lá đỗ trọng làm trà, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Pinoresinol diglucoside (PDG) và Aucubin & Geniposidic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Dược liệu lành tính, không độc; cần sao muối hoặc sao đen đứt sợi nhựa để tăng hiệu quả chiết xuất hoạt chất.",
+      "contraindications": [
+        "Người âm hư hỏa vượng, bốc hỏa nặng hoặc huyết áp quá thấp cần thận trọng."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng nhẹ với thuốc hạ huyết áp khi dùng trà hoặc chiết xuất Đỗ trọng hằng ngày."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Đỗ trọng nam (Parameria laevigata - cây dây leo khác họ, ít sợi nhựa và hiệu lực khác)",
+        "distinguishing_features": "Vỏ Đỗ trọng thật dày 3-7mm, mặt trong tím nâu nhẵn, khi bẻ đôi thấy dày đặc sợi tơ nhựa trắng bạc mảnh kéo dài trên 1cm không đứt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Đỗ trọng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Pinoresinol diglucoside (PDG) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Mạnh gân cốt",
+      "Ổn định huyết áp",
+      "Cây gỗ ôn đới",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Đỗ trọng (Eucommia ulmoides Oliv.) thuộc Eucommiaceae (Họ Đỗ trọng), đứng STT 34 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Pinoresinol diglucoside (PDG) và Aucubin & Geniposidic acid. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 12°C - 26°C, đất pH 6.0 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Eucommiaceae (Họ Đỗ trọng)",
+      "native_range": "Trung Quốc; được di thực trồng thành công tại Sa Pa (Lào Cai), Sìn Hồ (Lai Châu) và Hà Giang",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "12°C - 26°C",
+      "pot_size": "Cây thân gỗ ôn đới cao 10-15m, trồng đất sâu vùng núi cao phía Bắc (Lào Cai, Hà Giang)",
+      "active_compounds": [
+        "Pinoresinol diglucoside (PDG) (lignan đặc trưng giúp giãn mạch, hỗ trợ hạ huyết áp và bảo vệ xương)",
+        "Aucubin & Geniposidic acid (iridoid glycoside thúc đẩy tái tạo collagen gân khớp và chống lão hóa)",
+        "Chlorogenic acid (chống oxy hóa mạnh và hỗ trợ chuyển hóa lipid máu)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Eucommia ulmoides Oliv. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Cây thân gỗ ôn đới cao 10-15m, trồng đất sâu vùng núi cao phía Bắc (Lào Cai, Hà Giang)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (12°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 12°C - 26°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch vỏ thân (bẻ có sợi tơ nhựa trắng kéo dài) và lá đỗ trọng làm trà sau 8-10 năm bắt đầu bóc vỏ thân theo kỹ thuật khoanh tái sinh (lá thu hoạch từ năm thứ 3) khi hoạt chất Pinoresinol diglucoside (PDG) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Đỗ trọng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Đỗ trọng (Eucommia ulmoides Oliv.) đứng STT 34 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Pinoresinol diglucoside (PDG), Aucubin & Geniposidic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Đỗ trọng chuẩn tránh nhầm lẫn với Đỗ trọng nam?",
+        "answer": "Vỏ Đỗ trọng thật dày 3-7mm, mặt trong tím nâu nhẵn, khi bẻ đôi thấy dày đặc sợi tơ nhựa trắng bạc mảnh kéo dài trên 1cm không đứt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Eucommia ulmoides Oliv.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 34) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Đỗ trọng (Eucommia ulmoides Oliv.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Eucommia ulmoides Oliv.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-119",
+    "slug": "doc-hoat",
+    "common_name": "Độc hoạt",
+    "scientific_name": "Angelica biserrata",
+    "aliases": [
+      "Xuyên độc hoạt",
+      "Hương độc hoạt"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc trừ phong thấp chuyên sâu vùng thắt lưng và chi dưới (chủ vị bài Độc hoạt tang ký sinh thang), giàu Osthole và Columbianadin giúp giảm đau nhức xương khớp do lạnh ẩm.",
+    "image_url": "/images/medicinal/doc-hoat.webp",
+    "image_sha256": "85b68899def554cd2ea7a3951abd895f45353db8eab79c3bbc97085b2064a218",
+    "image_credit": "Koichi Oda (Wikimedia Commons)",
+    "image_license": "CC BY-SA 2.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "2 năm từ khi gieo hạt đến khi thu hoạch rễ củ thơm cay",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Angelica biserrata."
+    },
+    "medical_info": {
+      "uses": [
+        "Trừ phong thấp, hỗ trợ giảm đau nhức lưng gối và khớp chân khi trời lạnh ẩm",
+        "Giảm đau đầu và đau răng do phong hàn",
+        "Nguyên liệu cốt lõi trong bài thuốc xương khớp cổ truyền"
+      ],
+      "folk_remedies": [
+        "Dùng rễ phơi sấy khô (mùi thơm nồng, vị cay đắng nhẹ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Độc hoạt trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ phơi sấy khô (mùi thơm nồng, vị cay đắng nhẹ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Osthole và Columbianadin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Chứa coumarin nhạy sáng; không dùng liều cao kéo dài ở người thể nhiệt hoặc đang xuất huyết.",
+      "contraindications": [
+        "Người âm hư huyết táo, bốc hỏa hoặc đang viêm khớp thể sưng nóng đỏ đau cấp tính.",
+        "Phụ nữ mang thai cần tham vấn thầy thuốc."
+      ],
+      "drug_interactions": [
+        "Có thể tăng nhẹ nguy cơ chảy máu khi dùng chung thuốc chống đông (warfarin, aspirin) do nhóm coumarin."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Khương hoạt (Notopterygium incisum - thiên về vùng vai gáy trên)",
+        "distinguishing_features": "Rễ Độc hoạt đầu rễ phình to có nhiều vòng lá sót lại, vỏ nâu xám nhăn dọc, mùi thơm cay đặc trưng nhẹ hơn Khương hoạt và mặt cắt có nhiều chấm tinh dầu nâu."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Độc hoạt đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Osthole hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Trừ phong thấp",
+      "Đau lưng gối",
+      "Họ Hoa tán",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Độc hoạt (Angelica biserrata) thuộc Apiaceae (Họ Hoa tán), đứng STT 35 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Osthole và Columbianadin. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 14°C - 22°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Apiaceae (Họ Hoa tán)",
+      "native_range": "Vùng núi cao mát Đông Á; thích hợp trồng phát triển tại Sa Pa, Bắc Hà (Lào Cai) và vùng núi cao Hà Giang",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "14°C - 22°C",
+      "pot_size": "Chậu sâu 40cm hoặc đất mùn ẩm vùng núi cao mát trên 1.000m",
+      "active_compounds": [
+        "Osthole (coumarin chủ lực giúp giảm đau khớp, kháng viêm và giãn mạch ngoại vi)",
+        "Columbianadin (giảm đau phong thấp và ức chế phản ứng viêm sưng khớp)",
+        "Angelol & Essential oils (tinh dầu thơm tán hàn trừ thấp, giảm co cứng cơ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Angelica biserrata sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Chậu sâu 40cm hoặc đất mùn ẩm vùng núi cao mát trên 1.000m."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 22°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 14°C - 22°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ phơi sấy khô (mùi thơm nồng, vị cay đắng nhẹ) sau 2 năm từ khi gieo hạt đến khi thu hoạch rễ củ thơm cay khi hoạt chất Osthole đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Độc hoạt được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Độc hoạt (Angelica biserrata) đứng STT 35 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Osthole, Columbianadin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Độc hoạt chuẩn tránh nhầm lẫn với Khương hoạt?",
+        "answer": "Rễ Độc hoạt đầu rễ phình to có nhiều vòng lá sót lại, vỏ nâu xám nhăn dọc, mùi thơm cay đặc trưng nhẹ hơn Khương hoạt và mặt cắt có nhiều chấm tinh dầu nâu. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Angelica biserrata."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 35) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Độc hoạt (Angelica biserrata)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Angelica biserrata",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-120",
+    "slug": "duong-quy",
+    "common_name": "Đương quy",
+    "scientific_name": "Angelica sinensis",
+    "aliases": [
+      "Tần quy",
+      "Xuyên quy",
+      "Vân quy"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"đầu bảng về bổ huyết và điều kinh\" (chủ vị bài Tứ vật thang), giàu Ligustilide và Ferulic acid giúp bổ máu, hoạt huyết, làm ấm cơ thể và có nhu cầu thị trường cực lớn tại Việt Nam.",
+    "image_url": "/images/medicinal/duong-quy.webp",
+    "image_sha256": "c8cc552ed26cf9355f17f4186b15bda2c1f01305298eef4ccccd47a1b789b0fc",
+    "image_credit": "SwarmCheng (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "12-18 tháng thu hoạch củ Đương quy thơm ngào ngạt (chất lượng cao nhất trước khi trổ hoa)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Angelica sinensis."
+    },
+    "medical_info": {
+      "uses": [
+        "Bổ huyết hoạt huyết, hỗ trợ người thiếu máu da xanh, tay chân lạnh",
+        "Điều hòa kinh nguyệt, giảm đau bụng kinh và phục hồi sức khỏe sau sinh",
+        "Hầm gà ác, nấu canh thuốc bắc và sản xuất thực phẩm bảo vệ sức khỏe"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ phơi sấy khô (quy đầu, quy thân, quy vĩ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Đương quy trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ phơi sấy khô (quy đầu, quy thân, quy vĩ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Ligustilide và Ferulic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Chứa tinh dầu thơm và chất hoạt huyết; không dùng liều cao khi đang ra máu nhiều hoặc tiêu chảy.",
+      "contraindications": [
+        "Phụ nữ mang thai (nguy cơ kích thích tử cung), người đang rong kinh hoặc xuất huyết.",
+        "Người tiêu chảy mãn tính do tỳ vị ẩm thấp."
+      ],
+      "drug_interactions": [
+        "Tương tác rõ với thuốc chống đông máu (warfarin, heparin, aspirin) và thuốc chống kết tập tiểu cầu làm tăng nguy cơ chảy máu."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Đương quy di thực Nhật Bản (Angelica acutiloba - STT 37, củ phân nhánh nhiều hơn và vị ngọt dịu hơn)",
+        "distinguishing_features": "Củ Đương quy chuẩn (A. sinensis) đầu củ mập, vỏ nâu vàng nhăn dọc, thịt vàng trắng có nhiều dầu, mùi thơm ngọt nồng đặc trưng lan tỏa rất xa."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Đương quy đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Ligustilide hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Bổ huyết",
+      "Điều kinh",
+      "Dược liệu vùng cao",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Đương quy (Angelica sinensis) thuộc Apiaceae (Họ Hoa tán), đứng STT 36 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Ligustilide và Ferulic acid. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 12°C - 22°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Apiaceae (Họ Hoa tán)",
+      "native_range": "Vùng núi cao Tây Bắc Trung Quốc; đã di thực và phát triển thành vùng nguyên liệu trọng điểm tại Lào Cai, Lai Châu, Kon Tum và Lâm Đồng",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "12°C - 22°C",
+      "pot_size": "Chậu sâu 40cm hoặc đất mùn ẩm vùng núi cao mát trên 1.200m (Sa Pa, Mộc Châu, Đà Lạt)",
+      "active_compounds": [
+        "Ligustilide (phthalide tạo mùi thơm nồng đặc trưng giúp hoạt huyết, giãn mạch và giảm đau bụng kinh)",
+        "Ferulic acid (chống oxy hóa mạnh, ức chế kết tập tiểu cầu và bảo vệ tim mạch)",
+        "Angelica polysaccharides (kích thích tạo máu và nâng cao miễn dịch tự nhiên)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Angelica sinensis sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 40cm hoặc đất mùn ẩm vùng núi cao mát trên 1.200m (Sa Pa, Mộc Châu, Đà Lạt)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (12°C - 22°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 12°C - 22°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ phơi sấy khô (quy đầu, quy thân, quy vĩ) sau 12-18 tháng thu hoạch củ đương quy thơm ngào ngạt (chất lượng cao nhất trước khi trổ hoa) khi hoạt chất Ligustilide đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Đương quy được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Đương quy (Angelica sinensis) đứng STT 36 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Ligustilide, Ferulic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Đương quy chuẩn tránh nhầm lẫn với Đương quy di thực Nhật Bản?",
+        "answer": "Củ Đương quy chuẩn (A. sinensis) đầu củ mập, vỏ nâu vàng nhăn dọc, thịt vàng trắng có nhiều dầu, mùi thơm ngọt nồng đặc trưng lan tỏa rất xa. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Angelica sinensis."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 36) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Đương quy (Angelica sinensis)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Angelica sinensis",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-121",
+    "slug": "duong-quy-di-thuc",
+    "common_name": "Đương quy di thực",
+    "scientific_name": "Angelica acutiloba",
+    "aliases": [
+      "Đương quy Nhật Bản",
+      "Đông đương quy"
+    ],
+    "category": "herb",
+    "description": "Giống Đương quy Nhật Bản (Angelica acutiloba) được Viện Dược liệu di thực thành công tại Việt Nam, dễ trồng và ít sâu bệnh hơn Đương quy Trung Quốc, giàu Ligustilide giúp bổ huyết, điều kinh và dưỡng nhan.",
+    "image_url": "/images/medicinal/duong-quy-di-thuc.webp",
+    "image_sha256": "4925fceb34b1f97a6fa44a8fe1f9ea7c522fc20fa8d2d705e2a9dc5bb0dda5ac",
+    "image_credit": "Pieria(Uploader and Photographer) (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "10-12 tháng trồng vụ đông xuân là thu hoạch rễ củ phân nhánh thơm ngọt",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Angelica acutiloba."
+    },
+    "medical_info": {
+      "uses": [
+        "Bổ huyết hoạt huyết, hỗ trợ giảm mệt mỏi hoa mắt ở người thiếu máu nhẹ",
+        "Điều hòa kinh nguyệt, giảm lạnh tay chân và làm trà thảo mộc dưỡng nhan",
+        "Phát triển vùng trồng nguyên liệu thay thế nhập khẩu tại miền Bắc và Tây Nguyên"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ phơi sấy khô (vị ngọt cay dịu, nhiều rễ nhánh) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Đương quy di thực trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ phơi sấy khô (vị ngọt cay dịu, nhiều rễ nhánh), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Ligustilide & Butylidenephthalide và Ferulic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tương tự Đương quy (A. sinensis), có tác dụng hoạt huyết nên tránh dùng liều cao khi đang xuất huyết.",
+      "contraindications": [
+        "Phụ nữ mang thai, người đang rong kinh hoặc chảy máu cấp tính.",
+        "Người tiêu chảy kéo dài do tỳ vị hư hàn."
+      ],
+      "drug_interactions": [
+        "Có thể tăng tác dụng thuốc chống đông máu (warfarin, aspirin) khi dùng liều dược liệu."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Đương quy Trung Quốc (Angelica sinensis - STT 36, củ to ít nhánh hơn)",
+        "distinguishing_features": "Đương quy di thực có chùm rễ nhánh rất nhiều (10-20 nhánh mảnh), lá xẻ thùy nhọn sắc nét màu xanh bóng và khả năng chịu nóng ẩm tốt hơn."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Đương quy di thực đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Ligustilide & Butylidenephthalide hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Đương quy Nhật",
+      "Bổ huyết",
+      "Dễ trồng hơn",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Đương quy di thực (Angelica acutiloba) thuộc Apiaceae (Họ Hoa tán), đứng STT 37 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Ligustilide & Butylidenephthalide và Ferulic acid. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 15°C - 25°C, đất pH 5.8 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Apiaceae (Họ Hoa tán)",
+      "native_range": "Nhật Bản; được Viện Dược liệu di thực và nhân rộng thành công tại Sa Pa, Bắc Hà, Mộc Châu và nhiều tỉnh miền Bắc",
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "15°C - 25°C",
+      "pot_size": "Chậu sâu 35-40cm đất tơi xốp giàu mùn, dễ thích nghi vùng trung du và đồng bằng vụ đông hơn Đương quy Trung Quốc",
+      "active_compounds": [
+        "Ligustilide & Butylidenephthalide (tinh dầu phthalide hoạt huyết, giãn mạch và giảm đau bụng kinh)",
+        "Ferulic acid (chống oxy hóa, hỗ trợ tuần hoàn ngoại vi và làm đẹp da)",
+        "Falcarindiol (polyacetylene kháng viêm và bảo vệ niêm mạc)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.8 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Angelica acutiloba sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.8 - 6.8), thoát nước tốt theo quy cách: Chậu sâu 35-40cm đất tơi xốp giàu mùn, dễ thích nghi vùng trung du và đồng bằng vụ đông hơn Đương quy Trung Quốc."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 25°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 25°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ phơi sấy khô (vị ngọt cay dịu, nhiều rễ nhánh) sau 10-12 tháng trồng vụ đông xuân là thu hoạch rễ củ phân nhánh thơm ngọt khi hoạt chất Ligustilide & Butylidenephthalide đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Đương quy di thực được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Đương quy di thực (Angelica acutiloba) đứng STT 37 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Ligustilide & Butylidenephthalide, Ferulic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Đương quy di thực chuẩn tránh nhầm lẫn với Đương quy Trung Quốc?",
+        "answer": "Đương quy di thực có chùm rễ nhánh rất nhiều (10-20 nhánh mảnh), lá xẻ thùy nhọn sắc nét màu xanh bóng và khả năng chịu nóng ẩm tốt hơn. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Angelica acutiloba."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 37) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Đương quy di thực (Angelica acutiloba)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Angelica acutiloba",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-122",
+    "slug": "ha-kho-thao",
+    "common_name": "Hạ khô thảo",
+    "scientific_name": "Prunella vulgaris L.",
+    "aliases": [
+      "Cây cải trời núi",
+      "Thiết sắc thảo"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc thanh can hỏa, tán uất kết và làm dịu mắt đỏ hàng đầu họ Hoa môi — cụm quả giàu Rosmarinic acid và Ursolic acid, đồng thời là nguyên liệu kinh điển của trà thảo mộc giải nhiệt mùa hè.",
+    "image_url": "/images/medicinal/ha-kho-thao.webp",
+    "image_sha256": "7a5fd320e5f703db595d41322287c9a72d5e953b25f4c6472fbcdc826f5675a9",
+    "image_credit": "Ivar Leidus (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "4-5 tháng thu hoạch cụm quả chín màu nâu tím vào đầu mùa hè (nên gọi Hạ khô thảo)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Prunella vulgaris L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Thanh can minh mục: hỗ trợ giảm đau mắt đỏ, mỏi mắt, đau đầu chóng mặt do nóng gan",
+        "Tán kết tiêu sưng: hỗ trợ giảm sưng hạch cổ nhẹ và nóng trong",
+        "Nấu trà thảo mộc giải nhiệt mùa hè (thành phần chính của nước sâm bí đao / trà thảo mộc)"
+      ],
+      "folk_remedies": [
+        "Dùng cụm quả chín phơi khô (hạ khô thảo tuệ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hạ khô thảo trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch cụm quả chín phơi khô (hạ khô thảo tuệ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Rosmarinic acid và Ursolic acid & Oleanolic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tính hàn đắng nhẹ; người tỳ vị hư hàn dùng quá đặc dễ lạnh bụng đi ngoài lỏng.",
+      "contraindications": [
+        "Người tỳ vị hư hàn, hay tiêu chảy lạnh bụng hoặc huyết áp quá thấp."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng nhẹ với thuốc hạ áp hoặc thuốc hạ đường huyết khi dùng chiết xuất đậm đặc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Bạch mao hạ khô thảo (Ajuga decumbens - khác chi, thân bò phủ lông trắng)",
+        "distinguishing_features": "Hạ khô thảo chuẩn có cụm hoa/quả hình trụ dày đặc màu tím nâu ở đỉnh cành dài 3-6cm như bông lúa mạch nhỏ, lá bắc hình tim xếp lợp đều."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hạ khô thảo đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Rosmarinic acid hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Mát gan sáng mắt",
+      "Trà giải nhiệt",
+      "Họ Hoa môi",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hạ khô thảo (Prunella vulgaris L.) thuộc Lamiaceae (Họ Hoa môi), đứng STT 39 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Rosmarinic acid và Ursolic acid & Oleanolic acid. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 15°C - 26°C, đất pH 6.0 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Lamiaceae (Họ Hoa môi)",
+      "native_range": "Vùng ôn đới và núi cao mát; mọc tự nhiên và trồng tốt tại Sa Pa, Hà Giang, Cao Bằng, Tam Đảo và Đà Lạt",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "15°C - 26°C",
+      "pot_size": "Chậu rộng sâu 20cm đất thoát nước tốt, cây phủ nền nở bông hoa tím rất đẹp",
+      "active_compounds": [
+        "Rosmarinic acid (acid phenolic chống oxy hóa, kháng viêm và làm dịu mắt đỏ đau đầu)",
+        "Ursolic acid & Oleanolic acid (triterpenoid hỗ trợ tiêu sưng hạch, bảo vệ gan và ổn định huyết áp nhẹ)",
+        "Prunella polysaccharides (điều hòa miễn dịch và kháng virus tự nhiên)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Prunella vulgaris L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Chậu rộng sâu 20cm đất thoát nước tốt, cây phủ nền nở bông hoa tím rất đẹp."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 26°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch cụm quả chín phơi khô (hạ khô thảo tuệ) sau 4-5 tháng thu hoạch cụm quả chín màu nâu tím vào đầu mùa hè (nên gọi hạ khô thảo) khi hoạt chất Rosmarinic acid đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hạ khô thảo được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hạ khô thảo (Prunella vulgaris L.) đứng STT 39 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Rosmarinic acid, Ursolic acid & Oleanolic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hạ khô thảo chuẩn tránh nhầm lẫn với Bạch mao hạ khô thảo?",
+        "answer": "Hạ khô thảo chuẩn có cụm hoa/quả hình trụ dày đặc màu tím nâu ở đỉnh cành dài 3-6cm như bông lúa mạch nhỏ, lá bắc hình tim xếp lợp đều. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Prunella vulgaris L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 39) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hạ khô thảo (Prunella vulgaris L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Prunella vulgaris L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-123",
+    "slug": "hoac-huong",
+    "common_name": "Hoắc hương",
+    "scientific_name": "Pogostemon cablin",
+    "aliases": [
+      "Quảng hoắc hương",
+      "Tổ hoắc hương"
+    ],
+    "category": "herb",
+    "description": "Cây tinh dầu đa giá trị bậc nhất Đông Nam Á: vừa là chủ vị bài Hoắc hương chính khí tán giải cảm mùa hè, cầm nôn tiêu chảy, vừa cung cấp tinh dầu Patchouli định hương xuất khẩu giá trị cao.",
+    "image_url": "/images/medicinal/hoac-huong.webp",
+    "image_sha256": "b184e646d8916145d0b29ca537510d113cb5ccb7e8c18756fc79f7dca0e51d22",
+    "image_credit": "No machine-readable author provided. Valérie75 assumed (based on copyright claims). (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "3-4 tháng cắt lứa lá đầu tiên, giâm cành 7-10 ngày bén rễ, thu 3-4 lứa/năm",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Pogostemon cablin."
+    },
+    "medical_info": {
+      "uses": [
+        "Giải cảm nắng mùa hè, giảm buồn nôn, đầy bụng và tiêu chảy do lạnh ẩm",
+        "Chưng cất tinh dầu Hoắc hương (Patchouli oil) làm nước hoa, xà phòng và liệu pháp hương thơm",
+        "Trồng chậu ban công tỏa hương thơm ấm dịu, xua muỗi và côn trùng"
+      ],
+      "folk_remedies": [
+        "Dùng toàn cây trên mặt đất (lá và cành non phơi âm can giữ tinh dầu) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hoắc hương trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn cây trên mặt đất (lá và cành non phơi âm can giữ tinh dầu), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Patchouli alcohol (Patchoulol) và Pogostone.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính khi dùng làm trà hoặc xông; tinh dầu nguyên chất cần pha loãng dưới 2% trước khi thoa da và không uống trực tiếp.",
+      "contraindications": [
+        "Người âm hư hỏa vượng, miệng khô táo nhiệt không có thấp trệ.",
+        "Phụ nữ mang thai hạn chế dùng tinh dầu đậm đặc."
+      ],
+      "drug_interactions": [
+        "Tinh dầu Patchouli liều cao có thể ảnh hưởng nhẹ đến quá trình đông máu nếu dùng chung thuốc chống đông."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Thổ hoắc hương (Agastache rugosa - lá nhọn mảnh hơn, mùi giống hồi/bạc hà hơn)",
+        "distinguishing_features": "Quảng hoắc hương (P. cablin) lá dày hình trứng phủ lông nhung mềm mịn, mép khía răng cưa kép tù, vò lá tỏa mùi thơm gỗ đất ấm nồng đặc trưng của Patchouli."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hoắc hương đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Patchouli alcohol (Patchoulol) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Giải cảm hè",
+      "Tinh dầu Patchouli",
+      "Chống nôn",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hoắc hương (Pogostemon cablin) thuộc Lamiaceae (Họ Hoa môi), đứng STT 41 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Patchouli alcohol (Patchoulol) và Pogostone. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 22°C - 32°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Lamiaceae (Họ Hoa môi)",
+      "native_range": "Đông Nam Á; trồng phát triển mạnh tại vùng đồng bằng Bắc Bộ (Hưng Yên, Bắc Ninh) và miền Nam",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "22°C - 32°C",
+      "pot_size": "Chậu sâu 25-30cm đất tơi xốp giữ ẩm, đặt ban công nắng tán xạ 4-5 giờ/ngày",
+      "active_compounds": [
+        "Patchouli alcohol (Patchoulol) (sesquiterpene chủ lực kháng khuẩn đường ruột, chống nôn và định hương nước hoa cao cấp)",
+        "Pogostone (kháng nấm, kháng khuẩn mạnh bảo vệ niêm mạc tiêu hóa)",
+        "Alpha-bulnesene & Beta-patchoulene (tinh dầu thơm thư giãn thần kinh và xua côn trùng)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Pogostemon cablin sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Chậu sâu 25-30cm đất tơi xốp giữ ẩm, đặt ban công nắng tán xạ 4-5 giờ/ngày."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 32°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 32°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn cây trên mặt đất (lá và cành non phơi âm can giữ tinh dầu) sau 3-4 tháng cắt lứa lá đầu tiên, giâm cành 7-10 ngày bén rễ, thu 3-4 lứa/năm khi hoạt chất Patchouli alcohol (Patchoulol) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hoắc hương được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hoắc hương (Pogostemon cablin) đứng STT 41 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Patchouli alcohol (Patchoulol), Pogostone và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hoắc hương chuẩn tránh nhầm lẫn với Thổ hoắc hương?",
+        "answer": "Quảng hoắc hương (P. cablin) lá dày hình trứng phủ lông nhung mềm mịn, mép khía răng cưa kép tù, vò lá tỏa mùi thơm gỗ đất ấm nồng đặc trưng của Patchouli. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Pogostemon cablin."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 41) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hoắc hương (Pogostemon cablin)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Pogostemon cablin",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-124",
+    "slug": "hoang-ba",
+    "common_name": "Hoàng bá",
+    "scientific_name": "Phellodendron chinense C.K. Schneid.",
+    "aliases": [
+      "Xuyên hoàng bá",
+      "Quan hoàng bá",
+      "Hoàng nghiệt"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc thanh nhiệt táo thấp hạ tiêu kinh điển thuộc họ Cam, vỏ thân màu vàng tươi giàu Berberine và Palmatine giúp kháng khuẩn tiêu hóa, giảm viêm nhiễm đường tiết niệu và mụn nhọt.",
+    "image_url": "/images/medicinal/hoang-ba.webp",
+    "image_sha256": "d42ca4931275e65921fda50f710a61209a0b67f492592d3f63f1608aaae2f7ca",
+    "image_credit": "Bruce Marlin (Wikimedia Commons)",
+    "image_license": "CC BY 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "10-12 năm thu hoạch vỏ thân màu vàng tươi giàu Berberine",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 10); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Phellodendron chinense C.K. Schneid.."
+    },
+    "medical_info": {
+      "uses": [
+        "Thanh nhiệt táo thấp, hỗ trợ giảm tiêu chảy nhiễm khuẩn và kiết lỵ",
+        "Hỗ trợ giảm viêm nhiễm tiết niệu, ra mồ hôi trộm do âm hư nội nhiệt",
+        "Dùng ngoài nấu nước rửa làm dịu chàm, ngứa da và chiết xuất Berberine"
+      ],
+      "folk_remedies": [
+        "Dùng vỏ thân đã cạo bỏ lớp bần ngoài, phơi khô (màu vàng chanh rất đắng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hoàng bá trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch vỏ thân đã cạo bỏ lớp bần ngoài, phơi khô (màu vàng chanh rất đắng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Berberine và Palmatine & Jatrorrhizine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Rất đắng và tính hàn mạnh; dùng kéo dài dễ gây tổn thương tỳ vị (lạnh bụng, táo bón hoặc buồn nôn).",
+      "contraindications": [
+        "Phụ nữ mang thai, cho con bú và trẻ sơ sinh (berberine có thể ảnh hưởng chuyển hóa bilirubin ở trẻ sơ sinh).",
+        "Người tỳ vị hư hàn, ăn kém tiêu chảy lạnh."
+      ],
+      "drug_interactions": [
+        "Berberine có thể tương tác với thuốc chuyển hóa qua CYP3A4/CYP2D6, thuốc hạ đường huyết (metformin) và cyclosporine."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hoàng bá nam / Núc nác (Oroxylum indicum - STT 43, họ Chùm ớt, không chứa berberine)",
+        "distinguishing_features": "Vỏ Hoàng bá thật mặt trong màu vàng chanh rực, chất xơ dai bẻ tách từng lớp sợi vàng, khi nhai tiết nước bọt nhuộm màu vàng tươi và vị rất đắng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hoàng bá đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Berberine hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Berberine",
+      "Thanh nhiệt táo thấp",
+      "Cây gỗ dược liệu",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hoàng bá (Phellodendron chinense C.K. Schneid.) thuộc Rutaceae (Họ Cam), đứng STT 42 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Berberine và Palmatine & Jatrorrhizine. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 12°C - 26°C, đất pH 5.5 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Rutaceae (Họ Cam)",
+      "native_range": "Đông Á; được nghiên cứu trồng thử nghiệm tại các tỉnh núi cao phía Bắc (Lào Cai, Hà Giang, Lạng Sơn)",
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "12°C - 26°C",
+      "pot_size": "Cây thân gỗ lớn cao 10-15m, trồng đất sâu thoát nước tốt vùng núi cao mát miền Bắc",
+      "active_compounds": [
+        "Berberine (alkaloid isoquinoline kháng khuẩn đường ruột, kháng viêm và hỗ trợ điều hòa đường huyết)",
+        "Palmatine & Jatrorrhizine (kháng nấm, kháng khuẩn và thanh nhiệt táo thấp vùng hạ tiêu)",
+        "Obakunone & Limonin (triterpenoid đắng hỗ trợ chống oxy hóa và bảo vệ gan)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Phellodendron chinense C.K. Schneid. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.0), thoát nước tốt theo quy cách: Cây thân gỗ lớn cao 10-15m, trồng đất sâu thoát nước tốt vùng núi cao mát miền Bắc."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (12°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 12°C - 26°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch vỏ thân đã cạo bỏ lớp bần ngoài, phơi khô (màu vàng chanh rất đắng) sau 10-12 năm thu hoạch vỏ thân màu vàng tươi giàu berberine khi hoạt chất Berberine đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hoàng bá được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hoàng bá (Phellodendron chinense C.K. Schneid.) đứng STT 42 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Berberine, Palmatine & Jatrorrhizine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hoàng bá chuẩn tránh nhầm lẫn với Hoàng bá nam / Núc nác?",
+        "answer": "Vỏ Hoàng bá thật mặt trong màu vàng chanh rực, chất xơ dai bẻ tách từng lớp sợi vàng, khi nhai tiết nước bọt nhuộm màu vàng tươi và vị rất đắng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Phellodendron chinense C.K. Schneid.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 42) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hoàng bá (Phellodendron chinense C.K. Schneid.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Phellodendron chinense C.K. Schneid.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-125",
+    "slug": "hoang-ba-nam",
+    "common_name": "Hoàng bá nam (Núc nác)",
+    "scientific_name": "Oroxylum indicum",
+    "aliases": [
+      "Núc nác",
+      "Mộc hồ điệp",
+      "Ngọc hồ điệp"
+    ],
+    "category": "herb",
+    "description": "Cây gỗ dược liệu bản địa đa năng: vỏ thân (Hoàng bá nam) giàu Baicalein và Oroxylin A giúp kháng viêm, giảm dị ứng mề đay, đau dạ dày; còn hạt mỏng như cánh bướm (Mộc hồ điệp) nổi tiếng trị ho khản tiếng.",
+    "image_url": "/images/medicinal/hoang-ba-nam.webp",
+    "image_sha256": "88e747b7fc83c1ccc6ec6a01072673a2da1ad880e12fb372ff6778e03d0e1bf2",
+    "image_credit": "Vinayaraj (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "3-4 năm bắt đầu ra quả kiếm dài 50-80cm (hạt Mộc hồ điệp) và thu vỏ thân bền vững",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Oroxylum indicum."
+    },
+    "medical_info": {
+      "uses": [
+        "Vỏ thân hỗ trợ giảm dị ứng mề đay, viêm da cơ địa và đau dạ dày thể nhiệt",
+        "Hạt Mộc hồ điệp hãm trà làm dịu viêm họng, khản tiếng và ho khan",
+        "Trồng cây đa dụng vườn rừng (quả non còn làm rau đặc sản vùng núi)"
+      ],
+      "folk_remedies": [
+        "Dùng vỏ thân (hoàng bá nam) và hạt có cánh mỏng trắng trong (mộc hồ điệp) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hoàng bá nam (Núc nác) trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch vỏ thân (hoàng bá nam) và hạt có cánh mỏng trắng trong (mộc hồ điệp), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Baicalein và Oroxylin A.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính khi dùng đúng liều; vỏ thân có vị đắng chát nên không dùng quá liều gây khó chịu dạ dày ở người thể hàn.",
+      "contraindications": [
+        "Người tỳ vị hư hàn, tiêu chảy kéo dài hoặc thể trạng lạnh yếu.",
+        "Phụ nữ mang thai nên tham vấn thầy thuốc trước khi dùng vỏ thân liều cao."
+      ],
+      "drug_interactions": [
+        "Baicalein có thể ảnh hưởng nhẹ đến một số thuốc chuyển hóa qua gan khi dùng cao chiết đậm đặc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hoàng bá bắc (Phellodendron chinense - STT 42, họ Cam, giàu berberine)",
+        "distinguishing_features": "Vỏ Núc nác màu vàng nâu nhạt (không vàng chanh rực như Hoàng bá bắc), cây có quả nang dẹt dài tới 60-80cm như thanh kiếm treo lơ lửng chứa hàng trăm hạt cánh trắng mỏng như giấy."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hoàng bá nam (Núc nác) đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Baicalein hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Núc nác",
+      "Mộc hồ điệp",
+      "Khản tiếng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hoàng bá nam (Núc nác) (Oroxylum indicum) thuộc Bignoniaceae (Họ Chùm ớt / Núc nác), đứng STT 43 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Baicalein và Oroxylin A. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 35°C, đất pH 5.5 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Bignoniaceae (Họ Chùm ớt / Núc nác)",
+      "native_range": "Bản địa Việt Nam và nhiệt đới châu Á, phân bố rộng khắp các tỉnh trung du, miền núi và Tây Nguyên",
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Cây thân gỗ trung bình cao 7-12m, mọc nhanh ở đất đồi vườn rừng thoáng nắng",
+      "active_compounds": [
+        "Baicalein (flavonoid chủ lực kháng viêm mạnh, chống dị ứng và làm dịu ho rát họng)",
+        "Oroxylin A (bảo vệ tế bào gan, kháng viêm dạ dày và giảm dị ứng ngoài da)",
+        "Chrysin (chống oxy hóa và hỗ trợ làm dịu niêm mạc hô hấp)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Oroxylum indicum sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.0), thoát nước tốt theo quy cách: Cây thân gỗ trung bình cao 7-12m, mọc nhanh ở đất đồi vườn rừng thoáng nắng."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 35°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 35°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch vỏ thân (hoàng bá nam) và hạt có cánh mỏng trắng trong (mộc hồ điệp) sau 3-4 năm bắt đầu ra quả kiếm dài 50-80cm (hạt mộc hồ điệp) và thu vỏ thân bền vững khi hoạt chất Baicalein đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hoàng bá nam (Núc nác) được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hoàng bá nam (Núc nác) (Oroxylum indicum) đứng STT 43 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Baicalein, Oroxylin A và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hoàng bá nam (Núc nác) chuẩn tránh nhầm lẫn với Hoàng bá bắc?",
+        "answer": "Vỏ Núc nác màu vàng nâu nhạt (không vàng chanh rực như Hoàng bá bắc), cây có quả nang dẹt dài tới 60-80cm như thanh kiếm treo lơ lửng chứa hàng trăm hạt cánh trắng mỏng như giấy. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Oroxylum indicum."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 43) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hoàng bá nam (Núc nác) (Oroxylum indicum)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Oroxylum indicum",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-126",
+    "slug": "hoang-dang",
+    "common_name": "Hoàng đằng",
+    "scientific_name": "Fibraurea tinctoria Lour.",
+    "aliases": [
+      "Vàng giang",
+      "Nam hoàng liên",
+      "Dây hoàng đằng"
+    ],
+    "category": "herb",
+    "description": "Nguồn dược liệu bản địa quan trọng bậc nhất để chiết xuất hoạt chất Palmatine tại Việt Nam, nổi tiếng với mặt cắt thân gỗ vàng rực hình bánh xe giúp kháng khuẩn, trị lỵ, tiêu chảy và viêm nhiễm.",
+    "image_url": "/images/medicinal/hoang-dang.webp",
+    "image_sha256": "829bced367e0413f9f889b7075a549ef42428f8b8826c418c9a744b088e6bd6d",
+    "image_credit": "(c) Cheongweei Gan, some rights reserved (CC BY) (Wikimedia Commons)",
+    "image_license": "CC BY 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "4-6 năm thu hoạch thân gỗ cắt lát vàng rực giàu Palmatine",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Fibraurea tinctoria Lour.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ kháng khuẩn đường ruột, giảm tiêu chảy nhiễm khuẩn và kiết lỵ",
+        "Chiết xuất hoạt chất Palmatine sản xuất thuốc kháng viêm, nhỏ mắt và dung dịch vệ sinh",
+        "Trồng bảo tồn và phát triển vùng nguyên liệu dưới tán rừng bền vững"
+      ],
+      "folk_remedies": [
+        "Dùng thân và rễ gỗ thái lát phơi khô (mặt cắt màu vàng tươi có tia tủy hình bánh xe) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hoàng đằng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân và rễ gỗ thái lát phơi khô (mặt cắt màu vàng tươi có tia tủy hình bánh xe), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Palmatine và Jatrorrhizine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Vị cực đắng, tính hàn mạnh; dùng liều cao kéo dài gây rối loạn tiêu hóa hoặc táo bón.",
+      "contraindications": [
+        "Phụ nữ mang thai, cho con bú và trẻ nhỏ.",
+        "Người tỳ vị hư hàn, thể trạng yếu lạnh bụng."
+      ],
+      "drug_interactions": [
+        "Alkaloid nhóm protoberberine có thể tương tác với thuốc chuyển hóa qua CYP450 và thuốc hạ đường huyết."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Vàng đắng (Coscinium fenestratum - STT 95, giàu berberine hơn palmatine)",
+        "distinguishing_features": "Lá Hoàng đằng nhẵn bóng cả hai mặt có 3 gân gốc nổi rõ (khác Vàng đắng mặt dưới lá phủ lông trắng xám mịn); thân gỗ cắt ngang màu vàng tươi có tia tủy xếp hình bánh xe."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hoàng đằng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Palmatine hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Palmatine",
+      "Kháng khuẩn",
+      "Dây leo rừng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hoàng đằng (Fibraurea tinctoria Lour.) thuộc Menispermaceae (Họ Tiết dê), đứng STT 44 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Palmatine và Jatrorrhizine. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 22°C - 32°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Menispermaceae (Họ Tiết dê)",
+      "native_range": "Bản địa Việt Nam và Đông Nam Á, phân bố ở rừng núi trung du Bắc Bộ, miền Trung và Tây Nguyên",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22°C - 32°C",
+      "pot_size": "Dây leo thân gỗ lớn trồng tựa tán rừng thứ sinh hoặc giàn chắc chắn vùng trung du, miền núi",
+      "active_compounds": [
+        "Palmatine (alkaloid isoquinoline chủ lực (1-3%) kháng khuẩn, kháng viêm đường ruột, tai mũi họng và phụ khoa)",
+        "Jatrorrhizine (kháng khuẩn, hỗ trợ tiêu hóa và giảm viêm loét niêm mạc)",
+        "Columbamine (hỗ trợ kháng nấm và thanh nhiệt giải độc)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Fibraurea tinctoria Lour. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Dây leo thân gỗ lớn trồng tựa tán rừng thứ sinh hoặc giàn chắc chắn vùng trung du, miền núi."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 32°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 32°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân và rễ gỗ thái lát phơi khô (mặt cắt màu vàng tươi có tia tủy hình bánh xe) sau 4-6 năm thu hoạch thân gỗ cắt lát vàng rực giàu palmatine khi hoạt chất Palmatine đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hoàng đằng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hoàng đằng (Fibraurea tinctoria Lour.) đứng STT 44 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Palmatine, Jatrorrhizine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hoàng đằng chuẩn tránh nhầm lẫn với Vàng đắng?",
+        "answer": "Lá Hoàng đằng nhẵn bóng cả hai mặt có 3 gân gốc nổi rõ (khác Vàng đắng mặt dưới lá phủ lông trắng xám mịn); thân gỗ cắt ngang màu vàng tươi có tia tủy xếp hình bánh xe. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Fibraurea tinctoria Lour.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 44) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hoàng đằng (Fibraurea tinctoria Lour.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Fibraurea tinctoria Lour.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-127",
+    "slug": "hoang-ky",
+    "common_name": "Hoàng kỳ",
+    "scientific_name": "Astragalus mongholicus Bunge",
+    "aliases": [
+      "Bắc kỳ",
+      "Miên hoàng kỳ",
+      "Khẩu kỳ"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"đứng đầu trong các thuốc bổ khí\" (Hoàng kỳ / Bắc kỳ), giàu Astragaloside IV và Polysaccharide APS giúp nâng cao sức đề kháng, giảm mệt mỏi, cầm mồ hôi trộm và phục hồi thể lực.",
+    "image_url": "/images/medicinal/hoang-ky.webp",
+    "image_sha256": "87b03b07b39502e6b75bc11e56bc4f27af2344f8609921a291b571029af88776",
+    "image_credit": "Doronenko (Wikimedia Commons)",
+    "image_license": "CC BY 2.5",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 3,
+    "growth_time": "2-3 năm thu hoạch rễ cọc dài dẻo thơm mùi đậu ngọt",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Astragalus mongholicus Bunge."
+    },
+    "medical_info": {
+      "uses": [
+        "Bổ khí thăng dương, giảm mệt mỏi hụt hơi và tăng sức đề kháng tự nhiên",
+        "Cố biểu cầm mồ hôi trộm do khí hư và hỗ trợ phục hồi sau ốm",
+        "Hầm canh bổ dưỡng cùng Đương quy, Kỷ tử, Táo đỏ hoặc hãm trà dưỡng sinh"
+      ],
+      "folk_remedies": [
+        "Dùng rễ cọc phơi khô thái lát chéo (thường chích mật ong tăng tác dụng bổ khí) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hoàng kỳ trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ cọc phơi khô thái lát chéo (thường chích mật ong tăng tác dụng bổ khí), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Astragaloside IV và Astragalus polysaccharides (APS).",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Rất lành tính khi dùng đúng thể trạng khí hư; người thể nhiệt hoặc đang cảm sốt cấp không nên dùng vì dễ giữ nhiệt trong cơ thể.",
+      "contraindications": [
+        "Người đang sốt cao, cảm mạo cấp tính hoặc âm hư hỏa vượng bốc hỏa.",
+        "Người mắc bệnh tự miễn đang dùng thuốc ức chế miễn dịch cần tham vấn bác sĩ."
+      ],
+      "drug_interactions": [
+        "Có thể làm giảm hiệu lực của thuốc ức chế miễn dịch (tacrolimus, cyclosporine, corticosteroid) và tăng nhẹ tác dụng thuốc hạ đường huyết."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hồng kỳ (Hedysarum polybotrys - vỏ đỏ nâu hơn, vị ngọt hơn)",
+        "distinguishing_features": "Rễ Hoàng kỳ chuẩn hình trụ dài, vỏ vàng nâu nhạt nhăn dọc, chất dai nhiều bột, mặt cắt có lõi vàng nhạt và vòng vỏ trắng (\"kim tỉnh ngọc lan\"), nhai có vị ngọt dịu và mùi đậu sống đặc trưng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hoàng kỳ đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Astragaloside IV hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Bổ khí",
+      "Tăng miễn dịch",
+      "Astragaloside IV",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hoàng kỳ (Astragalus mongholicus Bunge) thuộc Fabaceae (Họ Đậu), đứng STT 45 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Astragaloside IV và Astragalus polysaccharides (APS). Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 12°C - 25°C, đất pH 6.5 - 7.8, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Mông Cổ và Bắc Trung Quốc; thích hợp phát triển vùng khô mát độ cao lớn phía Bắc",
+      "soil_ph": "6.5 - 7.8",
+      "ideal_temp": "12°C - 25°C",
+      "pot_size": "Chậu rất sâu 50cm hoặc luống cao đất pha cát thoát nước tuyệt đối (rễ cọc dài 40-70cm)",
+      "active_compounds": [
+        "Astragaloside IV (saponin chuẩn hóa hàng đầu giúp tăng cường miễn dịch, bảo vệ tim mạch và phục hồi thể lực)",
+        "Astragalus polysaccharides (APS) (kích hoạt miễn dịch tự nhiên, giảm mệt mỏi và ổn định đường huyết)",
+        "Calycosin & Formononetin (isoflavonoid chống oxy hóa và bảo vệ nội mô mạch máu)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.5 - 7.8",
+        "instruction": "Xác minh đúng nguồn giống Astragalus mongholicus Bunge sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.5 - 7.8), thoát nước tốt theo quy cách: Chậu rất sâu 50cm hoặc luống cao đất pha cát thoát nước tuyệt đối (rễ cọc dài 40-70cm)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (12°C - 25°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 12°C - 25°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ cọc phơi khô thái lát chéo (thường chích mật ong tăng tác dụng bổ khí) sau 2-3 năm thu hoạch rễ cọc dài dẻo thơm mùi đậu ngọt khi hoạt chất Astragaloside IV đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hoàng kỳ được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hoàng kỳ (Astragalus mongholicus Bunge) đứng STT 45 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Astragaloside IV, Astragalus polysaccharides (APS) và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hoàng kỳ chuẩn tránh nhầm lẫn với Hồng kỳ?",
+        "answer": "Rễ Hoàng kỳ chuẩn hình trụ dài, vỏ vàng nâu nhạt nhăn dọc, chất dai nhiều bột, mặt cắt có lõi vàng nhạt và vòng vỏ trắng (\"kim tỉnh ngọc lan\"), nhai có vị ngọt dịu và mùi đậu sống đặc trưng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Astragalus mongholicus Bunge."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 45) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hoàng kỳ (Astragalus mongholicus Bunge)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Astragalus mongholicus Bunge",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-128",
+    "slug": "hoang-lien",
+    "common_name": "Hoàng liên",
+    "scientific_name": "Coptis chinensis Franch.",
+    "aliases": [
+      "Hoàng liên chân gà",
+      "Vân liên",
+      "Hoàng liên núi cao"
+    ],
+    "category": "herb",
+    "description": "Dược liệu núi cao quý hiếm mang tên dãy Hoàng Liên Sơn (Coptis teeta / C. chinensis), sở hữu hàm lượng Berberine tự nhiên cao nhất (5–8%), nổi tiếng thanh nhiệt táo thấp, trị lỵ và giải độc.",
+    "image_url": "/images/medicinal/hoang-lien.webp",
+    "image_sha256": "591354aa886366c8e6b2178948d8c4f0667adfc2263c544e689bf163822bc214",
+    "image_credit": "Wu Qijun (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 5,
+    "growth_time": "4-5 năm thu hoạch thân rễ phân nhánh hình chân gà màu vàng đậm cực giàu Berberine (5-8%)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Coptis chinensis Franch.."
+    },
+    "medical_info": {
+      "uses": [
+        "Kháng khuẩn mạnh đường tiêu hóa, hỗ trợ trị kiết lỵ, tiêu chảy nhiễm khuẩn và đau bụng",
+        "Thanh tâm hỏa, hỗ trợ giảm nhiệt miệng, mất ngủ bứt rứt do tâm hỏa vượng",
+        "Bảo tồn nguồn gen dược liệu quý hiếm vùng núi cao Hoàng Liên Sơn"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ hình chân gà phơi khô (vị cực đắng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hoàng liên trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ hình chân gà phơi khô (vị cực đắng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Berberine (5% - 8%) và Coptisine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Đại khổ đại hàn (rất đắng và rất lạnh), chỉ dùng ngắn ngày đúng liều 2-5g/ngày; tránh dùng cho trẻ sơ sinh.",
+      "contraindications": [
+        "Phụ nữ mang thai, cho con bú, trẻ sơ sinh thiếu men G6PD.",
+        "Người tỳ vị hư hàn, tiêu chảy lạnh bụng không do nhiễm khuẩn."
+      ],
+      "drug_interactions": [
+        "Berberine hàm lượng cao tương tác mạnh với cyclosporine, thuốc hạ đường huyết và các thuốc chuyển hóa qua CYP3A4/CYP2D6."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hoàng liên ô rô (Mahonia bealei - thân gỗ bụi khác họ) hoặc Thổ hoàng liên",
+        "distinguishing_features": "Thân rễ Hoàng liên thật uốn cong phân 3-5 nhánh chụm như chân gà màu vàng nâu, bẻ giòn, mặt cắt vỏ vàng cam và lõi gỗ màu vàng chanh rực, vị đắng gắt kéo dài."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hoàng liên đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Berberine (5% - 8%) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Berberine 5-8%",
+      "Hoàng Liên Sơn",
+      "Dược liệu quý",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hoàng liên (Coptis chinensis Franch.) thuộc Ranunculaceae (Họ Hoàng liên / Mao lương), đứng STT 46 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Berberine (5% - 8%) và Coptisine. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 10°C - 20°C, đất pH 5.0 - 6.2, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Ranunculaceae (Họ Hoàng liên / Mao lương)",
+      "native_range": "Rừng núi cao ẩm 1.500-2.500m dãy Hoàng Liên Sơn (Lào Cai, Lai Châu) và Tây Nam Trung Quốc",
+      "soil_ph": "5.0 - 6.2",
+      "ideal_temp": "10°C - 20°C",
+      "pot_size": "Chậu sâu 25cm đặt dưới tán che 70-80% nắng, chỉ phù hợp khí hậu núi cao mát ẩm (Sa Pa, Hoàng Liên Sơn)",
+      "active_compounds": [
+        "Berberine (5% - 8%) (hàm lượng berberine tự nhiên cao nhất trong các dược liệu, kháng khuẩn đường ruột và chống viêm mạnh)",
+        "Coptisine (alkaloid đặc trưng hỗ trợ bảo vệ niêm mạc dạ dày và kháng khuẩn H. pylori)",
+        "Epiberberine & Palmatine (hỗ trợ thanh tâm hỏa, giảm loét miệng và chống oxy hóa)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.0 - 6.2",
+        "instruction": "Xác minh đúng nguồn giống Coptis chinensis Franch. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.0 - 6.2), thoát nước tốt theo quy cách: Chậu sâu 25cm đặt dưới tán che 70-80% nắng, chỉ phù hợp khí hậu núi cao mát ẩm (Sa Pa, Hoàng Liên Sơn)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (10°C - 20°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 10°C - 20°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ hình chân gà phơi khô (vị cực đắng) sau 4-5 năm thu hoạch thân rễ phân nhánh hình chân gà màu vàng đậm cực giàu berberine (5-8%) khi hoạt chất Berberine (5% - 8%) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hoàng liên được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hoàng liên (Coptis chinensis Franch.) đứng STT 46 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Berberine (5% - 8%), Coptisine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hoàng liên chuẩn tránh nhầm lẫn với Hoàng liên ô rô?",
+        "answer": "Thân rễ Hoàng liên thật uốn cong phân 3-5 nhánh chụm như chân gà màu vàng nâu, bẻ giòn, mặt cắt vỏ vàng cam và lõi gỗ màu vàng chanh rực, vị đắng gắt kéo dài. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Coptis chinensis Franch.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 46) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hoàng liên (Coptis chinensis Franch.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Coptis chinensis Franch.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-129",
+    "slug": "hoe",
+    "common_name": "Hòe",
+    "scientific_name": "Styphnolobium japonicum",
+    "aliases": [
+      "Hoa hòe",
+      "Hòe mễ",
+      "Hòe hoa"
+    ],
+    "category": "herb",
+    "description": "Cây dược liệu xuất khẩu tỷ trọng lớn của Việt Nam (Hòe mễ Thái Bình), nụ hoa chứa tới 15–25% hoạt chất Rutin tự nhiên giúp bền thành mạch máu, hỗ trợ ổn định huyết áp, giảm trĩ và làm trà thơm dịu.",
+    "image_url": "/images/medicinal/hoe.webp",
+    "image_sha256": "ac6d28ffc48142ec0c11dde2359fc33cfc99547fcaf40e856d28be5bdb487810",
+    "image_credit": "Jean-Pol GRANDMONT (Wikimedia Commons)",
+    "image_license": "CC BY 3.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "2-3 năm bắt đầu thu hoạch nụ Hòe mễ (giống lùn ghép), thu 2-3 vụ hoa/năm suốt 20-30 năm",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Styphnolobium japonicum."
+    },
+    "medical_info": {
+      "uses": [
+        "Hãm trà nụ Hòe sao vàng giúp tăng độ bền thành mạch, hỗ trợ ổn định huyết áp và ngủ ngon",
+        "Hỗ trợ giảm chảy máu cam, trĩ xuất huyết và xuất huyết dưới da nhẹ",
+        "Nguyên liệu xuất khẩu chiết xuất Rutin dược phẩm quy mô công nghiệp"
+      ],
+      "folk_remedies": [
+        "Dùng nụ hoa chưa nở (hòe mễ — giàu rutin nhất, 15-25%) sao vàng pha trà đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hòe trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch nụ hoa chưa nở (hòe mễ — giàu rutin nhất, 15-25%) sao vàng pha trà, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Rutin (15-25%) và Quercetin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Nụ hoa Hòe lành tính khi pha trà 5-10g/ngày; tránh dùng quả Hòe (Hòe giác) liều cao cho phụ nữ mang thai.",
+      "contraindications": [
+        "Người huyết áp thấp, thể trạng hư hàn hay lạnh bụng tiêu chảy.",
+        "Phụ nữ mang thai không dùng quả Hòe (Hòe giác)."
+      ],
+      "drug_interactions": [
+        "Rutin giúp bền mạch và có thể cộng hưởng nhẹ với thuốc hạ huyết áp khi uống trà Hòe đặc hằng ngày."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hoa muồng hoàng yến hoặc hoa keo (không có hàm lượng rutin như Hòe)",
+        "distinguishing_features": "Nụ Hòe mễ hình trứng dài 3-6mm màu vàng xanh, có đài hoa hình chuông ôm nửa dưới có 5 răng ngắn, khi sao vàng tỏa mùi thơm bùi ngọt rất dễ chịu."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hòe đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Rutin (15-25%) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Rutin 20%",
+      "Bền thành mạch",
+      "Trà hoa hòe",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hòe (Styphnolobium japonicum) thuộc Fabaceae (Họ Đậu), đứng STT 47 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Rutin (15-25%) và Quercetin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 16°C - 34°C, đất pH 6.0 - 7.8, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Đông Á; là cây dược liệu xuất khẩu chủ lực nổi tiếng lâu đời tại Thái Bình, Hưng Yên, Nghệ An và Đắk Lắk",
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "16°C - 34°C",
+      "pot_size": "Cây gỗ lớn tán đẹp cao 7-15m (hoặc giống Hòe lùn Thái Bình cao 2-3m trồng chậu lớn 60cm)",
+      "active_compounds": [
+        "Rutin (15-25%) (bioflavonoid chuẩn vàng giúp tăng độ bền thành mao mạch, phòng xuất huyết và hỗ trợ ổn định huyết áp)",
+        "Quercetin (chống oxy hóa mạnh, kháng viêm mạch máu và hỗ trợ tuần hoàn)",
+        "Sophoricoside (isoflavone hỗ trợ giảm viêm và bảo vệ gan nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.8",
+        "instruction": "Xác minh đúng nguồn giống Styphnolobium japonicum sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.8), thoát nước tốt theo quy cách: Cây gỗ lớn tán đẹp cao 7-15m (hoặc giống Hòe lùn Thái Bình cao 2-3m trồng chậu lớn 60cm)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 34°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 34°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch nụ hoa chưa nở (hòe mễ — giàu rutin nhất, 15-25%) sao vàng pha trà sau 2-3 năm bắt đầu thu hoạch nụ hòe mễ (giống lùn ghép), thu 2-3 vụ hoa/năm suốt 20-30 năm khi hoạt chất Rutin (15-25%) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hòe được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hòe (Styphnolobium japonicum) đứng STT 47 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Rutin (15-25%), Quercetin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hòe chuẩn tránh nhầm lẫn với Hoa muồng hoàng yến hoặc hoa keo?",
+        "answer": "Nụ Hòe mễ hình trứng dài 3-6mm màu vàng xanh, có đài hoa hình chuông ôm nửa dưới có 5 răng ngắn, khi sao vàng tỏa mùi thơm bùi ngọt rất dễ chịu. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Styphnolobium japonicum."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 47) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hòe (Styphnolobium japonicum)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Styphnolobium japonicum",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-130",
+    "slug": "hong-hoa",
+    "common_name": "Hồng hoa",
+    "scientific_name": "Carthamus tinctorius L.",
+    "aliases": [
+      "Hồng lam hoa",
+      "Cây rum",
+      "Thảo hồng hoa"
+    ],
+    "category": "herb",
+    "description": "Cây dược liệu ngắn ngày cho hoa đỏ cam rực rỡ giàu Hydroxysafflor yellow A — vị thuốc hoạt huyết thông kinh, tán ứ giảm đau hàng đầu trong Đông y và cung cấp hạt ép dầu thực vật cao cấp.",
+    "image_url": "/images/medicinal/hong-hoa.webp",
+    "image_sha256": "aca1aa69e8776bb3fde6b332fecc0f1a456605ce8c2e8f2ed31e399fb92e98a5",
+    "image_credit": "Tim Aßmus (iNaturalist)",
+    "image_license": "CC BY 4.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "90-110 ngày từ khi gieo hạt là thu hái cánh hoa màu cam đỏ rực rỡ",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Carthamus tinctorius L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hoạt huyết thông kinh, hỗ trợ giảm đau bụng kinh và bế kinh do huyết ứ",
+        "Tán ứ giảm sưng đau do va đập chấn thương (uống liều nhỏ hoặc ngâm rượu xoa bóp)",
+        "Làm màu thực phẩm tự nhiên cao cấp và ép dầu hạt Hồng hoa"
+      ],
+      "folk_remedies": [
+        "Dùng hoa hình ống màu đỏ cam phơi trong râm (dược liệu) và hạt ép dầu ăn giàu axit linoleic đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Hồng hoa trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch hoa hình ống màu đỏ cam phơi trong râm (dược liệu) và hạt ép dầu ăn giàu axit linoleic, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Hydroxysafflor yellow A (HSYA) và Carthamin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Hoạt huyết phá ứ mạnh; liều cao (>9-10g/ngày) có thể gây xuất huyết hoặc chóng mặt. Dùng đúng liều 3-6g/ngày.",
+      "contraindications": [
+        "PHỤ NỮ MANG THAI TUYỆT ĐỐI KHÔNG DÙNG (nguy cơ co bóp tử cung gây sảy thai).",
+        "Người đang rong kinh, xuất huyết tiêu hóa, sốt xuất huyết hoặc sắp phẫu thuật."
+      ],
+      "drug_interactions": [
+        "Tương tác mạnh với thuốc chống đông máu (warfarin, heparin, rivaroxaban) và thuốc chống kết tập tiểu cầu (aspirin, clopidogrel)."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Nhụy hoa nghệ tây (Saffron - Crocus sativus, giá đắt gấp hàng chục lần, chỉ gồm 3 đầu nhụy đỏ sẫm)",
+        "distinguishing_features": "Hồng hoa là cả cánh hoa hình ống mảnh màu đỏ cam vàng có 5 thùy nhỏ ở đầu, ngâm nước ra màu vàng tươi nhanh; nhụy nghệ tây là 3 sợi đầu nhụy hình kèn màu đỏ sẫm và thơm mật ong đặc trưng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Hồng hoa đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Hydroxysafflor yellow A (HSYA) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Hoạt huyết",
+      "Tán ứ",
+      "Ngắn ngày",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Hồng hoa (Carthamus tinctorius L.) thuộc Asteraceae (Họ Cúc), đứng STT 49 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Hydroxysafflor yellow A (HSYA) và Carthamin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 16°C - 28°C, đất pH 6.0 - 7.5, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Asteraceae (Họ Cúc)",
+      "native_range": "Trung Đông và Trung Á; trồng vụ đông xuân hiệu quả tại vùng núi phía Bắc và Tây Nguyên khô ráo",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Chậu sâu 30cm đất pha cát khô thoáng đón nắng trực tiếp 6 giờ/ngày",
+      "active_compounds": [
+        "Hydroxysafflor yellow A (HSYA) (chalcone glycoside chủ lực giúp hoạt huyết thông mạch, giãn mạch và bảo vệ tim não)",
+        "Carthamin (sắc tố đỏ tự nhiên chống oxy hóa và nhuộm thực phẩm an toàn)",
+        "Linoleic acid (axit béo không bão hòa trong dầu hạt hỗ trợ kiểm soát cholesterol)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Carthamus tinctorius L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Chậu sâu 30cm đất pha cát khô thoáng đón nắng trực tiếp 6 giờ/ngày."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 28°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch hoa hình ống màu đỏ cam phơi trong râm (dược liệu) và hạt ép dầu ăn giàu axit linoleic sau 90-110 ngày từ khi gieo hạt là thu hái cánh hoa màu cam đỏ rực rỡ khi hoạt chất Hydroxysafflor yellow A (HSYA) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Hồng hoa được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Hồng hoa (Carthamus tinctorius L.) đứng STT 49 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Hydroxysafflor yellow A (HSYA), Carthamin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Hồng hoa chuẩn tránh nhầm lẫn với Nhụy hoa nghệ tây?",
+        "answer": "Hồng hoa là cả cánh hoa hình ống mảnh màu đỏ cam vàng có 5 thùy nhỏ ở đầu, ngâm nước ra màu vàng tươi nhanh; nhụy nghệ tây là 3 sợi đầu nhụy hình kèn màu đỏ sẫm và thơm mật ong đặc trưng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Carthamus tinctorius L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 49) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Hồng hoa (Carthamus tinctorius L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Carthamus tinctorius L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-131",
+    "slug": "huyen-sam",
+    "common_name": "Huyền sâm",
+    "scientific_name": "Scrophularia ningpoensis Hemsl.",
+    "aliases": [
+      "Hắc sâm",
+      "Nguyên sâm"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc thanh nhiệt lương huyết, tư âm giải độc nổi tiếng (ruột đen bóng sau khi ủ phơi), giàu Harpagoside giúp làm dịu viêm họng sưng đau, khô khát do sốt và hỗ trợ nhuận tràng tự nhiên.",
+    "image_url": "/images/medicinal/huyen-sam.webp",
+    "image_sha256": "8e139cf32c179122c77f7edf7f103dfb84bb18a5f0d0d21cf087a9cabed219ea",
+    "image_credit": "Wikimedia Commons Archive (Wikimedia Commons)",
+    "image_license": "CC0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "9-10 tháng trồng vụ xuân thu đến khi lá tàn thì đào rễ củ, ủ phơi lên màu đen bóng đặc trưng",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 10); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Scrophularia ningpoensis Hemsl.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm viêm họng cấp, sưng amidan và khản tiếng do nóng nhiệt",
+        "Tư âm sinh tân, giảm khô miệng táo bón ở người thể nhiệt",
+        "Phối hợp trong các bài thuốc thanh nhiệt giải độc và hạ sốt nhẹ"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ đã qua ủ \"phát hãn\" phơi khô có lõi đen bóng (vị ngọt hơi đắng mặn) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Huyền sâm trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ đã qua ủ \"phát hãn\" phơi khô có lõi đen bóng (vị ngọt hơi đắng mặn), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Harpagoside và Angoroside C.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tính hàn nhuận; không phối hợp với Lê lô theo nguyên tắc Thập bát phản cổ truyền. Dùng liều cao có thể gây đi ngoài lỏng.",
+      "contraindications": [
+        "Người tỳ vị hư hàn, hay tiêu chảy phân lỏng hoặc ăn uống chậm tiêu.",
+        "Không dùng chung với vị thuốc Lê lô."
+      ],
+      "drug_interactions": [
+        "Harpagoside có thể tăng nhẹ tác dụng thuốc hạ áp hoặc thuốc chống đông khi dùng chiết xuất liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Sinh địa (Rehmannia glutinosa - STT 80, mềm dẻo dính hơn, mùi mật ngọt hơn)",
+        "distinguishing_features": "Củ Huyền sâm hình trụ thoi dài 6-20cm, vỏ xám nâu nhăn dọc sâu, bên trong đen bóng chắc hơn Sinh địa và có mùi thơm đặc trưng giống đường cháy nhẹ."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Huyền sâm đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Harpagoside hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Viêm họng",
+      "Lương huyết",
+      "Harpagoside",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Huyền sâm (Scrophularia ningpoensis Hemsl.) thuộc Scrophulariaceae (Họ Hoa mõm sói), đứng STT 51 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Harpagoside và Angoroside C. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 16°C - 28°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Scrophulariaceae (Họ Hoa mõm sói)",
+      "native_range": "Đông Á; được di thực trồng thành công và cho năng suất cao tại vùng núi và trung du miền Bắc Việt Nam",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Chậu sâu 35-40cm hoặc luống đất thịt pha cát tơi xốp thoát nước tốt",
+      "active_compounds": [
+        "Harpagoside (iridoid glycoside kháng viêm, giảm đau họng và hạ sốt tự nhiên)",
+        "Angoroside C (phenylpropanoid glycoside bảo vệ tim mạch và chống oxy hóa)",
+        "Harpagide (hỗ trợ thanh nhiệt lương huyết và làm dịu sưng viêm hạch cổ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Scrophularia ningpoensis Hemsl. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 35-40cm hoặc luống đất thịt pha cát tơi xốp thoát nước tốt."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 28°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ đã qua ủ \"phát hãn\" phơi khô có lõi đen bóng (vị ngọt hơi đắng mặn) sau 9-10 tháng trồng vụ xuân thu đến khi lá tàn thì đào rễ củ, ủ phơi lên màu đen bóng đặc trưng khi hoạt chất Harpagoside đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Huyền sâm được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Huyền sâm (Scrophularia ningpoensis Hemsl.) đứng STT 51 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Harpagoside, Angoroside C và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Huyền sâm chuẩn tránh nhầm lẫn với Sinh địa?",
+        "answer": "Củ Huyền sâm hình trụ thoi dài 6-20cm, vỏ xám nâu nhăn dọc sâu, bên trong đen bóng chắc hơn Sinh địa và có mùi thơm đặc trưng giống đường cháy nhẹ. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Scrophularia ningpoensis Hemsl.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 51) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Huyền sâm (Scrophularia ningpoensis Hemsl.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Scrophularia ningpoensis Hemsl.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-132",
+    "slug": "huyet-giac",
+    "common_name": "Huyết giác",
+    "scientific_name": "Dracaena cambodiana Pierre ex Gagnep.",
+    "aliases": [
+      "Cây xó nhà",
+      "Dứa dại núi đá",
+      "Long huyết thụ"
+    ],
+    "category": "herb",
+    "description": "Cây bản địa núi đá vôi Việt Nam vừa làm cây cảnh kiến trúc bền bỉ vừa tạo lõi gỗ nhựa đỏ nâu (Huyết giác / Long huyết) giàu Loureirin A & B — vị thuốc đầu bảng trị bầm tím, bong gân và tụ máu chấn thương.",
+    "image_url": "/images/medicinal/huyet-giac.webp",
+    "image_sha256": "6392661440382af0a1336736756be871d0160adab1abe744e66a1d7d52f11705",
+    "image_credit": "[Photo by: Yu-Cheng Dai] Du P, Cao T-X, Wu Y-D, Zhou M, Liu Z-B (2021) Two new species of Hymenochaetaceae on Dracaena cambodiana from tropi",
+    "image_license": "CC BY 4.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "5-8 năm cây trưởng thành tạo lõi gỗ hóa nhựa đỏ nâu (Huyết giác)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Dracaena cambodiana Pierre ex Gagnep.."
+    },
+    "medical_info": {
+      "uses": [
+        "Ngâm rượu xoa bóp hoặc sắc uống liều nhỏ giúp tan máu bầm, giảm sưng đau do bong gân va đập",
+        "Hỗ trợ lưu thông khí huyết, giảm đau nhức xương khớp và làm lành vết thương ngoài da",
+        "Trồng cây cảnh chịu hạn sang trọng cho sân vườn, ban công lớn"
+      ],
+      "folk_remedies": [
+        "Dùng lõi gỗ thân già hóa nhựa màu đỏ nâu (huyết giác) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Huyết giác trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch lõi gỗ thân già hóa nhựa màu đỏ nâu (huyết giác), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Loureirin A & B và Dracorhodin & Flavonoids.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Hoạt huyết mạnh; không tự ý uống rượu ngâm Huyết giác (chỉ dùng rượu để xoa bóp ngoài da).",
+      "contraindications": [
+        "Phụ nữ mang thai và người đang xuất huyết nội tạng hoặc rối loạn đông máu.",
+        "Không bôi rượu xoa bóp lên vết thương hở đang chảy máu."
+      ],
+      "drug_interactions": [
+        "Dùng đường uống có thể tăng tác dụng của thuốc chống đông máu (warfarin, aspirin)."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Lõi gỗ Tô mộc (Biancaea sappan - màu đỏ cam sáng hơn, thớ gỗ cứng nặng và khác mùi nhựa)",
+        "distinguishing_features": "Lõi gỗ Huyết giác xốp nhẹ hơn gỗ thường, màu đỏ nâu sẫm có nhiều mạch dẫn nhỏ song song thấm đầy nhựa đỏ, khi hơ nóng dậy mùi nhựa thơm dịu."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Huyết giác đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Loureirin A & B hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Tan máu bầm",
+      "Long huyết",
+      "Cây cảnh chịu hạn",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Huyết giác (Dracaena cambodiana Pierre ex Gagnep.) thuộc Dracaenaceae (Họ Huyết giác), đứng STT 52 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Loureirin A & B và Dracorhodin & Flavonoids. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 18°C - 35°C, đất pH 6.0 - 7.8, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Dracaenaceae (Họ Huyết giác)",
+      "native_range": "Bản địa Việt Nam và Đông Dương, mọc tự nhiên trên núi đá vôi khắp miền Bắc, miền Trung (Vịnh Hạ Long, Ninh Bình, Thanh Hóa)",
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "18°C - 35°C",
+      "pot_size": "Chậu đá/gốm lớn thoát nước cực tốt (chịu hạn xuất sắc, trồng cảnh quan bonsai rất sang trọng)",
+      "active_compounds": [
+        "Loureirin A & B (dihydrochalcone đặc trưng của nhựa Long huyết giúp hoạt huyết tán ứ, cầm máu và làm lành vết thương)",
+        "Dracorhodin & Flavonoids (kháng khuẩn, kháng nấm và giảm sưng đau chấn thương)",
+        "Steroidal saponins (hỗ trợ tuần hoàn vi mạch và phục hồi mô mềm)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.8",
+        "instruction": "Xác minh đúng nguồn giống Dracaena cambodiana Pierre ex Gagnep. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.8), thoát nước tốt theo quy cách: Chậu đá/gốm lớn thoát nước cực tốt (chịu hạn xuất sắc, trồng cảnh quan bonsai rất sang trọng)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 35°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 35°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch lõi gỗ thân già hóa nhựa màu đỏ nâu (huyết giác) sau 5-8 năm cây trưởng thành tạo lõi gỗ hóa nhựa đỏ nâu (huyết giác) khi hoạt chất Loureirin A & B đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Huyết giác được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Huyết giác (Dracaena cambodiana Pierre ex Gagnep.) đứng STT 52 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Loureirin A & B, Dracorhodin & Flavonoids và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Huyết giác chuẩn tránh nhầm lẫn với Lõi gỗ Tô mộc?",
+        "answer": "Lõi gỗ Huyết giác xốp nhẹ hơn gỗ thường, màu đỏ nâu sẫm có nhiều mạch dẫn nhỏ song song thấm đầy nhựa đỏ, khi hơ nóng dậy mùi nhựa thơm dịu. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Dracaena cambodiana Pierre ex Gagnep.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 52) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Huyết giác (Dracaena cambodiana Pierre ex Gagnep.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Dracaena cambodiana Pierre ex Gagnep.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-133",
+    "slug": "ke-huyet-dang",
+    "common_name": "Kê huyết đằng",
+    "scientific_name": "Spatholobus suberectus Dunn.",
+    "aliases": [
+      "Huyết đằng",
+      "Cỏ máu",
+      "Hồng đằng rừng"
+    ],
+    "category": "herb",
+    "description": "Dây leo thân gỗ quý thuộc họ Đậu nổi tiếng với lớp nhựa đỏ tươi chảy ra khi cắt thân tươi (nên gọi Kê huyết đằng / Cỏ máu), giàu Isoflavonoid giúp bổ huyết, hoạt huyết, thông kinh lạc và giảm tê mỏi chân tay.",
+    "image_url": "/images/medicinal/ke-huyet-dang.webp",
+    "image_sha256": "8a635c02e999e58642abbccb9d41d9c523e36d713ffebc251f5f8d5c6d89d4a8",
+    "image_credit": "Sanlie (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "4-6 năm thu hoạch thân dây trưởng thành cắt lát có vòng nhựa đỏ tươi như máu gà",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Spatholobus suberectus Dunn.."
+    },
+    "medical_info": {
+      "uses": [
+        "Bổ huyết hoạt huyết, hỗ trợ người thiếu máu, da xanh và kinh nguyệt không đều",
+        "Thư cân hoạt lạc, giảm đau mỏi lưng gối và tê bì chân tay do tuần hoàn kém",
+        "Nấu cao đặc hoặc phối hợp trong bài thuốc bồi bổ phụ nữ sau sinh"
+      ],
+      "folk_remedies": [
+        "Dùng thân dây gỗ thái lát phơi khô (mặt cắt có các vòng nhựa đỏ nâu đồng tâm) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Kê huyết đằng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân dây gỗ thái lát phơi khô (mặt cắt có các vòng nhựa đỏ nâu đồng tâm), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Formononetin & Calycosin và Epicatechin & Proanthocyanidins.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Dược liệu tương đối lành tính, vị hơi chát ngọt; tránh dùng liều quá cao khi đang sốt cao hoặc xuất huyết.",
+      "contraindications": [
+        "Phụ nữ mang thai và người đang rong kinh, chảy máu cấp tính.",
+        "Người âm hư hỏa vượng nặng cần gia giảm cùng vị mát."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng nhẹ với thuốc chống đông máu (warfarin, aspirin) khi dùng cao chiết đậm đặc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Đại huyết đằng (Sargentodoxa cuneata - mặt cắt có tia gỗ xếp hình sao chứ không thành vòng tròn đồng tâm)",
+        "distinguishing_features": "Lát cắt Kê huyết đằng chuẩn có 3-8 vòng đồng tâm lệch tâm xen kẽ giữa lớp gỗ xốp nâu nhạt và vòng nhựa đỏ nâu sẫm như vết máu khô."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Kê huyết đằng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Formononetin & Calycosin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Bổ huyết",
+      "Tê bì chân tay",
+      "Cỏ máu",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Kê huyết đằng (Spatholobus suberectus Dunn.) thuộc Fabaceae (Họ Đậu), đứng STT 55 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Formononetin & Calycosin và Epicatechin & Proanthocyanidins. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 18°C - 30°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Rừng núi phía Bắc, miền Trung và Tây Nguyên Việt Nam cùng Nam Trung Quốc",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Dây leo thân gỗ lớn trồng dưới tán vườn rừng hoặc giàn chịu lực chắc chắn",
+      "active_compounds": [
+        "Formononetin & Calycosin (isoflavonoid hoạt huyết bổ huyết, cải thiện tuần hoàn ngoại vi và điều kinh)",
+        "Epicatechin & Proanthocyanidins (chống oxy hóa mạnh, bảo vệ thành mạch và giảm tê bì chân tay)",
+        "Prunetin & Medicarpin (hỗ trợ kháng viêm khớp và phục hồi thể lực sau sinh)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Spatholobus suberectus Dunn. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Dây leo thân gỗ lớn trồng dưới tán vườn rừng hoặc giàn chịu lực chắc chắn."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 30°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân dây gỗ thái lát phơi khô (mặt cắt có các vòng nhựa đỏ nâu đồng tâm) sau 4-6 năm thu hoạch thân dây trưởng thành cắt lát có vòng nhựa đỏ tươi như máu gà khi hoạt chất Formononetin & Calycosin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Kê huyết đằng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Kê huyết đằng (Spatholobus suberectus Dunn.) đứng STT 55 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Formononetin & Calycosin, Epicatechin & Proanthocyanidins và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Kê huyết đằng chuẩn tránh nhầm lẫn với Đại huyết đằng?",
+        "answer": "Lát cắt Kê huyết đằng chuẩn có 3-8 vòng đồng tâm lệch tâm xen kẽ giữa lớp gỗ xốp nâu nhạt và vòng nhựa đỏ nâu sẫm như vết máu khô. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Spatholobus suberectus Dunn.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 55) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Kê huyết đằng (Spatholobus suberectus Dunn.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Spatholobus suberectus Dunn.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-134",
+    "slug": "kim-tien-thao",
+    "common_name": "Kim tiền thảo",
+    "scientific_name": "Grona styracifolia",
+    "aliases": [
+      "Vẩy rồng",
+      "Mắt trâu",
+      "Đồng tiền lông"
+    ],
+    "category": "herb",
+    "description": "Dược liệu tiết niệu hàng đầu Việt Nam thuộc họ Đậu, giàu Schaftoside giúp lợi tiểu, thanh nhiệt đường tiết niệu, hỗ trợ phòng và đào thải sỏi thận kích thước nhỏ; cây mọc bò cực dễ trồng.",
+    "image_url": "/images/medicinal/kim-tien-thao.webp",
+    "image_sha256": "e78b7d20d49a8a99c6c0d72ba1e015fff4ec43de922778ebed9276d4b1469ecf",
+    "image_credit": "A-Qiao HQ (Wikimedia Commons)",
+    "image_license": "CC BY-SA 2.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "4-5 tháng thu hoạch lứa thân lá đầu tiên, cắt cách gốc 10cm để tái sinh 2-3 lứa/năm",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Grona styracifolia."
+    },
+    "medical_info": {
+      "uses": [
+        "Lợi tiểu thanh nhiệt, hỗ trợ giảm tiểu buốt, tiểu rắt và phòng ngừa sỏi thận, sỏi bàng quang nhỏ",
+        "Hỗ trợ lợi mật và thanh nhiệt mát gan nhẹ",
+        "Nguyên liệu sản xuất viên nang, trà túi lọc hỗ trợ tiết niệu đạt chuẩn GACP"
+      ],
+      "folk_remedies": [
+        "Dùng toàn bộ thân lá trên mặt đất phơi khô đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Kim tiền thảo trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn bộ thân lá trên mặt đất phơi khô, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Schaftoside & Isoschaftoside và Soyasaponin I.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính, nhưng cần uống kèm đủ 2 lít nước/ngày khi dùng hỗ trợ sỏi thận; không tự ý dùng cho sỏi lớn (>10mm) gây tắc nghẽn.",
+      "contraindications": [
+        "Người đang bị tắc nghẽn niệu quản do sỏi lớn hoặc suy thận nặng.",
+        "Người huyết áp quá thấp hoặc thể trạng hư hàn hay lạnh bụng."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng nhẹ với thuốc lợi tiểu tây y gây tiểu nhiều hoặc mất cân bằng điện giải nếu uống quá đặc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Kim tiền thảo Trung Quốc (Lysimachia christinae - họ Anh thảo) hoặc Rau má (Centella asiatica)",
+        "distinguishing_features": "Kim tiền thảo Việt Nam (Grona styracifolia) có thân tròn phủ lông tơ mịn, lá hình tròn như đồng xu (đơn hoặc kép 3 lá chét) mặt dưới phủ lớp lông trắng bạc óng ánh mượt tay."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Kim tiền thảo đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Schaftoside & Isoschaftoside hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Sỏi thận",
+      "Lợi tiểu",
+      "Dễ trồng chậu",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Kim tiền thảo (Grona styracifolia) thuộc Fabaceae (Họ Đậu), đứng STT 57 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Schaftoside & Isoschaftoside và Soyasaponin I. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 22°C - 34°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Bản địa Việt Nam và Nam Trung Quốc; trồng thành vùng dược liệu lớn tại Bắc Giang, Lạng Sơn, Thái Nguyên và Nghệ An",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "22°C - 34°C",
+      "pot_size": "Chậu rộng miệng sâu 25cm (cây mọc bò phủ mặt đất, rất dễ trồng và tự cố định đạm)",
+      "active_compounds": [
+        "Schaftoside & Isoschaftoside (C-glycosyl flavonoid chủ lực giúp lợi tiểu, tăng bài tiết citrate và hạn chế kết tinh sỏi canxi oxalat)",
+        "Soyasaponin I (giảm viêm đường tiết niệu và bảo vệ biểu mô ống thận)",
+        "Polysaccharides & Phenolics (chống oxy hóa và hỗ trợ lợi mật nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Grona styracifolia sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Chậu rộng miệng sâu 25cm (cây mọc bò phủ mặt đất, rất dễ trồng và tự cố định đạm)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 34°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 34°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn bộ thân lá trên mặt đất phơi khô sau 4-5 tháng thu hoạch lứa thân lá đầu tiên, cắt cách gốc 10cm để tái sinh 2-3 lứa/năm khi hoạt chất Schaftoside & Isoschaftoside đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Kim tiền thảo được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Kim tiền thảo (Grona styracifolia) đứng STT 57 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Schaftoside & Isoschaftoside, Soyasaponin I và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Kim tiền thảo chuẩn tránh nhầm lẫn với Kim tiền thảo Trung Quốc?",
+        "answer": "Kim tiền thảo Việt Nam (Grona styracifolia) có thân tròn phủ lông tơ mịn, lá hình tròn như đồng xu (đơn hoặc kép 3 lá chét) mặt dưới phủ lớp lông trắng bạc óng ánh mượt tay. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Grona styracifolia."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 57) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Kim tiền thảo (Grona styracifolia)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Grona styracifolia",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-135",
+    "slug": "la-han",
+    "common_name": "La hán",
+    "scientific_name": "Siraitia grosvenorii",
+    "aliases": [
+      "Quả la hán",
+      "Thần tiên quả"
+    ],
+    "category": "herb",
+    "description": "Loại \"thần tiên quả\" họ Bầu bí giàu Mogroside V ngọt gấp 200–300 lần đường nhưng KHÔNG sinh calo và KHÔNG tăng đường huyết — vừa trị ho khản tiếng vừa là chất tạo ngọt tự nhiên tỷ đô cho người tiểu đường.",
+    "image_url": "/images/medicinal/la-han.webp",
+    "image_sha256": "4fda981455746189565284cf7177cf35a4979b716af3c8ccde9c07be3a00b2d0",
+    "image_credit": "User:KasugaHuang (Wikimedia Commons)",
+    "image_license": "CC BY 2.5",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 4,
+    "growth_time": "6-8 tháng từ khi trồng củ/cây mô đến khi thu hoạch quả chín (thụ phấn bổ sung buổi sáng cho sai quả)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Siraitia grosvenorii."
+    },
+    "medical_info": {
+      "uses": [
+        "Hãm nước uống thanh nhiệt nhuận phế, giảm ho khan, khản tiếng và rát họng (rất hợp giáo viên, ca sĩ)",
+        "Tạo vị ngọt tự nhiên không calo thay đường mía cho người tiểu đường và giảm cân",
+        "Hỗ trợ nhuận tràng nhẹ cho người táo bón do nóng trong"
+      ],
+      "folk_remedies": [
+        "Dùng quả chín sấy khô (vị ngọt đậm không calo gấp 200-300 lần đường mía) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp La hán trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả chín sấy khô (vị ngọt đậm không calo gấp 200-300 lần đường mía), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Mogroside V và Siamenoside I.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Rất lành tính và được FDA Hoa Kỳ công nhận an toàn (GRAS) cho thực phẩm; uống quá nhiều lúc đói ở người bụng lạnh có thể gây đi ngoài lỏng.",
+      "contraindications": [
+        "Người đang tiêu chảy lạnh bụng hoặc ho có nhiều đờm trắng loãng do nhiễm lạnh."
+      ],
+      "drug_interactions": [
+        "Không ghi nhận tương tác thuốc bất lợi đáng kể; an toàn phối hợp trong chế độ ăn kiểm soát đường huyết."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Quả La hán bị cháy khét do sấy nhiệt quá cao (vị đắng khét, mất hương thơm thanh)",
+        "distinguishing_features": "Quả La hán sấy lạnh hoặc sấy chuẩn có vỏ mỏng màu nâu vàng đến nâu sẫm đồng đều, lắc không kêu lọc xọc (hạt không rời lỏng), bẻ ra ruột vàng nâu thơm ngọt thanh không khét."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng La hán đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Mogroside V hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Ngọt không calo",
+      "Thanh giọng",
+      "Mogroside V",
+      "QĐ 4009"
+    ],
+    "quick_answer": "La hán (Siraitia grosvenorii) thuộc Cucurbitaceae (Họ Bầu bí), đứng STT 58 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Mogroside V và Siamenoside I. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 18°C - 28°C, đất pH 5.5 - 6.5, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Cucurbitaceae (Họ Bầu bí)",
+      "native_range": "Quảng Tây (Trung Quốc) và vùng núi cao mát ẩm biên giới phía Bắc Việt Nam (Cao Bằng, Lạng Sơn, Lào Cai)",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "18°C - 28°C",
+      "pot_size": "Dây leo họ Bầu bí cần giàn cao 2m ở vùng núi ẩm mát (cần trồng cả cây đực và cây cái để thụ phấn)",
+      "active_compounds": [
+        "Mogroside V (triterpene glycoside tạo vị ngọt đậm không sinh năng lượng, không làm tăng đường huyết và làm dịu ho)",
+        "Siamenoside I (chất tạo ngọt tự nhiên lành mạnh cho người tiểu đường và ăn kiêng)",
+        "Vitamin C & Polyphenols (chống oxy hóa, thanh nhiệt cổ họng và nhuận tràng nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Siraitia grosvenorii sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Dây leo họ Bầu bí cần giàn cao 2m ở vùng núi ẩm mát (cần trồng cả cây đực và cây cái để thụ phấn)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 28°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả chín sấy khô (vị ngọt đậm không calo gấp 200-300 lần đường mía) sau 6-8 tháng từ khi trồng củ/cây mô đến khi thu hoạch quả chín (thụ phấn bổ sung buổi sáng cho sai quả) khi hoạt chất Mogroside V đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao La hán được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "La hán (Siraitia grosvenorii) đứng STT 58 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Mogroside V, Siamenoside I và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết La hán chuẩn tránh nhầm lẫn với Quả La hán bị cháy khét do sấy nhiệt quá cao?",
+        "answer": "Quả La hán sấy lạnh hoặc sấy chuẩn có vỏ mỏng màu nâu vàng đến nâu sẫm đồng đều, lắc không kêu lọc xọc (hạt không rời lỏng), bẻ ra ruột vàng nâu thơm ngọt thanh không khét. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Siraitia grosvenorii."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 58) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận La hán (Siraitia grosvenorii)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Siraitia grosvenorii",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-136",
+    "slug": "la-khoi",
+    "common_name": "Lá khôi",
+    "scientific_name": "Ardisia gigantifolia Stapf",
+    "aliases": [
+      "Khôi nhung",
+      "Khôi tía",
+      "Độc lực"
+    ],
+    "category": "herb",
+    "description": "Cây thuốc nam nổi tiếng bậc nhất về dạ dày tại Việt Nam (Khôi nhung / Khôi tía), ưa bóng râm cực hợp trồng dưới tán rừng hoặc ban công khuất nắng; lá giàu Tanin và Glucoside giúp trung hòa axit và làm dịu đau dạ dày.",
+    "image_url": "/images/medicinal/la-khoi.webp",
+    "image_sha256": "bb8e3e102c7f628ea1311e45ed6273e2557df220f0a8c0bd670cfd213d28d738",
+    "image_credit": "Agnes Trekker (iNaturalist)",
+    "image_license": "CC0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "10-12 tháng bắt đầu thu tỉa lá bánh tẻ (thu liên tục nhiều năm, giá lá khô rất cao)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Ardisia gigantifolia Stapf."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm đau rát thượng vị, ợ hơi, ợ chua và trào ngược dạ dày thực quản",
+        "Làm dịu viêm loét dạ dày tá tràng (thường phối hợp Bồ công anh, Khổ sâm cho lá)",
+        "Phát triển mô hình trồng dược liệu dưới tán rừng cho thu nhập cao và bền vững"
+      ],
+      "folk_remedies": [
+        "Dùng lá bánh tẻ phơi hoặc sấy khô (lá khôi tía mặt dưới tím nhung được ưa chuộng nhất) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Lá khôi trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch lá bánh tẻ phơi hoặc sấy khô (lá khôi tía mặt dưới tím nhung được ưa chuộng nhất), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Tannins & Glucosides và Ardisiacrispin & Triterpenoid saponins.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Khá lành tính ở liều 20-40g lá khô/ngày; dùng liều quá cao (>80-100g/ngày) có thể gây mệt mỏi, uể oải nhẹ do hạ huyết áp thoáng qua.",
+      "contraindications": [
+        "Người đang xuất huyết dạ dày cấp (cần cấp cứu y tế ngay).",
+        "Phụ nữ mang thai và người huyết áp quá thấp nên dùng liều nhẹ theo tư vấn chuyên môn."
+      ],
+      "drug_interactions": [
+        "Hàm lượng tanin cao có thể giảm hấp thu sắt hoặc một số thuốc tây nếu uống sát giờ — nên uống cách thuốc tây ít nhất 2 giờ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Các loài Ardisia lá xanh bóng nhỏ hoặc cây đơn đỏ không có lông nhung tím",
+        "distinguishing_features": "Lá khôi tía mọc tập trung thành hoa thị ở ngọn thân thẳng không nhánh, lá rất to dài 25-40cm, mép có răng cưa mịn, mặt trên xanh thẫm mịn như nhung và mặt dưới màu tím đỏ rõ rệt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Lá khôi đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Tannins & Glucosides hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Đau dạ dày",
+      "Ưa bóng râm",
+      "Khôi nhung",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Lá khôi (Ardisia gigantifolia Stapf) thuộc Myrsinaceae (Họ Đơn nem / Anh thảo), đứng STT 59 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Tannins & Glucosides và Ardisiacrispin & Triterpenoid saponins. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 18°C - 28°C, đất pH 5.2 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Myrsinaceae (Họ Đơn nem / Anh thảo)",
+      "native_range": "Rừng rậm ẩm miền núi phía Bắc và Bắc Trung Bộ Việt Nam (Lạng Sơn, Hòa Bình, Ninh Bình, Thanh Hóa, Nghệ An)",
+      "soil_ph": "5.2 - 6.5",
+      "ideal_temp": "18°C - 28°C",
+      "pot_size": "Chậu sâu 30-35cm đặt nơi bóng râm mát (dưới tán cây hoặc lưới che 60-70% nắng), đất giàu mùn lá",
+      "active_compounds": [
+        "Tannins & Glucosides (bao phủ bảo vệ niêm mạc dạ dày, làm dịu vết loét và trung hòa axit dịch vị)",
+        "Ardisiacrispin & Triterpenoid saponins (kháng viêm niêm mạc tiêu hóa và ức chế vi khuẩn gây viêm dạ dày)",
+        "Flavonoids & Polyphenols (chống oxy hóa, giảm ợ hơi ợ chua và đau rát thượng vị)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.2 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Ardisia gigantifolia Stapf sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.2 - 6.5), thoát nước tốt theo quy cách: Chậu sâu 30-35cm đặt nơi bóng râm mát (dưới tán cây hoặc lưới che 60-70% nắng), đất giàu mùn lá."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 18°C - 28°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch lá bánh tẻ phơi hoặc sấy khô (lá khôi tía mặt dưới tím nhung được ưa chuộng nhất) sau 10-12 tháng bắt đầu thu tỉa lá bánh tẻ (thu liên tục nhiều năm, giá lá khô rất cao) khi hoạt chất Tannins & Glucosides đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Lá khôi được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Lá khôi (Ardisia gigantifolia Stapf) đứng STT 59 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Tannins & Glucosides, Ardisiacrispin & Triterpenoid saponins và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Lá khôi chuẩn tránh nhầm lẫn với Các loài Ardisia lá xanh bóng nhỏ hoặc cây đơn đỏ không có lông nhung tím?",
+        "answer": "Lá khôi tía mọc tập trung thành hoa thị ở ngọn thân thẳng không nhánh, lá rất to dài 25-40cm, mép có răng cưa mịn, mặt trên xanh thẫm mịn như nhung và mặt dưới màu tím đỏ rõ rệt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Ardisia gigantifolia Stapf."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 59) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Lá khôi (Ardisia gigantifolia Stapf)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Ardisia gigantifolia Stapf",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-137",
+    "slug": "lan-kim-tuyen",
+    "common_name": "Lan kim tuyến",
+    "scientific_name": "Anoectochilus roxburghii",
+    "aliases": [
+      "Lan gấm",
+      "Kim tuyến liên",
+      "Cỏ nhung"
+    ],
+    "category": "herb",
+    "description": "Loài địa lan quý hiếm mệnh danh \"Vua của các loài thảo dược\" với bộ lá nhung nâu tía dệt mạng gân vàng kim lấp lánh, giàu Kinsenoside bảo vệ gan và nâng cao miễn dịch; hiện đã nhân giống thành công bằng công nghệ nuôi cấy mô.",
+    "image_url": "/images/medicinal/lan-kim-tuyen.webp",
+    "image_sha256": "c60dddf14d8a651f06ac6bc9db7cd7215a080a46376b5c4b12ba619f6f1c9333",
+    "image_credit": "Walter Hood Fitch (1817-1892) del. Swan sc. William Jackson Hooker (1785—1865) ed. (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 5,
+    "growth_time": "6-8 tháng từ cây nuôi cấy mô đạt kích thước thu hoạch dược liệu sạch",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Anoectochilus roxburghii."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ thanh nhiệt mát gan, bảo vệ tế bào gan và tăng cường sức đề kháng",
+        "Hỗ trợ ổn định đường huyết và mỡ máu nhẹ (trà Lan kim tuyến sấy thăng hoa)",
+        "Nuôi cấy mô thương mại giá trị kinh tế rất cao kết hợp bảo tồn loài quý (NĐ 84/2021 nhóm IIA)"
+      ],
+      "folk_remedies": [
+        "Dùng toàn cây tươi hoặc sấy thăng hoa (giữ nguyên hoạt chất kinsenoside) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Lan kim tuyến trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn cây tươi hoặc sấy thăng hoa (giữ nguyên hoạt chất kinsenoside), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Kinsenoside và Anoectochilus polysaccharides.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính khi dùng cây nuôi cấy mô sạch ở liều 3-6g khô/ngày. Tuyệt đối KHÔNG mua cây khai thác trái phép từ rừng tự nhiên.",
+      "contraindications": [
+        "Người tỳ vị hư hàn nặng, tiêu chảy kéo dài hoặc đang hạ đường huyết.",
+        "Phụ nữ mang thai nên tham vấn bác sĩ trước khi dùng."
+      ],
+      "drug_interactions": [
+        "Kinsenoside có thể cộng hưởng nhẹ với thuốc hạ đường huyết khi dùng chiết xuất liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Lan gấm cảnh (Ludisia discolor - gân đỏ hồng sọc song song, không có mạng gân vàng kim)",
+        "distinguishing_features": "Lá Lan kim tuyến hình trứng mặt trên màu nâu đen ánh nhung kèm mạng lưới gân màu vàng kim óng ánh đan chéo tinh xảo, mặt dưới đỏ tía."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Lan kim tuyến đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Kinsenoside hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Kinsenoside",
+      "Nuôi cấy mô",
+      "Dược liệu quý",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Lan kim tuyến (Anoectochilus roxburghii) thuộc Orchidaceae (Họ Lan), đứng STT 61 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Kinsenoside và Anoectochilus polysaccharides. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 18°C - 26°C, đất pH 5.5 - 6.2, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Orchidaceae (Họ Lan)",
+      "native_range": "Rừng ẩm núi cao Việt Nam (Lào Cai, Hà Giang, Quảng Nam, Kon Tum, Lâm Đồng) và Nam Trung Quốc",
+      "soil_ph": "5.5 - 6.2",
+      "ideal_temp": "18°C - 26°C",
+      "pot_size": "Hộp kính terrarium ẩm hoặc nhà lưới 80% che nắng, giá thể rêu rừng + vỏ thông mịn + đá perlite (chỉ mua giống nuôi cấy mô hợp pháp)",
+      "active_compounds": [
+        "Kinsenoside (glycoside đặc trưng giúp bảo vệ gan, điều hòa đường huyết, chống loãng xương và kháng viêm)",
+        "Anoectochilus polysaccharides (tăng cường miễn dịch tự nhiên và chống oxy hóa mạnh)",
+        "Quercetin & Isorhamnetin glycosides (bảo vệ mạch máu và làm dịu viêm phổi nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.2",
+        "instruction": "Xác minh đúng nguồn giống Anoectochilus roxburghii sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.2), thoát nước tốt theo quy cách: Hộp kính terrarium ẩm hoặc nhà lưới 80% che nắng, giá thể rêu rừng + vỏ thông mịn + đá perlite (chỉ mua giống nuôi cấy mô hợp pháp)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 18°C - 26°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn cây tươi hoặc sấy thăng hoa (giữ nguyên hoạt chất kinsenoside) sau 6-8 tháng từ cây nuôi cấy mô đạt kích thước thu hoạch dược liệu sạch khi hoạt chất Kinsenoside đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Lan kim tuyến được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Lan kim tuyến (Anoectochilus roxburghii) đứng STT 61 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Kinsenoside, Anoectochilus polysaccharides và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Lan kim tuyến chuẩn tránh nhầm lẫn với Lan gấm cảnh?",
+        "answer": "Lá Lan kim tuyến hình trứng mặt trên màu nâu đen ánh nhung kèm mạng lưới gân màu vàng kim óng ánh đan chéo tinh xảo, mặt dưới đỏ tía. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Anoectochilus roxburghii."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 61) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Lan kim tuyến (Anoectochilus roxburghii)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Anoectochilus roxburghii",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-138",
+    "slug": "linh-chi",
+    "common_name": "Linh chi",
+    "scientific_name": "Ganoderma lucidum",
+    "aliases": [
+      "Nấm linh chi đỏ",
+      "Xích chi",
+      "Nấm trường thọ"
+    ],
+    "category": "herb",
+    "description": "Loài nấm dược liệu đứng đầu \"Thượng phẩm\" (Xích chi), giàu Ganoderic acid và Beta-glucan giúp nâng cao miễn dịch, bảo vệ gan, an thần ngủ ngon và là mô hình nông nghiệp công nghệ cao sinh lời bền vững.",
+    "image_url": "/images/medicinal/linh-chi.webp",
+    "image_sha256": "9b5ad9f9c02a9fdbc20590d8aaa6522383ed538627d39d533e1c7217f6831e03",
+    "image_credit": "Eric Steinert (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 3,
+    "growth_time": "65-80 ngày từ lúc rạch bịch phôi đến khi thu hoạch quả thể phủ đầy lớp bào tử nâu đỏ",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Ganoderma lucidum."
+    },
+    "medical_info": {
+      "uses": [
+        "Nâng cao sức đề kháng, giảm suy nhược mệt mỏi và cải thiện chất lượng giấc ngủ",
+        "Hỗ trợ bảo vệ tế bào gan, chống oxy hóa và ổn định mỡ máu nhẹ",
+        "Nuôi trồng bịch phôi mùn cưa tái chế phụ phẩm gỗ theo mô hình kinh tế tuần hoàn"
+      ],
+      "folk_remedies": [
+        "Dùng quả thể nấm trưởng thành nguyên bào tử và bột bào tử linh chi phá vách đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Linh chi trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả thể nấm trưởng thành nguyên bào tử và bột bào tử linh chi phá vách, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Ganoderic acids (Triterpenoids) và Beta-glucans (Ganoderma polysaccharides).",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Rất lành tính khi dùng 5-15g lát khô/ngày; người mới uống có thể thấy khô miệng nhẹ hoặc đi ngoài mềm trong 2-3 ngày đầu.",
+      "contraindications": [
+        "Người sắp phẫu thuật (ngưng dùng ít nhất 2 tuần trước mổ do tác dụng chống kết tập tiểu cầu nhẹ).",
+        "Người dị ứng nấm hoặc đang dùng thuốc ức chế miễn dịch sau ghép tạng."
+      ],
+      "drug_interactions": [
+        "Có thể tăng nhẹ tác dụng thuốc chống đông máu (warfarin, aspirin), thuốc hạ huyết áp và thuốc hạ đường huyết."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Nấm gỗ dại không rõ loài trên thân cây mục (một số loài nấm gỗ có độc hoặc không có hoạt chất)",
+        "distinguishing_features": "Linh chi đỏ chuẩn có mũ nấm hình thận hoặc quạt bóng láng như sơn mài màu nâu đỏ, mặt dưới màu trắng kem đến vàng nhạt có hàng nghìn lỗ nhỏ li ti và lớp bụi bào tử nâu mịn phủ trên mặt mũ."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Linh chi đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Ganoderic acids (Triterpenoids) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Nấm dược liệu",
+      "Tăng miễn dịch",
+      "An thần",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Linh chi (Ganoderma lucidum) thuộc Ganodermataceae (Họ Nấm linh chi), đứng STT 62 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Ganoderic acids (Triterpenoids) và Beta-glucans (Ganoderma polysaccharides). Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 22°C - 28°C, đất pH 5.5 - 6.5, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Ganodermataceae (Họ Nấm linh chi)",
+      "native_range": "Phân bố rộng toàn cầu; được nuôi trồng công nghệ cao thành công khắp Việt Nam (Hà Nội, TP.HCM, Đà Lạt, Đồng Nai)",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22°C - 28°C",
+      "pot_size": "Trồng trên bịch phôi mùn cưa gỗ cứng (cao su, bồ đề) trong nhà nấm ẩm 85-90%, ánh sáng tán xạ nhẹ",
+      "active_compounds": [
+        "Ganoderic acids (Triterpenoids) (tạo vị đắng đặc trưng, bảo vệ gan, chống dị ứng và điều hòa lipid máu)",
+        "Beta-glucans (Ganoderma polysaccharides) (kích hoạt tế bào miễn dịch tự nhiên, giảm mệt mỏi và nâng cao chất lượng giấc ngủ)",
+        "Adenosine & Ergosterol (hỗ trợ tuần hoàn vi mạch và thư giãn thần kinh)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Ganoderma lucidum sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Trồng trên bịch phôi mùn cưa gỗ cứng (cao su, bồ đề) trong nhà nấm ẩm 85-90%, ánh sáng tán xạ nhẹ."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 22°C - 28°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả thể nấm trưởng thành nguyên bào tử và bột bào tử linh chi phá vách sau 65-80 ngày từ lúc rạch bịch phôi đến khi thu hoạch quả thể phủ đầy lớp bào tử nâu đỏ khi hoạt chất Ganoderic acids (Triterpenoids) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Linh chi được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Linh chi (Ganoderma lucidum) đứng STT 62 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Ganoderic acids (Triterpenoids), Beta-glucans (Ganoderma polysaccharides) và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Linh chi chuẩn tránh nhầm lẫn với Nấm gỗ dại không rõ loài trên thân cây mục?",
+        "answer": "Linh chi đỏ chuẩn có mũ nấm hình thận hoặc quạt bóng láng như sơn mài màu nâu đỏ, mặt dưới màu trắng kem đến vàng nhạt có hàng nghìn lỗ nhỏ li ti và lớp bụi bào tử nâu mịn phủ trên mặt mũ. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Ganoderma lucidum."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 62) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Linh chi (Ganoderma lucidum)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Ganoderma lucidum",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-139",
+    "slug": "man-kinh",
+    "common_name": "Mạn kinh",
+    "scientific_name": "Vitex trifolia L.",
+    "aliases": [
+      "Mạn kinh tử",
+      "Quan âm biển",
+      "Từ bi biển"
+    ],
+    "category": "herb",
+    "description": "Cây bụi ven biển bản địa siêu chịu hạn và chịu mặn, vừa giữ cát chắn gió vừa cung cấp quả Mạn kinh tử giàu Casticin — vị thuốc sơ tán phong nhiệt, giảm đau nửa đầu và nhức mỏi mắt nổi tiếng.",
+    "image_url": "/images/medicinal/man-kinh.webp",
+    "image_sha256": "4669ab83e8fde47ac76d807d882aa87a87912563acee0ffa912e48007de56149",
+    "image_credit": "Vinayaraj (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "1-2 năm bắt đầu thu hoạch quả chín Mạn kinh tử màu nâu đen thơm dịu",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Vitex trifolia L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Sơ tán phong nhiệt, hỗ trợ giảm đau đầu, đau nửa đầu và nặng đầu do cảm nắng",
+        "Làm dịu nhức mỏi mắt, chảy nước mắt sống và ù tai nhẹ",
+        "Trồng cây chắn cát ven biển hoặc cây cảnh hoa tím thơm dịu ban công nắng gắt"
+      ],
+      "folk_remedies": [
+        "Dùng quả chín phơi khô (mạn kinh tử) và lá thơm đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Mạn kinh trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả chín phơi khô (mạn kinh tử) và lá thơm, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Casticin (Vitexicarpin) và Vitexin & Luteolin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính ở liều 6-12g quả khô/ngày; dùng quá liều có thể gây đau bụng nhẹ ở người vị khí yếu.",
+      "contraindications": [
+        "Người đau đầu do thiếu máu (huyết hư) không có phong nhiệt.",
+        "Phụ nữ mang thai cần tham vấn thầy thuốc trước khi dùng."
+      ],
+      "drug_interactions": [
+        "Flavonoid nhóm Vitex có thể ảnh hưởng nhẹ đến thụ thể nội tiết nếu dùng chiết xuất liều cao kéo dài."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Quả Ngũ trảo (Vitex negundo - kích thước nhỏ hơn, lá kép 5 lá chét)",
+        "distinguishing_features": "Quả Mạn kinh tử hình cầu đường kính 4-6mm, vỏ nâu xám có lớp phấn trắng mịn và đài hoa ôm quá nửa quả, bóp nhẹ tỏa mùi thơm nồng dịu như khuynh diệp."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Mạn kinh đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Casticin (Vitexicarpin) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Đau đầu",
+      "Sáng mắt",
+      "Chịu hạn mặn",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Mạn kinh (Vitex trifolia L.) thuộc Verbenaceae (Họ Cỏ roi ngựa), đứng STT 64 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Casticin (Vitexicarpin) và Vitexin & Luteolin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 36°C, đất pH 6.0 - 8.0, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Verbenaceae (Họ Cỏ roi ngựa)",
+      "native_range": "Bản địa dọc cồn cát ven biển Việt Nam từ Quảng Ninh, Thái Bình, miền Trung tới Phú Quốc",
+      "soil_ph": "6.0 - 8.0",
+      "ideal_temp": "20°C - 36°C",
+      "pot_size": "Chậu sâu 30cm đất pha cát chịu nắng gió và hơi mặn xuất sắc (cây chắn cát ven biển)",
+      "active_compounds": [
+        "Casticin (Vitexicarpin) (flavonoid chủ lực giúp giảm đau đầu vùng thái dương, kháng viêm và làm dịu nhức mỏi mắt)",
+        "Vitexin & Luteolin (chống oxy hóa, thư giãn mạch máu não và an thần nhẹ)",
+        "1,8-Cineole & Sabinene (tinh dầu thơm dịu giúp thông mũi, đuổi muỗi và thư giãn)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 8.0",
+        "instruction": "Xác minh đúng nguồn giống Vitex trifolia L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 8.0), thoát nước tốt theo quy cách: Chậu sâu 30cm đất pha cát chịu nắng gió và hơi mặn xuất sắc (cây chắn cát ven biển)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 36°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 36°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả chín phơi khô (mạn kinh tử) và lá thơm sau 1-2 năm bắt đầu thu hoạch quả chín mạn kinh tử màu nâu đen thơm dịu khi hoạt chất Casticin (Vitexicarpin) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Mạn kinh được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Mạn kinh (Vitex trifolia L.) đứng STT 64 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Casticin (Vitexicarpin), Vitexin & Luteolin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Mạn kinh chuẩn tránh nhầm lẫn với Quả Ngũ trảo?",
+        "answer": "Quả Mạn kinh tử hình cầu đường kính 4-6mm, vỏ nâu xám có lớp phấn trắng mịn và đài hoa ôm quá nửa quả, bóp nhẹ tỏa mùi thơm nồng dịu như khuynh diệp. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Vitex trifolia L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 64) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Mạn kinh (Vitex trifolia L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Vitex trifolia L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-140",
+    "slug": "moc-huong",
+    "common_name": "Mộc hương",
+    "scientific_name": "Dolomiaea costus",
+    "aliases": [
+      "Vân mộc hương",
+      "Quảng mộc hương"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"hành khí chỉ thống\" hàng đầu họ Cúc (Vân mộc hương — khác hoàn toàn cây hoa Mộc hương Osmanthus), giàu Costunolide giúp giảm đau bụng co thắt, đầy hơi khó tiêu và kiết lỵ (thuộc CITES I — chỉ trồng nguồn nhân tạo hợp pháp).",
+    "image_url": "/images/medicinal/moc-huong.webp",
+    "image_sha256": "024c2b2d66b97d8ddf7c16c20dff4f9aabbd6a1b4baf3ec65a51233e41b317c9",
+    "image_credit": "Dinesh Valke from Thane, India (Wikimedia Commons)",
+    "image_license": "CC BY-SA 2.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "2-3 năm thu hoạch rễ củ thơm nồng đặc trưng vào cuối thu",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Dolomiaea costus."
+    },
+    "medical_info": {
+      "uses": [
+        "Hành khí chỉ thống: hỗ trợ giảm đau bụng đầy trướng, co thắt đại tràng và ăn uống khó tiêu",
+        "Hỗ trợ giảm đau mót rặn trong rối loạn tiêu hóa và kiết lỵ (phối hợp Hoàng liên)",
+        "Chiết xuất tinh dầu Mộc hương cao cấp từ nguồn trồng nhân tạo có chứng nhận"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ phơi sấy khô (mùi thơm nồng đặc biệt, vị cay đắng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Mộc hương trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ phơi sấy khô (mùi thơm nồng đặc biệt, vị cay đắng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Costunolide và Dehydrocostus lactone.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Cần chọn đúng nguồn trồng sạch không nhiễm Aristolochic acid (tuyệt đối tránh nhầm Thanh mộc hương họ Mộc hương Aristolochia gây độc thận).",
+      "contraindications": [
+        "Người âm hư táo nhiệt, miệng khô lưỡi đỏ không có khí trệ.",
+        "Tuyệt đối kiểm định nguồn gốc tránh nhầm lẫn với Thanh mộc hương (Aristolochia) độc thận."
+      ],
+      "drug_interactions": [
+        "Người dị ứng thực vật họ Cúc (Asteraceae) có thể mẫn cảm với sesquiterpene lactone."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Thanh mộc hương (Aristolochia debilis - ĐỘC THẬN) và hoa Mộc hương (Osmanthus fragrans - cây cảnh)",
+        "distinguishing_features": "Rễ Vân mộc hương hình trụ sần sùi vỏ nâu vàng, mặt cắt có vòng gỗ màu nâu với nhiều chấm tinh dầu đen nâu và mùi thơm hăng ấm rất đặc trưng của tinh dầu Costus."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Mộc hương đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Costunolide hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Đau bụng đầy hơi",
+      "Costunolide",
+      "CITES I",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Mộc hương (Dolomiaea costus) thuộc Asteraceae (Họ Cúc), đứng STT 65 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Costunolide và Dehydrocostus lactone. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 10°C - 20°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Asteraceae (Họ Cúc)",
+      "native_range": "Vùng Himalaya (Kashmir) và Vân Nam; trồng thử nghiệm tại các vùng núi cao lạnh phía Bắc Việt Nam",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "10°C - 20°C",
+      "pot_size": "Cây núi cao ôn đới (trên 1.500m), trồng đất mùn tơi xốp sâu rễ tại Sa Pa, Lai Châu (lưu ý CITES Phụ lục I — chỉ dùng nguồn nhân trồng hợp pháp)",
+      "active_compounds": [
+        "Costunolide (sesquiterpene lactone chủ lực giúp hành khí giảm đau bụng, chống co thắt ruột và kháng viêm)",
+        "Dehydrocostus lactone (thúc đẩy nhu động tiêu hóa, giảm đầy trướng và bảo vệ niêm mạc dạ dày)",
+        "Aplotaxene & Essential oils (tinh dầu thơm nồng dùng trong dược phẩm và công nghiệp hương liệu cao cấp)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Dolomiaea costus sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Cây núi cao ôn đới (trên 1.500m), trồng đất mùn tơi xốp sâu rễ tại Sa Pa, Lai Châu (lưu ý CITES Phụ lục I — chỉ dùng nguồn nhân trồng hợp pháp)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (10°C - 20°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 10°C - 20°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ phơi sấy khô (mùi thơm nồng đặc biệt, vị cay đắng) sau 2-3 năm thu hoạch rễ củ thơm nồng đặc trưng vào cuối thu khi hoạt chất Costunolide đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Mộc hương được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Mộc hương (Dolomiaea costus) đứng STT 65 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Costunolide, Dehydrocostus lactone và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Mộc hương chuẩn tránh nhầm lẫn với Thanh mộc hương?",
+        "answer": "Rễ Vân mộc hương hình trụ sần sùi vỏ nâu vàng, mặt cắt có vòng gỗ màu nâu với nhiều chấm tinh dầu đen nâu và mùi thơm hăng ấm rất đặc trưng của tinh dầu Costus. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Dolomiaea costus."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 65) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Mộc hương (Dolomiaea costus)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Dolomiaea costus",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-141",
+    "slug": "nan-nghe",
+    "common_name": "Nần nghệ",
+    "scientific_name": "Dioscorea collettii Hook. f.",
+    "aliases": [
+      "Nần vàng",
+      "Củ nần nghệ"
+    ],
+    "category": "herb",
+    "description": "Dược liệu quý vùng núi cao Tây Bắc (được nghiên cứu sâu bởi Đại học Dược Hà Nội), thân rễ màu vàng như nghệ chứa hàm lượng Saponin steroid cao giúp hỗ trợ hạ mỡ máu, giảm gan nhiễm mỡ và bảo vệ tim mạch.",
+    "image_url": "/images/medicinal/nan-nghe.webp",
+    "image_sha256": "98bbf5da432ed69f035bad82da293c8566e25bf6476687a249b2df97e09adabd",
+    "image_credit": "Qwert1234 (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "3-4 năm thu hoạch thân rễ ruột vàng như nghệ giàu Saponin steroid (Diosgenin)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Dioscorea collettii Hook. f.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm mỡ máu (cholesterol, triglyceride) và hỗ trợ phòng ngừa xơ vữa mạch",
+        "Hỗ trợ giảm gan nhiễm mỡ và đau nhức xương khớp nhẹ",
+        "Chiết xuất Saponin steroid và Diosgenin phục vụ công nghiệp dược phẩm"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ ruột vàng đậm phơi sấy khô (vị đắng đặc trưng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Nần nghệ trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ ruột vàng đậm phơi sấy khô (vị đắng đặc trưng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Diosgenin & Steroidal saponins (2% - 4.4%) và Protodioscin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Thân rễ sống có vị đắng và saponin kích ứng nhẹ dạ dày — nên dùng dạng cao chiết chuẩn hóa hoặc sắc uống sau ăn.",
+      "contraindications": [
+        "Phụ nữ mang thai và trẻ em dưới 12 tuổi.",
+        "Người loét dạ dày cấp tính hoặc đang hạ huyết áp nặng."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng với thuốc hạ mỡ máu (statin, fibrate); người đang điều trị rối loạn lipid nên theo dõi xét nghiệm cùng bác sĩ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ nghệ vàng (Curcuma longa - họ Gừng, mùi thơm nghệ) hoặc củ Nần độc (Dioscorea hispida)",
+        "distinguishing_features": "Nần nghệ là dây leo họ Củ nâu lá hình tim có gân hình cung, thân rễ phân nhánh cứng chắc ruột vàng rực nhưng KHÔNG có mùi thơm cay của nghệ và vị rất đắng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Nần nghệ đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Diosgenin & Steroidal saponins (2% - 4.4%) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Hạ mỡ máu",
+      "Diosgenin",
+      "Tây Bắc",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Nần nghệ (Dioscorea collettii Hook. f.) thuộc Dioscoreaceae (Họ Củ nâu), đứng STT 66 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Diosgenin & Steroidal saponins (2% - 4.4%) và Protodioscin. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 16°C - 26°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Dioscoreaceae (Họ Củ nâu)",
+      "native_range": "Vùng núi cao Tây Bắc Việt Nam (Mộc Châu - Sơn La, Điện Biên, Lào Cai) — dược liệu bản địa quý được nghiên cứu sâu tại Đại học Dược Hà Nội",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16°C - 26°C",
+      "pot_size": "Trồng đất dốc thoát nước tốt kèm giàn leo cao 2m tại vùng núi cao trên 1.000m (Sơn La, Điện Biên, Lào Cai)",
+      "active_compounds": [
+        "Diosgenin & Steroidal saponins (2% - 4.4%) (hỗ trợ giảm cholesterol xấu (LDL), hạ triglyceride và giảm mỡ gan)",
+        "Protodioscin (hỗ trợ lưu thông mạch máu và chống viêm khớp nhẹ)",
+        "Flavonoids (chống oxy hóa bảo vệ nội mô mạch máu)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Dioscorea collettii Hook. f. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Trồng đất dốc thoát nước tốt kèm giàn leo cao 2m tại vùng núi cao trên 1.000m (Sơn La, Điện Biên, Lào Cai)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 26°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ ruột vàng đậm phơi sấy khô (vị đắng đặc trưng) sau 3-4 năm thu hoạch thân rễ ruột vàng như nghệ giàu saponin steroid (diosgenin) khi hoạt chất Diosgenin & Steroidal saponins (2% - 4.4%) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Nần nghệ được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Nần nghệ (Dioscorea collettii Hook. f.) đứng STT 66 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Diosgenin & Steroidal saponins (2% - 4.4%), Protodioscin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Nần nghệ chuẩn tránh nhầm lẫn với Củ nghệ vàng?",
+        "answer": "Nần nghệ là dây leo họ Củ nâu lá hình tim có gân hình cung, thân rễ phân nhánh cứng chắc ruột vàng rực nhưng KHÔNG có mùi thơm cay của nghệ và vị rất đắng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Dioscorea collettii Hook. f.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 66) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Nần nghệ (Dioscorea collettii Hook. f.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Dioscorea collettii Hook. f.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-142",
+    "slug": "ngu-gia-bi-gai",
+    "common_name": "Ngũ gia bì gai",
+    "scientific_name": "Eleutherococcus trifoliatus",
+    "aliases": [
+      "Ngũ gia bì ba lá",
+      "Bạch lặc",
+      "Tam diệp ngũ gia"
+    ],
+    "category": "herb",
+    "description": "Cây bụi bản địa thuộc họ Nhân sâm rất dễ trồng, vừa cho đọt non làm rau đặc sản vùng núi (rau Bạch lặc) vừa cung cấp vỏ rễ giàu Eleutheroside giúp trừ phong thấp, mạnh gân cốt và tăng sức bền.",
+    "image_url": "/images/medicinal/ngu-gia-bi-gai.webp",
+    "image_sha256": "a368d1ae7cebf8e4b2b1857ade3cad3e9ad3c2da8ff7469c97ae02d6524a9666",
+    "image_credit": "Daderot (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "1-2 năm thu hái ngọn non làm rau thuốc, 2-3 năm thu vỏ rễ và cành dược liệu",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Eleutherococcus trifoliatus."
+    },
+    "medical_info": {
+      "uses": [
+        "Trừ phong thấp, hỗ trợ giảm đau nhức xương khớp và mỏi lưng gối",
+        "Bồi bổ sức bền, giảm suy nhược mệt mỏi (họ Nhân sâm)",
+        "Đọt non xào tỏi hoặc nấu canh thanh mát; trồng làm hàng rào xanh bảo vệ vườn"
+      ],
+      "folk_remedies": [
+        "Dùng vỏ rễ, vỏ thân phơi khô (dược liệu) và đọt lá non làm rau ăn thơm đắng nhẹ đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Ngũ gia bì gai trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch vỏ rễ, vỏ thân phơi khô (dược liệu) và đọt lá non làm rau ăn thơm đắng nhẹ, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Eleutherosides (Acanthosides) và Kaurane diterpenoids & Lupeol.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính, đọt non ăn được như rau xanh; chú ý gai nhỏ cong ở thân cành khi chăm sóc và thu hái.",
+      "contraindications": [
+        "Người âm hư hỏa vượng nặng không dùng dạng ngâm rượu liều cao.",
+        "Phụ nữ mang thai hạn chế dùng vỏ rễ liều dược liệu."
+      ],
+      "drug_interactions": [
+        "Có thể tăng nhẹ tác dụng thuốc hạ đường huyết hoặc thuốc hạ áp khi dùng cao chiết đậm đặc."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Ngũ gia bì chân chim (Heptapleurum heptaphyllum - cây gỗ không gai, lá 6-8 lá chét)",
+        "distinguishing_features": "Ngũ gia bì gai có thân leo tựa mang nhiều gai nhỏ cong quặp, lá kép chân vịt chỉ gồm ĐÚNG 3 lá chét (đôi khi 5) có răng cưa nhọn ở mép."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Ngũ gia bì gai đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Eleutherosides (Acanthosides) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Họ Nhân sâm",
+      "Xương khớp",
+      "Rau đặc sản",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Ngũ gia bì gai (Eleutherococcus trifoliatus) thuộc Araliaceae (Họ Nhân sâm), đứng STT 68 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Eleutherosides (Acanthosides) và Kaurane diterpenoids & Lupeol. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 18°C - 33°C, đất pH 5.5 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Araliaceae (Họ Nhân sâm)",
+      "native_range": "Bản địa Việt Nam và Nam Trung Quốc; mọc khỏe khắp các tỉnh trung du, miền núi phía Bắc và miền Trung",
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "18°C - 33°C",
+      "pot_size": "Chậu sâu 30-35cm hoặc trồng hàng rào sinh học ven vườn (thân có gai nhỏ, cực dễ sống)",
+      "active_compounds": [
+        "Eleutherosides (Acanthosides) (saponin nhóm nhân sâm giúp tăng sức bền, giảm mệt mỏi và trừ phong thấp)",
+        "Kaurane diterpenoids & Lupeol (kháng viêm khớp và giảm đau nhức gân cơ)",
+        "Chlorogenic acid & Flavonoids (chống oxy hóa, thanh nhiệt mát gan nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Eleutherococcus trifoliatus sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 30-35cm hoặc trồng hàng rào sinh học ven vườn (thân có gai nhỏ, cực dễ sống)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 33°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 33°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch vỏ rễ, vỏ thân phơi khô (dược liệu) và đọt lá non làm rau ăn thơm đắng nhẹ sau 1-2 năm thu hái ngọn non làm rau thuốc, 2-3 năm thu vỏ rễ và cành dược liệu khi hoạt chất Eleutherosides (Acanthosides) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Ngũ gia bì gai được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Ngũ gia bì gai (Eleutherococcus trifoliatus) đứng STT 68 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Eleutherosides (Acanthosides), Kaurane diterpenoids & Lupeol và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Ngũ gia bì gai chuẩn tránh nhầm lẫn với Ngũ gia bì chân chim?",
+        "answer": "Ngũ gia bì gai có thân leo tựa mang nhiều gai nhỏ cong quặp, lá kép chân vịt chỉ gồm ĐÚNG 3 lá chét (đôi khi 5) có răng cưa nhọn ở mép. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Eleutherococcus trifoliatus."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 68) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Ngũ gia bì gai (Eleutherococcus trifoliatus)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Eleutherococcus trifoliatus",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-143",
+    "slug": "ngu-gia-bi-huong",
+    "common_name": "Ngũ gia bì hương",
+    "scientific_name": "Eleutherococcus nodiflorus",
+    "aliases": [
+      "Ngũ gia bì bắc",
+      "Tế trụ ngũ gia",
+      "Nam ngũ gia bì"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"Nam ngũ gia bì\" chuẩn Dược điển thuộc họ Nhân sâm, vỏ rễ tỏa hương thơm ấm đặc trưng và giàu Eleutheroside B, E giúp trừ phong thấp, mạnh gân xương, bổ can thận và giảm mệt mỏi.",
+    "image_url": "/images/medicinal/ngu-gia-bi-huong.webp",
+    "image_sha256": "0e6cc6e05c830c31eaa4e3a12a0220441b0e6f430dec3e88c54e00ef891ba2c4",
+    "image_credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "3-4 năm thu hoạch vỏ rễ thơm nồng đặc trưng (vị thuốc Nam ngũ gia bì chuẩn Dược điển)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Eleutherococcus nodiflorus."
+    },
+    "medical_info": {
+      "uses": [
+        "Trừ phong thấp, hỗ trợ giảm đau nhức xương khớp, yếu chân tay ở người lớn tuổi",
+        "Bổ can thận, mạnh gân cốt và hỗ trợ phục hồi thể lực suy nhược",
+        "Nguyên liệu chuẩn cho các bài thuốc bổ gân cốt và trà dưỡng sinh"
+      ],
+      "folk_remedies": [
+        "Dùng vỏ rễ phơi khô (cuộn ống màu nâu xám, mặt cắt thơm cay dịu) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Ngũ gia bì hương trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch vỏ rễ phơi khô (cuộn ống màu nâu xám, mặt cắt thơm cay dịu), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Eleutheroside B & E và Acanthoic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính, không độc; cần phân biệt TUYỆT ĐỐI với Hương gia bì (Periploca sepium - Bắc ngũ gia bì) chứa glycoside tim có độc tính cao.",
+      "contraindications": [
+        "Người âm hư hỏa vượng, bốc hỏa nặng.",
+        "Tuyệt đối kiểm tra nguồn gốc để không dùng nhầm Bắc ngũ gia bì (Periploca sepium) gây độc tim."
+      ],
+      "drug_interactions": [
+        "Thận trọng khi dùng chung thuốc hạ đường huyết hoặc thuốc an thần ở liều chiết xuất cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hương gia bì / Bắc ngũ gia bì (Periploca sepium - họ Thiên lý, CÓ ĐỘC TIM)",
+        "distinguishing_features": "Vỏ Ngũ gia bì hương (E. nodiflorus) mảnh cuộn ống dày 1-2mm, vỏ ngoài xám nâu có nốt sần ngang, lá cây kép chân vịt 5 lá chét mọc thành chùm trên cành mảnh."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Ngũ gia bì hương đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Eleutheroside B & E hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Nam ngũ gia bì",
+      "Eleutheroside",
+      "Mạnh gân cốt",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Ngũ gia bì hương (Eleutherococcus nodiflorus) thuộc Araliaceae (Họ Nhân sâm), đứng STT 69 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Eleutheroside B & E và Acanthoic acid. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 15°C - 28°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Araliaceae (Họ Nhân sâm)",
+      "native_range": "Vùng núi mát phía Bắc Việt Nam và Trung Quốc",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "15°C - 28°C",
+      "pot_size": "Chậu sâu 35cm hoặc đất mùn thoáng mát vùng núi phía Bắc (Lào Cai, Hà Giang, Cao Bằng)",
+      "active_compounds": [
+        "Eleutheroside B & E (lignan và phenylpropanoid giúp tăng sức bền, chống mệt mỏi và hỗ trợ miễn dịch)",
+        "Acanthoic acid (diterpenoid kháng viêm khớp mạnh và bảo vệ gan)",
+        "Essential oils (4-Methoxysalicylaldehyde) (tạo hương thơm ấm dịu đặc trưng của Ngũ gia bì hương)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Eleutherococcus nodiflorus sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Chậu sâu 35cm hoặc đất mùn thoáng mát vùng núi phía Bắc (Lào Cai, Hà Giang, Cao Bằng)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 15°C - 28°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch vỏ rễ phơi khô (cuộn ống màu nâu xám, mặt cắt thơm cay dịu) sau 3-4 năm thu hoạch vỏ rễ thơm nồng đặc trưng (vị thuốc nam ngũ gia bì chuẩn dược điển) khi hoạt chất Eleutheroside B & E đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Ngũ gia bì hương được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Ngũ gia bì hương (Eleutherococcus nodiflorus) đứng STT 69 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Eleutheroside B & E, Acanthoic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Ngũ gia bì hương chuẩn tránh nhầm lẫn với Hương gia bì / Bắc ngũ gia bì?",
+        "answer": "Vỏ Ngũ gia bì hương (E. nodiflorus) mảnh cuộn ống dày 1-2mm, vỏ ngoài xám nâu có nốt sần ngang, lá cây kép chân vịt 5 lá chét mọc thành chùm trên cành mảnh. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Eleutherococcus nodiflorus."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 69) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Ngũ gia bì hương (Eleutherococcus nodiflorus)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Eleutherococcus nodiflorus",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-144",
+    "slug": "ngu-vi-tu",
+    "common_name": "Ngũ vị tử",
+    "scientific_name": "Schisandra spp.",
+    "aliases": [
+      "Bắc ngũ vị tử",
+      "Nam ngũ vị tử",
+      "Quả năm vị"
+    ],
+    "category": "herb",
+    "description": "Dược liệu định hướng cấp chi (Schisandra spp.) nổi tiếng với chùm quả đỏ mang trọn 5 vị (chua, ngọt, đắng, cay, mặn), giàu hoạt chất Schisandrin giúp bảo vệ gan, tăng khả năng thích nghi stress, cầm mồ hôi và an thần.",
+    "image_url": "/images/medicinal/ngu-vi-tu.webp",
+    "image_sha256": "79da680657cd229837b2d363fee6b064ac127485923c40f85883f364b8d2087a",
+    "image_credit": "Doronenko (Wikimedia Commons)",
+    "image_license": "CC BY 2.5",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "3-4 năm bắt đầu ra chùm quả mọng đỏ rực thu hoạch vào mùa thu (đủ 5 vị: chua, ngọt, cay, đắng, mặn)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Schisandra spp.."
+    },
+    "medical_info": {
+      "uses": [
+        "Bảo vệ tế bào gan, hỗ trợ hạ men gan và phục hồi sức khỏe người hay thức khuya căng thẳng",
+        "Liễm phế chỉ khái, giảm ho khan kéo dài và cầm mồ hôi trộm",
+        "An thần định tâm, pha trà quả Ngũ vị tử hoặc chế biến siro dưỡng sinh cao cấp"
+      ],
+      "folk_remedies": [
+        "Dùng quả chín phơi khô (bắc/nam ngũ vị tử) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Ngũ vị tử trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả chín phơi khô (bắc/nam ngũ vị tử), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Schisandrin A, B & C và Gomisin A.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Khá lành tính ở liều 3-6g quả khô/ngày; tính chua thu liễm nên có thể gây ợ chua nhẹ ở người dư axit dạ dày.",
+      "contraindications": [
+        "Người đang cảm sốt cấp tính, ho mới phát do nhiễm lạnh (tính thu liễm dễ giữ tà khí).",
+        "Phụ nữ mang thai (có thể kích thích co bóp tử cung nhẹ) và người loét dạ dày tăng tiết axit."
+      ],
+      "drug_interactions": [
+        "Schisandrin ảnh hưởng đến enzyme gan CYP3A4, có thể làm thay đổi nồng độ tacrolimus, warfarin và một số thuốc tim mạch."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Quả Kỷ tử (Lycium barbarum - quả thuôn dài ngọt, không có 5 vị và không có nhân hình thận)",
+        "distinguishing_features": "Quả Ngũ vị tử tròn nhăn màu đỏ tím sẫm đến đen bóng, đường kính 5-8mm, bên trong có 1-2 hạt hình thận màu vàng nâu bóng, nhai có đủ 5 vị chua-cay-đắng-ngọt-mặn rõ rệt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Ngũ vị tử đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Schisandrin A, B & C hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Bảo vệ gan",
+      "Schisandrin",
+      "Cấp chi spp.",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Ngũ vị tử (Schisandra spp.) thuộc Schisandraceae (Họ Ngũ vị), đứng STT 70 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Schisandrin A, B & C và Gomisin A. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 12°C - 24°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Schisandraceae (Họ Ngũ vị)",
+      "native_range": "Đông Á và vùng núi cao Việt Nam (Lào Cai, Lai Châu, Kon Tum — có nhiều loài thuộc chi Schisandra)",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "12°C - 24°C",
+      "pot_size": "Dây leo thân gỗ ôn đới cần giàn cao 2m tại vùng núi cao mát ẩm (Sa Pa, Hà Giang, Kon Tum, Đà Lạt)",
+      "active_compounds": [
+        "Schisandrin A, B & C (lignan dibenzocyclooctadiene độc đáo giúp bảo vệ gan mạnh, hạ men gan và tăng sức chịu đựng stress)",
+        "Gomisin A (bảo vệ tế bào gan, chống oxy hóa và hỗ trợ trí nhớ tập trung)",
+        "Organic acids (Citric, Malic) (tạo vị chua ngọt giúp liễm hãn (cầm mồ hôi) và sinh tân giải khát)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Schisandra spp. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Dây leo thân gỗ ôn đới cần giàn cao 2m tại vùng núi cao mát ẩm (Sa Pa, Hà Giang, Kon Tum, Đà Lạt)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (12°C - 24°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 12°C - 24°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả chín phơi khô (bắc/nam ngũ vị tử) sau 3-4 năm bắt đầu ra chùm quả mọng đỏ rực thu hoạch vào mùa thu (đủ 5 vị: chua, ngọt, cay, đắng, mặn) khi hoạt chất Schisandrin A, B & C đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Ngũ vị tử được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Ngũ vị tử (Schisandra spp.) đứng STT 70 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Schisandrin A, B & C, Gomisin A và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Ngũ vị tử chuẩn tránh nhầm lẫn với Quả Kỷ tử?",
+        "answer": "Quả Ngũ vị tử tròn nhăn màu đỏ tím sẫm đến đen bóng, đường kính 5-8mm, bên trong có 1-2 hạt hình thận màu vàng nâu bóng, nhai có đủ 5 vị chua-cay-đắng-ngọt-mặn rõ rệt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Schisandra spp.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 70) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Ngũ vị tử (Schisandra spp.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Schisandra spp.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-145",
+    "slug": "nguu-tat",
+    "common_name": "Ngưu tất",
+    "scientific_name": "Achyranthes bidentata Blume",
+    "aliases": [
+      "Hoài ngưu tất",
+      "Bắc ngưu tất",
+      "Cỏ xước bắc"
+    ],
+    "category": "herb",
+    "description": "Cây dược liệu vụ đông chủ lực của Đồng bằng sông Hồng (Hoài ngưu tất), rễ củ dài dẻo giàu Ecdysterone và Saponin giúp bổ can thận, mạnh gân xương, hoạt huyết dẫn thuốc xuống vùng lưng gối và hạ mỡ máu.",
+    "image_url": "/images/medicinal/nguu-tat.webp",
+    "image_sha256": "a364b3c3dc4b7406c174e04e043df7e979d69a72d2e27cac603b09676cc821d5",
+    "image_credit": "Stanislav Doronenko (Wikimedia Commons)",
+    "image_license": "CC BY 2.5",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "6-7 tháng trồng vụ thu đông tại Đồng bằng sông Hồng là thu hoạch rễ củ thẳng dẻo",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 8, 9, 10); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Achyranthes bidentata Blume."
+    },
+    "medical_info": {
+      "uses": [
+        "Bổ can thận, mạnh gân cốt, hỗ trợ giảm đau mỏi lưng gối và thoái hóa khớp",
+        "Hoạt huyết thông kinh, hỗ trợ giảm cholesterol máu và ổn định huyết áp nhẹ",
+        "Vị thuốc dẫn kinh kinh điển đưa tác dụng bài thuốc xuống chi dưới"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ phơi sấy khô (vị đắng chua ngọt nhẹ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Ngưu tất trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ phơi sấy khô (vị đắng chua ngọt nhẹ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Ecdysterone (Beta-ecdysone) và Oleanolic acid saponins.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính ở liều 6-12g/ngày; tính hoạt huyết hạ hành mạnh nên tuyệt đối kiêng cho phụ nữ mang thai.",
+      "contraindications": [
+        "PHỤ NỮ MANG THAI TUYỆT ĐỐI KHÔNG DÙNG (nguy cơ kích thích co bóp tử cung).",
+        "Người đang rong kinh, băng huyết hoặc tiêu chảy tỳ hư."
+      ],
+      "drug_interactions": [
+        "Có thể tăng nhẹ tác dụng của thuốc chống đông máu và thuốc hạ huyết áp khi dùng chiết xuất liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Cỏ xước dại (Achyranthes aspera - rễ nhỏ cứng nhiều xơ hơn, hiệu lực thấp hơn Hoài ngưu tất)",
+        "distinguishing_features": "Rễ Ngưu tất chuẩn (A. bidentata) thẳng dài 25-50cm, đường kính 0.4-1cm, vỏ vàng xám nhăn dọc mịn, dẻo khó gãy và mặt cắt có nhiều vòng bó mạch đồng tâm màu vàng nhạt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Ngưu tất đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Ecdysterone (Beta-ecdysone) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Xương khớp",
+      "Ecdysterone",
+      "Dược liệu vụ đông",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Ngưu tất (Achyranthes bidentata Blume) thuộc Amaranthaceae (Họ Rau dền), đứng STT 71 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Ecdysterone (Beta-ecdysone) và Oleanolic acid saponins. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 18°C - 30°C, đất pH 6.0 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Amaranthaceae (Họ Rau dền)",
+      "native_range": "Đông Á; được trồng đại trà cho năng suất rất cao tại Nam Định, Hưng Yên, Thái Bình và Bắc Giang",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Chậu rất sâu 45-50cm hoặc luống đất phù sa pha cát tơi xốp để rễ củ thẳng dài 30-50cm",
+      "active_compounds": [
+        "Ecdysterone (Beta-ecdysone) (phytoecdysteroid giúp thúc đẩy tổng hợp protein gân cơ, bảo vệ sụn khớp và giảm đau lưng gối)",
+        "Oleanolic acid saponins (kháng viêm khớp, hoạt huyết thông kinh và hỗ trợ hạ mỡ máu)",
+        "Achyranthes polysaccharides (tăng cường miễn dịch và hỗ trợ lưu thông máu chi dưới)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Achyranthes bidentata Blume sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Chậu rất sâu 45-50cm hoặc luống đất phù sa pha cát tơi xốp để rễ củ thẳng dài 30-50cm."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 30°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ phơi sấy khô (vị đắng chua ngọt nhẹ) sau 6-7 tháng trồng vụ thu đông tại đồng bằng sông hồng là thu hoạch rễ củ thẳng dẻo khi hoạt chất Ecdysterone (Beta-ecdysone) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Ngưu tất được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Ngưu tất (Achyranthes bidentata Blume) đứng STT 71 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Ecdysterone (Beta-ecdysone), Oleanolic acid saponins và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Ngưu tất chuẩn tránh nhầm lẫn với Cỏ xước dại?",
+        "answer": "Rễ Ngưu tất chuẩn (A. bidentata) thẳng dài 25-50cm, đường kính 0.4-1cm, vỏ vàng xám nhăn dọc mịn, dẻo khó gãy và mặt cắt có nhiều vòng bó mạch đồng tâm màu vàng nhạt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Achyranthes bidentata Blume."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 71) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Ngưu tất (Achyranthes bidentata Blume)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Achyranthes bidentata Blume",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-146",
+    "slug": "nhan-tran",
+    "common_name": "Nhân trần",
+    "scientific_name": "Adenosma caeruleum R.Br.",
+    "aliases": [
+      "Nhân trần bắc",
+      "Chè cát",
+      "Hoắc hương núi"
+    ],
+    "category": "herb",
+    "description": "Thức uống thảo mộc quốc dân mùa hè của người Việt — Nhân trần (Adenosma caeruleum / A. bracteosum) giàu tinh dầu Cineole và Flavonoid giúp thanh nhiệt, lợi mật, mát gan và giải khát cực dễ chịu.",
+    "image_url": "/images/medicinal/nhan-tran.webp",
+    "image_sha256": "c4745dec6fdaa85e4a2cf486c599287d72e5424ea18b302e59fe5b010328453a",
+    "image_credit": "tuirnee (iNaturalist)",
+    "image_license": "CC0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "4-5 tháng thu hoạch toàn cây đang ra hoa tím xanh thơm nồng",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Adenosma caeruleum R.Br.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hãm nước uống giải nhiệt mùa hè, hỗ trợ thanh nhiệt lợi mật và mát gan",
+        "Hỗ trợ người ăn uống khó tiêu, vàng da nhẹ do thấp nhiệt (theo kinh nghiệm dân gian)",
+        "Sản xuất trà túi lọc Nhân trần và nước thảo mộc đóng chai"
+      ],
+      "folk_remedies": [
+        "Dùng toàn cây trên mặt đất có hoa phơi khô (thơm mùi thảo mộc đặc trưng của nước nhân trần việt nam) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Nhân trần trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn cây trên mặt đất có hoa phơi khô (thơm mùi thảo mộc đặc trưng của nước nhân trần việt nam), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Cineole & Fenchone và Saponins & Flavonoids.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính khi pha loãng 10-20g khô/ngày; không nên uống quá đặc thay hoàn toàn nước lọc mỗi ngày (dễ gây lợi tiểu nhiều, khô miệng và không nên pha chung Cam thảo kéo dài).",
+      "contraindications": [
+        "Phụ nữ mang thai và đang cho con bú không nên uống nhiều thường xuyên (có thể làm giảm tiết sữa nếu lạm dụng).",
+        "Người không có bệnh gan mật chỉ nên uống loãng giải khát theo đợt."
+      ],
+      "drug_interactions": [
+        "Tránh pha chung với Cam thảo kéo dài vì tính lợi tiểu của Nhân trần đối nghịch với tính giữ nước của Cam thảo."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Nhân trần Trung Quốc (Artemisia capillaris - họ Cúc, mùi ngải cứu khác hẳn) hoặc Bồ bồ (Adenosma indianum - cụm hoa đầu ngắn)",
+        "distinguishing_features": "Nhân trần Bắc (A. caeruleum) thân đứng cao 40-80cm nhiều lông, lá mọc đối khía răng cưa thơm dịu, cụm hoa mọc thành chùm dài ở ngọn cành màu xanh tím nhạt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Nhân trần đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Cineole & Fenchone hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Trà giải nhiệt",
+      "Lợi mật mát gan",
+      "Dễ trồng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Nhân trần (Adenosma caeruleum R.Br.) thuộc Scrophulariaceae (Họ Hoa mõm sói), đứng STT 72 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Cineole & Fenchone và Saponins & Flavonoids. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 34°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Scrophulariaceae (Họ Hoa mõm sói)",
+      "native_range": "Bản địa Việt Nam (trồng và mọc tự nhiên rộng tại Bắc Giang, Vĩnh Phúc, Thanh Hóa, Nghệ An và Nam Bộ)",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "Chậu sâu 25cm đất pha cát tơi xốp đón nắng trực tiếp (rất dễ trồng từ hạt)",
+      "active_compounds": [
+        "Cineole & Fenchone (tinh dầu thơm kích thích tiết mật, hỗ trợ giải độc gan và tiêu hóa)",
+        "Saponins & Flavonoids (kháng viêm đường mật, chống oxy hóa và thanh nhiệt giải thử)",
+        "Coumarins & Phenolic acids (hỗ trợ giảm nóng trong, lợi tiểu nhẹ và kích thích ăn ngon)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Adenosma caeruleum R.Br. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Chậu sâu 25cm đất pha cát tơi xốp đón nắng trực tiếp (rất dễ trồng từ hạt)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 34°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 34°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn cây trên mặt đất có hoa phơi khô (thơm mùi thảo mộc đặc trưng của nước nhân trần việt nam) sau 4-5 tháng thu hoạch toàn cây đang ra hoa tím xanh thơm nồng khi hoạt chất Cineole & Fenchone đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Nhân trần được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Nhân trần (Adenosma caeruleum R.Br.) đứng STT 72 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Cineole & Fenchone, Saponins & Flavonoids và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Nhân trần chuẩn tránh nhầm lẫn với Nhân trần Trung Quốc?",
+        "answer": "Nhân trần Bắc (A. caeruleum) thân đứng cao 40-80cm nhiều lông, lá mọc đối khía răng cưa thơm dịu, cụm hoa mọc thành chùm dài ở ngọn cành màu xanh tím nhạt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Adenosma caeruleum R.Br.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 72) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Nhân trần (Adenosma caeruleum R.Br.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Adenosma caeruleum R.Br.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-147",
+    "slug": "nu-trinh-tu",
+    "common_name": "Nữ trinh tử",
+    "scientific_name": "Ligustrum lucidum W.T.Aiton",
+    "aliases": [
+      "Cây nữ trinh",
+      "Đông thanh tử",
+      "Lạp thụ"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc tư bổ can thận, minh mục và dưỡng tóc kinh điển (phối cùng Cỏ mực trong bài Nhị chí hoàn), quả chín giàu Specnuezhenide và Oleanolic acid, mọc trên cây gỗ thường xanh tán đẹp chịu hạn tốt.",
+    "image_url": "/images/medicinal/nu-trinh-tu.webp",
+    "image_sha256": "3c139bef50f928c90d6eb5b14c34dcd61f780b18d89fbcbee56cdc79ec1a522a",
+    "image_credit": "Taken by Fanghong (Wikimedia Commons)",
+    "image_license": "CC BY 2.5",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 2,
+    "growth_time": "4-5 năm bắt đầu ra chùm quả chín đen tím thu hoạch vào mùa đông (Nữ trinh tử)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Ligustrum lucidum W.T.Aiton."
+    },
+    "medical_info": {
+      "uses": [
+        "Tư bổ can thận, hỗ trợ giảm hoa mắt chóng mặt, mỏi mắt và đau mỏi lưng gối",
+        "Hỗ trợ dưỡng tóc chậm bạc sớm (phối hợp Cỏ nhọ nồi trong bài Nhị chí hoàn)",
+        "Hỗ trợ bảo vệ gan, tăng miễn dịch và trồng cây bóng mát xanh quanh năm"
+      ],
+      "folk_remedies": [
+        "Dùng quả chín phơi khô (thường chưng rượu gọi là tửu nữ trinh tử) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Nữ trinh tử trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả chín phơi khô (thường chưng rượu gọi là tửu nữ trinh tử), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Specnuezhenide và Oleanolic acid & Ursolic acid.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Quả chín đã chế (chưng rượu hoặc sấy) lành tính ở liều 6-12g/ngày; tránh ăn quả tươi sống chưa chế biến.",
+      "contraindications": [
+        "Người tỳ vị hư hàn, tiêu chảy phân lỏng hoặc thể dương hư sợ lạnh."
+      ],
+      "drug_interactions": [
+        "Hiếm tương tác thuốc nghiêm trọng; thận trọng khi dùng chiết xuất liều cao cùng thuốc hạ đường huyết."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Quả Dâu tằm khô hoặc quả Ngũ vị tử khô (khác hình dáng và vị)",
+        "distinguishing_features": "Quả Nữ trinh tử hình trứng thuôn hơi cong như hạt thận nhỏ dài 6-10mm, vỏ nhăn màu đen tím có lớp phấn trắng mỏng, bên trong có 1 hạt cứng và vị ngọt hơi đắng chát."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Nữ trinh tử đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Specnuezhenide hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Sáng mắt",
+      "Dưỡng tóc",
+      "Specnuezhenide",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Nữ trinh tử (Ligustrum lucidum W.T.Aiton) thuộc Oleaceae (Họ Nhài / Ô liu), đứng STT 73 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Specnuezhenide và Oleanolic acid & Ursolic acid. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 14°C - 30°C, đất pH 6.0 - 7.8, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Oleaceae (Họ Nhài / Ô liu)",
+      "native_range": "Đông Á; trồng làm cây xanh cảnh quan và cây dược liệu tại nhiều tỉnh miền Bắc và Đà Lạt",
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "14°C - 30°C",
+      "pot_size": "Cây gỗ thường xanh tán tròn đẹp cao 6-10m (hoặc cắt tỉa bonsai chậu lớn 50cm)",
+      "active_compounds": [
+        "Specnuezhenide (secoiridoid glycoside chuẩn hóa hàng đầu trong Dược điển giúp bảo vệ gan, sáng mắt và chống lão hóa)",
+        "Oleanolic acid & Ursolic acid (bảo vệ tế bào gan, chống oxy hóa và hỗ trợ mật độ xương)",
+        "Salidroside (hỗ trợ giảm mệt mỏi, cải thiện giấc ngủ và dưỡng đen tóc)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.8",
+        "instruction": "Xác minh đúng nguồn giống Ligustrum lucidum W.T.Aiton sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.8), thoát nước tốt theo quy cách: Cây gỗ thường xanh tán tròn đẹp cao 6-10m (hoặc cắt tỉa bonsai chậu lớn 50cm)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 14°C - 30°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả chín phơi khô (thường chưng rượu gọi là tửu nữ trinh tử) sau 4-5 năm bắt đầu ra chùm quả chín đen tím thu hoạch vào mùa đông (nữ trinh tử) khi hoạt chất Specnuezhenide đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Nữ trinh tử được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Nữ trinh tử (Ligustrum lucidum W.T.Aiton) đứng STT 73 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Specnuezhenide, Oleanolic acid & Ursolic acid và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Nữ trinh tử chuẩn tránh nhầm lẫn với Quả Dâu tằm khô hoặc quả Ngũ vị tử khô?",
+        "answer": "Quả Nữ trinh tử hình trứng thuôn hơi cong như hạt thận nhỏ dài 6-10mm, vỏ nhăn màu đen tím có lớp phấn trắng mỏng, bên trong có 1 hạt cứng và vị ngọt hơi đắng chát. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Ligustrum lucidum W.T.Aiton."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 73) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Nữ trinh tử (Ligustrum lucidum W.T.Aiton)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Ligustrum lucidum W.T.Aiton",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-148",
+    "slug": "o-dau",
+    "common_name": "Ô đầu",
+    "scientific_name": "Aconitum carmichaelii Debeaux",
+    "aliases": [
+      "Ấu tẩu",
+      "Phụ tử",
+      "Xuyên ô"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc ĐỘC BẢNG A (Ấu tẩu / Xuyên ô / Phụ tử) có giá trị dược phẩm đặc biệt trong điều trị đau khớp phong hàn nặng và thuốc xoa bóp — TUYỆT ĐỐI KHÔNG TỰ Ý SỬ DỤNG SỐNG vì chứa Aconitine gây ngộ độc tim mạch nguy hiểm tính mạng.",
+    "image_url": "/images/medicinal/o-dau.webp",
+    "image_sha256": "f8888bf02bb556169482b7985f6691c1990c97b08ce1bca44e9d544c8541b777",
+    "image_credit": "No machine-readable author provided. TeunSpaans assumed (based on copyright claims). (Wikimedia Commons)",
+    "image_license": "CC BY 2.5",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "9-10 tháng thu hoạch củ mẹ (Ô đầu) và củ con (Phụ tử) vào mùa thu",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 10, 11, 12); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        10,
+        11,
+        12
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Aconitum carmichaelii Debeaux."
+    },
+    "medical_info": {
+      "uses": [
+        "Dùng ngoài (cồn xoa bóp đã dán nhãn độc) hỗ trợ giảm đau nhức xương khớp và phong tê thấp nặng",
+        "Nguyên liệu dược phẩm bào chế Phụ tử chế (Hắc phụ, Bạch phụ) theo tiêu chuẩn Dược điển Việt Nam V",
+        "Cần quản lý nghiêm ngặt trong chuỗi cung ứng dược liệu có kiểm soát độc chất"
+      ],
+      "folk_remedies": [
+        "Dùng củ mẹ (ô đầu) và củ con (phụ tử) — bắt buộc bào chế đúng chuẩn dược điển, cấm dùng sống đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Ô đầu trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch củ mẹ (ô đầu) và củ con (phụ tử) — bắt buộc bào chế đúng chuẩn dược điển, cấm dùng sống, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Aconitine và Benzoylaconine & Aconine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "CẢNH BÁO ĐỘC TÍNH CỰC CAO: Aconitine trong củ sống gây tê lưỡi, nôn mửa, rối loạn nhịp tim và tử vong chỉ với vài miligam! TUYỆT ĐỐI KHÔNG tự ý ngâm rượu uống, không tự nấu cháo ấu tẩu nếu không biết quy trình khử độc chuẩn.",
+      "contraindications": [
+        "PHỤ NỮ MANG THAI, TRẺ EM, NGƯỜI BỆNH TIM MẠCH TUYỆT ĐỐI CẤM DÙNG.",
+        "Không phối hợp với Bán hạ, Qua lâu, Bối mẫu, Bạch cập, Bạch liễm (Thập bát phản).",
+        "Không bao giờ uống rượu ngâm Ô đầu dùng để xoa bóp."
+      ],
+      "drug_interactions": [
+        "Tương tác cực kỳ nguy hiểm với thuốc điều trị rối loạn nhịp tim, digoxin, thuốc chẹn beta và thuốc hạ áp."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ gấu tàu / củ sâm rừng (NHẦM LẪN CỰC KỲ NGUY HIỂM DẪN ĐẾN NGỘ ĐỘC TỬ VONG)",
+        "distinguishing_features": "Hoa màu xanh tím hình chiếc mũ lính (monkshood) đặc trưng, lá xẻ sâu 3-5 thùy, củ hình con quay màu nâu đen. Không bao giờ nếm thử củ lạ ngoài tự nhiên."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Ô đầu đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Aconitine hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Độc bảng A",
+      "Cảnh báo an toàn",
+      "Xoa bóp khớp",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Ô đầu (Aconitum carmichaelii Debeaux) thuộc Ranunculaceae (Họ Mao lương), đứng STT 74 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Aconitine và Benzoylaconine & Aconine. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 12°C - 22°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Ranunculaceae (Họ Mao lương)",
+      "native_range": "Vùng núi cao Đông Á và miền núi phía Bắc Việt Nam (Hà Giang, Lào Cai, Cao Bằng)",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "12°C - 22°C",
+      "pot_size": "CHỈ trồng tại vùng chuyên canh dược liệu kiểm soát an toàn vùng núi cao phía Bắc (Lào Cai, Hà Giang); tuyệt đối tránh xa tầm tay trẻ em",
+      "active_compounds": [
+        "Aconitine (diester-diterpene alkaloid CỰC ĐỘC khi sống (độc tim mạch và thần kinh); bào chế thủy phân chuyển thành dạng giảm độc)",
+        "Benzoylaconine & Aconine (sản phẩm thủy phân sau bào chế có tác dụng giảm đau khớp mạnh và hồi dương cứu nghịch trong y học cổ truyền)",
+        "Higenamine (alkaloid hỗ trợ giãn phế quản và kích thích tim nhẹ (chỉ dùng trong kiểm soát y tế))"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Aconitum carmichaelii Debeaux sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: CHỈ trồng tại vùng chuyên canh dược liệu kiểm soát an toàn vùng núi cao phía Bắc (Lào Cai, Hà Giang); tuyệt đối tránh xa tầm tay trẻ em."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (12°C - 22°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 12°C - 22°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch củ mẹ (ô đầu) và củ con (phụ tử) — bắt buộc bào chế đúng chuẩn dược điển, cấm dùng sống sau 9-10 tháng thu hoạch củ mẹ (ô đầu) và củ con (phụ tử) vào mùa thu khi hoạt chất Aconitine đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Ô đầu được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Ô đầu (Aconitum carmichaelii Debeaux) đứng STT 74 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Aconitine, Benzoylaconine & Aconine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Ô đầu chuẩn tránh nhầm lẫn với Củ gấu tàu / củ sâm rừng?",
+        "answer": "Hoa màu xanh tím hình chiếc mũ lính (monkshood) đặc trưng, lá xẻ sâu 3-5 thùy, củ hình con quay màu nâu đen. Không bao giờ nếm thử củ lạ ngoài tự nhiên. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Aconitum carmichaelii Debeaux."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 74) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Ô đầu (Aconitum carmichaelii Debeaux)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Aconitum carmichaelii Debeaux",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-149",
+    "slug": "sa-nhan",
+    "common_name": "Sa nhân",
+    "scientific_name": "Wurfbainia villosa",
+    "aliases": [
+      "Sa nhân tím",
+      "Sa nhân xanh",
+      "Dương xuân sa"
+    ],
+    "category": "herb",
+    "description": "Cây dược liệu lâm sản ngoài gỗ chủ lực dưới tán rừng Việt Nam (Sa nhân tím), cho chùm quả giàu Bornyl acetate giúp ấm bụng, tiêu đầy trướng, cầm tiêu chảy, giảm nghén và làm gia vị thảo mộc xuất khẩu.",
+    "image_url": "/images/medicinal/sa-nhan.webp",
+    "image_sha256": "013445a6db15785a48cd9894f7fd0b132b0623d82fa2d06f3f5c723142d12b46",
+    "image_credit": "Hungda (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 3,
+    "growth_time": "3 năm bắt đầu ra chùm quả sát gốc màu tím đỏ phủ gai mềm thơm nồng (thu hoạch ổn định 10-15 năm)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Wurfbainia villosa."
+    },
+    "medical_info": {
+      "uses": [
+        "Hành khí hóa thấp: hỗ trợ giảm đầy bụng, khó tiêu, đau dạ dày do lạnh và tiêu chảy mãn tính",
+        "Hỗ trợ giảm buồn nôn ốm nghén nhẹ ở thai phụ (dùng liều nhỏ theo hướng dẫn thầy thuốc)",
+        "Làm gia vị cao cấp nấu phở, hầm thịt và xuất khẩu nguyên liệu dược liệu"
+      ],
+      "folk_remedies": [
+        "Dùng quả chín sấy khô tách lấy khối hạt thơm cay (sa nhân tím được định giá cao nhất) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Sa nhân trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả chín sấy khô tách lấy khối hạt thơm cay (sa nhân tím được định giá cao nhất), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Bornyl acetate và Camphor & Borneol.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính, thơm cay dễ chịu; chỉ giã dập cho vào sắc sau cùng 5 phút để không bay hơi hết tinh dầu Bornyl acetate.",
+      "contraindications": [
+        "Người âm hư có nhiệt, miệng khô lưỡi đỏ, táo bón nặng hoặc đang sốt cao."
+      ],
+      "drug_interactions": [
+        "Hiếm gặp tương tác thuốc; dùng liều lớn tinh dầu có thể làm tăng nhu động mật nhẹ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Thảo quả (Lanxangia tsaoko - quả to gấp 3-4 lần, vỏ nhẵn có gờ dọc, không có gai mềm)",
+        "distinguishing_features": "Quả Sa nhân tím hình bầu dục dài 1.5-2cm, vỏ nâu tím phủ dày gai mềm ngắn, bóc ra khối hạt chia 3 múi kết dính nhau mùi thơm cay mát nồng nàn."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Sa nhân đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Bornyl acetate hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Tiêu hóa",
+      "Dược liệu dưới tán rừng",
+      "Bornyl acetate",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Sa nhân (Wurfbainia villosa) thuộc Zingiberaceae (Họ Gừng), đứng STT 76 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Bornyl acetate và Camphor & Borneol. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 20°C - 30°C, đất pH 5.5 - 6.5, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Zingiberaceae (Họ Gừng)",
+      "native_range": "Bản địa Việt Nam và Nam Trung Quốc; cây dược liệu xóa đói giảm nghèo chủ lực dưới tán rừng Lai Châu, Điện Biên, Sơn La, Quảng Nam, Gia Lai",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 30°C",
+      "pot_size": "Trồng dưới tán rừng độ tàn che 50-60% ven khe ẩm tại Tây Bắc, Bắc Trung Bộ và Tây Nguyên",
+      "active_compounds": [
+        "Bornyl acetate (tinh dầu thơm chủ lực (40-60% tinh dầu) giúp ấm bụng, chống nôn, giảm đầy hơi và hỗ trợ an thai)",
+        "Camphor & Borneol (kháng khuẩn tiêu hóa, giảm co thắt đại tràng và tạo mùi thơm ấm đặc trưng)",
+        "Limonene & Flavonoids (chống oxy hóa và kích thích men tiêu hóa tự nhiên)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Wurfbainia villosa sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Trồng dưới tán rừng độ tàn che 50-60% ven khe ẩm tại Tây Bắc, Bắc Trung Bộ và Tây Nguyên."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 20°C - 30°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả chín sấy khô tách lấy khối hạt thơm cay (sa nhân tím được định giá cao nhất) sau 3 năm bắt đầu ra chùm quả sát gốc màu tím đỏ phủ gai mềm thơm nồng (thu hoạch ổn định 10-15 năm) khi hoạt chất Bornyl acetate đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Sa nhân được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Sa nhân (Wurfbainia villosa) đứng STT 76 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Bornyl acetate, Camphor & Borneol và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Sa nhân chuẩn tránh nhầm lẫn với Thảo quả?",
+        "answer": "Quả Sa nhân tím hình bầu dục dài 1.5-2cm, vỏ nâu tím phủ dày gai mềm ngắn, bóc ra khối hạt chia 3 múi kết dính nhau mùi thơm cay mát nồng nàn. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Wurfbainia villosa."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 76) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Sa nhân (Wurfbainia villosa)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Wurfbainia villosa",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-150",
+    "slug": "sam-lai-chau",
+    "common_name": "Sâm Lai Châu",
+    "scientific_name": "Panax vietnamensis var. fuscidiscus K.Komatsu",
+    "aliases": [
+      "Tam thất hoang Lai Châu",
+      "Sâm đốt trúc Lai Châu"
+    ],
+    "category": "herb",
+    "description": "Quốc bảo dược liệu vùng núi cao Tây Bắc (cùng loài Panax vietnamensis với Sâm Ngọc Linh), sở hữu hoạt chất đặc hữu Majonoside-R2 hàm lượng cao giúp chống stress, bồi bổ sinh lực, bảo vệ gan và tạo giá trị kinh tế vượt trội cho Lai Châu.",
+    "image_url": "/images/medicinal/sam-lai-chau.webp",
+    "image_sha256": "7f7e128440fecc0113ef79d3cf09659ca993c1100cb42766d5cbd478437a6df6",
+    "image_credit": "Seotamthatviet (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 5,
+    "growth_time": "5-7 năm mới thu hoạch thân rễ có đốt sần giàu Majonoside-R2 (giá trị kinh tế đặc biệt cao)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 1, 2, 3); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Panax vietnamensis var. fuscidiscus K.Komatsu."
+    },
+    "medical_info": {
+      "uses": [
+        "Bồi bổ cơ thể suy nhược nặng, phục hồi sau ốm và nâng cao sức đề kháng",
+        "Chống stress tinh thần, tăng cường trí nhớ, bảo vệ gan và hỗ trợ ổn định đường huyết",
+        "Phát triển vùng trồng Sâm Lai Châu chuẩn chỉ dẫn địa lý dưới tán rừng bảo tồn"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ, rễ củ, lá và hoa (100% các bộ phận đều chứa saponin quý) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Sâm Lai Châu trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ, rễ củ, lá và hoa (100% các bộ phận đều chứa saponin quý), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Majonoside-R2 (MR2) và Ginsenoside Rb1 & Rg1.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Sâm quý hàm lượng saponin rất cao; dùng đúng liều nhỏ 2-4g tươi (hoặc 1-2g khô)/ngày vào buổi sáng, tránh dùng buổi tối gây khó ngủ.",
+      "contraindications": [
+        "Phụ nữ mang thai, trẻ em dưới 14 tuổi và người đang sốt cao, đau bụng tiêu chảy lạnh.",
+        "Tuyệt đối không mua bán sâm khai thác trái phép (NĐ 84/2021 nhóm IIA)."
+      ],
+      "drug_interactions": [
+        "Saponin nhân sâm có thể tương tác với thuốc chống đông máu (warfarin), thuốc hạ đường huyết và thuốc kích thích thần kinh."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Tam thất hoang Trung Quốc hoặc Sâm vũ diệp (khác chỉ số hóa học MR2 và cần kiểm định ADN/HPLC)",
+        "distinguishing_features": "Sâm Lai Châu rất giống Sâm Ngọc Linh nhưng đĩa mật trên bầu hoa có màu nâu sẫm (fuscidiscus), thân rễ có các đốt sẹo thân nối tiếp rõ, lá kép chân vịt 5-7 lá chét có lông mịn và mùi thơm sâm đặc trưng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Sâm Lai Châu đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Majonoside-R2 (MR2) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Quốc bảo Tây Bắc",
+      "Majonoside-R2",
+      "Sâm Việt Nam",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Sâm Lai Châu (Panax vietnamensis var. fuscidiscus K.Komatsu) thuộc Araliaceae (Họ Nhân sâm), đứng STT 77 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Majonoside-R2 (MR2) và Ginsenoside Rb1 & Rg1. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 12°C - 20°C, đất pH 5.0 - 6.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Araliaceae (Họ Nhân sâm)",
+      "native_range": "Đặc sản quý hiếm vùng núi cao Tây Bắc Việt Nam (Mường Tè, Sìn Hồ, Phong Thổ - tỉnh Lai Châu)",
+      "soil_ph": "5.0 - 6.0",
+      "ideal_temp": "12°C - 20°C",
+      "pot_size": "Chậu sâu 30cm đặt trong nhà lưới che 80% nắng ở độ cao 1.500-2.200m (Lai Châu, Lào Cai), giá thể mùn lá rừng nguyên sinh tơi xốp",
+      "active_compounds": [
+        "Majonoside-R2 (MR2) (saponin ocotillol quý hiếm đặc trưng của dòng Sâm Việt Nam (chống stress, chống trầm cảm, bảo vệ gan và nâng cao miễn dịch))",
+        "Ginsenoside Rb1 & Rg1 (saponin dammarane tăng sức bền thể chất, trí nhớ và tuần hoàn não)",
+        "Notoginsenoside R1 (hỗ trợ lưu thông vi mạch và bảo vệ tim mạch)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.0 - 6.0",
+        "instruction": "Xác minh đúng nguồn giống Panax vietnamensis var. fuscidiscus K.Komatsu sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.0 - 6.0), thoát nước tốt theo quy cách: Chậu sâu 30cm đặt trong nhà lưới che 80% nắng ở độ cao 1.500-2.200m (Lai Châu, Lào Cai), giá thể mùn lá rừng nguyên sinh tơi xốp."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (12°C - 20°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 12°C - 20°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ, rễ củ, lá và hoa (100% các bộ phận đều chứa saponin quý) sau 5-7 năm mới thu hoạch thân rễ có đốt sần giàu majonoside-r2 (giá trị kinh tế đặc biệt cao) khi hoạt chất Majonoside-R2 (MR2) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Sâm Lai Châu được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Sâm Lai Châu (Panax vietnamensis var. fuscidiscus K.Komatsu) đứng STT 77 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Majonoside-R2 (MR2), Ginsenoside Rb1 & Rg1 và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Sâm Lai Châu chuẩn tránh nhầm lẫn với Tam thất hoang Trung Quốc hoặc Sâm vũ diệp?",
+        "answer": "Sâm Lai Châu rất giống Sâm Ngọc Linh nhưng đĩa mật trên bầu hoa có màu nâu sẫm (fuscidiscus), thân rễ có các đốt sẹo thân nối tiếp rõ, lá kép chân vịt 5-7 lá chét có lông mịn và mùi thơm sâm đặc trưng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Panax vietnamensis var. fuscidiscus K.Komatsu."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 77) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Sâm Lai Châu (Panax vietnamensis var. fuscidiscus K.Komatsu)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Panax vietnamensis var. fuscidiscus K.Komatsu",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-151",
+    "slug": "sen",
+    "common_name": "Sen",
+    "scientific_name": "Nelumbo nucifera Gaertn.",
+    "aliases": [
+      "Liên tử",
+      "Liên tâm",
+      "Hà diệp",
+      "Ngó sen"
+    ],
+    "category": "herb",
+    "description": "Quốc hoa Việt Nam đồng thời là \"kho dược liệu toàn thân\" quý giá: hạt sen kiện tỳ dưỡng tâm, tâm sen giàu Liensinine giúp ngủ ngon, lá sen giàu Nuciferine hỗ trợ hạ mỡ máu và tạo chuỗi giá trị kinh tế cực rộng.",
+    "image_url": "/images/medicinal/sen.webp",
+    "image_sha256": "7445eff944315b2ad8851d9956b698ee3b5d526a64449a64fe11d6b17406f1e4",
+    "image_credit": "T.Voekler (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 2,
+    "growth_time": "3-4 tháng nở hoa, 4-5 tháng thu hoạch hạt sen, tâm sen, lá sen và củ sen (thu 2 vụ/năm ở miền Nam)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Nelumbo nucifera Gaertn.."
+    },
+    "medical_info": {
+      "uses": [
+        "Tâm sen (Liên tâm) hãm trà giúp thanh tâm hỏa, giảm hồi hộp và hỗ trợ ngủ ngon",
+        "Lá sen (Hà diệp) nấu nước uống hỗ trợ giảm mỡ máu, mỡ gan và thanh nhiệt mùa hè",
+        "Hạt sen (Liên tử) bổ tỳ dưỡng tâm, nấu chè, cháo dưỡng sinh và làm trà ướp hoa sen cao cấp"
+      ],
+      "folk_remedies": [
+        "Dùng toàn bộ đều là vị thuốc: hạt sen (liên tử), tâm sen (liên tâm), lá sen (hà diệp), tua sen (liên tu), ngó & củ sen (liên ngẫu) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Sen trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch toàn bộ đều là vị thuốc: hạt sen (liên tử), tâm sen (liên tâm), lá sen (hà diệp), tua sen (liên tu), ngó & củ sen (liên ngẫu), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Nuciferine và Liensinine & Neferine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Hạt sen và củ sen cực kỳ lành tính; riêng Tâm sen (Liên tâm) có tính hàn đắng chứa alkaloid nên chỉ dùng 2-3g/ngày và sao vàng để giảm tính lạnh, không uống kéo dài liên tục nhiều tháng.",
+      "contraindications": [
+        "Người huyết áp thấp, thể hàn tay chân lạnh không nên dùng nhiều Tâm sen hoặc Lá sen đặc.",
+        "Người đang táo bón nặng hạn chế ăn nhiều hạt sen chưa bỏ tâm/vỏ lụa."
+      ],
+      "drug_interactions": [
+        "Alkaloid trong Tâm sen và Lá sen có thể cộng hưởng nhẹ với thuốc hạ huyết áp, thuốc an thần hoặc thuốc hạ đường huyết."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hoa Súng (Nymphaea spp. - lá nằm sát mặt nước có khía chữ V, không vươn cao khỏi mặt nước như lá Sen)",
+        "distinguishing_features": "Lá Sen vươn cao khỏi mặt nước hình khiên tròn nguyên không khía chữ V, mặt lá có lớp sáp chống thấm (hiệu ứng lá sen), đài sen hình nón ngược chứa nhiều hạt tròn."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Sen đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Nuciferine hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "An thần ngủ ngon",
+      "Hạ mỡ máu",
+      "Trồng chậu nước",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Sen (Nelumbo nucifera Gaertn.) thuộc Nelumbonaceae (Họ Sen), đứng STT 79 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Nuciferine và Liensinine & Neferine. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 22°C - 35°C, đất pH 6.0 - 7.5, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Nelumbonaceae (Họ Sen)",
+      "native_range": "Châu Á và Việt Nam — Quốc hoa gắn liền với vùng nguyên liệu Đồng Tháp Mười, Huế, Tây Hồ (Hà Nội) và Nghệ An",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "22°C - 35°C",
+      "pot_size": "Chậu đất bùn không lỗ thoát nước đường kính 50-60cm, ngập nước 15-20cm dưới nắng toàn phần (hoặc trồng đầm ao)",
+      "active_compounds": [
+        "Nuciferine (alkaloid trong lá sen giúp hỗ trợ giảm mỡ máu, kiểm soát cân nặng và thanh nhiệt)",
+        "Liensinine & Neferine (alkaloid trong tâm sen thanh tâm hỏa, hỗ trợ an thần ngủ sâu và giãn mạch hạ áp nhẹ)",
+        "Lotus Seed Polysaccharides & Flavonoids (kiện tỳ dưỡng tâm, chống oxy hóa và bồi bổ tiêu hóa)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Nelumbo nucifera Gaertn. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Chậu đất bùn không lỗ thoát nước đường kính 50-60cm, ngập nước 15-20cm dưới nắng toàn phần (hoặc trồng đầm ao)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 35°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 35°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch toàn bộ đều là vị thuốc: hạt sen (liên tử), tâm sen (liên tâm), lá sen (hà diệp), tua sen (liên tu), ngó & củ sen (liên ngẫu) sau 3-4 tháng nở hoa, 4-5 tháng thu hoạch hạt sen, tâm sen, lá sen và củ sen (thu 2 vụ/năm ở miền nam) khi hoạt chất Nuciferine đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Sen được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Sen (Nelumbo nucifera Gaertn.) đứng STT 79 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Nuciferine, Liensinine & Neferine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Sen chuẩn tránh nhầm lẫn với Hoa Súng?",
+        "answer": "Lá Sen vươn cao khỏi mặt nước hình khiên tròn nguyên không khía chữ V, mặt lá có lớp sáp chống thấm (hiệu ứng lá sen), đài sen hình nón ngược chứa nhiều hạt tròn. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Nelumbo nucifera Gaertn.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 79) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Sen (Nelumbo nucifera Gaertn.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Nelumbo nucifera Gaertn.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-152",
+    "slug": "sinh-dia",
+    "common_name": "Sinh địa",
+    "scientific_name": "Rehmannia glutinosa",
+    "aliases": [
+      "Địa hoàng",
+      "Sinh địa hoàng",
+      "Thục địa (sau khi cửu chưng cửu sái)"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc nền tảng của cả hai dòng bài thuốc lớn trong Đông y: Sinh địa (sấy khô) giàu Catalpol giúp thanh nhiệt lương huyết, giảm khát; còn khi chưng ủ thành Thục địa lại là chủ vị của bài Lục vị và Tứ vật bổ huyết.",
+    "image_url": "/images/medicinal/sinh-dia.webp",
+    "image_sha256": "ba1712fb03ee29f16b022cf5d6cc4f8147b3edbd36b7801e46fd910d8735b408",
+    "image_credit": "Shizhao (Wikimedia Commons)",
+    "image_license": "CC BY 2.5",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "6-7 tháng trồng từ đoạn củ giống vụ thu đông đến khi lá rụi thì thu hoạch củ mập",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 9, 10, 11); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Rehmannia glutinosa."
+    },
+    "medical_info": {
+      "uses": [
+        "Sinh địa: thanh nhiệt lương huyết, sinh tân chỉ khát, hỗ trợ giảm nóng trong, chảy máu cam và nhiệt miệng",
+        "Chế biến thành Thục địa: đại bổ huyết, tư âm bổ thận (chủ vị bài Lục vị địa hoàng hoàn)",
+        "Trồng luân canh vụ đông xuân với lúa/rau mang lại giá trị kinh tế cao cho nông dân đồng bằng Bắc Bộ"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ sấy khô (sinh địa — tính mát) và chế biến chưng rượu gừng sa nhân thành thục địa (tính ấm bổ huyết) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Sinh địa trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ sấy khô (sinh địa — tính mát) và chế biến chưng rượu gừng sa nhân thành thục địa (tính ấm bổ huyết), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Catalpol và Verbascoside (Acteoside).",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính, không độc; tính nê trệ (nhiều đường và chất nhầy) nên dễ gây đầy bụng chậm tiêu ở người tỳ vị yếu.",
+      "contraindications": [
+        "Người tỳ vị hư hàn, đầy bụng chậm tiêu, tiêu chảy phân lỏng hoặc nhiều đờm ẩm."
+      ],
+      "drug_interactions": [
+        "Catalpol có thể cộng hưởng nhẹ với thuốc hạ đường huyết ở người tiểu đường — nên theo dõi đường huyết định kỳ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Huyền sâm (Scrophularia ningpoensis - STT 51, cứng chắc hơn và mùi đường cháy nhẹ)",
+        "distinguishing_features": "Củ Sinh địa mềm dẻo hơi dính tay, vỏ ngoài nâu xám nhăn sâu, mặt cắt đen nâu bóng dầu, vị ngọt dịu xen chút đắng nhẹ."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Sinh địa đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Catalpol hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Lương huyết",
+      "Thục địa",
+      "Catalpol",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Sinh địa (Rehmannia glutinosa) thuộc Scrophulariaceae (Họ Hoa mõm sói), đứng STT 80 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Catalpol và Verbascoside (Acteoside). Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 16°C - 28°C, đất pH 6.5 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Scrophulariaceae (Họ Hoa mõm sói)",
+      "native_range": "Đông Á; được di thực trồng thành vùng dược liệu truyền thống lâu đời tại Bắc Giang, Hải Dương, Hưng Yên và Vĩnh Phúc",
+      "soil_ph": "6.5 - 7.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Chậu sâu 35cm hoặc luống cao đất thịt pha cát tơi xốp thoát nước cực tốt (sợ úng và không trồng liên canh)",
+      "active_compounds": [
+        "Catalpol (iridoid glycoside chuẩn hóa hàng đầu giúp bảo vệ thần kinh, hỗ trợ hạ đường huyết và chống viêm)",
+        "Verbascoside (Acteoside) (chống oxy hóa mạnh, bảo vệ thận và giảm tổn thương mạch máu)",
+        "Rehmannia polysaccharides (kích thích tạo máu (đặc biệt sau khi chế Thục địa) và nâng cao miễn dịch)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.5 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Rehmannia glutinosa sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.5 - 7.5), thoát nước tốt theo quy cách: Chậu sâu 35cm hoặc luống cao đất thịt pha cát tơi xốp thoát nước cực tốt (sợ úng và không trồng liên canh)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 28°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ sấy khô (sinh địa — tính mát) và chế biến chưng rượu gừng sa nhân thành thục địa (tính ấm bổ huyết) sau 6-7 tháng trồng từ đoạn củ giống vụ thu đông đến khi lá rụi thì thu hoạch củ mập khi hoạt chất Catalpol đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Sinh địa được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Sinh địa (Rehmannia glutinosa) đứng STT 80 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Catalpol, Verbascoside (Acteoside) và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Sinh địa chuẩn tránh nhầm lẫn với Huyền sâm?",
+        "answer": "Củ Sinh địa mềm dẻo hơi dính tay, vỏ ngoài nâu xám nhăn sâu, mặt cắt đen nâu bóng dầu, vị ngọt dịu xen chút đắng nhẹ. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Rehmannia glutinosa."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 80) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Sinh địa (Rehmannia glutinosa)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Rehmannia glutinosa",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-153",
+    "slug": "tam-that",
+    "common_name": "Tam thất",
+    "scientific_name": "Panax notoginseng",
+    "aliases": [
+      "Tam thất bắc",
+      "Kim bất hoán",
+      "Điền thất"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc quý mệnh danh \"Kim bất hoán\" (vàng không đổi) họ Nhân sâm: củ giàu Notoginsenoside R1 và Ginsenoside với đặc tính kỳ diệu \"cầm máu mà không gây ứ huyết, hóa ứ mà không hại chính khí\"; nụ hoa pha trà giúp ngủ ngon và ổn định huyết áp.",
+    "image_url": "/images/medicinal/tam-that.webp",
+    "image_sha256": "68272805534a5c7dce3a9d98f8818506c52a8a62fda85c99aedb5587d7328822",
+    "image_credit": "Commons Contributor (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "3-4 năm thu hoạch củ Tam thất bắc chắc nặng (\"Tam thất\" nghĩa là 3-7 năm thu hoạch) và nụ hoa Tam thất từ năm thứ 2",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 10, 11, 12); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        10,
+        11,
+        12,
+        2
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Panax notoginseng."
+    },
+    "medical_info": {
+      "uses": [
+        "Bột Tam thất mật ong hỗ trợ bồi bổ khí huyết, phục hồi sức khỏe sau sinh và sau ốm (dạng hấp chín)",
+        "Hỗ trợ lưu thông mạch vành, tán máu bầm chấn thương và cầm máu nhẹ (dạng sống)",
+        "Nụ hoa Tam thất hãm trà giúp thanh nhiệt, ngủ sâu giấc và hỗ trợ ổn định huyết áp"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ (tam thất bắc — dùng sống hóa ứ cầm máu, hấp chín bổ huyết) và nụ hoa tam thất pha trà an thần đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Tam thất trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ (tam thất bắc — dùng sống hóa ứ cầm máu, hấp chín bổ huyết) và nụ hoa tam thất pha trà an thần, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Notoginsenoside R1 và Ginsenoside Rg1 & Rb1.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Củ sống có tính hoạt huyết mạnh; chỉ dùng liều 3-6g bột/ngày. Người huyết áp thấp không uống trà nụ hoa Tam thất quá đặc lúc đói.",
+      "contraindications": [
+        "PHỤ NỮ MANG THAI TUYỆT ĐỐI KHÔNG DÙNG củ Tam thất (hoạt huyết mạnh dễ ảnh hưởng thai kỳ).",
+        "Người đang sốt cao cảm mạo hoặc tiêu chảy lạnh bụng không dùng nụ hoa Tam thất."
+      ],
+      "drug_interactions": [
+        "Tương tác rõ với thuốc chống đông máu (warfarin, heparin) và thuốc chống kết tập tiểu cầu (aspirin, clopidogrel) — cần hỏi ý kiến bác sĩ tim mạch."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Tam thất nam / Tam thất gừng (Stahlianthus thorelii - họ Gừng, giá rẻ hơn nhiều và không có saponin nhân sâm)",
+        "distinguishing_features": "Củ Tam thất bắc chuẩn hình con quay hoặc trụ ngắn cứng như đá (\"đồng bì thiết cốt\"), vỏ xám nâu có nhiều mấu sần, mặt cắt xám xanh nhạt mịn, nhai đắng trước ngọt thanh hậu vị rất lâu."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Tam thất đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Notoginsenoside R1 hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Kim bất hoán",
+      "Notoginsenoside R1",
+      "Họ Nhân sâm",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Tam thất (Panax notoginseng) thuộc Araliaceae (Họ Nhân sâm), đứng STT 82 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Notoginsenoside R1 và Ginsenoside Rg1 & Rb1. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 15°C - 23°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Araliaceae (Họ Nhân sâm)",
+      "native_range": "Vân Nam, Quảng Tây và vùng núi cao biên giới phía Bắc Việt Nam (Lào Cai, Hà Giang, Cao Bằng)",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15°C - 23°C",
+      "pot_size": "Chậu sâu 30-35cm đặt dưới giàn lưới che 70-80% nắng vùng núi cao mát (Si Ma Cai, Bắc Hà - Lào Cai, Hà Giang)",
+      "active_compounds": [
+        "Notoginsenoside R1 (saponin đặc trưng giúp bảo vệ tim mạch, cải thiện vi tuần hoàn và hỗ trợ phục hồi sau chấn thương)",
+        "Ginsenoside Rg1 & Rb1 (saponin dammarane hàm lượng cao giúp tăng sức bền thể chất, trí nhớ và tuần hoàn não)",
+        "Dencichine (axit amin đặc biệt giúp cầm máu tự nhiên mà không gây huyết khối)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Panax notoginseng sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Chậu sâu 30-35cm đặt dưới giàn lưới che 70-80% nắng vùng núi cao mát (Si Ma Cai, Bắc Hà - Lào Cai, Hà Giang)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (15°C - 23°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 15°C - 23°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ (tam thất bắc — dùng sống hóa ứ cầm máu, hấp chín bổ huyết) và nụ hoa tam thất pha trà an thần sau 3-4 năm thu hoạch củ tam thất bắc chắc nặng (\"tam thất\" nghĩa là 3-7 năm thu hoạch) và nụ hoa tam thất từ năm thứ 2 khi hoạt chất Notoginsenoside R1 đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Tam thất được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Tam thất (Panax notoginseng) đứng STT 82 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Notoginsenoside R1, Ginsenoside Rg1 & Rb1 và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Tam thất chuẩn tránh nhầm lẫn với Tam thất nam / Tam thất gừng?",
+        "answer": "Củ Tam thất bắc chuẩn hình con quay hoặc trụ ngắn cứng như đá (\"đồng bì thiết cốt\"), vỏ xám nâu có nhiều mấu sần, mặt cắt xám xanh nhạt mịn, nhai đắng trước ngọt thanh hậu vị rất lâu. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Panax notoginseng."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 82) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Tam thất (Panax notoginseng)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Panax notoginseng",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-154",
+    "slug": "tang-ky-sinh",
+    "common_name": "Tang ký sinh",
+    "scientific_name": "Scurrula parasitica L.",
+    "aliases": [
+      "Tầm gửi cây dâu",
+      "Ký sinh dâu tằm"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"bổ can thận, trừ phong thấp, mạnh gân cốt\" nổi tiếng (song hành cùng Độc hoạt trong bài Độc hoạt tang ký sinh thang), giàu Quercitrin và Avicularin giúp giảm đau lưng gối và hỗ trợ ổn định huyết áp.",
+    "image_url": "/images/medicinal/tang-ky-sinh.webp",
+    "image_sha256": "86bdc281ffa34a56acbb0e2f89004376be799d6aedd315d8bb894fef5ecec1f3",
+    "image_credit": "Vinayaraj (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "2-3 năm sau khi hạt bám vào cành cây Dâu tằm là có thể cắt tỉa cành lá thu hoạch định kỳ",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Scurrula parasitica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Trừ phong thấp, bổ can thận, hỗ trợ giảm đau mỏi lưng gối và tê bì chân tay",
+        "Hỗ trợ ổn định huyết áp nhẹ và cải thiện tuần hoàn mạch máu",
+        "Hỗ trợ an thai trong các bài thuốc cổ truyền có hướng dẫn chuyên môn (chỉ dùng nguồn trên cây Dâu sạch)"
+      ],
+      "folk_remedies": [
+        "Dùng cành mang lá thu hái trên cây dâu tằm (hoặc cây chủ không độc), phơi khô thái đoạn đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Tang ký sinh trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch cành mang lá thu hái trên cây dâu tằm (hoặc cây chủ không độc), phơi khô thái đoạn, thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Quercitrin & Avicularin và Quercetin & Catechin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "AN TOÀN KHI ĐÚNG CÂY CHỦ: Tang ký sinh hấp thụ chất từ cây chủ — TUYỆT ĐỐI KHÔNG thu hái tầm gửi mọc trên cây có độc (như Trúc đào, Mã tiền, Thông thiên, Mù u).",
+      "contraindications": [
+        "Tuyệt đối không dùng tầm gửi không rõ cây chủ.",
+        "Người huyết áp quá thấp cần theo dõi khi dùng liều cao."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng nhẹ với thuốc hạ huyết áp khi dùng kéo dài."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Tầm gửi mọc trên cây độc hoặc Hộc ký sinh (Viscum coloratum - thân xanh phân nhánh đôi không có lông hung)",
+        "distinguishing_features": "Tang ký sinh (Taxillus chinensis) cành non và mặt dưới lá non phủ lớp lông hình sao màu nâu gỉ sắt mịn đặc trưng, lá dày hình trứng thuôn gân phụ mảnh."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Tang ký sinh đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Quercitrin & Avicularin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Tầm gửi dâu",
+      "Xương khớp",
+      "Ổn định huyết áp",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Tang ký sinh (Scurrula parasitica L.) thuộc Loranthaceae (Họ Tầm gửi), đứng STT 83 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Quercitrin & Avicularin và Quercetin & Catechin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 18°C - 32°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Loranthaceae (Họ Tầm gửi)",
+      "native_range": "Bản địa Việt Nam và Nam Trung Quốc; được phát triển mô hình cấy tạo tầm gửi chuẩn trên vườn Dâu tằm sạch",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "Thực vật bán ký sinh sống trực tiếp trên cành cây chủ (cây Dâu tằm Morus alba sạch không phun thuốc), nhân giống bằng gieo hạt nhớt lên vỏ cành cây chủ",
+      "active_compounds": [
+        "Quercitrin & Avicularin (flavonoid glycoside chủ lực giúp giãn mạch vành, hỗ trợ hạ huyết áp và bảo vệ khớp)",
+        "Quercetin & Catechin (chống oxy hóa mạnh, giảm viêm xương khớp và thư giãn gân cơ)",
+        "Triterpenoids (bổ can thận, mạnh lưng gối và hỗ trợ an thai theo bài thuốc cổ truyền)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Scurrula parasitica L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Thực vật bán ký sinh sống trực tiếp trên cành cây chủ (cây Dâu tằm Morus alba sạch không phun thuốc), nhân giống bằng gieo hạt nhớt lên vỏ cành cây chủ."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 32°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 32°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch cành mang lá thu hái trên cây dâu tằm (hoặc cây chủ không độc), phơi khô thái đoạn sau 2-3 năm sau khi hạt bám vào cành cây dâu tằm là có thể cắt tỉa cành lá thu hoạch định kỳ khi hoạt chất Quercitrin & Avicularin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Tang ký sinh được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Tang ký sinh (Scurrula parasitica L.) đứng STT 83 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Quercitrin & Avicularin, Quercetin & Catechin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Tang ký sinh chuẩn tránh nhầm lẫn với Tầm gửi mọc trên cây độc hoặc Hộc ký sinh?",
+        "answer": "Tang ký sinh (Taxillus chinensis) cành non và mặt dưới lá non phủ lớp lông hình sao màu nâu gỉ sắt mịn đặc trưng, lá dày hình trứng thuôn gân phụ mảnh. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Scurrula parasitica L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 83) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Tang ký sinh (Scurrula parasitica L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Scurrula parasitica L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-155",
+    "slug": "thach-xuong-bo-la-to",
+    "common_name": "Thạch xương bồ lá to",
+    "scientific_name": "Acorus gramineus Aiton",
+    "aliases": [
+      "Thạch xương bồ",
+      "Xương bồ núi đá",
+      "Bồ hương"
+    ],
+    "category": "herb",
+    "description": "Cây thủy sinh bám đá thanh nhã nổi tiếng cả trong nghệ thuật bonsai lẫn Đông y (Thạch xương bồ), thân rễ tỏa hương thơm ấm giúp khai khiếu tỉnh táo tinh thần, hỗ trợ trí nhớ, thông tai ù và ấm bụng tiêu hóa.",
+    "image_url": "/images/medicinal/thach-xuong-bo-la-to.webp",
+    "image_sha256": "0fd373ebe621113e48a5367ff024757ea2b766885b455b7b7c9783963395ce4e",
+    "image_credit": "Cliff (Wikimedia Commons)",
+    "image_license": "CC BY 2.0",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 2,
+    "growth_time": "1-2 năm thân rễ bò ngang phát triển dày đặc đốt thơm nồng (tách bụi nhân giống cực dễ)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Acorus gramineus Aiton."
+    },
+    "medical_info": {
+      "uses": [
+        "Khai khiếu tỉnh thần, hỗ trợ giảm hay quên, kém tập trung và ù tai nhẹ (phối cùng Viễn chí)",
+        "Hóa thấp khai vị, hỗ trợ giảm đầy bụng lạnh và ăn uống kém ngon",
+        "Trồng tiểu cảnh bán thủy sinh, hồ cá koi và bonsai bám đá thanh lọc không khí"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ đốt ngắn phơi khô (mùi thơm cay đặc trưng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Thạch xương bồ lá to trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ đốt ngắn phơi khô (mùi thơm cay đặc trưng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Alpha-Asarone & Beta-Asarone và Eugenol & Methyl eugenol.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Chứa Beta-Asarone không nên dùng liều cao hoặc kéo dài liên tục (tuân thủ liều chuẩn 3-9g khô/ngày theo Dược điển).",
+      "contraindications": [
+        "Người âm hư dương vượng, bốc hỏa, ra mồ hôi nhiều hoặc phụ nữ mang thai.",
+        "Không tự ý uống tinh dầu nguyên chất."
+      ],
+      "drug_interactions": [
+        "Có thể tương tác với thuốc an thần kinh trung ương hoặc thuốc chống trầm cảm nhóm MAOI."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Thủy xương bồ (Acorus calamus - lá rất to có gân giữa nổi gờ rõ, hàm lượng beta-asarone cao hơn)",
+        "distinguishing_features": "Thạch xương bồ (A. gramineus) lá hẹp dạng kiếm mềm dài 25-50cm KHÔNG có gân giữa nổi gờ, thân rễ nhỏ dẹt nhiều đốt sít nhau rất thơm."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Thạch xương bồ lá to đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Alpha-Asarone & Beta-Asarone hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Tỉnh táo trí nhớ",
+      "Bonsai bám đá",
+      "Họ Xương bồ",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Thạch xương bồ lá to (Acorus gramineus Aiton) thuộc Acoraceae (Họ Xương bồ), đứng STT 85 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Alpha-Asarone & Beta-Asarone và Eugenol & Methyl eugenol. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 16°C - 28°C, đất pH 5.5 - 6.8, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Acoraceae (Họ Xương bồ)",
+      "native_range": "Bản địa dọc khe suối đá ẩm miền núi phía Bắc, miền Trung và Tây Nguyên Việt Nam",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Chậu tiểu cảnh bán thủy sinh hoặc chậu giữ ẩm thường xuyên đặt nơi râm mát (rất đẹp làm bonsai đá)",
+      "active_compounds": [
+        "Alpha-Asarone & Beta-Asarone (tinh dầu phenylpropanoid giúp khai khiếu tỉnh thần, tăng tập trung và hỗ trợ trí nhớ (cần dùng đúng liều chuẩn))",
+        "Eugenol & Methyl eugenol (kháng khuẩn, giảm đau bụng lạnh và đuổi côn trùng tự nhiên)",
+        "Acorus polysaccharides (hỗ trợ bảo vệ tế bào thần kinh và chống oxy hóa)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Acorus gramineus Aiton sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Chậu tiểu cảnh bán thủy sinh hoặc chậu giữ ẩm thường xuyên đặt nơi râm mát (rất đẹp làm bonsai đá)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 28°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ đốt ngắn phơi khô (mùi thơm cay đặc trưng) sau 1-2 năm thân rễ bò ngang phát triển dày đặc đốt thơm nồng (tách bụi nhân giống cực dễ) khi hoạt chất Alpha-Asarone & Beta-Asarone đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Thạch xương bồ lá to được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Thạch xương bồ lá to (Acorus gramineus Aiton) đứng STT 85 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Alpha-Asarone & Beta-Asarone, Eugenol & Methyl eugenol và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Thạch xương bồ lá to chuẩn tránh nhầm lẫn với Thủy xương bồ?",
+        "answer": "Thạch xương bồ (A. gramineus) lá hẹp dạng kiếm mềm dài 25-50cm KHÔNG có gân giữa nổi gờ, thân rễ nhỏ dẹt nhiều đốt sít nhau rất thơm. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Acorus gramineus Aiton."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 85) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Thạch xương bồ lá to (Acorus gramineus Aiton)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Acorus gramineus Aiton",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-156",
+    "slug": "thao-quyet-minh",
+    "common_name": "Thảo quyết minh",
+    "scientific_name": "Senna tora",
+    "aliases": [
+      "Quyết minh tử",
+      "Hạt muồng ngủ",
+      "Đậu ma"
+    ],
+    "category": "herb",
+    "description": "Cây họ Đậu ngắn ngày cực dễ trồng cho hạt Quyết minh tử bóng đẹp — vị thuốc \"Minh mục\" (sáng mắt) nổi tiếng giúp giảm mỏi mắt dân văn phòng, hỗ trợ ngủ ngon, hạ mỡ máu và nhuận tràng tự nhiên.",
+    "image_url": "/images/medicinal/thao-quyet-minh.webp",
+    "image_sha256": "07a0532492551456ab659bcfb4bc1eff34c51ed865d138a67e99685d52187773",
+    "image_credit": "Francisco Manuel Blanco (O.S.A.) (Wikimedia Commons)",
+    "image_license": "Public domain",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "4-5 tháng từ khi gieo hạt đến khi thu hoạch quả đậu dài chứa hạt Thảo quyết minh chín nâu bóng",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 5); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Senna tora."
+    },
+    "medical_info": {
+      "uses": [
+        "Sao vàng pha trà (phối cùng Cúc hoa vàng) giúp giảm mỏi mắt, khô mắt, đau đầu và hỗ trợ ngủ ngon",
+        "Hỗ trợ nhuận tràng tự nhiên giảm táo bón và hỗ trợ hạ mỡ máu nhẹ",
+        "Hạt khô làm ruột gối thảo dược thơm dịu giúp thư giãn cổ vai gáy"
+      ],
+      "folk_remedies": [
+        "Dùng hạt chín phơi khô (sao vàng hạ thổ pha trà sáng mắt ngủ ngon, dùng sống nhuận tràng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Thảo quyết minh trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch hạt chín phơi khô (sao vàng hạ thổ pha trà sáng mắt ngủ ngon, dùng sống nhuận tràng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Aurantio-obtusin & Obtusifolin và Chrysophanol & Emodin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Chứa anthraquinone nên dùng hạt sống hoặc liều quá cao kéo dài có thể gây đau bụng tiêu chảy; nên sao vàng thơm trước khi pha trà 10-15g/ngày.",
+      "contraindications": [
+        "Người đang tiêu chảy mãn tính, phân lỏng hoặc huyết áp thấp.",
+        "Phụ nữ mang thai hạn chế dùng liều cao (tác dụng nhuận tràng kích thích)."
+      ],
+      "drug_interactions": [
+        "Tác dụng nhuận tràng có thể giảm hấp thu một số thuốc uống nếu uống cùng lúc — nên dùng cách thuốc tây 2 giờ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hạt Muồng tây / Cốt khí muồng (Senna occidentalis - hạt dẹt hình đĩa, có độc tính nhẹ hơn khi dùng sai)",
+        "distinguishing_features": "Hạt Thảo quyết minh hình trụ thoi vát chéo hai đầu như viên đá quý nhỏ dài 4-6mm, màu nâu vàng bóng có hai đường gờ nhạt chạy dọc hai bên mặt hạt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Thảo quyết minh đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Aurantio-obtusin & Obtusifolin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Sáng mắt",
+      "Ngủ ngon",
+      "Nhuận tràng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Thảo quyết minh (Senna tora) thuộc Fabaceae (Họ Đậu), đứng STT 86 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Aurantio-obtusin & Obtusifolin và Chrysophanol & Emodin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 22°C - 35°C, đất pH 5.5 - 7.5, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Fabaceae (Họ Đậu)",
+      "native_range": "Nhiệt đới châu Á; mọc khỏe và trồng phổ biến khắp 3 miền Việt Nam",
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "22°C - 35°C",
+      "pot_size": "Chậu sâu 25-30cm đón nắng toàn phần (cây họ Đậu siêu chịu hạn, tự cố định đạm)",
+      "active_compounds": [
+        "Aurantio-obtusin & Obtusifolin (anthraquinone đặc trưng giúp thanh can minh mục (sáng mắt), hạ mỡ máu và nhuận tràng)",
+        "Chrysophanol & Emodin (hỗ trợ kích thích nhu động đại tràng tự nhiên giảm táo bón)",
+        "Cassiaside & Rubrofusarin (chống oxy hóa, hỗ trợ ổn định huyết áp và an thần nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Senna tora sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.5), thoát nước tốt theo quy cách: Chậu sâu 25-30cm đón nắng toàn phần (cây họ Đậu siêu chịu hạn, tự cố định đạm)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 35°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 35°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch hạt chín phơi khô (sao vàng hạ thổ pha trà sáng mắt ngủ ngon, dùng sống nhuận tràng) sau 4-5 tháng từ khi gieo hạt đến khi thu hoạch quả đậu dài chứa hạt thảo quyết minh chín nâu bóng khi hoạt chất Aurantio-obtusin & Obtusifolin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Thảo quyết minh được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Thảo quyết minh (Senna tora) đứng STT 86 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Aurantio-obtusin & Obtusifolin, Chrysophanol & Emodin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Thảo quyết minh chuẩn tránh nhầm lẫn với Hạt Muồng tây / Cốt khí muồng?",
+        "answer": "Hạt Thảo quyết minh hình trụ thoi vát chéo hai đầu như viên đá quý nhỏ dài 4-6mm, màu nâu vàng bóng có hai đường gờ nhạt chạy dọc hai bên mặt hạt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Senna tora."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 86) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Thảo quyết minh (Senna tora)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Senna tora",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-157",
+    "slug": "thien-mon-dong",
+    "common_name": "Thiên môn đông",
+    "scientific_name": "Asparagus cochinchinensis",
+    "aliases": [
+      "Thiên đông",
+      "Tóc tiên leo",
+      "Dây tóc tiên"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc tư âm nhuận phế quý cùng nhóm với Mạch môn (nhưng tác dụng dưỡng thận âm sâu hơn), chùm củ mọng giàu Asparagine và Saponin steroid giúp dịu ho khan, hết khô khát, nhuận tràng và dưỡng nhan.",
+    "image_url": "/images/medicinal/thien-mon-dong.webp",
+    "image_sha256": "37f8c0ce6bd8f4e7a92351e5e44d5074ef023e892ae2c9d3eb0f25a2ea17b15a",
+    "image_credit": "Shih-Shiuan Kao (Wikimedia Commons)",
+    "image_license": "CC BY-SA 2.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "2-3 năm thu hoạch chùm rễ củ mọng trong suốt (tước vỏ, rút lõi sấy khô)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Asparagus cochinchinensis."
+    },
+    "medical_info": {
+      "uses": [
+        "Nhuận phế thanh hỏa, hỗ trợ giảm ho khan kéo dài, khô họng và khản tiếng",
+        "Tư âm nhuận tràng, hỗ trợ giảm táo bón do khô táo ở người lớn tuổi",
+        "Chế biến mứt Thiên môn, cao bổ phổi và mỹ phẩm dưỡng ẩm thiên nhiên"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ đã luộc bóc vỏ, rút lõi gỗ và phơi sấy khô (vị ngọt hơi đắng mát) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Thiên môn đông trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ đã luộc bóc vỏ, rút lõi gỗ và phơi sấy khô (vị ngọt hơi đắng mát), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Asparagine & Amino acids và Steroidal saponins (Sarsasapogenin).",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính khi đã bóc vỏ rút lõi; tính đại hàn nên dễ gây lạnh bụng tiêu chảy nếu dùng cho người tỳ vị hư hàn.",
+      "contraindications": [
+        "Người tiêu chảy mãn tính, tỳ vị hư hàn lạnh bụng hoặc ho nhiều đờm loãng do cảm lạnh."
+      ],
+      "drug_interactions": [
+        "Hiếm tương tác thuốc; người đang dùng thuốc lợi tiểu hoặc hạ đường huyết nên dùng liều vừa phải 6-12g/ngày."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Mạch môn đông (Ophiopogon japonicus - củ nhỏ ngắn hơn nhiều 1.5-3cm, cây thảo bụi không leo)",
+        "distinguishing_features": "Củ Thiên môn đông dài 5-15cm, đường kính 1-2cm màu vàng trắng bán trong suốt như sừng dẻo, thân cây dạng dây leo có gai nhỏ và \"lá\" dạng cành hình kim cong mềm."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Thiên môn đông đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Asparagine & Amino acids hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Nhuận phế",
+      "Dưỡng âm",
+      "Asparagine",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Thiên môn đông (Asparagus cochinchinensis) thuộc Asparagaceae (Họ Măng tây), đứng STT 87 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Asparagine & Amino acids và Steroidal saponins (Sarsasapogenin). Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 18°C - 32°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Asparagaceae (Họ Măng tây)",
+      "native_range": "Bản địa Việt Nam và Đông Á; mọc khỏe dọc đồi cát ven biển miền Trung và rừng thưa miền Bắc",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "Chậu sâu 35-40cm đất pha cát tơi xốp kèm giàn leo mảnh (chùm củ mọng nước rất sai)",
+      "active_compounds": [
+        "Asparagine & Amino acids (dưỡng âm sinh tân, làm dịu cổ họng khô rát và hỗ trợ giữ ẩm da)",
+        "Steroidal saponins (Sarsasapogenin) (chống viêm đường hô hấp, giảm ho khan lâu ngày và chống oxy hóa)",
+        "Asparagus polysaccharides (tăng cường miễn dịch, nhuận tràng tự nhiên và chống lão hóa)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Asparagus cochinchinensis sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Chậu sâu 35-40cm đất pha cát tơi xốp kèm giàn leo mảnh (chùm củ mọng nước rất sai)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 32°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 32°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ đã luộc bóc vỏ, rút lõi gỗ và phơi sấy khô (vị ngọt hơi đắng mát) sau 2-3 năm thu hoạch chùm rễ củ mọng trong suốt (tước vỏ, rút lõi sấy khô) khi hoạt chất Asparagine & Amino acids đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Thiên môn đông được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Thiên môn đông (Asparagus cochinchinensis) đứng STT 87 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Asparagine & Amino acids, Steroidal saponins (Sarsasapogenin) và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Thiên môn đông chuẩn tránh nhầm lẫn với Mạch môn đông?",
+        "answer": "Củ Thiên môn đông dài 5-15cm, đường kính 1-2cm màu vàng trắng bán trong suốt như sừng dẻo, thân cây dạng dây leo có gai nhỏ và \"lá\" dạng cành hình kim cong mềm. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Asparagus cochinchinensis."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 87) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Thiên môn đông (Asparagus cochinchinensis)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Asparagus cochinchinensis",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-158",
+    "slug": "thien-nien-kien",
+    "common_name": "Thiên niên kiện",
+    "scientific_name": "Homalomena occulta",
+    "aliases": [
+      "Sơn thục",
+      "Bao kim",
+      "Ráy hương"
+    ],
+    "category": "herb",
+    "description": "Cây dược liệu ưa bóng râm bản địa Việt Nam mang ý nghĩa \"ngàn năm khỏe mạnh\" (Thiên niên kiện), thân rễ giàu tinh dầu Linalool thơm ấm — vị thuốc đầu bảng trừ phong thấp, giảm đau nhức xương khớp cho người cao tuổi.",
+    "image_url": "/images/medicinal/thien-nien-kien.webp",
+    "image_sha256": "cd5cd8a072bed0441fdb8538ad81ee9134853b21cfd550cae81dfa0bd3056f8a",
+    "image_credit": "Daderot (Wikimedia Commons)",
+    "image_license": "CC0",
+    "sunlight": "partial_shade",
+    "watering": "daily",
+    "propagation_difficulty": 2,
+    "growth_time": "2-3 năm thu hoạch thân rễ bò dài thơm mùi thảo quả-bạch đậu khấu nồng nàn",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Homalomena occulta."
+    },
+    "medical_info": {
+      "uses": [
+        "Trừ phong thấp, mạnh gân cốt, hỗ trợ giảm đau nhức xương khớp, tê mỏi lưng gối ở người cao tuổi",
+        "Ngâm rượu xoa bóp hoặc phối hợp trong bài thuốc giảm đau vai gáy, thoái hóa khớp",
+        "Chưng cất tinh dầu Linalool tự nhiên và trồng phủ nền xanh mướt dưới tán rừng"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ cạo vỏ phơi khô (mùi thơm ấm đặc trưng, có các sợi mạch cứng như tăm) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Thiên niên kiện trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ cạo vỏ phơi khô (mùi thơm ấm đặc trưng, có các sợi mạch cứng như tăm), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Linalool (30-50%) và Alpha-Terpineol & Terpinen-4-ol.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Thân rễ tươi họ Ráy chứa tinh thể canxi oxalat gây ngứa họng — PHẢI phơi sấy khô hoặc sao chế kỹ trước khi sắc uống (liều chuẩn 6-12g/ngày); quá liều dễ gây chóng mặt buồn nôn.",
+      "contraindications": [
+        "Người âm hư nội nhiệt, miệng khô lưỡi đỏ, táo bón hoặc đang viêm khớp sưng nóng đỏ cấp tính.",
+        "Phụ nữ mang thai và trẻ nhỏ không dùng."
+      ],
+      "drug_interactions": [
+        "Hiếm gặp tương tác thuốc nghiêm trọng ở liều chuẩn; thận trọng khi dùng chung thuốc an thần liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ Ráy dại (Alocasia macrorrhizos - không có mùi thơm tinh dầu và gây ngứa rát dữ dội)",
+        "distinguishing_features": "Thân rễ Thiên niên kiện khô hình trụ hơi cong vỏ nâu đỏ nhăn dọc, khi bẻ gãy lộ ra hàng chục sợi mạch cứng nhọn như bó kim (nên còn gọi \"Nhất bao châm\") và tỏa mùi thơm ấm rất dễ chịu."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Thiên niên kiện đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Linalool (30-50%) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Xương khớp",
+      "Linalool",
+      "Ưa bóng râm",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Thiên niên kiện (Homalomena occulta) thuộc Araceae (Họ Ráy), đứng STT 88 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Linalool (30-50%) và Alpha-Terpineol & Terpinen-4-ol. Cây ưa tán che bóng râm 60-80% nắng, nhiệt độ 20°C - 30°C, đất pH 5.5 - 6.5, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Araceae (Họ Ráy)",
+      "native_range": "Bản địa Việt Nam; mọc tự nhiên dọc khe suối ẩm khắp rừng núi từ miền Bắc, miền Trung tới Tây Nguyên",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 30°C",
+      "pot_size": "Chậu sâu 30cm đất giàu mùn ẩm mát đặt nơi râm bóng (cực hợp trồng dưới tán vườn cây ăn quả hoặc ban công ít nắng)",
+      "active_compounds": [
+        "Linalool (30-50%) (monoterpene thơm giúp giảm đau khớp, thư giãn cơ gân và kháng khuẩn)",
+        "Alpha-Terpineol & Terpinen-4-ol (kháng viêm khớp phong thấp và hỗ trợ giảm đau nhức khi trời trở lạnh)",
+        "Sesquiterpenoids (Oplopanone) (bảo vệ sụn khớp và hỗ trợ tuần hoàn vùng khớp lão hóa)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Homalomena occulta sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Chậu sâu 30cm đất giàu mùn ẩm mát đặt nơi râm bóng (cực hợp trồng dưới tán vườn cây ăn quả hoặc ban công ít nắng)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 30°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận tán che bóng râm 60-80% nắng, duy trì nhiệt độ lý tưởng 20°C - 30°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ cạo vỏ phơi khô (mùi thơm ấm đặc trưng, có các sợi mạch cứng như tăm) sau 2-3 năm thu hoạch thân rễ bò dài thơm mùi thảo quả-bạch đậu khấu nồng nàn khi hoạt chất Linalool (30-50%) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Thiên niên kiện được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Thiên niên kiện (Homalomena occulta) đứng STT 88 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Linalool (30-50%), Alpha-Terpineol & Terpinen-4-ol và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Thiên niên kiện chuẩn tránh nhầm lẫn với Củ Ráy dại?",
+        "answer": "Thân rễ Thiên niên kiện khô hình trụ hơi cong vỏ nâu đỏ nhăn dọc, khi bẻ gãy lộ ra hàng chục sợi mạch cứng nhọn như bó kim (nên còn gọi \"Nhất bao châm\") và tỏa mùi thơm ấm rất dễ chịu. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Homalomena occulta."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 88) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Thiên niên kiện (Homalomena occulta)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Homalomena occulta",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-159",
+    "slug": "tho-phuc-linh",
+    "common_name": "Thổ phục linh",
+    "scientific_name": "Smilax glabra Roxb.",
+    "aliases": [
+      "Củ khúc khắc",
+      "Củ kim cang",
+      "Dây chắt"
+    ],
+    "category": "herb",
+    "description": "Cây thuốc nam giải độc đa năng (Củ khúc khắc) giàu hoạt chất Astilbin — nổi tiếng hỗ trợ giảm đau nhức khớp, hạ axit uric (gout), làm dịu viêm da mẩn ngứa và là nguyên liệu cốt lõi của món thạch Quy linh cao thanh nhiệt.",
+    "image_url": "/images/medicinal/tho-phuc-linh.webp",
+    "image_sha256": "a4aa20967a785a46950826884324a5edd052d8c0b9663a68f1040fed431f030d",
+    "image_credit": "Xicheng He, Tao Yi, Yina Tang, Jun Xu, Jianye Zhang, Yazhou Zhang, Lisha Dong & Hubiao Chen (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "3-4 năm thu hoạch thân rễ củ chắc nịch (nặng 1-3kg/gốc) giàu Astilbin",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Smilax glabra Roxb.."
+    },
+    "medical_info": {
+      "uses": [
+        "Giải độc trừ thấp, hỗ trợ giảm mẩn ngứa, mề đay, vảy nến và mụn nhọt ngoài da",
+        "Hỗ trợ đào thải axit uric (gout) và giảm đau nhức xương khớp phong thấp",
+        "Chế biến bột Thổ phục linh, thạch thảo mộc giải nhiệt và trà thanh lọc cơ thể"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ củ thái lát mỏng phơi khô (mặt cắt màu trắng hồng nhiều bột) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Thổ phục linh trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ củ thái lát mỏng phơi khô (mặt cắt màu trắng hồng nhiều bột), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Astilbin và Engeletin & Resveratrol.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Rất lành tính, không độc (vị ngọt nhạt nhiều tinh bột); lưu ý kinh nghiệm cổ truyền không uống nước trà xanh đặc ngay sát lúc uống Thổ phục linh vì tanin trà có thể kết tủa giảm hấp thu hoạt chất.",
+      "contraindications": [
+        "Người can thận âm hư nặng (thiếu dịch, khô táo) không nên dùng liều cao kéo dài.",
+        "Tránh uống kèm nước trà đặc trong vòng 2 giờ."
+      ],
+      "drug_interactions": [
+        "Có thể hỗ trợ tăng đào thải axit uric — người đang dùng thuốc trị gout (allopurinol, febuxostat) nên theo dõi chỉ số cùng bác sĩ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Bạch phục linh (Poria cocos - là nấm ký sinh rễ thông, hoàn toàn khác với củ Thổ phục linh họ Khúc khắc)",
+        "distinguishing_features": "Lát Thổ phục linh mỏng hình bầu dục không đều, vỏ nâu mỏng, mặt cắt màu trắng hồng nhạt rất nhiều bột mịn, có các chấm mạch dẫn nhỏ rải rác và không có mùi hắc."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Thổ phục linh đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Astilbin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Giải độc da",
+      "Hỗ trợ Gout",
+      "Astilbin",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Thổ phục linh (Smilax glabra Roxb.) thuộc Smilacaceae (Họ Khúc khắc), đứng STT 89 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Astilbin và Engeletin & Resveratrol. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 18°C - 32°C, đất pH 5.5 - 6.8, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Smilacaceae (Họ Khúc khắc)",
+      "native_range": "Bản địa Việt Nam; mọc phổ biến ở đồi núi trung du từ miền Bắc, miền Trung đến Tây Nguyên",
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "Dây leo bụi chịu đất nghèo dinh dưỡng, trồng đất đồi vườn rừng hoặc chậu lớn sâu 45cm có cọc leo",
+      "active_compounds": [
+        "Astilbin (dihydroflavonol glycoside chủ lực giúp kháng viêm da (vảy nến, mẩn ngứa), hạ axit uric (gout) và giải độc)",
+        "Engeletin & Resveratrol (chống oxy hóa mạnh, bảo vệ khớp và giảm đau nhức phong thấp)",
+        "Smilax saponins & Starch (lợi tiểu nhẹ, thanh lọc cơ thể và làm thạch Quy linh cao truyền thống)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.8",
+        "instruction": "Xác minh đúng nguồn giống Smilax glabra Roxb. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.8), thoát nước tốt theo quy cách: Dây leo bụi chịu đất nghèo dinh dưỡng, trồng đất đồi vườn rừng hoặc chậu lớn sâu 45cm có cọc leo."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (18°C - 32°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 18°C - 32°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ củ thái lát mỏng phơi khô (mặt cắt màu trắng hồng nhiều bột) sau 3-4 năm thu hoạch thân rễ củ chắc nịch (nặng 1-3kg/gốc) giàu astilbin khi hoạt chất Astilbin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Thổ phục linh được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Thổ phục linh (Smilax glabra Roxb.) đứng STT 89 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Astilbin, Engeletin & Resveratrol và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Thổ phục linh chuẩn tránh nhầm lẫn với Bạch phục linh?",
+        "answer": "Lát Thổ phục linh mỏng hình bầu dục không đều, vỏ nâu mỏng, mặt cắt màu trắng hồng nhạt rất nhiều bột mịn, có các chấm mạch dẫn nhỏ rải rác và không có mùi hắc. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Smilax glabra Roxb.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 89) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Thổ phục linh (Smilax glabra Roxb.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Smilax glabra Roxb.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-160",
+    "slug": "trac-bach-diep",
+    "common_name": "Trắc bách diệp",
+    "scientific_name": "Platycladus orientalis",
+    "aliases": [
+      "Trắc bá diệp",
+      "Cây thuộc bài",
+      "Bá tử nhân (hạt)"
+    ],
+    "category": "herb",
+    "description": "Cây cảnh thường xanh quen thuộc (cây Thuộc bài) với giá trị dược liệu kép: lá Trắc bách diệp giàu Quercitrin nổi tiếng lương huyết cầm máu và dưỡng tóc giảm rụng; còn hạt Bá tử nhân là vị thuốc dưỡng tâm an thần ngủ ngon.",
+    "image_url": "/images/medicinal/trac-bach-diep.webp",
+    "image_sha256": "8aa807eef275ac5ee804a3406b822d45decd8b2994884ec926a6659acbbcde31",
+    "image_credit": "yeowatzup at Flickr (Wikimedia Commons)",
+    "image_license": "CC BY 2.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 1,
+    "growth_time": "1-2 năm thu tỉa cành lá xanh quanh năm, 4-5 năm bắt đầu thu hoạch hạt Bá tử nhân an thần",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Platycladus orientalis."
+    },
+    "medical_info": {
+      "uses": [
+        "Lá sao cháy hỗ trợ lương huyết cầm máu (chảy máu cam, ho ra máu nhẹ, rong huyết)",
+        "Lá tươi/khô nấu nước gội đầu hoặc ngâm tinh chất giúp giảm rụng tóc, kích thích mọc tóc và đen tóc",
+        "Hạt (Bá tử nhân) giúp dưỡng tâm an thần, ngủ ngon và nhuận tràng nhẹ"
+      ],
+      "folk_remedies": [
+        "Dùng cành nhỏ mang lá xanh dẹt (trắc bách diệp — sao cháy cầm máu, dùng tươi/khô dưỡng tóc) và hạt (bá tử nhân — dưỡng tâm an thần) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Trắc bách diệp trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch cành nhỏ mang lá xanh dẹt (trắc bách diệp — sao cháy cầm máu, dùng tươi/khô dưỡng tóc) và hạt (bá tử nhân — dưỡng tâm an thần), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Quercitrin & Myricetin và Amentoflavone.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tinh dầu trong lá tươi chứa Thujone có thể gây kích ứng thần kinh nếu uống liều quá cao chưa sao chế — dùng đường uống nên sao vàng/sao cháy và giữ liều 6-12g/ngày.",
+      "contraindications": [
+        "Phụ nữ mang thai không dùng đường uống (tinh dầu thujone).",
+        "Người đang tiêu chảy phân lỏng hạn chế dùng hạt Bá tử nhân (nhiều dầu nhuận tràng)."
+      ],
+      "drug_interactions": [
+        "Có thể ảnh hưởng nhẹ đến hiệu lực thuốc chống đông máu khi dùng dạng sao cháy cầm máu."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Tùng bách tán (Araucaria) hoặc cây Bách xanh (Calocedrus - tán lá xòe ngang thay vì dựng đứng)",
+        "distinguishing_features": "Trắc bách diệp có các cành lá dẹt hình quạt dựng đứng thẳng song song nhau như các trang sách mở (nên dân gian gọi cây Thuộc bài), lá vảy xanh thẫm hai mặt giống nhau."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Trắc bách diệp đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Quercitrin & Myricetin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Dưỡng tóc",
+      "Cầm máu",
+      "Bonsai dễ trồng",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Trắc bách diệp (Platycladus orientalis) thuộc Cupressaceae (Họ Hoàng đàn), đứng STT 91 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Quercitrin & Myricetin và Amentoflavone. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 14°C - 35°C, đất pH 6.0 - 7.8, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Cupressaceae (Họ Hoàng đàn)",
+      "native_range": "Đông Á; trồng rất phổ biến khắp đình chùa, sân vườn và bonsai tại Việt Nam",
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "14°C - 35°C",
+      "pot_size": "Chậu bonsai sâu 30-40cm hoặc trồng sân vườn đón nắng toàn phần (siêu chịu hạn và chịu cắt tỉa)",
+      "active_compounds": [
+        "Quercitrin & Myricetin (flavonoid chủ lực giúp lương huyết cầm máu, giảm rụng tóc và kích thích nang tóc)",
+        "Amentoflavone (biflavonoid kháng viêm, chống oxy hóa và bảo vệ mạch máu)",
+        "Thujone & Cedrol (tinh dầu kháng khuẩn, làm sạch da đầu (lưu ý chỉ dùng ngoài hoặc sao chế giảm tinh dầu thujone khi uống))"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.8",
+        "instruction": "Xác minh đúng nguồn giống Platycladus orientalis sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.8), thoát nước tốt theo quy cách: Chậu bonsai sâu 30-40cm hoặc trồng sân vườn đón nắng toàn phần (siêu chịu hạn và chịu cắt tỉa)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 35°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 14°C - 35°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch cành nhỏ mang lá xanh dẹt (trắc bách diệp — sao cháy cầm máu, dùng tươi/khô dưỡng tóc) và hạt (bá tử nhân — dưỡng tâm an thần) sau 1-2 năm thu tỉa cành lá xanh quanh năm, 4-5 năm bắt đầu thu hoạch hạt bá tử nhân an thần khi hoạt chất Quercitrin & Myricetin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Trắc bách diệp được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Trắc bách diệp (Platycladus orientalis) đứng STT 91 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Quercitrin & Myricetin, Amentoflavone và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Trắc bách diệp chuẩn tránh nhầm lẫn với Tùng bách tán?",
+        "answer": "Trắc bách diệp có các cành lá dẹt hình quạt dựng đứng thẳng song song nhau như các trang sách mở (nên dân gian gọi cây Thuộc bài), lá vảy xanh thẫm hai mặt giống nhau. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Platycladus orientalis."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 91) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Trắc bách diệp (Platycladus orientalis)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Platycladus orientalis",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-161",
+    "slug": "trach-ta",
+    "common_name": "Trạch tả",
+    "scientific_name": "Alisma plantago-aquatica L.",
+    "aliases": [
+      "Mã đề nước",
+      "Thủy tả"
+    ],
+    "category": "herb",
+    "description": "Cây dược liệu thủy sinh giá trị cao (một trong \"Tam tả\" của bài Lục vị địa hoàng hoàn), củ Trạch tả giàu Alisol B 23-acetate nổi tiếng về lợi thủy thẩm thấp, hỗ trợ giảm mỡ máu, mỡ gan và phù thũng.",
+    "image_url": "/images/medicinal/trach-ta.webp",
+    "image_sha256": "a2199ffa7d786ec6cd580fb57f25621fc98e3f79b240dd7bfd355fd0e245fe39",
+    "image_credit": "Aiwok (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 2,
+    "growth_time": "6-7 tháng trồng vụ thu đông trên ruộng nước là thu hoạch thân rễ củ tròn mập",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 8, 9, 10); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Alisma plantago-aquatica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Lợi tiểu tiêu phù, hỗ trợ giảm tiểu buốt, tiểu đục và phòng ngừa kết tinh sỏi tiết niệu",
+        "Hỗ trợ hạ cholesterol máu, giảm gan nhiễm mỡ (hóa trọc giáng chi)",
+        "Phối hợp trong bài Lục vị địa hoàng hoàn và trồng luân canh trên chân ruộng trũng"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ củ gọt vỏ phơi sấy khô (thường tẩm muối sao gọi là diêm trạch tả) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Trạch tả trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ củ gọt vỏ phơi sấy khô (thường tẩm muối sao gọi là diêm trạch tả), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Alisol B 23-acetate và Alisol A & Alisol C.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Khá lành tính ở liều 6-10g/ngày; tránh dùng liều cao kéo dài liên tục gây lợi tiểu quá mức mất điện giải hoặc gây độc nhẹ ống thận khi lạm dụng chiết xuất đậm đặc.",
+      "contraindications": [
+        "Người thận hư tinh hoạt (không có thấp nhiệt) hoặc đang mất nước, huyết áp thấp.",
+        "Phụ nữ mang thai chỉ dùng khi có chỉ định chuyên môn."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng với thuốc lợi tiểu (furosemide, hydrochlorothiazide) và thuốc hạ áp."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ Từ cô (Sagittaria) hoặc củ Năng nước (cấu trúc và vị khác hẳn)",
+        "distinguishing_features": "Củ Trạch tả hình cầu hoặc trứng tròn đường kính 3-6cm, vỏ vàng trắng có nhiều vòng rãnh ngang song song và vết rễ con nhỏ li ti, mặt cắt trắng ngà nhiều bột mịn có lỗ nhỏ li ti."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Trạch tả đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Alisol B 23-acetate hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Lợi tiểu",
+      "Hạ mỡ gan",
+      "Trồng ruộng nước",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Trạch tả (Alisma plantago-aquatica L.) thuộc Alismataceae (Họ Trạch tả), đứng STT 92 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Alisol B 23-acetate và Alisol A & Alisol C. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 16°C - 28°C, đất pH 6.0 - 7.2, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Alismataceae (Họ Trạch tả)",
+      "native_range": "Đông Á và vùng ẩm mát phía Bắc Việt Nam (được trồng thành công tại Lào Cai, Hà Giang, Bắc Giang, Hưng Yên)",
+      "soil_ph": "6.0 - 7.2",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Chậu ngập bùn nông 5-10cm hoặc ruộng nước chân trũng vùng đồng bằng và miền núi phía Bắc",
+      "active_compounds": [
+        "Alisol B 23-acetate (triterpenoid protostane chủ lực giúp lợi tiểu, hỗ trợ hạ mỡ máu, giảm gan nhiễm mỡ và hạn chế sỏi thận)",
+        "Alisol A & Alisol C (hỗ trợ chuyển hóa lipid gan và giảm phù nề ứ nước)",
+        "Choline & Essential oils (hỗ trợ vận chuyển mỡ khỏi tế bào gan)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.2",
+        "instruction": "Xác minh đúng nguồn giống Alisma plantago-aquatica L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.2), thoát nước tốt theo quy cách: Chậu ngập bùn nông 5-10cm hoặc ruộng nước chân trũng vùng đồng bằng và miền núi phía Bắc."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 28°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ củ gọt vỏ phơi sấy khô (thường tẩm muối sao gọi là diêm trạch tả) sau 6-7 tháng trồng vụ thu đông trên ruộng nước là thu hoạch thân rễ củ tròn mập khi hoạt chất Alisol B 23-acetate đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Trạch tả được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Trạch tả (Alisma plantago-aquatica L.) đứng STT 92 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Alisol B 23-acetate, Alisol A & Alisol C và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Trạch tả chuẩn tránh nhầm lẫn với Củ Từ cô?",
+        "answer": "Củ Trạch tả hình cầu hoặc trứng tròn đường kính 3-6cm, vỏ vàng trắng có nhiều vòng rãnh ngang song song và vết rễ con nhỏ li ti, mặt cắt trắng ngà nhiều bột mịn có lỗ nhỏ li ti. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Alisma plantago-aquatica L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 92) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Trạch tả (Alisma plantago-aquatica L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Alisma plantago-aquatica L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-162",
+    "slug": "tuc-doan",
+    "common_name": "Tục đoạn",
+    "scientific_name": "Dipsacus asper Wall. ex DC.",
+    "aliases": [
+      "Xuyên tục đoạn",
+      "Rễ kế núi"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"nối gân liền xương\" đúng như tên gọi (Tục đoạn = nối lại chỗ đứt), giàu Asperosaponin VI giúp kích thích tạo xương, hỗ trợ phục hồi sau chấn thương gãy xương, loãng xương và đau mỏi lưng gối.",
+    "image_url": "/images/medicinal/tuc-doan.webp",
+    "image_sha256": "727b02df8f05993d555129469a678438a715ee181ca3e021749cca61791b0d82",
+    "image_credit": "peganum from Henfield, England (Wikimedia Commons)",
+    "image_license": "CC BY-SA 2.0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "2 năm từ khi gieo hạt thu hoạch rễ củ dài mập vào mùa thu đông",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Dipsacus asper Wall. ex DC.."
+    },
+    "medical_info": {
+      "uses": [
+        "Bổ can thận, mạnh gân cốt, hỗ trợ giảm đau mỏi lưng gối và loãng xương ở người lớn tuổi",
+        "Hỗ trợ phục hồi liền xương, bong gân và chấn thương phần mềm (thương khoa)",
+        "Hỗ trợ an thai trong các bài thuốc đông y có hướng dẫn chuyên môn (thường phối hợp Đỗ trọng, Tang ký sinh)"
+      ],
+      "folk_remedies": [
+        "Dùng rễ củ phơi sấy khô (vị đắng cay nhẹ, hơi ngọt) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Tục đoạn trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch rễ củ phơi sấy khô (vị đắng cay nhẹ, hơi ngọt), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Asperosaponin VI (Akebia saponin D) và Loganin & Sweroside.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Lành tính ở liều chuẩn 9-15g/ngày; tránh dùng khi đang sốt cao hoặc khớp sưng nóng đỏ cấp tính.",
+      "contraindications": [
+        "Người đang viêm khớp thể nhiệt (sưng nóng đỏ đau cấp) hoặc thể trạng thực nhiệt bốc hỏa."
+      ],
+      "drug_interactions": [
+        "Hiếm gặp tương tác thuốc nghiêm trọng; người đang dùng thuốc chống loãng xương hoặc chống đông nên tham vấn bác sĩ."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Tục đoạn Nhật Bản hoặc rễ cây kế dại khác họ (không chứa Asperosaponin VI)",
+        "distinguishing_features": "Rễ Tục đoạn chuẩn hình trụ hơi dẹt dài 5-15cm, vỏ nâu xám nhăn dọc vặn xoắn rõ, mặt cắt vỏ nâu xanh nhạt và lõi gỗ vàng nâu có tia tỏa tròn, bẻ có mùi thơm nhẹ."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Tục đoạn đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Asperosaponin VI (Akebia saponin D) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Liền xương",
+      "Loãng xương",
+      "Asperosaponin VI",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Tục đoạn (Dipsacus asper Wall. ex DC.) thuộc Dipsacaceae (Họ Tục đoạn), đứng STT 93 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Asperosaponin VI (Akebia saponin D) và Loganin & Sweroside. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 14°C - 24°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Dipsacaceae (Họ Tục đoạn)",
+      "native_range": "Vùng núi cao Tây Nam Trung Quốc và miền núi phía Bắc Việt Nam (Sa Pa, Bắc Hà, Quản Bạ, Mộc Châu)",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "14°C - 24°C",
+      "pot_size": "Chậu sâu 40cm hoặc đất đồi mùn thoáng nước vùng núi cao phía Bắc (Lào Cai, Hà Giang, Sơn La)",
+      "active_compounds": [
+        "Asperosaponin VI (Akebia saponin D) (saponin triterpenoid chủ lực kích thích tế bào tạo xương, thúc đẩy liền gãy xương và chống loãng xương)",
+        "Loganin & Sweroside (iridoid glycoside kháng viêm khớp, bảo vệ sụn và giảm đau lưng gối)",
+        "Volatile oils & Alkaloids (bổ can thận, hoạt huyết thông mạch và thư giãn cơ xương)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Dipsacus asper Wall. ex DC. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 40cm hoặc đất đồi mùn thoáng nước vùng núi cao phía Bắc (Lào Cai, Hà Giang, Sơn La)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 24°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 14°C - 24°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch rễ củ phơi sấy khô (vị đắng cay nhẹ, hơi ngọt) sau 2 năm từ khi gieo hạt thu hoạch rễ củ dài mập vào mùa thu đông khi hoạt chất Asperosaponin VI (Akebia saponin D) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Tục đoạn được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Tục đoạn (Dipsacus asper Wall. ex DC.) đứng STT 93 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Asperosaponin VI (Akebia saponin D), Loganin & Sweroside và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Tục đoạn chuẩn tránh nhầm lẫn với Tục đoạn Nhật Bản hoặc rễ cây kế dại khác họ?",
+        "answer": "Rễ Tục đoạn chuẩn hình trụ hơi dẹt dài 5-15cm, vỏ nâu xám nhăn dọc vặn xoắn rõ, mặt cắt vỏ nâu xanh nhạt và lõi gỗ vàng nâu có tia tỏa tròn, bẻ có mùi thơm nhẹ. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Dipsacus asper Wall. ex DC.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 93) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Tục đoạn (Dipsacus asper Wall. ex DC.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Dipsacus asper Wall. ex DC.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-163",
+    "slug": "ty-giai",
+    "common_name": "Tỳ giải",
+    "scientific_name": "Dioscorea collettii var. hypoglauca",
+    "aliases": [
+      "Phấn tỳ giải",
+      "Miên tỳ giải",
+      "Củ kim cang lá nhẵn"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"lợi thấp khử trọc, trừ phong tý\" chuyên biệt họ Củ nâu (Phấn/Miên tỳ giải), giàu Dioscin và Protodioscin giúp hỗ trợ giảm tiểu đục, đào thải axit uric (bệnh gout) và đau nhức khớp do thấp nhiệt.",
+    "image_url": "/images/medicinal/ty-giai.webp",
+    "image_sha256": "348f4f41fbe112856c5b4a885fc2c5ead7f1d4fd84c9913815f1969a5d77dc80",
+    "image_credit": "Xie Li-Bin (iNaturalist)",
+    "image_license": "CC BY 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 2,
+    "growth_time": "3-4 năm thu hoạch thân rễ củ lớn thái lát trắng xốp giàu Saponin steroid",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Dioscorea collettii var. hypoglauca."
+    },
+    "medical_info": {
+      "uses": [
+        "Lợi thấp khử trọc: hỗ trợ giảm tiểu đục, tiểu rắt và viêm đường tiết niệu thể thấp nhiệt",
+        "Hỗ trợ đào thải axit uric máu, giảm sưng đau khớp trong bệnh gout và phong thấp",
+        "Nguồn nguyên liệu chiết xuất Diosgenin phục vụ công nghiệp dược phẩm"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ thái lát mỏng phơi khô (màu trắng ngà đến vàng nhạt, vị hơi đắng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Tỳ giải trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ thái lát mỏng phơi khô (màu trắng ngà đến vàng nhạt, vị hơi đắng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Dioscin & Protodioscin và Diosgenin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Khá lành tính ở liều chuẩn 9-15g/ngày; tránh dùng kéo dài ở người thận âm hư khô táo không có thấp trọc.",
+      "contraindications": [
+        "Người thận âm hư, tiểu đêm nhiều do hư hàn (không có thấp nhiệt) và phụ nữ mang thai."
+      ],
+      "drug_interactions": [
+        "Có thể hỗ trợ tác dụng thuốc hạ axit uric (gout) hoặc thuốc lợi tiểu — nên uống đủ nước và theo dõi chỉ số."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Thổ phục linh (Smilax glabra - STT 89, lát hồng nhạt mịn hơn và vị ngọt nhạt không đắng)",
+        "distinguishing_features": "Lát Tỳ giải màu trắng xám đến vàng nhạt, bề mặt xốp hoặc nhiều bột có các chấm mạch vàng nâu nổi rõ, vị hơi đắng rõ hơn Thổ phục linh."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Tỳ giải đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Dioscin & Protodioscin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Hỗ trợ Gout",
+      "Tiết niệu",
+      "Dioscin",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Tỳ giải (Dioscorea collettii var. hypoglauca) thuộc Dioscoreaceae (Họ Củ nâu), đứng STT 94 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Dioscin & Protodioscin và Diosgenin. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 16°C - 28°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Dioscoreaceae (Họ Củ nâu)",
+      "native_range": "Đông Á và vùng núi phía Bắc, miền Trung Việt Nam",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Dây leo họ Củ nâu trồng đất đồi tơi xốp thoáng nước kèm giàn leo cao 2m",
+      "active_compounds": [
+        "Dioscin & Protodioscin (saponin steroid giúp lợi thấp khử trọc, hỗ trợ đào thải axit uric (gout) và giảm viêm khớp)",
+        "Diosgenin (tiền chất steroid quý trong tổng hợp dược phẩm)",
+        "Gracillin (hỗ trợ giảm sưng đau khớp và thanh lọc đường tiết niệu)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Dioscorea collettii var. hypoglauca sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Dây leo họ Củ nâu trồng đất đồi tơi xốp thoáng nước kèm giàn leo cao 2m."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 28°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ thái lát mỏng phơi khô (màu trắng ngà đến vàng nhạt, vị hơi đắng) sau 3-4 năm thu hoạch thân rễ củ lớn thái lát trắng xốp giàu saponin steroid khi hoạt chất Dioscin & Protodioscin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Tỳ giải được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Tỳ giải (Dioscorea collettii var. hypoglauca) đứng STT 94 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Dioscin & Protodioscin, Diosgenin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Tỳ giải chuẩn tránh nhầm lẫn với Thổ phục linh?",
+        "answer": "Lát Tỳ giải màu trắng xám đến vàng nhạt, bề mặt xốp hoặc nhiều bột có các chấm mạch vàng nâu nổi rõ, vị hơi đắng rõ hơn Thổ phục linh. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Dioscorea collettii var. hypoglauca."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 94) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Tỳ giải (Dioscorea collettii var. hypoglauca)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Dioscorea collettii var. hypoglauca",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-164",
+    "slug": "vang-dang",
+    "common_name": "Vàng đắng",
+    "scientific_name": "Coscinium fenestratum",
+    "aliases": [
+      "Vàng đắng Tây Nguyên",
+      "Dây vàng giang",
+      "Hoàng đằng lá trắng"
+    ],
+    "category": "herb",
+    "description": "Nguồn dược liệu chiết xuất Berberine chiến lược của ngành dược Việt Nam (phân bố chủ yếu ở Tây Nguyên), thân gỗ vàng tươi giàu 1.5–3.5% Berberine giúp trị tiêu chảy, kiết lỵ và bảo tồn cấp thiết theo Nghị định 84/2021.",
+    "image_url": "/images/medicinal/vang-dang.webp",
+    "image_sha256": "80e2ccc68a96019abc83500c681acf34abde251fbd6cffbcb093b0361dd96e9f",
+    "image_credit": "Yercaud-elango (Wikimedia Commons)",
+    "image_license": "CC BY-SA 4.0",
+    "sunlight": "partial_shade",
+    "watering": "moderate",
+    "propagation_difficulty": 4,
+    "growth_time": "6-8 năm thân gỗ đạt đường kính lớn chứa hàm lượng Berberine tự nhiên cao (1.5% - 3.5%)",
+    "container_suitable": false,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 4, 5, 6); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Coscinium fenestratum."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ trị tiêu chảy nhiễm khuẩn, kiết lỵ và đau bụng do rối loạn tiêu hóa",
+        "Nguyên liệu công nghiệp chiết xuất viên nén Berberine nội địa chất lượng cao",
+        "Trồng khôi phục và phát triển bền vững dưới tán rừng Tây Nguyên (chống khai thác tận diệt)"
+      ],
+      "folk_remedies": [
+        "Dùng thân gỗ và rễ thái lát phơi khô (màu vàng tươi cực đắng — nguồn chiết xuất berberine chiến lược của việt nam) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Vàng đắng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân gỗ và rễ thái lát phơi khô (màu vàng tươi cực đắng — nguồn chiết xuất berberine chiến lược của việt nam), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Berberine (1.5% - 3.5%) và Palmatine & Jatrorrhizine.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Cực đắng và tính hàn mạnh; dùng đúng liều ngắn ngày. Tuyệt đối KHÔNG mua bán cây khai thác trái phép từ rừng tự nhiên.",
+      "contraindications": [
+        "Phụ nữ mang thai, cho con bú, trẻ sơ sinh và người thiếu men G6PD.",
+        "Người tỳ vị hư hàn, thể trạng suy nhược lạnh bụng."
+      ],
+      "drug_interactions": [
+        "Berberine tương tác đáng kể với cyclosporine, thuốc hạ đường huyết (metformin) và thuốc chuyển hóa qua CYP3A4."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hoàng đằng (Fibraurea tinctoria - STT 44, lá nhẵn 2 mặt, chủ yếu chứa palmatine thay vì berberine)",
+        "distinguishing_features": "Lá Vàng đắng hình khiên to có cuống đính lệch vào phiến lá, mặt dưới phủ lớp lông nhung trắng xám mịn rất dễ nhận biết; mặt cắt thân gỗ màu vàng chanh tươi có tia tủy hình nan hoa."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Vàng đắng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Berberine (1.5% - 3.5%) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Berberine",
+      "Tây Nguyên",
+      "Bảo tồn IIA",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Vàng đắng (Coscinium fenestratum) thuộc Menispermaceae (Họ Tiết dê), đứng STT 95 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Berberine (1.5% - 3.5%) và Palmatine & Jatrorrhizine. Cây ưa nắng tán xạ nhẹ 3-5 giờ/ngày, nhiệt độ 22°C - 32°C, đất pH 5.5 - 6.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Menispermaceae (Họ Tiết dê)",
+      "native_range": "Rừng nhiệt đới ẩm Tây Nguyên (Gia Lai, Kon Tum, Đắk Lắk, Lâm Đồng), Nam Trung Bộ và Đông Nam Bộ",
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22°C - 32°C",
+      "pot_size": "Dây leo thân gỗ lớn trồng bảo tồn dưới tán rừng ẩm miền Trung, Tây Nguyên và Đông Nam Bộ (thuộc NĐ 84/2021 nhóm IIA)",
+      "active_compounds": [
+        "Berberine (1.5% - 3.5%) (alkaloid isoquinoline chủ lực kháng khuẩn đường ruột (tiêu chảy, lỵ), kháng viêm và hỗ trợ điều hòa đường huyết)",
+        "Palmatine & Jatrorrhizine (kháng khuẩn, kháng nấm và hỗ trợ tiêu hóa)",
+        "Berbamine (hỗ trợ chống oxy hóa và bảo vệ tim mạch nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 6.5",
+        "instruction": "Xác minh đúng nguồn giống Coscinium fenestratum sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 6.5), thoát nước tốt theo quy cách: Dây leo thân gỗ lớn trồng bảo tồn dưới tán rừng ẩm miền Trung, Tây Nguyên và Đông Nam Bộ (thuộc NĐ 84/2021 nhóm IIA)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (22°C - 32°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng tán xạ nhẹ 3-5 giờ/ngày, duy trì nhiệt độ lý tưởng 22°C - 32°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân gỗ và rễ thái lát phơi khô (màu vàng tươi cực đắng — nguồn chiết xuất berberine chiến lược của việt nam) sau 6-8 năm thân gỗ đạt đường kính lớn chứa hàm lượng berberine tự nhiên cao (1.5% - 3.5%) khi hoạt chất Berberine (1.5% - 3.5%) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Vàng đắng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Vàng đắng (Coscinium fenestratum) đứng STT 95 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Berberine (1.5% - 3.5%), Palmatine & Jatrorrhizine và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Vàng đắng chuẩn tránh nhầm lẫn với Hoàng đằng?",
+        "answer": "Lá Vàng đắng hình khiên to có cuống đính lệch vào phiến lá, mặt dưới phủ lớp lông nhung trắng xám mịn rất dễ nhận biết; mặt cắt thân gỗ màu vàng chanh tươi có tia tủy hình nan hoa. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Coscinium fenestratum."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 95) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Vàng đắng (Coscinium fenestratum)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Coscinium fenestratum",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-165",
+    "slug": "vien-chi",
+    "common_name": "Viễn chí",
+    "scientific_name": "Polygala sibirica L.",
+    "aliases": [
+      "Viễn chí lá nhỏ",
+      "Khổ viễn chí"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"an thần ích trí\" kinh điển (Viễn chí = nuôi dưỡng chí lớn và trí nhớ sâu), giàu Tenuifolin và DISS giúp giảm hay quên, dịu hồi hộp mất ngủ, đồng thời hỗ trợ long đờm thông phế.",
+    "image_url": "/images/medicinal/vien-chi.webp",
+    "image_sha256": "8cb9074f21324a62ae64fe73c5c493126f16554df7b6a700a25174cc7f31b86f",
+    "image_credit": "J.M.Garg (Wikimedia Commons)",
+    "image_license": "CC BY 3.0",
+    "sunlight": "full_sun",
+    "watering": "drought_tolerant",
+    "propagation_difficulty": 3,
+    "growth_time": "2-3 năm thu hoạch rễ (bắt buộc rút bỏ lõi gỗ bên trong trước khi dùng)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 3, 4, 9); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Polygala sibirica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "An thần ích trí: hỗ trợ cải thiện trí nhớ, giảm căng thẳng, hồi hộp và khó ngủ (thường phối hợp Táo nhân, Thạch xương bồ)",
+        "Khử đờm khai khiếu: hỗ trợ long đờm đặc khó khạc ở người lớn tuổi",
+        "Nguyên liệu dược phẩm hỗ trợ sức khỏe não bộ và giấc ngủ"
+      ],
+      "folk_remedies": [
+        "Dùng vỏ rễ đã rút bỏ lõi gỗ (chích viễn chí chế cam thảo giảm kích ứng họng) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Viễn chí trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch vỏ rễ đã rút bỏ lõi gỗ (chích viễn chí chế cam thảo giảm kích ứng họng), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Tenuifolin và 3,6-Disinapoyl sucrose (DISS).",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Saponin trong rễ sống gây ngứa rát họng và buồn nôn nếu không rút lõi gỗ và sao chế với nước Cam thảo. Giữ đúng liều 3-9g/ngày.",
+      "contraindications": [
+        "Người đang viêm loét dạ dày tá tràng cấp tính hoặc trào ngược dạ dày nặng.",
+        "Người âm hư hỏa vượng, bốc hỏa mạnh không nên dùng liều cao."
+      ],
+      "drug_interactions": [
+        "Có thể cộng hưởng với thuốc an thần, thuốc ngủ hoặc thuốc chống trầm cảm — cần tham vấn bác sĩ nếu đang điều trị tâm thần kinh."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Viễn chí giả từ rễ cây họ khác (không có ống rỗng rút lõi và không có mùi hắc ngọt nhẹ)",
+        "distinguishing_features": "Vị thuốc Viễn chí chuẩn dạng ống nhỏ rỗng ruột (do đã rút lõi gỗ) đường kính 2-5mm, vỏ nâu xám có nhiều nếp nhăn ngang sâu sít nhau, nhai có cảm giác tê cay nhẹ ở cổ họng."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Viễn chí đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Tenuifolin hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "An thần",
+      "Cải thiện trí nhớ",
+      "Tenuifolin",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Viễn chí (Polygala sibirica L.) thuộc Polygalaceae (Họ Viễn chí), đứng STT 96 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Tenuifolin và 3,6-Disinapoyl sucrose (DISS). Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 14°C - 26°C, đất pH 6.5 - 7.8, tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ.",
+    "botanical_details": {
+      "family": "Polygalaceae (Họ Viễn chí)",
+      "native_range": "Đông Á và vùng núi đá vôi khô thoáng miền núi phía Bắc Việt Nam (Lào Cai, Hà Giang, Cao Bằng)",
+      "soil_ph": "6.5 - 7.8",
+      "ideal_temp": "14°C - 26°C",
+      "pot_size": "Chậu sâu 35cm đất pha cát khô thoáng thoát nước tốt (chịu hạn tốt, rất sợ úng rễ)",
+      "active_compounds": [
+        "Tenuifolin (saponin triterpenoid chủ lực giúp bảo vệ tế bào thần kinh, cải thiện trí nhớ và hỗ trợ giấc ngủ)",
+        "3,6-Disinapoyl sucrose (DISS) (oligosaccharide ester chống trầm cảm nhẹ, giảm căng thẳng tinh thần)",
+        "Polygalaxanthone III (chống oxy hóa thần kinh và long đờm nhẹ)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.5 - 7.8",
+        "instruction": "Xác minh đúng nguồn giống Polygala sibirica L. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.5 - 7.8), thoát nước tốt theo quy cách: Chậu sâu 35cm đất pha cát khô thoáng thoát nước tốt (chịu hạn tốt, rất sợ úng rễ)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 26°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 14°C - 26°C và tưới vừa phải 2-3 ngày/lần khi mặt đất se khô, tránh úng rễ. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch vỏ rễ đã rút bỏ lõi gỗ (chích viễn chí chế cam thảo giảm kích ứng họng) sau 2-3 năm thu hoạch rễ (bắt buộc rút bỏ lõi gỗ bên trong trước khi dùng) khi hoạt chất Tenuifolin đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Viễn chí được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Viễn chí (Polygala sibirica L.) đứng STT 96 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Tenuifolin, 3,6-Disinapoyl sucrose (DISS) và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Viễn chí chuẩn tránh nhầm lẫn với Viễn chí giả từ rễ cây họ khác?",
+        "answer": "Vị thuốc Viễn chí chuẩn dạng ống nhỏ rỗng ruột (do đã rút lõi gỗ) đường kính 2-5mm, vỏ nâu xám có nhiều nếp nhăn ngang sâu sít nhau, nhai có cảm giác tê cay nhẹ ở cổ họng. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Polygala sibirica L.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 96) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Viễn chí (Polygala sibirica L.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Polygala sibirica L.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-166",
+    "slug": "xa-sang",
+    "common_name": "Xà sàng",
+    "scientific_name": "Cnidium monnieri",
+    "aliases": [
+      "Xà sàng tử",
+      "Giần sàng",
+      "Xà mễ"
+    ],
+    "category": "herb",
+    "description": "Cây thảo ngắn ngày họ Hoa tán mọc khỏe ven bãi bồi miền Bắc, cho quả Xà sàng tử giàu Osthole (1–3%) nổi tiếng trong nấu nước rửa kháng nấm ngứa ngoài da, chàm và bồi bổ dương khí theo y học cổ truyền.",
+    "image_url": "/images/medicinal/xa-sang.webp",
+    "image_sha256": "3475a4791aaf484998ebcfd61502b19c77583c98a6d2d2a413f6bb1d919adf11",
+    "image_credit": "Commons Contributor (Wikimedia Commons)",
+    "image_license": "CC0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 1,
+    "growth_time": "4-5 tháng thu hoạch quả chín (Xà sàng tử) vào cuối xuân đầu hè",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 10, 11, 12); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Cnidium monnieri."
+    },
+    "medical_info": {
+      "uses": [
+        "Dùng ngoài nấu nước rửa hoặc xông giúp giảm ngứa da, nấm da, chàm ẩm và vệ sinh phụ khoa nhẹ",
+        "Vị thuốc ôn thận tráng dương, trừ phong thấp trong y học cổ truyền (uống theo đơn 3-9g/ngày)",
+        "Chiết xuất hoạt chất Osthole tự nhiên phục vụ ngành dược mỹ phẩm và thuốc bảo vệ thực vật sinh học"
+      ],
+      "folk_remedies": [
+        "Dùng quả chín phơi khô (xà sàng tử — chủ yếu dùng ngoài nấu nước rửa kháng nấm ngứa da và bổ thận tráng dương theo đơn) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Xà sàng trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch quả chín phơi khô (xà sàng tử — chủ yếu dùng ngoài nấu nước rửa kháng nấm ngứa da và bổ thận tráng dương theo đơn), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Osthole (1% - 3%) và Imperatorin & Xanthotoxin.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Chứa furanocoumarin tăng nhạy cảm nắng khi bôi ngoài da — tránh phơi nắng gắt ngay sau khi thoa/rửa. Không uống liều cao kéo dài.",
+      "contraindications": [
+        "Người hạ tiêu thấp nhiệt nặng (tiểu buốt nóng rát) hoặc âm hư hỏa vượng.",
+        "Phụ nữ mang thai không tự ý dùng đường uống."
+      ],
+      "drug_interactions": [
+        "Coumarin có thể tăng nhẹ tác dụng thuốc chống đông máu (warfarin) khi dùng đường uống liều cao."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hạt Cà rốt dại (Daucus carota - có gai móc bám rõ trên vỏ hạt, không có 5 gờ cánh nhẵn)",
+        "distinguishing_features": "Quả Xà sàng tử rất nhỏ hình bầu dục dài 2-4mm màu vàng xám, mỗi phân quả có 5 gờ cánh nhẵn nổi rõ chạy dọc, bóp nhẹ tỏa mùi thơm cay đặc trưng giống thì là-cà rốt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Xà sàng đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Osthole (1% - 3%) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Kháng nấm ngứa",
+      "Osthole",
+      "Ngắn ngày",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Xà sàng (Cnidium monnieri) thuộc Apiaceae (Họ Hoa tán), đứng STT 98 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Osthole (1% - 3%) và Imperatorin & Xanthotoxin. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 16°C - 28°C, đất pH 6.0 - 7.5, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Apiaceae (Họ Hoa tán)",
+      "native_range": "Đông Á và Việt Nam; mọc tự nhiên ven bãi bồi sông Hồng, ruộng màu vụ đông miền Bắc và Bắc Trung Bộ",
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Chậu sâu 20-25cm đất thịt nhẹ đón nắng trực tiếp (cây ngắn ngày vụ đông xuân rất dễ trồng)",
+      "active_compounds": [
+        "Osthole (1% - 3%) (coumarin chủ lực kháng nấm da, giảm ngứa dị ứng, hỗ trợ mật độ xương và tuần hoàn)",
+        "Imperatorin & Xanthotoxin (hỗ trợ kháng khuẩn ngoài da và làm dịu chàm nấm)",
+        "Borneol & Pinene (tinh dầu thơm cay sát khuẩn nhẹ và đuổi côn trùng)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.5",
+        "instruction": "Xác minh đúng nguồn giống Cnidium monnieri sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.5), thoát nước tốt theo quy cách: Chậu sâu 20-25cm đất thịt nhẹ đón nắng trực tiếp (cây ngắn ngày vụ đông xuân rất dễ trồng)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (16°C - 28°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 16°C - 28°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch quả chín phơi khô (xà sàng tử — chủ yếu dùng ngoài nấu nước rửa kháng nấm ngứa da và bổ thận tráng dương theo đơn) sau 4-5 tháng thu hoạch quả chín (xà sàng tử) vào cuối xuân đầu hè khi hoạt chất Osthole (1% - 3%) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Xà sàng được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Xà sàng (Cnidium monnieri) đứng STT 98 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Osthole (1% - 3%), Imperatorin & Xanthotoxin và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Xà sàng chuẩn tránh nhầm lẫn với Hạt Cà rốt dại?",
+        "answer": "Quả Xà sàng tử rất nhỏ hình bầu dục dài 2-4mm màu vàng xám, mỗi phân quả có 5 gờ cánh nhẵn nổi rõ chạy dọc, bóp nhẹ tỏa mùi thơm cay đặc trưng giống thì là-cà rốt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Cnidium monnieri."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 98) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Xà sàng (Cnidium monnieri)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Cnidium monnieri",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-167",
+    "slug": "xuyen-khung",
+    "common_name": "Xuyên khung",
+    "scientific_name": "Ligusticum chuanxiong Hort.",
+    "aliases": [
+      "Khung cùng",
+      "Hương khung"
+    ],
+    "category": "herb",
+    "description": "Vị thuốc \"huyết trung khí dược\" nổi tiếng bậc nhất về trị đau đầu, đau nửa đầu và thiểu năng tuần hoàn não (cùng Đương quy tạo thành bài Tứ vật thang), giàu Tetramethylpyrazine (Ligustrazine) và Ferulic acid.",
+    "image_url": "/images/medicinal/xuyen-khung.webp",
+    "image_sha256": "010c90c0c4c6b2f7d468cd5f49c71e5b5e306ab27650d35dbfae8bba2abec8ce",
+    "image_credit": "Fumikas Sagisavas (Wikimedia Commons)",
+    "image_license": "CC0",
+    "sunlight": "full_sun",
+    "watering": "moderate",
+    "propagation_difficulty": 3,
+    "growth_time": "9-10 tháng nhân giống bằng đốt thân (\"Linh tử\") thu hoạch thân rễ củ thơm nồng",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 8, 9, 10); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Ligusticum chuanxiong Hort.."
+    },
+    "medical_info": {
+      "uses": [
+        "Hỗ trợ giảm đau đầu, đau nửa đầu, hoa mắt chóng mặt do thiểu năng tuần hoàn não",
+        "Hoạt huyết hành khí, hỗ trợ giảm đau bụng kinh và đau tức ngực do khí trệ huyết ứ",
+        "Trừ phong giảm đau nhức vai gáy và chế biến món hầm thảo mộc hoạt huyết"
+      ],
+      "folk_remedies": [
+        "Dùng thân rễ củ hình nắm tay phơi sấy khô (mùi thơm nồng ấm, vị cay đắng nhẹ) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Xuyên khung trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch thân rễ củ hình nắm tay phơi sấy khô (mùi thơm nồng ấm, vị cay đắng nhẹ), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Tetramethylpyrazine (Ligustrazine) và Ligustilide.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Tính cay ấm chạy mạnh lên đầu; dùng liều quá cao kéo dài có thể gây nóng trong, nhức đầu ngược hoặc tăng chảy máu nhẹ.",
+      "contraindications": [
+        "Phụ nữ mang thai, người đang rong kinh, xuất huyết não hoặc đang chảy máu cấp tính.",
+        "Người âm hư hỏa vượng, tăng huyết áp kịch phát chưa kiểm soát."
+      ],
+      "drug_interactions": [
+        "Tương tác rõ với thuốc chống đông máu (warfarin, heparin, rivaroxaban) và thuốc chống kết tập tiểu cầu (aspirin, clopidogrel)."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Củ Cao bản (Ligusticum sinense - thân rễ nhỏ dài hơn, mùi hơi khác)",
+        "distinguishing_features": "Thân rễ Xuyên khung hình khối nắm tay sần sùi nhiều vòng đốt song song màu nâu vàng, cắt lát mỏng có hình dáng cánh bướm (\"Hồ điệp phiến\") với nhiều chấm tinh dầu nâu vàng thơm ngào ngạt."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Xuyên khung đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Tetramethylpyrazine (Ligustrazine) hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Đau nửa đầu",
+      "Tuần hoàn não",
+      "Ligustrazine",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Xuyên khung (Ligusticum chuanxiong Hort.) thuộc Apiaceae (Họ Hoa tán), đứng STT 99 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Tetramethylpyrazine (Ligustrazine) và Ligustilide. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 14°C - 24°C, đất pH 6.0 - 7.0, tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước.",
+    "botanical_details": {
+      "family": "Apiaceae (Họ Hoa tán)",
+      "native_range": "Tứ Xuyên (Trung Quốc); được di thực trồng thành vùng nguyên liệu quý tại Sa Pa (Lào Cai), Hà Giang và Lâm Đồng",
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "14°C - 24°C",
+      "pot_size": "Chậu sâu 35cm hoặc đất thịt pha cát vùng núi cao mát (Sa Pa, Bắc Hà, Quản Bạ, Đà Lạt)",
+      "active_compounds": [
+        "Tetramethylpyrazine (Ligustrazine) (alkaloid quý giúp giãn mạch não và mạch vành, cải thiện tuần hoàn não và giảm đau nửa đầu)",
+        "Ligustilide (phthalide tạo hương thơm nồng, hoạt huyết giảm đau bụng kinh và chống co thắt mạch)",
+        "Ferulic acid (chống oxy hóa mạnh, ức chế kết tập tiểu cầu và bảo vệ nội mô mạch máu)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 6.0 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Ligusticum chuanxiong Hort. sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 6.0 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 35cm hoặc đất thịt pha cát vùng núi cao mát (Sa Pa, Bắc Hà, Quản Bạ, Đà Lạt)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (14°C - 24°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 14°C - 24°C và tưới đều 1-2 ngày/lần giữ đất ẩm thoáng không đọng nước. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch thân rễ củ hình nắm tay phơi sấy khô (mùi thơm nồng ấm, vị cay đắng nhẹ) sau 9-10 tháng nhân giống bằng đốt thân (\"linh tử\") thu hoạch thân rễ củ thơm nồng khi hoạt chất Tetramethylpyrazine (Ligustrazine) đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Xuyên khung được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Xuyên khung (Ligusticum chuanxiong Hort.) đứng STT 99 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Tetramethylpyrazine (Ligustrazine), Ligustilide và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Xuyên khung chuẩn tránh nhầm lẫn với Củ Cao bản?",
+        "answer": "Thân rễ Xuyên khung hình khối nắm tay sần sùi nhiều vòng đốt song song màu nâu vàng, cắt lát mỏng có hình dáng cánh bướm (\"Hồ điệp phiến\") với nhiều chấm tinh dầu nâu vàng thơm ngào ngạt. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Ligusticum chuanxiong Hort.."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 99) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Xuyên khung (Ligusticum chuanxiong Hort.)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Ligusticum chuanxiong Hort.",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
+  },
+  {
+    "id": "herb-168",
+    "slug": "y-di",
+    "common_name": "Ý dĩ",
+    "scientific_name": "Coix lacryma-jobi var. ma-yuen",
+    "aliases": [
+      "Hạt bo bo",
+      "Cườm gạo",
+      "Ý dĩ nhân"
+    ],
+    "category": "herb",
+    "description": "Hạt ngũ cốc dược liệu đứng vị trí số 100 khép lại QĐ 4009/QĐ-BYT (Ý dĩ nhân / Bo bo), không chứa gluten, giàu Coixenolide giúp kiện tỳ lợi thủy, giảm phù nề, làm đẹp da và cực kỳ phổ biến trong thực dưỡng hiện đại.",
+    "image_url": "/images/medicinal/y-di.webp",
+    "image_sha256": "b72d7eea5702589a2d9b103ea7c7e0c55087b5f8d3e668db9e04d5373189eaa9",
+    "image_credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+    "image_license": "CC BY-SA 3.0",
+    "sunlight": "full_sun",
+    "watering": "daily",
+    "propagation_difficulty": 1,
+    "growth_time": "5-6 tháng từ khi gieo hạt đến khi thu hoạch hạt Ý dĩ chín mẩy (xát vỏ lụa làm Ý dĩ nhân)",
+    "container_suitable": true,
+    "seasonality": {
+      "north": "Gieo trồng tốt nhất vào vụ xuân hoặc thu đông (tháng 2, 3, 4); che chắn khi rét đậm hoặc mưa bão kéo dài.",
+      "central": "Phát triển ổn định tại vùng đồi núi và trung du thoát nước tốt; chú ý kê cao luống/chậu tránh úng rễ mùa mưa bão.",
+      "south": "Thích nghi tốt hơn ở vùng cao nguyên mát (Đà Lạt, Tây Nguyên) hoặc khu vực có giàn che giảm bức xạ nắng trưa gay gắt.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Tránh ngập úng gốc kéo dài và luôn dùng nguồn giống sạch bệnh chuẩn loài Coix lacryma-jobi var. ma-yuen."
+    },
+    "medical_info": {
+      "uses": [
+        "Nấu cháo, chè dưỡng sinh hoặc trà Ý dĩ rang giúp kiện tỳ tiêu phù, giảm cảm giác nặng nề ẩm thấp",
+        "Hỗ trợ dưỡng sáng mịn da, giảm mụn viêm do nóng ẩm và chế biến mỹ phẩm thiên nhiên",
+        "Ngũ cốc không gluten giàu dinh dưỡng hỗ trợ giảm đau khớp do phong thấp nhẹ"
+      ],
+      "folk_remedies": [
+        "Dùng nhân hạt đã xát vỏ (ý dĩ nhân — dùng sống lợi thủy đẹp da, sao vàng kiện tỳ cầm tiêu chảy) đã sơ chế sạch theo liều tham khảo Dược điển Việt Nam V, sắc nước uống ấm sau bữa ăn theo tư vấn của thầy thuốc y học cổ truyền.",
+        "Phối hợp Ý dĩ trong các bài thuốc cổ truyền đúng chứng trạng, không tự ý tăng liều vượt khuyến cáo hoặc thay thế điều trị y khoa chuyên sâu."
+      ],
+      "preparation": [
+        "Rửa sạch nhân hạt đã xát vỏ (ý dĩ nhân — dùng sống lợi thủy đẹp da, sao vàng kiện tỳ cầm tiêu chảy), thái lát hoặc phơi âm can/sấy nhiệt độ thấp 45-55°C để bảo toàn hoạt chất Coixenolide & Coixol và Coix polysaccharides.",
+        "Bảo quản dược liệu khô trong hũ kín chống ẩm, tránh ánh nắng trực tiếp và kiểm tra định kỳ chống mốc mọt."
+      ],
+      "toxicity_warning": "Cực kỳ lành tính như ngũ cốc ăn hằng ngày; hạt sống tính hơi mát nên người bụng yếu nên sao vàng trước khi nấu trà hoặc cháo.",
+      "contraindications": [
+        "Phụ nữ mang thai (đặc biệt 3 tháng đầu) nên hạn chế ăn nhiều Ý dĩ sống (kinh nghiệm cổ truyền cho rằng tính hoạt lợi có thể kích thích tử cung nhẹ).",
+        "Người đang táo bón khô nặng không nên ăn quá nhiều hạt rang khô."
+      ],
+      "drug_interactions": [
+        "An toàn như thực phẩm ngũ cốc; người tiểu đường dùng lượng lớn nên tính vào khẩu phần tinh bột hằng ngày."
+      ],
+      "disclaimer": "Thông tin mang tính chất tham khảo thực vật học và y học cổ truyền theo Quyết định 4009/QĐ-BYT, không thay thế chẩn đoán hay đơn thuốc của bác sĩ.",
+      "confusion_risk": {
+        "confused_with": "Hạt đại mạch (Barley - nhỏ thon hơn, rãnh giữa nông hơn và chứa gluten) hoặc hạt cườm đá dại vỏ siêu cứng",
+        "distinguishing_features": "Hạt Ý dĩ nhân hình trứng rộng màu trắng ngà đục, mặt lưng tròn bóng và mặt bụng có một rãnh dọc sâu màu nâu nhạt đặc trưng, không chứa gluten và có mùi thơm bùi thanh."
+      }
+    },
+    "monetization_tips": [
+      "Phát triển vùng trồng Ý dĩ đạt chuẩn GACP-WHO theo định hướng Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT) để liên kết bao tiêu với nhà máy dược phẩm.",
+      "Đa dạng hóa đầu ra bằng sơ chế sấy lạnh, đóng gói trà/dược liệu truy xuất nguồn gốc rõ hàm lượng Coixenolide & Coixol hoặc cung cấp cây giống chuẩn loài."
+    ],
+    "tags": [
+      "Thực dưỡng",
+      "Đẹp da tiêu phù",
+      "Coixenolide",
+      "QĐ 4009"
+    ],
+    "quick_answer": "Ý dĩ (Coix lacryma-jobi var. ma-yuen) thuộc Poaceae (Họ Lúa / Hòa thảo), đứng STT 100 trong Danh mục 100 cây dược liệu trọng điểm 2026–2030 (QĐ 4009/QĐ-BYT). Dược liệu giàu Coixenolide & Coixol và Coix polysaccharides. Cây ưa nắng trực tiếp 5-6 giờ/ngày, nhiệt độ 20°C - 34°C, đất pH 5.5 - 7.0, giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô.",
+    "botanical_details": {
+      "family": "Poaceae (Họ Lúa / Hòa thảo)",
+      "native_range": "Đông Nam Á; là cây dược liệu & thực dưỡng truyền thống quen thuộc tại Thanh Hóa, Nghệ An, Hòa Bình, Cao Bằng và Tây Nguyên",
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "Chậu sâu 35cm giữ ẩm tốt hoặc ruộng cạn/ven suối đón nắng toàn phần (rất dễ trồng từ hạt)",
+      "active_compounds": [
+        "Coixenolide & Coixol (este và benzoxazinone đặc trưng giúp lợi thủy tiêu phù, kháng viêm khớp và hỗ trợ dưỡng sáng da)",
+        "Coix polysaccharides (kiện tỳ vị, tăng cường miễn dịch tự nhiên và ổn định đường huyết)",
+        "Essential amino acids & Unsaturated fatty acids (bồi bổ cơ thể giàu đạm thực vật không chứa gluten)"
+      ]
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Chọn giống chuẩn loài & chuẩn bị đất pH 5.5 - 7.0",
+        "instruction": "Xác minh đúng nguồn giống Coix lacryma-jobi var. ma-yuen sạch bệnh. Chuẩn bị giá thể hoặc đất trồng tơi xốp giàu hữu cơ hoai mục (pH 5.5 - 7.0), thoát nước tốt theo quy cách: Chậu sâu 35cm giữ ẩm tốt hoặc ruộng cạn/ven suối đón nắng toàn phần (rất dễ trồng từ hạt)."
+      },
+      {
+        "step": 2,
+        "title": "Điều chỉnh ánh sáng, nhiệt độ (20°C - 34°C) và chế độ tưới",
+        "instruction": "Bố trí cây nhận nắng trực tiếp 5-6 giờ/ngày, duy trì nhiệt độ lý tưởng 20°C - 34°C và giữ ẩm đất thường xuyên, tưới 1-2 lần/ngày mùa khô. Bón lót phân hữu cơ vi sinh + Trichoderma định kỳ 20-30 ngày/lần để phòng thối rễ."
+      },
+      {
+        "step": 3,
+        "title": "Thu hoạch đúng thời điểm & sơ chế bảo toàn hoạt chất",
+        "instruction": "Thu hoạch nhân hạt đã xát vỏ (ý dĩ nhân — dùng sống lợi thủy đẹp da, sao vàng kiện tỳ cầm tiêu chảy) sau 5-6 tháng từ khi gieo hạt đến khi thu hoạch hạt ý dĩ chín mẩy (xát vỏ lụa làm ý dĩ nhân) khi hoạt chất Coixenolide & Coixol đạt đỉnh. Rửa sạch, sấy nhẹ 45-55°C (hoặc chế biến đúng chuẩn Dược điển) và đóng gói chống ẩm."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Vì sao Ý dĩ được Bộ Y tế đưa vào Danh mục 100 cây dược liệu trọng điểm 2026–2030?",
+        "answer": "Ý dĩ (Coix lacryma-jobi var. ma-yuen) đứng STT 100 trong Phụ lục Quyết định 4009/QĐ-BYT ngày 23/12/2026 nhờ giá trị y tế rõ rệt từ hoạt chất Coixenolide & Coixol, Coix polysaccharides và tiềm năng kinh tế cao cho phát triển vùng trồng dược liệu nội địa."
+      },
+      {
+        "question": "Cách nhận biết Ý dĩ chuẩn tránh nhầm lẫn với Hạt đại mạch?",
+        "answer": "Hạt Ý dĩ nhân hình trứng rộng màu trắng ngà đục, mặt lưng tròn bóng và mặt bụng có một rãnh dọc sâu màu nâu nhạt đặc trưng, không chứa gluten và có mùi thơm bùi thanh. Luôn ưu tiên mua giống hoặc dược liệu có nguồn gốc kiểm định chuẩn danh pháp Coix lacryma-jobi var. ma-yuen."
+      }
+    ],
+    "reference_sources": [
+      {
+        "title": "Phụ lục Danh mục 100 cây dược liệu có giá trị y tế và kinh tế cao giai đoạn 2026–2030 (STT 100) — Quyết định số 4009/QĐ-BYT",
+        "author": "Bộ Y tế Việt Nam",
+        "organization": "Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+        "url": "https://xaydungchinhsach.chinhphu.vn/danh-muc-cay-duoc-lieu-co-gia-tri-y-te-va-kinh-te-caode-tap-trung-phat-trien-giai-doan-2026-2030-119261228170732198.htm"
+      },
+      {
+        "title": "Dược điển Việt Nam V & Những cây thuốc và vị thuốc Việt Nam — Chuyên luận Ý dĩ (Coix lacryma-jobi var. ma-yuen)",
+        "author": "Hội đồng Dược điển Việt Nam & GS. TSKH. Đỗ Tất Lợi",
+        "organization": "Viện Dược liệu (NIMM) / NXB Y Học"
+      },
+      {
+        "title": "Plants of the World Online (POWO) — Taxonomic profile: Coix lacryma-jobi var. ma-yuen",
+        "author": "Royal Botanic Gardens, Kew",
+        "organization": "Kew Science (POWO)"
+      }
+    ],
+    "related_plant_ids": [
+      "herb-04",
+      "herb-14",
+      "herb-20",
+      "herb-56"
+    ]
   }
 ];
 
-export const allPlants: Plant[] = SEED_PLANTS;
+export const allPlants = SEED_PLANTS;

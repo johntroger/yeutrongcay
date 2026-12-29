@@ -16,6 +16,8 @@ import {
   Layers,
   ChevronDown,
   ChevronUp,
+  LayoutGrid,
+  Table2,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext.tsx';
 import { useSEO } from '../utils/useSEO.ts';
@@ -23,6 +25,7 @@ import { tx } from '../utils/localeUtils.ts';
 import { getPlantDetailPath } from '../config/ecosystemRegistry.ts';
 import { localizePlant } from '../i18n/plantTranslationsLazy.ts';
 import { MedicalDisclaimer } from '../components/MedicalDisclaimer.tsx';
+import { PlantCard } from '../components/PlantCard.tsx';
 import type { Plant } from '../types/index.ts';
 import {
   PRIORITY_MEDICINAL_FAQS,
@@ -47,14 +50,16 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const [plantById, setPlantById] = useState<Map<string, Plant>>(() => new Map());
   const [expandedStt, setExpandedStt] = useState<number | null>(null);
+  const [visibleCount, setVisibleCount] = useState(24);
 
   const query = searchParams.get('q') || '';
   const family = searchParams.get('family') || 'all';
   const rawMode = searchParams.get('mode') || 'all';
   const mode: PriorityMedicinalFilterMode =
     rawMode === 'profiled' || rawMode === 'genus' || rawMode === 'pending' ? rawMode : 'all';
+  const viewMode: 'cards' | 'table' = searchParams.get('view') === 'table' ? 'table' : 'cards';
 
-  // Lazy-load SEED_PLANTS để không kéo bundle thực vật học nặng vào lần tải đầu
+  // Lazy-load SEED_PLANTS để giữ bundle khởi tạo nhẹ nhưng vẫn hiển thị đầy đủ PlantCard
   useEffect(() => {
     let active = true;
     import('../data/plants.ts')
@@ -71,6 +76,10 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
       active = false;
     };
   }, []);
+
+  useEffect(() => {
+    setVisibleCount(24);
+  }, [query, family, mode, viewMode]);
 
   const families = useMemo(() => getPriorityMedicinalFamilies(), []);
 
@@ -99,7 +108,17 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
     [query, family, mode]
   );
 
-  const updateParams = (patch: { q?: string; family?: string; mode?: PriorityMedicinalFilterMode }) => {
+  const visibleItems = useMemo(
+    () => (viewMode === 'cards' ? filteredItems.slice(0, visibleCount) : filteredItems),
+    [filteredItems, viewMode, visibleCount]
+  );
+
+  const updateParams = (patch: {
+    q?: string;
+    family?: string;
+    mode?: PriorityMedicinalFilterMode;
+    view?: 'cards' | 'table';
+  }) => {
     const next = new URLSearchParams(searchParams);
     if (patch.q !== undefined) {
       if (patch.q.trim()) next.set('q', patch.q);
@@ -113,11 +132,17 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
       if (patch.mode !== 'all') next.set('mode', patch.mode);
       else next.delete('mode');
     }
+    if (patch.view !== undefined) {
+      if (patch.view === 'table') next.set('view', 'table');
+      else next.delete('view');
+    }
     setSearchParams(next, { replace: true });
   };
 
   const resetFilters = () => {
-    setSearchParams({}, { replace: true });
+    const next = new URLSearchParams();
+    if (viewMode === 'table') next.set('view', 'table');
+    setSearchParams(next, { replace: true });
   };
 
   const handleExportCsv = () => {
@@ -292,9 +317,9 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
 
           <p className="mt-3 text-sm sm:text-base text-emerald-100/85 max-w-3xl leading-relaxed">
             {tx({
-              vi: 'Tổng hợp nguyên văn 100 cây dược liệu trọng điểm kèm tên khoa học, danh pháp đồng danh và họ thực vật theo Phụ lục Quyết định 4009/QĐ-BYT của Bộ Y tế — tích hợp tra cứu nhanh và liên kết trực tiếp tới hồ sơ trồng trọt trên Yêu Trồng Cây.',
-              en: 'Complete verbatim directory of 100 priority medicinal species with accepted scientific names, taxonomic synonyms, and botanical families from Ministry of Health Decision 4009/QD-BYT, cross-linked to cultivation profiles on Yeu Trong Cay.',
-              zh: '完整收录越南卫生部第4009/QD-BYT号决定附录中的100种重点药用植物，含拉丁学名、同物异名及所属科名，支持快速检索并直达 YeuTrongCay 栽培档案。',
+              vi: 'Bách khoa tra cứu đầy đủ 100 cây dược liệu trọng điểm theo Phụ lục Quyết định 4009/QĐ-BYT của Bộ Y tế — gồm hình ảnh thực tế, mô tả dược tính, kỹ thuật trồng trọt, hoạt chất sinh học, cảnh báo an toàn và tên khoa học chuẩn xác.',
+              en: 'Complete illustrated encyclopedia of 100 priority medicinal species under Ministry of Health Decision 4009/QD-BYT — featuring real photographs, medicinal properties, cultivation guides, bioactive compounds, safety notes, and verified taxonomy.',
+              zh: '完整图文百科：收录越南卫生部第4009/QD-BYT号决定附录中的100种重点药用植物，含实拍图、药性说明、栽培指南、活性成分、安全提示及权威拉丁学名。',
             })}
           </p>
 
@@ -322,16 +347,16 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
             </div>
             <div className="rounded-2xl bg-white/8 border border-white/15 px-4 py-3 backdrop-blur-xs">
               <p className="text-2xl font-bold text-emerald-300 tabular-nums">
-                {stats.profiled}
+                {stats.profiled}/{stats.total}
                 <span className="text-sm font-normal text-emerald-200/80 ml-1">
                   ({stats.totalLinkedProfiles} {tx({ vi: 'hồ sơ', en: 'profiles', zh: '份档案' })})
                 </span>
               </p>
               <p className="text-xs text-emerald-100/80 mt-0.5">
                 {tx({
-                  vi: 'Mục đã liên kết hồ sơ chi tiết',
-                  en: 'Entries linked to full profiles',
-                  zh: '已关联详细栽培档案条目',
+                  vi: 'Mục có hồ sơ chi tiết & ảnh thật',
+                  en: 'Entries with full illustrated profiles',
+                  zh: '具备完整图文栽培档案条目',
                 })}
               </p>
             </div>
@@ -397,7 +422,7 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
 
       {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
-        {/* Search & Filter Panel */}
+        {/* Search, Filter & View Mode Panel */}
         <section
           aria-label={tx({ vi: 'Bộ lọc danh mục', en: 'Directory filters', zh: '名录筛选' })}
           className="bg-white dark:bg-charcoal-900 rounded-2xl border border-forest-100 dark:border-forest-800 p-4 sm:p-5 shadow-xs space-y-4"
@@ -411,9 +436,9 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                 value={query}
                 onChange={(e) => updateParams({ q: e.target.value })}
                 placeholder={tx({
-                  vi: 'Tìm theo tên cây (VD: Sâm Ngọc Linh, Ba kích), tên khoa học (Panax, Morinda), họ thực vật hoặc STT (1-100)...',
-                  en: 'Search by common name, scientific name (Panax, Morinda), botanical family, or number (1-100)...',
-                  zh: '按中文名、越南名、拉丁学名 (Panax, Morinda)、科名或序号 (1-100) 搜索...',
+                  vi: 'Tìm theo tên cây (VD: Sâm Ngọc Linh, Ba kích, Actisô), tên khoa học (Panax, Cynara), họ thực vật hoặc STT (1-100)...',
+                  en: 'Search by common name, scientific name (Panax, Cynara), botanical family, or number (1-100)...',
+                  zh: '按中文名、英文名、拉丁学名 (Panax, Cynara)、科名或序号 (1-100) 搜索...',
                 })}
                 className="w-full pl-10 pr-10 py-2.5 rounded-xl bg-forest-50/70 dark:bg-charcoal-800 border border-forest-200/70 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-50 placeholder:text-forest-600/60 dark:placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-herbal-500"
               />
@@ -436,7 +461,7 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                 aria-label={tx({ vi: 'Lọc theo họ thực vật', en: 'Filter by botanical family', zh: '按植物科筛选' })}
                 value={family}
                 onChange={(e) => updateParams({ family: e.target.value })}
-                className="py-2.5 px-3 rounded-xl bg-forest-50/70 dark:bg-charcoal-800 border border-forest-200/70 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-50 focus:outline-none focus:ring-2 focus:ring-herbal-500 max-w-full sm:w-64"
+                className="py-2.5 px-3 rounded-xl bg-forest-50/70 dark:bg-charcoal-800 border border-forest-200/70 dark:border-forest-700 text-sm text-forest-950 dark:text-cream-50 focus:outline-none focus:ring-2 focus:ring-herbal-500 max-w-full sm:w-60"
               >
                 <option value="all">
                   {tx({
@@ -451,6 +476,40 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                   </option>
                 ))}
               </select>
+            </div>
+
+            {/* View Switcher (Cards Grid vs Official Table) */}
+            <div
+              role="group"
+              aria-label={tx({ vi: 'Chế độ hiển thị', en: 'Display mode', zh: '显示模式' })}
+              className="inline-flex items-center p-1 rounded-xl bg-forest-50 dark:bg-charcoal-800 border border-forest-200/70 dark:border-forest-700 shrink-0 self-start"
+            >
+              <button
+                type="button"
+                onClick={() => updateParams({ view: 'cards' })}
+                aria-pressed={viewMode === 'cards'}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+                  viewMode === 'cards'
+                    ? 'bg-forest-900 dark:bg-emerald-600 text-white shadow-2xs'
+                    : 'text-forest-700 dark:text-gray-300 hover:text-forest-950 dark:hover:text-white'
+                }`}
+              >
+                <LayoutGrid className="w-3.5 h-3.5" />
+                <span>{tx({ vi: 'Thẻ ảnh', en: 'Cards', zh: '图文卡片' })}</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => updateParams({ view: 'table' })}
+                aria-pressed={viewMode === 'table'}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+                  viewMode === 'table'
+                    ? 'bg-forest-900 dark:bg-emerald-600 text-white shadow-2xs'
+                    : 'text-forest-700 dark:text-gray-300 hover:text-forest-950 dark:hover:text-white'
+                }`}
+              >
+                <Table2 className="w-3.5 h-3.5" />
+                <span>{tx({ vi: 'Bảng QĐ 4009', en: 'Annex Table', zh: '官方名录表' })}</span>
+              </button>
             </div>
           </div>
 
@@ -483,14 +542,18 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                       zh: `属级 spp. (${stats.genusCount})`,
                     }),
                   },
-                  {
-                    id: 'pending',
-                    label: tx({
-                      vi: `Đang cập nhật hồ sơ (${stats.pending})`,
-                      en: `Profile upcoming (${stats.pending})`,
-                      zh: `档案待补充 (${stats.pending})`,
-                    }),
-                  },
+                  ...(stats.pending > 0
+                    ? [
+                        {
+                          id: 'pending' as PriorityMedicinalFilterMode,
+                          label: tx({
+                            vi: `Đang cập nhật hồ sơ (${stats.pending})`,
+                            en: `Profile upcoming (${stats.pending})`,
+                            zh: `档案待补充 (${stats.pending})`,
+                          }),
+                        },
+                      ]
+                    : []),
                 ] as { id: PriorityMedicinalFilterMode; label: string }[]
               ).map((tab) => (
                 <button
@@ -530,7 +593,7 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
           </div>
         </section>
 
-        {/* Directory Table (Desktop) & Cards (Mobile) */}
+        {/* Empty State */}
         {filteredItems.length === 0 ? (
           <div className="bg-white dark:bg-charcoal-900 rounded-2xl border border-forest-100 dark:border-forest-800 p-10 text-center space-y-3">
             <p className="text-base font-bold text-forest-950 dark:text-cream-50">
@@ -549,7 +612,141 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
               <span>{tx({ vi: 'Xem đủ 100 cây dược liệu', en: 'Show all 100 plants', zh: '显示全部100种植物' })}</span>
             </button>
           </div>
+        ) : viewMode === 'cards' ? (
+          /* RICH PLANT CARD GRID VIEW (giống các chuyên mục /thao-duoc, /dac-huu-viet-nam) */
+          <section aria-label={tx({ vi: 'Lưới thẻ 100 cây dược liệu', en: 'Medicinal plant cards grid', zh: '药用植物图文卡片网格' })} className="space-y-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {visibleItems.map((item) => {
+                const matchedPlants = (item.matchedPlantIds || [])
+                  .map((id) => plantById.get(id))
+                  .filter((p): p is Plant => Boolean(p));
+                const primaryPlant = matchedPlants[0];
+                const isExpanded = expandedStt === item.stt;
+
+                if (primaryPlant) {
+                  return (
+                    <div key={item.stt} className="flex flex-col gap-2">
+                      {/* Policy STT Header Bar */}
+                      <div className="flex items-center justify-between gap-2 px-1">
+                        <div className="flex items-center gap-1.5 min-w-0">
+                          <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-md bg-forest-900 dark:bg-emerald-700 text-white font-mono text-[11px] font-bold shrink-0">
+                            #{String(item.stt).padStart(2, '0')}
+                          </span>
+                          <span className="text-xs font-semibold text-forest-800 dark:text-cream-100 truncate">
+                            {getLocalizedEntryName(item, language)}
+                          </span>
+                          {item.isGenusLevel && (
+                            <span className="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-sky-100 dark:bg-sky-950/70 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800 shrink-0">
+                              spp.
+                            </span>
+                          )}
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => updateParams({ family: item.family })}
+                          className="text-[11px] font-medium text-forest-600 dark:text-forest-300 hover:text-herbal-700 dark:hover:text-herbal-400 shrink-0"
+                        >
+                          {item.family}
+                        </button>
+                      </div>
+
+                      <div className="flex-1">
+                        <PlantCard plant={primaryPlant} />
+                      </div>
+
+                      {matchedPlants.length > 1 && (
+                        <div className="px-2 py-1.5 rounded-xl bg-white dark:bg-charcoal-900 border border-forest-100 dark:border-forest-800 text-xs">
+                          <button
+                            type="button"
+                            onClick={() => setExpandedStt(isExpanded ? null : item.stt)}
+                            className="w-full flex items-center justify-between font-semibold text-herbal-700 dark:text-herbal-400"
+                          >
+                            <span>
+                              {tx({
+                                vi: `Còn ${matchedPlants.length - 1} hồ sơ cùng nhóm/chi`,
+                                en: `${matchedPlants.length - 1} more related profiles`,
+                                zh: `另有 ${matchedPlants.length - 1} 份同属/相关档案`,
+                              })}
+                            </span>
+                            {isExpanded ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+                          </button>
+                          {isExpanded && (
+                            <div className="mt-2 flex flex-wrap gap-1.5">
+                              {matchedPlants.slice(1).map((p) => {
+                                const loc = localizePlant(p, language);
+                                return (
+                                  <Link
+                                    key={p.id}
+                                    to={getPlantDetailPath(p)}
+                                    className="px-2 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 text-[11px] font-medium"
+                                  >
+                                    {loc.common_name}
+                                  </Link>
+                                );
+                              })}
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  );
+                }
+
+                // Fallback card while SEED_PLANTS loads or if a species is pending
+                return (
+                  <article
+                    key={item.stt}
+                    className="bg-white dark:bg-charcoal-900 rounded-3xl border border-forest-100 dark:border-forest-800 p-5 flex flex-col justify-between gap-3 shadow-xs"
+                  >
+                    <div className="space-y-2">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-md bg-forest-900 dark:bg-forest-800 text-white font-mono text-[11px] font-bold">
+                          #{String(item.stt).padStart(2, '0')}
+                        </span>
+                        <span className="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-forest-50 dark:bg-charcoal-800 text-forest-700 dark:text-forest-300 border border-forest-200/70 dark:border-forest-700">
+                          {item.family}
+                        </span>
+                      </div>
+                      <h2 className="font-serif font-bold text-lg text-forest-950 dark:text-cream-50">
+                        {getLocalizedEntryName(item, language)}
+                      </h2>
+                      <p className="text-xs italic text-forest-700 dark:text-forest-300">
+                        {item.scientificName}
+                      </p>
+                    </div>
+                    <p className="text-xs text-forest-600/80 dark:text-gray-400 flex items-center gap-1.5">
+                      <BookOpen className="w-3.5 h-3.5 opacity-60" />
+                      <span>
+                        {tx({
+                          vi: 'Đang tải hồ sơ chi tiết...',
+                          en: 'Loading full profile...',
+                          zh: '正在加载详细档案...',
+                        })}
+                      </span>
+                    </p>
+                  </article>
+                );
+              })}
+            </div>
+
+            {visibleCount < filteredItems.length && (
+              <div className="flex justify-center pt-2">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((prev) => Math.min(prev + 24, filteredItems.length))}
+                  className="px-6 py-3 rounded-2xl bg-forest-900 hover:bg-forest-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 text-white text-sm font-bold shadow-sm transition"
+                >
+                  {tx({
+                    vi: `Xem thêm (${filteredItems.length - visibleCount} cây còn lại)`,
+                    en: `Load more (${filteredItems.length - visibleCount} remaining)`,
+                    zh: `加载更多（剩余 ${filteredItems.length - visibleCount} 项）`,
+                  })}
+                </button>
+              </div>
+            )}
+          </section>
         ) : (
+          /* OFFICIAL ANNEX TABLE VIEW (with thumbnails & descriptions) */
           <>
             {/* Desktop Table */}
             <div className="hidden md:block bg-white dark:bg-charcoal-900 rounded-2xl border border-forest-100 dark:border-forest-800 overflow-hidden shadow-xs">
@@ -560,8 +757,8 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                       <th className="py-3.5 px-4 font-bold w-16 text-center">
                         {tx({ vi: 'STT', en: 'No.', zh: '序号' })}
                       </th>
-                      <th className="py-3.5 px-4 font-bold w-64">
-                        {tx({ vi: 'Tên cây dược liệu', en: 'Medicinal Plant Name', zh: '药用植物名称' })}
+                      <th className="py-3.5 px-4 font-bold w-72">
+                        {tx({ vi: 'Cây dược liệu & mô tả', en: 'Medicinal Plant & Overview', zh: '药用植物与简介' })}
                       </th>
                       <th className="py-3.5 px-4 font-bold">
                         {tx({
@@ -570,10 +767,10 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                           zh: '拉丁学名与同物异名（4009号决定附录）',
                         })}
                       </th>
-                      <th className="py-3.5 px-4 font-bold w-40">
+                      <th className="py-3.5 px-4 font-bold w-36">
                         {tx({ vi: 'Họ thực vật', en: 'Family', zh: '科名' })}
                       </th>
-                      <th className="py-3.5 px-4 font-bold w-60">
+                      <th className="py-3.5 px-4 font-bold w-56">
                         {tx({ vi: 'Hồ sơ Yêu Trồng Cây', en: 'Yeu Trong Cay Profile', zh: 'YeuTrongCay 档案' })}
                       </th>
                     </tr>
@@ -584,6 +781,8 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                       const matchedPlants = (item.matchedPlantIds || [])
                         .map((id) => plantById.get(id))
                         .filter((p): p is Plant => Boolean(p));
+                      const primaryPlant = matchedPlants[0];
+                      const primaryLoc = primaryPlant ? localizePlant(primaryPlant, language) : null;
                       const hasProfiles = (item.matchedPlantIds?.length || 0) > 0;
                       const isExpanded = expandedStt === item.stt;
                       const visiblePlants = isExpanded ? matchedPlants : matchedPlants.slice(0, 2);
@@ -597,27 +796,46 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                             {String(item.stt).padStart(2, '0')}
                           </td>
                           <td className="py-3.5 px-4">
-                            <div className="font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5 flex-wrap">
-                              <span>{primaryName}</span>
-                              {item.isGenusLevel && (
-                                <span
-                                  title={tx({
-                                    vi: 'Định hướng cấp chi thực vật',
-                                    en: 'Genus-level designation',
-                                    zh: '属级重点名录',
-                                  })}
-                                  className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-sky-100 dark:bg-sky-950/70 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800"
-                                >
-                                  <Layers className="w-2.5 h-2.5" />
-                                  spp.
-                                </span>
+                            <div className="flex items-start gap-3">
+                              {primaryPlant && (
+                                <Link to={getPlantDetailPath(primaryPlant)} className="shrink-0">
+                                  <img
+                                    src={primaryPlant.image_url}
+                                    alt={primaryName}
+                                    loading="lazy"
+                                    className="w-12 h-12 rounded-xl object-cover border border-forest-200/70 dark:border-forest-700 bg-forest-50 dark:bg-charcoal-800"
+                                  />
+                                </Link>
                               )}
+                              <div className="min-w-0">
+                                <div className="font-bold text-forest-950 dark:text-cream-50 flex items-center gap-1.5 flex-wrap">
+                                  <span>{primaryName}</span>
+                                  {item.isGenusLevel && (
+                                    <span
+                                      title={tx({
+                                        vi: 'Định hướng cấp chi thực vật',
+                                        en: 'Genus-level designation',
+                                        zh: '属级重点名录',
+                                      })}
+                                      className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-sky-100 dark:bg-sky-950/70 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800"
+                                    >
+                                      <Layers className="w-2.5 h-2.5" />
+                                      spp.
+                                    </span>
+                                  )}
+                                </div>
+                                {language !== 'en' && (
+                                  <p className="text-xs text-forest-600 dark:text-gray-400 mt-0.5">
+                                    {item.nameEn}
+                                  </p>
+                                )}
+                                {primaryLoc?.description && (
+                                  <p className="text-xs text-forest-700/85 dark:text-cream-200/80 mt-1 line-clamp-2 leading-relaxed">
+                                    {primaryLoc.description}
+                                  </p>
+                                )}
+                              </div>
                             </div>
-                            {language !== 'en' && (
-                              <p className="text-xs text-forest-600 dark:text-gray-400 mt-0.5">
-                                {item.nameEn}
-                              </p>
-                            )}
                           </td>
                           <td className="py-3.5 px-4 text-xs sm:text-[13px] text-forest-800 dark:text-cream-200 leading-relaxed italic">
                             {item.scientificName}
@@ -699,13 +917,15 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
               </div>
             </div>
 
-            {/* Mobile Cards */}
+            {/* Mobile Table Cards */}
             <div className="md:hidden space-y-3">
               {filteredItems.map((item) => {
                 const primaryName = getLocalizedEntryName(item, language);
                 const matchedPlants = (item.matchedPlantIds || [])
                   .map((id) => plantById.get(id))
                   .filter((p): p is Plant => Boolean(p));
+                const primaryPlant = matchedPlants[0];
+                const primaryLoc = primaryPlant ? localizePlant(primaryPlant, language) : null;
                 const hasProfiles = (item.matchedPlantIds?.length || 0) > 0;
                 const isExpanded = expandedStt === item.stt;
                 const visiblePlants = isExpanded ? matchedPlants : matchedPlants.slice(0, 2);
@@ -715,26 +935,38 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                     key={item.stt}
                     className="bg-white dark:bg-charcoal-900 rounded-2xl border border-forest-100 dark:border-forest-800 p-4 shadow-2xs space-y-2.5"
                   >
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="min-w-0">
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-md bg-forest-900 dark:bg-forest-800 text-white font-mono text-[11px] font-bold">
-                            #{String(item.stt).padStart(2, '0')}
-                          </span>
-                          <h2 className="font-bold text-base text-forest-950 dark:text-cream-50">
-                            {primaryName}
-                          </h2>
-                          {item.isGenusLevel && (
-                            <span className="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-sky-100 dark:bg-sky-950/70 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800">
-                              spp.
+                    <div className="flex items-start justify-between gap-2.5">
+                      <div className="flex items-start gap-3 min-w-0">
+                        {primaryPlant && (
+                          <Link to={getPlantDetailPath(primaryPlant)} className="shrink-0">
+                            <img
+                              src={primaryPlant.image_url}
+                              alt={primaryName}
+                              loading="lazy"
+                              className="w-14 h-14 rounded-xl object-cover border border-forest-200/70 dark:border-forest-700"
+                            />
+                          </Link>
+                        )}
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-md bg-forest-900 dark:bg-forest-800 text-white font-mono text-[11px] font-bold">
+                              #{String(item.stt).padStart(2, '0')}
                             </span>
+                            <h2 className="font-bold text-base text-forest-950 dark:text-cream-50">
+                              {primaryName}
+                            </h2>
+                            {item.isGenusLevel && (
+                              <span className="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-sky-100 dark:bg-sky-950/70 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800">
+                                spp.
+                              </span>
+                            )}
+                          </div>
+                          {language !== 'en' && (
+                            <p className="text-xs text-forest-600 dark:text-gray-400 mt-0.5">
+                              {item.nameEn}
+                            </p>
                           )}
                         </div>
-                        {language !== 'en' && (
-                          <p className="text-xs text-forest-600 dark:text-gray-400 mt-0.5">
-                            {item.nameEn}
-                          </p>
-                        )}
                       </div>
                       <button
                         type="button"
@@ -744,6 +976,12 @@ export const PriorityMedicinalPlantsPage: React.FC = () => {
                         {item.family}
                       </button>
                     </div>
+
+                    {primaryLoc?.description && (
+                      <p className="text-xs text-forest-700 dark:text-cream-200 leading-relaxed line-clamp-2">
+                        {primaryLoc.description}
+                      </p>
+                    )}
 
                     <p className="text-xs italic text-forest-800 dark:text-cream-200 leading-relaxed bg-forest-50/50 dark:bg-charcoal-800/60 rounded-xl px-3 py-2">
                       {item.scientificName}

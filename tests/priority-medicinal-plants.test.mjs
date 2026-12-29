@@ -52,20 +52,22 @@ test('priority-medicinal: complies with trilingual Language Purity Matrix', () =
   }
 });
 
-test('priority-medicinal: every matchedPlantId exists in api/plants_data.json', () => {
+test('priority-medicinal: all 100 entries link to valid illustrated profiles in api/plants_data.json', () => {
   const plants = JSON.parse(read('api/plants_data.json'));
-  const validIds = new Set(plants.map((p) => p.id));
+  const byId = new Map(plants.map((p) => [p.id, p]));
 
   let linkedEntryCount = 0;
   for (const item of priorityMedicinal.PRIORITY_MEDICINAL_PLANTS) {
-    if (item.matchedPlantIds?.length) {
-      linkedEntryCount++;
-      for (const id of item.matchedPlantIds) {
-        assert.ok(validIds.has(id), `STT ${item.stt} (${item.nameVi}) trỏ tới ID không tồn tại: ${id}`);
-      }
+    assert.ok(item.matchedPlantIds && item.matchedPlantIds.length > 0, `STT ${item.stt} (${item.nameVi}) thiếu matchedPlantIds`);
+    linkedEntryCount++;
+    for (const id of item.matchedPlantIds) {
+      const plant = byId.get(id);
+      assert.ok(plant, `STT ${item.stt} (${item.nameVi}) trỏ tới ID không tồn tại: ${id}`);
+      assert.ok(plant.image_url?.trim(), `Hồ sơ ${id} thiếu image_url`);
+      assert.ok(plant.description?.trim(), `Hồ sơ ${id} thiếu description`);
     }
   }
-  assert.ok(linkedEntryCount >= 25, `Kỳ vọng ít nhất 25 mục đã liên kết hồ sơ, hiện có ${linkedEntryCount}`);
+  assert.equal(linkedEntryCount, 100, `Phải có đủ 100/100 mục liên kết hồ sơ, hiện có ${linkedEntryCount}`);
 });
 
 test('priority-medicinal: search and filters work accurately', () => {

@@ -28197,7 +28197,7171 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       warning: "Do not dig wild rhizomes inside Xuan Son National Park or protected Phu Tho forests."
     },
     tags: ["Vietnam Endemic", "Medicinal Plant", "Alpinia", "Phu Tho", "Zingiberaceae"]
-  }
+  },
+  'herb-97': {
+    "common_name": "Globe Artichoke",
+    "aliases": [
+      "Artichoke",
+      "French Artichoke"
+    ],
+    "description": "Priority #1 highland medicinal crop in Vietnam Decision 4009/QD-BYT, rich in cynarin and chlorogenic acid for liver support, bile flow, and high-value herbal tea and extract production.",
+    "quick_answer": "Globe Artichoke (Cynara scolymus L.) belongs to Asteraceae (Daisy Family) and ranks #1 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is leaves, stems, roots, and immature flower heads, rich in Cynarin and Chlorogenic acid. It prefers 5-6 hours of direct sunlight daily, 15°C - 24°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-5 months for medicinal leaves; 8-10 months for flower heads.",
+    "growth_time": "4-5 months for medicinal leaves; 8-10 months for flower heads",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Cynara scolymus L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports liver detoxification and healthy bile secretion",
+        "Diuretic effect aiding lipid balance and fat digestion",
+        "Processed into herbal teas, soft extracts, and wellness supplements"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed leaves, stems, roots, and immature flower heads within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Globe Artichoke thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean leaves, stems, roots, and immature flower heads thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Cynarin and Chlorogenic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Generally safe at standard herbal doses. Avoid excessive daily intake exceeding 1 liter of concentrated decoction.",
+      "contraindications": [
+        "Individuals with bile duct obstruction or large gallstones.",
+        "People allergic to plants in the Asteraceae family."
+      ],
+      "drug_interactions": [
+        "Concentrated extracts may mildly potentiate diuretics or lipid-lowering statin medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Roselle (Hibiscus sabdariffa, often miscalled red artichoke)",
+        "distinguishing_features": "True globe artichoke has large deeply lobed silvery-green leaves and a fleshy green-violet flower head, unlike the red calyces of roselle."
+      }
+    },
+    "botanical_details": {
+      "family": "Asteraceae (Daisy Family)",
+      "native_range": "Mediterranean basin; extensively cultivated in Da Lat, Sa Pa, and Tam Dao highlands of Vietnam",
+      "active_compounds": [
+        "Cynarin (stimulates bile flow, hepatoprotective and lipid-lowering)",
+        "Chlorogenic acid (potent antioxidant scavenging free radicals and easing liver inflammation)",
+        "Luteolin (flavonoid supporting healthy blood lipids and vascular integrity)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "15°C - 24°C",
+      "pot_size": "45cm wide, 40-50cm deep container or raised highland bed"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Cynara scolymus L. & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Cynara scolymus L.. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 45cm wide, 40-50cm deep container or raised highland bed."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 24°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 15°C - 24°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest leaves, stems, roots, and immature flower heads after 4-5 months for medicinal leaves; 8-10 months for flower heads when Cynarin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Globe Artichoke included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Globe Artichoke (Cynara scolymus L.) ranks #1 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Cynarin and Chlorogenic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Globe Artichoke from Roselle?",
+        "answer": "True globe artichoke has large deeply lobed silvery-green leaves and a fleshy green-violet flower head, unlike the red calyces of roselle. Always verify botanical taxonomy (Cynara scolymus L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Globe Artichoke under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Cynarin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Liver Support",
+      "Choleretic",
+      "Highland Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-98': {
+    "common_name": "Tongkat Ali (Longjack)",
+    "aliases": [
+      "Malaysian Ginseng",
+      "Eurycoma",
+      "Pasak Bumi"
+    ],
+    "description": "Native Southeast Asian medicinal shrub prized for its bitter roots rich in eurycomanone, traditionally used for vitality, digestive support, and herbal extract production.",
+    "quick_answer": "Tongkat Ali (Longjack) (Eurycoma longifolia Jack) belongs to Simaroubaceae (Quassia Family) and ranks #4 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is roots, stem bark, and leaves (intensely bitter), rich in Eurycomanone and Canthin-6-one alkaloids. It prefers 3-5 hours of gentle filtered sunlight daily, 24°C - 33°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-5 years for mature medicinal roots with high bioactive content.",
+    "growth_time": "3-5 years for mature medicinal roots with high bioactive content",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 4, 5, 6); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Eurycoma longifolia Jack."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports physical vitality and relieves fatigue",
+        "Aids sluggish digestion and poor appetite",
+        "Used in standardized herbal extracts and tonics"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed roots, stem bark, and leaves (intensely bitter) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Tongkat Ali (Longjack) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean roots, stem bark, and leaves (intensely bitter) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Eurycomanone and Canthin-6-one alkaloids.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Intensely bitter; excessive prolonged doses may cause nausea, restlessness, or mild hypoglycemia.",
+      "contraindications": [
+        "Pregnant or breastfeeding women and minors under 18.",
+        "Patients with severe liver disease, hypotension, or hormone-sensitive cancers."
+      ],
+      "drug_interactions": [
+        "May interact with antidiabetic drugs, beta-blockers such as propranolol, and hormone therapies."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Certain Meliaceae saplings with pinnate leaves",
+        "distinguishing_features": "Odd-pinnate leaves up to 1m long clustered at the crown; pale-yellow root bark carries an unmistakable lingering bitterness."
+      }
+    },
+    "botanical_details": {
+      "family": "Simaroubaceae (Quassia Family)",
+      "native_range": "Native to Southeast Asia; naturally distributed under open forest canopies across Central Vietnam and the Central Highlands",
+      "active_compounds": [
+        "Eurycomanone (signature quassinoid supporting vitality and endocrine balance)",
+        "Canthin-6-one alkaloids (alkaloids with antimicrobial and anti-fatigue properties)",
+        "Beta-carboline alkaloids (antioxidant compounds supporting circulation)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "24°C - 33°C",
+      "pot_size": "Well-drained forest garden soil or 50cm deep nursery container for young saplings"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Eurycoma longifolia Jack & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Eurycoma longifolia Jack. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Well-drained forest garden soil or 50cm deep nursery container for young saplings."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (24°C - 33°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 24°C - 33°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest roots, stem bark, and leaves (intensely bitter) after 3-5 years for mature medicinal roots with high bioactive content when Eurycomanone peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Tongkat Ali (Longjack) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Tongkat Ali (Longjack) (Eurycoma longifolia Jack) ranks #4 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Eurycomanone and Canthin-6-one alkaloids alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Tongkat Ali (Longjack) from Certain Meliaceae saplings with pinnate leaves?",
+        "answer": "Odd-pinnate leaves up to 1m long clustered at the crown; pale-yellow root bark carries an unmistakable lingering bitterness. Always verify botanical taxonomy (Eurycoma longifolia Jack) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Tongkat Ali (Longjack) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Eurycomanone, or certified nursery propagation."
+    ],
+    "tags": [
+      "Tongkat Ali",
+      "Vitality",
+      "Forest Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-99': {
+    "common_name": "Hyacinth Orchid (Bletilla)",
+    "aliases": [
+      "Chinese Ground Orchid",
+      "Urn Orchid"
+    ],
+    "description": "Prized terrestrial medicinal orchid yielding mucilage-rich pseudobulbs high in Bletilla polysaccharides, valued for hemostasis, gastric mucosal support, and skincare extracts.",
+    "quick_answer": "Hyacinth Orchid (Bletilla) (Bletilla striata) belongs to Orchidaceae (Orchid Family) and ranks #6 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried pseudobulbs (rhizomes), rich in Bletilla striata polysaccharides (BSP) and Militarine. It prefers 3-5 hours of gentle filtered sunlight daily, 16°C - 26°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 2-3 years to harvest mature pseudobulbs in autumn-winter.",
+    "growth_time": "2-3 years to harvest mature pseudobulbs in autumn-winter",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Bletilla striata."
+    },
+    "medical_info": {
+      "uses": [
+        "Traditional hemostatic and gastric mucosal soothing herb",
+        "Topical soothing for chapped skin and natural cosmetic formulations",
+        "Dual ornamental ground orchid and high-value medicinal rhizome crop"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried pseudobulbs (rhizomes) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Hyacinth Orchid (Bletilla) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried pseudobulbs (rhizomes) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Bletilla striata polysaccharides (BSP) and Militarine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw rhizomes must be properly processed per pharmacopoeia standards; traditionally incompatible with Aconitum preparations.",
+      "contraindications": [
+        "Do not combine with Aconitum-based herbs.",
+        "Patients with thrombosis or hypercoagulable conditions should consult a physician."
+      ],
+      "drug_interactions": [
+        "May counteract anticoagulant medications such as warfarin or aspirin due to hemostatic activity."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Small terrestrial orchids with similar pleated foliage",
+        "distinguishing_features": "Flattened ivory-white 2-3 lobed pseudobulbs, palm-like pleated leaves, and showy magenta-purple orchid blooms."
+      }
+    },
+    "botanical_details": {
+      "family": "Orchidaceae (Orchid Family)",
+      "native_range": "East Asia and cool northern mountainous provinces of Vietnam (Lao Cai, Ha Giang, Cao Bang)",
+      "active_compounds": [
+        "Bletilla striata polysaccharides (BSP) (mucilaginous polysaccharides promoting hemostasis, gastric mucosal protection, and wound repair)",
+        "Militarine (bioactive glycoside with anti-inflammatory and antioxidant effects)",
+        "Bibenzyls & Phenanthrenes (natural antimicrobial compounds aiding skin healing)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16°C - 26°C",
+      "pot_size": "Wide 20-25cm deep pot with airy humus-rich orchid mix"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Bletilla striata & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Bletilla striata. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Wide 20-25cm deep pot with airy humus-rich orchid mix."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 26°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 16°C - 26°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried pseudobulbs (rhizomes) after 2-3 years to harvest mature pseudobulbs in autumn-winter when Bletilla striata polysaccharides (BSP) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Hyacinth Orchid (Bletilla) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Hyacinth Orchid (Bletilla) (Bletilla striata) ranks #6 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Bletilla striata polysaccharides (BSP) and Militarine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Hyacinth Orchid (Bletilla) from Small terrestrial orchids with similar pleated foliage?",
+        "answer": "Flattened ivory-white 2-3 lobed pseudobulbs, palm-like pleated leaves, and showy magenta-purple orchid blooms. Always verify botanical taxonomy (Bletilla striata) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Hyacinth Orchid (Bletilla) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Bletilla striata polysaccharides (BSP), or certified nursery propagation."
+    ],
+    "tags": [
+      "Hemostatic",
+      "Gastric Care",
+      "Medicinal Orchid",
+      "Decision 4009"
+    ]
+  },
+  'herb-100': {
+    "common_name": "Dahurian Angelica",
+    "aliases": [
+      "Fragrant Angelica",
+      "Bai Zhi"
+    ],
+    "description": "Classic aromatic Apiaceae root rich in imperatorin, widely used in traditional medicine for frontal headaches and nasal congestion, thriving as a winter-spring crop in northern Vietnam.",
+    "quick_answer": "Dahurian Angelica (Angelica dahurica) belongs to Apiaceae (Carrot Family) and ranks #7 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried aromatic taproots, rich in Imperatorin and Isoimperatorin. It prefers 5-6 hours of direct sunlight daily, 16°C - 26°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 9-10 months (autumn-to-summer cycle) to harvest aromatic taproots.",
+    "growth_time": "9-10 months (autumn-to-summer cycle) to harvest aromatic taproots",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Angelica dahurica."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves cold-type frontal headaches and sinus congestion",
+        "Traditional soothing for toothache and wind-cold discomfort",
+        "Core ingredient in herbal cold formulas and culinary broths"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried aromatic taproots within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Dahurian Angelica thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried aromatic taproots thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Imperatorin and Isoimperatorin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Contains furanocoumarins that may cause photosensitivity if applied topically before sun exposure or taken in excessive doses.",
+      "contraindications": [
+        "Individuals with high fever of heat-type or yin deficiency.",
+        "Pregnant women should consult a healthcare professional before use."
+      ],
+      "drug_interactions": [
+        "May increase photosensitivity with tetracyclines or interact mildly with anticoagulants."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Southern Bai Zhi substitutes from Fabaceae family",
+        "distinguishing_features": "Authentic root is 10-20cm conical with grayish-brown bark, transverse lenticels, starchy white cross-section, and strong pungent-sweet aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Apiaceae (Carrot Family)",
+      "native_range": "East Asia; widely cultivated in Vietnam Red River Delta and northern highland medicinal zones",
+      "active_compounds": [
+        "Imperatorin (furanocoumarin aiding headache relief, sinus decongestion, and anti-inflammation)",
+        "Isoimperatorin (supports analgesic and anti-inflammatory responses)",
+        "Byakangelicin (signature coumarin supporting antimicrobial sinus care)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "16°C - 26°C",
+      "pot_size": "40cm deep planter or loose sandy-loam raised bed for straight taproots"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Angelica dahurica & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Angelica dahurica. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 40cm deep planter or loose sandy-loam raised bed for straight taproots."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 26°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 16°C - 26°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried aromatic taproots after 9-10 months (autumn-to-summer cycle) to harvest aromatic taproots when Imperatorin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Dahurian Angelica included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Dahurian Angelica (Angelica dahurica) ranks #7 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Imperatorin and Isoimperatorin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Dahurian Angelica from Southern Bai Zhi substitutes from Fabaceae family?",
+        "answer": "Authentic root is 10-20cm conical with grayish-brown bark, transverse lenticels, starchy white cross-section, and strong pungent-sweet aroma. Always verify botanical taxonomy (Angelica dahurica) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Dahurian Angelica under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Imperatorin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Sinus Relief",
+      "Headache",
+      "Winter Crop",
+      "Decision 4009"
+    ]
+  },
+  'herb-101': {
+    "common_name": "White Mustard",
+    "aliases": [
+      "Yellow Mustard Seed",
+      "Sinapis"
+    ],
+    "description": "Fast-growing Brassicaceae herb producing white mustard seeds rich in sinalbin, prized in traditional medicine for warming cold phlegm, easing joint stiffness, and topical acupoint plasters.",
+    "quick_answer": "White Mustard (Sinapis alba L.) belongs to Brassicaceae (Mustard Family) and ranks #8 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature seeds (lightly dry-fried before decoction), rich in Sinalbin and Sinapine. It prefers 5-6 hours of direct sunlight daily, 14°C - 24°C, soil pH 6.0 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 35-45 days for tender greens; 85-100 days for mature medicinal seeds.",
+    "growth_time": "35-45 days for tender greens; 85-100 days for mature medicinal seeds",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 10, 11, 12); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Sinapis alba L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Warms the lungs and clears cold watery phlegm",
+        "Eases cold-damp joint numbness and aching",
+        "Used in traditional warming acupoint plasters"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature seeds (lightly dry-fried before decoction) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine White Mustard thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature seeds (lightly dry-fried before decoction) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Sinalbin and Sinapine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Pungent and warming; prolonged skin poultices can cause blistering, and high oral doses irritate the stomach.",
+      "contraindications": [
+        "Dry heat-type cough or active peptic ulcers.",
+        "Do not apply poultices to broken skin or sensitive infant skin."
+      ],
+      "drug_interactions": [
+        "Large intakes of Brassicaceae seeds may mildly affect thyroid iodine uptake in hypothyroid patients."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Black mustard (Brassica nigra) or rapeseed (Brassica napus)",
+        "distinguishing_features": "Spherical 1.5-2.5mm pale yellowish-white seeds with finely pitted surface, distinctly paler and larger than black mustard."
+      }
+    },
+    "botanical_details": {
+      "family": "Brassicaceae (Mustard Family)",
+      "native_range": "Mediterranean and Western Asia; adapts readily to cool winter-spring seasons in northern Vietnam and highlands",
+      "active_compounds": [
+        "Sinalbin (signature glucosinolate warming the respiratory tract and loosening cold phlegm)",
+        "Sinapine (phenolic choline ester with antioxidant activity)",
+        "Myrosinase enzyme (enzyme activating warming isothiocyanates for topical circulation)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "14°C - 24°C",
+      "pot_size": "20-25cm deep sunny planter receiving 5-6 hours of direct sun"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Sinapis alba L. & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Sinapis alba L.. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 20-25cm deep sunny planter receiving 5-6 hours of direct sun."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 24°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 14°C - 24°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature seeds (lightly dry-fried before decoction) after 35-45 days for tender greens; 85-100 days for mature medicinal seeds when Sinalbin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is White Mustard included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "White Mustard (Sinapis alba L.) ranks #8 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Sinalbin and Sinapine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic White Mustard from Black mustard?",
+        "answer": "Spherical 1.5-2.5mm pale yellowish-white seeds with finely pitted surface, distinctly paler and larger than black mustard. Always verify botanical taxonomy (Sinapis alba L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate White Mustard under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Sinalbin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Expectorant",
+      "Warming Herb",
+      "Fast Cycle",
+      "Decision 4009"
+    ]
+  },
+  'herb-102': {
+    "common_name": "Medicinal Lily Bulb",
+    "aliases": [
+      "Tiger Lily",
+      "Brown Lily",
+      "Bai He"
+    ],
+    "description": "Renowned medicinal and culinary lily bulb prized for moistening dry lungs, calming restlessness, and nourishing tonic soups, rich in regaloside glycosides and soothing polysaccharides.",
+    "quick_answer": "Medicinal Lily Bulb (Lilium lancifolium Thunb.) belongs to Liliaceae (Lily Family) and ranks #10 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is fleshy bulb scales (fresh or dried), rich in Regaloside A & B and Lily polysaccharides. It prefers 3-5 hours of gentle filtered sunlight daily, 15°C - 25°C, soil pH 5.8 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 10-12 months from bulb scale planting to mature medicinal bulb harvest.",
+    "growth_time": "10-12 months from bulb scale planting to mature medicinal bulb harvest",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Lilium lancifolium Thunb.."
+    },
+    "medical_info": {
+      "uses": [
+        "Moistens dry lungs and eases persistent dry cough",
+        "Calms the mind and supports restful sleep",
+        "Valued in nourishing medicinal soups and desserts"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed fleshy bulb scales (fresh or dried) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Medicinal Lily Bulb thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean fleshy bulb scales (fresh or dried) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Regaloside A & B and Lily polysaccharides.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Cooked bulb scales are safe for humans, but all Lilium foliage and flowers are HIGHLY TOXIC to cats.",
+      "contraindications": [
+        "Loose stools from digestive cold or wet phlegm cough.",
+        "Keep strictly away from pet cats."
+      ],
+      "drug_interactions": [
+        "Low interaction risk; exercise normal caution alongside strong sedatives."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Daffodil (Narcissus) or toxic ornamental Amaryllis bulbs",
+        "distinguishing_features": "Composed of loose, overlapping fleshy ivory scales without a papery outer tunic, unlike toxic Narcissus bulbs."
+      }
+    },
+    "botanical_details": {
+      "family": "Liliaceae (Lily Family)",
+      "native_range": "East Asia and cool mountain zones of Vietnam (Lao Cai, Ha Giang, Lam Dong)",
+      "active_compounds": [
+        "Regaloside A & B (phenylpropanoid glycosides supporting calm sleep and soothing action)",
+        "Lily polysaccharides (polysaccharides soothing dry cough and supporting immunity)",
+        "Steroidal saponins (mild anti-inflammatory and broncho-soothing compounds)"
+      ],
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "15°C - 25°C",
+      "pot_size": "30-35cm deep pot with fast-draining loam to prevent bulb rot"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Lilium lancifolium Thunb. & Prepare pH 5.8 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Lilium lancifolium Thunb.. Prepare loose organic-rich substrate (pH 5.8 - 6.8) with reliable drainage: 30-35cm deep pot with fast-draining loam to prevent bulb rot."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 25°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 15°C - 25°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest fleshy bulb scales (fresh or dried) after 10-12 months from bulb scale planting to mature medicinal bulb harvest when Regaloside A & B peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Medicinal Lily Bulb included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Medicinal Lily Bulb (Lilium lancifolium Thunb.) ranks #10 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Regaloside A & B and Lily polysaccharides alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Medicinal Lily Bulb from Daffodil?",
+        "answer": "Composed of loose, overlapping fleshy ivory scales without a papery outer tunic, unlike toxic Narcissus bulbs. Always verify botanical taxonomy (Lilium lancifolium Thunb.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Medicinal Lily Bulb under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Regaloside A & B, or certified nursery propagation."
+    ],
+    "tags": [
+      "Lung Moistening",
+      "Calm Sleep",
+      "Culinary Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-103': {
+    "common_name": "Largehead Atractylodes",
+    "aliases": [
+      "Bai Zhu",
+      "Atractylodes Rhizome"
+    ],
+    "description": "Premier spleen-and-digestion tonic rhizome in Eastern medicine (core of Si Jun Zi Tang), rich in atractylenolides for digestive strength, bloating relief, and highland medicinal farming.",
+    "quick_answer": "Largehead Atractylodes (Atractylodes macrocephala Koidz.) belongs to Asteraceae (Daisy Family) and ranks #11 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried rhizomes (often bran-stir-fried), rich in Atractylenolide I, II, III and Atractylone. It prefers 5-6 hours of direct sunlight daily, 15°C - 24°C, soil pH 5.5 - 6.5, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 10-12 months from seed or rhizome sets to medicinal root harvest.",
+    "growth_time": "10-12 months from seed or rhizome sets to medicinal root harvest",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Atractylodes macrocephala Koidz.."
+    },
+    "medical_info": {
+      "uses": [
+        "Strengthens digestion, poor appetite, and chronic loose stools",
+        "Mild diuretic action easing water retention",
+        "Supports energy recovery and reduces spontaneous sweating"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried rhizomes (often bran-stir-fried) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Largehead Atractylodes thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried rhizomes (often bran-stir-fried) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Atractylenolide I, II, III and Atractylone.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Well tolerated; prolonged high doses in dry or heat-prone constitutions may cause dry mouth or constipation.",
+      "contraindications": [
+        "Severe dry constipation or yin-deficiency thirst.",
+        "Individuals allergic to Asteraceae plants."
+      ],
+      "drug_interactions": [
+        "High-dose extracts may mildly enhance antidiabetic or diuretic medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Atractylodes lancea (Cang Zhu) or wild substitutes",
+        "distinguishing_features": "Irregularly nodular fist-shaped rhizome with yellowish-brown wrinkled bark, pale yellowish cut surface showing oil dots, and sweet aromatic scent."
+      }
+    },
+    "botanical_details": {
+      "family": "Asteraceae (Daisy Family)",
+      "native_range": "East Asia; successfully cultivated in cool Vietnamese highlands such as Sa Pa, Bac Ha, and Quan Ba",
+      "active_compounds": [
+        "Atractylenolide I, II, III (sesquiterpene lactones supporting gut motility and anti-inflammatory digestive tone)",
+        "Atractylone (aromatic sesquiterpene supporting healthy gut flora and digestion)",
+        "Atractylodes polysaccharides (immunomodulatory polysaccharides supporting digestive resilience)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15°C - 24°C",
+      "pot_size": "35cm deep pot or high-drainage highland ridge (highly sensitive to root rot)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Atractylodes macrocephala Koidz. & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Atractylodes macrocephala Koidz.. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: 35cm deep pot or high-drainage highland ridge (highly sensitive to root rot)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 24°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 15°C - 24°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried rhizomes (often bran-stir-fried) after 10-12 months from seed or rhizome sets to medicinal root harvest when Atractylenolide I, II, III peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Largehead Atractylodes included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Largehead Atractylodes (Atractylodes macrocephala Koidz.) ranks #11 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Atractylenolide I, II, III and Atractylone alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Largehead Atractylodes from Atractylodes lancea?",
+        "answer": "Irregularly nodular fist-shaped rhizome with yellowish-brown wrinkled bark, pale yellowish cut surface showing oil dots, and sweet aromatic scent. Always verify botanical taxonomy (Atractylodes macrocephala Koidz.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Largehead Atractylodes under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Atractylenolide I, II, III, or certified nursery propagation."
+    ],
+    "tags": [
+      "Digestive Tonic",
+      "Spleen Support",
+      "Highland Crop",
+      "Decision 4009"
+    ]
+  },
+  'herb-104': {
+    "common_name": "Barbed Skullcap",
+    "aliases": [
+      "Scutellaria Barbata",
+      "Ban Zhi Lian"
+    ],
+    "description": "Fast-growing Lamiaceae herb rich in scutellarin, traditionally paired with Hedyotis diffusa for heat-clearing, anti-inflammatory, and diuretic herbal formulas.",
+    "quick_answer": "Barbed Skullcap (Scutellaria barbata D. Don.) belongs to Lamiaceae (Mint Family) and ranks #12 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is whole aerial herb harvested at flowering and dried, rich in Scutellarin and Apigenin & Luteolin. It prefers 3-5 hours of gentle filtered sunlight daily, 18°C - 30°C, soil pH 6.0 - 7.0, consistent soil moisture, watering once daily in dry weather, maturing in 60-75 days to first harvest at flowering; regrows for 3-4 cuts per year.",
+    "growth_time": "60-75 days to first harvest at flowering; regrows for 3-4 cuts per year",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Scutellaria barbata D. Don.."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears heat and soothes throat or skin inflammation",
+        "Mild diuretic supporting fluid clearance",
+        "Traditionally paired with Hedyotis diffusa in herbal protocols"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed whole aerial herb harvested at flowering and dried within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Barbed Skullcap thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean whole aerial herb harvested at flowering and dried thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Scutellarin and Apigenin & Luteolin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Cooling nature; prolonged high doses may upset cold-sensitive stomachs and require verified clean herb sourcing.",
+      "contraindications": [
+        "Pregnant women and individuals with blood deficiency or cold-type diarrhea.",
+        "Never use as a substitute for evidence-based oncology or clinical treatment."
+      ],
+      "drug_interactions": [
+        "Concentrated extracts may interact with liver-metabolized drugs or anticoagulants."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Chinese Lobelia (Lobelia chinensis — different family, contains lobeline)",
+        "distinguishing_features": "Square Lamiaceae stems, opposite lanceolate leaves, and one-sided violet-blue hooded flowers — unlike creeping round-stemmed Lobelia."
+      }
+    },
+    "botanical_details": {
+      "family": "Lamiaceae (Mint Family)",
+      "native_range": "East Asia and Vietnam; native to moist field margins and stream banks across northern and central provinces",
+      "active_compounds": [
+        "Scutellarin (key flavone glycoside with potent anti-inflammatory and cellular protective effects)",
+        "Apigenin & Luteolin (antioxidant flavones supporting inflammatory balance)",
+        "Neo-clerodane diterpenoids (bioactive diterpenoids widely investigated in modern pharmacology)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "20cm deep moisture-retentive planter with 4-5 hours of morning sun"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Scutellaria barbata D. Don. & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Scutellaria barbata D. Don.. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 20cm deep moisture-retentive planter with 4-5 hours of morning sun."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 30°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 18°C - 30°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest whole aerial herb harvested at flowering and dried after 60-75 days to first harvest at flowering; regrows for 3-4 cuts per year when Scutellarin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Barbed Skullcap included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Barbed Skullcap (Scutellaria barbata D. Don.) ranks #12 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Scutellarin and Apigenin & Luteolin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Barbed Skullcap from Chinese Lobelia?",
+        "answer": "Square Lamiaceae stems, opposite lanceolate leaves, and one-sided violet-blue hooded flowers — unlike creeping round-stemmed Lobelia. Always verify botanical taxonomy (Scutellaria barbata D. Don.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Barbed Skullcap under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Scutellarin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Heat-Clearing",
+      "Detox Herb",
+      "Easy Container",
+      "Decision 4009"
+    ]
+  },
+  'herb-105': {
+    "common_name": "Paris Herb (Genus Paris)",
+    "aliases": [
+      "Love Apple",
+      "Chong Lou",
+      "Paris Polyphylla"
+    ],
+    "description": "Rare genus-level highland forest medicinal (Paris spp.) rich in polyphyllin saponins, commanding high pharmaceutical value while requiring shaded conservation-grade cultivation.",
+    "quick_answer": "Paris Herb (Genus Paris) (Paris spp.) belongs to Trilliaceae (Paris Family) and ranks #13 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried rhizomes (strict professional guidance required), rich in Polyphyllin I, II, VI, VII and Diosgenin glycosides. It prefers 60-80% filtered shade under forest canopy or shade cloth, 14°C - 22°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 5-7 years to reach medicinal rhizome maturity (very slow-growing).",
+    "growth_time": "5-7 years to reach medicinal rhizome maturity (very slow-growing)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 10); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Paris spp.."
+    },
+    "medical_info": {
+      "uses": [
+        "Pharmaceutical raw material for heat-clearing, anti-swelling, and hemostatic formulas",
+        "Traditional topical paste for localized swelling and insect bites",
+        "High-value forest understory conservation crop"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried rhizomes (strict professional guidance required) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Paris Herb (Genus Paris) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried rhizomes (strict professional guidance required) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Polyphyllin I, II, VI, VII and Diosgenin glycosides.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "MILDLY TOXIC: overdose causes nausea, vomiting, headache, diarrhea, or convulsions. Never self-medicate in high oral doses.",
+      "contraindications": [
+        "Pregnant women, weak cold constitutions, and children.",
+        "Avoid unsupervised oral use, especially in severe gastric disease."
+      ],
+      "drug_interactions": [
+        "High saponin content may irritate the GI tract and interact with anticoagulants or NSAIDs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Wild Araceae tubers sharing shaded forest habitats",
+        "distinguishing_features": "Unbranched erect stem topped by a single whorl of 5-9 leaves and one solitary greenish-yellow flower; thick ringed rhizome."
+      }
+    },
+    "botanical_details": {
+      "family": "Trilliaceae (Paris Family)",
+      "native_range": "Humid montane forests (1,000-2,000m) in Lao Cai, Ha Giang, Lai Chau, Yen Bai, and Central Highlands",
+      "active_compounds": [
+        "Polyphyllin I, II, VI, VII (steroidal saponins with strong anti-inflammatory, antimicrobial, and hemostatic properties)",
+        "Diosgenin glycosides (valuable steroidal precursors in pharmaceutical research)",
+        "Ecdysteroids (bioactive compounds supporting anti-swelling action)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "14°C - 22°C",
+      "pot_size": "30cm deep pot under 70-80% shade cloth with humus-rich forest leaf mold"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Paris spp. & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Paris spp.. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: 30cm deep pot under 70-80% shade cloth with humus-rich forest leaf mold."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 22°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 14°C - 22°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried rhizomes (strict professional guidance required) after 5-7 years to reach medicinal rhizome maturity (very slow-growing) when Polyphyllin I, II, VI, VII peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Paris Herb (Genus Paris) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Paris Herb (Genus Paris) (Paris spp.) ranks #13 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Polyphyllin I, II, VI, VII and Diosgenin glycosides alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Paris Herb (Genus Paris) from Wild Araceae tubers sharing shaded forest habitats?",
+        "answer": "Unbranched erect stem topped by a single whorl of 5-9 leaves and one solitary greenish-yellow flower; thick ringed rhizome. Always verify botanical taxonomy (Paris spp.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Paris Herb (Genus Paris) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Polyphyllin I, II, VI, VII, or certified nursery propagation."
+    ],
+    "tags": [
+      "Paris Genus",
+      "Rare Herb",
+      "Forest Shade",
+      "Decision 4009"
+    ]
+  },
+  'herb-106': {
+    "common_name": "Indian Adenosma",
+    "aliases": [
+      "Adenosma Indianum",
+      "Vietnamese Tea Herb"
+    ],
+    "description": "Aromatic Vietnamese native herb (Adenosma indianum) rich in fenchone and cineole essential oils, widely brewed as a cooling liver-and-digestion summer tea.",
+    "quick_answer": "Indian Adenosma (Adenosma indianum) belongs to Scrophulariaceae (Figwort Family) and ranks #14 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried flowering aerial herb used for liver-cooling tea, rich in Fenchone & Cineole and Limonene. It prefers 5-6 hours of direct sunlight daily, 22°C - 33°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 months from sowing to harvest aromatic flowering stems.",
+    "growth_time": "3-4 months from sowing to harvest aromatic flowering stems",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Adenosma indianum."
+    },
+    "medical_info": {
+      "uses": [
+        "Cooling summer herbal tea supporting liver and bile flow",
+        "Stimulates appetite and eases mild bloating",
+        "Distilled for herbal essential oil and blended into wellness teas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried flowering aerial herb used for liver-cooling tea within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Indian Adenosma thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried flowering aerial herb used for liver-cooling tea thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Fenchone & Cineole and Limonene.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle as a light daily tea (10-20g dried herb); avoid overly concentrated long-term use.",
+      "contraindications": [
+        "Pregnant women should avoid frequent heavy intake.",
+        "People with low blood pressure should drink diluted infusions after meals."
+      ],
+      "drug_interactions": [
+        "Avoid pairing with heavy long-term licorice doses due to opposing fluid effects."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Vietnamese Adenosma (Adenosma caeruleum — same genus with longer racemes)",
+        "distinguishing_features": "Compact globose-to-ovoid terminal violet flower heads, softly hairy stems, and distinct minty-camphoraceous aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Scrophulariaceae (Figwort Family)",
+      "native_range": "Southeast Asia; native to sunny hills and upland fields of northern and north-central Vietnam",
+      "active_compounds": [
+        "Fenchone & Cineole (aromatic essential oils aiding digestion, bile flow, and mild cold relief)",
+        "Limonene (antioxidant monoterpene giving a crisp herbal tea aroma)",
+        "Flavonoids & Phenolic acids (supporting liver protection and mild anti-inflammation)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "22°C - 33°C",
+      "pot_size": "20cm deep sandy-loam planter in full sun"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Adenosma indianum & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Adenosma indianum. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: 20cm deep sandy-loam planter in full sun."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 33°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 22°C - 33°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried flowering aerial herb used for liver-cooling tea after 3-4 months from sowing to harvest aromatic flowering stems when Fenchone & Cineole peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Indian Adenosma included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Indian Adenosma (Adenosma indianum) ranks #14 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Fenchone & Cineole and Limonene alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Indian Adenosma from Vietnamese Adenosma?",
+        "answer": "Compact globose-to-ovoid terminal violet flower heads, softly hairy stems, and distinct minty-camphoraceous aroma. Always verify botanical taxonomy (Adenosma indianum) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Indian Adenosma under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Fenchone & Cineole, or certified nursery propagation."
+    ],
+    "tags": [
+      "Liver Tea",
+      "Choleretic",
+      "Native Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-107': {
+    "common_name": "Indian Lettuce",
+    "aliases": [
+      "Vietnamese Dandelion",
+      "Lactuca Indica"
+    ],
+    "description": "Authentic Vietnamese dandelion (Lactuca indica L., distinct from European Taraxacum), an easy-to-grow medicinal leafy herb prized for heat-clearing, anti-inflammatory, and lactation support.",
+    "quick_answer": "Indian Lettuce (Lactuca indica L.) belongs to Asteraceae (Daisy Family) and ranks #15 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is leaves and aerial parts containing milky latex, rich in Lactucin & Lactucopicrin and Chicoric acid & Chlorogenic acid. It prefers 5-6 hours of direct sunlight daily, 18°C - 30°C, soil pH 6.0 - 7.2, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 35-45 days for fresh greens; 3 months for medicinal herb harvest.",
+    "growth_time": "35-45 days for fresh greens; 3 months for medicinal herb harvest",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Lactuca indica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears heat and relieves minor boils or breast engorgement",
+        "Supports liver cooling, digestion, and nutritious leafy greens",
+        "Dried for daily detoxifying herbal infusions"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed leaves and aerial parts containing milky latex within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Indian Lettuce thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean leaves and aerial parts containing milky latex thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Lactucin & Lactucopicrin and Chicoric acid & Chlorogenic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Safe and edible as a leafy vegetable; those with sensitive digestion should consume cooked leaves or warm tea.",
+      "contraindications": [
+        "Allergy to Asteraceae family plants.",
+        "Avoid large raw leaf juices during cold-type diarrhea."
+      ],
+      "drug_interactions": [
+        "Concentrated extracts may mildly potentiate diuretics or blood-sugar medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Common Western Dandelion (Taraxacum officinale — low rosette)",
+        "distinguishing_features": "Tall erect 0.8-1.5m stem with lance-shaped milky leaves and a branched panicle of pale yellow flowers, unlike low-rosette Taraxacum."
+      }
+    },
+    "botanical_details": {
+      "family": "Asteraceae (Daisy Family)",
+      "native_range": "Native to East Asia and Vietnam; thrives across northern, central, and highland regions",
+      "active_compounds": [
+        "Lactucin & Lactucopicrin (bitter sesquiterpene lactones with heat-clearing, anti-inflammatory, and calming effects)",
+        "Chicoric acid & Chlorogenic acid (potent antioxidants supporting liver health)",
+        "Quercetin & Luteolin (anti-inflammatory flavonoids soothing localized swelling)"
+      ],
+      "soil_ph": "6.0 - 7.2",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "25cm deep planter or raised box for continuous leaf harvesting"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Lactuca indica L. & Prepare pH 6.0 - 7.2 Soil",
+        "instruction": "Obtain clean authenticated stock of Lactuca indica L.. Prepare loose organic-rich substrate (pH 6.0 - 7.2) with reliable drainage: 25cm deep planter or raised box for continuous leaf harvesting."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 30°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 18°C - 30°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest leaves and aerial parts containing milky latex after 35-45 days for fresh greens; 3 months for medicinal herb harvest when Lactucin & Lactucopicrin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Indian Lettuce included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Indian Lettuce (Lactuca indica L.) ranks #15 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Lactucin & Lactucopicrin and Chicoric acid & Chlorogenic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Indian Lettuce from Common Western Dandelion?",
+        "answer": "Tall erect 0.8-1.5m stem with lance-shaped milky leaves and a branched panicle of pale yellow flowers, unlike low-rosette Taraxacum. Always verify botanical taxonomy (Lactuca indica L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Indian Lettuce under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Lactucin & Lactucopicrin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Lactation Support",
+      "Heat-Clearing",
+      "Medicinal Green",
+      "Decision 4009"
+    ]
+  },
+  'herb-108': {
+    "common_name": "Vietnamese Honey Locust",
+    "aliases": [
+      "Chinese Honey Locust",
+      "Gleditsia Australis"
+    ],
+    "description": "Iconic native legume tree yielding saponin-rich pods prized for herbal shampoos, traditional respiratory remedies, natural cleansers, and sustainable green cosmetics.",
+    "quick_answer": "Vietnamese Honey Locust (Gleditsia australis Hemsl.) belongs to Fabaceae (Legume Family) and ranks #16 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature pods, stem spines, and seeds, rich in Triterpenoid saponins (Australoside) and Flavonoids (Luteolin, Vitexin). It prefers 5-6 hours of direct sunlight daily, 20°C - 35°C, soil pH 5.5 - 7.5, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 3-4 years to first pods (grafted trees); 5-7 years for full multi-decade yield.",
+    "growth_time": "3-4 years to first pods (grafted trees); 5-7 years for full multi-decade yield",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Gleditsia australis Hemsl.."
+    },
+    "medical_info": {
+      "uses": [
+        "Traditional herbal shampoo cleansing dandruff and supporting scalp health",
+        "Used in expectorant and swelling-relief herbal formulas",
+        "High-demand raw material for organic shampoos and eco-cleansers"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature pods, stem spines, and seeds within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Vietnamese Honey Locust thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature pods, stem spines, and seeds thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Triterpenoid saponins (Australoside) and Flavonoids (Luteolin, Vitexin).",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw saponins strongly irritate eyes and may cause vomiting if ingested unprocessed in large amounts. Keep shampoo away from eyes.",
+      "contraindications": [
+        "Pregnant women must never ingest honey locust pods.",
+        "Avoid internal use in hemoptysis or peptic ulcer patients."
+      ],
+      "drug_interactions": [
+        "Topical hair wash is safe; internal medicinal use requires practitioner guidance to avoid GI irritation."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "American Honey Locust (Gleditsia triacanthos) or wild Gleditsia fera",
+        "distinguishing_features": "Flat slightly curved 8-12cm glossy dark-brown pods that release a distinctive rich fragrance when roasted."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Native to Vietnam and southern China; traditionally grown across Vietnamese villages",
+      "active_compounds": [
+        "Triterpenoid saponins (Australoside) (natural foaming saponins with antifungal scalp care and expectorant action)",
+        "Flavonoids (Luteolin, Vitexin) (antioxidant flavonoids nourishing hair follicles and easing inflammation)",
+        "Tannins (astringent tannins strengthening scalp and hair shaft)"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Large 8-12m nitrogen-fixing tree for open gardens, farm boundaries, or agroforestry"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Gleditsia australis Hemsl. & Prepare pH 5.5 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Gleditsia australis Hemsl.. Prepare loose organic-rich substrate (pH 5.5 - 7.5) with reliable drainage: Large 8-12m nitrogen-fixing tree for open gardens, farm boundaries, or agroforestry."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 35°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 35°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature pods, stem spines, and seeds after 3-4 years to first pods (grafted trees); 5-7 years for full multi-decade yield when Triterpenoid saponins (Australoside) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Vietnamese Honey Locust included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Vietnamese Honey Locust (Gleditsia australis Hemsl.) ranks #16 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Triterpenoid saponins (Australoside) and Flavonoids (Luteolin, Vitexin) alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Vietnamese Honey Locust from American Honey Locust?",
+        "answer": "Flat slightly curved 8-12cm glossy dark-brown pods that release a distinctive rich fragrance when roasted. Always verify botanical taxonomy (Gleditsia australis Hemsl.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Vietnamese Honey Locust under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Triterpenoid saponins (Australoside), or certified nursery propagation."
+    ],
+    "tags": [
+      "Herbal Shampoo",
+      "Natural Saponin",
+      "Multipurpose Tree",
+      "Decision 4009"
+    ]
+  },
+  'herb-109': {
+    "common_name": "Licorice",
+    "aliases": [
+      "Chinese Licorice",
+      "Gan Cao"
+    ],
+    "description": "The classic harmonizing herb of Eastern pharmacopoeias, rich in glycyrrhizin and liquiritin for soothing sore throats, gastric comfort, and high-value pharmaceutical extracts.",
+    "quick_answer": "Licorice (Glycyrrhiza uralensis Fisch. ex DC.) belongs to Fabaceae (Legume Family) and ranks #17 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried roots and rhizomes (naturally 50x sweeter than sucrose), rich in Glycyrrhizin (Glycyrrhizic acid) and Liquiritin. It prefers 5-6 hours of direct sunlight daily, 15°C - 28°C, soil pH 7.0 - 8.2, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 3-4 years for sweet pharmacopoeial-grade root harvest.",
+    "growth_time": "3-4 years for sweet pharmacopoeial-grade root harvest",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Glycyrrhiza uralensis Fisch. ex DC.."
+    },
+    "medical_info": {
+      "uses": [
+        "Soothes sore throat, dry cough, and mild phlegm",
+        "Supports gastric lining comfort and harmonizes herbal blends",
+        "Extracted for soothing cosmetics and natural herbal tea sweetness"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried roots and rhizomes (naturally 50x sweeter than sucrose) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Licorice thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried roots and rhizomes (naturally 50x sweeter than sucrose) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Glycyrrhizin (Glycyrrhizic acid) and Liquiritin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "High daily doses (>5-10g/day) over 2+ weeks can cause sodium retention, edema, elevated blood pressure, and hypokalemia.",
+      "contraindications": [
+        "Hypertension, heart failure, kidney disease, edema, or hypokalemia.",
+        "Avoid prolonged high doses during pregnancy."
+      ],
+      "drug_interactions": [
+        "Significant interactions with potassium-depleting diuretics, digoxin, corticosteroids, and antihypertensives."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Rosary Pea (Abrus precatorius — highly toxic seeds) or Sweet Broom (Scoparia dulcis)",
+        "distinguishing_features": "Straight cylindrical reddish-brown roots with bright yellow fibrous cross-section showing radial rays and intense sweet taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Central Asia, Mongolia, and northern China; trialed in dry sandy-soil zones of northern Vietnam",
+      "active_compounds": [
+        "Glycyrrhizin (Glycyrrhizic acid) (sweet triterpene saponin with anti-inflammatory, soothing gastric, and expectorant effects)",
+        "Liquiritin (flavonoid relieving smooth-muscle spasms and soothing coughs)",
+        "Glabridin (potent antioxidant valued in botanical skincare)"
+      ],
+      "soil_ph": "7.0 - 8.2",
+      "ideal_temp": "15°C - 28°C",
+      "pot_size": "50cm deep container with alkaline sandy soil for deep taproot growth"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Glycyrrhiza uralensis Fisch. ex DC. & Prepare pH 7.0 - 8.2 Soil",
+        "instruction": "Obtain clean authenticated stock of Glycyrrhiza uralensis Fisch. ex DC.. Prepare loose organic-rich substrate (pH 7.0 - 8.2) with reliable drainage: 50cm deep container with alkaline sandy soil for deep taproot growth."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 28°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 15°C - 28°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried roots and rhizomes (naturally 50x sweeter than sucrose) after 3-4 years for sweet pharmacopoeial-grade root harvest when Glycyrrhizin (Glycyrrhizic acid) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Licorice included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Licorice (Glycyrrhiza uralensis Fisch. ex DC.) ranks #17 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Glycyrrhizin (Glycyrrhizic acid) and Liquiritin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Licorice from Rosary Pea?",
+        "answer": "Straight cylindrical reddish-brown roots with bright yellow fibrous cross-section showing radial rays and intense sweet taste. Always verify botanical taxonomy (Glycyrrhiza uralensis Fisch. ex DC.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Licorice under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Glycyrrhizin (Glycyrrhizic acid), or certified nursery propagation."
+    ],
+    "tags": [
+      "Throat Soother",
+      "Harmonizer",
+      "Gastric Care",
+      "Decision 4009"
+    ]
+  },
+  'herb-110': {
+    "common_name": "Balloon Flower",
+    "aliases": [
+      "Chinese Bellflower",
+      "Platycodon"
+    ],
+    "description": "Ornamental violet bellflower yielding roots rich in platycodin D, a top pharmacopoeial expectorant and throat-soothing herb prized across East Asian medicine and culinary traditions.",
+    "quick_answer": "Balloon Flower (Platycodon grandiflorus) belongs to Campanulaceae (Bellflower Family) and ranks #18 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is peeled dried taproots, rich in Platycodin D and Platycosides. It prefers 5-6 hours of direct sunlight daily, 15°C - 26°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 1-2 years for medicinal roots; produces ornamental violet-blue bell flowers from year 1.",
+    "growth_time": "1-2 years for medicinal roots; produces ornamental violet-blue bell flowers from year 1",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Platycodon grandiflorus."
+    },
+    "medical_info": {
+      "uses": [
+        "Loosens phlegm, relieves productive cough, sore throat, and hoarseness",
+        "Clears upper respiratory congestion",
+        "Dual ornamental flower and high-value medicinal/culinary root"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed peeled dried taproots within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Balloon Flower thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean peeled dried taproots thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Platycodin D and Platycosides.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "High oral saponin doses may cause mild nausea; strictly for oral/culinary use only.",
+      "contraindications": [
+        "Dry yin-deficient cough, hemoptysis, or acute gastric ulcer.",
+        "Consult a practitioner before medicinal use during pregnancy."
+      ],
+      "drug_interactions": [
+        "Avoid combining with strong cough suppressants when clearing phlegm."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Dried Adenophora or Codonopsis roots",
+        "distinguishing_features": "Distinctive balloon-like buds opening into 5-pointed violet-blue star flowers; creamy-white taproots with faint brownish cambium ring."
+      }
+    },
+    "botanical_details": {
+      "family": "Campanulaceae (Bellflower Family)",
+      "native_range": "East Asia; thrives in cool northern mountain and midland zones of Vietnam",
+      "active_compounds": [
+        "Platycodin D (key triterpenoid saponin with potent expectorant, antitussive, and anti-inflammatory effects)",
+        "Platycosides (soothes hoarseness and promotes airway mucus clearance)",
+        "Inulin & Polysaccharides (prebiotic fibers supporting gut and immune health)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "15°C - 26°C",
+      "pot_size": "35-40cm deep pot with loose sandy-humus soil for straight taproots"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Platycodon grandiflorus & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Platycodon grandiflorus. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 35-40cm deep pot with loose sandy-humus soil for straight taproots."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 26°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 15°C - 26°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest peeled dried taproots after 1-2 years for medicinal roots; produces ornamental violet-blue bell flowers from year 1 when Platycodin D peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Balloon Flower included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Balloon Flower (Platycodon grandiflorus) ranks #18 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Platycodin D and Platycosides alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Balloon Flower from Dried Adenophora or Codonopsis roots?",
+        "answer": "Distinctive balloon-like buds opening into 5-pointed violet-blue star flowers; creamy-white taproots with faint brownish cambium ring. Always verify botanical taxonomy (Platycodon grandiflorus) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Balloon Flower under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Platycodin D, or certified nursery propagation."
+    ],
+    "tags": [
+      "Expectorant",
+      "Throat Care",
+      "Ornamental Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-111': {
+    "common_name": "Beautiful Millettia (Nanhaia)",
+    "aliases": [
+      "Niu Da Li",
+      "Millettia Speciosa"
+    ],
+    "description": "Drought-hardy native climbing legume prized for sweet starchy tubers rich in formononetin and polysaccharides, valued for lung toning, musculoskeletal strength, and booming farm economics.",
+    "quick_answer": "Beautiful Millettia (Nanhaia) (Nanhaia speciosa) belongs to Fabaceae (Legume Family) and ranks #19 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is fleshy thickened root tubers, rich in Formononetin & Maackiain and Millettia polysaccharides. It prefers 5-6 hours of direct sunlight daily, 20°C - 34°C, soil pH 5.5 - 6.5, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 2-3 years to harvest fleshy tubers yielding 1-3kg per plant.",
+    "growth_time": "2-3 years to harvest fleshy tubers yielding 1-3kg per plant",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Nanhaia speciosa."
+    },
+    "medical_info": {
+      "uses": [
+        "Restores vitality, strengthens tendons, and eases lower-back fatigue",
+        "Moistens dry lungs and boosts physical endurance",
+        "Popular in tonic soups, herbal teas, and wellness extracts"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed fleshy thickened root tubers within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Beautiful Millettia (Nanhaia) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean fleshy thickened root tubers thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Formononetin & Maackiain and Millettia polysaccharides.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle and non-toxic; widely used in tonic soups. Always use clean, mold-free tubers.",
+      "contraindications": [
+        "Acute high fever or severe abdominal bloating."
+      ],
+      "drug_interactions": [
+        "Contains mild phytoestrogenic isoflavones; use moderately if managing hormone-sensitive conditions."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Kudzu root (Pueraria) or fameflower root (Talinum)",
+        "distinguishing_features": "Beaded chains of slender pale-brown tubers with creamy-white starchy flesh, sweet aroma, and less coarse fiber than kudzu."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Native to Vietnam and southern China; famously cultivated in Bac Giang (Nui Danh Ginseng), Quang Ninh, and Central Vietnam",
+      "active_compounds": [
+        "Formononetin & Maackiain (isoflavonoids with antioxidant, hepatoprotective, and stamina-supporting effects)",
+        "Millettia polysaccharides (immunomodulatory polysaccharides relieving physical fatigue)",
+        "Stigmasterol & Betulinic acid (supporting joint comfort and respiratory health)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "High sandy-loam hill ridge or 50cm deep grow bag for long fleshy root tubers"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Nanhaia speciosa & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Nanhaia speciosa. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: High sandy-loam hill ridge or 50cm deep grow bag for long fleshy root tubers."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 34°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 34°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest fleshy thickened root tubers after 2-3 years to harvest fleshy tubers yielding 1-3kg per plant when Formononetin & Maackiain peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Beautiful Millettia (Nanhaia) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Beautiful Millettia (Nanhaia) (Nanhaia speciosa) ranks #19 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Formononetin & Maackiain and Millettia polysaccharides alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Beautiful Millettia (Nanhaia) from Kudzu root?",
+        "answer": "Beaded chains of slender pale-brown tubers with creamy-white starchy flesh, sweet aroma, and less coarse fiber than kudzu. Always verify botanical taxonomy (Nanhaia speciosa) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Beautiful Millettia (Nanhaia) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Formononetin & Maackiain, or certified nursery propagation."
+    ],
+    "tags": [
+      "Niu Da Li",
+      "Stamina Tonic",
+      "Native Ginseng",
+      "Decision 4009"
+    ]
+  },
+  'herb-112': {
+    "common_name": "Gambir Vine (Genus Uncaria)",
+    "aliases": [
+      "Cat Claw Vine",
+      "Gou Teng"
+    ],
+    "description": "Genus-level medicinal climber (Uncaria spp.) prized for its hooked stems rich in rhynchophylline, traditionally used to calm dizziness, headaches, and support healthy blood pressure.",
+    "quick_answer": "Gambir Vine (Genus Uncaria) (Uncaria spp.) belongs to Rubiaceae (Coffee Family) and ranks #20 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried hook-bearing stem segments (added late in decoction), rich in Rhynchophylline and Isorhynchophylline. It prefers 3-5 hours of gentle filtered sunlight daily, 20°C - 30°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years to first hooked-stem harvest; regrows annually after pruning.",
+    "growth_time": "3-4 years to first hooked-stem harvest; regrows annually after pruning",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Uncaria spp.."
+    },
+    "medical_info": {
+      "uses": [
+        "Eases tension headaches and dizziness linked to elevated blood pressure",
+        "Supports calm sleep and nervous system balance",
+        "Source of neuroprotective and cardiovascular indole alkaloids"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried hook-bearing stem segments (added late in decoction) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Gambir Vine (Genus Uncaria) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried hook-bearing stem segments (added late in decoction) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Rhynchophylline and Isorhynchophylline.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Rhynchophylline degrades under prolonged boiling (decoct under 15 minutes); excess doses may cause hypotension or drowsiness.",
+      "contraindications": [
+        "Low blood pressure or cold-type debility.",
+        "Pregnant women should only use under medical supervision."
+      ],
+      "drug_interactions": [
+        "May potentiate antihypertensive drugs and sedatives, risking excessive blood pressure drop."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Unrelated thorny forest vines lacking paired curved hooks",
+        "distinguishing_features": "Smooth reddish-brown square-to-terete stems bearing unmistakable paired or single downward-curved fishhook-like thorns at each node."
+      }
+    },
+    "botanical_details": {
+      "family": "Rubiaceae (Coffee Family)",
+      "native_range": "Humid secondary montane forests across northern and central Vietnam",
+      "active_compounds": [
+        "Rhynchophylline (key indole alkaloid supporting vasodilation, blood pressure balance, and neuroprotection)",
+        "Isorhynchophylline (calming alkaloid easing dizziness, headache, and sleep disturbance)",
+        "Hirsutine (supports vascular smooth-muscle relaxation)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 30°C",
+      "pot_size": "Woody climber requiring a trellis or humid forest canopy support"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Uncaria spp. & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Uncaria spp.. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Woody climber requiring a trellis or humid forest canopy support."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 30°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 20°C - 30°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried hook-bearing stem segments (added late in decoction) after 3-4 years to first hooked-stem harvest; regrows annually after pruning when Rhynchophylline peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Gambir Vine (Genus Uncaria) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Gambir Vine (Genus Uncaria) (Uncaria spp.) ranks #20 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Rhynchophylline and Isorhynchophylline alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Gambir Vine (Genus Uncaria) from Unrelated thorny forest vines lacking paired curved hooks?",
+        "answer": "Smooth reddish-brown square-to-terete stems bearing unmistakable paired or single downward-curved fishhook-like thorns at each node. Always verify botanical taxonomy (Uncaria spp.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Gambir Vine (Genus Uncaria) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Rhynchophylline, or certified nursery propagation."
+    ],
+    "tags": [
+      "Blood Pressure",
+      "Neuro Calm",
+      "Uncaria Genus",
+      "Decision 4009"
+    ]
+  },
+  'herb-113': {
+    "common_name": "Golden Chicken Fern",
+    "aliases": [
+      "Woolly Fern",
+      "Gou Ji",
+      "Cibotium"
+    ],
+    "description": "Ancient tree fern famed for its golden woolly rhizome rich in protocatechuic acid, traditionally used for lower-back and joint strength (CITES Appendix II — propagate only from legal nursery stock).",
+    "quick_answer": "Golden Chicken Fern (Cibotium barometz) belongs to Dicksoniaceae (Tree Fern Family) and ranks #21 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is de-haired processed rhizomes and golden hairs (topical hemostatic), rich in Protocatechuic acid & Caffeic acid and Cibotium glycosides & Tannins. It prefers 60-80% filtered shade under forest canopy or shade cloth, 18°C - 28°C, soil pH 5.0 - 6.2, consistent soil moisture, watering once daily in dry weather, maturing in 3-5 years for mature rhizomes (cites appendix ii — cultivate only from legal nursery stock).",
+    "growth_time": "3-5 years for mature rhizomes (CITES Appendix II — cultivate only from legal nursery stock)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Cibotium barometz."
+    },
+    "medical_info": {
+      "uses": [
+        "Eases lower-back ache, knee weakness, and age-related joint stiffness",
+        "Clean golden rhizome hairs traditionally used for minor topical bleeding",
+        "Lush tropical shade garden focal fern supporting ex-situ conservation"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed de-haired processed rhizomes and golden hairs (topical hemostatic) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Golden Chicken Fern thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean de-haired processed rhizomes and golden hairs (topical hemostatic) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Protocatechuic acid & Caffeic acid and Cibotium glycosides & Tannins.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "All golden hairs MUST be completely singed off before internal decoction to prevent severe throat/GI irritation. Never wild-harvest.",
+      "contraindications": [
+        "Kidney-heat symptoms, painful dark urination, or fever.",
+        "Strictly avoid wild-dug plants (CITES Appendix II regulated)."
+      ],
+      "drug_interactions": [
+        "Low interaction risk; exercise caution alongside anticoagulant medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Scaly tree ferns (Cyathea spp.)",
+        "distinguishing_features": "Thick creeping rhizome densely clothed in shimmering golden-yellow silky hairs; massive tripinnate fronds."
+      }
+    },
+    "botanical_details": {
+      "family": "Dicksoniaceae (Tree Fern Family)",
+      "native_range": "Humid tropical and subtropical forests of Vietnam from northern mountains to Central Highlands",
+      "active_compounds": [
+        "Protocatechuic acid & Caffeic acid (anti-inflammatory phenolic acids supporting joint and bone health)",
+        "Cibotium glycosides & Tannins (supporting topical hemostasis and wound closure)",
+        "Pterosin sesquiterpenes (easing rheumatic lower-back and knee soreness)"
+      ],
+      "soil_ph": "5.0 - 6.2",
+      "ideal_temp": "18°C - 28°C",
+      "pot_size": "35cm deep acidic humus-rich pot in humid shade, away from midday sun"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Cibotium barometz & Prepare pH 5.0 - 6.2 Soil",
+        "instruction": "Obtain clean authenticated stock of Cibotium barometz. Prepare loose organic-rich substrate (pH 5.0 - 6.2) with reliable drainage: 35cm deep acidic humus-rich pot in humid shade, away from midday sun."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 28°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 18°C - 28°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest de-haired processed rhizomes and golden hairs (topical hemostatic) after 3-5 years for mature rhizomes (cites appendix ii — cultivate only from legal nursery stock) when Protocatechuic acid & Caffeic acid peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Golden Chicken Fern included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Golden Chicken Fern (Cibotium barometz) ranks #21 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Protocatechuic acid & Caffeic acid and Cibotium glycosides & Tannins alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Golden Chicken Fern from Scaly tree ferns?",
+        "answer": "Thick creeping rhizome densely clothed in shimmering golden-yellow silky hairs; massive tripinnate fronds. Always verify botanical taxonomy (Cibotium barometz) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Golden Chicken Fern under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Protocatechuic acid & Caffeic acid, or certified nursery propagation."
+    ],
+    "tags": [
+      "Joint Strength",
+      "Back Relief",
+      "CITES II Fern",
+      "Decision 4009"
+    ]
+  },
+  'herb-114': {
+    "common_name": "Japanese Knotweed",
+    "aliases": [
+      "Hu Zhang",
+      "Polygonum Cuspidatum"
+    ],
+    "description": "The world premier botanical source of natural trans-resveratrol and polydatin, prized for joint comfort, liver-bile support, and high-value nutraceutical extraction.",
+    "quick_answer": "Japanese Knotweed (Reynoutria japonica Houtt.) belongs to Polygonaceae (Buckwheat Family) and ranks #22 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried rhizomes and roots (orange-yellow interior), rich in Trans-Resveratrol and Polydatin (Piceid). It prefers 5-6 hours of direct sunlight daily, 15°C - 30°C, soil pH 5.5 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 2-3 years to harvest deep-yellow resveratrol-rich rhizomes.",
+    "growth_time": "2-3 years to harvest deep-yellow resveratrol-rich rhizomes",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Reynoutria japonica Houtt.."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves rheumatic joint pain and promotes circulation",
+        "Supports liver-bile clearance and cardiovascular antioxidant defense",
+        "Industrial source for trans-resveratrol and polydatin extracts"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried rhizomes and roots (orange-yellow interior) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Japanese Knotweed thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried rhizomes and roots (orange-yellow interior) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Trans-Resveratrol and Polydatin (Piceid).",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Contains laxative emodin (high doses cause diarrhea). Keep strictly container-bound to prevent invasive garden spread.",
+      "contraindications": [
+        "Strictly contraindicated during pregnancy (strong blood-moving action).",
+        "Avoid in diarrhea or bleeding disorders."
+      ],
+      "drug_interactions": [
+        "May interact with anticoagulants (warfarin, clopidogrel) and CYP450-metabolized drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Coffee Senna (Senna occidentalis) or White Hoarypea (Tephrosia candida)",
+        "distinguishing_features": "Hollow bamboo-like stems speckled with purplish-red blotches, spade-shaped leaves, and bright orange-yellow cut rhizomes."
+      }
+    },
+    "botanical_details": {
+      "family": "Polygonaceae (Buckwheat Family)",
+      "native_range": "East Asia and northern mountains of Vietnam (Lao Cai, Ha Giang, Cao Bang, Lang Son)",
+      "active_compounds": [
+        "Trans-Resveratrol (famous polyphenol supporting cardiovascular health, vascular protection, and healthy aging)",
+        "Polydatin (Piceid) (water-soluble resveratrol glucoside aiding liver and joint protection)",
+        "Emodin (anthraquinone supporting bile flow, gentle laxative, and antimicrobial effects)"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "15°C - 30°C",
+      "pot_size": "MUST be grown in thick contained planters or root-barrier beds to prevent aggressive rhizome spread"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Reynoutria japonica Houtt. & Prepare pH 5.5 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Reynoutria japonica Houtt.. Prepare loose organic-rich substrate (pH 5.5 - 7.5) with reliable drainage: MUST be grown in thick contained planters or root-barrier beds to prevent aggressive rhizome spread."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 30°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 15°C - 30°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried rhizomes and roots (orange-yellow interior) after 2-3 years to harvest deep-yellow resveratrol-rich rhizomes when Trans-Resveratrol peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Japanese Knotweed included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Japanese Knotweed (Reynoutria japonica Houtt.) ranks #22 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Trans-Resveratrol and Polydatin (Piceid) alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Japanese Knotweed from Coffee Senna?",
+        "answer": "Hollow bamboo-like stems speckled with purplish-red blotches, spade-shaped leaves, and bright orange-yellow cut rhizomes. Always verify botanical taxonomy (Reynoutria japonica Houtt.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Japanese Knotweed under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Trans-Resveratrol, or certified nursery propagation."
+    ],
+    "tags": [
+      "Resveratrol",
+      "Joint Relief",
+      "Hu Zhang",
+      "Decision 4009"
+    ]
+  },
+  'herb-115': {
+    "common_name": "Medicinal Wild Yam",
+    "aliases": [
+      "Chinese Yam",
+      "Shan Yao",
+      "Dioscorea"
+    ],
+    "description": "Gentle tonic medicinal yam (Huai Shan) doubling as a premier health food, rich in allantoin and mucilage polysaccharides to nourish digestion, lungs, and kidneys.",
+    "quick_answer": "Medicinal Wild Yam (Dioscorea hamiltonii Hook.f.) belongs to Dioscoreaceae (Yam Family) and ranks #24 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is peeled, dried starchy white tubers (huai shan), rich in Diosgenin and Allantoin. It prefers 5-6 hours of direct sunlight daily, 20°C - 32°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 8-10 months from tuber sets or aerial bulbils until vines senesce for harvest.",
+    "growth_time": "8-10 months from tuber sets or aerial bulbils until vines senesce for harvest",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Dioscorea hamiltonii Hook.f.."
+    },
+    "medical_info": {
+      "uses": [
+        "Nourishes weak digestion, recovering patients, and picky eaters",
+        "Stabilizes chronic loose stools and supports kidney vitality",
+        "Processed into nutritional yam flour, cakes, and tonic broths"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed peeled, dried starchy white tubers (huai shan) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Medicinal Wild Yam thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean peeled, dried starchy white tubers (huai shan) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Diosgenin and Allantoin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw sap may cause mild skin itching during peeling (wear gloves); thoroughly cooked tubers are completely safe.",
+      "contraindications": [
+        "Avoid excessive intake during severe constipation or acute indigestion."
+      ],
+      "drug_interactions": [
+        "Low drug interaction risk; diabetics should count yam starch within daily carbohydrate limits."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Intoxicating Yam (Dioscorea hispida — toxic dioscorine alkaloid)",
+        "distinguishing_features": "Long straight cylindrical tuber (30-80cm) with snowy-white starchy flesh and smooth spineless vines, unlike spiny toxic Dioscorea hispida."
+      }
+    },
+    "botanical_details": {
+      "family": "Dioscoreaceae (Yam Family)",
+      "native_range": "Native to Vietnam and South Asia; famous in Hoa Binh, Huong Pagoda (Hanoi), Thanh Hoa, and Central Highlands",
+      "active_compounds": [
+        "Diosgenin (steroidal saponin supporting endocrine and lipid balance)",
+        "Allantoin (promotes gastric mucosal repair and tissue regeneration)",
+        "Yam Mucilage Polysaccharides (prebiotic mucilage soothing digestion and moderating post-meal glucose)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "20°C - 32°C",
+      "pot_size": "60-80cm deep sandy planting column or raised ridge with a 2m climbing trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Dioscorea hamiltonii Hook.f. & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Dioscorea hamiltonii Hook.f.. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: 60-80cm deep sandy planting column or raised ridge with a 2m climbing trellis."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 32°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 32°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest peeled, dried starchy white tubers (huai shan) after 8-10 months from tuber sets or aerial bulbils until vines senesce for harvest when Diosgenin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Medicinal Wild Yam included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Medicinal Wild Yam (Dioscorea hamiltonii Hook.f.) ranks #24 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Diosgenin and Allantoin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Medicinal Wild Yam from Intoxicating Yam?",
+        "answer": "Long straight cylindrical tuber (30-80cm) with snowy-white starchy flesh and smooth spineless vines, unlike spiny toxic Dioscorea hispida. Always verify botanical taxonomy (Dioscorea hamiltonii Hook.f.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Medicinal Wild Yam under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Diosgenin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Medicinal Yam",
+      "Digestive Tonic",
+      "Health Food",
+      "Decision 4009"
+    ]
+  },
+  'herb-116': {
+    "common_name": "Hyacinth Bean (White Lablab)",
+    "aliases": [
+      "White Lablab Bean",
+      "Bai Bian Dou"
+    ],
+    "description": "Vigorous climbing legume providing rooftop shade and white medicinal seeds (Bai Bian Dou) prized for summer heat relief, digestive harmony, and gentle spleen nourishment.",
+    "quick_answer": "Hyacinth Bean (White Lablab) (Lablab purpureus) belongs to Fabaceae (Legume Family) and ranks #29 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature white seeds (must be thoroughly cooked or dry-roasted), rich in Lablab polysaccharides & Dietary fiber and Plant proteins & Essential amino acids. It prefers 5-6 hours of direct sunlight daily, 20°C - 34°C, soil pH 6.0 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 75-90 days for tender pods; 110-130 days for mature medicinal white seeds.",
+    "growth_time": "75-90 days for tender pods; 110-130 days for mature medicinal white seeds",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Lablab purpureus."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves summer heat exhaustion, mild diarrhea, and sluggish appetite",
+        "Cooked into nourishing congee, soups, and sweet herbal broths",
+        "Fixes atmospheric nitrogen and shades urban trellises"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature white seeds (must be thoroughly cooked or dry-roasted) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Hyacinth Bean (White Lablab) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature white seeds (must be thoroughly cooked or dry-roasted) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Lablab polysaccharides & Dietary fiber and Plant proteins & Essential amino acids.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw mature seeds contain lectins and trace cyanogenic glycosides — MUST be soaked and thoroughly boiled or dry-roasted before consumption.",
+      "contraindications": [
+        "Never eat raw or undercooked mature seeds.",
+        "Use moderately if experiencing severe abdominal gas."
+      ],
+      "drug_interactions": [
+        "Safe as a standard dietary legume once thoroughly cooked; minimal drug interactions."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Purple-seeded hyacinth bean cultivars (white seeds are preferred pharmacopoeially)",
+        "distinguishing_features": "Glossy creamy-white flattened oval seeds distinguished by a prominent raised white hilum ridge along one edge."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Tropical Africa and Asia; widely grown on trellises across all three regions of Vietnam",
+      "active_compounds": [
+        "Lablab polysaccharides & Dietary fiber (soothing digestive fibers supporting gut flora and summer diarrhea relief)",
+        "Plant proteins & Essential amino acids (nutritious legume protein aiding physical recovery)",
+        "Flavonoids & Polyphenols (antioxidants aiding summer heat relief)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "35-40cm deep planter with a sunny balcony or rooftop climbing trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Lablab purpureus & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Lablab purpureus. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 35-40cm deep planter with a sunny balcony or rooftop climbing trellis."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 34°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 34°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature white seeds (must be thoroughly cooked or dry-roasted) after 75-90 days for tender pods; 110-130 days for mature medicinal white seeds when Lablab polysaccharides & Dietary fiber peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Hyacinth Bean (White Lablab) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Hyacinth Bean (White Lablab) (Lablab purpureus) ranks #29 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Lablab polysaccharides & Dietary fiber and Plant proteins & Essential amino acids alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Hyacinth Bean (White Lablab) from Purple-seeded hyacinth bean cultivars?",
+        "answer": "Glossy creamy-white flattened oval seeds distinguished by a prominent raised white hilum ridge along one edge. Always verify botanical taxonomy (Lablab purpureus) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Hyacinth Bean (White Lablab) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Lablab polysaccharides & Dietary fiber, or certified nursery propagation."
+    ],
+    "tags": [
+      "Summer Cooling",
+      "Digestive Bean",
+      "Easy Climber",
+      "Decision 4009"
+    ]
+  },
+  'herb-117': {
+    "common_name": "Bitter Stonebreaker (Phyllanthus)",
+    "aliases": [
+      "Gale of the Wind",
+      "Carry Me Seed",
+      "Chanca Piedra"
+    ],
+    "description": "Celebrated tropical liver-support herb (Phyllanthus amarus) rich in phyllanthin and hypophyllanthin lignans, widely cultivated for hepatoprotective teas and standardized extracts.",
+    "quick_answer": "Bitter Stonebreaker (Phyllanthus) (Phyllanthus amarus Schumach. & Thonn.) belongs to Euphorbiaceae (Spurge Family) and ranks #32 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried whole aerial herb (distinctly bitter), rich in Phyllanthin and Hypophyllanthin. It prefers 5-6 hours of direct sunlight daily, 22°C - 35°C, soil pH 5.5 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 60-75 days to whole-herb harvest when tiny fruits line leaf undersides (3-4 crops/year).",
+    "growth_time": "60-75 days to whole-herb harvest when tiny fruits line leaf undersides (3-4 crops/year)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Phyllanthus amarus Schumach. & Thonn.."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports liver detoxification, cooling, and cellular protection",
+        "Mild diuretic supporting urinary cleansing and skin clarity",
+        "Key raw material for GACP-WHO liver teas and supplements"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried whole aerial herb (distinctly bitter) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Bitter Stonebreaker (Phyllanthus) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried whole aerial herb (distinctly bitter) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Phyllanthin and Hypophyllanthin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Bitter and cooling; avoid drinking as a daily water substitute for months on end (may cause digestive chill or mild hypotension).",
+      "contraindications": [
+        "Pregnant women, couples trying to conceive, and individuals with hypotension.",
+        "Never replace prescribed antiviral hepatitis medications."
+      ],
+      "drug_interactions": [
+        "May potentiate antidiabetic, antihypertensive, and anticoagulant medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Red-stemmed Chamberbitter (Phyllanthus urinaria — milder bitterness)",
+        "distinguishing_features": "Entirely pale-green stems and branches, smooth tiny round fruits lined neatly beneath small oblong leaves, and unmistakably bitter taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Euphorbiaceae (Spurge Family)",
+      "native_range": "Tropical Asia and Vietnam; widespread across lowland and midland provinces",
+      "active_compounds": [
+        "Phyllanthin (signature lignan providing hepatoprotective and antioxidant liver support)",
+        "Hypophyllanthin (supports liver detoxification and anti-inflammatory defense)",
+        "Corilagin & Ellagitannins (supports urinary tract health and antimicrobial activity)"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "22°C - 35°C",
+      "pot_size": "18-20cm deep moist loamy tray; grows vigorously and self-seeds easily"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Phyllanthus amarus Schumach. & Thonn. & Prepare pH 5.5 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Phyllanthus amarus Schumach. & Thonn.. Prepare loose organic-rich substrate (pH 5.5 - 7.0) with reliable drainage: 18-20cm deep moist loamy tray; grows vigorously and self-seeds easily."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 35°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 22°C - 35°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried whole aerial herb (distinctly bitter) after 60-75 days to whole-herb harvest when tiny fruits line leaf undersides (3-4 crops/year) when Phyllanthin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Bitter Stonebreaker (Phyllanthus) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Bitter Stonebreaker (Phyllanthus) (Phyllanthus amarus Schumach. & Thonn.) ranks #32 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Phyllanthin and Hypophyllanthin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Bitter Stonebreaker (Phyllanthus) from Red-stemmed Chamberbitter?",
+        "answer": "Entirely pale-green stems and branches, smooth tiny round fruits lined neatly beneath small oblong leaves, and unmistakably bitter taste. Always verify botanical taxonomy (Phyllanthus amarus Schumach. & Thonn.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Bitter Stonebreaker (Phyllanthus) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Phyllanthin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Liver Care",
+      "Phyllanthin",
+      "Easy Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-118': {
+    "common_name": "Hardy Rubber Tree (Eucommia)",
+    "aliases": [
+      "Du Zhong",
+      "Gutta-Percha Tree"
+    ],
+    "description": "Prized temperate medicinal tree uniquely identified by silvery rubbery threads inside its bark; rich in pinoresinol diglucoside for bone strength, lower-back support, and blood pressure balance.",
+    "quick_answer": "Hardy Rubber Tree (Eucommia) (Eucommia ulmoides Oliv.) belongs to Eucommiaceae (Eucommia Family) and ranks #34 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is inner stem bark (showing silvery rubbery threads when snapped) and leaves, rich in Pinoresinol diglucoside (PDG) and Aucubin & Geniposidic acid. It prefers 5-6 hours of direct sunlight daily, 12°C - 26°C, soil pH 6.0 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 8-10 years for regenerative bark harvest; medicinal leaves harvestable from year 3.",
+    "growth_time": "8-10 years for regenerative bark harvest; medicinal leaves harvestable from year 3",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 10); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Eucommia ulmoides Oliv.."
+    },
+    "medical_info": {
+      "uses": [
+        "Nourishes liver-kidney vitality, strengthens bones, and eases lower-back ache",
+        "Mildly supports healthy blood pressure (bark and leaf tea)",
+        "Traditional support in practitioner-guided tonic formulas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed inner stem bark (showing silvery rubbery threads when snapped) and leaves within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Hardy Rubber Tree (Eucommia) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean inner stem bark (showing silvery rubbery threads when snapped) and leaves thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Pinoresinol diglucoside (PDG) and Aucubin & Geniposidic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle and non-toxic; traditionally salt-fried to break rubbery fibers and improve extraction.",
+      "contraindications": [
+        "Use cautiously in severe heat-type yin deficiency or low blood pressure."
+      ],
+      "drug_interactions": [
+        "May mildly enhance antihypertensive medications with daily extract use."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Southern Du Zhong substitute vines (Parameria laevigata)",
+        "distinguishing_features": "Authentic 3-7mm bark with smooth purplish-brown inner surface; snapping reveals dense silvery rubber threads stretching over 1cm."
+      }
+    },
+    "botanical_details": {
+      "family": "Eucommiaceae (Eucommia Family)",
+      "native_range": "Native to China; successfully introduced to Sa Pa, Sin Ho, and Ha Giang highlands of Vietnam",
+      "active_compounds": [
+        "Pinoresinol diglucoside (PDG) (signature lignan supporting healthy blood pressure, vascular tone, and bone density)",
+        "Aucubin & Geniposidic acid (iridoids supporting tendon collagen synthesis and joint resilience)",
+        "Chlorogenic acid (antioxidant supporting metabolic and cardiovascular health)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "12°C - 26°C",
+      "pot_size": "10-15m temperate medicinal tree for deep soils in cool northern Vietnamese highlands"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Eucommia ulmoides Oliv. & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Eucommia ulmoides Oliv.. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 10-15m temperate medicinal tree for deep soils in cool northern Vietnamese highlands."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (12°C - 26°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 12°C - 26°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest inner stem bark (showing silvery rubbery threads when snapped) and leaves after 8-10 years for regenerative bark harvest; medicinal leaves harvestable from year 3 when Pinoresinol diglucoside (PDG) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Hardy Rubber Tree (Eucommia) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Hardy Rubber Tree (Eucommia) (Eucommia ulmoides Oliv.) ranks #34 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Pinoresinol diglucoside (PDG) and Aucubin & Geniposidic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Hardy Rubber Tree (Eucommia) from Southern Du Zhong substitute vines?",
+        "answer": "Authentic 3-7mm bark with smooth purplish-brown inner surface; snapping reveals dense silvery rubber threads stretching over 1cm. Always verify botanical taxonomy (Eucommia ulmoides Oliv.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Hardy Rubber Tree (Eucommia) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Pinoresinol diglucoside (PDG), or certified nursery propagation."
+    ],
+    "tags": [
+      "Bone Strength",
+      "Blood Pressure",
+      "Temperate Tree",
+      "Decision 4009"
+    ]
+  },
+  'herb-119': {
+    "common_name": "Doubleteeth Pubescent Angelica",
+    "aliases": [
+      "Du Huo",
+      "Angelica Pubescens"
+    ],
+    "description": "Classic lower-body rheumatic relief root (lead herb of Du Huo Ji Sheng Tang), rich in osthole and columbianadin for easing cold-damp lower-back and knee pain.",
+    "quick_answer": "Doubleteeth Pubescent Angelica (Angelica biserrata) belongs to Apiaceae (Carrot Family) and ranks #35 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried aromatic roots, rich in Osthole and Columbianadin. It prefers 3-5 hours of gentle filtered sunlight daily, 14°C - 22°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 2 years from seed to aromatic medicinal root harvest.",
+    "growth_time": "2 years from seed to aromatic medicinal root harvest",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Angelica biserrata."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves cold-damp lower-back, hip, and knee joint aches",
+        "Eases wind-cold headaches and toothaches",
+        "Core ingredient in classical musculoskeletal formulas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried aromatic roots within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Doubleteeth Pubescent Angelica thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried aromatic roots thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Osthole and Columbianadin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Contains photoactive coumarins; avoid high prolonged doses in heat-prone individuals or active bleeding.",
+      "contraindications": [
+        "Hot swollen inflammatory arthritis or yin-deficiency dryness.",
+        "Consult a practitioner during pregnancy."
+      ],
+      "drug_interactions": [
+        "Coumarin constituents may mildly increase bleeding risk with anticoagulants."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Notopterygium root (Qiang Huo — targets upper back and shoulders)",
+        "distinguishing_features": "Swollen root crown with grayish-brown longitudinally wrinkled bark, distinct oil dots on cut surface, and softer aroma than Qiang Huo."
+      }
+    },
+    "botanical_details": {
+      "family": "Apiaceae (Carrot Family)",
+      "native_range": "Cool highland regions of East Asia; suited to Sa Pa, Bac Ha, and Ha Giang uplands in Vietnam",
+      "active_compounds": [
+        "Osthole (signature coumarin supporting joint pain relief, anti-inflammation, and circulation)",
+        "Columbianadin (analgesic coumarin easing rheumatic joint swelling)",
+        "Angelol & Essential oils (warming essential oils easing cold-damp muscle stiffness)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "14°C - 22°C",
+      "pot_size": "40cm deep planter or cool moist highland loam above 1,000m elevation"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Angelica biserrata & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Angelica biserrata. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: 40cm deep planter or cool moist highland loam above 1,000m elevation."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 22°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 14°C - 22°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried aromatic roots after 2 years from seed to aromatic medicinal root harvest when Osthole peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Doubleteeth Pubescent Angelica included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Doubleteeth Pubescent Angelica (Angelica biserrata) ranks #35 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Osthole and Columbianadin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Doubleteeth Pubescent Angelica from Notopterygium root?",
+        "answer": "Swollen root crown with grayish-brown longitudinally wrinkled bark, distinct oil dots on cut surface, and softer aroma than Qiang Huo. Always verify botanical taxonomy (Angelica biserrata) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Doubleteeth Pubescent Angelica under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Osthole, or certified nursery propagation."
+    ],
+    "tags": [
+      "Rheumatic Care",
+      "Lower Back",
+      "Apiaceae Root",
+      "Decision 4009"
+    ]
+  },
+  'herb-120': {
+    "common_name": "Dong Quai (Chinese Angelica)",
+    "aliases": [
+      "Female Ginseng",
+      "Dang Gui"
+    ],
+    "description": "The premier blood-tonifying and circulation herb of Eastern medicine (lead herb of Si Wu Tang), rich in ligustilide and ferulic acid, widely grown in Vietnam cool highlands.",
+    "quick_answer": "Dong Quai (Chinese Angelica) (Angelica sinensis) belongs to Apiaceae (Carrot Family) and ranks #36 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried aromatic taproots (head, body, and tail), rich in Ligustilide and Ferulic acid. It prefers 3-5 hours of gentle filtered sunlight daily, 12°C - 22°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 12-18 months to harvest aromatic roots (peak quality before bolting).",
+    "growth_time": "12-18 months to harvest aromatic roots (peak quality before bolting)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Angelica sinensis."
+    },
+    "medical_info": {
+      "uses": [
+        "Nourishes blood and circulation for pale complexion and cold extremities",
+        "Supports menstrual regularity and postpartum recovery",
+        "Widely used in tonic poultry soups and women wellness formulas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried aromatic taproots (head, body, and tail) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Dong Quai (Chinese Angelica) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried aromatic taproots (head, body, and tail) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Ligustilide and Ferulic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Blood-moving herb; avoid high doses during heavy bleeding or loose stools.",
+      "contraindications": [
+        "Pregnancy, heavy menstrual bleeding, or active hemorrhage.",
+        "Chronic loose stools or diarrhea."
+      ],
+      "drug_interactions": [
+        "Notable interaction with anticoagulants (warfarin, aspirin) and antiplatelet drugs, increasing bleeding risk."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Japanese Angelica (Angelica acutiloba — entry #37, more branched roots)",
+        "distinguishing_features": "Plump root head with yellowish-brown bark, oily pale-yellow cross-section, and unmistakable rich sweet-spicy aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Apiaceae (Carrot Family)",
+      "native_range": "Highlands of northwestern China; established as a flagship medicinal crop in Lao Cai, Lai Chau, Kon Tum, and Lam Dong",
+      "active_compounds": [
+        "Ligustilide (signature phthalide promoting blood circulation, vasodilation, and menstrual comfort)",
+        "Ferulic acid (potent antioxidant supporting microcirculation and cardiovascular health)",
+        "Angelica polysaccharides (supports hematopoiesis and natural immune resilience)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "12°C - 22°C",
+      "pot_size": "40cm deep planter or cool humid highland loam above 1,200m (Sa Pa, Moc Chau, Da Lat)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Angelica sinensis & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Angelica sinensis. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 40cm deep planter or cool humid highland loam above 1,200m (Sa Pa, Moc Chau, Da Lat)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (12°C - 22°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 12°C - 22°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried aromatic taproots (head, body, and tail) after 12-18 months to harvest aromatic roots (peak quality before bolting) when Ligustilide peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Dong Quai (Chinese Angelica) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Dong Quai (Chinese Angelica) (Angelica sinensis) ranks #36 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Ligustilide and Ferulic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Dong Quai (Chinese Angelica) from Japanese Angelica?",
+        "answer": "Plump root head with yellowish-brown bark, oily pale-yellow cross-section, and unmistakable rich sweet-spicy aroma. Always verify botanical taxonomy (Angelica sinensis) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Dong Quai (Chinese Angelica) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Ligustilide, or certified nursery propagation."
+    ],
+    "tags": [
+      "Blood Tonic",
+      "Women Health",
+      "Highland Crop",
+      "Decision 4009"
+    ]
+  },
+  'herb-121': {
+    "common_name": "Japanese Angelica",
+    "aliases": [
+      "Toki",
+      "Angelica Acutiloba"
+    ],
+    "description": "Japanese Angelica (Angelica acutiloba) successfully naturalized in Vietnam with higher heat tolerance than A. sinensis, rich in ligustilide for blood nourishment and circulation.",
+    "quick_answer": "Japanese Angelica (Angelica acutiloba) belongs to Apiaceae (Carrot Family) and ranks #37 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried branched aromatic roots (mild sweet-spicy taste), rich in Ligustilide & Butylidenephthalide and Ferulic acid. It prefers 3-5 hours of gentle filtered sunlight daily, 15°C - 25°C, soil pH 5.8 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 10-12 months to harvest aromatic branched roots.",
+    "growth_time": "10-12 months to harvest aromatic branched roots",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Angelica acutiloba."
+    },
+    "medical_info": {
+      "uses": [
+        "Nourishes blood and warms cold hands and feet",
+        "Supports menstrual balance and restorative herbal teas",
+        "Domestic cultivation alternative reducing medicinal root imports"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried branched aromatic roots (mild sweet-spicy taste) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Japanese Angelica thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried branched aromatic roots (mild sweet-spicy taste) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Ligustilide & Butylidenephthalide and Ferulic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Similar to A. sinensis; blood-moving nature requires avoiding high doses during active bleeding.",
+      "contraindications": [
+        "Pregnancy, heavy bleeding, or chronic diarrhea."
+      ],
+      "drug_interactions": [
+        "May potentiate anticoagulant and antiplatelet medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Chinese Angelica (Angelica sinensis — entry #36, thicker less branched roots)",
+        "distinguishing_features": "Forms 10-20 slender branching roots, glossy sharply pointed leaflets, and greater tolerance for mild subtropical warmth."
+      }
+    },
+    "botanical_details": {
+      "family": "Apiaceae (Carrot Family)",
+      "native_range": "Native to Japan; successfully naturalized by Vietnam NIMM across Sa Pa, Bac Ha, Moc Chau, and northern provinces",
+      "active_compounds": [
+        "Ligustilide & Butylidenephthalide (phthalide essential oils supporting blood flow and menstrual comfort)",
+        "Ferulic acid (antioxidant aiding microcirculation and skin vitality)",
+        "Falcarindiol (anti-inflammatory polyacetylene compound)"
+      ],
+      "soil_ph": "5.8 - 6.8",
+      "ideal_temp": "15°C - 25°C",
+      "pot_size": "35-40cm deep humus-rich pot; adapts more easily to midland winter crops than A. sinensis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Angelica acutiloba & Prepare pH 5.8 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Angelica acutiloba. Prepare loose organic-rich substrate (pH 5.8 - 6.8) with reliable drainage: 35-40cm deep humus-rich pot; adapts more easily to midland winter crops than A. sinensis."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 25°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 15°C - 25°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried branched aromatic roots (mild sweet-spicy taste) after 10-12 months to harvest aromatic branched roots when Ligustilide & Butylidenephthalide peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Japanese Angelica included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Japanese Angelica (Angelica acutiloba) ranks #37 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Ligustilide & Butylidenephthalide and Ferulic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Japanese Angelica from Chinese Angelica?",
+        "answer": "Forms 10-20 slender branching roots, glossy sharply pointed leaflets, and greater tolerance for mild subtropical warmth. Always verify botanical taxonomy (Angelica acutiloba) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Japanese Angelica under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Ligustilide & Butylidenephthalide, or certified nursery propagation."
+    ],
+    "tags": [
+      "Japanese Angelica",
+      "Blood Tonic",
+      "Adaptable Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-122': {
+    "common_name": "Common Self-Heal",
+    "aliases": [
+      "Heal-All",
+      "Prunella",
+      "Xia Ku Cao"
+    ],
+    "description": "Premier liver-cooling and soothing Lamiaceae herb whose fruiting spikes are rich in rosmarinic and ursolic acids, prized for eye comfort, lymph soothing, and cooling summer herbal drinks.",
+    "quick_answer": "Common Self-Heal (Prunella vulgaris L.) belongs to Lamiaceae (Mint Family) and ranks #39 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature fruiting spikes, rich in Rosmarinic acid and Ursolic acid & Oleanolic acid. It prefers 5-6 hours of direct sunlight daily, 15°C - 26°C, soil pH 6.0 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-5 months to harvest brownish-violet fruiting spikes in early summer.",
+    "growth_time": "4-5 months to harvest brownish-violet fruiting spikes in early summer",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2,
+        3
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Prunella vulgaris L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Cools liver heat, easing red tired eyes and tension headaches",
+        "Traditional support for mild glandular swelling and internal heat",
+        "Key ingredient in traditional cooling summer herbal teas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature fruiting spikes within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Common Self-Heal thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature fruiting spikes thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Rosmarinic acid and Ursolic acid & Oleanolic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Cooling nature; excessive strong decoctions may chill weak digestion.",
+      "contraindications": [
+        "Chronic cold-type diarrhea or low blood pressure."
+      ],
+      "drug_interactions": [
+        "Concentrated extracts may mildly potentiate antihypertensive or antidiabetic drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Bugleweed (Ajuga decumbens — woolly creeping herb)",
+        "distinguishing_features": "Compact cylindrical 3-6cm brownish-violet fruiting spikes resembling tiny barley ears with overlapping heart-shaped bracts."
+      }
+    },
+    "botanical_details": {
+      "family": "Lamiaceae (Mint Family)",
+      "native_range": "Temperate Asia and Europe; thrives naturally in Sa Pa, Ha Giang, Tam Dao, and Da Lat highlands",
+      "active_compounds": [
+        "Rosmarinic acid (potent antioxidant and anti-inflammatory phenolic acid)",
+        "Ursolic acid & Oleanolic acid (triterpenoids supporting liver protection, swelling reduction, and vascular calm)",
+        "Prunella polysaccharides (immunomodulatory and natural antiviral polysaccharides)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "15°C - 26°C",
+      "pot_size": "20cm deep wide planter; forms an attractive violet-spiked flowering groundcover"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Prunella vulgaris L. & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Prunella vulgaris L.. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 20cm deep wide planter; forms an attractive violet-spiked flowering groundcover."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 26°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 15°C - 26°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature fruiting spikes after 4-5 months to harvest brownish-violet fruiting spikes in early summer when Rosmarinic acid peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Common Self-Heal included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Common Self-Heal (Prunella vulgaris L.) ranks #39 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Rosmarinic acid and Ursolic acid & Oleanolic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Common Self-Heal from Bugleweed?",
+        "answer": "Compact cylindrical 3-6cm brownish-violet fruiting spikes resembling tiny barley ears with overlapping heart-shaped bracts. Always verify botanical taxonomy (Prunella vulgaris L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Common Self-Heal under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Rosmarinic acid, or certified nursery propagation."
+    ],
+    "tags": [
+      "Eye Comfort",
+      "Cooling Tea",
+      "Self-Heal",
+      "Decision 4009"
+    ]
+  },
+  'herb-123': {
+    "common_name": "Patchouli",
+    "aliases": [
+      "Patchouli Herb",
+      "Guang Huo Xiang"
+    ],
+    "description": "Southeast Asia iconic aromatic herb — lead ingredient of Huo Xiang Zheng Qi formulas for summer stomach flu and nausea, and the source of globally prized patchouli essential oil.",
+    "quick_answer": "Patchouli (Pogostemon cablin) belongs to Lamiaceae (Mint Family) and ranks #41 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is shade-dried aromatic leaves and tender stems, rich in Patchouli alcohol (Patchoulol) and Pogostone. It prefers 3-5 hours of gentle filtered sunlight daily, 22°C - 32°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 months to first aromatic leaf cut; roots from cuttings in 7-10 days, 3-4 cuts/year.",
+    "growth_time": "3-4 months to first aromatic leaf cut; roots from cuttings in 7-10 days, 3-4 cuts/year",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Pogostemon cablin."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves summer heat-damp flu, nausea, bloating, and upset stomach",
+        "Distilled into high-value patchouli essential oil for perfumery and aromatherapy",
+        "Fragrant balcony herb naturally repelling mosquitoes"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed shade-dried aromatic leaves and tender stems within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Patchouli thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean shade-dried aromatic leaves and tender stems thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Patchouli alcohol (Patchoulol) and Pogostone.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle as herbal tea; dilute pure essential oil below 2% before topical use and never ingest neat oil.",
+      "contraindications": [
+        "Dry heat yin-deficiency without dampness.",
+        "Avoid concentrated essential oil during pregnancy."
+      ],
+      "drug_interactions": [
+        "High-dose essential oil may mildly affect platelet aggregation alongside blood thinners."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Korean Mint (Agastache rugosa — sharper leaves, anise-mint scent)",
+        "distinguishing_features": "Thick velvety ovate leaves with blunt double-crenate margins and unmistakable warm earthy-woody patchouli aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Lamiaceae (Mint Family)",
+      "native_range": "Native to Southeast Asia; widely cultivated in northern delta and southern Vietnam",
+      "active_compounds": [
+        "Patchouli alcohol (Patchoulol) (signature sesquiterpene soothing nausea, gut spasms, and prized in fine perfumery)",
+        "Pogostone (potent antifungal and antibacterial compound supporting gut defense)",
+        "Alpha-bulnesene & Beta-patchoulene (aromatic sesquiterpenes calming nerves and deterring insects)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "22°C - 32°C",
+      "pot_size": "25-30cm deep moist loamy pot in bright filtered sunlight (4-5 hours/day)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Pogostemon cablin & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Pogostemon cablin. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: 25-30cm deep moist loamy pot in bright filtered sunlight (4-5 hours/day)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 32°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 22°C - 32°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest shade-dried aromatic leaves and tender stems after 3-4 months to first aromatic leaf cut; roots from cuttings in 7-10 days, 3-4 cuts/year when Patchouli alcohol (Patchoulol) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Patchouli included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Patchouli (Pogostemon cablin) ranks #41 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Patchouli alcohol (Patchoulol) and Pogostone alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Patchouli from Korean Mint?",
+        "answer": "Thick velvety ovate leaves with blunt double-crenate margins and unmistakable warm earthy-woody patchouli aroma. Always verify botanical taxonomy (Pogostemon cablin) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Patchouli under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Patchouli alcohol (Patchoulol), or certified nursery propagation."
+    ],
+    "tags": [
+      "Patchouli Oil",
+      "Digestive Calm",
+      "Easy Cutting",
+      "Decision 4009"
+    ]
+  },
+  'herb-124': {
+    "common_name": "Amur & Chinese Corktree",
+    "aliases": [
+      "Phellodendron Bark",
+      "Huang Bai"
+    ],
+    "description": "Classic Rutaceae medicinal bark rich in berberine and palmatine, prized for clearing lower-body damp-heat, supporting gut antimicrobial defense, and pharmaceutical extraction.",
+    "quick_answer": "Amur & Chinese Corktree (Phellodendron chinense C.K. Schneid.) belongs to Rutaceae (Citrus Family) and ranks #42 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried cork-removed bright yellow inner bark (intensely bitter), rich in Berberine and Palmatine & Jatrorrhizine. It prefers 5-6 hours of direct sunlight daily, 12°C - 26°C, soil pH 5.5 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 10-12 years to harvest bright-yellow berberine-rich inner bark.",
+    "growth_time": "10-12 years to harvest bright-yellow berberine-rich inner bark",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 10); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Phellodendron chinense C.K. Schneid.."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears damp-heat, aiding bacterial diarrhea and gut infections",
+        "Supports urinary tract comfort and night-sweat relief",
+        "Used in soothing topical washes and berberine extraction"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried cork-removed bright yellow inner bark (intensely bitter) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Amur & Chinese Corktree thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried cork-removed bright yellow inner bark (intensely bitter) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Berberine and Palmatine & Jatrorrhizine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Intensely bitter and cold; prolonged use may impair digestion or cause stomach upset.",
+      "contraindications": [
+        "Pregnant/nursing women and infants (berberine affects neonatal bilirubin).",
+        "Individuals with cold-type weak digestion."
+      ],
+      "drug_interactions": [
+        "Berberine interacts with CYP3A4/CYP2D6 substrates, metformin, and cyclosporine."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Indian Trumpet Flower (Oroxylum indicum — entry #43, Bignoniaceae, contains flavonoids not berberine)",
+        "distinguishing_features": "Bright lemon-yellow fibrous inner bark that peels in thin yellow layers and stains saliva vivid yellow with intense bitterness."
+      }
+    },
+    "botanical_details": {
+      "family": "Rutaceae (Citrus Family)",
+      "native_range": "East Asia; trialed for highland medicinal forestry in northern Vietnam",
+      "active_compounds": [
+        "Berberine (isoquinoline alkaloid with potent gut antimicrobial, anti-inflammatory, and metabolic support)",
+        "Palmatine & Jatrorrhizine (antimicrobial alkaloids targeting lower-body damp-heat)",
+        "Obakunone & Limonin (bitter limonoids supporting antioxidant liver defense)"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "12°C - 26°C",
+      "pot_size": "10-15m temperate medicinal tree for deep well-drained highland soils"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Phellodendron chinense C.K. Schneid. & Prepare pH 5.5 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Phellodendron chinense C.K. Schneid.. Prepare loose organic-rich substrate (pH 5.5 - 7.0) with reliable drainage: 10-15m temperate medicinal tree for deep well-drained highland soils."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (12°C - 26°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 12°C - 26°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried cork-removed bright yellow inner bark (intensely bitter) after 10-12 years to harvest bright-yellow berberine-rich inner bark when Berberine peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Amur & Chinese Corktree included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Amur & Chinese Corktree (Phellodendron chinense C.K. Schneid.) ranks #42 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Berberine and Palmatine & Jatrorrhizine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Amur & Chinese Corktree from Indian Trumpet Flower?",
+        "answer": "Bright lemon-yellow fibrous inner bark that peels in thin yellow layers and stains saliva vivid yellow with intense bitterness. Always verify botanical taxonomy (Phellodendron chinense C.K. Schneid.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Amur & Chinese Corktree under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Berberine, or certified nursery propagation."
+    ],
+    "tags": [
+      "Berberine",
+      "Damp-Heat Relief",
+      "Medicinal Tree",
+      "Decision 4009"
+    ]
+  },
+  'herb-125': {
+    "common_name": "Indian Trumpet Flower (Oroxylum)",
+    "aliases": [
+      "Midnight Horror",
+      "Broken Bones Tree",
+      "Mu Hu Die"
+    ],
+    "description": "Versatile native Vietnamese tree whose bark (rich in baicalein and oroxylin A) relieves skin allergies and inflammation, while its paper-thin winged seeds (Mu Hu Die) soothe hoarseness and cough.",
+    "quick_answer": "Indian Trumpet Flower (Oroxylum) (Oroxylum indicum) belongs to Bignoniaceae (Trumpet Creeper Family) and ranks #43 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is stem bark and translucent paper-thin winged seeds (mu hu die), rich in Baicalein and Oroxylin A. It prefers 5-6 hours of direct sunlight daily, 20°C - 35°C, soil pH 5.5 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years to bear 50-80cm sword-like pods (winged seeds) and medicinal bark.",
+    "growth_time": "3-4 years to bear 50-80cm sword-like pods (winged seeds) and medicinal bark",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Oroxylum indicum."
+    },
+    "medical_info": {
+      "uses": [
+        "Bark soothes hives, allergic dermatitis, and inflammatory gastritis",
+        "Winged seeds brewed as tea for hoarseness and dry throat",
+        "Multipurpose agroforestry tree (young pods are a regional highland delicacy)"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed stem bark and translucent paper-thin winged seeds (mu hu die) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Indian Trumpet Flower (Oroxylum) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean stem bark and translucent paper-thin winged seeds (mu hu die) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Baicalein and Oroxylin A.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Generally safe at standard doses; bitter cooling bark may upset cold-sensitive stomachs in excess.",
+      "contraindications": [
+        "Cold-type weak digestion or chronic diarrhea.",
+        "Consult a practitioner before high-dose bark use in pregnancy."
+      ],
+      "drug_interactions": [
+        "Concentrated baicalein extracts may mildly interact with certain liver-metabolized medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Amur Corktree (Phellodendron chinense — entry #42, berberine-rich Rutaceae bark)",
+        "distinguishing_features": "Paler yellowish-brown bark and unmistakable 60-80cm hanging sword-shaped pods packed with papery translucent winged seeds."
+      }
+    },
+    "botanical_details": {
+      "family": "Bignoniaceae (Trumpet Creeper Family)",
+      "native_range": "Native to Vietnam and tropical Asia; widespread across midland, mountain, and Central Highlands zones",
+      "active_compounds": [
+        "Baicalein (potent anti-inflammatory and anti-allergic flavonoid soothing sore throat)",
+        "Oroxylin A (supports liver protection, gastric calm, and skin allergy relief)",
+        "Chrysin (antioxidant flavonoid soothing respiratory mucosa)"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "20°C - 35°C",
+      "pot_size": "Fast-growing 7-12m native tree for sunny forest gardens and agroforestry slopes"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Oroxylum indicum & Prepare pH 5.5 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Oroxylum indicum. Prepare loose organic-rich substrate (pH 5.5 - 7.0) with reliable drainage: Fast-growing 7-12m native tree for sunny forest gardens and agroforestry slopes."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 35°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 35°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest stem bark and translucent paper-thin winged seeds (mu hu die) after 3-4 years to bear 50-80cm sword-like pods (winged seeds) and medicinal bark when Baicalein peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Indian Trumpet Flower (Oroxylum) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Indian Trumpet Flower (Oroxylum) (Oroxylum indicum) ranks #43 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Baicalein and Oroxylin A alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Indian Trumpet Flower (Oroxylum) from Amur Corktree?",
+        "answer": "Paler yellowish-brown bark and unmistakable 60-80cm hanging sword-shaped pods packed with papery translucent winged seeds. Always verify botanical taxonomy (Oroxylum indicum) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Indian Trumpet Flower (Oroxylum) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Baicalein, or certified nursery propagation."
+    ],
+    "tags": [
+      "Oroxylum",
+      "Mu Hu Die",
+      "Allergy & Throat",
+      "Decision 4009"
+    ]
+  },
+  'herb-126': {
+    "common_name": "Yellow Vine (Fibraurea)",
+    "aliases": [
+      "Fibraurea Tinctoria",
+      "Huang Teng"
+    ],
+    "description": "Vietnam flagship native source for pharmaceutical palmatine extraction, distinguished by bright yellow wheel-patterned woody stems valued for gut and mucosal antimicrobial care.",
+    "quick_answer": "Yellow Vine (Fibraurea) (Fibraurea tinctoria Lour.) belongs to Menispermaceae (Moonseed Family) and ranks #44 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried bright-yellow sliced woody stems and roots, rich in Palmatine and Jatrorrhizine. It prefers 3-5 hours of gentle filtered sunlight daily, 22°C - 32°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-6 years to harvest bright-yellow palmatine-rich woody stems.",
+    "growth_time": "4-6 years to harvest bright-yellow palmatine-rich woody stems",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Fibraurea tinctoria Lour.."
+    },
+    "medical_info": {
+      "uses": [
+        "Gut antimicrobial support for bacterial diarrhea and dysentery",
+        "Industrial extraction of palmatine for pharmaceutical anti-infectives",
+        "Sustainable under-canopy medicinal forestry crop"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried bright-yellow sliced woody stems and roots within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Yellow Vine (Fibraurea) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried bright-yellow sliced woody stems and roots thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Palmatine and Jatrorrhizine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Intensely bitter and cold; prolonged excessive doses may cause GI discomfort or constipation.",
+      "contraindications": [
+        "Pregnant or breastfeeding women and young children.",
+        "Individuals with cold-type weak digestion."
+      ],
+      "drug_interactions": [
+        "Protoberberine alkaloids may interact with CYP450-metabolized drugs and antidiabetics."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Ceylon Calumba (Coscinium fenestratum — entry #95, richer in berberine)",
+        "distinguishing_features": "Leaves are glossy smooth on both sides with 3 prominent basal veins (unlike velvety-white underside of Coscinium); cross-section shows bright yellow wheel-like rays."
+      }
+    },
+    "botanical_details": {
+      "family": "Menispermaceae (Moonseed Family)",
+      "native_range": "Native to Vietnam and Southeast Asia; found in midland and highland forests nationwide",
+      "active_compounds": [
+        "Palmatine (signature isoquinoline alkaloid (1-3%) with strong antibacterial and anti-inflammatory activity)",
+        "Jatrorrhizine (antimicrobial alkaloid supporting mucosal healing)",
+        "Columbamine (antifungal and heat-clearing alkaloid)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22°C - 32°C",
+      "pot_size": "Large woody forest climber grown on sturdy trellises or secondary forest canopy trees"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Fibraurea tinctoria Lour. & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Fibraurea tinctoria Lour.. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Large woody forest climber grown on sturdy trellises or secondary forest canopy trees."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 32°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 22°C - 32°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried bright-yellow sliced woody stems and roots after 4-6 years to harvest bright-yellow palmatine-rich woody stems when Palmatine peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Yellow Vine (Fibraurea) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Yellow Vine (Fibraurea) (Fibraurea tinctoria Lour.) ranks #44 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Palmatine and Jatrorrhizine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Yellow Vine (Fibraurea) from Ceylon Calumba?",
+        "answer": "Leaves are glossy smooth on both sides with 3 prominent basal veins (unlike velvety-white underside of Coscinium); cross-section shows bright yellow wheel-like rays. Always verify botanical taxonomy (Fibraurea tinctoria Lour.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Yellow Vine (Fibraurea) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Palmatine, or certified nursery propagation."
+    ],
+    "tags": [
+      "Palmatine",
+      "Antibacterial",
+      "Forest Vine",
+      "Decision 4009"
+    ]
+  },
+  'herb-127': {
+    "common_name": "Astragalus (Milkvetch Root)",
+    "aliases": [
+      "Huang Qi",
+      "Mongolian Milkvetch"
+    ],
+    "description": "The foremost Qi-tonifying root of Eastern medicine (Huang Qi), rich in astragaloside IV and polysaccharides to fortify immunity, restore energy, and support healthy circulation.",
+    "quick_answer": "Astragalus (Milkvetch Root) (Astragalus mongholicus Bunge) belongs to Fabaceae (Legume Family) and ranks #45 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried obliquely sliced taproots (often honey-fried), rich in Astragaloside IV and Astragalus polysaccharides (APS). It prefers 5-6 hours of direct sunlight daily, 12°C - 25°C, soil pH 6.5 - 7.8, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 2-3 years to harvest sweet, bean-scented medicinal taproots.",
+    "growth_time": "2-3 years to harvest sweet, bean-scented medicinal taproots",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Astragalus mongholicus Bunge."
+    },
+    "medical_info": {
+      "uses": [
+        "Boosts stamina, relieves fatigue, and fortifies natural immunity",
+        "Reduces spontaneous sweating and aids post-illness recovery",
+        "Widely simmered in tonic soups with Dong Quai and jujube or brewed as tea"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried obliquely sliced taproots (often honey-fried) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Astragalus (Milkvetch Root) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried obliquely sliced taproots (often honey-fried) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Astragaloside IV and Astragalus polysaccharides (APS).",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Very gentle for energy deficiency; avoid during acute fever or heat-type infections as it may prolong symptoms.",
+      "contraindications": [
+        "Acute fever, active colds, or severe heat-type yin deficiency.",
+        "Autoimmune patients on immunosuppressants must consult a physician."
+      ],
+      "drug_interactions": [
+        "May counteract immunosuppressant drugs and mildly potentiate blood-sugar medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Hedysarum root (Hong Qi — reddish-brown bark)",
+        "distinguishing_features": "Long fibrous cylindrical root with pale yellow-brown bark, creamy-white cortex around a pale yellow core, and distinctive sweet raw-bean taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Mongolia and northern China; suited to cool, drier high-elevation zones of northern Vietnam",
+      "active_compounds": [
+        "Astragaloside IV (flagship saponin supporting immune defense, cardiovascular tone, and stamina)",
+        "Astragalus polysaccharides (APS) (immunomodulatory polysaccharides easing fatigue and supporting metabolic balance)",
+        "Calycosin & Formononetin (antioxidant isoflavonoids protecting vascular endothelium)"
+      ],
+      "soil_ph": "6.5 - 7.8",
+      "ideal_temp": "12°C - 25°C",
+      "pot_size": "50cm deep container or sandy-loam high ridge for long 40-70cm taproots"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Astragalus mongholicus Bunge & Prepare pH 6.5 - 7.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Astragalus mongholicus Bunge. Prepare loose organic-rich substrate (pH 6.5 - 7.8) with reliable drainage: 50cm deep container or sandy-loam high ridge for long 40-70cm taproots."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (12°C - 25°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 12°C - 25°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried obliquely sliced taproots (often honey-fried) after 2-3 years to harvest sweet, bean-scented medicinal taproots when Astragaloside IV peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Astragalus (Milkvetch Root) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Astragalus (Milkvetch Root) (Astragalus mongholicus Bunge) ranks #45 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Astragaloside IV and Astragalus polysaccharides (APS) alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Astragalus (Milkvetch Root) from Hedysarum root?",
+        "answer": "Long fibrous cylindrical root with pale yellow-brown bark, creamy-white cortex around a pale yellow core, and distinctive sweet raw-bean taste. Always verify botanical taxonomy (Astragalus mongholicus Bunge) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Astragalus (Milkvetch Root) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Astragaloside IV, or certified nursery propagation."
+    ],
+    "tags": [
+      "Immune Tonic",
+      "Qi Energy",
+      "Astragaloside IV",
+      "Decision 4009"
+    ]
+  },
+  'herb-128': {
+    "common_name": "Chinese Goldthread (Coptis)",
+    "aliases": [
+      "Huang Lian",
+      "Coptis Rhizome"
+    ],
+    "description": "Rare alpine medicinal rhizome namesake of Vietnam Hoang Lien Son range, boasting the highest natural berberine content (5-8%) for potent antimicrobial and heat-clearing therapy.",
+    "quick_answer": "Chinese Goldthread (Coptis) (Coptis chinensis Franch.) belongs to Ranunculaceae (Buttercup Family) and ranks #46 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried golden chicken-foot rhizomes (intensely bitter), rich in Berberine (5% - 8%) and Coptisine. It prefers 60-80% filtered shade under forest canopy or shade cloth, 10°C - 20°C, soil pH 5.0 - 6.2, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-5 years to harvest chicken-foot branched deep-yellow rhizomes with 5-8% berberine.",
+    "growth_time": "4-5 years to harvest chicken-foot branched deep-yellow rhizomes with 5-8% berberine",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Coptis chinensis Franch.."
+    },
+    "medical_info": {
+      "uses": [
+        "Potent antimicrobial support for bacterial dysentery and gut infections",
+        "Clears heart-fire heat, oral ulcers, and heat-type restlessness",
+        "High-value conservation cultivation in Vietnam alpine forests"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried golden chicken-foot rhizomes (intensely bitter) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Chinese Goldthread (Coptis) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried golden chicken-foot rhizomes (intensely bitter) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Berberine (5% - 8%) and Coptisine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Extremely bitter and cold; restrict to short-term low doses (2-5g/day) and never give to newborns.",
+      "contraindications": [
+        "Pregnancy, breastfeeding, newborns, and G6PD deficiency.",
+        "Cold-type weak digestion or non-infectious diarrhea."
+      ],
+      "drug_interactions": [
+        "High berberine content strongly interacts with cyclosporine, antidiabetics, and CYP3A4/CYP2D6 drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Mahonia (Mahonia bealei — woody shrub) or wild Thalictrum substitutes",
+        "distinguishing_features": "Curved 3-5 branched chicken-foot rhizome snapping cleanly to show orange-yellow cortex, bright lemon-yellow wood, and lingering extreme bitterness."
+      }
+    },
+    "botanical_details": {
+      "family": "Ranunculaceae (Buttercup Family)",
+      "native_range": "Humid alpine forests (1,500-2,500m) of Hoang Lien Son range (Lao Cai, Lai Chau) and SW China",
+      "active_compounds": [
+        "Berberine (5% - 8%) (highest natural berberine concentration among herbs; potent gut antimicrobial and metabolic regulator)",
+        "Coptisine (signature alkaloid supporting gastric comfort and antimicrobial defense)",
+        "Epiberberine & Palmatine (supports cooling oral ulcers and antioxidant protection)"
+      ],
+      "soil_ph": "5.0 - 6.2",
+      "ideal_temp": "10°C - 20°C",
+      "pot_size": "25cm deep shaded pot (70-80% shade) suited strictly to cool humid alpine zones (Sa Pa / Hoang Lien Son)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Coptis chinensis Franch. & Prepare pH 5.0 - 6.2 Soil",
+        "instruction": "Obtain clean authenticated stock of Coptis chinensis Franch.. Prepare loose organic-rich substrate (pH 5.0 - 6.2) with reliable drainage: 25cm deep shaded pot (70-80% shade) suited strictly to cool humid alpine zones (Sa Pa / Hoang Lien Son)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (10°C - 20°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 10°C - 20°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried golden chicken-foot rhizomes (intensely bitter) after 4-5 years to harvest chicken-foot branched deep-yellow rhizomes with 5-8% berberine when Berberine (5% - 8%) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Chinese Goldthread (Coptis) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Chinese Goldthread (Coptis) (Coptis chinensis Franch.) ranks #46 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Berberine (5% - 8%) and Coptisine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Chinese Goldthread (Coptis) from Mahonia?",
+        "answer": "Curved 3-5 branched chicken-foot rhizome snapping cleanly to show orange-yellow cortex, bright lemon-yellow wood, and lingering extreme bitterness. Always verify botanical taxonomy (Coptis chinensis Franch.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Chinese Goldthread (Coptis) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Berberine (5% - 8%), or certified nursery propagation."
+    ],
+    "tags": [
+      "High Berberine",
+      "Alpine Rare",
+      "Coptis",
+      "Decision 4009"
+    ]
+  },
+  'herb-129': {
+    "common_name": "Japanese Pagoda Tree",
+    "aliases": [
+      "Scholar Tree",
+      "Huai Hua",
+      "Sophora Japonica"
+    ],
+    "description": "Major Vietnamese medicinal export crop whose unopened buds contain 15-25% natural rutin, famed for strengthening capillary walls, supporting blood pressure, easing hemorrhoids, and fragrant daily tea.",
+    "quick_answer": "Japanese Pagoda Tree (Styphnolobium japonicum) belongs to Fabaceae (Legume Family) and ranks #47 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is unopened flower buds (huai mi — peak 15-25% rutin content), lightly toasted, rich in Rutin (15-25%) and Quercetin. It prefers 5-6 hours of direct sunlight daily, 16°C - 34°C, soil pH 6.0 - 7.8, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 2-3 years to harvest unopened flower buds (grafted dwarf varieties), yielding 2-3 flushes/year.",
+    "growth_time": "2-3 years to harvest unopened flower buds (grafted dwarf varieties), yielding 2-3 flushes/year",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Styphnolobium japonicum."
+    },
+    "medical_info": {
+      "uses": [
+        "Toasted bud tea strengthens capillaries, supports healthy blood pressure, and calms sleep",
+        "Traditional relief for minor nosebleeds and bleeding hemorrhoids",
+        "Industrial export feedstock for pharmaceutical rutin extraction"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed unopened flower buds (huai mi — peak 15-25% rutin content), lightly toasted within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Japanese Pagoda Tree thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean unopened flower buds (huai mi — peak 15-25% rutin content), lightly toasted thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Rutin (15-25%) and Quercetin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Flower bud tea (5-10g/day) is very gentle; avoid pods (Huai Jiao) in pregnancy.",
+      "contraindications": [
+        "Low blood pressure or cold-type diarrhea.",
+        "Pregnant women should avoid pagoda tree pods."
+      ],
+      "drug_interactions": [
+        "Daily strong bud tea may mildly enhance antihypertensive medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Cassia or Acacia buds (lack high rutin content)",
+        "distinguishing_features": "3-6mm greenish-yellow ovoid buds clasped at the base by a 5-toothed bell calyx, developing a pleasant nutty aroma when toasted."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "East Asia; a flagship medicinal export crop cultivated across Thai Binh, Hung Yen, Nghe An, and Dak Lak",
+      "active_compounds": [
+        "Rutin (15-25%) (gold-standard bioflavonoid strengthening capillaries, reducing bleeding, and supporting blood pressure)",
+        "Quercetin (potent antioxidant protecting vascular walls)",
+        "Sophoricoside (isoflavone supporting mild anti-inflammatory and liver care)"
+      ],
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "16°C - 34°C",
+      "pot_size": "7-15m shade tree or compact 2-3m Thai Binh dwarf cultivar for large 60cm planters"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Styphnolobium japonicum & Prepare pH 6.0 - 7.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Styphnolobium japonicum. Prepare loose organic-rich substrate (pH 6.0 - 7.8) with reliable drainage: 7-15m shade tree or compact 2-3m Thai Binh dwarf cultivar for large 60cm planters."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 34°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 16°C - 34°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest unopened flower buds (huai mi — peak 15-25% rutin content), lightly toasted after 2-3 years to harvest unopened flower buds (grafted dwarf varieties), yielding 2-3 flushes/year when Rutin (15-25%) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Japanese Pagoda Tree included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Japanese Pagoda Tree (Styphnolobium japonicum) ranks #47 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Rutin (15-25%) and Quercetin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Japanese Pagoda Tree from Cassia or Acacia buds?",
+        "answer": "3-6mm greenish-yellow ovoid buds clasped at the base by a 5-toothed bell calyx, developing a pleasant nutty aroma when toasted. Always verify botanical taxonomy (Styphnolobium japonicum) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Japanese Pagoda Tree under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Rutin (15-25%), or certified nursery propagation."
+    ],
+    "tags": [
+      "Rutin Rich",
+      "Capillary Care",
+      "Export Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-130': {
+    "common_name": "Safflower",
+    "aliases": [
+      "Dyer Saffron",
+      "Hong Hua",
+      "Carthamus"
+    ],
+    "description": "Fast-cycle Asteraceae medicinal crop producing vivid red-orange florets rich in hydroxysafflor yellow A for circulation, bruise recovery, and high-linoleic culinary seed oil.",
+    "quick_answer": "Safflower (Carthamus tinctorius L.) belongs to Asteraceae (Daisy Family) and ranks #49 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is shade-dried red-orange tubular florets and oil-rich seeds, rich in Hydroxysafflor yellow A (HSYA) and Carthamin. It prefers 5-6 hours of direct sunlight daily, 16°C - 28°C, soil pH 6.0 - 7.5, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 90-110 days from seed to harvest vivid red-orange florets.",
+    "growth_time": "90-110 days from seed to harvest vivid red-orange florets",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Carthamus tinctorius L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Invigorates blood flow and eases stagnant menstrual cramps",
+        "Dispels bruises and localized swelling (internal or external liniment)",
+        "Safe natural food colorant and gourmet safflower seed oil"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed shade-dried red-orange tubular florets and oil-rich seeds within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Safflower thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean shade-dried red-orange tubular florets and oil-rich seeds thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Hydroxysafflor yellow A (HSYA) and Carthamin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Potent blood-moving herb; excess doses (>9-10g/day) risk bleeding. Keep within 3-6g/day.",
+      "contraindications": [
+        "STRICTLY CONTRAINDICATED IN PREGNANCY (uterine stimulant).",
+        "Avoid in heavy menses, active bleeding, or prior to surgery."
+      ],
+      "drug_interactions": [
+        "Strong interaction with anticoagulants (warfarin, heparin) and antiplatelet agents (aspirin, clopidogrel)."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Saffron stigmas (Crocus sativus — much costlier, 3 dark crimson threads)",
+        "distinguishing_features": "Slender 5-lobed orange-red tubular florets releasing bright yellow color quickly in water, unlike trumpet-tipped crimson saffron stigmas."
+      }
+    },
+    "botanical_details": {
+      "family": "Asteraceae (Daisy Family)",
+      "native_range": "Middle East and Central Asia; productive winter-spring crop in drier northern highlands and Central Highlands",
+      "active_compounds": [
+        "Hydroxysafflor yellow A (HSYA) (signature chalcone promoting circulation, vasodilation, and cardio-cerebral protection)",
+        "Carthamin (natural red antioxidant pigment and safe food colorant)",
+        "Linoleic acid (polyunsaturated fatty acid in seed oil supporting lipid balance)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "30cm deep sandy fast-draining pot in full sun (6+ hours/day)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Carthamus tinctorius L. & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Carthamus tinctorius L.. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 30cm deep sandy fast-draining pot in full sun (6+ hours/day)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 28°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 16°C - 28°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest shade-dried red-orange tubular florets and oil-rich seeds after 90-110 days from seed to harvest vivid red-orange florets when Hydroxysafflor yellow A (HSYA) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Safflower included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Safflower (Carthamus tinctorius L.) ranks #49 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Hydroxysafflor yellow A (HSYA) and Carthamin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Safflower from Saffron stigmas?",
+        "answer": "Slender 5-lobed orange-red tubular florets releasing bright yellow color quickly in water, unlike trumpet-tipped crimson saffron stigmas. Always verify botanical taxonomy (Carthamus tinctorius L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Safflower under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Hydroxysafflor yellow A (HSYA), or certified nursery propagation."
+    ],
+    "tags": [
+      "Circulation",
+      "Blood Mover",
+      "Safflower",
+      "Decision 4009"
+    ]
+  },
+  'herb-131': {
+    "common_name": "Ningpo Figwort",
+    "aliases": [
+      "Scrophularia Root",
+      "Xuan Shen"
+    ],
+    "description": "Classic cooling, yin-nourishing root (cured to a glossy black interior) rich in harpagoside, prized for soothing swollen sore throats, dry feverish thirst, and gentle bowel moisture.",
+    "quick_answer": "Ningpo Figwort (Scrophularia ningpoensis Hemsl.) belongs to Scrophulariaceae (Figwort Family) and ranks #51 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is sweat-cured dried roots with glossy black interior, rich in Harpagoside and Angoroside C. It prefers 5-6 hours of direct sunlight daily, 16°C - 28°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 9-10 months to harvest fleshy roots, cured and sun-dried until glossy black inside.",
+    "growth_time": "9-10 months to harvest fleshy roots, cured and sun-dried until glossy black inside",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 10); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Scrophularia ningpoensis Hemsl.."
+    },
+    "medical_info": {
+      "uses": [
+        "Soothes acute sore throat, swollen tonsils, and heat-type hoarseness",
+        "Moistens dry throat and relieves heat-induced constipation",
+        "Core ingredient in cooling detox and fever-relief formulas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed sweat-cured dried roots with glossy black interior within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Ningpo Figwort thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean sweat-cured dried roots with glossy black interior thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Harpagoside and Angoroside C.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Cooling and moistening; traditionally incompatible with Veratrum (Li Lu). High doses may cause loose stools.",
+      "contraindications": [
+        "Cold-type weak digestion or chronic loose stools.",
+        "Do not combine with Veratrum species."
+      ],
+      "drug_interactions": [
+        "High-dose harpagoside extracts may mildly potentiate antihypertensives or anticoagulants."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Rehmannia root (Rehmannia glutinosa — entry #80, softer and stickier)",
+        "distinguishing_features": "Firm fusiform 6-20cm root with deeply grooved gray-brown skin, glossy jet-black interior, and faint caramel-like scent."
+      }
+    },
+    "botanical_details": {
+      "family": "Scrophulariaceae (Figwort Family)",
+      "native_range": "East Asia; successfully cultivated with strong yields across northern Vietnamese midlands and highlands",
+      "active_compounds": [
+        "Harpagoside (anti-inflammatory iridoid glycoside soothing sore throats and fever)",
+        "Angoroside C (antioxidant glycoside supporting vascular protection)",
+        "Harpagide (supports blood-cooling and lymph node soothing)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "35-40cm deep sandy-loam container or raised bed with good drainage"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Scrophularia ningpoensis Hemsl. & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Scrophularia ningpoensis Hemsl.. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 35-40cm deep sandy-loam container or raised bed with good drainage."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 28°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 16°C - 28°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest sweat-cured dried roots with glossy black interior after 9-10 months to harvest fleshy roots, cured and sun-dried until glossy black inside when Harpagoside peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Ningpo Figwort included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Ningpo Figwort (Scrophularia ningpoensis Hemsl.) ranks #51 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Harpagoside and Angoroside C alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Ningpo Figwort from Rehmannia root?",
+        "answer": "Firm fusiform 6-20cm root with deeply grooved gray-brown skin, glossy jet-black interior, and faint caramel-like scent. Always verify botanical taxonomy (Scrophularia ningpoensis Hemsl.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Ningpo Figwort under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Harpagoside, or certified nursery propagation."
+    ],
+    "tags": [
+      "Throat Soother",
+      "Yin Tonic",
+      "Harpagoside",
+      "Decision 4009"
+    ]
+  },
+  'herb-132': {
+    "common_name": "Cambodian Dragon Tree",
+    "aliases": [
+      "Dragon Blood Tree",
+      "Dracaena Cambodiana"
+    ],
+    "description": "Architectural Vietnamese karst dragon tree yielding crimson resinous heartwood rich in loureirin A & B, prized as a premier herbal remedy for bruises, sprains, and soft-tissue recovery.",
+    "quick_answer": "Cambodian Dragon Tree (Dracaena cambodiana Pierre ex Gagnep.) belongs to Dracaenaceae (Dragon Tree Family) and ranks #52 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is crimson-brown resinous aged heartwood, rich in Loureirin A & B and Dracorhodin & Flavonoids. It prefers 5-6 hours of direct sunlight daily, 18°C - 35°C, soil pH 6.0 - 7.8, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 5-8+ years for mature stems to develop crimson resinous heartwood.",
+    "growth_time": "5-8+ years for mature stems to develop crimson resinous heartwood",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Dracaena cambodiana Pierre ex Gagnep.."
+    },
+    "medical_info": {
+      "uses": [
+        "Topical liniment or small decoctions for bruises, sprains, and impact swelling",
+        "Supports circulation, joint comfort, and external wound healing",
+        "Sculptural drought-proof ornamental for courtyards and sunny patios"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed crimson-brown resinous aged heartwood within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Cambodian Dragon Tree thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean crimson-brown resinous aged heartwood thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Loureirin A & B and Dracorhodin & Flavonoids.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Strong blood-mover; alcohol tinctures are strictly for external liniment use only.",
+      "contraindications": [
+        "Pregnancy and active internal bleeding disorders.",
+        "Do not apply alcohol liniments to open bleeding wounds."
+      ],
+      "drug_interactions": [
+        "Internal use may potentiate anticoagulant and antiplatelet medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Sappanwood (Biancaea sappan — denser orange-red legume heartwood)",
+        "distinguishing_features": "Relatively lightweight fibrous dark crimson-brown heartwood saturated with resinous red vascular strands that emit a faint sweet resin scent when warmed."
+      }
+    },
+    "botanical_details": {
+      "family": "Dracaenaceae (Dragon Tree Family)",
+      "native_range": "Native to Vietnam and Indochina; thrives on limestone karst cliffs from Ha Long Bay to Ninh Binh and Central Vietnam",
+      "active_compounds": [
+        "Loureirin A & B (signature dragon-blood dihydrochalcones promoting bruise clearance, hemostasis, and wound repair)",
+        "Dracorhodin & Flavonoids (antimicrobial and anti-inflammatory resin flavonoids)",
+        "Steroidal saponins (supports microcirculation and soft-tissue recovery)"
+      ],
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "18°C - 35°C",
+      "pot_size": "Large fast-draining ceramic pot (drought-tolerant sculptural specimen plant)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Dracaena cambodiana Pierre ex Gagnep. & Prepare pH 6.0 - 7.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Dracaena cambodiana Pierre ex Gagnep.. Prepare loose organic-rich substrate (pH 6.0 - 7.8) with reliable drainage: Large fast-draining ceramic pot (drought-tolerant sculptural specimen plant)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 35°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 18°C - 35°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest crimson-brown resinous aged heartwood after 5-8+ years for mature stems to develop crimson resinous heartwood when Loureirin A & B peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Cambodian Dragon Tree included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Cambodian Dragon Tree (Dracaena cambodiana Pierre ex Gagnep.) ranks #52 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Loureirin A & B and Dracorhodin & Flavonoids alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Cambodian Dragon Tree from Sappanwood?",
+        "answer": "Relatively lightweight fibrous dark crimson-brown heartwood saturated with resinous red vascular strands that emit a faint sweet resin scent when warmed. Always verify botanical taxonomy (Dracaena cambodiana Pierre ex Gagnep.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Cambodian Dragon Tree under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Loureirin A & B, or certified nursery propagation."
+    ],
+    "tags": [
+      "Dragon Blood",
+      "Bruise Care",
+      "Karst Native",
+      "Decision 4009"
+    ]
+  },
+  'herb-133': {
+    "common_name": "Suberect Spatholobus Stem",
+    "aliases": [
+      "Millettia Stem",
+      "Ji Xue Teng"
+    ],
+    "description": "Prized woody legume vine famed for the crimson sap exuded when freshly cut, rich in formononetin and proanthocyanidins to nourish blood, ease limb numbness, and support joint mobility.",
+    "quick_answer": "Suberect Spatholobus Stem (Spatholobus suberectus Dunn.) belongs to Fabaceae (Legume Family) and ranks #55 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried sliced woody stems with concentric crimson resin rings, rich in Formononetin & Calycosin and Epicatechin & Proanthocyanidins. It prefers 3-5 hours of gentle filtered sunlight daily, 18°C - 30°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-6 years to harvest mature woody vines showing crimson resin rings.",
+    "growth_time": "4-6 years to harvest mature woody vines showing crimson resin rings",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Spatholobus suberectus Dunn.."
+    },
+    "medical_info": {
+      "uses": [
+        "Nourishes blood and supports healthy menstrual regularity",
+        "Relaxes tendons and relieves limb numbness or dull joint aches",
+        "Processed into concentrated tonic extracts and postpartum teas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried sliced woody stems with concentric crimson resin rings within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Suberect Spatholobus Stem thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried sliced woody stems with concentric crimson resin rings thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Formononetin & Calycosin and Epicatechin & Proanthocyanidins.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Generally gentle with a mildly sweet-astringent taste; avoid excessive doses during fever or bleeding.",
+      "contraindications": [
+        "Pregnancy and heavy menstrual or active bleeding.",
+        "Balance with cooling herbs in severe yin-deficiency heat."
+      ],
+      "drug_interactions": [
+        "Concentrated extracts may mildly potentiate anticoagulant medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Sargentodoxa stem (Da Xue Teng — star-shaped rays instead of concentric rings)",
+        "distinguishing_features": "Cross-section displays 3-8 eccentric alternating rings of porous pale-brown wood and dark crimson-brown resin bands."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Mountain forests of northern, central, and highland Vietnam as well as southern China",
+      "active_compounds": [
+        "Formononetin & Calycosin (isoflavonoids supporting blood nourishment, microcirculation, and menstrual regularity)",
+        "Epicatechin & Proanthocyanidins (potent antioxidants supporting vascular elasticity and easing numbness)",
+        "Prunetin & Medicarpin (anti-inflammatory flavonoids aiding joint comfort and recovery)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "Vigorous woody climber suited to agroforestry canopies or heavy-duty trellises"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Spatholobus suberectus Dunn. & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Spatholobus suberectus Dunn.. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: Vigorous woody climber suited to agroforestry canopies or heavy-duty trellises."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 30°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 18°C - 30°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried sliced woody stems with concentric crimson resin rings after 4-6 years to harvest mature woody vines showing crimson resin rings when Formononetin & Calycosin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Suberect Spatholobus Stem included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Suberect Spatholobus Stem (Spatholobus suberectus Dunn.) ranks #55 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Formononetin & Calycosin and Epicatechin & Proanthocyanidins alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Suberect Spatholobus Stem from Sargentodoxa stem?",
+        "answer": "Cross-section displays 3-8 eccentric alternating rings of porous pale-brown wood and dark crimson-brown resin bands. Always verify botanical taxonomy (Spatholobus suberectus Dunn.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Suberect Spatholobus Stem under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Formononetin & Calycosin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Blood Tonic",
+      "Circulation",
+      "Ji Xue Teng",
+      "Decision 4009"
+    ]
+  },
+  'herb-134': {
+    "common_name": "Coin-Leaf Desmodium",
+    "aliases": [
+      "Snowbell-Leaf Tickclover",
+      "Guang Jin Qian Cao"
+    ],
+    "description": "Vietnam premier urinary-tract medicinal legume rich in schaftoside, widely used to promote diuresis, soothe urinary heat, and help prevent small calcium-oxalate kidney stones.",
+    "quick_answer": "Coin-Leaf Desmodium (Grona styracifolia) belongs to Fabaceae (Legume Family) and ranks #57 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried whole leafy stems, rich in Schaftoside & Isoschaftoside and Soyasaponin I. It prefers 5-6 hours of direct sunlight daily, 22°C - 34°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-5 months to first cut; trim 10cm above base for 2-3 harvests per year.",
+    "growth_time": "4-5 months to first cut; trim 10cm above base for 2-3 harvests per year",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Grona styracifolia."
+    },
+    "medical_info": {
+      "uses": [
+        "Promotes diuresis, eases urinary discomfort, and helps prevent small kidney stones",
+        "Mild choleretic and cooling liver support",
+        "High-demand raw material for GACP urinary wellness capsules and teas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried whole leafy stems within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Coin-Leaf Desmodium thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried whole leafy stems thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Schaftoside & Isoschaftoside and Soyasaponin I.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle; drink at least 2L water daily during use and seek medical evaluation for large stones (>10mm).",
+      "contraindications": [
+        "Ureteral obstruction from large stones or severe renal failure.",
+        "Severe hypotension or cold-type diarrhea."
+      ],
+      "drug_interactions": [
+        "May mildly add to prescription diuretic effects; maintain balanced hydration."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Christina Loosestrife (Lysimachia christinae) or Gotu Kola (Centella asiatica)",
+        "distinguishing_features": "Round coin-like leaves (1 or 3 leaflets) with velvety silvery-white undersides on finely hairy trailing stems."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Native to Vietnam and southern China; major medicinal crop in Bac Giang, Lang Son, Thai Nguyen, and Nghe An",
+      "active_compounds": [
+        "Schaftoside & Isoschaftoside (signature C-glycosyl flavones supporting diuresis and inhibiting calcium oxalate crystallization)",
+        "Soyasaponin I (reduces urinary tract inflammation and protects renal tubules)",
+        "Polysaccharides & Phenolics (antioxidant and mild choleretic support)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "22°C - 34°C",
+      "pot_size": "Wide 25cm deep planter; vigorous creeping nitrogen-fixing medicinal groundcover"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Grona styracifolia & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Grona styracifolia. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: Wide 25cm deep planter; vigorous creeping nitrogen-fixing medicinal groundcover."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 34°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 22°C - 34°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried whole leafy stems after 4-5 months to first cut; trim 10cm above base for 2-3 harvests per year when Schaftoside & Isoschaftoside peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Coin-Leaf Desmodium included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Coin-Leaf Desmodium (Grona styracifolia) ranks #57 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Schaftoside & Isoschaftoside and Soyasaponin I alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Coin-Leaf Desmodium from Christina Loosestrife?",
+        "answer": "Round coin-like leaves (1 or 3 leaflets) with velvety silvery-white undersides on finely hairy trailing stems. Always verify botanical taxonomy (Grona styracifolia) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Coin-Leaf Desmodium under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Schaftoside & Isoschaftoside, or certified nursery propagation."
+    ],
+    "tags": [
+      "Kidney Support",
+      "Diuretic",
+      "Coin-Leaf Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-135': {
+    "common_name": "Monk Fruit (Luo Han Guo)",
+    "aliases": [
+      "Luo Han Guo",
+      "Siraitia Grosvenorii"
+    ],
+    "description": "Celebrated Cucurbitaceae vine yielding monk fruit rich in mogroside V (200-300x sweeter than sugar with zero calories or glycemic spike), prized for throat soothing and diabetic-friendly sweeteners.",
+    "quick_answer": "Monk Fruit (Luo Han Guo) (Siraitia grosvenorii) belongs to Cucurbitaceae (Gourd Family) and ranks #58 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried whole fruits (zero-calorie sweetness 200-300x sweeter than sugar), rich in Mogroside V and Siamenoside I. It prefers 3-5 hours of gentle filtered sunlight daily, 18°C - 28°C, soil pH 5.5 - 6.5, consistent soil moisture, watering once daily in dry weather, maturing in 6-8 months to harvest mature fruits (morning hand-pollination maximizes fruit set).",
+    "growth_time": "6-8 months to harvest mature fruits (morning hand-pollination maximizes fruit set)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Siraitia grosvenorii."
+    },
+    "medical_info": {
+      "uses": [
+        "Soothing herbal drink for dry cough, hoarseness, and sore throat",
+        "Zero-calorie natural sweetener for diabetics and low-sugar diets",
+        "Gentle cooling relief for heat-type constipation"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried whole fruits (zero-calorie sweetness 200-300x sweeter than sugar) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Monk Fruit (Luo Han Guo) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried whole fruits (zero-calorie sweetness 200-300x sweeter than sugar) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Mogroside V and Siamenoside I.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Exceptionally safe (FDA GRAS sweetener); excessive chilled tea may loosen stools in cold-sensitive stomachs.",
+      "contraindications": [
+        "Cold-type diarrhea or watery cold-phlegm cough."
+      ],
+      "drug_interactions": [
+        "No significant adverse drug interactions; compatible with glycemic-control diets."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Scorched over-roasted monk fruits (burnt bitterness)",
+        "distinguishing_features": "Uniformly golden-to-dark-brown thin shell that does not rattle when shaken, revealing fragrant sweet non-burnt flesh."
+      }
+    },
+    "botanical_details": {
+      "family": "Cucurbitaceae (Gourd Family)",
+      "native_range": "Guangxi (China) and humid cool northern border highlands of Vietnam (Cao Bang, Lang Son, Lao Cai)",
+      "active_compounds": [
+        "Mogroside V (zero-calorie sweet triterpene glycoside that does not spike blood glucose and soothes coughs)",
+        "Siamenoside I (natural high-intensity sweetener ideal for diabetic diets)",
+        "Vitamin C & Polyphenols (antioxidants soothing sore throats and gentle bowel regularity)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "18°C - 28°C",
+      "pot_size": "Dioecious climber needing a 2m trellis in humid cool highlands (requires male and female vines for pollination)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Siraitia grosvenorii & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Siraitia grosvenorii. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Dioecious climber needing a 2m trellis in humid cool highlands (requires male and female vines for pollination)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 28°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 18°C - 28°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried whole fruits (zero-calorie sweetness 200-300x sweeter than sugar) after 6-8 months to harvest mature fruits (morning hand-pollination maximizes fruit set) when Mogroside V peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Monk Fruit (Luo Han Guo) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Monk Fruit (Luo Han Guo) (Siraitia grosvenorii) ranks #58 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Mogroside V and Siamenoside I alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Monk Fruit (Luo Han Guo) from Scorched over-roasted monk fruits?",
+        "answer": "Uniformly golden-to-dark-brown thin shell that does not rattle when shaken, revealing fragrant sweet non-burnt flesh. Always verify botanical taxonomy (Siraitia grosvenorii) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Monk Fruit (Luo Han Guo) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Mogroside V, or certified nursery propagation."
+    ],
+    "tags": [
+      "Zero-Cal Sweetener",
+      "Throat Soother",
+      "Mogroside V",
+      "Decision 4009"
+    ]
+  },
+  'herb-136': {
+    "common_name": "Giant-Leaf Ardisia",
+    "aliases": [
+      "Purple Ardisia",
+      "Khoi Nhung"
+    ],
+    "description": "Vietnam most celebrated shade-loving gastric herb (Khoi Nhung), rich in tannins and glucosides to buffer excess stomach acid, soothe acid reflux, and protect the gastric lining.",
+    "quick_answer": "Giant-Leaf Ardisia (Ardisia gigantifolia Stapf) belongs to Myrsinaceae (Primrose / Myrsine Family) and ranks #59 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature leaves (purple-velvet underside type most prized), rich in Tannins & Glucosides and Ardisiacrispin & Triterpenoid saponins. It prefers 60-80% filtered shade under forest canopy or shade cloth, 18°C - 28°C, soil pH 5.2 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 10-12 months to begin continuous mature-leaf harvests over many years.",
+    "growth_time": "10-12 months to begin continuous mature-leaf harvests over many years",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Ardisia gigantifolia Stapf."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves epigastric burning, acid reflux, and sour belching",
+        "Soothes mild gastritis (often paired with Indian lettuce and Croton tonkinensis)",
+        "High-income sustainable under-canopy forest medicinal crop"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature leaves (purple-velvet underside type most prized) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Giant-Leaf Ardisia thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature leaves (purple-velvet underside type most prized) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Tannins & Glucosides and Ardisiacrispin & Triterpenoid saponins.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle at 20-40g dried leaf/day; very high doses (>80g/day) may cause temporary fatigue or mild lightheadedness.",
+      "contraindications": [
+        "Acute bleeding gastric ulcers require immediate hospital care.",
+        "Pregnant women and hypotensive patients should consult a physician."
+      ],
+      "drug_interactions": [
+        "High tannin content may reduce absorption of iron or oral drugs — space at least 2 hours apart."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Smaller glossy-leaved Ardisia species lacking purple velvety undersides",
+        "distinguishing_features": "Unbranched erect stem topped by a rosette of huge 25-40cm finely serrated leaves with dark velvety-green tops and rich purple-red undersides."
+      }
+    },
+    "botanical_details": {
+      "family": "Myrsinaceae (Primrose / Myrsine Family)",
+      "native_range": "Humid forest understories of northern and north-central Vietnam (Lang Son, Hoa Binh, Ninh Binh, Thanh Hoa, Nghe An)",
+      "active_compounds": [
+        "Tannins & Glucosides (astringent tannins and glycosides coating gastric mucosa and buffering excess stomach acid)",
+        "Ardisiacrispin & Triterpenoid saponins (anti-inflammatory saponins soothing gastritis)",
+        "Flavonoids & Polyphenols (antioxidants relieving acid reflux and epigastric burning)"
+      ],
+      "soil_ph": "5.2 - 6.5",
+      "ideal_temp": "18°C - 28°C",
+      "pot_size": "30-35cm deep humus-rich pot in 60-70% shade (ideal under-canopy or shaded patio plant)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Ardisia gigantifolia Stapf & Prepare pH 5.2 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Ardisia gigantifolia Stapf. Prepare loose organic-rich substrate (pH 5.2 - 6.5) with reliable drainage: 30-35cm deep humus-rich pot in 60-70% shade (ideal under-canopy or shaded patio plant)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 28°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 18°C - 28°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature leaves (purple-velvet underside type most prized) after 10-12 months to begin continuous mature-leaf harvests over many years when Tannins & Glucosides peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Giant-Leaf Ardisia included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Giant-Leaf Ardisia (Ardisia gigantifolia Stapf) ranks #59 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Tannins & Glucosides and Ardisiacrispin & Triterpenoid saponins alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Giant-Leaf Ardisia from Smaller glossy-leaved Ardisia species lacking purple velvety undersides?",
+        "answer": "Unbranched erect stem topped by a rosette of huge 25-40cm finely serrated leaves with dark velvety-green tops and rich purple-red undersides. Always verify botanical taxonomy (Ardisia gigantifolia Stapf) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Giant-Leaf Ardisia under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Tannins & Glucosides, or certified nursery propagation."
+    ],
+    "tags": [
+      "Gastric Relief",
+      "Shade Loving",
+      "Ardisia Leaf",
+      "Decision 4009"
+    ]
+  },
+  'herb-137': {
+    "common_name": "Jewel Orchid (Anoectochilus)",
+    "aliases": [
+      "King of Herbs",
+      "Jin Xian Lian",
+      "Anoectochilus Roxburghii"
+    ],
+    "description": "Rare jewel orchid celebrated for velvety dark leaves veined in shimmering gold and rich in kinsenoside for liver and immune support; now sustainably propagated via tissue culture.",
+    "quick_answer": "Jewel Orchid (Anoectochilus) (Anoectochilus roxburghii) belongs to Orchidaceae (Orchid Family) and ranks #61 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is whole herb (fresh or freeze-dried to preserve kinsenoside), rich in Kinsenoside and Anoectochilus polysaccharides. It prefers 60-80% filtered shade under forest canopy or shade cloth, 18°C - 26°C, soil pH 5.5 - 6.2, consistent soil moisture, watering once daily in dry weather, maturing in 6-8 months from tissue-cultured plantlets to clean medicinal harvest.",
+    "growth_time": "6-8 months from tissue-cultured plantlets to clean medicinal harvest",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Anoectochilus roxburghii."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports liver protection, cooling detox, and immune resilience",
+        "Aids metabolic and glycemic wellness as freeze-dried herbal tea",
+        "High-value tissue-culture medicinal farming supporting Decree 84/2021 conservation"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed whole herb (fresh or freeze-dried to preserve kinsenoside) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Jewel Orchid (Anoectochilus) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean whole herb (fresh or freeze-dried to preserve kinsenoside) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Kinsenoside and Anoectochilus polysaccharides.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle when using clean tissue-cultured herbs (3-6g dried/day). Strictly refuse wild-poached forest plants.",
+      "contraindications": [
+        "Severe cold-type diarrhea or hypoglycemia.",
+        "Consult a physician before use during pregnancy."
+      ],
+      "drug_interactions": [
+        "Concentrated kinsenoside extracts may mildly potentiate blood-sugar medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Black Jewel Orchid (Ludisia discolor — parallel reddish-pink veins, not golden reticulate)",
+        "distinguishing_features": "Ovate velvety dark bronze-green leaves laced with intricate golden reticulate venation and purplish-red undersides."
+      }
+    },
+    "botanical_details": {
+      "family": "Orchidaceae (Orchid Family)",
+      "native_range": "Humid montane forest floors of Vietnam (Lao Cai, Quang Nam, Kon Tum, Lam Dong) and southern China",
+      "active_compounds": [
+        "Kinsenoside (signature glycoside supporting hepatoprotection, glycemic balance, and anti-inflammatory defense)",
+        "Anoectochilus polysaccharides (immunomodulatory and antioxidant polysaccharides)",
+        "Quercetin & Isorhamnetin glycosides (vascular-protective and respiratory-soothing flavonoids)"
+      ],
+      "soil_ph": "5.5 - 6.2",
+      "ideal_temp": "18°C - 26°C",
+      "pot_size": "Humid terrarium or 80% shaded greenhouse with moss-bark-perlite mix (use lab-cultured nursery stock only)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Anoectochilus roxburghii & Prepare pH 5.5 - 6.2 Soil",
+        "instruction": "Obtain clean authenticated stock of Anoectochilus roxburghii. Prepare loose organic-rich substrate (pH 5.5 - 6.2) with reliable drainage: Humid terrarium or 80% shaded greenhouse with moss-bark-perlite mix (use lab-cultured nursery stock only)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 26°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 18°C - 26°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest whole herb (fresh or freeze-dried to preserve kinsenoside) after 6-8 months from tissue-cultured plantlets to clean medicinal harvest when Kinsenoside peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Jewel Orchid (Anoectochilus) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Jewel Orchid (Anoectochilus) (Anoectochilus roxburghii) ranks #61 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Kinsenoside and Anoectochilus polysaccharides alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Jewel Orchid (Anoectochilus) from Black Jewel Orchid?",
+        "answer": "Ovate velvety dark bronze-green leaves laced with intricate golden reticulate venation and purplish-red undersides. Always verify botanical taxonomy (Anoectochilus roxburghii) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Jewel Orchid (Anoectochilus) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Kinsenoside, or certified nursery propagation."
+    ],
+    "tags": [
+      "Jewel Orchid",
+      "Kinsenoside",
+      "Tissue Culture",
+      "Decision 4009"
+    ]
+  },
+  'herb-138': {
+    "common_name": "Reishi Mushroom (Lingzhi)",
+    "aliases": [
+      "Red Reishi",
+      "Lingzhi",
+      "Ganoderma Lucidum"
+    ],
+    "description": "The legendary \"Mushroom of Immortality\" (Red Reishi), rich in ganoderic acids and beta-glucans for immune modulation, liver care, restful sleep, and high-margin controlled-environment farming.",
+    "quick_answer": "Reishi Mushroom (Lingzhi) (Ganoderma lucidum) belongs to Ganodermataceae (Reishi Mushroom Family) and ranks #62 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is mature spore-bearing fruiting bodies and cracked-shell spore powder, rich in Ganoderic acids (Triterpenoids) and Beta-glucans (Ganoderma polysaccharides). It prefers 60-80% filtered shade under forest canopy or shade cloth, 22°C - 28°C, soil pH 5.5 - 6.5, consistent soil moisture, watering once daily in dry weather, maturing in 65-80 days from bag opening to mature fruiting bodies coated in reddish-brown spores.",
+    "growth_time": "65-80 days from bag opening to mature fruiting bodies coated in reddish-brown spores",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Ganoderma lucidum."
+    },
+    "medical_info": {
+      "uses": [
+        "Modulates immunity, relieves chronic fatigue, and supports deeper sleep",
+        "Antioxidant liver protection and mild lipid balance",
+        "Circular-economy cultivation upcycling hardwood sawdust waste"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed mature spore-bearing fruiting bodies and cracked-shell spore powder within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Reishi Mushroom (Lingzhi) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean mature spore-bearing fruiting bodies and cracked-shell spore powder thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Ganoderic acids (Triterpenoids) and Beta-glucans (Ganoderma polysaccharides).",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Very well tolerated at 5-15g dried slices/day; mild dry mouth or soft stools may occur initially.",
+      "contraindications": [
+        "Discontinue at least 2 weeks prior to surgery due to mild antiplatelet effect.",
+        "Mushroom allergy or post-transplant immunosuppressant therapy."
+      ],
+      "drug_interactions": [
+        "May mildly potentiate anticoagulants, antihypertensives, and antidiabetic medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Unidentified wild bracket fungi on decaying timber",
+        "distinguishing_features": "Lacquered kidney-shaped reddish-brown cap dusted with cocoa-brown spore powder and creamy-white finely pored underside."
+      }
+    },
+    "botanical_details": {
+      "family": "Ganodermataceae (Reishi Mushroom Family)",
+      "native_range": "Cosmopolitan medicinal fungus; widely cultivated in controlled farms across Vietnam (Hanoi, HCMC, Da Lat, Dong Nai)",
+      "active_compounds": [
+        "Ganoderic acids (Triterpenoids) (bitter triterpenoids supporting liver protection, lipid balance, and anti-inflammatory defense)",
+        "Beta-glucans (Ganoderma polysaccharides) (immunomodulatory beta-glucans easing fatigue and promoting restful sleep)",
+        "Adenosine & Ergosterol (supports microcirculation and nervous relaxation)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22°C - 28°C",
+      "pot_size": "Sterilized hardwood sawdust substrate bags in a humid (85-90% RH) diffused-light grow room"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Ganoderma lucidum & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Ganoderma lucidum. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Sterilized hardwood sawdust substrate bags in a humid (85-90% RH) diffused-light grow room."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 28°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 22°C - 28°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest mature spore-bearing fruiting bodies and cracked-shell spore powder after 65-80 days from bag opening to mature fruiting bodies coated in reddish-brown spores when Ganoderic acids (Triterpenoids) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Reishi Mushroom (Lingzhi) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Reishi Mushroom (Lingzhi) (Ganoderma lucidum) ranks #62 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Ganoderic acids (Triterpenoids) and Beta-glucans (Ganoderma polysaccharides) alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Reishi Mushroom (Lingzhi) from Unidentified wild bracket fungi on decaying timber?",
+        "answer": "Lacquered kidney-shaped reddish-brown cap dusted with cocoa-brown spore powder and creamy-white finely pored underside. Always verify botanical taxonomy (Ganoderma lucidum) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Reishi Mushroom (Lingzhi) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Ganoderic acids (Triterpenoids), or certified nursery propagation."
+    ],
+    "tags": [
+      "Reishi Mushroom",
+      "Beta-Glucans",
+      "Immune Care",
+      "Decision 4009"
+    ]
+  },
+  'herb-139': {
+    "common_name": "Simpleleaf & Threeleaf Chaste Tree",
+    "aliases": [
+      "Beach Vitex",
+      "Man Jing Zi"
+    ],
+    "description": "Salt- and drought-hardy coastal Vietnamese shrub stabilizing sand dunes while yielding casticin-rich fruits (Man Jing Zi) famed for relieving temple headaches, eye strain, and sinus pressure.",
+    "quick_answer": "Simpleleaf & Threeleaf Chaste Tree (Vitex trifolia L.) belongs to Verbenaceae (Verbena Family) and ranks #64 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature fruits (man jing zi) and aromatic leaves, rich in Casticin (Vitexicarpin) and Vitexin & Luteolin. It prefers 5-6 hours of direct sunlight daily, 20°C - 36°C, soil pH 6.0 - 8.0, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 1-2 years to harvest aromatic dark-brown mature drupes.",
+    "growth_time": "1-2 years to harvest aromatic dark-brown mature drupes",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Vitex trifolia L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves wind-heat headaches, temple pressure, and summer-heat dizziness",
+        "Soothes tired watery eyes and mild ear congestion",
+        "Coastal sand-stabilizing shrub or tough heat-proof balcony ornamental"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature fruits (man jing zi) and aromatic leaves within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Simpleleaf & Threeleaf Chaste Tree thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature fruits (man jing zi) and aromatic leaves thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Casticin (Vitexicarpin) and Vitexin & Luteolin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle at 6-12g dried fruit/day; excessive doses may mildly upset weak digestion.",
+      "contraindications": [
+        "Blood-deficiency headaches without heat symptoms.",
+        "Consult a practitioner before use during pregnancy."
+      ],
+      "drug_interactions": [
+        "High-dose Vitex extracts may mildly interact with hormone-modulating medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Five-leaved Chaste Tree (Vitex negundo — smaller fruits, 5 leaflets)",
+        "distinguishing_features": "4-6mm spherical gray-brown fruits dusted with fine whitish bloom, half-enclosed in persistent calyx, smelling softly of eucalyptus."
+      }
+    },
+    "botanical_details": {
+      "family": "Verbenaceae (Verbena Family)",
+      "native_range": "Native along coastal sand dunes of Vietnam from Quang Ninh and Central provinces to Phu Quoc",
+      "active_compounds": [
+        "Casticin (Vitexicarpin) (key flavonoid relieving temple headaches, inflammation, and eye strain)",
+        "Vitexin & Luteolin (antioxidants supporting cranial vascular calm)",
+        "1,8-Cineole & Sabinene (aromatic essential oils aiding sinus clarity and insect deterrence)"
+      ],
+      "soil_ph": "6.0 - 8.0",
+      "ideal_temp": "20°C - 36°C",
+      "pot_size": "30cm deep sandy pot; exceptional heat, wind, and coastal salt-spray tolerance"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Vitex trifolia L. & Prepare pH 6.0 - 8.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Vitex trifolia L.. Prepare loose organic-rich substrate (pH 6.0 - 8.0) with reliable drainage: 30cm deep sandy pot; exceptional heat, wind, and coastal salt-spray tolerance."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 36°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 36°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature fruits (man jing zi) and aromatic leaves after 1-2 years to harvest aromatic dark-brown mature drupes when Casticin (Vitexicarpin) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Simpleleaf & Threeleaf Chaste Tree included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Simpleleaf & Threeleaf Chaste Tree (Vitex trifolia L.) ranks #64 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Casticin (Vitexicarpin) and Vitexin & Luteolin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Simpleleaf & Threeleaf Chaste Tree from Five-leaved Chaste Tree?",
+        "answer": "4-6mm spherical gray-brown fruits dusted with fine whitish bloom, half-enclosed in persistent calyx, smelling softly of eucalyptus. Always verify botanical taxonomy (Vitex trifolia L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Simpleleaf & Threeleaf Chaste Tree under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Casticin (Vitexicarpin), or certified nursery propagation."
+    ],
+    "tags": [
+      "Headache Relief",
+      "Coastal Hardy",
+      "Casticin",
+      "Decision 4009"
+    ]
+  },
+  'herb-140': {
+    "common_name": "Costus Root (Aucklandia)",
+    "aliases": [
+      "Mu Xiang",
+      "Saussurea Costus"
+    ],
+    "description": "Premier digestive Qi-moving root (Costus / Mu Xiang, distinct from ornamental Osmanthus), rich in costunolide for abdominal cramps and bloating (CITES Appendix I — legal cultivated sources only).",
+    "quick_answer": "Costus Root (Aucklandia) (Dolomiaea costus) belongs to Asteraceae (Daisy Family) and ranks #65 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried aromatic taproots (pungent, warm, distinctive aroma), rich in Costunolide and Dehydrocostus lactone. It prefers 5-6 hours of direct sunlight daily, 10°C - 20°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 2-3 years to harvest intensely aromatic roots in late autumn.",
+    "growth_time": "2-3 years to harvest intensely aromatic roots in late autumn",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Dolomiaea costus."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves abdominal bloating, intestinal spasms, and sluggish digestion",
+        "Eases tenesmus in digestive upset (traditionally paired with Coptis)",
+        "Certified cultivated source for medicinal and aromatic extracts"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried aromatic taproots (pungent, warm, distinctive aroma) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Costus Root (Aucklandia) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried aromatic taproots (pungent, warm, distinctive aroma) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Costunolide and Dehydrocostus lactone.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Must use verified authentic Dolomiaea costus — NEVER confuse with nephrotoxic Aristolochia debilis (Qing Mu Xiang).",
+      "contraindications": [
+        "Dry yin-deficiency heat without Qi stagnation.",
+        "Strict authentication required to rule out toxic Aristolochia adulterants."
+      ],
+      "drug_interactions": [
+        "Individuals allergic to Asteraceae plants may react to sesquiterpene lactones."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Aristolochia debilis (NEPHROTOXIC) and Sweet Osmanthus (Osmanthus fragrans)",
+        "distinguishing_features": "Wrinkled yellow-brown cylindrical root with dark oil-dotted cross-section and unmistakable warm spicy costus oil aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Asteraceae (Daisy Family)",
+      "native_range": "Himalayan highlands and Yunnan; trialed in cool alpine medicinal zones of northern Vietnam",
+      "active_compounds": [
+        "Costunolide (signature sesquiterpene lactone relieving abdominal cramps, spasms, and gut inflammation)",
+        "Dehydrocostus lactone (supports healthy digestive motility and gastric mucosal defense)",
+        "Aplotaxene & Essential oils (aromatic oils prized in both medicine and fine perfumery)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "10°C - 20°C",
+      "pot_size": "High-altitude alpine soil (>1,500m) in Sa Pa/Lai Chau (CITES Appendix I — legal cultivated stock only)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Dolomiaea costus & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Dolomiaea costus. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: High-altitude alpine soil (>1,500m) in Sa Pa/Lai Chau (CITES Appendix I — legal cultivated stock only)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (10°C - 20°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 10°C - 20°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried aromatic taproots (pungent, warm, distinctive aroma) after 2-3 years to harvest intensely aromatic roots in late autumn when Costunolide peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Costus Root (Aucklandia) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Costus Root (Aucklandia) (Dolomiaea costus) ranks #65 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Costunolide and Dehydrocostus lactone alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Costus Root (Aucklandia) from Aristolochia debilis?",
+        "answer": "Wrinkled yellow-brown cylindrical root with dark oil-dotted cross-section and unmistakable warm spicy costus oil aroma. Always verify botanical taxonomy (Dolomiaea costus) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Costus Root (Aucklandia) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Costunolide, or certified nursery propagation."
+    ],
+    "tags": [
+      "Digestive Relief",
+      "Costunolide",
+      "CITES I Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-141': {
+    "common_name": "Collett Yam (Medicinal Dioscorea)",
+    "aliases": [
+      "Dioscorea Collettii",
+      "Nan Nghe"
+    ],
+    "description": "Prized northwestern Vietnamese highland yam (extensively studied by Hanoi University of Pharmacy) whose turmeric-yellow rhizome is rich in steroidal saponins supporting healthy blood lipids and liver health.",
+    "quick_answer": "Collett Yam (Medicinal Dioscorea) (Dioscorea collettii Hook. f.) belongs to Dioscoreaceae (Yam Family) and ranks #66 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried deep-yellow rhizomes (distinctly bitter), rich in Diosgenin & Steroidal saponins (2% - 4.4%) and Protodioscin. It prefers 3-5 hours of gentle filtered sunlight daily, 16°C - 26°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years to harvest turmeric-yellow rhizomes rich in steroidal saponins.",
+    "growth_time": "3-4 years to harvest turmeric-yellow rhizomes rich in steroidal saponins",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Dioscorea collettii Hook. f.."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports healthy blood cholesterol and triglyceride levels",
+        "Aids fatty-liver wellness and mild joint stiffness",
+        "High-value source of steroidal saponins and diosgenin"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried deep-yellow rhizomes (distinctly bitter) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Collett Yam (Medicinal Dioscorea) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried deep-yellow rhizomes (distinctly bitter) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Diosgenin & Steroidal saponins (2% - 4.4%) and Protodioscin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw bitter saponins may mildly irritate an empty stomach — best taken after meals or as standardized extracts.",
+      "contraindications": [
+        "Pregnant women and children under 12.",
+        "Acute gastric ulcer or severe hypotension."
+      ],
+      "drug_interactions": [
+        "May add to lipid-lowering drugs (statins, fibrates); monitor blood lipids with your physician."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Turmeric (Curcuma longa — aromatic ginger family) or toxic Dioscorea hispida",
+        "distinguishing_features": "Heart-leaved yam vine with firm branched bright-yellow bitter rhizomes lacking turmeric aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Dioscoreaceae (Yam Family)",
+      "native_range": "Northwestern highlands of Vietnam (Moc Chau, Dien Bien, Lao Cai) — extensively researched by Hanoi University of Pharmacy",
+      "active_compounds": [
+        "Diosgenin & Steroidal saponins (2% - 4.4%) (steroidal saponins supporting healthy LDL cholesterol, triglyceride, and liver-fat balance)",
+        "Protodioscin (supports vascular circulation and mild joint comfort)",
+        "Flavonoids (antioxidants protecting vascular walls)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16°C - 26°C",
+      "pot_size": "Well-drained highland slope soils (>1,000m) with a 2m climbing trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Dioscorea collettii Hook. f. & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Dioscorea collettii Hook. f.. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Well-drained highland slope soils (>1,000m) with a 2m climbing trellis."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 26°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 16°C - 26°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried deep-yellow rhizomes (distinctly bitter) after 3-4 years to harvest turmeric-yellow rhizomes rich in steroidal saponins when Diosgenin & Steroidal saponins (2% - 4.4%) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Collett Yam (Medicinal Dioscorea) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Collett Yam (Medicinal Dioscorea) (Dioscorea collettii Hook. f.) ranks #66 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Diosgenin & Steroidal saponins (2% - 4.4%) and Protodioscin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Collett Yam (Medicinal Dioscorea) from Turmeric?",
+        "answer": "Heart-leaved yam vine with firm branched bright-yellow bitter rhizomes lacking turmeric aroma. Always verify botanical taxonomy (Dioscorea collettii Hook. f.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Collett Yam (Medicinal Dioscorea) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Diosgenin & Steroidal saponins (2% - 4.4%), or certified nursery propagation."
+    ],
+    "tags": [
+      "Lipid Support",
+      "Diosgenin",
+      "Highland Yam",
+      "Decision 4009"
+    ]
+  },
+  'herb-142': {
+    "common_name": "Three-Leaved Eleuthero",
+    "aliases": [
+      "Acanthopanax Trifoliatus",
+      "Bai Le"
+    ],
+    "description": "Hardy native ginseng-family shrub yielding prized edible highland shoots and eleutheroside-rich root bark for rheumatic joint comfort, stamina, and living farm hedges.",
+    "quick_answer": "Three-Leaved Eleuthero (Eleutherococcus trifoliatus) belongs to Araliaceae (Ginseng Family) and ranks #68 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried root/stem bark and tender edible aromatic shoots, rich in Eleutherosides (Acanthosides) and Kaurane diterpenoids & Lupeol. It prefers 5-6 hours of direct sunlight daily, 18°C - 33°C, soil pH 5.5 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 1-2 years for tender edible shoots; 2-3 years for medicinal root bark and stems.",
+    "growth_time": "1-2 years for tender edible shoots; 2-3 years for medicinal root bark and stems",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Eleutherococcus trifoliatus."
+    },
+    "medical_info": {
+      "uses": [
+        "Eases rheumatic joint stiffness and lower-back ache",
+        "Gentle adaptogenic stamina tonic in the ginseng family",
+        "Edible aromatic shoots and protective thorny living fence"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried root/stem bark and tender edible aromatic shoots within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Three-Leaved Eleuthero thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried root/stem bark and tender edible aromatic shoots thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Eleutherosides (Acanthosides) and Kaurane diterpenoids & Lupeol.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle and edible shoots; wear gloves when pruning thorny stems.",
+      "contraindications": [
+        "Avoid strong alcohol infusions in heat-prone constitutions.",
+        "Consult a practitioner before medicinal bark use in pregnancy."
+      ],
+      "drug_interactions": [
+        "Concentrated extracts may mildly potentiate antidiabetic or blood-pressure drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Ivy Tree (Heptapleurum heptaphyllum — spineless tree with 6-8 leaflets)",
+        "distinguishing_features": "Scrambling shrub armed with small recurved prickles and palmately compound leaves of strictly 3 sharply toothed leaflets."
+      }
+    },
+    "botanical_details": {
+      "family": "Araliaceae (Ginseng Family)",
+      "native_range": "Native to Vietnam and southern China; widespread across northern and central midlands and mountains",
+      "active_compounds": [
+        "Eleutherosides (Acanthosides) (adaptogenic ginseng-family glycosides boosting stamina and easing rheumatic aches)",
+        "Kaurane diterpenoids & Lupeol (anti-inflammatory compounds soothing joint and tendon pain)",
+        "Chlorogenic acid & Flavonoids (antioxidants supporting gentle liver cooling)"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "18°C - 33°C",
+      "pot_size": "30-35cm deep pot or thorny living garden hedge (very hardy and easy to grow)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Eleutherococcus trifoliatus & Prepare pH 5.5 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Eleutherococcus trifoliatus. Prepare loose organic-rich substrate (pH 5.5 - 7.0) with reliable drainage: 30-35cm deep pot or thorny living garden hedge (very hardy and easy to grow)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 33°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 18°C - 33°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried root/stem bark and tender edible aromatic shoots after 1-2 years for tender edible shoots; 2-3 years for medicinal root bark and stems when Eleutherosides (Acanthosides) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Three-Leaved Eleuthero included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Three-Leaved Eleuthero (Eleutherococcus trifoliatus) ranks #68 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Eleutherosides (Acanthosides) and Kaurane diterpenoids & Lupeol alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Three-Leaved Eleuthero from Ivy Tree?",
+        "answer": "Scrambling shrub armed with small recurved prickles and palmately compound leaves of strictly 3 sharply toothed leaflets. Always verify botanical taxonomy (Eleutherococcus trifoliatus) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Three-Leaved Eleuthero under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Eleutherosides (Acanthosides), or certified nursery propagation."
+    ],
+    "tags": [
+      "Ginseng Family",
+      "Joint Care",
+      "Living Hedge",
+      "Decision 4009"
+    ]
+  },
+  'herb-143': {
+    "common_name": "Slender-Style Eleuthero",
+    "aliases": [
+      "Southern Wu Jia Pi",
+      "Acanthopanax Gracilistylus"
+    ],
+    "description": "Pharmacopoeial Southern Wu Jia Pi in the ginseng family, prized for fragrant root bark rich in eleutherosides B & E that eases rheumatic joint pain, strengthens bones, and restores stamina.",
+    "quick_answer": "Slender-Style Eleuthero (Eleutherococcus nodiflorus) belongs to Araliaceae (Ginseng Family) and ranks #69 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried aromatic quilled root bark, rich in Eleutheroside B & E and Acanthoic acid. It prefers 3-5 hours of gentle filtered sunlight daily, 15°C - 28°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years to harvest intensely fragrant pharmacopoeial root bark.",
+    "growth_time": "3-4 years to harvest intensely fragrant pharmacopoeial root bark",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Eleutherococcus nodiflorus."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves rheumatic joint aches and age-related limb weakness",
+        "Strengthens tendons, bones, and overall physical endurance",
+        "Authentic pharmacopoeial root bark for musculoskeletal formulas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried aromatic quilled root bark within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Slender-Style Eleuthero thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried aromatic quilled root bark thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Eleutheroside B & E and Acanthoic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Safe and non-toxic — MUST be strictly distinguished from toxic Periploca sepium (Xiang Jia Pi) containing cardiac glycosides.",
+      "contraindications": [
+        "Severe yin-deficiency heat.",
+        "Verify authentic Araliaceae source to exclude cardiotoxic Periploca sepium."
+      ],
+      "drug_interactions": [
+        "Exercise mild caution alongside antidiabetics or sedatives at high extract doses."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Chinese Silk Vine (Periploca sepium — CARDIOTOXIC adulterant)",
+        "distinguishing_features": "Thin 1-2mm quilled gray-brown root bark with transverse lenticels; shrub bears 5-leaflet palmate leaves on slender stems."
+      }
+    },
+    "botanical_details": {
+      "family": "Araliaceae (Ginseng Family)",
+      "native_range": "Cool northern mountains of Vietnam and China",
+      "active_compounds": [
+        "Eleutheroside B & E (adaptogenic lignans boosting physical stamina and immune resilience)",
+        "Acanthoic acid (anti-inflammatory diterpenoid supporting joint and liver health)",
+        "Essential oils (4-Methoxysalicylaldehyde) (gives the signature warm sweet-spicy aroma)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "15°C - 28°C",
+      "pot_size": "35cm deep humus-rich pot or cool northern highland garden soils"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Eleutherococcus nodiflorus & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Eleutherococcus nodiflorus. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: 35cm deep humus-rich pot or cool northern highland garden soils."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 28°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 15°C - 28°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried aromatic quilled root bark after 3-4 years to harvest intensely fragrant pharmacopoeial root bark when Eleutheroside B & E peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Slender-Style Eleuthero included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Slender-Style Eleuthero (Eleutherococcus nodiflorus) ranks #69 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Eleutheroside B & E and Acanthoic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Slender-Style Eleuthero from Chinese Silk Vine?",
+        "answer": "Thin 1-2mm quilled gray-brown root bark with transverse lenticels; shrub bears 5-leaflet palmate leaves on slender stems. Always verify botanical taxonomy (Eleutherococcus nodiflorus) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Slender-Style Eleuthero under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Eleutheroside B & E, or certified nursery propagation."
+    ],
+    "tags": [
+      "Wu Jia Pi",
+      "Eleutheroside",
+      "Joint Tonic",
+      "Decision 4009"
+    ]
+  },
+  'herb-144': {
+    "common_name": "Magnolia Vine (Genus Schisandra)",
+    "aliases": [
+      "Five-Flavor Berry",
+      "Wu Wei Zi",
+      "Schisandra"
+    ],
+    "description": "Genus-level adaptogenic vine (Schisandra spp.) bearing five-flavor ruby berries rich in schisandrin lignans for potent liver protection, stress resilience, calm sleep, and stamina.",
+    "quick_answer": "Magnolia Vine (Genus Schisandra) (Schisandra spp.) belongs to Schisandraceae (Star Vine Family) and ranks #70 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature ruby-red berries, rich in Schisandrin A, B & C and Gomisin A. It prefers 3-5 hours of gentle filtered sunlight daily, 12°C - 24°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years to bear hanging clusters of ruby-red berries in autumn (combining all five tastes).",
+    "growth_time": "3-4 years to bear hanging clusters of ruby-red berries in autumn (combining all five tastes)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Schisandra spp.."
+    },
+    "medical_info": {
+      "uses": [
+        "Protects liver cells, supports healthy liver enzymes, and combats stress fatigue",
+        "Calms chronic dry cough and reduces night sweats",
+        "Brewed into ruby herbal teas and adaptogenic wellness tonics"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature ruby-red berries within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Magnolia Vine (Genus Schisandra) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature ruby-red berries thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Schisandrin A, B & C and Gomisin A.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Generally safe at 3-6g dried berries/day; sour acidity may trigger mild heartburn in acid-reflux patients.",
+      "contraindications": [
+        "Acute early-stage colds or fevers.",
+        "Pregnancy (mild uterine stimulant) and active acid-hypersecretion ulcers."
+      ],
+      "drug_interactions": [
+        "Modulates CYP3A4 liver enzymes; check with a physician if taking tacrolimus, warfarin, or cardiac drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Goji berries (Lycium barbarum — elongated sweet berries, not round five-taste)",
+        "distinguishing_features": "Wrinkled 5-8mm purplish-red to black round berries enclosing 1-2 glossy kidney-shaped seeds and an unmistakable five-flavor taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Schisandraceae (Star Vine Family)",
+      "native_range": "East Asia and Vietnamese mountain forests (Lao Cai, Lai Chau, Kon Tum) hosting native Schisandra species",
+      "active_compounds": [
+        "Schisandrin A, B & C (unique adaptogenic lignans delivering strong hepatoprotection and stress resilience)",
+        "Gomisin A (hepatoprotective lignan supporting mental focus and recovery)",
+        "Organic acids (Citric, Malic) (astringent fruit acids aiding sweat control and thirst relief)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "12°C - 24°C",
+      "pot_size": "Cool highland woody vine needing a 2m trellis in humid mountain zones (Sa Pa, Ha Giang, Kon Tum, Da Lat)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Schisandra spp. & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Schisandra spp.. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Cool highland woody vine needing a 2m trellis in humid mountain zones (Sa Pa, Ha Giang, Kon Tum, Da Lat)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (12°C - 24°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 12°C - 24°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature ruby-red berries after 3-4 years to bear hanging clusters of ruby-red berries in autumn (combining all five tastes) when Schisandrin A, B & C peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Magnolia Vine (Genus Schisandra) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Magnolia Vine (Genus Schisandra) (Schisandra spp.) ranks #70 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Schisandrin A, B & C and Gomisin A alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Magnolia Vine (Genus Schisandra) from Goji berries?",
+        "answer": "Wrinkled 5-8mm purplish-red to black round berries enclosing 1-2 glossy kidney-shaped seeds and an unmistakable five-flavor taste. Always verify botanical taxonomy (Schisandra spp.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Magnolia Vine (Genus Schisandra) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Schisandrin A, B & C, or certified nursery propagation."
+    ],
+    "tags": [
+      "Adaptogen",
+      "Liver Care",
+      "Schisandra Genus",
+      "Decision 4009"
+    ]
+  },
+  'herb-145': {
+    "common_name": "Two-Tooth Achyranthes",
+    "aliases": [
+      "Huai Niu Xi",
+      "Ox Knee Root"
+    ],
+    "description": "Flagship winter medicinal root of Vietnam Red River Delta, rich in ecdysterone and oleanolic saponins for joint cartilage support, lower-back strength, circulation, and blood-lipid balance.",
+    "quick_answer": "Two-Tooth Achyranthes (Achyranthes bidentata Blume) belongs to Amaranthaceae (Amaranth Family) and ranks #71 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried straight cylindrical taproots, rich in Ecdysterone (Beta-ecdysone) and Oleanolic acid saponins. It prefers 5-6 hours of direct sunlight daily, 18°C - 30°C, soil pH 6.0 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 6-7 months autumn-winter crop in red river delta soils for supple straight roots.",
+    "growth_time": "6-7 months autumn-winter crop in Red River Delta soils for supple straight roots",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 8, 9, 10); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Achyranthes bidentata Blume."
+    },
+    "medical_info": {
+      "uses": [
+        "Strengthens lower back, knees, and joint mobility",
+        "Promotes circulation, menstrual flow, and healthy cholesterol",
+        "Classic guiding herb directing formulas to the lower body"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried straight cylindrical taproots within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Two-Tooth Achyranthes thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried straight cylindrical taproots thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Ecdysterone (Beta-ecdysone) and Oleanolic acid saponins.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle at 6-12g/day; strong downward blood-moving action makes it strictly unsafe in pregnancy.",
+      "contraindications": [
+        "STRICTLY CONTRAINDICATED IN PREGNANCY (uterine stimulant).",
+        "Heavy menstrual bleeding or chronic diarrhea."
+      ],
+      "drug_interactions": [
+        "High-dose extracts may mildly potentiate anticoagulants and antihypertensives."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Wild Prickly Chaff Flower (Achyranthes aspera — thinner, woodier roots)",
+        "distinguishing_features": "Long supple 25-50cm yellow-gray taproot showing concentric pale-yellow vascular rings on cross-section."
+      }
+    },
+    "botanical_details": {
+      "family": "Amaranthaceae (Amaranth Family)",
+      "native_range": "East Asia; major high-yield medicinal crop across Nam Dinh, Hung Yen, Thai Binh, and Bac Giang",
+      "active_compounds": [
+        "Ecdysterone (Beta-ecdysone) (phytoecdysteroid supporting cartilage repair, tendon strength, and joint comfort)",
+        "Oleanolic acid saponins (anti-inflammatory saponins supporting circulation and lipid balance)",
+        "Achyranthes polysaccharides (immunomodulatory polysaccharides aiding lower-limb circulation)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "18°C - 30°C",
+      "pot_size": "45-50cm deep sandy alluvial planter or raised ridge for straight 30-50cm roots"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Achyranthes bidentata Blume & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Achyranthes bidentata Blume. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 45-50cm deep sandy alluvial planter or raised ridge for straight 30-50cm roots."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 30°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 18°C - 30°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried straight cylindrical taproots after 6-7 months autumn-winter crop in red river delta soils for supple straight roots when Ecdysterone (Beta-ecdysone) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Two-Tooth Achyranthes included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Two-Tooth Achyranthes (Achyranthes bidentata Blume) ranks #71 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Ecdysterone (Beta-ecdysone) and Oleanolic acid saponins alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Two-Tooth Achyranthes from Wild Prickly Chaff Flower?",
+        "answer": "Long supple 25-50cm yellow-gray taproot showing concentric pale-yellow vascular rings on cross-section. Always verify botanical taxonomy (Achyranthes bidentata Blume) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Two-Tooth Achyranthes under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Ecdysterone (Beta-ecdysone), or certified nursery propagation."
+    ],
+    "tags": [
+      "Joint Strength",
+      "Ecdysterone",
+      "Winter Root",
+      "Decision 4009"
+    ]
+  },
+  'herb-146': {
+    "common_name": "Vietnamese Adenosma",
+    "aliases": [
+      "Adenosma Caeruleum",
+      "Vietnamese Liver Tea"
+    ],
+    "description": "Vietnam beloved summer cooling tea herb (Adenosma caeruleum / A. bracteosum), rich in cineole and flavonoids for gentle liver-bile support, heat relief, and crisp herbal refreshment.",
+    "quick_answer": "Vietnamese Adenosma (Adenosma caeruleum R.Br.) belongs to Scrophulariaceae (Figwort Family) and ranks #72 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried flowering aerial herb (classic vietnamese cooling tea), rich in Cineole & Fenchone and Saponins & Flavonoids. It prefers 5-6 hours of direct sunlight daily, 20°C - 34°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-5 months to harvest aromatic violet-blue flowering stems.",
+    "growth_time": "4-5 months to harvest aromatic violet-blue flowering stems",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Adenosma caeruleum R.Br.."
+    },
+    "medical_info": {
+      "uses": [
+        "Classic Vietnamese cooling summer tea supporting liver and bile flow",
+        "Traditional aid for mild sluggish digestion and damp-heat",
+        "Widely processed into herbal tea bags and bottled botanical drinks"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried flowering aerial herb (classic vietnamese cooling tea) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Vietnamese Adenosma thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried flowering aerial herb (classic vietnamese cooling tea) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Cineole & Fenchone and Saponins & Flavonoids.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle as a light daily tea (10-20g/day); avoid overly strong brews replacing plain water or pairing daily with licorice.",
+      "contraindications": [
+        "Pregnant and nursing women should avoid heavy frequent intake (excess may reduce milk supply).",
+        "Healthy adults should enjoy moderately as a light infusion."
+      ],
+      "drug_interactions": [
+        "Avoid prolonged pairing with licorice due to opposing fluid-balance effects."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Chinese Yin Chen (Artemisia capillaris — mugwort scent) or Indian Adenosma (shorter flower heads)",
+        "distinguishing_features": "Erect 40-80cm hairy stems with opposite serrated aromatic leaves and elongated terminal racemes of pale violet-blue flowers."
+      }
+    },
+    "botanical_details": {
+      "family": "Scrophulariaceae (Figwort Family)",
+      "native_range": "Native to Vietnam; widely harvested and cultivated across northern, central, and southern Vietnam",
+      "active_compounds": [
+        "Cineole & Fenchone (aromatic essential oils promoting bile flow, liver clearance, and digestion)",
+        "Saponins & Flavonoids (anti-inflammatory flavonoids supporting hepatobiliary wellness)",
+        "Coumarins & Phenolic acids (supports mild diuresis and appetite comfort)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "25cm deep sandy-loam pot in full sun (easy from seed)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Adenosma caeruleum R.Br. & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Adenosma caeruleum R.Br.. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: 25cm deep sandy-loam pot in full sun (easy from seed)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 34°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 34°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried flowering aerial herb (classic vietnamese cooling tea) after 4-5 months to harvest aromatic violet-blue flowering stems when Cineole & Fenchone peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Vietnamese Adenosma included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Vietnamese Adenosma (Adenosma caeruleum R.Br.) ranks #72 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Cineole & Fenchone and Saponins & Flavonoids alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Vietnamese Adenosma from Chinese Yin Chen?",
+        "answer": "Erect 40-80cm hairy stems with opposite serrated aromatic leaves and elongated terminal racemes of pale violet-blue flowers. Always verify botanical taxonomy (Adenosma caeruleum R.Br.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Vietnamese Adenosma under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Cineole & Fenchone, or certified nursery propagation."
+    ],
+    "tags": [
+      "Cooling Tea",
+      "Liver Support",
+      "Native Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-147': {
+    "common_name": "Glossy Privet",
+    "aliases": [
+      "Wax-Leaf Privet",
+      "Nu Zhen Zi"
+    ],
+    "description": "Classic liver-kidney yin tonic berry (paired with Eclipta in Er Zhi Wan), rich in specnuezhenide and oleanolic acid for eye comfort, hair vitality, and liver wellness on a hardy evergreen tree.",
+    "quick_answer": "Glossy Privet (Ligustrum lucidum W.T.Aiton) belongs to Oleaceae (Olive Family) and ranks #73 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature bluish-black berries (often wine-steamed), rich in Specnuezhenide and Oleanolic acid & Ursolic acid. It prefers 5-6 hours of direct sunlight daily, 14°C - 30°C, soil pH 6.0 - 7.8, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 4-5 years to harvest winter clusters of bluish-black mature drupes.",
+    "growth_time": "4-5 years to harvest winter clusters of bluish-black mature drupes",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Ligustrum lucidum W.T.Aiton."
+    },
+    "medical_info": {
+      "uses": [
+        "Nourishes liver-kidney yin, easing eye fatigue, dizziness, and lower-back weakness",
+        "Traditional support against premature graying (paired with Eclipta)",
+        "Hepatoprotective antioxidant berry on an attractive evergreen shade tree"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature bluish-black berries (often wine-steamed) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Glossy Privet thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature bluish-black berries (often wine-steamed) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Specnuezhenide and Oleanolic acid & Ursolic acid.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Processed dried berries (6-12g/day) are gentle; do not eat raw unprocessed berries directly off the tree.",
+      "contraindications": [
+        "Cold-type weak digestion, loose stools, or yang-deficiency chilliness."
+      ],
+      "drug_interactions": [
+        "Low interaction risk; monitor blood sugar if taking high-dose extracts alongside antidiabetics."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Dried mulberries or Schisandra berries",
+        "distinguishing_features": "6-10mm slightly curved ovoid wrinkled bluish-black drupes with faint whitish bloom and a single hard seed inside."
+      }
+    },
+    "botanical_details": {
+      "family": "Oleaceae (Olive Family)",
+      "native_range": "East Asia; grown as both an evergreen shade tree and medicinal crop in northern Vietnam and Da Lat",
+      "active_compounds": [
+        "Specnuezhenide (pharmacopoeial marker glycoside supporting liver protection, vision health, and healthy aging)",
+        "Oleanolic acid & Ursolic acid (hepatoprotective triterpenoids supporting bone density and immunity)",
+        "Salidroside (adaptogenic glycoside aiding fatigue recovery and hair vitality)"
+      ],
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "14°C - 30°C",
+      "pot_size": "6-10m evergreen ornamental medicinal tree or pruned 50cm container specimen"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Ligustrum lucidum W.T.Aiton & Prepare pH 6.0 - 7.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Ligustrum lucidum W.T.Aiton. Prepare loose organic-rich substrate (pH 6.0 - 7.8) with reliable drainage: 6-10m evergreen ornamental medicinal tree or pruned 50cm container specimen."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 30°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 14°C - 30°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature bluish-black berries (often wine-steamed) after 4-5 years to harvest winter clusters of bluish-black mature drupes when Specnuezhenide peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Glossy Privet included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Glossy Privet (Ligustrum lucidum W.T.Aiton) ranks #73 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Specnuezhenide and Oleanolic acid & Ursolic acid alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Glossy Privet from Dried mulberries or Schisandra berries?",
+        "answer": "6-10mm slightly curved ovoid wrinkled bluish-black drupes with faint whitish bloom and a single hard seed inside. Always verify botanical taxonomy (Ligustrum lucidum W.T.Aiton) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Glossy Privet under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Specnuezhenide, or certified nursery propagation."
+    ],
+    "tags": [
+      "Eye & Hair Tonic",
+      "Liver Care",
+      "Evergreen Tree",
+      "Decision 4009"
+    ]
+  },
+  'herb-148': {
+    "common_name": "Chinese Aconite (Monkshood)",
+    "aliases": [
+      "Aconite Root",
+      "Chuan Wu",
+      "Fu Zi"
+    ],
+    "description": "HIGHLY TOXIC Class-A medicinal herb (Aconite / Chuan Wu / Fu Zi) valued strictly in licensed pharmacopoeial processing for severe rheumatic pain and external liniments — raw aconitine is potentially fatal.",
+    "quick_answer": "Chinese Aconite (Monkshood) (Aconitum carmichaelii Debeaux) belongs to Ranunculaceae (Buttercup Family) and ranks #74 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is strictly pharmacopoeia-processed tubers only (raw tubers are lethal), rich in Aconitine and Benzoylaconine & Aconine. It prefers 5-6 hours of direct sunlight daily, 12°C - 22°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 9-10 months to harvest mother tuber (chuan wu) and lateral daughter tubers (fu zi).",
+    "growth_time": "9-10 months to harvest mother tuber (Chuan Wu) and lateral daughter tubers (Fu Zi)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 10, 11, 12); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        10,
+        11,
+        12
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Aconitum carmichaelii Debeaux."
+    },
+    "medical_info": {
+      "uses": [
+        "Labeled external-only liniments for severe cold-damp joint pain",
+        "Licensed pharmaceutical processing into detoxified Fu Zi per Vietnam Pharmacopoeia V",
+        "Strictly regulated supply-chain medicinal crop"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed strictly pharmacopoeia-processed tubers only (raw tubers are lethal) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Chinese Aconite (Monkshood) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean strictly pharmacopoeia-processed tubers only (raw tubers are lethal) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Aconitine and Benzoylaconine & Aconine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "EXTREME TOXICITY WARNING: Raw aconitine causes oral numbness, vomiting, fatal cardiac arrhythmia, and death at milligram doses. NEVER ingest raw tubers or drink topical aconite tinctures.",
+      "contraindications": [
+        "ABSOLUTELY CONTRAINDICATED in pregnancy, children, and cardiac patients.",
+        "Incompatible with Pinellia, Trichosanthes, Fritillaria, Bletilla, and Ampelopsis.",
+        "NEVER ingest external aconite rubbing alcohol."
+      ],
+      "drug_interactions": [
+        "Life-threatening interactions with antiarrhythmics, digoxin, beta-blockers, and blood-pressure drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Wild edible tubers or mountain ginseng roots (LETHAL MISIDENTIFICATION RISK)",
+        "distinguishing_features": "Distinctive helmet-shaped deep violet-blue flowers, deeply palmately lobed leaves, and dark conical tubers. Never taste unknown wild roots."
+      }
+    },
+    "botanical_details": {
+      "family": "Ranunculaceae (Buttercup Family)",
+      "native_range": "East Asian highlands and northern mountains of Vietnam (Ha Giang, Lao Cai, Cao Bang)",
+      "active_compounds": [
+        "Aconitine (EXTREMELY TOXIC cardiotoxic/neurotoxic alkaloid when raw; strict processing hydrolyzes it to less toxic monoesters)",
+        "Benzoylaconine & Aconine (hydrolyzed processed derivatives providing strong analgesic and warming effects under physician care)",
+        "Higenamine (cardioactive alkaloid strictly for controlled medical contexts)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "12°C - 22°C",
+      "pot_size": "ONLY for licensed controlled highland medicinal farms (Lao Cai, Ha Giang); keep strictly away from children and pets"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Aconitum carmichaelii Debeaux & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Aconitum carmichaelii Debeaux. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: ONLY for licensed controlled highland medicinal farms (Lao Cai, Ha Giang); keep strictly away from children and pets."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (12°C - 22°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 12°C - 22°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest strictly pharmacopoeia-processed tubers only (raw tubers are lethal) after 9-10 months to harvest mother tuber (chuan wu) and lateral daughter tubers (fu zi) when Aconitine peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Chinese Aconite (Monkshood) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Chinese Aconite (Monkshood) (Aconitum carmichaelii Debeaux) ranks #74 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Aconitine and Benzoylaconine & Aconine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Chinese Aconite (Monkshood) from Wild edible tubers or mountain ginseng roots?",
+        "answer": "Distinctive helmet-shaped deep violet-blue flowers, deeply palmately lobed leaves, and dark conical tubers. Never taste unknown wild roots. Always verify botanical taxonomy (Aconitum carmichaelii Debeaux) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Chinese Aconite (Monkshood) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Aconitine, or certified nursery propagation."
+    ],
+    "tags": [
+      "Highly Toxic",
+      "Strict Processing",
+      "Aconite",
+      "Decision 4009"
+    ]
+  },
+  'herb-149': {
+    "common_name": "Villous Amomum (Medicinal Cardamom)",
+    "aliases": [
+      "Fructus Amomi",
+      "Sha Ren",
+      "Wurfbainia Villosa"
+    ],
+    "description": "Flagship Vietnamese forest-understory medicinal cardamom (Wurfbainia villosa), yielding bornyl-acetate-rich pods prized for digestive comfort, nausea relief, and high-value spice exports.",
+    "quick_answer": "Villous Amomum (Medicinal Cardamom) (Wurfbainia villosa) belongs to Zingiberaceae (Ginger Family) and ranks #76 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried ripe fruit pods and aromatic seed clusters (purple type highest value), rich in Bornyl acetate and Camphor & Borneol. It prefers 60-80% filtered shade under forest canopy or shade cloth, 20°C - 30°C, soil pH 5.5 - 6.5, consistent soil moisture, watering once daily in dry weather, maturing in 3 years to bear ground-level clusters of soft-spined aromatic pods (10-15 year productive life).",
+    "growth_time": "3 years to bear ground-level clusters of soft-spined aromatic pods (10-15 year productive life)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Wurfbainia villosa."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves bloating, indigestion, cold-type stomachache, and chronic loose stools",
+        "Traditional gentle relief for mild pregnancy nausea under practitioner guidance",
+        "Premium aromatic spice and high-demand export medicinal crop"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried ripe fruit pods and aromatic seed clusters (purple type highest value) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Villous Amomum (Medicinal Cardamom) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried ripe fruit pods and aromatic seed clusters (purple type highest value) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Bornyl acetate and Camphor & Borneol.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle and aromatic; crush lightly and add during the final 5 minutes of decoction to preserve volatile bornyl acetate.",
+      "contraindications": [
+        "Yin-deficiency dryness, severe constipation, or high fever."
+      ],
+      "drug_interactions": [
+        "Low drug interaction risk; standard culinary and herbal doses (3-6g) are well tolerated."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Black Cardamom (Lanxangia tsaoko — 3-4x larger smooth ridged pods without soft spines)",
+        "distinguishing_features": "1.5-2cm ovoid purplish-brown pods covered in soft short spines, containing a 3-lobed intensely aromatic seed mass."
+      }
+    },
+    "botanical_details": {
+      "family": "Zingiberaceae (Ginger Family)",
+      "native_range": "Native to Vietnam and southern China; flagship forest-understory cash crop in Lai Chau, Dien Bien, Son La, Quang Nam, and Gia Lai",
+      "active_compounds": [
+        "Bornyl acetate (primary essential oil ester (40-60%) soothing nausea, bloating, and cold-type stomach cramps)",
+        "Camphor & Borneol (antimicrobial and antispasmodic aromatics for gut comfort)",
+        "Limonene & Flavonoids (antioxidants stimulating natural digestive secretions)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 30°C",
+      "pot_size": "Humid forest understories (50-60% canopy shade) along mountain streams in northern and highland Vietnam"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Wurfbainia villosa & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Wurfbainia villosa. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Humid forest understories (50-60% canopy shade) along mountain streams in northern and highland Vietnam."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 30°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 20°C - 30°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried ripe fruit pods and aromatic seed clusters (purple type highest value) after 3 years to bear ground-level clusters of soft-spined aromatic pods (10-15 year productive life) when Bornyl acetate peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Villous Amomum (Medicinal Cardamom) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Villous Amomum (Medicinal Cardamom) (Wurfbainia villosa) ranks #76 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Bornyl acetate and Camphor & Borneol alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Villous Amomum (Medicinal Cardamom) from Black Cardamom?",
+        "answer": "1.5-2cm ovoid purplish-brown pods covered in soft short spines, containing a 3-lobed intensely aromatic seed mass. Always verify botanical taxonomy (Wurfbainia villosa) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Villous Amomum (Medicinal Cardamom) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Bornyl acetate, or certified nursery propagation."
+    ],
+    "tags": [
+      "Digestive Spice",
+      "Forest Understory",
+      "Cardamom",
+      "Decision 4009"
+    ]
+  },
+  'herb-150': {
+    "common_name": "Lai Chau Ginseng",
+    "aliases": [
+      "Panax Vietnamensis var. Fuscidiscus",
+      "Lai Chau Panax"
+    ],
+    "description": "Northwestern Vietnam highland treasure (same Panax vietnamensis species as Ngoc Linh Ginseng), rich in rare majonoside-R2 and ginsenosides for stress resilience, vitality, liver support, and flagship regional value.",
+    "quick_answer": "Lai Chau Ginseng (Panax vietnamensis var. fuscidiscus K.Komatsu) belongs to Araliaceae (Ginseng Family) and ranks #77 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is rhizomes, taproots, leaves, and flower buds (all parts rich in saponins), rich in Majonoside-R2 (MR2) and Ginsenoside Rb1 & Rg1. It prefers 60-80% filtered shade under forest canopy or shade cloth, 12°C - 20°C, soil pH 5.0 - 6.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 5-7 years to harvest knotted rhizomes rich in majonoside-r2 (exceptionally high economic value).",
+    "growth_time": "5-7 years to harvest knotted rhizomes rich in majonoside-R2 (exceptionally high economic value)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 1, 2, 3); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Panax vietnamensis var. fuscidiscus K.Komatsu."
+    },
+    "medical_info": {
+      "uses": [
+        "Restores severe debility, accelerates post-illness recovery, and fortifies immunity",
+        "Combats mental stress, supports memory, liver health, and metabolic balance",
+        "Geographical-indication highland forest conservation crop of Lai Chau"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed rhizomes, taproots, leaves, and flower buds (all parts rich in saponins) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Lai Chau Ginseng thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean rhizomes, taproots, leaves, and flower buds (all parts rich in saponins) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Majonoside-R2 (MR2) and Ginsenoside Rb1 & Rg1.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Potent high-saponin ginseng; take small morning doses (2-4g fresh or 1-2g dried/day) and avoid late-evening use to prevent insomnia.",
+      "contraindications": [
+        "Pregnancy, children under 14, acute high fever, or cold-type diarrhea.",
+        "Buy only legally certified cultivated ginseng (Decree 84/2021 Group IIA)."
+      ],
+      "drug_interactions": [
+        "Ginsenosides may interact with anticoagulants (warfarin), antidiabetics, and CNS stimulants."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Wild Chinese Panax japonicus or lookalike rhizomes (require HPLC/DNA verification)",
+        "distinguishing_features": "Closely resembles Ngoc Linh Ginseng but distinguished botanically by its dark-brown floral nectary disc (fuscidiscus), knotted bamboo-like rhizome, and rich sweet-bitter ginseng aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Araliaceae (Ginseng Family)",
+      "native_range": "Rare highland treasure of northwestern Vietnam (Muong Te, Sin Ho, Phong Tho districts of Lai Chau province)",
+      "active_compounds": [
+        "Majonoside-R2 (MR2) (rare ocotillol-type saponin signature of Vietnamese ginseng supporting stress resilience, mood, liver, and immunity)",
+        "Ginsenoside Rb1 & Rg1 (dammarane ginsenosides boosting stamina, memory, and cerebral circulation)",
+        "Notoginsenoside R1 (supports microcirculation and cardiovascular vitality)"
+      ],
+      "soil_ph": "5.0 - 6.0",
+      "ideal_temp": "12°C - 20°C",
+      "pot_size": "30cm deep pot under 80% shade at 1,500-2,200m elevation (Lai Chau, Lao Cai) with airy forest leaf-mold substrate"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Panax vietnamensis var. fuscidiscus K.Komatsu & Prepare pH 5.0 - 6.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Panax vietnamensis var. fuscidiscus K.Komatsu. Prepare loose organic-rich substrate (pH 5.0 - 6.0) with reliable drainage: 30cm deep pot under 80% shade at 1,500-2,200m elevation (Lai Chau, Lao Cai) with airy forest leaf-mold substrate."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (12°C - 20°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 12°C - 20°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest rhizomes, taproots, leaves, and flower buds (all parts rich in saponins) after 5-7 years to harvest knotted rhizomes rich in majonoside-r2 (exceptionally high economic value) when Majonoside-R2 (MR2) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Lai Chau Ginseng included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Lai Chau Ginseng (Panax vietnamensis var. fuscidiscus K.Komatsu) ranks #77 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Majonoside-R2 (MR2) and Ginsenoside Rb1 & Rg1 alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Lai Chau Ginseng from Wild Chinese Panax japonicus or lookalike rhizomes?",
+        "answer": "Closely resembles Ngoc Linh Ginseng but distinguished botanically by its dark-brown floral nectary disc (fuscidiscus), knotted bamboo-like rhizome, and rich sweet-bitter ginseng aroma. Always verify botanical taxonomy (Panax vietnamensis var. fuscidiscus K.Komatsu) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Lai Chau Ginseng under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Majonoside-R2 (MR2), or certified nursery propagation."
+    ],
+    "tags": [
+      "Lai Chau Ginseng",
+      "Majonoside-R2",
+      "Vietnamese Panax",
+      "Decision 4009"
+    ]
+  },
+  'herb-151': {
+    "common_name": "Sacred Lotus",
+    "aliases": [
+      "Indian Lotus",
+      "Lian Zi",
+      "He Ye"
+    ],
+    "description": "Vietnam national flower and a complete whole-plant pharmacy: seeds nourish digestion, green plumules (rich in liensinine) calm sleep, and leaves (rich in nuciferine) support healthy blood lipids.",
+    "quick_answer": "Sacred Lotus (Nelumbo nucifera Gaertn.) belongs to Nelumbonaceae (Lotus Family) and ranks #79 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is every part is medicinal: seeds, green plumule (heart), leaves, stamens, and rhizomes, rich in Nuciferine and Liensinine & Neferine. It prefers 5-6 hours of direct sunlight daily, 22°C - 35°C, soil pH 6.0 - 7.5, consistent soil moisture, watering once daily in dry weather, maturing in 3-4 months to bloom; 4-5 months for lotus seeds, plumules, leaves, and rhizomes.",
+    "growth_time": "3-4 months to bloom; 4-5 months for lotus seeds, plumules, leaves, and rhizomes",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Nelumbo nucifera Gaertn.."
+    },
+    "medical_info": {
+      "uses": [
+        "Lotus heart tea cools restlessness and promotes deeper sleep",
+        "Lotus leaf infusion supports healthy cholesterol and summer cooling",
+        "Nutritious lotus seeds for tonic porridges, desserts, and artisanal lotus-scented tea"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed every part is medicinal: seeds, green plumule (heart), leaves, stamens, and rhizomes within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Sacred Lotus thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean every part is medicinal: seeds, green plumule (heart), leaves, stamens, and rhizomes thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Nuciferine and Liensinine & Neferine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Seeds and roots are ultra-gentle; green lotus heart is bitter-cold — keep to 2-3g/day lightly toasted and avoid prolonged uninterrupted use.",
+      "contraindications": [
+        "Low blood pressure or cold constitutions should limit strong lotus heart or leaf teas.",
+        "Severe constipation: consume lotus seeds moderately."
+      ],
+      "drug_interactions": [
+        "Lotus heart/leaf alkaloids may mildly potentiate antihypertensives, sedatives, or antidiabetics."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Water Lily (Nymphaea spp. — floating V-notched leaves rather than elevated umbrella leaves)",
+        "distinguishing_features": "Umbrella-like circular water-repellent leaves rising high above the water without a V-notch, and iconic inverted-cone seed receptacles."
+      }
+    },
+    "botanical_details": {
+      "family": "Nelumbonaceae (Lotus Family)",
+      "native_range": "Asia and Vietnam — national flower cultivated commercially in Dong Thap Muoi, Hue, West Lake (Hanoi), and Nghe An",
+      "active_compounds": [
+        "Nuciferine (signature leaf alkaloid supporting lipid metabolism, weight balance, and cooling)",
+        "Liensinine & Neferine (plumule alkaloids calming heart-heat, aiding deep sleep, and gentle vasodilation)",
+        "Lotus Seed Polysaccharides & Flavonoids (nourishing prebiotic polysaccharides supporting digestion and calm vitality)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "22°C - 35°C",
+      "pot_size": "50-60cm unperforated mud-filled tub with 15-20cm standing water in full sun, or pond cultivation"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Nelumbo nucifera Gaertn. & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Nelumbo nucifera Gaertn.. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 50-60cm unperforated mud-filled tub with 15-20cm standing water in full sun, or pond cultivation."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 35°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 22°C - 35°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest every part is medicinal: seeds, green plumule (heart), leaves, stamens, and rhizomes after 3-4 months to bloom; 4-5 months for lotus seeds, plumules, leaves, and rhizomes when Nuciferine peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Sacred Lotus included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Sacred Lotus (Nelumbo nucifera Gaertn.) ranks #79 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Nuciferine and Liensinine & Neferine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Sacred Lotus from Water Lily?",
+        "answer": "Umbrella-like circular water-repellent leaves rising high above the water without a V-notch, and iconic inverted-cone seed receptacles. Always verify botanical taxonomy (Nelumbo nucifera Gaertn.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Sacred Lotus under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Nuciferine, or certified nursery propagation."
+    ],
+    "tags": [
+      "Sleep & Calm",
+      "Lipid Support",
+      "Aquatic Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-152': {
+    "common_name": "Chinese Foxglove (Rehmannia)",
+    "aliases": [
+      "Rehmannia Root",
+      "Sheng Di Huang"
+    ],
+    "description": "Cornerstone root of Eastern medicine: dried Sheng Di Huang (rich in catalpol) cools blood heat and thirst, while wine-steamed Shu Di Huang anchors classic blood- and kidney-tonifying formulas.",
+    "quick_answer": "Chinese Foxglove (Rehmannia) (Rehmannia glutinosa) belongs to Scrophulariaceae (Figwort Family) and ranks #80 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried roots (sheng di — cooling) or nine-times wine-steamed roots (shu di — warming blood tonic), rich in Catalpol and Verbascoside (Acteoside). It prefers 5-6 hours of direct sunlight daily, 16°C - 28°C, soil pH 6.5 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 6-7 months from root-cutting propagation to harvest plump tubers when foliage dies back.",
+    "growth_time": "6-7 months from root-cutting propagation to harvest plump tubers when foliage dies back",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 9, 10, 11); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        9,
+        10,
+        11,
+        2
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Rehmannia glutinosa."
+    },
+    "medical_info": {
+      "uses": [
+        "Sheng Di: cools internal heat, relieves dry thirst, nosebleeds, and mouth ulcers",
+        "Processed Shu Di: premier blood and kidney-essence tonic (core of Liu Wei Di Huang Wan)",
+        "High-value winter-spring rotation crop for northern delta farmers"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried roots (sheng di — cooling) or nine-times wine-steamed roots (shu di — warming blood tonic) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Chinese Foxglove (Rehmannia) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried roots (sheng di — cooling) or nine-times wine-steamed roots (shu di — warming blood tonic) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Catalpol and Verbascoside (Acteoside).",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Non-toxic and gentle; rich cloying texture can feel heavy on weak digestion (often paired with ginger or cardamom).",
+      "contraindications": [
+        "Weak cold digestion, abdominal bloating, loose stools, or heavy dampness."
+      ],
+      "drug_interactions": [
+        "May mildly potentiate blood-sugar-lowering medications; monitor glucose regularly."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Ningpo Figwort (Scrophularia ningpoensis — entry #51, firmer and less sticky)",
+        "distinguishing_features": "Pliable, slightly tacky root with deeply wrinkled gray-brown skin, glossy brownish-black oily cut surface, and mild sweet-bitter taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Scrophulariaceae (Figwort Family)",
+      "native_range": "East Asia; long-established medicinal root crop in Bac Giang, Hai Duong, Hung Yen, and Vinh Phuc",
+      "active_compounds": [
+        "Catalpol (pharmacopoeial iridoid supporting neuroprotection, glycemic balance, and anti-inflammation)",
+        "Verbascoside (Acteoside) (potent antioxidant supporting kidney and vascular health)",
+        "Rehmannia polysaccharides (hematopoietic and immunomodulatory polysaccharides)"
+      ],
+      "soil_ph": "6.5 - 7.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "35cm deep sandy-loam container or raised bed with strict drainage (avoid continuous replanting in the same soil)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Rehmannia glutinosa & Prepare pH 6.5 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Rehmannia glutinosa. Prepare loose organic-rich substrate (pH 6.5 - 7.5) with reliable drainage: 35cm deep sandy-loam container or raised bed with strict drainage (avoid continuous replanting in the same soil)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 28°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 16°C - 28°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried roots (sheng di — cooling) or nine-times wine-steamed roots (shu di — warming blood tonic) after 6-7 months from root-cutting propagation to harvest plump tubers when foliage dies back when Catalpol peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Chinese Foxglove (Rehmannia) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Chinese Foxglove (Rehmannia) (Rehmannia glutinosa) ranks #80 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Catalpol and Verbascoside (Acteoside) alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Chinese Foxglove (Rehmannia) from Ningpo Figwort?",
+        "answer": "Pliable, slightly tacky root with deeply wrinkled gray-brown skin, glossy brownish-black oily cut surface, and mild sweet-bitter taste. Always verify botanical taxonomy (Rehmannia glutinosa) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Chinese Foxglove (Rehmannia) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Catalpol, or certified nursery propagation."
+    ],
+    "tags": [
+      "Yin & Blood Tonic",
+      "Catalpol",
+      "Rehmannia",
+      "Decision 4009"
+    ]
+  },
+  'herb-153': {
+    "common_name": "Notoginseng (Sanqi)",
+    "aliases": [
+      "Sanqi Ginseng",
+      "Tian Qi",
+      "Panax Notoginseng"
+    ],
+    "description": "Celebrated Panax herb dubbed \"More Precious Than Gold,\" rich in notoginsenoside R1 and dencichine with the rare dual action of stopping bleeding while dispersing stasis; its buds brew a prized calming tea.",
+    "quick_answer": "Notoginseng (Sanqi) (Panax notoginseng) belongs to Araliaceae (Ginseng Family) and ranks #82 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dense roots (raw for circulation/hemostasis, steamed for blood tonic) and flower buds for calming tea, rich in Notoginsenoside R1 and Ginsenoside Rg1 & Rb1. It prefers 60-80% filtered shade under forest canopy or shade cloth, 15°C - 23°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years for dense medicinal roots; prized flower buds harvestable from year 2.",
+    "growth_time": "3-4 years for dense medicinal roots; prized flower buds harvestable from year 2",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 10, 11, 12); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        10,
+        11,
+        12,
+        2
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Panax notoginseng."
+    },
+    "medical_info": {
+      "uses": [
+        "Steamed root powder with honey nourishes blood and aids postpartum/post-illness recovery",
+        "Raw root supports microcirculation, bruise clearance, and hemostasis",
+        "Flower bud tea cools heat, calms sleep, and supports healthy blood pressure"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dense roots (raw for circulation/hemostasis, steamed for blood tonic) and flower buds for calming tea within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Notoginseng (Sanqi) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dense roots (raw for circulation/hemostasis, steamed for blood tonic) and flower buds for calming tea thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Notoginsenoside R1 and Ginsenoside Rg1 & Rb1.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Keep raw root powder within 3-6g/day; hypotensive individuals should avoid strong bud tea on an empty stomach.",
+      "contraindications": [
+        "STRICTLY CONTRAINDICATED IN PREGNANCY (strong blood-moving root).",
+        "Avoid flower bud tea during cold-type diarrhea or acute chills."
+      ],
+      "drug_interactions": [
+        "Notable interaction with anticoagulants (warfarin) and antiplatelet agents (aspirin, clopidogrel)."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Southern Ginger Tam That (Stahlianthus thorelii — ginger family, lacks Panax saponins)",
+        "distinguishing_features": "Rock-hard conical gray-brown \"copper skin, iron bone\" root with smooth greenish-gray cut surface and unmistakable bitter-then-sweet lingering taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Araliaceae (Ginseng Family)",
+      "native_range": "Yunnan, Guangxi, and northern border highlands of Vietnam (Lao Cai, Ha Giang, Cao Bang)",
+      "active_compounds": [
+        "Notoginsenoside R1 (signature saponin protecting cardiovascular health, microcirculation, and tissue recovery)",
+        "Ginsenoside Rg1 & Rb1 (dammarane ginsenosides exceeding even Panax ginseng levels for stamina and neuroprotection)",
+        "Dencichine (unique hemostatic amino acid stopping bleeding without promoting stasis)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "15°C - 23°C",
+      "pot_size": "30-35cm deep pot under 70-80% shade in cool northern highlands (Si Ma Cai, Bac Ha, Ha Giang)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Panax notoginseng & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Panax notoginseng. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: 30-35cm deep pot under 70-80% shade in cool northern highlands (Si Ma Cai, Bac Ha, Ha Giang)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (15°C - 23°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 15°C - 23°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dense roots (raw for circulation/hemostasis, steamed for blood tonic) and flower buds for calming tea after 3-4 years for dense medicinal roots; prized flower buds harvestable from year 2 when Notoginsenoside R1 peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Notoginseng (Sanqi) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Notoginseng (Sanqi) (Panax notoginseng) ranks #82 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Notoginsenoside R1 and Ginsenoside Rg1 & Rb1 alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Notoginseng (Sanqi) from Southern Ginger Tam That?",
+        "answer": "Rock-hard conical gray-brown \"copper skin, iron bone\" root with smooth greenish-gray cut surface and unmistakable bitter-then-sweet lingering taste. Always verify botanical taxonomy (Panax notoginseng) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Notoginseng (Sanqi) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Notoginsenoside R1, or certified nursery propagation."
+    ],
+    "tags": [
+      "Notoginseng",
+      "Circulation",
+      "Panax Family",
+      "Decision 4009"
+    ]
+  },
+  'herb-154': {
+    "common_name": "Chinese Taxillus Mistletoe",
+    "aliases": [
+      "Mulberry Mistletoe",
+      "Sang Ji Sheng"
+    ],
+    "description": "Renowned hemiparasitic mulberry mistletoe (core of Du Huo Ji Sheng Tang), rich in quercitrin and avicularin to nourish liver-kidney strength, ease rheumatic back pain, and support healthy blood pressure.",
+    "quick_answer": "Chinese Taxillus Mistletoe (Scurrula parasitica L.) belongs to Loranthaceae (Mistletoe Family) and ranks #83 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried leafy twigs harvested strictly from non-toxic hosts (mulberry preferred), rich in Quercitrin & Avicularin and Quercetin & Catechin. It prefers 5-6 hours of direct sunlight daily, 18°C - 32°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 2-3 years after host-branch establishment for periodic sustainable twig and leaf harvests.",
+    "growth_time": "2-3 years after host-branch establishment for periodic sustainable twig and leaf harvests",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Scurrula parasitica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Eases rheumatic lower-back and knee pain while strengthening tendons",
+        "Mildly supports healthy blood pressure and vascular flow",
+        "Traditional practitioner-guided prenatal tonic (strictly from verified mulberry hosts)"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried leafy twigs harvested strictly from non-toxic hosts (mulberry preferred) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Chinese Taxillus Mistletoe thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried leafy twigs harvested strictly from non-toxic hosts (mulberry preferred) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Quercitrin & Avicularin and Quercetin & Catechin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "HOST SAFETY CRITICAL: Mistletoe absorbs host compounds — NEVER harvest from toxic host trees (oleander, Strychnos, yellow oleander).",
+      "contraindications": [
+        "Never use mistletoe from unidentified or toxic host trees.",
+        "Monitor blood pressure if naturally hypotensive."
+      ],
+      "drug_interactions": [
+        "May mildly add to prescription antihypertensive medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Mistletoe on toxic trees or Viscum coloratum (green forked twigs lacking rusty pubescence)",
+        "distinguishing_features": "Young twigs and leaf undersides coated with fine rusty-brown stellate pubescence, thick leathery ovate leaves."
+      }
+    },
+    "botanical_details": {
+      "family": "Loranthaceae (Mistletoe Family)",
+      "native_range": "Native to Vietnam and southern China; cultivated via controlled inoculation on clean mulberry orchards",
+      "active_compounds": [
+        "Quercitrin & Avicularin (signature flavonoids supporting coronary circulation, blood pressure balance, and joint comfort)",
+        "Quercetin & Catechin (potent antioxidants soothing joint inflammation)",
+        "Triterpenoids (traditional liver-kidney and lower-back tonic compounds)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "Hemiparasitic shrub grown directly on clean host mulberry (Morus alba) branches via sticky seed inoculation"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Scurrula parasitica L. & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Scurrula parasitica L.. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: Hemiparasitic shrub grown directly on clean host mulberry (Morus alba) branches via sticky seed inoculation."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 32°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 18°C - 32°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried leafy twigs harvested strictly from non-toxic hosts (mulberry preferred) after 2-3 years after host-branch establishment for periodic sustainable twig and leaf harvests when Quercitrin & Avicularin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Chinese Taxillus Mistletoe included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Chinese Taxillus Mistletoe (Scurrula parasitica L.) ranks #83 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Quercitrin & Avicularin and Quercetin & Catechin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Chinese Taxillus Mistletoe from Mistletoe on toxic trees or Viscum coloratum?",
+        "answer": "Young twigs and leaf undersides coated with fine rusty-brown stellate pubescence, thick leathery ovate leaves. Always verify botanical taxonomy (Scurrula parasitica L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Chinese Taxillus Mistletoe under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Quercitrin & Avicularin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Mulberry Mistletoe",
+      "Joint Relief",
+      "Blood Pressure",
+      "Decision 4009"
+    ]
+  },
+  'herb-155': {
+    "common_name": "Japanese Sweet Flag",
+    "aliases": [
+      "Grassy-Leaved Sweet Flag",
+      "Shi Chang Pu"
+    ],
+    "description": "Graceful stream-side stone-bonsai herb (Shi Chang Pu) whose fragrant jointed rhizomes are prized in Eastern medicine for mental clarity, alertness, hearing comfort, and digestive warmth.",
+    "quick_answer": "Japanese Sweet Flag (Acorus gramineus Aiton) belongs to Acoraceae (Sweet Flag Family) and ranks #85 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried short-jointed aromatic rhizomes, rich in Alpha-Asarone & Beta-Asarone and Eugenol & Methyl eugenol. It prefers 3-5 hours of gentle filtered sunlight daily, 16°C - 28°C, soil pH 5.5 - 6.8, consistent soil moisture, watering once daily in dry weather, maturing in 1-2 years for dense aromatic creeping rhizomes (divides effortlessly).",
+    "growth_time": "1-2 years for dense aromatic creeping rhizomes (divides effortlessly)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Acorus gramineus Aiton."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears mental fog, supports focus and memory (often paired with Polygala)",
+        "Warms damp sluggish digestion and restores appetite",
+        "Premier ornamental plant for stone bonsai, water features, and shaded patios"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried short-jointed aromatic rhizomes within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Japanese Sweet Flag thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried short-jointed aromatic rhizomes thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Alpha-Asarone & Beta-Asarone and Eugenol & Methyl eugenol.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Contains beta-asarone — strictly observe standard short-term doses (3-9g dried/day) and avoid high prolonged intake.",
+      "contraindications": [
+        "Yin-deficiency heat, excessive sweating, and pregnancy.",
+        "Never ingest neat essential oil."
+      ],
+      "drug_interactions": [
+        "May interact with CNS sedatives or MAOI antidepressants."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Sweet Flag (Acorus calamus — much broader leaves with prominent raised midrib)",
+        "distinguishing_features": "Slender soft sword-shaped 25-50cm leaves LACKING a raised midrib, with compact closely ringed fragrant rhizomes."
+      }
+    },
+    "botanical_details": {
+      "family": "Acoraceae (Sweet Flag Family)",
+      "native_range": "Native along shaded rocky mountain streams across northern, central, and highland Vietnam",
+      "active_compounds": [
+        "Alpha-Asarone & Beta-Asarone (aromatic phenylpropanoids supporting alertness, mental clarity, and digestive comfort (strict dosage required))",
+        "Eugenol & Methyl eugenol (antimicrobial aromatic oils aiding cold stomach discomfort)",
+        "Acorus polysaccharides (antioxidant neuro-supportive polysaccharides)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Semi-aquatic stone planter or constantly moist shaded pot (classic rock-garden bonsai herb)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Acorus gramineus Aiton & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Acorus gramineus Aiton. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: Semi-aquatic stone planter or constantly moist shaded pot (classic rock-garden bonsai herb)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 28°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 16°C - 28°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried short-jointed aromatic rhizomes after 1-2 years for dense aromatic creeping rhizomes (divides effortlessly) when Alpha-Asarone & Beta-Asarone peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Japanese Sweet Flag included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Japanese Sweet Flag (Acorus gramineus Aiton) ranks #85 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Alpha-Asarone & Beta-Asarone and Eugenol & Methyl eugenol alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Japanese Sweet Flag from Sweet Flag?",
+        "answer": "Slender soft sword-shaped 25-50cm leaves LACKING a raised midrib, with compact closely ringed fragrant rhizomes. Always verify botanical taxonomy (Acorus gramineus Aiton) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Japanese Sweet Flag under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Alpha-Asarone & Beta-Asarone, or certified nursery propagation."
+    ],
+    "tags": [
+      "Mental Clarity",
+      "Stone Bonsai",
+      "Sweet Flag",
+      "Decision 4009"
+    ]
+  },
+  'herb-156': {
+    "common_name": "Sicklepod (Cassia Seed)",
+    "aliases": [
+      "Cassia Tora Seed",
+      "Jue Ming Zi"
+    ],
+    "description": "Effortless annual legume producing glossy Cassia seeds (Jue Ming Zi), famed in Eastern herbal tea for relieving eye strain, supporting restful sleep, balancing blood lipids, and gentle regularity.",
+    "quick_answer": "Sicklepod (Cassia Seed) (Senna tora) belongs to Fabaceae (Legume Family) and ranks #86 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature seeds (toasted for eye/sleep tea; raw for gentle laxative), rich in Aurantio-obtusin & Obtusifolin and Chrysophanol & Emodin. It prefers 5-6 hours of direct sunlight daily, 22°C - 35°C, soil pH 5.5 - 7.5, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 4-5 months from seed to harvest long slender pods packed with glossy diamond-shaped brown seeds.",
+    "growth_time": "4-5 months from seed to harvest long slender pods packed with glossy diamond-shaped brown seeds",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 5); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Senna tora."
+    },
+    "medical_info": {
+      "uses": [
+        "Toasted tea (often paired with chrysanthemum) relieves eye strain, headaches, and promotes sleep",
+        "Gentle natural relief for constipation and mild blood-lipid support",
+        "Dried seeds used as aromatic ergonomic neck pillows"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature seeds (toasted for eye/sleep tea; raw for gentle laxative) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Sicklepod (Cassia Seed) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature seeds (toasted for eye/sleep tea; raw for gentle laxative) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Aurantio-obtusin & Obtusifolin and Chrysophanol & Emodin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Contains laxative anthraquinones — toast lightly before brewing (10-15g/day) and avoid prolonged excessive raw doses.",
+      "contraindications": [
+        "Chronic diarrhea, loose stools, or low blood pressure.",
+        "Pregnant women should avoid high laxative doses."
+      ],
+      "drug_interactions": [
+        "Laxative action may reduce absorption of co-administered oral medications — space 2 hours apart."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Coffee Senna (Senna occidentalis — flatter disc-shaped seeds)",
+        "distinguishing_features": "Glossy 4-6mm rhomboid-cylindrical brown seeds beveled obliquely at both ends with two pale longitudinal bands."
+      }
+    },
+    "botanical_details": {
+      "family": "Fabaceae (Legume Family)",
+      "native_range": "Tropical Asia; grows vigorously across all three regions of Vietnam",
+      "active_compounds": [
+        "Aurantio-obtusin & Obtusifolin (signature anthraquinones supporting eye clarity, lipid balance, and bowel regularity)",
+        "Chrysophanol & Emodin (natural laxative anthraquinones easing constipation)",
+        "Cassiaside & Rubrofusarin (antioxidants supporting blood pressure and restful sleep)"
+      ],
+      "soil_ph": "5.5 - 7.5",
+      "ideal_temp": "22°C - 35°C",
+      "pot_size": "25-30cm deep sunny pot (super drought-tolerant nitrogen-fixing annual legume)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Senna tora & Prepare pH 5.5 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Senna tora. Prepare loose organic-rich substrate (pH 5.5 - 7.5) with reliable drainage: 25-30cm deep sunny pot (super drought-tolerant nitrogen-fixing annual legume)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 35°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 22°C - 35°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature seeds (toasted for eye/sleep tea; raw for gentle laxative) after 4-5 months from seed to harvest long slender pods packed with glossy diamond-shaped brown seeds when Aurantio-obtusin & Obtusifolin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Sicklepod (Cassia Seed) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Sicklepod (Cassia Seed) (Senna tora) ranks #86 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Aurantio-obtusin & Obtusifolin and Chrysophanol & Emodin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Sicklepod (Cassia Seed) from Coffee Senna?",
+        "answer": "Glossy 4-6mm rhomboid-cylindrical brown seeds beveled obliquely at both ends with two pale longitudinal bands. Always verify botanical taxonomy (Senna tora) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Sicklepod (Cassia Seed) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Aurantio-obtusin & Obtusifolin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Eye Comfort",
+      "Herbal Tea",
+      "Cassia Seed",
+      "Decision 4009"
+    ]
+  },
+  'herb-157': {
+    "common_name": "Chinese Asparagus Root",
+    "aliases": [
+      "Tian Men Dong",
+      "Asparagus Cochinchinensis"
+    ],
+    "description": "Classic yin-nourishing and lung-moistening tuberous vine rich in asparagine and steroidal saponins, prized for soothing chronic dry cough, dry thirst, constipation, and radiant skin.",
+    "quick_answer": "Chinese Asparagus Root (Asparagus cochinchinensis) belongs to Asparagaceae (Asparagus Family) and ranks #87 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is blanched, peeled, cored dried root tubers (sweet, slightly bitter, cooling), rich in Asparagine & Amino acids and Steroidal saponins (Sarsasapogenin). It prefers 3-5 hours of gentle filtered sunlight daily, 18°C - 32°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 2-3 years to harvest plump translucent root tubers (peeled, cored, and dried).",
+    "growth_time": "2-3 years to harvest plump translucent root tubers (peeled, cored, and dried)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Asparagus cochinchinensis."
+    },
+    "medical_info": {
+      "uses": [
+        "Moistens dry lungs, relieving chronic dry cough and parched throat",
+        "Gentle cooling relief for dry-type constipation in older adults",
+        "Used in lung tonics, herbal preserves, and hydrating botanical skincare"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed blanched, peeled, cored dried root tubers (sweet, slightly bitter, cooling) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Chinese Asparagus Root thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean blanched, peeled, cored dried root tubers (sweet, slightly bitter, cooling) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Asparagine & Amino acids and Steroidal saponins (Sarsasapogenin).",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Gentle once peeled and cored; strong cooling nature may chill weak digestion.",
+      "contraindications": [
+        "Chronic diarrhea, cold-type weak digestion, or wet cold-phlegm cough."
+      ],
+      "drug_interactions": [
+        "Low drug interaction risk; standard herbal dose is 6-12g dried root/day."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Dwarf Lilyturf (Ophiopogon japonicus — much smaller 1.5-3cm tubers, tufted non-climber)",
+        "distinguishing_features": "Plump 5-15cm translucent yellowish-white horny dried tubers from a prickly climbing vine with curved needle-like cladodes."
+      }
+    },
+    "botanical_details": {
+      "family": "Asparagaceae (Asparagus Family)",
+      "native_range": "Native to Vietnam and East Asia; thrives along central coastal sandy hills and northern woodlands",
+      "active_compounds": [
+        "Asparagine & Amino acids (soothing amino acids moistening dry airways and supporting skin hydration)",
+        "Steroidal saponins (Sarsasapogenin) (steroidal saponins easing chronic dry cough and oxidative stress)",
+        "Asparagus polysaccharides (immunomodulatory polysaccharides promoting gentle regularity)"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "35-40cm deep sandy pot with light climbing trellis for abundant fleshy root tubers"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Asparagus cochinchinensis & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Asparagus cochinchinensis. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: 35-40cm deep sandy pot with light climbing trellis for abundant fleshy root tubers."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 32°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 18°C - 32°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest blanched, peeled, cored dried root tubers (sweet, slightly bitter, cooling) after 2-3 years to harvest plump translucent root tubers (peeled, cored, and dried) when Asparagine & Amino acids peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Chinese Asparagus Root included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Chinese Asparagus Root (Asparagus cochinchinensis) ranks #87 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Asparagine & Amino acids and Steroidal saponins (Sarsasapogenin) alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Chinese Asparagus Root from Dwarf Lilyturf?",
+        "answer": "Plump 5-15cm translucent yellowish-white horny dried tubers from a prickly climbing vine with curved needle-like cladodes. Always verify botanical taxonomy (Asparagus cochinchinensis) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Chinese Asparagus Root under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Asparagine & Amino acids, or certified nursery propagation."
+    ],
+    "tags": [
+      "Lung Moistening",
+      "Yin Tonic",
+      "Asparagus Root",
+      "Decision 4009"
+    ]
+  },
+  'herb-158': {
+    "common_name": "Hidden Homalomena",
+    "aliases": [
+      "Qian Nian Jian",
+      "Homalomena Occulta"
+    ],
+    "description": "Shade-loving native Vietnamese aroid whose name means \"Thousand Years of Health,\" yielding linalool-rich aromatic rhizomes prized for easing elderly rheumatic joint stiffness and back pain.",
+    "quick_answer": "Hidden Homalomena (Homalomena occulta) belongs to Araceae (Arum Family) and ranks #88 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is peeled dried aromatic rhizomes showing fine wire-like vascular fibers, rich in Linalool (30-50%) and Alpha-Terpineol & Terpinen-4-ol. It prefers 60-80% filtered shade under forest canopy or shade cloth, 20°C - 30°C, soil pH 5.5 - 6.5, consistent soil moisture, watering once daily in dry weather, maturing in 2-3 years to harvest creeping rhizomes with warm cardamom-like fragrance.",
+    "growth_time": "2-3 years to harvest creeping rhizomes with warm cardamom-like fragrance",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Homalomena occulta."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves chronic rheumatic joint pain, cold knee aches, and elderly stiffness",
+        "Popular in warming topical liniments and musculoskeletal formulas",
+        "Distilled for natural linalool oil and lush shaded understory groundcover"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed peeled dried aromatic rhizomes showing fine wire-like vascular fibers within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Hidden Homalomena thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean peeled dried aromatic rhizomes showing fine wire-like vascular fibers thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Linalool (30-50%) and Alpha-Terpineol & Terpinen-4-ol.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw aroid rhizomes contain irritating calcium oxalate — MUST be thoroughly dried before use (6-12g/day); overdose causes dizziness.",
+      "contraindications": [
+        "Yin-deficiency heat, dry constipation, or hot swollen acute arthritis.",
+        "Avoid in pregnancy and young children."
+      ],
+      "drug_interactions": [
+        "Low interaction risk at standard doses; use mild caution with strong sedatives."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Giant Taro (Alocasia macrorrhizos — unscented and severely acrid)",
+        "distinguishing_features": "Reddish-brown wrinkled rhizome that snaps to reveal numerous needle-like stiff vascular fibers and emits a warm pleasant cardamom-like scent."
+      }
+    },
+    "botanical_details": {
+      "family": "Araceae (Arum Family)",
+      "native_range": "Native to Vietnam; naturally abundant along shaded mountain streams from northern provinces to the Central Highlands",
+      "active_compounds": [
+        "Linalool (30-50%) (primary aromatic monoterpene relieving joint stiffness and relaxing tense muscles)",
+        "Alpha-Terpineol & Terpinen-4-ol (anti-inflammatory essential oils easing cold-damp rheumatic aches)",
+        "Sesquiterpenoids (Oplopanone) (bioactive sesquiterpenes supporting aging joint mobility)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "20°C - 30°C",
+      "pot_size": "30cm deep moist humus-rich pot in full shade (thrives under orchard canopies or shaded balconies)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Homalomena occulta & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Homalomena occulta. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: 30cm deep moist humus-rich pot in full shade (thrives under orchard canopies or shaded balconies)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 30°C) & Moisture",
+        "instruction": "Provide 60-80% filtered shade under forest canopy or shade cloth, maintain 20°C - 30°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest peeled dried aromatic rhizomes showing fine wire-like vascular fibers after 2-3 years to harvest creeping rhizomes with warm cardamom-like fragrance when Linalool (30-50%) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Hidden Homalomena included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Hidden Homalomena (Homalomena occulta) ranks #88 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Linalool (30-50%) and Alpha-Terpineol & Terpinen-4-ol alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Hidden Homalomena from Giant Taro?",
+        "answer": "Reddish-brown wrinkled rhizome that snaps to reveal numerous needle-like stiff vascular fibers and emits a warm pleasant cardamom-like scent. Always verify botanical taxonomy (Homalomena occulta) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Hidden Homalomena under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Linalool (30-50%), or certified nursery propagation."
+    ],
+    "tags": [
+      "Joint Strength",
+      "Shade Herb",
+      "Linalool Oil",
+      "Decision 4009"
+    ]
+  },
+  'herb-159': {
+    "common_name": "Sarsaparilla Glabra (Chinaroot)",
+    "aliases": [
+      "Tu Fu Ling",
+      "Smilax Glabra"
+    ],
+    "description": "Versatile native detox rhizome (Tu Fu Ling) rich in astilbin, renowned for supporting uric-acid balance (gout), soothing inflammatory skin flare-ups, easing joint aches, and making cooling Guilinggao herbal jelly.",
+    "quick_answer": "Sarsaparilla Glabra (Chinaroot) (Smilax glabra Roxb.) belongs to Smilacaceae (Greenbrier Family) and ranks #89 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried thinly sliced pinkish-white starchy rhizomes, rich in Astilbin and Engeletin & Resveratrol. It prefers 3-5 hours of gentle filtered sunlight daily, 18°C - 32°C, soil pH 5.5 - 6.8, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years to harvest dense starchy rhizomes (1-3kg/plant) rich in astilbin.",
+    "growth_time": "3-4 years to harvest dense starchy rhizomes (1-3kg/plant) rich in astilbin",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Smilax glabra Roxb.."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears damp-heat toxins, soothing hives, eczema, and skin blemishes",
+        "Supports healthy uric-acid excretion (gout) and joint mobility",
+        "Processed into cooling herbal jelly (Guilinggao) and detox teas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried thinly sliced pinkish-white starchy rhizomes within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Sarsaparilla Glabra (Chinaroot) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried thinly sliced pinkish-white starchy rhizomes thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Astilbin and Engeletin & Resveratrol.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Very gentle and non-toxic; avoid drinking strong green tea right alongside it as tea tannins may reduce absorption.",
+      "contraindications": [
+        "Severe dry yin deficiency: avoid prolonged heavy doses.",
+        "Space 2 hours away from strong tea."
+      ],
+      "drug_interactions": [
+        "May complement uric-acid-lowering gout therapy; monitor levels with your physician."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Poria Mushroom (Poria cocos — pine-root fungus, completely different from Smilax rhizome)",
+        "distinguishing_features": "Thin irregular oval slices with thin brown skin, powdery pinkish-white flesh dotted with tiny vascular flecks, and neutral sweetish taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Smilacaceae (Greenbrier Family)",
+      "native_range": "Native to Vietnam; abundant across midland hills and mountains nationwide",
+      "active_compounds": [
+        "Astilbin (signature flavonoid supporting skin clarity (eczema/psoriasis), uric-acid clearance (gout), and detox)",
+        "Engeletin & Resveratrol (potent antioxidants supporting joint comfort and detox)",
+        "Smilax saponins & Starch (gentle diuretic detoxifier and base of traditional herbal jelly (Guilinggao))"
+      ],
+      "soil_ph": "5.5 - 6.8",
+      "ideal_temp": "18°C - 32°C",
+      "pot_size": "Hardy climbing shrub thriving on poor hill soils or 45cm deep staked planters"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Smilax glabra Roxb. & Prepare pH 5.5 - 6.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Smilax glabra Roxb.. Prepare loose organic-rich substrate (pH 5.5 - 6.8) with reliable drainage: Hardy climbing shrub thriving on poor hill soils or 45cm deep staked planters."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (18°C - 32°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 18°C - 32°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried thinly sliced pinkish-white starchy rhizomes after 3-4 years to harvest dense starchy rhizomes (1-3kg/plant) rich in astilbin when Astilbin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Sarsaparilla Glabra (Chinaroot) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Sarsaparilla Glabra (Chinaroot) (Smilax glabra Roxb.) ranks #89 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Astilbin and Engeletin & Resveratrol alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Sarsaparilla Glabra (Chinaroot) from Poria Mushroom?",
+        "answer": "Thin irregular oval slices with thin brown skin, powdery pinkish-white flesh dotted with tiny vascular flecks, and neutral sweetish taste. Always verify botanical taxonomy (Smilax glabra Roxb.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Sarsaparilla Glabra (Chinaroot) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Astilbin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Skin Detox",
+      "Uric Acid",
+      "Astilbin",
+      "Decision 4009"
+    ]
+  },
+  'herb-160': {
+    "common_name": "Chinese Arborvitae (Biota)",
+    "aliases": [
+      "Oriental Thuja",
+      "Ce Bai Ye",
+      "Platycladus"
+    ],
+    "description": "Beloved evergreen cypress ornamental offering dual medicinal harvests: flat leafy twigs rich in quercitrin for blood-cooling hemostasis and hair-growth tonics, plus seeds (Bai Zi Ren) for restful sleep.",
+    "quick_answer": "Chinese Arborvitae (Biota) (Platycladus orientalis) belongs to Cupressaceae (Cypress Family) and ranks #91 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is flat scale-like leafy twigs (charred for hemostasis; infused for hair care) and seeds (bai zi ren for calm sleep), rich in Quercitrin & Myricetin and Amentoflavone. It prefers 5-6 hours of direct sunlight daily, 14°C - 35°C, soil pH 6.0 - 7.8, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 1-2 years for year-round leafy twig harvests; 4-5 years for calming seeds (bai zi ren).",
+    "growth_time": "1-2 years for year-round leafy twig harvests; 4-5 years for calming seeds (Bai Zi Ren)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Platycladus orientalis."
+    },
+    "medical_info": {
+      "uses": [
+        "Charred twigs cool blood heat to ease minor nosebleeds and bleeding gums",
+        "Leaf rinses and botanical extracts nourish scalp follicles and reduce hair fall",
+        "Seeds (Bai Zi Ren) calm palpitations, aid sleep, and soften stools"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed flat scale-like leafy twigs (charred for hemostasis; infused for hair care) and seeds (bai zi ren for calm sleep) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Chinese Arborvitae (Biota) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean flat scale-like leafy twigs (charred for hemostasis; infused for hair care) and seeds (bai zi ren for calm sleep) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Quercitrin & Myricetin and Amentoflavone.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw essential oil contains thujone — lightly toast or char twigs before internal use (6-12g/day) and never ingest neat oil.",
+      "contraindications": [
+        "Avoid internal leaf decoctions during pregnancy.",
+        "Avoid oily seeds (Bai Zi Ren) during loose stools or diarrhea."
+      ],
+      "drug_interactions": [
+        "Charred hemostatic preparations may counteract anticoagulant medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Horizontal-sprayed cypresses (Calocedrus or Chamaecyparis)",
+        "distinguishing_features": "Unmistakable vertical fan-like flat sprays arranged upright like open book pages with tiny scale-like green leaves."
+      }
+    },
+    "botanical_details": {
+      "family": "Cupressaceae (Cypress Family)",
+      "native_range": "East Asia; widely cultivated across Vietnamese temples, gardens, and bonsai collections",
+      "active_compounds": [
+        "Quercitrin & Myricetin (signature flavonoids supporting hemostasis, scalp circulation, and hair-follicle vitality)",
+        "Amentoflavone (anti-inflammatory and vascular-protective biflavonoid)",
+        "Thujone & Cedrol (antimicrobial essential oils for scalp care (dry-frying reduces thujone for safe internal use))"
+      ],
+      "soil_ph": "6.0 - 7.8",
+      "ideal_temp": "14°C - 35°C",
+      "pot_size": "30-40cm bonsai container or sunny garden bed (ultra drought-tolerant evergreen)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Platycladus orientalis & Prepare pH 6.0 - 7.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Platycladus orientalis. Prepare loose organic-rich substrate (pH 6.0 - 7.8) with reliable drainage: 30-40cm bonsai container or sunny garden bed (ultra drought-tolerant evergreen)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 35°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 14°C - 35°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest flat scale-like leafy twigs (charred for hemostasis; infused for hair care) and seeds (bai zi ren for calm sleep) after 1-2 years for year-round leafy twig harvests; 4-5 years for calming seeds (bai zi ren) when Quercitrin & Myricetin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Chinese Arborvitae (Biota) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Chinese Arborvitae (Biota) (Platycladus orientalis) ranks #91 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Quercitrin & Myricetin and Amentoflavone alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Chinese Arborvitae (Biota) from Horizontal-sprayed cypresses?",
+        "answer": "Unmistakable vertical fan-like flat sprays arranged upright like open book pages with tiny scale-like green leaves. Always verify botanical taxonomy (Platycladus orientalis) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Chinese Arborvitae (Biota) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Quercitrin & Myricetin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Hair Vitality",
+      "Hemostatic",
+      "Evergreen Bonsai",
+      "Decision 4009"
+    ]
+  },
+  'herb-161': {
+    "common_name": "Oriental Water Plantain",
+    "aliases": [
+      "Ze Xie",
+      "Alisma Rhizome"
+    ],
+    "description": "High-value aquatic medicinal crop (one of the Three Draining Herbs in Liu Wei Di Huang Wan), yielding tubers rich in alisol B 23-acetate for fluid drainage, blood-lipid balance, and fatty-liver wellness.",
+    "quick_answer": "Oriental Water Plantain (Alisma plantago-aquatica L.) belongs to Alismataceae (Water Plantain Family) and ranks #92 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is peeled dried rounded rhizomes (often salt-roasted), rich in Alisol B 23-acetate and Alisol A & Alisol C. It prefers 5-6 hours of direct sunlight daily, 16°C - 28°C, soil pH 6.0 - 7.2, consistent soil moisture, watering once daily in dry weather, maturing in 6-7 months wet-field autumn-winter cycle to harvest plump rounded corms.",
+    "growth_time": "6-7 months wet-field autumn-winter cycle to harvest plump rounded corms",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 8, 9, 10); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Alisma plantago-aquatica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Promotes gentle urination, easing water retention and urinary turbidity",
+        "Supports healthy blood cholesterol and fatty-liver metabolism",
+        "Key balancing herb in Liu Wei Di Huang Wan; ideal for wet paddy rotations"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed peeled dried rounded rhizomes (often salt-roasted) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Oriental Water Plantain thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean peeled dried rounded rhizomes (often salt-roasted) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Alisol B 23-acetate and Alisol A & Alisol C.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Well tolerated at 6-10g/day; avoid prolonged excessive doses to prevent electrolyte depletion or mild renal strain.",
+      "contraindications": [
+        "Kidney-essence deficiency without dampness, dehydration, or hypotension.",
+        "Consult a practitioner before use in pregnancy."
+      ],
+      "drug_interactions": [
+        "May potentiate prescription diuretics and blood-pressure medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Arrowhead corms (Sagittaria) or water chestnuts",
+        "distinguishing_features": "Rounded 3-6cm pale yellowish-white corm encircled by shallow transverse rings and fine rootlet scars, cutting smoothly starchy white."
+      }
+    },
+    "botanical_details": {
+      "family": "Alismataceae (Water Plantain Family)",
+      "native_range": "East Asia and moist northern Vietnam (cultivated in Lao Cai, Ha Giang, Bac Giang, and Hung Yen)",
+      "active_compounds": [
+        "Alisol B 23-acetate (signature protostane triterpenoid promoting diuresis, healthy blood lipids, fatty-liver wellness, and kidney-stone prevention)",
+        "Alisol A & Alisol C (supports hepatic lipid metabolism and fluid balance)",
+        "Choline & Essential oils (supports healthy fat transport from liver cells)"
+      ],
+      "soil_ph": "6.0 - 7.2",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Shallow 5-10cm mud-water tub or wet paddy field in sunny northern lowlands/midlands"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Alisma plantago-aquatica L. & Prepare pH 6.0 - 7.2 Soil",
+        "instruction": "Obtain clean authenticated stock of Alisma plantago-aquatica L.. Prepare loose organic-rich substrate (pH 6.0 - 7.2) with reliable drainage: Shallow 5-10cm mud-water tub or wet paddy field in sunny northern lowlands/midlands."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 28°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 16°C - 28°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest peeled dried rounded rhizomes (often salt-roasted) after 6-7 months wet-field autumn-winter cycle to harvest plump rounded corms when Alisol B 23-acetate peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Oriental Water Plantain included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Oriental Water Plantain (Alisma plantago-aquatica L.) ranks #92 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Alisol B 23-acetate and Alisol A & Alisol C alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Oriental Water Plantain from Arrowhead corms?",
+        "answer": "Rounded 3-6cm pale yellowish-white corm encircled by shallow transverse rings and fine rootlet scars, cutting smoothly starchy white. Always verify botanical taxonomy (Alisma plantago-aquatica L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Oriental Water Plantain under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Alisol B 23-acetate, or certified nursery propagation."
+    ],
+    "tags": [
+      "Aquatic Herb",
+      "Lipid & Liver",
+      "Alisol B",
+      "Decision 4009"
+    ]
+  },
+  'herb-162': {
+    "common_name": "Himalayan Teasel",
+    "aliases": [
+      "Xu Duan",
+      "Dipsacus Asper"
+    ],
+    "description": "Literally named \"Restore What Is Broken,\" this highland root is rich in asperosaponin VI, prized in orthopedics and Eastern medicine for bone-fracture recovery, bone density, and lower-back strength.",
+    "quick_answer": "Himalayan Teasel (Dipsacus asper Wall. ex DC.) belongs to Dipsacaceae (Teasel Family) and ranks #93 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried cylindrical roots (slightly bitter, pungent, warm), rich in Asperosaponin VI (Akebia saponin D) and Loganin & Sweroside. It prefers 5-6 hours of direct sunlight daily, 14°C - 24°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 2 years from seed to harvest plump cylindrical medicinal roots in autumn-winter.",
+    "growth_time": "2 years from seed to harvest plump cylindrical medicinal roots in autumn-winter",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Dipsacus asper Wall. ex DC.."
+    },
+    "medical_info": {
+      "uses": [
+        "Supports bone density, lower-back strength, and elderly joint comfort",
+        "Aids orthopedic recovery from sprains, soft-tissue injuries, and fractures",
+        "Traditional practitioner-guided prenatal tonic paired with Eucommia and mulberry mistletoe"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried cylindrical roots (slightly bitter, pungent, warm) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Himalayan Teasel thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried cylindrical roots (slightly bitter, pungent, warm) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Asperosaponin VI (Akebia saponin D) and Loganin & Sweroside.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Well tolerated at 9-15g/day; avoid during high fever or hot swollen acute joint inflammation.",
+      "contraindications": [
+        "Hot inflammatory arthritis or acute excess-heat conditions."
+      ],
+      "drug_interactions": [
+        "Minimal drug interactions; consult your physician if on prescription bone or blood-thinning drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Unrelated thistle roots lacking asperosaponin VI",
+        "distinguishing_features": "5-15cm cylindrical gray-brown root with distinctive twisted longitudinal grooves and greenish-brown cortex around a radiating pale-yellow core."
+      }
+    },
+    "botanical_details": {
+      "family": "Dipsacaceae (Teasel Family)",
+      "native_range": "Southwestern China and northern mountain zones of Vietnam (Sa Pa, Bac Ha, Quan Ba, Moc Chau)",
+      "active_compounds": [
+        "Asperosaponin VI (Akebia saponin D) (signature saponin stimulating osteoblast bone formation, fracture healing, and anti-osteoporosis defense)",
+        "Loganin & Sweroside (iridoids soothing joint inflammation and lower-back aches)",
+        "Volatile oils & Alkaloids (supports circulation and musculoskeletal recovery)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "14°C - 24°C",
+      "pot_size": "40cm deep planter or well-drained cool highland slopes (Lao Cai, Ha Giang, Son La)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Dipsacus asper Wall. ex DC. & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Dipsacus asper Wall. ex DC.. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 40cm deep planter or well-drained cool highland slopes (Lao Cai, Ha Giang, Son La)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 24°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 14°C - 24°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried cylindrical roots (slightly bitter, pungent, warm) after 2 years from seed to harvest plump cylindrical medicinal roots in autumn-winter when Asperosaponin VI (Akebia saponin D) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Himalayan Teasel included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Himalayan Teasel (Dipsacus asper Wall. ex DC.) ranks #93 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Asperosaponin VI (Akebia saponin D) and Loganin & Sweroside alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Himalayan Teasel from Unrelated thistle roots lacking asperosaponin VI?",
+        "answer": "5-15cm cylindrical gray-brown root with distinctive twisted longitudinal grooves and greenish-brown cortex around a radiating pale-yellow core. Always verify botanical taxonomy (Dipsacus asper Wall. ex DC.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Himalayan Teasel under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Asperosaponin VI (Akebia saponin D), or certified nursery propagation."
+    ],
+    "tags": [
+      "Bone Healing",
+      "Joint Strength",
+      "Teasel Root",
+      "Decision 4009"
+    ]
+  },
+  'herb-163': {
+    "common_name": "Hypoglauca Yam (Bixie)",
+    "aliases": [
+      "Bi Xie",
+      "Dioscorea Hypoglauca"
+    ],
+    "description": "Specialized yam-family rhizome (Bi Xie) rich in dioscin and protodioscin, prized in Eastern medicine for clearing urinary turbidity, supporting uric-acid excretion (gout), and easing damp-type joint pain.",
+    "quick_answer": "Hypoglauca Yam (Bixie) (Dioscorea collettii var. hypoglauca) belongs to Dioscoreaceae (Yam Family) and ranks #94 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried thinly sliced pale ivory-yellow starchy rhizomes, rich in Dioscin & Protodioscin and Diosgenin. It prefers 3-5 hours of gentle filtered sunlight daily, 16°C - 28°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 3-4 years to harvest large starchy rhizomes rich in steroidal saponins.",
+    "growth_time": "3-4 years to harvest large starchy rhizomes rich in steroidal saponins",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Dioscorea collettii var. hypoglauca."
+    },
+    "medical_info": {
+      "uses": [
+        "Clears urinary turbidity and supports comfortable urination",
+        "Aids uric-acid clearance and damp-type joint swelling (gout)",
+        "Industrial source of steroidal sapogenin diosgenin"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried thinly sliced pale ivory-yellow starchy rhizomes within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Hypoglauca Yam (Bixie) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried thinly sliced pale ivory-yellow starchy rhizomes thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Dioscin & Protodioscin and Diosgenin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Well tolerated at 9-15g/day; avoid prolonged use in dry kidney-yin deficiency without dampness.",
+      "contraindications": [
+        "Dry kidney-yin deficiency, cold-type frequent urination, and pregnancy."
+      ],
+      "drug_interactions": [
+        "May complement gout or diuretic therapies; stay well hydrated and monitor uric acid."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Sarsaparilla Glabra (Smilax glabra — entry #89, pinkish-white and sweet-bland)",
+        "distinguishing_features": "Grayish-white to pale-yellow powdery/spongy slices speckled with yellow-brown vascular dots and a mildly bitter taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Dioscoreaceae (Yam Family)",
+      "native_range": "East Asia and mountainous northern and central Vietnam",
+      "active_compounds": [
+        "Dioscin & Protodioscin (steroidal saponins promoting uric-acid excretion (gout), urinary clarity, and joint anti-inflammation)",
+        "Diosgenin (valuable pharmaceutical steroidal sapogenin precursor)",
+        "Gracillin (supports joint swelling relief and urinary tract wellness)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "Well-drained upland forest-edge soils with a 2m climbing trellis"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Dioscorea collettii var. hypoglauca & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Dioscorea collettii var. hypoglauca. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Well-drained upland forest-edge soils with a 2m climbing trellis."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 28°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 16°C - 28°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried thinly sliced pale ivory-yellow starchy rhizomes after 3-4 years to harvest large starchy rhizomes rich in steroidal saponins when Dioscin & Protodioscin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Hypoglauca Yam (Bixie) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Hypoglauca Yam (Bixie) (Dioscorea collettii var. hypoglauca) ranks #94 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Dioscin & Protodioscin and Diosgenin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Hypoglauca Yam (Bixie) from Sarsaparilla Glabra?",
+        "answer": "Grayish-white to pale-yellow powdery/spongy slices speckled with yellow-brown vascular dots and a mildly bitter taste. Always verify botanical taxonomy (Dioscorea collettii var. hypoglauca) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Hypoglauca Yam (Bixie) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Dioscin & Protodioscin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Uric Acid",
+      "Urinary Care",
+      "Dioscin",
+      "Decision 4009"
+    ]
+  },
+  'herb-164': {
+    "common_name": "Ceylon Calumba (Yellow Vine)",
+    "aliases": [
+      "Tree Turmeric",
+      "Coscinium Fenestratum"
+    ],
+    "description": "Vietnam strategic domestic source for pharmaceutical berberine (1.5-3.5%), a bright-yellow woody Central Highlands vine prized for gut antimicrobial care and prioritized for Decree 84/2021 conservation farming.",
+    "quick_answer": "Ceylon Calumba (Yellow Vine) (Coscinium fenestratum) belongs to Menispermaceae (Moonseed Family) and ranks #95 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried bright-yellow sliced woody stems and roots (strategic natural berberine source), rich in Berberine (1.5% - 3.5%) and Palmatine & Jatrorrhizine. It prefers 3-5 hours of gentle filtered sunlight daily, 22°C - 32°C, soil pH 5.5 - 6.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 6-8 years for thick golden woody stems rich in natural berberine (1.5-3.5%).",
+    "growth_time": "6-8 years for thick golden woody stems rich in natural berberine (1.5-3.5%)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 4, 5, 6); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Coscinium fenestratum."
+    },
+    "medical_info": {
+      "uses": [
+        "Gut antimicrobial relief for bacterial diarrhea and dysentery",
+        "Primary industrial feedstock for domestic berberine tablets",
+        "Conservation agroforestry crop restoring Central Highlands forest stocks"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried bright-yellow sliced woody stems and roots (strategic natural berberine source) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Ceylon Calumba (Yellow Vine) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried bright-yellow sliced woody stems and roots (strategic natural berberine source) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Berberine (1.5% - 3.5%) and Palmatine & Jatrorrhizine.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Intensely bitter and cold; short-term regulated dosing only. Strictly refuse illegally wild-harvested stems.",
+      "contraindications": [
+        "Pregnancy, nursing, newborns, and G6PD deficiency.",
+        "Cold-type weak digestion."
+      ],
+      "drug_interactions": [
+        "Berberine interacts notably with cyclosporine, metformin, and CYP3A4-metabolized drugs."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Yellow Vine (Fibraurea tinctoria — entry #44, smooth leaves, mainly palmatine)",
+        "distinguishing_features": "Large peltate leaves with velvety silvery-white undersides (unlike smooth Fibraurea), and bright lemon-yellow spoked woody stem cross-sections."
+      }
+    },
+    "botanical_details": {
+      "family": "Menispermaceae (Moonseed Family)",
+      "native_range": "Humid tropical forests of Vietnam Central Highlands (Gia Lai, Kon Tum, Dak Lak, Lam Dong) and South-Central regions",
+      "active_compounds": [
+        "Berberine (1.5% - 3.5%) (flagship isoquinoline alkaloid delivering potent gut antimicrobial, anti-inflammatory, and metabolic support)",
+        "Palmatine & Jatrorrhizine (synergistic antimicrobial protoberberine alkaloids)",
+        "Berbamine (antioxidant bisbenzylisoquinoline alkaloid)"
+      ],
+      "soil_ph": "5.5 - 6.5",
+      "ideal_temp": "22°C - 32°C",
+      "pot_size": "Large woody climber cultivated under humid forest canopies in Central Highlands & South Vietnam (Decree 84/2021 Group IIA)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Coscinium fenestratum & Prepare pH 5.5 - 6.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Coscinium fenestratum. Prepare loose organic-rich substrate (pH 5.5 - 6.5) with reliable drainage: Large woody climber cultivated under humid forest canopies in Central Highlands & South Vietnam (Decree 84/2021 Group IIA)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (22°C - 32°C) & Moisture",
+        "instruction": "Provide 3-5 hours of gentle filtered sunlight daily, maintain 22°C - 32°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried bright-yellow sliced woody stems and roots (strategic natural berberine source) after 6-8 years for thick golden woody stems rich in natural berberine (1.5-3.5%) when Berberine (1.5% - 3.5%) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Ceylon Calumba (Yellow Vine) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Ceylon Calumba (Yellow Vine) (Coscinium fenestratum) ranks #95 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Berberine (1.5% - 3.5%) and Palmatine & Jatrorrhizine alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Ceylon Calumba (Yellow Vine) from Yellow Vine?",
+        "answer": "Large peltate leaves with velvety silvery-white undersides (unlike smooth Fibraurea), and bright lemon-yellow spoked woody stem cross-sections. Always verify botanical taxonomy (Coscinium fenestratum) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Ceylon Calumba (Yellow Vine) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Berberine (1.5% - 3.5%), or certified nursery propagation."
+    ],
+    "tags": [
+      "Berberine Source",
+      "Central Highlands",
+      "Conservation",
+      "Decision 4009"
+    ]
+  },
+  'herb-165': {
+    "common_name": "Thin-Leaf Milkwort",
+    "aliases": [
+      "Yuan Zhi",
+      "Polygala Tenuifolia"
+    ],
+    "description": "Classical mind-calming and memory-supporting root (Yuan Zhi), rich in tenuifolin and oligosaccharide esters to ease insomnia, palpitations, forgetfulness, and stubborn phlegm.",
+    "quick_answer": "Thin-Leaf Milkwort (Polygala sibirica L.) belongs to Polygalaceae (Milkwort Family) and ranks #96 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is de-cored root bark (often licorice-processed to soothe throat), rich in Tenuifolin and 3,6-Disinapoyl sucrose (DISS). It prefers 5-6 hours of direct sunlight daily, 14°C - 26°C, soil pH 6.5 - 7.8, moderate watering every 2-3 days once topsoil dries to prevent root rot, maturing in 2-3 years to harvest roots (woody inner core must be removed before medicinal use).",
+    "growth_time": "2-3 years to harvest roots (woody inner core MUST be removed before medicinal use)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 3, 4, 9); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Polygala sibirica L.."
+    },
+    "medical_info": {
+      "uses": [
+        "Calms palpitations, eases stress-related insomnia, and supports memory focus",
+        "Loosens thick stubborn phlegm in older adults",
+        "Core herbal ingredient in cognitive and sleep-wellness formulas"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed de-cored root bark (often licorice-processed to soothe throat) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Thin-Leaf Milkwort thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean de-cored root bark (often licorice-processed to soothe throat) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Tenuifolin and 3,6-Disinapoyl sucrose (DISS).",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Raw saponins irritate the throat and stomach — MUST remove the woody core and process with licorice; keep to 3-9g/day.",
+      "contraindications": [
+        "Active peptic ulcer or severe gastritis.",
+        "Avoid high doses in severe heat-type yin deficiency."
+      ],
+      "drug_interactions": [
+        "May potentiate sedatives, sleep aids, or antidepressants; consult your physician."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Adulterant roots lacking hollow de-cored cylindrical bark",
+        "distinguishing_features": "Hollow 2-5mm tubular gray-brown root bark deeply ringed with dense transverse wrinkles and a mild acrid throat-tingling taste."
+      }
+    },
+    "botanical_details": {
+      "family": "Polygalaceae (Milkwort Family)",
+      "native_range": "East Asia and dry limestone uplands of northern Vietnam (Lao Cai, Ha Giang, Cao Bang)",
+      "active_compounds": [
+        "Tenuifolin (signature saponin supporting neuroprotection, memory consolidation, and restful sleep)",
+        "3,6-Disinapoyl sucrose (DISS) (bioactive oligosaccharide supporting mood balance and stress relief)",
+        "Polygalaxanthone III (neuro-antioxidant xanthone with mild expectorant activity)"
+      ],
+      "soil_ph": "6.5 - 7.8",
+      "ideal_temp": "14°C - 26°C",
+      "pot_size": "35cm deep sandy fast-draining pot (drought-tolerant, dislikes wet roots)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Polygala sibirica L. & Prepare pH 6.5 - 7.8 Soil",
+        "instruction": "Obtain clean authenticated stock of Polygala sibirica L.. Prepare loose organic-rich substrate (pH 6.5 - 7.8) with reliable drainage: 35cm deep sandy fast-draining pot (drought-tolerant, dislikes wet roots)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 26°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 14°C - 26°C, and follow moderate watering every 2-3 days once topsoil dries to prevent root rot. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest de-cored root bark (often licorice-processed to soothe throat) after 2-3 years to harvest roots (woody inner core must be removed before medicinal use) when Tenuifolin peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Thin-Leaf Milkwort included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Thin-Leaf Milkwort (Polygala sibirica L.) ranks #96 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Tenuifolin and 3,6-Disinapoyl sucrose (DISS) alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Thin-Leaf Milkwort from Adulterant roots lacking hollow de-cored cylindrical bark?",
+        "answer": "Hollow 2-5mm tubular gray-brown root bark deeply ringed with dense transverse wrinkles and a mild acrid throat-tingling taste. Always verify botanical taxonomy (Polygala sibirica L.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Thin-Leaf Milkwort under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Tenuifolin, or certified nursery propagation."
+    ],
+    "tags": [
+      "Memory & Sleep",
+      "Neuro Calm",
+      "Tenuifolin",
+      "Decision 4009"
+    ]
+  },
+  'herb-166': {
+    "common_name": "Monnier Snowparsley",
+    "aliases": [
+      "Cnidium Seed",
+      "She Chuang Zi"
+    ],
+    "description": "Fast-growing Apiaceae herb producing osthole-rich fruits (She Chuang Zi) renowned for soothing antifungal skin washes, eczema relief, and traditional warming vitality formulas.",
+    "quick_answer": "Monnier Snowparsley (Cnidium monnieri) belongs to Apiaceae (Carrot Family) and ranks #98 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried mature fruits (topical antifungal washes and traditional vitality formulas), rich in Osthole (1% - 3%) and Imperatorin & Xanthotoxin. It prefers 5-6 hours of direct sunlight daily, 16°C - 28°C, soil pH 6.0 - 7.5, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 4-5 months to harvest mature aromatic seeds in late spring.",
+    "growth_time": "4-5 months to harvest mature aromatic seeds in late spring",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 10, 11, 12); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Cnidium monnieri."
+    },
+    "medical_info": {
+      "uses": [
+        "Topical herbal washes soothing fungal skin itch, damp eczema, and gentle hygiene",
+        "Traditional warming kidney-vitality herb (3-9g/day under guidance)",
+        "Natural source of osthole for botanical skincare and bio-fungicides"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried mature fruits (topical antifungal washes and traditional vitality formulas) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Monnier Snowparsley thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried mature fruits (topical antifungal washes and traditional vitality formulas) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Osthole (1% - 3%) and Imperatorin & Xanthotoxin.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Contains photoactive furanocoumarins — avoid strong direct sunlight right after topical washes. Do not exceed standard internal doses.",
+      "contraindications": [
+        "Lower-body damp-heat or yin-deficiency heat.",
+        "Avoid internal use during pregnancy."
+      ],
+      "drug_interactions": [
+        "High internal doses may mildly interact with anticoagulant medications."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Wild Carrot seed (Daucus carota — bristly hooked spines rather than smooth winged ridges)",
+        "distinguishing_features": "Tiny 2-4mm grayish-yellow oval mericarps marked with 5 smooth longitudinal winged ridges and a warm spicy dill-like aroma."
+      }
+    },
+    "botanical_details": {
+      "family": "Apiaceae (Carrot Family)",
+      "native_range": "East Asia and Vietnam; native to alluvial riverbanks and winter-spring fields of northern Vietnam",
+      "active_compounds": [
+        "Osthole (1% - 3%) (signature coumarin with strong antifungal, anti-itch, bone-protective, and circulation benefits)",
+        "Imperatorin & Xanthotoxin (antimicrobial furanocoumarins for topical skin washes)",
+        "Borneol & Pinene (aromatic antimicrobial essential oils)"
+      ],
+      "soil_ph": "6.0 - 7.5",
+      "ideal_temp": "16°C - 28°C",
+      "pot_size": "20-25cm deep sunny loamy pot (easy fast-cycle winter-spring herb)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Cnidium monnieri & Prepare pH 6.0 - 7.5 Soil",
+        "instruction": "Obtain clean authenticated stock of Cnidium monnieri. Prepare loose organic-rich substrate (pH 6.0 - 7.5) with reliable drainage: 20-25cm deep sunny loamy pot (easy fast-cycle winter-spring herb)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (16°C - 28°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 16°C - 28°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried mature fruits (topical antifungal washes and traditional vitality formulas) after 4-5 months to harvest mature aromatic seeds in late spring when Osthole (1% - 3%) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Monnier Snowparsley included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Monnier Snowparsley (Cnidium monnieri) ranks #98 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Osthole (1% - 3%) and Imperatorin & Xanthotoxin alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Monnier Snowparsley from Wild Carrot seed?",
+        "answer": "Tiny 2-4mm grayish-yellow oval mericarps marked with 5 smooth longitudinal winged ridges and a warm spicy dill-like aroma. Always verify botanical taxonomy (Cnidium monnieri) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Monnier Snowparsley under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Osthole (1% - 3%), or certified nursery propagation."
+    ],
+    "tags": [
+      "Antifungal Wash",
+      "Osthole",
+      "Fast Herb",
+      "Decision 4009"
+    ]
+  },
+  'herb-167': {
+    "common_name": "Szechuan Lovage",
+    "aliases": [
+      "Chuan Xiong",
+      "Ligusticum Chuanxiong"
+    ],
+    "description": "The premier \"Qi herb within the Blood\" of Eastern medicine, rich in ligustrazine and ferulic acid to ease migraines, tension headaches, poor cerebral circulation, and menstrual cramps.",
+    "quick_answer": "Szechuan Lovage (Ligusticum chuanxiong Hort.) belongs to Apiaceae (Carrot Family) and ranks #99 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is dried fist-shaped aromatic rhizomes (pungent, warm, fragrant), rich in Tetramethylpyrazine (Ligustrazine) and Ligustilide. It prefers 5-6 hours of direct sunlight daily, 14°C - 24°C, soil pH 6.0 - 7.0, regular watering every 1-2 days keeping soil evenly moist yet airy, maturing in 9-10 months from stem-node cuttings to harvest intensely aromatic gnarled rhizomes.",
+    "growth_time": "9-10 months from stem-node cuttings to harvest intensely aromatic gnarled rhizomes",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 8, 9, 10); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        8,
+        9,
+        10
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Ligusticum chuanxiong Hort.."
+    },
+    "medical_info": {
+      "uses": [
+        "Relieves migraines, tension headaches, and dizziness from sluggish cerebral flow",
+        "Invigorates circulation to ease menstrual cramps and stagnant aches",
+        "Eases wind-cold neck stiffness and enriches restorative herbal broths"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed dried fist-shaped aromatic rhizomes (pungent, warm, fragrant) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Szechuan Lovage thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean dried fist-shaped aromatic rhizomes (pungent, warm, fragrant) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Tetramethylpyrazine (Ligustrazine) and Ligustilide.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Warming and strongly dispersing; excessive prolonged doses may cause heatiness or mild bleeding tendency.",
+      "contraindications": [
+        "Pregnancy, heavy menstrual bleeding, hemorrhagic stroke, or active bleeding.",
+        "Uncontrolled severe hypertension spikes or intense yin-deficiency heat."
+      ],
+      "drug_interactions": [
+        "Notable interaction with anticoagulants (warfarin) and antiplatelet drugs (aspirin, clopidogrel)."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Chinese Lovage root (Ligusticum sinense — slimmer, elongated rhizome)",
+        "distinguishing_features": "Gnarled fist-shaped yellow-brown rhizome slicing into iconic \"butterfly slices\" dotted with fragrant golden oil glands."
+      }
+    },
+    "botanical_details": {
+      "family": "Apiaceae (Carrot Family)",
+      "native_range": "Sichuan (China); cultivated in Vietnam cool highland medicinal zones (Sa Pa, Ha Giang, Lam Dong)",
+      "active_compounds": [
+        "Tetramethylpyrazine (Ligustrazine) (signature alkaloid promoting cerebral & coronary vasodilation and easing migraine headaches)",
+        "Ligustilide (aromatic phthalide relieving vascular spasms and menstrual cramps)",
+        "Ferulic acid (potent antioxidant supporting smooth blood flow)"
+      ],
+      "soil_ph": "6.0 - 7.0",
+      "ideal_temp": "14°C - 24°C",
+      "pot_size": "35cm deep sandy-loam pot or cool highland soils (Sa Pa, Bac Ha, Quan Ba, Da Lat)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Ligusticum chuanxiong Hort. & Prepare pH 6.0 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Ligusticum chuanxiong Hort.. Prepare loose organic-rich substrate (pH 6.0 - 7.0) with reliable drainage: 35cm deep sandy-loam pot or cool highland soils (Sa Pa, Bac Ha, Quan Ba, Da Lat)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (14°C - 24°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 14°C - 24°C, and follow regular watering every 1-2 days keeping soil evenly moist yet airy. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest dried fist-shaped aromatic rhizomes (pungent, warm, fragrant) after 9-10 months from stem-node cuttings to harvest intensely aromatic gnarled rhizomes when Tetramethylpyrazine (Ligustrazine) peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Szechuan Lovage included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Szechuan Lovage (Ligusticum chuanxiong Hort.) ranks #99 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Tetramethylpyrazine (Ligustrazine) and Ligustilide alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Szechuan Lovage from Chinese Lovage root?",
+        "answer": "Gnarled fist-shaped yellow-brown rhizome slicing into iconic \"butterfly slices\" dotted with fragrant golden oil glands. Always verify botanical taxonomy (Ligusticum chuanxiong Hort.) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Szechuan Lovage under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Tetramethylpyrazine (Ligustrazine), or certified nursery propagation."
+    ],
+    "tags": [
+      "Migraine Relief",
+      "Brain Flow",
+      "Ligustrazine",
+      "Decision 4009"
+    ]
+  },
+  'herb-168': {
+    "common_name": "Job Tears (Coix Seed)",
+    "aliases": [
+      "Adlay Millet",
+      "Yi Yi Ren",
+      "Chinese Pearl Barley"
+    ],
+    "description": "Completing Decision 4009/QD-BYT at #100, this gluten-free medicinal grain (Job Tears / Adlay) is rich in coixenolide for gentle fluid drainage, digestive strength, glowing skin, and modern wellness diets.",
+    "quick_answer": "Job Tears (Coix Seed) (Coix lacryma-jobi var. ma-yuen) belongs to Poaceae (Grass Family) and ranks #100 on Vietnam 2026-2030 Priority Medicinal Plants List (Decision 4009/QD-BYT). Its primary medicinal part is hulled white pearl-like seeds (raw for fluid drainage/skin; toasted for digestive strength), rich in Coixenolide & Coixol and Coix polysaccharides. It prefers 5-6 hours of direct sunlight daily, 20°C - 34°C, soil pH 5.5 - 7.0, consistent soil moisture, watering once daily in dry weather, maturing in 5-6 months from seed to harvest plump edible/medicinal grains (hulled into coix seed).",
+    "growth_time": "5-6 months from seed to harvest plump edible/medicinal grains (hulled into Coix seed)",
+    "seasonality": {
+      "north": "Best established in spring or cool autumn-winter (months 2, 3, 4); shelter from extreme frost or prolonged storms.",
+      "central": "Thrives on well-drained upland and midland soils; elevate beds or pots to avoid root waterlogging during monsoon rains.",
+      "south": "Best suited to cooler highland zones (Da Lat, Central Highlands) or shaded microclimates protected from harsh midday heat.",
+      "best_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "warning": "Prevent prolonged root waterlogging and source clean authenticated stock of Coix lacryma-jobi var. ma-yuen."
+    },
+    "medical_info": {
+      "uses": [
+        "Cooked in porridges, tonic soups, or roasted grain teas for digestion and de-bloating",
+        "Supports clear, hydrated skin and widely used in natural cosmetics",
+        "Nutritious gluten-free staple easing mild damp-type joint stiffness"
+      ],
+      "folk_remedies": [
+        "Prepare clean processed hulled white pearl-like seeds (raw for fluid drainage/skin; toasted for digestive strength) within Vietnam Pharmacopoeia V reference dosages, decocted warm after meals under practitioner guidance.",
+        "Combine Job Tears (Coix Seed) thoughtfully within traditional formulas matching individual constitution; never replace clinical medical care."
+      ],
+      "preparation": [
+        "Clean hulled white pearl-like seeds (raw for fluid drainage/skin; toasted for digestive strength) thoroughly and shade-dry or gently dehydrate at 45-55°C to preserve Coixenolide & Coixol and Coix polysaccharides.",
+        "Store dried material in airtight moisture-proof jars away from direct light and inspect periodically."
+      ],
+      "toxicity_warning": "Ultra-gentle dietary grain; lightly dry-toast raw seeds before brewing or cooking if you have cold-sensitive digestion.",
+      "contraindications": [
+        "Pregnant women (especially first trimester) should avoid heavy raw Coix intake.",
+        "Avoid large amounts of dry-roasted seeds during severe dry constipation."
+      ],
+      "drug_interactions": [
+        "Safe as a food grain; diabetics should include Coix starch within daily carbohydrate allowances."
+      ],
+      "disclaimer": "This botanical and traditional reference aligns with Vietnam Ministry of Health Decision 4009/QD-BYT and does not replace professional medical advice.",
+      "confusion_risk": {
+        "confused_with": "Pearl Barley (Hordeum vulgare — slimmer, contains gluten) or hard-shelled wild bead Coix",
+        "distinguishing_features": "Plump broad-ovoid milky-white gluten-free grains with a rounded back and a deep characteristic pale-brown ventral groove."
+      }
+    },
+    "botanical_details": {
+      "family": "Poaceae (Grass Family)",
+      "native_range": "Native to Southeast Asia; widely grown across Thanh Hoa, Nghe An, Hoa Binh, Cao Bang, and the Central Highlands",
+      "active_compounds": [
+        "Coixenolide & Coixol (signature grain lipids and benzoxazinones supporting fluid drainage, joint comfort, and radiant skin)",
+        "Coix polysaccharides (digestive-soothing and immunomodulatory polysaccharides)",
+        "Essential amino acids & Unsaturated fatty acids (gluten-free plant protein and healthy fatty acids)"
+      ],
+      "soil_ph": "5.5 - 7.0",
+      "ideal_temp": "20°C - 34°C",
+      "pot_size": "35cm deep moist sunny planter or fertile lowland/hillside field (very easy from seed)"
+    },
+    "how_to_grow_steps": [
+      {
+        "step": 1,
+        "title": "Source Verified Coix lacryma-jobi var. ma-yuen & Prepare pH 5.5 - 7.0 Soil",
+        "instruction": "Obtain clean authenticated stock of Coix lacryma-jobi var. ma-yuen. Prepare loose organic-rich substrate (pH 5.5 - 7.0) with reliable drainage: 35cm deep moist sunny planter or fertile lowland/hillside field (very easy from seed)."
+      },
+      {
+        "step": 2,
+        "title": "Manage Light, Temperature (20°C - 34°C) & Moisture",
+        "instruction": "Provide 5-6 hours of direct sunlight daily, maintain 20°C - 34°C, and follow consistent soil moisture, watering once daily in dry weather. Apply organic compost and Trichoderma every 20-30 days to protect roots."
+      },
+      {
+        "step": 3,
+        "title": "Harvest at Peak Potency & Dry Gently",
+        "instruction": "Harvest hulled white pearl-like seeds (raw for fluid drainage/skin; toasted for digestive strength) after 5-6 months from seed to harvest plump edible/medicinal grains (hulled into coix seed) when Coixenolide & Coixol peaks. Clean, dry gently at 45-55°C (or process per pharmacopoeia standards), and seal dry."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is Job Tears (Coix Seed) included in Vietnam 2026-2030 Priority Medicinal Plants List?",
+        "answer": "Job Tears (Coix Seed) (Coix lacryma-jobi var. ma-yuen) ranks #100 under Ministry of Health Decision 4009/QD-BYT (Dec 23, 2026) due to its proven medical value from Coixenolide & Coixol and Coix polysaccharides alongside strong domestic farming economics."
+      },
+      {
+        "question": "How can I distinguish authentic Job Tears (Coix Seed) from Pearl Barley?",
+        "answer": "Plump broad-ovoid milky-white gluten-free grains with a rounded back and a deep characteristic pale-brown ventral groove. Always verify botanical taxonomy (Coix lacryma-jobi var. ma-yuen) from reputable nurseries or certified suppliers."
+      }
+    ],
+    "monetization_tips": [
+      "Cultivate Job Tears (Coix Seed) under GACP-WHO standards aligned with Decision 4009/QD-BYT (2026-2030) to secure pharmaceutical supply contracts.",
+      "Add value via gentle low-temperature drying, traceable herbal teas highlighting Coixenolide & Coixol, or certified nursery propagation."
+    ],
+    "tags": [
+      "Medicinal Grain",
+      "Gluten-Free",
+      "Skin & Detox",
+      "Decision 4009"
+    ]
+  },
 };
 
 /**

@@ -1,7 +1,7 @@
 {
-  "plants": 483,
+  "plants": 555,
   "plantsByCategory": {
-    "herb": 92,
+    "herb": 164,
     "fruit": 70,
     "ornamental": 60,
     "space": 23,
@@ -12,5 +12,5 @@
     "endemic": 117,
     "preservation": 20
   },
-  "articles": 420
+  "articles": 490
 }
