@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-29",
+  "published_at": "2026-12-29T07:30:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-29",
+    "period_range": {
+      "from": "2026-12-29",
+      "to": "2026-12-29"
+    },
+    "focus_tags": [
+      "iot-cam-bien-tu-dong",
+      "ai-drone-robot",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Dung tích hồ chứa tại Anh",
+          "en": "England reservoir storage"
+        },
+        "value": "72.7%",
+        "change": {
+          "vi": "Thấp hơn 13,2 điểm % so với TB mùa",
+          "en": "13.2 pp below seasonal average"
+        },
+        "trend": "down"
+      },
+      {
+        "label": {
+          "vi": "Giấy phép nước bị hạn chế (Anh)",
+          "en": "Restricted water licenses (UK)"
+        },
+        "value": "268",
+        "change": {
+          "vi": "Giảm từ 386 trong một tuần",
+          "en": "Down from 386 in one week"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Tiết kiệm thuốc cỏ See & Spray",
+          "en": "See & Spray herbicide savings"
+        },
+        "value": ">60%",
+        "change": {
+          "vi": "Năm đầu tại 1 trang trại Georgia (Mỹ)",
+          "en": "Year 1 at one Georgia farm (US)"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "giay-phep-khai-thac-nuoc-anh-2026",
+      "type": "bar",
+      "title": {
+        "vi": "Số giấy phép khai thác nước bị hạn chế tại Anh cuối tháng 12/2026",
+        "en": "Restricted water abstraction licenses in England in late December 2026"
+      },
+      "subtitle": {
+        "vi": "Số giấy phép bị hạn chế giảm sau các đợt mưa mùa đông nhưng 11 khu vực vẫn thuộc diện hạn hán",
+        "en": "Restricted licenses fell after winter rain, though 11 areas remain in drought"
+      },
+      "unit": {
+        "vi": "giấy phép",
+        "en": "licenses"
+      },
+      "x_labels": {
+        "vi": [
+          "Tuần trước đó",
+          "Báo cáo ngày 24/12/2026"
+        ],
+        "en": [
+          "Prior week",
+          "Dec 24, 2026 report"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Giấy phép đang bị hạn chế",
+            "en": "Currently restricted licenses"
+          },
+          "values": [
+            386,
+            268
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Cơ quan Môi trường Anh qua Báo Nông nghiệp và Môi trường, ngày 28/12/2026",
+        "en": "Environment Agency via Nong Nghiep va Moi Truong, December 28, 2026"
+      },
+      "as_of": "2026-12-24"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 29/12: Đề xuất quỹ mạo hiểm công nghệ thủy lợi, đo đạc đất đai và bài toán nước tưới tại Anh",
+    "en": "December 29: Water-tech venture fund proposal in Vietnam, land-mapping push, and UK irrigation risks"
+  },
+  "excerpt": {
+    "vi": "Bộ NN&MT gợi ý lập quỹ đầu tư mạo hiểm nội bộ tại Viện Khoa học Thủy lợi và siết đánh giá hiệu quả ứng dụng công nghệ đo đạc bản đồ. Quốc tế: Anh cảnh báo thiếu nước tưới năm 2027 dù mưa đông, còn trang trại Mỹ chia sẻ bài toán hoàn vốn máy phun camera See & Spray.",
+    "en": "Vietnam's agriculture ministry proposes an internal venture fund for water-tech R&D and tighter application audits for land-mapping research. Internationally, England warns of 2027 irrigation shortfalls despite winter rain, while a US farm details See & Spray payback economics."
+  },
+  "tldr": {
+    "vi": "Tại Việt Nam ngày 28/12, lãnh đạo Bộ NN&MT nhấn mạnh chuyển đầu tư KH&CN sang sản phẩm có thể chuyển giao thực tế trong thủy lợi và đo đạc đất đai. Quốc tế ghi nhận dung tích hồ chứa tại Anh mới đạt 72,7% (thấp hơn 13,2 điểm % so với trung bình mùa) và một trang trại Mỹ tiết kiệm trên 60% thuốc trừ cỏ nhờ camera phun điểm nhưng vẫn gặp giới hạn khi tán cây khép kín.",
+    "en": "In Vietnam on December 28, ministry leaders pushed for commercializable water-tech R&D and measurable field adoption of mapping research. Globally, England's reservoirs sit at 72.7% capacity (13.2 percentage points below seasonal norms), while a Georgia farm cut herbicide use over 60% with camera-guided spraying despite closed-canopy limits."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Quỹ đầu tư mạo hiểm tại Viện Khoa học Thủy lợi Việt Nam đã chính thức thành lập chưa?",
+        "a": "Chưa. Tại hội nghị tổng kết ngày 28/12/2026, Thứ trưởng Nguyễn Hoàng Hiệp mới gợi ý Viện nghiên cứu cơ chế dành một phần nguồn thu để hình thành quỹ đầu tư cho các nhóm nghiên cứu có khả năng chuyển giao công nghệ."
+      },
+      {
+        "q": "Mức tiết kiệm trên 60% thuốc trừ cỏ của hệ thống See & Spray có bảo đảm đạt được ở mọi trang trại không?",
+        "a": "Không. Đây là ghi nhận năm đầu tiên tại một trang trại bông và đậu tương ở bang Georgia (Mỹ) và chính chủ trang trại lưu ý camera hướng xuống gặp khó khăn khi tán cây gần khép kín, đồng thời phải căn chỉnh chính xác độ cao cần phun."
+      }
+    ],
+    "en": [
+      {
+        "q": "Has the venture fund at the Vietnam Academy for Water Resources been formally established?",
+        "a": "No. At the December 28, 2026 review meeting, Deputy Minister Nguyen Hoang Hiep proposed studying an internal fund backed by a share of the academy's own revenue to finance transferable technology research."
+      },
+      {
+        "q": "Does every farm achieve over 60% herbicide savings with See & Spray camera upgrades?",
+        "a": "No. That result comes from the first year at one cotton and soybean farm in Georgia, US, and the grower noted that downward-facing cameras struggle as crop canopies close and require strict boom-height control."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Theo báo cáo ngày 24/12/2026 của Cơ quan Môi trường Anh, tổng dung tích các hồ chứa tại Anh so với mức trung bình theo mùa đang ở mức nào?",
+      "options": [
+        "Đạt 72,7% công suất, thấp hơn 13,2 điểm phần trăm so với trung bình mùa",
+        "Đạt 85,9% công suất, bằng đúng trung bình mùa",
+        "Đạt dưới 50% công suất trên toàn quốc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Báo cáo ngày 24/12 nêu tổng lượng nước tại các hồ chứa ở Anh đạt 72,7% công suất, vẫn thấp hơn 13,2 điểm phần trăm so với trung bình theo mùa; chỉ có 8 hồ hoặc nhóm hồ cụ thể ở mức dưới 50%."
+    },
+    "en": {
+      "prompt": "According to the Environment Agency's December 24, 2026 report, how does England's total reservoir storage compare with the seasonal average?",
+      "options": [
+        "72.7% of capacity, 13.2 percentage points below the seasonal average",
+        "85.9% of capacity, matching the seasonal average",
+        "Below 50% of capacity nationwide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total reservoir storage in England rose to 72.7% of capacity, still 13.2 percentage points below the seasonal average, while eight individual reservoirs or reservoir groups remain below 50%."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nghien-cuu-lap-quy-dau-tu-mao-hiem-o-vien-khoa-hoc-thuy-loi-viet-nam-d847507.html",
+        "title": "Nghiên cứu lập quỹ đầu tư mạo hiểm ở Viện Khoa học Thủy lợi Việt Nam",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/mo-rong-du-dia-ung-dung-cong-nghe-do-dac-ban-do-tai-dia-phuong-d847380.html",
+        "title": "Mở rộng dư địa ứng dụng công nghệ đo đạc, bản đồ tại địa phương",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/nong-dan-anh-doi-mat-nguy-co-thieu-nuoc-tuoi-trong-nam-2027-d847443.html",
+        "title": "Nông dân Anh đối mặt nguy cơ thiếu nước tưới trong năm 2027",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "url": "https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/28/4-farmers-show-agricultural-can-cut",
+        "title": "4 Farmers Show How Agricultural Technology Can Cut Costs and Pay Off",
+        "publisher": "DTN / Progressive Farmer",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nghien-cuu-lap-quy-dau-tu-mao-hiem-o-vien-khoa-hoc-thuy-loi-viet-nam-d847507.html",
+        "title": "Studying a venture fund at the Vietnam Academy for Water Resources",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/mo-rong-du-dia-ung-dung-cong-nghe-do-dac-ban-do-tai-dia-phuong-d847380.html",
+        "title": "Expanding local adoption of surveying and mapping technology",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/nong-dan-anh-doi-mat-nguy-co-thieu-nuoc-tuoi-trong-nam-2027-d847443.html",
+        "title": "UK farmers face irrigation water shortage risks in 2027",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      },
+      {
+        "url": "https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/28/4-farmers-show-agricultural-can-cut",
+        "title": "4 Farmers Show How Agricultural Technology Can Cut Costs and Pay Off",
+        "publisher": "DTN / Progressive Farmer",
+        "published_at": "2026-12-28",
+        "accessed_at": "2026-12-29"
+      }
+    ]
+  }
+}

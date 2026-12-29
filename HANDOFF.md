@@ -33,6 +33,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2026-12-29 · Antigravity · Hoàn thiện và xuất bản bản tin Nông nghiệp Công nghệ cao ngày 29/12/2026 (`tin-nong-nghiep-cnc-ngay-2026-12-29`), đủ 3 ngôn ngữ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`), biểu đồ giấy phép khai thác nước bị hạn chế tại Anh và metadata SEO; dùng worktree riêng từ `origin/master`.
+
 - [x] 2026-12-27 · Codex · Lô 5 Kinh tế tuần hoàn trên nền `d7aa4c9`, thêm 10 bài Việt–Anh–Trung trong `circularBatchFive.ts` và overlay, 10 tranh AI WebP. Chuyên mục có 53 bài con, phân trang 9/9/9/9/9/8. Số liệu chi phí, thu gom và lượng nước là ví dụ.
 
 - [x] 2026-12-27 · Codex · Lô 4 Kinh tế tuần hoàn, gốc `ce574fd`. Bổ sung 10 bài trong `circularBatchFour.ts`, mỗi nhóm 2 bài, kèm 10 ảnh minh họa AI WebP và bản Trung biên soạn trực tiếp. Tổng 43 bài con, phân trang 9/9/9/9/7. Các ví dụ chi phí và phân bổ trong bài dùng số giả định.

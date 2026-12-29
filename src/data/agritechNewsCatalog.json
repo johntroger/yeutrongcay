@@ -1,7 +1,75 @@
 {
-  "generated_at": "2026-12-28T02:31:13.860Z",
-  "count": 12,
+  "generated_at": "2026-12-29T00:25:42.781Z",
+  "count": 13,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-29",
+      "published_at": "2026-12-29T07:30:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-29",
+      "period_range": {
+        "from": "2026-12-29",
+        "to": "2026-12-29"
+      },
+      "focus_tags": [
+        "iot-cam-bien-tu-dong",
+        "ai-drone-robot",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 29/12: Đề xuất quỹ mạo hiểm công nghệ thủy lợi, đo đạc đất đai và bài toán nước tưới tại Anh",
+        "excerpt": "Bộ NN&MT gợi ý lập quỹ đầu tư mạo hiểm nội bộ tại Viện Khoa học Thủy lợi và siết đánh giá hiệu quả ứng dụng công nghệ đo đạc bản đồ. Quốc tế: Anh cảnh báo thiếu nước tưới năm 2027 dù mưa đông, còn trang trại Mỹ chia sẻ bài toán hoàn vốn máy phun camera See & Spray.",
+        "tldr": "Tại Việt Nam ngày 28/12, lãnh đạo Bộ NN&MT nhấn mạnh chuyển đầu tư KH&CN sang sản phẩm có thể chuyển giao thực tế trong thủy lợi và đo đạc đất đai. Quốc tế ghi nhận dung tích hồ chứa tại Anh mới đạt 72,7% (thấp hơn 13,2 điểm % so với trung bình mùa) và một trang trại Mỹ tiết kiệm trên 60% thuốc trừ cỏ nhờ camera phun điểm nhưng vẫn gặp giới hạn khi tán cây khép kín.",
+        "kpi_strip": [
+          {
+            "label": "Dung tích hồ chứa tại Anh",
+            "value": "72.7%",
+            "change": "Thấp hơn 13,2 điểm % so với TB mùa",
+            "trend": "down"
+          },
+          {
+            "label": "Giấy phép nước bị hạn chế (Anh)",
+            "value": "268",
+            "change": "Giảm từ 386 trong một tuần",
+            "trend": "up"
+          },
+          {
+            "label": "Tiết kiệm thuốc cỏ See & Spray",
+            "value": ">60%",
+            "change": "Năm đầu tại 1 trang trại Georgia (Mỹ)",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 29: Water-tech venture fund proposal in Vietnam, land-mapping push, and UK irrigation risks",
+        "excerpt": "Vietnam's agriculture ministry proposes an internal venture fund for water-tech R&D and tighter application audits for land-mapping research. Internationally, England warns of 2027 irrigation shortfalls despite winter rain, while a US farm details See & Spray payback economics.",
+        "tldr": "In Vietnam on December 28, ministry leaders pushed for commercializable water-tech R&D and measurable field adoption of mapping research. Globally, England's reservoirs sit at 72.7% capacity (13.2 percentage points below seasonal norms), while a Georgia farm cut herbicide use over 60% with camera-guided spraying despite closed-canopy limits.",
+        "kpi_strip": [
+          {
+            "label": "England reservoir storage",
+            "value": "72.7%",
+            "change": "13.2 pp below seasonal average",
+            "trend": "down"
+          },
+          {
+            "label": "Restricted water licenses (UK)",
+            "value": "268",
+            "change": "Down from 386 in one week",
+            "trend": "up"
+          },
+          {
+            "label": "See & Spray herbicide savings",
+            "value": ">60%",
+            "change": "Year 1 at one Georgia farm (US)",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-tuan-52-2026",
       "published_at": "2026-12-28T09:16:00+07:00",
