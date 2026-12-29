@@ -1,3 +1,4 @@
+import { NURSERY_ANNUAL_FLOWERS } from './nurseryAnnualFlowers';
 import { NURSERY_SUCCULENTS } from './nurserySucculents';
 import { NURSERY_KITCHEN_GUIDES } from './nurseryKitchenGuides';
 import { NURSERY_SEED_SAVING } from './nurserySeedSaving';
@@ -408,4 +409,5 @@ Our 4D Substrate Framework establishes four protective barriers:
   ...NURSERY_SEED_SAVING,
   ...NURSERY_KITCHEN_GUIDES,
   ...NURSERY_SUCCULENTS,
+  ...NURSERY_ANNUAL_FLOWERS,
 ];
