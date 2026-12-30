@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-30",
+  "published_at": "2026-12-30T10:25:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-30",
+    "period_range": {
+      "from": "2026-12-30",
+      "to": "2026-12-30"
+    },
+    "focus_tags": [
+      "thuy-san-chan-nuoi-cnc",
+      "truy-xuat-chuoi-lanh",
+      "iot-cam-bien-tu-dong",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Xã/phường có tài khoản CSDL chăn nuôi",
+          "en": "Communes on livestock database"
+        },
+        "value": "3,320",
+        "change": {
+          "vi": "Phủ 34/34 tỉnh, chuẩn bị kết nối VNeID",
+          "en": "34/34 provinces, prepping VNeID link"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Giảm thất thoát khí nitơ (tưới nhỏ giọt)",
+          "en": "Reactive N loss cut (drip fertigation)"
+        },
+        "value": "-60.39%",
+        "change": {
+          "vi": "3,25 xuống 1,29 kg N/ha (đất mặn–kiềm)",
+          "en": "3.25 to 1.29 kg N/ha (saline-alkali)"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Tăng năng lượng sinh khối luân canh",
+          "en": "Fodder rotation biomass energy gain"
+        },
+        "value": "+28.6%",
+        "change": {
+          "vi": "Thí nghiệm 59 năm tại Litva, cùng đầu vào",
+          "en": "59-year Lithuania trial, equal input"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "that-thoat-nito-tuoi-nho-giot-biochar",
+      "type": "bar",
+      "title": {
+        "vi": "Thất thoát khí nitơ phản ứng (NH3 + N2O) tích lũy theo phương thức tưới",
+        "en": "Cumulative gaseous reactive nitrogen (NH3 + N2O) losses by irrigation method"
+      },
+      "subtitle": {
+        "vi": "Thử nghiệm 3 năm trên cây hướng dương ở đất mặn–kiềm (pH 8,99) tại khu tưới Hà Sáo, tây bắc Trung Quốc",
+        "en": "Three-year sunflower field trial on saline–alkali soil (pH 8.99) in Hetao Irrigation District, NW China"
+      },
+      "unit": {
+        "vi": "kg N/ha",
+        "en": "kg N/ha"
+      },
+      "x_labels": {
+        "vi": [
+          "Tưới ngập (trung bình)",
+          "Tưới nhỏ giọt châm phân (trung bình)"
+        ],
+        "en": [
+          "Flood irrigation (mean)",
+          "Drip fertigation (mean)"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Thất thoát khí nitơ tích lũy",
+            "en": "Cumulative reactive N loss"
+          },
+          "values": [
+            3.25,
+            1.29
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Tạp chí Agriculture (MDPI), xuất bản ngày 29/12/2026",
+        "en": "Agriculture (MDPI), published December 29, 2026"
+      },
+      "as_of": "2026-12-29"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 30/12: Năm 2027 cấp mã định danh trang trại chăn nuôi vừa–lớn và tưới nhỏ giọt giảm 60% thất thoát nitơ",
+    "en": "December 30: Vietnam to assign livestock farm IDs in 2027, and drip fertigation cuts nitrogen gas losses 60%"
+  },
+  "excerpt": {
+    "vi": "Cục Chăn nuôi và Thú y đặt mục tiêu năm 2027 cấp mã định danh toàn bộ trang trại vừa và lớn, chuẩn bị kết nối VNeID; bài học nối R&D với khuyến nông từ Gangwon (Hàn Quốc). Quốc tế: tưới nhỏ giọt châm phân kết hợp biochar trên đất mặn–kiềm giảm 60,39% thất thoát khí nitơ và thí nghiệm luân canh 59 năm tại Litva.",
+    "en": "Vietnam's livestock department targets full ID registration for medium and large farms in 2027 with VNeID verification ahead, alongside R&D-extension lessons from Gangwon, South Korea. Globally, drip fertigation with biochar cuts saline-alkali N gas losses 60.39%, plus a 59-year Lithuania crop-rotation study."
+  },
+  "tldr": {
+    "vi": "Cơ sở dữ liệu chăn nuôi và thú y Việt Nam đã cấp tài khoản quản trị tới 34/34 tỉnh và 3.320/3.320 xã, phường, chuẩn bị kết nối VNeID để chuyển sang quản trị hậu kiểm. Ở quốc tế, nghiên cứu 3 năm trên tạp chí Agriculture (29/12) cho thấy tưới nhỏ giọt châm phân giúp tăng 14% năng suất hướng dương và giảm 60,39% thất thoát NH3 và N2O trên đất mặn–kiềm.",
+    "en": "Vietnam's national livestock database now covers admin accounts across all 34 provinces and 3,320 communes as it prepares VNeID integration for post-audit governance. Internationally, a three-year Agriculture study (Dec 29) found drip fertigation raised sunflower yield 14% while cutting NH3 and N2O losses 60.39% on saline-alkali soil."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Khi kết nối VNeID vào hệ thống cơ sở dữ liệu chăn nuôi, cán bộ địa phương có được tự sửa dữ liệu thay chủ hộ không?",
+        "a": "Không. Theo nguyên tắc vận hành được Cục Chăn nuôi và Thú y công bố ngày 29/12/2026, chủ cơ sở là chủ thể duy nhất có quyền chỉnh sửa nội dung kê khai và chịu trách nhiệm pháp lý; cán bộ chỉ hỗ trợ thao tác bằng thông tin căn cước của chính chủ hộ và mọi thay đổi đều được lưu vết theo thời gian thực."
+      },
+      {
+        "q": "Kết quả giảm 60,39% thất thoát khí nitơ nhờ tưới nhỏ giọt có áp dụng ngay cho mọi vùng đất mặn ở Việt Nam không?",
+        "a": "Không. Đây là kết quả thử nghiệm 3 năm trên cây hướng dương ở đất mặn–kiềm vùng khô hạn tây bắc Trung Quốc (pH 8,99); vùng ven biển nhiễm mặn tại Việt Nam có lượng mưa, độ pH và cơ cấu cây trồng khác biệt, nên cần thử nghiệm chi phí hệ thống và nguồn biochar tại chỗ."
+      }
+    ],
+    "en": [
+      {
+        "q": "Once VNeID is linked to Vietnam's livestock database, can local officers edit records on a farmer's behalf?",
+        "a": "No. Under operating rules announced December 29, 2026, only the farm owner can edit declared records and holds legal responsibility; local officers may assist smallholders using the owner's own ID credentials, with all edits logged in real time."
+      },
+      {
+        "q": "Does the 60.39% cut in reactive nitrogen gas losses apply directly to salt-affected farms in Vietnam?",
+        "a": "No. Those results come from a three-year sunflower trial on arid saline-alkali soil (pH 8.99) in northwestern China; Vietnam's coastal saline zones differ in rainfall, pH and crops, requiring local cost and biochar supply trials."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Theo Cục Chăn nuôi và Thú y công bố ngày 29/12/2026, chu kỳ kê khai định kỳ trên Hệ thống cơ sở dữ liệu quốc gia về chăn nuôi và thú y là bao lâu?",
+      "options": [
+        "6 tháng/lần (và cập nhật khi có biến động đàn, dịch bệnh, xuất bán)",
+        "2 năm/lần và không cần cập nhật khi có dịch bệnh",
+        "Chỉ kê khai một lần duy nhất khi mở trang trại"
+      ],
+      "correctIndex": 0,
+      "explanation": "Việc kê khai được thực hiện định kỳ 6 tháng/lần, đồng thời chủ cơ sở cần cập nhật khi có biến động số lượng vật nuôi, nhập lứa mới, xuất bán, giết mổ, dịch bệnh hoặc thiên tai."
+    },
+    "en": {
+      "prompt": "Under rules presented on December 29, 2026, how often must farms submit routine declarations to Vietnam's national livestock database?",
+      "options": [
+        "Every 6 months (plus updates on herd changes, sales or outbreaks)",
+        "Every 2 years with no disease-outbreak updates",
+        "Once only when opening the farm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routine declarations are due every 6 months, and owners must also update records whenever herd counts, new batches, sales, slaughter, disease outbreaks or disasters occur."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nam-2027-cap-ma-dinh-danh-cho-toan-bo-trang-trai-vua-va-lon-d847603.html",
+        "title": "Năm 2027 cấp mã định danh cho toàn bộ trang trại vừa và lớn",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/tri-thuc-nong-dan/dung-de-khoa-hoc-va-khuyen-nong-di-hai-con-duong-d847431.html",
+        "title": "Đừng để khoa học và khuyến nông đi hai con đường",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/61",
+        "title": "Co-Application of Drip Fertigation and Biochar Increases Yield and Mitigates NH3 and N2O Emissions from Saline–Alkali Soil in the Arid Region of Northwestern China",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/60",
+        "title": "Energy Performance and Above-Ground Carbon Indicators of Maize in a 59-Year Crop Rotation Experiment",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/nam-2027-cap-ma-dinh-danh-cho-toan-bo-trang-trai-vua-va-lon-d847603.html",
+        "title": "Assigning identification codes to all medium and large livestock farms in 2027",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/tri-thuc-nong-dan/dung-de-khoa-hoc-va-khuyen-nong-di-hai-con-duong-d847431.html",
+        "title": "Do not let agricultural science and extension walk two separate paths",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/61",
+        "title": "Co-Application of Drip Fertigation and Biochar Increases Yield and Mitigates NH3 and N2O Emissions from Saline–Alkali Soil in the Arid Region of Northwestern China",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/60",
+        "title": "Energy Performance and Above-Ground Carbon Indicators of Maize in a 59-Year Crop Rotation Experiment",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-29",
+        "accessed_at": "2026-12-30"
+      }
+    ]
+  }
+}

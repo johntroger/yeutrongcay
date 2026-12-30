@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-29T00:25:42.781Z",
-  "count": 13,
+  "generated_at": "2026-12-30T03:19:37.811Z",
+  "count": 14,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-30",
+      "published_at": "2026-12-30T10:25:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-30",
+      "period_range": {
+        "from": "2026-12-30",
+        "to": "2026-12-30"
+      },
+      "focus_tags": [
+        "thuy-san-chan-nuoi-cnc",
+        "truy-xuat-chuoi-lanh",
+        "iot-cam-bien-tu-dong",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 30/12: Năm 2027 cấp mã định danh trang trại chăn nuôi vừa–lớn và tưới nhỏ giọt giảm 60% thất thoát nitơ",
+        "excerpt": "Cục Chăn nuôi và Thú y đặt mục tiêu năm 2027 cấp mã định danh toàn bộ trang trại vừa và lớn, chuẩn bị kết nối VNeID; bài học nối R&D với khuyến nông từ Gangwon (Hàn Quốc). Quốc tế: tưới nhỏ giọt châm phân kết hợp biochar trên đất mặn–kiềm giảm 60,39% thất thoát khí nitơ và thí nghiệm luân canh 59 năm tại Litva.",
+        "tldr": "Cơ sở dữ liệu chăn nuôi và thú y Việt Nam đã cấp tài khoản quản trị tới 34/34 tỉnh và 3.320/3.320 xã, phường, chuẩn bị kết nối VNeID để chuyển sang quản trị hậu kiểm. Ở quốc tế, nghiên cứu 3 năm trên tạp chí Agriculture (29/12) cho thấy tưới nhỏ giọt châm phân giúp tăng 14% năng suất hướng dương và giảm 60,39% thất thoát NH3 và N2O trên đất mặn–kiềm.",
+        "kpi_strip": [
+          {
+            "label": "Xã/phường có tài khoản CSDL chăn nuôi",
+            "value": "3,320",
+            "change": "Phủ 34/34 tỉnh, chuẩn bị kết nối VNeID",
+            "trend": "up"
+          },
+          {
+            "label": "Giảm thất thoát khí nitơ (tưới nhỏ giọt)",
+            "value": "-60.39%",
+            "change": "3,25 xuống 1,29 kg N/ha (đất mặn–kiềm)",
+            "trend": "up"
+          },
+          {
+            "label": "Tăng năng lượng sinh khối luân canh",
+            "value": "+28.6%",
+            "change": "Thí nghiệm 59 năm tại Litva, cùng đầu vào",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 30: Vietnam to assign livestock farm IDs in 2027, and drip fertigation cuts nitrogen gas losses 60%",
+        "excerpt": "Vietnam's livestock department targets full ID registration for medium and large farms in 2027 with VNeID verification ahead, alongside R&D-extension lessons from Gangwon, South Korea. Globally, drip fertigation with biochar cuts saline-alkali N gas losses 60.39%, plus a 59-year Lithuania crop-rotation study.",
+        "tldr": "Vietnam's national livestock database now covers admin accounts across all 34 provinces and 3,320 communes as it prepares VNeID integration for post-audit governance. Internationally, a three-year Agriculture study (Dec 29) found drip fertigation raised sunflower yield 14% while cutting NH3 and N2O losses 60.39% on saline-alkali soil.",
+        "kpi_strip": [
+          {
+            "label": "Communes on livestock database",
+            "value": "3,320",
+            "change": "34/34 provinces, prepping VNeID link",
+            "trend": "up"
+          },
+          {
+            "label": "Reactive N loss cut (drip fertigation)",
+            "value": "-60.39%",
+            "change": "3.25 to 1.29 kg N/ha (saline-alkali)",
+            "trend": "up"
+          },
+          {
+            "label": "Fodder rotation biomass energy gain",
+            "value": "+28.6%",
+            "change": "59-year Lithuania trial, equal input",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-29",
       "published_at": "2026-12-29T07:30:00+07:00",
