@@ -1,3 +1,4 @@
+import { NURSERY_WOODY_CUTTINGS } from './nurseryWoodyCuttings';
 import { NURSERY_ORCHIDS } from './nurseryOrchids';
 import { NURSERY_STRAWBERRIES } from './nurseryStrawberries';
 import { NURSERY_ANNUAL_FLOWERS } from './nurseryAnnualFlowers';
@@ -414,4 +415,5 @@ Our 4D Substrate Framework establishes four protective barriers:
   ...NURSERY_ANNUAL_FLOWERS,
   ...NURSERY_STRAWBERRIES,
   ...NURSERY_ORCHIDS,
+  ...NURSERY_WOODY_CUTTINGS,
 ];
