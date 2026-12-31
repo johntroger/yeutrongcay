@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-30T03:19:37.811Z",
-  "count": 14,
+  "generated_at": "2026-12-31T00:47:48.496Z",
+  "count": 15,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2026-12-31",
+      "published_at": "2026-12-31T07:55:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2026-12-31",
+      "period_range": {
+        "from": "2026-12-31",
+        "to": "2026-12-31"
+      },
+      "focus_tags": [
+        "truy-xuat-chuoi-lanh",
+        "nha-mang-thuy-canh",
+        "thuy-san-chan-nuoi-cnc",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 31/12: TP.HCM đưa AI cảnh báo an toàn thịt–trứng, Vĩnh Long vượt mốc 9.624 ha lúa phát thải thấp và dự báo vi khí hậu nhà kính",
+        "excerpt": "UBND TP.HCM duyệt Đề án truy xuất thịt, trứng giai đoạn 2026–2030 tích hợp AI và Blockchain; Vĩnh Long vượt 20,3% kế hoạch lúa giảm phát thải. Quốc tế: hai nghiên cứu ngày 30/12 trên Agriculture về dự báo vi khí hậu nhà kính 72 giờ và điều khiển thích ứng thiết bị chuồng gà thịt.",
+        "tldr": "TP.HCM đặt mục tiêu vận hành cảnh báo AI cho chuỗi thịt, trứng giai đoạn 2026–2027 và lưu 99,9% dữ liệu trên Blockchain vào 2029; Vĩnh Long đạt 9.624 ha lúa phát thải thấp với 40 HTX tham gia. Quốc tế ghi nhận mô hình lai dự báo nhà kính 72 giờ đạt RMSE 1,566 °C và hệ thống điều khiển chuồng gà trên Raspberry Pi 5 giảm 37,49% hàm mục tiêu kiểm thử ngoại tuyến.",
+        "kpi_strip": [
+          {
+            "label": "Lúa phát thải thấp tại Vĩnh Long",
+            "value": "9,624 ha",
+            "change": "Vượt 20,3% kế hoạch 2026 (đến 9/12)",
+            "trend": "up"
+          },
+          {
+            "label": "DN duy trì TXNG thịt, trứng TP.HCM",
+            "value": "79.9%",
+            "change": "Sau giai đoạn 2016–2025",
+            "trend": "neutral"
+          },
+          {
+            "label": "Giảm hàm mục tiêu điều khiển chuồng gà",
+            "value": "-37.49%",
+            "change": "Kiểm thử ngoại tuyến 24.276 tình huống",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "December 31: HCMC plans AI meat-and-egg alerts, Vinh Long tops 9,624 ha low-emission rice, and 72-hour greenhouse forecasting",
+        "excerpt": "Ho Chi Minh City approves a 2026–2030 meat and egg traceability plan adding AI alerts and Blockchain, while Vinh Long exceeds its 2026 low-emission rice target by 20.3%. Globally, two December 30 Agriculture papers cover 72-hour greenhouse microclimate forecasting and adaptive broiler-house control.",
+        "tldr": "HCMC targets AI safety alerts for meat and eggs in 2026–2027 and 99.9% Blockchain storage by 2029, while Vinh Long reached 9,624 ha of low-emission rice across 40 co-ops. Globally, a hybrid 72-hour greenhouse model achieved 1.566 °C RMSE and a Raspberry Pi 5 broiler-house control method cut offline composite objectives by 37.49%.",
+        "kpi_strip": [
+          {
+            "label": "Vinh Long low-emission rice area",
+            "value": "9,624 ha",
+            "change": "20.3% above 2026 plan (as of Dec 9)",
+            "trend": "up"
+          },
+          {
+            "label": "HCMC firms active on traceability",
+            "value": "79.9%",
+            "change": "After 2016–2025 rollout",
+            "trend": "neutral"
+          },
+          {
+            "label": "Broiler-house control objective cut",
+            "value": "-37.49%",
+            "change": "Offline test across 24,276 cases",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-30",
       "published_at": "2026-12-30T10:25:00+07:00",

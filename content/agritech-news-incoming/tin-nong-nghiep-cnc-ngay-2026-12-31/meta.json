@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2026-12-31",
+  "published_at": "2026-12-31T07:55:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2026-12-31",
+    "period_range": {
+      "from": "2026-12-31",
+      "to": "2026-12-31"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "nha-mang-thuy-canh",
+      "thuy-san-chan-nuoi-cnc",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Lúa phát thải thấp tại Vĩnh Long",
+          "en": "Vinh Long low-emission rice area"
+        },
+        "value": "9,624 ha",
+        "change": {
+          "vi": "Vượt 20,3% kế hoạch 2026 (đến 9/12)",
+          "en": "20.3% above 2026 plan (as of Dec 9)"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "DN duy trì TXNG thịt, trứng TP.HCM",
+          "en": "HCMC firms active on traceability"
+        },
+        "value": "79.9%",
+        "change": {
+          "vi": "Sau giai đoạn 2016–2025",
+          "en": "After 2016–2025 rollout"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Giảm hàm mục tiêu điều khiển chuồng gà",
+          "en": "Broiler-house control objective cut"
+        },
+        "value": "-37.49%",
+        "change": {
+          "vi": "Kiểm thử ngoại tuyến 24.276 tình huống",
+          "en": "Offline test across 24,276 cases"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "giam-sai-so-du-bao-thoi-tiet-nha-kinh",
+      "type": "bar",
+      "title": {
+        "vi": "Mức giảm sai số RMSE (%) của 4 biến thời tiết đầu vào cho dự báo nhà kính",
+        "en": "RMSE reduction (%) across four weather inputs for greenhouse forecasting"
+      },
+      "subtitle": {
+        "vi": "Hiệu quả của phương pháp hiệu chỉnh sai lệch theo trung vị phân cấp trong mô phỏng hồi cứu 72 giờ",
+        "en": "Effect of hierarchical median bias correction in retrospective 72-hour greenhouse simulations"
+      },
+      "unit": {
+        "vi": "% giảm RMSE",
+        "en": "% RMSE reduction"
+      },
+      "x_labels": {
+        "vi": [
+          "Tốc độ gió",
+          "Bức xạ mặt trời",
+          "Nhiệt độ ngoài trời",
+          "Độ ẩm tương đối"
+        ],
+        "en": [
+          "Wind speed",
+          "Solar radiation",
+          "Outdoor temperature",
+          "Relative humidity"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Mức giảm sai số RMSE",
+            "en": "RMSE reduction"
+          },
+          "values": [
+            52.2,
+            21.1,
+            20.3,
+            7.8
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Tạp chí Agriculture (MDPI), xuất bản ngày 30/12/2026",
+        "en": "Agriculture (MDPI), published December 30, 2026"
+      },
+      "as_of": "2026-12-30"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 31/12: TP.HCM đưa AI cảnh báo an toàn thịt–trứng, Vĩnh Long vượt mốc 9.624 ha lúa phát thải thấp và dự báo vi khí hậu nhà kính",
+    "en": "December 31: HCMC plans AI meat-and-egg alerts, Vinh Long tops 9,624 ha low-emission rice, and 72-hour greenhouse forecasting"
+  },
+  "excerpt": {
+    "vi": "UBND TP.HCM duyệt Đề án truy xuất thịt, trứng giai đoạn 2026–2030 tích hợp AI và Blockchain; Vĩnh Long vượt 20,3% kế hoạch lúa giảm phát thải. Quốc tế: hai nghiên cứu ngày 30/12 trên Agriculture về dự báo vi khí hậu nhà kính 72 giờ và điều khiển thích ứng thiết bị chuồng gà thịt.",
+    "en": "Ho Chi Minh City approves a 2026–2030 meat and egg traceability plan adding AI alerts and Blockchain, while Vinh Long exceeds its 2026 low-emission rice target by 20.3%. Globally, two December 30 Agriculture papers cover 72-hour greenhouse microclimate forecasting and adaptive broiler-house control."
+  },
+  "tldr": {
+    "vi": "TP.HCM đặt mục tiêu vận hành cảnh báo AI cho chuỗi thịt, trứng giai đoạn 2026–2027 và lưu 99,9% dữ liệu trên Blockchain vào 2029; Vĩnh Long đạt 9.624 ha lúa phát thải thấp với 40 HTX tham gia. Quốc tế ghi nhận mô hình lai dự báo nhà kính 72 giờ đạt RMSE 1,566 °C và hệ thống điều khiển chuồng gà trên Raspberry Pi 5 giảm 37,49% hàm mục tiêu kiểm thử ngoại tuyến.",
+    "en": "HCMC targets AI safety alerts for meat and eggs in 2026–2027 and 99.9% Blockchain storage by 2029, while Vinh Long reached 9,624 ha of low-emission rice across 40 co-ops. Globally, a hybrid 72-hour greenhouse model achieved 1.566 °C RMSE and a Raspberry Pi 5 broiler-house control method cut offline composite objectives by 37.49%."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Hệ thống cảnh báo AI và tỷ lệ 99,9% dữ liệu Blockchain tại TP.HCM đã hoàn thành chưa?",
+        "a": "Chưa. Đây là các mục tiêu trong Đề án giai đoạn 2026–2030 theo Quyết định 8495/QĐ-UBND; hiện tỷ lệ doanh nghiệp duy trì hoạt động trên hệ thống truy xuất sau giai đoạn 2016–2025 là 79,9%."
+      },
+      {
+        "q": "Kết quả dự báo nhà kính 72 giờ (RMSE 1,566 °C) đã được kiểm chứng vận hành trực tuyến qua nhiều mùa vụ chưa?",
+        "a": "Chưa. Các tác giả nêu rõ kết quả là mô phỏng hồi cứu dựa trên quỹ đạo thiết bị đã ghi nhận và dữ liệu dự báo thời tiết lịch sử; cần đánh giá thêm qua nhiều mùa vụ để xác nhận hiệu năng vận hành thực tế."
+      }
+    ],
+    "en": [
+      {
+        "q": "Have HCMC's AI safety alerts and 99.9% Blockchain storage target already been achieved?",
+        "a": "No. Those are 2026–2030 targets under Decision 8495/QD-UBND; currently, 79.9% of participating businesses have remained active on the traceability system following the 2016–2025 phase."
+      },
+      {
+        "q": "Has the 72-hour greenhouse forecast model (1.566 °C RMSE) been validated in live multi-season operations?",
+        "a": "No. The authors note that these are retrospective simulations conditioned on recorded actuator trajectories and reconstructed historical weather forecasts, requiring multi-season live evaluation."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Trong nghiên cứu dự báo vi khí hậu nhà kính ngày 30/12/2026 trên tạp chí Agriculture, biến khí tượng nào có mức giảm sai số RMSE cao nhất sau hiệu chỉnh?",
+      "options": [
+        "Tốc độ gió (giảm 52,2%)",
+        "Bức xạ mặt trời (giảm 21,1%)",
+        "Độ ẩm tương đối (giảm 7,8%)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hiệu chỉnh sai lệch theo trung vị phân cấp giảm RMSE của tốc độ gió tới 52,2%, cao hơn bức xạ mặt trời (21,1%), nhiệt độ ngoài trời (20,3%) và độ ẩm tương đối (7,8%)."
+    },
+    "en": {
+      "prompt": "In the December 30, 2026 Agriculture greenhouse forecasting study, which weather input saw the largest RMSE reduction after bias correction?",
+      "options": [
+        "Wind speed (52.2% reduction)",
+        "Solar radiation (21.1% reduction)",
+        "Relative humidity (7.8% reduction)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hierarchical median bias correction cut wind-speed RMSE by 52.2%, ahead of solar radiation (21.1%), outdoor temperature (20.3%) and relative humidity (7.8%)."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/tphcm-dua-ai-vao-canh-bao-an-toan-thit-trung-d847848.html",
+        "title": "TP.HCM đưa AI vào cảnh báo an toàn thịt, trứng",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/vinh-long-vuot-ke-hoach-san-xuat-lua-giam-phat-thai-d847740.html",
+        "title": "Vĩnh Long vượt kế hoạch sản xuất lúa giảm phát thải",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/74",
+        "title": "Multi-Day Greenhouse Microclimate Forecasting by Integrating Mechanistic and Data-Driven Models with Multi-Step Rollout Training",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/75",
+        "title": "An Equipment-Adaptive Control Allocation System for Environmental Regulation in Caged Broiler Houses",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/tphcm-dua-ai-vao-canh-bao-an-toan-thit-trung-d847848.html",
+        "title": "Ho Chi Minh City brings AI into meat and egg safety alerts",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/vinh-long-vuot-ke-hoach-san-xuat-lua-giam-phat-thai-d847740.html",
+        "title": "Vinh Long exceeds its 2026 low-emission rice production target",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/74",
+        "title": "Multi-Day Greenhouse Microclimate Forecasting by Integrating Mechanistic and Data-Driven Models with Multi-Step Rollout Training",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/75",
+        "title": "An Equipment-Adaptive Control Allocation System for Environmental Regulation in Caged Broiler Houses",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-30",
+        "accessed_at": "2026-12-31"
+      }
+    ]
+  }
+}
