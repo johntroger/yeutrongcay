@@ -1,7 +1,156 @@
 {
-  "generated_at": "2027-01-01T00:03:06.099Z",
-  "count": 16,
+  "generated_at": "2027-01-01T23:40:08.724Z",
+  "count": 18,
   "items": [
+    {
+      "slug": "toan-canh-nong-nghiep-cnc-nam-2026",
+      "published_at": "2027-01-02T07:00:00+07:00",
+      "reading_minutes": 12,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "yearly",
+      "period_key": "2026",
+      "period_range": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "focus_tags": [
+        "truy-xuat-chuoi-lanh",
+        "ai-drone-robot",
+        "nha-mang-thuy-canh",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 4,
+      "vi": {
+        "title": "Toàn cảnh Nông nghiệp Công nghệ cao năm 2026: Kỷ lục 75 tỷ USD, khoảng trống dữ liệu số và chuyển hướng sang hiệu quả thực tế",
+        "excerpt": "Tổng kết năm 2026: xuất khẩu nông, lâm, thủy sản Việt Nam ước đạt 75 tỷ USD và lúa phát thải thấp đạt 420.800 ha, nhưng truy xuất số mới phủ 12,55% sản phẩm đăng ký. Quốc tế chứng kiến vốn Agritech dồn vào công nghệ lõi, AI biên và sức ép tuân thủ EUDR sang năm 2027.",
+        "tldr": "Năm 2026 đánh dấu mốc xuất khẩu 75 tỷ USD (xuất siêu trên 21 tỷ USD) và bước chuyển thể chế lớn của nông nghiệp Việt Nam qua Nghị định 263, Nghị quyết 57 và hệ thống dữ liệu chăn nuôi–thủy sản. Tuy nhiên, bài toán cốt lõi bước sang năm 2027 là lấp khoảng trống dữ liệu thực tế ở từng lô hàng, chuẩn bị cho đầu mối ATTP mới và thích ứng El Niño cùng tiêu chuẩn xanh quốc tế.",
+        "kpi_strip": [
+          {
+            "label": "Xuất khẩu NLTS Việt Nam 2026 (ước)",
+            "value": "$75.0B",
+            "change": "Vượt mục tiêu $74,2B, xuất siêu >$21B",
+            "trend": "up"
+          },
+          {
+            "label": "Lúa phát thải thấp ĐBSCL 2026",
+            "value": "420.8k ha",
+            "change": "Hơn 175.000 hộ nông dân tham gia",
+            "trend": "up"
+          },
+          {
+            "label": "Sản phẩm có dữ liệu truy xuất (15/12)",
+            "value": "12.55%",
+            "change": "165.204 / 1.316.558 sản phẩm đăng ký",
+            "trend": "neutral"
+          },
+          {
+            "label": "Thương vụ Deere – Orchard AI",
+            "value": "$251M",
+            "change": "Giá ròng trong báo cáo SEC tháng 12",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "2026 High-Tech Agriculture Year in Review: $75B Vietnam record, traceability data gaps, and the shift to proven ROI",
+        "excerpt": "2026 review: Vietnam agrifood exports hit an estimated $75B and low-emission rice reached 420,800 ha, yet live traceability covers just 12.55% of listings. Globally, agritech pivoted to core hardware-AI ROI, edge automation and EUDR compliance heading into 2027.",
+        "tldr": "2026 delivered a record $75B in Vietnamese agrifood exports (over $21B surplus) alongside major institutional reforms in digital traceability and green rice. Heading into 2027, the core challenge shifts from registering systems to verified lot-level data, unified food-safety governance, El Nino resilience and international green compliance.",
+        "kpi_strip": [
+          {
+            "label": "Vietnam 2026 agri-exports (est.)",
+            "value": "$75.0B",
+            "change": "Beat $74.2B goal, surplus >$21B",
+            "trend": "up"
+          },
+          {
+            "label": "Mekong low-emission rice 2026",
+            "value": "420.8k ha",
+            "change": "Over 175,000 participating households",
+            "trend": "up"
+          },
+          {
+            "label": "Products with live traceability",
+            "value": "12.55%",
+            "change": "165,204 / 1,316,558 registered",
+            "trend": "neutral"
+          },
+          {
+            "label": "Deere–Orchard AI acquisition",
+            "value": "$251M",
+            "change": "Net of cash in Dec SEC filing",
+            "trend": "up"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2027-01-02",
+      "published_at": "2027-01-02T06:45:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2027-01-02",
+      "period_range": {
+        "from": "2027-01-02",
+        "to": "2027-01-02"
+      },
+      "focus_tags": [
+        "truy-xuat-chuoi-lanh",
+        "ai-drone-robot",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 02/01/2027: Thống nhất đầu mối ATTP kèm CSDL AI trước quý IV, sáp nhập đào tạo cơ khí nông nghiệp và cảnh báo rủi ro EUDR",
+        "excerpt": "Chỉ thị 44/CT-TTg yêu cầu thống nhất đầu mối ATTP về Bộ Y tế trước 1/4/2027 và vận hành CSDL tích hợp Big Data, AI vào quý IV/2027; PCEMA sáp nhập vào Trường Cao đẳng Cơ khí nông nghiệp. Quốc tế: cảnh báo sớm đất phi lương thực lưới 30 m và nghiên cứu rủi ro EUDR với nông hộ.",
+        "tldr": "Chính phủ yêu cầu hoàn thành bàn giao đầu mối quản lý ATTP về Bộ Y tế trước 1/4/2027 và đưa CSDL ATTP ứng dụng Big Data, AI vào hoạt động trong quý IV/2027; Bộ NN&MT tập trung kiểm soát từ gốc đất, nước, thuốc BVTV và thú y. Quốc tế ghi nhận khung cảnh báo sớm chuyển đổi đất trồng lúa lưới 30 m và nghiên cứu chỉ ra 3 rào cản khiến nông hộ dễ bị loại dưới quy định truy xuất và EUDR.",
+        "kpi_strip": [
+          {
+            "label": "Hạn thống nhất đầu mối ATTP",
+            "value": "01/04/2027",
+            "change": "Chỉ thị 44/CT-TTg, CSDL vào quý IV/2027",
+            "trend": "neutral"
+          },
+          {
+            "label": "Đất phi lương thực ĐB sông Châu Giang",
+            "value": "51.76%",
+            "change": "Năm 2020; dự phóng 2030: 41,15%–59,36%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Độ phân giải cảnh báo đất nông nghiệp",
+            "value": "30 m",
+            "change": "Mô hình MaxEnt + PLUS (AUC 0,907)",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "January 2, 2027: Vietnam unifies food-safety oversight with AI database, merges ag-machinery colleges, and EUDR smallholder risks",
+        "excerpt": "Directive 44/CT-TTg mandates unified food-safety oversight under the Health Ministry by April 1, 2027 and an AI-enabled database by Q4 2027; PCEMA merges into the College of Agricultural Mechanics. Globally: 30 m farmland early warnings and EUDR smallholder exclusion risks.",
+        "tldr": "Vietnam sets an April 1, 2027 deadline to unify food-safety oversight under the Health Ministry and a Q4 2027 launch for a national AI-enabled database, while the Agriculture Ministry focuses on farm-level soil, water and input controls. Globally, new January 1 studies cover 30 m farmland warnings and smallholder EUDR risks.",
+        "kpi_strip": [
+          {
+            "label": "Food-safety merger deadline",
+            "value": "01/04/2027",
+            "change": "Directive 44, database in Q4 2027",
+            "trend": "neutral"
+          },
+          {
+            "label": "PRD non-grain farmland share",
+            "value": "51.76%",
+            "change": "2020 baseline; 2030: 41.15%–59.36%",
+            "trend": "neutral"
+          },
+          {
+            "label": "Farmland early-warning grid",
+            "value": "30 m",
+            "change": "MaxEnt + PLUS model (AUC 0.907)",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2027-01-01",
       "published_at": "2027-01-01T07:10:00+07:00",

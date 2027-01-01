@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2027-01-02",
+  "published_at": "2027-01-02T06:45:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2027-01-02",
+    "period_range": {
+      "from": "2027-01-02",
+      "to": "2027-01-02"
+    },
+    "focus_tags": [
+      "truy-xuat-chuoi-lanh",
+      "ai-drone-robot",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "Hạn thống nhất đầu mối ATTP",
+          "en": "Food-safety merger deadline"
+        },
+        "value": "01/04/2027",
+        "change": {
+          "vi": "Chỉ thị 44/CT-TTg, CSDL vào quý IV/2027",
+          "en": "Directive 44, database in Q4 2027"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Đất phi lương thực ĐB sông Châu Giang",
+          "en": "PRD non-grain farmland share"
+        },
+        "value": "51.76%",
+        "change": {
+          "vi": "Năm 2020; dự phóng 2030: 41,15%–59,36%",
+          "en": "2020 baseline; 2030: 41.15%–59.36%"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Độ phân giải cảnh báo đất nông nghiệp",
+          "en": "Farmland early-warning grid"
+        },
+        "value": "30 m",
+        "change": {
+          "vi": "Mô hình MaxEnt + PLUS (AUC 0,907)",
+          "en": "MaxEnt + PLUS model (AUC 0.907)"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "du-phong-dat-phi-luong-thuc-chau-giang",
+      "type": "bar",
+      "title": {
+        "vi": "Tỷ lệ đất nông nghiệp chuyển sang phi lương thực (NGPF) tại ĐB sông Châu Giang (%)",
+        "en": "Non-grain production of farmland (NGPF) share in the Pearl River Delta (%)"
+      },
+      "subtitle": {
+        "vi": "Đánh giá năm 2020 và dự phóng năm 2030 theo hai kịch bản khí hậu–phát triển SSP1-1.9 và SSP5-8.5 ở lưới 30 m",
+        "en": "2020 assessment and 2030 projections under SSP1-1.9 and SSP5-8.5 scenarios on a 30 m grid"
+      },
+      "unit": {
+        "vi": "% diện tích đất nông nghiệp",
+        "en": "% of farmland area"
+      },
+      "x_labels": {
+        "vi": [
+          "Thực tế 2020",
+          "Dự phóng 2030 (SSP1-1.9)",
+          "Dự phóng 2030 (SSP5-8.5)"
+        ],
+        "en": [
+          "2020 baseline",
+          "2030 projection (SSP1-1.9)",
+          "2030 projection (SSP5-8.5)"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Tỷ lệ NGPF",
+            "en": "NGPF share"
+          },
+          "values": [
+            51.76,
+            41.15,
+            59.36
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Tạp chí Agriculture (MDPI), xuất bản ngày 01/01/2027",
+        "en": "Agriculture (MDPI), published January 1, 2027"
+      },
+      "as_of": "2027-01-01"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 02/01/2027: Thống nhất đầu mối ATTP kèm CSDL AI trước quý IV, sáp nhập đào tạo cơ khí nông nghiệp và cảnh báo rủi ro EUDR",
+    "en": "January 2, 2027: Vietnam unifies food-safety oversight with AI database, merges ag-machinery colleges, and EUDR smallholder risks"
+  },
+  "excerpt": {
+    "vi": "Chỉ thị 44/CT-TTg yêu cầu thống nhất đầu mối ATTP về Bộ Y tế trước 1/4/2027 và vận hành CSDL tích hợp Big Data, AI vào quý IV/2027; PCEMA sáp nhập vào Trường Cao đẳng Cơ khí nông nghiệp. Quốc tế: cảnh báo sớm đất phi lương thực lưới 30 m và nghiên cứu rủi ro EUDR với nông hộ.",
+    "en": "Directive 44/CT-TTg mandates unified food-safety oversight under the Health Ministry by April 1, 2027 and an AI-enabled database by Q4 2027; PCEMA merges into the College of Agricultural Mechanics. Globally: 30 m farmland early warnings and EUDR smallholder exclusion risks."
+  },
+  "tldr": {
+    "vi": "Chính phủ yêu cầu hoàn thành bàn giao đầu mối quản lý ATTP về Bộ Y tế trước 1/4/2027 và đưa CSDL ATTP ứng dụng Big Data, AI vào hoạt động trong quý IV/2027; Bộ NN&MT tập trung kiểm soát từ gốc đất, nước, thuốc BVTV và thú y. Quốc tế ghi nhận khung cảnh báo sớm chuyển đổi đất trồng lúa lưới 30 m và nghiên cứu chỉ ra 3 rào cản khiến nông hộ dễ bị loại dưới quy định truy xuất và EUDR.",
+    "en": "Vietnam sets an April 1, 2027 deadline to unify food-safety oversight under the Health Ministry and a Q4 2027 launch for a national AI-enabled database, while the Agriculture Ministry focuses on farm-level soil, water and input controls. Globally, new January 1 studies cover 30 m farmland warnings and smallholder EUDR risks."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "Sau khi bàn giao đầu mối ATTP về Bộ Y tế trước 1/4/2027, Bộ Nông nghiệp và Môi trường còn quản lý khâu nào?",
+        "a": "Theo Chỉ thị 44/CT-TTg, Bộ Nông nghiệp và Môi trường tập trung kiểm soát tận gốc ô nhiễm đất, nước và môi trường sản xuất, đồng thời quản lý chặt việc kinh doanh và sử dụng thuốc bảo vệ thực vật, thuốc thú y trong trồng trọt, chăn nuôi và thủy sản."
+      },
+      {
+        "q": "Nghiên cứu tại Romania đã ghi nhận thiệt hại thực tế do EUDR gây ra chưa?",
+        "a": "Chưa. Các tác giả tách bạch rõ 6 hộ bị ảnh hưởng trong khảo sát đều xuất phát từ quy định truy xuất gỗ cấp quốc gia đã có hiệu lực; với EUDR (Quy định EU 2023/1115), nguy cơ bị loại khỏi chuỗi vẫn là rủi ro tiềm năng nhưng đặc biệt cao với hộ chưa tách quyền sử dụng rừng, năng lực số thấp và chưa vào hiệp hội."
+      }
+    ],
+    "en": [
+      {
+        "q": "After food-safety oversight transfers to the Health Ministry by April 1, 2027, what remains under the Agriculture Ministry?",
+        "a": "Under Directive 44/CT-TTg, the Ministry of Agriculture and Environment focuses on upstream soil, water and production-environment pollution controls as well as strict oversight of pesticides and veterinary drugs."
+      },
+      {
+        "q": "Did the Romania study document realized losses caused directly by the EUDR?",
+        "a": "No. The authors separate realized impacts in six households — all linked to existing national timber traceability rules — from the EUDR, where smallholder exclusion remains a prospective risk concentrated among older, digitally underserved farmers lacking association membership."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Theo Chỉ thị 44/CT-TTg, Chính phủ đặt mục tiêu đưa Cơ sở dữ liệu quốc gia về an toàn thực phẩm (ứng dụng Big Data và AI) vào sử dụng vào thời điểm nào?",
+      "options": [
+        "Quý IV/2027",
+        "Quý I/2027",
+        "Năm 2030"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chỉ thị yêu cầu hoàn thành danh mục cơ sở sản xuất–kinh doanh trước 31/3/2027, thống nhất đầu mối về Bộ Y tế trước 1/4/2027 và đưa cơ sở dữ liệu quốc gia về ATTP vào sử dụng trong quý IV/2027."
+    },
+    "en": {
+      "prompt": "Under Directive 44/CT-TTg, when does Vietnam target launching its national food-safety database using Big Data and AI?",
+      "options": [
+        "Q4 2027",
+        "Q1 2027",
+        "2030"
+      ],
+      "correctIndex": 0,
+      "explanation": "The directive sets March 31, 2027 for the facility registry, April 1, 2027 for the ministry merger and Q4 2027 to bring the national food-safety database online."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/thu-tuong-yeu-cau-kiem-soat-thuc-pham-tu-nguon-nguyen-lieu-den-ban-an-d848061.html",
+        "title": "Thủ tướng yêu cầu kiểm soát thực phẩm từ nguồn nguyên liệu đến bàn ăn",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/sap-nhap-pcema-vao-truong-cao-dang-co-khi-nong-nghiep-d848067.html",
+        "title": "Sáp nhập PCEMA vào Trường Cao đẳng Cơ khí nông nghiệp",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/101",
+        "title": "Grid-Scale Early Warning of Non-Grain Production of Farmland by Combining MaxEnt and PLUS Methods: Evidence from the Pearl River Delta",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/97",
+        "title": "Compliance Divide: Smallholder Exclusion Risk Under the EU Deforestation Regulation in Romania’s Mixed Agricultural-Forest Holdings",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/thu-tuong-yeu-cau-kiem-soat-thuc-pham-tu-nguon-nguyen-lieu-den-ban-an-d848061.html",
+        "title": "Prime Minister orders food-safety control from raw materials to table",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/sap-nhap-pcema-vao-truong-cao-dang-co-khi-nong-nghiep-d848067.html",
+        "title": "PCEMA merges into the College of Agricultural Mechanics",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/101",
+        "title": "Grid-Scale Early Warning of Non-Grain Production of Farmland by Combining MaxEnt and PLUS Methods: Evidence from the Pearl River Delta",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/97",
+        "title": "Compliance Divide: Smallholder Exclusion Risk Under the EU Deforestation Regulation in Romania’s Mixed Agricultural-Forest Holdings",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2027-01-01",
+        "accessed_at": "2027-01-02"
+      }
+    ]
+  }
+}
