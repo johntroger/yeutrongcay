@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-31T00:47:48.496Z",
-  "count": 15,
+  "generated_at": "2027-01-01T00:03:06.099Z",
+  "count": 16,
   "items": [
+    {
+      "slug": "tin-nong-nghiep-cnc-ngay-2027-01-01",
+      "published_at": "2027-01-01T07:10:00+07:00",
+      "reading_minutes": 5,
+      "author_name": "Ban Biên tập Yêu Trồng Cây",
+      "cadence": "daily",
+      "period_key": "2027-01-01",
+      "period_range": {
+        "from": "2027-01-01",
+        "to": "2027-01-01"
+      },
+      "focus_tags": [
+        "ai-drone-robot",
+        "nha-mang-thuy-canh",
+        "iot-cam-bien-tu-dong",
+        "chinh-sach-dau-tu-tin-chi-carbon"
+      ],
+      "chart_count": 1,
+      "vi": {
+        "title": "Ngày 01/01/2027: STAR-FARM hỗ trợ 24 HTX ĐBSCL, TP.HCM thí điểm tín chỉ carbon rừng ngập mặn và robot định vị trong plant factory",
+        "excerpt": "STAR-FARM chuẩn bị đưa 28 kế hoạch thích ứng khí hậu vào năm 2027 tại 24 HTX ĐBSCL; TP.HCM lập dự án thí điểm tín chỉ carbon rừng ngập mặn. Quốc tế: drone 40 gallon lấp khoảng trống tại California và SLAM giúp robot nhà máy thực vật định vị 0,107 m không cần GPS.",
+        "tldr": "Mở đầu năm 2027, 24 HTX ở Đồng Tháp, An Giang và Vĩnh Long chuyển từ khảo sát sang triển khai giải pháp giám sát nước mặn và cảnh báo thời tiết trong dự án STAR-FARM, còn TP.HCM chuẩn bị thí điểm tín chỉ carbon rừng ngập mặn Cần Giờ. Ở quốc tế, nghiên cứu ngày 31/12 trên Agriculture chứng minh ghép LiDAR–IMU với thẻ AprilTag giảm tới 76,9% sai số quỹ đạo 3D cho robot trong nhà máy thực vật không có GPS.",
+        "kpi_strip": [
+          {
+            "label": "HTX ĐBSCL tham gia STAR-FARM",
+            "value": "24",
+            "change": "16 kế hoạch KD & 12 giải pháp khí hậu",
+            "trend": "up"
+          },
+          {
+            "label": "Drone phun thuốc 40 gallon (Mỹ)",
+            "value": "$60k–$70k",
+            "change": "Ceres Air, chưa gồm thiết bị hỗ trợ",
+            "trend": "neutral"
+          },
+          {
+            "label": "Sai số mặt phẳng robot plant factory",
+            "value": "0.107 m",
+            "change": "Ở 10,01 Hz, 15 bộ dữ liệu thực tế",
+            "trend": "up"
+          }
+        ]
+      },
+      "en": {
+        "title": "January 1, 2027: STAR-FARM backs 24 Mekong co-ops, HCMC eyes mangrove carbon credits, and plant-factory robot SLAM",
+        "excerpt": "STAR-FARM readies 28 business and climate plans across 24 Mekong Delta co-ops for 2027, while HCMC plans a mangrove carbon-credit pilot. Globally, 40-gallon spray drones fill gaps in California and LiDAR-IMU-AprilTag SLAM cuts plant-factory robot error to 0.107 m.",
+        "tldr": "Opening 2027, 24 cooperatives in Dong Thap, An Giang and Vinh Long move from assessment to field deployment of salinity and weather monitoring under STAR-FARM, while HCMC prepares a Can Gio mangrove carbon-credit pilot. Globally, a December 31 Agriculture paper shows coupling LiDAR-IMU with passive AprilTags cuts indoor robot 3D trajectory error by up to 76.9% without GNSS.",
+        "kpi_strip": [
+          {
+            "label": "Mekong co-ops in STAR-FARM",
+            "value": "24",
+            "change": "16 business plans & 12 climate actions",
+            "trend": "up"
+          },
+          {
+            "label": "40-gallon spray drone (US)",
+            "value": "$60k–$70k",
+            "change": "Ceres Air, excl. support equipment",
+            "trend": "neutral"
+          },
+          {
+            "label": "Plant-factory robot planar RMSE",
+            "value": "0.107 m",
+            "change": "At 10.01 Hz across 15 real datasets",
+            "trend": "up"
+          }
+        ]
+      }
+    },
     {
       "slug": "tin-nong-nghiep-cnc-ngay-2026-12-31",
       "published_at": "2026-12-31T07:55:00+07:00",

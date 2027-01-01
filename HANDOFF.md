@@ -33,6 +33,8 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đã xong
 
+- [x] 2027-01-01 · Antigravity · Hoàn thiện và xuất bản bản tin Nông nghiệp Công nghệ cao ngày 01/01/2027 (`tin-nong-nghiep-cnc-ngay-2027-01-01`), đủ 3 ngôn ngữ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`), biểu đồ giảm sai số định vị robot plant factory và metadata SEO; dùng worktree riêng từ `origin/master`.
+
 - [x] 2026-12-31 · Antigravity · Hoàn thiện và xuất bản bản tin Nông nghiệp Công nghệ cao ngày 31/12/2026 (`tin-nong-nghiep-cnc-ngay-2026-12-31`), đủ 3 ngôn ngữ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`), biểu đồ giảm sai số dự báo thời tiết nhà kính và metadata SEO; dùng worktree riêng từ `origin/master`.
 
 - [x] 2026-12-30 · Antigravity · Hoàn thiện và xuất bản bản tin Nông nghiệp Công nghệ cao ngày 30/12/2026 (`tin-nong-nghiep-cnc-ngay-2026-12-30`), đủ 3 ngôn ngữ VI/EN/ZH (`public/i18n/zh/agritech.zh.json`), biểu đồ thất thoát khí nitơ theo phương thức tưới và metadata SEO; dùng worktree riêng từ `origin/master`.

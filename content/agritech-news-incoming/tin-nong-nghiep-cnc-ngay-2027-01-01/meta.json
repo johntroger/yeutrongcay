@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "slug": "tin-nong-nghiep-cnc-ngay-2027-01-01",
+  "published_at": "2027-01-01T07:10:00+07:00",
+  "reading_minutes": 5,
+  "author_name": "Ban Biên tập Yêu Trồng Cây",
+  "news_meta": {
+    "cadence": "daily",
+    "period_key": "2027-01-01",
+    "period_range": {
+      "from": "2027-01-01",
+      "to": "2027-01-01"
+    },
+    "focus_tags": [
+      "ai-drone-robot",
+      "nha-mang-thuy-canh",
+      "iot-cam-bien-tu-dong",
+      "chinh-sach-dau-tu-tin-chi-carbon"
+    ],
+    "kpi_strip": [
+      {
+        "label": {
+          "vi": "HTX ĐBSCL tham gia STAR-FARM",
+          "en": "Mekong co-ops in STAR-FARM"
+        },
+        "value": "24",
+        "change": {
+          "vi": "16 kế hoạch KD & 12 giải pháp khí hậu",
+          "en": "16 business plans & 12 climate actions"
+        },
+        "trend": "up"
+      },
+      {
+        "label": {
+          "vi": "Drone phun thuốc 40 gallon (Mỹ)",
+          "en": "40-gallon spray drone (US)"
+        },
+        "value": "$60k–$70k",
+        "change": {
+          "vi": "Ceres Air, chưa gồm thiết bị hỗ trợ",
+          "en": "Ceres Air, excl. support equipment"
+        },
+        "trend": "neutral"
+      },
+      {
+        "label": {
+          "vi": "Sai số mặt phẳng robot plant factory",
+          "en": "Plant-factory robot planar RMSE"
+        },
+        "value": "0.107 m",
+        "change": {
+          "vi": "Ở 10,01 Hz, 15 bộ dữ liệu thực tế",
+          "en": "At 10.01 Hz across 15 real datasets"
+        },
+        "trend": "up"
+      }
+    ]
+  },
+  "charts": [
+    {
+      "id": "giam-sai-so-dinh-vi-robot-plant-factory",
+      "type": "bar",
+      "title": {
+        "vi": "Mức giảm sai số quỹ đạo 3D (ATE RMSE, %) của hệ thống LiDAR–IMU–AprilTag SLAM",
+        "en": "3D trajectory error (ATE RMSE, %) reduction of LiDAR–IMU–AprilTag SLAM"
+      },
+      "subtitle": {
+        "vi": "Đánh giá trên 15 bộ dữ liệu trong nhà máy thực vật không có GNSS so với 4 phương pháp đối chứng",
+        "en": "Evaluated across 15 datasets in a GNSS-denied plant factory against four baseline methods"
+      },
+      "unit": {
+        "vi": "% giảm ATE RMSE",
+        "en": "% ATE RMSE reduction"
+      },
+      "x_labels": {
+        "vi": [
+          "So với AG-LOAM",
+          "So với LIO-SAM",
+          "So với Adaptive-LIO",
+          "So với chỉ dùng thẻ mốc"
+        ],
+        "en": [
+          "vs. AG-LOAM",
+          "vs. LIO-SAM",
+          "vs. Adaptive-LIO",
+          "vs. Fiducial-only"
+        ]
+      },
+      "series": [
+        {
+          "name": {
+            "vi": "Mức giảm sai số quỹ đạo 3D",
+            "en": "3D trajectory error reduction"
+          },
+          "values": [
+            76.9,
+            67.5,
+            56.1,
+            10.1
+          ]
+        }
+      ],
+      "source": {
+        "vi": "Tạp chí Agriculture (MDPI), xuất bản ngày 31/12/2026",
+        "en": "Agriculture (MDPI), published December 31, 2026"
+      },
+      "as_of": "2026-12-31"
+    }
+  ],
+  "title": {
+    "vi": "Ngày 01/01/2027: STAR-FARM hỗ trợ 24 HTX ĐBSCL, TP.HCM thí điểm tín chỉ carbon rừng ngập mặn và robot định vị trong plant factory",
+    "en": "January 1, 2027: STAR-FARM backs 24 Mekong co-ops, HCMC eyes mangrove carbon credits, and plant-factory robot SLAM"
+  },
+  "excerpt": {
+    "vi": "STAR-FARM chuẩn bị đưa 28 kế hoạch thích ứng khí hậu vào năm 2027 tại 24 HTX ĐBSCL; TP.HCM lập dự án thí điểm tín chỉ carbon rừng ngập mặn. Quốc tế: drone 40 gallon lấp khoảng trống tại California và SLAM giúp robot nhà máy thực vật định vị 0,107 m không cần GPS.",
+    "en": "STAR-FARM readies 28 business and climate plans across 24 Mekong Delta co-ops for 2027, while HCMC plans a mangrove carbon-credit pilot. Globally, 40-gallon spray drones fill gaps in California and LiDAR-IMU-AprilTag SLAM cuts plant-factory robot error to 0.107 m."
+  },
+  "tldr": {
+    "vi": "Mở đầu năm 2027, 24 HTX ở Đồng Tháp, An Giang và Vĩnh Long chuyển từ khảo sát sang triển khai giải pháp giám sát nước mặn và cảnh báo thời tiết trong dự án STAR-FARM, còn TP.HCM chuẩn bị thí điểm tín chỉ carbon rừng ngập mặn Cần Giờ. Ở quốc tế, nghiên cứu ngày 31/12 trên Agriculture chứng minh ghép LiDAR–IMU với thẻ AprilTag giảm tới 76,9% sai số quỹ đạo 3D cho robot trong nhà máy thực vật không có GPS.",
+    "en": "Opening 2027, 24 cooperatives in Dong Thap, An Giang and Vinh Long move from assessment to field deployment of salinity and weather monitoring under STAR-FARM, while HCMC prepares a Can Gio mangrove carbon-credit pilot. Globally, a December 31 Agriculture paper shows coupling LiDAR-IMU with passive AprilTags cuts indoor robot 3D trajectory error by up to 76.9% without GNSS."
+  },
+  "faq": {
+    "vi": [
+      {
+        "q": "TP.HCM đã bắt đầu bán tín chỉ carbon rừng ngập mặn Cần Giờ trên thị trường quốc tế chưa?",
+        "a": "Chưa. Theo báo cáo tổng kết ngày 31/12/2026 của Ban Quản lý Rừng phòng hộ, đặc dụng TP.HCM, năm 2027 mới là giai đoạn xây dựng dự án thí điểm thương mại tín chỉ carbon theo tiêu chuẩn quốc tế dựa trên kết quả nghiên cứu tích tụ carbon."
+      },
+      {
+        "q": "Drone phun thuốc dung tích 40 gallon có thay thế hoàn toàn máy bay phun thuốc hoặc máy kéo mặt đất tại California không?",
+        "a": "Không. Đơn vị vận hành Vince Dusters tại hạt Kern cho biết drone có sức chứa bằng khoảng một phần ba trực thăng và chủ yếu dùng để lấp khoảng trống: ruộng quá ướt máy kéo không vào được, lô nhỏ hẹp hoặc khu vực sát khu dân cư."
+      }
+    ],
+    "en": [
+      {
+        "q": "Has Ho Chi Minh City already started selling Can Gio mangrove carbon credits internationally?",
+        "a": "No. According to the December 31, 2026 report by HCMC's Protection and Special-Use Forest Management Board, 2027 focuses on building the pilot project to international standards based on carbon-accumulation research."
+      },
+      {
+        "q": "Are 40-gallon spray drones replacing fixed-wing aircraft or ground rigs in California?",
+        "a": "No. Kern County operator Vince Dusters noted that 40-gallon drones carry roughly one-third of a helicopter's capacity and are used to fill gaps: wet fields, tight blocks and plots bordering homes."
+      }
+    ]
+  },
+  "quiz": {
+    "vi": {
+      "prompt": "Trong nghiên cứu định vị robot trong nhà máy thực vật công bố ngày 31/12/2026 trên tạp chí Agriculture, loại mốc thụ động chi phí thấp nào được ghép cùng LiDAR và IMU?",
+      "options": [
+        "Thẻ mốc AprilTag có tọa độ không gian định trước",
+        "Trạm phát vệ tinh GNSS trong nhà",
+        "Hệ thống phao siêu âm dưới nước"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nhóm tác giả kết hợp chặt LiDAR, cảm biến quán tính IMU và thẻ mốc thụ động AprilTag có tọa độ định trước để loại bỏ hiện tượng trôi sai số trong nhà máy thực vật không có tín hiệu GNSS."
+    },
+    "en": {
+      "prompt": "In the December 31, 2026 Agriculture plant-factory robot study, which low-cost passive marker is tightly coupled with LiDAR and IMU?",
+      "options": [
+        "AprilTag fiducial markers with predefined spatial coordinates",
+        "Indoor GNSS satellite repeaters",
+        "Underwater ultrasonic beacons"
+      ],
+      "correctIndex": 0,
+      "explanation": "The system tightly couples LiDAR, IMU preintegration and passive AprilTag markers with predefined coordinates to eliminate drift inside GNSS-denied plant factories."
+    }
+  },
+  "citations": {
+    "vi": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/tri-thuc-nong-dan/du-an-star-farm-ho-tro-nong-dan-dbscl-thich-ung-bien-doi-khi-hau-d847969.html",
+        "title": "Dự án STAR-FARM hỗ trợ nông dân ĐBSCL thích ứng biến đổi khí hậu",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/tphcm-huong-toi-thuong-mai-tin-chi-carbon-rung-ngap-man-d847528.html",
+        "title": "TP.HCM hướng tới thương mại tín chỉ carbon rừng ngập mặn",
+        "publisher": "Báo Nông nghiệp và Môi trường",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "url": "https://myaglife.com/2026/12/31/agtech-intelligence-december-31-2026/",
+        "title": "AgTech Intelligence: Spray Drones Fill Kern's Gaps, a Gentler Almond Shaker Head and More",
+        "publisher": "MyAgLife",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/86",
+        "title": "LiDAR–Inertial–Fiducial Tightly Coupled SLAM for Mobile Robot Positioning in GNSS-Denied Plant Factories",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      }
+    ],
+    "en": [
+      {
+        "url": "https://nongnghiepmoitruong.vn/tri-thuc-nong-dan/du-an-star-farm-ho-tro-nong-dan-dbscl-thich-ung-bien-doi-khi-hau-d847969.html",
+        "title": "STAR-FARM project supports Mekong Delta farmers in climate adaptation",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "url": "https://nongnghiepmoitruong.vn/tphcm-huong-toi-thuong-mai-tin-chi-carbon-rung-ngap-man-d847528.html",
+        "title": "Ho Chi Minh City moves toward commercializing mangrove forest carbon credits",
+        "publisher": "Nong Nghiep va Moi Truong",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "url": "https://myaglife.com/2026/12/31/agtech-intelligence-december-31-2026/",
+        "title": "AgTech Intelligence: Spray Drones Fill Kern's Gaps, a Gentler Almond Shaker Head and More",
+        "publisher": "MyAgLife",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      },
+      {
+        "url": "https://www.mdpi.com/2077-0472/17/1/86",
+        "title": "LiDAR–Inertial–Fiducial Tightly Coupled SLAM for Mobile Robot Positioning in GNSS-Denied Plant Factories",
+        "publisher": "Agriculture (MDPI)",
+        "published_at": "2026-12-31",
+        "accessed_at": "2027-01-01"
+      }
+    ]
+  }
+}
