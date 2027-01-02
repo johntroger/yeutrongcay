@@ -3426,7 +3426,8 @@ export const SEED_PLANTS: Plant[] = [
     "tags": [
       "Chiêu tài",
       "Cực dễ sống",
-      "Văn phòng"
+      "Văn phòng",
+      "cảnh báo thú cưng"
     ],
     "quick_answer": "Kim tiền chiêu tài (Zamioculcas zamiifolia) là cây cảnh nội thất phong thủy tài lộc số 1, thân mọng nước lá xanh mướt bóng loáng vươn thẳng đứng, có khả năng lọc sạch khí độc xylene và toluene theo NASA thuộc họ Ráy (Araceae). Cây chịu bóng râm tuyệt vời, đất cát xốp thoát nước 100% độ pH 6.0-7.0, tưới nước 7-10 ngày/lần, và cực kỳ dễ chăm sóc.",
     "how_to_grow_steps": [
@@ -3507,6 +3508,11 @@ export const SEED_PLANTS: Plant[] = [
       {
         "title": "Kew Plants of the World Online - Zamioculcas zamiifolia (G.Lodd.) Engl.",
         "organization": "Royal Botanic Gardens Kew"
+      },
+      {
+        "title": "Zamioculcas zamiifolia - North Carolina Extension Gardener Plant Toolbox",
+        "organization": "NC State Extension",
+        "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
       }
     ],
     "cultivation_guide": {}
@@ -4298,7 +4304,8 @@ export const SEED_PLANTS: Plant[] = [
       "Nhả oxy ban đêm",
       "Phòng ngủ",
       "Cực dễ sống",
-      "Trừ tà khí"
+      "Trừ tà khí",
+      "aspca warning"
     ],
     "how_to_grow_steps": [
       {
@@ -4346,7 +4353,7 @@ export const SEED_PLANTS: Plant[] = [
         10,
         11
       ],
-      "warning": "Tưới nước đọng vào phễu lá non trong mùa đông lạnh sẽ làm thối nhũn gốc chết cây."
+      "warning": "Cây chứa saponin, độc với chó mèo nếu nhai nuốt (ASPCA): có thể gây buồn nôn, nôn, tiêu chảy; đặt xa tầm với của thú cưng. Tưới nước đọng vào phễu lá non trong mùa đông lạnh sẽ làm thối nhũn gốc chết cây."
     },
     "related_plant_ids": [
       "orn-03",
@@ -4367,6 +4374,11 @@ export const SEED_PLANTS: Plant[] = [
       {
         "title": "Kew Plants of the World Online - Dracaena trifasciata (Prain) Mabb.",
         "organization": "Royal Botanic Gardens Kew"
+      },
+      {
+        "title": "Toxic and Non-toxic Plants: Snake Plant",
+        "organization": "ASPCA Animal Poison Control",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant"
       }
     ],
     "cultivation_guide": {}

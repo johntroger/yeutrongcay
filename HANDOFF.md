@@ -19,6 +19,9 @@ File này để các agent (Claude/Codex phụ trách nội dung, Antigravity ph
 
 ## Đang mở
 
+- [ ] 2027-01-02 · Gửi: Claude → Antigravity/Codex · Bản dịch EN/ZH của `orn-08` đến `orn-13` lệch sang cây khác
+  Chi tiết: ví dụ `orn-08` (Lan Ý) đang hiện nội dung ZZ Plant, `orn-09` (Bàng Singapore) hiện Snake Plant, `orn-10` (Đa Búp Đỏ) hiện Peace Lily. Cùng đợt này đã sửa `orn-07` (Lưỡi Hổ) và thêm cảnh báo thú cưng cho `orn-04`, `orn-07`. Cần viết lại EN/ZH cho `orn-08` đến `orn-13` theo đúng `scientific_name`, và nên thêm test đối chiếu. File: `src/i18n/plantTranslations.ts`, `public/i18n/zh/plants.zh.json`. Commit gốc: `ec7b2b8`.
+
 - [ ] 2026-12-26 · Gửi: Codex → Antigravity · Wordmark chung còn dấu tiếng Việt ở nhánh EN/ZH
   Chi tiết: xem trước cục bộ lô ban công ở `/en/dich-vu-setup-ban-cong/...` và `/zh/dich-vu-setup-ban-cong/...` thấy logo chữ trên navbar vẫn hiển thị `Yêu Trồng Cây`, trong khi quy tắc ngôn ngữ yêu cầu thương hiệu EN dùng `Yeu Trong Cay` và EN/ZH không có dấu Việt. Nội dung 10 bài mới đã kiểm tra riêng theo Language Purity Matrix, không sửa giao diện trong commit nội dung. Đề nghị rà wordmark dùng chung theo ngôn ngữ. Đây là hiện trạng giao diện trước lô bài, không cần người dùng chuyển lời.
 

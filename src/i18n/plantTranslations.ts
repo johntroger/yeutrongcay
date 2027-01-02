@@ -1391,7 +1391,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       central: 'Evergreen in offices and living rooms',
       south: 'Flourishes continuously with minimal care',
       best_months: [3, 4, 5, 8],
-      warning: 'Never overwater; wet soggy soil will quickly rot the subterranean potato-like rhizomes',
+      warning: 'PET WARNING: contains calcium oxalate crystals that irritate the mouth; keep out of reach of cats, dogs and small children. Never overwater; wet soggy soil will quickly rot the subterranean potato-like rhizomes',
     },
     botanical_details: {
       family: 'Araceae (Arum Family)',
@@ -1408,7 +1408,7 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
       { question: 'Why are stems turning mushy and yellow?', answer: 'Overwatering is rotting the tubers. Stop watering and move into brighter indirect light.' }
     ],
     monetization_tips: ['Offer commercial plant leasing and maintenance for tech startups.'],
-    tags: ['Indestructible', 'Low Light', 'Wealth Symbol', 'Clean Air']
+    tags: ['Indestructible', 'Low Light', 'Wealth Symbol', 'Clean Air', 'pet warning']
   },
 
   'orn-05': {
@@ -2213,32 +2213,33 @@ export const PLANT_ENGLISH_MAP: Record<string, LocalizedPlantData> = {
   },
 
   'orn-07': {
-    common_name: 'Fiddle-Leaf Fig (Bang Singapore)',
-    aliases: ['Ficus Lyrata', 'Singapore Fig', 'Violin Leaf Fig'],
-    description: 'The iconic darling of modern interior architecture. Showcases dramatic violin-shaped leathery leaves that command attention in living rooms and high-ceiling foyers while actively absorbing airborne toxins.',
-    quick_answer: 'Fiddle-Leaf Figs crave consistent bright indirect sunlight and dislike being moved around. Water only when the top half of soil feels dry, and ensure zero standing water in the drip tray.',
-    growth_time: 'Steadily produces 2-4 massive new glossy leaves every month in warm weather',
+    common_name: 'Variegated Golden Snake Plant',
+    aliases: ['Sansevieria Trifasciata Laurentii', 'Mother-in-Law Tongue', 'Luoi Ho Vien Vang'],
+    description: 'A tough, drought-tolerant indoor plant with rigid, upright sword-shaped leaves edged in gold. It uses Crassulacean Acid Metabolism (CAM), opening its stomata mainly at night.',
+    quick_answer: 'Snake Plants thrive on minimal care. Place in any lighting from full sun to dim bedroom corners. Water once a month in winter and every 10 days in summer when soil is completely dry.',
+    growth_time: 'Produces fresh underground rhizome pup clusters every 2-3 months',
     seasonality: {
-      north: 'Spring and summer produce dramatic growth flushes; rests in winter',
-      central: 'Maintain in bright airy verandas',
-      south: 'Flourishes vigorously year-round under bright skylights',
-      best_months: [3, 4, 5, 6, 9, 10]
+      north: 'Zero leaf drop even during chilly northern winters',
+      central: 'Thrives in dry airy indoor living rooms',
+      south: 'Vigorous year-round pup propagation',
+      best_months: [1, 2, 3, 4, 5, 10],
+      warning: 'PET WARNING (ASPCA): contains saponins and is toxic to dogs and cats if chewed or eaten (nausea, vomiting, diarrhea); keep out of reach of pets. Do not let water pool in the leaf rosette in cold weather, as it causes rot'
     },
     botanical_details: {
-      family: 'Moraceae (Fig Family)',
-      native_range: 'Lowland tropical rainforests of Western Africa',
-      soil_ph: '6.0 - 7.0',
-      ideal_temp: '18°C - 32°C',
-      pot_size: '35cm - 50cm ceramic pot'
+      family: 'Asparagaceae (Asparagus Family)',
+      native_range: 'Tropical West Africa from Nigeria east to the Congo',
+      soil_ph: '6.0 - 7.5',
+      ideal_temp: '15°C - 35°C',
+      pot_size: '20cm - 30cm pot'
     },
     how_to_grow_steps: [
-      { step: 1, title: 'Rotate Container', instruction: 'Turn the pot 90 degrees every week so all sides receive balanced light and grow upright.' }
+      { step: 1, title: 'Separate Pups', instruction: 'Slice daughter rhizome offsets with a clean knife and repot into fresh sandy loam.' }
     ],
     faqs: [
-      { question: 'Why is my Fiddle-Leaf dropping green leaves?', answer: 'Classic shock from sudden drafts, relocation, or overwatering. Keep in one bright spot and stabilize watering.' }
+      { question: 'Is it true Snake Plants release oxygen at night?', answer: 'Yes, through CAM photosynthesis, stomata open exclusively at night to absorb CO2 and release oxygen.' }
     ],
-    monetization_tips: ['Sell mature trained single-trunk indoor tree specimens for $40 - $90.'],
-    tags: ['Interior Icon', 'Sculptural Foliage', 'Modern Decor', 'Air Purifier']
+    monetization_tips: ['Sell paired bedroom clean-air planter sets with care warranty cards.'],
+    tags: ['Night Oxygen', 'NASA Air Purifier', 'Bedroom Plant', 'Zero Effort', 'aspca warning']
   },
 
   'orn-08': {
